@@ -8,7 +8,18 @@
 // the day due (one in five nothing, one in five more than the day), some rolls played, some places
 // stood in, gi and no-gi, a goal of 5, 20 or 50. `BJJ_PLAYERS=300 BJJ_SEED=2` runs more of them (8 by default: each costs a whole price).
 //
-// MUTANTS: see the end of the file's header, each applied alone and run against this file:
+// MUTANTS (20 players at random each, seed 1; every one alone, a clean copy green before them). 1, 2, 3: the tests below, in order.
+//   K1  the first price is not read, only the whole (practice-queue.src.js) → 1, 3   ·   K2  `ready` not told of it → 1
+//   K3  a plan starts the walk again (`ngPqWarm`) → 3
+//   K4  the shown place taken from the priced plan (`ngGameplanKeep`) → 1   ·   K6  the rows behind it keep their old place's number → 1
+//   K8  the day has no end behind a shown place → 1   ·   K9  it ends 4 asks early → 1   ·   K15  the shown place comes twice → 1
+//   K5  a place without a position not found by the landing (app.src.jsx `_practiceValueLanded`) → 2   ·   K10  the landing takes the
+//       priced plan whole → 1
+//   K7  the list orders only the places that ask moves, the order until v1.424.3 (master-list.src.js `ngMasterPlanOf`) → 1, 2
+//   K11 the list in the reverse order → 1, 2
+//   K12 the page never waits (app.src.jsx `_practiceWaits`) → 1   ·   K13, K14  it waits though a card (1, 2), a move (1) is due
+// NON-KILL: with only the first price in, the places after the first may stand in any order (each of them priced 0 there stays green):
+// nobody can have reached them yet, and the whole price puts them right.
 // NOT COVERED here: the page itself (e2e/journeys/practice-card-frame.spec.ts, plan-start-standing.spec.ts).
 //
 // Run: node --test tests/plan_first_price.test.mjs
