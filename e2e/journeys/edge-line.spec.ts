@@ -158,12 +158,18 @@ for (const which of ["first", "last"] as const) test(`390x691: a second quick ta
   await page.evaluate(() => { const w = window as unknown as W, a = w.__neural; w.__to = []; for (const n of ["pointerdown", "pointerup"]) document.addEventListener(n, (e: any) => w.__to.push({ n, t: e.timeStamp, map: e.target === a.canvas || e.target === a.wrapRef.current, on: [...new Set<any>(a._pins.values())].some((m) => m.of[1] && e.clientX > m.l && e.clientX < m.r && e.clientY > m.t && e.clientY < m.b) }), true) })
   const over = (await now(page)).marks.filter((m) => m.id === 3 && m.n > 1), m = which === "last" ? over[over.length - 1] : over[0]; expect(m, "premise: a number over the cards").toBeTruthy()
   const board = () => page.evaluate(() => { const a = (window as unknown as W).__neural; return [location.pathname, a.focusIdx, a.currentPos, !!a._played, [...document.querySelectorAll("[data-tech]")].filter((e) => e.getBoundingClientRect().width > 60).length] }), before = await board(); expect(before[4], "premise: a hand").toBeGreaterThan(0)
-  const at = Date.now() / 1000, tap = async (t: number) => { await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", timestamp: t, touchPoints: [{ x: m.x, y: m.y, id: 1, radiusX: 12, radiusY: 12, force: 1 }] }); await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", timestamp: t + 0.05, touchPoints: [] }) }
-  await tap(at)
-  await page.waitForFunction(({ x, y }) => { const a = (window as unknown as W).__neural; return ![...new Set<any>(a._pins.values())].some((q) => q.of[1] && x > q.l - 2 && x < q.r + 2 && y > q.t - 2 && y < q.b + 2) }, { x: m.x, y: m.y }, { timeout: 15_000 })
-  await tap(at + 0.35)
+  const at = Date.now() / 1000, tap = async (t: number, x: number, y: number) => { await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", timestamp: t, touchPoints: [{ x, y, id: 1, radiusX: 12, radiusY: 12, force: 1 }] }); await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", timestamp: t + 0.05, touchPoints: [] }) }
+  await tap(at, m.x, m.y); await page.waitForFunction((n) => (window as unknown as W).__to.length >= n, 2); await asleep(page)
+  // the second finger comes down where, the map at rest, a press opens a place: the nearest such point to the first (a finger is that inexact, and
+  // the rule covers 28 px). On the bare map beside it a second tap opens nothing whether it is the number's or not
+  const spot = await page.evaluate(({ x, y }) => {
+    const a = (window as unknown as W).__neural, number = (px: number, py: number) => [...new Set<any>(a._pins.values())].some((q) => q.of[1] && px > q.l - 2 && px < q.r + 2 && py > q.t - 2 && py < q.b + 2)
+    for (let r = 0; r <= 24; r += 3) for (let k = 0; k < 24; k++) { const px = Math.round(x + r * Math.cos(k * Math.PI / 12)), py = Math.round(y + r * Math.sin(k * Math.PI / 12)); if (!number(px, py) && a._mapTouch({ pointerType: "touch", clientX: px, clientY: py }) >= 0) return { x: px, y: py, r } }
+    return null
+  }, { x: m.x, y: m.y }); console.log(`[edge-line] second tap, ${which}: ${JSON.stringify(spot)}`); expect(spot, "premise: a place lies under the second finger").toBeTruthy()
+  await tap(at + 0.35, spot!.x, spot!.y); await page.waitForFunction((n) => (window as unknown as W).__to.length >= n, 4)
   const to = await page.evaluate(() => (window as unknown as W).__to as { n: string; t: number; map: boolean; on: boolean }[]), down = to.filter((e) => e.n === "pointerdown")
-  expect(down.length, "premise: two taps").toBe(2); expect([down[1].on, down[1].map], `premise: the number was gone, and the browser gave the touch to the hand (${JSON.stringify(to)})`).toEqual([false, false])
+  expect(down.length, "premise: two taps").toBe(2); expect([down[0].on, down[0].map, down[1].on], `premise: the first finger on a number, given to the hand by the browser; the number gone at the second (${JSON.stringify(to)})`).toEqual([true, false, false])
   expect(Math.round(down[1].t - to[1].t), "premise: 300 ms after the first").toBeLessThan(450)
   await asleep(page); expect(await board(), "SECOND TAP: the page, its place and its hand stay, and no roll has begun").toEqual(before)
 })
