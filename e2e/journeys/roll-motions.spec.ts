@@ -21,8 +21,12 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     const j = journey(page)
     await j.boot("/")
     await j.land("Mount Top")
-    // (a move whose card is on the screen: the tray runs on past its right edge)
-    const name = await page.evaluate(() => (window as any).__neural._optionCards.find((c: any) => { const r = c.card.getBoundingClientRect(), x = r.left + r.width / 2; return c.opt.node.ty === "transitions" && x > 0 && x < innerWidth }).opt.node.t)
+    // the hand is laid out only when the opening's board is in, and the tray runs on past the screen's edge: both before the lights start
+    await j.openingBoardIn()
+    const name = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions").node.t)
+    const card = `[data-tech="${name}"] .ng-choice-title-button`
+    await page.locator(card).first().scrollIntoViewIfNeeded()
+    await j.scrollSettled(card)
     // the landing's own lights again, on the hand that is up: a press in their first frames plays the move
     await page.evaluate(() => { const a = (window as any).__neural; a.startLandRipple(a.currentPos, a.optionIdxs) })
     await j.advance(50)
@@ -30,8 +34,8 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     expect(during.ripples, "premise: the lights are under way").toBeGreaterThan(0)
     expect(during.now, "premise: before the last one arrives").toBeLessThan(during.way)
     await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
-    if (touch) await page.locator(`[data-tech="${name}"]`).first().tap()
-    else await j.clickByMouse(`[data-tech="${name}"]`, "the move, while the lights travel")
+    if (touch) await page.locator(card).first().tap()
+    else await j.clickByMouse(card, "the move, while the lights travel")
     expect((await at(page)).commits - during.commits, "one press, one move").toBe(1)
     // the verdict stays on the gauge over a game that goes on; a restart takes it away at once
     await j.advanceUntil("sweep_land", 20000, 40)
