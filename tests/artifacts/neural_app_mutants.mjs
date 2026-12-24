@@ -988,6 +988,11 @@ export const controls = [
     [['(this._lightK=0,this._bare=!0)', '0']], 'and the pill is gone (M18)'],
   ['covered-light-left', 'map-covered.spec.ts', 'its light goes out in one picture',
     [['(this._lightK=0,this._bare=!0)', '(this._bare=!0)']], 'OUT: no light is left on the map'],
+  // WHAT IS LIT, AND THE MAP COVERED WHILE THE HAND CHANGES (`_plays` with `_mapCovered`)
+  ['lit-kept-over-a-switch', 'map-covered.spec.ts', 'the ruleset switched behind the open panel',
+    [['s=e.plays||(e.plays=new Map)', 's=this.__plays||(this.__plays=new Map)']], 'LIT: the lines lit are the cards of the new hand'],
+  ['lit-the-whole-list-after-a-box', 'map-covered.spec.ts', 'a move landed under a box',
+    [['a=this._dealt(t,this.nodes[t].role)', 'a=this.adj[t].filter(h=>this._edgeW.get(t*this.nodes.length+h))']], 'LIT: the lines lit are the cards of the new hand'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).

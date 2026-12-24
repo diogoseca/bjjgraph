@@ -15,6 +15,8 @@ import { handTakes } from "../dsl"
  *   BESIDE   a computer's open panel is no cover
  *   OUT      a light on a place goes out in one picture as a phone's panel opens, also where the map was drawn a moment before (a test-mode
  *            spec cannot see this: its one picture comes when the light has long faded, and a sleeping map's light is out at its next picture)
+ *   LIT      the hand dealt anew under the cover (the ruleset switched, a move landed): the cover gone, the lines lit and the lights out are
+ *            its cards, where the picture under the cover still showed the hand before (what is lit: lit-moves.spec.ts)
  * The lights on the ways have a loop of their own: STILL asks for them too. What a drawn frame does besides its picture (a phone's way back
  * from a look at a cloze's place) is map-cloze-look.spec.ts's. Mutants: the rows `covered-*` of tests/artifacts/neural_app_mutants.mjs.
  */
@@ -114,6 +116,52 @@ test.describe("a place lit on a phone's map", () => {
     }))
     expect(m.before, "premise: the place is lit, and the map drawn, as the panel opens").toBe(1)
     expect(m.after, "OUT: no light is left on the map beside the open panel").toBeNull(); expect(m.drew, "OUT: in one picture").toBe(1)
+  })
+})
+
+/** what the app's own last picture lit, kept as it is drawn (asking for one here would hide a map that was not drawn again): the place, the lines
+ *  above the faintest, the ways its lights run out on; and the cards on the page now */
+const watchLines = (page: Page) => page.evaluate(() => {
+  const w = window as unknown as W, a = w.__neural, c = a.ctx, make = c.createLinearGradient, draw = a.draw; let ends: { x: number; y: number; s: number }[] = []
+  c.createLinearGradient = function (...q: number[]) { const g = make.apply(this, q), add = g.addColorStop, e = { x: q[2], y: q[3], s: 0 }; ends.push(e)
+    g.addColorStop = function (at: number, col: string) { e.s = Math.max(e.s, +(/,\s*([\d.e-]+)\)$/.exec(col)?.[1] ?? 1)); return add.call(this, at, col) }; return g }
+  a.draw = function (...p: any[]) { ends = []; const r = draw.apply(this, p), f = this.focusIdx
+    const ls = (this.adj[f] || []).map((i: number) => this.nodes[i]).map((n: any) => ({ t: n.t, s: ends.find((e) => Math.abs(e.x - n.x) < 1e-6 && Math.abs(e.y - this._LY(n)) < 1e-6)?.s ?? 0 })).filter((l: any) => l.s > 0), low = Math.min(...ls.map((l: any) => l.s))
+    w.__lit = { at: f, lit: ls.filter((l: any) => l.s > low * 1.02).map((l: any) => l.t).sort(), out: this._ways.filter((q: any) => q.k > 0).map((q: any) => q.n.t).sort() }; return r }
+  a.requestFrame("probe")
+}).then(() => page.waitForFunction(() => !!(window as unknown as W).__lit))
+const lines = (page: Page): Promise<{ at: number; here: number; lit: string[]; out: string[]; cards: string[] }> => page.evaluate(() => { const w = window as unknown as W
+  return { ...w.__lit, here: w.__neural.currentPos, cards: [...document.querySelectorAll('[data-choice-group="you"] [data-tech]')].map((e) => e.getAttribute("data-tech")).sort() } })
+
+test.describe("a hand dealt anew under the cover", () => {
+  test.describe("on a phone", () => {
+    test.use({ viewport: { width: 390, height: 691 }, hasTouch: true, isMobile: true })
+    test("the ruleset switched behind the open panel: the panel gone, its cards are what is lit", async ({ page }) => {
+      // (from no-gi to gi, which gives this hand a card more: a move that goes loses its line with its orb, whatever the map takes for lit)
+      await page.addInitScript(() => localStorage.setItem("bjj_gi_mode", "nogi"))
+      await boot(page, "/Positions/Half-Guard/Top"); await watchLines(page); await asleep(page); const before = await lines(page)
+      expect(before.lit.length, "premise: a full hand, and it is what is lit").toBeGreaterThan(5); expect(before.lit).toEqual(before.cards)
+      await page.locator(".ng-logo").first().tap(); await page.locator(".ng-you-cog").tap(); await page.locator('[data-settings-tab="app"]').tap()
+      const other = page.locator("[data-settings-gi] button").filter({ hasText: /^Gi$/ }); await other.scrollIntoViewIfNeeded(); await other.tap()
+      await page.keyboard.press("Escape"); await expect(page.locator("[data-settings-gi]"), "Settings is closed").toBeHidden(); await settled(page)
+      const under = await lines(page); expect(under.cards.filter((c) => !before.cards.includes(c)).length, "premise: a hand with a new card is dealt, the panel still open").toBeGreaterThan(0); expect(under.lit, "premise: the picture under it is of the hand before").toEqual(before.lit)
+      expect(await uncover(page, "a.setDeckOpen(false)"), "AT ONCE").toBeGreaterThan(0); const now = await lines(page)
+      expect(now.lit, "LIT: the lines lit are the cards of the new hand").toEqual(now.cards); expect(now.out, "LIT: ...and so are the ways its lights run out on").toEqual(now.cards)
+      expect(now.cards, "...the hand that was dealt under the panel").toEqual(under.cards)
+    })
+  })
+  test.describe("on a computer", () => {
+    test.use({ viewport: { width: 1280, height: 800 } })
+    test("a move landed under a box: the box gone, the cards of its place are what is lit", async ({ page }) => {
+      await boot(page, "/Positions/Half-Guard/Top"); await watchLines(page); await handTakes(page); const from = (await lines(page)).here
+      await page.locator("[data-tech]").first().click(); await page.waitForFunction(() => !!(window as unknown as W).__neural.activeMove, null, { timeout: 15_000 })
+      await page.evaluate(() => (window as unknown as W).__neural.openLegal("contact"))
+      await page.waitForFunction((from) => { const a = (window as unknown as W).__neural; return !a.activeMove && a.currentPos !== from && document.querySelector('[data-choice-group="you"] [data-tech]') }, from, { timeout: 30_000 }); await settled(page)
+      const under = await lines(page); expect(under.at, "premise: the picture under the box is of the place before").toBe(from); expect(under.here, "premise: the move has landed").not.toBe(from)
+      expect(await uncover(page, "a.closeModal()"), "AT ONCE").toBeGreaterThan(0)
+      await page.waitForFunction(() => { const w = window as unknown as W; return w.__lit.at === w.__neural.currentPos }, null, { timeout: 15_000 }); const now = await lines(page)
+      expect(now.cards.length, "premise: a hand on the page").toBeGreaterThan(0); expect(now.lit, "LIT: the lines lit are the cards of the new hand").toEqual(now.cards); expect(now.out, "LIT: ...and so are the ways its lights run out on").toEqual(now.cards)
+    })
   })
 })
 

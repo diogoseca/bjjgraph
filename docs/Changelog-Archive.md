@@ -29665,6 +29665,8 @@ Now the lines lit are the cards in the hand, on every half and in both rulesets,
 
 **Tests.** `e2e/journeys/map-covered.spec.ts`, in production mode, for all three covers: 40 frames run, the camera goes, no picture of the map and none of its lights; the next frame after the cover draws; a new size and a returned context get one picture each. A move played and the opening's flight under a box end where they would have. `/privacy` gets one picture, where the outline stood, then flies in. A place lit on a phone goes dark in one picture as the panel opens. 14 broken versions, the rows `covered-*` of `neural_app_mutants.mjs`.
 
+**A hand dealt anew while the map is covered.** What is lit (v1.427.1) is read as a picture is drawn, so the picture under a cover may show the hand before. Two tests of the same file ask what stands there once the cover is gone, on the pictures the app draws by itself: the ruleset switched in Settings behind a phone's open panel, and a move that lands under a box. In the first two frames after the panel, and in the first picture of the new place after the box, the lines lit and the ways the lights run out on are the cards on the page. Two broken versions: the lit moves kept over the switch (the one card that gi adds at Half Guard stays dark), and the whole list lit again (eight lines too many at Quarter Guard).
+
 **What is lost, on purpose.** The strip of map beside a phone's open panel stands still, and so does the map one could guess at behind a box.
 
 **Price.** 99 B gzip on the first download.
