@@ -16,7 +16,7 @@ description: "Learn to execute the Outside to Ushiro Ashi-Garami transition. Mas
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "How to Execute Outside to Ushiro Ashi in BJJ",
-  "description": "Step-by-step guide for executing Outside to Ushiro Ashi from Outside Ashi-Garami/Top.",
+  "description": "Step-by-step guide for executing Outside to Ushiro Ashi from Outside Ashi-Garami/Bottom.",
   "step": [
     {
       "@type": "HowToStep",
@@ -184,7 +184,7 @@ description: "Learn to execute the Outside to Ushiro Ashi-Garami transition. Mas
 
 The Outside to Ushiro Ashi transition from the attacker's perspective centers on maintaining continuous leg entanglement as the opponent inverts to escape. Rather than fighting the rotation and risking complete loss of control, the attacker follows the movement while preserving the figure-four leg configuration. This requires precise hip coordination, grip management, and an understanding of how the reversed angle creates new submission opportunities. Success depends on recognizing the moment the opponent commits to inversion and immediately initiating the follow sequence rather than waiting until they have built significant rotational momentum that becomes difficult to match.
 
-**From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
+**From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 
 **Other side**: [[Transitions/Outside to Ushiro Ashi/Defender|Outside to Ushiro Ashi as the defender]] · **Both sides**: [[Transitions/Outside to Ushiro Ashi|Outside to Ushiro Ashi]]
 

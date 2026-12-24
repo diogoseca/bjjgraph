@@ -183,15 +183,19 @@ Outside Ashi-Garami exists as both an offensive attacking position (bottom persp
 ### Available Transitions
 
 
-- **[[Submissions/Outside Heel Hook/from Outside Ashi-Garami/Attacker|Outside Heel Hook from Outside Ashi-Garami]]** (38% of attempts)
+- **[[Submissions/Outside Heel Hook/from Outside Ashi-Garami/Attacker|Outside Heel Hook from Outside Ashi-Garami]]** (31% of attempts)
 
-- **[[Transitions/Inside Ashi Entry/Attacker|Inside Ashi Entry]]** (18% of attempts)
+- **[[Transitions/Inside Ashi Entry/Attacker|Inside Ashi Entry]]** (15% of attempts)
 
-- **[[Transitions/Straight Ankle Lock Entry/Attacker|Straight Ankle Lock Entry]]** (20% of attempts)
+- **[[Transitions/Straight Ankle Lock Entry/Attacker|Straight Ankle Lock Entry]]** (17% of attempts)
 
-- **[[Transitions/Kneebar Setup/Attacker|Kneebar Setup]]** (12% of attempts)
+- **[[Transitions/Kneebar Setup/Attacker|Kneebar Setup]]** (10% of attempts)
 
-- **[[Transitions/Counter Sweep from Outside Ashi/Attacker|Counter Sweep from Outside Ashi]]** (12% of attempts)
+- **[[Transitions/Counter Sweep from Outside Ashi/Attacker|Counter Sweep from Outside Ashi]]** (10% of attempts)
+
+- **[[Transitions/Outside to Ushiro Ashi/Attacker|Outside to Ushiro Ashi]]** (8% of attempts)
+
+- **[[Transitions/Outside Ashi to Leg Knot/Attacker|Outside Ashi to Leg Knot]]** (9% of attempts)
 
 
 ### Common Mistakes
@@ -252,21 +256,17 @@ Outside Ashi-Garami exists as both an offensive attacking position (bottom persp
 ### Available Transitions
 
 
-- **[[Transitions/Ashi Garami Escape/Attacker|Ashi Garami Escape]]** (18% of attempts)
+- **[[Transitions/Ashi Garami Escape/Attacker|Ashi Garami Escape]]** (22% of attempts)
 
-- **[[Transitions/Back Step/Attacker|Back Step]]** (12% of attempts)
+- **[[Transitions/Back Step/Attacker|Back Step]]** (14% of attempts)
 
-- **[[Transitions/Saddle Entry from Top/Attacker|Saddle Entry from Top]]** (13% of attempts)
+- **[[Transitions/Saddle Entry from Top/Attacker|Saddle Entry from Top]]** (16% of attempts)
 
-- **[[Transitions/Outside Ashi to Inside Ashi/Attacker|Outside Ashi to Inside Ashi]]** (16% of attempts)
+- **[[Transitions/Outside Ashi to Inside Ashi/Attacker|Outside Ashi to Inside Ashi]]** (19% of attempts)
 
-- **[[Transitions/Outside to Ushiro Ashi/Attacker|Outside to Ushiro Ashi]]** (8% of attempts)
+- **[[Transitions/Saddle Entry from Outside Ashi/Attacker|Saddle Entry from Outside Ashi]]** (16% of attempts)
 
-- **[[Transitions/Saddle Entry from Outside Ashi/Attacker|Saddle Entry from Outside Ashi]]** (13% of attempts)
-
-- **[[Submissions/Toe Hold/from Outside Ashi/Attacker|Toe Hold from Outside Ashi]]** (11% of attempts)
-
-- **[[Transitions/Outside Ashi to Leg Knot/Attacker|Outside Ashi to Leg Knot]]** (9% of attempts)
+- **[[Submissions/Toe Hold/from Outside Ashi/Attacker|Toe Hold from Outside Ashi]]** (13% of attempts)
 
 
 ### Common Mistakes

@@ -142,7 +142,7 @@ As the defender, you are on the bottom of outside ashi-garami and your opponent 
 
 The two reliable answers are to clear the trapped leg early - kicking or limp-legging out the instant their pinch loosens to make room for the step - and to spin out to single leg X by following their over-step and turning into them before the foot threads underneath. Spinning to single leg X is the strongest counter because it not only escapes the knot but reverses you into your own offensive entanglement. The error to avoid above all is staying passive and letting them lace the legs together, because the consolidated Leg Knot gives them inside control of your heel and very little room to escape without exposing the leg further.
 
-**Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
+**Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 
 **Other side**: [[Transitions/Outside Ashi to Leg Knot/Attacker|Outside Ashi to Leg Knot as the attacker]] · **Both sides**: [[Transitions/Outside Ashi to Leg Knot|Outside Ashi to Leg Knot]]
 

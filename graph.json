@@ -31453,7 +31453,7 @@
           },
           "outcomes": [
             {
-              "to": "outside-ashi-garami/top",
+              "to": "outside-ashi-garami/bottom",
               "probability": 58,
               "result": "success"
             },
@@ -59598,7 +59598,7 @@
           },
           "outcomes": [
             {
-              "to": "outside-ashi-garami/top",
+              "to": "outside-ashi-garami/bottom",
               "probability": 58,
               "result": "success"
             },
@@ -157482,7 +157482,7 @@
           },
           "outcomes": [
             {
-              "to": "outside-ashi-garami/top",
+              "to": "outside-ashi-garami/bottom",
               "probability": 59,
               "result": "success"
             },
@@ -166072,10 +166072,10 @@
           "target": "ashi-garami-escape",
           "targetPath": "Ashi-Garami-Escape",
           "isSubmission": false,
-          "attemptProbability": 18,
+          "attemptProbability": 22,
           "attemptProbabilityByRuleset": {
-            "gi": 26,
-            "nogi": 18
+            "gi": 30,
+            "nogi": 22
           },
           "successRate": 27.0
         },
@@ -166084,10 +166084,10 @@
           "target": "back-step",
           "targetPath": "Back-Step",
           "isSubmission": false,
-          "attemptProbability": 12,
+          "attemptProbability": 14,
           "attemptProbabilityByRuleset": {
-            "gi": 18,
-            "nogi": 12
+            "gi": 20,
+            "nogi": 14
           },
           "successRate": 45.0
         },
@@ -166096,10 +166096,10 @@
           "target": "saddle-entry-from-top",
           "targetPath": "Saddle-Entry-from-Top",
           "isSubmission": false,
-          "attemptProbability": 13,
+          "attemptProbability": 16,
           "attemptProbabilityByRuleset": {
             "gi": 3,
-            "nogi": 13
+            "nogi": 16
           },
           "successRate": 55.0
         },
@@ -166108,22 +166108,10 @@
           "target": "outside-ashi-to-inside-ashi",
           "targetPath": "Outside-Ashi-to-Inside-Ashi",
           "isSubmission": false,
-          "attemptProbability": 16,
+          "attemptProbability": 19,
           "attemptProbabilityByRuleset": {
-            "gi": 16,
-            "nogi": 16
-          },
-          "successRate": 55.0
-        },
-        {
-          "technique": "Outside to Ushiro Ashi",
-          "target": "outside-to-ushiro-ashi",
-          "targetPath": "Outside-to-Ushiro-Ashi",
-          "isSubmission": false,
-          "attemptProbability": 8,
-          "attemptProbabilityByRuleset": {
-            "gi": 7,
-            "nogi": 8
+            "gi": 18,
+            "nogi": 19
           },
           "successRate": 55.0
         },
@@ -166132,10 +166120,10 @@
           "target": "saddle-entry-from-outside-ashi",
           "targetPath": "Saddle-Entry-from-Outside-Ashi",
           "isSubmission": false,
-          "attemptProbability": 13,
+          "attemptProbability": 16,
           "attemptProbabilityByRuleset": {
-            "gi": 5,
-            "nogi": 13
+            "gi": 6,
+            "nogi": 16
           },
           "successRate": 55.0
         },
@@ -166144,24 +166132,12 @@
           "target": "toe-hold-from-outside-ashi",
           "targetPath": "Toe-Hold-from-Outside-Ashi",
           "isSubmission": true,
-          "attemptProbability": 11,
+          "attemptProbability": 13,
           "attemptProbabilityByRuleset": {
-            "gi": 20,
-            "nogi": 11
+            "gi": 23,
+            "nogi": 13
           },
           "successRate": 26.0
-        },
-        {
-          "technique": "Outside Ashi to Leg Knot",
-          "target": "outside-ashi-to-leg-knot",
-          "targetPath": "Outside-Ashi-to-Leg-Knot",
-          "isSubmission": false,
-          "attemptProbability": 9,
-          "attemptProbabilityByRuleset": {
-            "gi": 5,
-            "nogi": 9
-          },
-          "successRate": 55.0
         }
       ],
       "flashcards": [
@@ -166633,10 +166609,10 @@
           "target": "outside-heel-hook-from-outside-ashi-garami",
           "targetPath": "Outside-Heel-Hook-from-Outside-Ashi-Garami",
           "isSubmission": true,
-          "attemptProbability": 38,
+          "attemptProbability": 31,
           "attemptProbabilityByRuleset": {
             "gi": 0,
-            "nogi": 38
+            "nogi": 31
           },
           "successRate": 45.0
         },
@@ -166645,10 +166621,10 @@
           "target": "inside-ashi-entry",
           "targetPath": "Inside-Ashi-Entry",
           "isSubmission": false,
-          "attemptProbability": 18,
+          "attemptProbability": 15,
           "attemptProbabilityByRuleset": {
-            "gi": 18,
-            "nogi": 18
+            "gi": 16,
+            "nogi": 15
           },
           "dealHere": true,
           "ownTable": true,
@@ -166685,10 +166661,10 @@
           "target": "straight-ankle-lock-entry",
           "targetPath": "Straight-Ankle-Lock-Entry",
           "isSubmission": false,
-          "attemptProbability": 20,
+          "attemptProbability": 17,
           "attemptProbabilityByRuleset": {
-            "gi": 41,
-            "nogi": 20
+            "gi": 36,
+            "nogi": 17
           },
           "successRate": 54.0
         },
@@ -166697,10 +166673,10 @@
           "target": "kneebar-setup",
           "targetPath": "Kneebar-Setup",
           "isSubmission": false,
-          "attemptProbability": 12,
+          "attemptProbability": 10,
           "attemptProbabilityByRuleset": {
-            "gi": 21,
-            "nogi": 12
+            "gi": 18,
+            "nogi": 10
           },
           "successRate": 58.0
         },
@@ -166709,12 +166685,36 @@
           "target": "counter-sweep-from-outside-ashi",
           "targetPath": "Counter-Sweep-from-Outside-Ashi",
           "isSubmission": false,
-          "attemptProbability": 12,
+          "attemptProbability": 10,
           "attemptProbabilityByRuleset": {
-            "gi": 20,
-            "nogi": 12
+            "gi": 18,
+            "nogi": 10
           },
           "successRate": 40.0
+        },
+        {
+          "technique": "Outside to Ushiro Ashi",
+          "target": "outside-to-ushiro-ashi",
+          "targetPath": "Outside-to-Ushiro-Ashi",
+          "isSubmission": false,
+          "attemptProbability": 8,
+          "attemptProbabilityByRuleset": {
+            "gi": 7,
+            "nogi": 8
+          },
+          "successRate": 55.0
+        },
+        {
+          "technique": "Outside Ashi to Leg Knot",
+          "target": "outside-ashi-to-leg-knot",
+          "targetPath": "Outside-Ashi-to-Leg-Knot",
+          "isSubmission": false,
+          "attemptProbability": 9,
+          "attemptProbabilityByRuleset": {
+            "gi": 5,
+            "nogi": 9
+          },
+          "successRate": 55.0
         }
       ],
       "flashcards": [
@@ -211276,7 +211276,7 @@
           "result": "success"
         },
         {
-          "to": "body-triangle/bottom",
+          "to": "body-triangle/top",
           "probability": 45,
           "probabilityByRuleset": {
             "gi": 45,
@@ -211306,7 +211306,7 @@
       "fromPosition": "Body Triangle",
       "fromPositionId": "body-triangle",
       "fromRole": "bottom",
-      "endingPosition": "body-triangle/top",
+      "endingPosition": "body-triangle/bottom",
       "endingPositionPath": "",
       "successRate": 65.0,
       "successRateByRuleset": {
@@ -211439,7 +211439,7 @@
           "result": "failure"
         },
         {
-          "to": "body-triangle/top",
+          "to": "body-triangle/bottom",
           "probability": 45,
           "probabilityByRuleset": {
             "gi": 45,
@@ -262971,8 +262971,8 @@
         }
       ],
       "strength": {
-        "attacker": -0.329,
-        "defender": 0.329
+        "attacker": -0.112,
+        "defender": 0.112
       }
     },
     "inside-ashi-to-outside-ashi/attacker": {
@@ -262985,7 +262985,7 @@
       "fromPosition": "Inside Ashi-Garami",
       "fromPositionId": "inside-ashi-garami",
       "fromRole": "top",
-      "endingPosition": "outside-ashi-garami/top",
+      "endingPosition": "outside-ashi-garami/bottom",
       "endingPositionPath": "Ashi-Garami/Outside-Ashi-Garami",
       "successRate": 55.0,
       "successRateByRuleset": {
@@ -263130,7 +263130,7 @@
       ],
       "outcomes": [
         {
-          "to": "outside-ashi-garami/top",
+          "to": "outside-ashi-garami/bottom",
           "probability": 55,
           "probabilityByRuleset": {
             "gi": 55,
@@ -263157,7 +263157,7 @@
           "result": "counter"
         }
       ],
-      "strength": -0.329
+      "strength": -0.112
     },
     "inside-ashi-to-outside-ashi/defender": {
       "name": "Inside Ashi to Outside Ashi",
@@ -263241,7 +263241,7 @@
       "commonCounters": [],
       "outcomes": [
         {
-          "to": "outside-ashi-garami/bottom",
+          "to": "outside-ashi-garami/top",
           "probability": 55,
           "probabilityByRuleset": {
             "gi": 55,
@@ -263268,7 +263268,7 @@
           "result": "success"
         }
       ],
-      "strength": 0.329
+      "strength": 0.112
     },
     "lapel-grip-break-and-posture-recovery": {
       "name": "Lapel Grip Break and Posture Recovery",
@@ -358865,8 +358865,8 @@
         }
       ],
       "strength": {
-        "attacker": -0.314,
-        "defender": 0.314
+        "attacker": -0.211,
+        "defender": 0.211
       }
     },
     "reverse-the-entanglement-to-outside-ashi/attacker": {
@@ -358879,7 +358879,7 @@
       "fromPosition": "Leg Knot",
       "fromPositionId": "leg-knot",
       "fromRole": "bottom",
-      "endingPosition": "outside-ashi-garami/top",
+      "endingPosition": "outside-ashi-garami/bottom",
       "endingPositionPath": "Ashi-Garami/Outside-Ashi-Garami",
       "successRate": 26.0,
       "successRateByRuleset": {
@@ -359053,7 +359053,7 @@
       ],
       "outcomes": [
         {
-          "to": "outside-ashi-garami/top",
+          "to": "outside-ashi-garami/bottom",
           "probability": 26,
           "probabilityByRuleset": {
             "gi": 26,
@@ -359080,7 +359080,7 @@
           "result": "counter"
         }
       ],
-      "strength": -0.314
+      "strength": -0.211
     },
     "reverse-the-entanglement-to-outside-ashi/defender": {
       "name": "Reverse the entanglement to Outside Ashi",
@@ -359174,7 +359174,7 @@
       "commonCounters": [],
       "outcomes": [
         {
-          "to": "outside-ashi-garami/bottom",
+          "to": "outside-ashi-garami/top",
           "probability": 26,
           "probabilityByRuleset": {
             "gi": 26,
@@ -359201,7 +359201,7 @@
           "result": "success"
         }
       ],
-      "strength": 0.314
+      "strength": 0.211
     },
     "sweep-from-saddle": {
       "name": "Sweep from Saddle",
@@ -427011,7 +427011,7 @@
           "result": "success"
         },
         {
-          "to": "seated-guard/top",
+          "to": "seated-guard/bottom",
           "probability": 30,
           "probabilityByRuleset": {
             "gi": 30,
@@ -427041,7 +427041,7 @@
       "fromPosition": "Seated Guard",
       "fromPositionId": "seated-guard",
       "fromRole": "top",
-      "endingPosition": "seated-guard/bottom",
+      "endingPosition": "seated-guard/top",
       "endingPositionPath": "",
       "successRate": 45.0,
       "successRateByRuleset": {
@@ -427137,7 +427137,7 @@
           "result": "failure"
         },
         {
-          "to": "seated-guard/bottom",
+          "to": "seated-guard/top",
           "probability": 30,
           "probabilityByRuleset": {
             "gi": 30,
@@ -477550,10 +477550,10 @@
       "role": "attacker",
       "startingPosition": "outside-ashi-garami",
       "startingPositionPath": "Ashi-Garami/Outside-Ashi-Garami",
-      "startingPositionRole": "top",
+      "startingPositionRole": "bottom",
       "fromPosition": "Outside Ashi-Garami",
       "fromPositionId": "outside-ashi-garami",
-      "fromRole": "top",
+      "fromRole": "bottom",
       "endingPosition": "leg-knot/top",
       "endingPositionPath": "Leg-Knot",
       "successRate": 55.0,
@@ -477667,7 +477667,7 @@
           "result": "success"
         },
         {
-          "to": "outside-ashi-garami/top",
+          "to": "outside-ashi-garami/bottom",
           "probability": 30,
           "probabilityByRuleset": {
             "gi": 30,
@@ -477693,11 +477693,11 @@
       "role": "defender",
       "startingPosition": "outside-ashi-garami",
       "startingPositionPath": "Ashi-Garami/Outside-Ashi-Garami",
-      "startingPositionRole": "bottom",
+      "startingPositionRole": "top",
       "fromPosition": "Outside Ashi-Garami",
       "fromPositionId": "outside-ashi-garami",
-      "fromRole": "bottom",
-      "endingPosition": "outside-ashi-garami/bottom",
+      "fromRole": "top",
+      "endingPosition": "outside-ashi-garami/top",
       "endingPositionPath": "",
       "successRate": 45.0,
       "successRateByRuleset": {
@@ -477760,7 +477760,7 @@
           "result": "failure"
         },
         {
-          "to": "outside-ashi-garami/bottom",
+          "to": "outside-ashi-garami/top",
           "probability": 30,
           "probabilityByRuleset": {
             "gi": 30,
@@ -579731,8 +579731,8 @@
         }
       ],
       "strength": {
-        "attacker": -0.328,
-        "defender": 0.328
+        "attacker": -0.114,
+        "defender": 0.114
       }
     },
     "outside-ashi-entry/attacker": {
@@ -579745,7 +579745,7 @@
       "fromPosition": "Standing Position",
       "fromPositionId": "standing-position",
       "fromRole": "top",
-      "endingPosition": "outside-ashi-garami/top",
+      "endingPosition": "outside-ashi-garami/bottom",
       "endingPositionPath": "Ashi-Garami/Outside-Ashi-Garami",
       "successRate": 54.4,
       "successRateByRuleset": {
@@ -579903,7 +579903,7 @@
       ],
       "outcomes": [
         {
-          "to": "outside-ashi-garami/top",
+          "to": "outside-ashi-garami/bottom",
           "probability": 54,
           "probabilityByRuleset": {
             "gi": 54,
@@ -579930,7 +579930,7 @@
           "result": "counter"
         }
       ],
-      "strength": -0.328
+      "strength": -0.114
     },
     "outside-ashi-entry/defender": {
       "name": "Outside Ashi Entry",
@@ -580029,7 +580029,7 @@
       "commonCounters": [],
       "outcomes": [
         {
-          "to": "outside-ashi-garami/bottom",
+          "to": "outside-ashi-garami/top",
           "probability": 54,
           "probabilityByRuleset": {
             "gi": 54,
@@ -580056,7 +580056,7 @@
           "result": "success"
         }
       ],
-      "strength": 0.328
+      "strength": 0.114
     },
     "buggy-choke-from-bottom-side-control": {
       "name": "Buggy Choke from Bottom Side Control",
@@ -597089,10 +597089,10 @@
       "role": "attacker",
       "startingPosition": "outside-ashi-garami",
       "startingPositionPath": "Ashi-Garami/Outside-Ashi-Garami",
-      "startingPositionRole": "top",
+      "startingPositionRole": "bottom",
       "fromPosition": "Outside Ashi-Garami",
       "fromPositionId": "outside-ashi-garami",
-      "fromRole": "top",
+      "fromRole": "bottom",
       "endingPosition": "ushiro-ashi-garami/top",
       "endingPositionPath": "Ashi-Garami/Ushiro-Ashi-Garami",
       "successRate": 55.0,
@@ -597273,10 +597273,10 @@
       "role": "defender",
       "startingPosition": "outside-ashi-garami",
       "startingPositionPath": "Ashi-Garami/Outside-Ashi-Garami",
-      "startingPositionRole": "bottom",
+      "startingPositionRole": "top",
       "fromPosition": "Outside Ashi-Garami",
       "fromPositionId": "outside-ashi-garami",
-      "fromRole": "bottom",
+      "fromRole": "top",
       "endingPosition": "outside-ashi-garami/top",
       "endingPositionPath": "",
       "successRate": 45.0,
@@ -611807,8 +611807,8 @@
         }
       ],
       "strength": {
-        "attacker": -0.323,
-        "defender": 0.323
+        "attacker": -0.15,
+        "defender": 0.15
       }
     },
     "counter-ashi-entry/attacker": {
@@ -611821,7 +611821,7 @@
       "fromPosition": "Ashi Garami",
       "fromPositionId": "ashi-garami",
       "fromRole": "top",
-      "endingPosition": "outside-ashi-garami/top",
+      "endingPosition": "outside-ashi-garami/bottom",
       "endingPositionPath": "Ashi-Garami/Outside-Ashi-Garami",
       "successRate": 44.0,
       "successRateByRuleset": {
@@ -612022,7 +612022,7 @@
       ],
       "outcomes": [
         {
-          "to": "outside-ashi-garami/top",
+          "to": "outside-ashi-garami/bottom",
           "probability": 44,
           "probabilityByRuleset": {
             "gi": 44,
@@ -612049,7 +612049,7 @@
           "result": "counter"
         }
       ],
-      "strength": -0.323
+      "strength": -0.15
     },
     "counter-ashi-entry/defender": {
       "name": "Counter Ashi Entry",
@@ -612143,7 +612143,7 @@
       "commonCounters": [],
       "outcomes": [
         {
-          "to": "outside-ashi-garami/bottom",
+          "to": "outside-ashi-garami/top",
           "probability": 44,
           "probabilityByRuleset": {
             "gi": 44,
@@ -612170,7 +612170,7 @@
           "result": "success"
         }
       ],
-      "strength": 0.323
+      "strength": 0.15
     },
     "underhook-sweep-from-dogfight": {
       "name": "Underhook Sweep from Dogfight",
@@ -630950,8 +630950,8 @@
         }
       ],
       "strength": {
-        "attacker": -0.33,
-        "defender": 0.33
+        "attacker": -0.102,
+        "defender": 0.102
       }
     },
     "return-to-outside-ashi/attacker": {
@@ -630964,7 +630964,7 @@
       "fromPosition": "Ushiro Ashi-Garami",
       "fromPositionId": "ushiro-ashi-garami",
       "fromRole": "top",
-      "endingPosition": "outside-ashi-garami/top",
+      "endingPosition": "outside-ashi-garami/bottom",
       "endingPositionPath": "Ashi-Garami/Outside-Ashi-Garami",
       "successRate": 58.0,
       "successRateByRuleset": {
@@ -631132,7 +631132,7 @@
       ],
       "outcomes": [
         {
-          "to": "outside-ashi-garami/top",
+          "to": "outside-ashi-garami/bottom",
           "probability": 58,
           "probabilityByRuleset": {
             "gi": 58,
@@ -631159,7 +631159,7 @@
           "result": "counter"
         }
       ],
-      "strength": -0.33
+      "strength": -0.102
     },
     "return-to-outside-ashi/defender": {
       "name": "Return to Outside Ashi",
@@ -631253,7 +631253,7 @@
       "commonCounters": [],
       "outcomes": [
         {
-          "to": "outside-ashi-garami/bottom",
+          "to": "outside-ashi-garami/top",
           "probability": 58,
           "probabilityByRuleset": {
             "gi": 58,
@@ -631280,7 +631280,7 @@
           "result": "success"
         }
       ],
-      "strength": 0.33
+      "strength": 0.102
     },
     "straighten-leg-kneebar-defense": {
       "name": "Straighten Leg Kneebar Defense",
@@ -711107,7 +711107,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -711196,7 +711196,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -711932,7 +711932,7 @@
           "result": "failure"
         },
         {
-          "to": "back-control/bottom",
+          "to": "back-control/top",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -712020,7 +712020,7 @@
           "result": "success"
         },
         {
-          "to": "back-control/top",
+          "to": "back-control/bottom",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -713366,7 +713366,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -713446,7 +713446,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -715100,7 +715100,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 22,
           "probabilityByRuleset": {
             "gi": 22,
@@ -715109,7 +715109,7 @@
           "result": "failure"
         },
         {
-          "to": "side-control/top",
+          "to": "side-control/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -715191,7 +715191,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 22,
           "probabilityByRuleset": {
             "gi": 22,
@@ -715200,7 +715200,7 @@
           "result": "success"
         },
         {
-          "to": "side-control/bottom",
+          "to": "side-control/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -715411,7 +715411,7 @@
           "result": "success"
         },
         {
-          "to": "de-la-riva-guard/top",
+          "to": "de-la-riva-guard/bottom",
           "probability": 30,
           "probabilityByRuleset": {
             "gi": 30,
@@ -715420,7 +715420,7 @@
           "result": "failure"
         },
         {
-          "to": "open-guard/top",
+          "to": "open-guard/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -715495,7 +715495,7 @@
           "result": "failure"
         },
         {
-          "to": "de-la-riva-guard/bottom",
+          "to": "de-la-riva-guard/top",
           "probability": 30,
           "probabilityByRuleset": {
             "gi": 30,
@@ -715504,7 +715504,7 @@
           "result": "success"
         },
         {
-          "to": "open-guard/bottom",
+          "to": "open-guard/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -718949,7 +718949,7 @@
           "result": "success"
         },
         {
-          "to": "body-triangle/bottom",
+          "to": "body-triangle/top",
           "probability": 27,
           "probabilityByRuleset": {
             "gi": 27,
@@ -719029,7 +719029,7 @@
           "result": "failure"
         },
         {
-          "to": "body-triangle/top",
+          "to": "body-triangle/bottom",
           "probability": 27,
           "probabilityByRuleset": {
             "gi": 27,
@@ -719387,7 +719387,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -719500,7 +719500,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -720025,7 +720025,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -720104,7 +720104,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -720544,7 +720544,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -720620,7 +720620,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -720793,7 +720793,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -720868,7 +720868,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -722122,7 +722122,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -722202,7 +722202,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -723170,7 +723170,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -723250,7 +723250,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -723753,7 +723753,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -723838,7 +723838,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -724676,7 +724676,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 16,
           "probabilityByRuleset": {
             "gi": 16,
@@ -724762,7 +724762,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 16,
           "probabilityByRuleset": {
             "gi": 16,
@@ -725296,7 +725296,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -725372,7 +725372,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -725841,7 +725841,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -725916,7 +725916,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -728008,7 +728008,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -728090,7 +728090,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -728291,7 +728291,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -728376,7 +728376,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -730016,7 +730016,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 10,
           "probabilityByRuleset": {
             "gi": 10,
@@ -730096,7 +730096,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 10,
           "probabilityByRuleset": {
             "gi": 10,
@@ -730568,7 +730568,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -730648,7 +730648,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -732009,7 +732009,7 @@
           "result": "success"
         },
         {
-          "to": "half-guard/top",
+          "to": "half-guard/bottom",
           "probability": 49,
           "probabilityByRuleset": {
             "gi": 49,
@@ -732133,7 +732133,7 @@
           "result": "failure"
         },
         {
-          "to": "half-guard/bottom",
+          "to": "half-guard/top",
           "probability": 49,
           "probabilityByRuleset": {
             "gi": 49,
@@ -734515,7 +734515,7 @@
           "result": "failure"
         },
         {
-          "to": "turtle/bottom",
+          "to": "turtle/top",
           "probability": 20,
           "probabilityByRuleset": {
             "gi": 20,
@@ -734600,7 +734600,7 @@
           "result": "success"
         },
         {
-          "to": "turtle/top",
+          "to": "turtle/bottom",
           "probability": 20,
           "probabilityByRuleset": {
             "gi": 20,
@@ -735078,7 +735078,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -735158,7 +735158,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -735478,7 +735478,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -735578,7 +735578,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -737432,7 +737432,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 20,
           "probabilityByRuleset": {
             "gi": 20,
@@ -737512,7 +737512,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 20,
           "probabilityByRuleset": {
             "gi": 20,
@@ -737708,7 +737708,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -737788,7 +737788,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -739284,7 +739284,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -739364,7 +739364,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -740106,7 +740106,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -740186,7 +740186,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -740382,7 +740382,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -740462,7 +740462,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -741189,7 +741189,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -741264,7 +741264,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -741747,7 +741747,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -741828,7 +741828,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -743521,7 +743521,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -743596,7 +743596,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -744411,7 +744411,7 @@
           "result": "success"
         },
         {
-          "to": "gogoplata-control/top",
+          "to": "gogoplata-control/bottom",
           "probability": 35,
           "probabilityByRuleset": {
             "gi": 35,
@@ -744420,7 +744420,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 25,
           "probabilityByRuleset": {
             "gi": 25,
@@ -744501,7 +744501,7 @@
           "result": "failure"
         },
         {
-          "to": "gogoplata-control/bottom",
+          "to": "gogoplata-control/top",
           "probability": 35,
           "probabilityByRuleset": {
             "gi": 35,
@@ -744510,7 +744510,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 25,
           "probabilityByRuleset": {
             "gi": 25,
@@ -745226,7 +745226,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -745306,7 +745306,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -745783,7 +745783,7 @@
           "result": "failure"
         },
         {
-          "to": "inside-ashi-garami/top",
+          "to": "inside-ashi-garami/bottom",
           "probability": 31,
           "probabilityByRuleset": {
             "gi": 31,
@@ -745888,7 +745888,7 @@
           "result": "success"
         },
         {
-          "to": "inside-ashi-garami/bottom",
+          "to": "inside-ashi-garami/top",
           "probability": 31,
           "probabilityByRuleset": {
             "gi": 31,
@@ -746952,7 +746952,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -747068,7 +747068,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -747266,7 +747266,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -747346,7 +747346,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -747524,7 +747524,7 @@
           "result": "failure"
         },
         {
-          "to": "ashi-garami/bottom",
+          "to": "ashi-garami/top",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -747604,7 +747604,7 @@
           "result": "success"
         },
         {
-          "to": "ashi-garami/top",
+          "to": "ashi-garami/bottom",
           "probability": 18,
           "probabilityByRuleset": {
             "gi": 18,
@@ -747895,7 +747895,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 26,
           "probabilityByRuleset": {
             "gi": 26,
@@ -748010,7 +748010,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 26,
           "probabilityByRuleset": {
             "gi": 26,
@@ -748725,7 +748725,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -748810,7 +748810,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -748988,7 +748988,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 24,
           "probabilityByRuleset": {
             "gi": 24,
@@ -749068,7 +749068,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 24,
           "probabilityByRuleset": {
             "gi": 24,
@@ -749266,7 +749266,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 24,
           "probabilityByRuleset": {
             "gi": 24,
@@ -749346,7 +749346,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 24,
           "probabilityByRuleset": {
             "gi": 24,
@@ -750083,7 +750083,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -750158,7 +750158,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -750860,7 +750860,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 16,
           "probabilityByRuleset": {
             "gi": 16,
@@ -750940,7 +750940,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 16,
           "probabilityByRuleset": {
             "gi": 16,
@@ -752721,7 +752721,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -752802,7 +752802,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -753003,7 +753003,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -753088,7 +753088,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -753274,7 +753274,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -753354,7 +753354,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -754814,7 +754814,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 24,
           "probabilityByRuleset": {
             "gi": 24,
@@ -754823,7 +754823,7 @@
           "result": "failure"
         },
         {
-          "to": "side-control/top",
+          "to": "side-control/bottom",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -754907,7 +754907,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 24,
           "probabilityByRuleset": {
             "gi": 24,
@@ -754916,7 +754916,7 @@
           "result": "success"
         },
         {
-          "to": "side-control/bottom",
+          "to": "side-control/top",
           "probability": 14,
           "probabilityByRuleset": {
             "gi": 14,
@@ -755694,7 +755694,7 @@
           "result": "failure"
         },
         {
-          "to": "back-control/bottom",
+          "to": "back-control/top",
           "probability": 22,
           "probabilityByRuleset": {
             "gi": 22,
@@ -755830,7 +755830,7 @@
           "result": "success"
         },
         {
-          "to": "back-control/top",
+          "to": "back-control/bottom",
           "probability": 22,
           "probabilityByRuleset": {
             "gi": 22,
@@ -759271,7 +759271,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 32,
           "probabilityByRuleset": {
             "gi": 32,
@@ -759356,7 +759356,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 32,
           "probabilityByRuleset": {
             "gi": 32,
@@ -761300,7 +761300,7 @@
           "result": "success"
         },
         {
-          "to": "body-triangle/bottom",
+          "to": "body-triangle/top",
           "probability": 27,
           "probabilityByRuleset": {
             "gi": 27,
@@ -761395,7 +761395,7 @@
           "result": "failure"
         },
         {
-          "to": "body-triangle/top",
+          "to": "body-triangle/bottom",
           "probability": 27,
           "probabilityByRuleset": {
             "gi": 27,
@@ -761856,7 +761856,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -761936,7 +761936,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -762694,7 +762694,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -762774,7 +762774,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -762976,7 +762976,7 @@
           "result": "success"
         },
         {
-          "to": "body-triangle/bottom",
+          "to": "body-triangle/top",
           "probability": 25,
           "probabilityByRuleset": {
             "gi": 25,
@@ -763071,7 +763071,7 @@
           "result": "failure"
         },
         {
-          "to": "body-triangle/top",
+          "to": "body-triangle/bottom",
           "probability": 25,
           "probabilityByRuleset": {
             "gi": 25,
@@ -763261,7 +763261,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -763336,7 +763336,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -763532,7 +763532,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -763612,7 +763612,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -763833,7 +763833,7 @@
           "result": "failure"
         },
         {
-          "to": "front-headlock/bottom",
+          "to": "front-headlock/top",
           "probability": 21,
           "probabilityByRuleset": {
             "gi": 21,
@@ -763918,7 +763918,7 @@
           "result": "success"
         },
         {
-          "to": "front-headlock/top",
+          "to": "front-headlock/bottom",
           "probability": 21,
           "probabilityByRuleset": {
             "gi": 21,
@@ -765379,7 +765379,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 21,
           "probabilityByRuleset": {
             "gi": 21,
@@ -765484,7 +765484,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 21,
           "probabilityByRuleset": {
             "gi": 21,
@@ -767107,7 +767107,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -767182,7 +767182,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -768872,7 +768872,7 @@
           "result": "success"
         },
         {
-          "to": "body-triangle/bottom",
+          "to": "body-triangle/top",
           "probability": 23,
           "probabilityByRuleset": {
             "gi": 23,
@@ -768967,7 +768967,7 @@
           "result": "failure"
         },
         {
-          "to": "body-triangle/top",
+          "to": "body-triangle/bottom",
           "probability": 23,
           "probabilityByRuleset": {
             "gi": 23,
@@ -769172,7 +769172,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 12,
           "probabilityByRuleset": {
             "gi": 12,
@@ -769252,7 +769252,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 12,
           "probabilityByRuleset": {
             "gi": 12,
@@ -773065,7 +773065,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 11,
           "probabilityByRuleset": {
             "gi": 11,
@@ -773140,7 +773140,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 11,
           "probabilityByRuleset": {
             "gi": 11,
@@ -774644,7 +774644,7 @@
           "result": "failure"
         },
         {
-          "to": "half-guard/bottom",
+          "to": "half-guard/top",
           "probability": 24,
           "probabilityByRuleset": {
             "gi": 24,
@@ -774724,7 +774724,7 @@
           "result": "success"
         },
         {
-          "to": "half-guard/top",
+          "to": "half-guard/bottom",
           "probability": 24,
           "probabilityByRuleset": {
             "gi": 24,
@@ -775365,7 +775365,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 38,
           "probabilityByRuleset": {
             "gi": 38,
@@ -775374,7 +775374,7 @@
           "result": "failure"
         },
         {
-          "to": "side-control/top",
+          "to": "side-control/bottom",
           "probability": 22,
           "probabilityByRuleset": {
             "gi": 22,
@@ -775477,7 +775477,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 38,
           "probabilityByRuleset": {
             "gi": 38,
@@ -775486,7 +775486,7 @@
           "result": "success"
         },
         {
-          "to": "side-control/bottom",
+          "to": "side-control/top",
           "probability": 22,
           "probabilityByRuleset": {
             "gi": 22,
@@ -775715,7 +775715,7 @@
           "result": "failure"
         },
         {
-          "to": "side-control/top",
+          "to": "side-control/bottom",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -775808,7 +775808,7 @@
           "result": "success"
         },
         {
-          "to": "side-control/bottom",
+          "to": "side-control/top",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -777642,7 +777642,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -777722,7 +777722,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -778187,7 +778187,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -778268,7 +778268,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -782166,7 +782166,7 @@
           "result": "failure"
         },
         {
-          "to": "standing-guard/top",
+          "to": "standing-guard/bottom",
           "probability": 22,
           "probabilityByRuleset": {
             "gi": 22,
@@ -782250,7 +782250,7 @@
           "result": "success"
         },
         {
-          "to": "standing-guard/bottom",
+          "to": "standing-guard/top",
           "probability": 22,
           "probabilityByRuleset": {
             "gi": 22,
@@ -783548,7 +783548,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -783628,7 +783628,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -783824,7 +783824,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -783904,7 +783904,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -784357,7 +784357,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -784438,7 +784438,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -786723,7 +786723,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -786804,7 +786804,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -787023,7 +787023,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 32,
           "probabilityByRuleset": {
             "gi": 32,
@@ -787108,7 +787108,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 32,
           "probabilityByRuleset": {
             "gi": 32,
@@ -788574,7 +788574,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 27,
           "probabilityByRuleset": {
             "gi": 27,
@@ -788583,7 +788583,7 @@
           "result": "failure"
         },
         {
-          "to": "half-guard/top",
+          "to": "half-guard/bottom",
           "probability": 21,
           "probabilityByRuleset": {
             "gi": 21,
@@ -788667,7 +788667,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 27,
           "probabilityByRuleset": {
             "gi": 27,
@@ -788676,7 +788676,7 @@
           "result": "success"
         },
         {
-          "to": "half-guard/bottom",
+          "to": "half-guard/top",
           "probability": 21,
           "probabilityByRuleset": {
             "gi": 21,
@@ -791485,7 +791485,7 @@
           "result": "failure"
         },
         {
-          "to": "half-guard/top",
+          "to": "half-guard/bottom",
           "probability": 21,
           "probabilityByRuleset": {
             "gi": 21,
@@ -791570,7 +791570,7 @@
           "result": "success"
         },
         {
-          "to": "half-guard/bottom",
+          "to": "half-guard/top",
           "probability": 21,
           "probabilityByRuleset": {
             "gi": 21,
@@ -791765,7 +791765,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -791850,7 +791850,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -792054,7 +792054,7 @@
           "result": "success"
         },
         {
-          "to": "half-guard/top",
+          "to": "half-guard/bottom",
           "probability": 25,
           "probabilityByRuleset": {
             "gi": 25,
@@ -792063,7 +792063,7 @@
           "result": "failure"
         },
         {
-          "to": "side-control/top",
+          "to": "side-control/bottom",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -792131,7 +792131,7 @@
           "result": "failure"
         },
         {
-          "to": "half-guard/bottom",
+          "to": "half-guard/top",
           "probability": 25,
           "probabilityByRuleset": {
             "gi": 25,
@@ -792140,7 +792140,7 @@
           "result": "success"
         },
         {
-          "to": "side-control/bottom",
+          "to": "side-control/top",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -792606,7 +792606,7 @@
           "result": "success"
         },
         {
-          "to": "lockdown/top",
+          "to": "lockdown/bottom",
           "probability": 39,
           "probabilityByRuleset": {
             "gi": 39,
@@ -792615,7 +792615,7 @@
           "result": "failure"
         },
         {
-          "to": "half-guard/top",
+          "to": "half-guard/bottom",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -792689,7 +792689,7 @@
           "result": "failure"
         },
         {
-          "to": "lockdown/bottom",
+          "to": "lockdown/top",
           "probability": 39,
           "probabilityByRuleset": {
             "gi": 39,
@@ -792698,7 +792698,7 @@
           "result": "success"
         },
         {
-          "to": "half-guard/bottom",
+          "to": "half-guard/top",
           "probability": 19,
           "probabilityByRuleset": {
             "gi": 19,
@@ -792874,7 +792874,7 @@
           "result": "failure"
         },
         {
-          "to": "half-guard/bottom",
+          "to": "half-guard/top",
           "probability": 23,
           "probabilityByRuleset": {
             "gi": 23,
@@ -792954,7 +792954,7 @@
           "result": "success"
         },
         {
-          "to": "half-guard/top",
+          "to": "half-guard/bottom",
           "probability": 23,
           "probabilityByRuleset": {
             "gi": 23,
@@ -794444,7 +794444,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -794524,7 +794524,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -794996,7 +794996,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -795076,7 +795076,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 13,
           "probabilityByRuleset": {
             "gi": 13,
@@ -796551,7 +796551,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -796636,7 +796636,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 17,
           "probabilityByRuleset": {
             "gi": 17,
@@ -797407,7 +797407,7 @@
           "result": "failure"
         },
         {
-          "to": "closed-guard/bottom",
+          "to": "closed-guard/top",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -797482,7 +797482,7 @@
           "result": "success"
         },
         {
-          "to": "closed-guard/top",
+          "to": "closed-guard/bottom",
           "probability": 15,
           "probabilityByRuleset": {
             "gi": 15,
@@ -822584,7 +822584,7 @@
     }
   },
   "meta": {
-    "generated": "2026-12-01T21:30:19.218239Z",
+    "generated": "2026-12-24T12:24:50.202946Z",
     "positionCount": 400,
     "transitionCount": 3033,
     "submissionCount": 923,
