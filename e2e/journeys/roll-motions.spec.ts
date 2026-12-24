@@ -21,7 +21,8 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     const j = journey(page)
     await j.boot("/")
     await j.land("Mount Top")
-    const name = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions").node.t)
+    // (a move whose card is on the screen: the tray runs on past its right edge)
+    const name = await page.evaluate(() => (window as any).__neural._optionCards.find((c: any) => { const r = c.card.getBoundingClientRect(), x = r.left + r.width / 2; return c.opt.node.ty === "transitions" && x > 0 && x < innerWidth }).opt.node.t)
     // the landing's own lights again, on the hand that is up: a press in their first frames plays the move
     await page.evaluate(() => { const a = (window as any).__neural; a.startLandRipple(a.currentPos, a.optionIdxs) })
     await j.advance(50)
