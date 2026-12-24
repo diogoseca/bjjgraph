@@ -165,6 +165,12 @@ jobs:
         if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
         run: node scripts/deploy_gate.mjs check --listed
 
+      # A row of the browser controls (tests/artifacts/neural_app_mutants.mjs) names its journey by title. No gate runs the rows, so
+      # one whose journey has gone or changed its name would run nothing and say nothing; it goes red here (v1.424.3).
+      - name: Every browser control still has its journey
+        if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
+        run: node tests/artifacts/neural_app_mutants.mjs --listed
+
       # THE KEYLESS HALF OF THE ANALYTICS CONTRACT, AND THE ONLY PLACE ON A PR IT CAN RUN.
       # `validate:analytics` grades the built site against the key its build ran with, and every
       # deploy carries POSTHOG_API_KEY — so the deploys only ever prove the WITH-key direction, and

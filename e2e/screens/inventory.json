@@ -856,24 +856,6 @@
    "marker": ".ng-challenge-reward[data-reward]"
   },
   {
-   "id": "white-challenges-card",
-   "area": "The roll",
-   "name": "\"White Challenges n/20\" card bottom-left with its next objective",
-   "reach": "None.",
-   "needs": "",
-   "drawnBy": "neural/src/app.src.jsx:renderTutorial",
-   "openers": [
-    "renderTutorial",
-    "restartTutorial",
-    "neural/src/challenge-feedback.src.js:renderTutorial"
-   ],
-   "route": "none",
-   "routeNote": "DEAD: challenge-feedback.src.js is concatenated after app.src.jsx and Object.assign(Component.prototype, …) replaces the class's renderTutorial with a remover, so this card is never built",
-   "viewport": "both",
-   "notes": "helmet.html still styles .ng-tut (z 7) and the ladder comment still lists 'tut/cue 7'",
-   "marker": ".ng-tut[data-tut]"
-  },
-  {
    "id": "execution-sweep",
    "area": "The roll",
    "name": "The move plays out: a band and needle sweep along the edge for ~1.08 s, camera framing the move",
