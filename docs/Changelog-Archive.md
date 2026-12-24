@@ -29326,4 +29326,16 @@ New cards come by what they add to winning (v1.340.0), and that price is worked 
 
 **The price is not started again by every plan.** Each plan the page made while the price was being worked out threw away the solve in hand and began again, the press on practice among them. A walk under way for the same knowledge now goes on.
 
-**Tests.** `tests/plan_first_price.test.mjs` (new): players drawn at random, newcomers and players back with something due, gi and no-gi; the page opens the plan's first place, which owes something whenever anything is due and is the whole price's first place, and behind a shown place the day holds no card twice, everything owed, and as much as before. `practice-card-frame.spec.ts` logs every card shown since the press, and there is one; `plan-start-standing.spec.ts` has the planner that comes later than the frame. The claims that a landing replaces the open card are gone with the rule; what they held besides, the keys, the focus and the frame, is read on the card that stays.
+**What the wait costs.** From the press on Practice to the first card, in seconds, median of five; the press comes half a second after the drawer opens, which is when the pricing starts, so this is close to the longest wait there is. Nothing due, a new player / one who holds 200 moves:
+
+| | first card, before | first card, now | the card that stays, before | the card that stays, now |
+|---|---|---|---|---|
+| computer | 0.12 / 0.12 | 0.11 / 0.13 | 0.12 / 0.12 | 0.11 / 0.13 |
+| phone, processor 4 times slower | 0.38 / 0.44 | 1.27 / 1.48 | 3.1 / 3.5 | 1.27 / 1.48 |
+| phone, 6 times slower | 0.58 / 0.62 | 2.16 / 2.63 | 4.9 / 5.2 | 2.16 / 2.63 |
+
+With something due nothing waits (0.44 and 0.61 s on the two phones, as before). The 3 seconds of the frame ran out in none of the 45 runs. A shorter limit would show a slow phone a card sooner, and it could be the wrong first one again.
+
+**What due first changes over time.** Simulated players in pairs, the old order against this one, with the same luck, forgetting included. For one who answers all 20 of the day nothing changes (30 pairs, 90 days, the same to the last card): the order only decides what is left out. For one who stops after 8 of 20 the day goes to what is due first. After 90 days (120 pairs, 95% ranges) he has started 1.2 fewer new things of 134 (0.3 to 2.2) and so remembers 1.1 fewer of 130 (0.1 to 2.0); the share he still remembers is the same 97%, and so is the chance of winning. His first stripe comes 8 days sooner, on day 181 instead of 189 (40 pairs, 2 to 13 days).
+
+**Tests.** `tests/plan_first_price.test.mjs` (new): players drawn at random, newcomers and players back with something due, gi and no-gi; the page opens the plan's first place, which owes something whenever anything is due and is the whole price's first place, and behind a shown place the day holds no card twice, everything owed, and as much as the whole price asks, less only the new moves it would have added at the shown place itself (1 to 4 of them, in 6 of 217 landings; "Keep practising" then deals the next round). `practice-card-frame.spec.ts` logs every card shown since the press, and there is one; `plan-start-standing.spec.ts` has the planner that comes later than the frame. The claims that a landing replaces the open card are gone with the rule; what they held besides, the keys, the focus and the frame, is read on the card that stays.
