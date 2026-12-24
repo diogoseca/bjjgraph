@@ -164,7 +164,8 @@ test.describe("on a phone", () => {
   test("a wrong answer and a missed needle: the story says so and goes on", async ({ page }) => {
     await arrive(page, "/", "film", { roll: 0.995 }); await play(page, "film", { right: false, roll: 0.995, numbers: "never" })
     await page.evaluate(() => (window as W).__neural.advance(30_000))
-    expect(await page.evaluate(() => { const d = (window as W).__neural._decision; return { armed: d?.total > 0, left: d?.remaining === d?.total } }), "the next place's question, unseen under the last words, keeps all its time").toEqual({ armed: true, left: true })
+    // (its clock is set, or parked until the app's own frames may set it: `_cwArm`)
+    expect(await page.evaluate(() => { const a = (window as W).__neural, q = a._landQ, d = a._decision; return { open: !!q && !q.answered && !q.revealed, kept: a._cwArm ? "all" : d?.total > 0 && d.remaining === d.total ? "all" : JSON.stringify(d) } }), "the next place's question, unseen under the last words, keeps all its time").toEqual({ open: true, kept: "all" })
     await expect(page.locator("#ng-intro dl")).toContainText("learned"); await expect(page.locator("#ng-intro dl")).toContainText("past the green")
     await press(page, GO.film[6]); await givenBack(page); expect(await sent(page)).toEqual(ALL)
   })
