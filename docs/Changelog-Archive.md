@@ -29453,6 +29453,16 @@ That build was blind in two ways, and the pull request's own run found it: a tap
 
 **Tests that keep the hand's order wait for its one sort.** `handSettled` (`e2e/dsl.ts`) waits until the line says "Sorted by win chance", or "Win chance unavailable" with its Retry; `land` and `decksSettled` do not. Seven tests kept the cards or their order before that and could be red for the sort alone: `article-sections`, `hidden-moves` (two), `legal-pages` (two), `option-hand`, `ask-line`, `option-edge`. `panic-card` had it the other way round: it compared the escapes' odds by index and asked for one that rose, so a sort alone could pass it; it now asks every escape, by name.
 
+## v1.425.2 — The cards travel to their new places when the hand sorts itself (24 Dec 2026)
+
+When its win chances land, an untouched hand sorts itself once. The cards changed places between two frames: a player saw that something had changed, and not what. Now they travel, 0.25 s, inside the half second in which no press plays a card (v1.424.8). The opponent's threats beside them sort by the same movement (`_slideCards`, `neural/src/app.src.jsx`).
+
+**The card that rises passes in front.** In the row's own order it stands before the cards it overtakes and was drawn under them: in the first recording, at Standing, top, a gap opened in third place and nothing was seen to fill it. Flying Kneebar, from eleventh to third, is now over the ones that give way.
+
+`translate` alone moves, so no frame lays the page out and the hover's `transform` is left alone. A slide broken off lands at once: a finger, a button, a wheel that moves the row, a move played from the map. (On a page, a wheel down the page scrolls the page and leaves the row as it is.) Under reduced motion the cards stand in their places at once, as before. "Sort by win chance", the player's own press, puts the focus on the first card and so lands at once too. The first download grows by about 0.2 KB.
+
+**Tests.** `e2e/journeys/sort-slide.spec.ts` (new): the slide is stopped as it starts and seeked, so where each card starts, where it ends, what lies over what and what a wheel, a button, a new hand and reduced motion do are read, not raced.
+
 ## v1.425.0 — A page shows the outline of its map until the app can draw it (SHELL, 24 Dec 2026)
 
 **What a player sees.** From its first paint a page shows the map's own colour and, faint, the map's own outline: its 175 best-connected places as dots, each where the map will stand. When the app can draw, the real map comes up in the same places and the outline leaves with its fade. Nothing is replaced, and no frame is empty. Until now the page was near black, then a spinner over the words "Loading the graph…", then nothing, then the map. On a modelled slow connection (1.6 Mbit, 150 ms, the processor slowed four times; three visits each, middle value) the first picture stands after 0.7 to 0.8 s, on a phone and on a computer, on the front page and on a place's own page; before, the first thing to see came after 2.5 to 2.7 s, the spinner, and the map after 4.3 to 4.8 s. The map comes when it came (4.1 to 4.4 s now; on the phone's front page 0.08 s later, within the spread of three visits): what is gained is the first picture.

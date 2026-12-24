@@ -18284,7 +18284,7 @@ class Component extends DCLogic {
   }
   /**
    * MAY A PRESS PLAY A CARD OF THE HAND (v1.424.8; found by pressing today's app)? Not one that begins within half a second after the
-   * hand sorted itself. The cards change places at once, 2.6 to 3.1 s after the deal on a GitHub runner, about when a player has read
+   * hand sorted itself. The cards change places 2.6 to 3.1 s after the deal on a GitHub runner, about when a player has read
    * the hand and reaches for a card, and the press played whatever had come to lie under it: at Standing, top, the pointer on Deashi
    * Harai, Ankle Pick was played. A wrong card costs the roll, a dropped press one more press. The hold is the practice bar's own
    * (`_held`, `_drawn`), a tenth longer: a hand is read anew, a bar is not. ONE ANSWER for a mouse, a finger, a pen, Enter on a card
@@ -18300,6 +18300,30 @@ class Component extends DCLogic {
     row.addEventListener("click", (e) => { if (e.detail ? late : !this._handTakes(e)) e.stopPropagation(); }, true);
     this._drawn(row);
   }
+  /**
+   * THE CARDS TRAVEL TO THEIR NEW PLACES (v1.425.2). They changed places between two frames, so a player saw that something had
+   * changed and not what. `place` puts them where they belong, at once; each card that moved is then drawn from where it stood and
+   * travels for 0.25 s, inside the half second in which no press plays a card (`_handTakes`). THE CARD THAT RISES PASSES IN FRONT: in
+   * the row's own order it comes before the cards it overtakes and was drawn under them, and the eye saw a gap open and nothing fill it.
+   * `translate` alone, so no frame lays the page out, and `transform` stays the hover's. Every place is read before the first
+   * animation starts: one layout. The curve starts slowly: nobody asked for this movement, so the eye needs its beginning.
+   * BROKEN OFF, IT LANDS (`_slidesLand`): a finger, a button or a wheel that moves the row, and a move played from the map. A new
+   * hand's cards are new. Reduced motion: in place at once. The opponent's threats sort by the same movement.
+   * Pinned by e2e/journeys/sort-slide.spec.ts.
+   */
+  _slideCards(cards, place) {
+    const at = cards.map((c) => c.card.offsetLeft);
+    place();
+    if (this._reducedMotion()) return;
+    const by = cards.map((c, i) => at[i] - c.card.offsetLeft);
+    cards.forEach((c, i) => {
+      if (!by[i]) return;
+      const el = c.card, a = el.animate([{ translate: by[i] + "px" }, { translate: "0px" }], { duration: 250, easing: "cubic-bezier(.4,0,.2,1)" });
+      if (by[i] > 0) { el.style.zIndex = 2; a.onfinish = () => el.style.zIndex = ""; }
+      (this._slides ||= []).push(a);
+    });
+  }
+  _slidesLand() { this._slides?.forEach((a) => a.finish()); this._slides = null; }
   sortChoiceValues(auto = false) {
     // An explicit player action is a safe reorder boundary, and so is the ONE automatic sort when
     // values arrive on an untouched hand (paintChoiceValues). Keep the exact opt objects/pick
@@ -18315,10 +18339,10 @@ class Component extends DCLogic {
     this._optList = sorted.map(c => c.opt);
     sorted.forEach((c, i) => {
       c.num = i + 1;
-      c.card.parentElement.appendChild(c.card);
       const number = c.card.querySelector("[data-choice-number]");
       if (number) number.textContent = c.num <= 9 && this.get("cardNumbers", true) ? c.num : "";
     });
+    this._slideCards(sorted, () => sorted.forEach(c => c.card.parentElement.appendChild(c.card)));
     this._optionCards = sorted.concat(this._optionCards.filter(c => c.opt.threat));
     if (this._decision) this._decision.opts = this._optList;
     this.paintChoiceValues();
@@ -18392,8 +18416,8 @@ class Component extends DCLogic {
     // slot's press (Retry) sit in the title row inside this tray, so their pointerdown, key and focus used to latch
     // "touched" and a hand whose values had not landed yet never sorted itself, after nothing but a Hidden/Shown press
     // or a Retry. Those three are skipped for the title's controls; a wheel anywhere still counts (it scrolls the hand).
-    this._handTouched = false;
-    const touched = e => { if (e.type !== "wheel" && e.target?.closest?.("[data-hide-switch], [data-choice-value-press]")) return; this._handTouched = true; };
+    this._handTouched = false; this._slides = null;
+    const touched = e => { if (e.type !== "wheel" && e.target?.closest?.("[data-hide-switch], [data-choice-value-press]")) return; this._handTouched = true; this._slidesLand(); };
     for (const type of ["pointerdown", "keydown", "wheel", "touchstart", "focusin"]) el.addEventListener(type, touched, { capture: true, passive: true });
     this.fitChoiceTitles();
     this._observeChoiceMedia();
@@ -19208,7 +19232,7 @@ class Component extends DCLogic {
     const order = runtime.ngChoiceValueThreatOrder([...new Set(keyed.map(k => k[0]))], snapshot)
       .flatMap(id => keyed.filter(k => k[0] === id).map(k => k[1]));
     if (order.length !== cards.length) return;
-    order.forEach(c => c.card.parentElement.appendChild(c.card));
+    this._slideCards(order, () => order.forEach(c => c.card.parentElement.appendChild(c.card)));
     this._optionCards = this._optionCards.filter(c => !c.opt.threat).concat(order);
   }
   // THE NUMBERS MOVE, THE CARDS DO NOT (v1.118.0). Grading during a decision raises this
@@ -23454,7 +23478,7 @@ class Component extends DCLogic {
     const how = this._playState(opt, card, key);
     if (how === "show") this._showCard(card);
     if (how !== "play") return;
-    this._handTouched = true;
+    this._handTouched = true; this._slidesLand();
     if (pick) { this.setPaused(false); pick(opt); }
   }
   executionCard(opt) {

@@ -911,6 +911,17 @@ export const controls = [
     [['this.after(.8,()=>{this.endZoom=!1,this.startRoll()})', 'this.after(.8,()=>{this.endZoom=!1})']], 'the countdown goes on to its new roll'],
   ['wait-held-board-stays-away', 'restart-notice.spec.ts', "390x631 touch, the clock held during the round's end the drawer opened while the verdict is up",
     [['this.endZoom&&this._endBoard(!t))}resetRoll(', '0)}resetRoll(']], 'the article is back'],
+  // THE CARDS TRAVEL WHEN THE HAND SORTS ITSELF (v1.425.2, `_slideCards`)
+  ['sort-slide-rising-card-behind', 'sort-slide.spec.ts', 'each card starts where it stood',
+    [['(a.style.zIndex=2,o.onfinish=', '(o.onfinish=']], 'over the others if it rises'],
+  ['sort-slide-runs-on-under-a-wheel', 'sort-slide.spec.ts', 'a wheel that moves the row lands the cards at once',
+    [['"[data-hide-switch], [data-choice-value-press]")||(this._handTouched=!0,this._slidesLand())', '"[data-hide-switch], [data-choice-value-press]")||(this._handTouched=!0)']], 'every card is on its layout'],
+  ['sort-slide-runs-on-under-a-button', 'sort-slide.spec.ts', 'a button going down on it lands the cards at once',
+    [['"[data-hide-switch], [data-choice-value-press]")||(this._handTouched=!0,this._slidesLand())', '"[data-hide-switch], [data-choice-value-press]")||(this._handTouched=!0)']], 'every card is on its layout'],
+  ['sort-slide-reduced-motion-not-asked', 'sort-slide.spec.ts', 'reduced motion the cards stand in their new places at once',
+    [['if(e(),this._reducedMotion())return;', 'e();']], 'nothing slides'],
+  ['sort-slide-starts-half-way', 'sort-slide.spec.ts', 'each card starts where it stood',
+    [['{translate:i[r]+"px"}', '{translate:i[r]/2+"px"}']], 'starts where it stood'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).

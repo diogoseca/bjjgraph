@@ -494,15 +494,15 @@ seats, gi/no-gi, move counter, momentum, sharpness, question penalty, belt verdi
 value through ONE module (`knowledge-profile.src.js`), so a correct answer moves the numbers.
 
 - **Card**: equal score columns under **Move % / Works % / Submit % / Escape %** and
-  **Win %**, whole numbers, no percent sign. Certified intervals and honest
+  **Win %**, whole numbers, no percent sign. Certified intervals and
   endpoint qualifiers stay. A stale value reads “52…” and is announced “…, updating”. A
-  submission entry prints **Works**, the follow-up finish chance, never the certain step's
+  submission entry prints **Works**, the follow-up finish chance, never the step's
   100%. The best card is **Suggested** (certified) or **Recommended** (exact).
-  The tooltip keeps the engine's decomposition
+  The tooltip keeps the decomposition
   `P(lands)·[win | lands] + P(misses)·[win | misses]`; a non-reconciling split is dropped.
-- **Order**: dealt by EDGE, **sorted once** by Win chance when every card has one unless touched
-  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. No press plays
-  for 0.5 s after (`_handTakes`). Then
+- **Order**: dealt by EDGE, **sorted once** by Win chance when all have one unless touched
+  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. They slide
+  0.25 s (`_slideCards`); no press plays for 0.5 s (`_handTakes`). Then
   "Sorted by win chance", or that sort offered.
 - **Threat cards**: YOUR win chance if the opponent tries that move now (threat probes,
   `threatIds`; on your submission, their escapes), most dangerous first. Defending: V(s).
