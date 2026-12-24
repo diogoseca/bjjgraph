@@ -7,7 +7,7 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  * sleeping (SLEEP1). IN PRODUCTION MODE, as map-sleeps.spec.ts: no DSL boot, a real loop, the network hermetic.
  *
  * THE CLAIM ON EVERY LINE: within any one second a light is seen to run the right way for 6 px or more, on every way out and in
- * that shows 14 px of its line, at Rubber Guard Bottom (13 ways) and Side Control Top (235), at 390x691 and 1280x800. Read twice
+ * that shows 14 px of its line, at Rubber Guard Bottom (9 ways) and Side Control Top (235), at 390x691 and 1280x800. Read twice
  * from each picture: `u`, where the app sets a light down, counted only if the layer is painted there and nothing of the page or
  * no name lies over it; `own`, from the pixels alone. So that a pixel says which line its light is on (235 lines leave one point),
  * `paintByWay` gives every way a colour of its own through the map's one colour seam (`_mapColor`); the painter, its places, sizes

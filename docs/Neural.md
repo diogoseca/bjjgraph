@@ -642,6 +642,10 @@ qualified lower roles join the subtitle stack. `richLabel` retains name/qualifie
 in on its ways in, more where likelier; after 45 s untouched or under reduced motion, still
 arrowheads. None on other lines or while a move travels.
 
+**What is lit (v1.427.1).** The lines lit from a place are the moves its hand deals, each by its share
+against the likeliest of them; a move listed there that starts elsewhere has a line as faint as any
+other connection. One filter, `_dealt`, makes the hand and answers the map (`_plays`).
+
 ---
 
 ## 6. Camera

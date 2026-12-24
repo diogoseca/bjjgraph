@@ -18524,17 +18524,13 @@ class Component extends DCLogic {
     this._syncEdgeFade(el);
     this.refreshChoiceValues();
   }
-  optionsFor(posIdx, role) {
-    role = role || this.playerRole;
-    posIdx = this.canonicalState(posIdx, role);
-    if (this.nodes[posIdx].ty === "submissions") return this.submissionOptions(this.nodes[posIdx], role);
-    const seen = new Set(); const out = [];
-    const hereId = this.nodes[posIdx].posId || null;
-    // the EDGE table for THIS state and THIS side, resolved once. Stamped onto each opt below so
-    // every later reader (the card, the sheet, the odds refresh) values the move against the state
-    // it was dealt from, not against wherever the roll has since moved to.
-    const evOf = this._evRowsFor(posIdx, role);
-    const rsOk = this._rulesetMask();
+  /**
+   * WHICH LISTED MOVES A PLACE DEALS TO A SIDE, as node indexes in the list's order: the hand's own filters and nothing else (no chance,
+   * no order, nothing about where the roll stands). The one place that decides it: `optionsFor` makes the hand from it, and the map
+   * lights by it (`_plays`).
+   */
+  _dealt(posIdx, role) {
+    const seen = new Set(), out = [], hereId = this.nodes[posIdx].posId || null, rsOk = this._rulesetMask();
     for (const k of this.adj[posIdx]) {
       const n = this.nodes[k];
       if (n.ty === "positions") continue;
@@ -18562,6 +18558,23 @@ class Component extends DCLogic {
       // `alsoFrom`, and is not dealt. build_hand already drops it; mirrored by _mdp_mechanics.options
       // and semantics/app_game.py.
       if (n.absentAt && hereId && (n.absentAt[this._giMode] || []).includes(hereId)) continue;
+      out.push(k);
+    }
+    return out;
+  }
+  optionsFor(posIdx, role) {
+    role = role || this.playerRole;
+    posIdx = this.canonicalState(posIdx, role);
+    if (this.nodes[posIdx].ty === "submissions") return this.submissionOptions(this.nodes[posIdx], role);
+    const seen = new Set(); const out = [];
+    const hereId = this.nodes[posIdx].posId || null;
+    // the EDGE table for THIS state and THIS side, resolved once. Stamped onto each opt below so
+    // every later reader (the card, the sheet, the odds refresh) values the move against the state
+    // it was dealt from, not against wherever the roll has since moved to.
+    const evOf = this._evRowsFor(posIdx, role);
+    const rsOk = this._rulesetMask();
+    for (const k of this._dealt(posIdx, role)) {
+      const n = this.nodes[k];
       // THE MOVE AS PLAYED FROM HERE (v1.214.0). `_at` is the node itself unless this listing carries
       // its own table, so every other card is dealt exactly as before.
       const node = this._at(n, hereId);
@@ -26213,16 +26226,41 @@ class Component extends DCLogic {
   // where a press selects (`s`): a press or an Esc that leaves a roll shows the bare map unlit (ESC2), and the mouse's next
   // move lights it. It never selects, stages, opens the article, moves the camera or the address, and sends nothing.
   // THE WAY THE HOVER'S PULSE TRAVELS (HOVER3): from the main node `f` to the hovered `h`, along the map's own DIRECTED
-  // likelihoods (`_edgeW`: a position's moves, a move's landings), so it runs in the direction of play: one edge, or one move
+  // likelihoods (`_way`: the moves a place deals, a move's landings), so it runs in the direction of play: one edge, or one move
   // between (the likeliest), never through the pair's own tie; null when there is no such way (no pulse).
   _hoverPath(f, h) {
-    const W = this._edgeW, NN = this.nodes.length, n = this.nodes[f];
-    if (!W || !n || h === n.pi || !this.rsAllowsIdx(h)) return null;
-    if (W.get(f * NN + h) > 0) return [f, h];
+    const n = this.nodes[f];
+    if (!n || h === n.pi || !this.rsAllowsIdx(h)) return null;
+    if (this._way(f, h) > 0) return [f, h];
     let best = null, bw = 0;
-    for (const t of this.adj[f] || []) { const w = (W.get(f * NN + t) || 0) * (W.get(t * NN + h) || 0); if (w > bw && this.rsAllowsIdx(t)) { bw = w; best = [f, t, h]; } }
+    for (const t of this.adj[f] || []) { const w = this._way(f, t) * this._way(t, h); if (w > bw && this.rsAllowsIdx(t)) { bw = w; best = [f, t, h]; } }
     return best;
   }
+  /**
+   * WHAT YOU CAN PLAY FROM HERE IS WHAT IS LIT (v1.427.1). A place's page lists every move people try from it; the hand deals the ones
+   * that start there (origin, side, ruleset). The map lit the whole list by share, so on about a third of the halves the
+   * brightest line led to a move with no card (Triangle Escape Position, bottom: five lit, one card, and that one the faintest).
+   * ONE QUESTION, ONE ANSWER: the hand's own (`_dealt`), asked once a place and ruleset (the answer hangs on the ruleset's mask, which is
+   * built anew with either). `top`: the likeliest of them, against which each is as bright as its share. A listed move that is not
+   * dealt keeps its line, as faint as the place's other connections, and nothing runs along it. No share is changed. The wire has one
+   * table of shares, no-gi's, and a move of the gi alone has none in it (64 of the 1,350 dealt): it is lit as the least likely of its
+   * hand, and a hand of such moves only (the lapel guards, six halves) alike. So the lines lit are the cards, everywhere. For every place
+   * that is lit, with a hand up or without (selected, or under a resting mouse); a move's landings are as they were.
+   * Pinned by tests/lit_moves.test.mjs (every half, both rulesets) and e2e/journeys/lit-moves.spec.ts.
+   */
+  _plays(i) {
+    const rs = this._rulesetMask(), kept = rs.plays || (rs.plays = new Map());
+    let s = kept.get(i);
+    if (!s) {
+      const W = this._edgeW, NN = this.nodes.length, ks = this._dealt(i, this.nodes[i].role);
+      const w = ks.map((k) => W && W.get(i * NN + k) || 0), low = Math.min(...w.filter(Boolean));
+      kept.set(i, s = new Map(ks.map((k, j) => [k, w[j] || (low < 1 ? low : 1 / ks.length)])));
+      s.top = Math.max(0, ...s.values());
+    }
+    return s;
+  }
+  // the likelihood of the way from `a` to `b`: of the moves a place deals, or of a move's landings (`_edgeW`)
+  _way(a, b) { return (this.nodes[a].ty === "positions" ? this._plays(a).get(b) : this._edgeW && this._edgeW.get(a * this.nodes.length + b)) || 0; }
   _hoverLit(f, LY, sc) {
     const h = this._hover, n = h && h.m && h.s && this.nodes[h.idx];
     if (!n || h.idx === f || !this._rulesetMask()[h.idx] || !this._pressSelects(h.idx)) return -1;   // (HOVER6 L2a: a node the ruleset no longer draws)
@@ -27041,17 +27079,17 @@ class Component extends DCLogic {
     // brightness scaled by the PRECOMPUTED likelihood of actually taking that edge (occurrence% ×
     // success% for a position's moves; outcome% for a technique's landings) relative to the
     // node's strongest edge — the probable paths read instantly, the unlikely ones stay whisper-faint.
+    // A place lights the moves its hand deals (`_plays`, v1.427.1); its other lines are drawn at the faintest.
     const ways = this._ways = [];   // the ways out of the place you stand on and into it, for the lights (the end of this pass)
     if (this.adj && this.alpha > 0.05) {
-      const NN = this.nodes.length;
       const lit = [];
       for (const fi of [drawFocus, hv]) if (fi >= 0) lit.push(fi);   // ...and a resting mouse's node, the same pass (HOVER2)
       for (const li of lit) {
         const cn = this.nodes[li]; if (!cn || !this.adj[li]) continue;
-        const mw = (this._maxW && this._maxW[li]) || 0, cy = LY(cn);   // both ends at the frame's lift, as the orbs are (§6.2, its sixth instance)
+        const mw = (cn.ty === "positions" ? this._plays(li).top : this._maxW && this._maxW[li]) || 0, cy = LY(cn);   // both ends at the frame's lift, as the orbs are (§6.2, its sixth instance)
         for (const k2 of this.adj[li]) {
           const o = this.nodes[k2]; if (!o || !rsOk[k2]) continue;
-          const w = (this._edgeW && this._edgeW.get(li * NN + k2)) || 0;
+          const w = this._way(li, k2);
           const rel = mw > 0 ? w / mw : 0, oy = LY(o);
           // THE WAYS OUT AND THE WAYS IN (MAPL1, v1.417.0): read off the edges' own direction in the graph's data for the member
           // stood on, never off the drawing, among the lines drawn this frame (so what the ruleset hides has none). A line that is
@@ -27061,7 +27099,7 @@ class Component extends DCLogic {
           // `k`: 1 out, -1 in. `r`, how busy, 0 to 1: a way out by its share against the likeliest one (as the lines' own
           // strength); a way in by how often the move that leads here does lead here, a ninth of it, because a place can have over
           // two hundred of them (Side Control Top: 24 out, 211 in)
-          const q = (this._edgeW && this._edgeW.get(k2 * NN + li)) || 0, out = w > 0 && (cn.ty === "positions" || !q);
+          const q = this._way(k2, li), out = w > 0 && (cn.ty === "positions" || !q);
           if (li === this.focusIdx && !this.activeMove && w + q > 0) ways.push({ n: o, k: out ? 1 : -1, r: out ? Math.sqrt(rel) : q / 9 });
           ctx.lineWidth = (0.8 + 1.4 * rel) / scale;
           const g2 = ctx.createLinearGradient(cn.x, cy, o.x, oy);
