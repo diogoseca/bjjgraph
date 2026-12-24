@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -168,7 +168,7 @@
         "counter": "Bottom player inserts knee shield or frames during hip rotation to recover half guard",
         "effectiveness": "High",
         "your_response": "Drive your near knee across their thigh line before they complete the knee insertion. If the knee gets in, immediately apply pressure passing mechanics rather than trying to return to scarf hold.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Bottom player turns into you during crossface transition to recover guard",
@@ -378,7 +378,7 @@
       {
         "action": "Insert knee shield during grip change window to recover half guard",
         "when_to_use": "When the top player releases the arm trap and their near hip lifts momentarily during rotation, creating space for knee insertion",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard with knee shield established, gaining access to sweeps, back takes, and guard recovery options",
         "risk": "If your knee insertion is too slow, the top player blocks your hip and consolidates side control with your leg trapped outside"
       },
@@ -392,14 +392,14 @@
       {
         "action": "Turn into the top player and establish frames during rotational instability",
         "when_to_use": "During the mid-rotation phase when the top player is between scarf hold and side control angles, having neither position's full mechanical advantage",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Your frames create space for hip escape and guard recovery, potentially recovering closed guard or establishing defensive half guard",
         "risk": "Turning into them while they still have head control can result in deeper crossface pressure and accelerated side control consolidation"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time your knee insertion to coincide with the top player's hip rotation. As their near-side pressure shifts during the turn, drive your inside knee between their legs and immediately establish knee shield. The rotation creates a brief gap in hip control that is your best opportunity for guard recovery throughout the entire sequence."
       }
     ],

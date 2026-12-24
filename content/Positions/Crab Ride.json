@@ -459,7 +459,7 @@
             "result": "failure"
           },
           {
-            "to": "Turtle/Bottom",
+            "to": "Turtle/Top",
             "probability": {
               "gi": 7,
               "nogi": 7

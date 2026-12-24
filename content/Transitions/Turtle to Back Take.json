@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -440,7 +440,7 @@
       {
         "action": "Explosive standup by posting both hands, driving hips up and backward, and standing to break the attacker's chest connection and control grips",
         "when_to_use": "When the attacker's weight is relatively light or high on your back, and they have not yet secured deep hooks or a locked seatbelt grip",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You reach standing position where the attacker must transition to standing rear clinch, giving you significantly more escape options and mobility",
         "risk": "If the attacker has deep seatbelt control, they hang their weight and drag you back down, potentially securing hooks during the failed standup attempt"
       },
@@ -465,7 +465,7 @@
         "how": "Execute a sit-through or granby roll to recover guard, which reverses the positional dynamic by placing you in guard where you can attack while the opponent must now work to pass. Time the escape when the attacker is transitioning between control phases and their weight is momentarily uncommitted."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Perform an explosive technical standup to reach standing position, breaking the attacker's chest connection and forcing them to transition to standing rear clinch where your escape options multiply. This is most effective when the attacker has light or high positioning and has not yet secured hooks or a deep seatbelt grip."
       }
     ],

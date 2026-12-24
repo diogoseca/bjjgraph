@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -149,7 +149,7 @@
         "counter": "Hip escape toward your legs before crucifix is established",
         "effectiveness": "Medium",
         "your_response": "Follow their hip movement with your own hips, maintain shoulder pressure, and either complete the transition or settle back into standard mount",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent stiff-arms your hips to prevent weight shift",
@@ -418,7 +418,7 @@
       {
         "action": "Hip escape toward opponent's legs combined with shoulder turn during weight shift",
         "when_to_use": "When opponent commits to the forward weight shift and begins rotating hips for the leg thread",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates enough distance that opponent cannot complete the leg thread and may recover half guard position",
         "risk": "If hip escape is insufficient, you end up in the same position but further from your starting point with less energy"
       },
@@ -436,7 +436,7 @@
         "how": "Time an explosive bridge to the attacker's weight shift moment, disrupting their balance and forcing them to re-establish S Mount base. Or preemptively deny the entry by keeping your far arm glued to your torso and framing against their hip, removing the target entirely."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Execute a strong hip escape toward opponent's legs during their weight shift, creating enough distance to insert your knee and recover half guard. This works best when combined with a shoulder turn that angles your body away from the threading direction, making the crucifix mechanically impossible."
       }
     ],

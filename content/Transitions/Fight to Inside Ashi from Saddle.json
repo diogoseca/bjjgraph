@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -200,7 +200,7 @@
         "counter": "Opponent disengages from leg entanglement entirely to transition to top guard passing position",
         "effectiveness": "Low",
         "your_response": "Immediately recover guard by establishing feet on hips and grips on their wrists or sleeves as they disengage from the leg game. This outcome is favorable despite losing the leg entanglement offense.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -452,7 +452,7 @@
       {
         "action": "Disengage from leg entanglement and transition to top guard passing",
         "when_to_use": "When the entanglement has degraded significantly and re-establishing Saddle control is no longer realistic",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You transition to a top passing position before they can establish counter-offensive leg entanglements from Inside Ashi",
         "risk": "Abandoning the leg game entirely when re-entry to Saddle may still have been possible with better adjustments"
       }

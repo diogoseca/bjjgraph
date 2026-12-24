@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -162,7 +162,7 @@
         "counter": "Opponent bridges explosively during rotation to create space and recover half guard",
         "effectiveness": "Medium",
         "your_response": "If you lose hip contact, immediately drop your weight and secure side control or re-establish mount rather than chasing the back take from a compromised position.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -421,7 +421,7 @@
       {
         "action": "Bridge and hip escape toward attacker's legs during the rotation phase to recover half guard",
         "when_to_use": "When the gift wrap is already established and the attacker begins rotating around your head toward your back",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You create enough space during the rotation to insert your legs and recover half guard, preventing full back control establishment",
         "risk": "The bridge creates momentary space that the attacker may use to accelerate their rotation and complete the back take faster"
       },
@@ -439,7 +439,7 @@
         "how": "Prevent the arm from crossing your centerline by keeping elbows tight and gripping your collar, or turn explosively toward the attacker before the gift wrap connects. Staying in S Mount bottom is a favorable outcome because it preserves your standard defensive options against arm attacks."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "During the rotation phase when the attacker's hips momentarily lift off your body, bridge explosively and hip escape toward their legs to insert your knee and recover half guard. Time the escape with their movement rather than trying to create space against settled weight."
       }
     ],

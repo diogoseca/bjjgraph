@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -171,7 +171,7 @@
         "counter": "Opponent straightens leg explosively during reconfiguration to extract from entanglement",
         "effectiveness": "High",
         "your_response": "Immediately clamp your legs tighter and follow their leg extension by scooting your hips forward. Their straightened leg actually creates a direct ankle lock opportunity, so transition your grip to attack the ankle rather than fighting their extraction.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent rotates hips toward you and drives forward to smash through the transition",
@@ -189,7 +189,7 @@
         "counter": "Opponent posts on hands and attempts to stand up as you release kneebar pressure",
         "effectiveness": "High",
         "your_response": "Follow their upward movement by maintaining arm control and immediately hooking your outside leg behind their knee to prevent full standing. If they achieve a partial stand, use their elevated position to enter single leg X-guard as an intermediate step before completing the ashi-garami transition.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -380,7 +380,7 @@
       {
         "action": "Explosive leg extraction during reconfiguration gap",
         "when_to_use": "Immediately upon feeling kneebar pressure release before attacker establishes new leg hooks, when their legs are between positions",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Leg pulls free from entanglement, establishing half guard or open guard where you have superior positional options",
         "risk": "If extraction fails, attacker may tighten grip and accelerate their transition, reducing future escape windows"
       },
@@ -394,7 +394,7 @@
       {
         "action": "Bridge and stand during transition",
         "when_to_use": "During the 2-3 second window when attacker has released kneebar extension but has not completed ashi-garami leg configuration",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Standing breaks the entanglement entirely or creates enough space to pull free and disengage from the leg attack exchange",
         "risk": "Failed standing attempt may end with attacker in deeper entanglement as your movement assists their leg threading"
       },
@@ -408,7 +408,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Exploit the reconfiguration window by explosively extracting your leg when the attacker releases kneebar pressure and their legs are between positions. Drive your hips away while straightening your leg, targeting the moment when their arm grip is at its weakest. Follow the extraction by immediately establishing half guard frames to prevent the attacker from re-entering leg attacks."
       },
       {

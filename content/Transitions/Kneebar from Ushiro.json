@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -144,13 +144,13 @@
         "counter": "Pulling leg out by driving hips toward attacker",
         "effectiveness": "Medium",
         "your_response": "Pinch knees tighter and extend your hips away from opponent while maintaining ankle grip, using their forward drive to increase hyperextension pressure",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Rolling through to escape and face attacker",
         "effectiveness": "Medium",
         "your_response": "Follow their roll while maintaining leg control, transitioning to standard ashi-garami or saddle position as they rotate toward you",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Kicking free leg to create space and posture",
@@ -422,14 +422,14 @@
       {
         "action": "Drive hips toward attacker and extract the trapped leg while grip fighting their ankle control",
         "when_to_use": "When attacker has begun the pivot but has not yet fully secured the Gable grip behind your Achilles",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Full leg extraction leads to guard recovery in half guard or open guard with the leg lock exchange neutralized",
         "risk": "Forward hip drive without breaking the ankle grip can worsen position by straightening the leg further into the kneebar"
       },
       {
         "action": "Roll through toward the attacker to break their perpendicular alignment and scramble to top position",
         "when_to_use": "When attacker has established the kneebar position but has not yet applied full bridging pressure for the finish",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Disrupts kneebar mechanics and creates scramble opportunity where you can recover guard or achieve top position",
         "risk": "Rolling without controlling the attacker's legs can result in them following the roll and reestablishing the kneebar from a different angle"
       },
@@ -447,7 +447,7 @@
         "how": "Bend knee and rotate it inward before attacker completes the hip pivot. Use your free leg to push their hips away and deny perpendicular alignment. Fight the ankle grip by stripping their hands with two-on-one control. This returns you to the standard ushiro engagement where you still face leg lock threats but the immediate kneebar danger is neutralized."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Drive hips forward while simultaneously grip fighting the attacker's ankle control. As their grip breaks, continue forward momentum to extract your trapped leg completely. Use the scramble to establish half guard by trapping one of the attacker's legs between yours as you recover to a guard position. This fully exits the leg entanglement system."
       }
     ],

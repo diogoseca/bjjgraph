@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Back Control/Bottom",
+      "to": "Back Control/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -155,7 +155,7 @@
         "counter": "Opponent rotates their body to face you, reducing shoulder torque",
         "effectiveness": "High",
         "your_response": "Tighten triangle legs and use chest pressure to prevent rotation, or accept the rotation and transition to mounted triangle",
-        "targets_outcome": "Back Control/Bottom"
+        "targets_outcome": "Back Control/Top"
       },
       {
         "counter": "Opponent straightens arm to prevent elbow pinning",
@@ -421,14 +421,14 @@
       {
         "action": "Rotate your body toward the attacker, turning into them to reduce shoulder torque while working to extract your trapped arm from the triangle",
         "when_to_use": "When the kimura pressure is building and you need to relieve shoulder stress while creating escape opportunity",
-        "targets_outcome": "Back Control/Bottom",
+        "targets_outcome": "Back Control/Top",
         "if_successful": "Reduces kimura effectiveness and may create enough space to extract trapped arm, transitioning to standard back control defense",
         "risk": "Rotation can tighten the triangle choke if the attacker adjusts their hip angle to follow your movement"
       },
       {
         "action": "Bridge explosively while simultaneously pulling your trapped arm toward your centerline to disrupt the attacker's grip structure",
         "when_to_use": "When the attacker commits both hands to the kimura grip, momentarily reducing their positional control through the triangle",
-        "targets_outcome": "Back Control/Bottom",
+        "targets_outcome": "Back Control/Top",
         "if_successful": "Creates enough space to break the figure-four or extract the trapped arm, potentially disrupting the triangle lock",
         "risk": "Failed bridge wastes significant energy and the attacker can tighten control after you settle back down"
       }
@@ -439,7 +439,7 @@
         "how": "Strip the attacker's kimura grip before they can establish the figure-four or begin rotation. Use your free hand to peel their wrist control while keeping your elbow tight. Once the kimura grip is broken, return to standard rear triangle defense focusing on chin protection and arm extraction."
       },
       {
-        "outcome": "Back Control/Bottom",
+        "outcome": "Back Control/Top",
         "how": "Rotate into the attacker while they are focused on the kimura grip rather than maintaining the triangle structure. Their hands being occupied with the figure-four means the triangle may loosen during your rotation. Use the rotation to extract your trapped arm from the triangle and transition to standard back control bottom, which is significantly less dangerous than the rear triangle."
       }
     ],

@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -158,7 +158,7 @@
         "counter": "Opponent bridges and hip escapes to insert a knee and recover half guard",
         "effectiveness": "Low",
         "your_response": "If they manage to insert a knee during your circling motion, immediately switch to a half guard passing sequence rather than continuing toward north-south. Their knee insertion means you need to address the new guard structure first.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -432,7 +432,7 @@
       {
         "action": "Hip escape away and insert a knee between your bodies as the passer releases leg control",
         "when_to_use": "During the brief window when the passer lets go of your dragged leg to begin circling—your lower body is momentarily free",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard with a knee shield, completely resetting the passing exchange and forcing them to deal with your guard structure",
         "risk": "If the hip escape is too slow, the passer continues circling and arrives in north-south with your knee trapped ineffectively between your bodies"
       },
@@ -450,7 +450,7 @@
         "how": "Turn into the passer the moment you feel their circular motion begin. Drive your near-side shoulder into them and establish frames on their chest. This forces them back to a lateral angle and resets the leg drag exchange where your original defensive frames are effective. The key is turning early before they clear your shoulder line."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Exploit the moment when the passer releases your dragged leg to begin circling. Immediately hip escape and pull your knee to your chest, inserting it between your bodies before their chest pressure arrives at your sternum. Establish a knee shield with your shin across their chest to create distance and reset to a proper half guard defensive structure."
       }
     ],

@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -178,7 +178,7 @@
         "counter": "Opponent bridges and turns into the attacker during hip pivot",
         "effectiveness": "Medium",
         "your_response": "Follow their rotation by continuing to move with them. If they turn fully toward you, the rotation actually assists your transition to a mounted armbar variation. Maintain wrist control throughout and use their momentum to accelerate your leg swing over their face.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent tucks elbow tight to body and curls arm defensively",
@@ -190,7 +190,7 @@
         "counter": "Opponent creates distance by posting free hand and shrimping away",
         "effectiveness": "Medium",
         "your_response": "Follow the opponent aggressively with your hips, closing any space they create. Use the trapped arm as a handle to pull yourself toward them. If significant space is created, prioritize re-establishing chest contact before continuing the armbar transition.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -409,14 +409,14 @@
       {
         "action": "Turn body toward trapped arm side and sit up aggressively during the transition window",
         "when_to_use": "During the brief moment when the attacker releases the triangle lock but has not yet secured the armbar leg across your face",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Disrupts the attacker's perpendicular angle and can lead to escaping to half guard or recovering a guard position as the attacker loses back control",
         "risk": "If mistimed and the attacker still has the triangle locked, turning toward them may tighten the choke"
       },
       {
         "action": "Bridge explosively and create space as the attacker pivots their hips",
         "when_to_use": "When the attacker's hips are mid-rotation and their base is transitional between rear triangle and armbar positions",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates sufficient distance to prevent the attacker from establishing tight hip-to-shoulder contact, enabling guard recovery or scramble",
         "risk": "If the attacker follows the bridge effectively, you may end up in a worse armbar position with less energy to continue defending"
       },
@@ -430,7 +430,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Exploit the transition window when the attacker releases the triangle lock by bridging explosively, turning toward the trapped arm side, and immediately working to insert your knee between your bodies. The attacker's loss of triangle control combined with their mid-pivot positioning creates the best escape opportunity. Use your free hand to frame against their hip and shrimp away to establish half guard retention."
       },
       {

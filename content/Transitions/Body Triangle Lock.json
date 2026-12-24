@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -135,7 +135,7 @@
         "counter": "Opponent turns toward you during leg transition to prevent the thread from reaching the far hip",
         "effectiveness": "High",
         "your_response": "Use your Gift Wrap arm control to prevent the turn by pulling their trapped shoulder back toward you. If they successfully turn, follow them to technical mount while maintaining the Gift Wrap rather than forcing the body triangle.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent hand fights your leg during the threading motion to block the triangle lock",
@@ -378,7 +378,7 @@
       {
         "action": "Turn your hips and shoulders sharply toward the attacker during the leg transition, closing the space the threading leg needs to cross your body and threatening to face them",
         "when_to_use": "When the attacker has already begun threading but the leg has not yet reached the far hip - the turn prevents completion of the cross-body path",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The turn disrupts the body triangle entry and if you continue turning through, you may escape to half guard or force the attacker to follow you to technical mount where different escape options exist",
         "risk": "If the Gift Wrap arm control is very tight, the turn may stall and the attacker can use the momentum of your turn to accelerate their own positional advancement"
       },
@@ -396,7 +396,7 @@
         "how": "Disrupt the body triangle threading sequence through explosive hip escape or ankle blocking before the lock completes, forcing the attacker back to standard Gift Wrap with hooks where you have greater hip mobility and more escape pathways available"
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Turn sharply into the attacker during the leg transition phase, using the momentary instability from the released hook to drive through to a facing position. Continue the turn and hip escape to extract yourself from back control entirely, recovering half guard as the attacker loses chest-to-back connection"
       }
     ],

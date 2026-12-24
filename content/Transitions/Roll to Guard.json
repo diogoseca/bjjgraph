@@ -38,7 +38,7 @@
       "result": "failure"
     },
     {
-      "to": "Back Control/Top",
+      "to": "Back Control/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -170,7 +170,7 @@
         "counter": "Opponent follows the roll and maintains back control by driving their hips into yours throughout the rotation",
         "effectiveness": "High",
         "your_response": "If they follow successfully, immediately work to clear hooks before they re-establish full control. Use the momentum to continue fighting rather than settling into worse position.",
-        "targets_outcome": "Back Control/Top"
+        "targets_outcome": "Back Control/Bottom"
       },
       {
         "counter": "Opponent releases harness and transitions to front headlock as you roll forward",
@@ -448,7 +448,7 @@
       {
         "action": "Follow the roll by driving your hips into opponent's hips and matching their rotation with your own forward pressure throughout the movement",
         "when_to_use": "When roll has already initiated and you cannot prevent it - commit to following rather than resisting the momentum",
-        "targets_outcome": "Back Control/Top",
+        "targets_outcome": "Back Control/Bottom",
         "if_successful": "You maintain back control throughout the roll and end up in back mount or re-established harness after the rotation completes",
         "risk": "If opponent accelerates the diagonal angle, you may lose chest contact and end up in scramble rather than maintained control"
       },
@@ -473,7 +473,7 @@
         "how": "Deny the roll before it starts by maintaining constant forward pressure, keeping harness grip tight with hands clasped high, and using hooks to control opponent's hip rotation. When you feel the two-on-one grip fight intensify, immediately drive hips forward and widen your base to eliminate rolling space."
       },
       {
-        "outcome": "Back Control/Top",
+        "outcome": "Back Control/Bottom",
         "how": "If the roll initiates, follow the rotation by driving your hips forward into opponent's hips and maintaining chest-to-back connection throughout the movement. Match their speed and angle, keeping your hooks engaged. As the roll completes, immediately re-establish full back control with both hooks and tightened harness before opponent can turn to face you."
       }
     ],

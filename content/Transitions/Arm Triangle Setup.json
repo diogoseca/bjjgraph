@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -164,7 +164,7 @@
         "counter": "Opponent attempts to hook your leg with half guard during the side control transition",
         "effectiveness": "Medium",
         "your_response": "Sprawl your hips low and heavy, driving your knee past their hooking leg. Keep your near-side leg free by circling it away from their catch attempt while maintaining upper body pressure through the arm triangle grip",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -430,7 +430,7 @@
       {
         "action": "Insert your near-side knee between your bodies as the attacker walks their hips to side control, establishing a half guard hook that prevents the side control angle needed for the finish",
         "when_to_use": "During the hip walk phase when the attacker's hips are transitioning laterally and a gap appears between their hips and yours",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard with the attacker's arm triangle grip compromised by the leg entanglement, dramatically reducing their finishing percentage and creating sweep opportunities",
         "risk": "If the knee insertion is too slow, the attacker sprawls past your leg and consolidates side control with the arm triangle already configured for the finish"
       },
@@ -448,7 +448,7 @@
         "how": "Prevent the arm isolation entirely by keeping your near-side elbow pinched tight and fighting any underhook attempt with inside hand positioning. If the arm thread begins, bridge explosively during the attacker's weight shift to extract your arm and return to standard North-South bottom where you can work systematic escapes without the choke threat."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "During the hip walk phase, time your knee insertion to catch the attacker's near leg between yours as their hips transition laterally. The half guard hook disrupts the side control angle required for the arm triangle finish while giving you a leg entanglement that creates sweep and guard recovery opportunities. Even with the arm partially trapped, half guard dramatically reduces the choke's effectiveness."
       }
     ],

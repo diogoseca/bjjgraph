@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -148,13 +148,13 @@
         "counter": "Opponent granby rolls as you initiate the flatten, using your forward pressure to invert and recover guard",
         "effectiveness": "High",
         "your_response": "Recognize the roll initiation by their hip lift and immediately backstep or follow the roll while maintaining harness control to end up in back control rather than losing position",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent sits through to half guard or butterfly guard as you commit weight laterally for the flatten",
         "effectiveness": "Medium",
         "your_response": "If they sit through toward you, immediately transition to front headlock position and attack with guillotine or anaconda; if away, follow their hips and re-establish top pressure",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent posts a strong far arm and hip escapes during the flatten to create frames and recover guard",
@@ -422,7 +422,7 @@
       {
         "action": "Sit-through to the opposite side of the flatten direction, threading your near leg through and turning to face the attacker to recover guard",
         "when_to_use": "When the attacker commits their weight laterally for the flatten and their base becomes compromised on the opposite side — their directional commitment creates a gap behind them",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You thread through to half guard or butterfly guard facing the attacker, converting the turtle exchange into a standard guard battle where you have frames and defensive structure",
         "risk": "If the sit-through is too slow, the attacker can follow and establish front headlock control, leading to guillotine or anaconda choke threats"
       },
@@ -447,7 +447,7 @@
         "how": "Deny the flatten by fighting the attacker's hip grip early, maintaining constant motion to prevent them from settling their drive angle, and executing a standup or re-turtling when they abandon the flatten attempt. The attacker returns to standard turtle top without having advanced position, and you retain your defensive structure with escape options intact."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If the flatten succeeds partially and you are driven onto your side or belly, immediately insert your near knee between your body and the attacker's hip before they can consolidate side control. Use your far hand to frame against their shoulder while threading your near leg into a half guard entanglement on their passing leg. Recovering half guard from a partial flatten is far higher percentage than attempting to re-turtle, and half guard bottom provides established offensive and defensive frameworks."
       }
     ],

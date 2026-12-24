@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -177,7 +177,7 @@
         "counter": "Opponent strips one or both sleeve grips during the foot transition window using wrist rotation or two-on-one breaks",
         "effectiveness": "High",
         "your_response": "If one grip is stripped, immediately abort the transition and re-establish the grip from double sleeve guard before reattempting. If both grips are lost, use feet on hips to push the opponent away and recover grips before they can establish passing position.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent retracts arms tight to their chest, denying bicep access and preventing foot placement",
@@ -189,7 +189,7 @@
         "counter": "Opponent drives forward explosively to collapse the guard structure during the transition when feet are between hips and biceps",
         "effectiveness": "High",
         "your_response": "Immediately return the transitioning foot to the hip to reestablish the distance frame. If they achieve forward momentum, use their energy for a balloon sweep or transition to closed guard if they close distance completely.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent circles laterally to create an angle that prevents clean bilateral foot placement on biceps",
@@ -397,7 +397,7 @@
       {
         "action": "Strip sleeve grip using wrist rotation or two-on-one break during the foot transition window",
         "when_to_use": "When the opponent lifts their first foot off your hip, as their attention shifts to foot placement and their grip maintenance momentarily weakens",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Break free of sleeve control and immediately establish passing grips on their legs before they can re-grip",
         "risk": "If the grip strip fails, the opponent may accelerate the second foot placement and establish spider guard more quickly"
       },
@@ -411,7 +411,7 @@
       {
         "action": "Drive forward explosively to collapse the guard structure during the transition",
         "when_to_use": "When both of the opponent's feet are between hips and biceps during the transition, representing maximum vulnerability in their frame structure",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Collapse the guard and begin immediate passing sequence before opponent can reestablish any frame control",
         "risk": "If timed poorly when one foot is already on the bicep, the opponent can catch you in a sweep or redirect your forward momentum into a triangle entry"
       },
@@ -425,7 +425,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Strip both sleeve grips during the transition window when the opponent's feet are between hips and biceps, exploiting the momentary reduction in frame control to break free. Immediately establish passing grips on their legs before they can re-grip your sleeves."
       },
       {

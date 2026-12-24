@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -165,7 +165,7 @@
         "counter": "Opponent immediately counters with their own leg entanglement on your exposed leg",
         "effectiveness": "Medium",
         "your_response": "Prioritize establishing your inside position first and clearing your trapped leg. Use your outside leg to block their leg from advancing. If necessary, accept a neutral 50-50 position rather than being caught in a bad entanglement.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent rotates their hip away and circles out of the entanglement",
@@ -177,7 +177,7 @@
         "counter": "Opponent grabs your free leg and threatens a heel hook counter",
         "effectiveness": "High",
         "your_response": "Immediately address the threat by pulling your free leg back and establishing a defensive frame. If needed, release your attack temporarily to clear your leg, then re-enter. Never ignore counter leg attacks in exchange for your own attack.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -435,7 +435,7 @@
       {
         "action": "Counter-entangle by immediately attacking their free leg with your own inside hook, establishing a mirror position to neutralize their offensive advantage",
         "when_to_use": "Use when their inside leg has already crossed your hip and extraction is difficult, but their outside leg hook is not yet fully secured",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You establish a neutral 50-50 or mirror entanglement that eliminates their positional advantage and creates a mutual leg lock exchange",
         "risk": "Engaging in counter-entanglement means accepting a leg lock battle where the more skilled leg locker has advantage, and you may end up in a worse entanglement if your counter is incomplete"
       },
@@ -453,7 +453,7 @@
         "how": "Extract your trapped leg by addressing grips early and either sprawling to prevent the entry or stepping back explosively before the inside leg wedge is established. Strip their ankle/knee grips using two-on-one hand control, then immediately re-establish distance with frames on their hips. The key is acting within the first 2-3 seconds of their entry attempt before consolidation."
       },
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Counter-entangle their free leg when inside ashi is partially established, creating a mirror position that neutralizes their advantage. From the resulting neutral entanglement, disengage by backing out and standing up. Alternatively, if you successfully sprawl early and flatten them, use the forward pressure to begin a guard pass sequence, converting their failed entry into your passing opportunity."
       }
     ],

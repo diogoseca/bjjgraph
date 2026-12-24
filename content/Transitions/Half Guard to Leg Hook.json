@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Deep Half Guard/Bottom",
+      "to": "Deep Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -182,7 +182,7 @@
         "counter": "Bottom player ducks underneath during weight shift and enters deep half guard",
         "effectiveness": "High",
         "your_response": "Sprawl hips back immediately and whizzer the near-side arm. If they complete the deep half entry, you must address the deep half position before reattempting the hook. Keep hips low throughout the insertion to prevent this counter.",
-        "targets_outcome": "Deep Half Guard/Bottom"
+        "targets_outcome": "Deep Half Guard/Top"
       },
       {
         "counter": "Bottom player bridges and attempts to sweep during the leg repositioning phase",
@@ -399,7 +399,7 @@
       {
         "action": "Duck underneath for deep half guard entry during the weight shift",
         "when_to_use": "When the top player lifts their hips during the hook insertion, creating space underneath their body that enables deep half entry",
-        "targets_outcome": "Deep Half Guard/Bottom",
+        "targets_outcome": "Deep Half Guard/Top",
         "if_successful": "Establishes deep half guard with superior sweeping position, converting the opponent's passing attempt into a defensive scramble for them",
         "risk": "If the top player recognizes the entry and sprawls, you may be caught in a compromised position between half guard and deep half without the advantages of either"
       },
@@ -420,7 +420,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Deep Half Guard/Bottom",
+        "outcome": "Deep Half Guard/Top",
         "how": "Time your deep half entry during the moment the top player shifts weight upward for hook insertion. Use their forward momentum to duck your head underneath their body, establishing deep half control with your near-side arm wrapping their far leg. The key timing window is when their hips lift even slightly during the threading motion."
       },
       {

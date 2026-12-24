@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -184,7 +184,7 @@
         "counter": "Opponent circles laterally and disengages from the guard during the rotation attempt",
         "effectiveness": "Medium",
         "your_response": "Follow their lateral movement with your hips, maintaining at least one sleeve grip to prevent full disengagement. If they successfully disengage, immediately establish feet on hips and recover open guard structure",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent posts their free hand on the mat to base against the rotation",
@@ -439,7 +439,7 @@
       {
         "action": "Strip the sleeve grips using two-on-one grip breaks combined with hip rotation to free your arms",
         "when_to_use": "Before the opponent can establish the foot-on-bicep position that enables the armbar setup",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Breaking both grips removes all offensive capability from the double sleeve guard, allowing you to initiate passing sequences",
         "risk": "Aggressive grip breaking can compromise your own posture if the opponent redirects your momentum"
       },
@@ -453,14 +453,14 @@
       {
         "action": "Circle laterally away from the foot-on-bicep side to remove the rotational angle",
         "when_to_use": "When the opponent has placed their foot on your bicep but has not yet initiated the hip pivot",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Lateral movement removes the angle needed for the rotation and can dislodge the foot from your bicep, breaking the setup entirely",
         "risk": "Circling too aggressively may expose you to sweeps from the opposite direction if the opponent maintains sleeve control"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Strip both sleeve grips using systematic grip breaking while maintaining strong posture, then step back to disengage from the guard and reset to a more favorable passing position. Use the momentum of your grip breaks to initiate a passing sequence before the opponent can re-establish controls."
       },
       {

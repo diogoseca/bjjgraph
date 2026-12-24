@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -198,13 +198,13 @@
         "counter": "Opponent executes a granby roll during the leg transition phase to create a scramble",
         "effectiveness": "High",
         "your_response": "Follow the roll with your upper body control intact, using the rolling momentum to accelerate your hook insertion as their legs naturally separate during rotation. If you lose seatbelt during the roll, transition to crab ride or re-engage turtle top control.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent hip escapes to create distance and begins recovering half guard during the vulnerability window",
         "effectiveness": "Medium",
         "your_response": "Drive forward aggressively with chest pressure to close the space before they can establish half guard frames. If they get a knee through, attempt to backstep and re-enter truck or settle into half guard top and work a knee slice pass.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -442,7 +442,7 @@
       {
         "action": "Execute a hip escape away from the opponent during the leg entanglement release to create distance before hooks can be inserted",
         "when_to_use": "When you feel boot pressure release and the opponent's legs begin disengaging from truck entanglement, creating the brief control gap",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates enough separation to recover half guard or establish defensive frames that prevent hook insertion, escaping to a significantly less dangerous position",
         "risk": "If the opponent maintains seatbelt and follows your hip escape, they may insert hooks during your movement and consolidate back control while you are extended"
       },
@@ -456,14 +456,14 @@
       {
         "action": "Execute a granby roll during the transition phase to create a scramble and potentially recover guard",
         "when_to_use": "When the opponent's leg control is in transition and neither truck entanglement nor hooks are fully established, providing maximum space for the roll",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates a dynamic scramble that can result in guard recovery, half guard, or neutral standing position depending on execution timing",
         "risk": "If the opponent follows the roll with intact seatbelt control, they may accelerate the back take by inserting hooks during your rotation when your legs are most exposed"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Exploit the vulnerability window during the leg switch by executing a well-timed hip escape or granby roll before hooks are established. The key is acting during the brief moment when the opponent has released truck entanglement but has not yet secured back control hooks, creating enough distance to insert your knee and recover half guard."
       },
       {

@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -175,7 +175,7 @@
         "counter": "Opponent circles away from your angle and prevents leg from crossing the back of their neck",
         "effectiveness": "Medium",
         "your_response": "Use the foot on hip to push and pivot your hips to recreate the angle, or switch to omoplata as their circling motion naturally rotates their shoulder into the omoplata entry position",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -452,7 +452,7 @@
       {
         "action": "Standing posture break with wedge defense—stand up in base while tucking chin and inserting the trapped arm's hand into the crook of the choking leg's knee to create a wedge preventing full lock",
         "when_to_use": "Late-stage defense when the triangle is partially locked but the opponent has not yet fully adjusted the angle or elevated their hips for maximum compression",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Creates sufficient space to begin extracting head and arm from the triangle configuration, potentially leading to guard pass or return to open guard top position",
         "risk": "Standing exposes you to omoplata transition if opponent releases the triangle and swings their leg over your back, and may expose to armbar if trapped arm extends during escape"
       },
@@ -470,7 +470,7 @@
         "how": "Maintain posture throughout the opponent's setup attempt, strip their controlling grips using two-on-one breaks, and retract any arm that drifts across centerline. Successful early defense returns you to standard closed guard top position where you can resume your guard opening and passing progression."
       },
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "When caught in a late-stage triangle, stand in base and use stacking pressure combined with systematic arm extraction. Create a wedge with the trapped hand in the knee crook, square your hips to eliminate the angle, and work your head free by posting on the mat and walking backward. This defense may open into a passing opportunity as the opponent's guard is compromised."
       }
     ],

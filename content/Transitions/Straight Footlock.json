@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Bottom",
+      "to": "Open Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -158,7 +158,7 @@
         "counter": "External hip rotation escape where defender turns their hip outward to relieve dorsiflexion pressure and change the angle of force application, allowing their leg to begin slipping free from the entanglement",
         "effectiveness": "High",
         "your_response": "Pinch knees together more aggressively to block rotation. If rotation begins before you can prevent it, follow the rotation and transition to Outside Ashi-Garami rather than fighting the movement. Alternatively, switch to belly-down finish which eliminates their rotation ability entirely",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Sit-up and forward drive where defender explosively sits up and pushes into the attacker, collapsing the extension angle and preventing hip extension from generating submission pressure",
@@ -176,7 +176,7 @@
         "counter": "Grip stripping where defender uses both hands to peel the attacker's heel cup grip, breaking the compression pocket that traps the ankle and creating space to extract the foot",
         "effectiveness": "Medium",
         "your_response": "Deepen your grip by switching to figure-four configuration which is structurally harder to strip. Pull the heel deeper into your armpit before they establish two-on-one grip breaking. If the grip is partially broken, immediately re-grip or transition to kneebar before control degrades further",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       }
     ],
     "common_errors": [
@@ -410,7 +410,7 @@
       {
         "action": "External hip rotation escape - turn your hip outward aggressively to change the angle of dorsiflexion force, relieving Achilles pressure and creating space to begin extracting your foot from the compression pocket",
         "when_to_use": "As soon as you feel the attacker begin hip extension or ideally before they commit to the finish. Most effective when their leg control has any gap that permits rotational movement",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "Dorsiflexion pressure is immediately relieved as the force angle changes, allowing you to extract your foot and recover to open guard where you can re-establish distance and defensive frames",
         "risk": "If hip rotation is incomplete, it may transition the attacker into Outside Ashi-Garami where heel hook threats emerge, making a partial rotation worse than no rotation"
       },
@@ -431,7 +431,7 @@
       {
         "action": "Two-on-one grip strip targeting the heel cup - use both hands to peel the attacker's grip that traps your heel against their body, breaking the compression pocket and creating space to extract your foot",
         "when_to_use": "When the attacker has established grips but has not yet initiated strong hip extension. Most effective when combined with simultaneous hip rotation to compound the defensive effect",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "The compression pocket collapses, the heel is freed from the attacker's body, and foot extraction becomes possible through toe-pointing and pulling the knee toward your chest",
         "risk": "While both hands are occupied with grip stripping, you cannot establish defensive frames against the attacker's upper body, leaving you vulnerable if they transition to a passing sequence or alternative submission"
       }
@@ -442,7 +442,7 @@
         "how": "Use boot defense or explosive sit-up to neutralize the finishing attempt without fully escaping control. This resets the attacker to the control phase where you have more defensive options and time. Combine sit-up with frame establishment on their upper body to prevent immediate re-attempt of the finish."
       },
       {
-        "outcome": "Open Guard/Bottom",
+        "outcome": "Open Guard/Top",
         "how": "Execute hip rotation escape combined with grip stripping to fully extract your foot from the attacker's control. Once the foot is free, immediately retract your leg by pulling your knee to your chest, establish feet-on-hips frames, and create distance to prevent the attacker from re-engaging your ankle. Recover to open guard where you can re-establish grips and defensive structure."
       }
     ],

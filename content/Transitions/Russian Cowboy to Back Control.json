@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -171,7 +171,7 @@
         "counter": "Opponent explosively turns into the attacker during the hook threading, exploiting the momentary instability to reverse position",
         "effectiveness": "High",
         "your_response": "If you feel the turn initiating, abort the hook insertion and immediately drive your chest forward while pulling with the seatbelt to stop rotation. Use your existing hook to anchor their hip and prevent the full turn. If the turn succeeds partially, follow into a scramble maintaining chest contact.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent shrimps their hips away explosively to create distance, making the threading arc too long to complete",
@@ -381,7 +381,7 @@
       {
         "action": "Explosive hip escape and turn-in toward the attacker during the threading motion to establish half guard",
         "when_to_use": "When you feel the attacker commit their free leg to the threading arc, creating a brief window where their base is compromised and they cannot follow your hip movement",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You escape the back control entirely and establish half guard top, completely reversing the positional hierarchy",
         "risk": "If mistimed, the turn-in can be intercepted by the seatbelt control and the attacker may use your rotation to assist their hook insertion"
       },
@@ -402,7 +402,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Exploit the attacker's compromised base during the hook threading attempt by executing an explosive hip escape and turn-in toward the attacker. Time the movement for the exact moment their free leg commits to the arc, when their weight is shifted and their base is narrowest. Drive your far elbow to the mat, bridge into them, and rotate to face them while trapping their leg between yours to establish half guard."
       },
       {

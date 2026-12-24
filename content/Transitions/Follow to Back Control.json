@@ -28,7 +28,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -146,7 +146,7 @@
         "counter": "Opponent accelerates rotation to complete turtle before you can establish grips",
         "effectiveness": "High",
         "your_response": "Anticipate this by releasing leg entanglement earlier when you see strong rotational commitment. If they reach turtle, transition to turtle attack series rather than forcing back control against solid defensive structure.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent reaches back to block your underhook or seat belt establishment",
@@ -406,7 +406,7 @@
       {
         "action": "Accelerate rotation to consolidated turtle with elbows tight to knees and chin tucked",
         "when_to_use": "When you feel the attacker release the figure-four and begin following—you must complete rotation before they arrive at your back",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You reach a defensive turtle with strong structure before the attacker can establish seat belt or hooks, forcing them into a turtle attack game rather than free back control",
         "risk": "If rotation is too slow, the attacker arrives at your back during the transition with you in a compromised half-turtle position"
       },
@@ -434,7 +434,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Complete your rotation with maximum speed and immediately consolidate a tight turtle position with elbows glued to knees, chin tucked, and rounded back. The key is arriving in turtle before the attacker can establish seat belt control. A well-structured turtle forces the attacker into a separate attacking sequence with lower success rates than a free back take."
       },
       {

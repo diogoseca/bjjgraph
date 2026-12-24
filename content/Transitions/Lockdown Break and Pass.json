@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Deep Half Guard/Bottom",
+      "to": "Deep Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -160,7 +160,7 @@
         "counter": "Opponent transitions to Deep Half Guard as you break the lockdown, diving underneath toward your far hip",
         "effectiveness": "Medium",
         "your_response": "Sprawl hips immediately and establish whizzer control. Do not allow them to fully secure the deep half position. Use your free leg to backstep and prevent their underhook from developing.",
-        "targets_outcome": "Deep Half Guard/Bottom"
+        "targets_outcome": "Deep Half Guard/Top"
       },
       {
         "counter": "Opponent uses the lockdown release to hit Old School sweep by rolling backwards with the underhook",
@@ -438,7 +438,7 @@
       {
         "action": "Dive underneath toward opponent's far hip to establish Deep Half Guard, releasing the lockdown proactively and securing deep underhook around their far leg",
         "when_to_use": "When the foot triangle is partially compromised and you feel the lockdown weakening despite your attempts to maintain it—transition before complete extraction",
-        "targets_outcome": "Deep Half Guard/Bottom",
+        "targets_outcome": "Deep Half Guard/Top",
         "if_successful": "You establish a new offensive guard position with powerful sweep leverage, converting a failing lockdown into Deep Half Guard offense",
         "risk": "If opponent recognizes the transition and sprawls immediately, you may end up flattened without either lockdown or deep half control"
       },
@@ -463,7 +463,7 @@
         "how": "Maintain maximum lockdown tension by pulling your heel down and extending hips whenever you feel the opponent's leg relax. Threaten the Old School sweep or Electric Chair submission each time they reach for the foot triangle, forcing them to abandon break attempts. Keep your underhook deep and active to prevent them from establishing the forward pressure needed for extraction."
       },
       {
-        "outcome": "Deep Half Guard/Bottom",
+        "outcome": "Deep Half Guard/Top",
         "how": "When you recognize the lockdown is failing—foot triangle partially open, opponent's knee driving toward your hip—immediately release the lockdown and dive underneath toward their far hip. Secure a deep underhook around their far thigh before they can sprawl, and position your head and shoulder against their inner thigh to establish the Deep Half Guard sweep platform."
       }
     ],

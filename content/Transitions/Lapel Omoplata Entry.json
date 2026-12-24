@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -394,7 +394,7 @@
       {
         "action": "Forward roll through the omoplata once leg is positioned across your back",
         "when_to_use": "When the leg has already crossed your shoulder and omoplata control is being established—escape window for prevention has passed",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Escape the shoulder lock pressure and potentially end up in a scramble or half guard position where you can recover",
         "risk": "Experienced attackers follow the roll and transition to mounted omoplata or back control, potentially worsening your position"
       },
@@ -412,7 +412,7 @@
         "how": "Recognize the attack early during the hip rotation phase, immediately retract the posting arm while driving your weight forward. Address the lapel grip by stripping or working the fabric free. Return to standard lapel guard top position ready to resume passing."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If caught late and forced to roll forward through the omoplata, use explosive forward momentum to clear the shoulder lock. As you roll through, immediately work to establish half guard by trapping one of opponent's legs before they can consolidate top position."
       }
     ],

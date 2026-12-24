@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Butterfly Guard/Top",
+      "to": "Butterfly Guard/Bottom",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -181,7 +181,7 @@
         "counter": "Opponent posts their hands on your hips and creates strong frames to prevent hip slide underneath",
         "effectiveness": "Low",
         "your_response": "Use their posted hands as an opportunity to attack arm drags or strip their grip to create underhook opportunities. Their hands-on-hips position means they have abandoned collar or sleeve control, making them vulnerable to butterfly elevation sweeps. Alternatively, switch attack direction to the opposite leg.",
-        "targets_outcome": "Butterfly Guard/Top"
+        "targets_outcome": "Butterfly Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -457,7 +457,7 @@
       {
         "action": "Backstep to the opposite side, circling away from the X-Guard entry direction while establishing cross-face pressure to flatten the opponent",
         "when_to_use": "When the opponent has committed their hips to one side for X-Guard entry and you recognize you cannot retract the targeted leg in time",
-        "targets_outcome": "Butterfly Guard/Top",
+        "targets_outcome": "Butterfly Guard/Bottom",
         "if_successful": "You pass around the X-Guard attempt entirely, ending up in side control or a dominant passing position on the opposite side of the opponent's committed angle",
         "risk": "If the opponent has already secured deep hooks, backstepping can expose your back or create scramble situations where the opponent transitions to alternative leg entanglements"
       }
@@ -468,7 +468,7 @@
         "how": "Deny the X-Guard entry by retracting the targeted leg early, driving the knee to mat to smash the hook attempt, or framing on hips to prevent the hip slide. This resets the opponent to butterfly guard where you can restart your passing approach with better awareness of the transition threat."
       },
       {
-        "outcome": "Butterfly Guard/Top",
+        "outcome": "Butterfly Guard/Bottom",
         "how": "Capitalize on the opponent's committed angle by backstepping around their X-Guard entry attempt or timing a pass during the moment they release one butterfly hook to begin the transition. Their commitment to the hip slide creates a brief window where their guard structure is compromised and a decisive pass can succeed."
       }
     ],

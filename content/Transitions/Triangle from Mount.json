@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -165,7 +165,7 @@
         "counter": "Opponent turns onto their side toward the swinging leg to prevent the triangle from locking around their neck",
         "effectiveness": "Medium",
         "your_response": "Follow the turn and transition to back take by inserting hooks as they expose their back. The turn that prevents the triangle creates an ideal back take entry angle",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -425,7 +425,7 @@
       {
         "action": "Hip escape toward the side of the attacker's swinging leg while framing against their hip with your free arm, working to insert your knee between your bodies",
         "when_to_use": "When the attacker has begun the leg swing but has not yet locked the triangle—the partial triangle configuration creates enough space on the swinging leg side for hip escape movement that would not be available under consolidated mount pressure",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You create enough space to insert your knee as a shield and begin recovering guard. The attacker's commitment to the triangle position means they have sacrificed some mount stability, making the hip escape more viable than from standard mount",
         "risk": "If the hip escape is too slow, the attacker locks the triangle while you are mid-movement, catching you in a worse angle. The escape attempt may also expose your back if you turn too far"
       },
@@ -443,7 +443,7 @@
         "how": "Disrupt the triangle setup before it locks by denying arm isolation through tight elbows, breaking wrist control with two-on-one grips, or bridging explosively during the leg swing when the attacker's base is compromised. The attacker fails to complete the transition and must resettle into standard 3-4 Mount, returning you to the mount escape framework where you have more defensive options than inside a locked triangle."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Exploit the attacker's commitment to the triangle by hip escaping during the leg transition when their mount stability is reduced. As they swing their leg over your shoulder, frame against their hip and shrimp toward the swinging leg side to create space. Insert your knee between your bodies and work to recover closed guard. The attacker's triangle commitment creates positional instability that makes guard recovery more achievable than from consolidated mount."
       }
     ],

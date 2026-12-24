@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -170,7 +170,7 @@
         "counter": "Opponent turns their body toward your choking arm, facing partially toward you and potentially recovering guard",
         "effectiveness": "Medium",
         "your_response": "Follow their turn while maintaining chest contact. If they commit to turning, transition to gift wrap control or technical mount. Use their turn momentum to take the opposite side back control",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent reaches back to grab your head, attempting to control your posture and create space",
@@ -182,7 +182,7 @@
         "counter": "Opponent escapes their hips and drops to the side, attempting to put their back to the mat",
         "effectiveness": "Medium",
         "your_response": "If they commit to this escape, follow with your body and transition to mounted crucifix or S-mount. Maintain your grip structure and finish the choke from the modified position if possible",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       }
     ],
     "common_errors": [
@@ -472,14 +472,14 @@
       {
         "action": "Hip escape toward the underhook side while maintaining chin tuck and hand fighting, sliding your hips away to create an angle that disrupts the attacker's chest-to-back connection",
         "when_to_use": "When the attacker commits both hands to the choke setup and momentarily loosens their hook pressure or body triangle control during the insertion attempt",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You create enough angle to turn into the attacker and recover to turtle position, escaping the immediate choke threat and resetting to a more defensible position",
         "risk": "If the attacker follows your hip movement while maintaining the choking arm position, you may end up in a worse angle with the neck more exposed"
       },
       {
         "action": "Bridge explosively toward the choking side and rotate your body to face the attacker, driving your near shoulder into their chest while clearing the bottom hook",
         "when_to_use": "When the attacker's arm is partially inserted but not yet locked in figure-four—this is your last high-percentage window before the choke is secured",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You turn to face the attacker and recover to turtle or half guard, with the partially inserted choking arm now in a much weaker position that can be stripped during the transition",
         "risk": "If the bridge lacks sufficient explosiveness, the attacker follows your rotation and maintains back control with the choking arm now deeper than before"
       },
@@ -497,7 +497,7 @@
         "how": "Maintain relentless two-on-one grip fighting on the choking arm, preventing the attacker from ever inserting it beneath your chin. Combined with chin tuck and shoulder elevation, this stalls the setup indefinitely and forces the attacker to either abandon the RNC attempt or continue burning energy in grip fights. The attacker remains in back control but without submission threat, giving you time to work systematic escape sequences."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Time your hip escape for the moment the attacker commits both hands to the choke insertion, momentarily reducing their hook or body control pressure. Execute an explosive hip escape toward the underhook side while maintaining your grip on the choking arm, creating enough angle to turn your body and recover to turtle position. From turtle, you have significantly better escape options including granby rolls, sit-outs, and stand-up sequences."
       }
     ],

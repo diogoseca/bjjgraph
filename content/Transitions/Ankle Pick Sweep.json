@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -187,7 +187,7 @@
         "counter": "Opponent drives forward aggressively, smashing through your seated guard to establish top pressure",
         "effectiveness": "Low",
         "your_response": "Use their forward momentum against them by inserting butterfly hooks and executing an elevator sweep, or transition to closed guard if they close distance",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -489,7 +489,7 @@
       {
         "action": "Drive forward aggressively into the seated player to smother the sweep and establish top pressure",
         "when_to_use": "When you recognize the ankle pick setup early and choose to close distance rather than create distance",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You collapse the distance needed for the sweep and establish a smash passing position or chest-to-chest control",
         "risk": "If your timing is off, your forward momentum can be redirected by the seated player into a butterfly sweep or other close-range sweep"
       }
@@ -500,7 +500,7 @@
         "how": "Strip the upper body grip early by two-on-one breaking the collar or wrist control, then immediately circle away to reset distance. Alternatively, sprawl aggressively when the ankle is grabbed, pulling your heel free while driving hips low to the mat, then recover standing posture with active footwork before opponent can re-engage."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "When the sweep is partially successful and you are falling, immediately hook one of the opponent's legs between yours as you go down to retain half guard rather than conceding full top position. Turn onto your side, establish knee shield, and begin working standard half guard bottom defensive sequences to recover position."
       }
     ],

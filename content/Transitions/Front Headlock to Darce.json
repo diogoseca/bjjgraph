@@ -33,7 +33,7 @@
       "result": "failure"
     },
     {
-      "to": "Front Headlock/Bottom",
+      "to": "Front Headlock/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -181,7 +181,7 @@
         "counter": "Opponent explosively shoots in on a single leg or double leg to reverse position",
         "effectiveness": "High",
         "your_response": "Sprawl immediately while maintaining the choking arm connection. If they get underneath you, switch to a guillotine or redirect them to the mat with a snap down. Their forward drive actually deepens your arm position if you maintain the grip and sprawl correctly.",
-        "targets_outcome": "Front Headlock/Bottom"
+        "targets_outcome": "Front Headlock/Top"
       }
     ],
     "common_errors": [
@@ -453,7 +453,7 @@
       {
         "action": "Shoot a single leg or drive into opponent explosively to reverse position",
         "when_to_use": "In the early stages when the underhook is just being established and you still have your base, especially effective if the opponent's hips are high",
-        "targets_outcome": "Front Headlock/Bottom",
+        "targets_outcome": "Front Headlock/Top",
         "if_successful": "Reverses the positional dynamic, potentially putting the opponent on their back with you in top position or at minimum breaking their control structure",
         "risk": "If the shot is poorly timed, the opponent can use your forward momentum to accelerate the Darce entry and lock the choke tighter as you drive into them"
       }
@@ -464,7 +464,7 @@
         "how": "Prevent the Darce configuration from being completed by keeping elbows tight, hand fighting the choking arm, and driving forward to jam the circling path. If the figure-four never locks, you remain in standard front headlock bottom with better escape options. Execute a granby roll or arm extraction to reset the position before the opponent can reattempt."
       },
       {
-        "outcome": "Front Headlock/Bottom",
+        "outcome": "Front Headlock/Top",
         "how": "If caught deep in the Darce attempt, explosively shoot a single leg or drive forward into the opponent to disrupt their base and reverse the positional dynamic. Even a partial reversal that forces them to abandon the Darce to defend the takedown returns you to a more manageable front headlock bottom position where standard escapes apply."
       }
     ],

@@ -33,7 +33,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -486,14 +486,14 @@
       {
         "action": "Posture up explosively and stack opponent by driving forward and lifting their hips with your trapped arm still bent",
         "when_to_use": "When the omoplata position is partially established but opponent has not yet sat up or applied full shoulder pressure",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You end up in top position inside their guard with the omoplata threat neutralized and potential to pass",
         "risk": "Driving forward feeds sweep momentum if opponent has already committed to the sweep rather than the submission"
       },
       {
         "action": "Roll forward over your trapped shoulder to relieve pressure and scramble to top position",
         "when_to_use": "When omoplata is fully locked and shoulder pressure is significant, making arm extraction impossible",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You roll through the omoplata, ending up facing opponent with guard to pass and submission threat neutralized",
         "risk": "Experienced attackers anticipate the roll and follow to take your back or adjust the omoplata angle to finish during the roll"
       },
@@ -511,7 +511,7 @@
         "how": "Extract your trapped arm early by pulling your elbow tight to your ribs and circling it out before the opponent consolidates the omoplata position. Immediately re-establish posture and strong hand positioning on their hips once freed."
       },
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "If the omoplata is fully locked, roll forward over your trapped shoulder to relieve pressure. As you roll, tuck your chin and protect your neck. End facing the opponent and immediately work to establish top control in their guard. Experienced practitioners can time this roll to land directly in passing position."
       }
     ],

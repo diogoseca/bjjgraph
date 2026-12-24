@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "50-50 Guard/Top",
+      "to": "50-50 Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -176,7 +176,7 @@
         "counter": "Opponent posts hands on your hips to prevent hip escape repositioning",
         "effectiveness": "Medium",
         "your_response": "Use their extended arm as a lever for arm drag to off-balance them, or continue hip escape in opposite direction to create different extraction angle. Their hand posting sacrifices grip fighting on your ankle.",
-        "targets_outcome": "50-50 Guard/Top"
+        "targets_outcome": "50-50 Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -447,7 +447,7 @@
       {
         "action": "Backstep and disengage from leg entanglement to reset to standing or top passing position",
         "when_to_use": "When opponent has already established significant extraction angle and continuing the 50-50 battle is becoming disadvantageous",
-        "targets_outcome": "50-50 Guard/Top",
+        "targets_outcome": "50-50 Guard/Bottom",
         "if_successful": "You escape the leg entanglement entirely and reset to a neutral or advantageous standing position, avoiding the Single Leg X-Guard sweep platform",
         "risk": "Concedes the leg entanglement battle entirely and opponent may follow with technical stand-up or guard pull to re-engage on favorable terms"
       },
@@ -465,7 +465,7 @@
         "how": "Drive hips forward at the first sign of hip escape motion to collapse the extraction space. Simultaneously tighten inside leg control and re-triangle your legs around opponent's trapped leg. This removes the angle they need and forces them back to flat 50-50 bottom position."
       },
       {
-        "outcome": "50-50 Guard/Top",
+        "outcome": "50-50 Guard/Bottom",
         "how": "If opponent has already created significant extraction angle, disengage your legs from the entanglement by backstopping and establishing top position. Strip their ankle grip and reset to standing where you can choose to re-engage on your terms or pursue passing sequences."
       }
     ],

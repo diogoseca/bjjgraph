@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -177,7 +177,7 @@
         "counter": "Backstep away from the RDLR hook to disengage and create distance",
         "effectiveness": "Medium",
         "your_response": "Follow the backstep by converting to Single Leg X-Guard or X-Guard entry using their retreating momentum. Their backstep often opens the space needed for these guard transitions.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Crossface to block shoulder rotation and prevent the inversion from initiating",
@@ -396,14 +396,14 @@
       {
         "action": "Strip the ankle grip using a two-on-one break before the inversion starts",
         "when_to_use": "When you recognize the ankle grip tightening and pulling across the attacker's centerline, before they elevate their hips fully",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Removes the steering mechanism for the inversion, forcing the attacker to re-establish grips and allowing you to advance to a passing position",
         "risk": "Focusing both hands on the grip strip temporarily reduces your posting ability, creating vulnerability to other RDLR attacks"
       },
       {
         "action": "Backstep away from the RDLR hook and circle laterally to disengage",
         "when_to_use": "When the attacker begins loading your weight but hasn't initiated shoulder rotation yet, giving you time to change direction",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Creates distance that neutralizes the RDLR structure and allows you to re-engage from a safe passing position",
         "risk": "Backstepping can open transitions to X-Guard or Single Leg X if the attacker follows your retreating movement with their hooks"
       },
@@ -417,7 +417,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Strip the ankle grip early using a two-on-one break while backstepping away from the RDLR hook. This dismantles the guard structure entirely, leaving the opponent in open guard where you have immediate passing opportunities. Combine the grip strip with lateral movement to prevent re-establishment of the RDLR configuration."
       },
       {

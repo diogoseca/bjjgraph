@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -178,7 +178,7 @@
         "counter": "Opponent steps over the rotating leg during the swing phase to prevent the omoplata from establishing",
         "effectiveness": "High",
         "your_response": "If they step over, immediately hook their stepping leg with your non-lasso leg and convert to a sweep by driving them laterally, or transition to De La Riva guard using the hooking leg as a DLR hook",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent stacks forward and drives weight onto you during the hip rotation to prevent completion",
@@ -414,7 +414,7 @@
       {
         "action": "Step over the rotating leg with your near-side leg as it swings upward toward your shoulder",
         "when_to_use": "During the mid-rotation phase when the lasso leg has released but has not yet cleared over your shoulder",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You clear the omoplata threat entirely and end up in a dominant passing position with the bottom player's guard broken",
         "risk": "Mistiming the step-over can result in your leg being trapped, potentially worsening your position"
       },
@@ -428,14 +428,14 @@
       {
         "action": "Roll forward through the established omoplata to escape shoulder pressure",
         "when_to_use": "As a last resort when the omoplata has fully established and you cannot retract your arm or posture up",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You escape the shoulder lock and may end up in a scramble or top position depending on the bottom player's hip control",
         "risk": "If the bottom player controls your hip with a belt or pants grip, the forward roll is blocked and you remain trapped"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Step over the rotating leg during the mid-transition phase or roll through an established omoplata when the bottom player lacks hip control, breaking free from the lasso and shoulder lock threat entirely to establish a clean passing position"
       },
       {

@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -170,7 +170,7 @@
         "counter": "Opponent turns into you during the walk-around, getting to their knees or recovering half guard by inserting a knee before you complete the transition",
         "effectiveness": "Medium",
         "your_response": "If they turn in, immediately transition to a darce choke or guillotine as their neck becomes exposed during the turn. If they recover half guard, maintain the head-and-arm configuration and work the arm triangle finish from half guard top instead",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent bridges explosively toward the choking side during the finishing squeeze, creating space and disrupting your angle",
@@ -428,7 +428,7 @@
       {
         "action": "Insert your inside knee across the attacker's hip during the walk-around transition, recovering half guard before they complete the finishing angle. Drive your knee between your bodies as they step over, using the brief lift in their hips to wedge your leg in.",
         "when_to_use": "During the walk-around when the attacker lifts their hips to step over your torso—this creates a momentary gap that allows knee insertion if you time the movement with their foot transition",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard which prevents the attacker from achieving the full sprawl angle needed for maximum compression. The arm triangle can still be finished from half guard but at significantly reduced effectiveness, buying time for further escape work",
         "risk": "If the knee insertion fails, you have moved your hips closer to the attacker which may actually assist their walk-around completion and tighten the choke configuration"
       },
@@ -453,7 +453,7 @@
         "how": "Prevent the arm triangle entirely by keeping your near arm retracted with elbow at your hip, or extract the trapped arm before or during the walk-around by pulling your elbow back to your centerline while shrimping your hips away from the attacker. Early prevention through proper arm discipline in side control bottom is the most reliable path to this outcome."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Insert your knee across the attacker's hip during the walk-around transition when they lift their hips to step over your torso. Time the knee insertion with their foot movement to wedge your leg into the gap. Half guard recovery does not fully escape the arm triangle but significantly reduces its effectiveness by preventing the attacker from achieving the full sprawl angle needed for maximum carotid compression."
       }
     ],

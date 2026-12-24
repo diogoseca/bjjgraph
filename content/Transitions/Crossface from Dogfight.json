@@ -24,7 +24,7 @@
       "result": "success"
     },
     {
-      "to": "Dogfight Position/Top",
+      "to": "Dogfight Position/Bottom",
       "probability": {
         "gi": 30,
         "nogi": 30
@@ -173,7 +173,7 @@
         "counter": "Opponent deepens underhook and drives forward explosively before crossface is established",
         "effectiveness": "High",
         "your_response": "If the opponent beats you to the forward drive, abandon the crossface attempt and focus on maintaining whizzer control. Post your free hand to prevent being swept and look to re-establish the crossface when their momentum stalls.",
-        "targets_outcome": "Dogfight Position/Top"
+        "targets_outcome": "Dogfight Position/Bottom"
       },
       {
         "counter": "Opponent ducks under the crossface and circles behind for a back take",
@@ -185,13 +185,13 @@
         "counter": "Opponent frames against your crossfacing shoulder with their free hand to create distance",
         "effectiveness": "Medium",
         "your_response": "Swim your crossface arm inside the opponent's frame to bypass the stiff arm. Alternatively, attack the framing arm with a kimura grip if it extends too far, converting their defensive reaction into a submission opportunity.",
-        "targets_outcome": "Dogfight Position/Top"
+        "targets_outcome": "Dogfight Position/Bottom"
       },
       {
         "counter": "Opponent sits back to knee shield or pulls half guard before crossface fully connects",
         "effectiveness": "Medium",
         "your_response": "Follow the opponent down immediately with heavy chest pressure. If they recover knee shield, transition to a smash pass or knee slice pass rather than attempting to re-establish dogfight. The partial crossface has already disrupted their posture.",
-        "targets_outcome": "Dogfight Position/Top"
+        "targets_outcome": "Dogfight Position/Bottom"
       }
     ],
     "common_errors": [
@@ -395,7 +395,7 @@
       {
         "action": "Deepen underhook and drive forward explosively before crossface connects",
         "when_to_use": "At the earliest recognition that opponent is setting up the crossface, before shoulder contact is made with your jaw",
-        "targets_outcome": "Dogfight Position/Top",
+        "targets_outcome": "Dogfight Position/Bottom",
         "if_successful": "You preempt the crossface by establishing dominant forward pressure, maintaining dogfight with offensive initiative",
         "risk": "If your timing is late, your forward momentum is redirected downward by the crossface, accelerating the flattening"
       },
@@ -409,14 +409,14 @@
       {
         "action": "Frame against crossfacing shoulder with free hand and hip escape to knee shield",
         "when_to_use": "When the crossface has partially landed but you still have frame integrity and hip mobility",
-        "targets_outcome": "Dogfight Position/Top",
+        "targets_outcome": "Dogfight Position/Bottom",
         "if_successful": "You create enough distance to re-establish knee shield half guard, resetting the engagement from a safer position",
         "risk": "Extending your arm to frame may expose it to kimura attacks if the opponent releases the crossface to capture your wrist"
       },
       {
         "action": "Drop level and enter deep half guard underneath the crossface pressure",
         "when_to_use": "When the crossface is landing effectively and maintaining upright posture is no longer viable",
-        "targets_outcome": "Dogfight Position/Top",
+        "targets_outcome": "Dogfight Position/Bottom",
         "if_successful": "You transition to deep half guard where the crossface loses effectiveness and you regain sweep opportunities from underneath",
         "risk": "The transition to deep half requires precise timing—if executed too late, you end up flattened rather than in deep half position"
       }
@@ -427,7 +427,7 @@
         "how": "Time a duck-under or reversal during the crossface attempt, using the opponent's committed weight and forward pressure against them to circle behind or execute a sweep that puts them on bottom"
       },
       {
-        "outcome": "Dogfight Position/Top",
+        "outcome": "Dogfight Position/Bottom",
         "how": "Preemptively deepen your underhook and drive forward before the crossface connects, maintaining your upright posture and offensive initiative in the dogfight. Alternatively, frame and recover to knee shield to reset the engagement."
       }
     ],

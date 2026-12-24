@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -196,13 +196,13 @@
         "counter": "Opponent extracts heel by pulling leg back sharply during the grip transfer window",
         "effectiveness": "High",
         "your_response": "Follow their retreating leg by scooting your hips forward aggressively. If they pull free, immediately pursue with guard recovery or attempt to re-engage SLX hooks before they can fully disengage. Consider the heel-first variant to close this window.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent steps over your legs and initiates a passing sequence during repositioning",
         "effectiveness": "High",
         "your_response": "If they begin stepping over, immediately abort the ashi entry and re-establish open guard frames with feet on hips. Use the momentum of their step-over to invert or recover De La Riva hooks. This counter is most dangerous when you release the hip hook prematurely.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent sits back and applies defensive counter-pressure while controlling your gripping hand",
@@ -441,7 +441,7 @@
       {
         "action": "Step over opponent's legs and initiate guard pass",
         "when_to_use": "When you detect the transition beginning but before the inside leg is threaded across your hip—once the inside leg is established, stepping over becomes much more difficult",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You extract your leg from the entanglement entirely and achieve a passing position with the opponent in open guard",
         "risk": "If the step-over is too slow, opponent may catch your stepping leg and convert to a different entanglement or sweep"
       },
@@ -455,7 +455,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Extract your leg completely during the transition window when the opponent removes their hip hook. Step over their legs immediately and disengage, establishing distance and passing posture before they can re-engage SLX hooks."
       },
       {

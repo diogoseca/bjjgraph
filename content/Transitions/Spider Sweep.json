@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -182,7 +182,7 @@
         "counter": "Opponent strips one sleeve grip using a two-on-one break during the sweep attempt",
         "effectiveness": "High",
         "your_response": "Immediately transition to lasso guard on the remaining grip side by threading your foot under their arm, or recover the grip by using foot pressure on the freed bicep to prevent their arm from withdrawing completely",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent widens base and lowers center of gravity to resist the rotational sweep force",
@@ -414,7 +414,7 @@
       {
         "action": "Strip the near-side sleeve grip using a two-on-one break while stepping back to create distance",
         "when_to_use": "Early in the setup when you recognize the hip angle shift but before the sweep is fully loaded",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Breaking the grip removes the pulling force essential to the sweep and creates a passing opportunity before the grip can be re-established",
         "risk": "Committing both hands to the grip break momentarily compromises your base and may allow the bottom player to transition to a different attack"
       },
@@ -428,14 +428,14 @@
       {
         "action": "Drive forward aggressively into the bottom player to stack them and collapse the spider guard structure",
         "when_to_use": "When you have strong grips on the bottom player's pants or belt and can drive weight through their guard structure before the sweep loads",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Forward pressure collapses the spider guard framework, folding the bottom player and preventing them from generating the extension needed for the sweep",
         "risk": "If the bottom player reads the forward drive, they can redirect your momentum into an overhead balloon sweep using your own weight against you"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Strip both sleeve grips using systematic two-on-one breaks, then immediately control the opponent's pants at the knees and drive forward pressure to flatten their guard before they can re-establish spider guard control. The moment grips break, transition to passing rather than allowing regripping."
       },
       {

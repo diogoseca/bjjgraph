@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -168,7 +168,7 @@
         "counter": "Sitting up and re-guarding during the transition phase",
         "effectiveness": "Medium",
         "your_response": "Minimize the gap between clearing and toreando execution. If they sit up, stuff their head down with collar grip pressure while continuing lateral movement to complete the pass.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Inserting knee shield when legs are released",
@@ -400,7 +400,7 @@
       {
         "action": "Sit up explosively and close the distance to establish closed guard the moment the lapel clears and before the toreando grips are secured",
         "when_to_use": "During the transition gap between clearing completion and toreando grip establishment—the 1-2 second window where they have neither lapel entanglement nor passing grips",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You recover closed guard with the opponent now trapped inside your legs, nullifying their passing sequence entirely and resetting to a strong offensive position",
         "risk": "If the opponent anticipates the sit-up, they can stuff your head with collar pressure and accelerate the toreando while you are out of position with compromised base"
       },
@@ -425,7 +425,7 @@
         "how": "Maintain relentless re-gripping pressure on the lapel fabric throughout the clearing attempt, forcing the opponent to spend excessive energy and time on the clear. Use your free hand and feet to re-feed the lapel while they work. If they do clear, immediately re-extract and re-establish a fresh lapel configuration before they can secure toreando grips."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time your sit-up to coincide with the exact moment the lapel clears—as the opponent releases the fabric and reaches for your pants, shoot your hips forward and lock your ankles behind their back. Their posture is compromised from the clearing effort, making the guard closure easier than from a neutral position."
       }
     ],

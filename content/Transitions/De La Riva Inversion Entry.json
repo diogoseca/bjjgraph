@@ -33,7 +33,7 @@
       "result": "failure"
     },
     {
-      "to": "Back Control/Top",
+      "to": "Back Control/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -145,7 +145,7 @@
         "counter": "Opponent sprawls and rides your rolling motion to take the back",
         "effectiveness": "High",
         "your_response": "Keep a shin or knee across the centerline as you roll and re-pummel an inside hook the instant you feel them chase the back. If they commit to the ride, finish the inversion into a leg entanglement before they can clear their second hook, denying the back take by occupying their legs.",
-        "targets_outcome": "Back Control/Top"
+        "targets_outcome": "Back Control/Bottom"
       },
       {
         "counter": "Opponent strips your De La Riva hook before you commit to the roll",
@@ -362,7 +362,7 @@
       {
         "action": "Ride the rolling motion and chase an inside hook to take the back",
         "when_to_use": "When the bottom player has already committed to the inversion and their back is momentarily turned toward you mid-roll",
-        "targets_outcome": "Back Control/Top",
+        "targets_outcome": "Back Control/Bottom",
         "if_successful": "You convert their committed inversion into a back take, arriving in back control as they expose their spine during the roll",
         "risk": "If you over-commit to the back before securing a hook, they can complete the inversion and entangle your chasing leg instead"
       },
@@ -383,7 +383,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Back Control/Top",
+        "outcome": "Back Control/Bottom",
         "how": "When the bottom player commits to the inversion and turns their back during the granby roll, ride their rotation rather than fighting the leg. Chase an inside hook and chest connection as their spine exposes, arriving in back control as they roll under you."
       },
       {

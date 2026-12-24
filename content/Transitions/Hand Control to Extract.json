@@ -38,7 +38,7 @@
       "result": "failure"
     },
     {
-      "to": "Triangle Control/Bottom",
+      "to": "Triangle Control/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -167,7 +167,7 @@
         "counter": "Opponent transitions to triangle by releasing gogoplata grip and switching leg position",
         "effectiveness": "Medium",
         "your_response": "The triangle transition creates space for posture recovery. As they switch legs, drive posture up and begin triangle defense immediately. You have exchanged one threat for another but gained time.",
-        "targets_outcome": "Triangle Control/Bottom"
+        "targets_outcome": "Triangle Control/Top"
       },
       {
         "counter": "Opponent uses free hand to push your head deeper as you strip their other grip",
@@ -439,7 +439,7 @@
       {
         "action": "Transition to triangle by releasing gogoplata configuration and switching to leg-over-shoulder triangle lock",
         "when_to_use": "When opponent has successfully stripped your primary grip and the gogoplata is no longer maintainable but their posture remains broken",
-        "targets_outcome": "Triangle Control/Bottom",
+        "targets_outcome": "Triangle Control/Top",
         "if_successful": "You exchange gogoplata for triangle choke, maintaining a strong submission threat from an arguably tighter position",
         "risk": "The transition creates a brief window where opponent can posture up and escape both submissions entirely"
       },
@@ -457,7 +457,7 @@
         "how": "Deepen foot position behind opponent's head before they can establish two-on-one control. Use interlocked finger grip on your own shin rather than cupping the foot, making the grip significantly harder to strip. Elevate hips aggressively at the first sign of hand engagement to tighten the submission beyond the threshold where methodical escape is viable."
       },
       {
-        "outcome": "Triangle Control/Bottom",
+        "outcome": "Triangle Control/Top",
         "how": "When the grip is partially stripped and re-establishment is unlikely, immediately release the gogoplata configuration and swing your choking leg over the opponent's far shoulder while your other leg closes underneath. Their broken posture and committed hand position from the grip fight makes the triangle entry high-percentage. Lock your ankles before they can posture."
       }
     ],

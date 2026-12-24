@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -189,7 +189,7 @@
         "counter": "Opponent hip escapes and inserts knee during transition to recover half guard",
         "effectiveness": "High",
         "your_response": "If their knee enters before you complete the rotation, you must address the guard recovery immediately. Use the Kimura grip to control their arm while backstopping their knee insertion with your own hip. If half guard is recovered, transition to half guard top passing rather than forcing the Reverse Scarf Hold.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent releases Kimura defense and extends arm to push during rotation",
@@ -404,7 +404,7 @@
       {
         "action": "Hip escape and insert knee shield during mid-rotation vulnerability",
         "when_to_use": "When the attacker reaches the perpendicular angle and their base is at its narrowest point during the rotation",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Your knee enters between your bodies, preventing the Reverse Scarf Hold consolidation and recovering half guard position",
         "risk": "The hip escape may be insufficient if the attacker maintains heavy chest pressure, and the movement may expose your back"
       },
@@ -418,7 +418,7 @@
       {
         "action": "Release Kimura defense and extend arm to attack during rotation gap",
         "when_to_use": "When the attacker is mid-rotation and focused on completing the position change rather than monitoring the Kimura grip",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The arm extension creates a frame or push that disrupts the transition and creates space for guard recovery",
         "risk": "If the attacker recognizes the arm extension, they can immediately re-engage the Kimura submission with improved leverage from the new angle"
       }
@@ -429,7 +429,7 @@
         "how": "Force the attacker back to Kimura Trap by inserting a strong far-side frame against their neck during the early rotation phase, combined with an explosive bridge that disrupts their foot-walking arc. The goal is to make the transition fail and return to a known defensive position."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time a hip escape during the mid-rotation vulnerability window when the attacker's base is narrowest. Insert your near-side knee between your bodies before the attacker can settle into Reverse Scarf Hold. Even partial guard recovery transforms the situation from a pin defense to a guard game."
       }
     ],

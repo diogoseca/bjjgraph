@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -460,14 +460,14 @@
       {
         "action": "Stand up explosively by posting your hands and driving upward, pulling your far leg away from the attacker's reach",
         "when_to_use": "When you feel the attacker commit their weight low to your hips for the leg entry, creating space above for you to stand before the triangle locks",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You achieve standing position where the Truck entry becomes nearly impossible, forcing a scramble or reset to neutral",
         "risk": "If the attacker maintains the far leg grip while you stand, they can use your upward momentum for a trip or single leg counter"
       },
       {
         "action": "Granby roll away from the hooking leg - execute an explosive shoulder roll toward the side opposite the attacker's leg insertion",
         "when_to_use": "When the attacker has partially inserted their hook but has not yet locked the triangle with their second leg",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "The roll strips the partial hook and you end up facing the attacker in open guard or half guard, completely nullifying the Truck attempt",
         "risk": "If the attacker follows the roll with strong chest connection, they may complete the Truck entry during the rotation"
       },
@@ -485,7 +485,7 @@
         "how": "Deny the far leg grip by sitting back heavily onto your heels with knees squeezed together, collapsing the space the attacker needs to reach under your body. If their reaching arm is trapped, use the moment to turn into them and re-establish turtle with you as the defender in a stronger position, forcing the attacker to restart their attack sequence."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Stand up explosively when you feel the attacker drop their weight low for the leg entry, or execute a well-timed granby roll before the triangle locks. Both escapes result in either a standing scramble or guard recovery where the Truck threat is eliminated and you have successfully defended the transition."
       }
     ],

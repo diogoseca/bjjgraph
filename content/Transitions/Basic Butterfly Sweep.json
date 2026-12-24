@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Butterfly/Top",
+      "to": "Half Butterfly/Bottom",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -179,7 +179,7 @@
         "counter": "Opponent steps over butterfly hook to establish headquarters position",
         "effectiveness": "Medium",
         "your_response": "Immediately switch to single leg X-guard, attack the trapped leg, or transition to reverse De La Riva guard before they can pass",
-        "targets_outcome": "Half Butterfly/Top"
+        "targets_outcome": "Half Butterfly/Bottom"
       },
       {
         "counter": "Opponent maintains strong upright posture and prevents forward weight commitment",
@@ -458,14 +458,14 @@
       {
         "action": "Step one leg over the sweeping hook to establish headquarters position and neutralize that hook",
         "when_to_use": "When opponent commits to angling for the sweep on one side, creating an opening to step the targeted leg over their hook before the drive initiates",
-        "targets_outcome": "Half Butterfly/Top",
+        "targets_outcome": "Half Butterfly/Bottom",
         "if_successful": "You neutralize the primary sweeping hook and establish headquarters position with one leg free, creating immediate half guard passing opportunities and removing the sweep threat from that side",
         "risk": "Opponent transitions to single leg X-guard or reverse De La Riva on the remaining hooked leg if you do not immediately advance to passing"
       },
       {
         "action": "Drive forward with heavy cross-face pressure while pinning the sweeping-side underhook to flatten opponent",
         "when_to_use": "When opponent is still setting up grips and has not yet created the hip angle - use preemptive pressure to deny the seated posture they need",
-        "targets_outcome": "Half Butterfly/Top",
+        "targets_outcome": "Half Butterfly/Bottom",
         "if_successful": "Opponent is flattened onto their back, losing the upright posture essential for butterfly sweep mechanics. Their hooks lose elevation power and you can begin pressure passing sequences",
         "risk": "If opponent has strong underhooks established, driving forward feeds directly into their sweep by providing the forward weight commitment they need"
       }
@@ -476,7 +476,7 @@
         "how": "Deny the sweep through posting, grip fighting, or sprawling to maintain your top position while the opponent retains half butterfly. From here you can continue working your passing game with the advantage of having disrupted their offensive rhythm."
       },
       {
-        "outcome": "Half Butterfly/Top",
+        "outcome": "Half Butterfly/Bottom",
         "how": "Counter the sweep attempt by stepping over the hook to establish headquarters, smashing their half-butterfly structure flat, or using their commitment against them by timing a guard pass during their sweep attempt. This advances your position from neutral engagement to active passing."
       }
     ],

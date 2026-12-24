@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -153,7 +153,7 @@
         "counter": "Opponent frames on your hip and circles away before you can lock the grip, creating enough space to extract their trapped arm and recover to turtle or half guard",
         "effectiveness": "High",
         "your_response": "Anticipate the hip frame by keeping your weight low and chest glued to their back. If they start circling, switch to a back take by following their movement and inserting hooks rather than forcing the arm triangle.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent clasps hands together in a gable grip to prevent you from isolating their near arm against their neck, creating a strong defensive structure",
@@ -171,7 +171,7 @@
         "counter": "Opponent rolls through toward the trapped arm side during the transition to side control, attempting to invert and recover guard before the choke is consolidated",
         "effectiveness": "Low",
         "your_response": "Follow their roll by maintaining your squeeze and transitioning to mount if they end up on their back. The roll often makes the choke tighter if you stay connected, so maintain your grip and settle into the finishing position from whatever angle results.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -403,14 +403,14 @@
       {
         "action": "Frame on the attacker's near hip with both hands and explosively shrimp your hips away while inserting your inside knee between your bodies to establish half guard",
         "when_to_use": "When the attacker has locked their grip but has not yet completed the walk to side control - you still have space to insert your knee because they are mid-transition between front headlock and side control positions",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard with the attacker's arm triangle grip broken or loosened by the knee insertion, returning to a defensible guard position",
         "risk": "If the attacker maintains the squeeze through your knee insertion, you may end up in half guard with an arm triangle still partially locked, requiring additional defensive work"
       },
       {
         "action": "Roll through toward the trapped arm side by tucking your chin, posting your far hand, and inverting your body to end up facing the attacker in guard",
         "when_to_use": "When the grip is locked and the attacker is mid-walk to side control but has not yet settled their weight - the roll must happen during their movement when their base is least stable",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You end up in a guard position with the arm triangle grip disrupted by the positional change, potentially recovering closed guard or half guard",
         "risk": "If the attacker follows your roll and maintains the squeeze, the roll may actually tighten the choke as you rotate into a worse angle, accelerating the finish"
       },
@@ -428,7 +428,7 @@
         "how": "Extract your near arm away from your neck before the grip locks by extending it toward the mat and fighting against the attacker's arm-trapping pressure. Combine arm extraction with explosive posture recovery or circling away from the attacker's grip. The earlier you act during the grip transition, the higher your success rate. Standing up during the transition moment is the highest-value escape as it resets the entire positional exchange."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "When the arm triangle grip has locked but the attacker has not yet consolidated side control, frame on their near hip and explosively insert your inside knee between your bodies. Time the hip escape with the attacker's lateral walk - as they step, their weight shifts and creates a brief window for knee insertion. Half guard recovery breaks the arm triangle's finishing angle even if the grip remains, giving you time to work further escapes."
       }
     ],

@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Armbar Control/Bottom",
+      "to": "Armbar Control/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -159,7 +159,7 @@
         "counter": "Straighten the trapped arm to prevent figure-four configuration",
         "effectiveness": "Medium",
         "your_response": "A straightened arm opens the Armbar on Free Arm directly—staying on the bottom, swing your leg over their head and finish the guard armbar using your shin hook as initial control",
-        "targets_outcome": "Armbar Control/Bottom"
+        "targets_outcome": "Armbar Control/Top"
       },
       {
         "counter": "Roll toward the trapped arm side to relieve shoulder pressure",

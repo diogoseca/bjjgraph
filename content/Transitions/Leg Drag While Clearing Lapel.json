@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -163,7 +163,7 @@
         "counter": "Opponent inverts and recovers to shin-on-shin or single leg X",
         "effectiveness": "Medium",
         "your_response": "Recognize early inversion and backstep away from the entanglement, resetting to standing position if necessary",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent pushes your head and creates distance to recover full guard",
@@ -426,14 +426,14 @@
       {
         "action": "Invert and insert legs between you and the passer to recover shin-on-shin or single leg X",
         "when_to_use": "When the drag is partially completed and you cannot re-face the passer through hip escape alone",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover a guard position with leg entanglement that prevents the pass from completing",
         "risk": "Failed inversion exposes your back and accelerates the passer's transition to back control"
       },
       {
         "action": "Scissor your legs to trap the passer's lead leg and recover half guard",
         "when_to_use": "When the drag is nearly complete and lapel guard recovery is no longer viable",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You establish half guard with knee shield, stopping the pass before side control consolidation",
         "risk": "If the passer has already cleared your legs fully, the scissoring motion is too late and wastes energy"
       }
@@ -444,7 +444,7 @@
         "how": "Disrupt the drag early by framing on the passer's shoulder and hip escaping to re-face them before the lateral motion completes. Simultaneously, fight to maintain or re-establish your lapel grip with your free hand. The key timing is before the passer achieves shoulder-to-hip contact."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If the drag is partially completed, accept the positional loss of lapel guard and immediately focus on trapping the passer's lead leg between your knees before they can establish full leg drag control. Insert a knee shield as the passer attempts to consolidate, converting their passing position into a manageable half guard exchange."
       }
     ],

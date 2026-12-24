@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -205,7 +205,7 @@
         "counter": "Opponent turns into you and establishes underhook",
         "effectiveness": "Low",
         "your_response": "Switch to front headlock or darce/anaconda position depending on their head position relative to your body. If they turn aggressively, use their momentum to establish front headlock series and threaten choke or back take from the new angle. Their turn actually exposes the neck more than the back take attempt did.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent posts hand and creates space to escape hips",
@@ -474,7 +474,7 @@
       {
         "action": "Granby roll away from attacker's grip when weight is committed forward",
         "when_to_use": "When attacker's weight is high on your back and they have committed forward pressure but have not yet blocked your near hip with their knee. Their forward commitment makes it difficult to follow your rotation.",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You escape to open guard or closed guard facing your opponent, completely reversing the positional dynamic and forcing them to re-engage from a neutral position",
         "risk": "If attacker follows the roll with maintained seatbelt, you may end up in truck position or with opponent completing the back take through your rotation"
       },
@@ -488,14 +488,14 @@
       {
         "action": "Technical standup with explosive hip drive to standing position",
         "when_to_use": "When attacker's weight is relatively light or they have not established hip control with their knee. Best executed as a surprise explosive movement when attacker is transitioning between control phases.",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You achieve standing position where back take is much more difficult, and you can begin standing wrestling exchanges or disengage entirely",
         "risk": "If attacker has seatbelt secured, they ride your standup and achieve standing back control, which can lead to mat return and completed back take"
       },
       {
         "action": "Turn into opponent with underhook to face them directly",
         "when_to_use": "When attacker has not secured hip control and you can generate enough rotation to turn your chest toward them. Works best when you can time it during their grip transitions or hook insertion attempts.",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You face your opponent directly, recovering to half guard or closed guard and eliminating the back exposure threat entirely",
         "risk": "If turn is incomplete, you may expose your neck to front headlock attacks including guillotine, anaconda, or darce choke"
       }
@@ -506,7 +506,7 @@
         "how": "Strip the attacker's seatbelt grip using two-on-one hand control on their choking arm, then immediately sit back to guard before they can re-establish upper body control. This converts their back take attempt into a neutral guard position where you have full defensive options."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Execute a well-timed granby roll or technical standup when attacker's weight is committed and they lack hip control. The goal is to create enough separation to either face the opponent directly or achieve standing position, forcing them to re-engage without back access. Any escape that removes their chest-to-back connection qualifies as achieving this outcome."
       }
     ],

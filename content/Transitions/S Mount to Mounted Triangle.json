@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -185,7 +185,7 @@
         "counter": "Opponent bridges explosively during the hip adjustment phase to displace your base",
         "effectiveness": "High",
         "your_response": "Post your free foot wide on the mat to absorb the bridge momentum and drive your hips back down into their shoulder. If the bridge is powerful enough to displace you, abandon the triangle attempt and secure standard mount before they can recover guard. Do not chase the triangle from an unstable base.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent uses their free arm to block your leg from threading under their chin",
@@ -203,7 +203,7 @@
         "counter": "Opponent hip escapes toward your legs during the transition creating distance",
         "effectiveness": "Medium",
         "your_response": "Follow their hip movement by scooting your hips with them to maintain the shoulder connection. If they create significant distance, abandon the triangle and drop back to standard mount to consolidate before re-attacking. Chasing the triangle against effective hip escape usually results in losing the position entirely.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -455,7 +455,7 @@
       {
         "action": "Explosive bridge during the attacker's hip adjustment phase",
         "when_to_use": "The moment you feel the attacker's weight shift forward as they begin the hip adjustment. Their leg transition creates a window where their base is compromised between S Mount and triangle configurations.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The bridge disrupts their base during the transition, potentially sweeping them or creating enough space to recover half guard or full guard",
         "risk": "Poorly timed bridge while the attacker's base is still solid wastes energy and may extend your trapped arm into armbar position"
       },
@@ -476,7 +476,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time an explosive bridge during the attacker's hip adjustment phase when their base is compromised between S Mount and triangle configurations. Bridge at a 45-degree angle toward their posting leg to attack their weakest base point. Follow through with hip escape to recover half guard as they are displaced."
       },
       {

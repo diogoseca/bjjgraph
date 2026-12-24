@@ -336,7 +336,7 @@
             "result": "counter"
           },
           {
-            "to": "Closed Guard/Bottom",
+            "to": "Closed Guard/Top",
             "probability": {
               "gi": 11,
               "nogi": 11

@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Outside Ashi-Garami/Bottom",
+      "to": "Outside Ashi-Garami/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -443,7 +443,7 @@
       {
         "action": "Counter-roll underneath the opponent as they step over, following their momentum to invert and recover leg entanglement",
         "when_to_use": "When the opponent commits fully to the back step with aggressive forward momentum, creating an opportunity to use their weight and direction against them",
-        "targets_outcome": "Outside Ashi-Garami/Bottom",
+        "targets_outcome": "Outside Ashi-Garami/Top",
         "if_successful": "You end up underneath the opponent with a fresh leg entanglement from a different angle, reversing the dynamic and establishing yourself as the new attacker",
         "risk": "Failed inversion under a heavy opponent results in being flattened with their full weight on top, making the subsequent side control even harder to escape"
       }
@@ -454,7 +454,7 @@
         "how": "Maintain your seated posture and tight leg triangle throughout the opponent's back step attempt. Use frames against their shoulders to prevent chest pressure from flattening you. If they begin clearing your top leg, immediately threaten heel hook to force them back into defending the submission. The key is early recognition and immediate offensive response rather than passive defense."
       },
       {
-        "outcome": "Outside Ashi-Garami/Bottom",
+        "outcome": "Outside Ashi-Garami/Top",
         "how": "If the back step is already in progress and your original entanglement is broken, use the opponent's forward momentum to invert underneath them and re-establish a leg entanglement from the opposite side. As they step over, follow their leg with your own legs and re-triangle around their now-exposed leg. This requires good inversion skills and timing but converts their pass attempt into your offensive position."
       }
     ],

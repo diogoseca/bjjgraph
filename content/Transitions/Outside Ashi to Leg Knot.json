@@ -34,7 +34,7 @@
       "result": "failure"
     },
     {
-      "to": "Single Leg X-Guard/Bottom",
+      "to": "Single Leg X-Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -145,7 +145,7 @@
         "counter": "Opponent kicks the free leg through and spins out to single leg X before the weave laces",
         "effectiveness": "Medium",
         "your_response": "Abandon the weave and re-pinch the trapped leg to stay in outside ashi, or follow their rotation and re-enter the over-step on the new angle. Spinning out costs you the dominant entry, so prioritize keeping the original leg trapped over forcing the knot.",
-        "targets_outcome": "Single Leg X-Guard/Bottom"
+        "targets_outcome": "Single Leg X-Guard/Top"
       },
       {
         "counter": "Opponent straightens and rips the trapped leg out during the over-step when your pinch loosens",
@@ -319,7 +319,7 @@
       {
         "action": "Follow the over-step and spin into the opponent to reach single leg X before the foot threads underneath",
         "when_to_use": "As the opponent steps the free leg over your far leg but has not yet laced it back underneath",
-        "targets_outcome": "Single Leg X-Guard/Bottom",
+        "targets_outcome": "Single Leg X-Guard/Top",
         "if_successful": "You reverse the entanglement into your own offensive single leg X, escaping the knot and gaining an attacking position",
         "risk": "Spinning the wrong direction or too late exposes your heel and can accelerate the knot consolidation"
       },
@@ -333,7 +333,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Single Leg X-Guard/Bottom",
+        "outcome": "Single Leg X-Guard/Top",
         "how": "As the opponent steps their free leg over to begin the weave, follow the rotation and spin into them, threading your own leg to reach single leg X before they thread underneath. This not only escapes the knot but reverses you into your own offensive entanglement with sweep and leg-attack options."
       },
       {

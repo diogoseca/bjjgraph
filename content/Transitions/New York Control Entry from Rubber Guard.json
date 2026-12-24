@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -161,7 +161,7 @@
         "counter": "Opponent stands and steps back to peel the leg off the shoulder and clear the guard",
         "effectiveness": "Low",
         "your_response": "Follow them up with active hooks and accept open guard rather than getting flattened, keeping frames to deny the immediate pass",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -350,7 +350,7 @@
       {
         "action": "Stand up and step back to peel the climbing shin off your shoulder and clear the leg",
         "when_to_use": "When you have recovered enough posture to load weight onto your feet and the shin has not yet settled over the shoulder",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You strip the leg off the shoulder, break free of the rubber guard control, and reset standing into the opponent's open guard",
         "risk": "Standing exposes you to sweeps and to a triangle if the bottom player kicks the climbing leg over your head as you rise"
       }

@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -157,13 +157,13 @@
         "counter": "Opponent drops weight explosively when they feel the arm capture beginning, pulling you down before you can consolidate",
         "effectiveness": "Medium",
         "your_response": "Follow them down and transition to truck position or standard back control, using their descent to establish hooks",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent turns aggressively into you during the transition, attempting to face you and escape back exposure",
         "effectiveness": "Medium",
         "your_response": "Maintain the arm trap and follow their rotation, converting to mounted crucifix or transitioning to armbar if they complete the turn",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent posts their free hand on the ground and widens base to resist the mat return",
@@ -420,7 +420,7 @@
       {
         "action": "Drop weight explosively to knees and turtle position, denying standing leverage",
         "when_to_use": "When you feel the arm has been captured and the leg step through is beginning, but before the full trap is secured and the mat return is initiated",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "Reach turtle position where defensive frames and base prevent full crucifix consolidation, and you can work standard turtle escapes",
         "risk": "Opponent may follow you down and transition to truck position or secure grounded back control with the partially trapped arm"
       },
@@ -445,7 +445,7 @@
         "how": "Retract the exposed arm early before the leg step through by clamping your elbow tight to your ribs and using two-on-one grip control to strip opponent's hold on your wrist. Resume defensive grip fighting with improved elbow discipline."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Drop weight explosively to your knees when you feel the arm capture beginning but before the full crucifix is consolidated. Tuck into a tight turtle with elbows to knees, denying your opponent the standing leverage needed for the mat return on their terms. From turtle, work standard escape sequences."
       }
     ],

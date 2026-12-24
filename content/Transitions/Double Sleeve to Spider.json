@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -190,7 +190,7 @@
         "counter": "Opponent pulls arms back sharply to prevent foot placement on biceps",
         "effectiveness": "Low",
         "your_response": "Their backward pull compromises their base—sit up immediately following their arm retraction and use the momentum to enter a technical standup or directly attack with a tripod sweep. Their withdrawn arms cannot post to defend the sweep.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -392,7 +392,7 @@
       {
         "action": "Strip sleeve grip during foot transition",
         "when_to_use": "The moment you feel one foot leave your hip and begin sliding toward your bicep, when the opponent's attention is divided between maintaining grips and placing feet",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You free at least one arm from sleeve control, eliminating the grip foundation needed for spider guard and creating an immediate passing opportunity",
         "risk": "If the strip fails, your arm movement may extend it further toward the opponent's foot, actually assisting their spider hook placement"
       },
@@ -420,7 +420,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Time a grip strip during the transition window when the opponent's feet are between positions. Break one sleeve grip using a two-on-one break or wrist rotation, then immediately establish your own grips on their pants and begin a passing sequence before they can re-establish sleeve control."
       },
       {

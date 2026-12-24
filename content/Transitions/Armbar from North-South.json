@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -167,7 +167,7 @@
         "counter": "Guard recovery by inserting knee between bodies during transition",
         "effectiveness": "Low",
         "your_response": "Explosive hip rotation that clears their legs before they can insert a knee, or immediately return to North-South if guard recovery begins",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -404,7 +404,7 @@
       {
         "action": "Bridge explosively toward the attacker's rotating side and insert your near-side knee between your bodies during their hip rotation",
         "when_to_use": "During the attacker's hip rotation when their weight is shifting and base is momentarily compromised—timing is critical as this window lasts less than one second",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Your knee insertion establishes half guard, converting the submission threat into a guard retention scenario where you have established offensive options",
         "risk": "Mistiming the bridge allows the attacker to complete the rotation with your knee trapped awkwardly, potentially worsening your position"
       },
@@ -429,7 +429,7 @@
         "how": "Prevent arm isolation by keeping elbows tight and fighting grips early, or successfully escape the armbar through hitchhiker escape or arm extraction, returning to North-South bottom where you can resume standard escape sequences"
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Insert your knee between your bodies during the attacker's rotation phase by timing a bridge when their weight shifts. The knee creates a frame that converts the submission attempt into a guard retention battle where you have sweeping and back-taking options"
       }
     ],

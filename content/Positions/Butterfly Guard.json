@@ -165,7 +165,7 @@
             "result": "failure"
           },
           {
-            "to": "Half Guard/Bottom",
+            "to": "Half Guard/Top",
             "probability": {
               "gi": 17,
               "nogi": 17

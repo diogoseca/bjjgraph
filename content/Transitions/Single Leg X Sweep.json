@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Single Leg X-Guard/Top",
+      "to": "Single Leg X-Guard/Bottom",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -168,7 +168,7 @@
         "counter": "Opponent grabs your top leg and attempts to pass",
         "effectiveness": "Low",
         "your_response": "This creates opportunity for reverse sweep or back take. Pull them forward with upper body control, elevate with bottom leg, and rotate under them as they commit weight to controlling your top leg.",
-        "targets_outcome": "Single Leg X-Guard/Top"
+        "targets_outcome": "Single Leg X-Guard/Bottom"
       },
       {
         "counter": "Opponent posts far hand on mat to prevent sweep",
@@ -465,7 +465,7 @@
       {
         "action": "Drive forward with heavy crossface pressure to flatten opponent and neutralize elevation",
         "when_to_use": "When opponent begins elevating but has not yet generated rotational force, and you have upper body control available",
-        "targets_outcome": "Single Leg X-Guard/Top",
+        "targets_outcome": "Single Leg X-Guard/Bottom",
         "if_successful": "You collapse their guard structure, flatten their hips to the mat, and create passing opportunities through smash or leg weave mechanics",
         "risk": "If opponent redirects your forward pressure laterally, they can use your momentum for an even more powerful sweep or inversion to back take"
       },
@@ -479,7 +479,7 @@
       {
         "action": "Counter-attack with kneebar or leg entanglement as opponent extends for sweep",
         "when_to_use": "When opponent fully extends their legs during sweep attempt, exposing their knee line and creating submission opportunity",
-        "targets_outcome": "Single Leg X-Guard/Top",
+        "targets_outcome": "Single Leg X-Guard/Bottom",
         "if_successful": "You transition from defense to offense by attacking opponent's exposed legs, potentially securing a dominant leg entanglement or submission",
         "risk": "Failed counter-attack leaves you off-balance and vulnerable to immediate sweep completion"
       }
@@ -490,7 +490,7 @@
         "how": "Step your captured leg back early while stripping opponent's upper body grips. Circle away from the sweep direction to break the X-frame angle. Follow by immediately re-engaging with a passing sequence before opponent can re-establish hooks."
       },
       {
-        "outcome": "Single Leg X-Guard/Top",
+        "outcome": "Single Leg X-Guard/Bottom",
         "how": "Drive forward with crossface pressure to flatten opponent's guard while systematically clearing the bottom hook first. Use your free leg to base out wide and your hands to control their shoulders, then transition to a headquarters or leg weave passing position as you disengage from the entanglement."
       }
     ],

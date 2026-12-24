@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -183,7 +183,7 @@
         "counter": "Opponent bridges explosively and hip escapes during the fall-back transition window",
         "effectiveness": "Medium",
         "your_response": "Follow their hip movement while maintaining wrist control and complete the armbar from the adjusted angle. If they create too much space, abandon the attempt and recover mount position immediately.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent turns into you and attempts to come to knees during the transition",
@@ -461,7 +461,7 @@
       {
         "action": "Explosive bridge and hip escape toward attacker's legs during fall-back transition",
         "when_to_use": "The moment the attacker begins leaning backward and their weight shifts off your torso",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You create enough space to extract your arm and recover to half guard or open guard position",
         "risk": "If poorly timed, the bridge may extend your arm and accelerate the armbar finish"
       },
@@ -475,14 +475,14 @@
       {
         "action": "Turn into the attacker and come to knees during transition window",
         "when_to_use": "When attacker's leg over head loosens during positional adjustment or weight transfer",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You escape the supine position entirely and recover to turtle or half guard",
         "risk": "Attacker may take your back if the turn is not explosive enough to clear their legs"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time an explosive bridge and hip escape to coincide with the attacker's fall-back transition when their stability is reduced. Maintain arm protection throughout the escape and immediately recover guard position once space is created."
       },
       {

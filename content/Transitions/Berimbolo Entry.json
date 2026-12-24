@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "De La Riva Guard/Top",
+      "to": "De La Riva Guard/Bottom",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -171,7 +171,7 @@
         "counter": "Opponent steps over your inverting body and establishes top position during your rotation",
         "effectiveness": "Low",
         "your_response": "Maintain your hip grip and use momentum to complete the rotation into deep half guard rather than back control. From deep half, immediately work to sweep or return to guard rather than accepting bottom position",
-        "targets_outcome": "De La Riva Guard/Top"
+        "targets_outcome": "De La Riva Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -471,14 +471,14 @@
       {
         "action": "Drive forward with pressure and flatten the attacker's hips to the mat, collapsing the inversion space",
         "when_to_use": "When the attacker has already begun their inversion and you cannot retreat or strip grips in time",
-        "targets_outcome": "De La Riva Guard/Top",
+        "targets_outcome": "De La Riva Guard/Bottom",
         "if_successful": "Smashing pressure pins the attacker on their shoulders with their hips flattened, creating an immediate guard passing opportunity from a dominant angle",
         "risk": "Driving forward into a well-timed berimbolo actually feeds the attacker the weight they need. This defense only works if you time it to catch them during the rotation, not before it"
       },
       {
         "action": "Counter-rotate by turning your hips in the same direction as the attacker's spin, following their rotation to prevent back exposure",
         "when_to_use": "When the attacker has initiated the rotation and is mid-spin underneath you",
-        "targets_outcome": "De La Riva Guard/Top",
+        "targets_outcome": "De La Riva Guard/Bottom",
         "if_successful": "You maintain facing position throughout their rotation, denying back exposure. The scramble often resolves with you in top position as the attacker ends up underneath without achieving the back",
         "risk": "If the attacker reads your counter-rotation and switches to Kiss of the Dragon, your turning momentum can be used against you to expose the opposite side of your back"
       }
@@ -489,7 +489,7 @@
         "how": "Deny the inversion before it begins by sitting your hips back, stripping the far hip grip, or backstep-removing the DLR hook. This resets the attacker to standard De La Riva guard without the angles needed for berimbolo, allowing you to resume your passing strategy from a neutral guard engagement"
       },
       {
-        "outcome": "De La Riva Guard/Top",
+        "outcome": "De La Riva Guard/Bottom",
         "how": "When the attacker commits to the inversion, drive forward with smash pressure to flatten their rotation and pin their shoulders. Alternatively, follow their counter-rotation to maintain facing position and establish top control. Both approaches convert the attacker's failed berimbolo into a passing opportunity where their guard structure is compromised from the aborted inversion"
       }
     ],

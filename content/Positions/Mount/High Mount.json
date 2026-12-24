@@ -471,7 +471,7 @@
             "result": "failure"
           },
           {
-            "to": "Closed Guard/Bottom",
+            "to": "Closed Guard/Top",
             "probability": {
               "gi": 17,
               "nogi": 17

@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -205,7 +205,7 @@
         "counter": "Opponent grabs your pants or ankles to pin your legs during transition",
         "effectiveness": "Medium",
         "your_response": "Use your sleeve grips to pull their upper body forward, which forces them to release your legs to post. Alternatively, kick your hooking leg free by extending forcefully against their grip. If they pin both legs, hip escape to create the angle needed to free at least one leg for the hook attempt.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -469,28 +469,28 @@
       {
         "action": "Strip the near-side sleeve grip during conversion",
         "when_to_use": "When you detect the bottom player releasing their near sleeve to grab your ankle. Their hand is momentarily free and their control is at its weakest.",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Bottom player loses one grip and has an incomplete DLR setup. You can establish your own grip on their leg and begin passing with grip advantage.",
         "risk": "If you reach for the grip strip and miss, you may lean forward into their remaining control, making sweeps easier"
       },
       {
         "action": "Backstep over the hooking leg",
         "when_to_use": "When the DLR hook has partially threaded but is not yet deep. Step your hooked leg backward and over their hooking shin to clear the hook while maintaining connection.",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Clears the DLR hook and puts you in a position to initiate a backstep pass or leg drag, converting their offensive transition into your passing opportunity.",
         "risk": "If the hook is already deep, backstepping can expose your back or create a leg entanglement the bottom player can exploit"
       },
       {
         "action": "Drive forward with heavy pressure to flatten their hips",
         "when_to_use": "When the bottom player begins the hip rotation but has not yet inserted the hook. Driving forward pins their hips flat and eliminates the angle needed for DLR.",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Flattens the bottom player's guard, prevents DLR establishment, and creates opportunity to initiate a pressure pass or smash pass from a dominant angle.",
         "risk": "If they have already inserted the hook and converted grips, your forward pressure loads them perfectly for berimbolo or forward DLR sweep"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Strip the near-side sleeve grip during the conversion window when the bottom player's hand is releasing the sleeve to grab your ankle. With only one sleeve grip remaining and no DLR hook, initiate an immediate toreando or leg drag pass before they can re-establish double sleeve control. Speed is critical because any hesitation allows them to re-grip."
       }
     ],

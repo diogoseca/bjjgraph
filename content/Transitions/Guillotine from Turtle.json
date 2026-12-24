@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -171,7 +171,7 @@
         "counter": "Opponent rolls forward (granby roll escape)",
         "effectiveness": "Medium",
         "your_response": "Follow their roll while maintaining grip, ending in top position with guillotine locked. Use their momentum to improve your finishing angle. Don't resist the roll, flow with it.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent stands to their feet explosively",
@@ -455,7 +455,7 @@
       {
         "action": "Explosive granby roll away from the choking arm to invert and recover guard position",
         "when_to_use": "When attacker's weight is committed forward and high on your back during the base-breaking phase. Their forward commitment makes it difficult to follow your roll, and their grip may loosen during the inversion.",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You escape the guillotine grip entirely and recover to closed guard or half guard, reversing the positional dynamic and potentially catching the attacker in your guard",
         "risk": "If attacker follows the roll while maintaining grip, they end up in top guillotine control with superior finishing position. Poorly timed granby rolls can accelerate the choke."
       },
@@ -473,7 +473,7 @@
         "how": "Prevent the guillotine from being established through early chin tuck and shoulder rotation, strip the grip with two-on-one hand fighting before hands connect, or explode to standing when attacker has not yet committed weight forward. The key is acting during the setup phase before the grip is locked, making prevention the primary defensive strategy."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Execute a well-timed granby roll when attacker commits weight forward for the base-breaking phase. Use their forward momentum against them by inverting away from the choking arm, clearing your head through the gap as you rotate. Land in guard recovery position facing the attacker. This requires precise timing and commitment to the roll."
       }
     ],

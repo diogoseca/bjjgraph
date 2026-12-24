@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Knee Shield Half Guard/Top",
+      "to": "Knee Shield Half Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -182,7 +182,7 @@
         "counter": "Opponent steps over knee shield and establishes knee cut position",
         "effectiveness": "Medium",
         "your_response": "Immediately convert your shield leg to butterfly hook or Z-guard as they step through. Use your grips to prevent them from completing the pass while you work to recover full guard or enter into scramble position.",
-        "targets_outcome": "Knee Shield Half Guard/Top"
+        "targets_outcome": "Knee Shield Half Guard/Bottom"
       },
       {
         "counter": "Opponent collapses shield by driving knee down and smashing",
@@ -194,7 +194,7 @@
         "counter": "Opponent circles away from shield to back step",
         "effectiveness": "Low",
         "your_response": "Follow their movement with your shield, maintaining the barrier as they move. If they fully commit to the back step, this creates entry to deep half guard or you can use your bottom leg to elevate and sweep.",
-        "targets_outcome": "Knee Shield Half Guard/Top"
+        "targets_outcome": "Knee Shield Half Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -456,14 +456,14 @@
       {
         "action": "Step over the knee shield with knee cut pass entry",
         "when_to_use": "When the bottom player's shield is positioned high on your chest and there is space between their knee and their body to thread your knee through",
-        "targets_outcome": "Knee Shield Half Guard/Top",
+        "targets_outcome": "Knee Shield Half Guard/Bottom",
         "if_successful": "You bypass the shield entirely, establishing knee-on-belly or completing the pass to side control as the shield becomes irrelevant",
         "risk": "If you step through without controlling their far hip, bottom player can hip escape and recover guard or transition to deep half guard underneath you"
       },
       {
         "action": "Backstep around the shield to attack from reverse angle",
         "when_to_use": "When the bottom player's shield is very strong and their grip fighting prevents direct collapse, or when repeated frontal attacks have failed",
-        "targets_outcome": "Knee Shield Half Guard/Top",
+        "targets_outcome": "Knee Shield Half Guard/Bottom",
         "if_successful": "You bypass the shield completely by attacking from the opposite direction, potentially taking leg lock entries or establishing reverse half guard passing position",
         "risk": "Bottom player follows your movement with their shield or uses the space created to enter deep half guard or recover full guard"
       },
@@ -477,7 +477,7 @@
       {
         "action": "Stand up to disengage and re-engage with standing pass",
         "when_to_use": "When ground-based attempts to collapse the shield are consistently failing and the bottom player has strong grip and shield management",
-        "targets_outcome": "Knee Shield Half Guard/Top",
+        "targets_outcome": "Knee Shield Half Guard/Bottom",
         "if_successful": "Standing changes the angle of engagement entirely, allowing toreando-style passes or headquarters position where the shield is less effective against standing pressure",
         "risk": "Standing creates space the bottom player can exploit for X-guard, single leg X, or technical stand-up entries"
       }
@@ -488,7 +488,7 @@
         "how": "Establish crossface first to control their head and prevent them from maintaining their side-facing posture. Then angle your shoulder pressure at 45 degrees into their jaw while controlling their shield leg ankle, collapsing their structure by driving their knee toward the mat. Once flat, consolidate with chest-to-chest pressure and work to extract your trapped leg."
       },
       {
-        "outcome": "Knee Shield Half Guard/Top",
+        "outcome": "Knee Shield Half Guard/Bottom",
         "how": "Win the grip fighting battle by establishing collar and pants control before attempting to pass. Use systematic pressure application switching between knee slice, smash pass, and backstep threats to force the bottom player into reactive mode. Control their shield leg at the ankle to limit their ability to redirect the barrier, then execute your preferred passing sequence once their retention structure is compromised."
       }
     ],

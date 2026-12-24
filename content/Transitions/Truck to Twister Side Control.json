@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -178,13 +178,13 @@
         "counter": "Opponent executes granby roll during the transition to escape to turtle or guard",
         "effectiveness": "Medium",
         "your_response": "Follow the granby roll with your leg entanglement, converting their roll momentum into a back take or re-establishing truck position. The leg hook should prevent a clean granby escape if maintained throughout the rotation.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent straightens trapped leg and hip escapes to extract from leg entanglement",
         "effectiveness": "Medium",
         "your_response": "If you feel the leg hook loosening, immediately abort the walk-around and re-secure the entanglement from truck. Alternatively, if you are already partially rotated, commit fully to side control without the leg entanglement and consolidate from standard side control.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent bridges explosively during the rotation to create scramble",
@@ -400,14 +400,14 @@
       {
         "action": "Execute granby roll during the rotation to escape underneath and recover guard",
         "when_to_use": "When the attacker is mid-rotation with weight committed forward—use their momentum to power your roll",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You escape the truck entirely and recover to half guard or open guard, completely resetting the position",
         "risk": "If the attacker maintains leg entanglement through the granby, you may end up in a worse position with back exposed"
       },
       {
         "action": "Hip escape and extract trapped leg while attacker's attention is on the rotation",
         "when_to_use": "When the attacker has released upper body grips to support the walk-around, creating a divided-attention window",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Leg extraction removes the foundation of both truck and twister side control, forcing a scramble or guard recovery",
         "risk": "If extraction fails, you have used energy without improving position and the attacker may consolidate twister side control"
       },
@@ -421,7 +421,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Extract the trapped leg during the rotation window when the attacker's grip attention is divided between releasing truck grips and establishing lateral control. Hip escape aggressively while framing to create the space needed for leg extraction. Even partial extraction that leads to half guard removes the twister side control threat entirely."
       },
       {

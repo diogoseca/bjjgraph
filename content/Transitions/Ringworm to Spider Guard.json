@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -170,13 +170,13 @@
         "counter": "Opponent drives forward aggressively during the lapel release moment to collapse distance and smash past the guard",
         "effectiveness": "Medium",
         "your_response": "Use the already-established spider hook to push them back while framing with your free hand. Convert the forward pressure into a sweep attempt or use butterfly hook recovery to maintain guard.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent withdraws both arms simultaneously and postures tall to deny sleeve access entirely",
         "effectiveness": "Medium",
         "your_response": "Place feet on their hips for distance control and transition to a feet-on-hips guard configuration. Use a sit-up motion to chase their arms and re-establish contact. Do not release the lapel until you have reconnected with their upper body.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent grabs your pants at the knees during the transition to pin your legs and prevent foot placement on biceps",
@@ -383,14 +383,14 @@
       {
         "action": "Strip the attempted sleeve grip and withdraw arms immediately when you sense the transition initiating",
         "when_to_use": "As soon as you feel the bottom player's free hand reaching for your sleeve while still holding the lapel",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Bottom player loses both lapel control and fails to establish sleeve control, leaving them in a compromised open guard with no effective grip system",
         "risk": "If too slow, the bottom player secures the sleeve grip and establishes the spider hook before you can withdraw"
       },
       {
         "action": "Drive forward with explosive pressure during the moment the lapel is released",
         "when_to_use": "The instant you feel lapel tension disappear, indicating the bottom player has released the wrap to reach for your other sleeve",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You collapse the distance before Spider Guard can be established, achieving a dominant passing position or forcing a scramble in your favor",
         "risk": "If the bottom player has already secured both sleeve grips, your forward drive plays into their spider sweep mechanics"
       },
@@ -404,14 +404,14 @@
       {
         "action": "Circle laterally and change angle to disrupt the bottom player's foot placement for spider hooks",
         "when_to_use": "When the bottom player has secured one sleeve but is attempting to place their foot on your bicep",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "The angle change prevents the bottom player from establishing proper pushing pressure, degrading the transition into a scramble position",
         "risk": "Lateral movement may expose your back or create sweeping angles if the bottom player adapts quickly"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Exploit the grip exchange window by stripping the sleeve grip attempt and immediately driving forward with pressure, or withdraw both arms and posture up when the lapel is released, preventing the bottom player from establishing any effective guard configuration."
       },
       {

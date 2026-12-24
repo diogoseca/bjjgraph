@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -160,7 +160,7 @@
         "counter": "Opponent reaches back and establishes whizzer or overhook preventing hook insertion",
         "effectiveness": "Low",
         "your_response": "Use body lock or mat return to establish control despite whizzer, or transition to truck position using their overhook as a lever point",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       }
     ],
     "common_errors": [
@@ -403,7 +403,7 @@
       {
         "action": "Turtle defensively by dropping to hands and knees with tight elbows and tucked chin, denying the clean back take and forcing attacker to work from turtle top instead",
         "when_to_use": "When the attacker has already begun establishing back position and turning into guard is no longer viable, but full back control is not yet secured",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You reach turtle position where standard back defense and escape protocols apply, and the attacker must restart their back take sequence from turtle top",
         "risk": "Turtle position still exposes your back and the attacker may have momentum and grips that allow immediate back control from turtle"
       },
@@ -421,7 +421,7 @@
         "how": "Deny the back take trigger by maintaining low posture during leg lock defense, or turn into the attacker immediately when they release inside leg control to establish guard position. Alternatively, stand explosively before seatbelt is established to force a complete positional reset."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "When the attacker has already begun circling and turning into guard is too late, drop to tight defensive turtle with elbows to knees and chin tucked. This prevents clean back control and forces the attacker to restart their attack sequence from turtle top, where you have established defensive protocols available."
       }
     ],

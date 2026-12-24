@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -173,7 +173,7 @@
         "counter": "Opponent rushes forward with heavy pressure during the collar grip release",
         "effectiveness": "High",
         "your_response": "Ensure both feet are already on biceps before releasing collar. If they surge forward, use bilateral bicep push to create distance and complete the grip switch from extended position. If overwhelmed, recover collar grip and reset.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent strips the existing sleeve grip during the transition to remove all upper body control",
@@ -191,7 +191,7 @@
         "counter": "Opponent circles laterally to create an angle that bypasses your feet-on-biceps structure",
         "effectiveness": "Medium",
         "your_response": "Follow their lateral movement with your hips, maintaining perpendicular orientation. Use the near-side foot to hook their bicep and the far-side foot to track their hip. If they create significant angle, transition to De La Riva guard on the near leg instead of completing spider.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -405,14 +405,14 @@
       {
         "action": "Drive forward with heavy pressure the moment you feel the collar grip release",
         "when_to_use": "When you recognize the collar release timing and have stable base to commit forward pressure without being swept",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You collapse the guard structure during the vulnerable grip transition and establish a passing position with the bottom player's control compromised",
         "risk": "If the bottom player already has both feet on your biceps, your forward drive loads their spider guard sweep mechanisms"
       },
       {
         "action": "Strip the existing sleeve grip using a two-on-one grip break during the transition",
         "when_to_use": "When you recognize the bottom player is committed to the transition and their attention is divided between releasing collar and securing second sleeve",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Bottom player loses all upper body grip control simultaneously, leaving them with only feet on biceps and no pulling mechanism to maintain spider guard",
         "risk": "Committing both hands to the grip break temporarily compromises your base and could be exploited if the bottom player switches to a sweep"
       },
@@ -426,14 +426,14 @@
       {
         "action": "Circle laterally to create an angle that prevents bilateral foot-on-bicep placement",
         "when_to_use": "When the bottom player begins the transition sequence but has not yet established the second foot on your bicep",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Your lateral angle makes it physically impossible for the bottom player to place both feet on your biceps, and you can initiate a toreando or leg drag pass from the new angle",
         "risk": "Lateral movement while still connected to one spider hook could load a single-leg sweep or De La Riva entry"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Capitalize on the collar grip release by surging forward with heavy pressure or stripping the remaining sleeve grip during the transition. Act within the 1-2 second vulnerability window before spider guard is established. Immediately establish your own passing grips on their legs or collar to prevent guard re-establishment."
       }
     ],

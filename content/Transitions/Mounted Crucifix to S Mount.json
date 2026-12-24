@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -161,7 +161,7 @@
         "counter": "Hip escape toward the extracting leg side to create distance and recover half guard",
         "effectiveness": "Medium",
         "your_response": "Follow their hip movement with your body, keeping chest pressure on their torso. Complete leg threading quickly to establish S Mount before they can fully escape",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Turning into you and attempting to come to knees",
@@ -419,7 +419,7 @@
       {
         "action": "Hip escape toward the threading leg side combined with knee insertion to recover half guard",
         "when_to_use": "When the opponent's leg is mid-thread across your neck and their weight has shifted away from your hip line, creating space for shrimp movement",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates enough distance to insert knee and recover half guard, escaping both crucifix and S Mount to a recoverable position",
         "risk": "If hip escape is incomplete, you may end up in S Mount with your hips displaced, making armbar finish even easier for the top player"
       },
@@ -437,7 +437,7 @@
         "how": "Disrupt the transition early through explosive bridging during the hip rotation phase before S Mount establishes. The goal is to force opponent back into settled crucifix where you can then work standard crucifix escapes, or to create enough disruption that arm extraction becomes possible during the scramble."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If arm extraction succeeds during the transition, immediately hip escape and insert your knee across opponent's thigh before they can re-establish mount or crucifix. The freed arm provides the frame needed to create space for knee insertion. Timing the hip escape with the opponent's weight shift during failed transition gives maximum space for guard recovery."
       }
     ],

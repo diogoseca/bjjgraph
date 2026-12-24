@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -207,7 +207,7 @@
         "counter": "Opponent explodes to standing before control is established",
         "effectiveness": "Medium",
         "your_response": "Maintain connection to their back using initial grips and transition to standing back control. Use a body lock or harness to execute a mat return, dragging them back to the ground. Follow their upward movement rather than trying to anchor them down from a low position.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       }
     ],
     "common_errors": [
@@ -471,14 +471,14 @@
       {
         "action": "Sit back to guard immediately when you feel the near-side arm being controlled",
         "when_to_use": "When the opponent has grabbed your near-side arm and is beginning to establish the first hook - sitting to guard before the hook is set removes the crucifix threat entirely",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You recover to a guard position, trading turtle bottom for closed guard or half guard which is a significantly better defensive position",
         "risk": "If the opponent has already inserted the hook, sitting back may expose your back further and accelerate their control establishment"
       },
       {
         "action": "Explosive forward roll or granby to disrupt the transition before the leg threads over the shoulder",
         "when_to_use": "When the opponent has established arm control and a hook but has not yet threaded the leg over your shoulder - the forward roll changes the angle and can break the arm control",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You end up in a scramble or recover guard, breaking the opponent's control sequence before it reaches the point of no return",
         "risk": "If poorly timed, the opponent follows the roll and ends up in an even more dominant position, potentially with full back control"
       },
@@ -496,7 +496,7 @@
         "how": "Prevent the crucifix by maintaining a tight turtle shell with elbows to knees, retracting any arm the opponent attempts to isolate, and using hip movement to disrupt their angle. The opponent remains in turtle top but must abandon the crucifix and attempt different attacks."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "If the crucifix entry has progressed beyond arm control, use a sit-back to guard, forward roll, or explosive hip escape to break the control sequence. Accept that you may end up in a worse position temporarily (such as being in someone's guard or a scramble), but this is far preferable to allowing full crucifix consolidation. Use the momentum of your escape to immediately work toward guard recovery."
       }
     ],

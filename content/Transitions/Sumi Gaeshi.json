@@ -34,7 +34,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -174,7 +174,7 @@
         "counter": "Opponent jumps over during execution and lands in guard position",
         "effectiveness": "Low",
         "your_response": "Immediately transition to butterfly guard or closed guard as they land, maintaining grip control for immediate re-attack",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -450,7 +450,7 @@
       {
         "action": "Accept the throw but control the landing by tucking chin and securing your own grip to pull guard immediately",
         "when_to_use": "When the throw has passed the point of no return and you are already being elevated over opponent's center",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You land in a controlled manner and immediately close your guard, converting the throw into a guard pull rather than a dominant position for the thrower",
         "risk": "If you cannot close guard fast enough, the thrower follows through to mount or side control"
       }
@@ -461,7 +461,7 @@
         "how": "Recognize the setup early through the lateral step and pulling grips. Immediately sprawl your hips back, widen your base, and strip the dominant grip. Circle away from the angle they are creating. Your priority is denying the forward weight transfer by keeping your center of gravity behind your feet."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "When the throw reaches the point of no return, control your fall by tucking your chin and maintaining grip contact with your opponent. As you land, immediately wrap your legs around their waist and lock your ankles before they can posture up or transition to mount. Establish collar or wrist grips during the descent to have offensive options the moment you land."
       }
     ],

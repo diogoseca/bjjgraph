@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -161,19 +161,19 @@
         "counter": "Opponent explosively sits back to guard during grip transition",
         "effectiveness": "High",
         "your_response": "Anticipate the sit-back by keeping hip pressure heavy and forward throughout the transition. If they begin sitting, follow their hips down while maintaining your anchor grip and drive your weight forward to flatten them back to turtle. Your chest connection should be tight enough that their sit-back pulls you with them rather than creating separation.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent performs granby roll during repositioning phase",
         "effectiveness": "Medium",
         "your_response": "Follow the roll while maintaining your anchor grip, using their rotational momentum to accelerate your own repositioning behind them. The granby roll actually assists your transition if you stay connected. Drive your chest into their back as they complete the roll and immediately establish seatbelt control on the far side. Do not release your grip or disengage during the roll.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent stands up explosively when lateral pressure decreases during repositioning",
         "effectiveness": "High",
         "your_response": "Prevent standing by keeping your hips loaded on their lower back throughout the transition. If they begin to rise, immediately snap them back down using your anchor grip on the collar or shoulder while driving your hip weight forward into their lower back. If they achieve a partial stand, transition immediately to standing back clinch rather than trying to pull them back to turtle.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent turns into you to face and establish frames",
@@ -381,7 +381,7 @@
       {
         "action": "Explosive sit-back to half guard during grip transition",
         "when_to_use": "When you feel the attacker release one grip to establish a new one, creating a momentary control gap. Time the sit-back to coincide with the grip change when only one hand controls you.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You establish half guard with the attacker trapped in half guard bottom, completely reversing the positional hierarchy from their dominant turtle control to your offensive guard position",
         "risk": "If mistimed, the attacker maintains their anchor grip and drives you back to turtle with even heavier pressure, potentially establishing deeper control"
       },
@@ -395,21 +395,21 @@
       {
         "action": "Explosive stand-up during weight shift phase",
         "when_to_use": "When the attacker lifts hip pressure momentarily while walking their hips from perpendicular to behind. The reduced downward pressure creates a window for driving upward to standing position.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You achieve standing position and can either disengage or establish a dominant clinch position, escaping the turtle entirely",
         "risk": "If the attacker follows you to standing with their grips intact, you end up in standing back control which can be worse than turtle"
       },
       {
         "action": "Granby roll away from attacker during lateral pressure reduction",
         "when_to_use": "When the attacker's lateral Rodeo Ride pressure decreases as they move behind you. The reduced side pressure makes the granby roll higher percentage than when full Rodeo Ride control is applied.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You invert and recover to open guard or half guard, facing the opponent rather than having your back exposed",
         "risk": "If the attacker follows the roll and maintains their grip, they may accelerate into full back control during your rotation"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time an explosive sit-back, granby roll, or hip rotation during the attacker's grip transition phase when their control is reduced to a single anchor point. Thread your legs through to establish half guard during the moment of weakened control, capitalizing on the attacker's divided attention between maintaining position and establishing new grips. The transition window is brief, so commit fully when you sense the grip change beginning."
       }
     ],

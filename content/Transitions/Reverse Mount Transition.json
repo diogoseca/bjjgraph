@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -148,7 +148,7 @@
         "counter": "Bridge and hip escape during the spin: Opponent times their bridge to coincide with your weight shift, creating space to escape hips and recover half guard",
         "effectiveness": "High",
         "your_response": "Maintain heavy hip pressure throughout the transition. If they begin bridging, pause the spin and re-consolidate North-South before attempting again, or follow their movement to standard mount instead",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Frame establishment with arms: Opponent creates strong forearm frames against your hips as you transition, preventing you from completing the mount and maintaining distance",
@@ -166,7 +166,7 @@
         "counter": "Knee insertion to half guard: Opponent threads a knee between your bodies as you spin, catching your leg and recovering to half guard bottom",
         "effectiveness": "Medium",
         "your_response": "Keep your knees pinched tight against their torso throughout the spin. If they insert a knee, immediately switch to a half guard passing sequence rather than forcing the reverse mount completion",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -423,7 +423,7 @@
       {
         "action": "Bridge and hip escape during the weight transfer: As the opponent shifts from chest pressure toward your hips, bridge explosively and shrimp your hips away to create distance and prevent them from settling into the mounted position",
         "when_to_use": "Immediately when you feel chest pressure decrease and weight shifting toward your waist, before the spin is completed",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard by inserting a knee during the scramble created by your bridge, resetting to a more defensible position with established frames",
         "risk": "If poorly timed, the bridge may be absorbed and the opponent completes the spin with momentum, landing in reverse mount with your hips already displaced"
       },
@@ -437,7 +437,7 @@
       {
         "action": "Knee insertion to half guard: As the opponent spins, drive your near knee upward between your bodies to catch their leg and establish half guard before they can fully seat in reverse mount",
         "when_to_use": "During the middle of the opponent's spinning motion when there is momentary space between your torso and their rotating body",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You catch their leg in half guard, converting a potential reverse mount into a far more defensible half guard bottom position with sweep and recovery options",
         "risk": "If the knee insertion is too late, the opponent may land in reverse mount with your knee partially elevated, which can be cleared and may expose you to immediate armbar attacks"
       },
@@ -455,7 +455,7 @@
         "how": "Establish strong forearm frames against the opponent's hips as they initiate the transition, preventing them from completing the spin. Combined with active hip escape and continuous frame pressure, force the opponent to abandon the transition and return to North-South where you can continue your standard escape sequence."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time a bridge and hip escape to coincide with the opponent's weight shift during the spin. During the momentary space created, drive your knee between your bodies to catch their leg and establish half guard. From half guard bottom, you have established sweeping, back take, and guard recovery options that are far more developed than defending reverse mount."
       }
     ],

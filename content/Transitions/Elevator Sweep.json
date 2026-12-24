@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Butterfly Guard/Top",
+      "to": "Butterfly Guard/Bottom",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -447,21 +447,21 @@
       {
         "action": "Sprawl hips back and drive weight down through opponent's chest, flattening their seated posture and removing elevation capability from hooks",
         "when_to_use": "During the setup phase when opponent is establishing grips and angle but before the explosive lift begins",
-        "targets_outcome": "Butterfly Guard/Top",
+        "targets_outcome": "Butterfly Guard/Bottom",
         "if_successful": "Opponent is flattened to their back, hooks lose mechanical advantage, and you can begin pressure passing or transition to smash pass",
         "risk": "If you sprawl too aggressively, opponent may use your forward momentum against you or transition to deep half guard"
       },
       {
         "action": "Strip the overhook by pulling your elbow tight to your hip and circling your arm free, then immediately establish crossface control on the now-exposed side",
         "when_to_use": "Early in the setup phase when opponent first attempts to swim the overhook but before they secure head position",
-        "targets_outcome": "Butterfly Guard/Top",
+        "targets_outcome": "Butterfly Guard/Bottom",
         "if_successful": "Without the overhook, opponent cannot control your upper body rotation and the sweep loses most of its effectiveness, opening passing opportunities",
         "risk": "Grip fighting to clear the overhook momentarily occupies both arms, creating a brief window where opponent could switch to alternative attacks"
       },
       {
         "action": "Drive knees together and forward into opponent's hips to collapse the butterfly hook structure, then immediately work to clear one hook and begin passing",
         "when_to_use": "When you feel both hooks beginning to elevate simultaneously - this directly attacks the lifting mechanism",
-        "targets_outcome": "Butterfly Guard/Top",
+        "targets_outcome": "Butterfly Guard/Bottom",
         "if_successful": "Hook elevation is neutralized, opponent's guard structure is compromised, and you can transition to half guard passing or over-under configuration",
         "risk": "Driving forward loads weight onto hooks momentarily, so timing must be precise to collapse rather than elevate"
       }
@@ -472,7 +472,7 @@
         "how": "Successfully post on the sweep side to stop the rotation, then re-establish combat base with proper posture. Work to strip the overhook and disengage the head position to return to a neutral butterfly guard top position where you can begin your passing game."
       },
       {
-        "outcome": "Butterfly Guard/Top",
+        "outcome": "Butterfly Guard/Bottom",
         "how": "Sprawl back aggressively to flatten opponent's posture, strip the overhook, and drive crossface pressure to establish dominant top position. From here, transition immediately to a passing sequence such as butterfly smash, knee slice, or body lock pass while opponent is recovering from the failed sweep attempt."
       }
     ],

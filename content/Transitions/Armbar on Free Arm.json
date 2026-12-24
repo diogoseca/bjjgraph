@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Back Control/Bottom",
+      "to": "Back Control/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -172,7 +172,7 @@
         "counter": "Full back escape during transition - opponent exploits the rotation to clear hooks and face attacker",
         "effectiveness": "High",
         "your_response": "Prioritize maintaining at least one hook during hip pivot and abort armbar to reset back control if hooks are compromised",
-        "targets_outcome": "Back Control/Bottom"
+        "targets_outcome": "Back Control/Top"
       }
     ],
     "common_errors": [
@@ -414,7 +414,7 @@
       {
         "action": "Bridge and turn into attacker during hip pivot - explosively bridge toward the side the attacker is rotating to, turning your shoulders to face them",
         "when_to_use": "During the attacker's hip pivot when their hooks are loosening and weight is shifting laterally",
-        "targets_outcome": "Back Control/Bottom",
+        "targets_outcome": "Back Control/Top",
         "if_successful": "Disrupts the armbar transition and may allow you to clear hooks and recover to turtle or half guard",
         "risk": "If timed poorly, the attacker may already have legs clamped and your bridge feeds directly into the armbar extension"
       },
@@ -439,7 +439,7 @@
         "how": "Successfully retract the free arm before the attacker can establish the armbar position, forcing them to abandon the attempt and return to Gift Wrap control. Keep elbow bent and tight to ribs, grip your own body to anchor the arm. The attacker must reset to choking threats, giving you time to work on Gift Wrap arm recovery."
       },
       {
-        "outcome": "Back Control/Bottom",
+        "outcome": "Back Control/Top",
         "how": "Exploit the attacker's hip pivot rotation to clear one or both hooks, turning into them before they complete the armbar transition. Bridge explosively during the rotation phase when their weight shifts laterally and hook control weakens. Even reaching standard back control bottom is an improvement since you regain better defensive framing options without the immediate armbar threat."
       }
     ],

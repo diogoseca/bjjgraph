@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -159,7 +159,7 @@
         "counter": "Opponent drops to turtle preemptively before you can control the descent",
         "effectiveness": "Medium",
         "your_response": "Follow them to the mat maintaining your harness, transition to grounded back control by inserting hooks as they turtle, or attack the turtle directly with chokes",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent peels your grip and turns to face you during the descent",
@@ -453,7 +453,7 @@
       {
         "action": "Drop to turtle preemptively with elbows tight before opponent controls the descent",
         "when_to_use": "When you recognize the mat return is inevitable and cannot prevent the takedown, choosing to go down on your terms rather than being driven down",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You land in a defensively sound turtle with elbows tight to knees, preventing immediate hook insertion and giving you access to granby rolls, sit-throughs, and guard recovery options",
         "risk": "Opponent may follow your descent seamlessly and insert hooks before you can fully establish turtle defense, ending up in grounded back control anyway"
       },
@@ -467,7 +467,7 @@
       {
         "action": "Turn into opponent and sit to guard during the transition to ground",
         "when_to_use": "When the takedown has been initiated and you are descending to the mat, using the transition moment to rotate your hips and face the opponent",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You recover facing position and establish guard rather than landing with back exposed, converting a dominant position loss into a neutral guard engagement",
         "risk": "Turning during descent can expose your neck to chokes if opponent maintains harness, and failed rotation may land you in worse position than controlled turtle"
       }
@@ -478,7 +478,7 @@
         "how": "Maintain wide active base with constant movement, aggressively strip harness grips using two-on-one technique, deny opponent's ability to break your stance by sprawling hips back when you feel the leg attack, and keep shifting direction so they cannot read your weight distribution for the takedown timing"
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "When the mat return becomes inevitable, preemptively drop to your knees with elbows glued tight to your inner thighs, chin tucked, and back rounded before the opponent can control the descent direction. This denies them the controlled landing they need to immediately establish hooks and gives you access to turtle escape sequences"
       }
     ],

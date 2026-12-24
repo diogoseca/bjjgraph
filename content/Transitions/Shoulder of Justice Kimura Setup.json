@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -184,7 +184,7 @@
         "counter": "Opponent explosively bridges and shrimps during the grip threading phase",
         "effectiveness": "Medium",
         "your_response": "Ride the bridge by basing out with your far knee and maintaining hip connection. The bridge creates momentary arm extension that can actually assist your grip establishment. Re-consolidate pressure as the bridge exhausts and complete the threading.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent turns away toward turtle to prevent Kimura grip establishment",
@@ -425,7 +425,7 @@
       {
         "action": "Time a shrimp escape during the moment the attacker shifts focus from pressure to grip threading",
         "when_to_use": "When you feel the attacker's shoulder pressure momentarily decrease as they redirect their near arm toward the Kimura grip attempt",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Recover half guard by inserting knee shield during the attacker's transition window, escaping both the Shoulder of Justice and the Kimura threat",
         "risk": "If the shrimp is mistimed, the attacker may catch the near arm during the movement and establish the Kimura grip while you are mid-escape"
       },
@@ -439,14 +439,14 @@
       {
         "action": "Bridge explosively to disrupt the attacker's base before the figure-four grip is locked",
         "when_to_use": "When you feel the attacker's arm threading underneath but the grip is not yet secured—the bridge must come before the lock",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Disrupts the attacker's balance and positioning, potentially allowing hip escape to half guard or full guard recovery",
         "risk": "If the bridge fails, the momentary arm extension during the bridge may actually assist the attacker's grip establishment"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time your shrimp escape for the exact moment the attacker shifts focus from maintaining shoulder pressure to threading their arm for the Kimura grip. This transitional window creates a brief reduction in hip pressure that allows you to shoot your hips away and insert your knee shield. The key is recognizing the attacker's weight shift toward your near arm side as the trigger for your escape."
       },
       {

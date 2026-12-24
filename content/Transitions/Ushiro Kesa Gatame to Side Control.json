@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -175,7 +175,7 @@
         "counter": "Bottom player inserts near knee across your hip line during the rotation gap to recover half guard",
         "effectiveness": "High",
         "your_response": "Drive your hip forward to smash the knee back down before it establishes position. If their knee is already through, immediately switch to a knee slice passing sequence from the newly formed half guard top rather than forcing the side control transition.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Bottom player frames with free arm against your shoulder or neck during the rotation to create distance",
@@ -391,7 +391,7 @@
       {
         "action": "Insert near knee across the top player's hip line during the rotation gap to recover half guard",
         "when_to_use": "When the top player's hip slides away from your hip line during the rotation, creating a momentary gap",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Recover half guard position with the top player's leg trapped, transforming a bad position into one with offensive opportunities",
         "risk": "If the top player blocks your knee with their own knee slide, you may end up more flattened with less space"
       },
@@ -405,14 +405,14 @@
       {
         "action": "Shrimp hips away during the rotation to create distance and recover open guard",
         "when_to_use": "When the top player's arm control loosens during the grip transition from arm trap to crossface",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Create enough distance to insert both knees and recover a functional guard position before the opponent can consolidate side control",
         "risk": "If the top player follows your hip movement, you may end up in a worse version of side control with less space than before"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Insert your near knee across the top player's hip line during the rotation gap when their hip momentarily lifts or shifts. Time the knee insertion for the midpoint of the rotation when the top player's base is narrowest and their attention is divided between completing the transition and maintaining control."
       }
     ],

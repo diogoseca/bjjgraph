@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -158,7 +158,7 @@
         "counter": "Opponent turns into you during the roll to reestablish guard",
         "effectiveness": "Medium",
         "your_response": "Maintain tight shoulder control and redirect to a scramble position or mount if they turn. Use your momentum to stay on top of the rotation and prevent them from recovering guard",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent bases out with their head to stop the rotation",
@@ -434,7 +434,7 @@
       {
         "action": "Turn into the attacker during the roll to recover guard",
         "when_to_use": "During the rotation phase when the attacker has committed to the roll but has not yet landed with hooks",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You face the attacker and recover to closed guard or half guard, neutralizing the back take entirely",
         "risk": "If timing is off, you may end up in a worse position with the attacker on top in mount or side control"
       },
@@ -459,7 +459,7 @@
         "how": "Block the roll by posting your far arm wide and basing out when you feel the attacker loading weight onto your shoulder. Strip their under-arm grip with your near hand while maintaining structural integrity in your turtle. The attacker returns to standard top turtle without having advanced position."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Time your turn to coincide with the attacker's committed rotation. As they roll over your shoulder, turn your hips and shoulders toward them aggressively, using their own momentum to help you face them. If executed correctly during the mid-roll phase, you recover to a guard position or at minimum force a scramble where you end up facing your opponent."
       }
     ],

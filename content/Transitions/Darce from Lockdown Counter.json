@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -157,7 +157,7 @@
         "counter": "Opponent rolls toward you to relieve choke pressure and attempts to come on top",
         "effectiveness": "Medium",
         "your_response": "Follow the roll, maintaining the Darce grip. The roll often tightens the choke. If they complete the roll, you can finish from top position with better leverage.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -400,14 +400,14 @@
       {
         "action": "Roll toward the opponent and come to your knees, using the rolling motion to extract your trapped arm from the developing choke configuration",
         "when_to_use": "When the Darce grip is partially connected but not yet tight, and you need to urgently change the angle to prevent the finish",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The roll disrupts the choking angle and may allow arm extraction, putting you in turtle or half guard where you can re-engage",
         "risk": "Rolling can tighten a well-connected Darce rather than relieving it - only attempt if you are certain the grip is still loose"
       },
       {
         "action": "Abandon lockdown entirely by releasing the leg entanglement and hip escaping away to create maximum distance from the choke",
         "when_to_use": "As a last resort when the Darce grip is connecting and other defenses have failed - survival takes priority over maintaining position",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creating distance breaks the chest pressure needed to finish the Darce and allows recovery to open guard or half guard bottom",
         "risk": "You sacrifice all lockdown control and positional advantage, essentially conceding the guard pass to survive the choke"
       }
@@ -418,7 +418,7 @@
         "how": "Recognize the Darce attempt early and retract your underhook before the grip connects. Frame on opponent's bicep and neck to push them away, then re-establish your deep underhook and lockdown pressure to resume your Electric Chair attacks. The key is speed of recognition - the earlier you detect the threading, the easier the recovery."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If the Darce is partially established, release the lockdown and hip escape away to create distance. Use frames on opponent's hip and shoulder to prevent them from following. Recover to standard half guard bottom where you can re-engage with knee shield or other half guard variations without the immediate choke threat."
       }
     ],

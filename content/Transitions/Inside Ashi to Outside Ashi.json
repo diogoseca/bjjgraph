@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -194,7 +194,7 @@
         "counter": "Opponent stands up explosively during the brief moment of loosened leg control",
         "effectiveness": "High",
         "your_response": "If opponent achieves standing posture during transition, immediately convert to a sweep attempt or single leg X-guard entry rather than fighting to complete the outside ashi. Their standing creates vulnerability to ankle lock finishes if you maintain heel control. Alternatively, abandon transition and pursue guard recovery.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent rotates their knee back inward to prevent outside ashi establishment",
@@ -415,7 +415,7 @@
       {
         "action": "Retract leg through the loosened triangle during the transition window",
         "when_to_use": "Immediately upon recognizing the hip rotation and feeling the figure-four triangle loosen as the attacker switches legs",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You extract your trapped leg completely, escaping the leg entanglement and recovering to half guard or open guard where you can rebuild your defensive structure",
         "risk": "If the attacker maintains heel grip despite your retraction attempt, you may end up in a worse position with your leg extended and their grip strengthened"
       },
@@ -436,14 +436,14 @@
       {
         "action": "Stand up explosively during the transition vulnerability window",
         "when_to_use": "When you detect loosened leg control and have sufficient base and energy to drive to standing",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Standing creates height advantage that dramatically reduces submission leverage and provides the best platform for complete leg extraction from any ashi configuration",
         "risk": "If the attacker maintains heel control while you stand, you may be swept or taken back down with the heel now more exposed"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Exploit the transition vulnerability window by retracting your heel the moment you feel the figure-four triangle loosen. Combine heel retraction with explosive hip movement away from the attacker to create distance. Once your leg is partially extracted, continue moving to establish half guard or open guard rather than stopping. The key timing is reacting within the first half-second of feeling the leg triangle open."
       },
       {

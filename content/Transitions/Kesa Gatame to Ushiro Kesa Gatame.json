@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -187,7 +187,7 @@
         "counter": "Opponent turns on their side and inserts a knee shield or recovers half guard during the rotational movement",
         "effectiveness": "High",
         "your_response": "If they recover half guard, accept the positional change and work to pass from half guard top rather than forcing the reverse kesa. This counter succeeds when the rotation creates too much space. Prevent it by maintaining maximum chest compression throughout the transition and completing the movement quickly.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -432,7 +432,7 @@
       {
         "action": "Shrimp hips away and insert knee shield during the transitional gap",
         "when_to_use": "When the top player's head control releases and before they complete the rotation. The space created by the directional change allows hip escape that would not work against settled Kesa Gatame.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard or insert a knee shield that prevents the top player from completing either Kesa Gatame or Ushiro Kesa Gatame.",
         "risk": "If the top player completes the rotation before your knee shield is established, your hip escape may feed them an easier transition to mount."
       },
@@ -446,7 +446,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Use the transitional window created by the rotation to shrimp your hips away and insert a knee shield between your bodies. The momentary instability of the top player's position during the pivot provides enough space for hip escape that would not be available against a settled pin. Commit fully to the shrimp the instant you feel head control release."
       },
       {

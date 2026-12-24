@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -169,7 +169,7 @@
         "counter": "Opponent accelerates inversion to reach turtle before attacker can consolidate Ushiro configuration",
         "effectiveness": "High",
         "your_response": "Increase follow speed immediately when detecting acceleration, prioritize inside leg hook retention, and if they reach turtle consider transitioning to back take rather than forcing degraded Ushiro position",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent frames on attacker's hips during rotation to create separation and prevent hip-to-thigh connection",
@@ -181,7 +181,7 @@
         "counter": "Opponent uses hands to strip inside leg hook during transitional moment when leg configuration is adjusting",
         "effectiveness": "High",
         "your_response": "Pre-emptively tighten inside leg hook before rotation accelerates, reinforce with hand on your own shin if necessary, and maintain constant pull with inside heel toward your hip to resist stripping attempts",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent counter-entangles attacker's legs during the transitional moment when outside leg is repositioning",
@@ -378,7 +378,7 @@
       {
         "action": "Accelerate inversion to turtle position before attacker can consolidate Ushiro Ashi-Garami configuration",
         "when_to_use": "When attacker's follow is delayed or their figure-four shows any looseness during rotation, indicating they cannot match your speed",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Escape leg entanglement entirely by completing full rotation to turtle, then work to stand or reguard from safer position",
         "risk": "If attacker follows to back control rather than maintaining leg entanglement, you may face back mount danger with hooks established"
       },
@@ -392,14 +392,14 @@
       {
         "action": "Strip attacker's inside leg hook using both hands during the transitional moment when their leg configuration is adjusting",
         "when_to_use": "Mid-rotation when attacker is repositioning their outside leg and the inside leg hook is most vulnerable to removal",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Removing the inside leg hook collapses the entire figure-four structure, allowing complete leg extraction and escape from entanglement",
         "risk": "Using both hands to strip the inside leg temporarily removes heel protection, creating a window for attacker to secure finishing heel hook grip"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Complete your inversion fully and clear both of the attacker's legs before they can establish Ushiro configuration. Use aggressive hand fighting to break their inside leg hook during the rotation, then continue rotating to clear the entanglement entirely. Accelerate through the transition to reach turtle and then recover guard."
       },
       {

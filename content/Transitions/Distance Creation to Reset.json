@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "De La Riva Guard/Bottom",
+      "to": "De La Riva Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -159,7 +159,7 @@
         "counter": "Opponent transitions to De La Riva as you create space",
         "effectiveness": "Low",
         "your_response": "De La Riva without lapel entanglement is a more familiar passing problem. Accept the guard change and apply standard DLR passing techniques with full grip endurance.",
-        "targets_outcome": "De La Riva Guard/Bottom"
+        "targets_outcome": "De La Riva Guard/Top"
       }
     ],
     "common_errors": [
@@ -390,7 +390,7 @@
       {
         "action": "Insert De La Riva hook on their lead leg as they create distance, using the space they generate to thread your outside leg behind their knee",
         "when_to_use": "When the lapel wrap has been cleared and opponent is stepping back—the increased space between you actually facilitates De La Riva hook insertion",
-        "targets_outcome": "De La Riva Guard/Bottom",
+        "targets_outcome": "De La Riva Guard/Top",
         "if_successful": "You establish De La Riva guard with hook and grips before they can complete the reset to neutral standing, maintaining an active guard position",
         "risk": "Hook insertion without upper body grips may result in a shallow De La Riva that opponent can strip quickly, giving them the standing reset with only minor delay"
       },
@@ -408,7 +408,7 @@
         "how": "Prevent the reset by tightening your lapel configuration the moment you sense clearing attempts. Fight aggressively for your gripping hand—use your free hand to re-grip the lapel deeper or switch to a different lapel anchor point. If opponent begins the backstep, sit up immediately and attach to their upper body, forcing them back into your guard structure. The goal is to make the energy cost of their reset exceed the cost of engaging with your guard."
       },
       {
-        "outcome": "De La Riva Guard/Bottom",
+        "outcome": "De La Riva Guard/Top",
         "how": "When the lapel wrap is cleared and opponent creates backward distance, immediately insert a De La Riva hook on their lead leg while securing a cross grip on their far sleeve or collar. The space they create during backstep actually facilitates DLR hook insertion. Establish the hook and grips before they complete the standing reset—transitioning from lapel guard to De La Riva maintains an active offensive guard rather than conceding neutral open guard."
       }
     ],

@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Side Control/Bottom",
+      "to": "Side Control/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -169,13 +169,13 @@
         "counter": "Hip escape toward your legs during transition",
         "effectiveness": "Medium",
         "your_response": "Maintain hip-to-hip connection and walk your feet faster to stay ahead of their hip movement. If they create significant space, abandon the North-South transition and reestablish Side Control or transition to mount instead.",
-        "targets_outcome": "Side Control/Bottom"
+        "targets_outcome": "Side Control/Top"
       },
       {
         "counter": "Underhook your far leg to prevent rotation completion",
         "effectiveness": "High",
         "your_response": "Keep your far leg out of reach by maintaining proper distance and angle during the walk. If they secure the underhook, immediately switch directions back to Side Control or transition to mount by stepping over their body with the hooked leg.",
-        "targets_outcome": "Side Control/Bottom"
+        "targets_outcome": "Side Control/Top"
       }
     ],
     "common_errors": [
@@ -430,21 +430,21 @@
       {
         "action": "Underhook opponent's far leg as they walk around to anchor their rotation and prevent completion",
         "when_to_use": "When opponent's legs come within reach during the mid-point of the transition and their far leg is accessible",
-        "targets_outcome": "Side Control/Bottom",
+        "targets_outcome": "Side Control/Top",
         "if_successful": "The underhook prevents the rotation from completing, forcing opponent to either return to Side Control or abandon the transition entirely",
         "risk": "If opponent recognizes the underhook and adjusts, they may transition to mount instead using your grip as leverage"
       },
       {
         "action": "Turn toward opponent and follow their rotation to reach turtle position before they establish North-South",
         "when_to_use": "When the transition is past the halfway point and preventing completion is no longer possible with frames alone",
-        "targets_outcome": "Side Control/Bottom",
+        "targets_outcome": "Side Control/Top",
         "if_successful": "You reach turtle position where you have more escape options than from under North-South, including standing up and front headlock defense",
         "risk": "Opponent may take your back during the turn or establish a front headlock if your timing is late"
       },
       {
         "action": "Bridge explosively as opponent shifts weight during the rotation to disrupt their balance and create reversal opportunity",
         "when_to_use": "When opponent lifts their hips slightly during the walking motion, creating a momentary balance vulnerability",
-        "targets_outcome": "Side Control/Bottom",
+        "targets_outcome": "Side Control/Top",
         "if_successful": "The bridge disrupts their rotational path and may create enough space for you to reguard or even reverse the position",
         "risk": "If the bridge fails, you have expended significant energy and opponent may accelerate into North-South using your bridge momentum"
       }
@@ -455,7 +455,7 @@
         "how": "Frame early against opponent's chest and hip to block rotation, then immediately hip escape toward their legs during the pressure gap. Insert your knee between bodies to recover half guard or full guard before they can reset their Side Control position."
       },
       {
-        "outcome": "Side Control/Bottom",
+        "outcome": "Side Control/Top",
         "how": "If you cannot recover guard, force the opponent back to Side Control by underhooking their far leg or creating strong frames that prevent the rotation from completing. Remaining in Side Control is preferable to allowing North-South because Side Control offers better escape pathways and more frame options."
       }
     ],

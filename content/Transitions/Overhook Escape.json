@@ -37,7 +37,7 @@
       "result": "failure"
     },
     {
-      "to": "Triangle Control/Bottom",
+      "to": "Triangle Control/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -151,7 +151,7 @@
         "counter": "Transitioning to triangle setup by shooting leg around neck during extraction attempt",
         "effectiveness": "High",
         "your_response": "Keep chin tucked and elbow tight throughout - if triangle begins, abort and stack immediately",
-        "targets_outcome": "Triangle Control/Bottom"
+        "targets_outcome": "Triangle Control/Top"
       },
       {
         "counter": "Using free hand to control your posture and prevent shoulder rotation",
@@ -390,7 +390,7 @@
       {
         "action": "Shoot leg across their neck for triangle entry as their arm moves during extraction",
         "when_to_use": "When their elbow separates from their ribs during the spiral motion, creating space for your leg to enter",
-        "targets_outcome": "Triangle Control/Bottom",
+        "targets_outcome": "Triangle Control/Top",
         "if_successful": "Convert extraction attempt directly into triangle position with high finishing percentage",
         "risk": "If their chin is tucked and elbow stays tight, the triangle entry fails and you may lose overhook depth in the attempt"
       },
@@ -415,7 +415,7 @@
         "how": "Deepen overhook grip the moment you feel shoulder rotation beginning. Pull your arm further across their centerline and clasp your own shin or the back of their neck. Simultaneously increase leg pressure across their back by actively pulling your knee toward their far shoulder. The combination of deeper overhook and increased leg pressure defeats the spiral extraction motion and returns them to fully controlled position."
       },
       {
-        "outcome": "Triangle Control/Bottom",
+        "outcome": "Triangle Control/Top",
         "how": "When their elbow separates from their ribs during the spiral motion, immediately shoot your leg from across their back up and over their neck on the exposed side. Their extraction motion creates the exact space needed for triangle entry. Use your overhook grip to control their arm position while your legs lock the triangle. Their escape attempt momentum carries them directly into your submission setup."
       }
     ],

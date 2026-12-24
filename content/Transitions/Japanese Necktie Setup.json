@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -167,7 +167,7 @@
         "counter": "Opponent sprawls backward to create distance",
         "effectiveness": "Medium",
         "your_response": "Follow their movement by maintaining tight connection, use their backward energy to accelerate your roll, or switch to anaconda choke if arm positioning allows",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent tucks chin and defends neck",
@@ -461,14 +461,14 @@
       {
         "action": "Turn your body aggressively toward the attacker and shoot your hips away to create a perpendicular angle that eliminates the rolling path",
         "when_to_use": "When the attacker has partial setup with arm threaded and is beginning to shift weight for the roll",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "Angle change prevents the roll from completing, and you escape to standard turtle where the Japanese Necktie angle no longer exists",
         "risk": "Turning into the attacker may expose your neck to a standard guillotine if the arm thread is shallow enough for them to adjust"
       },
       {
         "action": "Sit through to guard by threading your inside leg through and turning to face the attacker, disrupting the entire front headlock configuration",
         "when_to_use": "When attacker commits weight forward for the setup and their base becomes narrow, creating space underneath",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "Escape front headlock entirely and recover to half guard or closed guard, completely neutralizing the submission threat",
         "risk": "If timing is wrong and attacker maintains connection during sit-through, you may end up in a worse position with partial choke still engaged"
       }
@@ -479,7 +479,7 @@
         "how": "Strip the threading arm early before the grip locks by using two hands on their wrist to peel the arm away from your neck, then immediately tuck chin and re-establish tight turtle defensive posture with elbows to knees. This resets to standard front headlock defense where you have more time and options."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Create angular displacement by turning your body toward the attacker and driving hips away from their rolling direction. This eliminates the perpendicular alignment the Japanese Necktie requires. Combine with aggressive hand fighting on the threading arm to prevent re-establishment of the setup. From recovered turtle, work standard escapes to guard or standing."
       }
     ],

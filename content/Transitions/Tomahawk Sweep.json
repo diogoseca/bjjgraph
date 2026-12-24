@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "X-Guard/Top",
+      "to": "X-Guard/Bottom",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -182,7 +182,7 @@
         "counter": "Opponent rotates hips away from sweep direction and attempts to backstep pass",
         "effectiveness": "Medium",
         "your_response": "Follow their rotation and switch sweep direction to the opposite side, using their defensive rotation as momentum for the counter-sweep. Alternatively, if they commit too far, release hooks and transition to Reverse X-Guard to attack from the new angle they created.",
-        "targets_outcome": "X-Guard/Top"
+        "targets_outcome": "X-Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -433,7 +433,7 @@
       {
         "action": "Backstep around the X-Guard to the opposite side, using their angular commitment against them to pass to side control",
         "when_to_use": "When the attacker has committed heavily to one sweep direction and their hooks are shallow on the backstep side",
-        "targets_outcome": "X-Guard/Top",
+        "targets_outcome": "X-Guard/Bottom",
         "if_successful": "Converts the defensive situation into a passing opportunity, potentially reaching side control or back control as the attacker's committed angle leaves them exposed",
         "risk": "Failed backstep can accelerate the sweep if hooks are not properly cleared, ending in an even worse positional outcome"
       }
@@ -444,7 +444,7 @@
         "how": "Strip the top hook early in the setup phase by pushing the knee outward while simultaneously driving your hips forward to flatten the attacker's angular structure. Once the top hook is removed, the Tomahawk Sweep is mechanically impossible and you can begin systematic X-Guard passing sequences."
       },
       {
-        "outcome": "X-Guard/Top",
+        "outcome": "X-Guard/Bottom",
         "how": "Time a backstep around the committed sweep angle when the attacker overcommits to one direction. As they load their hooks for the chopping motion, step around to the opposite side, clearing hooks and establishing top passing position or entering a leg entanglement counter from the dominant angle."
       }
     ],

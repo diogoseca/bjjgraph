@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -159,13 +159,13 @@
         "counter": "Opponent turns into you and faces guard position",
         "effectiveness": "Medium",
         "your_response": "If grip is already secured, maintain the Darce and adjust to a front-facing finish. If not locked, transition to guillotine or use their turn to take mount position.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent granby rolls away from the choking arm",
         "effectiveness": "Medium",
         "your_response": "Follow their roll and use the momentum to come up on top in side control or mount. If grip is locked, maintain it throughout the roll and finish from the new position.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent gets hand inside to defend neck before threading completes",
@@ -411,7 +411,7 @@
       {
         "action": "Sit through to guard before grip locks",
         "when_to_use": "When you feel opponent's arm begin threading across your neck but before hands connect - the earlier the better",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You escape to guard position, forcing opponent to abandon the Darce setup entirely and start a new passing sequence",
         "risk": "If too slow, opponent follows the sit-through and locks the Darce from the new angle, potentially in a worse position for you"
       },
@@ -425,7 +425,7 @@
       {
         "action": "Granby roll toward the choking arm side to invert and recover guard",
         "when_to_use": "When opponent has partially threaded but committed their weight forward and high on your back, giving you space underneath to rotate",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You invert underneath opponent and recover to guard position, completely negating the Darce attempt",
         "risk": "If opponent reads the roll and follows with their hips, they can tighten the Darce during your rotation and finish from the new angle"
       },
@@ -443,7 +443,7 @@
         "how": "Extract your trapped far-side arm using your free hand to grab your own wrist and pull it clear of opponent's encircling arm, then immediately tighten your turtle defense with elbows to knees and chin tucked, which returns the position to basic turtle top versus bottom without submission threat"
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Execute a sit-through or granby roll before opponent locks their grip, using their forward weight commitment against them to create space for the escape movement, recovering to closed guard, half guard, or open guard depending on the angle of your escape"
       }
     ],

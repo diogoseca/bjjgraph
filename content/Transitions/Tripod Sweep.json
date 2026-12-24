@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Spider Guard/Top",
+      "to": "Spider Guard/Bottom",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -169,7 +169,7 @@
         "counter": "Opponent grabs your posted leg/ankle, removing tripod base stability and threatening guard pass",
         "effectiveness": "Low",
         "your_response": "Switch immediately to tomoe nage or balloon sweep using their forward commitment, or retract posted leg and return to full spider guard with both hooks active",
-        "targets_outcome": "Spider Guard/Top"
+        "targets_outcome": "Spider Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -462,7 +462,7 @@
       {
         "action": "Drive forward aggressively through the spider hook by pushing the opponent's foot off your bicep while stepping over their tripod leg, initiating a guard pass",
         "when_to_use": "When the opponent has committed to the tripod structure and removed one spider hook, creating a compromised guard with only single-leg control",
-        "targets_outcome": "Spider Guard/Top",
+        "targets_outcome": "Spider Guard/Bottom",
         "if_successful": "You pass through the weakened guard structure and establish top control in side control or half guard, converting their offensive attempt into your scoring opportunity",
         "risk": "If the sweeper maintains strong collar control and times the ankle grip during your forward drive, your committed weight makes the sweep more powerful and difficult to stop"
       },
@@ -480,7 +480,7 @@
         "how": "Break the sleeve grip early using a two-on-one break, then immediately step back and sit your weight onto your heels to remove all forward pressure. Once the sweeper loses sleeve control, their sweep has no mechanism to prevent your posting. From here, reset your base and re-engage grip fighting to begin your passing sequence from a neutral standing position."
       },
       {
-        "outcome": "Spider Guard/Top",
+        "outcome": "Spider Guard/Bottom",
         "how": "When the opponent abandons the tripod structure after a failed sweep attempt, immediately pressure forward before they can re-establish double spider hooks. Drive through the side where they removed their spider hook to post on the mat, as this is the weakest point in their guard. Control their far knee with your hand and initiate a toreando or knee slice pass through the compromised guard structure while they are still transitioning back to defensive guard retention."
       }
     ],

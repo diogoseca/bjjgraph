@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Spider Guard/Top",
+      "to": "Spider Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -182,7 +182,7 @@
         "counter": "Opponent stacks by driving weight forward and stepping around to pass",
         "effectiveness": "High",
         "your_response": "As they stack, immediately transition to triangle by bringing your bottom leg up and over their back while maintaining sleeve control. Alternatively, roll backward using their stacking momentum to sweep them over you into a reversal. Never force the omoplata against a committed stack.",
-        "targets_outcome": "Spider Guard/Top"
+        "targets_outcome": "Spider Guard/Bottom"
       },
       {
         "counter": "Opponent pulls their trapped arm free during the leg swing phase",
@@ -476,14 +476,14 @@
       {
         "action": "Stack by driving your weight forward and stepping your far leg around their body to pass, using your shoulder to pin their hips to the mat",
         "when_to_use": "Mid-phase - when their leg is swinging over your shoulder but before they have sat up and established chest-to-back contact",
-        "targets_outcome": "Spider Guard/Top",
+        "targets_outcome": "Spider Guard/Bottom",
         "if_successful": "You flatten them on their back using your bodyweight, neutralizing both the omoplata and creating a guard passing opportunity as their legs are compromised",
         "risk": "If you stack too slowly, the opponent completes the sit-up and your forward pressure actually assists their omoplata control. Stacking also exposes you to triangle if they adjust their bottom leg"
       },
       {
         "action": "Execute a forward roll through the omoplata by posting your free hand and rolling over your shoulder in the direction of the trapped arm",
         "when_to_use": "Late phase - when the opponent has established omoplata control with their leg across your back and is beginning to apply finishing pressure",
-        "targets_outcome": "Spider Guard/Top",
+        "targets_outcome": "Spider Guard/Bottom",
         "if_successful": "You escape the shoulder lock entirely and end up in a scramble position where you can recover to top position or at minimum reset to neutral standing",
         "risk": "If the opponent controls your hips with their bottom leg and belt grip, the roll is blocked and you remain trapped with their control tightened from your failed escape attempt"
       },
@@ -501,7 +501,7 @@
         "how": "Withdraw your arm early when you recognize the foot removal and hip angle cues. Bend your elbow, pull tight to your torso, and step back to reset distance. Re-establish your passing posture and resume grip breaking to pass the guard."
       },
       {
-        "outcome": "Spider Guard/Top",
+        "outcome": "Spider Guard/Bottom",
         "how": "If caught mid-entry, stack aggressively by driving your shoulder into their hips and stepping around their body. If caught late, execute the forward roll by posting your free hand and rolling through. Both escapes can result in you achieving a passing position or at minimum resetting to the spider guard top engagement."
       }
     ],
