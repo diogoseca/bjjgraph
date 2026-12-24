@@ -33,6 +33,7 @@ const M = {
   "calm-lights-travel": [Q, "to = neighborIdxs.filter((i) => this.nodes[i]), still = this._reducedMotion()", "to = neighborIdxs.filter((i) => this.nodes[i]), still = false"],
   "calm-arrowheads-wait": [Q, "else this._wayT = this.now", "this._wayT = this.now", "up = still ? 1 : wait", "up = wait"],
   "own-arrow-at-once": [Y, "Math.min(1, (this.now - ch.t0) / 0.3)", "1"],
+  "own-travel-taken-for-the-arrow": [Y, "const i = p && !p.done ? ", "const i = p ? "],
   "cross-before-its-arrow": [Y, "if (you && L.res && g === 1)", "if (you && L.res)"],
   "cross-not-stamped": [Y, "q = 3.5 * (2.2 - 1.2 * s)", "q = 3.5"],
   "his-legs-at-once": [O, "(p.seg > i ? 1 : p.seg < i ? 0 : this.ease(p.t))", "1"],

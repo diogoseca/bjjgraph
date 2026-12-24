@@ -29308,7 +29308,7 @@ Paint only. The dice, the clocks, what a press does and when, and the sounds are
 
 **Reduced motion** keeps fades and loses the travel: the needle is never anywhere but on the roll and fades in before the verdict, no ring leaves, the map does not shake on a miss (it did until now); a landing's moves light at once with the still arrowheads beside them; the opponent's path is whole at once, as before.
 
-**Tests.** `tests/roll_motions.test.mjs` (10) runs the app's own `draw()`, `tensionSweep`, `startLandRipple` and `_drawChain` on a recording context, over the real wire. `tests/artifacts/roll_motions_mutants.mjs` holds 28 mutants, each red at the claim it breaks after a green control. `e2e/journeys/roll-motions.spec.ts` presses a move while the lights still travel, by mouse at 1280x800 and by touch at 390x631, and restarts with the verdict still on the gauge.
+**Tests.** `tests/roll_motions.test.mjs` (10) runs the app's own `draw()`, `tensionSweep`, `startLandRipple` and `_drawChain` on a recording context, over the real wire. `tests/artifacts/roll_motions_mutants.mjs` holds 29 mutants, each red at the claim it breaks after a green control. `e2e/journeys/roll-motions.spec.ts` presses a move while the lights still travel, by mouse at 1280x800 and by touch at 390x631, and restarts with the verdict still on the gauge. It also plays a real miss and the opponent's turn, and reads how much of each arrow every frame draws: your own travel to the move is over by then but still stands in `pulse`, and taken for the failed arrow's it had the arrow and its cross there at once, which a test that began without a pulse did not see.
 
 ## v1.424.2 — Code nothing runs any more leaves the first download (24 Dec 2026)
 

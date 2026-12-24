@@ -183,6 +183,7 @@ function turnOf(opts) {
   const f = stand({ zoom: 6, ...opts }), { a, n } = f, own = a.optionsFor(n.idx).filter((o) => o.res >= 0), far = (i, j) => Math.hypot(a.nodes[i].x - a.nodes[j].x, a.nodes[i].y - a.nodes[j].y);
   const miss = own.reduce((m, o) => (far(n.idx, o.idx) > far(n.idx, m.idx) ? o : m)), def = own.filter((o) => o.idx !== miss.idx).reduce((m, o) => (far(n.idx, o.idx) > far(n.idx, m.idx) ? o : m));
   a._chainArticle = () => {}; a._ensureGameplanRuntime = () => {};
+  a.pulse = { path: [n.idx, miss.idx], seg: 1, t: 0, done: true };   // (as at a real miss: his travel to the move is over, and still there)
   a._chainOn([{ a: n.idx, b: miss.idx, who: "you", res: "failure" }]);
   return Object.assign(f, { P: n.idx, miss: miss.idx, def: def.idx });
 }

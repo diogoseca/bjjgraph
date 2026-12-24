@@ -24072,7 +24072,7 @@ class Component extends DCLogic {
     this._chainBackTo = { idx, until: this.now + 1.5 };
   }
 
-  /** DRAWN IN ORDER (v1.428.0): an arrow's tip is where the move is right now. A leg a pulse runs grows at the pulse's head; his
+  /** DRAWN IN ORDER (v1.428.0): an arrow's tip is where the move is right now. A leg a running pulse is on grows at its head; his
    *  failed attempt, which no pulse runs, is drawn out in 0.3 s; a cross is stamped once its leg is whole, from 2.2 times its size
    *  (a spring). `L.g` is how far the leg has got, 0 to 1, and never goes back: the next pulse may pass the same two places.
    *  Reduced motion: every leg whole at once, as before.
@@ -24093,7 +24093,7 @@ class Component extends DCLogic {
       const ax = a.x * scale + ox, ay = LY(a) * scale + oy, bx = b.x * scale + ox, by = LY(b) * scale + oy;
       const d = Math.hypot(bx - ax, by - ay); if (d < 1) continue;
       const ux = (bx - ax) / d, uy = (by - ay) / d;
-      const i = p ? p.path.findIndex((n, j) => n === L.a && p.path[j + 1] === L.b) : -1;
+      const i = p && !p.done ? p.path.findIndex((n, j) => n === L.a && p.path[j + 1] === L.b) : -1;   // (his own travel to the move is over by the miss, and still stands in `pulse`)
       const g = L.g = Math.max(L.g || 0, calm ? 1 : i >= 0 ? (p.seg > i ? 1 : p.seg < i ? 0 : this.ease(p.t)) : L === ch.legs[0] && L.who === "you" ? Math.min(1, (this.now - ch.t0) / 0.3) : 1);
       if (g < 1) this._live("chain"); else L.at ??= this.now;
       if (!g) continue;
