@@ -475,8 +475,9 @@ class Reader {
     this.root.dataset.readerReady = "false";
     if (this.contents) this.contents.hidden = true;
     this.place(this.mediaHome);
+    // the page's first article: its room is there and empty, and the words are said (role=status) but not shown (v1.422.0)
     this.sections = []; this.mediaSlot = null; this.leadCells = 0; this.wallAt = null;
-    this.articleEl.replaceChildren(...(this.head.parentElement === this.articleEl ? [this.head] : []), element("p", { role: "status" }, "Loading the complete article…"));
+    this.articleEl.replaceChildren(...(this.head.parentElement === this.articleEl ? [this.head] : []), element("p", { role: "status", style: serial > 1 ? "" : "opacity:0" }, "Loading the complete article…"));
     this.sync();
     // MORE2: with the page, never after it. A failed index is not the session's answer (the review's L2, Cobbler's ruling): the app
     // keeps a failed fetch, which empties Explore's Principles and Learning lists for good, so the reader forgets the one it asked for,

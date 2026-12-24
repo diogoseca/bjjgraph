@@ -655,7 +655,6 @@ test("arriving on a principle's own page opens it and starts NOTHING", async ({
     const a = (window as any).__neural;
     return {
       seeded: !!a._urlSeeded,
-      seedIdx: a._urlSeedIdx,
       pos: a.currentPos == null ? null : a.currentPos,
       staged: a._staged == null ? null : a._staged,
       played: !!a._played,

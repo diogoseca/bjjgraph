@@ -127,6 +127,7 @@ const seatFigure = (page: Page) => page.evaluate(() => ({ view: String((window a
 const realPage = async (page: Page, j: ReturnType<typeof journey>, path: string) => {
   await j.boot(path, { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
   await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+  await j.readerLayoutSettled()   // a place's own page shows its article once its opening's board is whole (v1.422.0)
 }
 
 test.describe("a page on arrival, 1440 by mouse", () => {

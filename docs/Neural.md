@@ -116,7 +116,7 @@ the landing's article renders (≤800ms, D-351); late Videos or film never move 
 chance only after the reader has laid its landing out once (`_readerAwaited`, D-354; 3 s at most). D-338 retired Focus:
 `readingFocus`, `readingCard/Hand/Map/Feedback` unread. Restores start no play. References offer Study tools.
 
-Content URLs and links prepare dormant controls (`NG_READING_DEFAULT_ON_CONTENT_URL`).
+Content URLs and links prepare dormant controls.
 A move or answer starts play, without a Practice gate, prior clock or miss.
 Principle, Learning, System and content-only pages have no seat. Automatic articles never pause
 a move; scrolling, selection or prose focus declines the live question and pauses without a
@@ -656,19 +656,18 @@ Horizontally it parks the node at ~44% of the width on desktop, because a name r
 *from* its node; on a phone it centres the **orb + label block**, with `NG_LABEL_LEFT_MIN` as a floor
 on the drawn silhouette.
 
-**The opening and every staged restart are directed** (v1.237.0, owner U50 d, "S2 · Z2"; `_openingPose`,
-`NG_CAM_OPEN_*`; clock x0.4 at OPEN1). One log-width zoom runs from the first frame to the landing (pick at 1.3
-s, landing pick + 2.4 s) and touches down at rest. The named node holds until the reader section mounts (pick +
-0.8 s), then rises into the band on `cubic-bezier(.4,0,.2,1)` over 0.8 s, the board riding a fixed distance
-below it. **The name is one text** (`_arriveName`): the map's label, drawn from the pick where the heading's
-name stands (centred, its size) and carried on the rise to its place by the orbs; the kicker fades with the
-rise. The board's state is on the app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`), its two values stamped (not
-inherited) on the parts that read them, so adoption restyles a row at once; below 10% opacity the rows are
-hidden, so take no tap, and the Win chance is asked again the frame they show. A restart first breathes out
-while the old board fades, its article held; the board waits for a long breath out. Reduced motion snaps twice,
-the name never travelling; a pan, pinch or drag hands the camera over at once, and it stays the player's until
-their next move, navigation or roll. A pause or a lease ends the arrival without taking the camera; every exit
-leaves the label at rest. Pinned by `e2e/journeys/opening-camera.spec.ts` and `tests/camera_opening.test.mjs`.
+**The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one log-width zoom, 2.4 s
+from the pick, touching down at rest. **The first opening turns about its place** (v1.422.0; "/" and a place's own
+page): the whole map glides once, unlit, until the place stands where it will end (0.9 s); then it lights with its name and
+only the distance changes. **Its board comes once**: hand, film and article fade in together where they stand, when the
+reader has placed them; an article later than 0.8 s leaves its room empty, wordless; under reduced motion nothing flies.
+**A restart** (S2 · Z2) breathes out while the old board fades, its article held; the named node holds until the reader section
+mounts, then rises into the band over 0.8 s, the board riding a fixed distance below; **the name is one text**
+(`_arriveName`) carried from the heading's place to the orbs; under reduced motion it snaps twice. The board's state is on the
+app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`), its two values stamped (not inherited) on the parts that read them, so adoption
+restyles a row at once; below 10% opacity the rows are hidden, so take no tap, and the Win chance is asked again the frame
+they show. A pan, pinch or drag takes the camera at once, until the next move, navigation or roll; a pause or a lease ends the
+flight without taking it. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and `tests/camera_opening.test.mjs`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The

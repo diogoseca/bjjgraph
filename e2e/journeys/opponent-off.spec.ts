@@ -68,6 +68,7 @@ const OPPONENT_BEATS = ["impact_fail", "opponent_move", "opponent_attack", "defe
 async function press(page: Page, j: ReturnType<typeof journey>, sel: string, touch: boolean, what: string) {
   await page.locator(sel).first().scrollIntoViewIfNeeded();
   if (!touch) return j.clickByMouse(sel, what);
+  await j.openingBoardIn();   // a page's opening keeps its board out of reach until it is whole; `clickByMouse` waits by itself
   const b = (await page.locator(sel).first().boundingBox())!;
   const vp = page.viewportSize()!;
   const x = b.x + b.width / 2, y = b.y + b.height / 2;

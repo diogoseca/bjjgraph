@@ -210,7 +210,6 @@ const NG_LAND_DECK_MIN_H = 236;
 //                 The ESCAPE tray obeys it too (v1.171.1, owner: nothing shows that was not asked for).
 // OWNERQ1: content URLs select their node with dormant game controls. A move or
 // landing-card answer starts play; reading and minimizing never arm the clock.
-const NG_READING_DEFAULT_ON_CONTENT_URL = true;
 // LEGAL3 (v1.264.0): the site's two legal pages, bare, with a slash or ".html". Arriving on one opens its box (openLegal).
 // THE SITE'S OWN TITLE, the root page's (BGCLOSE, v1.294.0): the words `content/index.md` authors. The app writes it when a
 // press on the bare map closes a page and the address goes to the root (`_closePage`); `_pageTitle` answers it for "/".
@@ -250,12 +249,12 @@ const NG_ESC_PULL = 2.5;
 // The old arrival panned the WIDE graph up for 2s (beat 1's pre-lift aims at `_predictBottom`'s H*0.1
 // guess, which the reading view never corrects: 317px up at 390x844, 95px past the landing) before the
 // reader section it makes room for had mounted, and held the zoom still while it did. Four variants
-// were built and shown side by side; the owner picked S2 · Z2. `_openingPose` is that law, on ONE clock (`now`):
+// were built and shown side by side; the owner picked S2 · Z2. `_openingPose` is that law, on ONE clock (`now`). SINCE v1.422.0 IT IS A
+// RESTART'S; the first opening has its own (NG_CAM_OPEN_GLIDE, below), with the same zoom curve and the same clock:
 //   ZOOM  one log-width curve from the first frame to the landing (equal ratios read as equal speed,
 //         so log is the perceptual axis): z'(u) = (1-u)(v0 + b u + c u^2), its peak placed on the
 //         rise's peak so the two reach full speed together, then braking to touch down at zero
-//         velocity. The pick lands mid-curve; from it the camera is anchored on the node, whose
-//         outward drift eases to rest over NG_CAM_OPEN_ANCHOR: no velocity step, no reversal.
+//         velocity.
 //   RISE  the node's SCREEN path from where it was named to the reading band starts only when the
 //         reader section mounts (the reveal, pick + NG_ARRIVE_KICKER), on cubic-bezier(.4,0,.2,1):
 //         a soft departure from rest, the back half spent settling into the band.
@@ -269,18 +268,30 @@ const NG_ESC_PULL = 2.5;
 // THE CLOCK, x0.4 (OPEN1, owner 28 Nov: "the initial auto zoom in ... should be faster, 1/3 to 1/2 the time"): every
 // constant below and the three NG_ARRIVE_* together, each rounded to 0.1 s (was 3.2 / 6.0 / 2.0 / 0.8 / 1.4 and
 // 2.0 / 2.4 / 1.8): first frame to rest 3.7 s (was 9.4). The law's shape is the one he picked at v1.237.0; only its time.
-const NG_CAM_OPEN_PICK = 1.3;      // the intro hands over to the first roll (updateCamera; a URL arrival keeps NG_INTRO_HANDOVER)
-const NG_CAM_OPEN_LAND = 2.4;      // the camera lands this long after the pick
+const NG_CAM_OPEN_PICK = 1.3;      // the front page's place is drawn by now at the latest (at the first frame that holds curriculum.json, updateCamera)
+const NG_CAM_OPEN_LAND = 2.4;      // the camera lands this long after the pick (a place's own page knows its place on its first frame)
 const NG_CAM_OPEN_RISE = 0.8;      // the rise and the board's entrance, from the reveal
 const NG_CAM_OPEN_EASE = [0.4, 0, 0.2, 1]; // the rise; its velocity peaks at 30% of NG_CAM_OPEN_RISE
 const NG_CAM_OPEN_V0 = 0.15;       // the first opening's zoom speed at frame 0, of the mean: under the fade-in
-const NG_CAM_OPEN_ANCHOR = 0.3;    // s: the named node's inherited drift eases to rest (and the landing width takes over)
+const NG_CAM_OPEN_UP = 0.5;        // ...and where in its flight it is fastest: the gentlest peak, with two thirds of the zoom left when the place lights
+// THE FIRST OPENING TURNS ABOUT ITS PLACE (v1.422.0, the owner's pick of 23 Dec 2026: the zoom "turns about the place", lit and
+// named, "only the distance changes"). The whole map is there first, centred, where the page's own outline of it stood; on it no
+// place stands where it will end (0 of 133 on a phone, 1 on a computer), so the map glides once, as one piece, with nothing lit or
+// named, until the place is at its point of the screen; then it lights, and from that frame only the distance changes. One law for
+// the front page and a place's own page (`_openingPose`); a restart keeps its breath out and its rise.
+const NG_CAM_OPEN_GLIDE = 0.9;     // s
+// ...AND ITS BOARD COMES ONCE (`_openingBoard`): the hand, the film and the article together, when the reader has placed them and the
+// article is in. s: how long a placed board waits for its article; past it the board shows, the article's room left empty.
+const NG_CAM_OPEN_HOLD = 0.8;
+// s: ...and how long it waits for a reader whose script never answers (v1.422.0): then the hand shows as it stands and refuses taps
+// (`_rowsLate`). Long, because a reader that comes after it moves what the player already sees.
+const NG_CAM_OPEN_LOST = 8;
 // s: a restart's breath out to the overview, rest to rest (sine). NOT ALWAYS ITS TIME: a long one is held to the zoom speed
 // NG_CAM_OPEN_OUT_SPEED, which keeps every frame inside camera-continuity's zoom bound (1.07 a frame); from a landing it
 // needs ~1.2 s, more than the kicker, so a restart's board waits for it (`_openRestartPath`, `op.kick`)
 const NG_CAM_OPEN_OUT = 0.6;
 const NG_CAM_OPEN_OUT_SPEED = 3.2; // ln-width/s at the breath out's peak (sine: pi/2 x travel / duration)
-const NG_INTRO_HANDOVER = 3.2;     // s: the intro hands a URL arrival (and a boot with no opening) its board, as before OPEN1
+const NG_INTRO_HANDOVER = 3.2;     // s: the intro of a boot with no opening (a reference page, a shared list) ends, as before OPEN1
 // THE SLEEP (SLEEP1, `startLoop`): calm frames in a row before the loop stops asking for frames. Three, not one: a change
 // measured on the frame after it (a docked card's rect, a band the camera then frames) gets its frame before the sleep.
 const NG_SLEEP_CALM = 3;
@@ -293,25 +304,9 @@ const NG_CAM_REST_PX = 0.02;   // (SLEEP1) a camera this close to its target, in
 // The pulses (`_amb`) as motion: true keeps the map awake wherever one is drawn (ruling SLEEP1 Q1 (b)); false, the ruling (a).
 const NG_AMBIENT_WAKES = false;
 const NG_CAM_OPEN_GOAL_W = 14;     // rad/s: the landing framing is followed through a spring, as a flight's goal is
-// THE LANDING WAITS FOR ITS ROWS (OPEN2, v1.306.2; the orchestrator's GO, 29 Nov 2026). At x0.4 (v1.306.0) a slow phone, or a
-// quick one on a slow link, reached the landing before its rows: measured in real time at 390x631 (CPU 4x, a 400 ms link), the
-// Moves row jumped 28-46 px while shown up to 0.6 s after the rest, and the reader module's adoption hid it and showed it again
-// 6-29 px off up to 1.5 s after; a tap on a move as the board stopped could miss it. The old 9.4 s opening ended after both.
-// So after the rise, while the rows are not placed (`_rowsPlaced`: the reader not yet in, or a row it adopts not yet adopted;
-// then their boxes holding still for a frame), the landing moves later at a rate that eases from 0 toward NG_CAM_OPEN_WAIT_E over
-// NG_CAM_OPEN_WAIT_TAU: the camera keeps easing in, slower, and never stops and starts again. Once the rows are placed the rate
-// falls back over NG_CAM_OPEN_WAIT_OUT, slowly enough that the camera's speed never recovers more than 2% of its lowest
-// (simulated for rows placed 3.0 to 4.8 s in: at most 1.8%, landing 0.3-1.0 s after the rows; a rate held instead lands up to
-// 1.45 s after them, one falling back in 0.3 s speeds the camera up again by up to 39%); a device whose rows are placed before
-// the rise ends lands at 3.7 s as before. A rate under 1 always lands: with nothing ever placed, the 0.8 s of approach left at
-// the rise's end takes d where (1 - E) d + E tau = 0.8, d = 2.25 s, so it lands 1.45 s after its own unwaited landing (5.15 s,
-// tests/camera_opening.test.mjs): that is the bound, "about 1.5 s". Why: the latest the rows were placed on the slowest profile
-// measured (0.7-1.5 s after the old rest), so every measured profile lands on placed rows, and the slowest landing stays well
-// inside the old 9.4 s. A landing that the bound ends before its rows are placed leaves them refusing taps until they are, or
-// until nothing is coming that could move them (`_rowsLate`, `_rowsComing`, attachInput): a late row, never a mis-tap.
-const NG_CAM_OPEN_WAIT_E = 0.71;
-const NG_CAM_OPEN_WAIT_TAU = 0.2;   // s
-const NG_CAM_OPEN_WAIT_OUT = 1.2;   // s
+// ROWS THAT ARE LATE (OPEN2, v1.306.2) refuse taps until they are placed, or until nothing is coming that could move them
+// (`_rowsLate`, `_rowsComing`, attachInput): a late row, never a mis-tap. Until v1.422.0 the camera also slowed its landing down to
+// wait for them; the board waits by itself now, and the first landing moves no row.
 // THE BOARD'S STYLES live in ONE rule set keyed to the app wrap's state (`_openingBoard`), never on a row
 // (PR #320's review, B1/B2). The deferred reader adopts the Moves, Videos and card rows by MOVING them (and
 // can hand them back), marking them `data-reader-game-part`; the cascade restyles a moved row at once, with no
@@ -342,6 +337,8 @@ const NG_CAM_OPEN_CSS = "@property --ng-open-o{syntax:'<number>';inherits:false;
   // the index was not faded at all, and either still takes the wheel, which pauses the game as reading (v1.280.3, STAR1: a
   // round's end board held so under its verdict); hidden, the map takes it
   + "[data-ng-open=faint] :is(.ng-reader,.ng-reader-toc){visibility:hidden}"
+  // ...but the line that says the first article is loading (opacity 0, `load` in reader.src.js) stays in a screen reader's reach
+  + "[data-ng-open=faint] .ng-reader-article>p{visibility:visible;pointer-events:none}"
   + "[data-ng-open=release] :is(.ng-reader," + NG_CAM_OPEN_ROWS + "){transition:opacity .2s ease,translate .2s ease}"
   // THE CENTRE BLOCK NAMES NOTHING DURING AN ARRIVAL (OPEN1, `data-ng-name` on the block, set by startRoll, released by
   // showCenter): its name and role lines keep their text and their layout, the places the map's label sets out from, and
@@ -356,9 +353,6 @@ const NG_CAM_OPEN_FAINT = 0.1;
 // tab, a test clock nobody advances), the rows come back after this long, wall clock: never hidden, only
 // faint. Frames at 60 Hz arrive every 17ms and the slowest measured reveal task took 70ms.
 const NG_CAM_OPEN_STALL_MS = 500;
-// Reduced motion takes the landing view once the target has held still this many frames: with the Book
-// put away the band is measured from rows that settle over a few frames after they mount.
-const NG_CAM_OPEN_RM_SETTLE = 4;
 /** CSS cubic-bezier(x1, y1, x2, y2) at x in [0, 1]: bisect the x polynomial, read y. */
 function ngBezier(p, x) {
   if (x <= 0) return 0; if (x >= 1) return 1;
@@ -628,7 +622,7 @@ class Component extends DCLogic {
   /** Every arrival stamp dies here — the complete lifter set is this call (§6.5): the normal
    *  path (enterLand), and both user takeovers (rollFromPosition, stageRollAt). `_arriveWide`
    *  also carries its own deadline in updateCamera, so a missed lifter costs 2s, not forever. */
-  _endArrival() { this._arriveWide = false; this._arriveGlideUntil = null; this._arriveLabelT = null; this._arriveName = null; this._retireCamOpen(); }
+  _endArrival() { if (this._ownSeat()) return; this._arriveWide = false; this._arriveGlideUntil = null; this._arriveLabelT = null; this._arriveName = null; this._retireCamOpen(); }
   /** The resting light on the state you are STANDING IN — present always, hugging the orb.
    *  Not the retired halo: a third of its alpha and a quarter of its reach. See v1.114.1. */
   REST_GLOW = 0.42;
@@ -768,7 +762,7 @@ class Component extends DCLogic {
     this._chainEnd(false);   // OPP1: every way elsewhere ends the opponent's chain (its lifters, `_chainOn`)
     this._chainBackTo = null;
     if (this._rewardAfter != null) { this._rewardAfter = null; if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward()); }
-    (this._timers || []).forEach((t) => { if (t.id) clearTimeout(t.id); }); this._timers = []; this._retireCamOpen(); this._camOpenManual = false;
+    (this._timers || []).forEach((t) => { if (t.id) clearTimeout(t.id); }); this._timers = []; this._retireCamOpen(); this._camOpenManual = this._ownSeat() && this._camOpenManual;
     if (this.endZoom) { this.endZoom = false; this.hideCenter(); if (this.evRef.current) this.evRef.current.style.opacity = "0"; }
   }
   /** Cancel ONE timer handed back by `after()` — the replay steps its own film and must be able to
@@ -10849,13 +10843,15 @@ class Component extends DCLogic {
     // EVERYTHING OPENS (U163 c, v1.270.0). `openAt` is the moment the open rule first ran for this account: stamped once
     // the grandfather has run and AFTER any promotion this call made (that belt's evidence is older than the rule), merged
     // as the EARLIER of two devices (`_mergeProgressFields`), and it rides the next save as the grandfather's mark does.
-    if (this.belts.gf && !(this._openAt > 0)) this._openAt = Date.now();
+    // ONE READING OF THE CLOCK for the stamp and for the clamp below (v1.422.0): two, a millisecond apart, read a belt held "now" as after it.
+    const now = Date.now();
+    if (this.belts.gf && !(this._openAt > 0)) this._openAt = now;
     // The carry-over, kept as its own fact (`recallCarry`, an added top-level `true`, OR across devices), NEVER written
     // into the switch: the only writer of `recallInPlay` is the player's press, so no carry can beat a choice, in any
     // order, on any device. (PR #404's first version wrote `recallInPlay: true` stamped at this device's `openAt`; a device
     // that ran this before its pull then beat another device's later Off and pushed it back: the read of PR #404, finding
     // 1, OPEN2.) It rides the next save, as the stamp above does. See `_recallCarryLive`; since v1.282.0 the fact is kept and read by nothing.
-    if (!this._recallCarry && this._openAt > 0 && this._recallCarryLive()) this._recallCarry = true;
+    if (!this._recallCarry && this._openAt > 0 && this._recallCarryLive(now)) this._recallCarry = true;
     // THE HELD LEVEL RISES TO THE PATH'S (v1.276.0, ruled STAGE2-GO 1), read now, AFTER any belt raised above: so a
     // stripe the Path gives today is held, and neither a ruleset flip nor a curriculum edit lowers what the drawer row
     // wears. It seeds the value on the first run and RIDES THE NEXT SAVE, as `gf` does (a passive boot writes nothing it
@@ -11907,7 +11903,7 @@ class Component extends DCLogic {
   _leaveRollForReference() {
     this._gameValueChanged("reference", "roll");
     this._refPage = true;
-    this._urlSeeded = false; this._urlSeedIdx = -1; this._urlSeedRole = null;
+    this._urlSeeded = false;
     this.stopReplay("reference");
     this._clearPauseLatches();
     this.clearTimers(); this.clearOptions(); this.clearEngagement(); this._cancelCheckpoint();
@@ -15559,8 +15555,10 @@ class Component extends DCLogic {
     // instant the user acts; a style is only true once the animation says so.
     // Pane, tray/replay and independent practice own input. Only a pointer reaching an
     // exposed landing surface may bypass the pane; practice still owns its question. A card the
-    // reader still holds (D-351, data-reader-pending) is hidden until it publishes.
-    return !this._landEl || this._landEl.hasAttribute("data-reader-pending") || (!exposedPointer && !!this._landPaneHid) || !!this._traySup;
+    // reader still holds (D-351, data-reader-pending) is hidden until it publishes. So is one whose board has not come yet
+    // (`_openingBoard`, v1.422.0): in a tab that had taken a question up the next one lies open behind it, and an A pressed there
+    // graded what nobody had seen and stored the miss; its clock had started too.
+    return !this._landEl || this.wrapRef?.current?.dataset?.ngOpen === "faint" || this._landEl.hasAttribute("data-reader-pending") || (!exposedPointer && !!this._landPaneHid) || !!this._traySup;
   }
   _suppressLand(hide) {
     const surfaces = this._landSurfaces(); if (!surfaces.length) return;
@@ -16029,26 +16027,18 @@ class Component extends DCLogic {
     if (content) {
       this._readerInitialPath = location.pathname + location.hash;
       // `readingFocus` is no longer read (D-338 retired Focus on reading; the key stays, §6.6).
-      if (NG_READING_DEFAULT_ON_CONTENT_URL ||
-          /^(?:\/(Principles|Learning|Systems))(?:\/|$)/i.test(location.pathname) || this._nodeAndRoleForPath(location.pathname).idx < 0) {
-        const hit = this._nodeAndRoleForPath(location.pathname);
-        if (hit.idx >= 0) {
-          // Before the first paint, reserve the dormant controls' band in the
-          // initial overview. The reading arrival has no intro runway to do it.
-          this.cam = this._liftForLanding(this.cam, hit.idx);
-          this.camTarget = { ...this.cam };
-          this.introDone = true;
-        }
-        this._readArticle(this._readerInitialPath, true, false);
-        this._readerInitialPath = null;
-        return true;
-      }
+      const hit = this._nodeAndRoleForPath(location.pathname);
+      this._readArticle(this._readerInitialPath, true, false);
+      // a place is no reference page: its band is the reader's from the first frame, and its film's file is asked for now (as in `startRoll`)
+      if (hit.idx >= 0) { this.introDone = true; this._refPage = false; this.ngContentFor(this.nodes[hit.idx]); }
+      // ...and a submission's choices, which its landing waits for: asked for by the landing itself, they came one request after the reader
+      if (this.nodes[hit.idx]?.ty === "submissions") this.loadSubmissionChoices(this.nodes[hit.idx]).catch(() => {});   // one that failed is asked for again by the landing
+      // the page's own opening (NG_CAM_OPEN_GLIDE), after the reading intent, which ends whatever arrival was under way
+      if (hit.idx >= 0 && this.rsAllowsIdx(hit.idx)) { this._camOpenChecked = true; this._camOpen = { url: true, idx: hit.idx, pick: null, cancelled: false }; }
+      this._readerInitialPath = null;
+      return true;
     }
-    const hit = this._nodeAndRoleForPath(location.pathname);
-    if (hit.idx < 0) return this._seedPageFromUrl(location.pathname);
-    this._urlSeedIdx = hit.idx; this._urlSeedRole = hit.role;
-    this._prefetchLandDeck(hit.idx);   // the intro is still the deck's runway (v1.106.6)
-    return true;
+    return this._seedPageFromUrl(location.pathname);   // a place's address always starts with its kind, so it returned above
   }
   /**
    * A CONCEPT OR SYSTEM PAGE IS A PAGE, NOT A NODE — and until v1.155.3 that meant arriving on
@@ -16062,9 +16052,8 @@ class Component extends DCLogic {
    *     content page on the side panel"), which is also what lights its techniques on the graph;
    *   · the BOARD is seated where the page teaches — the first position among its member nodes —
    *     so closing the panel leaves you standing somewhere the page is about, rather than in a
-   *     state drawn at random. That is a seed, NOT a roll: `_urlSeedIdx` is read once, at
-   *     introDone, by the same line a node-page arrival goes through (v1.114.2 — a URL arrival
-   *     sets the board and holds the clock).
+   *     state drawn at random. That is a seed, NOT a roll (v1.114.2 — a URL arrival sets the
+   *     board and holds the clock).
    *
    * Both payloads are DEFERRED, so this is async where a node seed is synchronous. The seed is
    * therefore conditional on the intro still running: if concepts.json lands after t=3.2s the
@@ -17726,6 +17715,7 @@ class Component extends DCLogic {
       el.innerHTML = '<div role="status" style="color:#b7c5dc;padding:18px;">' +
         (failed ? 'Choices could not load. <button data-retry-choices>Retry</button>' : 'Loading submission choices…') + '</div>';
       const retry = el.querySelector("[data-retry-choices]");
+      if (failed && this._camOpen && !this._camOpen.restart) this._endArrival();   // an opening's board would keep Retry out of sight and reach
       if (retry) retry.onclick = () => this.waitForSubmissionChoices(sub, ready);
     };
     this._optPick = null; this._optList = null; this._decision = null;
@@ -19256,10 +19246,10 @@ class Component extends DCLogic {
   // the earlier stamp and not carried; a blue re-stamped purple on an old client, on an account whose only new-code device
   // ran first offline without that blue, is not carried (the fact was never set).
   // (`_recallCarried`, the fact's reading for the switch, went with `_recallInPlayNow` in v1.282.0: its one reader.)
-  _recallCarryLive() {
+  _recallCarryLive(now = Date.now()) {
     const h = this.belts && this.belts.held, at = this._openAt || 0;
     if (!h || ngBeltRank(h.id) < 1) return false;
-    return !(at > 0 && Math.min(Number(h.t) || 0, Date.now()) > at);
+    return !(at > 0 && Math.min(Number(h.t) || 0, now) > at);
   }
   /** done/total for one deck, the manifest `n` standing in until the chunk lands (see above).
    *  ONE reader for the node card's chip and the landing card's corner count (v1.175.0). */
@@ -20300,15 +20290,18 @@ class Component extends DCLogic {
     if (this._traySup) this._suppressLand(true);
     return el;
   }
+  // A live landing may retain the representative node while the player is Bottom.
+  // Resolve that seat before asking the shared role-URL helper for its article.
+  _articlePath(node, side) {
+    const path = this._nodeUrlPath(this._seatMember(node.idx, this.playerRole));
+    return path && !/\/(Top|Bottom|Attacker|Defender)$/i.test(path)
+      ? path + "/" + (node.ty === "positions" ? (this.playerRole === "bottom" ? "Bottom" : "Top") : (side === "defender" ? "Defender" : "Attacker")) : path;
+  }
   // The deferred reader owns a page, never the question DOM. Automatic game arrivals
   // request it after the real hand mounts; content arrivals prepare dormant controls.
   _queueReader(node, side) {
     if (this._readerIntent || this._reader?.interacting || !node) return;
-    // A live landing may retain the representative node while the player is Bottom.
-    // Resolve that seat before asking the shared role-URL helper for its article.
-    let path = this._nodeUrlPath(this._seatMember(node.idx, this.playerRole));
-    if (path && !/\/(Top|Bottom|Attacker|Defender)$/i.test(path))
-      path += "/" + (node.ty === "positions" ? (this.playerRole === "bottom" ? "Bottom" : "Top") : (side === "defender" ? "Defender" : "Attacker"));
+    const path = this._articlePath(node, side);
     // D-351: the request names its landing, and the reader holds that landing's card and hand
     // until this article renders. One request per landing (a rebuilt card, a backfill, keeps it),
     // and every way of opening no article marks it skipped, which releases the hold at once.
@@ -21901,6 +21894,8 @@ class Component extends DCLogic {
     // AFTER the refusal above on purpose: a refused seat keeps the roll the board has, a live capstone included. A clean
     // cancel, as `startRoll`'s: no attempt, no belt, no beat; stored progress is not touched.
     if (!this._beltStarting) this._beltTest = null;
+    const page = pageArrival && this._camOpen?.url && !this._camOpen.mounted && this._camOpen;
+    if (page) page.mine = true;   // `_ownSeat`, until this seat is taken
     // A user takeover mid-arrival ends the staged arrival — wide camera, glide and label ramp
     // all yield. AFTER the ruleset guard on purpose: a REFUSED seat keeps the roll the board
     // has, and if that roll is mid-arrival its choreography must keep playing undisturbed.
@@ -21987,7 +21982,7 @@ class Component extends DCLogic {
     this.hideCenter(); this.setPaused(!!staged); // staged: land here, but hold the clock
     if (staged) this._stagedCamFree = true;      // ...and its framing tracks until they pan
     // Mount and dock before the first flight frame, so this target uses the NEW rows.
-    this.flare(chosen);
+    if (!this._ownSeat()) this.flare(chosen);   // a page's own opening lights its place itself (NG_CAM_OPEN_GLIDE)
     {
       this.enterLand(true);
       // v1.134.0's orb-arrival rush is superseded by the owner, 2026-10-15.
@@ -21995,6 +21990,7 @@ class Component extends DCLogic {
       // from another state may enable pressure. Play/answer alone cannot do it.
       this.camTarget = this.rollCamTarget(this.camFocus, false, chosen);
     }
+    if (page) { page.mine = false; page.mounted = true; this._openingBoard(page); }   // out of sight as they mount: a frame may be painted before the next tick
     // THE KEPT SESSION REMEMBERS THE PAGE IT NOW STANDS ON (REFSEARCH-R1; the reader of #436, finding 2). A session's Back
     // restores where it was opened from (`origin`, `_exitStudyTo`); one opened before the page's own landing remembered
     // "no node selected", and its Back put that over the landing: the map's selection gone, 6 of 6, where a late
@@ -22745,6 +22741,8 @@ class Component extends DCLogic {
     const start = this.nodes[this.currentPos];
     if (start.pairId && start.role !== this.playerRole && start.pi >= 0) this.currentPos = start.pi;
     this._prefetchLandDeck(this.currentPos); // the intro is the deck's runway (v1.106.6)
+    const once = !!opening && !opening.restart;   // the first opening (NG_CAM_OPEN_GLIDE)
+    if (once) this.ngContentFor(this.nodes[this.currentPos]);   // its film's file: one that comes 0.8 s after the board was laid out is left out (D-352 S2)
     const lad = this.ladderState();
     this.fx("stakes", { rank: lad.rank, opponent: lad.opponent });
     // THE STAGED ARRIVAL (v1.168.0) — see the NG_ARRIVE_* block for the design. Three beats:
@@ -22782,7 +22780,7 @@ class Component extends DCLogic {
       // the role line stands on the side of the name it will stand on beside the orbs: above for the upper seat
       const above = !(seatN.pi >= 0 && (seatN.z || 0) < 0);
       cbox.dataset.ngName = above ? "above" : "below";
-      if (opening && !this._reducedMotion()) this._arriveName = { op: opening, above, start: null, restT: null };
+      if (opening && !once && !this._reducedMotion()) this._arriveName = { op: opening, above, start: null, restT: null };
     }
     // nobody took the board over: release it (a reduced-motion restart has no breath out to take a round's end board over)
     if (this._openHandOff && (!opening?.restart || this._reducedMotion())) this._openBoardEnd(true);
@@ -22799,7 +22797,7 @@ class Component extends DCLogic {
     this._arriveWideUntil = this.now + kick + 0.5;
     this._arriveGlideUntil = this.now + kick + this.NG_ARRIVE_NAME + this.NG_ARRIVE_HANDOFF;
     // the label's one fade in: at the pick, when a directed arrival names the state; else at the reveal, with its node's focus
-    this._arriveLabelT = this.now + (opening && !opening.cancelled ? 0 : kick);
+    this._arriveLabelT = this.now + (opening && !opening.cancelled ? once && !this._reducedMotion() ? NG_CAM_OPEN_GLIDE : 0 : kick);
     const reveal = this.after(kick, () => {
       this._arriveWide = false;
       // Reveal identity, URL, highlight and measured content in the same frame.
@@ -22807,15 +22805,17 @@ class Component extends DCLogic {
       // THE ROWS MOUNT ON THIS WALL-CLOCK TIMER, which can fire a frame or more before the rAF clock reaches the
       // reveal (re-review F4: 2 of 16 first openings painted Moves and Videos at full opacity for 52 and 82ms). The
       // board is styled here, at the mount, and holds faint until the clock's rise begins.
-      if (opening && this._camOpen === opening && !opening.cancelled) { opening.mounted = true; this._openingBoard(opening); }
+      if (opening && this._camOpen === opening && (once || !opening.cancelled)) { opening.mounted = true; this._openingBoard(opening); }
+      if (once) this.after(0, () => this._askAhead(this.nodes[this.currentPos]));
+      if (once) this.hideCenter();   // the kicker leaves where it stood: it is never carried into the map's band
     });
     if (opening) opening.reveal = reveal;   // the mount's own timer: a spec fires it early (opening-camera, MOUNT)
     // UNCONDITIONAL, as before the directed arrival: a lease (`holdCamera`: a share cue, a session) retires the
     // token mid-arrival, and a hide gated on it left "Mount / Top" up for good (review M1)
     this.after(kick + this.NG_ARRIVE_NAME, () => this._centerHandoff());
-    // ...after the landing: one that waits for its rows (NG_CAM_OPEN_WAIT_E) moves the end with it, still unconditional
+    // ...once a first opening's board has come (`_openingBoard` bounds its wait), still unconditional
     const end = () => {
-      if (opening && opening === this._camOpen && !opening.cancelled && !opening.landed && opening.waitRate) return this.after(Math.max(0.05, opening.land - this.now + 0.1), end);
+      if (once && opening === this._camOpen && !opening.boardDone) return this.after(0.1, end);
       this.hideCenter(); this._endArrival();
     };
     this.after(kick + this.NG_ARRIVE_NAME + this.NG_ARRIVE_HANDOFF, end);
@@ -22856,7 +22856,13 @@ class Component extends DCLogic {
     const pos = this.nodes[this.currentPos];
     if (pos.ty === "submissions") {
       const sub = this.submissionNode(pos);
-      if (this.waitForSubmissionChoices(sub, () => this.enterLand(first, arriving, catchArrival))) return;
+      // a page's own seat (`_ownSeat`) is not over while its submission's choices load: the landing that goes on then is still its own
+      const own = this._ownSeat() && this._camOpen;
+      if (this.waitForSubmissionChoices(sub, () => {
+        if (own) own.mine = true;
+        this.enterLand(first, arriving, catchArrival);
+        if (own) own.mine = false;
+      })) return;
       if (this.playerRole !== sub.fromRole) {
         // ── A STAGED TRANSITION KEEPS ITS OWN LANDING (v1.212.3, OCSTAR1) ─────────────────────
         // A transition authored from a CONTROL ALIAS (Gogoplata Control, Darce Control, …: 12
@@ -22898,7 +22904,10 @@ class Component extends DCLogic {
     // AFTER updateTravel's, on the same node — without the amplitude here it would immediately
     // demote the destination's bloom back to a pass-through's and restart its decay, i.e. the
     // owner's "grow 50-100% more" would be visible for one frame and then undone.
-    this.flare(this._stagedTech ? this._stagedTech.idx : this.currentPos, this.ARRIVE_BLOOM);
+    // ...BUT NOT A FIRST OPENING (NG_CAM_OPEN_GLIDE): its place is lit already, and the bloom over it was pure white for 1.5 s; the
+    // lights to its moves leave when the camera has landed (`op.rip`)
+    const op = first && this._camOpen, once = op && !op.restart;
+    if (!once) this.flare(this._stagedTech ? this._stagedTech.idx : this.currentPos, this.ARRIVE_BLOOM);
     if (!first) {
       // the HUD communicates the landing (the win bar's marker did too, until WINBAR3); clear any stale action toast (no duplicate position text). EXCEPT THE
       // OPPONENT'S SENTENCE'S LAST LINE (OPP1, S3; the orchestrator's point 6: "the banner's last line stays until his next
@@ -23012,7 +23021,9 @@ class Component extends DCLogic {
         ),
       );
     }, 0);
-    if (!this._readerIntent) this.startLandRipple(this.currentPos, this.optionIdxs);
+    if (this._readerIntent) { /* a reading arrival sends none */ }
+    else if (once && !op.landed) op.rip = [this.currentPos, this.optionIdxs];
+    else this.startLandRipple(this.currentPos, this.optionIdxs);
     // ── THE CLOCK MOVED TO THE QUESTION (v1.133.0, owner) ─────────────────────────────────────
     // "Pressure should not be on the choices … the choices are fun to click." The HAND is never
     // timed: the window arms when a QUESTION mounts (_armLandClock — from _mountLandQ and the
@@ -24875,18 +24886,23 @@ class Component extends DCLogic {
     return w;
   }
   /** The first automatic opening is directed when nothing else owns the board or the camera at the
-   *  intro's first frame: no URL seed (it stages its own board), no reference page (it starts
+   *  intro's first frame: no URL seed (`_seedFromUrl` minted its own token), no reference page (it starts
    *  nothing), no board staged, no camera lease (a shared list's flight, decoded at ingest).
    *  Considered once; every later staged restart mints its own token in startRoll. */
   _firstOpening() {
     if (this._camOpenChecked) return this._camOpen;
+    if (this._legalHold) return null;   // LEGAL3: a legal page's box is up; the opening plays once it closes
     this._camOpenChecked = true;
     if (this.introDone || this._urlSeeded || this._refPage || this._staged != null
       || this.currentPos != null || this.camHeld()) return null;
     this._openBoot = true;   // this boot's intro hands over on the opening's clock (NG_CAM_OPEN_PICK), even once the token is gone
     return (this._camOpen = { pick: null, cancelled: false });
   }
+  /** The reader is seating a place's own page (`rollFromPosition`) while its opening is under way: the seat is part of it, and ends
+   *  nothing of it. The app's own mark, never the reader's: the build renames the reader's own fields (READER_ONLY_PROPS). */
+  _ownSeat() { return !!this._camOpen?.mine; }
   _retireCamOpen() {
+    if (this._ownSeat()) return;
     if (this._camOpen) this._camOpen.cancelled = true;   // also kills queued reveal rAFs
     // ...and beat 1's wide flag, which only the reveal used to clear: a pause between the pick and the reveal left the
     // retired staged arrival's zoom-out-and-back running until pick + 2.5 (re-review m-a; owner U48 removed it)
@@ -24903,7 +24919,8 @@ class Component extends DCLogic {
     // The next roll/navigation (clearTimers) or explicit camera lease releases it.
     this._camOpenManual = true;
     this.hideCenter();
-    this._openBoardEnd(true); // a half-shown board finishes in 0.2s, not a pop
+    // a half-shown board finishes in 0.2s, not a pop; a first opening's, not up yet, still comes once and whole (`_openingBoard`)
+    if (this._camOpen.restart || this._camOpen.E != null) { this._camOpen.boardDone = true; this._openBoardEnd(true); }
     Object.assign(this.camTarget, this.cam);
     this._cm = null; // adopt the hand's pose at rest on the next deliberate camera move
   }
@@ -24915,23 +24932,26 @@ class Component extends DCLogic {
     const W = this.W || 1200, H = this.H || 800, t = this.now;
     const lstar = Math.log(this.graphW * this.ROLL_ZOOM);   // the landing width before there is a node
     const sm = (x) => { x = Math.max(0, Math.min(1, x)); return x * x * x * (x * (x * 6 - 15) + 10); };
-    if (op.land == null) {
-      // the first opening's clock starts on its first frame; the pick is due at NG_CAM_OPEN_PICK
-      op.t0 = t; op.land = t + NG_CAM_OPEN_PICK + NG_CAM_OPEN_LAND; op.L0 = Math.log(this.cam.vw);
-      op.v0 = NG_CAM_OPEN_V0;
-      op.up = (NG_CAM_OPEN_PICK + this.NG_ARRIVE_KICKER + 0.3 * NG_CAM_OPEN_RISE) / (op.land - op.t0);   // a first opening's kick is the kicker
+    if (op.t0 == null && !op.restart) {   // a first opening's first frame: a place's own page knows its place, the front page draws it soon (updateCamera)
+      op.t0 = t; op.L0 = Math.log(this.cam.vw);
+      if (op.url) { op.pick = t; this._arriveLabelT = t + NG_CAM_OPEN_GLIDE; }
     }
     if (op.landed) return null;
-    if (op.pick == null) {   // the intro: the same zoom curve, about the graph's centre
-      return { x: this.gcx, y: this.gcy, w: Math.exp(op.L0 + (lstar - op.L0) * ngOpenZoom((t - op.t0) / (op.land - op.t0), op.v0, op.up)) };
-    }
-    // the node named at the pick stays the subject even if the landing canonicalises the seat
-    const n = this.nodes && this.nodes[op.idx ?? (op.idx = this.currentPos)]; if (!n) return null;
+    // A STALL IS NOT SKIPPED: the reader and the article are built on the main thread while the map flies (measured on a place's own page:
+    // 1.4 s without a frame, and the zoom was over before its place was named). What a frame lasts beyond 0.25 s moves the clock on
+    const lost = op.restart ? 0 : t - (op.at ?? t) - 0.25; op.at = t;
+    if (lost > 0 && op.land) { op.pick += lost; op.t0 += lost; op.land += lost; if (this._arriveLabelT) this._arriveLabelT += lost; }
+    // the whole map comes slowly closer about its centre until there is a place; then one zoom of NG_CAM_OPEN_LAND, from that speed
+    const Lp = op.L0 - NG_CAM_OPEN_V0 * (op.L0 - lstar) / NG_CAM_OPEN_LAND * ((op.pick ?? t) - op.t0);
+    if (op.pick == null) return { x: this.gcx, y: this.gcy, w: Math.exp(Lp) };
+    op.land ??= op.pick + NG_CAM_OPEN_LAND;
+    // the node named at the pick stays the subject even if the landing canonicalises the seat; a page's, once seated, is the one it lights
+    const at = op.url && this.focusIdx >= 0 ? this.focusIdx : op.idx ?? (op.idx = this.currentPos), n = this.nodes && this.nodes[at]; if (!n) return null;
     const q = this.pairMid(n);
     const scr = (p, v) => ({ x: (p.x - v.x) * W / v.w + W / 2, y: (p.y - v.y) * W / v.w + H / 2 });
     // THE LANDING FRAMING, re-read every frame and followed through a fast spring: the reader band
     // is re-measured when the section mounts, and a step in it must bend the path, never jump it.
-    const F = this.rollCamTarget(q, false, this.currentPos);
+    const F = this.rollCamTarget(q, false, op.url ? at : this.currentPos);
     const Fx = F.cx + (F._paneFraction || 0) * F.vw, dt = this._mdt || 0;
     if (!op.g) op.g = { x: Fx, vx: 0, y: F.cy, vy: 0, l: Math.log(F.vw), vl: 0 };
     const G = op.g, GX = this._camSpring(G.x, G.vx, Fx, NG_CAM_OPEN_GOAL_W, dt);
@@ -24940,53 +24960,25 @@ class Component extends DCLogic {
     const goal = { x: G.x, y: G.y, w: Math.exp(G.l) }, P1 = scr(q, goal);
     // ...and the landing as the band stands THIS frame, unsprung: what the board rides against (below)
     const Pb = scr(q, { x: Fx, y: F.cy, w: F.vw });
-    // the landing waits for its rows (NG_CAM_OPEN_WAIT_E): after the rise, a rate that grows until they are first seen placed
-    // (`op.placed`: asked no more after, so a later re-layout of a card's text cannot nudge the landing), then falls back slowly
-    const Ew = op.pick + (op.kick ?? this.NG_ARRIVE_KICKER) + NG_CAM_OPEN_RISE, wait = t > Ew;
-    if (wait && !op.placed) {
-      // placed, and the card's and the hand's boxes where they were the frame before; on the wait's FIRST frame placed is
-      // enough: the rise's ride is written a frame late and released as it ends, so the rows always move into that frame
-      // (measured: compared there, every quick device waited one frame), and a quick device's reader adopted them long before
-      const at = this._rowsPlaced() && [this._landEl, this.optionsRef?.current].map((el) => { const b = el?.isConnected && el.getBoundingClientRect(); return b ? b.left + "," + b.top + "," + b.height : ""; }).join("|");
-      op.placed = !!at && (at === op.rowsAt || op.rowsAt === undefined);
-      op.rowsAt = at;
+    if (t >= op.land) {
+      op.landed = true;
+      if (op.restart) { op.rise = 1; op.riseDy = 0; if (!this._rowsPlaced()) this._rowsLate = true; }
+      else if (op.rip) this.startLandRipple(...op.rip);
+      return { ...goal, last: true };
     }
-    if (wait) {
-      // ...over the game time since the last frame, NOT `_mdt`: that is clamped to 0.05 s while `now` takes the whole step, so
-      // a long frame on a slow phone (the reader arriving at CPU 4x) leapt past the landing (measured in real time: 3.74 s)
-      const step = t - (op.waitT ?? Ew); op.waitT = t;
-      if (!op.placed) op.waitRate = NG_CAM_OPEN_WAIT_E - (NG_CAM_OPEN_WAIT_E - (op.waitRate || 0)) * Math.exp(-step / NG_CAM_OPEN_WAIT_TAU);
-      else if (op.waitRate) op.waitRate *= Math.exp(-step / NG_CAM_OPEN_WAIT_OUT);
-      op.land += (op.waitRate || 0) * step;
+    if (!op.restart) {
+      // THE FIRST OPENING (NG_CAM_OPEN_GLIDE). The place goes from where the zoom about the centre has it to its landing point,
+      // smootherstep: at 0 it is that zoom, speed and all; from the glide's end it IS the landing point, whatever the width
+      const k = sm((t - op.pick) / NG_CAM_OPEN_GLIDE), l = lstar + k * (G.l - lstar), w = Math.exp(Lp + (l - Lp) * ngOpenZoom((t - op.pick) / NG_CAM_OPEN_LAND, NG_CAM_OPEN_V0, NG_CAM_OPEN_UP)), C = scr(q, { x: this.gcx, y: this.gcy, w });
+      return { x: q.x - (C.x + (P1.x - C.x) * k - W / 2) * w / W, y: q.y - (C.y + (P1.y - C.y) * k - H / 2) * w / W, w };
     }
-    if (t >= op.land) { op.landed = true; op.rise = 1; op.riseDy = 0; if (!op.placed && !this._rowsPlaced()) this._rowsLate = true; return { ...goal, last: true }; }
-    let w, Ph = op.P0;
-    if (op.restart) {
-      if (!op.ov) this._openRestartPath(op);
-      Ph = op.P0;
-      if (t < op.tin) {   // the breath out: rest to rest, the old board leaving with it
-        const x = (t - op.pick) / (op.tin - op.pick), pose = op.path.at((1 - Math.cos(Math.PI * x)) / 2);
-        op.exitDy = op.oldQ ? Math.max(0, scr(op.oldQ, pose).y - op.oldY0) : 0; op.rise = 0; op.riseDy = 0;
-        return pose;
-      }
-      w = Math.exp(op.Lov + (G.l - op.Lov) * ngOpenZoom((t - op.tin) / (op.land - op.tin), 0, op.up));
-    } else {
-      // the first opening, after the pick. The landing width replaces the estimate over
-      // NG_CAM_OPEN_ANCHOR (smootherstep). The camera is anchored on the node from the pick on: the
-      // centre zoom was carrying it outward at V, and that drift eases to rest, v = V (1 - smoothstep),
-      // travelling V T / 2. Node and camera centre keep their velocity across the pick, and the node
-      // settles where its momentum takes it instead of drifting out and back (a centre blend measured
-      // 19.6 px out and back at 1440).
-      const T = NG_CAM_OPEN_ANCHOR, x = Math.min(1, (t - op.pick) / T), lw = (tt) => op.L0 + (lstar - op.L0) * ngOpenZoom((tt - op.t0) / (op.land - op.t0), op.v0, op.up);
-      w = Math.exp(op.L0 + (lstar + sm(x) * (G.l - lstar) - op.L0) * ngOpenZoom((t - op.t0) / (op.land - op.t0), op.v0, op.up));
-      if (!op.P0) {
-        const Pk = scr(q, { x: this.gcx, y: this.gcy, w: Math.exp(lw(op.pick)) }), rate = (lw(op.pick + 1e-3) - lw(op.pick - 1e-3)) / 2e-3;
-        op.Pk = Pk; op.V = { x: -(Pk.x - W / 2) * rate, y: -(Pk.y - H / 2) * rate };
-        op.Pfree = { x: Pk.x + op.V.x * T / 2, y: Pk.y + op.V.y * T / 2 }; op.P0 = this._openSafe(op.Pfree);
-      }
-      const g = x - x * x * x + x * x * x * x / 2;   // the integral of 1 - smoothstep: 1/2 at x = 1
-      Ph = { x: op.Pk.x + op.V.x * T * g + (op.P0.x - op.Pfree.x) * sm(x), y: op.Pk.y + op.V.y * T * g + (op.P0.y - op.Pfree.y) * sm(x) };
+    if (!op.ov) this._openRestartPath(op);
+    if (t < op.tin) {   // the breath out: rest to rest, the old board leaving with it
+      const x = (t - op.pick) / (op.tin - op.pick), pose = op.path.at((1 - Math.cos(Math.PI * x)) / 2);
+      op.exitDy = op.oldQ ? Math.max(0, scr(op.oldQ, pose).y - op.oldY0) : 0; op.rise = 0; op.riseDy = 0;
+      return pose;
     }
+    const w = Math.exp(op.Lov + (G.l - op.Lov) * ngOpenZoom((t - op.tin) / (op.land - op.tin), 0, op.up)), Ph = op.P0;
     // the node holds where it was named until the board it rises FOR exists, then rises with it
     const E = op.pick + (op.kick ?? this.NG_ARRIVE_KICKER), r = t < E ? 0 : ngBezier(NG_CAM_OPEN_EASE, (t - E) / NG_CAM_OPEN_RISE);
     const P = { x: Ph.x + (P1.x - op.P0.x) * r, y: Ph.y + (P1.y - op.P0.y) * r };
@@ -24999,7 +24991,7 @@ class Component extends DCLogic {
     const cx = q.x - (P.x - W / 2) * w / W, cy = q.y - (P.y - H / 2) * w / W;
     return { x: cx, y: cy, w };
   }
-  /** The landing's rows are where the reader puts them (OPEN2, NG_CAM_OPEN_WAIT_E): it is in and every row it adopts adopted
+  /** The landing's rows are where the reader puts them (OPEN2): it is in and every row it adopts adopted
    *  (the card when its layer is on, the hand when shown: the reader's own two tests, `layoutNow`); or it failed. NOT its hold
    *  for the article (D-351, `data-reader-pending`): a held row is `visibility:hidden` (helmet.html), so no tap reaches it, and
    *  it publishes where it stands (measured on a quick device: waiting for it moved the landing to 3.93-3.98 s with neither box
@@ -25059,13 +25051,17 @@ class Component extends DCLogic {
    *  takes the PREVIOUS board out with the breath out, from wherever it stood; every board enters with the
    *  rise. Nothing is written on a row, so adoption needs no frame (review B1/B2). */
   _openingBoard(op) {
-    if (!op || op.cancelled || op.pick == null || op.boardDone || this._reducedMotion()) return;
+    if (!op || op.boardDone || op.restart && (op.cancelled || this._reducedMotion())) return;
     const wrap = this.wrapRef?.current; if (!wrap) return;
-    const t = this.now, E = op.pick + (op.kick ?? this.NG_ARRIVE_KICKER), sec = this._readerEl || this._reader?.root;
-    if (t < E && !op.restart && !op.mounted) return;   // a first opening has no board before its rows mount
+    const t = this.now, sec = this._readerEl || this._reader?.root;
+    // A FIRST OPENING'S BOARD COMES ONCE, WHOLE, WHERE IT WILL STAND (v1.422.0): out of sight from its first frame, whatever the
+    // reader does with the rows meanwhile, then, whole for three frames in a row (a card that has just become a deck is laid out up to
+    // two frames later), in with one fade. Under reduced motion too, and when a hand has taken the camera
+    if (!op.restart) { if (op.E == null && (op.still = this._boardWhole(op) ? (op.still || 0) + 1 : 0) > 2) op.E = t; op.rise = ngBezier(NG_CAM_OPEN_EASE, (t - (op.E ?? Infinity)) / NG_CAM_OPEN_RISE); }
+    const E = op.restart ? op.pick + (op.kick ?? this.NG_ARRIVE_KICKER) : op.E ?? Infinity;
     let o, y;
     if (t < E) {
-      if (op.restart && op.tin) {
+      if (op.tin) {
         const x = Math.min(1, (t - op.pick) / (op.tin - op.pick));
         o = (op.o0 ?? 1) * (1 + Math.cos(Math.PI * x)) / 2; y = (op.y0 || 0) + (op.exitDy || 0);
       } else { o = 0; y = 0; }
@@ -25084,15 +25080,52 @@ class Component extends DCLogic {
     const was = wrap.dataset.ngOpen, state = o < NG_CAM_OPEN_FAINT ? "faint" : "board";
     if (was !== state) wrap.dataset.ngOpen = state;
     // a hand refused while faint (hidden, `_gameValuePlayable`) is asked again the frame it shows: nothing else would
-    if (was === "faint" && wrap.dataset.ngOpen === "board") this._ensureGameValues();
+    if (was === "faint" && wrap.dataset.ngOpen === "board") this._boardShown(op);
     this._openO = o; this._openY = y;   // what the board shows: `_viewRect` reads the ride, a restart inherits both
     if (t >= E && o >= 1) { op.boardDone = true; this._openBoardEnd(false); return; }
     if (op.stallAt !== t) {   // the last resort (NG_CAM_OPEN_STALL_MS), re-armed by every frame that moves the clock
       op.stallAt = t; clearTimeout(this._openStall);
       if (wrap.dataset.ngOpen === "faint") this._openStall = setTimeout(() => {
-        if (this._camOpen === op && op.stallAt === t && wrap.dataset.ngOpen === "faint") { wrap.dataset.ngOpen = "board"; this._ensureGameValues(); }
+        if (this._camOpen === op && op.stallAt === t && wrap.dataset.ngOpen === "faint") { wrap.dataset.ngOpen = "board"; this._boardShown(op); }
       }, NG_CAM_OPEN_STALL_MS);
     }
+  }
+  /** The board has just come into sight, and is the player's: what was refused while it was hidden is asked again. The win chances
+   *  (`_gameValuePlayable`), whose line was painted unasked for and would show as "unavailable", and on a page's own opening the focus of the section its address names, which a hidden heading cannot take:
+   *  not from a player who has taken the camera or put the focus somewhere meanwhile. (An address the reader could not read threw there
+   *  too, and said so; here it must not stop the frame.) */
+  _boardShown(op) {
+    this._ensureGameValues(); this.paintChoiceValues();
+    if (op?.url && !op.cancelled && document.activeElement === document.body) try { this._reader?.anchor(location.hash); } catch {}
+  }
+  /** A first opening's board has everything it will show, where it will stand: its rows are mounted (a submission's
+   *  come with its choices, a file of their own), the reader has placed them and
+   *  published them (D-351), the article is in and so is its question's file (`due`: a question that comes as a deck stands 8 px further
+   *  from the band than none, so a late one moved the whole board, reader.src.js `step`). A placed board waits NG_CAM_OPEN_HOLD for the
+   *  two; past it it shows, the article's room empty.
+   *  A reader still on its way is waited for: rows it has not placed refuse taps anyway (`_rowsLate`), and it would move them under
+   *  the eye. One that failed is not, and one that is in and places nothing for NG_CAM_OPEN_LAND shows the rows as they are.
+   *  NO WAIT IS WITHOUT A LIMIT (v1.422.0), each on its own clock: a submission's choices, or a seat the ruleset refuses, for as long
+   *  as rows nobody places (the article is in by then, and is hidden with the hand); a reader that never answers, NG_CAM_OPEN_LOST. */
+  _boardWhole(op) {
+    const r = this._reader, t = this.now, late = (k) => t - (op[r ? k : "lost"] ??= t) > (r ? NG_CAM_OPEN_LAND : NG_CAM_OPEN_LOST);
+    if (this._waitingSubmission || !op.mounted && !(op.url && this._readerFailed)) return (r || op.url) && late("seat");
+    if (!this._rowsPlaced()) return late("ask") && (this._rowsLate = true);
+    op.placed ??= t;
+    const n = this.nodes[this._landIdx], due = !this.flashcards || n && /ding$/.test(this.deckStatus(this.deckKeyFor(n).key));   // pending, loading; never "missing"
+    return this._readerFailed || (r.root.dataset.readerReady === "true" && !due || t - op.placed > NG_CAM_OPEN_HOLD) && !this.optionsRef?.current?.hasAttribute("data-reader-pending");
+  }
+  /** What the front page's board waits for, asked for together the moment its hand is dealt: the reader, its styles and the place's two
+   *  article pages, as the very requests the reader makes for them once it runs. Never before the hand: the first hand's bytes are a
+   *  budget of their own, and the reader is not in it (payload-first-hand.spec.ts, BANNED_ON_BOOT). */
+  _askAhead(n) {
+    const page = this._articlePath(n), ask = (rel, href, as) => {
+      const l = document.createElement("link"); l.rel = rel; l.href = href;
+      if (as) { l.as = as; l.crossOrigin = ""; }
+      document.head.append(l);
+    };
+    ask("modulepreload", this._appAsset("reader.js")); this._ensureReadCSS();
+    if (page) for (const p of [page, page.replace(/\/[^/]*$/, "")]) ask("preload", p, "fetch");
   }
   /** The board's two values on the elements that read them (NG_CAM_OPEN_CSS registers both as not inherited): the
    *  wrap (the state record), the reader section, its shelf and the three rows. A row mounted between frames reads
@@ -25128,7 +25161,7 @@ class Component extends DCLogic {
       delete wrap.dataset.ngOpen;
       this._openUnstamp();
       this._openO = 1; this._openY = 0;
-      this._ensureGameValues();   // the board is the player's now: a refusal during the entrance is asked again
+      this._boardShown(op);
     };
     // a release needs something actually fading, or no transitionend would ever come to clear it
     const fading = [...wrap.querySelectorAll(".ng-reader," + NG_CAM_OPEN_ROWS)]
@@ -25147,33 +25180,27 @@ class Component extends DCLogic {
   _openingFrame(op) {
     if (!op || op.cancelled) return null;
     if (this._reducedMotion()) {
-      // REDUCED MOTION SNAPS (updateCamera writes the target straight into the camera): the whole
-      // graph until the board mounts, then the landing framing, so the one change of view the
-      // opening makes is the frame the board appears on
-      const over = { cx: this.gcx, cy: this.gcy, vw: this.graphW };
-      if (op.pick == null || this.now < op.pick + this.NG_ARRIVE_KICKER) return { snap: true, target: op.rmShown || over };
-      // ...taken once the target holds still (NG_CAM_OPEN_RM_SETTLE): a Book-off band settles as its rows lay out
-      const F = this.rollCamTarget(this.pairMid(this.nodes[this.currentPos]), false, this.currentPos), L = op.rmLast;
-      const near = (A, B) => Math.abs(A.cx - B.cx) + Math.abs(A.cy - B.cy) < 0.5 * A.vw / (this.W || 1200) && Math.abs(A.vw / B.vw - 1) < 1e-3;
-      // ...and once the rows stand where they will stay. The reader, loaded or still loading (`_readerLoad`),
-      // adopts the card and the hand on its own layout pass a few frames after they mount, and with the Book put
-      // away that moves them (and the band) 64px at 390x844: a second cut, measured at 32px on the node when
-      // the module arrived 0.1s after the reveal. It is waited for no longer than the reader's own publication
-      // ceiling (D-351, 800ms), so a row that is never adopted costs one more cut, never a stuck view.
-      const sec = this._readerEl || this._reader?.root, coming = !!(this._reader || this._readerLoad) && !this._readerFailed;
-      const loose = coming && this.now < op.pick + this.NG_ARRIVE_KICKER + 0.8
-        && [this._landEl, this._handShown() && this.optionsRef?.current].some((el) => el && el.isConnected && el.offsetHeight > (el === this._landEl ? 0 : 40) && !(sec?.isConnected && sec.contains(el)));   // a card of any height: an asking line is ~37px
-      op.rmLast = F; op.rmStill = L && near(F, L) && !loose ? (op.rmStill || 0) + 1 : 0;
-      if (op.rmStill >= NG_CAM_OPEN_RM_SETTLE && !(op.rmShown && near(op.rmShown, F))) op.rmShown = F;
-      return { snap: true, target: op.rmShown || over };
+      // REDUCED MOTION SNAPS (updateCamera writes the target straight into the camera). A first opening stands at its landing from the
+      // first frame that shows the map, which waits for its place; a restart shows the whole graph until its board mounts, one cut
+      if (op.restart ? this.now < op.pick + this.NG_ARRIVE_KICKER : op.pick == null && !op.url) {
+        if (!op.restart) this.alpha = 0;
+        return { snap: true, target: { cx: this.gcx, cy: this.gcy, vw: this.graphW } };
+      }
+      op.land ??= this.now; op.landed = true;
+      const at = op.url && this.focusIdx < 0 ? op.idx : op.url ? this.focusIdx : this.currentPos;
+      return { snap: true, target: this.rollCamTarget(this.pairMid(this.nodes[at]), false, at) };
     }
     // a pause (the pane, or anything that stops the game) ends the directed arrival WITHOUT taking the camera:
     // the follow-cam resumes with the game (review M2: the owner's hold is for pan, pinch, wheel and drag)
-    if (this.paused) { this._retireCamOpen(); return null; }
+    // ...a first opening's board still comes whole after it; and a place's own page is paused from birth, so only a look (a card's, a
+    // hover's, a cloze's) takes the camera there
+    if (this.paused && (!op.url || this._czAt() || this._shown?.by)) {
+      if (op.restart) this._retireCamOpen(); else { op.cancelled = true; this._arriveWide = false; }
+      return null;
+    }
     const pose = this._openingPose(op);
     if (!pose) return null;
-    return { pose, target: op.pick == null ? { cx: this.gcx, cy: this.gcy, vw: pose.w }
-      : this.rollCamTarget(this.pairMid(this.nodes[this.currentPos]), false, this.currentPos) };
+    return { pose, target: op.restart ? this.rollCamTarget(this.pairMid(this.nodes[this.currentPos]), false, this.currentPos) : { cx: pose.x, cy: pose.y, vw: pose.w } };
   }
   updateCamera(dt) {
     const opening = this._firstOpening();
@@ -25185,9 +25212,9 @@ class Component extends DCLogic {
     if (!this._camOpenManual) Object.assign(this.camTarget, this._paneCameraTarget(this.camTarget));
     if (this._camHoldTarget) Object.assign(this._camHoldTarget, this._paneCameraTarget(this._camHoldTarget));
     const el = this.now - this.startTime;
-    const directed = opening && !opening.cancelled && !this._reducedMotion();
+    const directed = opening && !opening.cancelled && !this._reducedMotion(), once = opening && !opening.restart;
     // ...and a round's end held by a pause, its verdict in the band above the reader as the reader re-lays out (`_endBoard`)
-    if (this._arriveGlideUntil != null && !this._arriveWide && !this._camOpenManual && !directed || this.endZoom && this.paused) this._frameArrivalHeading();
+    if (this._arriveGlideUntil != null && !this._arriveWide && !this._camOpenManual && !directed && !once || this.endZoom && this.paused) this._frameArrivalHeading();
     // a lease taken before there was a clock starts counting now (see holdCamera)
     if (this._camHoldUntil === -1) this._camHoldUntil = this.now + (this._camHoldSecs || this.camHoldSec);
     // ...and so does a calm reading catch's window (D-332 D2-S1), on the first frame with a clock
@@ -25205,17 +25232,12 @@ class Component extends DCLogic {
     const stagedIdle = this._staged != null && !this._played && this.paused && !this._replay
       && this._stagedCamFree !== false;
     if (!this.introDone) {
-      if (el < 1.6) tgt = { cx: this.gcx, cy: this.gcy, vw: this.graphW * 2.3 - this.graphW * 0.3 * (el / 1.6) };
-      else {
-        tgt = { cx: this.gcx, cy: this.gcy, vw: this.graphW * 1.0 };
-        // A URL ARRIVAL'S ROWS MOUNT WHEN THE INTRO HANDS OVER (NG_INTRO_HANDOVER, below). Make room for them
-        // during the parting overview, so they mount over a node that is already clear (v1.219.0).
-        if (this._urlSeeded && this._urlSeedIdx >= 0) tgt = this._liftForLanding(tgt, this._urlSeedIdx);
-      }
+      tgt = { cx: this.gcx, cy: this.gcy, vw: el < 1.6 ? this.graphW * 2.3 - this.graphW * 0.3 * (el / 1.6) : this.graphW };
       // LEGAL3: while a legal page's box is up on arrival the intro does not hand over (nothing is dealt); closing it lets this run.
-      // A boot that minted an opening hands over on ITS clock (OPEN1: before the undirected intro's 1.6 s, so outside that
-      // branch), whether or not a pause or a drag has since ended it; every other boot at NG_INTRO_HANDOVER, as before
-      if (el > (this._openBoot ? NG_CAM_OPEN_PICK : NG_INTRO_HANDOVER) && !this._legalHold) {
+      // A boot that minted an opening hands over on ITS clock, whether or not a pause or a drag has since ended it: on the first frame
+      // that holds the curriculum its draw leans on (the weak spots' start waits for all it ranks), at NG_CAM_OPEN_PICK without it.
+      // Every other boot at NG_INTRO_HANDOVER, as before
+      if ((this._openBoot ? this.curriculum && this.startFrom() !== "weak" || el > NG_CAM_OPEN_PICK : el > NG_INTRO_HANDOVER) && !this._legalHold) {
         this.introDone = true;
         // HAND THE INTRO'S CAMERA TO A FLIGHT THAT WAS ASKED FOR DURING IT. A share link is
         // decoded at ingest — t=0, 3.2 seconds before this line — so its frameNodes() ran while
@@ -25230,16 +25252,8 @@ class Component extends DCLogic {
           // …and a card's look asked for during it (PUX1-R1: the look takes no lease, so the intro's frames overwrote its flight)
           const n = this.nodes[this._shown.i]; this.camTarget = this.rollCamTarget(this.pairMid(n), false, n.idx); tgt = null;
         }
-        // A URL ARRIVAL SETS THE BOARD AND HOLDS THE CLOCK — it never starts a roll (v1.114.2).
-        // Deliberately NOT `stageRollAt`: that fires `roll_staged`, which is the White objective
-        // "Start a roll here", whose own copy is *click any node on the graph to roam there*.
-        // Typing an address is not that, and crediting it would be the same false tick the
-        // retired coach used to hand out.
-        if (this._urlSeeded && this._urlSeedIdx >= 0) {
-          this.rollFromPosition(this._urlSeedIdx, true, this._urlSeedRole, true);   // the page's own arrival (`_sessionShown`)
-          this._staged = this.currentPos;
-          tgt = null;   // ...and the intro's parting overview must not overwrite that framing
-        } else if (this._refPage) {
+        // (a place's own page never comes here: its reader seats it, clock held, and `introDone` is true from its boot, `_seedFromUrl`)
+        if (this._refPage) {
           // A REFERENCE PAGE STARTS NOTHING (owner's rule; see _seedPageFromUrl). Not a seat and
           // not a draw — the reader asked to read about a principle, a system or a lesson, and a
           // roll they did not ask for is the thing being fixed. The board stays empty until they
@@ -25284,6 +25298,10 @@ class Component extends DCLogic {
     // clocks above. A gesture cancels it (`_cancelCamOpen`): those gameplay boundaries still run, but
     // nothing reclaims the camera until the player's next deliberate act (clearTimers: a move, a
     // navigation, a new roll) or a camera lease.
+    if (once) {   // a first opening's board comes whoever holds the camera, and under reduced motion; a page's own arrival ends with it
+      this._openingBoard(opening);
+      if (opening.url && opening.boardDone && (opening.landed || opening.cancelled)) this._endArrival();
+    }
     if (this._camOpenManual) return;
     const openFrame = this._openingFrame(opening);
     if (openFrame) tgt = openFrame.target;
@@ -25298,7 +25316,7 @@ class Component extends DCLogic {
     // card top of 366, the node 5px INSIDE the card, permanently. A board that has never played
     // therefore keeps tracking — and the moment the user pans (`userActiveNow`), takes a lease,
     // or presses play, every one of the guards around this line takes the camera back.
-    if (this.introDone && this.paused && !stagedIdle) tgt = null;
+    if (this.introDone && this.paused && !stagedIdle && !openFrame) tgt = null;   // (a place's own page flies before its reader has seated it)
     // …and a live focus lease outranks every AUTOMATIC retarget there is — follow, overview, the
     // end-of-round zoom. This is the line the whole camera-ownership fix comes down to: without
     // it the follow-cam re-aims camTarget at the current roll node on the very next frame and the
@@ -25377,7 +25395,7 @@ class Component extends DCLogic {
     }
     if (openFrame?.pose && tgt) { ctx.pose = openFrame.pose; ctx.lift = null; }   // the directed path frames the band itself
     this._camStep(dt, ctx);
-    if (directed && this._camOpen === opening) {
+    if (directed && !once && this._camOpen === opening) {
       // the board and the heading read the rise this frame's pose just computed: one clock
       this._openingBoard(opening);
       if (this._arriveGlideUntil != null && !this._arriveWide && !opening.cancelled) this._frameArrivalHeading(opening.rise ?? 1, opening.rise != null);
@@ -26067,7 +26085,7 @@ class Component extends DCLogic {
       const eng = () => this._engage();
       for (const ev of ["pointerdown", "pointermove", "keydown"])
         this._on(document, ev, eng, { once: true, capture: true });
-      // A LATE ROW TAKES NO TAP (OPEN2, NG_CAM_OPEN_WAIT_E): a landing the bound ended before its rows were placed leaves
+      // A LATE ROW TAKES NO TAP (OPEN2): a landing that ended before its rows were placed leaves
       // them refusing presses until they are, asked at the press itself (in test mode no frame runs between presses)
       // ...and THE CLICK OF A PRESS THAT BEGAN WHILE THE HAND WAS HELD (`_handHeld`, G0) plays and answers nothing: a finger's click
       // goes to what is under it at the LIFT, so a hand that came under a resting finger was played by a press on a card nobody
@@ -26660,7 +26678,11 @@ class Component extends DCLogic {
     // A directed arrival lights the chosen seat from the pick, without focusing or dealing it before enterLand.
     // ...and once an arrival has named its state (`_arriveLabelT`, OPEN1), whatever ends its flight before the board (a drag, a
     // pause) leaves the state named: its label, at rest; the reveal then sets the same focus
-    const drawFocus = this._camOpen && !this._camOpen.cancelled && this._camOpen.pick != null
+    // ...A FIRST OPENING LIGHTS NOTHING UNTIL ITS PLACE IS WHERE IT STAYS (NG_CAM_OPEN_GLIDE); a page's place is known before its seat
+    // (`hush`: nor names anything: the hand may be dealt by then, and its moves have room for their names on a submission's page)
+    const dop = this._camOpen, hush = dop && !dop.restart && this._arriveLabelT != null && this._before(this._arriveLabelT), drawFocus = hush ? -1
+      : dop?.url ? (this.focusIdx < 0 ? dop.idx : this.focusIdx)
+      : dop && !dop.cancelled && dop.pick != null
       || this.focusIdx < 0 && this._arriveLabelT != null && this.now >= this._arriveLabelT && this.currentPos != null ? this.currentPos : this.focusIdx;
     const scale = W / this.cam.vw;
     // ── THE LIFT IS RE-APPLIED PER FRAME, AND IT COLLAPSES WITH ZOOM (v1.113.1) ────────────────
@@ -27363,16 +27385,16 @@ class Component extends DCLogic {
       // own clock, so the name, the node and the board move as one). No second element ever: at p = 1 it IS the label.
       // Every exit (a pause, a drag, a takeover, a retirement, reduced motion) reads p = 1: the label in its place.
       const tvl = this._arriveName, tOp = tvl && tvl.op;
-      const holdPair = !!tvl && tOp === this._camOpen && !tOp.cancelled;   // the landing's layout (the pair) from the pick on
+      const own = !!tvl && tOp === this._camOpen && !tOp.cancelled, holdPair = own || !!dop && !dop.restart;   // the landing's layout (the pair) from the pick on
       let trav = null;
       if (tvl) {
-        const p = holdPair && tOp.pick != null && drawFocus >= 0 ? Math.max(0, Math.min(1, tOp.rise ?? 0)) : 1;
+        const p = own && tOp.pick != null && drawFocus >= 0 ? Math.max(0, Math.min(1, tOp.rise ?? 0)) : 1;
         if (p < 1) { trav = tvl; tvl.p = p; tvl.rest = null; } else if (tvl.restT == null) tvl.restT = this.now;
       }
       // the seat star is a control: none while the name moves, then in over NG_ARRIVE_STAR_IN
       const starA = !tvl ? 1 : trav ? 0 : Math.min(1, (this.now - tvl.restT) / this.NG_ARRIVE_STAR_IN);
       if (tvl && starA < 1) this._live("name");   // the arriving name travels, then its star comes in (SLEEP1)
-      if (tvl && !trav && starA >= 1 && !holdPair) this._arriveName = null;
+      if (tvl && !trav && starA >= 1 && !own) this._arriveName = null;
       this._lastArriveName = null;
       // where a line of the label stands at rest: what this frame lays out, the travel draws towards
       const restLine = (text, weight, px, x, y, col, a, role) => ({ text, weight, px, x, y, col, a, role });
@@ -27778,6 +27800,7 @@ class Component extends DCLogic {
       const hovd = (n) => _hovNode && (n.idx === _hovNode.idx || n.pi === _hovNode.idx) && claims.some((q) => q.w === "hover");
       // plan one pass (`_planNames`, keyed on everything its answer depends on) and write what it placed
       const write = (pass, cands, col) => {
+        if (hush) cands = [];
         ctx.textBaseline = "bottom"; ctx.font = "600 12px 'Plus Jakarta Sans', sans-serif";
         const plan = this._planNames(pass, ctx, cands, claims, orbs, [Math.round(zk * 1e3), Math.round(this.cam.cx * scale * 2), Math.round(this.cam.cy * scale * 2), W, H, orbs.length, drawFocus, still || pass, cands.map((c) => c.i + (c.act ? "*" : "")), claims.map((q) => [q.l, q.t, q.r].map(Math.round))].join("|"), still || pass === "lit", NB);
         ctx.shadowColor = "rgba(0,0,0,0.85)"; ctx.shadowBlur = 6;

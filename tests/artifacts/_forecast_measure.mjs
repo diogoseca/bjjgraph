@@ -14,6 +14,8 @@
 // and a table of single mornings. The line's own days (at the pace `ngBeltPaceOf` reads, floored at the goal) stand beside them.
 //
 // Usage: node tests/artifacts/_forecast_measure.mjs [--paces 20,50,100] [--right 1] [--frame gi] [--json FILE]
+//        ... --big 100   one day of 100 answers after three weeks of 20: the slab's line that morning, that evening, the next morning
+//        and two weeks of 20 later (the example in belt-art.src.js, at NG_BELT_PACE_SHARE)
 //        PAYLOAD=<dir> reads another emit than source/quartz/static/neural (`npm run regenerate:neural` makes that one)
 // One process a pace, side by side; the 20-a-day road is the long one (under a minute in all).
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -99,6 +101,24 @@ function practise(a, n, right) {
 
 const MEDIAN = (xs) => { const s = [...xs].sort((x, y) => x - y), n = s.length; return n ? (s[(n - 1) >> 1] + s[n >> 1]) / 2 : NaN; };
 
+/** the slab's line now, as `_paintGoal` writes it: the step, the days, and the pace they hold at */
+function lineNow(a) {
+  const r = a.rating(), step = ngBeltNextStep(ngRatingRow(0, r), NG_BELT_IDS), done = a.practiceToday().done;
+  const p = ngBeltPaceOf(r, a._days, GOAL, (x) => a._dayKey(x), done, dateOf(a.today));
+  const kept = ngRatingShare(a._ratingGame(r.frame), { srs: a.srs, stage: a.stage, moves: a.moves, gone: a.stageGone }, 0, a._ratingLiveNow()).points;
+  const d = step && ngBeltForecast({ to: step.to, points: r.points, items: r.counts.weighted, pace: p.pace, kept, due: ngBeltDue(a.srs, a.moves, r.day) });
+  return `${done} of ${GOAL} a day · ${d} days to ${step && step.label}   (hover: ${step && step.to} points to ${step && step.label} · ${d} days at ${p.source === "own" ? "your week's pace" : "today's goal"}, ${Math.round(p.pace)} a day)`;
+}
+function bigDay(n) {
+  const a = newPlayer(), right = () => true, next = () => { a.today++; a.cardDone = new Set(); };
+  for (let i = 0; i < 21; i++) { practise(a, 20, right); next(); }
+  console.log(`\nthree weeks of 20 a day, then one day of ${n}\n   that morning     ${lineNow(a)}`);
+  practise(a, n, right); console.log("   that evening     " + lineNow(a));
+  next(); console.log("   the morning after " + lineNow(a));
+  for (let i = 0; i < 14; i++) { practise(a, 20, right); next(); }
+  console.log("   two weeks later  " + lineNow(a));
+}
+
 /** one pace, one road: the mornings, and the day the first stripe came */
 function road(N) {
   const a = newPlayer(), roll = seeded(11), right = () => RIGHT >= 1 || roll() < RIGHT, mornings = [];
@@ -135,6 +155,7 @@ const print = (o) => {
 };
 
 if (process.argv.includes("--one")) process.stdout.write(JSON.stringify(road(Number(arg("one")))));
+else if (process.argv.includes("--big")) bigDay(Number(arg("big", "100")));
 else {
   const paces = arg("paces", "20,50,100").split(",").map(Number), t0 = Date.now();
   const roads = await Promise.all(paces.map((N) => new Promise((done, fail) => {

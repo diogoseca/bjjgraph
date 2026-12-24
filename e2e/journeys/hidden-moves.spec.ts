@@ -457,6 +457,7 @@ test("the escape tray is face down too, and an escape files by its own name", as
   await j.boot("/Submissions/Triangle-Choke/from-Triangle-Control/Defender", { initialState: seed })
   await j.advance(4000)
   await expect.poll(() => page.evaluate(() => ((window as W).__neural._optionCards || []).filter((c: W) => c.opt.action === "escape").length)).toBeGreaterThan(1)
+  await j.readerLayoutSettled()   // the board of a page's own opening is in reach once it is whole (v1.422.0)
   const esc = await page.evaluate(() => {
     const a = (window as W).__neural, cards = a._optionCards.filter((c: W) => c.opt.action === "escape")
     cards.forEach((c: W, i: number) => c.card.setAttribute("data-hm-esc", String(i)))
