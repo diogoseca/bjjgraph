@@ -69,7 +69,7 @@ description: "On top in Half Guard, stop the Kneebar before they turn square. Cr
       "name": "Kneebar locked in: what emergency defense comes before the tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The emergency sequence is: (1) Immediately bend your trapped knee as much as possible by engaging your hamstring—a bent knee cannot be hyperextended; (2) Rotate your knee inward toward the attacker to misalign the hyperextension angle; (3) Use your hands to fight their hip grip, specifically prying their fingers off your hip or belt; (4) Drive your hips forward toward them to collapse the fulcrum distance; (5) If these actions create any slack in their leg isolation, immediately work to extract your leg. If at any point you feel sharp pain or cannot bend your knee, TAP IMMEDIATELY—the kneebar can cause ligament damage before pain fully registers."
+        "text": "The emergency sequence is: (1) Immediately bend your trapped knee as much as possible by engaging your hamstring—a bent knee cannot be hyperextended; (2) Rotate your knee inward toward the attacker to misalign the hyperextension angle; (3) Use your hands to fight their hip grip, specifically prying their fingers off your hip or belt; (4) With the knee bent, and only then, drive your hips toward them to collapse the fulcrum distance; (5) If these actions create any slack in their leg isolation, immediately work to extract your leg. If at any point you cannot bend your knee, TAP IMMEDIATELY—the kneebar can cause ligament damage before pain fully registers."
       }
     }
   ]
