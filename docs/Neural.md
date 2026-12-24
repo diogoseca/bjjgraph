@@ -854,13 +854,12 @@ measured, adding about a day per on-time answer as a card ages (`tests/schedule_
 
 **Practice is one session.**
 It asks what is due first, position by position, worth most first (`practice-queue.src.js`), at most 6 a visit;
-the 3 due longest come every session (an untouched one planned before the live set lands is replanned:
-`_practiceGuard`). New cards come only when nothing due in this ruleset is left, by win-chance gain from standing (a hidden card
-waits in “Everything owed, oldest first”). A place's moves come first, as a cloze (L2; not on
-“Multiple choice”). The default goal is 20 (`dailyGoal`); it counts distinct graded questions and
-asked moves, mistakes included, once a day. Show earns nothing. With no game or answer yet, today's order serves, reviews
-first, and says so. “Keep practising” deals the next round into
-the session, past the goal too; “More new cards” and a Path lesson add new ones at a press. A shared
+the 3 due longest come every session (replanned when the live set lands: `_practiceGuard`).
+New cards come only when nothing due in this ruleset is left (a hidden one waits in “Everything owed, oldest first”):
+win-chance gain from standing plus half their share of the game; within a tenth, one met in a roll first.
+A place's moves come first, as a cloze (L2; not on “Multiple choice”). The default goal is 20 (`dailyGoal`); it counts distinct graded questions and
+asked moves, mistakes included, once a day. Show earns nothing. With no game yet: today's order, reviews first, said. “Keep practising” deals the next round,
+past the goal too; “More new cards” and a Path lesson add new ones at a press. A shared
 question is one obligation.
 
 Master the game: a card over the dimmed sidebar, `aria-busy` till its first ask; Show, then › grades;
