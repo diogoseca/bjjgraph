@@ -102,6 +102,14 @@ async function givenBack(page: Page) {
     return { own, cut, paused: !!a.paused, held: a._camHoldTarget ? 1 : 0 }
   })).toEqual({ own: [], cut: 0, paused: false, held: 0 })
 }
+/** The quiet line on an article: it moves nothing of the page, nothing one can read or press lies under it, and it is on the screen. */
+const lineAlone = (page: Page) => page.evaluate(() => {
+  const line = document.querySelector<HTMLElement>("[data-intro-offer]")!, root = (window as W).__neural._reader.root as HTMLElement
+  const places = () => [...root.querySelectorAll("[data-reader-body]>*,.ng-reader-game>*,h2,h3,p")].filter((e) => !line.contains(e)).map((e) => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map(Math.round).join() })
+  const withIt = places(), b = line.getBoundingClientRect(); line.style.display = "none"; const without = places(); line.style.display = ""
+  const under = [...document.querySelectorAll("a,button,input,h1,h2,h3,p,summary,li")].filter((e) => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return !line.contains(e) && r.width > 1 && r.height > 1 && s.visibility !== "hidden" && s.clipPath === "none" && +s.opacity > 0.05 && r.left < b.right && r.right > b.left && r.top < b.bottom && r.bottom > b.top })
+  return { parts: withIt.length > 3, moved: withIt.filter((r, i) => r !== without[i]).length, under: under.map((e) => e.outerHTML.slice(0, 80)), on: b.left >= 0 && b.top >= 0 && b.right <= innerWidth && b.height >= 44 }
+})
 const ALL = ["drawn", "step 1", "step 2", "step 3", "step 4", "step 5", "step 6", "done"]
 
 test.describe("on a phone", () => {
@@ -151,7 +159,7 @@ test.describe("on a phone", () => {
   test("an article is not stopped: one quiet line above it, whose press begins the story, and Back is the article again", async ({ page }) => {
     await arrive(page, "/Positions/Mount/Top", "film")
     const line = page.getByRole("button", { name: "Show me how it works" }); await expect(line).toBeVisible({ timeout: 60_000 }); await expect(page.locator("#ng-intro")).toHaveCount(0)
-    expect((await line.boundingBox())!.height).toBeGreaterThanOrEqual(44); expect(await files(page)).toEqual(["intro"]); expect(await key(page)).toMatchObject({ g: "film", how: "asked", b: 0 })
+    expect(await lineAlone(page)).toEqual({ parts: true, moved: 0, under: [], on: true }); expect(await files(page)).toEqual(["intro"]); expect(await key(page)).toMatchObject({ g: "film", how: "asked", b: 0 })
     await line.scrollIntoViewIfNeeded(); await press(page, "[data-intro-offer] button"); await title(page, TITLES.film[0]); await expect(line).toHaveCount(0)
     await press(page, ".ngi-skip"); await givenBack(page); expect(await sent(page)).toEqual(["drawn", "left 1 skip"])
     await page.goBack(); await expect(page).toHaveURL(/\/Positions\/Mount\/Top/)
@@ -168,6 +176,27 @@ test.describe("at a desk", () => {
     await page.keyboard.press("abcd"[await page.evaluate(() => (window as W).__neural._mc.correct)])
     await title(page, TITLES.map[3]); await page.keyboard.press("1"); await expect(page.locator(TITLE).last()).toHaveText(/The needle decides|finish it/, { timeout: 60_000 })
     await page.keyboard.press("Escape"); await givenBack(page); expect((await sent(page)).at(-1)).toMatch(/^left [56] skip$/)
+  })
+
+  test("the quiet line takes no room and covers nothing, on a place's page, a System's and a Principle's, and a roll begun ends it", async ({ page }) => {
+    for (const path of ["/Systems/10th-Planet-Rubber-Guard-System", "/Principles/Frames", "/Positions/Mount/Top"]) {
+      await arrive(page, path, "film"); const line = page.getByRole("button", { name: "Show me how it works" }); await expect(line, path).toBeVisible({ timeout: 60_000 })
+      expect(await lineAlone(page), path).toEqual({ parts: true, moved: 0, under: [], on: true }); if (!path.startsWith("/Pos")) await page.evaluate(() => { localStorage.clear(); clearInterval((window as W).__pump) })
+    }
+    await press(page, ".ng-opttray [data-tech], [data-tech]"); await expect(page.locator("[data-intro-offer]")).toHaveCount(0); expect(await sent(page), "the roll is the visitor's own").toEqual(["drawn"])
+  })
+
+  // (the app's own clock and frame loop, no rails: map-sleeps.spec.ts holds the sleep itself, and meets no introduction)
+  test("where no story runs nothing of it keeps the map awake: `today` drawn, and the quiet line standing", async ({ page }) => {
+    await page.route("**/*", (r) => { const u = r.request().url(); return /^(http:\/\/(localhost|127\.)|data:|blob:|about:)/.test(u) ? r.continue() : /fonts\.(googleapis|gstatic)\.com/.test(u) ? r.fulfill({ status: 200, contentType: "text/css", body: "" }) : r.abort() })
+    for (const [path, g] of [["/", "today"], ["/Positions/Mount/Top", "film"]] as const) {
+      await page.addInitScript((u) => { const w = window as W, q: any = (w.posthog = []); q.capture = (...a: any[]) => q.push(["capture", ...a]); q.register = () => {}; w.__NG_INTRO__ = true; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5], onboarding: [u] } }, U[g])
+      await page.goto(path); await expect.poll(() => sent(page), { timeout: 60_000 }).toEqual(["drawn"]); expect(await key(page)).toMatchObject({ g }); await expect(page.locator("[data-intro-offer]")).toHaveCount(g === "today" ? 0 : 1)
+      expect(await page.evaluate(() => (window as W).__neural.isTest()), "premise: not in test mode").toBe(false)
+      await page.waitForFunction(() => { const a = (window as W).__neural; return a._zz != null && a._dueT - performance.now() / 1000 > 3.25 && !(a._choiceMediaQueue || []).length }, null, { timeout: 60_000 })
+      const drawn = () => page.evaluate(() => (window as W).__neural._fr.drawn), was = await drawn(); await page.waitForTimeout(3000); expect(await drawn(), path + ": no frame is drawn in three seconds").toBe(was)
+      await page.evaluate(() => localStorage.clear())
+    }
   })
 
   test("with less motion the story is the same, in cuts, and says still arrowheads", async ({ page }) => {

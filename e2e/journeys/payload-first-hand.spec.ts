@@ -128,7 +128,9 @@ test("@curated a first-time visitor reaches a playable hand inside the payload b
 
   // pin the first roll's draws (see the header): index 0 of the deck-bearing positions, top,
   // fixed clock and opponent skill. Nothing about the network is faked by this.
+  // A NEWCOMER, introduction and all (v1.427.0): a browser under remote control is given none, unless it asks (`ngIntroWanted`)
   await page.addInitScript(() => {
+    ;(window as any).__NG_INTRO__ = true
     ;(window as any).__NEURAL_RIG = {
       "start-pos": [0],
       role: [0],
@@ -216,6 +218,7 @@ test("@curated a first-time visitor reaches a playable hand inside the payload b
       .catch(() => null)
     if (side) for (const [n, t] of side.entries) starts.push([n, side.origin + t])
   }
+  expect(starts.filter(([n]) => /\/app\/intro\.js(\?|$)/.test(n)).map(([, t]) => t > handAbs), "premise: this visitor's introduction was asked for, and after the hand").toEqual([true])
   const startedAfterHand = [...requested].filter((u) => starts.some(([n, t]) => n === u && t > handAbs))
   for (const u of startedAfterHand) requested.delete(u)
   console.log("[first-hand] started after the page's own first hand, not counted:", JSON.stringify(startedAfterHand.map((u) => new URL(u).pathname)))

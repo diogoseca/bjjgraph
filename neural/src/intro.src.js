@@ -61,22 +61,29 @@ export async function ngIntro(app, look, now) {
   await new Intro(app, dev).play(got.g, got.s);
 }
 
-/** WHO CAME TO READ IS NOT STOPPED: one quiet line above the article, on the page the app was opened on and on no other, for a newcomer
- *  whose group has a story. Drawing is what fills it, so it is drawn only where the line can stand, and as `asked`: apart from the test.
- *  It takes the reading allowance's own place (`meterEl`: under the stage, across both columns) and gives way to it. The press starts a
- *  roll, as any play from an article does: the browser's Back leads to the article again. */
+/** The opening is over and its board stands. */
+const opened = (app) => { const op = app._camOpen; return !op || op.boardDone && (op.landed || op.cancelled); };
+
+/** WHO CAME TO READ IS NOT STOPPED: one quiet line on the page the app was opened on and on no other, for a newcomer whose group has a
+ *  story. Drawing is what fills it, so it is drawn only where the line can stand, and as `asked`: apart from the test.
+ *  IT TAKES NO ROOM: it stands in the corner over the map where the story's "Skip" will be, and scrolls away with the page. (It was the
+ *  article's first block, the reading allowance's own place: under the stage and across both columns, so on a computer the whole article
+ *  went down with it, 294 px, off the screen.) The end of the reading (`leaveReading`, any roll) and another page end it. The press starts a roll, as any play from an
+ *  article does: the browser's Back leads to the article again. */
 async function offer(app, dev) {
   const r = app._reader;
-  for (let i = 0; r?.root.dataset.readerReady !== "true"; i++) { if (!r || i > 99 || app.__ngDestroyed) return; await real(100); }
+  for (let i = 0; r?.root.dataset.readerReady !== "true" || !opened(app); i++) { if (!r || i > 99 || app.__ngDestroyed) return; await real(100); }
   // (every page the reader shows is a `body` of its own; its serial number has no name out here: READER_ONLY_PROPS, build.mjs)
-  const page = r.body, here = () => !app.__ngDestroyed && app._readerIntent && r.body === page && page?.isConnected && !r.meterEl;
+  const page = r.body, here = () => !app.__ngDestroyed && app._readerIntent && r.body === page && page?.isConnected;
   if (!here()) return;
   const got = await dev.draw("asked");
   if (!got || got.g === "today" || !here()) return;
-  const line = r.meterEl = el("p", "ng-meter-left"), b = el("button", "", "Show me how it works");
-  line.dataset.introOffer = ""; b.type = "button"; b.style.cssText = "width:100%;padding:0;border:0;background:none;color:#adc9ff;text-align:left";
-  b.onclick = () => { line.remove(); r.meterEl = null; if (dev.begin()) new Intro(app, dev).play(got.g, 0); };
-  line.append(b); page.prepend(line); r.layout();
+  const line = el("p", ""), b = el("button", "", "Show me how it works"), leave = r.leaveReading, off = () => { line.remove(); other.disconnect(); r.leaveReading = leave; }, other = new MutationObserver(off);
+  line.dataset.introOffer = ""; line.style.cssText = "position:absolute;top:8px;right:8px;z-index:8;margin:0"; b.type = "button";
+  b.style.cssText = "height:44px;padding:0 14px;border:0;background:radial-gradient(closest-side,rgba(12,13,22,.86) 45%,rgba(12,13,22,0));color:#adc9ff;font:600 15px 'Plus Jakarta Sans',system-ui,sans-serif;cursor:pointer;pointer-events:auto";
+  b.onclick = () => { off(); if (dev.begin()) new Intro(app, dev).play(got.g, 0); };
+  r.leaveReading = function () { off(); return leave.call(this); }; other.observe(r.root, { attributeFilter: ["data-reader-path"] });
+  line.append(b); r.root.prepend(line); app._reducedMotion() || line.animate?.([{ opacity: 0 }, {}], 500);
 }
 
 /** The landing stands: the whole opening is over and its hand is dealt. False when the app is gone, after a minute, or (`fresh`: nobody
@@ -84,8 +91,7 @@ async function offer(app, dev) {
 async function settled(app, fresh) {
   for (let i = 0; i < 300; i++) {
     if (app.__ngDestroyed || fresh && (app._rollActed || app._execution || app.deckShown || app._readerIntent || app._landQ?.seen && !app._landAsk || app.modalRef.current?.style.display === "flex")) return false;
-    const op = app._camOpen;
-    if (app._optList?.length && (!op || op.boardDone && (op.landed || op.cancelled)) && !app.wrapRef.current.dataset.ngOpen && document.visibilityState === "visible") return true;
+    if (app._optList?.length && opened(app) && !app.wrapRef.current.dataset.ngOpen && document.visibilityState === "visible") return true;
     await real(200);
   }
   return false;

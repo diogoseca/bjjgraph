@@ -387,12 +387,13 @@ test("21. a filter somebody else sets on the library while a story stands is lef
 });
 
 test("22. the file is fetched for a newcomer never drawn, a story not over and a request, and on no other page", async () => {
-  const wanted = (d, { search = "", test = false, flag, returning = false } = {}) => D.ngIntroWanted({ isTest: () => test, _returningVisitor: () => returning }, { location: { search }, localStorage: d.store, __NG_INTRO__: flag });
+  const wanted = (d, { search = "", test = false, webdriver = false, flag, returning = false } = {}) => D.ngIntroWanted({ isTest: () => test, _returningVisitor: () => returning }, { location: { search }, localStorage: d.store, navigator: { webdriver }, __NG_INTRO__: flag });
   const none = device(), open = device(), over = device(), today = device(), odd = device({ [NG_INTRO_KEY]: "" });
   await open.page({ u: [U.film] }).draw("auto"); const p = over.page({ u: [U.film] }); await p.draw("auto"); p.leave("skip"); await today.page({ u: [U.today] }).draw("auto");
   assert.equal(wanted(none), true); assert.equal(wanted(none, { returning: true }), false, "played on"); assert.equal(wanted(open, { returning: true }), true, "in the middle, its question saved");
   for (const [what, d] of [["skipped", over], ["`today`", today], ["a damaged key", odd]]) for (const returning of [false, true]) assert.equal(wanted(d, { returning }), false, what + ": nothing more is fetched");
   assert.equal(wanted(over, { search: "?a=1&onboarding=film" }), true, "asked for by name"); assert.equal(wanted(none, { test: true }), false, "a journey does not meet it"); assert.equal(wanted(none, { test: true, flag: true }), true, "unless it asks");
+  assert.equal(wanted(none, { webdriver: true }), false, "nor a browser under remote control, the app not in test mode"); assert.equal(wanted(none, { webdriver: true, flag: true }), true); assert.equal(wanted(none, { webdriver: true, search: "?onboarding=map" }), true, "asked for by name");
   const refused = { location: { search: "" } }; Object.defineProperty(refused, "localStorage", { get() { throw new Error("SecurityError"); } });
   assert.equal(D.ngIntroWanted({ isTest: () => false, _returningVisitor: () => false }, refused), false, "nor one that can keep nothing");
 });

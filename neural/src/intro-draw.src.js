@@ -82,11 +82,13 @@ export const ngIntroNewcomer = (app, store, search) => !app._returningVisitor() 
 
 /** Is there anything for the introduction to do on this page, so that its file is worth fetching? Asked by the reader, which bundles this
  *  function alone: a group named in the address, a story not over yet, or a device never drawn that nobody has played on. A device
- *  drawn and through with it fetches nothing more. Never in a journey, unless it asks. */
+ *  drawn and through with it fetches nothing more. Never in a journey, nor in any browser under remote control (`webdriver`: the suites
+ *  that run the app without its test mode, a monitor), unless it asks: nobody's device is drawn, and what those look at stays the same
+ *  on every run. */
 export function ngIntroWanted(app, win = window) {
   try {
     if (/[?&]onboarding=/.test(win.location.search)) return true;
-    if (app.isTest() && !win.__NG_INTRO__) return false;
+    if ((app.isTest() || win.navigator?.webdriver) && !win.__NG_INTRO__) return false;
     const raw = win.localStorage.getItem(NG_INTRO_KEY);
     return raw == null ? !app._returningVisitor() : /"d":0/.test(raw);
   } catch (e) { return false; }
