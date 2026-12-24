@@ -29310,6 +29310,8 @@ Paint only. The dice, the clocks, what a press does and when, and the sounds are
 
 **Tests.** `tests/roll_motions.test.mjs` (10) runs the app's own `draw()`, `tensionSweep`, `startLandRipple` and `_drawChain` on a recording context, over the real wire. `tests/artifacts/roll_motions_mutants.mjs` holds 29 mutants, each red at the claim it breaks after a green control. `e2e/journeys/roll-motions.spec.ts` presses a move while the lights still travel, by mouse at 1280x800 and by touch at 390x631, and restarts with the verdict still on the gauge. It also plays a real miss and the opponent's turn, and reads how much of each arrow every frame draws: your own travel to the move is over by then but still stands in `pulse`, and taken for the failed arrow's it had the arrow and its cross there at once, which a test that began without a pulse did not see.
 
+**Payload.** 748 B gzip more in `neural.js` (277,420 → 278,168 with `neural.css`), about 3,760 B under the first download's line of 404,000.
+
 ## v1.424.2 — Code nothing runs any more leaves the first download (24 Dec 2026)
 
 1,906 B gzip less in `neural.js` and `neural.css` (279,326 → 277,420). Nothing a player sees or can do changes. Each piece had a name that a search finds, which is why it stayed; each was shown to be unreachable by reading every place that writes the name.
