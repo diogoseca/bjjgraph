@@ -72,10 +72,10 @@ description: "Facing a Sweep from Standing Guard, bend your knees, keep your che
     },
     {
       "@type": "Question",
-      "name": "They hooked both your ankles and started the sickle sweep—what is your emergency response?",
+      "name": "Your far ankle is hooked, the sickle sweep starts: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the sweep is already in motion and your ankles are trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your feet free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity."
+        "text": "If the sweep is already in motion and your ankle is trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your foot free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity."
       }
     },
     {

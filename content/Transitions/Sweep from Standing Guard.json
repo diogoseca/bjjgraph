@@ -59,8 +59,8 @@
     },
     {
       "variant_name": "Sickle Sweep",
-      "description": "From feet-on-hips position, drop both feet behind the opponent's ankles in a sickle motion while pulling their upper body forward with collar and sleeve grips. The coordinated leg sweep and upper body pull creates an irrecoverable forward fall.",
-      "when_to_use": "When opponent leans their weight forward over their toes during a passing attempt, making them vulnerable to having their feet swept backward while their upper body is pulled forward."
+      "description": "From feet-on-hips position, keep one foot on the hip and swing the other leg behind the opponent's far ankle in a sickle motion while pulling their upper body forward with collar and sleeve grips. The push on the hip, the sweep and the pull together topple them sideways.",
+      "when_to_use": "When opponent leans their weight forward over their toes during a passing attempt, making them vulnerable to having the far foot swept away while their upper body is pulled forward."
     },
     {
       "variant_name": "Technical Standup to Ankle Pick",
@@ -154,7 +154,7 @@
       {
         "step_number": 4,
         "action": "Drop the sweeping foot behind the ankle",
-        "description": "Remove one foot from the hip and hook it behind the opponent's near-side ankle or behind both ankles depending on the sweep variant. For the tripod sweep, place the instep behind the ankle on the same side as your ankle grip. For the sickle sweep, sweep both feet behind both ankles simultaneously. The hooking foot must contact below the ankle bone to prevent the opponent from stepping over."
+        "description": "Remove one foot from the hip and hook that leg behind the opponent's near or far ankle, depending on the sweep. For the tripod sweep, place the instep behind the near ankle, the one you do not hold. For the sickle sweep, keep one foot on the hip and sweep the other leg behind the far ankle. The hooking foot must contact below the ankle bone to prevent the opponent from stepping over."
       },
       {
         "step_number": 5,
@@ -496,9 +496,10 @@
         }
       },
       {
-        "question": "They hooked both your ankles and started the sickle sweep—what is your emergency response?",
-        "answer": "If the sweep is already in motion and your ankles are trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your feet free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity.",
-        "answer_line": "Post hand, free one ankle",
+        "id": "ffa70047",
+        "question": "Your far ankle is hooked, the sickle sweep starts: what do you do?",
+        "answer": "If the sweep is already in motion and your ankle is trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your foot free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity.",
+        "answer_line": "Post hand, free the ankle",
         "distractors": {
           "plausible": [
             "Pull both ankles at once",
