@@ -67,7 +67,7 @@ const controls = [
   // SHELL (v1.425.0): the outline a page shows until its app can draw, and the map that takes over from it. (By hand, in the served
   // prescript.js: the rule kept without data-variant, the picture hung from the middle, no reduced motion, no spa-preserve; each red in "the outline".)
   ['open-late-choices-push', 'opening-once.spec.ts', "a submission's own page, phone READ: choices that come while the article is being read",
-    [['this._reader&&(this._reader.gridW=0),', '']], 'READ: px the line stood off its place'],
+    [['this._reader&&(this._reader.late=1),', '']], 'READ: px down and across'],
   ['outline-not-handed-on', 'opening-once.spec.ts', 'the outline, the front page, phone',
     [[',m<1&&!this._reducedMotion()){t.lineCap', ',!1){t.lineCap']], 'as bright'],
   ['outline-covered-by-the-app', 'opening-once.spec.ts', 'the outline, the front page, phone',

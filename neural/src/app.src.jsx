@@ -17736,8 +17736,8 @@ class Component extends DCLogic {
     this.loadSubmissionChoices(sub).then(() => {
       if (!current()) return;
       // choices later than the opening waits (2.4 s) come in above an article that may be read by now, 458 px of them on a phone: the
-      // reader holds the line being read when its width changes (`keep`, reader.src.js), and is told here that it did (v1.426.0)
-      if (this._reader) this._reader.gridW = 0;
+      // reader holds the line being read when its width changes (`keep`, reader.src.js), and is told here to hold it now too (v1.426.0)
+      if (this._reader) this._reader.late = 1;
       this._waitingSubmission = null; ready();
     }).catch(() => { if (current()) message(true); });
     return true;

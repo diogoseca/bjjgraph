@@ -309,21 +309,22 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
     await page.goto(at + "Attacker", { waitUntil: "commit" })
     await expect(page.getByText("Loading submission choices"), "premise: the board is there without them").toBeVisible({ timeout: 30_000 })
     await page.waitForFunction(() => !(window as W).__neural._camOpen, undefined, { timeout: 15_000 })
-    // scrolled as a reader scrolls; then the line in the middle of the screen, watched on every frame
+    // scrolled as a reader scrolls; then every line on the screen, in both columns on a computer, watched on every frame
     const line = await page.evaluate(async () => {
       const w = window as W, root = w.__neural._reader.root, two = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
       root.scrollTop = 300; for (let i = 0; i < 5; i++) await two()
-      const top = (e: Element) => e.getBoundingClientRect().top, lines = [...document.querySelectorAll(".ng-reader-article :is(p,li)")].filter((e) => (e as HTMLElement).offsetHeight)
-      const line = lines.reduce((a, b) => Math.abs(top(b) - innerHeight / 2) < Math.abs(top(a) - innerHeight / 2) ? b : a), y = top(line)
-      w.__moved = []; const look = () => { w.__moved.push(Math.round(top(line) - y)); requestAnimationFrame(look) }; look()
-      return { y, height: innerHeight, was: root.scrollTop }
+      const at = (e: Element) => { const r = e.getBoundingClientRect(); return [r.top, r.left] }, from = root.getBoundingClientRect().top
+      const lines = [...document.querySelectorAll(".ng-reader-article :is(p,li)")].filter((e) => (e as HTMLElement).offsetHeight && at(e)[0] >= from && at(e)[0] < innerHeight).map((e) => [e, at(e)] as const)
+      w.__moved = []; const look = () => { w.__moved.push(lines.map(([e, was]) => at(e).map((v, k) => Math.round(v - was[k]))).reduce((a, b) => Math.hypot(...b) > Math.hypot(...a) ? b : a).join()); requestAnimationFrame(look) }; look()
+      return { count: lines.length, columns: new Set(lines.map(([, was]) => Math.round(was[1] / 200))).size, was: root.scrollTop }
     })
     expect(line.was, "premise: the article was scrolled").toBe(300)
-    expect(line.y > 0 && line.y < line.height, "premise: a line of it is on the screen").toBe(true)
+    expect(line.count, "premise: lines of it are on the screen").toBeGreaterThan(5)
+    if (size.name === "computer") expect(line.columns, "premise: in both columns").toBeGreaterThan(1)
     release()
     await expect(page.locator("[data-tech]").first(), "premise: the choices came").toBeAttached({ timeout: 20_000 })
     await page.waitForFunction(() => { const w = window as W, l = w.__moved; return w.__neural._reader.game.querySelector("[data-tech]") && l.length > 40 && new Set(l.slice(-30)).size === 1 }, undefined, { timeout: 20_000 })
-    expect(await page.evaluate(() => [...new Set((window as W).__moved)].filter((d) => Math.abs(d as number) > 1)), "READ: px the line stood off its place, on any frame").toEqual([])
+    expect(await page.evaluate(() => [...new Set((window as W).__moved as string[])].filter((d) => d.split(",").some((v) => Math.abs(+v) > 1))), "READ: px down and across that a line stood off its place, on any frame").toEqual([])
     expect(await page.evaluate(() => (window as W).__neural._reader.root.scrollTop), "premise: they took room above it").toBeGreaterThan(330)
   })
   test("EARLY: the choices are asked for before the reader is in", async ({ page }) => {
