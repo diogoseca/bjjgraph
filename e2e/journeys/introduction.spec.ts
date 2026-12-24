@@ -78,7 +78,11 @@ const clear = (page: Page) => page.evaluate(() => {
 /** The story from step `from` to its end by finger or mouse. */
 async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01, think = 0 } = {}) {
   const T = TITLES[g]
-  for (const n of [1, 2, 3]) if (from <= n) { await title(page, T[n - 1]); await onScreen(page, String(n)); await press(page, GO[g][n]) }
+  for (const n of [1, 2, 3]) if (from <= n) {
+    await title(page, T[n - 1]); await onScreen(page, String(n))
+    if (n < 3 && g !== "film") expect(await page.evaluate(() => new Set([...document.querySelectorAll("#ng-intro [data-words]:not(.ngi-out) p")].map((p) => getComputedStyle(p).color)).size), "what to press has a colour of its own").toBe(2)
+    await press(page, GO[g][n])
+  }
   if (from <= 3) {
     await expect.poll(() => page.evaluate(() => { const m = (window as W).__neural._mc; return m?.surface === "land" ? m.n : 0 }), { timeout: 30_000 }).toBeGreaterThan(1)
     await expect.poll(() => page.evaluate(() => Math.max(...[...document.querySelectorAll("[data-land-mc-opt]")].map((b) => b.getBoundingClientRect().bottom)) <= innerHeight), { message: "every answer is on the screen" }).toBe(true)
@@ -96,7 +100,9 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
   await expect(page.locator(TITLE).last()).toHaveText(new RegExp(T[4].source + "|[Ff]inish it"), { timeout: 60_000 })
   if (/inish it/.test((await page.locator(TITLE).last().textContent()) || "")) { await press(page, g === "map" ? ".ngm-tag span" : ".ng-opttray [data-tech], [data-tech]"); await title(page, T[4]) }
   await onScreen(page, "5"); await press(page, GO[g][5])
-  await title(page, roll < 0.5 ? /It worked|You won/ : /Not this time|They have you/); await onScreen(page, "after"); await press(page, GO[g].after)
+  await title(page, roll < 0.5 ? /It worked|You won/ : /Not this time|They have you/); await onScreen(page, "after")
+  expect(await page.evaluate(() => +getComputedStyle((window as W).__neural.evCenterRef.current).opacity), "the app's own word on the round's end does not lie over the move's name").toBeLessThan(0.05)
+  await press(page, GO[g].after)
   await title(page, T[5]); await onScreen(page, "6")
   expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-evtoast")!).clipPath), "the news of the move is away").not.toBe("none")
   if (g === "map") await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], s = a.W / a.cam.vw, x = (n.x - a.cam.cx) * s + a.W / 2, y = (a._LY(n) - a.cam.cy) * s + a.H / 2, w = document.querySelector("#ng-intro [data-words]:not(.ngi-out) h2")!.getBoundingClientRect(); return x > 0 && x < a.W && y > 0 && y < a.H && !(y > w.top && x > w.left && x < w.right) }), { message: "the player's own place is on the last map" }).toBe(true)
@@ -105,7 +111,7 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
 async function givenBack(page: Page) {
   await expect(page.locator("#ng-intro")).toHaveCount(0)
   await expect.poll(() => page.evaluate(() => {
-    const a = (window as W).__neural, own = ["fx", "tensionSweep", "_tickDecision", "_nameBlocks", "_planNames", "draw"].filter((k) => Object.hasOwn(a, k))
+    const a = (window as W).__neural, own = ["fx", "tensionSweep", "_tickDecision", "showCenter", "_nameBlocks", "_planNames", "draw"].filter((k) => Object.hasOwn(a, k))
     const cut = [...document.querySelectorAll("#reader-hand-body,.ng-landcard,.ng-reader-article,.ng-logo,.ng-search")].filter((e) => getComputedStyle(e).clipPath !== "none").length
     return { own, cut, paused: !!a.paused, held: a._camHoldTarget ? 1 : 0 }
   })).toEqual({ own: [], cut: 0, paused: false, held: 0 })
@@ -116,7 +122,8 @@ const lineAlone = (page: Page) => page.evaluate(() => {
   const places = () => [...root.querySelectorAll("[data-reader-body]>*,.ng-reader-game>*,h2,h3,p")].filter((e) => !line.contains(e)).map((e) => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map(Math.round).join() })
   const withIt = places(), b = line.getBoundingClientRect(); line.style.display = "none"; const without = places(); line.style.display = ""
   const under = [...document.querySelectorAll("a,button,input,h1,h2,h3,p,summary,li")].filter((e) => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return !line.contains(e) && r.width > 1 && r.height > 1 && s.visibility !== "hidden" && s.clipPath === "none" && +s.opacity > 0.05 && r.left < b.right && r.right > b.left && r.top < b.bottom && r.bottom > b.top })
-  return { parts: withIt.length > 3, moved: withIt.filter((r, i) => r !== without[i]).length, under: under.map((e) => e.outerHTML.slice(0, 80)), on: b.left >= 0 && b.top >= 0 && b.right <= innerWidth && b.height >= 44 }
+  const names = (window as W).__neural._nameBlocks().blocks.some((q: any) => q.el === line)
+  return { names, parts: withIt.length > 3, moved: withIt.filter((r, i) => r !== without[i]).length, under: under.map((e) => e.outerHTML.slice(0, 80)), on: b.left >= 0 && b.top >= 0 && b.right <= innerWidth && b.height >= 44 }
 })
 const ALL = ["drawn", "step 1", "step 2", "step 3", "step 4", "step 5", "step 6", "done"]
 
@@ -169,7 +176,7 @@ test.describe("on a phone", () => {
   test("an article is not stopped: one quiet line above it, whose press begins the story, and Back is the article again", async ({ page }) => {
     await arrive(page, "/Positions/Mount/Top", "film")
     const line = page.getByRole("button", { name: "Show me how it works" }); await expect(line).toBeVisible({ timeout: 60_000 }); await expect(page.locator("#ng-intro")).toHaveCount(0)
-    expect(await lineAlone(page)).toEqual({ parts: true, moved: 0, under: [], on: true }); expect(await files(page)).toEqual(["intro"]); expect(await key(page)).toMatchObject({ g: "film", how: "asked", b: 0 })
+    expect(await lineAlone(page)).toEqual({ names: true, parts: true, moved: 0, under: [], on: true }); expect(await files(page)).toEqual(["intro"]); expect(await key(page)).toMatchObject({ g: "film", how: "asked", b: 0 })
     await line.scrollIntoViewIfNeeded(); await press(page, "[data-intro-offer] button"); await title(page, TITLES.film[0]); await expect(line).toHaveCount(0)
     await press(page, ".ngi-skip"); await givenBack(page); expect(await sent(page)).toEqual(["drawn", "left 1 skip"])
     await page.goBack(); await expect(page).toHaveURL(/\/Positions\/Mount\/Top/)
@@ -191,7 +198,7 @@ test.describe("at a desk", () => {
   test("the quiet line takes no room and covers nothing, on a place's page, a System's and a Principle's, and a roll begun ends it", async ({ page }) => {
     for (const path of ["/Systems/10th-Planet-Rubber-Guard-System", "/Principles/Frames", "/Positions/Mount/Top"]) {
       await arrive(page, path, "film"); const line = page.getByRole("button", { name: "Show me how it works" }); await expect(line, path).toBeVisible({ timeout: 60_000 })
-      expect(await lineAlone(page), path).toEqual({ parts: true, moved: 0, under: [], on: true }); if (!path.startsWith("/Pos")) await page.evaluate(() => { localStorage.clear(); clearInterval((window as W).__pump) })
+      expect(await lineAlone(page), path).toEqual({ names: true, parts: true, moved: 0, under: [], on: true }); if (!path.startsWith("/Pos")) await page.evaluate(() => { localStorage.clear(); clearInterval((window as W).__pump) })
     }
     await press(page, ".ng-opttray [data-tech], [data-tech]"); await expect(page.locator("[data-intro-offer]")).toHaveCount(0); expect(await sent(page), "the roll is the visitor's own").toEqual(["drawn"])
   })

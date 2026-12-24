@@ -67,7 +67,7 @@ const opened = (app) => { const op = app._camOpen; return !op || op.boardDone &&
 
 /** WHO CAME TO READ IS NOT STOPPED: one quiet line on the page the app was opened on and on no other, for a newcomer whose group has a
  *  story. Drawing is what fills it, so it is drawn only where the line can stand, and as `asked`: apart from the test.
- *  IT TAKES NO ROOM: it stands in the corner over the map where the story's "Skip" will be, and scrolls away with the page. (It was the
+ *  IT TAKES NO ROOM: it stands in the upper corner over the map, and scrolls away with the page. (It was the
  *  article's first block, the reading allowance's own place: under the stage and across both columns, so on a computer the whole article
  *  went down with it, 294 px, off the screen.) The end of the reading (`leaveReading`, any roll) and another page end it. The press starts a roll, as any play from an
  *  article does: the browser's Back leads to the article again. */
@@ -84,7 +84,8 @@ async function offer(app, dev) {
   b.style.cssText = "height:44px;padding:0 14px;border:0;background:radial-gradient(closest-side,rgba(12,13,22,.86) 45%,rgba(12,13,22,0));color:#adc9ff;font:600 15px var(--bodyFont);cursor:pointer;pointer-events:auto";
   b.onclick = () => { off(); if (dev.begin()) new Intro(app, dev).play(got.g, 0); };
   r.leaveReading = function () { off(); return leave.call(this); }; other.observe(r.root, { attributeFilter: ["data-reader-path"] });
-  line.append(b); r.root.prepend(line); app._reducedMotion() || line.animate?.([{ opacity: 0 }, {}], 500);
+  line.append(b); r.game.prepend(line); app.requestFrame("intro");   // in the board's own part of the page: the map's names keep clear of what stands there
+  app._reducedMotion() || line.animate?.([{ opacity: 0 }, {}], 500);
 }
 
 /** The landing stands: the whole opening is over and its hand is dealt. False when the app is gone, after a minute, or (`fresh`: nobody
@@ -178,6 +179,7 @@ export class Intro {
     // NO QUESTION'S CLOCK RUNS IN A STORY, and that clock runs through a pause: not over somebody's first question (one run out would be
     // no answer, and the story waits for one), nor over the next place's, which lies unseen under the last words.
     this.over("_tickDecision", () => () => {});
+    this.over("showCenter", () => () => {});   // the round's end is told by the story's own words, and the app's would lie over the move's name
     this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
     // THE MAP'S NAMES AND LIGHTS KEEP CLEAR OF WHAT LIES ON IT, and count every child of the app's frame as such (`_nameBlocks`): a layer the
     // size of the screen, or a part held back, would put out all of them. Both are left out, and the words' own boxes put in.

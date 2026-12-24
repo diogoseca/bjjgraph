@@ -10,7 +10,7 @@ const WORDS = {
   6: ["This is yours now", "Your belt, and {done} of today\u2019s {goal} questions.", "Keep playing"],
 };
 const CSS = `.ngl{position:absolute;inset:0;width:100%;height:100%}.ngl-hit{position:absolute;border:0;padding:0;background:none}
-.ngl-w{position:absolute;max-width:320px}.ngl-w h2{font-size:28px;line-height:33px}.ngl-w p{margin-top:10px!important;font-size:17.5px;line-height:26px}.ngl-w .ngl-go{margin-top:13px!important;font-size:16px;line-height:22px;font-weight:600;color:#ffe7a6}
+.ngl-w{position:absolute;max-width:320px}.ngl-w h2{font-size:28px;line-height:33px}.ngl-w p{margin-top:10px!important;font-size:17.5px;line-height:26px}.ngl-w .ngl-go{margin-top:13px!important;font-size:16px;line-height:22px;font-weight:600;color:#ffe7a6!important}
 .ngl-w button{height:46px;margin-top:10px;padding:0;border:0;background:none;color:#ffe7a6;font-size:16px;font-weight:700}
 @media (min-width:700px){.ngl-w{max-width:400px}.ngl-w h2{font-size:40px;line-height:47px}.ngl-w p{font-size:20px;line-height:30px}.ngl-w .ngl-go{font-size:17px}}`;
 

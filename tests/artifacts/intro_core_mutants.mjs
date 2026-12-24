@@ -27,7 +27,7 @@ const M = [
   ["`today` gets the line", 5, 'if (!got || got.g === "today" || !here()) return;', "if (!got || !here()) return;"],
   // (that it comes on one page only is the draw's own rule, "never drawn again": tests/intro_draw.test.mjs)
   ["the line under a shared class", 5, "return app._sharedIncoming ?", "return false ?"],
-  ["the line takes room in the article", 5, "r.root.prepend(line);", "r.body.prepend(line);"],
+  ["the line takes room in the article", 5, "r.game.prepend(line);", "r.body.prepend(line);"],
   ["the line is in the flow", 5, "position:absolute;top:8px", "top:8px"],
   ["the line stays over a roll", 5, "function () { off(); return leave.call(this); }", "function () { return leave.call(this); }"],
   ["the line's end keeps the reader from ending", 5, "off(); return leave.call(this);", "off();"],

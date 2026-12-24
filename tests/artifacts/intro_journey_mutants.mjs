@@ -1,0 +1,62 @@
+// MUTANTS OF THE INTRODUCTION'S JOURNEY (v1.427.0): each is one change of one claim of e2e/journeys/introduction.spec.ts in the files of the
+// story, and must turn that claim red in a browser. The story's files are fetched by themselves, so none of them needs a build of its own:
+// this writes ONE throwaway commit on HEAD (never a branch, the tree and the index stay as they are) with one spec file per mutant,
+// `zz-intro-<name>.spec.ts`: the journey itself, the one test that must see it, and the changed file put in the served one's place.
+// Run: node tests/artifacts/intro_journey_mutants.mjs [names]. It prints the commit, then the spec names; run those specs at that commit:
+// every one of them must have exactly one red test, at the claim named here. (No line of a mutant says "ok": a green one is a survivor.)
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = fileURLToPath(new URL("../../", import.meta.url)), only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-journey-"));
+const FILM = "film: a newcomer", MAP = "map: a newcomer", KEYS = "the keyboard alone", SET = "Settings shows it once more", ART = "an article is not stopped", LINE = "the quiet line takes no room", WRONG = "a wrong answer and a missed needle", BACK = "left in the middle";
+// [name, the file, the test, the claim that must be red, the text as it is, the text as broken]
+const M = [
+  ["clock", "intro", FILM, "nobody is hurried", 'this.over("_tickDecision", () => () => {});', ""],
+  ["clocknext", "intro", WRONG, "keeps all its time", 'this.over("_tickDecision", () => () => {});', 'this.over("_tickDecision", (was) => (d) => this.n < 5 ? undefined : was.call(a, d));'],
+  ["news", "intro", FILM, "the news of the move is away", ' this.hush("news"); this.skip.remove();', " this.skip.remove();"],
+  ["number", "intro", FILM, "the number the words speak of", "i < 40 && !/\\d/.test", "0 && !/\\d/.test"],
+  ["wide", "intro", MAP, "own place is on the last map", "return c + (s - Math.min(hi, Math.max(lo, s))) * z;", "return c;"],
+  ["drawer", "intro", SET, "the drawer Settings stood in", "if (a.deckShown) a.setDeckOpen(false);", ""],
+  ["reading", "intro", SET, "", "a._reader?.beginPlay();   // from", "// from"],
+  ["nofit", "intro", FILM, "stands clear above the hand", "    this.onto(n, [(n.x - t.cx)", "    0 && this.onto(n, [(n.x - t.cx)"],
+  ["frame", "intro", FILM, "nothing of the answered card", ".ng-landcard,.ng-landstack,[data-land-nav]", ".ng-landcard,[data-land-nav]"],
+  ["hides", "intro", FILM, "toEqual", "root.remove(); style.remove(); this.hides.remove();", "root.remove(); style.remove();"],
+  ["undone", "intro", FILM, "toEqual", "if (own) a[name] = was; else delete a[name];", ""],
+  ["day", "intro", FILM, "the day's number", "Object.assign(this.facts, a.practiceToday());", "Object.assign(this.facts, { done: 3, goal: 20 });"],
+  ["keys", "intro", KEYS, "", 'if (this.free && e.key !== "Escape" &&', 'if (0 && e.key !== "Escape" &&'],
+  ["esc", "intro", KEYS, "", 'if (e.key === "Escape") this.leave("skip"); else if', 'if (e.key === "Escape") 0; else if'],
+  ["resume", "intro", BACK, "What you know", "Math.min(passed + 1, NG_INTRO_STEPS)", "1"],
+  ["calm", "intro", "with less motion", "Arrows out", "Arrows out are", "Pulses out are"],
+  ["flow", "intro", LINE, "moved", "position:absolute;top:8px", "top:8px"],
+  ["over", "intro", LINE, "under", "position:absolute;top:8px;right:8px", "position:absolute;top:40%;left:40%"],
+  ["miss", "intro", WRONG, "Not this time", 'this.hit === false ? "miss"', 'this.hit === false ? "hit"'],
+  ["learned", "intro", WRONG, "learned", "this.right = !!(await answered).correct;", "await answered; this.right = true;"],
+  ["asked", "intro", ART, "", "position:absolute;top:8px;right:8px", "position:absolute;top:8px;left:50%;width:20px;overflow:hidden"],
+  ["names", "intro", LINE, "names: false", "r.game.prepend(line);", "r.root.prepend(line);"],
+  ["centre", "intro", "light: a newcomer", "does not lie over the move's name", 'this.over("showCenter", () => () => {});', ""],
+  ["gold", "intro-light", "light: a newcomer", "a colour of its own", "color:#ffe7a6!important}", "color:#ffe7a6}"],
+  ["foot", "intro-map", MAP, "the words of step 1 are on the screen", "if (over > 0) { word.dy -= over; place(); }", ""],
+  ["tagwide", "intro-map", MAP, "every name tag has room", "w0 = broad(q.o);", "w0 = label(q.o).length * 8 + 64;"],
+  ["tagkeys", "intro-map", KEYS, "the first name tag has the keys", 'root.querySelector(".ngm-tag")?.focus({ preventScroll: true });', ""],
+];
+
+const git = (...a) => execFileSync("git", a, { cwd: ROOT, env: { ...process.env, GIT_INDEX_FILE: join(work, "index") }, maxBuffer: 1e8 }).toString().trim();
+const put = (path, text) => { const f = join(work, "blob"); writeFileSync(f, text); git("update-index", "--add", "--cacheinfo", "100644," + git("hash-object", "-w", f) + "," + path); };
+const spec = readFileSync(ROOT + "e2e/journeys/introduction.spec.ts", "utf8"), at = "type W = any", names = []; let bad = 0;
+if (spec.split(at).length !== 2) throw Error("the journey has no single place for the mutant's hook");
+try {
+  git("read-tree", "HEAD");
+  for (const [name, file, title, claim, a, b] of M) {
+    if (only.length && !only.includes(name)) continue;
+    const src = readFileSync(ROOT + `neural/src/${file}.src.js`, "utf8"); if (src.split(a).length !== 2) { bad++; console.error("NO SINGLE MATCH", name); continue; }
+    const js = execFileSync(ROOT + "source/node_modules/.bin/esbuild", ["--bundle", "--format=esm", "--target=es2020", "--minify", "--charset=utf8", "--log-level=error"], { cwd: ROOT + "neural/src", input: src.replace(a, () => b) }).toString();
+    const top = `// ${name}: must be red at "${claim}"\nimport { readFileSync as zzRead } from "node:fs"\nconst ZZ = zzRead(__dirname + "/zz-intro/${name}.txt", "utf8")\n`;
+    const hook = `\ntest.beforeEach(({}, info) => { test.skip(!info.title.startsWith(${JSON.stringify(title)})) })\ntest.beforeEach(async ({ page }) => { await page.route("**/app/${file}.js*", (r) => r.fulfill({ status: 200, contentType: "text/javascript", body: ZZ })) })\n`;
+    put(`e2e/journeys/zz-intro/${name}.txt`, js); put(`e2e/journeys/zz-intro-${name}.spec.ts`, top + spec.replace(at, () => hook + at)); names.push("zz-intro-" + name);
+  }
+  if (names.length) { console.log(git("commit-tree", git("write-tree"), "-p", git("rev-parse", "HEAD"), "-m", "never merged, only so that the browser tests run")); console.log(names.join(",")); }
+} finally { rmSync(work, { recursive: true, force: true }); }
+process.exit(bad || !names.length ? 1 : 0);

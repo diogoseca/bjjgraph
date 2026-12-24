@@ -64,25 +64,25 @@ test("4. a story left in the middle goes on on the front page, or where it was r
 });
 
 test("5. an article is not stopped: one quiet line for a newcomer whose group has a story, once, and its press begins that story", async () => {
-  const article = (more) => { const r = { root: Object.assign(node("section"), { dataset: { readerReady: "true" } }), body: Object.assign(node("div"), { isConnected: true }), left: 0, leaveReading() { this.left++; }, layouts: 0, layout() { this.layouts++; }, ...more }; return { r, app: { _readerIntent: true, _reader: r } }; };
+  const article = (more) => { const r = { root: Object.assign(node("section"), { dataset: { readerReady: "true" } }), game: node("div"), body: Object.assign(node("div"), { isConnected: true }), left: 0, leaveReading() { this.left++; }, layouts: 0, layout() { this.layouts++; }, ...more }; return { r, app: { _readerIntent: true, _reader: r, requestFrame() {} } }; };
   const open = async (d, o = {}, more = {}) => { const { r, app } = article(more); await d.page({ slug: "Positions/Mount", ...o, app: { ...app, ...o.app } }).done; return r; };
-  const d = device(), r = await open(d), leave = Object.getOwnPropertyDescriptor(article().r, "leaveReading").value, [line] = r.root.kids; assert.equal(line.kids[0].innerHTML, "Show me how it works");
+  const d = device(), r = await open(d), leave = Object.getOwnPropertyDescriptor(article().r, "leaveReading").value, [line] = r.game.kids; assert.equal(line.kids[0].innerHTML, "Show me how it works");
   assert.match(line.style.cssText, /position:absolute/, "it takes no room"); assert.deepEqual([r.body.kids, r.layouts, r.meterEl], [[], 0, undefined], "and the article is not touched");
   assert.deepEqual([d.sent, d.key.how, d.key.b, d.fetched], [["drawn"], "asked", 0, []], "drawn as asked for, and nothing has begun");
   line.kids[0].onclick(); await tick(30); assert.deepEqual([line.gone, d.key.b, d.fetched], [true, 1, [["intro-film.js", 1]]]); assert.equal(String(r.leaveReading), String(leave), "the reader has its own again"); assert.equal(seen.at(-1).on, false);
-  const again = device(); await open(again); assert.deepEqual((await open(again)).root.kids, [], "one page only"); assert.deepEqual(again.sent, ["drawn"]);
-  const t = device(); assert.deepEqual((await open(t, { rng: 0.1 })).root.kids, [], "`today` has no line"); assert.deepEqual([t.sent, t.key.how, t.key.d], [["drawn"], "asked", 1]);
+  const again = device(); await open(again); assert.deepEqual((await open(again)).game.kids, [], "one page only"); assert.deepEqual(again.sent, ["drawn"]);
+  const t = device(); assert.deepEqual((await open(t, { rng: 0.1 })).game.kids, [], "`today` has no line"); assert.deepEqual([t.sent, t.key.how, t.key.d], [["drawn"], "asked", 1]);
   for (const [o, more] of [[{ app: { _returningVisitor: () => true } }], [{ app: { _sharedIncoming: { items: [] } } }], [{ app: { _readerIntent: false } }], [{ app: { _reader: null } }], [{}, { body: null }]]) {
-    const e = device(), q = await open(e, o, more); assert.deepEqual([e.sent, e.store.getItem(KEY), q.root.kids], [[], null, []], JSON.stringify([o, Object.keys(more || {})]));
+    const e = device(), q = await open(e, o, more); assert.deepEqual([e.sent, e.store.getItem(KEY), q.game.kids], [[], null, []], JSON.stringify([o, Object.keys(more || {})]));
   }
   // the reading ends, or another page comes: the line goes, nothing begins, and the reader's own way out has run, once
-  const roll = device(), a = await open(roll); a.leaveReading(); assert.deepEqual([a.root.kids[0].gone, a.left, roll.key.b, roll.fetched], [true, 1, 0, []], "a roll was begun"); a.leaveReading(); assert.equal(a.left, 2);
-  const turn = device(), b = await open(turn), w = seen.at(-1); assert.deepEqual([w.at, w.of, w.on], [b.root, { attributeFilter: ["data-reader-path"] }, true]); w.cb(); assert.deepEqual([b.root.kids[0].gone, w.on, b.left], [true, false, 0], "another page came");
+  const roll = device(), a = await open(roll); a.leaveReading(); assert.deepEqual([a.game.kids[0].gone, a.left, roll.key.b, roll.fetched], [true, 1, 0, []], "a roll was begun"); a.leaveReading(); assert.equal(a.left, 2);
+  const turn = device(), b = await open(turn), w = seen.at(-1); assert.deepEqual([w.at, w.of, w.on], [b.root, { attributeFilter: ["data-reader-path"] }, true]); w.cb(); assert.deepEqual([b.game.kids[0].gone, w.on, b.left], [true, false, 0], "another page came");
   for (const [wait, what] of [[{ ready: "false" }, "not before the article stands"], [{ ready: "true", op: { boardDone: false } }, "nor while the opening runs"]]) {
     const late = device(), slow = article(); slow.r.root.dataset.readerReady = wait.ready; if (wait.op) slow.app._camOpen = wait.op;
     const p = late.page({ slug: "Positions/Mount", app: slow.app }); await tick(250); assert.deepEqual(late.sent, [], what);
-    slow.r.root.dataset.readerReady = "true"; if (wait.op) Object.assign(wait.op, { boardDone: true, landed: true }); await p.done; assert.equal(slow.r.root.kids.length, 1);
+    slow.r.root.dataset.readerReady = "true"; if (wait.op) Object.assign(wait.op, { boardDone: true, landed: true }); await p.done; assert.equal(slow.r.game.kids.length, 1);
   }
   const gone = device(), old = article(), q = gone.page({ slug: "Positions/Mount", app: { ...old.app, rng() { old.r.body = Object.assign(node("div"), { isConnected: true }); return 0.6; } } }); await q.done;
-  assert.deepEqual(old.r.root.kids, [], "another page was opened meanwhile: it does not get it");
+  assert.deepEqual(old.r.game.kids, [], "another page was opened meanwhile: it does not get it");
 });
