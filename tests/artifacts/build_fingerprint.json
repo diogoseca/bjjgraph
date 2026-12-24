@@ -61,8 +61,8 @@
   "count": 15,
   "files": {
    "static/neural/app/belt-art.js": {
-    "bytes": 6747,
-    "sha256": "c66a55e54023a97d8ab4ead7c52f51120f4986295abc868e972045eb1a38ade9"
+    "bytes": 6707,
+    "sha256": "f8f8a60818ddcaf787dc4ce8145ae6e964d00fb582c54e3fffcbbef867dec976"
    },
    "static/neural/app/choice-values.js": {
     "bytes": 17944,
@@ -109,8 +109,8 @@
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
-    "bytes": 55091,
-    "sha256": "0c1b1be17f34b8736c3a938cd3bab5dba8891cd6a80f7d71f59dc343a0b59a7a"
+    "bytes": 55116,
+    "sha256": "c66650efb205300381238523ca9192ce0ee357ea2671c36772a8d59429ddb0b1"
    },
    "static/neural/app/reading.css": {
     "bytes": 13428,

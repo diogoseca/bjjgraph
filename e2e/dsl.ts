@@ -800,14 +800,30 @@ export class Journey {
       // v1.253.0 (U114 a): the article is always shown, so readerBook is no longer asked.
       return published === false && !!r && !r.root.hasAttribute("data-reference") ? a._landIdx : null;
     });
+    await this.openingBoardIn();
     expect.soft(stalled, `landSettled: landing ${stalled} is still unpublished 1.5s after its question settled (land_publish_stalled)`).toBeNull();
     return this;
   }
 
+  /** A FIRST OPENING'S board stays out of sight and out of reach until it is whole (`_openingBoard`, v1.419.0), and only frames bring it
+   * in. A page draws them by itself; here the clock stands between two pumps, so once the reader is there, frames are pumped, one a real
+   * frame, until that board has come: whole, or at its own limits (an article that is held: 0.8 s). No opening, or no reader: nothing to
+   * do. Every press by mouse waits here (`clickByMouse`): during an opening it would reach the map, as a player's would. */
+  async openingBoardIn() {
+    await this.page.evaluate(async () => {
+      const a = (window as W).__neural, r = a?._reader;
+      const coming = () => { const op = a?._camOpen; return !!op && !op.restart && !op.boardDone && !!r; };
+      for (let n = 0; n < 300 && coming(); n++) { a.advance(1000 / 60); await new Promise(requestAnimationFrame); }
+      if (coming()) throw Error("The opening's board never came: " + JSON.stringify({ E: a._camOpen.E, still: a._camOpen.still, mounted: a._camOpen.mounted }));
+    });
+  }
+
   /** Observe native reader layout and finite entry/resize animations settling.
-   * No elapsed-time readiness guess, camera pumping, or geometry assertion here.
+   * No elapsed-time readiness guess, camera pumping, or geometry assertion here, with one exception: a first opening's board is
+   * waited for (`openingBoardIn`), so a spec that looks at the opening itself must not call this in the middle of it.
    * Two matching publications let ResizeObserver enqueue its coalesced frame. */
   async readerLayoutSettled() {
+    await this.openingBoardIn();
     await this.page.evaluate(async () => {
       const a = (window as W).__neural, r = a._reader;
       if (!r) throw Error("Reader must be ready before waiting for layout");
@@ -1363,6 +1379,7 @@ export class Journey {
   async clickByMouse(selector: string, what?: string) {
     const label = what || selector;
     if (/data-master-bar|data-mini-|data-cz-/.test(selector)) await barTakes(this.page);
+    await this.openingBoardIn();
     const hit = await this.page.evaluate((sel) => {
       const out = { ok: false, x: 0, y: 0, why: "" };
       const el = document.querySelector(sel) as HTMLElement | null;

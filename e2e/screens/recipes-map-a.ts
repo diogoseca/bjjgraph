@@ -185,7 +185,7 @@ export const recipes: Record<string, Recipe> = {
   // ---- the opening (opening-camera.spec.ts) ----------------------------------------------------------------------------
   "opening-first": { via: "url", expectText: "Starting the roll", run: async (c) => {
     const j = await boot(c, "/")
-    // the first roll's pick comes 1.3 s in (NG_CAM_OPEN_PICK); stop just after it: the kicker up, the camera diving, the board
+    // the first roll's pick comes 1.3 s in at the latest (NG_CAM_OPEN_PICK); stop just after it: the kicker up, the map gliding, the board
     // still to come (the runner's settle adds 0.6 s, short of the reveal at pick + 0.8 s)
     await pumpUntil(c, () => c.page.evaluate(() => { const o = (window as W).__neural._camOpen; return !!o && o.pick != null && !o.restart }), (v) => v,
       "the first roll's opening picks its place", 100, 10_000)

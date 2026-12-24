@@ -22,8 +22,12 @@ import { journey } from "../dsl"
  * 0.6 s fade after the close (`_chainEnd` ends it; `_bareMap` now drops it).
  *
  * THE CLAIMS, at 1440x900 (mouse, and Esc) and 390x631 (touch, and Esc), each pressed once by a player's input:
+ *  SINCE v1.419.0 (the opening turns about its place) the start is drawn on the first frame that holds curriculum.json, so the moment
+ *  before it holds that file back; "Starting the roll" leaves as the board mounts (0.8 s after the pick), so the two moments after it
+ *  are told by what the board does; and the pick comes while the map is still wider than the whole map, so "its radius never grows" is
+ *  asked against the whole map's own scale (`curR`'s `whole`): the pull-back to the whole map may draw it up to that size, no larger.
  *  1. THE START, CANCELLED WHOLE. Esc and a press on the bare map at six moments of a boot's start (the intro before the pick;
- *     the pick; "Starting the roll" with the camera flying in; the board mounting; the hand dealt under the kicker; the hand-over
+ *     the pick; "Starting the roll" with the camera flying in; the board mounting; the hand dealt, the camera still on its way; the hand-over
  *     to the canvas label): the text goes, no node is named or lit, the start node's drawn radius never grows after the press
  *     (no camera move towards it starts or goes on), and NOTHING ARRIVES LATE: every 500 ms for 6 s no centre text, no
  *     announcer line, no hand, no name, no light, the address the map's, and no beat of a roll (`land`, `options_dealt`,
@@ -186,6 +190,9 @@ const points = (page: Page, skip: number[] = []) => page.evaluate((skip) => {
       const x = innerWidth * fx, y = innerHeight * fy, ring = [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14]]
       if (ring.every(([dx, dy]) => owns({ x: x + dx, y: y + dy }) && picks({ x: x + dx, y: y + dy }) < 0)) { out.bare = { x, y }; break outer }
     }
+    // ...and the rest of the visible map when none of those is bare: on a phone the hand is up while the map is still wide (v1.419.0)
+    if (!out.bare) finer: for (let y = 76; y <= innerHeight - 40; y += 9) for (let x = 24; x <= innerWidth - 24; x += 9)
+      if ([[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14]].every(([dx, dy]) => owns({ x: x + dx, y: y + dy }) && picks({ x: x + dx, y: y + dy }) < 0)) { out.bare = { x, y }; break finer }
   } finally { a._hover = was }
   return out
 }, skip)
@@ -228,10 +235,13 @@ const rigStart = (page: Page, title: string) => page.evaluate((title) => {
   if (m.length !== 1) throw new Error("expected one " + title + ", got " + m.length)
   a.rigStart(m[0].idx)
 }, title)
+/** `curR` with the whole map as wide as the screen: the bare map's rest is never closer (`_pullBack` frames every place, with room) */
+const wholeR = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos]; return n ? n.r * a.W / a.graphW : null })
 /** the boot's own clock: 0 until its first sized frame starts it (`startTime`) */
 const elapsed = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return a.startTime == null ? 0 : a.now - a.startTime })
-async function cold(page: Page, j: J) {
-  await j.boot("/")
+async function cold(page: Page, j: J, held = false) {
+  // `held`: the file the draw of the start waits for never comes, so the start is drawn 1.3 s in and not on the first frame
+  await j.boot("/", held ? { payloads: { "curriculum.json": { never: true } } } : {})
   await j.rig("ai-skill", [0.5]); await j.rig("role", [0]); await j.rig("max-moves", [0.5])
   await rigStart(page, "Mount Top")
 }
@@ -269,7 +279,7 @@ const ann = (page: Page) => page.evaluate(() => { const a = (window as W).__neur
 type Moment = { name: string; start?: true; files: "nothing" | "dropped" | "Last rolls"; go: (page: Page, j: J) => Promise<void> }
 const START: Moment[] = [
   { name: "the intro, before the start is picked", start: true, files: "nothing", go: async (page, j) => {
-    await cold(page, j)
+    await cold(page, j, true)
     for (let i = 0; i < 20 && (await elapsed(page)) < 0.6; i++) await j.advance(Math.max(16, Math.round((0.6 - (await elapsed(page))) * 1000)))
     expect(await elapsed(page), "premise: 0.6 s into the boot's intro").toBeGreaterThanOrEqual(0.6)
     expect(await page.evaluate(() => (window as W).__neural._camOpen?.pick == null), "premise: nothing picked yet").toBe(true)
@@ -281,10 +291,17 @@ const START: Moment[] = [
     await afterPick(page, j, 400); expect(await center(page), "premise").toMatch(/Starting the roll/)
   } },
   { name: "the board mounting", start: true, files: "dropped", go: async (page, j) => {
-    await afterPick(page, j, 900); expect(await center(page), "premise").toMatch(/Starting the roll/)
+    await afterPick(page, j, 900)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return [a._landIdx === a.currentPos, a.wrapRef.current.dataset.ngOpen] }), "premise: landed, its board not in sight yet").toEqual([true, "faint"])
+    // no frame comes while this journey's clock stands, and the board lets taps through only until the last resort
+    // (NG_CAM_OPEN_STALL_MS, real time): waited out, so that a point chosen on the bare map is still one when it is pressed
+    await page.waitForFunction(() => (window as W).__neural.wrapRef.current.dataset.ngOpen !== "faint")
   } },
-  { name: "the hand dealt under the kicker", start: true, files: "dropped", go: async (page, j) => {
-    await afterPick(page, j, 1300); expect(await center(page), "premise").toMatch(/Starting the roll/)
+  { name: "the hand dealt, the camera still on its way", start: true, files: "dropped", go: async (page, j) => {
+    // the board waits for the reader and its files, which come in real time: the game clock goes 20 ms a look until it is up
+    await afterPick(page, j, 900)
+    for (let i = 0; i < 60 && !(await frame(page)).hand; i++) { await page.waitForTimeout(80); await j.advance(20) }
+    expect(await page.evaluate(() => { const op = (window as W).__neural._camOpen; return !!op && !op.landed }), "premise: the camera is still on its way").toBe(true)
     expect((await frame(page)).hand, "premise: the hand is dealt").toBeGreaterThan(0)
   } },
   { name: "the hand-over to the canvas label", start: true, files: "dropped", go: async (page, j) => { await afterPick(page, j, 1750) } },
@@ -347,7 +364,7 @@ async function press(page: Page, touch: boolean, p: { x: number; y: number }) {
 
 /** Pressed once, the bare map at once and for 6 s: nothing arrives late, no roll begins, the start node never grows. */
 async function leaves(page: Page, j: J, m: Moment, input: () => Promise<void>, what: string) {
-  const b0 = await beatN(page), rows0 = await lastRolls(page), r0 = await curR(page)
+  const b0 = await beatN(page), rows0 = await lastRolls(page), r0 = await curR(page), whole = r0 == null ? 0 : (await wholeR(page))!
   await input()
   await j.advance(100)
   const r1 = await curR(page)
@@ -363,7 +380,7 @@ async function leaves(page: Page, j: J, m: Moment, input: () => Promise<void>, w
   await bareMap(page, `${what}, +6 s`)
   const beats = await beatsSince(page, b0)
   expect(beats.filter((b) => ROLL_BEATS.includes(b)), `${what}: no roll begins after the press`).toEqual([])
-  if (m.start && r0 != null) expect(Math.max(...radii), `${what}: the start node's drawn radius never grows after the press (${r0.toFixed(1)} px at it)`).toBeLessThanOrEqual(r0 * 1.02)
+  if (m.start && r0 != null) expect(Math.max(...radii), `${what}: the start node's drawn radius never grows after the press (${r0.toFixed(1)} px at it), but to the whole map's (${whole.toFixed(1)} px)`).toBeLessThanOrEqual(Math.max(r0, whole) * 1.02)
   // stored as today (claim 6)
   const filed = beats.filter((b) => b === "roll_archived" || b === "roll_discarded")
   if (m.files === "nothing") expect(filed, `${what}: a roll never landed files nothing`).toEqual([])
@@ -433,6 +450,8 @@ for (const v of VIEWS) test.describe(v.name, () => {
       { message: "premise: the URL's page is read", timeout: 20_000 }).toBe("true")
     await j.readerLayoutSettled()
     expect(await page.evaluate(() => { const a = (window as W).__neural; return a.paused && !a._played && !a._roam }), "premise: the URL's board, held, not played").toBe(true)
+    // its opening flown to its rest: on the whole map, as it starts, every place stands within a thumb of another control at 390
+    for (let i = 0; i < 60 && (await page.evaluate(() => !!(window as W).__neural._camOpen)); i++) await j.advance(100)
     const pts = await withPlace(page, j)
     expect(pts.place, "another place on screen").not.toBeNull()
     await press(page, v.touch, pts.place)
@@ -533,12 +552,12 @@ for (const v of VIEWS) test.describe(v.name, () => {
   })
 
   // the kicker: "Restarting the roll" only after a roll PLAYED past its start (`_everPlayed`); a start left before it, even
-  // with its hand dealt under the kicker and the clock going, is not an earlier roll
+  // with its hand dealt and the clock going, is not an earlier roll
   test("a start left before it was played does not make the next one a restart; one played does", async ({ page }) => {
     const j = journey(page)
     await START[4].go(page, j)
     await page.keyboard.press("Escape"); await j.advance(200)
-    expect(await page.evaluate(() => (window as W).__neural._roam), "premise: left at the hand dealt under the kicker").toBe(true)
+    expect(await page.evaluate(() => (window as W).__neural._roam), "premise: left with its hand dealt, before it was played").toBe(true)
     await rigStart(page, "Mount Top")   // a rigged start, never a weak spot (its kicker names the spot)
     await page.evaluate(() => (window as W).__neural.resetRoll()); await j.advance(300)
     expect(await center(page), "the next start: nothing was started before it").toMatch(/^Starting the roll/)
