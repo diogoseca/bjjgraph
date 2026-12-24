@@ -4,7 +4,7 @@
 
 ---
 title: "Lumberjack Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Lumberjack Sweep from half guard in BJJ. Step-by-step execution with underhook control. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%."
+description: "The Lumberjack Sweep works from the underhook in half guard. Dig it deep on the far side, angle your hips out, take the base leg and turn them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lumberjack Sweep from half guard in BJJ. Step-by-step e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lumberjack Sweep",
-  "description": "Master the Lumberjack Sweep from half guard in BJJ. Step-by-step execution with underhook control. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The Lumberjack Sweep works from the underhook in half guard. Dig it deep on the far side, angle your hips out, take the base leg and turn them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

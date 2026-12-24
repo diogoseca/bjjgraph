@@ -4,7 +4,7 @@
 
 ---
 title: "Brabo Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Brabo Choke is an arm-in blood choke, close to the Darce and the Anaconda. Your arm crosses the neck and the opponent's own shoulder closes the rest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Brabo Choke",
-  "description": "Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Brabo Choke is an arm-in blood choke, close to the Darce and the Anaconda. Your arm crosses the neck and the opponent\u0027s own shoulder closes the rest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

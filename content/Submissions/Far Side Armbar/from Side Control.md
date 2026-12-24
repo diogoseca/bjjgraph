@@ -4,7 +4,7 @@
 
 ---
 title: "Far Side Armbar from Side Control | BJJ Submission | BJJ Graph"
-description: "Master Far Side Armbar from top positions. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Far Side Armbar from Side Control takes the arm furthest from you. Control the wrist so the hands cannot clasp, trap it and set your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Far Side Armbar from top positions. Complete guide with saf
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Far Side Armbar from Side Control",
-  "description": "Master Far Side Armbar from top positions. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Far Side Armbar from Side Control takes the arm furthest from you. Control the wrist so the hands cannot clasp, trap it and set your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

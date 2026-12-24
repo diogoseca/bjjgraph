@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Ushiro | BJJ Technique | BJJ Graph"
-description: "Master the Inside Heel Hook from Ushiro Ashi-Garami. Step-by-step finishing mechanics with adjusted grips for reversed leg entanglement. Success rates: 30-65%."
+description: "The Inside Heel Hook from Ushiro Ashi-Garami keeps the grip close to your own hip. Trap the heel on your chest and turn the whole upper body slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Heel Hook from Ushiro Ashi-Garami. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Ushiro",
-  "description": "Master the Inside Heel Hook from Ushiro Ashi-Garami. Step-by-step finishing mechanics with adjusted grips for reversed leg entanglement. Success rates: 30-65%.",
+  "description": "The Inside Heel Hook from Ushiro Ashi-Garami keeps the grip close to your own hip. Trap the heel on your chest and turn the whole upper body slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

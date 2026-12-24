@@ -4,7 +4,7 @@
 
 ---
 title: "Whip-up Sweep | BJJ Technique | BJJ Graph"
-description: "Learn Whip-up Sweep from Lockdown in BJJ. Momentum-based reversal using leg entanglement to reach top. Success: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Whip-up Sweep starts in Lockdown with an underhook. Stretch the legs and drive the upper body up in the same moment to reach Dogfight Position."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Whip-up Sweep from Lockdown in BJJ. Momentum-based reversal 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Whip-up Sweep",
-  "description": "Learn Whip-up Sweep from Lockdown in BJJ. Momentum-based reversal using leg entanglement to reach top. Success: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Whip-up Sweep starts in Lockdown with an underhook. Stretch the legs and drive the upper body up in the same moment to reach Dogfight Position.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

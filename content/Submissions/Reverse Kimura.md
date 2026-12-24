@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Kimura | BJJ Submission Family | BJJ Graph"
-description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Reverse Kimura takes its figure-four grip in front of the arm, not behind it. It fits scrambles where the usual Kimura grip is out of reach."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Reverse Kimura",
-  "description": "Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Reverse Kimura takes its figure-four grip in front of the arm, not behind it. It fits scrambles where the usual Kimura grip is out of reach.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

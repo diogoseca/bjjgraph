@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction | BJJ Technique | BJJ Graph"
-description: "Master Arm Extraction escape from Side Control. Learn systematic arm removal to recover guard. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "Arm Extraction frees a trapped arm under Side Control. Frames go in first, the shoulder turns to make space, and a knee shield brings the guard back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Arm Extraction escape from Side Control. Learn systematic a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction",
-  "description": "Master Arm Extraction escape from Side Control. Learn systematic arm removal to recover guard. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "Arm Extraction frees a trapped arm under Side Control. Frames go in first, the shoulder turns to make space, and a knee shield brings the guard back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

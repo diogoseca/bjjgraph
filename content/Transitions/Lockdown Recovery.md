@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Recovery | BJJ Technique | BJJ Graph"
-description: "Master Lockdown Recovery from Modified Mount bottom. Step-by-step escape capturing opponent's posted leg. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Lockdown Recovery answers Modified Mount. The opponent's posted leg is the one to catch: turn your hips to it, thread the bottom leg and wrap."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lockdown Recovery from Modified Mount bottom. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Recovery",
-  "description": "Master Lockdown Recovery from Modified Mount bottom. Step-by-step escape capturing opponent\u0027s posted leg. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Lockdown Recovery answers Modified Mount. The opponent\u0027s posted leg is the one to catch: turn your hips to it, thread the bottom leg and wrap.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

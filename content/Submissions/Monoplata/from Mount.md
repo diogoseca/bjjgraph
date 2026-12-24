@@ -4,7 +4,7 @@
 
 ---
 title: "Monoplata from Mount | BJJ Submission | BJJ Graph"
-description: "Master Monoplata from Mount in BJJ. Complete safety guide covering setup, execution, and injury prevention. Success rates: Beginner 25%, Intermediate 40%, Advanced 55%."
+description: "The Monoplata from Mount starts in a high mount with an isolated arm. Swing a leg over the head, thread it through and add pressure bit by bit."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Monoplata from Mount in BJJ. Complete safety guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Monoplata from Mount",
-  "description": "Master Monoplata from Mount in BJJ. Complete safety guide covering setup, execution, and injury prevention. Success rates: Beginner 25%, Intermediate 40%, Advanced 55%.",
+  "description": "The Monoplata from Mount starts in a high mount with an isolated arm. Swing a leg over the head, thread it through and add pressure bit by bit.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

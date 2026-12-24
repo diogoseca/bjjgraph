@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata | BJJ Submission Family | BJJ Graph"
-description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%."
+description: "The Gogoplata is a shin choke from the rubber guard. The shin lies across the throat while you pull the head forward, and it asks for flexibility."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Gogoplata",
-  "description": "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.",
+  "description": "The Gogoplata is a shin choke from the rubber guard. The shin lies across the throat while you pull the head forward, and it asks for flexibility.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

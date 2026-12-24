@@ -4,7 +4,7 @@
 
 ---
 title: "Double Jump Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Double Jump Bottom position in BJJ. Dynamic entry to deep half guard with explosive sweeps and back takes. Advanced guard recovery technique with 65% sweep success rate."
+description: "Double Jump Bottom shoots both legs under the opponent's hips to get out from under pressure. Commit to the jump and you land in deep half guard."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Double Jump Bottom position in BJJ. Dynamic entry to deep h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Jump Bottom",
-  "description": "Master Double Jump Bottom position in BJJ. Dynamic entry to deep half guard with explosive sweeps and back takes. Advanced guard recovery technique with 65% sweep success rate.",
+  "description": "Double Jump Bottom shoots both legs under the opponent's hips to get out from under pressure. Commit to the jump and you land in deep half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

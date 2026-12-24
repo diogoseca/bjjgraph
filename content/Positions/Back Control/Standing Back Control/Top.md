@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Back Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master offensive strategies for standing back control top position. Learn control maintenance, submission setups, and takedown options with 55-75% control success rates."
+description: "Standing Back Control Top holds the back on the feet with a harness. Upset their base, then attack the neck or take them down and keep the back."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master offensive strategies for standing back control top position
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Back Control Top",
-  "description": "Master offensive strategies for standing back control top position. Learn control maintenance, submission setups, and takedown options with 55-75% control success rates.",
+  "description": "Standing Back Control Top holds the back on the feet with a harness. Upset their base, then attack the neck or take them down and keep the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

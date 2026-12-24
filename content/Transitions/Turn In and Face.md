@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In and Face | BJJ Technique | BJJ Graph"
-description: "Learn Turn In and Face escape from Buggy Choke bottom in BJJ. Step-by-step rotation to eliminate choking angle and recover guard. Beginner 30%, Advanced 65%."
+description: "Turn In and Face answers the Buggy Choke. Turn toward the choking arm, not away from it, square your hips and bring the legs back between you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Turn In and Face escape from Buggy Choke bottom in BJJ. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In and Face",
-  "description": "Learn Turn In and Face escape from Buggy Choke bottom in BJJ. Step-by-step rotation to eliminate choking angle and recover guard. Beginner 30%, Advanced 65%.",
+  "description": "Turn In and Face answers the Buggy Choke. Turn toward the choking arm, not away from it, square your hips and bring the legs back between you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Rotation Defense | BJJ Technique | BJJ Graph"
-description: "Master Hip Rotation Defense from Straight Ankle Lock Control. Essential escape technique using hip movement to neutralize ankle lock pressure. Success: 30-65%."
+description: "Hip Rotation Defense answers Straight Ankle Lock Control. Bend the trapped knee, turn the hip so the lock loses its angle, then pull the knee out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Hip Rotation Defense from Straight Ankle Lock Control. Esse
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Rotation Defense",
-  "description": "Master Hip Rotation Defense from Straight Ankle Lock Control. Essential escape technique using hip movement to neutralize ankle lock pressure. Success: 30-65%.",
+  "description": "Hip Rotation Defense answers Straight Ankle Lock Control. Bend the trapped knee, turn the hip so the lock loses its angle, then pull the knee out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

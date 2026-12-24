@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Lock Half Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Z-Lock Half Guard in BJJ. Advanced lockdown variation with unique leg configuration. Learn sweeps, back takes, and submission paths with 65% retention rate."
+description: "Z-Lock Half Guard bends your legs into a Z around the trapped leg, as a variation of the lockdown. It slows the pass and sets up sweeps from below."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Z-Lock Half Guard in BJJ. Advanced lockdown variation with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Lock Half Guard",
-  "description": "Master Z-Lock Half Guard in BJJ. Advanced lockdown variation with unique leg configuration. Learn sweeps, back takes, and submission paths with 65% retention rate.",
+  "description": "Z-Lock Half Guard bends your legs into a Z around the trapped leg, as a variation of the lockdown. It slows the pass and sets up sweeps from below.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

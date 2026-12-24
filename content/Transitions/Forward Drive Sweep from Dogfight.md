@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Drive Sweep from Dogfight | BJJ Technique | BJJ Graph"
-description: "Master the Forward Drive Sweep from Dogfight in BJJ. High-percentage half guard sweep using underhook pressure to achieve mount with 55% success rate."
+description: "The Forward Drive Sweep from Dogfight needs a deep underhook and the head tight to the chest. Push off the back foot on a diagonal and land in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Forward Drive Sweep from Dogfight in BJJ. High-percenta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Drive Sweep from Dogfight",
-  "description": "Master the Forward Drive Sweep from Dogfight in BJJ. High-percentage half guard sweep using underhook pressure to achieve mount with 55% success rate.",
+  "description": "The Forward Drive Sweep from Dogfight needs a deep underhook and the head tight to the chest. Push off the back foot on a diagonal and land in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

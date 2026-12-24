@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle | BJJ Submission Family | BJJ Graph"
-description: "Master the Arm Triangle choke in BJJ. Setup from side control, execution mechanics, finishing details. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Arm Triangle, or Kata Gatame, is a blood choke from top positions such as side control. The opponent's own arm closes one side of the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Triangle choke in BJJ. Setup from side control, exe
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Arm Triangle",
-  "description": "Master the Arm Triangle choke in BJJ. Setup from side control, execution mechanics, finishing details. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Arm Triangle, or Kata Gatame, is a blood choke from top positions such as side control. The opponent\u0027s own arm closes one side of the neck.",
   "alternateName": ["Kata Gatame", "Head and Arm Choke", "Arm Triangle Choke", "Side Choke"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

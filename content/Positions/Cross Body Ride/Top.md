@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body Ride Top | BJJ Position Guide | BJJ Graph"
-description: "Master Cross Body Ride Top position in BJJ. Dominant turtle top control with 70% back take rate. Learn transitions to back control, submissions, and ride maintenance strategies."
+description: "Cross Body Ride Top lies across the back of a turtled opponent. Put your weight on the shoulders until the turtle folds, then take the back or the truck."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Cross Body Ride Top position in BJJ. Dominant turtle top co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body Ride Top",
-  "description": "Master Cross Body Ride Top position in BJJ. Dominant turtle top control with 70% back take rate. Learn transitions to back control, submissions, and ride maintenance strategies.",
+  "description": "Cross Body Ride Top lies across the back of a turtled opponent. Put your weight on the shoulders until the turtle folds, then take the back or the truck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

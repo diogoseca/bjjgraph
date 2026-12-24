@@ -857,7 +857,7 @@ Complete guide to all BJJ positions. Learn the positional hierarchy, point value
 
 ### [[Positions/Ashi Garami/50-50 Guard|50-50 Guard]]
 
-Master 50-50 Guard in BJJ. Symmetrical leg entanglement with control and submissions. Success rates: Beginner 35%, Intermediate 55%, Advanced 75%.
+In 50-50 Guard both players hold each other's leg the same way. Whoever breaks the symmetry first gets to attack: heel hook, kneebar or a sweep.
 
 ### [[Positions/Ashi Garami|Ashi Garami]]
 
@@ -904,7 +904,7 @@ Master body triangle position in BJJ. Powerful leg control from back control cre
 
 ### [[Positions/Back Control/Seat Belt Control Back|Seat Belt Control Back]]
 
-Master Seat Belt Control from Back position in BJJ. Dominant 4-point configuration with 75% retention rate covering grips, hooks, and submission chains from both perspectives.
+Seat Belt Control holds the back with one arm over the shoulder and one under the armpit, hands joined and both hooks in. Both players fight over that grip.
 
 ### [[Positions/Back Control/Standing Back Control|Standing Back Control]]
 
@@ -915,7 +915,7 @@ Master standing back control in BJJ. Strategic guide covering when to use standi
 
 ### [[Positions/Butterfly Guard|Butterfly Guard]]
 
-Master Butterfly Guard in BJJ. Dynamic open guard with powerful sweeps, back takes, and leg entanglement entries. Beginner 50%, Intermediate 65%, Advanced 80%.
+Butterfly Guard is an open guard played seated, with both hooks inside the opponent's legs. The hooks lift, and sweeps, back takes and leg entries follow.
 
 ### [[Positions/Butterfly Guard/Butterfly Hook Control|Butterfly Hook Control]]
 
@@ -941,7 +941,7 @@ Master Diamond Guard in BJJ. Closed guard variation using overhook and head cont
 
 ### [[Positions/De La Riva Guard|De La Riva Guard]]
 
-Master De La Riva Guard in BJJ. Hook-based open guard with berimbolo entries, sweeps, back takes, and 65% advanced success rates. Complete technical guide.
+De La Riva Guard hooks the opponent's lead leg from outside with your foot while a hand holds the ankle. It opens sweeps, X-Guard entries and the berimbolo.
 
 ### [[Positions/De La Riva Guard/Reverse De La Riva Guard|Reverse De La Riva Guard]]
 
@@ -992,7 +992,7 @@ Master Reverse Half Guard in BJJ. Strategic guide covering inverted half guard c
 
 ### [[Positions/Half Guard/Z-Lock Half Guard|Z-Lock Half Guard]]
 
-Master Z-Lock Half Guard in BJJ. Advanced lockdown variation with unique leg configuration. Learn sweeps, back takes, and submission paths with 65% retention rate.
+Z-Lock Half Guard bends your legs into a Z around the trapped leg, as a variation of the lockdown. It slows the pass and sets up sweeps from below.
 
 
 ## Lasso Guard
@@ -1115,7 +1115,7 @@ Master Rear Triangle position in BJJ. Advanced back control variation with trian
 
 ### [[Positions/Triangle Control|Triangle Control]]
 
-Master Triangle Control in BJJ. Dominant submission platform with 75% finish rate at advanced levels. Complete guide to setup, control, and submission chains.
+Triangle Control locks the legs around the neck and one arm. Knees together and the head pulled down keep the choke close, with the armbar and omoplata next.
 
 
 ## Twister Control
@@ -1184,7 +1184,7 @@ Master collar sleeve guard in BJJ. Comprehensive guide covering grip control, of
 
 ### [[Positions/Combat Base|Combat Base]]
 
-Master Combat Base in BJJ. Essential guard passing platform with 72% retention rate. Complete guide to maintaining base, passing entries, and position control.
+In Combat Base the passer kneels inside an open guard, one knee down and the other foot planted. It is steady against sweeps and ready to pass.
 
 ### [[Positions/Crab Ride|Crab Ride]]
 
@@ -1192,7 +1192,7 @@ Master Crab Ride position in BJJ. Strategic guide covering turtle attack entries
 
 ### [[Positions/Cross Body Ride|Cross Body Ride]]
 
-Master Cross Body Ride position in BJJ. Advanced back attack control with 70% back take rate. Complete guide covering harness control, transitions, and submissions.
+Cross Body Ride holds a turtled opponent chest to back at a right angle, with a harness grip. It leads to the back, the crucifix and the twister.
 
 ### [[Positions/Crucifix|Crucifix]]
 
@@ -1212,7 +1212,7 @@ Demi Guard is a gi lapel guard against forward pressure. Learn its collar grip, 
 
 ### [[Positions/Dogfight Position|Dogfight Position]]
 
-Master the Dogfight position in BJJ half guard. Dynamic kneeling position with 75% sweep success at advanced levels. Complete guide to underhook battles, back takes, and sweeps.
+In the Dogfight Position both players are up on their knees in half guard, fighting for the underhook. Whoever wins it sweeps, flattens or takes the back.
 
 ### [[Positions/Double Jump|Double Jump]]
 
@@ -1256,7 +1256,7 @@ Master Harness Position in BJJ - back control with seat belt grip. Complete stra
 
 ### [[Positions/Headquarters Position|Headquarters Position]]
 
-Master Headquarters Position in BJJ. Strategic passing control position with multiple offensive pathways and 70% advancement rate for systematic guard passing.
+In Headquarters Position the passer holds one leg between the knees and reads the reaction. The answer is a knee cut, a toreando or a leg drag.
 
 ### [[Positions/Hindulotine|Hindulotine]]
 
@@ -1272,7 +1272,7 @@ Master inverted guard in BJJ. Complete guide covering berimbolo entries, back ta
 
 ### [[Positions/Jailbreak|Jailbreak]]
 
-Master the Jailbreak position in BJJ. Advanced half guard escape system with 60% success rate covering defensive mechanics, offensive opportunities, and complete perspective analysis.
+The Jailbreak is a moment in half guard, not a place to stay. The bottom player breaks out with commitment, and the top player tries to pass first.
 
 ### [[Positions/K-Guard|K-Guard]]
 
@@ -1340,7 +1340,7 @@ Master Overhook Guard in BJJ. Strategic guide covering control mechanics, sweeps
 
 ### [[Positions/Piranha Guard|Piranha Guard]]
 
-Master Piranha Guard in BJJ. Advanced lapel-based guard with powerful sweeps and back takes. Complete strategic guide covering both bottom and top perspectives with 65% sweep success rate.
+Piranha Guard feeds the opponent's own lapel through your legs to break the posture. Keep the lapel tight and it gives sweeps and back takes.
 
 ### [[Positions/Quarter Guard|Quarter Guard]]
 
@@ -1364,15 +1364,15 @@ Master Russian Cowboy position in BJJ. Complete guide covering back control vari
 
 ### [[Positions/Seated Guard|Seated Guard]]
 
-Master Seated Guard in BJJ. Complete guide covering entries, transitions, and technical standups. Versatile open guard with 50% sweep success at intermediate level.
+In Seated Guard you sit with your hips on the mat and keep moving. It is a guard to pass through, on the way to a sweep or back to your feet.
 
 ### [[Positions/Shin-to-Shin Guard|Shin-to-Shin Guard]]
 
-Master Shin-to-Shin Guard in BJJ. Complete guide covering setup, control mechanics, sweep entries, and transitions to X-Guard and leg entanglements with 65% sweep success rate.
+Shin-to-Shin Guard is a seated guard with your shin across the opponent's shin. That lever tips the base and leads to Single Leg X or X-Guard.
 
 ### [[Positions/Shoulder of Justice|Shoulder of Justice]]
 
-Master Shoulder of Justice side control in BJJ. Strategic guide covering shoulder pressure control, submissions, and transitions. Complete perspective analysis with 92% retention rate.
+Shoulder of Justice is a side control that drives the shoulder blade into the jaw. The pressure sits on one point, breaks posture and forces a reaction.
 
 ### [[Positions/Spider Guard|Spider Guard]]
 
@@ -1392,7 +1392,7 @@ Master standing position in BJJ. Complete guide covering grips, takedowns, guard
 
 ### [[Positions/Standing Rear Clinch|Standing Rear Clinch]]
 
-Master Standing Rear Clinch in BJJ. Dominant back control from standing with 70% takedown success. Complete guide covering control mechanics and transitions.
+Standing Rear Clinch is back control on the feet, chest to back. One player looks for the takedown, the other has to guard the neck and break the grip.
 
 ### [[Positions/Straight Ankle Lock Control|Straight Ankle Lock Control]]
 
@@ -1404,7 +1404,7 @@ Master Toe Hold Control position in BJJ. Strategic guide covering ankle isolatio
 
 ### [[Positions/Triangle Escape Position|Triangle Escape Position]]
 
-Master both sides of the triangle in BJJ. Complete guide covering the attacker finishing the choke and chaining to armbar, omoplata, and the back, plus the defender's posture recovery, stacking, and escape sequences, with success rates from 25-75% across skill levels.
+The Triangle Escape Position is a triangle still in play. The player below cuts the angle to finish, the player on top postures and stacks to get out.
 
 ### [[Positions/Turtle|Turtle]]
 

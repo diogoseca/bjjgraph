@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand-up | BJJ Technique | BJJ Graph"
-description: "Master Technical Stand-up in BJJ. Essential escape from bottom to standing. Success rates: Beginner 65%, Intermediate 80%, Advanced 90%. Complete guide."
+description: "The Technical Stand-up takes you from Seated Guard to your feet. A hand behind the hip and a foot make the base while the other leg swings through."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Technical Stand-up in BJJ. Essential escape from bottom to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand-up",
-  "description": "Master Technical Stand-up in BJJ. Essential escape from bottom to standing. Success rates: Beginner 65%, Intermediate 80%, Advanced 90%. Complete guide.",
+  "description": "The Technical Stand-up takes you from Seated Guard to your feet. A hand behind the hip and a foot make the base while the other leg swings through.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

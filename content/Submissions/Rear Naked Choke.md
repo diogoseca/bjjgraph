@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Rear Naked Choke in BJJ. Complete safety guide with proper execution, defense patterns, and training progressions. Beginner 35%, Intermediate 55%, Advanced 75%."
+description: "The Rear Naked Choke comes from behind, with the forearm around the neck pressing both carotid arteries. It is a blood choke and works within seconds."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke in BJJ. Complete safety guide with pro
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Rear Naked Choke",
-  "description": "Master the Rear Naked Choke in BJJ. Complete safety guide with proper execution, defense patterns, and training progressions. Beginner 35%, Intermediate 55%, Advanced 75%.",
+  "description": "The Rear Naked Choke comes from behind, with the forearm around the neck pressing both carotid arteries. It is a blood choke and works within seconds.",
   "alternateName": ["Mata Le\u00e3o", "Mata Leao", "Hadaka Jime", "RNC", "Sleeper Hold"],
   "sameAs": ["https://en.wikipedia.org/wiki/Rear_naked_choke", "https://www.wikidata.org/wiki/Q4845233"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }

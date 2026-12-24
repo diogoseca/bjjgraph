@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Escape | BJJ Technique | BJJ Graph"
-description: "Master Triangle Escape in BJJ. Defensive strategies to escape triangle chokes with posture, stacking, and circular movement. Beginner 30%, Advanced 70%."
+description: "The Triangle Escape starts with posture. Keep the trapped arm tight to your body so the legs cannot lock, stack the weight and circle to that side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Escape in BJJ. Defensive strategies to escape tria
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Escape",
-  "description": "Master Triangle Escape in BJJ. Defensive strategies to escape triangle chokes with posture, stacking, and circular movement. Beginner 30%, Advanced 70%.",
+  "description": "The Triangle Escape starts with posture. Keep the trapped arm tight to your body so the legs cannot lock, stack the weight and circle to that side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Triangle Control Bottom in BJJ. Dominant submission control with 75% advanced finish rate. Complete guide to attacks, transitions, and submissions."
+description: "Triangle Control Bottom is the attacker's side: ankles crossed behind the neck, knees squeezed. If the choke stalls, go to the armbar, the omoplata or the back."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Triangle Control Bottom in BJJ. Dominant submission control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Control Bottom",
-  "description": "Master Triangle Control Bottom in BJJ. Dominant submission control with 75% advanced finish rate. Complete guide to attacks, transitions, and submissions.",
+  "description": "Triangle Control Bottom is the attacker's side: ankles crossed behind the neck, knees squeezed. If the choke stalls, go to the armbar, the omoplata or the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

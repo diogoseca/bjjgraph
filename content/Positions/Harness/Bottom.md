@@ -4,7 +4,7 @@
 
 ---
 title: "Harness Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies from Harness Bottom Position in BJJ. Learn systematic escapes, hand fighting techniques, and survival protocols against back control with 40-65% escape rates."
+description: "Harness Bottom has an opponent on the back with an arm over the shoulder. Hold the choking wrist, keep the chin down and keep the hooks out."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive strategies from Harness Bottom Position in BJJ. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness Bottom",
-  "description": "Master defensive strategies from Harness Bottom Position in BJJ. Learn systematic escapes, hand fighting techniques, and survival protocols against back control with 40-65% escape rates.",
+  "description": "Harness Bottom has an opponent on the back with an arm over the shoulder. Hold the choking wrist, keep the chin down and keep the hooks out.",
   "alternateName": ["Seatbelt", "Seat Belt", "Seatbelt Control", "Seat Belt Control"],
   "isPartOf": {
     "@type": "WebSite",

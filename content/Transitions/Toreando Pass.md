@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando Pass | BJJ Technique | BJJ Graph"
-description: "Master the Toreando Pass in BJJ. Control opponent's legs, create angles, pass to dominant position. Success: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Toreando Pass beats Open Guard with grips on the knees or pants. Step to the side, send the legs the other way and drive your hips past them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toreando Pass in BJJ. Control opponent's legs, create a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando Pass",
-  "description": "Master the Toreando Pass in BJJ. Control opponent\u0027s legs, create angles, pass to dominant position. Success: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Toreando Pass beats Open Guard with grips on the knees or pants. Step to the side, send the legs the other way and drive your hips past them.",
   "alternateName": ["Bullfighter Pass", "Matador Pass", "Toreada Pass", "Toreador Pass"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

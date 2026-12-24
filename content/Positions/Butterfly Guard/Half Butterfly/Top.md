@@ -4,7 +4,7 @@
 
 ---
 title: "Half Butterfly Top | BJJ Position Guide | BJJ Graph"
-description: "Master Half Butterfly Top position in BJJ. Top player control against bottom's butterfly hook with passing options. Key position for guard passing with 60-70% pass success rate."
+description: "Half Butterfly Top faces one butterfly hook. Keep your weight forward on the chest so it cannot lift, win the crossface and use the Knee Slice Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Half Butterfly Top position in BJJ. Top player control agai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Butterfly Top",
-  "description": "Master Half Butterfly Top position in BJJ. Top player control against bottom's butterfly hook with passing options. Key position for guard passing with 60-70% pass success rate.",
+  "description": "Half Butterfly Top faces one butterfly hook. Keep your weight forward on the chest so it cannot lift, win the crossface and use the Knee Slice Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

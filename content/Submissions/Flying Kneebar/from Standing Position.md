@@ -4,7 +4,7 @@
 
 ---
 title: "Flying Kneebar from Standing Position | BJJ Submission | BJJ Graph"
-description: "Master the Flying Kneebar in BJJ. Complete guide with safety protocols, setup, execution, and counters. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%."
+description: "The Flying Kneebar from Standing Position is timed to a forward step. Jump, grip the leg, turn your hips around it and land already in control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Flying Kneebar in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flying Kneebar from Standing Position",
-  "description": "Master the Flying Kneebar in BJJ. Complete guide with safety protocols, setup, execution, and counters. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.",
+  "description": "The Flying Kneebar from Standing Position is timed to a forward step. Jump, grip the leg, turn your hips around it and land already in control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Worm Guard Top position in BJJ. Complete passing guide covering leg drag entries, pressure passing, and lapel control breaks with 60% pass rate for advanced players."
+description: "Worm Guard Top has a lapel wrapped around your leg. Strip that lapel before you try the Leg Drag Pass or any other pass, or it holds you in place."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Worm Guard Top position in BJJ. Complete passing guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard Top",
-  "description": "Master Worm Guard Top position in BJJ. Complete passing guide covering leg drag entries, pressure passing, and lapel control breaks with 60% pass rate for advanced players.",
+  "description": "Worm Guard Top has a lapel wrapped around your leg. Strip that lapel before you try the Leg Drag Pass or any other pass, or it holds you in place.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

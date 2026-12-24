@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Clear to Side | BJJ Technique | BJJ Graph"
-description: "Learn Triangle Clear to Side escape in BJJ. Step-by-step body triangle clearing from Back Control defense to Side Control. Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Triangle Clear to Side opens a Body Triangle. Attack the foot locked behind the knee, not the squeeze of the thighs, then turn to face them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Triangle Clear to Side escape in BJJ. Step-by-step body tria
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Clear to Side",
-  "description": "Learn Triangle Clear to Side escape in BJJ. Step-by-step body triangle clearing from Back Control defense to Side Control. Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Triangle Clear to Side opens a Body Triangle. Attack the foot locked behind the knee, not the squeeze of the thighs, then turn to face them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

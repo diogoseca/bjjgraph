@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Overhook Guard Bottom in BJJ. Complete guide covering control mechanics, sweeps, and submissions with 65% sweep success rate at advanced levels."
+description: "Overhook Guard Bottom holds an arm with a deep overhook, elbow tight to your ribs. The posture stays broken for sweeps, triangles and the omoplata."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Overhook Guard Bottom in BJJ. Complete guide covering contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Guard Bottom",
-  "description": "Master Overhook Guard Bottom in BJJ. Complete guide covering control mechanics, sweeps, and submissions with 65% sweep success rate at advanced levels.",
+  "description": "Overhook Guard Bottom holds an arm with a deep overhook, elbow tight to your ribs. The posture stays broken for sweeps, triangles and the omoplata.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master the Jailbreak escape from bottom half guard. Advanced 10th Planet technique with 60-70% success rate covering explosive inversion mechanics and back-taking opportunities."
+description: "Jailbreak Bottom escapes half guard with an underhook that you keep to the end. It can lead to turtle, to the back or into deep half guard."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master the Jailbreak escape from bottom half guard. Advanced 10th 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak Bottom",
-  "description": "Master the Jailbreak escape from bottom half guard. Advanced 10th Planet technique with 60-70% success rate covering explosive inversion mechanics and back-taking opportunities.",
+  "description": "Jailbreak Bottom escapes half guard with an underhook that you keep to the end. It can lead to turtle, to the back or into deep half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

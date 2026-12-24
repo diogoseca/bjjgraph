@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Mount | BJJ Technique | BJJ Graph"
-description: "Master the fundamental transition from side control to mount in BJJ. Step-by-step execution, timing, pressure control. Success: Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "From Side Control to Mount: keep your shoulder heavy all the way, isolate the near arm and step the near leg over the body once the angle is there."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the fundamental transition from side control to mount in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Mount",
-  "description": "Master the fundamental transition from side control to mount in BJJ. Step-by-step execution, timing, pressure control. Success: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "From Side Control to Mount: keep your shoulder heavy all the way, isolate the near arm and step the near leg over the body once the angle is there.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

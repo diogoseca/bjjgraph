@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery | BJJ Technique | BJJ Graph"
-description: "Learn Posture Recovery in BJJ. Defensive technique for regaining upright position from broken posture. Success rates: Beginner 55%, Intermediate 70%, Advanced 85%."
+description: "Posture Recovery gets you upright inside Closed Guard. Spread the knees, drive the hips back and straighten the spine from the hips up to Combat Base."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Posture Recovery in BJJ. Defensive technique for regaining u
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery",
-  "description": "Learn Posture Recovery in BJJ. Defensive technique for regaining upright position from broken posture. Success rates: Beginner 55%, Intermediate 70%, Advanced 85%.",
+  "description": "Posture Recovery gets you upright inside Closed Guard. Spread the knees, drive the hips back and straighten the spine from the hips up to Combat Base.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

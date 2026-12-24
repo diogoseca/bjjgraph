@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Escape Position | BJJ Position Guide | BJJ Graph"
-description: "Master both sides of the triangle in BJJ. Complete guide covering the attacker finishing the choke and chaining to armbar, omoplata, and the back, plus the defender's posture recovery, stacking, and escape sequences, with success rates from 25-75% across skill levels."
+description: "The Triangle Escape Position is a triangle still in play. The player below cuts the angle to finish, the player on top postures and stacks to get out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master both sides of the triangle in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Escape Position",
-  "description": "Master both sides of the triangle in BJJ. Complete guide covering the attacker finishing the choke and chaining to armbar, omoplata, and the back, plus the defender\u0027s posture recovery, stacking, and escape sequences, with success rates from 25-75% across skill levels.",
+  "description": "The Triangle Escape Position is a triangle still in play. The player below cuts the angle to finish, the player on top postures and stacks to get out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

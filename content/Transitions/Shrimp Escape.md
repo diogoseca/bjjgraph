@@ -4,7 +4,7 @@
 
 ---
 title: "Shrimp Escape | BJJ Technique | BJJ Graph"
-description: "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Control Bottom to Guard Recovery. Success: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Shrimp Escape gets you out from under Side Control. Frame first, bridge a little, turn onto your hip and slide away until a knee fits in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shrimp Escape",
-  "description": "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Control Bottom to Guard Recovery. Success: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Shrimp Escape gets you out from under Side Control. Frame first, bridge a little, turn onto your hip and slide away until a knee fits in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

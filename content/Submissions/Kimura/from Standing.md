@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Standing | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Standing in BJJ. Complete safety guide with takedown integration, shoulder lock mechanics, control transitions. Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Kimura from Standing catches the wrist and locks the figure-four on your feet. Lift the elbow to bend the posture, then finish or take them down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Standing in BJJ. Complete safety guide with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Standing",
-  "description": "Master the Kimura from Standing in BJJ. Complete safety guide with takedown integration, shoulder lock mechanics, control transitions. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Kimura from Standing catches the wrist and locks the figure-four on your feet. Lift the elbow to bend the posture, then finish or take them down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

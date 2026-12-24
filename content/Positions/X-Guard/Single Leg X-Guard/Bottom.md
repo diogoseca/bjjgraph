@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X-Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Single Leg X-Guard Bottom in BJJ. Complete guide covering setup, control, sweeps, and leg lock entries. Success rate: Beginner 55%, Intermediate 70%, Advanced 85%."
+description: "Single Leg X-Guard Bottom keeps a leg lifted so the opponent cannot settle. From there come the Single Leg X Sweep, leg locks and standing up."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Single Leg X-Guard Bottom in BJJ. Complete guide covering s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X-Guard Bottom",
-  "description": "Master Single Leg X-Guard Bottom in BJJ. Complete guide covering setup, control, sweeps, and leg lock entries. Success rate: Beginner 55%, Intermediate 70%, Advanced 85%.",
+  "description": "Single Leg X-Guard Bottom keeps a leg lifted so the opponent cannot settle. From there come the Single Leg X Sweep, leg locks and standing up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

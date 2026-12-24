@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke Attack | BJJ Technique | BJJ Graph"
-description: "Learn Short Choke Attack from Gift Wrap in BJJ. Step-by-step execution for this strangle. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Short Choke Attack starts in Gift Wrap. The opponent's own trapped arm becomes part of the choke once you flatten them and clear the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Short Choke Attack from Gift Wrap in BJJ. Step-by-step execu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke Attack",
-  "description": "Learn Short Choke Attack from Gift Wrap in BJJ. Step-by-step execution for this strangle. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Short Choke Attack starts in Gift Wrap. The opponent\u0027s own trapped arm becomes part of the choke once you flatten them and clear the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

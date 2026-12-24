@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Mount | BJJ Submission | BJJ Graph"
-description: "Master Armbar from Mount in BJJ. Complete safety protocols, setup, execution steps. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "The Armbar from Mount holds the pin while you isolate an arm. Take the wrist with both hands, shift your angle and swing a leg over the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Armbar from Mount in BJJ. Complete safety protocols, setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Mount",
-  "description": "Master Armbar from Mount in BJJ. Complete safety protocols, setup, execution steps. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "The Armbar from Mount holds the pin while you isolate an arm. Take the wrist with both hands, shift your angle and swing a leg over the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

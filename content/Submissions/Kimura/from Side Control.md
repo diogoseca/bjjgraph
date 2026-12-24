@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Side Control in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "The Kimura from Side Control goes for the near arm under chest pressure. Lock the figure-four, lift the elbow and turn the arm behind the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Side Control in BJJ. Comprehensive guide co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Side Control",
-  "description": "Master the Kimura from Side Control in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Kimura from Side Control goes for the near arm under chest pressure. Lock the figure-four, lift the elbow and turn the arm behind the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

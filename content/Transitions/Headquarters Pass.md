@@ -4,7 +4,7 @@
 
 ---
 title: "Headquarters Pass | BJJ Technique | BJJ Graph"
-description: "Learn Headquarters Pass in BJJ. Step-by-step execution from headquarters position to side control. Success: Beginner 45%, Intermediate 65%, Advanced 80%."
+description: "The Headquarters Pass goes from Headquarters Position to Side Control. The crossface stops the head, then you clear the far leg and free your own."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Headquarters Pass in BJJ. Step-by-step execution from headqu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Headquarters Pass",
-  "description": "Learn Headquarters Pass in BJJ. Step-by-step execution from headquarters position to side control. Success: Beginner 45%, Intermediate 65%, Advanced 80%.",
+  "description": "The Headquarters Pass goes from Headquarters Position to Side Control. The crossface stops the head, then you clear the far leg and free your own.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

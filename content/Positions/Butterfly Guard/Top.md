@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Navigate Butterfly Guard Top in BJJ. Passing strategies against hooks, sweeps, and dynamic guard retention. Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "Butterfly Guard Top is about not being lifted. Stay low and wide with the chest up, deal with the hooks and pass with the Knee Slice Pass or the Butterfly Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Navigate Butterfly Guard Top in BJJ. Passing strategies against ho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard Top",
-  "description": "Navigate Butterfly Guard Top in BJJ. Passing strategies against hooks, sweeps, and dynamic guard retention. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "Butterfly Guard Top is about not being lifted. Stay low and wide with the chest up, deal with the hooks and pass with the Knee Slice Pass or the Butterfly Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

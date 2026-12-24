@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder of Justice | BJJ Position Guide | BJJ Graph"
-description: "Master Shoulder of Justice side control in BJJ. Strategic guide covering shoulder pressure control, submissions, and transitions. Complete perspective analysis with 92% retention rate."
+description: "Shoulder of Justice is a side control that drives the shoulder blade into the jaw. The pressure sits on one point, breaks posture and forces a reaction."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Shoulder of Justice side control in BJJ. Strategic guide co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder of Justice",
-  "description": "Master Shoulder of Justice side control in BJJ. Strategic guide covering shoulder pressure control, submissions, and transitions. Complete perspective analysis with 92% retention rate.",
+  "description": "Shoulder of Justice is a side control that drives the shoulder blade into the jaw. The pressure sits on one point, breaks posture and forces a reaction.",
   "disambiguatingDescription": "Often confused with Side Control \u2014 Side Control is the general position; Shoulder of Justice is its concentrated shoulder-pressure variant.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

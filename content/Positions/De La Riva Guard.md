@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva Guard | BJJ Position Guide | BJJ Graph"
-description: "Master De La Riva Guard in BJJ. Hook-based open guard with berimbolo entries, sweeps, back takes, and 65% advanced success rates. Complete technical guide."
+description: "De La Riva Guard hooks the opponent's lead leg from outside with your foot while a hand holds the ankle. It opens sweeps, X-Guard entries and the berimbolo."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master De La Riva Guard in BJJ. Hook-based open guard with berimbo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva Guard",
-  "description": "Master De La Riva Guard in BJJ. Hook-based open guard with berimbolo entries, sweeps, back takes, and 65% advanced success rates. Complete technical guide.",
+  "description": "De La Riva Guard hooks the opponent\u0027s lead leg from outside with your foot while a hand holds the ankle. It opens sweeps, X-Guard entries and the berimbolo.",
   "alternateName": ["De La Riva", "DLR Guard", "DLR"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

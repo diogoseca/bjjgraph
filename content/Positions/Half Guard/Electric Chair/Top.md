@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair Top | BJJ Position Guide | BJJ Graph"
-description: "Master Electric Chair Top defense in BJJ. Escape the lockdown, counter sweeps, and advance position. Systematic lockdown breaking with 52% advancement probability."
+description: "Electric Chair Top has a leg caught in the lockdown while the opponent stretches it. Keep the chest heavy, break the foot triangle and pull the leg out."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Master Electric Chair Top defense in BJJ. Escape the lockdown, cou
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair Top",
-  "description": "Master Electric Chair Top defense in BJJ. Escape the lockdown, counter sweeps, and advance position. Systematic lockdown breaking with 52% advancement probability.",
+  "description": "Electric Chair Top has a leg caught in the lockdown while the opponent stretches it. Keep the chest heavy, break the foot triangle and pull the leg out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

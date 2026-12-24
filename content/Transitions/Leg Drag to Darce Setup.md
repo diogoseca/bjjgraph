@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Darce Setup | BJJ Technique | BJJ Graph"
-description: "Master the Leg Drag to Darce Setup transition. Step-by-step execution when opponent turtles from leg drag. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Leg Drag to Darce Setup starts as the opponent turtles out of the leg drag. Let the shoulder go, thread the choking arm and lock the grip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Drag to Darce Setup transition. Step-by-step execut
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Darce Setup",
-  "description": "Master the Leg Drag to Darce Setup transition. Step-by-step execution when opponent turtles from leg drag. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Leg Drag to Darce Setup starts as the opponent turtles out of the leg drag. Let the shoulder go, thread the choking arm and lock the grip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

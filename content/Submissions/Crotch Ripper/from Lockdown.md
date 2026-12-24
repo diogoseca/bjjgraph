@@ -4,7 +4,7 @@
 
 ---
 title: "Crotch Ripper from Lockdown | BJJ Submission | BJJ Graph"
-description: "Master the Crotch Ripper leg lock in BJJ. Groin compression submission from lockdown with safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%."
+description: "The Crotch Ripper from Lockdown needs a secure lockdown and a deep underhook. Turn to your side, set the knee on the groin and extend the hips slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Crotch Ripper leg lock in BJJ. Groin compression submis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crotch Ripper from Lockdown",
-  "description": "Master the Crotch Ripper leg lock in BJJ. Groin compression submission from lockdown with safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.",
+  "description": "The Crotch Ripper from Lockdown needs a secure lockdown and a deep underhook. Turn to your side, set the knee on the groin and extend the hips slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

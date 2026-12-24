@@ -4,7 +4,7 @@
 
 ---
 title: "Can Opener | BJJ Submission Family | BJJ Graph"
-description: "Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%."
+description: "The Can Opener is a neck crank used inside closed guard, more to force the guard open than to finish. Know its risks, its legality and the counters."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Understand Can Opener neck crank in BJJ: safety risks, legal statu
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Can Opener",
-  "description": "Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%.",
+  "description": "The Can Opener is a neck crank used inside closed guard, more to force the guard open than to finish. Know its risks, its legality and the counters.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

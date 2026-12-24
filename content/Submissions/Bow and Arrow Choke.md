@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Bow and Arrow Choke in BJJ. Complete guide with safety protocols, setup from back control, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "The Bow and Arrow Choke is a gi choke from back control. Pull the collar one way and the leg the other way, and your body draws like a bow behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke in BJJ. Complete guide with safety 
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Bow and Arrow Choke",
-  "description": "Master the Bow and Arrow Choke in BJJ. Complete guide with safety protocols, setup from back control, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Bow and Arrow Choke is a gi choke from back control. Pull the collar one way and the leg the other way, and your body draws like a bow behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

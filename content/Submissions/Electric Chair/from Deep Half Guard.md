@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair from Deep Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Electric Chair from lockdown. Complete guide with compression mechanics, setup, and safety. Success: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Electric Chair from Deep Half Guard works on the lockdown. Dig the underhook, break the posture, make the angle and stretch the leg out slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Electric Chair from lockdown. Complete guide with compr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair from Deep Half Guard",
-  "description": "Master the Electric Chair from lockdown. Complete guide with compression mechanics, setup, and safety. Success: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Electric Chair from Deep Half Guard works on the lockdown. Dig the underhook, break the posture, make the angle and stretch the leg out slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

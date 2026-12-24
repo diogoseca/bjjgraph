@@ -4,7 +4,7 @@
 
 ---
 title: "Defensive Roll | BJJ Technique | BJJ Graph"
-description: "Learn the Defensive Roll escape from Twister Control. Step-by-step technique to reverse spinal rotation and escape to safety. Success rates: Beginner 30%, Advanced 65%."
+description: "The Defensive Roll gets you out of Twister Control. Guard the neck, post the free arm and roll with the twist, not against it, to reach Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Defensive Roll escape from Twister Control. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defensive Roll",
-  "description": "Learn the Defensive Roll escape from Twister Control. Step-by-step technique to reverse spinal rotation and escape to safety. Success rates: Beginner 30%, Advanced 65%.",
+  "description": "The Defensive Roll gets you out of Twister Control. Guard the neck, post the free arm and roll with the twist, not against it, to reach Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

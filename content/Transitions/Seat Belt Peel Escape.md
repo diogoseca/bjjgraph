@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt Peel Escape | BJJ Technique | BJJ Graph"
-description: "Learn the Seat Belt Peel Escape in BJJ. Systematic two-on-one grip breaking technique from back control bottom to recover half guard with 30% success rate."
+description: "The Seat Belt Peel Escape takes the arm over your shoulder with both hands and pulls it toward the far hip. Hip out the same way, back to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Seat Belt Peel Escape in BJJ. Systematic two-on-one grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt Peel Escape",
-  "description": "Learn the Seat Belt Peel Escape in BJJ. Systematic two-on-one grip breaking technique from back control bottom to recover half guard with 30% success rate.",
+  "description": "The Seat Belt Peel Escape takes the arm over your shoulder with both hands and pulls it toward the far hip. Hip out the same way, back to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from De La Riva | BJJ Submission | BJJ Graph"
-description: "Master Triangle from De La Riva in BJJ. Complete guide with setup requirements, execution steps, and safety protocols. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Triangle Choke from De La Riva uses the hook to tip the opponent forward. Pivot on it, swing a leg over the shoulder, lock and cut the angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle from De La Riva in BJJ. Complete guide with setup 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from De La Riva",
-  "description": "Master Triangle from De La Riva in BJJ. Complete guide with setup requirements, execution steps, and safety protocols. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Triangle Choke from De La Riva uses the hook to tip the opponent forward. Pivot on it, swing a leg over the shoulder, lock and cut the angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

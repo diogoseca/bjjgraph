@@ -4,7 +4,7 @@
 
 ---
 title: "Von Flue Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Von Flue Choke counter in BJJ. Complete safety guide with setup and execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Von Flue Choke from Side Control answers a guillotine that is held too long. Drive your shoulder into the neck and walk your hips to the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Von Flue Choke counter in BJJ. Complete safety guide wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Von Flue Choke from Side Control",
-  "description": "Master the Von Flue Choke counter in BJJ. Complete safety guide with setup and execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Von Flue Choke from Side Control answers a guillotine that is held too long. Drive your shoulder into the neck and walk your hips to the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

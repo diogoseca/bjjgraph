@@ -2159,7 +2159,7 @@ Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade placement, hip ex
 
 ### [[Submissions/Americana|Americana]]
 
-Master the Americana shoulder lock from mount and side control. Complete safety protocols, systematic setup, and controlled execution. Beginner 45%, Intermediate 60%, Advanced 75%.
+The Americana is a figure-four shoulder lock, also called the keylock. It pins the bent arm and turns the shoulder out, most often from mount.
 
 ### [[Submissions/Americana/from 3-4 Mount|Americana from 3-4 Mount]]
 
@@ -2187,7 +2187,7 @@ Master the Americana shoulder lock from Modified Mount. Learn grip mechanics, fi
 
 ### [[Submissions/Americana/from Mount|Americana from Mount]]
 
-Master the Americana shoulder lock from mount with safety protocols, setup, and execution. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.
+The Americana from Mount turns the shoulder through a bent arm. Control the wrist first, pin the shoulder, walk the arm into place and lock the grip.
 
 ### [[Submissions/Americana/from North-South|Americana from North-South]]
 
@@ -2251,7 +2251,7 @@ Master the Arm Crush submission in BJJ. Learn shoulder lock mechanics, setup fro
 
 ### [[Submissions/Arm Triangle|Arm Triangle]]
 
-Master the Arm Triangle choke in BJJ. Setup from side control, execution mechanics, finishing details. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%.
+The Arm Triangle, or Kata Gatame, is a blood choke from top positions such as side control. The opponent's own arm closes one side of the neck.
 
 ### [[Submissions/Arm Triangle/from High Mount|Arm Triangle from High Mount]]
 
@@ -2291,7 +2291,7 @@ Master the Arm Triangle from Ushiro Kesa Gatame in BJJ. Convert the natural far-
 
 ### [[Submissions/Arm in Guillotine|Arm in Guillotine]]
 
-Master Arm in Guillotine in BJJ. High-percentage front headlock choke with trapped arm. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%. Complete safety guide included.
+The Arm in Guillotine is a front headlock choke with one of the opponent's arms caught inside the grip, so that hand cannot fight the choke.
 
 ### [[Submissions/Arm in Guillotine/from Front Headlock|Arm in Guillotine from Front Headlock]]
 
@@ -2307,19 +2307,19 @@ Master the Armbar submission in BJJ. Complete guide covering setups from mount, 
 
 ### [[Submissions/Armbar/from Armbar Control|Armbar from Armbar Control]]
 
-Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step elbow hyperextension mechanics, grip details, and counters. Beginner 30%, Intermediate 50%, Advanced 65%.
+The Armbar from Armbar Control is the finish itself: hips close, knees pinched, thumb the right way up, wrist to your chest, then slow pressure.
 
 ### [[Submissions/Armbar/from Back|Armbar from Back]]
 
-Master the Armbar from Back Control in BJJ. Complete safety guide with setup, execution, and finish. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%.
+The Armbar from Back starts with a rear naked choke threat. When the hand comes up to defend, isolate that arm and move your legs around it.
 
 ### [[Submissions/Armbar/from Back with Legs|Armbar from Back with Legs]]
 
-Master Armbar from Back with Legs in BJJ. Complete guide with safety protocols, setup from back control, and finishing mechanics. Beginner 35%, Intermediate 50%, Advanced 65%.
+The Armbar from Back with Legs starts in Back Control. A leg goes over the face while your hips turn, and your legs stop the opponent from rolling out.
 
 ### [[Submissions/Armbar/from Crucifix|Armbar from Crucifix]]
 
-Master Armbar from Crucifix in BJJ. Complete guide with safety protocols, setup, execution steps, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%.
+The Armbar from Crucifix keeps the crucifix hold until the end. Isolate the target arm, set your hips, thread a leg across and press slowly.
 
 ### [[Submissions/Armbar/from Dead Orchard Control|Armbar from Dead Orchard Control]]
 
@@ -2327,7 +2327,7 @@ The short armbar from Dead Orchard uses the high triangle around both opposing a
 
 ### [[Submissions/Armbar/from Guard|Armbar from Guard]]
 
-Master the armbar from guard with systematic technique breakdown, safety protocols, and execution details. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.
+The Armbar from Guard starts with posture: break it first, or the opponent can defend. Trap the arm, cut an angle and swing the other leg over.
 
 ### [[Submissions/Armbar/from High Mount|Armbar from High Mount]]
 
@@ -2339,7 +2339,7 @@ Master the armbar from knee on belly in BJJ. Complete guide to setup, execution,
 
 ### [[Submissions/Armbar/from Mount|Armbar from Mount]]
 
-Master Armbar from Mount in BJJ. Complete safety protocols, setup, execution steps. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.
+The Armbar from Mount holds the pin while you isolate an arm. Take the wrist with both hands, shift your angle and swing a leg over the head.
 
 ### [[Submissions/Armbar/from S Mount|Armbar from S Mount]]
 
@@ -2359,11 +2359,11 @@ Learn Armbar from Triangle Control: retain the triangle entanglement while attac
 
 ### [[Submissions/Banana Split|Banana Split]]
 
-Master the Banana Split compression submission in BJJ. Complete guide covering setup from truck and deep half guard, execution, and safety. 48% success rate.
+The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors until the tap, so go slowly.
 
 ### [[Submissions/Banana Split/from Truck|Banana Split from Truck]]
 
-Master the Banana Split compression submission from the truck in BJJ. Complete guide covering the twister-hook setup, execution, and safety. 48% success rate.
+The Banana Split from Truck pins one leg with the twister hook while both hands pull the far leg away. Keep your hips glued to them and go slowly.
 
 ### [[Submissions/Baratoplata|Baratoplata]]
 
@@ -2375,7 +2375,7 @@ A Baratoplata attempt from Crackhead Control requires a separate Duda-style arm 
 
 ### [[Submissions/Baseball Bat Choke|Baseball Bat Choke]]
 
-Master the Baseball Bat Choke in BJJ. Devastating collar choke from top positions with tight control. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Baseball Bat Choke crosses your hands on the collar as if they held a bat. It is a gi choke from side control, knee-on-belly and other pins.
 
 ### [[Submissions/Baseball Bat Choke/from Knee on Belly|Baseball Bat Choke from Knee on Belly]]
 
@@ -2443,23 +2443,23 @@ Master the belly down armbar from Williams Guard. Learn prone rotation mechanics
 
 ### [[Submissions/Bicep Slicer|Bicep Slicer]]
 
-Master the Bicep Slicer in BJJ. Complete guide with safety protocols, setup from crucifix and truck positions. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.
+The Bicep Slicer drives a shin or forearm into the crook of a bent arm and squeezes the muscle. It often comes when they give up an arm to defend a choke.
 
 ### [[Submissions/Bicep Slicer/from Crucifix|Bicep Slicer from Crucifix]]
 
-Master the Bicep Slicer in BJJ. Complete guide with safety protocols, setup from crucifix and truck positions. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.
+The Bicep Slicer from Crucifix uses your shin as the wedge behind a trapped elbow. Hold the wrist, close the angle, then add hip pressure bit by bit.
 
 ### [[Submissions/Boston Crab|Boston Crab]]
 
-Master Boston Crab submission in BJJ. Complete guide covering setup, execution, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.
+The Boston Crab comes from catch wrestling. Both legs are trapped from behind and the lower back is bent, and many competitions restrict it.
 
 ### [[Submissions/Boston Crab/from Turtle|Boston Crab from Turtle]]
 
-Master Boston Crab submission in BJJ. Complete guide covering setup, execution, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.
+The Boston Crab from Turtle controls both legs from behind. Step over the body, turn around and sit back slowly, because the lower spine takes the load.
 
 ### [[Submissions/Bow and Arrow Choke|Bow and Arrow Choke]]
 
-Master the Bow and Arrow Choke in BJJ. Complete guide with safety protocols, setup from back control, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%.
+The Bow and Arrow Choke is a gi choke from back control. Pull the collar one way and the leg the other way, and your body draws like a bow behind them.
 
 ### [[Submissions/Bow and Arrow Choke/from Back Control|Bow and Arrow Choke from Back Control]]
 
@@ -2495,11 +2495,11 @@ Master the Bow and Arrow Choke from Truck. Learn collar grip setup from perpendi
 
 ### [[Submissions/Brabo Choke|Brabo Choke]]
 
-Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Brabo Choke is an arm-in blood choke, close to the Darce and the Anaconda. Your arm crosses the neck and the opponent's own shoulder closes the rest.
 
 ### [[Submissions/Brabo Choke/from Front Headlock|Brabo Choke from Front Headlock]]
 
-Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Brabo Choke from Front Headlock threads your arm under the near arm and across the neck, locks on your own bicep and closes with shoulder pressure.
 
 ### [[Submissions/Breadcutter Choke|Breadcutter Choke]]
 
@@ -2559,7 +2559,7 @@ Learn the calf slicer from saddle position with step-by-step finishing mechanics
 
 ### [[Submissions/Calf Slicer/from Truck|Calf Slicer from Truck]]
 
-Master the Calf Slicer from Truck in BJJ. Complete guide with safety protocols, setup, execution from the 10th Planet system. Success: Beginner 30%, Intermediate 50%, Advanced 70%.
+The Calf Slicer from Truck puts your shin behind the calf and folds the leg over it. Secure the Truck first, then control the heel and press slowly.
 
 ### [[Submissions/Calf Slicer/from Twister Control|Calf Slicer from Twister Control]]
 
@@ -2571,11 +2571,11 @@ Learn the calf slicer from twister side control with expert finishing mechanics,
 
 ### [[Submissions/Can Opener|Can Opener]]
 
-Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%.
+The Can Opener is a neck crank used inside closed guard, more to force the guard open than to finish. Know its risks, its legality and the counters.
 
 ### [[Submissions/Can Opener/from Closed Guard|Can Opener from Closed Guard]]
 
-Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%.
+The Can Opener from Closed Guard pulls the head down with laced fingers until the guard opens. It is a neck crank: know the risk and the rules.
 
 ### [[Submissions/Carni Shoulder Lock|Carni Shoulder Lock]]
 
@@ -2635,11 +2635,11 @@ Master the Cross Collar Choke from Mount in BJJ. Learn deep collar grip mechanic
 
 ### [[Submissions/Crotch Ripper|Crotch Ripper]]
 
-Master the Crotch Ripper leg lock in BJJ. Groin compression submission from lockdown with safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.
+The Crotch Ripper turns the lockdown into an attack: it pries the trapped leg open and strains the groin, the hip flexors and the inner thigh.
 
 ### [[Submissions/Crotch Ripper/from Lockdown|Crotch Ripper from Lockdown]]
 
-Master the Crotch Ripper leg lock in BJJ. Groin compression submission from lockdown with safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.
+The Crotch Ripper from Lockdown needs a secure lockdown and a deep underhook. Turn to your side, set the knee on the groin and extend the hips slowly.
 
 ### [[Submissions/Darce Choke|Darce Choke]]
 
@@ -2667,11 +2667,11 @@ Master the Darce Choke from Twister Side Control with detailed finishing mechani
 
 ### [[Submissions/Electric Chair|Electric Chair]]
 
-Master the Electric Chair from lockdown. Complete guide with compression mechanics, setup, and safety. Success: Beginner 35%, Intermediate 55%, Advanced 70%.
+The Electric Chair splits the trapped leg away from the body and stretches the groin. It comes from the lockdown in half guard and doubles as a sweep.
 
 ### [[Submissions/Electric Chair/from Deep Half Guard|Electric Chair from Deep Half Guard]]
 
-Master the Electric Chair from lockdown. Complete guide with compression mechanics, setup, and safety. Success: Beginner 35%, Intermediate 55%, Advanced 70%.
+The Electric Chair from Deep Half Guard works on the lockdown. Dig the underhook, break the posture, make the angle and stretch the leg out slowly.
 
 ### [[Submissions/Electric Chair/from Electric Chair|Electric Chair from Electric Chair]]
 
@@ -2679,7 +2679,7 @@ Master the Electric Chair in BJJ. Complete lockdown submission guide targeting t
 
 ### [[Submissions/Estima Lock|Estima Lock]]
 
-Master Estima Lock foot submission with safety protocols, setup from 50-50 guard, execution steps, defense patterns. Success rates: Beginner 30%, Intermediate 45%, Advanced 65%.
+The Estima Lock bends the trapped foot up, with the back of the knee as the fulcrum. It does not twist like a toe hold and comes mostly from 50-50 guard.
 
 ### [[Submissions/Estima Lock/from Estima Lock Control|Estima Lock from Estima Lock Control]]
 
@@ -2711,11 +2711,11 @@ Master the Ezekiel Choke from Side Control with this complete BJJ guide covering
 
 ### [[Submissions/Far Side Armbar|Far Side Armbar]]
 
-Master Far Side Armbar from top positions. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Far Side Armbar attacks the arm furthest from you, from side control, mount or north-south, often when the opponent stretches it out as a frame.
 
 ### [[Submissions/Far Side Armbar/from Side Control|Far Side Armbar from Side Control]]
 
-Master Far Side Armbar from top positions. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Far Side Armbar from Side Control takes the arm furthest from you. Control the wrist so the hands cannot clasp, trap it and set your hips.
 
 ### [[Submissions/Flying Armbar/from Closed Guard|Flying Armbar from Closed Guard]]
 
@@ -2723,11 +2723,11 @@ Master the Flying Armbar technique in BJJ. High-risk aerial submission targeting
 
 ### [[Submissions/Flying Kneebar|Flying Kneebar]]
 
-Master the Flying Kneebar in BJJ. Complete guide with safety protocols, setup, execution, and counters. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.
+The Flying Kneebar leaps onto the leg of a standing or kneeling opponent and turns back into the lock. It lives on timing and clean technique.
 
 ### [[Submissions/Flying Kneebar/from Standing Position|Flying Kneebar from Standing Position]]
 
-Master the Flying Kneebar in BJJ. Complete guide with safety protocols, setup, execution, and counters. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.
+The Flying Kneebar from Standing Position is timed to a forward step. Jump, grip the leg, turn your hips around it and land already in control.
 
 ### [[Submissions/Gift Wrap Armbar/from Gift Wrap|Gift Wrap Armbar from Gift Wrap]]
 
@@ -2735,11 +2735,11 @@ Master the Gift Wrap Armbar in BJJ. Complete guide to attacking the isolated arm
 
 ### [[Submissions/Gogoplata|Gogoplata]]
 
-Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.
+The Gogoplata is a shin choke from the rubber guard. The shin lies across the throat while you pull the head forward, and it asks for flexibility.
 
 ### [[Submissions/Gogoplata/from Gogoplata Control|Gogoplata from Gogoplata Control]]
 
-Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.
+The Gogoplata from Gogoplata Control starts with a high guard and broken posture. The shin goes across the throat and both hands pull the head.
 
 ### [[Submissions/Guillotine Choke|Guillotine Choke]]
 
@@ -2815,7 +2815,7 @@ Master the Heel Hook from Ushiro Ashi-Garami. Complete guide covering reversed l
 
 ### [[Submissions/High Elbow Guillotine|High Elbow Guillotine]]
 
-Master High Elbow Guillotine in BJJ. Complete guide with safety protocols, setup, execution, and expert analysis. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The High Elbow Guillotine lifts the choking elbow above the opponent's shoulder. The forearm then closes the neck even against a tucked chin.
 
 ### [[Submissions/High Elbow Guillotine/from Front Headlock|High Elbow Guillotine from Front Headlock]]
 
@@ -2839,7 +2839,7 @@ Hindulotine from Hindu Control joins the hands after the arm loops over the rais
 
 ### [[Submissions/Inside Heel Hook|Inside Heel Hook]]
 
-Master Inside Heel Hook in BJJ. Complete guide with safety protocols, entry mechanics, and leg entanglement control. Success rates: Beginner 20%, Intermediate 40%, Advanced 65%.
+The Inside Heel Hook turns the heel inward from Inside Ashi-Garami or the Saddle. The knee ligaments take the load with little warning: go slow.
 
 ### [[Submissions/Inside Heel Hook/from Honey Hole|Inside Heel Hook from Honey Hole]]
 
@@ -2867,11 +2867,11 @@ The bottom Invisible Collar holder applies the vascular choke from the establish
 
 ### [[Submissions/Japanese Necktie|Japanese Necktie]]
 
-Master Japanese Necktie in BJJ. Complete guide with safety protocols, setup from turtle, execution steps, and variations. Beginner 35%, Intermediate 50%, Advanced 65%.
+The Japanese Necktie is a blood choke from the front headlock or turtle. It traps the near arm, and your bodyweight does the work, not only your arms.
 
 ### [[Submissions/Japanese Necktie/from Front Headlock|Japanese Necktie from Front Headlock]]
 
-Master Japanese Necktie in BJJ. Complete guide with safety protocols, setup from turtle, execution steps, and variations. Beginner 35%, Intermediate 50%, Advanced 65%.
+The Japanese Necktie from Front Headlock traps the near arm, so the opponent's shoulder helps the choke. Find the angle, lock and extend your hips.
 
 ### [[Submissions/Kesa Gatame Arm Crush|Kesa Gatame Arm Crush]]
 
@@ -2915,7 +2915,7 @@ Master the Kimura from Guard in BJJ. Complete guide covering setup, execution, a
 
 ### [[Submissions/Kimura/from Half Guard|Kimura from Half Guard]]
 
-Master the Kimura from Half Guard in BJJ. Complete guide with safety protocols, setup from underhook battle, finishing mechanics. Beginner 35%, Intermediate 55%, Advanced 70%.
+The Kimura from Half Guard grows out of the underhook fight on the bottom. Take the wrist, lock the figure-four and walk your shoulders to an angle.
 
 ### [[Submissions/Kimura/from High Mount|Kimura from High Mount]]
 
@@ -2979,11 +2979,11 @@ Master the Kimura from Shoulder of Justice in BJJ. Complete guide covering shoul
 
 ### [[Submissions/Kimura/from Side Control|Kimura from Side Control]]
 
-Master the Kimura from Side Control in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.
+The Kimura from Side Control goes for the near arm under chest pressure. Lock the figure-four, lift the elbow and turn the arm behind the back.
 
 ### [[Submissions/Kimura/from Standing|Kimura from Standing]]
 
-Master the Kimura from Standing in BJJ. Complete safety guide with takedown integration, shoulder lock mechanics, control transitions. Beginner 35%, Intermediate 50%, Advanced 65%.
+The Kimura from Standing catches the wrist and locks the figure-four on your feet. Lift the elbow to bend the posture, then finish or take them down.
 
 ### [[Submissions/Kimura/from Triangle Control|Kimura from Triangle Control]]
 
@@ -2991,7 +2991,7 @@ Learn Kimura from Triangle Control: retain the triangle entanglement while attac
 
 ### [[Submissions/Kimura/from Turtle|Kimura from Turtle]]
 
-Master Kimura from Turtle in BJJ. Complete guide with safety protocols, setup, execution steps. Success: Beginner 35%, Intermediate 55%, Advanced 70%.
+The Kimura from Turtle threads your arm in to lock the figure-four, then breaks the base. Keep control of the body while you turn the shoulder.
 
 ### [[Submissions/Kimura/from Twister Side Control|Kimura from Twister Side Control]]
 
@@ -3007,7 +3007,7 @@ Master the Kneebar in BJJ. Complete guide covering safety protocols, setup from 
 
 ### [[Submissions/Kneebar/from 50-50|Kneebar from 50-50]]
 
-Master Kneebar from 50-50 Guard in BJJ. Complete guide with safety protocols, leg entanglement mechanics, finish details. Beginner 30%, Intermediate 50%, Advanced 70%.
+The Kneebar from 50-50 needs your hip straight across the knee joint. Win the inside position, lock the legs and then extend the hips slowly.
 
 ### [[Submissions/Kneebar/from Backside 50-50|Kneebar from Backside 50-50]]
 
@@ -3015,7 +3015,7 @@ Master the kneebar from Backside 50-50 in BJJ. Complete guide to leg isolation, 
 
 ### [[Submissions/Kneebar/from Guard|Kneebar from Guard]]
 
-Master Kneebar from Guard in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.
+The Kneebar from Guard opens the guard and turns your hips square to the opponent's leg. Triangle your legs around it, hold the heel and extend.
 
 ### [[Submissions/Kneebar/from Half Guard|Kneebar from Half Guard]]
 
@@ -3075,7 +3075,7 @@ Master the Loop Choke from Half Guard Top in BJJ. Learn deep collar grip timing,
 
 ### [[Submissions/Loop Choke/from Mount|Loop Choke from Mount]]
 
-Master the Loop Choke from Mount in BJJ. Complete guide with safety protocols, setup requirements, and execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Loop Choke from Mount takes a deep collar grip on the far side and the other lapel, then pulls on a diagonal while your base stays solid.
 
 ### [[Submissions/Loop Choke/from Side Control|Loop Choke from Side Control]]
 
@@ -3095,15 +3095,15 @@ Master the Mir Lock shoulder submission in BJJ. Complete guide with safety proto
 
 ### [[Submissions/Monoplata|Monoplata]]
 
-Master the Monoplata submission in BJJ. Complete guide covering setup from guard, execution steps, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 55%.
+The Monoplata is a shoulder lock done with the legs. It works where an omoplata is defended, from guards such as rubber guard and mission control.
 
 ### [[Submissions/Monoplata/from Guard|Monoplata from Guard]]
 
-Master the Monoplata from Guard in BJJ. Complete guide with safety protocols, setup, and execution steps. Success rates: Beginner 25%, Intermediate 40%, Advanced 55%.
+The Monoplata from Guard isolates the arm, swings a leg over it and locks a figure-four with the legs. The angle puts pressure on the shoulder.
 
 ### [[Submissions/Monoplata/from Mount|Monoplata from Mount]]
 
-Master Monoplata from Mount in BJJ. Complete safety guide covering setup, execution, and injury prevention. Success rates: Beginner 25%, Intermediate 40%, Advanced 55%.
+The Monoplata from Mount starts in a high mount with an isolated arm. Swing a leg over the head, thread it through and add pressure bit by bit.
 
 ### [[Submissions/Mounted Crucifix Armbar|Mounted Crucifix Armbar]]
 
@@ -3123,7 +3123,7 @@ Master the neck crank from Twister Control in BJJ. Learn cervical spine attack m
 
 ### [[Submissions/North-South Choke|North-South Choke]]
 
-Master North-South Choke in BJJ. Complete guide with setup from top control, execution mechanics, safety protocols. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The North-South Choke looks like a heavy pin. Your bicep and shoulder press on the neck with bodyweight, and the opponent often notices it late.
 
 ### [[Submissions/North-South Choke/from Kesa Gatame|North-South Choke from Kesa Gatame]]
 
@@ -3175,7 +3175,7 @@ Master the omoplata shoulder lock from double sleeve guard. Learn grip manipulat
 
 ### [[Submissions/Omoplata/from Guard|Omoplata from Guard]]
 
-Master Omoplata from Guard in BJJ. Complete shoulder lock guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%.
+The Omoplata from Guard starts in Overhook Guard. Break the posture, make an angle, swing a leg over the shoulder, sit up and move the hips forward.
 
 ### [[Submissions/Omoplata/from Inverted Guard|Omoplata from Inverted Guard]]
 
@@ -3251,7 +3251,7 @@ Master the Peruvian Necktie from front headlock. Learn leg-over-head blood choke
 
 ### [[Submissions/Rear Naked Choke|Rear Naked Choke]]
 
-Master the Rear Naked Choke in BJJ. Complete safety guide with proper execution, defense patterns, and training progressions. Beginner 35%, Intermediate 55%, Advanced 75%.
+The Rear Naked Choke comes from behind, with the forearm around the neck pressing both carotid arteries. It is a blood choke and works within seconds.
 
 ### [[Submissions/Rear Naked Choke/from Back Control|Rear Naked Choke from Back Control]]
 
@@ -3307,7 +3307,7 @@ Master the Rear Triangle Choke in BJJ. Complete guide to finishing mechanics, de
 
 ### [[Submissions/Rear Triangle Choke/from Back Control|Rear Triangle Choke from Back Control]]
 
-Master Triangle Choke from Back Control in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Rear Triangle Choke from Back Control begins with a rear naked choke threat. Trap an arm inside, shift your hips and lock a leg over the shoulder.
 
 ### [[Submissions/Rear Triangle Choke/from Rear Triangle|Rear Triangle Choke from Rear Triangle]]
 
@@ -3315,19 +3315,19 @@ Master the rear triangle choke finish from rear triangle position. Learn squeeze
 
 ### [[Submissions/Armbar/Reverse Armbar from Mount|Reverse Armbar from Mount]]
 
-Master the Reverse Armbar in BJJ. Complete guide with safety protocols, setup, execution, and variations. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Reverse Armbar from Mount starts as a standard armbar. Pin the arm to your chest, turn your hips to face the feet, take leg control again and extend.
 
 ### [[Submissions/Reverse Kimura|Reverse Kimura]]
 
-Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.
+The Reverse Kimura takes its figure-four grip in front of the arm, not behind it. It fits scrambles where the usual Kimura grip is out of reach.
 
 ### [[Submissions/Reverse Kimura/from Standing Position|Reverse Kimura from Standing Position]]
 
-Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.
+The Reverse Kimura from Standing Position changes the grip, and with it the angle on the shoulder. Isolate the arm, thread yours through and turn.
 
 ### [[Submissions/Armbar/Rolling Armbar from Closed Guard|Rolling Armbar from Closed Guard]]
 
-Master the Rolling Armbar in BJJ. Dynamic submission from guard and scrambles with technical precision. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%.
+The Rolling Armbar from Closed Guard breaks the posture, then rolls with the arm. Never let the arm go on the way around, and extend under control.
 
 ### [[Submissions/Omoplata/Rolling Omoplata from Omoplata Control|Rolling Omoplata from Omoplata Control]]
 
@@ -3399,7 +3399,7 @@ Master the Tarikoplata shoulder lock in BJJ. Advanced guard submission combining
 
 ### [[Submissions/Ten Finger Guillotine|Ten Finger Guillotine]]
 
-Master the Ten Finger Guillotine in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.
+The Ten Finger Guillotine is a no-gi choke from the front headlock. The hands lace together behind the neck, and shoulders and lats do the squeezing.
 
 ### [[Submissions/Ten Finger Guillotine/from Front Headlock|Ten Finger Guillotine from Front Headlock]]
 
@@ -3471,7 +3471,7 @@ Master the toe hold finish from ushiro ashi-garami with complete grip mechanics,
 
 ### [[Submissions/Triangle Choke|Triangle Choke]]
 
-Master the Triangle Choke in BJJ. Complete safety guide with setup, execution, and defense. Success rates: Beginner 35%, Intermediate 55%, Advanced 75%.
+The Triangle Choke holds the head and one arm inside your legs. The shin crosses the neck, and the opponent's own trapped shoulder does the rest.
 
 ### [[Submissions/Triangle Choke Side|Triangle Choke Side]]
 
@@ -3491,7 +3491,7 @@ A triangle from Crackhead Control requires changing the two-leg high clinch into
 
 ### [[Submissions/Triangle Choke/from De La Riva|Triangle Choke from De La Riva]]
 
-Master Triangle from De La Riva in BJJ. Complete guide with setup requirements, execution steps, and safety protocols. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.
+The Triangle Choke from De La Riva uses the hook to tip the opponent forward. Pivot on it, swing a leg over the shoulder, lock and cut the angle.
 
 ### [[Submissions/Triangle Choke/from Mounted Triangle|Triangle Choke from Mounted Triangle]]
 
@@ -3503,7 +3503,7 @@ Master the Triangle Choke from Open Guard in BJJ. Expert guide covering setup, a
 
 ### [[Submissions/Triangle Choke/from Spider Guard|Triangle Choke from Spider Guard]]
 
-Master Triangle from Spider Guard. Setup from spider hooks, angle creation, finish mechanics. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%.
+The Triangle Choke from Spider Guard uses the feet on the biceps to break posture and move an arm. Throw the leg over the shoulder and lock.
 
 ### [[Submissions/Triangle Choke/from Triangle Control|Triangle Choke from Triangle Control]]
 
@@ -3531,7 +3531,7 @@ Master the Twister spinal lock from Twister Side Control with step-by-step finis
 
 ### [[Submissions/Von Flue Choke/from Side Control|Von Flue Choke from Side Control]]
 
-Master the Von Flue Choke counter in BJJ. Complete safety guide with setup and execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Von Flue Choke from Side Control answers a guillotine that is held too long. Drive your shoulder into the neck and walk your hips to the head.
 
 ### [[Submissions/Williams Shoulder Lock|Williams Shoulder Lock]]
 
@@ -3543,6 +3543,6 @@ Master the Williams Shoulder Lock from Williams Guard. Learn finishing mechanics
 
 ### [[Submissions/Wrist Lock|Wrist Lock]]
 
-Finish the Wrist Lock (mão de vaca) from closed guard top: flexion mechanics on planted hands, finishing steps, and defense. Success: 30/45/60%.
+The Wrist Lock, or mão de vaca, bends a planted hand toward the forearm. Pin the palm flat, trap the elbow and fold slowly: the joint is small.
 
 

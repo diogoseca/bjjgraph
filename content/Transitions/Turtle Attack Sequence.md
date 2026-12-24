@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle Attack Sequence | BJJ Technique | BJJ Graph"
-description: "Master Turtle Transition attacks in BJJ. Complete guide to back takes, front headlock entries, and crucifix setups from top turtle with 58% success rate."
+description: "The Turtle Attack Sequence goes from Turtle to Back Control. Chest on the back and the seat belt first, then the near hook and the far hook last."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Turtle Transition attacks in BJJ. Complete guide to back ta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle Attack Sequence",
-  "description": "Master Turtle Transition attacks in BJJ. Complete guide to back takes, front headlock entries, and crucifix setups from top turtle with 58% success rate.",
+  "description": "The Turtle Attack Sequence goes from Turtle to Back Control. Chest on the back and the seat belt first, then the near hook and the far hook last.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

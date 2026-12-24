@@ -4,7 +4,7 @@
 
 ---
 title: "Combat Base Top | BJJ Position Guide | BJJ Graph"
-description: "Master Combat Base in BJJ. Essential guard passing platform with 72% retention rate. Complete guide to maintaining base, passing entries, and position control."
+description: "Combat Base Top rests on a triangle of knee, foot and hips. Keep the spine upright, control the legs and start the Toreando Pass or the Leg Drag Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Combat Base in BJJ. Essential guard passing platform with 7
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Combat Base Top",
-  "description": "Master Combat Base in BJJ. Essential guard passing platform with 72% retention rate. Complete guide to maintaining base, passing entries, and position control.",
+  "description": "Combat Base Top rests on a triangle of knee, foot and hips. Keep the spine upright, control the legs and start the Toreando Pass or the Leg Drag Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

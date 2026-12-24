@@ -4,7 +4,7 @@
 
 ---
 title: "Bicep Slicer | BJJ Submission Family | BJJ Graph"
-description: "Master the Bicep Slicer in BJJ. Complete guide with safety protocols, setup from crucifix and truck positions. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Bicep Slicer drives a shin or forearm into the crook of a bent arm and squeezes the muscle. It often comes when they give up an arm to defend a choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bicep Slicer in BJJ. Complete guide with safety protoco
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Bicep Slicer",
-  "description": "Master the Bicep Slicer in BJJ. Complete guide with safety protocols, setup from crucifix and truck positions. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Bicep Slicer drives a shin or forearm into the crook of a bent arm and squeezes the muscle. It often comes when they give up an arm to defend a choke.",
   "alternateName": ["Biceps Slicer", "Bicep Crusher", "Biceps Crush"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

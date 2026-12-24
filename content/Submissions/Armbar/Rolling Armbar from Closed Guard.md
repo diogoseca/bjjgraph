@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Armbar from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard and scrambles with technical precision. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%."
+description: "The Rolling Armbar from Closed Guard breaks the posture, then rolls with the arm. Never let the arm go on the way around, and extend under control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard an
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Armbar from Closed Guard",
-  "description": "Master the Rolling Armbar in BJJ. Dynamic submission from guard and scrambles with technical precision. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%.",
+  "description": "The Rolling Armbar from Closed Guard breaks the posture, then rolls with the arm. Never let the arm go on the way around, and extend under control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

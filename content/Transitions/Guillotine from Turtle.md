@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine from Turtle | BJJ Technique | BJJ Graph"
-description: "Learn Guillotine from Turtle in BJJ. Step-by-step execution from Turtle Top to Guillotine Control. Success: Beginner 30%, Intermediate 50%, Advanced 70%."
+description: "The Guillotine from Turtle starts with a front headlock on top of Turtle. Set the grip, break their base, then finish standing or pull guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Guillotine from Turtle in BJJ. Step-by-step execution from T
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine from Turtle",
-  "description": "Learn Guillotine from Turtle in BJJ. Step-by-step execution from Turtle Top to Guillotine Control. Success: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The Guillotine from Turtle starts with a front headlock on top of Turtle. Set the grip, break their base, then finish standing or pull guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

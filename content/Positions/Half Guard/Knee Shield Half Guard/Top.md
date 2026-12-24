@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield Half Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Knee Shield Half Guard Top in BJJ. Complete guide covering passing strategies, pressure techniques, and transitions. 65% pass rate for advanced."
+description: "Knee Shield Half Guard Top faces a shin across your chest. Hold that leg at the ankle or pants, take the frame away and pass with the Smash Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Knee Shield Half Guard Top in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield Half Guard Top",
-  "description": "Master Knee Shield Half Guard Top in BJJ. Complete guide covering passing strategies, pressure techniques, and transitions. 65% pass rate for advanced.",
+  "description": "Knee Shield Half Guard Top faces a shin across your chest. Hold that leg at the ankle or pants, take the frame away and pass with the Smash Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

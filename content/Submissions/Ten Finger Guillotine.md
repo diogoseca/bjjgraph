@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine | BJJ Submission Family | BJJ Graph"
-description: "Master the Ten Finger Guillotine in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "The Ten Finger Guillotine is a no-gi choke from the front headlock. The hands lace together behind the neck, and shoulders and lats do the squeezing."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ten Finger Guillotine in BJJ. Comprehensive guide cover
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Ten Finger Guillotine",
-  "description": "Master the Ten Finger Guillotine in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Ten Finger Guillotine is a no-gi choke from the front headlock. The hands lace together behind the neck, and shoulders and lats do the squeezing.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

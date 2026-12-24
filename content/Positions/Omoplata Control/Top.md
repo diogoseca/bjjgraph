@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master Omoplata Control Top in BJJ. Dominant shoulder lock control with 70% submission rate. Complete guide covering control mechanics and transitions."
+description: "Omoplata Control Top traps the arm with your leg and keeps the shin tight across the back. Stay close with the hips so they cannot roll, then finish."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Master Omoplata Control Top in BJJ. Dominant shoulder lock control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata Control Top",
-  "description": "Master Omoplata Control Top in BJJ. Dominant shoulder lock control with 70% submission rate. Complete guide covering control mechanics and transitions.",
+  "description": "Omoplata Control Top traps the arm with your leg and keeps the shin tight across the back. Stay close with the hips so they cannot roll, then finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

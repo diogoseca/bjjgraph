@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Lockdown Bottom in BJJ. 10th Planet's signature half guard with leg entanglement for powerful sweeps and submissions. 65% sweep success rate at advanced level."
+description: "Lockdown Bottom triangles your legs around the trapped leg and stretches it. That breaks the base for the Whip-up Sweep and the electric chair."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Lockdown Bottom in BJJ. 10th Planet's signature half guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Bottom",
-  "description": "Master Lockdown Bottom in BJJ. 10th Planet's signature half guard with leg entanglement for powerful sweeps and submissions. 65% sweep success rate at advanced level.",
+  "description": "Lockdown Bottom triangles your legs around the trapped leg and stretches it. That breaks the base for the Whip-up Sweep and the electric chair.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

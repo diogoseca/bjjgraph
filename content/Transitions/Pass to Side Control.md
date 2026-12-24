@@ -4,7 +4,7 @@
 
 ---
 title: "Pass to Side Control | BJJ Technique | BJJ Graph"
-description: "Master Pass to Side Control from 50-50 Guard in BJJ. Extract legs and establish dominant side pin. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Pass to Side Control starts in 50-50 Guard. Strip the grip on your ankle, drive the chest forward and pin their hips while your legs come free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Pass to Side Control from 50-50 Guard in BJJ. Extract legs 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass to Side Control",
-  "description": "Master Pass to Side Control from 50-50 Guard in BJJ. Extract legs and establish dominant side pin. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Pass to Side Control starts in 50-50 Guard. Strip the grip on your ankle, drive the chest forward and pin their hips while your legs come free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

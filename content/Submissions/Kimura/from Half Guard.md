@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Half Guard in BJJ. Complete guide with safety protocols, setup from underhook battle, finishing mechanics. Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Kimura from Half Guard grows out of the underhook fight on the bottom. Take the wrist, lock the figure-four and walk your shoulders to an angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Half Guard in BJJ. Complete guide with safe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Half Guard",
-  "description": "Master the Kimura from Half Guard in BJJ. Complete guide with safety protocols, setup from underhook battle, finishing mechanics. Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Kimura from Half Guard grows out of the underhook fight on the bottom. Take the wrist, lock the figure-four and walk your shoulders to an angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

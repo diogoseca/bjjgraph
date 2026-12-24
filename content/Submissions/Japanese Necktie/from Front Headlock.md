@@ -4,7 +4,7 @@
 
 ---
 title: "Japanese Necktie from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master Japanese Necktie in BJJ. Complete guide with safety protocols, setup from turtle, execution steps, and variations. Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Japanese Necktie from Front Headlock traps the near arm, so the opponent's shoulder helps the choke. Find the angle, lock and extend your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Japanese Necktie in BJJ. Complete guide with safety protoco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Japanese Necktie from Front Headlock",
-  "description": "Master Japanese Necktie in BJJ. Complete guide with safety protocols, setup from turtle, execution steps, and variations. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Japanese Necktie from Front Headlock traps the near arm, so the opponent\u0027s shoulder helps the choke. Find the angle, lock and extend your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back | BJJ Submission | BJJ Graph"
-description: "Master the Armbar from Back Control in BJJ. Complete safety guide with setup, execution, and finish. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%."
+description: "The Armbar from Back starts with a rear naked choke threat. When the hand comes up to defend, isolate that arm and move your legs around it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from Back Control in BJJ. Complete safety guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back",
-  "description": "Master the Armbar from Back Control in BJJ. Complete safety guide with setup, execution, and finish. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%.",
+  "description": "The Armbar from Back starts with a rear naked choke threat. When the hand comes up to defend, isolate that arm and move your legs around it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

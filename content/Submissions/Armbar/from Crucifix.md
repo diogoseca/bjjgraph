@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Crucifix | BJJ Submission | BJJ Graph"
-description: "Master Armbar from Crucifix in BJJ. Complete guide with safety protocols, setup, execution steps, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "The Armbar from Crucifix keeps the crucifix hold until the end. Isolate the target arm, set your hips, thread a leg across and press slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Armbar from Crucifix in BJJ. Complete guide with safety pro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Crucifix",
-  "description": "Master Armbar from Crucifix in BJJ. Complete guide with safety protocols, setup, execution steps, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Armbar from Crucifix keeps the crucifix hold until the end. Isolate the target arm, set your hips, thread a leg across and press slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

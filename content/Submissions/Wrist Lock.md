@@ -4,7 +4,7 @@
 
 ---
 title: "Wrist Lock | BJJ Submission | BJJ Graph"
-description: "Finish the Wrist Lock (mão de vaca) from closed guard top: flexion mechanics on planted hands, finishing steps, and defense. Success: 30/45/60%."
+description: "The Wrist Lock, or mão de vaca, bends a planted hand toward the forearm. Pin the palm flat, trap the elbow and fold slowly: the joint is small."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard top: flexio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Wrist Lock",
-  "description": "Finish the Wrist Lock (m\u00e3o de vaca) from closed guard top: flexion mechanics on planted hands, finishing steps, and defense. Success: 30/45/60%.",
+  "description": "The Wrist Lock, or m\u00e3o de vaca, bends a planted hand toward the forearm. Pin the palm flat, trap the elbow and fold slowly: the joint is small.",
   "alternateName": ["Wristlock", "M\u00e3o de Vaca", "Mao de Vaca", "Flexion Wristlock"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Anaconda | BJJ Technique | BJJ Graph"
-description: "Learn Front Headlock to Anaconda in BJJ. Step-by-step execution from Front Headlock to Anaconda Control. Success: Beginner 30%, Intermediate 50%, Advanced 68%."
+description: "From Front Headlock to Anaconda Control: drive the head down with your shoulder, thread the choking arm across the neck, trap the near arm and roll."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Front Headlock to Anaconda in BJJ. Step-by-step execution fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Anaconda",
-  "description": "Learn Front Headlock to Anaconda in BJJ. Step-by-step execution from Front Headlock to Anaconda Control. Success: Beginner 30%, Intermediate 50%, Advanced 68%.",
+  "description": "From Front Headlock to Anaconda Control: drive the head down with your shoulder, thread the choking arm across the neck, trap the near arm and roll.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

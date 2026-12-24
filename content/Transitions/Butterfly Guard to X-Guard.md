@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Butterfly Guard to X-Guard transition in BJJ. Learn setup, execution, and control with success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "From Butterfly Guard to X-Guard: lift with the hooks until the opponent posts a leg forward, then slide your hips under it and hook behind the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Butterfly Guard to X-Guard transition in BJJ. Learn set
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to X-Guard",
-  "description": "Master the Butterfly Guard to X-Guard transition in BJJ. Learn setup, execution, and control with success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "From Butterfly Guard to X-Guard: lift with the hooks until the opponent posts a leg forward, then slide your hips under it and hook behind the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

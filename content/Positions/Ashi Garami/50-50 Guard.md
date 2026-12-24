@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard | BJJ Position Guide | BJJ Graph"
-description: "Master 50-50 Guard in BJJ. Symmetrical leg entanglement with control and submissions. Success rates: Beginner 35%, Intermediate 55%, Advanced 75%."
+description: "In 50-50 Guard both players hold each other's leg the same way. Whoever breaks the symmetry first gets to attack: heel hook, kneebar or a sweep."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master 50-50 Guard in BJJ. Symmetrical leg entanglement with contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard",
-  "description": "Master 50-50 Guard in BJJ. Symmetrical leg entanglement with control and submissions. Success rates: Beginner 35%, Intermediate 55%, Advanced 75%.",
+  "description": "In 50-50 Guard both players hold each other\u0027s leg the same way. Whoever breaks the symmetry first gets to attack: heel hook, kneebar or a sweep.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

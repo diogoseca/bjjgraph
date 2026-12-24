@@ -4,7 +4,7 @@
 
 ---
 title: "Dogfight Position Top | BJJ Position Guide | BJJ Graph"
-description: "Master the Dogfight position in BJJ half guard. Dynamic kneeling position with 75% sweep success at advanced levels. Complete guide to underhook battles, back takes, and sweeps."
+description: "Dogfight Position Top is about beating the underhook before it becomes a sweep. Crossface, flatten them again or use the Snap Down from Dogfight."
 ---
 
 
@@ -97,7 +97,7 @@ description: "Master the Dogfight position in BJJ half guard. Dynamic kneeling p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Dogfight Position Top",
-  "description": "Master the Dogfight position in BJJ half guard. Dynamic kneeling position with 75% sweep success at advanced levels. Complete guide to underhook battles, back takes, and sweeps.",
+  "description": "Dogfight Position Top is about beating the underhook before it becomes a sweep. Crossface, flatten them again or use the Snap Down from Dogfight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

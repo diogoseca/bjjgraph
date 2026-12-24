@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over Escape | BJJ Technique | BJJ Graph"
-description: "Master the Step Over Escape from Darce Control in BJJ. Leg-over technique to relieve choke pressure and recover guard. Success: Beginner 30%, Advanced 65%."
+description: "The Step Over Escape answers Darce Control. Turn in with the chin tucked, bridge and swing the far leg over the head to change the choke's angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Step Over Escape from Darce Control in BJJ. Leg-over te
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over Escape",
-  "description": "Master the Step Over Escape from Darce Control in BJJ. Leg-over technique to relieve choke pressure and recover guard. Success: Beginner 30%, Advanced 65%.",
+  "description": "The Step Over Escape answers Darce Control. Turn in with the chin tucked, bridge and swing the far leg over the head to change the choke\u0027s angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

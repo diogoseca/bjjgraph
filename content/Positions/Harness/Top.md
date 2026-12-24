@@ -4,7 +4,7 @@
 
 ---
 title: "Harness Top | BJJ Position Guide | BJJ Graph"
-description: "Master Harness Top Position in BJJ - dominant back control with seat belt grip. Learn retention strategies, submission paths, and counter-escapes with 85% advanced retention rate."
+description: "Harness Top holds the back with the seat belt grip. Stay chest to back with no space between you, and the Rear Naked Choke or an armbar comes next."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Harness Top Position in BJJ - dominant back control with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness Top",
-  "description": "Master Harness Top Position in BJJ - dominant back control with seat belt grip. Learn retention strategies, submission paths, and counter-escapes with 85% advanced retention rate.",
+  "description": "Harness Top holds the back with the seat belt grip. Stay chest to back with no space between you, and the Rear Naked Choke or an armbar comes next.",
   "alternateName": ["Seatbelt", "Seat Belt", "Seatbelt Control", "Seat Belt Control"],
   "isPartOf": {
     "@type": "WebSite",

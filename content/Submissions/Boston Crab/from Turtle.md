@@ -4,7 +4,7 @@
 
 ---
 title: "Boston Crab from Turtle | BJJ Submission | BJJ Graph"
-description: "Master Boston Crab submission in BJJ. Complete guide covering setup, execution, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%."
+description: "The Boston Crab from Turtle controls both legs from behind. Step over the body, turn around and sit back slowly, because the lower spine takes the load."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Boston Crab submission in BJJ. Complete guide covering setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boston Crab from Turtle",
-  "description": "Master Boston Crab submission in BJJ. Complete guide covering setup, execution, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.",
+  "description": "The Boston Crab from Turtle controls both legs from behind. Step over the body, turn around and sit back slowly, because the lower spine takes the load.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

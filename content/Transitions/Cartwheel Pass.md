@@ -4,7 +4,7 @@
 
 ---
 title: "Cartwheel Pass | BJJ Technique | BJJ Graph"
-description: "Learn Cartwheel Pass in BJJ. Athletic passing technique from Inverted Guard to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Cartwheel Pass goes over Inverted Guard into Side Control. Plant the lead hand and commit to the turn, because a pause lets their leg hooks in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Cartwheel Pass in BJJ. Athletic passing technique from Inver
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cartwheel Pass",
-  "description": "Learn Cartwheel Pass in BJJ. Athletic passing technique from Inverted Guard to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Cartwheel Pass goes over Inverted Guard into Side Control. Plant the lead hand and commit to the turn, because a pause lets their leg hooks in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

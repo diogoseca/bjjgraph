@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Pass | BJJ Technique | BJJ Graph"
-description: "Master the Leg Drag Pass in BJJ. Dominant guard passing technique from open guard to side control. Success: 45% beginner, 60% intermediate, 75% advanced."
+description: "The Leg Drag Pass beats Open Guard by the near leg. Hold it with both hands, drag it across the body and circle around to Side Control or the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Drag Pass in BJJ. Dominant guard passing technique 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Pass",
-  "description": "Master the Leg Drag Pass in BJJ. Dominant guard passing technique from open guard to side control. Success: 45% beginner, 60% intermediate, 75% advanced.",
+  "description": "The Leg Drag Pass beats Open Guard by the near leg. Hold it with both hands, drag it across the body and circle around to Side Control or the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

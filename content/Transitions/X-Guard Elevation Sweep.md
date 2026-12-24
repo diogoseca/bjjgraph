@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Elevation Sweep | BJJ Technique | BJJ Graph"
-description: "Learn X-Guard Elevation Sweep from Inverted Guard in BJJ. Step-by-step hip elevation mechanics to Mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The X-Guard Elevation Sweep goes from Inverted Guard to Mount. The hooks go in without a pause, the hips load under the opponent's weight and then lift."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn X-Guard Elevation Sweep from Inverted Guard in BJJ. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Elevation Sweep",
-  "description": "Learn X-Guard Elevation Sweep from Inverted Guard in BJJ. Step-by-step hip elevation mechanics to Mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The X-Guard Elevation Sweep goes from Inverted Guard to Mount. The hooks go in without a pause, the hips load under the opponent\u0027s weight and then lift.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

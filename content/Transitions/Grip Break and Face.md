@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Break and Face | BJJ Technique | BJJ Graph"
-description: "Master the Grip Break and Face escape from standing back control. Learn systematic grip fighting and hip rotation to face your opponent with 30-65% success rates."
+description: "Grip Break and Face gets you out of Standing Back Control. Both hands pull the choking arm away, the hips turn at once and you meet them in the Clinch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Grip Break and Face escape from standing back control. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Break and Face",
-  "description": "Master the Grip Break and Face escape from standing back control. Learn systematic grip fighting and hip rotation to face your opponent with 30-65% success rates.",
+  "description": "Grip Break and Face gets you out of Standing Back Control. Both hands pull the choking arm away, the hips turn at once and you meet them in the Clinch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

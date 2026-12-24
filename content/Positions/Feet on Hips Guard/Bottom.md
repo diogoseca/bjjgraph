@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master feet on hips guard bottom in BJJ. Distance management, sweep mechanics, and guard retention with 65% retention rate. Beginner 50%, Intermediate 65%, Advanced 80%."
+description: "Feet on Hips Guard Bottom keeps the opponent away with both feet on the hip bones. Stay mobile, then use the Tripod Sweep or the Sickle Sweep."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master feet on hips guard bottom in BJJ. Distance management, swee
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips Guard Bottom",
-  "description": "Master feet on hips guard bottom in BJJ. Distance management, sweep mechanics, and guard retention with 65% retention rate. Beginner 50%, Intermediate 65%, Advanced 80%.",
+  "description": "Feet on Hips Guard Bottom keeps the opponent away with both feet on the hip bones. Stay mobile, then use the Tripod Sweep or the Sickle Sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

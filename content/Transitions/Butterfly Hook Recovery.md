@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Hook Recovery | BJJ Technique | BJJ Graph"
-description: "Learn Butterfly Hook Recovery from Double Unders bottom. Step-by-step guard recovery technique. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Butterfly Hook Recovery answers Double Unders. Frame and hip escape until there is room between the bodies, then bend the inside knee and hook in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Butterfly Hook Recovery from Double Unders bottom. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Hook Recovery",
-  "description": "Learn Butterfly Hook Recovery from Double Unders bottom. Step-by-step guard recovery technique. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Butterfly Hook Recovery answers Double Unders. Frame and hip escape until there is room between the bodies, then bend the inside knee and hook in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

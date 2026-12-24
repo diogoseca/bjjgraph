@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Deep Half Guard Bottom with powerful sweeps, back takes, and leverage-based attacks. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Deep Half Guard Bottom gets you right under the hips with a deep underhook on the far leg. Never lose it: the Waiter Sweep and the back depend on it."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Deep Half Guard Bottom with powerful sweeps, back takes, an
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Guard Bottom",
-  "description": "Master Deep Half Guard Bottom with powerful sweeps, back takes, and leverage-based attacks. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Deep Half Guard Bottom gets you right under the hips with a deep underhook on the far leg. Never lose it: the Waiter Sweep and the back depend on it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

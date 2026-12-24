@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Distance Creation | BJJ Technique | BJJ Graph"
-description: "Learn Frame and Distance Creation defense from ankle lock control. Step-by-step escape mechanics to Open Guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Frame and Distance Creation answers Straight Ankle Lock Control. Frame with bone, not muscle, push the distance open, then turn the leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Frame and Distance Creation defense from ankle lock control.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Distance Creation",
-  "description": "Learn Frame and Distance Creation defense from ankle lock control. Step-by-step escape mechanics to Open Guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Frame and Distance Creation answers Straight Ankle Lock Control. Frame with bone, not muscle, push the distance open, then turn the leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Knee on Belly | BJJ Technique | BJJ Graph"
-description: "Master Leg Drag to Knee on Belly transition in BJJ. Execute from Leg Drag Control to dominant pressure. Success rates: Beginner 50%, Intermediate 70%, Advanced 85%."
+description: "From Leg Drag Control to Knee on Belly: hold the shoulder or the head so they cannot sit up, let go of the leg and drive your knee onto the belly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Drag to Knee on Belly transition in BJJ. Execute from L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Knee on Belly",
-  "description": "Master Leg Drag to Knee on Belly transition in BJJ. Execute from Leg Drag Control to dominant pressure. Success rates: Beginner 50%, Intermediate 70%, Advanced 85%.",
+  "description": "From Leg Drag Control to Knee on Belly: hold the shoulder or the head so they cannot sit up, let go of the leg and drive your knee onto the belly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

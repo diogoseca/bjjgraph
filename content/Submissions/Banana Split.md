@@ -4,7 +4,7 @@
 
 ---
 title: "Banana Split | BJJ Submission Family | BJJ Graph"
-description: "Master the Banana Split compression submission in BJJ. Complete guide covering setup from truck and deep half guard, execution, and safety. 48% success rate."
+description: "The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors until the tap, so go slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Banana Split compression submission in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Banana Split",
-  "description": "Master the Banana Split compression submission in BJJ. Complete guide covering setup from truck and deep half guard, execution, and safety. 48% success rate.",
+  "description": "The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors until the tap, so go slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

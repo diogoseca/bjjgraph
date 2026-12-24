@@ -4,7 +4,7 @@
 
 ---
 title: "Dogfight Position | BJJ Position Guide | BJJ Graph"
-description: "Master the Dogfight position in BJJ half guard. Dynamic kneeling position with 75% sweep success at advanced levels. Complete guide to underhook battles, back takes, and sweeps."
+description: "In the Dogfight Position both players are up on their knees in half guard, fighting for the underhook. Whoever wins it sweeps, flattens or takes the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Dogfight position in BJJ half guard. Dynamic kneeling p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Dogfight Position",
-  "description": "Master the Dogfight position in BJJ half guard. Dynamic kneeling position with 75% sweep success at advanced levels. Complete guide to underhook battles, back takes, and sweeps.",
+  "description": "In the Dogfight Position both players are up on their knees in half guard, fighting for the underhook. Whoever wins it sweeps, flattens or takes the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

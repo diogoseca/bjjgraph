@@ -4,7 +4,7 @@
 
 ---
 title: "Japanese Necktie | BJJ Submission Family | BJJ Graph"
-description: "Master Japanese Necktie in BJJ. Complete guide with safety protocols, setup from turtle, execution steps, and variations. Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Japanese Necktie is a blood choke from the front headlock or turtle. It traps the near arm, and your bodyweight does the work, not only your arms."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Japanese Necktie in BJJ. Complete guide with safety protoco
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Japanese Necktie",
-  "description": "Master Japanese Necktie in BJJ. Complete guide with safety protocols, setup from turtle, execution steps, and variations. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Japanese Necktie is a blood choke from the front headlock or turtle. It traps the near arm, and your bodyweight does the work, not only your arms.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

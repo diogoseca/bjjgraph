@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Butterfly Guard in BJJ. Dynamic open guard with powerful sweeps, back takes, and leg entanglement entries. Beginner 50%, Intermediate 65%, Advanced 80%."
+description: "Butterfly Guard is an open guard played seated, with both hooks inside the opponent's legs. The hooks lift, and sweeps, back takes and leg entries follow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Butterfly Guard in BJJ. Dynamic open guard with powerful sw
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard",
-  "description": "Master Butterfly Guard in BJJ. Dynamic open guard with powerful sweeps, back takes, and leg entanglement entries. Beginner 50%, Intermediate 65%, Advanced 80%.",
+  "description": "Butterfly Guard is an open guard played seated, with both hooks inside the opponent\u0027s legs. The hooks lift, and sweeps, back takes and leg entries follow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

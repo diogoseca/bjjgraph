@@ -4,7 +4,7 @@
 
 ---
 title: "Brabo Choke from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Brabo Choke from Front Headlock threads your arm under the near arm and across the neck, locks on your own bicep and closes with shoulder pressure."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Brabo Choke from Front Headlock",
-  "description": "Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Brabo Choke from Front Headlock threads your arm under the near arm and across the neck, locks on your own bicep and closes with shoulder pressure.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

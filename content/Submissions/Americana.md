@@ -4,7 +4,7 @@
 
 ---
 title: "Americana | BJJ Submission Family | BJJ Graph"
-description: "Master the Americana shoulder lock from mount and side control. Complete safety protocols, systematic setup, and controlled execution. Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "The Americana is a figure-four shoulder lock, also called the keylock. It pins the bent arm and turns the shoulder out, most often from mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from mount and side control. Co
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Americana",
-  "description": "Master the Americana shoulder lock from mount and side control. Complete safety protocols, systematic setup, and controlled execution. Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "The Americana is a figure-four shoulder lock, also called the keylock. It pins the bent arm and turns the shoulder out, most often from mount.",
   "alternateName": ["Ude Garami", "Key Lock", "Keylock", "V-Lock", "Figure-Four Armlock"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

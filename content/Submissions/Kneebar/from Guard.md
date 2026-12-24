@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Guard | BJJ Submission | BJJ Graph"
-description: "Master Kneebar from Guard in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Kneebar from Guard opens the guard and turns your hips square to the opponent's leg. Triangle your legs around it, hold the heel and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kneebar from Guard in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Guard",
-  "description": "Master Kneebar from Guard in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Kneebar from Guard opens the guard and turns your hips square to the opponent\u0027s leg. Triangle your legs around it, hold the heel and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

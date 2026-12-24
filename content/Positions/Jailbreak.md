@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak | BJJ Position Guide | BJJ Graph"
-description: "Master the Jailbreak position in BJJ. Advanced half guard escape system with 60% success rate covering defensive mechanics, offensive opportunities, and complete perspective analysis."
+description: "The Jailbreak is a moment in half guard, not a place to stay. The bottom player breaks out with commitment, and the top player tries to pass first."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Jailbreak position in BJJ. Advanced half guard escape s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak",
-  "description": "Master the Jailbreak position in BJJ. Advanced half guard escape system with 60% success rate covering defensive mechanics, offensive opportunities, and complete perspective analysis.",
+  "description": "The Jailbreak is a moment in half guard, not a place to stay. The bottom player breaks out with commitment, and the top player tries to pass first.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back with Legs | BJJ Submission | BJJ Graph"
-description: "Master Armbar from Back with Legs in BJJ. Complete guide with safety protocols, setup from back control, and finishing mechanics. Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Armbar from Back with Legs starts in Back Control. A leg goes over the face while your hips turn, and your legs stop the opponent from rolling out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Armbar from Back with Legs in BJJ. Complete guide with safe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back with Legs",
-  "description": "Master Armbar from Back with Legs in BJJ. Complete guide with safety protocols, setup from back control, and finishing mechanics. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Armbar from Back with Legs starts in Back Control. A leg goes over the face while your hips turn, and your legs stop the opponent from rolling out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

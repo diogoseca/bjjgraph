@@ -4,7 +4,7 @@
 
 ---
 title: "Darce from Lockdown Counter | BJJ Technique | BJJ Graph"
-description: "Learn Darce from Lockdown Counter in BJJ. Counter Electric Chair with Darce choke setup. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Darce from Lockdown Counter answers the Electric Chair. When the opponent commits to a deep underhook, thread the choking arm and sprawl."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Darce from Lockdown Counter in BJJ. Counter Electric Chair w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce from Lockdown Counter",
-  "description": "Learn Darce from Lockdown Counter in BJJ. Counter Electric Chair with Darce choke setup. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Darce from Lockdown Counter answers the Electric Chair. When the opponent commits to a deep underhook, thread the choking arm and sprawl.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

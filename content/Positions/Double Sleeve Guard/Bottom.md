@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Double Sleeve Guard Bottom in BJJ. Control-focused open guard with bilateral sleeve grips. Learn sweeps, transitions, and guard retention with 65% advanced success rates."
+description: "Double Sleeve Guard Bottom holds both sleeves with the feet on hips or biceps. Keep the sleeves tight, and the Tripod Sweep and triangle are there."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Double Sleeve Guard Bottom in BJJ. Control-focused open gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve Guard Bottom",
-  "description": "Master Double Sleeve Guard Bottom in BJJ. Control-focused open guard with bilateral sleeve grips. Learn sweeps, transitions, and guard retention with 65% advanced success rates.",
+  "description": "Double Sleeve Guard Bottom holds both sleeves with the feet on hips or biceps. Keep the sleeves tight, and the Tripod Sweep and triangle are there.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

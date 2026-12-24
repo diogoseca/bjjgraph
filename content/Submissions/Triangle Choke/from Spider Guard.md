@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Spider Guard | BJJ Submission | BJJ Graph"
-description: "Master Triangle from Spider Guard. Setup from spider hooks, angle creation, finish mechanics. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Triangle Choke from Spider Guard uses the feet on the biceps to break posture and move an arm. Throw the leg over the shoulder and lock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle from Spider Guard. Setup from spider hooks, angle 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Spider Guard",
-  "description": "Master Triangle from Spider Guard. Setup from spider hooks, angle creation, finish mechanics. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Triangle Choke from Spider Guard uses the feet on the biceps to break posture and move an arm. Throw the leg over the shoulder and lock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

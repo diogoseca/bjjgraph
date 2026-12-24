@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Turtle | BJJ Technique | BJJ Graph"
-description: "Learn Roll to Turtle escape in BJJ. Defensive technique from Side Control Bottom to Turtle position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Roll to Turtle leaves Side Control from the bottom. Tuck the near elbow and turn into the crossface, not away from it, onto your hands and knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Roll to Turtle escape in BJJ. Defensive technique from Side 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Turtle",
-  "description": "Learn Roll to Turtle escape in BJJ. Defensive technique from Side Control Bottom to Turtle position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Roll to Turtle leaves Side Control from the bottom. Tuck the near elbow and turn into the crossface, not away from it, onto your hands and knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

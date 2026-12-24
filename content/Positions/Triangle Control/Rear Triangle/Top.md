@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Top | BJJ Position Guide | BJJ Graph"
-description: "Master Rear Triangle Top position in BJJ. Control opponent's back with triangle legs configuration. Advanced 4-point position with 70% submission rate from back attacks."
+description: "Rear Triangle Top holds the back with a triangle of the legs that traps an arm. Thread the choking leg deep, then finish the choke or take the armbar."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Rear Triangle Top position in BJJ. Control opponent's back 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Top",
-  "description": "Master Rear Triangle Top position in BJJ. Control opponent's back with triangle legs configuration. Advanced 4-point position with 70% submission rate from back attacks.",
+  "description": "Rear Triangle Top holds the back with a triangle of the legs that traps an arm. Thread the choking leg deep, then finish the choke or take the armbar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

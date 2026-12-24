@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Forward Roll | BJJ Technique | BJJ Graph"
-description: "Master the Explosive Forward Roll escape from standing back control. Learn step-by-step execution to recover guard. Success rates: Beginner 30%, Advanced 65%."
+description: "The Explosive Forward Roll escapes Standing Back Control. Hold the wrist, bend their posture forward, drop and roll, and commit fully once you go."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Explosive Forward Roll escape from standing back contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Forward Roll",
-  "description": "Master the Explosive Forward Roll escape from standing back control. Learn step-by-step execution to recover guard. Success rates: Beginner 30%, Advanced 65%.",
+  "description": "The Explosive Forward Roll escapes Standing Back Control. Hold the wrist, bend their posture forward, drop and roll, and commit fully once you go.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

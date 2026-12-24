@@ -4,7 +4,7 @@
 
 ---
 title: "Boston Crab | BJJ Submission Family | BJJ Graph"
-description: "Master Boston Crab submission in BJJ. Complete guide covering setup, execution, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%."
+description: "The Boston Crab comes from catch wrestling. Both legs are trapped from behind and the lower back is bent, and many competitions restrict it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Boston Crab submission in BJJ. Complete guide covering setu
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Boston Crab",
-  "description": "Master Boston Crab submission in BJJ. Complete guide covering setup, execution, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.",
+  "description": "The Boston Crab comes from catch wrestling. Both legs are trapped from behind and the lower back is bent, and many competitions restrict it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

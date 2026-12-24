@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata from Gogoplata Control | BJJ Submission | BJJ Graph"
-description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%."
+description: "The Gogoplata from Gogoplata Control starts with a high guard and broken posture. The shin goes across the throat and both hands pull the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata from Gogoplata Control",
-  "description": "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.",
+  "description": "The Gogoplata from Gogoplata Control starts with a high guard and broken posture. The shin goes across the throat and both hands pull the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

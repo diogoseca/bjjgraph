@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Escape to Half Guard Pass | BJJ Technique | BJJ Graph"
-description: "Master Lockdown Escape to Half Guard Pass in BJJ. Systematic leg extraction and pass from Lockdown Top. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Lockdown Escape to Half Guard Pass: chest pressure forward, wide base, then limp the trapped leg out of the foot triangle and pass to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lockdown Escape to Half Guard Pass in BJJ. Systematic leg e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Escape to Half Guard Pass",
-  "description": "Master Lockdown Escape to Half Guard Pass in BJJ. Systematic leg extraction and pass from Lockdown Top. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Lockdown Escape to Half Guard Pass: chest pressure forward, wide base, then limp the trapped leg out of the foot triangle and pass to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

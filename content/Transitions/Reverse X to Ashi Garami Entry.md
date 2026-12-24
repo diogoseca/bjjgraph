@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X to Ashi Garami Entry | BJJ Technique | BJJ Graph"
-description: "Master Reverse X to Ashi Garami Entry in BJJ. Transition from Reverse X-Guard to leg entanglement. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Reverse X to Ashi Garami Entry keeps the main hook behind the knee the whole way. Lift, move the second leg across and clamp the knee line."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse X to Ashi Garami Entry in BJJ. Transition from Reve
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X to Ashi Garami Entry",
-  "description": "Master Reverse X to Ashi Garami Entry in BJJ. Transition from Reverse X-Guard to leg entanglement. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Reverse X to Ashi Garami Entry keeps the main hook behind the knee the whole way. Lift, move the second leg across and clamp the knee line.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

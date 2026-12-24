@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine | BJJ Submission Family | BJJ Graph"
-description: "Master Arm in Guillotine in BJJ. High-percentage front headlock choke with trapped arm. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%. Complete safety guide included."
+description: "The Arm in Guillotine is a front headlock choke with one of the opponent's arms caught inside the grip, so that hand cannot fight the choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Arm in Guillotine in BJJ. High-percentage front headlock ch
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Arm in Guillotine",
-  "description": "Master Arm in Guillotine in BJJ. High-percentage front headlock choke with trapped arm. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%. Complete safety guide included.",
+  "description": "The Arm in Guillotine is a front headlock choke with one of the opponent\u0027s arms caught inside the grip, so that hand cannot fight the choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

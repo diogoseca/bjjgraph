@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Rear Clinch | BJJ Position Guide | BJJ Graph"
-description: "Master Standing Rear Clinch in BJJ. Dominant back control from standing with 70% takedown success. Complete guide covering control mechanics and transitions."
+description: "Standing Rear Clinch is back control on the feet, chest to back. One player looks for the takedown, the other has to guard the neck and break the grip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Standing Rear Clinch in BJJ. Dominant back control from sta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Rear Clinch",
-  "description": "Master Standing Rear Clinch in BJJ. Dominant back control from standing with 70% takedown success. Complete guide covering control mechanics and transitions.",
+  "description": "Standing Rear Clinch is back control on the feet, chest to back. One player looks for the takedown, the other has to guard the neck and break the grip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

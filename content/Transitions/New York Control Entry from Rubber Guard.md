@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control Entry from Rubber Guard | BJJ Technique | BJJ Graph"
-description: "Master the New York Control entry from Rubber Guard in 10th Planet BJJ. Walk the controlling leg up and lock the deep overhook. Success: Beginner 30%, Advanced 65%."
+description: "The New York Control Entry from Rubber Guard keeps a deep overhook locked as the anchor while you walk the controlling leg up onto the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the New York Control entry from Rubber Guard in 10th Planet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control Entry from Rubber Guard",
-  "description": "Master the New York Control entry from Rubber Guard in 10th Planet BJJ. Walk the controlling leg up and lock the deep overhook. Success: Beginner 30%, Advanced 65%.",
+  "description": "The New York Control Entry from Rubber Guard keeps a deep overhook locked as the anchor while you walk the controlling leg up onto the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

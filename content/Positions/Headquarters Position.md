@@ -4,7 +4,7 @@
 
 ---
 title: "Headquarters Position | BJJ Position Guide | BJJ Graph"
-description: "Master Headquarters Position in BJJ. Strategic passing control position with multiple offensive pathways and 70% advancement rate for systematic guard passing."
+description: "In Headquarters Position the passer holds one leg between the knees and reads the reaction. The answer is a knee cut, a toreando or a leg drag."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Headquarters Position in BJJ. Strategic passing control pos
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Headquarters Position",
-  "description": "Master Headquarters Position in BJJ. Strategic passing control position with multiple offensive pathways and 70% advancement rate for systematic guard passing.",
+  "description": "In Headquarters Position the passer holds one leg between the knees and reads the reaction. The answer is a knee cut, a toreando or a leg drag.",
   "alternateName": ["HQ", "Headquarters"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

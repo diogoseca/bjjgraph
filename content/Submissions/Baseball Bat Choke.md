@@ -4,7 +4,7 @@
 
 ---
 title: "Baseball Bat Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Baseball Bat Choke in BJJ. Devastating collar choke from top positions with tight control. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Baseball Bat Choke crosses your hands on the collar as if they held a bat. It is a gi choke from side control, knee-on-belly and other pins."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Baseball Bat Choke in BJJ. Devastating collar choke fro
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Baseball Bat Choke",
-  "description": "Master the Baseball Bat Choke in BJJ. Devastating collar choke from top positions with tight control. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Baseball Bat Choke crosses your hands on the collar as if they held a bat. It is a gi choke from side control, knee-on-belly and other pins.",
   "alternateName": ["Baseball Choke"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

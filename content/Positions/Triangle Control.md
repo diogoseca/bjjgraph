@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Control | BJJ Position Guide | BJJ Graph"
-description: "Master Triangle Control in BJJ. Dominant submission platform with 75% finish rate at advanced levels. Complete guide to setup, control, and submission chains."
+description: "Triangle Control locks the legs around the neck and one arm. Knees together and the head pulled down keep the choke close, with the armbar and omoplata next."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Control in BJJ. Dominant submission platform with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Control",
-  "description": "Master Triangle Control in BJJ. Dominant submission platform with 75% finish rate at advanced levels. Complete guide to setup, control, and submission chains.",
+  "description": "Triangle Control locks the legs around the neck and one arm. Knees together and the head pulled down keep the choke close, with the armbar and omoplata next.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

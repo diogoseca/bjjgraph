@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master K-Guard Top in BJJ. Navigate inverted hook systems while maintaining passing pressure. Systematic approach to overcoming dynamic retention mechanics. Success rates: Beginner 50%, Intermediate 65%, Advanced 80%."
+description: "K-Guard Top faces legs set in a K with an inverted hook. Keep your hips pressing forward so no space opens, then pass with the Knee Slice Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master K-Guard Top in BJJ. Navigate inverted hook systems while ma
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard Top",
-  "description": "Master K-Guard Top in BJJ. Navigate inverted hook systems while maintaining passing pressure. Systematic approach to overcoming dynamic retention mechanics. Success rates: Beginner 50%, Intermediate 65%, Advanced 80%.",
+  "description": "K-Guard Top faces legs set in a K with an inverted hook. Keep your hips pressing forward so no space opens, then pass with the Knee Slice Pass.",
   "alternateName": ["K Guard"],
   "isPartOf": {
     "@type": "WebSite",

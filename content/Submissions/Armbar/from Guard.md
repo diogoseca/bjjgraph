@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Guard | BJJ Submission | BJJ Graph"
-description: "Master the armbar from guard with systematic technique breakdown, safety protocols, and execution details. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "The Armbar from Guard starts with posture: break it first, or the opponent can defend. Trap the arm, cut an angle and swing the other leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the armbar from guard with systematic technique breakdown, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Guard",
-  "description": "Master the armbar from guard with systematic technique breakdown, safety protocols, and execution details. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Armbar from Guard starts with posture: break it first, or the opponent can defend. Trap the arm, cut an angle and swing the other leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

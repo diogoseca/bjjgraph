@@ -4,7 +4,7 @@
 
 ---
 title: "Combat Base | BJJ Position Guide | BJJ Graph"
-description: "Master Combat Base in BJJ. Essential guard passing platform with 72% retention rate. Complete guide to maintaining base, passing entries, and position control."
+description: "In Combat Base the passer kneels inside an open guard, one knee down and the other foot planted. It is steady against sweeps and ready to pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Combat Base in BJJ. Essential guard passing platform with 7
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Combat Base",
-  "description": "Master Combat Base in BJJ. Essential guard passing platform with 72% retention rate. Complete guide to maintaining base, passing entries, and position control.",
+  "description": "In Combat Base the passer kneels inside an open guard, one knee down and the other foot planted. It is steady against sweeps and ready to pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -798115,7 +798115,7 @@
     },
     "flying-kneebar": {
       "name": "Flying Kneebar",
-      "description": "Master the Flying Kneebar in BJJ. Complete guide with safety protocols, setup, execution, and counters. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.",
+      "description": "The Flying Kneebar leaps onto the leg of a standing or kneeling opponent and turns back into the lock. It lives on timing and clean technique.",
       "category": "Joint Lock",
       "type": "Leg Lock",
       "targetArea": "Knee joint (posterior cruciate ligament, medial collateral ligament, lateral collateral ligament)",
@@ -798140,7 +798140,7 @@
     },
     "gogoplata": {
       "name": "Gogoplata",
-      "description": "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.",
+      "description": "The Gogoplata is a shin choke from the rubber guard. The shin lies across the throat while you pull the head forward, and it asks for flexibility.",
       "category": "Choke",
       "type": "Shin Choke",
       "targetArea": "Trachea and carotid arteries",
@@ -798165,7 +798165,7 @@
     },
     "reverse-kimura": {
       "name": "Reverse Kimura",
-      "description": "Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+      "description": "The Reverse Kimura takes its figure-four grip in front of the arm, not behind it. It fits scrambles where the usual Kimura grip is out of reach.",
       "category": "Joint Lock",
       "type": "Shoulder Lock",
       "targetArea": "Shoulder joint and rotator cuff",
@@ -798190,7 +798190,7 @@
     },
     "banana-split": {
       "name": "Banana Split",
-      "description": "Master the Banana Split compression submission in BJJ. Complete guide covering setup from truck and deep half guard, execution, and safety. 48% success rate.",
+      "description": "The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors until the tap, so go slowly.",
       "category": "Compression",
       "type": "Groin Stretch",
       "targetArea": "Hip adductors, groin, and lower back",
@@ -798322,7 +798322,7 @@
     },
     "triangle-choke": {
       "name": "Triangle Choke",
-      "description": "Master the Triangle Choke in BJJ. Complete safety guide with setup, execution, and defense. Success rates: Beginner 35%, Intermediate 55%, Advanced 75%.",
+      "description": "The Triangle Choke holds the head and one arm inside your legs. The shin crosses the neck, and the opponent's own trapped shoulder does the rest.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and brachial plexus",
@@ -798415,7 +798415,7 @@
     },
     "electric-chair": {
       "name": "Electric Chair",
-      "description": "Master the Electric Chair from lockdown. Complete guide with compression mechanics, setup, and safety. Success: Beginner 35%, Intermediate 55%, Advanced 70%.",
+      "description": "The Electric Chair splits the trapped leg away from the body and stretches the groin. It comes from the lockdown in half guard and doubles as a sweep.",
       "category": "Compression",
       "type": "Hip and Groin Compression",
       "targetArea": "Hip joint, adductors (groin), and inner thigh",
@@ -798585,7 +798585,7 @@
     },
     "crotch-ripper": {
       "name": "Crotch Ripper",
-      "description": "Master the Crotch Ripper leg lock in BJJ. Groin compression submission from lockdown with safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.",
+      "description": "The Crotch Ripper turns the lockdown into an attack: it pries the trapped leg open and strains the groin, the hip flexors and the inner thigh.",
       "category": "Compression",
       "type": "Groin Compression",
       "targetArea": "Hip flexors, groin muscles, and inner thigh adductors",
@@ -798610,7 +798610,7 @@
     },
     "estima-lock": {
       "name": "Estima Lock",
-      "description": "Master Estima Lock foot submission with safety protocols, setup from 50-50 guard, execution steps, defense patterns. Success rates: Beginner 30%, Intermediate 45%, Advanced 65%.",
+      "description": "The Estima Lock bends the trapped foot up, with the back of the knee as the fulcrum. It does not twist like a toe hold and comes mostly from 50-50 guard.",
       "category": "Joint Lock",
       "type": "Leg Lock",
       "targetArea": "Foot and ankle joints (dorsiflexion of foot)",
@@ -798970,7 +798970,7 @@
     },
     "monoplata": {
       "name": "Monoplata",
-      "description": "Master the Monoplata submission in BJJ. Complete guide covering setup from guard, execution steps, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 55%.",
+      "description": "The Monoplata is a shoulder lock done with the legs. It works where an omoplata is defended, from guards such as rubber guard and mission control.",
       "category": "Joint Lock",
       "type": "Shoulder Lock",
       "targetArea": "Shoulder joint and rotator cuff",
@@ -799055,7 +799055,7 @@
     },
     "bicep-slicer": {
       "name": "Bicep Slicer",
-      "description": "Master the Bicep Slicer in BJJ. Complete guide with safety protocols, setup from crucifix and truck positions. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+      "description": "The Bicep Slicer drives a shin or forearm into the crook of a bent arm and squeezes the muscle. It often comes when they give up an arm to defend a choke.",
       "category": "Compression",
       "type": "Bicep Compression Lock",
       "targetArea": "Bicep muscle and elbow joint",
@@ -799219,7 +799219,7 @@
     },
     "baseball-bat-choke": {
       "name": "Baseball Bat Choke",
-      "description": "Master the Baseball Bat Choke in BJJ. Devastating collar choke from top positions with tight control. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+      "description": "The Baseball Bat Choke crosses your hands on the collar as if they held a bat. It is a gi choke from side control, knee-on-belly and other pins.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and jugular veins",
@@ -799271,7 +799271,7 @@
     },
     "inside-heel-hook": {
       "name": "Inside Heel Hook",
-      "description": "Master Inside Heel Hook in BJJ. Complete guide with safety protocols, entry mechanics, and leg entanglement control. Success rates: Beginner 20%, Intermediate 40%, Advanced 65%.",
+      "description": "The Inside Heel Hook turns the heel inward from Inside Ashi-Garami or the Saddle. The knee ligaments take the load with little warning: go slow.",
       "category": "Joint Lock",
       "type": "Leg Lock",
       "targetArea": "Ankle, knee ligaments, and surrounding connective tissue",
@@ -799316,7 +799316,7 @@
     },
     "arm-triangle": {
       "name": "Arm Triangle",
-      "description": "Master the Arm Triangle choke in BJJ. Setup from side control, execution mechanics, finishing details. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%.",
+      "description": "The Arm Triangle, or Kata Gatame, is a blood choke from top positions such as side control. The opponent's own arm closes one side of the neck.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries (compressed by opponent's own shoulder and your arm)",
@@ -799566,7 +799566,7 @@
     },
     "arm-in-guillotine": {
       "name": "Arm in Guillotine",
-      "description": "Master Arm in Guillotine in BJJ. High-percentage front headlock choke with trapped arm. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%. Complete safety guide included.",
+      "description": "The Arm in Guillotine is a front headlock choke with one of the opponent's arms caught inside the grip, so that hand cannot fight the choke.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -799592,7 +799592,7 @@
     },
     "boston-crab": {
       "name": "Boston Crab",
-      "description": "Master Boston Crab submission in BJJ. Complete guide covering setup, execution, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.",
+      "description": "The Boston Crab comes from catch wrestling. Both legs are trapped from behind and the lower back is bent, and many competitions restrict it.",
       "category": "Compression",
       "type": "Spinal Compression",
       "targetArea": "Lumbar spine and hip flexors",
@@ -799617,7 +799617,7 @@
     },
     "can-opener": {
       "name": "Can Opener",
-      "description": "Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%.",
+      "description": "The Can Opener is a neck crank used inside closed guard, more to force the guard open than to finish. Know its risks, its legality and the counters.",
       "category": "Compression",
       "type": "Neck Crank",
       "targetArea": "Cervical spine and neck muscles",
@@ -799749,7 +799749,7 @@
     },
     "high-elbow-guillotine": {
       "name": "High Elbow Guillotine",
-      "description": "Master High Elbow Guillotine in BJJ. Complete guide with safety protocols, setup, execution, and expert analysis. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+      "description": "The High Elbow Guillotine lifts the choking elbow above the opponent's shoulder. The forearm then closes the neck even against a tucked chin.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -800334,7 +800334,7 @@
     },
     "rear-naked-choke": {
       "name": "Rear Naked Choke",
-      "description": "Master the Rear Naked Choke in BJJ. Complete safety guide with proper execution, defense patterns, and training progressions. Beginner 35%, Intermediate 55%, Advanced 75%.",
+      "description": "The Rear Naked Choke comes from behind, with the forearm around the neck pressing both carotid arteries. It is a blood choke and works within seconds.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and jugular veins",
@@ -800458,7 +800458,7 @@
     },
     "bow-and-arrow-choke": {
       "name": "Bow and Arrow Choke",
-      "description": "Master the Bow and Arrow Choke in BJJ. Complete guide with safety protocols, setup from back control, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%.",
+      "description": "The Bow and Arrow Choke is a gi choke from back control. Pull the collar one way and the leg the other way, and your body draws like a bow behind them.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries",
@@ -800540,7 +800540,7 @@
     },
     "far-side-armbar": {
       "name": "Far Side Armbar",
-      "description": "Master Far Side Armbar from top positions. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+      "description": "The Far Side Armbar attacks the arm furthest from you, from side control, mount or north-south, often when the opponent stretches it out as a frame.",
       "category": "Joint Lock",
       "type": "Arm Lock",
       "targetArea": "Elbow joint (hyperextension)",
@@ -800567,7 +800567,7 @@
     },
     "americana": {
       "name": "Americana",
-      "description": "Master the Americana shoulder lock from mount and side control. Complete safety protocols, systematic setup, and controlled execution. Beginner 45%, Intermediate 60%, Advanced 75%.",
+      "description": "The Americana is a figure-four shoulder lock, also called the keylock. It pins the bent arm and turns the shoulder out, most often from mount.",
       "category": "Joint Lock",
       "type": "Shoulder Lock",
       "targetArea": "Shoulder joint (specifically glenohumeral joint and rotator cuff)",
@@ -800701,7 +800701,7 @@
     },
     "brabo-choke": {
       "name": "Brabo Choke",
-      "description": "Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+      "description": "The Brabo Choke is an arm-in blood choke, close to the Darce and the Anaconda. Your arm crosses the neck and the opponent's own shoulder closes the rest.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -800726,7 +800726,7 @@
     },
     "north-south-choke": {
       "name": "North-South Choke",
-      "description": "Master North-South Choke in BJJ. Complete guide with setup from top control, execution mechanics, safety protocols. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+      "description": "The North-South Choke looks like a heavy pin. Your bicep and shoulder press on the neck with bodyweight, and the opponent often notices it late.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -800798,7 +800798,7 @@
     },
     "japanese-necktie": {
       "name": "Japanese Necktie",
-      "description": "Master Japanese Necktie in BJJ. Complete guide with safety protocols, setup from turtle, execution steps, and variations. Beginner 35%, Intermediate 50%, Advanced 65%.",
+      "description": "The Japanese Necktie is a blood choke from the front headlock or turtle. It traps the near arm, and your bodyweight does the work, not only your arms.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -800823,7 +800823,7 @@
     },
     "ten-finger-guillotine": {
       "name": "Ten Finger Guillotine",
-      "description": "Master the Ten Finger Guillotine in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.",
+      "description": "The Ten Finger Guillotine is a no-gi choke from the front headlock. The hands lace together behind the neck, and shoulders and lats do the squeezing.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -822584,7 +822584,7 @@
     }
   },
   "meta": {
-    "generated": "2026-12-01T21:30:19.218239Z",
+    "generated": "2026-12-24T05:10:11.485454Z",
     "positionCount": 400,
     "transitionCount": 3033,
     "submissionCount": 923,

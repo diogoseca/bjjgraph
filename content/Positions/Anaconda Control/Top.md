@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master offensive control from Anaconda Control Top position. Learn submission mechanics, control maintenance, and transitions with 70% finish rate from top control."
+description: "Anaconda Control Top locks your hands around the neck and one arm from a front headlock. Keep the chest heavy on the trapped shoulder, then choke."
 ---
 
 
@@ -97,7 +97,7 @@ description: "Master offensive control from Anaconda Control Top position. Learn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Control Top",
-  "description": "Master offensive control from Anaconda Control Top position. Learn submission mechanics, control maintenance, and transitions with 70% finish rate from top control.",
+  "description": "Anaconda Control Top locks your hands around the neck and one arm from a front headlock. Keep the chest heavy on the trapped shoulder, then choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

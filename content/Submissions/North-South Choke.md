@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke | BJJ Submission Family | BJJ Graph"
-description: "Master North-South Choke in BJJ. Complete guide with setup from top control, execution mechanics, safety protocols. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The North-South Choke looks like a heavy pin. Your bicep and shoulder press on the neck with bodyweight, and the opponent often notices it late."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master North-South Choke in BJJ. Complete guide with setup from to
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "North-South Choke",
-  "description": "Master North-South Choke in BJJ. Complete guide with setup from top control, execution mechanics, safety protocols. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The North-South Choke looks like a heavy pin. Your bicep and shoulder press on the neck with bodyweight, and the opponent often notices it late.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

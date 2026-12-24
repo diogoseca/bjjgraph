@@ -4,7 +4,7 @@
 
 ---
 title: "Sickle Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Sickle Sweep from De La Riva Guard. Step-by-step execution to mount or side control. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Sickle Sweep starts in De La Riva Guard. Hold the collar, keep the hook tight with your toes pulled toward you and drive the opponent backward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sickle Sweep from De La Riva Guard. Step-by-step execut
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sickle Sweep",
-  "description": "Master the Sickle Sweep from De La Riva Guard. Step-by-step execution to mount or side control. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Sickle Sweep starts in De La Riva Guard. Hold the collar, keep the hook tight with your toes pulled toward you and drive the opponent backward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

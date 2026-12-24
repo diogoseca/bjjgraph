@@ -4,7 +4,7 @@
 
 ---
 title: "Banana Split from Truck | BJJ Submission | BJJ Graph"
-description: "Master the Banana Split compression submission from the truck in BJJ. Complete guide covering the twister-hook setup, execution, and safety. 48% success rate."
+description: "The Banana Split from Truck pins one leg with the twister hook while both hands pull the far leg away. Keep your hips glued to them and go slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Banana Split compression submission from the truck in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Banana Split from Truck",
-  "description": "Master the Banana Split compression submission from the truck in BJJ. Complete guide covering the twister-hook setup, execution, and safety. 48% success rate.",
+  "description": "The Banana Split from Truck pins one leg with the twister hook while both hands pull the far leg away. Keep your hips glued to them and go slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

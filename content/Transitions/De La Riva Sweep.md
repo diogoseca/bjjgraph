@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva Sweep | BJJ Technique | BJJ Graph"
-description: "Learn De La Riva Sweep in BJJ. Step-by-step execution from De La Riva Guard to top position. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%."
+description: "The De La Riva Sweep starts with the hook deep behind the opponent's knee. Tip them sideways, extend the hook, pull, and come up in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn De La Riva Sweep in BJJ. Step-by-step execution from De La R
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva Sweep",
-  "description": "Learn De La Riva Sweep in BJJ. Step-by-step execution from De La Riva Guard to top position. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The De La Riva Sweep starts with the hook deep behind the opponent\u0027s knee. Tip them sideways, extend the hook, pull, and come up in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

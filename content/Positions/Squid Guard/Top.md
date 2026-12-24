@@ -4,7 +4,7 @@
 
 ---
 title: "Squid Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Squid Guard Top in BJJ. Learn guard passing strategies, lapel defense, and counter techniques with 65% pass rate. Complete guide to neutralizing asymmetrical control."
+description: "Squid Guard Top has a leg and a lapel tangled together. Stay upright, control the free hand so it adds no new grip, and clear the lapel before you pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Squid Guard Top in BJJ. Learn guard passing strategies, lap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid Guard Top",
-  "description": "Master Squid Guard Top in BJJ. Learn guard passing strategies, lapel defense, and counter techniques with 65% pass rate. Complete guide to neutralizing asymmetrical control.",
+  "description": "Squid Guard Top has a leg and a lapel tangled together. Stay upright, control the free hand so it adds no new grip, and clear the lapel before you pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

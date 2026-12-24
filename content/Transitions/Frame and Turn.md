@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Turn | BJJ Technique | BJJ Graph"
-description: "Learn Frame and Turn escape from Twister Control. Step-by-step technique to reduce spinal rotation and recover guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Frame and Turn escapes Twister Control. Build the frames before you move, guard the neck, work the trapped leg free and turn through to reach Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Frame and Turn escape from Twister Control. Step-by-step tec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Turn",
-  "description": "Learn Frame and Turn escape from Twister Control. Step-by-step technique to reduce spinal rotation and recover guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Frame and Turn escapes Twister Control. Build the frames before you move, guard the neck, work the trapped leg free and turn through to reach Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

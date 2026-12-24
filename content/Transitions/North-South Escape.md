@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Escape | BJJ Technique | BJJ Graph"
-description: "Learn North-South Escape in BJJ. Step-by-step execution from North-South Bottom to Guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The North-South Escape starts with frames, before the chest settles on you. Guard the neck, bridge to your side, put a knee shield in and hip away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn North-South Escape in BJJ. Step-by-step execution from North
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Escape",
-  "description": "Learn North-South Escape in BJJ. Step-by-step execution from North-South Bottom to Guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The North-South Escape starts with frames, before the chest settles on you. Guard the neck, bridge to your side, put a knee shield in and hip away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

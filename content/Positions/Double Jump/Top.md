@@ -4,7 +4,7 @@
 
 ---
 title: "Double Jump Top | BJJ Position Guide | BJJ Graph"
-description: "Master Double Jump Top position in BJJ. Advanced turtle attack with leg hooks creating back control opportunities. Success rates: Beginner 25%, Intermediate 45%, Advanced 65%."
+description: "Double Jump Top puts both legs inside the thighs of a turtled opponent while you hold the upper body. It leads to the back, the truck or mount."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Double Jump Top position in BJJ. Advanced turtle attack wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Jump Top",
-  "description": "Master Double Jump Top position in BJJ. Advanced turtle attack with leg hooks creating back control opportunities. Success rates: Beginner 25%, Intermediate 45%, Advanced 65%.",
+  "description": "Double Jump Top puts both legs inside the thighs of a turtled opponent while you hold the upper body. It leads to the back, the truck or mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

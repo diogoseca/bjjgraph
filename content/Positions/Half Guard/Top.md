@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Half Guard Top with systematic passing strategies. Advanced practitioners achieve 70% pass completion through control, pressure, and technique chains."
+description: "Half Guard Top has a leg caught, but the weight is on your side. Win the crossface or the underhook first, free the leg, then finish with the Knee Slice Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Half Guard Top with systematic passing strategies. Advanced
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Top",
-  "description": "Master Half Guard Top with systematic passing strategies. Advanced practitioners achieve 70% pass completion through control, pressure, and technique chains.",
+  "description": "Half Guard Top has a leg caught, but the weight is on your side. Win the crossface or the underhook first, free the leg, then finish with the Knee Slice Pass.",
   "disambiguatingDescription": "Often confused with Demi Guard \u2014 Half Guard traps one leg between both legs; Demi Guard is a distinct gi lapel configuration with a foot on the lapel tail..",
   "isPartOf": {
     "@type": "WebSite",

@@ -4,7 +4,7 @@
 
 ---
 title: "Headquarters Position Top | BJJ Position Guide | BJJ Graph"
-description: "Master Headquarters Position in BJJ. Strategic passing control position with multiple offensive pathways and 70% advancement rate for systematic guard passing."
+description: "Headquarters Position Top pins a leg between your knees from an upright posture. Post the other leg wide, wait for the reaction and choose your pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Headquarters Position in BJJ. Strategic passing control pos
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Headquarters Position Top",
-  "description": "Master Headquarters Position in BJJ. Strategic passing control position with multiple offensive pathways and 70% advancement rate for systematic guard passing.",
+  "description": "Headquarters Position Top pins a leg between your knees from an upright posture. Post the other leg wide, wait for the reaction and choose your pass.",
   "alternateName": ["HQ", "Headquarters"],
   "isPartOf": {
     "@type": "WebSite",

@@ -4,7 +4,7 @@
 
 ---
 title: "Piranha Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Piranha Guard Top in BJJ. Complete guide covering passing strategies, pressure application, and control methods. Dominant passing position with 65% pass success."
+description: "Piranha Guard Top faces your own collar fed through the opponent's legs. Stay upright, undo the lapel grips near the neck first, then pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Piranha Guard Top in BJJ. Complete guide covering passing s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Piranha Guard Top",
-  "description": "Master Piranha Guard Top in BJJ. Complete guide covering passing strategies, pressure application, and control methods. Dominant passing position with 65% pass success.",
+  "description": "Piranha Guard Top faces your own collar fed through the opponent's legs. Stay upright, undo the lapel grips near the neck first, then pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair Transition | BJJ Technique | BJJ Graph"
-description: "Master Electric Chair Transition from Lockdown. Step-by-step elevation to Electric Chair control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Electric Chair Transition starts in Lockdown. Keep it tight all the way, dig a deep underhook, hold the near ankle and lift with your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Electric Chair Transition from Lockdown. Step-by-step eleva
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair Transition",
-  "description": "Master Electric Chair Transition from Lockdown. Step-by-step elevation to Electric Chair control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Electric Chair Transition starts in Lockdown. Keep it tight all the way, dig a deep underhook, hold the near ankle and lift with your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

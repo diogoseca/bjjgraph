@@ -4,7 +4,7 @@
 
 ---
 title: "Half Butterfly Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Half Butterfly Bottom position in BJJ. Hybrid guard combining half guard and butterfly hooks. Learn sweeps, transitions, and retention with 55% sweep success rate."
+description: "Half Butterfly Bottom lifts with one butterfly hook while the other leg keeps half guard. Turn toward the free side to sweep, or go into deep half guard."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Half Butterfly Bottom position in BJJ. Hybrid guard combini
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Butterfly Bottom",
-  "description": "Master Half Butterfly Bottom position in BJJ. Hybrid guard combining half guard and butterfly hooks. Learn sweeps, transitions, and retention with 55% sweep success rate.",
+  "description": "Half Butterfly Bottom lifts with one butterfly hook while the other leg keeps half guard. Turn toward the free side to sweep, or go into deep half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

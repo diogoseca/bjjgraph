@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Inside Ashi | BJJ Technique | BJJ Graph"
-description: "Learn Leg Drag to Inside Ashi in BJJ. Transition from passing control to leg entanglement. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "From Leg Drag Control to Inside Ashi-Garami: when the upper body fights the pass too well, keep the leg, drop your hips and thread your inside leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Leg Drag to Inside Ashi in BJJ. Transition from passing cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Inside Ashi",
-  "description": "Learn Leg Drag to Inside Ashi in BJJ. Transition from passing control to leg entanglement. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "From Leg Drag Control to Inside Ashi-Garami: when the upper body fights the pass too well, keep the leg, drop your hips and thread your inside leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

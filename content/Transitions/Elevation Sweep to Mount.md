@@ -4,7 +4,7 @@
 
 ---
 title: "Elevation Sweep to Mount | BJJ Technique | BJJ Graph"
-description: "Learn Elevation Sweep from Reverse X-Guard in BJJ. Step-by-step execution using hip lift mechanics. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Elevation Sweep to Mount starts in Reverse X-Guard. Get your hips right under their weight, pull the upper body forward and lift into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Elevation Sweep from Reverse X-Guard in BJJ. Step-by-step ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elevation Sweep to Mount",
-  "description": "Learn Elevation Sweep from Reverse X-Guard in BJJ. Step-by-step execution using hip lift mechanics. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Elevation Sweep to Mount starts in Reverse X-Guard. Get your hips right under their weight, pull the upper body forward and lift into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

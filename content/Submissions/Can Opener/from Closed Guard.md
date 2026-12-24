@@ -4,7 +4,7 @@
 
 ---
 title: "Can Opener from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%."
+description: "The Can Opener from Closed Guard pulls the head down with laced fingers until the guard opens. It is a neck crank: know the risk and the rules."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Understand Can Opener neck crank in BJJ: safety risks, legal statu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Can Opener from Closed Guard",
-  "description": "Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%.",
+  "description": "The Can Opener from Closed Guard pulls the head down with laced fingers until the guard opens. It is a neck crank: know the risk and the rules.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Hook Top | BJJ Position Guide | BJJ Graph"
-description: "Master Leg Hook Top in BJJ. Control position from half guard top with hook control. Learn passing mechanics, leg control strategies, and submission threats with 65% average pass rate."
+description: "Leg Hook Top is a half guard pass in progress, with your hook on the leg. Press forward, block the far hip and finish with the Leg Weave Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Leg Hook Top in BJJ. Control position from half guard top w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Hook Top",
-  "description": "Master Leg Hook Top in BJJ. Control position from half guard top with hook control. Learn passing mechanics, leg control strategies, and submission threats with 65% average pass rate.",
+  "description": "Leg Hook Top is a half guard pass in progress, with your hook on the leg. Press forward, block the far hip and finish with the Leg Weave Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

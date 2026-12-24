@@ -4,7 +4,7 @@
 
 ---
 title: "Position reversal sweep to top | BJJ Technique | BJJ Graph"
-description: "Master 50-50 Guard reversal sweep in BJJ. Hip elevation technique from bottom to top position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Position reversal sweep to top stays in 50-50 Guard but puts you above. Win the inside position first, then lift the hips and turn with them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master 50-50 Guard reversal sweep in BJJ. Hip elevation technique 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Position reversal sweep to top",
-  "description": "Master 50-50 Guard reversal sweep in BJJ. Hip elevation technique from bottom to top position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Position reversal sweep to top stays in 50-50 Guard but puts you above. Win the inside position first, then lift the hips and turn with them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

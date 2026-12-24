@@ -4,7 +4,7 @@
 
 ---
 title: "Return to Outside Ashi | BJJ Technique | BJJ Graph"
-description: "Learn Return to Outside Ashi transition from Ushiro. Recapture standard leg entanglement after opponent's inversion. Success: Beginner 30%, Advanced 65%."
+description: "Return to Outside Ashi answers an opponent who inverts into Ushiro Ashi-Garami. Pin the free leg, then drive the trapped knee back until they face you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Return to Outside Ashi transition from Ushiro. Recapture sta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Return to Outside Ashi",
-  "description": "Learn Return to Outside Ashi transition from Ushiro. Recapture standard leg entanglement after opponent\u0027s inversion. Success: Beginner 30%, Advanced 65%.",
+  "description": "Return to Outside Ashi answers an opponent who inverts into Ushiro Ashi-Garami. Pin the free leg, then drive the trapped knee back until they face you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

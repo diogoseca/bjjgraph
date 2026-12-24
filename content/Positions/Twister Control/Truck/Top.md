@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Top | BJJ Position Guide | BJJ Graph"
-description: "Dominant back-attack position combining leg entanglement with perpendicular control. Master twister, calf slicer, and back attacks with 65-80% submission success at advanced levels."
+description: "Truck Top controls the back with the legs tangled and a foot on the hip. That pressure stops the turn and sets up the twister and the calf slicer."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Dominant back-attack position combining leg entanglement with perp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Top",
-  "description": "Dominant back-attack position combining leg entanglement with perpendicular control. Master twister, calf slicer, and back attacks with 65-80% submission success at advanced levels.",
+  "description": "Truck Top controls the back with the legs tangled and a foot on the hip. That pressure stops the turn and sets up the twister and the calf slicer.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

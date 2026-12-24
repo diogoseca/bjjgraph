@@ -4,7 +4,7 @@
 
 ---
 title: "Monoplata | BJJ Submission Family | BJJ Graph"
-description: "Master the Monoplata submission in BJJ. Complete guide covering setup from guard, execution steps, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 55%."
+description: "The Monoplata is a shoulder lock done with the legs. It works where an omoplata is defended, from guards such as rubber guard and mission control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Monoplata submission in BJJ. Complete guide covering se
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Monoplata",
-  "description": "Master the Monoplata submission in BJJ. Complete guide covering setup from guard, execution steps, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 55%.",
+  "description": "The Monoplata is a shoulder lock done with the legs. It works where an omoplata is defended, from guards such as rubber guard and mission control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Kimura from Standing Position | BJJ Submission | BJJ Graph"
-description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Reverse Kimura from Standing Position changes the grip, and with it the angle on the shoulder. Isolate the arm, thread yours through and turn."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Kimura from Standing Position",
-  "description": "Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Reverse Kimura from Standing Position changes the grip, and with it the angle on the shoulder. Isolate the arm, thread yours through and turn.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

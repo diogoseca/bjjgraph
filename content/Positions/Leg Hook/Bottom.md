@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Hook Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Leg Hook Bottom in BJJ. Transitional half guard control with leg entanglement for sweeps, guard recovery, and back attacks. Learn dynamic retention with 55% average success rate."
+description: "Leg Hook Bottom keeps one leg on your hook while you rebuild the guard. Do not let them flatten you: frame, then go to deep half or the Old School Sweep."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Leg Hook Bottom in BJJ. Transitional half guard control wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Hook Bottom",
-  "description": "Master Leg Hook Bottom in BJJ. Transitional half guard control with leg entanglement for sweeps, guard recovery, and back attacks. Learn dynamic retention with 55% average success rate.",
+  "description": "Leg Hook Bottom keeps one leg on your hook while you rebuild the guard. Do not let them flatten you: frame, then go to deep half or the Old School Sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

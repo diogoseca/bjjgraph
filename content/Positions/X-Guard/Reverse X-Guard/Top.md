@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Reverse X-Guard Top in BJJ. Control leg attacks with 60% pass rate. Complete guide covering pressure passing, leg defense, and transitions."
+description: "Reverse X-Guard Top has a leg held from below. Keep your hips above theirs, post the free leg wide and press forward, then use the Smash Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Reverse X-Guard Top in BJJ. Control leg attacks with 60% pa
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard Top",
-  "description": "Master Reverse X-Guard Top in BJJ. Control leg attacks with 60% pass rate. Complete guide covering pressure passing, leg defense, and transitions.",
+  "description": "Reverse X-Guard Top has a leg held from below. Keep your hips above theirs, post the free leg wide and press forward, then use the Smash Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

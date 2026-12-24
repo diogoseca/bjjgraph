@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook | BJJ Submission Family | BJJ Graph"
-description: "Master Inside Heel Hook in BJJ. Complete guide with safety protocols, entry mechanics, and leg entanglement control. Success rates: Beginner 20%, Intermediate 40%, Advanced 65%."
+description: "The Inside Heel Hook turns the heel inward from Inside Ashi-Garami or the Saddle. The knee ligaments take the load with little warning: go slow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inside Heel Hook in BJJ. Complete guide with safety protoco
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Inside Heel Hook",
-  "description": "Master Inside Heel Hook in BJJ. Complete guide with safety protocols, entry mechanics, and leg entanglement control. Success rates: Beginner 20%, Intermediate 40%, Advanced 65%.",
+  "description": "The Inside Heel Hook turns the heel inward from Inside Ashi-Garami or the Saddle. The knee ligaments take the load with little warning: go slow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

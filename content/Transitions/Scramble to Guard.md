@@ -4,7 +4,7 @@
 
 ---
 title: "Scramble to Guard | BJJ Technique | BJJ Graph"
-description: "Master Scramble to Guard escape from Twister Control. Step-by-step technique to recover guard position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Scramble to Guard is an early way out of Twister Control. Guard the neck, fight the leg control and turn your hips hard before the twist gets deep."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Scramble to Guard escape from Twister Control. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scramble to Guard",
-  "description": "Master Scramble to Guard escape from Twister Control. Step-by-step technique to recover guard position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Scramble to Guard is an early way out of Twister Control. Guard the neck, fight the leg control and turn your hips hard before the twist gets deep.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

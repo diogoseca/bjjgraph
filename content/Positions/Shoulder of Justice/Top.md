@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder of Justice Top | BJJ Position Guide | BJJ Graph"
-description: "Master Shoulder of Justice Top in BJJ. Complete offensive guide with shoulder pressure control, submission setups, and position advancement. 94% retention rate for advanced practitioners."
+description: "Shoulder of Justice Top is side control with your shoulder driven into the jaw. The pressure opens the way to mount, the Americana and the arm triangle."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Shoulder of Justice Top in BJJ. Complete offensive guide wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder of Justice Top",
-  "description": "Master Shoulder of Justice Top in BJJ. Complete offensive guide with shoulder pressure control, submission setups, and position advancement. 94% retention rate for advanced practitioners.",
+  "description": "Shoulder of Justice Top is side control with your shoulder driven into the jaw. The pressure opens the way to mount, the Americana and the arm triangle.",
   "disambiguatingDescription": "Often confused with Side Control \u2014 Side Control is the general position; Shoulder of Justice is its concentrated shoulder-pressure variant.",
   "isPartOf": {
     "@type": "WebSite",

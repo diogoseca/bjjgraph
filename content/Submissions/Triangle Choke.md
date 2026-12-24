@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Triangle Choke in BJJ. Complete safety guide with setup, execution, and defense. Success rates: Beginner 35%, Intermediate 55%, Advanced 75%."
+description: "The Triangle Choke holds the head and one arm inside your legs. The shin crosses the neck, and the opponent's own trapped shoulder does the rest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Triangle Choke in BJJ. Complete safety guide with setup
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Triangle Choke",
-  "description": "Master the Triangle Choke in BJJ. Complete safety guide with setup, execution, and defense. Success rates: Beginner 35%, Intermediate 55%, Advanced 75%.",
+  "description": "The Triangle Choke holds the head and one arm inside your legs. The shin crosses the neck, and the opponent\u0027s own trapped shoulder does the rest.",
   "alternateName": ["Sankaku Jime", "Sankaku"],
   "sameAs": ["https://en.wikipedia.org/wiki/Triangle_choke", "https://www.wikidata.org/wiki/Q2375061"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }

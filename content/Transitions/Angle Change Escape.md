@@ -4,7 +4,7 @@
 
 ---
 title: "Angle Change Escape | BJJ Technique | BJJ Graph"
-description: "Angle Change Escape from Gogoplata Control. Lateral movement defense to relieve throat pressure. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Angle Change Escape gets you out of Gogoplata Control. Moving sideways turns the shin off your throat, so the head comes free into Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Angle Change Escape from Gogoplata Control. Lateral movement defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Angle Change Escape",
-  "description": "Angle Change Escape from Gogoplata Control. Lateral movement defense to relieve throat pressure. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Angle Change Escape gets you out of Gogoplata Control. Moving sideways turns the shin off your throat, so the head comes free into Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

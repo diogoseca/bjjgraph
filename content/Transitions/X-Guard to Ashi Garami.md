@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard to Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Master the X-Guard to Ashi Garami transition in BJJ. Strategic leg entanglement entry with systematic control breakdown. Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "From X-Guard to Inside Ashi-Garami: stay hip to hip the whole way, let the bottom hook go, move that leg across the hip and lock the knee line down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the X-Guard to Ashi Garami transition in BJJ. Strategic leg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard to Ashi Garami",
-  "description": "Master the X-Guard to Ashi Garami transition in BJJ. Strategic leg entanglement entry with systematic control breakdown. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "From X-Guard to Inside Ashi-Garami: stay hip to hip the whole way, let the bottom hook go, move that leg across the hip and lock the knee line down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Distance Creation to Reset | BJJ Technique | BJJ Graph"
-description: "Master Distance Creation to Reset from Lapel Guard. Clear complex lapel configurations and reset to standing. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Distance Creation to Reset is for a Lapel Guard too tangled to solve. Free the main wrap, step back hard and start again standing over an Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Distance Creation to Reset from Lapel Guard. Clear complex 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Distance Creation to Reset",
-  "description": "Master Distance Creation to Reset from Lapel Guard. Clear complex lapel configurations and reset to standing. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Distance Creation to Reset is for a Lapel Guard too tangled to solve. Free the main wrap, step back hard and start again standing over an Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt Control Back Top | BJJ Position Guide | BJJ Graph"
-description: "Master Seat Belt Control from top back position. Dominant 4-point configuration with 75% retention and high submission rates covering grip maintenance and attacking chains."
+description: "Seat Belt Control Top keeps the hands joined, the chest on the back and the hooks deep. From there go for the Rear Naked Choke or an armbar."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Seat Belt Control from top back position. Dominant 4-point 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt Control Back Top",
-  "description": "Master Seat Belt Control from top back position. Dominant 4-point configuration with 75% retention and high submission rates covering grip maintenance and attacking chains.",
+  "description": "Seat Belt Control Top keeps the hands joined, the chest on the back and the hooks deep. From there go for the Rear Naked Choke or an armbar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

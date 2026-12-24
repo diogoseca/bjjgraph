@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock | BJJ Submission Family | BJJ Graph"
-description: "Master Estima Lock foot submission with safety protocols, setup from 50-50 guard, execution steps, defense patterns. Success rates: Beginner 30%, Intermediate 45%, Advanced 65%."
+description: "The Estima Lock bends the trapped foot up, with the back of the knee as the fulcrum. It does not twist like a toe hold and comes mostly from 50-50 guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Estima Lock foot submission with safety protocols, setup fr
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Estima Lock",
-  "description": "Master Estima Lock foot submission with safety protocols, setup from 50-50 guard, execution steps, defense patterns. Success rates: Beginner 30%, Intermediate 45%, Advanced 65%.",
+  "description": "The Estima Lock bends the trapped foot up, with the back of the knee as the fulcrum. It does not twist like a toe hold and comes mostly from 50-50 guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

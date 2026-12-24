@@ -4,7 +4,7 @@
 
 ---
 title: "Back Door Escape | BJJ Technique | BJJ Graph"
-description: "Master the Back Door Escape from Darce Control in BJJ. Step-by-step technique for escaping chokes by exiting behind opponent. Success: Beginner 30%, Advanced 65%."
+description: "The Back Door Escape leaves Darce Control from behind. Move toward the choke to make slack, then thread your head through and free the trapped arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Door Escape from Darce Control in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Door Escape",
-  "description": "Master the Back Door Escape from Darce Control in BJJ. Step-by-step technique for escaping chokes by exiting behind opponent. Success: Beginner 30%, Advanced 65%.",
+  "description": "The Back Door Escape leaves Darce Control from behind. Move toward the choke to make slack, then thread your head through and free the trapped arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

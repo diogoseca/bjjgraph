@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Through Escape | BJJ Technique | BJJ Graph"
-description: "Master Sit Through Escape from Crab Ride. Wrestling-based hip rotation technique to recover guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Sit Through Escape leaves Crab Ride. Put your weight on the hands and the far knee, clear the hook, then swing the leg through and face them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Sit Through Escape from Crab Ride. Wrestling-based hip rota
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Through Escape",
-  "description": "Master Sit Through Escape from Crab Ride. Wrestling-based hip rotation technique to recover guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Sit Through Escape leaves Crab Ride. Put your weight on the hands and the far knee, clear the hook, then swing the leg through and face them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

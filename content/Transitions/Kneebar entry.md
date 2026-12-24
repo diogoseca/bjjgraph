@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar entry | BJJ Technique | BJJ Graph"
-description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg control to Kneebar Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Kneebar entry starts in 50-50 Guard. Angle your hips, thread the inside leg and pin the thigh above the knee before you think of the finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar entry",
-  "description": "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg control to Kneebar Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Kneebar entry starts in 50-50 Guard. Angle your hips, thread the inside leg and pin the thigh above the knee before you think of the finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

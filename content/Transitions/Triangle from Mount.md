@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Mount | BJJ Technique | BJJ Graph"
-description: "Learn Triangle from Mount in BJJ. Step-by-step setup from 3-4 Mount to Mounted Triangle control. Success rates: Beginner 25%, Intermediate 45%, Advanced 65%."
+description: "The Triangle from Mount starts in 3-4 Mount. Isolate an arm first, shift your weight forward, swing the posted leg over the shoulder and lock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Triangle from Mount in BJJ. Step-by-step setup from 3-4 Moun
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Mount",
-  "description": "Learn Triangle from Mount in BJJ. Step-by-step setup from 3-4 Mount to Mounted Triangle control. Success rates: Beginner 25%, Intermediate 45%, Advanced 65%.",
+  "description": "The Triangle from Mount starts in 3-4 Mount. Isolate an arm first, shift your weight forward, swing the posted leg over the shoulder and lock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

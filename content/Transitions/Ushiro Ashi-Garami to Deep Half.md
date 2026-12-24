@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Ashi-Garami to Deep Half | BJJ Technique | BJJ Graph"
-description: "Learn Ushiro Ashi-Garami to Deep Half Guard transition in BJJ. Escape reversed leg entanglement to sweeping position. Success: Beginner 25%, Intermediate 45%, Advanced 65%."
+description: "From Ushiro Ashi-Garami to Deep Half Guard: send the turn down toward the opponent's hips, thread underneath, free the leg and set the hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Ushiro Ashi-Garami to Deep Half Guard transition in BJJ. Esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Ashi-Garami to Deep Half",
-  "description": "Learn Ushiro Ashi-Garami to Deep Half Guard transition in BJJ. Escape reversed leg entanglement to sweeping position. Success: Beginner 25%, Intermediate 45%, Advanced 65%.",
+  "description": "From Ushiro Ashi-Garami to Deep Half Guard: send the turn down toward the opponent\u0027s hips, thread underneath, free the leg and set the hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

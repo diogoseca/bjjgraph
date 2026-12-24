@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body Ride | BJJ Position Guide | BJJ Graph"
-description: "Master Cross Body Ride position in BJJ. Advanced back attack control with 70% back take rate. Complete guide covering harness control, transitions, and submissions."
+description: "Cross Body Ride holds a turtled opponent chest to back at a right angle, with a harness grip. It leads to the back, the crucifix and the twister."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Cross Body Ride position in BJJ. Advanced back attack contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body Ride",
-  "description": "Master Cross Body Ride position in BJJ. Advanced back attack control with 70% back take rate. Complete guide covering harness control, transitions, and submissions.",
+  "description": "Cross Body Ride holds a turtled opponent chest to back at a right angle, with a harness grip. It leads to the back, the crucifix and the twister.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

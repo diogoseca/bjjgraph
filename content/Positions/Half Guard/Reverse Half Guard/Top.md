@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Half Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Reverse Half Guard Top in BJJ. Complete guide covering control, passing strategies, and transitions. Success rates: Beginner 55%, Intermediate 70%, Advanced 85%."
+description: "Reverse Half Guard Top means you have circled behind the legs. Press your chest toward the hips so they cannot turn back, then pass or take the back."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Reverse Half Guard Top in BJJ. Complete guide covering cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Half Guard Top",
-  "description": "Master Reverse Half Guard Top in BJJ. Complete guide covering control, passing strategies, and transitions. Success rates: Beginner 55%, Intermediate 70%, Advanced 85%.",
+  "description": "Reverse Half Guard Top means you have circled behind the legs. Press your chest toward the hips so they cannot turn back, then pass or take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

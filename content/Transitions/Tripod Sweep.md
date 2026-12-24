@@ -4,7 +4,7 @@
 
 ---
 title: "Tripod Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Tripod Sweep from Spider Guard in BJJ. Technical breakdown of setup, execution, and follow-ups. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Tripod Sweep starts in Spider Guard. One foot and a hand on the mat make the base, the collar pulls them off balance and you take the ankle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Tripod Sweep from Spider Guard in BJJ. Technical breakd
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tripod Sweep",
-  "description": "Master the Tripod Sweep from Spider Guard in BJJ. Technical breakdown of setup, execution, and follow-ups. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Tripod Sweep starts in Spider Guard. One foot and a hand on the mat make the base, the collar pulls them off balance and you take the ankle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

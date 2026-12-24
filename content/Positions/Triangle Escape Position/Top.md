@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Escape Position Top | BJJ Position Guide | BJJ Graph"
-description: "Master escaping the triangle from top position. Complete guide covering posture recovery, arm extraction, and stack passes with 40-70% success rates across skill levels."
+description: "Triangle Escape Position Top is the caught side. Straighten up, make space at the neck first, keep the elbow tight and only then pull the arm out."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master escaping the triangle from top position. Complete guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Escape Position Top",
-  "description": "Master escaping the triangle from top position. Complete guide covering posture recovery, arm extraction, and stack passes with 40-70% success rates across skill levels.",
+  "description": "Triangle Escape Position Top is the caught side. Straighten up, make space at the neck first, keep the elbow tight and only then pull the arm out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

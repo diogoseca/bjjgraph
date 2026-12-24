@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Through Escape | BJJ Technique | BJJ Graph"
-description: "Master the Roll Through Escape from Twister Control. Learn spinal alignment recovery, rolling mechanics, and guard recovery. Success rates: Beginner 30%, Advanced 65%."
+description: "The Roll Through Escape uses the pressure of Twister Control against itself: make slack at the leg, frame, then roll with the twist to Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll Through Escape from Twister Control. Learn spinal 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Through Escape",
-  "description": "Master the Roll Through Escape from Twister Control. Learn spinal alignment recovery, rolling mechanics, and guard recovery. Success rates: Beginner 30%, Advanced 65%.",
+  "description": "The Roll Through Escape uses the pressure of Twister Control against itself: make slack at the leg, frame, then roll with the twist to Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Reset to Open Guard | BJJ Technique | BJJ Graph"
-description: "Learn Standing Reset to Open Guard in BJJ. Escape Ringworm Guard by standing to break lapel wrap. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Standing Reset to Open Guard answers Ringworm Guard by starting over: stand up, strip the hooks and frames, unwind the lapel and set new grips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Standing Reset to Open Guard in BJJ. Escape Ringworm Guard b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Reset to Open Guard",
-  "description": "Learn Standing Reset to Open Guard in BJJ. Escape Ringworm Guard by standing to break lapel wrap. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Standing Reset to Open Guard answers Ringworm Guard by starting over: stand up, strip the hooks and frames, unwind the lapel and set new grips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

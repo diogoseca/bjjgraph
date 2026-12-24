@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle Flatten to Side Control | BJJ Technique | BJJ Graph"
-description: "Learn Turtle Flatten to Side Control in BJJ. Step-by-step breakdown from Turtle Top to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Turtle Flatten to Side Control starts at the near hip. Hold it so they cannot turtle again, drive sideways until they are flat and slide around."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Turtle Flatten to Side Control in BJJ. Step-by-step breakdow
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle Flatten to Side Control",
-  "description": "Learn Turtle Flatten to Side Control in BJJ. Step-by-step breakdown from Turtle Top to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Turtle Flatten to Side Control starts at the near hip. Hold it so they cannot turtle again, drive sideways until they are flat and slide around.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

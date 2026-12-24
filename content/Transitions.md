@@ -6135,7 +6135,7 @@ Master the 3-4 Mount to Technical Mount transition in BJJ. Complete execution gu
 
 ### [[Transitions/50-50 Entry|50-50 Entry]]
 
-Master the 50-50 Entry from inverted guards. Step-by-step leg threading mechanics to secure 50-50 position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The 50-50 Entry starts in Inverted Guard. Your outside leg goes behind the opponent's knee before you roll, and the wrap closes in 50-50 Guard.
 
 ### [[Transitions/50-50 Entry from Standing|50-50 Entry from Standing]]
 
@@ -6147,11 +6147,11 @@ Master the transition from 50-50 Guard to Backside 50-50 in BJJ. Learn rotationa
 
 ### [[Transitions/50-50 Guard to Inside Ashi|50-50 Guard to Inside Ashi]]
 
-Learn the 50-50 Guard to Inside Ashi transition. Extract from symmetrical entanglement to superior heel control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+From 50-50 Guard to Inside Ashi-Garami: hold the heel, wait until their hip pressure drops, then pull your inside leg free and drive it across the hip.
 
 ### [[Transitions/50-50 Guard to Outside Ashi|50-50 Guard to Outside Ashi]]
 
-Master the 50-50 Guard to Outside Ashi transition. Clear opponent's legs to establish outside heel hook angle. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+From 50-50 Guard to Outside Ashi-Garami: let go of the inside control first, then turn your hip in, thread the leg through and set the outside hook.
 
 ### [[Transitions/50-50 Guard to Single Leg X-Guard|50-50 Guard to Single Leg X-Guard]]
 
@@ -6159,7 +6159,7 @@ Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Convert symmetri
 
 ### [[Transitions/50-50 Pass|50-50 Pass]]
 
-Learn the 50-50 Pass in BJJ. Systematic leg extraction from dangerous entanglement to dominant position. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The 50-50 Pass takes you out of the leg entanglement to Side Control. Protect your own heel first, then free the bottom leg and drive the crossface.
 
 ### [[Transitions/Advance to Chill Dog|Advance to Chill Dog]]
 
@@ -6187,7 +6187,7 @@ Master the Anaconda to Side Control transition in BJJ. Learn gator roll mechanic
 
 ### [[Transitions/Angle Change Escape|Angle Change Escape]]
 
-Angle Change Escape from Gogoplata Control. Lateral movement defense to relieve throat pressure. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Angle Change Escape gets you out of Gogoplata Control. Moving sideways turns the shin off your throat, so the head comes free into Half Guard.
 
 ### [[Transitions/Ankle Lock Escape to Standing|Ankle Lock Escape to Standing]]
 
@@ -6243,7 +6243,7 @@ Master the Arm Drag to Back technique in BJJ. Complete guide covering setup, exe
 
 ### [[Transitions/Arm Extraction|Arm Extraction]]
 
-Master Arm Extraction escape from Side Control. Learn systematic arm removal to recover guard. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.
+Arm Extraction frees a trapped arm under Side Control. Frames go in first, the shoulder turns to make space, and a knee shield brings the guard back.
 
 ### [[Transitions/Arm Extraction and Pass|Arm Extraction and Pass]]
 
@@ -6259,7 +6259,7 @@ Master arm recovery from crucifix in BJJ. Systematic guide to freeing trapped ar
 
 ### [[Transitions/Arm Recovery to Guard|Arm Recovery to Guard]]
 
-Learn Arm Recovery to Guard from Kuzure Kesa Gatame bottom. Step-by-step arm extraction to re-guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Arm Recovery to Guard answers Kuzure Kesa Gatame. Turn the shoulder inward, bridge into the posting leg and slip the elbow out to get your guard back.
 
 ### [[Transitions/Arm Triangle Setup|Arm Triangle Setup]]
 
@@ -6351,7 +6351,7 @@ Learn to transition from back control to seat belt configuration in BJJ. Complet
 
 ### [[Transitions/Back Door Escape|Back Door Escape]]
 
-Master the Back Door Escape from Darce Control in BJJ. Step-by-step technique for escaping chokes by exiting behind opponent. Success: Beginner 30%, Advanced 65%.
+The Back Door Escape leaves Darce Control from behind. Move toward the choke to make slack, then thread your head through and free the trapped arm.
 
 ### [[Transitions/Back Door Escape from Half Guard|Back Door Escape from Half Guard]]
 
@@ -6639,7 +6639,7 @@ Enter Williams Guard from Butterfly Guard in no-gi BJJ. Trap the opponent's arm 
 
 ### [[Transitions/Butterfly Guard to X-Guard|Butterfly Guard to X-Guard]]
 
-Master the Butterfly Guard to X-Guard transition in BJJ. Learn setup, execution, and control with success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+From Butterfly Guard to X-Guard: lift with the hooks until the opponent posts a leg forward, then slide your hips under it and hook behind the knee.
 
 ### [[Transitions/Butterfly Half Guard Sweep|Butterfly Half Guard Sweep]]
 
@@ -6647,7 +6647,7 @@ Master the Butterfly Half Guard Sweep in BJJ. Learn setup, execution, and timing
 
 ### [[Transitions/Butterfly Hook Recovery|Butterfly Hook Recovery]]
 
-Learn Butterfly Hook Recovery from Double Unders bottom. Step-by-step guard recovery technique. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Butterfly Hook Recovery answers Double Unders. Frame and hip escape until there is room between the bodies, then bend the inside knee and hook in.
 
 ### [[Transitions/Butterfly Hook Sweep|Butterfly Hook Sweep]]
 
@@ -6679,7 +6679,7 @@ Master the Cartwheel Escape from Omoplata in BJJ. Complete guide to forward roll
 
 ### [[Transitions/Cartwheel Pass|Cartwheel Pass]]
 
-Learn Cartwheel Pass in BJJ. Athletic passing technique from Inverted Guard to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Cartwheel Pass goes over Inverted Guard into Side Control. Plant the lead hand and commit to the turn, because a pause lets their leg hooks in.
 
 ### [[Transitions/Chair Sit to Back|Chair Sit to Back]]
 
@@ -6695,7 +6695,7 @@ The bottom Chill Dog holder closes the second high leg after neck clearance and 
 
 ### [[Transitions/Clear leg and transition to X-Guard|Clear leg and transition to X-Guard]]
 
-Master Clear Leg to X-Guard from Leg Knot. Escape leg entanglement using hip rotation and hooks. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+From Leg Knot to X-Guard: hold the ankle and turn your hips to free the trapped leg, since pulling only tightens the knot, then set both hooks.
 
 ### [[Transitions/Clock Choke|Clock Choke]]
 
@@ -6707,7 +6707,7 @@ The bottom closed-guard player establishes the leg-in Hindu head enclosure with 
 
 ### [[Transitions/Closed Guard to Omoplata|Closed Guard to Omoplata]]
 
-Learn Closed Guard to Omoplata in BJJ. Step-by-step shoulder lock entry from closed guard with sweep and back take options. 52% success rate.
+Closed Guard to Omoplata isolates an arm, moves the hips out to an angle and puts a leg over the shoulder. Sit up and you hold Omoplata Control.
 
 ### [[Transitions/Closed Guard to Overhook Guard|Closed Guard to Overhook Guard]]
 
@@ -6819,7 +6819,7 @@ Master the Counter Sweep from Outside Ashi-Garami in BJJ. Complete guide coverin
 
 ### [[Transitions/Counter Throw from Standing Rear Clinch|Counter Throw from Standing Rear Clinch]]
 
-Master counter throws from standing rear clinch in BJJ. Learn lateral drops, hip throws, and sacrifice throw counters with 35% success rate for advanced grapplers.
+The Counter Throw from Standing Rear Clinch starts with the arm that holds you. Drop your level, load the hips and commit, and you land in Mount.
 
 ### [[Transitions/Counter from Ankle Lock|Counter from Ankle Lock]]
 
@@ -6927,7 +6927,7 @@ Learn Darce Setup in BJJ. Step-by-step execution from Front Headlock to Darce Co
 
 ### [[Transitions/Darce from Lockdown Counter|Darce from Lockdown Counter]]
 
-Learn Darce from Lockdown Counter in BJJ. Counter Electric Chair with Darce choke setup. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Darce from Lockdown Counter answers the Electric Chair. When the opponent commits to a deep underhook, thread the choking arm and sprawl.
 
 ### [[Transitions/Darce from Turtle|Darce from Turtle]]
 
@@ -6943,7 +6943,7 @@ Invert from De La Riva Guard into the inverted Inverted Guard to chase a backste
 
 ### [[Transitions/De La Riva Sweep|De La Riva Sweep]]
 
-Learn De La Riva Sweep in BJJ. Step-by-step execution from De La Riva Guard to top position. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%.
+The De La Riva Sweep starts with the hook deep behind the opponent's knee. Tip them sideways, extend the hook, pull, and come up in Side Control.
 
 ### [[Transitions/De La Riva to Inverted Guard|De La Riva to Inverted Guard]]
 
@@ -6959,7 +6959,7 @@ Master the De La Riva to X-Guard transition in BJJ. Convert DLR hook control int
 
 ### [[Transitions/Deashi Harai|Deashi Harai]]
 
-Learn Deashi Harai in BJJ. Step-by-step execution from Standing Position to Side Control. Success: Beginner 30%, Intermediate 50%, Advanced 70%.
+Deashi Harai is a foot sweep from standing. Time it as the opponent's weight commits to the lead leg, then follow the fall into Side Control.
 
 ### [[Transitions/Deep Half Entry|Deep Half Entry]]
 
@@ -6991,7 +6991,7 @@ Master Defense from Standing Rear Clinch in BJJ. Essential escape techniques cov
 
 ### [[Transitions/Defensive Roll|Defensive Roll]]
 
-Learn the Defensive Roll escape from Twister Control. Step-by-step technique to reverse spinal rotation and escape to safety. Success rates: Beginner 30%, Advanced 65%.
+The Defensive Roll gets you out of Twister Control. Guard the neck, post the free arm and roll with the twist, not against it, to reach Turtle.
 
 ### [[Transitions/Demi Guard Elevation Sweep|Demi Guard Elevation Sweep]]
 
@@ -7007,7 +7007,7 @@ Demi Guard to Lapel Guard in gi BJJ: learn the starting controls, movement seque
 
 ### [[Transitions/Distance Creation to Reset|Distance Creation to Reset]]
 
-Master Distance Creation to Reset from Lapel Guard. Clear complex lapel configurations and reset to standing. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Distance Creation to Reset is for a Lapel Guard too tangled to solve. Free the main wrap, step back hard and start again standing over an Open Guard.
 
 ### [[Transitions/Dogfight Position|Dogfight Position]]
 
@@ -7091,11 +7091,11 @@ Master the Electric Chair entry from Deep Half Guard in BJJ. Lockdown mechanics,
 
 ### [[Transitions/Electric Chair Transition|Electric Chair Transition]]
 
-Master Electric Chair Transition from Lockdown. Step-by-step elevation to Electric Chair control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Electric Chair Transition starts in Lockdown. Keep it tight all the way, dig a deep underhook, hold the near ankle and lift with your hips.
 
 ### [[Transitions/Elevation Sweep to Mount|Elevation Sweep to Mount]]
 
-Learn Elevation Sweep from Reverse X-Guard in BJJ. Step-by-step execution using hip lift mechanics. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Elevation Sweep to Mount starts in Reverse X-Guard. Get your hips right under their weight, pull the upper body forward and lift into Mount.
 
 ### [[Transitions/Elevator Sweep|Elevator Sweep]]
 
@@ -7219,7 +7219,7 @@ Master the Explosive Bridge to Turtle escape from Mounted Crucifix in BJJ. Emerg
 
 ### [[Transitions/Explosive Forward Roll|Explosive Forward Roll]]
 
-Master the Explosive Forward Roll escape from standing back control. Learn step-by-step execution to recover guard. Success rates: Beginner 30%, Advanced 65%.
+The Explosive Forward Roll escapes Standing Back Control. Hold the wrist, bend their posture forward, drop and roll, and commit fully once you go.
 
 ### [[Transitions/Extract leg and establish Single Leg X|Extract leg and establish Single Leg X]]
 
@@ -7227,7 +7227,7 @@ Learn leg extraction from Leg Knot to Single Leg X-Guard in BJJ. Escape entangle
 
 ### [[Transitions/Extract legs and stand up|Extract legs and stand up]]
 
-Learn Extract Legs and Stand Up escape from 50-50 Guard. Step-by-step leg extraction to standing. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Extract legs and stand up leaves 50-50 Guard on your feet. Keep your heel hidden the whole time, break the grips, make hip space and free the leg.
 
 ### [[Transitions/Fallback to Inside Ashi-Garami|Fallback to Inside Ashi-Garami]]
 
@@ -7275,7 +7275,7 @@ Master the Foot Grab Sweep from seated guard. Step-by-step execution covering gr
 
 ### [[Transitions/Forward Drive Sweep from Dogfight|Forward Drive Sweep from Dogfight]]
 
-Master the Forward Drive Sweep from Dogfight in BJJ. High-percentage half guard sweep using underhook pressure to achieve mount with 55% success rate.
+The Forward Drive Sweep from Dogfight needs a deep underhook and the head tight to the chest. Push off the back foot on a diagonal and land in Mount.
 
 ### [[Transitions/Forward Roll|Forward Roll]]
 
@@ -7303,7 +7303,7 @@ Master the Frame Escape from Shoulder of Justice in BJJ. Learn systematic framin
 
 ### [[Transitions/Frame and Distance Creation|Frame and Distance Creation]]
 
-Learn Frame and Distance Creation defense from ankle lock control. Step-by-step escape mechanics to Open Guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Frame and Distance Creation answers Straight Ankle Lock Control. Frame with bone, not muscle, push the distance open, then turn the leg out.
 
 ### [[Transitions/Frame and Escape Mounted Triangle|Frame and Escape Mounted Triangle]]
 
@@ -7335,7 +7335,7 @@ Master Frame and Shrimp to Guard escape from Leg Drag Control in BJJ. Step-by-st
 
 ### [[Transitions/Frame and Turn|Frame and Turn]]
 
-Learn Frame and Turn escape from Twister Control. Step-by-step technique to reduce spinal rotation and recover guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Frame and Turn escapes Twister Control. Build the frames before you move, guard the neck, work the trapped leg free and turn through to reach Turtle.
 
 ### [[Transitions/Frame from Shoulder of Justice|Frame from Shoulder of Justice]]
 
@@ -7359,7 +7359,7 @@ Master the frame to guard escape from Kesa Gatame in BJJ. Complete guide coverin
 
 ### [[Transitions/Front Headlock to Anaconda|Front Headlock to Anaconda]]
 
-Learn Front Headlock to Anaconda in BJJ. Step-by-step execution from Front Headlock to Anaconda Control. Success: Beginner 30%, Intermediate 50%, Advanced 68%.
+From Front Headlock to Anaconda Control: drive the head down with your shoulder, thread the choking arm across the neck, trap the near arm and roll.
 
 ### [[Transitions/Front Headlock to Back|Front Headlock to Back]]
 
@@ -7427,7 +7427,7 @@ Master grip breaking in BJJ with systematic hand fighting methods. Learn two-on-
 
 ### [[Transitions/Grip Break and Face|Grip Break and Face]]
 
-Master the Grip Break and Face escape from standing back control. Learn systematic grip fighting and hip rotation to face your opponent with 30-65% success rates.
+Grip Break and Face gets you out of Standing Back Control. Both hands pull the choking arm away, the hips turn at once and you meet them in the Clinch.
 
 ### [[Transitions/Grip Fight Escape from Rear Triangle|Grip Fight Escape from Rear Triangle]]
 
@@ -7547,7 +7547,7 @@ Learn Guillotine Setup in BJJ. Step-by-step execution from Front Headlock to Gui
 
 ### [[Transitions/Guillotine from Turtle|Guillotine from Turtle]]
 
-Learn Guillotine from Turtle in BJJ. Step-by-step execution from Turtle Top to Guillotine Control. Success: Beginner 30%, Intermediate 50%, Advanced 70%.
+The Guillotine from Turtle starts with a front headlock on top of Turtle. Set the grip, break their base, then finish standing or pull guard.
 
 ### [[Transitions/Half Butterfly Sweep|Half Butterfly Sweep]]
 
@@ -7659,7 +7659,7 @@ Escape gogoplata control by extracting head and recovering posture. Step-by-step
 
 ### [[Transitions/Headquarters Pass|Headquarters Pass]]
 
-Learn Headquarters Pass in BJJ. Step-by-step execution from headquarters position to side control. Success: Beginner 45%, Intermediate 65%, Advanced 80%.
+The Headquarters Pass goes from Headquarters Position to Side Control. The crossface stops the head, then you clear the far leg and free your own.
 
 ### [[Transitions/Heel Drag Escape|Heel Drag Escape]]
 
@@ -7751,7 +7751,7 @@ Learn Hip Escape to Turtle from Body Triangle. Systematic escape using hip movem
 
 ### [[Transitions/Hip Rotation Defense|Hip Rotation Defense]]
 
-Master Hip Rotation Defense from Straight Ankle Lock Control. Essential escape technique using hip movement to neutralize ankle lock pressure. Success: 30-65%.
+Hip Rotation Defense answers Straight Ankle Lock Control. Bend the trapped knee, turn the hip so the lock loses its angle, then pull the knee out.
 
 ### [[Transitions/Hip Rotation Escape from Electric Chair|Hip Rotation Escape from Electric Chair]]
 
@@ -7795,7 +7795,7 @@ Master Inside Ashi-Garami to Ushiro Ashi transition in BJJ. Follow opponent rota
 
 ### [[Transitions/Inside Heel Hook from Ushiro|Inside Heel Hook from Ushiro]]
 
-Master the Inside Heel Hook from Ushiro Ashi-Garami. Step-by-step finishing mechanics with adjusted grips for reversed leg entanglement. Success rates: 30-65%.
+The Inside Heel Hook from Ushiro Ashi-Garami keeps the grip close to your own hip. Trap the heel on your chest and turn the whole upper body slowly.
 
 ### [[Transitions/Inside Position Recovery|Inside Position Recovery]]
 
@@ -8087,7 +8087,7 @@ Master Kneebar Setup from Outside Ashi-Garami. Step-by-step leg extension attack
 
 ### [[Transitions/Kneebar entry|Kneebar entry]]
 
-Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg control to Kneebar Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Kneebar entry starts in 50-50 Guard. Angle your hips, thread the inside leg and pin the thigh above the knee before you think of the finish.
 
 ### [[Transitions/Kneebar from Estima Lock|Kneebar from Estima Lock]]
 
@@ -8095,7 +8095,7 @@ Master the Kneebar from Estima Lock in BJJ. Convert defended footlock attempts i
 
 ### [[Transitions/Kneebar from Ushiro|Kneebar from Ushiro]]
 
-Master Kneebar from Ushiro Ashi-Garami. Step-by-step execution with hip rotation mechanics. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Kneebar from Ushiro Ashi-Garami comes when the opponent straightens the leg to save the heel. Hold the ankle, pivot and pinch your knees.
 
 ### [[Transitions/Kneebar to 50-50 Transition|Kneebar to 50-50 Transition]]
 
@@ -8131,7 +8131,7 @@ Lapel Clear from Demi Guard in gi BJJ: learn the starting controls, movement seq
 
 ### [[Transitions/Lapel Clear to Toreando Pass|Lapel Clear to Toreando Pass]]
 
-Master the Lapel Clear to Toreando Pass. Strip lapel grips and execute bullfighter pass to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Lapel Clear to Toreando Pass starts in Lapel Guard. Unwind the lapel all the way first, then set the toreando grips and pass to Side Control.
 
 ### [[Transitions/Lapel Elevator Sweep|Lapel Elevator Sweep]]
 
@@ -8207,7 +8207,7 @@ Master Leg Drag Escape to Closed Guard in BJJ. Frame, hip escape, and leg recove
 
 ### [[Transitions/Leg Drag Pass|Leg Drag Pass]]
 
-Master the Leg Drag Pass in BJJ. Dominant guard passing technique from open guard to side control. Success: 45% beginner, 60% intermediate, 75% advanced.
+The Leg Drag Pass beats Open Guard by the near leg. Hold it with both hands, drag it across the body and circle around to Side Control or the back.
 
 ### [[Transitions/Leg Drag Pass to Side Control|Leg Drag Pass to Side Control]]
 
@@ -8231,19 +8231,19 @@ Master Leg Drag to Back Take in BJJ. Execute this high-percentage transition fro
 
 ### [[Transitions/Leg Drag to Crucifix|Leg Drag to Crucifix]]
 
-Master the Leg Drag to Crucifix transition in BJJ. Capitalize on opponent's turn-in defense to trap both arms. Success rates: Beginner 25%, Intermediate 45%, Advanced 65%.
+From Leg Drag Control to Crucifix: when the opponent turns in to defend, follow the turn, catch the far arm, step over and trap the near arm too.
 
 ### [[Transitions/Leg Drag to Darce Setup|Leg Drag to Darce Setup]]
 
-Master the Leg Drag to Darce Setup transition. Step-by-step execution when opponent turtles from leg drag. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Leg Drag to Darce Setup starts as the opponent turtles out of the leg drag. Let the shoulder go, thread the choking arm and lock the grip.
 
 ### [[Transitions/Leg Drag to Inside Ashi|Leg Drag to Inside Ashi]]
 
-Learn Leg Drag to Inside Ashi in BJJ. Transition from passing control to leg entanglement. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+From Leg Drag Control to Inside Ashi-Garami: when the upper body fights the pass too well, keep the leg, drop your hips and thread your inside leg.
 
 ### [[Transitions/Leg Drag to Knee on Belly|Leg Drag to Knee on Belly]]
 
-Master Leg Drag to Knee on Belly transition in BJJ. Execute from Leg Drag Control to dominant pressure. Success rates: Beginner 50%, Intermediate 70%, Advanced 85%.
+From Leg Drag Control to Knee on Belly: hold the shoulder or the head so they cannot sit up, let go of the leg and drive your knee onto the belly.
 
 ### [[Transitions/Leg Drag to Mount|Leg Drag to Mount]]
 
@@ -8251,7 +8251,7 @@ Master the Leg Drag to Mount transition in BJJ. Step-by-step guide from Leg Drag
 
 ### [[Transitions/Leg Drag to North-South|Leg Drag to North-South]]
 
-Master leg drag to north-south transition in BJJ. Consolidate control when opponent blocks mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+From Leg Drag Control to North-South: when the frames stop you, do not push through them. Hold the near arm and circle your feet toward the head instead.
 
 ### [[Transitions/Leg Drag to Technical Mount|Leg Drag to Technical Mount]]
 
@@ -8263,7 +8263,7 @@ Master Leg Extraction escape from Estima Lock in BJJ. Step-by-step technique gui
 
 ### [[Transitions/Leg Extraction Escape|Leg Extraction Escape]]
 
-Master Leg Extraction Escape from Gogoplata Control in BJJ. Complete guide to systematic head extraction, hip control, and Half Guard recovery at 58% success.
+The Leg Extraction Escape leaves Gogoplata Control. Push the hips down, move the foot from behind your head and slide the head out sideways to Half Guard.
 
 ### [[Transitions/Leg Extraction Escape from Entanglement|Leg Extraction Escape from Entanglement]]
 
@@ -8347,11 +8347,11 @@ Master the Lockdown Break from Z-Lock Half Guard. Systematic leg extraction to n
 
 ### [[Transitions/Lockdown Escape to Half Guard Pass|Lockdown Escape to Half Guard Pass]]
 
-Master Lockdown Escape to Half Guard Pass in BJJ. Systematic leg extraction and pass from Lockdown Top. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Lockdown Escape to Half Guard Pass: chest pressure forward, wide base, then limp the trapped leg out of the foot triangle and pass to Side Control.
 
 ### [[Transitions/Lockdown Recovery|Lockdown Recovery]]
 
-Master Lockdown Recovery from Modified Mount bottom. Step-by-step escape capturing opponent's posted leg. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Lockdown Recovery answers Modified Mount. The opponent's posted leg is the one to catch: turn your hips to it, thread the bottom leg and wrap.
 
 ### [[Transitions/Lockdown Whizzer Pass|Lockdown Whizzer Pass]]
 
@@ -8375,7 +8375,7 @@ Master the Long Step Pass in BJJ. Complete guide to pressure passing open guard 
 
 ### [[Transitions/Lumberjack Sweep|Lumberjack Sweep]]
 
-Master the Lumberjack Sweep from half guard in BJJ. Step-by-step execution with underhook control. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%.
+The Lumberjack Sweep works from the underhook in half guard. Dig it deep on the far side, angle your hips out, take the base leg and turn them over.
 
 ### [[Transitions/Mat Return from Standing Rear Clinch|Mat Return from Standing Rear Clinch]]
 
@@ -8471,7 +8471,7 @@ Master the Muscle Sweep from Closed Guard to Mount. Learn setup, grip mechanics,
 
 ### [[Transitions/New York Control Entry from Rubber Guard|New York Control Entry from Rubber Guard]]
 
-Master the New York Control entry from Rubber Guard in 10th Planet BJJ. Walk the controlling leg up and lock the deep overhook. Success: Beginner 30%, Advanced 65%.
+The New York Control Entry from Rubber Guard keeps a deep overhook locked as the anchor while you walk the controlling leg up onto the shoulder.
 
 ### [[Transitions/New York Control Escape|New York Control Escape]]
 
@@ -8495,7 +8495,7 @@ New York to Invisible Collar keeps the trapped arm isolated, clears the head-sid
 
 ### [[Transitions/North-South Escape|North-South Escape]]
 
-Learn North-South Escape in BJJ. Step-by-step execution from North-South Bottom to Guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The North-South Escape starts with frames, before the chest settles on you. Guard the neck, bridge to your side, put a knee shield in and hip away.
 
 ### [[Transitions/North-South Recovery from Jailbreak|North-South Recovery from Jailbreak]]
 
@@ -8707,11 +8707,11 @@ Pass from Demi Guard in gi BJJ: learn the starting controls, movement sequence, 
 
 ### [[Transitions/Pass to Side Control|Pass to Side Control]]
 
-Master Pass to Side Control from 50-50 Guard in BJJ. Extract legs and establish dominant side pin. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Pass to Side Control starts in 50-50 Guard. Strip the grip on your ankle, drive the chest forward and pin their hips while your legs come free.
 
 ### [[Transitions/Pendulum Sweep|Pendulum Sweep]]
 
-Master the Pendulum Sweep from Closed Guard to Mount. Learn proper execution, timing, and leverage. Success rates: Beginner 40%, Intermediate 60%, Advanced 75%.
+The Pendulum Sweep goes from Closed Guard to Mount. Hold sleeve and collar, open the guard to one side and let the swinging leg carry them over.
 
 ### [[Transitions/Peruvian Necktie Setup|Peruvian Necktie Setup]]
 
@@ -8735,7 +8735,7 @@ Master the Pocket Half Pass in BJJ. Complete guide to passing from pocket half g
 
 ### [[Transitions/Position reversal sweep to top|Position reversal sweep to top]]
 
-Master 50-50 Guard reversal sweep in BJJ. Hip elevation technique from bottom to top position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Position reversal sweep to top stays in 50-50 Guard but puts you above. Win the inside position first, then lift the hips and turn with them.
 
 ### [[Transitions/Posture Break from Mission Control|Posture Break from Mission Control]]
 
@@ -8747,7 +8747,7 @@ Master posture defense from rear triangle in BJJ. Learn systematic posture recov
 
 ### [[Transitions/Posture Recovery|Posture Recovery]]
 
-Learn Posture Recovery in BJJ. Defensive technique for regaining upright position from broken posture. Success rates: Beginner 55%, Intermediate 70%, Advanced 85%.
+Posture Recovery gets you upright inside Closed Guard. Spread the knees, drive the hips back and straighten the spine from the hips up to Combat Base.
 
 ### [[Transitions/Posture Recovery from Carni|Posture Recovery from Carni]]
 
@@ -8927,7 +8927,7 @@ Master Restore Back Control in BJJ. Re-establish hooks and seat belt when oppone
 
 ### [[Transitions/Return to Outside Ashi|Return to Outside Ashi]]
 
-Learn Return to Outside Ashi transition from Ushiro. Recapture standard leg entanglement after opponent's inversion. Success: Beginner 30%, Advanced 65%.
+Return to Outside Ashi answers an opponent who inverts into Ushiro Ashi-Garami. Pin the free leg, then drive the trapped knee back until they face you.
 
 ### [[Transitions/Reversal from Body Lock|Reversal from Body Lock]]
 
@@ -8971,7 +8971,7 @@ Master the Reverse Mount to Side Control transition in BJJ. Step-by-step hip rot
 
 ### [[Transitions/Reverse X to Ashi Garami Entry|Reverse X to Ashi Garami Entry]]
 
-Master Reverse X to Ashi Garami Entry in BJJ. Transition from Reverse X-Guard to leg entanglement. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Reverse X to Ashi Garami Entry keeps the main hook behind the knee the whole way. Lift, move the second leg across and clamp the knee line.
 
 ### [[Transitions/Reverse X to Back Take|Reverse X to Back Take]]
 
@@ -8983,7 +8983,7 @@ Master Reverse X to Single Leg X Entry in BJJ. Convert inverted guard hooks into
 
 ### [[Transitions/Reverse X-Guard Entry|Reverse X-Guard Entry]]
 
-Learn Reverse X-Guard Entry from inverted guard. Step-by-step execution for leg entanglement access. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Reverse X-Guard Entry starts in Inverted Guard. Keep your hips high so you are not flattened while the outside leg threads and the hooks go in.
 
 ### [[Transitions/Reverse X-Guard Sweep|Reverse X-Guard Sweep]]
 
@@ -9039,7 +9039,7 @@ Master the Roll Forward from Omoplata in BJJ. Complete guide covering sweep mech
 
 ### [[Transitions/Roll Through Escape|Roll Through Escape]]
 
-Master the Roll Through Escape from Twister Control. Learn spinal alignment recovery, rolling mechanics, and guard recovery. Success rates: Beginner 30%, Advanced 65%.
+The Roll Through Escape uses the pressure of Twister Control against itself: make slack at the leg, frame, then roll with the twist to Open Guard.
 
 ### [[Transitions/Roll Through to Reversal|Roll Through to Reversal]]
 
@@ -9067,7 +9067,7 @@ Master the Roll to Guard escape from Truck position in BJJ. Complete guide cover
 
 ### [[Transitions/Roll to Turtle|Roll to Turtle]]
 
-Learn Roll to Turtle escape in BJJ. Defensive technique from Side Control Bottom to Turtle position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Roll to Turtle leaves Side Control from the bottom. Tuck the near elbow and turn into the crossface, not away from it, onto your hands and knees.
 
 ### [[Transitions/Rolling Back Take|Rolling Back Take]]
 
@@ -9111,7 +9111,7 @@ Rotating to Carni seeks a leg-assisted shoulder clamp after clearing the high le
 
 ### [[Transitions/Rubber Guard Clear to Pass|Rubber Guard Clear to Pass]]
 
-Master clearing Rubber Guard from top position and passing to Side Control. Step-by-step posture recovery and arm extraction. Success: Beginner 30%, Advanced 65%.
+Rubber Guard Clear to Pass deals with the leg before the arm, so no submission opens. Then posture up, open the guard and pass to Side Control.
 
 ### [[Transitions/Rubber Guard Sweep|Rubber Guard Sweep]]
 
@@ -9191,7 +9191,7 @@ Escape back control using the hip scoot to recover half guard in BJJ. Step-by-st
 
 ### [[Transitions/Scramble to Guard|Scramble to Guard]]
 
-Master Scramble to Guard escape from Twister Control. Step-by-step technique to recover guard position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Scramble to Guard is an early way out of Twister Control. Guard the neck, fight the leg control and turn your hips hard before the twist gets deep.
 
 ### [[Transitions/Seat Belt Control Back|Seat Belt Control Back]]
 
@@ -9199,7 +9199,7 @@ Master the Seat Belt Control transition from Mounted Crucifix in BJJ. Step-by-st
 
 ### [[Transitions/Seat Belt Peel Escape|Seat Belt Peel Escape]]
 
-Learn the Seat Belt Peel Escape in BJJ. Systematic two-on-one grip breaking technique from back control bottom to recover half guard with 30% success rate.
+The Seat Belt Peel Escape takes the arm over your shoulder with both hands and pulls it toward the far hip. Hip out the same way, back to Half Guard.
 
 ### [[Transitions/Seat Belt to Body Triangle|Seat Belt to Body Triangle]]
 
@@ -9219,11 +9219,11 @@ Master Shin Removal to Pass escape from Gogoplata Control. Systematic extraction
 
 ### [[Transitions/Shin Shield Recovery|Shin Shield Recovery]]
 
-Master Shin Shield Recovery in BJJ. Essential defensive framing from half guard. Prevent passing and create space. Success rates: Beginner 45%, Intermediate 65%, Advanced 80%.
+Shin Shield Recovery turns a Leg Hook under pressure into Knee Shield Half Guard. The shin goes across the torso and keeps the chest off you.
 
 ### [[Transitions/Shin to Shin Pull|Shin to Shin Pull]]
 
-Master the Shin to Shin Pull in BJJ. Step-by-step execution from Standing to Shin-to-Shin Guard. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Shin to Shin Pull takes you from standing to Shin-to-Shin Guard. Grip first, sit down and connect the shins before you commit to the pull.
 
 ### [[Transitions/Shin-to-Shin Sweep|Shin-to-Shin Sweep]]
 
@@ -9239,7 +9239,7 @@ Master the Shin-to-Shin to Single Leg X-Guard transition in BJJ. Learn entry mec
 
 ### [[Transitions/Short Choke Attack|Short Choke Attack]]
 
-Learn Short Choke Attack from Gift Wrap in BJJ. Step-by-step execution for this strangle. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Short Choke Attack starts in Gift Wrap. The opponent's own trapped arm becomes part of the choke once you flatten them and clear the chin.
 
 ### [[Transitions/Shoulder Walk Escape from Back|Shoulder Walk Escape from Back]]
 
@@ -9255,11 +9255,11 @@ Master the Shoulder of Justice to Mount transition in BJJ. Complete guide to pre
 
 ### [[Transitions/Shrimp Escape|Shrimp Escape]]
 
-Learn Shrimp Escape in BJJ. Step-by-step execution from Side Control Bottom to Guard Recovery. Success: Beginner 35%, Intermediate 55%, Advanced 70%.
+The Shrimp Escape gets you out from under Side Control. Frame first, bridge a little, turn onto your hip and slide away until a knee fits in.
 
 ### [[Transitions/Sickle Sweep|Sickle Sweep]]
 
-Master the Sickle Sweep from De La Riva Guard. Step-by-step execution to mount or side control. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Sickle Sweep starts in De La Riva Guard. Hold the collar, keep the hook tight with your toes pulled toward you and drive the opponent backward.
 
 ### [[Transitions/Side Control Escape|Side Control Escape]]
 
@@ -9279,7 +9279,7 @@ Master the side control to Kuzure Kesa Gatame transition in BJJ. Step-by-step gu
 
 ### [[Transitions/Side Control to Mount|Side Control to Mount]]
 
-Master the fundamental transition from side control to mount in BJJ. Step-by-step execution, timing, pressure control. Success: Beginner 45%, Intermediate 60%, Advanced 75%.
+From Side Control to Mount: keep your shoulder heavy all the way, isolate the near arm and step the near leg over the body once the angle is there.
 
 ### [[Transitions/Side Control to North-South|Side Control to North-South]]
 
@@ -9335,7 +9335,7 @@ Master the sit out escape from turtle in BJJ. Learn hip rotation mechanics, post
 
 ### [[Transitions/Sit Through Escape|Sit Through Escape]]
 
-Master Sit Through Escape from Crab Ride. Wrestling-based hip rotation technique to recover guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Sit Through Escape leaves Crab Ride. Put your weight on the hands and the far knee, clear the hook, then swing the leg through and face them.
 
 ### [[Transitions/Sit Through to Guard|Sit Through to Guard]]
 
@@ -9483,7 +9483,7 @@ Master the Stack Pass from Spider Guard in BJJ. Learn timing, stacking mechanics
 
 ### [[Transitions/Stack Pass with Lapel Control Negation|Stack Pass with Lapel Control Negation]]
 
-Learn the Stack Pass with Lapel Control Negation in BJJ. Nullify Ringworm Guard lapel wraps and pass to Side Control. Beginner 30%, Intermediate 50%, Advanced 65%.
+The Stack Pass with Lapel Control Negation folds Ringworm Guard forward, so the lapel goes slack. Strip the grip, free the trapped leg and then pass.
 
 ### [[Transitions/Stack from Chill Dog|Stack from Chill Dog]]
 
@@ -9535,7 +9535,7 @@ Master the Standing Escape from X-Guard in BJJ. Systematic techniques for breaki
 
 ### [[Transitions/Standing Guard Pass with Distance Creation|Standing Guard Pass with Distance Creation]]
 
-Master the Standing Guard Pass with Distance Creation from Ringworm Guard in BJJ. Step-by-step lapel extraction and passing. Beginner 30%, Intermediate 50%, Advanced 65%.
+The Standing Guard Pass with Distance Creation beats Ringworm Guard from your feet. Stand tall, pull the lapel out with both hands, then pass.
 
 ### [[Transitions/Standing Guard Pull|Standing Guard Pull]]
 
@@ -9543,7 +9543,7 @@ Master the standing guard pull in BJJ. Complete guide covering grip setup, pull 
 
 ### [[Transitions/Standing Reset to Open Guard|Standing Reset to Open Guard]]
 
-Learn Standing Reset to Open Guard in BJJ. Escape Ringworm Guard by standing to break lapel wrap. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Standing Reset to Open Guard answers Ringworm Guard by starting over: stand up, strip the hooks and frames, unwind the lapel and set new grips.
 
 ### [[Transitions/Standing Switch Defense|Standing Switch Defense]]
 
@@ -9575,7 +9575,7 @@ Master the technical standup from turtle bottom in BJJ. Step-by-step base-buildi
 
 ### [[Transitions/Step Over Escape|Step Over Escape]]
 
-Master the Step Over Escape from Darce Control in BJJ. Leg-over technique to relieve choke pressure and recover guard. Success: Beginner 30%, Advanced 65%.
+The Step Over Escape answers Darce Control. Turn in with the chin tucked, bridge and swing the far leg over the head to change the choke's angle.
 
 ### [[Transitions/Step Over from X-Guard|Step Over from X-Guard]]
 
@@ -9583,11 +9583,11 @@ Master the Step Over pass from X-Guard in BJJ. Complete technical guide covering
 
 ### [[Transitions/Step Over to Mount|Step Over to Mount]]
 
-Learn Step Over to Mount from Inverted Guard in BJJ. Step-by-step passing technique to achieve mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Step Over to Mount beats Inverted Guard while the legs are moving. Hold the near leg, clear the far one, step over and let your hips settle.
 
 ### [[Transitions/Straight Ankle Lock Entry|Straight Ankle Lock Entry]]
 
-Learn Straight Ankle Lock Entry from Inverted Guard in BJJ. Step-by-step leg capture to ankle lock control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Straight Ankle Lock Entry starts in Inverted Guard. High hips carry you to the ankle: catch it with both hands and close your legs around it.
 
 ### [[Transitions/Straight Footlock|Straight Footlock]]
 
@@ -9787,7 +9787,7 @@ Master the Technical Stand Up to Single Leg in BJJ. Chain defensive standup into
 
 ### [[Transitions/Technical Stand-up|Technical Stand-up]]
 
-Master Technical Stand-up in BJJ. Essential escape from bottom to standing. Success rates: Beginner 65%, Intermediate 80%, Advanced 90%. Complete guide.
+The Technical Stand-up takes you from Seated Guard to your feet. A hand behind the hip and a foot make the base while the other leg swings through.
 
 ### [[Transitions/Ten Finger Guillotine Variation|Ten Finger Guillotine Variation]]
 
@@ -9811,7 +9811,7 @@ Learn Tomoe Nage sacrifice throw for BJJ. Master execution from standing, guard 
 
 ### [[Transitions/Toreando Pass|Toreando Pass]]
 
-Master the Toreando Pass in BJJ. Control opponent's legs, create angles, pass to dominant position. Success: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Toreando Pass beats Open Guard with grips on the knees or pants. Step to the side, send the legs the other way and drive your hips past them.
 
 ### [[Transitions/Toreando Pass from De La Riva|Toreando Pass from De La Riva]]
 
@@ -9855,11 +9855,11 @@ Master the Trap and Roll from S Mount in BJJ. Complete guide to bridging mechani
 
 ### [[Transitions/Triangle Clear to Side|Triangle Clear to Side]]
 
-Learn Triangle Clear to Side escape in BJJ. Step-by-step body triangle clearing from Back Control defense to Side Control. Beginner 30%, Intermediate 50%, Advanced 65%.
+Triangle Clear to Side opens a Body Triangle. Attack the foot locked behind the knee, not the squeeze of the thighs, then turn to face them.
 
 ### [[Transitions/Triangle Escape|Triangle Escape]]
 
-Master Triangle Escape in BJJ. Defensive strategies to escape triangle chokes with posture, stacking, and circular movement. Beginner 30%, Advanced 70%.
+The Triangle Escape starts with posture. Keep the trapped arm tight to your body so the legs cannot lock, stack the weight and circle to that side.
 
 ### [[Transitions/Triangle Setup|Triangle Setup]]
 
@@ -9887,11 +9887,11 @@ Master the triangle setup from Diamond Guard in BJJ. Convert overhook and head c
 
 ### [[Transitions/Triangle from Guard|Triangle from Guard]]
 
-Learn the Triangle from Guard in BJJ. Step-by-step entry from Mission Control to Triangle Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Triangle from Guard starts in Mission Control. Wait until the opponent tries to posture up, and swing your outside leg across the neck then.
 
 ### [[Transitions/Triangle from Mount|Triangle from Mount]]
 
-Learn Triangle from Mount in BJJ. Step-by-step setup from 3-4 Mount to Mounted Triangle control. Success rates: Beginner 25%, Intermediate 45%, Advanced 65%.
+The Triangle from Mount starts in 3-4 Mount. Isolate an arm first, shift your weight forward, swing the posted leg over the shoulder and lock.
 
 ### [[Transitions/Triangle from Spider Guard|Triangle from Spider Guard]]
 
@@ -9911,7 +9911,7 @@ Learn the Triangle to Omoplata transition in BJJ. Convert failed triangle chokes
 
 ### [[Transitions/Tripod Sweep|Tripod Sweep]]
 
-Master the Tripod Sweep from Spider Guard in BJJ. Technical breakdown of setup, execution, and follow-ups. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.
+The Tripod Sweep starts in Spider Guard. One foot and a hand on the mat make the base, the collar pulls them off balance and you take the ankle.
 
 ### [[Transitions/Truck Entry|Truck Entry]]
 
@@ -9923,7 +9923,7 @@ Master Truck Maintenance in BJJ. Learn boot pressure retention, leg entanglement
 
 ### [[Transitions/Truck Position Entry|Truck Position Entry]]
 
-Master Truck Position Entry from standing back control in BJJ. Step-by-step guide to dragging opponent down into Truck. Beginner 30%, Intermediate 50%, Advanced 65%.
+The Truck Position Entry starts in Standing Back Control. When the opponent drops to turtle, follow with chest pressure, hook the near leg and roll.
 
 ### [[Transitions/Truck to Back Control|Truck to Back Control]]
 
@@ -9935,7 +9935,7 @@ Master the Truck to Twister Side Control transition in BJJ. Step-by-step guide c
 
 ### [[Transitions/Turn In and Face|Turn In and Face]]
 
-Learn Turn In and Face escape from Buggy Choke bottom in BJJ. Step-by-step rotation to eliminate choking angle and recover guard. Beginner 30%, Advanced 65%.
+Turn In and Face answers the Buggy Choke. Turn toward the choking arm, not away from it, square your hips and bring the legs back between you.
 
 ### [[Transitions/Turn In from Twister Side Control|Turn In from Twister Side Control]]
 
@@ -9959,11 +9959,11 @@ Master the Turn to Turtle escape from Knee on Belly in BJJ. Complete guide cover
 
 ### [[Transitions/Turtle Attack Sequence|Turtle Attack Sequence]]
 
-Master Turtle Transition attacks in BJJ. Complete guide to back takes, front headlock entries, and crucifix setups from top turtle with 58% success rate.
+The Turtle Attack Sequence goes from Turtle to Back Control. Chest on the back and the seat belt first, then the near hook and the far hook last.
 
 ### [[Transitions/Turtle Flatten to Side Control|Turtle Flatten to Side Control]]
 
-Learn Turtle Flatten to Side Control in BJJ. Step-by-step breakdown from Turtle Top to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+Turtle Flatten to Side Control starts at the near hip. Hold it so they cannot turtle again, drive sideways until they are flat and slide around.
 
 ### [[Transitions/Turtle from Back Control|Turtle from Back Control]]
 
@@ -10071,7 +10071,7 @@ Learn Ushiro Ashi-Garami Escape in BJJ. Systematic leg extraction from reversed 
 
 ### [[Transitions/Ushiro Ashi-Garami to Deep Half|Ushiro Ashi-Garami to Deep Half]]
 
-Learn Ushiro Ashi-Garami to Deep Half Guard transition in BJJ. Escape reversed leg entanglement to sweeping position. Success: Beginner 25%, Intermediate 45%, Advanced 65%.
+From Ushiro Ashi-Garami to Deep Half Guard: send the turn down toward the opponent's hips, thread underneath, free the leg and set the hooks.
 
 ### [[Transitions/Ushiro Kesa Gatame to North-South|Ushiro Kesa Gatame to North-South]]
 
@@ -10087,7 +10087,7 @@ The Waiter Sweep elevates a controlled leg from deep half guard and manages the 
 
 ### [[Transitions/Whip-up Sweep|Whip-up Sweep]]
 
-Learn Whip-up Sweep from Lockdown in BJJ. Momentum-based reversal using leg entanglement to reach top. Success: Beginner 30%, Intermediate 50%, Advanced 65%.
+The Whip-up Sweep starts in Lockdown with an underhook. Stretch the legs and drive the upper body up in the same moment to reach Dogfight Position.
 
 ### [[Transitions/Whizzer|Whizzer]]
 
@@ -10127,7 +10127,7 @@ The X Pass is a standing guard pass that controls the upper body and knees while
 
 ### [[Transitions/X-Guard Elevation Sweep|X-Guard Elevation Sweep]]
 
-Learn X-Guard Elevation Sweep from Inverted Guard in BJJ. Step-by-step hip elevation mechanics to Mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.
+The X-Guard Elevation Sweep goes from Inverted Guard to Mount. The hooks go in without a pause, the hips load under the opponent's weight and then lift.
 
 ### [[Transitions/X-Guard Sweep|X-Guard Sweep]]
 
@@ -10139,7 +10139,7 @@ Master the X-Guard Technical Stand Up in BJJ. Complete guide covering posting me
 
 ### [[Transitions/X-Guard to Ashi Garami|X-Guard to Ashi Garami]]
 
-Master the X-Guard to Ashi Garami transition in BJJ. Strategic leg entanglement entry with systematic control breakdown. Beginner 35%, Intermediate 50%, Advanced 65%.
+From X-Guard to Inside Ashi-Garami: stay hip to hip the whole way, let the bottom hook go, move that leg across the hip and lock the knee line down.
 
 ### [[Transitions/X-Guard to Single Leg X|X-Guard to Single Leg X]]
 

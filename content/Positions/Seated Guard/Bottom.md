@@ -4,7 +4,7 @@
 
 ---
 title: "Seated Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Seated Guard Bottom in BJJ. Upright open guard with posted hands, 75% technical standup success at advanced level. Complete defensive and offensive guide."
+description: "Seated Guard Bottom sits upright with the hands posted behind. From that base you get up with the Technical Stand-up or hit the Butterfly Sweep."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Seated Guard Bottom in BJJ. Upright open guard with posted 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seated Guard Bottom",
-  "description": "Master Seated Guard Bottom in BJJ. Upright open guard with posted hands, 75% technical standup success at advanced level. Complete defensive and offensive guide.",
+  "description": "Seated Guard Bottom sits upright with the hands posted behind. From that base you get up with the Technical Stand-up or hit the Butterfly Sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

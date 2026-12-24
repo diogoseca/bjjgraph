@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Guard | BJJ Submission | BJJ Graph"
-description: "Master Omoplata from Guard in BJJ. Complete shoulder lock guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%."
+description: "The Omoplata from Guard starts in Overhook Guard. Break the posture, make an angle, swing a leg over the shoulder, sit up and move the hips forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Omoplata from Guard in BJJ. Complete shoulder lock guide wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Guard",
-  "description": "Master Omoplata from Guard in BJJ. Complete shoulder lock guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The Omoplata from Guard starts in Overhook Guard. Break the posture, make an angle, swing a leg over the shoulder, sit up and move the hips forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

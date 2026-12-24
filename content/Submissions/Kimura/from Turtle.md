@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Turtle | BJJ Submission | BJJ Graph"
-description: "Master Kimura from Turtle in BJJ. Complete guide with safety protocols, setup, execution steps. Success: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Kimura from Turtle threads your arm in to lock the figure-four, then breaks the base. Keep control of the body while you turn the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kimura from Turtle in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Turtle",
-  "description": "Master Kimura from Turtle in BJJ. Complete guide with safety protocols, setup, execution steps. Success: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Kimura from Turtle threads your arm in to lock the figure-four, then breaks the base. Keep control of the body while you turn the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

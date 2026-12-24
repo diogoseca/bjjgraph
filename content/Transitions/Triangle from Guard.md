@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Guard | BJJ Technique | BJJ Graph"
-description: "Learn the Triangle from Guard in BJJ. Step-by-step entry from Mission Control to Triangle Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Triangle from Guard starts in Mission Control. Wait until the opponent tries to posture up, and swing your outside leg across the neck then."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Triangle from Guard in BJJ. Step-by-step entry from Miss
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Guard",
-  "description": "Learn the Triangle from Guard in BJJ. Step-by-step entry from Mission Control to Triangle Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Triangle from Guard starts in Mission Control. Wait until the opponent tries to posture up, and swing your outside leg across the neck then.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

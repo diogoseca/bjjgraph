@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Throw from Standing Rear Clinch | BJJ Technique | BJJ Graph"
-description: "Master counter throws from standing rear clinch in BJJ. Learn lateral drops, hip throws, and sacrifice throw counters with 35% success rate for advanced grapplers."
+description: "The Counter Throw from Standing Rear Clinch starts with the arm that holds you. Drop your level, load the hips and commit, and you land in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master counter throws from standing rear clinch in BJJ. Learn late
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Throw from Standing Rear Clinch",
-  "description": "Master counter throws from standing rear clinch in BJJ. Learn lateral drops, hip throws, and sacrifice throw counters with 35% success rate for advanced grapplers.",
+  "description": "The Counter Throw from Standing Rear Clinch starts with the arm that holds you. Drop your level, load the hips and commit, and you land in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

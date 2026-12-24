@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Mount | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from mount with safety protocols, setup, and execution. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "The Americana from Mount turns the shoulder through a bent arm. Control the wrist first, pin the shoulder, walk the arm into place and lock the grip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from mount with safety protocol
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Mount",
-  "description": "Master the Americana shoulder lock from mount with safety protocols, setup, and execution. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "The Americana from Mount turns the shoulder through a bent arm. Control the wrist first, pin the shoulder, walk the arm into place and lock the grip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

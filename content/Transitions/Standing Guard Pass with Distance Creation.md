@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Guard Pass with Distance Creation | BJJ Technique | BJJ Graph"
-description: "Master the Standing Guard Pass with Distance Creation from Ringworm Guard in BJJ. Step-by-step lapel extraction and passing. Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Standing Guard Pass with Distance Creation beats Ringworm Guard from your feet. Stand tall, pull the lapel out with both hands, then pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing Guard Pass with Distance Creation from Ringwor
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Guard Pass with Distance Creation",
-  "description": "Master the Standing Guard Pass with Distance Creation from Ringworm Guard in BJJ. Step-by-step lapel extraction and passing. Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Standing Guard Pass with Distance Creation beats Ringworm Guard from your feet. Stand tall, pull the lapel out with both hands, then pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

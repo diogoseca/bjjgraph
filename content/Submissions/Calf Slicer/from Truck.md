@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Truck | BJJ Submission | BJJ Graph"
-description: "Master the Calf Slicer from Truck in BJJ. Complete guide with safety protocols, setup, execution from the 10th Planet system. Success: Beginner 30%, Intermediate 50%, Advanced 70%."
+description: "The Calf Slicer from Truck puts your shin behind the calf and folds the leg over it. Secure the Truck first, then control the heel and press slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Calf Slicer from Truck in BJJ. Complete guide with safe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Truck",
-  "description": "Master the Calf Slicer from Truck in BJJ. Complete guide with safety protocols, setup, execution from the 10th Planet system. Success: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The Calf Slicer from Truck puts your shin behind the calf and folds the leg over it. Secure the Truck first, then control the heel and press slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

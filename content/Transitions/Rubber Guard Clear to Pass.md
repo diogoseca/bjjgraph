@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard Clear to Pass | BJJ Technique | BJJ Graph"
-description: "Master clearing Rubber Guard from top position and passing to Side Control. Step-by-step posture recovery and arm extraction. Success: Beginner 30%, Advanced 65%."
+description: "Rubber Guard Clear to Pass deals with the leg before the arm, so no submission opens. Then posture up, open the guard and pass to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master clearing Rubber Guard from top position and passing to Side
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard Clear to Pass",
-  "description": "Master clearing Rubber Guard from top position and passing to Side Control. Step-by-step posture recovery and arm extraction. Success: Beginner 30%, Advanced 65%.",
+  "description": "Rubber Guard Clear to Pass deals with the leg before the arm, so no submission opens. Then posture up, open the guard and pass to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

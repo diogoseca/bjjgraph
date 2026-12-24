@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard Entry | BJJ Technique | BJJ Graph"
-description: "Learn Reverse X-Guard Entry from inverted guard. Step-by-step execution for leg entanglement access. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Reverse X-Guard Entry starts in Inverted Guard. Keep your hips high so you are not flattened while the outside leg threads and the hooks go in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Reverse X-Guard Entry from inverted guard. Step-by-step exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard Entry",
-  "description": "Learn Reverse X-Guard Entry from inverted guard. Step-by-step execution for leg entanglement access. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Reverse X-Guard Entry starts in Inverted Guard. Keep your hips high so you are not flattened while the outside leg threads and the hooks go in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

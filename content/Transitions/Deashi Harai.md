@@ -4,7 +4,7 @@
 
 ---
 title: "Deashi Harai | BJJ Technique | BJJ Graph"
-description: "Learn Deashi Harai in BJJ. Step-by-step execution from Standing Position to Side Control. Success: Beginner 30%, Intermediate 50%, Advanced 70%."
+description: "Deashi Harai is a foot sweep from standing. Time it as the opponent's weight commits to the lead leg, then follow the fall into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Deashi Harai in BJJ. Step-by-step execution from Standing Po
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deashi Harai",
-  "description": "Learn Deashi Harai in BJJ. Step-by-step execution from Standing Position to Side Control. Success: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "Deashi Harai is a foot sweep from standing. Time it as the opponent\u0027s weight commits to the lead leg, then follow the fall into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

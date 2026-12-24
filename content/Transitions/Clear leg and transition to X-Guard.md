@@ -4,7 +4,7 @@
 
 ---
 title: "Clear leg and transition to X-Guard | BJJ Technique | BJJ Graph"
-description: "Master Clear Leg to X-Guard from Leg Knot. Escape leg entanglement using hip rotation and hooks. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "From Leg Knot to X-Guard: hold the ankle and turn your hips to free the trapped leg, since pulling only tightens the knot, then set both hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Clear Leg to X-Guard from Leg Knot. Escape leg entanglement
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clear leg and transition to X-Guard",
-  "description": "Master Clear Leg to X-Guard from Leg Knot. Escape leg entanglement using hip rotation and hooks. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "From Leg Knot to X-Guard: hold the ankle and turn your hips to free the trapped leg, since pulling only tightens the knot, then set both hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

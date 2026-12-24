@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over to Mount | BJJ Technique | BJJ Graph"
-description: "Learn Step Over to Mount from Inverted Guard in BJJ. Step-by-step passing technique to achieve mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Step Over to Mount beats Inverted Guard while the legs are moving. Hold the near leg, clear the far one, step over and let your hips settle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Step Over to Mount from Inverted Guard in BJJ. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over to Mount",
-  "description": "Learn Step Over to Mount from Inverted Guard in BJJ. Step-by-step passing technique to achieve mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Step Over to Mount beats Inverted Guard while the legs are moving. Hold the near leg, clear the far one, step over and let your hips settle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

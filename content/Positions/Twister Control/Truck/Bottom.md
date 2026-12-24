@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Bottom | BJJ Position Guide | BJJ Graph"
-description: "Defensive survival position requiring systematic escape mechanics to avoid twister, calf slicer, and back control. Navigate this high-danger position with 45-60% escape success through proper technique."
+description: "Truck Bottom leaves a leg trapped and the back partly open. Guard the neck, stop the spine from being turned and keep working the leg free."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Defensive survival position requiring systematic escape mechanics 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Bottom",
-  "description": "Defensive survival position requiring systematic escape mechanics to avoid twister, calf slicer, and back control. Navigate this high-danger position with 45-60% escape success through proper technique.",
+  "description": "Truck Bottom leaves a leg trapped and the back partly open. Guard the neck, stop the spine from being turned and keep working the leg free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke from Back Control | BJJ Submission | BJJ Graph"
-description: "Master Triangle Choke from Back Control in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Rear Triangle Choke from Back Control begins with a rear naked choke threat. Trap an arm inside, shift your hips and lock a leg over the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Choke from Back Control in BJJ. Complete guide wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke from Back Control",
-  "description": "Master Triangle Choke from Back Control in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Rear Triangle Choke from Back Control begins with a rear naked choke threat. Trap an arm inside, shift your hips and lock a leg over the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

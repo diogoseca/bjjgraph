@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Omoplata | BJJ Technique | BJJ Graph"
-description: "Learn Closed Guard to Omoplata in BJJ. Step-by-step shoulder lock entry from closed guard with sweep and back take options. 52% success rate."
+description: "Closed Guard to Omoplata isolates an arm, moves the hips out to an angle and puts a leg over the shoulder. Sit up and you hold Omoplata Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Closed Guard to Omoplata in BJJ. Step-by-step shoulder lock 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Omoplata",
-  "description": "Learn Closed Guard to Omoplata in BJJ. Step-by-step shoulder lock entry from closed guard with sweep and back take options. 52% success rate.",
+  "description": "Closed Guard to Omoplata isolates an arm, moves the hips out to an angle and puts a leg over the shoulder. Sit up and you hold Omoplata Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

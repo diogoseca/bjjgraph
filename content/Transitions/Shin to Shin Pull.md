@@ -4,7 +4,7 @@
 
 ---
 title: "Shin to Shin Pull | BJJ Technique | BJJ Graph"
-description: "Master the Shin to Shin Pull in BJJ. Step-by-step execution from Standing to Shin-to-Shin Guard. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Shin to Shin Pull takes you from standing to Shin-to-Shin Guard. Grip first, sit down and connect the shins before you commit to the pull."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Shin to Shin Pull in BJJ. Step-by-step execution from S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin to Shin Pull",
-  "description": "Master the Shin to Shin Pull in BJJ. Step-by-step execution from Standing to Shin-to-Shin Guard. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Shin to Shin Pull takes you from standing to Shin-to-Shin Guard. Grip first, sit down and connect the shins before you commit to the pull.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

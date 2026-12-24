@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Ushiro | BJJ Technique | BJJ Graph"
-description: "Master Kneebar from Ushiro Ashi-Garami. Step-by-step execution with hip rotation mechanics. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Kneebar from Ushiro Ashi-Garami comes when the opponent straightens the leg to save the heel. Hold the ankle, pivot and pinch your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kneebar from Ushiro Ashi-Garami. Step-by-step execution wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Ushiro",
-  "description": "Master Kneebar from Ushiro Ashi-Garami. Step-by-step execution with hip rotation mechanics. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Kneebar from Ushiro Ashi-Garami comes when the opponent straightens the leg to save the heel. Hold the ankle, pivot and pinch your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

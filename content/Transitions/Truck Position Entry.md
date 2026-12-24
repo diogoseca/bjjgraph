@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Position Entry | BJJ Technique | BJJ Graph"
-description: "Master Truck Position Entry from standing back control in BJJ. Step-by-step guide to dragging opponent down into Truck. Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Truck Position Entry starts in Standing Back Control. When the opponent drops to turtle, follow with chest pressure, hook the near leg and roll."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Truck Position Entry from standing back control in BJJ. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Position Entry",
-  "description": "Master Truck Position Entry from standing back control in BJJ. Step-by-step guide to dragging opponent down into Truck. Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Truck Position Entry starts in Standing Back Control. When the opponent drops to turtle, follow with chest pressure, hook the near leg and roll.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

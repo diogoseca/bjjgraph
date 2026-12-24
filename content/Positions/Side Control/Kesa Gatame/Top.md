@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame Top | BJJ Position Guide | BJJ Graph"
-description: "Master Kesa Gatame Top position in BJJ. Dominant scarf hold with 78% retention rate. Complete guide covering control, submissions, and transitions."
+description: "Kesa Gatame Top, the scarf hold, sits square to the opponent and holds the head and near arm. Keep the hips low and heavy and the far leg wide."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Kesa Gatame Top position in BJJ. Dominant scarf hold with 7
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame Top",
-  "description": "Master Kesa Gatame Top position in BJJ. Dominant scarf hold with 78% retention rate. Complete guide covering control, submissions, and transitions.",
+  "description": "Kesa Gatame Top, the scarf hold, sits square to the opponent and holds the head and near arm. Keep the hips low and heavy and the far leg wide.",
   "alternateName": ["Scarf Hold", "Scarf Hold Position", "Hon Kesa Gatame"],
   "isPartOf": {
     "@type": "WebSite",

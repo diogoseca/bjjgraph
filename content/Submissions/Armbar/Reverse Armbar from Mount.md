@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Armbar from Mount | BJJ Submission | BJJ Graph"
-description: "Master the Reverse Armbar in BJJ. Complete guide with safety protocols, setup, execution, and variations. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Reverse Armbar from Mount starts as a standard armbar. Pin the arm to your chest, turn your hips to face the feet, take leg control again and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse Armbar in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Armbar from Mount",
-  "description": "Master the Reverse Armbar in BJJ. Complete guide with safety protocols, setup, execution, and variations. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Reverse Armbar from Mount starts as a standard armbar. Pin the arm to your chest, turn your hips to face the feet, take leg control again and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

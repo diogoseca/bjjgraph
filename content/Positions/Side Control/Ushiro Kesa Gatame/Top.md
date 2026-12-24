@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame Top | BJJ Position Guide | BJJ Graph"
-description: "Master Ushiro Kesa Gatame Top in BJJ. Complete guide covering control, pressure, submissions, and transitions with 70% advanced retention rate."
+description: "Ushiro Kesa Gatame Top pins while you face away from the opponent's head. Their frames lose your face and neck, and the far arm is there to attack."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Ushiro Kesa Gatame Top in BJJ. Complete guide covering cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame Top",
-  "description": "Master Ushiro Kesa Gatame Top in BJJ. Complete guide covering control, pressure, submissions, and transitions with 70% advanced retention rate.",
+  "description": "Ushiro Kesa Gatame Top pins while you face away from the opponent's head. Their frames lose your face and neck, and the far arm is there to attack.",
   "alternateName": ["Reverse Scarf Hold", "Reverse Kesa Gatame"],
   "isPartOf": {
     "@type": "WebSite",

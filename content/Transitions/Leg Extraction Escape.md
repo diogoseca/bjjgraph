@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Escape | BJJ Technique | BJJ Graph"
-description: "Master Leg Extraction Escape from Gogoplata Control in BJJ. Complete guide to systematic head extraction, hip control, and Half Guard recovery at 58% success."
+description: "The Leg Extraction Escape leaves Gogoplata Control. Push the hips down, move the foot from behind your head and slide the head out sideways to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Extraction Escape from Gogoplata Control in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Escape",
-  "description": "Master Leg Extraction Escape from Gogoplata Control in BJJ. Complete guide to systematic head extraction, hip control, and Half Guard recovery at 58% success.",
+  "description": "The Leg Extraction Escape leaves Gogoplata Control. Push the hips down, move the foot from behind your head and slide the head out sideways to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair | BJJ Submission Family | BJJ Graph"
-description: "Master the Electric Chair from lockdown. Complete guide with compression mechanics, setup, and safety. Success: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Electric Chair splits the trapped leg away from the body and stretches the groin. It comes from the lockdown in half guard and doubles as a sweep."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Electric Chair from lockdown. Complete guide with compr
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Electric Chair",
-  "description": "Master the Electric Chair from lockdown. Complete guide with compression mechanics, setup, and safety. Success: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Electric Chair splits the trapped leg away from the body and stretches the groin. It comes from the lockdown in half guard and doubles as a sweep.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
