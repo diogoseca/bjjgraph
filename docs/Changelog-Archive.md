@@ -29411,7 +29411,7 @@ That sign-in replaces the app's instance, so what was asked must outlive it. A c
 
 **Not mended here.** While the sign-in of 3 is under way (its code is loaded by the press), Save shows nothing for that moment. A page closed in the instant after the tab has changed over and before the app's graph is in keeps nothing, and leaves no empty list; the link offers the class again. A Save pressed by hand in an account, before that account's lists have come for the first time, can still make a second list of a class it holds from another device.
 
-**Tests.** `tests/master_cloze.test.mjs`, `tests/press_hold.test.mjs`, `tests/list_door.test.mjs` 6 to 14 (two tabs with one storage, each writing 0.4 s after a change, as for a player); `e2e/journeys/card-faults.spec.ts` ("gi changed to no-gi in mid-session"), `e2e/journeys/list-door.spec.ts` 14 and 15. All red on the app before.
+**Tests.** `tests/master_cloze.test.mjs`, `tests/press_hold.test.mjs`, `tests/list_door.test.mjs` 6 to 14 (two tabs with one storage, each writing 0.4 s after a change, as for a player); `e2e/journeys/card-faults.spec.ts` ("gi changed to no-gi in mid-session"), `e2e/journeys/list-door.spec.ts` 14 and 15. Red on the app before, each at its own claim: the unit cases, the ruleset's journey (the same walk, card for card, and no end card) and 14.
 
 ## A shared class is kept once: the last two ways (24 Dec 2026)
 

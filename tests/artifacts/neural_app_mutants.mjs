@@ -838,7 +838,7 @@ export const controls = [
   ['class-kept-by-a-guest-tab', 'list-door.spec.ts', '14\\. a class open in two tabs',
     [['this._auth()?.isAuthenticated?.()&&this._persistNow().status==="saved"', '!1']], "loaded again, once a guest's copy has joined the account: still one"],
   ['class-kept-on-its-page-alone', 'list-door.spec.ts', '15\\. a class received.*390x631 touch',
-    [['?this._keepClass(i.list):o&&i.list&&n&&', '?n&&this._keepClass(i.list):o&&i.list&&n&&']], 'signed in on another page'],
+    [['?this._keepClass(i.list):o&&i.list&&n&&', '?location.pathname.startsWith("/l/")&&this._keepClass(i.list):o&&i.list&&n&&']], 'signed in on another page'],
   // a class kept once, the last two ways: an account's Save before its lists are read, and an answer that takes back another tab's
   ['class-kept-before-the-lists', 'list-door.spec.ts', "16\\. Save on an account's page.*390x631 touch",
     [['!this._pulled&&!this._progressLocalOnly', '!1']], 'the press is seen to be taken'],

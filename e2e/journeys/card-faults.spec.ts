@@ -1147,7 +1147,8 @@ for (const V of SIZES) test.describe(`a list's counts, ${V.w}x${V.h}, ${V.touch 
  *  before it stayed lit and did nothing, or, where the day began with them, every card was answered and the day never ended. A move is
  *  asked, and holds the day's end, only where the ruleset played now deals it (`_moveOwed`). The day here is answered whole, whatever else
  *  the plan put in it (new moves of other places too). The rule itself, both rulesets and both lists: tests/master_cloze.test.mjs.
- *  MUTANT: `small-day-held-by-the-other-ruleset` → "the end card comes, once". */
+ *  RED BEFORE (v1.424.4's build): the same walk, every card answered, and no end card. MUTANT: `small-day-held-by-the-other-ruleset`
+ *  → "the end card comes, once". */
 test("gi changed to no-gi in mid-session, a place owing only moves no-gi does not deal: no lit › is dead, and the day ends once", async ({ page }) => {
   test.setTimeout(240_000)
   await page.setViewportSize({ width: 1440, height: 900 })
@@ -1168,7 +1169,7 @@ test("gi changed to no-gi in mid-session, a place owing only moves no-gi does no
   const now = () => page.evaluate((bar) => {
     const a = (window as W).__neural, s = a._session, m = a._focusedMini(), b = document.querySelector(bar + " .mn") as HTMLButtonElement, c = s.czOpen != null ? s.cz.get(s.czOpen) : null
     const seats = a._ratingGame("nogi").seats, asked = c ? c.rows.filter((r: W) => r.ask) : []
-    return { cz: s.czOpen as string | null, done: !!c?.done, at: JSON.stringify([s.czOpen ?? null, s.idx, m ? m.at() : null]), lit: !!b && !b.disabled, answered: c ? !!c.done : !!m?.card && a._gradedToday(s.keys[s.idx], m.card()),
+    return { cz: (s.czOpen ?? null) as string | null, open: !!(c || m), at: JSON.stringify([s.czOpen ?? null, s.idx, m ? m.at() : null]), lit: !!b && !b.disabled, answered: c ? !!c.done : !!m?.card && a._gradedToday(s.keys[s.idx], m.card()),
       not: asked.filter((r: W) => typeof seats.get(r.st)?.get(r.mv) !== "number").map((r: W) => [s.czOpen, r.mv]),
       end: document.querySelectorAll("[data-session-complete]").length, sent: (window as W).__sent.filter((x: string) => x === "neural_session_completed").length }
   }, BAR)
@@ -1184,6 +1185,8 @@ test("gi changed to no-gi in mid-session, a place owing only moves no-gi does no
   let back = false
   for (let n = 0; n < 90 && !(await now()).end && !dead.length; n++) {
     const at = await now(); walk.push(at.at); not.push(...at.not)
+    // no card is open, and none comes: the list is the page, as it is once the last card is answered; the end card stands on it, or the day never ends
+    if (!at.open) { await page.waitForTimeout(1500); if ((await now()).open) continue; break }
     if (!at.answered) {
       if (at.cz) { await step("[data-cz-show]", "Show"); await page.waitForTimeout(700); await step(".mn", "› after Show"); await page.waitForTimeout(700); continue }
       const g = (await mini(page)).graded
