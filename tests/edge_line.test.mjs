@@ -13,6 +13,9 @@
 //     no frames asked for on the way, or for ever
 //   names: a move's name over a mark · a mark reported as a name
 //   the graph: places not given back · nor after a frame that threw · the press picks at the true place
+//   what the first form got wrong: the index taken for a card · packed in the order they are in · the drawer's eased edge · a mark as big
+//     as its dot, or drawn so · no mark where dots fill the screen · the second tap goes on · a number shuts the drawer · past the wheel's
+//     limit · a hovered place's lines to the marks · the stand-in of a held dot left behind
 //   the press: a number opens a dot · its edge given to a dot lying under it · three times the map · away from its dots · not held
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";

@@ -29334,8 +29334,17 @@ Until the list is opened again the days never go up. The rating is read when the
 
 **Found on the way.** A pointer over the bare map threw in the first version (no dot in reach, and the mark of no dot was asked for its members); an existing test of the hover caught it, not the new ones, which now press the bare map as well. Both sides of the place's name are kept free, not only the one it stands on: it may change sides in any frame, and in the first version it changed onto a mark. The mutant runner ended green when its pattern matched no control; it now fails.
 
+**What the first form got wrong, mended before the merge.**
+- *The index taken for a card.* From 1,350 px of free width the article's index stands beside the cards, as tall as one. A card was told by its size, so the cards' edge jumped to the top of the index and at Rubber Guard Bottom, 1440x900, seven of the eight linked dots in plain sight were pulled to an edge. A card is now what stands in the reader. (The browser spec had the same guess in it, and stopped at 1280.)
+- *A map that never slept.* Two neighbours that had to change places were packed in the order they were in and pushed each other back in every frame: at 60 frames a second still at it after 25 of 30 drags on a phone, and never at 20. They are packed in the order they will stand in; after 60 drags every mark stands within a second and the map sleeps.
+- *The drawer.* It covers its 360 px at once while the app's measure of it is eased, so for two seconds it was a card, or the marks stood under it. The edge is where the drawer will stand.
+- *A second tap.* The first tap on a number moves the map, and the second one's lift could find a hidden dot where the number had been, and began a roll there. A press that came down on a number is the number's, or nothing's.
+- *Beside the open drawer* a press on a number shut the drawer. And number after number showed more map than the wheel does (5.4 graphs wide; the limit is 2.6).
+- *The place a mouse rests on* lost its lines to dots held for the place you stand on (13 of 37 at one). Its lines run to where the dots are.
+- *A mark as big as its dot*, 40 to 190 px in half on a wide or a close map: over the place's name, over its neighbour round a corner, or, no edge being long enough, no mark at all. A mark is at most 24 px in half; where a dot fills the screen a mark may stand on it, never on the name or a control. 2,640 random cameras on four screens, up to 3440x1440, from the wheel's one limit to the other: none of these.
+
 **What it does not do.** A number is drawn, not a button: a keyboard and a screen reader do not reach it (the same moves are in the hand and in the lists). Lines that are no way in or out are counted in a number, but no light speaks for them. `map-lights` measured the lights on each way with a line of its own; a number has one line, as strong as its strongest.
 
 **Two mends beside it.** The ✕ of the question's card waits half a second with its answers: beside a late article the card stands in the page's column, and the ✕ came under the second click of a double click on "Answer for Points", which hid the question just opened. And a submission's choices that come later than the opening waits for them no longer push the article away under a reader: the line being read stays where it is (it went 458 px down on a phone).
 
-**Payload.** The file is 5,403 B (3,104 gzip) and comes after the first playable hand.
+**Payload.** The file is 5,691 B (3,225 gzip) and comes after the first playable hand.

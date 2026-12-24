@@ -108,17 +108,17 @@ const controls = [
   // header of tests/edge_line.test.mjs.) THE `edge-*` ROWS AIM AT edge-line.js, the late file: NEURAL_MUTANT_APP names it, and
   // NEURAL_MUTANT_ONLY is '^edge-'.
   ['edge-press-unheard', 'edge-line.spec.ts', '1280x800: a number pressed',
-    [['f&&t._edgeShow(e)', 'f&&0']], 'twice as much map'],
+    [['e&&c&&t._edgeShow(e)', 'e&&c&&0']], 'twice as much map'],
   ['edge-touch-unheard', 'edge-line.spec.ts', '390x691: a finger on the first number',
-    [['et.call(t,s)||!!J(s)', 'et.call(t,s)']], 'twice as much map'],
+    [['lt.call(t,n)||!!U(n)', 'lt.call(t,n)']], 'twice as much map'],
   ['edge-touch-heard-too-late', 'edge-line.spec.ts', '390x691: a finger on the first number',
-    [['t._mapDown(s))},!0)', 't._mapDown(s))},!1)']], 'twice as much map'],
+    [['t._mapDown(n))},!0)', 't._mapDown(n))},!1)']], 'twice as much map'],
   ['edge-under-a-button', 'edge-line.spec.ts', '390x691 /Positions/Side-Control/Top: one line',
-    [[':n>12&&R(o)', ':0']], 'a number under'],
+    [[':r>12&&D(o)', ':0']], 'a number under'],
   ['edge-not-packed-on-the-way', 'edge-line.spec.ts', '1280x800 /Positions/Side-Control/Top: one line',
-    [['$(_,o);for(let r of _){let{', 'for(let r of _)r.u=r.s;for(let r of _){let{']], 'two marks touch'],
+    [['et(g,o);for(let l of g){let{', 'for(let l of g)l.u=l.s;for(let l of g){let{']], 'two marks touch'],
   ['edge-under-the-drawer', 'edge-line.spec.ts', "1280x800, the drawer open: the map's left edge",
-    [['S=B.l,T=[]', 'S=0,T=[]']], 'one line, beside the drawer'],
+    [['z=t._paneLayout(!0).left', 'z=0']], 'one line, beside the drawer'],
   ['edge-slides-under-reduced-motion', 'edge-line.spec.ts', '390x691, reduced motion: a mark never slides',
     [['(t._reducedMotion()?1:1-Math.exp(-14*', '(0?1:1-Math.exp(-14*']], 'px between two frames of one camera'],
   // D10-N1: a genuinely held deck manifest lands while Watch is open. Suppress only that backfill;
