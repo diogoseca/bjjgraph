@@ -14,6 +14,7 @@
 //   9  the note of a class's Save is spent by the tab that hears the sign-in, wherever it stands, and that tab keeps the class;
 //   10 a class refused while it is being kept is not kept; 11 a Save is never lost without a word;
 //   12 (and 12b) the door with the class's page gone, and with an account whose lists do not come;
+//   13 the page closed while a Save waits; 14 a sign-in that throws in that wait;
 //   5  the guest's foot: a definite guest with Master the game shut, and nobody else; an account still being verified is no guest.
 // MUTANTS: see the table at the end of this file.
 // Run: node --test tests/list_door.test.mjs
@@ -145,7 +146,7 @@ test("6. a class owed to a sign-in is kept after the first pull, once, by the or
   const code = "AAECAwQFBgcICQ", other = "AAECAwQFBgcIDA", shareId = code.slice(0, 12), known = new Map(), offer = (c, ids) => ({ code: c, shareId: c.slice(0, 12), ids });   // the same first 12 characters: a share id is not the class
   const flush = () => new Promise((r) => setImmediate(r)), wait = async (timers, on = () => {}) => { await flush(); for (let n = 0; timers.length && n < 200; n++) { on(n); timers.shift().fn(); await flush(); } };
   const made = (more = {}) => { const did = [], a = app(HELD, { nodes: [], settings: {}, _progressOwner: { kind: "account" }, get(k, d) { return this.settings[k] ?? d; }, openListPicker: () => did.push("menu"), newList(name) { did.push("save"); this.lists.N = { name, items: [] }; return "N"; }, _classOf: (c) => offer(c, ["x"]),
-    addToList(x, id) { this.lists[id].items.push(x); }, _markShareSeen: (...x) => did.seen = x, _classSaved: (shareId, id) => did.push("told " + id), _flushSave: () => { did.wrote = (did.wrote || 0) + 1; }, _setShareCue() {}, setEvent() {}, _refreshListSurfaces() {}, _sharedIncoming: offer(code, ["x"]), ...more }); a._progressHost = { owed: new Set(), live: () => a }; return { a, did }; };
+    addToList(x, id) { this.lists[id].items.push(x); }, _markShareSeen: (...x) => did.seen = x, _classSaved: (shareId, id) => did.push("told " + id), _flushSave: () => { did.wrote = (did.wrote || 0) + 1; }, _setShareCue() {}, setEvent() {}, _refreshListSurfaces() {}, _sharedIncoming: offer(code, ["x"]), ...more }); a._progressHost = { owed: new Map(), live: () => a }; return { a, did }; };
   await browser({}, async ({ timers }) => {
     const { a, did } = made(); a._keepClass(code); a._keepClass(code); await flush(); assert.deepEqual([...did], [], "no pull yet: nothing is written");
     await wait(timers, (n) => { if (n === 2) a._idIndex = known; if (n === 5) { assert.deepEqual([...did], [], "the graph alone is not enough: the account's own lists are not in"); a._pulled = true; } });
@@ -381,6 +382,30 @@ test("12b. asked for at the door, and the account's lists do not come: on offer 
   const r = await ask(GONE, "login", { slow: 700 }); hear(r); assert.ok(await settled(() => offered(r) && r.app._progressOwner.kind === "account"), "premise: on offer in the account"); r.app.dismissSharedList(); assert.ok(await settled(() => r.app._pulled)); await pause(); assert.deepEqual([r.lists(), r.said], [[], []], "refused: not kept");
   // a code that says nothing here (the note is this browser's storage: anything can stand in it)
   for (const bad of ["AAECAwQFBgcICQ", "nonsense"]) { const b = await ask(link, "login"); rows.set(KEY, JSON.stringify({ ...note(), list: bad })); b.path = GONE; hear(b); assert.ok(await settled(() => b.app._pulled)); await pause(); assert.deepEqual([b.lists(), b.said, note(), b.host.owed.size], [[], [], null, 0], bad + ": nothing is kept or owed, and nothing breaks"); }
+}));
+
+test("13. the page closed while a Save waits: the class is there at the next load; one asked for at the door, or refused, is not made a list by that", () => twoTabs(async (w) => {
+  const { tab, link, CLASS, settled, pause, fresh, shared, known, stand } = w, { ask, hear } = asked(w);
+  /** the browser says `pagehide` (the app's own handler for it), the page is gone, and the next one is loaded: signed in, so the guest's copy joins the account */
+  const closed = async (t) => { t.app._on = () => {}; t.app._csArmHide(); t.app._onPageHide(); t.app.destroy(); shared.born = Date.now() + 1; const c = tab(GONE, true); stand(c); await c.boot(); assert.ok(await settled(() => c.app._pulled), "premise: loaded again, in the account"); await pause(); return c; };
+  for (const [more, kind, what] of [[{ silent: true }, "guest", "the sign-in not answered yet"], [{ slow: 700 }, "account", "the account's lists on their way"]]) {
+    fresh(); known(); const two = tab(link); await two.boot(); two.app.prep["Mount|Top"] = 3; two.path = GONE; shared.session = P; Object.assign(two, more); two.app._saveClass();
+    if (kind === "account") assert.ok(await settled(() => two.app._progressOwner.kind === kind), what + ", premise: changed over"); else await pause();
+    assert.deepEqual([two.app._progressOwner.kind, two.lists()], [kind, []], what + ", premise: not kept yet"); const c = await closed(two);
+    assert.deepEqual([c.lists(), c.app.prep["Mount|Top"]], [[CLASS], 3], what + ": kept, once"); assert.equal(two.host.owed.size, 0, what + ": and owed no more, should the page come back as it was");
+  }
+  // KNOWN: in the moment after the change-over with no graph yet a list can take no technique, so nothing is made of it (an empty list neither); the link offers the class again
+  fresh(); known(); const e = tab(link); await e.boot(); shared.session = P; e.graphLate = 5000; e.app._saveClass(); assert.ok(await settled(() => e.app._progressOwner.kind === "account"), "premise: changed over, no graph");
+  assert.deepEqual((await closed(e)).lists(), [], "no graph yet: no empty list is left");
+  const d = await ask(GONE, "login", { unread: true }); hear(d); assert.ok(await settled(() => offered(d) && d.app._progressOwner.kind === "account"), "premise: the door's class on offer, the account's lists not read");
+  assert.deepEqual((await closed(d)).lists(), [], "asked for at the door: not kept unread, by a page that closes either");
+  fresh(); known(); const r = tab(link); await r.boot(); shared.session = P; r.silent = true; r.app._saveClass(); await pause(); r.app.dismissSharedList(); assert.deepEqual((await closed(r)).lists(), [], "refused, then closed: not kept");
+}));
+
+test("14. a sign-in that throws in the wait: the class is kept here, and Save is not dead for it afterwards", () => twoTabs(async ({ tab, link, CLASS, settled, fresh, shared, pause }) => {
+  fresh(); const two = tab(link); await two.boot(); shared.session = P; two.app._auth().onAuthChange = () => { throw new Error("the sign-in code failed"); };
+  await two.app._saveClass(); await pause();
+  assert.deepEqual([two.app._progressOwner.kind, two.lists(), two.said, two.host.owed.size], ["guest", [CLASS], ["Saved"], 0], "kept as a guest's, once, and said");
 }));
 
 test("9. the note of a class's Save is spent by the tab that hears the sign-in, wherever it stands, and that tab keeps the class; a technique's menu opens where it was asked for, or at the front door", async () => {

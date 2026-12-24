@@ -1257,9 +1257,9 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
   };
   host = {
     store, controller,
-    // the classes this tab was asked to keep and has neither kept nor seen refused, by their code. Here because the host outlives
+    // the classes this tab was asked to keep and has neither kept nor seen refused, by their code: a Save with the class itself (a page that closes keeps it), a note with nothing. Here because the host outlives
     // every instance of the app, and the sign-in a Save waits for replaces the instance it was pressed in (v1.424.5, `_keepClass`)
-    owed: new Set(),
+    owed: new Map(),
     current(inst) { return inst === app && !inst.__ngDestroyed && !inst._progressHeld && controller.current(inst._progressOwnerStamp); },
     // the instance that is current now, or null (none bound, or it is torn down or held). v1.414.0 (SIGNIN round 3, R7): a
     // sign-in's note can be taken by an instance the switch to the account has just torn down, and the page it owes goes to

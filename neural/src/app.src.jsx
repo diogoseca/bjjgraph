@@ -5953,8 +5953,10 @@ class Component extends DCLogic {
     // NOT a constant: true only because arming happens before app_ready is recorded. Move this call
     // back down to the end of boot() and it flips to false, which is what the structural test pins.
     if (this._cs) this._cs.armedBefore = this._cs.at.app_ready == null;
-    const flush = () => { try { if (this._progressLoaded) this._flushSave(); } catch (e) { /* durability is best-effort */ } this._saveMarksFlush(); };
-    this._onPageHide = () => { flush(); this._stopSystemPreview(); this._csAbandon("pagehide"); };
+    // `gone`: the page itself goes, and with it the wait of a class's Save (`_saveClass`): kept in the copy this tab has, as a Save did before it
+    // waited. Not in the moment an account's app has no graph yet: a list takes only techniques it knows, and an empty one would be left
+    const flush = (gone) => { try { if (this._progressLoaded) { if (gone && this._idIndex) this._progressHost?.owed?.forEach((inc) => inc && this.saveSharedList(inc)); this._flushSave(); } } catch (e) { /* durability is best-effort */ } this._saveMarksFlush(); };
+    this._onPageHide = () => { flush(1); this._stopSystemPreview(); this._csAbandon("pagehide"); };
     this._onVisHide = () => {
       // A TAB SWITCH NEVER STOPS, RESTARTS OR REWINDS A VIDEO (VIDTAB1, the owner on 27 Nov: "the youtube video stops when
       // i go to another tab"). Only the player's own pause, closing it, or leaving the page (`pagehide`, back, the pane
@@ -14478,6 +14480,7 @@ class Component extends DCLogic {
    *     again: on offer, and owed no more (a guest's first list is behind the door);
    *   · Save itself, in a tab that must sign in first (`_saveClass`, `first`): that Save kept the class every time, so it does here:
    *     5 s after the graph is in with no pull, in the account's copy in this browser; with no sign-in, or signed out since, as a guest's.
+   * A page that closes meanwhile keeps what a Save owes, in the copy it has (`_csArmHide`), so `owed` holds that class; a note's it does not.
    * While it waits the class is on offer, on any page, so "Not for me" is there to press; that, or a Save by hand, answers it
    * (`_classAnswered`). A page still owed to the sign-in opens first: it does so in the run that takes the note, or in the run that brings the graph.
    * A code that says nothing here (the note comes from localStorage) owes nothing.
@@ -14485,8 +14488,8 @@ class Component extends DCLogic {
   async _keepClass(code, first) {
     const host = this._progressHost, owed = host.owed;
     if (owed.has(code)) return;
-    owed.add(code);
-    await first?.();
+    owed.set(code, first && this._sharedIncoming);
+    try { await first?.(); } catch (e) { /* kept here, then */ }
     for (let n = 20; owed.has(code); ) {
       const a = host.live(), inc = a?._idIndex && a._classOf(code), guest = a?._progressOwner.kind === "guest";
       if (inc && (a._pulled || (first && (guest || n-- <= 0)))) { owed.delete(code); a.saveSharedList(inc); return; }
