@@ -431,7 +431,7 @@
       },
       {
         "question": "Why must calf slicer application always stay slower in training than in competition?",
-        "answer": "Training application must always keep the 5-7 second progressive window; only actual competition justifies full-speed application. In competition, the calf slicer can be applied at full speed once the position is secured, with the understanding that the opponent accepts competition-level risk. The difference exists because: (1) training partners didn't sign up for competition-level injury risk during regular practice, (2) repeated high-speed applications create cumulative muscle damage even without acute injury, (3) a reputation as a safe training partner is essential for long-term development, and (4) learning precise mechanics requires slow application anyway. Even in competition-simulation rounds, maintain training speed — training should always prioritize partner safety over submission completion rates.",
+        "answer": "Training application must always keep the 5-7 second progressive window. In competition, the calf slicer can be applied sooner once the position is secured, but still with steady pressure and never with a jerk. The difference exists because: (1) training partners didn't sign up for competition-level injury risk during regular practice, (2) repeated high-speed applications create cumulative muscle damage even without acute injury, (3) a reputation as a safe training partner is essential for long-term development, and (4) learning precise mechanics requires slow application anyway. Even in competition-simulation rounds, maintain training speed — training should always prioritize partner safety over submission completion rates.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -567,7 +567,7 @@
       }
     ],
     "escape_paths": [
-      "Straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle",
+      "Before the shin wedge is locked in, straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle",
       "Roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck",
       "Clear the boot (attacker's foot on your hip) using your free hand, then use the resulting space to rotate your hips back to neutral alignment and extract your leg from the entanglement to recover half guard"
     ],

@@ -58,7 +58,7 @@
     },
     {
       "variant_name": "Pulsing Squeeze",
-      "description": "Alternate between maximum compression and moderate pressure in rhythmic cycles rather than sustained constant squeeze. Each pulse prevents the opponent from adapting to a static pressure level and creates unpredictable spikes that are harder to manage mentally and physically.",
+      "description": "Alternate between maximum compression and moderate pressure in rhythmic cycles rather than sustained constant squeeze. Each pulse prevents the opponent from adapting to a static pressure level. Build every pulse up again gradually; a sudden spike can break a rib.",
       "when_to_use": "When opponent manages to stabilize their breathing under constant pressure, or when your legs begin fatiguing from sustained maximum squeeze and you need to maintain finishing threat while conserving energy."
     },
     {
@@ -216,7 +216,7 @@
       {
         "error": "Maintaining constant maximum squeeze without pulsing or strategic pressure variation",
         "consequence": "Your legs fatigue rapidly from sustained maximum effort, and opponent adapts to the constant pressure level, finding a breathing rhythm that allows them to survive indefinitely",
-        "correction": "Use pulsing pressure with rhythmic variation between maximum and moderate squeeze levels. This prevents leg fatigue, prevents opponent adaptation, and creates unpredictable pressure spikes."
+        "correction": "Use pulsing pressure with rhythmic variation between maximum and moderate squeeze levels. This prevents leg fatigue and prevents opponent adaptation. Build every pulse up again gradually, without a sudden spike."
       },
       {
         "error": "Positioning hips elevated on opponent's back instead of on the mat beside them",
@@ -394,7 +394,7 @@
       },
       {
         "question": "Twenty seconds of body triangle squeeze and no tap: what do you do next?",
-        "answer": "Sustained pressure without a tap indicates suboptimal angle, effective breathing management by the opponent, or insufficient posterior chain engagement. First, adjust your hip angle to shift compression toward the floating ribs on their bottom side. Second, pulse the pressure with two to three sharp squeeze spikes to disrupt any breathing rhythm they have established. Third, if the squeeze still shows no effect, transition to coordinated choke attacks using the degraded breathing capacity as a setup rather than continuing to invest leg energy in a squeeze that has reached its effectiveness ceiling.",
+        "answer": "Sustained pressure without a tap indicates suboptimal angle, effective breathing management by the opponent, or insufficient posterior chain engagement. First, adjust your hip angle to shift compression toward the floating ribs on their bottom side. Second, ease the squeeze and build it again two or three times, without a sudden spike, to disrupt any breathing rhythm they have established. Third, if the squeeze still shows no effect, transition to coordinated choke attacks using the degraded breathing capacity as a setup rather than continuing to invest leg energy in a squeeze that has reached its effectiveness ceiling.",
         "answer_line": "Shift hips, pulse, then attack neck",
         "distractors": {
           "plausible": [

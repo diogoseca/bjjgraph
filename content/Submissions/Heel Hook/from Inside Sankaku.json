@@ -457,7 +457,7 @@
       },
       {
         "question": "In competition, what factors determine when you commit to the heel hook finish?",
-        "answer": "In competition, consider the time remaining on the clock, the current score, and the ruleset's leg lock permissions. If ahead on points or advantages, patient positional control forces the opponent to take risks. If behind, a more aggressive finishing attempt may be warranted. In submission-only formats, patience is always rewarded since there is no time pressure. Also assess the opponent's defensive skill level from earlier exchanges to determine whether a single committed attack or a sustained chain approach is more appropriate.",
+        "answer": "In competition, consider the time remaining on the clock, the current score, and the ruleset's leg lock permissions. If ahead on points or advantages, patient positional control forces the opponent to take risks. If behind, you may have to commit to the finish sooner, still with a steady turn. In submission-only formats, patience is always rewarded since there is no time pressure. Also assess the opponent's defensive skill level from earlier exchanges to determine whether a single committed attack or a sustained chain approach is more appropriate.",
         "safety_critical": false,
         "answer_line": "Clock, score, ruleset legality",
         "distractors": {

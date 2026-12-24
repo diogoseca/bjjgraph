@@ -547,7 +547,7 @@
       },
       {
         "action": "Roll toward the attacker while pulling the trapped arm free during the positional scramble",
-        "when_to_use": "When positional control begins to loosen during the submission attempt, particularly when the attacker commits weight to the compression and reduces their base stability.",
+        "when_to_use": "When positional control begins to loosen during the submission attempt, particularly when the attacker reduces their base stability, and always before the compression begins.",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates a scramble that disrupts both the submission and the dominant position, potentially recovering to half guard or turtle.",
         "risk": "Rolling incorrectly can tighten the submission. If the attacker follows the roll and maintains shin-elbow connection, the bicep slicer may finish in the new position."
@@ -666,7 +666,7 @@
       },
       {
         "question": "What makes rolling escapes risky when defending the bicep slicer, and when should you attempt them?",
-        "answer": "Rolling escapes are risky because the rolling motion can actually tighten the bicep slicer if the attacker maintains shin-elbow-wrist connection throughout the movement. The rotation may increase compression on the bicep or change the angle to make the hyperextension worse. Rolling should only be attempted when the attacker's base is compromised—specifically when they commit weight to the finishing pressure and reduce their stabilizing controls. The roll must be explosive and committed, aiming to disrupt the entire positional structure rather than just changing the angle of the submission.",
+        "answer": "Rolling escapes are risky because the rolling motion can actually tighten the bicep slicer if the attacker maintains shin-elbow-wrist connection throughout the movement. The rotation may increase compression on the bicep or change the angle to make the hyperextension worse. Rolling should only be attempted when the attacker's base is compromised and the compression has not begun. Once the shin is seated, the wrist is held and the compression begins, do not roll: tap. An early roll must be committed, aiming to disrupt the entire positional structure rather than just changing the angle of the submission.",
         "safety_critical": false,
         "answer_line": "Only roll if their base is broken",
         "distractors": {
