@@ -485,11 +485,11 @@ for (const v of VIEWS) test.describe(v.name, () => {
     expect((await lists(page)).map((l: W) => l.name).sort(), "the account's lists are as they were").toEqual(["Class", "Monday"])
   })
 
-  test(`18. each of the drawer's three files lands late and builds its list again: the button that had the focus has it again, in its new copy (${v.name})`, async ({ page }) => {
+  test(`18. a list of the drawer's lands late, held back until Save has the focus: Save has it again, in its new copy; and so for the other two files, with other buttons (${v.name})`, async ({ page }) => {
     const FILES = ["concepts.json", "aliases.json", "systems-index.json"], held = Object.fromEntries(FILES.map((f) => [f, { never: true }]))
-    const { want } = await classArrives(page, undefined, held)
+    const { want } = await classArrives(page, undefined, held)   // a guest's; the pressed button of an account is in 16
     if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, "[data-share-open]", "the class's cue", v.touch)
-    const buttons = ["[data-shared-dismiss]", `[data-shared-item="${want[1]}"]`, '[data-explore-section="Positions"]'], ringed = (sel: string) => page.locator(sel).evaluate((e) => e.matches(":focus-visible"))
+    const buttons = ["[data-shared-save]", `[data-shared-item="${want[1]}"]`, '[data-explore-section="Positions"]'], ringed = (sel: string) => page.locator(sel).evaluate((e) => e.matches(":focus-visible"))
     for (const [i, file] of FILES.entries()) {
       const b = page.locator(buttons[i]); await b.focus(); await b.evaluate((e) => { (window as W).__btn = e }); const ring = await ringed(buttons[i])
       await landsLate(page, file, v)
