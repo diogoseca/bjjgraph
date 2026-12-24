@@ -147,7 +147,7 @@
       {
         "step_number": 5,
         "action": "Apply controlled finishing pressure",
-        "description": "Increase pressure progressively only while the joint alignment and control remain established."
+        "description": "Increase pressure progressively only while the joint alignment and control remain established. When the arm is straight, hold there and wait for the tap."
       },
       {
         "step_number": 6,

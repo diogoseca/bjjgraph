@@ -204,14 +204,14 @@
       },
       {
         "step_number": 6,
-        "action": "Close the angle to end range",
-        "description": "Continue the flexion smoothly until the opponent's wrist reaches its end range, keeping the elbow trapped so they cannot relieve the pressure by straightening or rotating.",
+        "action": "Close the angle to firm resistance",
+        "description": "Continue the flexion smoothly until you feel firm resistance in the opponent's wrist, keeping the elbow trapped so they cannot relieve the pressure by straightening or rotating.",
         "timing": "The finishing phase, applied slowly"
       },
       {
         "step_number": 7,
         "action": "Finish and release on the tap",
-        "description": "Apply the final increment of flexion over a couple of seconds and release the instant the opponent taps, allowing their hand to return to neutral without snapping it back.",
+        "description": "Hold there without adding flexion, wait for the tap, and release the instant it comes, allowing their hand to return to neutral without snapping it back.",
         "timing": "Final phase, always with safety priority"
       }
     ],
