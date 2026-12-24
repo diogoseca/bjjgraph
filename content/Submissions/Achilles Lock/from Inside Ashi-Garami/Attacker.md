@@ -71,7 +71,7 @@ description: "Capturing the foot, placing the blade on the tendon, and extending
       "name": "Achilles Lock: what sets it apart from the Straight Ankle Lock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Achilles Lock compresses the Achilles tendon with the blade of the forearm driven across it, while the Straight Ankle Lock hyperextends the ankle joint. The corpus disambiguates them by mechanism, and the finishing details follow from that difference."
+        "text": "The Achilles Lock compresses the Achilles tendon with the blade of the forearm driven across it, while the Straight Ankle Lock hyperextends the ankle joint. They differ in mechanism, and the finishing details follow from that difference."
       }
     },
     {
