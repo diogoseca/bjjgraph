@@ -873,6 +873,19 @@ const controls = [
     [['padding:16px 8px;margin:-16px -8px;', 'padding:16px 8px;margin:-16px 0;']], 'nothing drawn moves for it'],
   ['form-link-area-greedy', 'list-door.spec.ts', '10\\. the sign-in form.*1280x800',
     [['padding:16px 8px;margin:-16px -8px;', 'padding:40px 8px;margin:-40px -8px;position:relative;']], 'every other control keeps its own'],
+  // THE HALF SECOND AFTER THE HAND SORTED ITSELF (v1.424.7, `_handTakes`)
+  ['press-sort-no-hold', 'press-after-sort.spec.ts', 'a mouse 0.4 s after the sort a press plays nothing',
+    [['_optionCards?.[0]?.card.parentElement,t,500)', '_optionCards?.[0]?.card.parentElement,t,0)']], 'lies now, plays neither'],
+  ['press-sort-no-hold-tap', 'press-after-sort.spec.ts', 'a finger 0.4 s after the sort a tap plays nothing',
+    [['_optionCards?.[0]?.card.parentElement,t,500)', '_optionCards?.[0]?.card.parentElement,t,0)']], 'lies now, plays neither'],
+  ['press-sort-asked-at-release', 'press-after-sort.spec.ts', 'a mouse 0.4 s after the sort a press plays nothing',
+    [['(s.detail?e:!this._handTakes(s))&&s.stopPropagation()', '!this._handTakes(s)&&s.stopPropagation()']], 'lies now, plays neither'],
+  ['press-sort-digit-not-asked', 'press-after-sort.spec.ts', 'a mouse a digit or Enter 0.4 s after the sort plays nothing',
+    [['?.interacting&&this._handTakes(o)){', '?.interacting){']], 'it plays neither'],
+  ['press-sort-enter-not-asked', 'press-after-sort.spec.ts', 'a mouse a digit or Enter 0.4 s after the sort plays nothing',
+    [['(s.detail?e:!this._handTakes(s))&&s.stopPropagation()', 's.detail&&e&&s.stopPropagation()']], 'nor does Enter on the card that stands there'],
+  ['press-sort-clock-not-started', 'press-after-sort.spec.ts', 'a finger 0.4 s after the sort a tap plays nothing',
+    [['&&s.stopPropagation()},!0),this._drawn(t)}', '&&s.stopPropagation()},!0)}']], 'the sort began a hold'],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
