@@ -66,7 +66,8 @@ export function tell(T) {
   };
   const round = (n, min, more = 0) => { const [x, y, r] = T.xy(n), k = Math.max(min, r + 14); return { l: x - k - more, r: x + k + more, t: y - k, b: y + k }; };
   const rect = (e) => { const q = e.getBoundingClientRect(); return { l: q.left, r: q.right, t: q.top, b: q.bottom }; };
-  const hand = () => { const q = T.parts("hand").flatMap((p) => [...p.querySelectorAll("[data-tech]")]).map(rect).filter((c) => c.l < innerWidth - 30 && c.r > 20); return { l: Math.max(6, Math.min(...q.map((c) => c.l))), r: Math.min(innerWidth - 6, Math.max(...q.map((c) => c.r))), t: Math.min(...q.map((c) => c.t)), b: Math.min(innerHeight - 6, Math.max(...q.map((c) => c.b))) }; };
+  // the cards one sees: the row is cut off at its own ends
+  const hand = () => { const row = rect(document.querySelector(".ng-optionrow")), q = T.parts("hand").flatMap((p) => [...p.querySelectorAll("[data-tech]")]).map(rect).filter((c) => c.l < row.r - 30 && c.r > row.l + 20); return { l: Math.max(6, row.l, Math.min(...q.map((c) => c.l))), r: Math.min(innerWidth - 6, row.r, Math.max(...q.map((c) => c.r))), t: Math.min(...q.map((c) => c.t)), b: Math.min(innerHeight - 6, Math.max(...q.map((c) => c.b))) }; };
   return {
     frame: { l: 0, r: innerWidth, t: 0, b: innerHeight },
     spot: () => { const n = T.here(); return { at: phone ? [innerWidth * 0.5, innerHeight * 0.27] : [innerWidth * 0.33, innerHeight * 0.47], vw: a.rollCamTarget(n, false, n.idx).vw }; },
