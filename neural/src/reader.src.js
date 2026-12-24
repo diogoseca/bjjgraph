@@ -6,6 +6,8 @@
 // v1.253.0 (owner, U114 a, 2026-11-09: "retire those 2 components"): the article's ✕ and the shelf were the only writers of readerBook,
 // landMap and landFeedback, so those three are never read again either: a saved "off" can strand nobody. The article-away map view,
 // hiding the map and hiding the game's feedback went with them (his call).
+import { ngIntroMet } from "./intro-draw.src.js";
+import { ngIntroWanted } from "./intro-ask.src.js";
 import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, NG_WALL_HOST, ngWallProps, NG_EDGE_MS } from "./meter.src.js";
 // METER1: the session replay and autocapture skip any element carrying the app's no-capture class (`NG_NO_CAPTURE` in app.src.jsx,
 // the same string; the eager constant cannot reach this bundle), so the meter's count line and its wall's panel are never recorded.
@@ -315,6 +317,11 @@ export async function installReader(app) {
     if (d && app._pressAway != d.timeStamp && e.pointerId == d.pointerId && Math.hypot(e.clientX - d.clientX, e.clientY - d.clientY) <= 6 && app.deckShown) app.setDeckOpen(false);
   }, true);
   reader.hooked = true; reader.publishCard(app._landEl);
+  // THE INTRODUCTION (v1.427.0, intro.src.js) ON AN ARTICLE: its one quiet line. The front page's story is asked for by the app itself, before
+  // its first landing (`_introHold`). A file that does not come draws nobody, and the next page asks again.
+  const show = (look, now) => import(app._appAsset("intro.js")).then((m) => m.ngIntro(app, look, now));
+  app._introAgain = { met: () => ngIntroMet(), show };   // Settings' row
+  if (ngIntroWanted(app)) show(new URLSearchParams(location.search).get("onboarding")).catch((e) => console.warn("[intro] could not load", e));
 }
 
 class Reader {

@@ -116,6 +116,8 @@ const ratingRule = stripExports("rating.src.js");
 // belt-avatar.src.js (v1.401.0): what the player's belted avatar wears, for the sidebar's foot and the map's corner. Pure like
 // the two above; the unit suite imports it. Its drawing and the slab's pace are the deferred belt-art.js below (v1.401.0).
 const beltAvatar = stripExports("belt-avatar.src.js");
+// intro-ask.src.js (v1.427.0): whom the introduction's later files are fetched for. The app asks it at its start; intro.js imports the same.
+const introAsk = stripExports("intro-ask.src.js");
 {
   // EVERY top-level binding form, not just function/const: two `let NGL_FOO` in one scope is
   // the same SyntaxError, and it would delete the same whole app. (The guard used to scan
@@ -126,7 +128,7 @@ const beltAvatar = stripExports("belt-avatar.src.js");
         (m) => m[1],
       ),
     );
-  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar]];
+  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar], ["intro-ask.src.js", introAsk]];
   const clash = [];
   for (let a = 0; a < groups.length; a++) {
     for (let b = a + 1; b < groups.length; b++) {
@@ -264,6 +266,10 @@ ${ratingRule}
 /* ---- begin belt-avatar.src.js (the belted avatar: what it wears) ---- */
 ${beltAvatar}
 /* ---- end belt-avatar.src.js ---- */
+
+/* ---- begin intro-ask.src.js (whom the introduction is fetched for) ---- */
+${introAsk}
+/* ---- end intro-ask.src.js ---- */
 
 /* ---- begin challenge definitions + pure engine ---- */
 ${challengeDefinitions}
@@ -467,6 +473,14 @@ await build({
   entryPoints: [R("src/belt-art.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/belt-art.js"), logLevel: "info",
   define: { NG_BELT_CSS_BUILD: JSON.stringify(beltCSS) },
+});
+
+// THE INTRODUCTION (v1.427.0): intro.js (the draw, what is counted, what the three tellings share), asked for at the start for a
+// newcomer's device (intro-ask.src.js), and one file per telling, of which a device fetches its own group's. No static import between them: the story's
+// file is handed what it needs. Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
+for (const name of ["intro", "intro-light", "intro-film", "intro-map"]) await build({
+  entryPoints: [R("src/" + name + ".src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/" + name + ".js"), logLevel: "info",
 });
 
 // Independent article renderer: requested on reading intent or after the real first hand.
