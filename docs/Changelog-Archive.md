@@ -29333,3 +29333,13 @@ What a player can do with practice still open was measured by pressing every con
 ## v1.424.6 — The tests' `pick()` freezes the hand when it scrolls, as a wheel or a finger does (24 Dec 2026)
 
 An untouched hand sorts itself once, when its win chances land from a worker, 2.6 to 3.1 s after the hand on a GitHub runner. `pick()` (`e2e/dsl.ts`, 51 files of `e2e/journeys`) scrolls to a card and presses it; the browser's own scroll does not touch the hand, so a sort could fall between the two and carry the card out of the row. One shard of the PR before was red by it: the press was measured on the page's index beside the row. A player's scroll touches the hand, so `pick()` now does too, and that test's wait for the sorted hand, v1.424.0's first cure, is gone: on a machine so slow that the solver reached its own limit, the wait was itself red. The app is unchanged.
+
+## v1.424.7 — A press just after the hand sorted itself plays nothing (24 Dec 2026)
+
+An untouched hand sorts itself once, when its win chances land. The cards change places at once, and that is about when a player has read the hand and reaches for a card: 2.6 s after the deal at 390 px and 3.1 s at 1440 on a GitHub runner. The press played whatever had come to lie under it. Shown on v1.423.0 with a real mouse and a tap: Standing, top, aimed at Deashi Harai, Ankle Pick was played; Closed Guard, bottom, aimed at Arm Drag Sweep, Triangle Choke; Half Guard, top, aimed at Half Guard to Quarter Guard, Leg Weave Pass. Where the places in view keep their cards (Side Control, top, and Standing, top, both at 390 px) nothing went wrong.
+
+A press that begins within half a second after such a sort now plays nothing, by mouse, finger, pen, Enter or digit (`_handTakes`, `_handSorted`, `neural/src/app.src.jsx`). It is the practice bar's own hold (`_held`, `_drawn`), a tenth longer. A pointer is asked where it goes down, so a press begun inside the half second plays nothing however late it ends. A button already down when the win chances land keeps the hand as it is and plays the aimed card, as before. Not held: a sort that moved no card, the player's own "Sort by win chance", the title's controls, the map. The first download grows by about 0.1 KB.
+
+**Not mended here.** The cards still jump to their new places. A slide of 0.25 s, off under reduced motion, was measured at about 0.1 KB more and not built.
+
+**Tests.** `e2e/journeys/press-after-sort.spec.ts` (new: mouse, digit and tap at 0.4 and 0.6 s, and the button already down), `tests/press_hold.test.mjs` 3. The harness waits the half second out before it presses a card (`handTakes`, `e2e/dsl.ts`), as `barTakes` does for the practice bar.

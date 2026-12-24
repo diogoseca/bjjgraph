@@ -144,6 +144,12 @@ type NavEvent = { url: string; type: string; userInitiated: boolean; source: str
 export const barTakes = (page: Page) =>
   page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._barTakes || (a._barTakes(a._session) && !(a._held && a._held(a.drillListRef.current))); });
 
+/** A PERSON'S PRESS ON A CARD OF THE HAND (v1.424.7): once the hand takes one. For half a second after it sorted itself no card plays,
+ *  pointer or key (`_handTakes`, app.src.jsx). Returns at once with no such sort. What a press INSIDE it does is
+ *  press-after-sort.spec.ts's, which presses without this. */
+export const handTakes = (page: Page) =>
+  page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._handTakes || a._handTakes(); });
+
 /** Master the game's list through the app's one seam for it, `_masterList` (no button since v1.400.0, the owner's lab #43):
  *  what the app's own doors call (a corridor door, a place the list does not hold, the last ask graded, the goal met). No press
  *  of the open card leads to it (U280 d, the owner, 10 Dec 2026: route 4's title left). Exported for the journeys whose own
@@ -1385,6 +1391,7 @@ export class Journey {
   async clickByMouse(selector: string, what?: string) {
     const label = what || selector;
     if (/data-master-bar|data-mini-|data-cz-/.test(selector)) await barTakes(this.page);
+    if (/data-tech|ng-?choice|data-arrival-commit/.test(selector)) await handTakes(this.page);
     await this.openingBoardIn();
     const hit = await this.page.evaluate((sel) => {
       const out = { ok: false, x: 0, y: 0, why: "" };
