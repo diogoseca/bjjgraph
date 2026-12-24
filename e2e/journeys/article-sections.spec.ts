@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
-import { journey } from '../dsl'
+import { handSettled, journey } from '../dsl'
 
 // Sections are a view of the served article, not a second content pipeline.
 // U65 b (owner, 2026-10-29) changes the occlusion claim: the current node stays stationary while
@@ -116,9 +116,8 @@ for (const width of [1366, 390]) {
     await j.boot(LOOP)
     await expect(page.locator(READY)).toBeVisible()
     // An untouched hand sorts itself once, when its win chances land, and the article can be ready before that. So the cards are
-    // kept once no sort is to come: any other order, or another element, at the end is then a hand that was built again. "Win chance
-    // unavailable" is the other end of it, on a machine so slow that the solver meets its own limit (landing-reveal.spec.ts).
-    await expect(page.locator('[data-choice-value-status]').first(), 'premise: the hand has sorted itself, or never will').toHaveText(/^(Sorted by win chance|Win chance unavailable)$/, { timeout: 30_000 })
+    // kept once no sort is to come: any other order, or another element, at the end is then a hand that was built again.
+    await handSettled(page)
     const snapshot = await page.evaluate(() => {
       const a = (window as any).__neural; (window as any).__sectionsHand = a.optionsRef.current;
       (window as any).__sectionsCards = [...a.optionsRef.current.querySelectorAll('.ngchoice-title')]

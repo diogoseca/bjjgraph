@@ -1,7 +1,7 @@
 // v1.230.0 reverses v1.218.1 Inspect and v1.220.0 sheet/category/score hierarchy.
 // Old sheet paint/inert cases are superseded by video-cards.spec.ts Watch modal tests.
 import { test, expect } from "@playwright/test";
-import { journey } from "../dsl";
+import { handSettled, journey } from "../dsl";
 
 /**
  * Legacy EDGE arithmetic remains an opponent/comparator regression boundary below.
@@ -291,7 +291,7 @@ test("the submissions constant is gone: the hand is ranked, not alphabetical", a
 
 test("a study grade updates immediate chance without moving card or keyboard identity", async ({ page }) => {
   const j = journey(page);
-  await j.boot("/"); await j.land("Mount Top"); await j.decksSettled();
+  await j.boot("/"); await j.land("Mount Top"); await j.decksSettled(); await handSettled(page);
   const before = await cardEdges(page);
   const candidate = before.slice(0, 8).find((c: any) => c.ty === "transitions" && parseInt(c.odds, 10) < 80);
   expect(candidate, "an unclamped transition with a study deck").toBeTruthy();

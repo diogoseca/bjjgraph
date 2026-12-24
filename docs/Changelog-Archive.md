@@ -29428,3 +29428,5 @@ A press that begins within half a second after such a sort now plays nothing, by
 **Not mended here.** The cards still jump to their new places. A slide of 0.25 s, off under reduced motion, was measured at about 0.1 KB more and not built.
 
 **Tests.** `e2e/journeys/press-after-sort.spec.ts` (new: mouse, digit and tap at 0.4 and 0.6 s, and the button already down), `tests/press_hold.test.mjs` 3. The harness waits the half second out before it presses a card (`handTakes`, `e2e/dsl.ts`), as `barTakes` does for the practice bar.
+
+**Tests that keep the hand's order wait for its one sort.** `handSettled` (`e2e/dsl.ts`) waits until the line says "Sorted by win chance", or "Win chance unavailable" with its Retry; `land` and `decksSettled` do not. Seven tests kept the cards or their order before that and could be red for the sort alone: `article-sections`, `hidden-moves` (two), `legal-pages` (two), `option-hand`, `ask-line`, `option-edge`. `panic-card` had it the other way round: it compared the escapes' odds by index and asked for one that rose, so a sort alone could pass it; it now asks every escape, by name.

@@ -150,6 +150,15 @@ export const barTakes = (page: Page) =>
 export const handTakes = (page: Page) =>
   page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._handTakes || a._handTakes(); });
 
+/** THE HAND STANDS (v1.424.7): no sort is still to come. An untouched hand sorts itself once, when its win chances land from a worker in
+ *  real time, and `land`, `decksSettled` and `readerLayoutSettled` do not wait for that. A test that keeps the hand's cards or their
+ *  order and compares them later asks this first, or it is red for the sort alone. Two endings: "Sorted by win chance", or "Win chance
+ *  unavailable" with its Retry, on a machine so slow that the solver meets its own limit. Without the Retry nothing has been asked for
+ *  yet. Not for a study roll or an Off opponent (no win chances there), nor for a hand a player has touched, which stays as it is. */
+export const handSettled = (page: Page) =>
+  expect.poll(() => page.evaluate(() => [document.querySelector("[data-choice-value-status]")?.textContent, document.querySelector("[data-choice-value-press]")?.getAttribute("data-act")].filter(Boolean).join(", ")),
+    { message: "premise: the hand has sorted itself, or never will", timeout: 30_000 }).toMatch(/^(Sorted by win chance|Win chance unavailable, retry)$/);
+
 /** Master the game's list through the app's one seam for it, `_masterList` (no button since v1.400.0, the owner's lab #43):
  *  what the app's own doors call (a corridor door, a place the list does not hold, the last ask graded, the goal met). No press
  *  of the open card leads to it (U280 d, the owner, 10 Dec 2026: route 4's title left). Exported for the journeys whose own
