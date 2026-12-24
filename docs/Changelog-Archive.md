@@ -29296,7 +29296,7 @@ Until the list is opened again the days never go up. The rating is read when the
 
 **What the day's plan costs to work out.** The whole warm-up of an empty record's plan, in processor time, against the module before it, 56 pairs in two runs: 2 to 3 in 100 less for a player who never rolls, 2 to 3 more for one who has rolled some, 5 more for one who has played 700 techniques and stood in 150 places. The number of solves is the same (5), and so is the longest task of the warm-up (18 ms at the middle on a phone slowed 4x, 38 at the most; the bound is 50).
 
-## v1.424.0 — The browser tab wears the player's belt (ICONS part 3; the orchestrator's brief, 24 Dec 2026)
+## v1.424.0 — The browser tab wears the player's belt (24 Dec 2026)
 
 An account's tab icon shows the belt its avatar wears, from the same painter (`_paintYou` → `ngTabBelt`, neural/src/tab-belt.src.js, in the deferred `belt-art.js`: 16 B gzip more at start, 1,668 B deferred). A guest, a white belt and a page without the app keep the served icon. No stripes: at 16 px one to four look alike.
 
