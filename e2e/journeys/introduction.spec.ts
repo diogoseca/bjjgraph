@@ -100,10 +100,13 @@ async function watched(page: Page, g: string, hit: boolean, from = 1) {
 const landed = (page: Page) => page.evaluate(() => { const { places, seen } = (window as W).__first; return { places, seen } })
 const ALONE = { places: ["Positions/Side-Control"], seen: [] }
 
+/** After a missed finish, by the draws `outcome` and `opp-finish`: the attack still stands and the opponent escapes from it; it was countered, and the opponent
+ *  goes for a finish (the player is caught) or for a place. */
+const OPP = { escape: [0.001, 0.999], finish: [0.95, 0], place: [0.95, 0.999] }
 /** A newcomer's page: nothing saved, the statistics' queue, the group rigged, and the clock running once the rig is in. */
 async function arrive(page: Page, path: string, group: Group | null, opts: Record<string, any> = {}) {
   const j = journey(page)
-  const { roll = 0.01, opp, loaded = false, ...boot } = opts   // `opp`: what the opponent does after a miss, 0 goes for a finish (the player is caught), 0.999 for a place
+  const { roll = 0.01, opp, loaded = false, ...boot } = opts   // `opp`: what comes after a miss, one of `OPP`
   // `loaded`: the library itself, not its queue: a draw still in the queue of a page that is gone is told by nobody (intro_draw, 6)
   await page.addInitScript(({ loaded, u }) => {
     const w = window as W, q: any = (w.posthog = []); w.__NG_INTRO__ = true; if (u) w.__NEURAL_RIG = { onboarding: [u] }   // before the app starts: the front page asks at once
@@ -112,7 +115,7 @@ async function arrive(page: Page, path: string, group: Group | null, opts: Recor
     if (loaded) q.capture = (...a: any[]) => { sessionStorage.setItem("__told", JSON.stringify([...JSON.parse(sessionStorage.getItem("__told") || "[]"), ["capture", ...a]])); return q.push(["capture", ...a]) }
     if (loaded) Object.assign(q, { __loaded: true, config: {}, set_config: (c: any) => Object.assign(q.config, c) })
   }, { loaded, u: group && U[group] })
-  await j.boot(path, { keepTutorial: true, seedRolls: { resolve: [roll, roll], ...(opp != null && { outcome: Array(6).fill(0.001), "opp-finish": [opp, opp], "opp-sub-pick": [0, 0], "opp-pick": [0, 0] }) }, ...boot })
+  await j.boot(path, { keepTutorial: true, seedRolls: { resolve: [roll, roll], ...(opp && { outcome: Array(6).fill(opp[0]), "opp-finish": [opp[1], opp[1]], "opp-sub-pick": [0, 0], "opp-pick": [0, 0] }) }, ...boot })
   await page.evaluate(pump); await page.evaluate(watch)
   return j
 }
@@ -241,13 +244,13 @@ test.describe("on a phone", () => {
       expect(errors().errors.filter((e: any) => !e.at.endsWith("/__snapshot/ping")), "no error on the way").toEqual([])   // (the snapshot button's question, asked on localhost alone)
     })
 
-  for (const [g, opp] of [["light", 0], ["map", 0.999]] as const) test(`${g}: a missed needle is told while it happens`, async ({ page }) => {
-    await arrive(page, "/", g, { roll: 0.995, opp }); await play(page, g, { roll: 0.995 })
-    expect(await page.evaluate(() => (window as W).__watch.titles.includes("They have you")), "premise: the opponent did what the rig says").toBe(opp === 0)
+  for (const [g, opp] of [["light", "finish"], ["map", "escape"]] as const) test(`${g}: a missed needle is told while it happens`, async ({ page }) => {
+    await arrive(page, "/", g, { roll: 0.995, opp: OPP[opp] }); await play(page, g, { roll: 0.995 })
+    expect(await page.evaluate(() => (window as W).__watch.titles.includes("They have you")), "premise: the opponent did what the rig says").toBe(opp === "finish")
   })
 
   test("a wrong answer and a missed needle: the story says so and goes on", async ({ page }) => {
-    await arrive(page, "/", "film", { roll: 0.995, opp: 0.999 }); await play(page, "film", { right: false, roll: 0.995, numbers: "never" })
+    await arrive(page, "/", "film", { roll: 0.995, opp: OPP.place }); await play(page, "film", { right: false, roll: 0.995, numbers: "never" })
     await page.evaluate(() => (window as W).__neural.advance(30_000))
     // (its clock is set, or parked until the app's own frames may set it: `_cwArm`)
     expect(await page.evaluate(() => { const a = (window as W).__neural, q = a._landQ, d = a._decision; return { open: !!q && !q.answered && !q.revealed, kept: a._cwArm ? "all" : d?.total > 0 && d.remaining === d.total ? "all" : JSON.stringify(d) } }), "the next place's question, unseen under the last words, keeps all its time").toEqual({ open: true, kept: "all" })
