@@ -228,7 +228,7 @@ let ngBoots = 0;
 // mounts another owner's instance, which takes nothing: the shelf is lost there exactly as before (the host replaced the
 // instance then too). Document memory only, never storage: a reload empties it, as before; nothing is stored or synced.
 let ngShelf = null;
-const NG_LEGAL_PAGE = /^\/(privacy|terms)(?:\.html|\/)?$/;
+const NG_LEGAL_PAGE = /^\/(privacy|terms|contact)(?:\.html|\/)?$/;
 const NG_LAYER_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const NG_LAYER_ORDER = ["film", "card", "hand"];
 // THE CAMERA'S MOTION (v1.219.0; see `_camStep`). Module scope, so an app built without its
@@ -488,7 +488,10 @@ const NG_IC = {
   // (`practice`, the Practice row's glyph, left with that row in v1.401.0: Master the game's door is the foot's goal slab)
 };
 function ngIcon(d) { return '<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>'; }
-const NG_DRAWER_LOGO = '<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M6.5 16.5l5-9 6 7" stroke="#9ea3ff" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="6.5" cy="16.5" r="2.6" fill="#9ea3ff"/><path d="M11.5 4.6l2.6 2.9-2.6 2.9-2.6-2.9z" fill="#d5d9ea"/><path d="M17.5 11.9l3 5.1h-6z" fill="#e8c070"/></svg>';
+// The site's mark (scripts/render_brand_marks.py), at the head of the drawer. `lazy` is load-bearing: the drawer is closed at
+// boot, and a lazy picture in a closed drawer is not fetched, so the first download carries this tag and not the picture.
+// The margin undoes the static site's bare `img` rule (base.scss: 1rem above and below), which reaches this page too.
+const NG_DRAWER_LOGO = '<img src="/static/icon-96.png" width="32" height="32" alt="" loading="lazy" style="margin:0">';
 // Owner, 2026-10-15: always mix both halves in the overview, even with mastery
 // gold off. Opposite technique poles therefore share a purple-grey site colour.
 const NG_MIX_SITES_BY_DEFAULT = true;
@@ -1890,7 +1893,7 @@ class Component extends DCLogic {
     this._initAuth();     // signed-in? real identity + merge-on-pull cloud sync (facade-gated)
     this.paused = false;
     this.applyFont();
-    // LEGAL3: on /privacy or /terms the box is the page. It opens here, from the article the server sent, before the graph is fetched.
+    // LEGAL3: on /privacy, /terms or /contact the box is the page. It opens here, from the article the server sent, before the graph is fetched.
     { const k = NG_LEGAL_PAGE.exec(location.pathname); if (k) { this._legalHold = true; this.openLegal(k[1], { arrival: true, hash: location.hash }); } }
     let data = null, graphBytes = null;
     for (let attempt = 0; attempt < 5 && !data; attempt++) {
@@ -6828,7 +6831,7 @@ class Component extends DCLogic {
     this.openModal();
     ta.focus();
   }
-  /** GitHub star chip, the last item of the sidebar's last line ("GitHub ★ N"; SIDE2, v1.409.0, the owner's ruling 1: the live
+  /** GitHub star chip, the last item of the sidebar's last line ("★ N", its tooltip and name GitHub since Contact came, v1.420.0; SIDE2, v1.409.0, the owner's ruling 1: the live
    *  count stays): lazy (asked for when the sidebar opens, `setDeckOpen`), day-cached, asked for ONCE per page (SIDE-R2 M5:
    *  re-asking on every open re-fetched after every miss), and NEVER throwing — the harness aborts non-localhost fetches and at
    *  least one spec collects pageerror. NO REQUEST BEFORE THE PERSON'S FIRST PRESS ON THE PAGE (the rule production holds): boot
@@ -6837,7 +6840,7 @@ class Component extends DCLogic {
    *  control; never a pan, a scroll, a scroll key or a lone modifier). NOT `navigator.userActivation`: Chromium carries it over a
    *  same-origin navigation, so a page reached by a press asked at boot (footer-feedback.spec.ts went red on it). The listeners
    *  are added before boot's first await, so a press made before the data (EARLY1) is seen too. A stored count paints at once
-   *  (storage is no request). Until a count lands, or when none does, the link reads "GitHub ★" (its
+   *  (storage is no request). Until a count lands, or when none does, the link reads "★" (its
    *  label's own "★"); with one, its name says it too. footer-feedback.spec.ts counts the requests (mutants first-press,
    *  first-press-ask, first-press-shut, press-trusted, press-click, press-drag). */
   _refreshGhChip() {
@@ -6945,9 +6948,10 @@ class Component extends DCLogic {
     const kids = [...art.children], date = kids.find((n) => n.tagName === "P" && /^effective date/i.test(at(n)));
     let i = kids.findIndex((n) => n.tagName === "H2" && /^in short$/i.test(at(n))), short = [];
     if (i >= 0) { kids[i].remove(); while (kids[++i] && kids[i].tagName !== "H2") short.push(kids[i]); }
-    // no "In short" yet: the page's first section, heading and all. Never its opening paragraphs, which name the operator (the owner's
-    // note on U150, 12 Nov: the short box never prints that name or "an individual"; legal-pages.spec.ts derives the name and pins it)
-    else if ((i = kids.findIndex((n) => n.tagName === "H2")) >= 0) do short.push(kids[i]); while (kids[++i] && kids[i].tagName !== "H2");
+    // no "In short": the page's first section, heading and all. Never its opening paragraphs, which name the operator (the owner's
+    // note on U150, 12 Nov: the short box never prints that name or "an individual"; legal-pages.spec.ts derives the name and pins it).
+    // A page with no section at all (Contact, v1.420.0) is short already: all of it, and no "Extended version" (`_legalFill`: no rest).
+    else if (kids[0]) { i = Math.max(0, kids.findIndex((n) => n.tagName === "H2")); do short.push(kids[i]); while (kids[++i] && kids[i].tagName !== "H2"); }
     // an item that OPENS with a bold phrase ("**What we keep.** ...") shows it as the item's heading; a bold word inside a sentence stays
     short.forEach((n) => { n.remove(); n.querySelectorAll(":scope>li").forEach((li) => { const f = [...li.childNodes].find((c) => c.nodeType == 1 || at(c)); if (f?.tagName == "STRONG") f.dataset.lead = ""; }); });
     date?.remove();
@@ -10023,7 +10027,7 @@ class Component extends DCLogic {
   // menu (v1.94.0 to v1.408.x: Mastered, Moves known, Settings, Feedback, sign in or out, Terms · Privacy · GitHub) is GONE, and
   // nothing it held is lost: the cog opens Settings on General, the badge opens Settings on Account (who you are, sign in or out,
   // Mastered with its list, Moves known: settings-ui.src.js), and the last line under the card holds Feedback, Terms, Privacy and
-  // GitHub ★ N. The card itself says what you know ("N mastered · N moves", `_paintKnown`). The event
+  // GitHub ★ N (Contact came in v1.420.0). The card itself says what you know ("N mastered · N moves", `_paintKnown`). The event
   // `neural_account_menu_opened` ended with the menu; `neural_settings_opened` carries the group (`tab`).
   // The capability checklist, one claim a row, is e2e/journeys/sidebar-foot.spec.ts (account-menu.spec.ts until then).
   _footPress(e, tab) { this._modalBack = e.detail ? null : e.currentTarget; if (this.openSettings(tab, tab ? "account" : "cog") === false) this._modalBack = null; }   // an opening refused keeps no opener for a later, unrelated close (the reader of PR #554)

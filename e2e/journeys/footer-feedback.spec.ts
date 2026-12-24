@@ -15,8 +15,8 @@ import { journey } from "../dsl";
  * to drag it 22.4px left of its own label.
  *
  * Submit is a plain `track()` capture with the text as a property — PostHog-native collection,
- * no backend. The GitHub link is a link always, "GitHub ★"; the star count paints after the star only from a day-cached
- * value or a successful lazy fetch (the harness aborts non-localhost requests, so in test the link must stay "GitHub ★"
+ * no backend. The GitHub link is a link always, "★", named and titled GitHub (the word itself until v1.420.0); the star count paints after the star only from a day-cached
+ * value or a successful lazy fetch (the harness aborts non-localhost requests, so in test the link must stay "★"
  * and NEVER throw — the .catch is load-bearing). The count is asked for when the sidebar opens, never before the person's
  * first press on the page, and once a page (SIDE2: until v1.409.0 when the menu first rendered); the second test pins the
  * sidebar's open and the once a page, the third the first press, the last what a press is (mutants first-press, first-press-ask,
@@ -126,7 +126,7 @@ test("one Feedback row is reachable on every tab, and both kinds reach PostHog @
   expect(issues[0].p.text).toContain("escape tray");
 });
 
-test("the GitHub link paints a day-cached star count and reads GitHub ★ without one, asks once a page and only once the sidebar opens, and never throws", async ({
+test("the GitHub link paints a day-cached star count and reads ★ without one, GitHub its name and tooltip, asks once a page and only once the sidebar opens, and never throws", async ({
   page,
 }) => {
   const j = journey(page);
@@ -139,15 +139,16 @@ test("the GitHub link paints a day-cached star count and reads GitHub ★ withou
   await page.waitForFunction(() => !!(window as any).__neural?._progressLoaded);
   await page.waitForTimeout(1500);   // boot's own idle work has run
   expect(gh, "no request before the sidebar opens").toBe(0);
-  // no cache, fetch aborted by the harness → "GitHub ★", zero page errors
+  // no cache, fetch aborted by the harness → "★", zero page errors
   await j.openFoot();
-  await expect(page.locator("[data-gh-chip]"), "the link says where it goes").toHaveText("GitHub ★");
+  await expect(page.locator("[data-gh-chip]"), "the star alone").toHaveText("★");
+  await expect(page.locator("[data-gh-chip]"), "a pointer resting on it reads where it goes").toHaveAttribute("title", "GitHub");
   await expect(page.locator("[data-gh-label]")).toHaveText("★");
   await expect(page.locator("[data-gh-chip]")).toHaveAttribute("aria-label", "GitHub: star the project");
   await expect.poll(() => gh, { message: "the sidebar's first open asked once" }).toBe(1);
   await j.clickByMouse(".ng-explorer-close", "the drawer's own close");
   await j.openFoot();
-  await expect(page.locator("[data-gh-chip]")).toHaveText("GitHub ★");
+  await expect(page.locator("[data-gh-chip]")).toHaveText("★");
   await page.waitForTimeout(300);
   expect(gh, "a second open the same page asks nothing more").toBe(1);
 
@@ -156,7 +157,7 @@ test("the GitHub link paints a day-cached star count and reads GitHub ★ withou
   await j.boot("/", { preserveStorage: true });
   await j.openFoot();
   await expect(page.locator("[data-gh-label]")).toHaveText("★ 1.2k");
-  await expect(page.locator("[data-gh-chip]")).toHaveText("GitHub ★ 1.2k");
+  await expect(page.locator("[data-gh-chip]")).toHaveText("★ 1.2k");
   await expect(page.locator("[data-gh-chip]")).toHaveAttribute("href", "https://github.com/diogoseca/bjjgraph");
   await expect(page.locator("[data-gh-chip]"), "a screen reader hears the count it shows").toHaveAttribute("aria-label", "GitHub: star the project (1,234 stars)");
   expect(gh, "the day's cache: no request at all").toBe(1);
@@ -181,7 +182,7 @@ const blankOfSidebar = (page: Page) => page.evaluate(() => {
  * a desktop share-link arrival, and an open sidebar asks for the count (`applyDeckVisibility`, `_refreshGhChip`); v1.409.0's first
  * cut asked right there, a request to another origin from a visitor who had touched nothing. The request now waits for the first
  * press on the page, an activation (a trusted click, `_firstPress`): until then a stored count paints at once and otherwise the link reads
- * "GitHub ★"; the first press, the sidebar up, asks, once a page. Each arrival here follows a page the test pressed on: the
+ * "★"; the first press, the sidebar up, asks, once a page. Each arrival here follows a page the test pressed on: the
  * browser's own record of a press (`navigator.userActivation`) carries over such a navigation, so it cannot stand for this rule.
  * A hover and a scroll are no press. MUTANT (by hand, on the served bundle; the archive's v1.409.0): first-press, the wait taken
  * out, red here at "/Positions: no request before a press".

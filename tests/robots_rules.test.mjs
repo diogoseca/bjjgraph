@@ -33,7 +33,8 @@ const AGENTS = ["Googlebot", "bingbot", ...NAMED];
 /** What a page needs to be read, and what a reader of the text is offered. */
 const ALLOWED = [
   "/", "/Positions/Mount", "/Transitions/Closed-Guard-to-Omoplata/Attacker", "/index.css", "/prescript.js", "/postscript.js",
-  "/static/og-image.png", "/static/icon.png", "/markdown/Positions/Mount.md", "/sitemap.xml", "/llms.txt", "/robots.txt",
+  "/static/og-image.png", "/static/og/positions.jpg", "/static/icon.png", "/static/icon-48.png", "/static/pwa/icon-512.png",
+  "/favicon.ico", "/apple-touch-icon.png", "/markdown/Positions/Mount.md", "/sitemap.xml", "/llms.txt", "/robots.txt",
   "/sitemap-index.xml", "/sitemap-positions-roles.xml",
   "/static/neural/app/neural.css", "/static/neural/app/neural.css?v=1.410.8",
 ];

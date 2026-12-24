@@ -1,6 +1,6 @@
 {
   "name": "bjjgraph",
-  "version": "1.418.2",
+  "version": "1.420.0",
   "description": "BJJ knowledge graph and state machine",
   "scripts": {
     "postinstall": "cd source && npm install",
@@ -42,6 +42,7 @@
     "validate:affiliate": "python3 scripts/check_affiliate_surface.py",
     "validate:no-names": "python3 scripts/check_no_names.py",
     "validate:no-names:built": "python3 scripts/check_no_names.py --built",
+    "validate:page-sources": "python3 scripts/check_page_sources.py",
     "validate:video-items": "python3 scripts/check_video_items.py",
     "validate:video-items:built": "python3 scripts/check_video_items.py --built",
     "validate:raw-wikilinks": "python3 scripts/check_raw_wikilinks.py",

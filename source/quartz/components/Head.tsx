@@ -6,6 +6,15 @@ import { escapeScriptContent } from "../util/escape"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import pwaManifest from "../../../pwa/manifest.json"
 
+// THE SHARE PICTURE (v1.417.0): a page of one of these categories, its front page included, carries its category's own picture,
+// static/og/<category>.jpg; every other page (the home page, and /l.html, which copies its head) the
+// site's. All are 1200x630. The files are committed (scripts/render_brand_marks.py draws them);
+// scripts/check_pwa.py fails a build whose page names a picture it does not hold.
+const PICTURED = ["Learning", "Principles", "Positions", "Transitions", "Submissions", "Systems"]
+// The tab icon's sizes beside /favicon.ico and the 256 at /static/icon.png, an address that never
+// moves: search engines ask for a favicon URL that stays the same.
+const ICON_SIZES = [48, 96, 144]
+
 export default (() => {
   const Head: QuartzComponent = ({ cfg, fileData, externalResources }: QuartzComponentProps) => {
     const titleSuffix = cfg.pageTitleSuffix ?? ""
@@ -23,7 +32,10 @@ export default (() => {
     // became `/Positions/static/icon.png`, a 404 (CONSOLE0). Same rule as siteRoot() for the
     // page's other resources (plugins/emitters/helpers.ts); gated by console-clean.spec.ts.
     const iconPath = joinSegments(path, "static/icon.png")
-    const ogImagePath = `https://${cfg.baseUrl}/static/og-image.png`
+    const category = PICTURED.find((c) => `${fileData.slug}/`.startsWith(c + "/"))
+    const ogImagePath = `https://${cfg.baseUrl}/static/${
+      category ? `og/${category.toLowerCase()}.jpg` : "og-image.png"
+    }`
     const canonicalUrl = cfg.baseUrl
       ? `https://${cfg.baseUrl}/${simplifySlug(fileData.slug!) === "/" ? "" : simplifySlug(fileData.slug!)}`
       : undefined
@@ -52,7 +64,8 @@ export default (() => {
       description:
         "Free Brazilian jiu-jitsu study app with an interactive technique map, flashcards, and simulated rolls",
       url: `https://${cfg.baseUrl}`,
-      logo: `https://${cfg.baseUrl}/static/icon.png`,
+      // the install tile, not the free-shaped tab icon: a logo is shown on white
+      logo: `https://${cfg.baseUrl}/static/pwa/icon-512.png`,
       sameAs: ["https://github.com/diogoseca/bjjgraph"],
     }
 
@@ -71,11 +84,12 @@ export default (() => {
     const published = fileData.dates?.published?.toISOString()
     const modified = fileData.dates?.modified?.toISOString()
     // Stamp page-level entities with publisher + dates (signals AI answer engines
-    // use). CollectionPage covers the submission family hubs.
+    // use) and the page's share picture, unless the block brings its own. CollectionPage covers the submission family hubs.
     const enrichSchema = (schema: any) => {
       const t = schema?.["@type"]
       if (t === "WebPage" || t === "Article" || t === "CollectionPage") {
         return {
+          ...(cfg.baseUrl ? { image: ogImagePath } : {}),
           ...schema,
           ...(published ? { datePublished: published } : {}),
           ...(modified ? { dateModified: modified } : {}),
@@ -101,8 +115,8 @@ export default (() => {
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
         {cfg.baseUrl && <meta property="og:image" content={ogImagePath} />}
-        <meta property="og:width" content="1200" />
-        <meta property="og:height" content="675" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
         <meta property="og:type" content="article" />
         <meta property="og:site_name" content="BJJ Graph" />
@@ -117,15 +131,24 @@ export default (() => {
         {cfg.baseUrl && <meta name="twitter:image" content={ogImagePath} />}
         <meta name="twitter:image:alt" content={`BJJ Graph - ${title}`} />
         {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
-        <link rel="icon" href={iconPath} />
+        <link rel="icon" href={joinSegments(path, "favicon.ico")} sizes="16x16 32x32 48x48" />
+        {ICON_SIZES.map((n) => (
+          <link
+            rel="icon"
+            type="image/png"
+            sizes={`${n}x${n}`}
+            href={joinSegments(path, `static/icon-${n}.png`)}
+          />
+        ))}
+        <link rel="icon" type="image/png" sizes="256x256" href={iconPath} />
         {/* Root-absolute like the icon above (CONSOLE0): a page-relative href breaks after the app's
             history.pushState, and the browser re-reads the manifest link on install. */}
         <link rel="manifest" href={joinSegments(path, "manifest.webmanifest")} />
         <meta name="theme-color" content={pwaManifest.theme_color} />
         <link
           rel="apple-touch-icon"
-          sizes="192x192"
-          href={joinSegments(path, "static/pwa/icon-192.png")}
+          sizes="180x180"
+          href={joinSegments(path, "apple-touch-icon.png")}
         />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />

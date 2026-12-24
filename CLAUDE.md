@@ -126,8 +126,7 @@ bjjgraph/
 **The one structural rule:** `content/*.json` is source, `content/*.md` is generated output,
 `templates/` holds the schemas and the Jinja2 that turns one into the other.
 
-No corpus counts are given here on purpose — the ones this file used to carry were wrong by up to
-2.4x and disagreed with its own figures elsewhere. `find content/Positions -name '*.json' | wc -l`
+No corpus counts are given here on purpose: the ones it carried were wrong by up to 2.4x. `find content/Positions -name '*.json' | wc -l`
 is always right.
 
 ---
@@ -256,6 +255,7 @@ ruleset mask or is named in `tests/artifacts/ruleset_surfaces.json` with a reaso
 `validate:flow` the FLOW selfcheck (adjoint vs finite differences) plus the content ratchet on
 `tests/artifacts/flow_validation_baseline.json` ·
 `validate:video-items`(`:built`) upload dates ·
+`validate:page-sources` no page outlives its source ·
 **`validate:claudemd`** this file's own char ratchet and reference integrity.
 
 **The corpus census.** Corpus sizes are hard-coded across specs as tripwires, on purpose. `tests/corpus_census.test.mjs` computes every one of them from the wire (~0.5s, no browser) and fails naming EVERY stale literal at once with `file:line` and `old -> new`; `npm run census:update` rewrites them. Mark a new literal with a trailing `// census:<key>` comment — the line must carry exactly one number outside strings, or the scan refuses it rather than guessing. **This runs in `test:units`, so it fires on a push to dev** — which is the whole point: a push to dev runs no Playwright, so before the census a content change met its stale e2e literals one at a time, a deploy later. That happened twice (v1.155.2, v1.158.1).
