@@ -170,6 +170,15 @@ export const controls = [
   // The ride: the board comes up with its place. A first opening's board stands still since v1.422.0, so it is a restart's.
   ['noride-restart', 'opening-camera.spec.ts', 'a restart \\(Book on\\) breathes out',
     [['this._openStamp(String(Math.round(r*1e4)/1e4),o.toFixed(2)+"px")', 'this._openStamp(String(Math.round(r*1e4)/1e4),"0px")']], 'TRAVEL: the name never jumps'],
+  // ...and its breath out holds the old article where it sat, read against the settled board before the restart (v1.425.1).
+  ['restart-article-not-held', 'opening-camera.spec.ts', 'a restart \\(Book on\\) breathes out',
+    [['Math.abs(t.artOff-d)>.25?', 'Math.abs(t.artOff-d)>1e9?']], 'HOLD-ARTICLE: the fading article stays where it sat'],
+  // THE MAP'S GOLD: the size at which a move's inside is full, and the one below which there is none. A thousandth of a pixel late is
+  // red: the search for each size (`HALVINGS`) is finer than that (v1.425.1).
+  ['gold-inside-full-a-hair-late', 'map-gold.spec.ts', "the map's gold 1440x900 dpr 2",
+    [['inFrom:2.4,inFull:3.2}', 'inFrom:2.4,inFull:3.201}']], 'the inside is gold when and only when the questions are answered'],
+  ['gold-inside-from-the-smallest', 'map-gold.spec.ts', "the map's gold 1440x900 dpr 2",
+    [['inFrom:2.4,inFull:3.2}', 'inFrom:1.4,inFull:3.2}']], "at rs 2.4 px or less the centre is the orb's own colour"],
   // D-433 (2026-10-26): migrate only the phone ordering/short-band premises.
   // U16's account, card spacing, scrolled input, handoff and restoration controls remain.
   // Run at 1cf59ba38 (answerpts round 2): all six killed at the claims named here.
@@ -892,21 +901,36 @@ export const controls = [
   // THE WAITS OF v1.424.7: the journeys that no longer stand still for a file they forbid (dsl.ts, boot()), and restart-notice's polls, which
   // move the game's clock without a pause between two looks. One row for each claim such a wait stands before.
   ['wait-intro-goes-on-after-esc', 'esc-leaves-roll.spec.ts', '1440x900 Esc at the intro, before the start is picked',
-    [['_bareMap(){this.introDone=!0,', '_bareMap(){']], 'no centre text'],
+    [['_bareMap(){this.introDone=!0,', '_bareMap(){']], 'before the start is picked: nothing arrives late'],
   ['wait-intro-goes-on-after-a-press', 'esc-leaves-roll.spec.ts', '390x631 a press on the bare map at the intro, before the start is picked',
-    [['_bareMap(){this.introDone=!0,', '_bareMap(){']], 'no centre text'],
+    [['_bareMap(){this.introDone=!0,', '_bareMap(){']], 'before the start is picked: nothing arrives late'],
   ['wait-first-deal-ends-the-session', 'early-presses.spec.ts', 'mouse 1440x900 Master the game opened before the first roll is dealt',
     [['this._staged!=null||this.startRoll(e,!0)', 'this._staged!=null||this.startRoll(e)']], 'Master the game is still open after the first roll is dealt'],
   ['wait-unweighted-draw-spends-the-opening', 'coldstart-late-payload.spec.ts', 'a slow link does not latch the newcomer',
     [['S?"1":"owed"', '"1"']], 'a draw that could not be weighted must not spend the first impression'],
   ['wait-owed-opening-forgotten', 'coldstart-late-payload.spec.ts', 'the first progress save does not spend',
     [['this._firstImpressionOwed()||!this._returningVisitor()', '!this._returningVisitor()']], 'the opening they were owed is finally given'],
-  ['wait-restart-never-comes', 'restart-notice.spec.ts', "1440x900 mouse the round's notice is its own",
-    [['this.after(.8,()=>{this.endZoom=!1,this.startRoll()})', 'this.after(.8,()=>{this.endZoom=!1})']], 'the new roll starts'],
-  ['wait-clock-never-given-back', 'restart-notice.spec.ts', "1440x900 mouse, the clock held during the round's end with the drawer open while the verdict is up",
-    [['t?this.pauseTimers():this.resumeTimers(),this.endZoom', 't&&this.pauseTimers(),this.endZoom']], "the round's own restart lands"],
+  // the restart that never comes, at each of the three polls that wait for it. (The clock not given back is no mutant here: in test mode the
+  // harness moves the clock and `resumeTimers` returns at once.)
+  ['wait-restart-never-comes', 'restart-notice.spec.ts', "390x631 touch, the clock held during the round's end the drawer opened while the verdict is up",
+    [['this.after(.8,()=>{this.endZoom=!1,this.startRoll()})', 'this.after(.8,()=>{this.endZoom=!1})']], 'the new roll lands'],
+  ['wait-own-restart-never-lands', 'restart-notice.spec.ts', "1440x900 mouse, the clock held during the round's end with the drawer open while the verdict is up",
+    [['this.after(.8,()=>{this.endZoom=!1,this.startRoll()})', 'this.after(.8,()=>{this.endZoom=!1})']], "the round's own restart lands"],
+  ['wait-countdown-leads-nowhere', 'restart-notice.spec.ts', "1440x900 mouse, the clock held during the round's end with the drawer open while the countdown is up",
+    [['this.after(.8,()=>{this.endZoom=!1,this.startRoll()})', 'this.after(.8,()=>{this.endZoom=!1})']], 'the countdown goes on to its new roll'],
   ['wait-held-board-stays-away', 'restart-notice.spec.ts', "390x631 touch, the clock held during the round's end the drawer opened while the verdict is up",
     [['this.endZoom&&this._endBoard(!t))}resetRoll(', '0)}resetRoll(']], 'the article is back'],
+  // THE CARDS TRAVEL WHEN THE HAND SORTS ITSELF (v1.425.2, `_slideCards`)
+  ['sort-slide-rising-card-behind', 'sort-slide.spec.ts', 'each card starts where it stood',
+    [['(a.style.zIndex=2,o.onfinish=', '(o.onfinish=']], 'over the others if it rises'],
+  ['sort-slide-runs-on-under-a-wheel', 'sort-slide.spec.ts', 'a wheel that moves the row lands the cards at once',
+    [['"[data-hide-switch], [data-choice-value-press]")||(this._handTouched=!0,this._slidesLand())', '"[data-hide-switch], [data-choice-value-press]")||(this._handTouched=!0)']], 'every card is on its layout'],
+  ['sort-slide-runs-on-under-a-button', 'sort-slide.spec.ts', 'a button going down on it lands the cards at once',
+    [['"[data-hide-switch], [data-choice-value-press]")||(this._handTouched=!0,this._slidesLand())', '"[data-hide-switch], [data-choice-value-press]")||(this._handTouched=!0)']], 'every card is on its layout'],
+  ['sort-slide-reduced-motion-not-asked', 'sort-slide.spec.ts', 'reduced motion the cards stand in their new places at once',
+    [['if(e(),this._reducedMotion())return;', 'e();']], 'nothing slides'],
+  ['sort-slide-starts-half-way', 'sort-slide.spec.ts', 'each card starts where it stood',
+    [['{translate:i[r]+"px"}', '{translate:i[r]/2+"px"}']], 'starts where it stood'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
