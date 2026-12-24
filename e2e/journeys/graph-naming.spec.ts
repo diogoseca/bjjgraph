@@ -156,7 +156,7 @@ const parkOn = async (page: Page, idx: number, vwFrac: number, inView = false) =
       let cx = n.x;
       let cy = a._LY ? a._LY(n) : n.y;
       // `inView`: in the middle of the map that shows, not of the canvas, where the cards lie over
-      // it (v1.426.0: a move of the hand out of sight is held on the map's edge, with no rings).
+      // it (v1.427.0: a move of the hand out of sight is held on the map's edge, with no rings).
       if (inView) {
         const R = a._viewRect();
         cx += (((a.W - R.left - R.right) / 2) * vw) / a.W;

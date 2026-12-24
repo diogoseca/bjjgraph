@@ -308,7 +308,7 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
     release()
     await expect(page.locator("[data-tech]").first(), "...and the hand is there once they are in").toBeVisible({ timeout: 20_000 })
   })
-  test("READ: choices that come while the article is being read move no line of it", async ({ page }) => {   // (v1.426.0)
+  test("READ: choices that come while the article is being read move no line of it", async ({ page }) => {   // (v1.427.0)
     let release!: () => void; const held = new Promise<void>((r) => { release = r })
     await page.route("**/submission-details/*.json*", async (r) => { await held; await r.continue() })
     await page.goto(at + "Attacker", { waitUntil: "commit" })
@@ -324,7 +324,7 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
       return { count: lines.length, columns: new Set(lines.map(([, was]) => Math.round(was[1] / 200))).size, was: root.scrollTop }
     })
     expect(line.was, "premise: the article was scrolled").toBe(300)
-    expect(line.count, "premise: lines of it are on the screen").toBeGreaterThan(5)
+    expect(line.count, "premise: lines of it are on the screen").toBeGreaterThan(size.name === "computer" ? 5 : 1)
     if (size.name === "computer") expect(line.columns, "premise: in both columns").toBeGreaterThan(1)
     release()
     await expect(page.locator("[data-tech]").first(), "premise: the choices came").toBeAttached({ timeout: 20_000 })

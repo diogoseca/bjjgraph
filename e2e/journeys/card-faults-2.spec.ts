@@ -16,7 +16,7 @@ import { stopQuestionScroll, watchQuestionScroll } from "../fixtures/question-ge
  * G2. A second click on "Answer for Points" never loses the question. The button stands right of the open card at a computer's
  *     size, so the second click of a double click met the bare map, which closes the page. For as long as the answers are guarded
  *     after the take-up (`_landTapGuard`, 500 ms) a press on the map or on a place does nothing: the same `_mapWaits`.
- *     v1.426.0: nor does one on the card's own X, which stands under the link's left end where the article is late.
+ *     v1.427.0: nor does one on the card's own X, which stands under the link's left end where the article is late.
  * G3 is in card-faults.spec.ts, beside the players it needs.
  * G4. The change that pops off a card's number is drawn over its own card. It hung left of the number, and the number stands at the
  *     card's left edge, so it lay over the card before, or was cut by the screen's edge. It rises from just above the number now.

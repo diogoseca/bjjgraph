@@ -468,7 +468,7 @@ await build({
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/belt-art.js"), logLevel: "info",
   define: { NG_BELT_CSS_BUILD: JSON.stringify(beltCSS) },
 });
-// The marks for the linked dots out of sight (EDGE1, v1.426.0): fetched with the belt's drawing (`_ensureBeltArt`), never on boot.
+// The marks for the linked dots out of sight (EDGE1, v1.427.0): fetched with the belt's drawing (`_ensureBeltArt`), never on boot.
 await build({
   entryPoints: [R("src/edge-line.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/edge-line.js"), logLevel: "info",
@@ -489,7 +489,7 @@ await build({
 // a method by that name was overwritten by it (measured: a message never left, "this.a is not a function").
 // MORE2 (v1.393.0): moveIds, relatedPrinciples and principleWhy, the related principles' three methods, pay part of their own cost.
 // Its review's fixes add principleLinks, lateLinks, linkSource and tocRow (the late section's); never `linksOwed`, which e2e/dsl.ts reads.
-// gridW left in v1.426.0 (+6 B): the app sets it when a submission's choices come late (`waitForSubmissionChoices`), so the name stays whole.
+// gridW left in v1.427.0 (+6 B): the app sets it when a submission's choices come late (`waitForSubmissionChoices`), so the name stays whole.
 const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gameKey|selecting|seating|extract|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow)$/;
 await build({
   entryPoints: [R("src/reader.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,

@@ -117,7 +117,7 @@ const inkHook = () => {
 }
 
 /** Seat the roll at `title`, side `role`, the way `land()` does (rigged start and draws), and let the camera settle. */
-/** WHERE THE FRAME DRAWS A DOT (v1.426.0), put on the page as `__at(i)`: `{ x, y, R, hw, held }`, `R` half its bare width, `hw` with
+/** WHERE THE FRAME DRAWS A DOT (v1.427.0), put on the page as `__at(i)`: `{ x, y, R, hw, held }`, `R` half its bare width, `hw` with
  *  its rings. A dot linked to the place and out of sight is held on the map's edge (`_pins`, edge-line.src.js): one alone is drawn at
  *  its mark, at most `m.r0` in radius and with no rings; one of a number is not drawn at all (null). Every other one stands where the
  *  graph has it, at the frame's own lift. That a mark is inked where `_pins` says is edge-line.spec.ts's claim, read as pixels. */
@@ -510,7 +510,7 @@ for (const vp of VPS) {
       expect(rec[rec.length - 1].on.length, "names are dealt again once the camera rests").toBeGreaterThan(2)
       if (step === 1000 / 60) {
         // held: the same camera, frame after frame, reuses the last plan (the same object). Put at the end of its ease first: the last
-        // tenths of a percent still carry a mark on the map's edge over a pixel now and then (v1.426.0), and a plan answers to every box
+        // tenths of a percent still carry a mark on the map's edge over a pixel now and then (v1.427.0), and a plan answers to every box
         const held = await page.evaluate(() => { const a = (window as W).__neural, at = () => [a.cam.cx, a.cam.cy, a.cam.vw].join(), t = a.camTarget; Object.assign(a.cam, { cx: t.cx, cy: t.cy, vw: t.vw, lvw: Math.log(t.vw) }); for (let k = 0; k < 40; k++) a.advance(17); const c = at(), p = a._nm && a._nm.move && a._nm.move.plan; let same = 0; for (let k = 0; k < 60; k++) { a.advance(17); if (a._nm.move.plan === p) same++ } return { same, moved: c !== at() } })
         expect(held.moved, "premise: the camera is held").toBe(false)
         expect(held.same, "60 held frames reuse one plan").toBe(60)

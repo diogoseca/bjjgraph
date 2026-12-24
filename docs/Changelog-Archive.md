@@ -29435,7 +29435,7 @@ That sign-in replaces the app's instance, so what was asked must outlive it. A c
 
 **Price.** 896 B gzip a page: the picture 754, once per browser, and 142 of script (`prescript.js` 2,765 → 3,047 B raw; its line is 3,055). First download 401,350 → 401,393 B gzip (+43; the line is 404,000).
 
-## v1.426.0 — One line of marks along every edge of the map (EDGE1, 24 Dec 2026)
+## v1.427.0 — One line of marks along every edge of the map (EDGE1, 24 Dec 2026)
 
 **What a player sees.** Of a busy place's moves only a few lie on the part of the map you can see: at Side Control on a phone, two hundred lines ran off it to nowhere. Now each of those dots stands at the edge its own line leaves by. Dots that would touch are one number: filled in your side's colour for moves you can make, an outline for the rest. It is one line along each edge, never a second row. A press on a dot opens it; a press on a number shows twice as much map, with room on the side where those dots are.
 
@@ -29471,4 +29471,4 @@ That sign-in replaces the app's instance, so what was asked must outlive it. A c
 
 **Two mends beside it.** The ✕ of the question's card waits half a second with its answers: beside a late article the card stands in the page's column, and the ✕ came under the second click of a double click on "Answer for Points", which hid the question just opened. And a submission's choices that come later than the opening waits for them no longer push the article away under a reader (458 px down on a phone, 488 on a computer): every line on the screen stays where it is while the hand takes its room above. On a computer a film comes with the choices, at the head of the right column. That column alone went down, 303 px, and the parts after it changed sides, so both columns start under the film then, until the next article. The price is room left free over the left column, seen by who scrolls back up.
 
-**Payload.** The file is 5,691 B (3,225 gzip) and comes after the first playable hand.
+**Payload.** The file is 5,683 B (about 3,220 gzip) and comes after the first playable hand; the first download grows by 146 B gzip.

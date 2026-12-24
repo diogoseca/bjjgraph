@@ -1691,7 +1691,7 @@ class Reader {
       // line is the block nearest the reader's top in either column, and a tie stays with the earlier block.
       // v1.251.0 (U97 b): the free width, not the grid's. The grid now stands at 902px through most of a pane slide, while the
       // film still flips from beside the question to under it and grows the stage: 143-168px with no anchor to hold the line.
-      // v1.426.0: `late` (the app sets it to 1): a submission's choices came later than the opening waits for them, above an article that
+      // v1.427.0: `late` (the app sets it to 1): a submission's choices came later than the opening waits for them, above an article that
       // is being read if it is scrolled at all: on a computer its head is still on the screen then, and it all went down 488px. The
       // line is held then too, for 1.5 s from here on, because the hand is fitted over several passes (27px and 9px on a phone after
       // the first). And a film comes with them, at the head of the right column: until the next article both columns start under it
@@ -2012,9 +2012,12 @@ class Reader {
       s.card.toggleAttribute("data-right", right);
       // The first tile under the taller cell starts below it. A float's margin counts from the float before it (CSS 2.1 9.5.1 rule 5),
       // and with nothing yet across the column two tiles of one side would stand side by side, so each clears its own side.
-      css.marginTop = (right ? r == b : l == a) ? at - last + "px" : 0;
+      // `last` is where the float before it starts, margin and all: a first tile's margin is part of it, so it moves `last` nowhere.
+      // (v1.427.0: with room over both columns the right one's first tile stood 303px too high.)
+      const first = right ? r == b : l == a;
+      css.marginTop = first ? at - last + "px" : 0;
       css.clear = a + b ? right ? "right" : "left" : "";
-      last = at;
+      if (!first) last = at;
       if (right) r += height; else l += height;
     }
   }

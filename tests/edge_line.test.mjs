@@ -1,22 +1,26 @@
-// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.426.0): a dot linked to the place you stand on that is out of sight stands
+// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.427.0): a dot linked to the place you stand on that is out of sight stands
 // on the edge its line leaves by; dots that would touch are one number (edge-line.src.js, a file that comes after the first hand and hangs
 // itself on the app; `_edge` and `pin` in app.src.jsx are its places in a frame). The real wire through the real
 // ingest and the real `draw()`, on a recording context: what is held to the rule is what the frame DREW, at rest and in every frame of
 // a drag and of a zoom. In the page itself, under a real hand: e2e/journeys/edge-line.spec.ts.
 //
-// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 32 RED:
-//   where: the first edge instead of the nearest · the cards' line 40 px too low · the drawer's edge taken as the screen's · an edge
-//     kept under a page scrolled over the map · a control or the place's name not kept clear, or the name on its usual side alone
-//   what: kinds in one number · every move called yours · your likeliest lost in a number · a number led by any of its dots · its
-//     count off by one · its dots drawn under it · a line for each of its dots
-//   when: held while a move travels · over a film · at once under a hand · sliding under reduced motion · not packed again on the way ·
-//     no frames asked for on the way, or for ever
-//   names: a move's name over a mark · a mark reported as a name
-//   the graph: places not given back · nor after a frame that threw · the press picks at the true place
-//   what the first form got wrong: the index taken for a card · packed in the order they are in · the drawer's eased edge · a mark as big
-//     as its dot, or drawn so · the second tap goes on · a number shuts the drawer · past the wheel's
-//     limit · a hovered place's lines to the marks · the stand-in of a held dot left behind
-//   the press: a number opens a dot · its edge given to a dot lying under it · three times the map · away from its dots · not held
+// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 63 RED:
+//   where: the nearest edge wrong · the cards' top no edge · the drawer's edge taken as the screen's, or as the eased one · an edge kept under
+//     a page scrolled over the map · the index taken for a card · a control, a corner button or the place's name not kept clear, or the
+//     name on its usual side alone
+//   what: kinds in one number · every move called yours · your likeliest lost in a number · a number led by any of its dots · its count
+//     off by one · its dots drawn under it · a line for each of its dots · a base line to a held dot · rings on a mark (your moves, a lit
+//     set, a session) · a mark as big as its dot, or drawn so
+//   when: held while a move travels, over a film, or while the opening flies · at once under a hand · sliding under reduced motion, or by the
+//     frame · not packed again on the way, or in the order they are in · no frames asked for on the way, or for ever
+//   names and light: a move's name over a mark · a mark reported as a name · the numbers over the light · the light at the marks, or nothing
+//     lent after it · the lights on a way as many as before, under a control, dealt anew by a drag, out and in swapped, to the true place
+//   the graph: places not given back, nor after a frame that threw, nor size and strength · the stand-in of a held dot left behind, or
+//     made with the dot as its prototype · the press picks at the true place
+//   the boxes over the map: kept until the next frame · measured twice a frame
+//   the hover: a hovered place's lines to the marks, or from the ground · the way to a star on the left lost, or its orb not told
+//   the press: a number lights as a dot · its edge given to a dot lying under it · the second tap goes on · a number shuts the drawer ·
+//     past the wheel's limit · not twice the map · away from its dots · not held
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";

@@ -10456,7 +10456,7 @@ class Component extends DCLogic {
   _ensureBeltArt() {
     const n = this._beltArtTries || 0;
     if (this._beltArtLoad || n > 3 || this.__ngDestroyed || typeof window === "undefined" || !this.wrapRef?.current) return;
-    // THE EDGE LINE RIDES THIS START TOO (EDGE1, v1.426.0): the marks for the linked dots out of sight, all of them in edge-line.src.js,
+    // THE EDGE LINE RIDES THIS START TOO (EDGE1, v1.427.0): the marks for the linked dots out of sight, all of them in edge-line.src.js,
     // which hangs itself on this app; where the file does not come, the map is as it was without them
     import(this._appAsset("edge-line.js")).then((m) => m.installEdgeLine(this), () => {});
     this._beltArtLoad = import(this._appAsset("belt-art.js") + (n ? "&retry=" + n : "")).then((m) => {
@@ -17796,7 +17796,7 @@ class Component extends DCLogic {
     this.loadSubmissionChoices(sub).then(() => {
       if (!current()) return;
       // choices later than the opening waits (2.4 s) come in above an article that may be read by now, 458 px of them on a phone: the
-      // reader holds the line being read when its width changes (`keep`, reader.src.js), and is told here to hold it now too (v1.426.0)
+      // reader holds the line being read when its width changes (`keep`, reader.src.js), and is told here to hold it now too (v1.427.0)
       if (this._reader) this._reader.late = 1;
       this._waitingSubmission = null; ready();
     }).catch(() => { if (current()) message(true); });
@@ -20549,7 +20549,7 @@ class Component extends DCLogic {
     // (film stays: its own layer) and persists the choice; the dock brings it back. On the panic
     // drill — same chrome, same seam — it hides the drill and the escapes stay dealt.
     // FOLD1 (owner, U136 a): on an opened card whose question is still open the ✕ folds it back to its one line (_landFold); on the
-    // line, or once answered, it hides Questions with b2's message (U131 b2). While the answers are guarded it waits with them (v1.426.0):
+    // line, or once answered, it hides Questions with b2's message (U131 b2). While the answers are guarded it waits with them (v1.427.0):
     // beside a late article the card stands in the page's column, and its ✕ comes under the second click on "Answer for Points".
     xb.addEventListener("click", (e) => { e.stopPropagation(); if (!this._landTapGuard("land") && !this._landFold()) this.setLayer("card", false, "x"); });
     btns.appendChild(xb);

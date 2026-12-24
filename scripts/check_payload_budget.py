@@ -190,7 +190,7 @@ DEFERRED = (
     "app/mastery-gold.js",
     # v1.401.0 (U264 a): the belt drawn and the slab's pace, imported after the first playable hand or on intent.
     "app/belt-art.js",
-    # v1.426.0 (EDGE1): the marks for the linked dots out of sight, imported with belt-art.js.
+    # v1.427.0 (EDGE1): the marks for the linked dots out of sight, imported with belt-art.js.
     "app/edge-line.js",
 )
 

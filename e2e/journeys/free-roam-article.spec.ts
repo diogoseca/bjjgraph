@@ -76,7 +76,7 @@ const bareMap = (page: Page, within?: Box | null) => page.evaluate((b) => {
     for (let y = box.top + 6; y < box.bottom - 6; y += 23) for (let x = box.right - 6; x > box.left + 6; x -= 29) {
       if (document.elementFromPoint(x, y)?.tagName !== "CANVAS") continue
       a._hover = null
-      if (a._updateHover({ type: "pointerup", clientX: x, clientY: y })) continue   // (v1.426.0: true on a number of the edge line, which is no bare map: a press there shows more of it)
+      if (a._updateHover({ type: "pointerup", clientX: x, clientY: y })) continue   // (v1.427.0: true on a number of the edge line, which is no bare map: a press there shows more of it)
       if (!a._hover || a._hover.idx < 0) return [Math.round(x), Math.round(y)] as [number, number]
     }
     return null

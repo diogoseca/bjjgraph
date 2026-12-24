@@ -117,11 +117,11 @@ export const controls = [
     [['B===this.focusIdx&&!this.activeMove&&', 'B===this.focusIdx&&']], 'a light or an arrowhead while the move travels'],
   ['map-number-press-goes-on', 'edge-line.spec.ts', '1280x800: a number pressed',
     [['if(this._updateHover(_,1))l=1;else if(f>=0){', 'this._updateHover(_,1);if(f>=0){']], 'the press did nothing else'],
-  // EDGE1 (v1.426.0): the dots out of sight, one line of marks along every edge of the map. (What needs no browser: those in the
+  // EDGE1 (v1.427.0): the dots out of sight, one line of marks along every edge of the map. (What needs no browser: those in the
   // header of tests/edge_line.test.mjs.) The `edge-*` rows aim at edge-line.js, the late file.
   ['edge-press-unheard', 'edge-line.spec.ts', '1280x800: a number pressed',
     [['e&&c&&t._edgeShow(e)', 'e&&c&&0']], 'twice as much map', null, 'edge-line.js'],
-  ['edge-touch-unheard', 'edge-line.spec.ts', '390x691: a finger on the first number',
+  ['edge-touch-unheard', 'edge-line.spec.ts', '390x691: a finger on a number, a roll in play',
     [['lt.call(t,n)||!!U(n)', 'lt.call(t,n)']], 'twice as much map', null, 'edge-line.js'],
   ['edge-touch-heard-too-late', 'edge-line.spec.ts', '390x691: a finger on the first number',
     [['t._mapDown(n))},!0)', 't._mapDown(n))},!1)']], 'twice as much map', null, 'edge-line.js'],
@@ -918,7 +918,7 @@ export const mutate = ([name, , , edits, , cssEdits], source, css) => {
 function run() {
   const app = process.env.NEURAL_MUTANT_APP, config = process.env.NEURAL_MUTANT_CONFIG, out = process.env.NEURAL_MUTANT_OUT
   if (!app || !config || !out) throw Error('Name the served app, private config and evidence directory')
-  // a row's seventh word names the late file it aims at, served beside neural.js (v1.426.0)
+  // a row's seventh word names the late file it aims at, served beside neural.js (v1.427.0)
   const files = new Map(), fileOf = late => {
     const path = late ? resolve(app, '..', late) : app
     if (!files.has(path)) files.set(path, readFileSync(path))
