@@ -35,6 +35,14 @@ test("the outline's dots are the map's best-connected places, each where the map
   assert.ok(near(want, D) >= 0.95 * want.length, `${near(want, D)} of the ${want.length} the app draws stand on one of the outline's`)
 })
 
+test("every dot is a place the map will show: in the gi each one, without it all but the few places that need a gi", () => {
+  const shown = (rs) => { const a = ratingApp(ROOT + "source/quartz/static/neural", rs, { live: false }); return a.nodes.filter((n) => n.rep && a.rsAllows(n)).map((n) => [n.x, n.z ? n.y + n.z * n.h : n.y]) }
+  const D = drawn(), without = (rs) => { const S = shown(rs); return D.filter(([x, y]) => !S.some(([a, b]) => Math.hypot(a - x, b - y) < 2)).length }
+  assert.equal(without("gi"), 0, "a dot where no orb comes, in the ruleset a new player has")
+  const n = without("nogi")   // (the page's file is one for every reader: it cannot know the ruleset. They leave with the outline's fade.)
+  assert.ok(n > 0 && n <= 0.08 * D.length, `${n} of ${D.length} dots are places without the gi's own`)
+})
+
 test("the outline is framed as the map's first camera frames it", () => {
   const box = svg.match(/viewBox="([^"]+)"/)[1].split(" ").map(Number), { cx, cy, vw } = app.cam
   for (const [i, v] of [cx - vw / 2, cy - vw / 2, vw, vw].entries()) assert.ok(Math.abs(box[i] - v) < 5, `viewBox ${i}: ${box[i]} against the camera's ${v.toFixed(1)}`)
