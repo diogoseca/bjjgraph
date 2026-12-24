@@ -29494,3 +29494,19 @@ A page's description is what a search engine and a shared link show. 261 of them
 **Eleven questions are asked anew, every card keeps its key.** Six sat in the decks of both players and spoke to one of them; two described a calf slicer as an extension; three named the wrong place for the shin or the thumb. Each carries the key it always had as its `id`. `check_card_keys.py` found the one place where a rewording would have cost progress: the first words of an option are an escape's label, and its key is their hash. That label stays (Ten Finger Guillotine, "Tap immediately if the choke locks in").
 
 **Not covered.** The gate reads the five description keys. A rate in another sentence is found only by reading.
+
+## v1.425.0 — Every page's modified date is checked against its own source's commit (DATES, 24 Dec 2026)
+
+Tests only; no page changes.
+
+**A floor went red for an honest release.** The policy for `modified` asked for at least 16 days, 85 days of span and at most 95 % of the pages on one day. This release gives almost every page a new description, so 5,949 of the 6,038 dated pages truly changed on 24 December: 6 days, 98.53 % on one (5 days and 98.57 % in JSON-LD). The floors stood for one fault, an emitter that loses Git and prints a clock, and had been lowered twice for honest bulk edits (D-308, v1.411.0). 5 days and 99 % would hardly have told this release from that fault.
+
+**The rule now.** Every page that has a source in `content/` prints exactly the date Git gives for that source at the built commit: its last commit's committer time, or a date its frontmatter carries. All pages, from one walk of the history, on `article:modified_time` and on `dateModified`. How many were compared is printed and has a floor of its own (6,000). The days, the span and the largest day are compared with what Git gives for the same pages. Red as well: a page with a source and no date, a date with no source, two sources for one address, a shallow checkout, a walk cut short. Pages with neither source nor date are counted by kind and named: 73 tag listings, 11 pages under `dev/`, 7 folder listings nobody wrote, 3 redirect or shell pages. `published` keeps its floors.
+
+**One implementation, two callers.** `scripts/check_publication_dates.py` holds it. The deploy gate runs it on the built site at HEAD, the golden census (`tests/quartz_dates_contract.test.mjs`) on the capture at the capture's own commit, and once more with a build clock put in, which must be red on every page. `emit_fingerprint.py` never read the policy.
+
+**Measured.** On the accepted captures of 7de1b09ae and 2563813b5: 6,038 and 6,035 pages compared, 0 mismatches on both. The shared walk names the same commit as `git log -1` asked file by file, for all 4,539 sources, at both commits. The check read whole pages and now gives the same parser each page's head: the same rows, byte for byte, for 10 s of processor time in place of 66 (16 to 33 s by the clock on a busy machine, where whole pages took 94).
+
+**Mutants.** On the real rows of 2563813b5: every page the build time and all pages one instant, red on 6,038; one page the build time, one page another page's date, red on that page by name; no page compared, red; the walk cut to 40 commits or to half its bytes, red before a page is read. The checker's own are listed in `tests/publication_date_health.test.mjs`, which makes its own repository.
+
+**Not covered.** `validate:sitemap-dates` still asks for 5 days, and the sitemap of this release has exactly 5.
