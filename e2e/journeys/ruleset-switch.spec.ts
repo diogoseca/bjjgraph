@@ -42,6 +42,14 @@ async function close(page: Page) {
   await page.keyboard.press("Escape")
   await expect(page.locator("[data-settings-gi]"), "Settings is closed").toBeHidden()
 }
+/** Settings closed the other way: a press beside its window, which also starts a stopped board where nothing is being read (`setPaused`) */
+async function closeBeside(page: Page) {
+  const at = await page.evaluate(() => { const m = (window as any).__neural.modalRef.current as HTMLElement
+    for (let y = 8; y < innerHeight; y += 24) for (let x = 8; x < innerWidth; x += 24) if (document.elementFromPoint(x, y) === m) return { x, y }
+    return null })
+  expect(at, "premise: there is room beside the window").not.toBeNull(); await page.mouse.click(at!.x, at!.y)
+  await expect(page.locator("[data-settings-gi]"), "Settings is closed").toBeHidden()
+}
 /** seated at `place` in `frame` with a hand on the screen */
 async function seated(page: Page, j: J, frame: "gi" | "nogi", place: string) {
   await page.evaluate((f) => (window as any).__neural.setGiMode(f), frame); await j.land(place)
@@ -117,6 +125,9 @@ test("a page being read that needs the gi: closing Settings in no-gi leaves the 
   const j = journey(page); await page.addInitScript(() => localStorage.setItem("bjj_gi_mode", "gi")); await j.boot("/Positions/Lasso-Guard/Bottom")
   await expect.poll(async () => { await j.advance(300); return (await cards(page)).length }, { message: "premise: the page's board has its cards", timeout: 45_000 }).toBeGreaterThan(0)
   const was = await state(page), url = page.url(), gi = await cards(page); expect(was.at, "premise").toBe("Lasso Guard Top")
-  await openGeneral(page, j); await press(page, "No-gi"); await close(page); await j.advance(1500)
-  expect(await rolls(page), "no new roll").toBe(0); expect(page.url(), "the same address").toBe(url); expect([(await state(page)).at, await cards(page)]).toEqual([was.at, gi])
+  for (const [how, shut] of [["Escape", close], ["a press beside the window", closeBeside]] as const) {
+    await openGeneral(page, j); await press(page, "No-gi"); await shut(page); await j.advance(1500)
+    expect(await rolls(page), `${how}: no new roll`).toBe(0); expect(page.url(), `${how}: the same address`).toBe(url); expect([(await state(page)).at, await cards(page)], how).toEqual([was.at, gi])
+    await openGeneral(page, j); await press(page, "Gi"); await close(page)
+  }
 })
