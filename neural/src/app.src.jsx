@@ -24072,7 +24072,11 @@ class Component extends DCLogic {
     this._chainBackTo = { idx, until: this.now + 1.5 };
   }
 
-  /** THE CHAIN'S PATH (OPP1, S2): each leg a line from orb rim to orb rim ending in an arrowhead at its destination; his
+  /** DRAWN IN ORDER (v1.428.0): an arrow's tip is where the move is right now. A leg a pulse runs grows at the pulse's head; his
+   *  failed attempt, which no pulse runs, is drawn out in 0.3 s; a cross is stamped once its leg is whole, from 2.2 times its size
+   *  (a spring). `L.g` is how far the leg has got, 0 to 1, and never goes back: the next pulse may pass the same two places.
+   *  Reduced motion: every leg whole at once, as before.
+   *  THE CHAIN'S PATH (OPP1, S2): each leg a line from orb rim to orb rim ending in an arrowhead at its destination; his
    *  own failed leg dashed in his colour and dimmed, crossed at its middle; the opponent's solid in the opponent's colour.
    *  A leg too short for its line still shows its arrowhead at the destination's rim (the orchestrator's guard for the
    *  widest framing: "a leg under 24 px on screen still shows its arrowhead"). Published: `_lastChain`, what this frame drew
@@ -24082,25 +24086,30 @@ class Component extends DCLogic {
     const ch = this._chain; if (!ch || !ch.legs.length) return;
     const k = this._chainK(false);
     if (k <= 0) { if (ch.ended && !this._replay) this._chain = null; return; }
-    const { scale, nodeK, kLOD, LY, ox, oy, dpr } = F, drawn = [];
+    const { scale, nodeK, kLOD, LY, ox, oy, dpr } = F, drawn = [], p = this.pulse, calm = this._reducedMotion();
     ctx.save(); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.lineCap = "round";
     for (const L of ch.legs) {
       const a = this.nodes[L.a], b = this.nodes[L.b]; if (!a || !b) continue;
       const ax = a.x * scale + ox, ay = LY(a) * scale + oy, bx = b.x * scale + ox, by = LY(b) * scale + oy;
       const d = Math.hypot(bx - ax, by - ay); if (d < 1) continue;
       const ux = (bx - ax) / d, uy = (by - ay) / d;
+      const i = p ? p.path.findIndex((n, j) => n === L.a && p.path[j + 1] === L.b) : -1;
+      const g = L.g = Math.max(L.g || 0, calm ? 1 : i >= 0 ? (p.seg > i ? 1 : p.seg < i ? 0 : this.ease(p.t)) : L === ch.legs[0] && L.who === "you" ? Math.min(1, (this.now - ch.t0) / 0.3) : 1);
+      if (g < 1) this._live("chain"); else L.at ??= this.now;
+      if (!g) continue;
       const rb = this._nodeHalfW(b, scale, nodeK, kLOD, true) + 3, ra = Math.min(this._nodeHalfW(a, scale, nodeK, kLOD, true) + 3, Math.max(0, d - rb));
       const you = L.who === "you", col = you ? { r: 94, g: 149, b: 255 } : { r: 255, g: 140, b: 100 }, al = (you ? 0.55 : 0.95) * k;
       const h = you ? 7 : 10, w = h * 0.55;
-      const ex = bx - ux * rb, ey = by - uy * rb, sx = ax + ux * ra, sy = ay + uy * ra;
+      const tip = Math.max(ra, Math.min(d - rb, d * g)), ex = ax + ux * tip, ey = ay + uy * tip, sx = ax + ux * ra, sy = ay + uy * ra;
       ctx.strokeStyle = this.rgba(col, al); ctx.fillStyle = this.rgba(col, al);
       if (Math.hypot(ex - sx, ey - sy) > h) {
         ctx.lineWidth = you ? 1.6 : 2.4; ctx.setLineDash(you ? [5, 4] : []);
         ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(ex - ux * h * 0.6, ey - uy * h * 0.6); ctx.stroke(); ctx.setLineDash([]);
       }
       ctx.beginPath(); ctx.moveTo(ex, ey); ctx.lineTo(ex - ux * h - uy * w, ey - uy * h + ux * w); ctx.lineTo(ex - ux * h + uy * w, ey - uy * h - ux * w); ctx.closePath(); ctx.fill();
-      if (you && L.res) {
-        const mx = (sx + ex) / 2, my = (sy + ey) / 2, q = 3.5;
+      if (you && L.res && g === 1) {
+        const s = calm ? 1 : ngSpring(this.now - L.at, 0.24, 0.35), mx = (sx + ex) / 2, my = (sy + ey) / 2, q = 3.5 * (2.2 - 1.2 * s);
+        if (this.now - L.at < 0.6) this._live("chain");
         ctx.strokeStyle = this.rgba({ r: 255, g: 110, b: 110 }, 0.9 * k); ctx.lineWidth = 1.8;
         ctx.beginPath(); ctx.moveTo(mx - q, my - q); ctx.lineTo(mx + q, my + q); ctx.moveTo(mx + q, my - q); ctx.lineTo(mx - q, my + q); ctx.stroke();
       }

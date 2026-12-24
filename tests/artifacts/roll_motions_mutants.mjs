@@ -8,7 +8,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../..", import.meta.url)), src = readFileSync(join(ROOT, "neural/src/app.src.jsx"), "utf8");
-const N = "the needle is drawn back", F = "the ring is 22 map units", V = "the verdict stays", C = "reduced motion: the needle", L = "a landing's lights", W = "the arrowheads that show direction", Q = "reduced motion: nothing travels";
+const N = "the needle is drawn back", F = "the ring is 22 map units", V = "the verdict stays", C = "reduced motion: the needle", L = "a landing's lights", W = "the arrowheads that show direction", Q = "reduced motion: nothing travels", Y = "his failed arrow", O = "each of the opponent's arrows", R = "reduced motion: the whole path";
 const M = {
   control: [null, "ngSpring(u, 0.42, 0.22)", "ngSpring(u, 0.42, 0.220)"],
   "needle-not-drawn-back": [N, "back = 14 / 360", "back = 0"],
@@ -32,6 +32,13 @@ const M = {
   "arrowheads-gone-for-ever": [W, "wait = op?.rip && !op.landed && !op.cancelled", "wait = op?.rip && !op.landed"],
   "calm-lights-travel": [Q, "to = neighborIdxs.filter((i) => this.nodes[i]), still = this._reducedMotion()", "to = neighborIdxs.filter((i) => this.nodes[i]), still = false"],
   "calm-arrowheads-wait": [Q, "else this._wayT = this.now", "this._wayT = this.now", "up = still ? 1 : wait", "up = wait"],
+  "own-arrow-at-once": [Y, "Math.min(1, (this.now - ch.t0) / 0.3)", "1"],
+  "cross-before-its-arrow": [Y, "if (you && L.res && g === 1)", "if (you && L.res)"],
+  "cross-not-stamped": [Y, "q = 3.5 * (2.2 - 1.2 * s)", "q = 3.5"],
+  "his-legs-at-once": [O, "(p.seg > i ? 1 : p.seg < i ? 0 : this.ease(p.t))", "1"],
+  "his-tip-off-the-pulse": [O, "0 : this.ease(p.t))", "0 : p.t * p.t)"],
+  "a-later-pulse-takes-back": [O, "L.g = Math.max(L.g || 0, ", "L.g = Math.max(0, "],
+  "calm-path-drawn": [R, "calm ? 1 : i >= 0", "i >= 0"],
 };
 const ALL = readFileSync(join(ROOT, "tests/roll_motions.test.mjs"), "utf8").match(/^test\(/gm).length;
 const only = process.argv.slice(2), dir = mkdtempSync(join(tmpdir(), "roll-motions-")); let bad = 0, ran = 0;

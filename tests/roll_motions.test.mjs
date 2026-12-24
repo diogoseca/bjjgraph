@@ -171,3 +171,52 @@ test("reduced motion: nothing travels and nothing waits, every move's orb is lit
   const fills = f.frame(10.05).lights.filter((q) => q.op === "fill" && q.path.length);
   assert.ok(fills.length > 5 && fills.every((q) => !/,\s*0\)$/.test(q.style)), "arrowheads at once");
 });
+
+// ── the opponent's turn ────────────────────────────────────────────────────────────────────────────────────────────────────
+/** the chain's marks this frame drew: lines and heads by colour, crosses by theirs (this pass draws in screen px) */
+function chain(f, now) {
+  const d = f.frame(now).map, is = (q, c) => typeof q.style === "string" && q.style.replace(/\s/g, "").startsWith("rgba(" + c);
+  return { legs: f.a._lastChain ? f.a._lastChain.legs : [], yours: d.filter((q) => q.op === "stroke" && q.dash && is(q, "94,149,255")), his: d.filter((q) => q.op === "stroke" && is(q, "255,140,100") && q.w === 2.4),
+    cross: d.filter((q) => q.op === "stroke" && is(q, "255,110,110") && q.path.length === 2 && q.w === 1.8).map((q) => q.path[0][1][0] - q.path[0][0][0]) };
+}
+function turnOf(opts) {
+  const f = stand({ zoom: 6, ...opts }), { a, n } = f, own = a.optionsFor(n.idx).filter((o) => o.res >= 0), far = (i, j) => Math.hypot(a.nodes[i].x - a.nodes[j].x, a.nodes[i].y - a.nodes[j].y);
+  const miss = own.reduce((m, o) => (far(n.idx, o.idx) > far(n.idx, m.idx) ? o : m)), def = own.filter((o) => o.idx !== miss.idx).reduce((m, o) => (far(n.idx, o.idx) > far(n.idx, m.idx) ? o : m));
+  a._chainArticle = () => {}; a._ensureGameplanRuntime = () => {};
+  a._chainOn([{ a: n.idx, b: miss.idx, who: "you", res: "failure" }]);
+  return Object.assign(f, { P: n.idx, miss: miss.idx, def: def.idx });
+}
+const len = (L) => Math.hypot(L.x2 - L.x1, L.y2 - L.y1);
+
+test("his failed arrow is drawn out in 0.3 s, and only then is the cross stamped on it, from 2.2 times its size", () => {
+  const f = turnOf(), at = (t) => chain(f, 10 + t), lens = [0.05, 0.1, 0.15, 0.2, 0.25, 0.31].map((t) => { const c = at(t); if (t < 0.3) assert.equal(c.cross.length, 0, "no cross yet at " + t); return len(c.legs[0]); });
+  for (let i = 1; i < lens.length; i++) assert.ok(lens[i] > lens[i - 1], "the tip only goes on: " + lens.map((x) => x.toFixed(0)));
+  assert.ok(lens[2] < 0.7 * lens[5], "half way in time is not the whole arrow");
+  const sizes = []; for (let t = 0.32; t < 1.2; t += 0.02) sizes.push(at(t).cross[0]);
+  assert.ok(sizes[0] > 1.7 * 7 && Math.min(...sizes) < 7 && Math.abs(sizes.at(-1) - 7) < 0.05, `from ${sizes[0].toFixed(1)} px to 7 (${Math.min(...sizes).toFixed(2)} on the way)`);
+});
+
+test("each of the opponent's arrows grows at the pulse that runs it: the tip is the pulse, the next leg is not there before its turn", () => {
+  const f = turnOf(), { a, P, def, miss } = f, path = [P, def, P]; a.now = 12;
+  a._chainOn([{ a: P, b: def, who: "opp" }, { a: def, b: P, who: "opp" }]); a._chain.opp = 12;
+  a.pulse = { path, seg: 0, t: 0, done: false };
+  assert.equal(chain(f, 12.3).legs.filter((L) => L.who === "opp").length, 0, "nothing of his before the pulse leaves");
+  const sc = f.scale, px = (h) => [(h.x - a.cam.cx) * sc + a.W / 2, (h.y - a.cam.cy) * sc + a.H / 2]; let met = 0, last = 0;
+  for (const seg of [0, 1]) for (let t = 0.1; t < 1; t += 0.1) {
+    Object.assign(a.pulse, { seg, t }); const legs = chain(f, 12.5 + seg + t).legs.filter((L) => L.who === "opp"), L = legs.at(-1), h = px(a.headPos());
+    assert.equal(legs.length, seg + 1, "one leg a seg"); const off = Math.hypot(L.x2 - h[0], L.y2 - h[1]);
+    if (t > 0.35 && t < 0.65) { assert.ok(off < 1.5, `the tip is the pulse (${off.toFixed(1)} px off at ${seg}/${t.toFixed(1)})`); met++; }
+    if (seg) assert.equal(Math.round(len(legs[0])), last, "the first leg stays whole"); else last = Math.round(len(L));
+  }
+  assert.ok(met >= 4, "premise: the tip was read under way");
+  Object.assign(a.pulse, { seg: 2, t: 0, done: true });
+  const whole = chain(f, 15).legs; assert.equal(whole.length, 3); a.pulse = { path: [P, miss], seg: 0, t: 0.1, done: false };
+  assert.deepEqual(chain(f, 15.1).legs, whole, "a later pulse over the same two places takes nothing back");
+});
+
+test("reduced motion: the whole path is there at once, its cross at its own size", () => {
+  const f = turnOf({ calm: true }), { a, P, def } = f;
+  const c = chain(f, 10.02); assert.equal(c.legs.length, 1); assert.ok(Math.abs(c.cross[0] - 7) < 1e-6);
+  const L0 = len(c.legs[0]); a._chainOn([{ a: P, b: def, who: "opp" }, { a: def, b: P, who: "opp" }]); a._chain.opp = 10.02; a.pulse = { path: [P, def, P], seg: 0, t: 0, done: false };
+  const d = chain(f, 10.04); assert.equal(d.legs.length, 3, "both of his legs before the pulse leaves"); assert.equal(len(d.legs[0]), L0);
+});
