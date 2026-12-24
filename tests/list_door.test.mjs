@@ -15,6 +15,7 @@
 //   10 a class refused while it is being kept is not kept; 11 a Save is never lost without a word;
 //   12 (and 12b) the door with the class's page gone, and with an account whose lists do not come;
 //   13 the page closed while a Save waits; 14 a sign-in that throws in that wait;
+//   15 an account's own Save before its lists are read waits for them; 16 an answer in one tab leaves what another tab answered;
 //   5  the guest's foot: a definite guest with Master the game shut, and nobody else; an account still being verified is no guest.
 // MUTANTS: see the table at the end of this file.
 // Run: node --test tests/list_door.test.mjs

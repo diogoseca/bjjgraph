@@ -836,9 +836,16 @@ export const controls = [
     [['"[data-list-add],[data-shared-save]"', '"[data-list-add]"']], 'the same door is still there'],
   // v1.424.5: a guest's tab whose browser holds a session since, and a class asked for at the door by a tab that has gone on
   ['class-kept-by-a-guest-tab', 'list-door.spec.ts', '14\\. a class open in two tabs',
-    [['if(t&&this._progressOwner?.kind==="guest"&&this._auth()?.isAuthenticated?.()&&this._persistNow().status==="saved")', 'if(!1)']], "loaded again, once a guest's copy has joined the account: still one"],
+    [['this._auth()?.isAuthenticated?.()&&this._persistNow().status==="saved"', '!1']], "loaded again, once a guest's copy has joined the account: still one"],
   ['class-kept-on-its-page-alone', 'list-door.spec.ts', '15\\. a class received.*390x631 touch',
     [['?this._keepClass(i.list):o&&i.list&&n&&', '?n&&this._keepClass(i.list):o&&i.list&&n&&']], 'signed in on another page'],
+  // a class kept once, the last two ways: an account's Save before its lists are read, and an answer that takes back another tab's
+  ['class-kept-before-the-lists', 'list-door.spec.ts', "16\\. Save on an account's page.*390x631 touch",
+    [['!this._pulled&&!this._progressLocalOnly', '!1']], 'the press is seen to be taken'],
+  ['class-kept-unseen', 'list-door.spec.ts', "16\\. Save on an account's page.*1280x800 mouse",
+    [['a.disabled=!!this._progressHost?.owed.get(t.code)', 'a.disabled=!1']], 'the press is seen to be taken'],
+  ['class-answer-forgotten', 'list-door.spec.ts', '17\\. one class kept in one tab',
+    [['_classHeld(t){this._flushSave();', '_classHeld(t){']], 'kept already: not offered again'],
   ['form-link-area', 'list-door.spec.ts', '10\\. the sign-in form.*390x631',
     [['font-weight:600;padding:16px 8px;margin:-16px -8px;', 'font-weight:600;']], '44 px tall, 8 px past the words'],
   ['form-link-area-moves', 'list-door.spec.ts', '10\\. the sign-in form.*320x568',
