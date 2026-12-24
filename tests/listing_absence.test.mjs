@@ -21,7 +21,9 @@
 //   - _mdp_mechanics.options ignoring absent_at: case 3;
 //   - the member copy dropping absentAt (ingest): case 2;
 //   - listing_absences not naming a listing at a state the frame masks (v1.216.0): case 4, which then
-//     deals the gi-only table at all 4 states in no-gi.
+//     deals the gi-only table at all 4 states in no-gi;
+//   - the walk not following a move's landing in a finish, and listing_absences not naming that finish at its own origin,
+//     or naming it in gi too: the first case.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync, mkdtempSync, mkdirSync, writeFileSync, copyFileSync, rmSync } from "node:fs";

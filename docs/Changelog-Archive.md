@@ -29421,6 +29421,8 @@ That sign-in replaces the app's instance, so what was asked must outlive it. A c
 
 **What changed.** The walk follows a landing in a finish that the ruleset gives a share, in the shared table and in a listing's own. The finish is there; it is no card at Inside Sankaku itself, because no table gives it a share there (`absentAt`, named by `listing_absences`): the entry is the way to it. Nothing authored changed, and nothing in gi.
 
+**Win chances.** All 532 first hands of no-gi solved on the data before and after (a player without a record): 8 of 2,812 cards move, all at Inside Sankaku. The entry on top goes from 39 to 77 %, its hand stays at 81 % (another card is its best); underneath the hand goes from 51 to 54 %. A landing that led to an empty hand had counted as neither won nor lost. The solver's gi data is the same file, byte for byte.
+
 **The gate.** `validate:availability` reads every landing of every move a ruleset reaches, counts them, those in a finish apart, and fails when one leads to a place that ruleset does not have or to a name nothing knows. A synthetic graph holds the walk to it (`selftest_landing_walk`).
 
 **Tests.** `tests/ruleset_availability.test.mjs` (every landing of a move the game deals, on the real app), `tests/listing_absence.test.mjs`, `tests/listing_tables_test.py`, `e2e/journeys/nogi-landing.spec.ts`.
