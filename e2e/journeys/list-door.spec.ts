@@ -28,7 +28,8 @@ import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-au
  *      moved to its star's new place, the star saying that its menu is open;
  *  12. a class refused while the mail of a sign-up is out is not kept by the confirmation;
  *  13. the door of 5 stays too when the drawer's list is built again under it (the concepts' index lands) and the next cards land;
- *  14. the class open in two tabs, kept from the first by a log-in: the second, still a guest's, keeps no second copy of it (v1.424.5).
+ *  14. the class open in two tabs, kept from the first by a log-in: the second, still a guest's, keeps no second copy of it (v1.424.5);
+ *  15. the class of 5 with one of its techniques opened first, so that the page is no longer its link: kept by the log-in all the same.
  * WHO MEETS IT (a build with no accounts, an account played offline, a sign-in being verified) and which tab the menu opens in are
  * rules, in tests/list_door.test.mjs.
  *
@@ -407,6 +408,16 @@ for (const v of VIEWS) test.describe(v.name, () => {
     await doorUp(page, "still"); await notNow(page, v.touch)
   })
 
+  test(`15. a class received, one of its techniques opened, then Save and a log-in at the door: kept, though the page is no longer its link (${v.name})`, async ({ page }) => {
+    const { want, blob } = await classArrives(page), path = () => new URL(page.url()).pathname, link = `/l/${blob.code}`
+    if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, "[data-share-open]", "the class's cue", v.touch)
+    await press(page, "[data-shared-item]", "a technique of the class", v.touch)
+    await expect.poll(path, { message: "premise: the technique's page is open, and the address is no longer the link" }).not.toBe(link)
+    await explore(page, v.touch); expect((await onOffer(page)).class, "premise: the class is still on offer").toEqual([...want].sort())
+    await saveAtTheDoor(page, v.touch); await logInFromDoor(page, v.touch)
+    expect(path(), "premise: signed in away from the link").not.toBe(link)
+    await keptOnce(page, [want], "signed in on a technique's page")
+  })
   test(`8. a class received, Save, then Google: kept beside the account's two lists, once, whatever is loaded again (${v.name})`, async ({ page }) => {
     journey(page).allowNavigation(/^http:\/\/localhost:\d+\/(\?code=synthetic-code|l\/[\w-]+)?$/, "Google's round trip, and a reload of the class's link")
     const { want } = await classArrives(page), mine = await techniques(page, [20, 40, 60, 80])

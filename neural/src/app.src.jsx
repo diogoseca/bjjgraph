@@ -9545,10 +9545,6 @@ class Component extends DCLogic {
           const age = Date.now() - intent.at, at = location.pathname + location.hash;
           due = age >= 0 && age < (intent.mode === "create" ? NG_SIGNIN_CREATE_MS : NG_SIGNIN_INTENT_MS);
           fresh = intent.at < performance.timeOrigin; here = at === (intent.page || "/") || (fresh && at === "/");
-          // A CLASS ASKED TO BE KEPT IS LEFT TO THE TAB THAT CAN KEEP IT (v1.424.5): the asking tab, played on to another page, may hear a
-          // sign-up's confirmation before the tab the mail opened. It took the note, and nobody kept the class or said so. Left as it is,
-          // and not counted here: the tab that keeps the class counts the sign-in. A technique's menu is no such loss, and is spent as before.
-          if (due && !here && intent.list && !/\//.test(intent.list)) { live?._openReturn(); return; }
           localStorage.removeItem(NG_SIGNIN_INTENT_KEY);
         }
       } catch (e) { intent = null; }
@@ -9569,7 +9565,11 @@ class Component extends DCLogic {
         // THE LIST DOOR'S TECHNIQUE (v1.418.0): its menu opens again (`_listBack`) where the page itself is owed (the front door of a
         // page load that began after the press), or on the page the door was opened on: a log-in by email never leaves it, and the tab
         // an email sign-up was sent from may hear the confirmation first. A tab standing on any other page opens no menu.
-        if (live && intent.list && here) live._listBack(intent.list);
+        // A CLASS ASKED TO BE KEPT IS KEPT BY THE TAB THAT TAKES THE NOTE, WHEREVER IT STANDS (v1.424.5; a code never holds a "/"): the
+        // asking tab may have opened a technique of the class since, or hear a sign-up's confirmation before the tab the mail opened
+        // does. It spent the note, and nobody kept the class or said so.
+        if (intent.list && !/\//.test(intent.list)) this._keepClass(intent.list);
+        else if (live && intent.list && here) live._listBack(intent.list);
         this.track("neural_signin_completed", { method: intent.method, mode: intent.mode, intent_at: intent.at });
       }
       live?._openReturn();   // its graph is in already; else its boot opens it (after `ingest`)
@@ -13323,21 +13323,13 @@ class Component extends DCLogic {
    * account's first pull (its own lists are then in the menu), 10 s at most, and then up to 3 s for a star of that technique on
    * screen (by its SITE, as the note has it: half the seats' stars carry the partner's own id, `Closed-Guard/Bottom`); with none (the star was a row of a drawer now shut) it opens in the middle, and names the technique in full. `id`
    * comes from localStorage: only an id the graph knows opens anything. A menu the player opened meanwhile is left alone.
-   * A CLASS THEY WERE SENT (v1.418.2): Save asked for the account, so `id` is that class's code (a technique's id holds a "/", a code
-   * never), and the class is kept as a second press on Save would, once, by the same function. AFTER THE FIRST PULL, never before: the
-   * account's own lists are in, and what it answered of this link before: one it holds whole is not kept twice (`saveSharedList`). Only
-   * the class on offer here, by its whole code. A pull that fails keeps nothing: the class stays on offer. ONCE: the note is taken by one
-   * tab and is gone (`_signinCompleted`), so neither a reload nor another tab keeps it again. Not now, Escape and a closed form write no
-   * note. `was` (`_saveClass`): the class as the guest's tab had it on offer, for a page whose address is no longer its link; it was
-   * pressed to be kept, so with no pull by the last look it is kept all the same, in the account's copy in this browser.
+   * A class they were sent is kept instead, and opens no menu (`_keepClass`).
    */
-  _listBack(id, n = 40, was) {
-    const on = this._idIndex && (this._pulled || (was && n <= 0));
-    if (this.__ngDestroyed || (this._pickEl && /\//.test(id))) return;
-    if (on && was) this._sharedIncoming = this._sharedIncoming || was;
-    if (on && this._sharedIncoming?.code === id) { this.saveSharedList(); return; }
+  _listBack(id, n = 40) {
+    const on = this._idIndex && this._pulled;
+    if (this.__ngDestroyed || this._pickEl) return;
     const at = on && this._starOf(id);
-    if (!at && n > 0) { setTimeout(() => this._listBack(id, (on ? Math.min(n, 12) : n) - 1, was), 250); return; }
+    if (!at && n > 0) { setTimeout(() => this._listBack(id, (on ? Math.min(n, 12) : n) - 1), 250); return; }
     if (this._idIndex?.has(id)) this.openListPicker(id, "signin", at || null);
   }
   /** the first star of this technique on the screen, by its SITE, or the Save of the received class with this code; with `from`, only one of the same surface (a technique can carry a star on a
@@ -14464,57 +14456,93 @@ class Component extends DCLogic {
   /**
    * SAVE, PRESSED (v1.424.5). A guest's tab loads no sign-in code, so it hears of no sign-in made in another tab: it plays the guest's copy
    * on, and a class kept there joins the account later, beside the one the other tab kept. So where the browser holds a session this tab
-   * signs in first, and the account's own instance keeps the class after its first pull, as the way back from a sign-in does
-   * (`_listBack`; without it, after 5 s); what the guest practised joins by the ordinary join. The sign-in code is loaded by this press alone, and only where a
-   * session is stored (one key of the browser's storage, `isAuthenticated`). A sign-in that fails, was ended since, or gives no answer in
-   * 5 s: kept here, as a guest's, once, as before. Copies made before this are left as they are. tests/list_door.test.mjs 8, 8b, 8c
+   * signs in first, and the account's own instance keeps the class (`_keepClass`); what the guest practised joins by the ordinary join. The
+   * sign-in code is loaded by this press alone, and only where a session is stored (one key of the browser's storage, `isAuthenticated`).
+   * A sign-in that fails, was ended since, or gives no answer in 5 s: kept here, as a guest's, once, as before. ONE WRITE FIRST: a storage that
+   * refuses would stop the page at the change-over, so then nothing changes over and the class is kept here, in this tab, as before.
+   * Copies made before this are left as they are. tests/list_door.test.mjs 8, 8b, 8c, 11
    */
-  async _saveClass() {
+  _saveClass() {
     const inc = this._sharedIncoming;
-    if (this._progressOwner?.kind === "guest" && this._auth()?.isAuthenticated?.()) {
-      await Promise.race([this._initAuth(), new Promise((r) => setTimeout(r, 5000))]);
-      const now = this._progressHost.live();
-      if (now !== this) { now?._listBack(inc.code, 20, inc); return; }
-    }
+    if (inc && this._progressOwner?.kind === "guest" && this._auth()?.isAuthenticated?.() && this._persistNow().status === "saved")
+      return this._keepClass(inc.code, () => Promise.race([this._initAuth(), new Promise((r) => setTimeout(r, 5000))]));
     this.saveSharedList();
   }
-  /** Kept as a new list, unless the list this link was kept in before still has EVERY technique of this class: then it is told so, and gets no
-   *  second copy. (The record is by the code's first 12 characters, which another class can share, so the list is asked.) STORAGE FIRST
-   *  (v1.424.5): another tab may have kept it since this one last wrote, and a write is what brings that in (`_flushSave`: this tab's own
-   *  changes are written with it, and nothing is dropped). tests/list_door.test.mjs 6, 8, 8b */
-  saveSharedList() {
-    const inc = this._sharedIncoming; if (!inc) return "";
+  /**
+   * A CLASS ASKED FOR IS OWED BY THIS TAB UNTIL IT IS KEPT OR REFUSED (v1.424.5), once however often it is asked for. Owed by its CODE,
+   * which is the whole class, so it needs neither the page of its link nor an offer on screen; and on the host (`owed`), so an instance
+   * taken down meanwhile (the change to the account, a sign-out in another tab, a page that stopped and was tried again) loses nothing: every
+   * look asks the one that is live now. Two ways ask:
+   *   · a sign-in's note (the door, `_signinCompleted`): kept after the account's first pull, never before: its own lists are in, and one it
+   *     holds whole is not kept twice (`saveSharedList`). With no pull it stays on offer, and is kept if one lands after all. A guest
+   *     again: on offer, and owed no more (a guest's first list is behind the door);
+   *   · Save itself, in a tab that must sign in first (`_saveClass`, `first`): that Save kept the class every time, so it does here:
+   *     5 s after the graph is in with no pull, in the account's copy in this browser; with no sign-in, or signed out since, as a guest's.
+   * While it waits the class is on offer, on any page, so "Not for me" is there to press; that, or a Save by hand, answers it
+   * (`_classAnswered`). A page still owed to the sign-in opens first: it does so in the run that takes the note, or in the run that brings the graph.
+   * A code that says nothing here (the note comes from localStorage) owes nothing.
+   */
+  async _keepClass(code, first) {
+    const host = this._progressHost, owed = host.owed;
+    if (owed.has(code)) return;
+    owed.add(code);
+    await first?.();
+    for (let n = 20; owed.has(code); ) {
+      const a = host.live(), inc = a?._idIndex && a._classOf(code), guest = a?._progressOwner.kind === "guest";
+      if (inc && (a._pulled || (first && (guest || n-- <= 0)))) { owed.delete(code); a.saveSharedList(inc); return; }
+      if (inc && !a._sharedIncoming) { a._sharedIncoming = inc; a._refreshListSurfaces(); }
+      if (inc === null || (inc && guest)) owed.delete(code);
+      else await new Promise((r) => setTimeout(r, 250));
+    }
+  }
+  /** the class a link's code holds, as it is put on offer; null when it holds nothing this build knows */
+  _classOf(code) {
+    const r = ngListDecodeIds(code, this._ordinalIndex());
+    return r.ok && r.ids.length ? { code, ids: r.ids, idxs: r.ids.map((id) => this._idIndex?.get(id)).filter((i) => i != null && this.nodes[i]), unknown: r.unknown || [], shareId: ngListShareId(code) } : null;
+  }
+  /** Kept or refused: off its offer, owed no more (`_keepClass`), and out of a sign-in's note: a sign-up from Save may still be waiting for
+   *  its mail (list-door.spec.ts 12). The rest of the note stays, for the sign-in it counts and the page it goes back to. In quotes the
+   *  code can only be the note's `list`: its `page` has "/l/" before the code. */
+  _classAnswered(inc) {
+    this._progressHost?.owed.delete(inc.code);
+    try { localStorage.setItem(NG_SIGNIN_INTENT_KEY, localStorage.getItem(NG_SIGNIN_INTENT_KEY).replace('"' + inc.code + '"', "0")); } catch (e) { /* no note, or private mode */ }
+    if (this._sharedIncoming?.code === inc.code) this._sharedIncoming = null;
+    this._arrivalSay = null; // it is answered: a held sentence about it is stale, and must not land on top of "Saved"
+  }
+  /** Kept as a new list, unless a list here has EVERY technique of this class already: the one this link was kept in before, or one of exactly
+   *  these techniques, whatever the record says (kept as a guest's, then joined to an account that has its own record; refused for another class
+   *  of the same first 12 characters). Then it is told so, and gets no second copy. (The record is by those 12 characters, so the list is
+   *  asked.) STORAGE FIRST (v1.424.5): another tab may have kept it since this one last wrote, and a write is what brings that in
+   *  (`_flushSave`: this tab's own changes are written with it, and nothing is dropped). tests/list_door.test.mjs 6, 8, 8b, 8d */
+  saveSharedList(inc = this._sharedIncoming) {
+    if (!inc) return "";
     this._flushSave();
-    const had = this._shareSeen()[inc.shareId]?.listId, held = this._listsMap()[had];
-    if (held && inc.ids.every((x) => held.items.includes(x))) {
-      this._sharedIncoming = this._arrivalSay = null;
+    const m = this._listsMap(), rec = this._shareSeen()[inc.shareId]?.listId, whole = (k) => m[k] && inc.ids.every((x) => m[k].items.includes(x));
+    const had = whole(rec) ? rec : Object.keys(m).find((k) => m[k].items.length === inc.ids.length && whole(k));
+    if (had) {
+      this._classAnswered(inc);
+      if (had !== rec) this._markShareSeen(inc.shareId, "saved", had);
       this._classSaved(inc.shareId, had);
       this._refreshListSurfaces();
       return had;
     }
     const id = this.newList("Shared · " + ngListDefaultName(new Date()).replace(/^Class · /, ""));
     for (const nid of inc.ids) this.addToList(nid, id);
-    this._sharedIncoming = null;
+    this._classAnswered(inc);
     this._listFocusId = id;
     this._markShareSeen(inc.shareId, "saved", id);
     this._flushSave();
     // the cue follows the class into its new home, so ◉ keeps working after Save
     this._setShareCue({ kind: "class", n: inc.ids.length, target: id });
     this.track("neural_share_list_saved", { share_id: inc.shareId, items: inc.ids.length });
-    this._arrivalSay = null; // "Saved" is the current truth; don't let the arrival line land on top of it
     this.setEvent("Saved", inc.ids.length + " technique" + (inc.ids.length === 1 ? "" : "s") + " added to your lists", "good");
     this._refreshListSurfaces();
     return id;
   }
   dismissSharedList() {
-    if (!this._sharedIncoming) return;
-    // a sign-up from Save may be waiting for its mail: a class refused since is not owed (`_listBack`; list-door.spec.ts 12). The rest of
-    // the note stays, for the sign-in it counts and the page it goes back to. In quotes the code can only be the note's `list`: its
-    // `page` has "/l/" before the code.
-    try { localStorage.setItem(NG_SIGNIN_INTENT_KEY, localStorage.getItem(NG_SIGNIN_INTENT_KEY).replace('"' + this._sharedIncoming.code + '"', "0")); } catch (e) { /* no note, or private mode */ }
-    this._arrivalSay = null; // they answered the offer; a held sentence about it is now stale
-    this._markShareSeen(this._sharedIncoming.shareId, "dismissed");
-    this._sharedIncoming = null;
+    const inc = this._sharedIncoming; if (!inc) return;
+    this._classAnswered(inc);
+    this._markShareSeen(inc.shareId, "dismissed");
     this._setShareCue(null); // they said no: the pill stops offering it too
     this.clearFocus();
     this._flushSave();
@@ -14590,14 +14618,12 @@ class Component extends DCLogic {
       this.track("neural_share_list_reopened", { share_id: shareId, state: "dismissed" });
       return; // they said no on this visit; reloading is not a new ask
     }
-    const idxs = [];
-    for (const id of res.ids) { const i = this._idIndex ? this._idIndex.get(id) : null; if (i != null && this.nodes[i]) idxs.push(i); }
-    this._sharedIncoming = { code: code, ids: res.ids, idxs: idxs, unknown: res.unknown || [], shareId: shareId };
+    this._sharedIncoming = this._classOf(code);
     this.fx("list_opened", { share_id: shareId, items: res.ids.length, unknown: (res.unknown || []).length });
     // canonical code => this joins the creator's share_list_created with no server state
     this.track("neural_share_list_opened", { share_id: shareId, items: res.ids.length, unknown: (res.unknown || []).length });
     this._listFocusId = "__shared";
-    this.setFocusIdxSet(idxs);
+    this.setFocusIdxSet(this._sharedIncoming.idxs);
     this._offerShare({ kind: "class", n: res.ids.length, target: "__shared" });
   }
   /**
