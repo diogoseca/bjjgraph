@@ -422,6 +422,17 @@ test("the light lies over the numbers, and stands clear where the dots truly are
     assert.equal(seen.after, 0, `${size}: dots that what is written after the light no longer finds at their marks`);
   }
 });
+test("the way from a pair under the mouse to its star keeps the pair, on whichever side a mark sends its label", () => {
+  const said = [], lost = [], [W, H] = [1440, 900], l = (W - 570) / 2, f = stand("side-control", "top", [W, H, [B(l, 330, l + 570, 560), B(l, 575, l + 570, 1200)]]), { a } = f;
+  Object.assign(a, { canvas: { getBoundingClientRect: () => ({ left: 0, top: 0 }) }, _graphInputOn: () => true, _pressSelects: () => false, _syncSeatStars(L) { a._seatStarAnchors = L.filter((q) => q.alpha >= 0.15 && q.x > 14 && q.x < W - 14); } });
+  f.rest(); const g = region(f), r = f.frame(), mv = (x, y) => a._updateHover({ type: "pointermove", target: a.canvas, clientX: x, clientY: y, pointerType: "mouse" });
+  for (const n of a.nodes) {
+    const [x, y] = r.px(n); if (n.pi < 0 || n.idx === a.focusIdx || n.pi === a.focusIdx || !a._rulesetMask()[n.idx] || !g.seen(x, y) || y < 60 || x > W - 60) continue;
+    a._hover = null; mv(x, y); if (a._hover?.idx !== n.idx) continue; f.frame(); f.frame(0.1); const s = a._seatStarAnchors.find((q) => q.idx === n.idx); if (!s) continue; said.push(s.x < x ? "left" : "right");
+    for (let i = 1; i <= 20; i++) { mv(x + (s.x - x) * i / 20, y + (s.y - y) * i / 20); f.frame(); if (a._hover?.idx !== n.idx) { lost.push(`${n.t}, ${said.at(-1)}, step ${i}`); break; } }
+  }
+  assert.ok(said.includes("left") && said.includes("right"), `premise: labels on both sides (${said})`); assert.deepEqual(lost, []);
+});
 test("resting on another place loses none of its lit lines, and each runs to where its dot is", () => {
   let places = 0, held = 0;
   for (const size of ["390x691", "1280x800"]) for (const [slug, role] of PLACES) {

@@ -25947,7 +25947,7 @@ class Component extends DCLogic {
       // a label's star box holds its pair's hover, and its light (HOVER6 L1: the light stays on the way to the star, as the
       // name does; `star`: lit while the pointer is in that box, `_hoverLit`). `orb`: this hover came from the pair's own orb
       // (a rest there, then the way to its star), carried along its box (below), which comes first where two boxes overlap
-      const h = this._hover, inBox = (a) => x >= a.roleX - 36 && x <= a.x + 22 && Math.abs(y - a.y) <= 22, A = this._seatStarAnchors || [];
+      const h = this._hover, inBox = (a) => x >= a.roleX - 36 && x <= Math.max(a.x + 22, a.o || 0) && Math.abs(y - a.y) <= 22, A = this._seatStarAnchors || [];   // (`o`: a label on its orb's left, all the way back to the orb: as one on the right has it. The way to its star was lost after 28 px)
       star = (h && h.orb && A.find((a) => a.idx === h.idx && inBox(a))) || A.find(inBox) || null;
       // `pt`: the pulses' clock, carried while the hover stays on this node (HOVER7, the reader's R3: a 1 px jitter is no new rest
       // for the pulses; leaving and coming back is), and only while the last frame lit it or sent it the roll's pulse (`lit`; the
@@ -27689,7 +27689,7 @@ class Component extends DCLogic {
         ctx.font = fS; spaced(focused);
         ctx.fillStyle = this.rgba(subCol, aF);
         put(sub, ox, subY); ink(sub, ox, subY);
-        star({ idx: act.idx, roleX: ox, x: ox + ctx.measureText(sub).width + 15, y: subY - 4, alpha: focused ? aF * starA : aF });
+        star({ idx: act.idx, roleX: ox, o: sx, x: ox + ctx.measureText(sub).width + 15, y: subY - 4, alpha: focused ? aF * starA : aF });
         spaced(false);
         if (tr) trav.rest = [restLine(sub, "800", NG_ROLE_PX[1], ox, subY, subCol, 1, true), restLine(drawnMain, "700", namePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
           drawnQual && restLine(drawnQual, "600", 11.5, ox, qualY, { r: 240, g: 243, b: 248 }, 0.62)].filter(Boolean);
