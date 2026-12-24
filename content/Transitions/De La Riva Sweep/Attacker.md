@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute De La Riva Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The De La Riva Sweep starts underneath: drive your hooking leg straight while you pull the sleeve and collar together, then come up on top as they fall."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute De La Riva Sweep in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva Sweep Attacker",
-  "description": "How to execute De La Riva Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The De La Riva Sweep starts underneath: drive your hooking leg straight while you pull the sleeve and collar together, then come up on top as they fall.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

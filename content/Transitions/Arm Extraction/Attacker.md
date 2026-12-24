@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Arm Extraction in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Arm Extraction is a Side Control escape for the arm under their crossface or underhook. Pull your elbow tight and hip away to reach half or closed guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Arm Extraction in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction Attacker",
-  "description": "How to execute Arm Extraction in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Arm Extraction is a Side Control escape for the arm under their crossface or underhook. Pull your elbow tight and hip away to reach half or closed guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

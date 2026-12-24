@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Spider Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the belly down armbar finish from Spider Guard. Step-by-step setup from bicep hooks, grip transitions, rotation technique, and prone finishing details."
+description: "Your feet in Spider Guard already hold their arms apart. For the Belly Down Armbar, keep one sleeve tight, push the other arm off and roll face down."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to execute the belly down armbar finish from Spider Guard. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Spider Guard Attacker",
-  "description": "Learn to execute the belly down armbar finish from Spider Guard. Step-by-step setup from bicep hooks, grip transitions, rotation technique, and prone finishing details.",
+  "description": "Your feet in Spider Guard already hold their arms apart. For the Belly Down Armbar, keep one sleeve tight, push the other arm off and roll face down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

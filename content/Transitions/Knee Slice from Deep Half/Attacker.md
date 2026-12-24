@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Deep Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker guide for the knee slice pass from deep half guard. Setup, execution, timing, and responses to common defensive reactions."
+description: "In the Knee Slice from Deep Half, shoulder pressure weakens their underhook first. Turn your trapped knee out and up, then commit without pausing."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacker guide for the knee slice pass from deep half gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Deep Half Attacker",
-  "description": "Complete attacker guide for the knee slice pass from deep half guard. Setup, execution, timing, and responses to common defensive reactions.",
+  "description": "In the Knee Slice from Deep Half, shoulder pressure weakens their underhook first. Turn your trapped knee out and up, then commit without pausing.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

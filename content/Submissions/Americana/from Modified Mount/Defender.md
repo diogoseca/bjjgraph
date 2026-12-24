@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Modified Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defense guide against the Americana from Modified Mount. Learn recognition cues, escape timing, and arm recovery techniques to survive this shoulder lock."
+description: "Against the Americana from Modified Mount, work on the grip and your arm before any big escape. Keep your elbow on your hip and never push their chest."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Complete defense guide against the Americana from Modified Mount. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Modified Mount Defender",
-  "description": "Complete defense guide against the Americana from Modified Mount. Learn recognition cues, escape timing, and arm recovery techniques to survive this shoulder lock.",
+  "description": "Against the Americana from Modified Mount, work on the grip and your arm before any big escape. Keep your elbow on your hip and never push their chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

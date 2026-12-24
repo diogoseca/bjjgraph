@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Cut from Feet on Hips Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the knee cut pass from feet on hips guard. Frame breaking sequences, cutting mechanics, weight transfer, and passing chain integration for guard passers."
+description: "The Knee Cut from Feet on Hips starts with grips at both knees. Push the near foot off your hip, pin that leg and slice your knee across their thigh."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the knee cut pass from feet on hips gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Cut from Feet on Hips Attacker",
-  "description": "Complete guide to executing the knee cut pass from feet on hips guard. Frame breaking sequences, cutting mechanics, weight transfer, and passing chain integration for guard passers.",
+  "description": "The Knee Cut from Feet on Hips starts with grips at both knees. Push the near foot off your hip, pin that leg and slice your knee across their thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

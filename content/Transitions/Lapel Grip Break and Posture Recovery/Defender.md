@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Grip Break and Posture Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lapel Grip Break and Posture Recovery in BJJ. Recognition cues, defensive options, and guard retention strategies from Ringworm Guard bottom."
+description: "From Ringworm Guard, resist the Lapel Grip Break and Posture Recovery by keeping the wrap tight. Add a butterfly hook, sweep or rethread the lapel."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lapel Grip Break and Posture Recovery in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Grip Break and Posture Recovery Defender",
-  "description": "How to defend against Lapel Grip Break and Posture Recovery in BJJ. Recognition cues, defensive options, and guard retention strategies from Ringworm Guard bottom.",
+  "description": "From Ringworm Guard, resist the Lapel Grip Break and Posture Recovery by keeping the wrap tight. Add a butterfly hook, sweep or rethread the lapel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

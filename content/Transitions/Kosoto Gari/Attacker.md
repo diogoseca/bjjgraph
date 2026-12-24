@@ -4,7 +4,7 @@
 
 ---
 title: "Kosoto Gari Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kosoto Gari in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Kosoto Gari relies on timing more than force. Step outside their foot, then pull them toward the rear corner as you take the heel and follow to Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Kosoto Gari in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kosoto Gari Attacker",
-  "description": "How to execute Kosoto Gari in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Kosoto Gari relies on timing more than force. Step outside their foot, then pull them toward the rear corner as you take the heel and follow to Side Control.",
   "alternateName": ["Minor Outer Reap", "Ko Soto Gari"],
   "isPartOf": {
     "@type": "WebSite",

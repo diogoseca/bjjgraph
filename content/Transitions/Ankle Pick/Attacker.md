@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Pick Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Ankle Pick takedown in BJJ. Attacking perspective with collar tie setup, level change mechanics, heel cup grip, and chain attacks."
+description: "The Ankle Pick is a standing takedown. With a collar tie on, drop at an angle past their sprawl, pull the lead heel away and follow them down to land on top."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Ankle Pick takedown in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Pick Attacker",
-  "description": "How to execute the Ankle Pick takedown in BJJ. Attacking perspective with collar tie setup, level change mechanics, heel cup grip, and chain attacks.",
+  "description": "The Ankle Pick is a standing takedown. With a collar tie on, drop at an angle past their sprawl, pull the lead heel away and follow them down to land on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

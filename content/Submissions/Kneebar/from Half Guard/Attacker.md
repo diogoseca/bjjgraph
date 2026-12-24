@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Half Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kneebar from Half Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "A Half Guard Kneebar attacks from bottom. Once your legs isolate theirs, hold their hip, set the knee on your center line and extend your hips slowly into it."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kneebar from Half Guard in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Half Guard Attacker",
-  "description": "How to execute Kneebar from Half Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "A Half Guard Kneebar attacks from bottom. Once your legs isolate theirs, hold their hip, set the knee on your center line and extend your hips slowly into it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

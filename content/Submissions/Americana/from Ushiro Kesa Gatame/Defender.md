@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Americana from Ushiro Kesa Gatame, covering recognition cues, grip defense, escape paths, and guard recovery options."
+description: "In Ushiro Kesa Gatame you cannot frame on their face. Against the Americana, hold your own belt, lapel or far hip so they cannot pull your far arm away."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the Americana from Ushiro Kesa Ga
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Ushiro Kesa Gatame Defender",
-  "description": "Complete defensive guide against the Americana from Ushiro Kesa Gatame, covering recognition cues, grip defense, escape paths, and guard recovery options.",
+  "description": "In Ushiro Kesa Gatame you cannot frame on their face. Against the Americana, hold your own belt, lapel or far hip so they cannot pull your far arm away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

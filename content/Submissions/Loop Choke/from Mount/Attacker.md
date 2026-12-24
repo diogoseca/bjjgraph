@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Loop Choke from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Loop Choke from Mount sets one hand deep in the collar and the other on the opposite lapel. Shift your weight and pull the grips on crossing diagonals."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Loop Choke from Mount in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Mount Attacker",
-  "description": "How to execute Loop Choke from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Loop Choke from Mount sets one hand deep in the collar and the other on the opposite lapel. Shift your weight and pull the grips on crossing diagonals.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

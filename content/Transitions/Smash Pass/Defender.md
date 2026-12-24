@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Smash Pass in BJJ. Recognition cues, defensive frames, guard recovery, and escape strategies from bottom half guard."
+description: "Smash Pass defense from the bottom means staying off your back. Keep a knee shield, fight for the underhook on the trapped side and hip escape."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the Smash Pass in BJJ. Recognition cues, defensive f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass Defender",
-  "description": "How to defend the Smash Pass in BJJ. Recognition cues, defensive frames, guard recovery, and escape strategies from bottom half guard.",
+  "description": "Smash Pass defense from the bottom means staying off your back. Keep a knee shield, fight for the underhook on the trapped side and hip escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

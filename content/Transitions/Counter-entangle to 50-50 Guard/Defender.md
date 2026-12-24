@@ -4,7 +4,7 @@
 
 ---
 title: "Counter-entangle to 50-50 Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Counter-entangle to 50-50 Guard in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "From the top of Leg Knot, you stop Counter-entangle to 50-50 Guard by blocking the threading leg at knee or ankle, or by tightening toward Saddle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Counter-entangle to 50-50 Guard in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter-entangle to 50-50 Guard Defender",
-  "description": "How to defend against Counter-entangle to 50-50 Guard in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "From the top of Leg Knot, you stop Counter-entangle to 50-50 Guard by blocking the threading leg at knee or ankle, or by tightening toward Saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

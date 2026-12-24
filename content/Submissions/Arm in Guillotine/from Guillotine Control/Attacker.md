@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine from Guillotine Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the arm-in guillotine from guillotine control with expert grip mechanics, step-by-step finishing sequences, and counter-responses for every defense."
+description: "Your Guillotine Control already holds the neck; for the Arm in Guillotine, set your palms together, angle toward the choking side and push your hips in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the arm-in guillotine from guillotine control wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine from Guillotine Control Attacker",
-  "description": "Learn to execute the arm-in guillotine from guillotine control with expert grip mechanics, step-by-step finishing sequences, and counter-responses for every defense.",
+  "description": "Your Guillotine Control already holds the neck; for the Arm in Guillotine, set your palms together, angle toward the choking side and push your hips in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

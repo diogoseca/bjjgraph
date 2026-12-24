@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Darce Control Maintenance Attacker",
-    "description": "Master the attacker's approach to maintaining Darce Control in BJJ. Learn grip retention mechanics, pressure cycling, and positional adjustments to keep the choke threat active while preventing escapes.",
+    "description": "Darce Control Maintenance, for you on top: catch your own bicep, sprawl or hook their near hip, and alternate squeezing with holding your place.",
     "overview": "As the attacker maintaining Darce Control, your primary objective is preserving the arm-in choke configuration while systematically tightening your position toward either a submission finish or positional advancement. The maintenance phase demands a balance between active grip management and energy conservation, as forcing the choke prematurely burns energy while passive holding allows the opponent to organize an escape. Effective maintenance uses body weight and structural alignment rather than muscular squeezing, creating sustainable pressure that degrades the opponent's defenses over time. Every micro-adjustment should either deepen your grip, improve your angle, or remove one of the opponent's defensive options.",
     "key_principles": [
       "Use body weight and structural alignment rather than muscular squeezing to maintain the grip and create choking pressure",
@@ -363,7 +363,7 @@
   },
   "defender": {
     "name": "Darce Control Maintenance Defender",
-    "description": "Learn to defend against Darce Control maintenance in BJJ. Systematic escape strategies, recognition cues, and defensive principles to survive and escape the arm-in choke position.",
+    "description": "As Darce Control Maintenance settles on you, work your trapped arm out first. Turn toward the choke, not away from it, while they try to hold the position.",
     "overview": "Defending against Darce Control Maintenance requires immediate recognition that the opponent is settling into a sustained control phase rather than rushing to finish. This distinction matters because the defender's strategy shifts from surviving a sudden choke attempt to systematically dismantling a deliberate positional hold. The maintenance defender must address both the submission threat and the positional control simultaneously, prioritizing trapped arm extraction while preventing the opponent from improving their grip depth or finishing angle. Every second in darce control works against the defender as sustained pressure fatigues neck muscles and degrades defensive frames, making early action essential for successful escape.",
     "key_principles": [
       "Act immediately upon recognizing darce maintenance rather than waiting to see if the choke loosens on its own",

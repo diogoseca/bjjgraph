@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Choke from Anaconda Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Anaconda Choke in BJJ. Attacking perspective with setup from turtle and front headlock, execution steps, finishing mechanics, and submission chains."
+description: "The Anaconda Choke makes their own trapped shoulder part of the choke. Take head and arm first, lock the figure four, then roll and squeeze your elbows."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Anaconda Choke in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Choke from Anaconda Control Attacker",
-  "description": "How to execute Anaconda Choke in BJJ. Attacking perspective with setup from turtle and front headlock, execution steps, finishing mechanics, and submission chains.",
+  "description": "The Anaconda Choke makes their own trapped shoulder part of the choke. Take head and arm first, lock the figure four, then roll and squeeze your elbows.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

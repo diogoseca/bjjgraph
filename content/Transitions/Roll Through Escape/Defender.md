@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Through Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Roll Through Escape in BJJ. Recognition cues, defensive options, and strategies for maintaining Twister Control."
+description: "Facing the Roll Through Escape, you hold Twister Control. Deepen the leg control as slack appears, follow the roll chest to back, or catch the neck."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Roll Through Escape in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Through Escape Defender",
-  "description": "How to defend against Roll Through Escape in BJJ. Recognition cues, defensive options, and strategies for maintaining Twister Control.",
+  "description": "Facing the Roll Through Escape, you hold Twister Control. Deepen the leg control as slack appears, follow the roll chest to back, or catch the neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

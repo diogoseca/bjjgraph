@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from North-South Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Americana shoulder lock from North-South. Step-by-step guide to grip setup, elbow pinning, paint-brush finish, and countering defenses."
+description: "Your ribcage in North-South holds their elbow while your hands build the Americana. Keep your chest on theirs and increase the arc if no tap comes."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the Americana shoulder lock from North-South. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from North-South Attacker",
-  "description": "Learn to attack the Americana shoulder lock from North-South. Step-by-step guide to grip setup, elbow pinning, paint-brush finish, and countering defenses.",
+  "description": "Your ribcage in North-South holds their elbow while your hands build the Americana. Keep your chest on theirs and increase the arc if no tap comes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

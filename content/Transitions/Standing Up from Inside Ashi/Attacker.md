@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Up from Inside Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the standup from Inside Ashi-Garami bottom. Detailed mechanics for base recovery, balance management, and strategic transitions to standing position from leg entanglements."
+description: "Standing Up from Inside Ashi is a reset from the bottom. Time it while they are busy defending submissions, and keep your hips connected to their leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the standup from Inside Ashi-Garami bottom. Detai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Up from Inside Ashi Attacker",
-  "description": "Master executing the standup from Inside Ashi-Garami bottom. Detailed mechanics for base recovery, balance management, and strategic transitions to standing position from leg entanglements.",
+  "description": "Standing Up from Inside Ashi is a reset from the bottom. Time it while they are busy defending submissions, and keep your hips connected to their leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

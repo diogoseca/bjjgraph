@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Reverse X-Guard Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Reverse X-Guard Sweep topples a standing or based opponent. Angle your body away from the held leg, extend both legs, pull the near arm and follow them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Reverse X-Guard Sweep in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard Sweep Attacker",
-  "description": "How to execute Reverse X-Guard Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Reverse X-Guard Sweep topples a standing or based opponent. Angle your body away from the held leg, extend both legs, pull the near arm and follow them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

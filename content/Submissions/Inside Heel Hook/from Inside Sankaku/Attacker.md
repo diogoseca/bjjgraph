@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Inside Sankaku Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the heel hook from Inside Sankaku with systematic grip establishment, rotational pressure mechanics, and competition-proven finishing sequences for advanced no-gi practitioners."
+description: "The Inside Heel Hook from Inside Sankaku comes after hip and knee control. Peel their hands off the foot, grip the heel, then add your hips if needed."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the heel hook from Inside Sankaku with systematic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Inside Sankaku Attacker",
-  "description": "Learn to finish the heel hook from Inside Sankaku with systematic grip establishment, rotational pressure mechanics, and competition-proven finishing sequences for advanced no-gi practitioners.",
+  "description": "The Inside Heel Hook from Inside Sankaku comes after hip and knee control. Peel their hands off the foot, grip the heel, then add your hips if needed.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

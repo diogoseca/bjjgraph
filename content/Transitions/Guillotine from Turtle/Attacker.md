@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine from Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Guillotine from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Guillotine from Turtle drives your chest into their upper back, threads the arm under their neck and breaks their base before you stand or jump guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Guillotine from Turtle in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine from Turtle Attacker",
-  "description": "How to execute Guillotine from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Guillotine from Turtle drives your chest into their upper back, threads the arm under their neck and breaks their base before you stand or jump guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

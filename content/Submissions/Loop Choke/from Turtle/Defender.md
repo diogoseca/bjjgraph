@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Loop Choke from Turtle in BJJ. Recognition cues, collar defense, grip stripping, and escape strategies for the turtled practitioner."
+description: "Defending the Loop Choke from Turtle starts with your chin on your chest and your near hand on the collar. As they commit to the roll, sit out the other way."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the Loop Choke from Turtle in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Turtle Defender",
-  "description": "How to defend the Loop Choke from Turtle in BJJ. Recognition cues, collar defense, grip stripping, and escape strategies for the turtled practitioner.",
+  "description": "Defending the Loop Choke from Turtle starts with your chin on your chest and your near hand on the collar. As they commit to the roll, sit out the other way.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

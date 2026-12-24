@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Old School Pass in BJJ. Master whizzer control, crossface pressure, lockdown breaking, and systematic leg extraction techniques for passing to side control from lockdown half guard."
+description: "The Old School Pass fights their underhook with a deep whizzer. Add a crossface, flatten them, angle your hips and work the trapped leg out of Lockdown."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Old School Pass in BJJ. Master whi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Pass Attacker",
-  "description": "Complete guide to executing the Old School Pass in BJJ. Master whizzer control, crossface pressure, lockdown breaking, and systematic leg extraction techniques for passing to side control from lockdown half guard.",
+  "description": "The Old School Pass fights their underhook with a deep whizzer. Add a crossface, flatten them, angle your hips and work the trapped leg out of Lockdown.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

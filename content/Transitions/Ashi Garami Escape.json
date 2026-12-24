@@ -91,7 +91,7 @@
   ],
   "attacker": {
     "name": "Ashi Garami Escape Attacker",
-    "description": "How to execute Ashi Garami Escape in BJJ. Systematic leg extraction with grip fighting, hip positioning, and defensive awareness against leg locks.",
+    "description": "The Ashi Garami Escape is worked from on top. Sit up, keep your toes pointed out, frame on their hips or knees and stand once the leg is free.",
     "overview": "The Ashi Garami escape from the attacker (escaping) perspective requires methodical execution of a multi-step clearing sequence while maintaining constant heel protection and frame management. The escaping practitioner must treat this as a positional problem to solve systematically rather than a scramble to win through explosiveness. Every movement must account for the opponent's submission threats, particularly heel hooks and toe holds, which can be activated by careless leg positioning during the escape.\n\nThe fundamental framework follows a strict hierarchy: address immediate submission threats first (grip fighting), then create structural advantages (frames and hip angle), then systematically dismantle the entanglement (clear bottom leg, clear top leg), and finally extract and create distance. This sequence mirrors defensive problem-solving across all of BJJ, where the most dangerous threat is neutralized before attempting positional improvement. Advanced practitioners learn to recognize windows where counter-attacks become available during the escape, transforming pure defense into offensive opportunity.",
     "key_principles": [
       "Protect the heel by keeping toes pointed outward and foot flexed away from opponent throughout the entire escape sequence",
@@ -411,7 +411,7 @@
   },
   "defender": {
     "name": "Ashi Garami Escape Defender",
-    "description": "How to prevent and counter the Ashi Garami Escape in BJJ. Retention techniques, recomposition tactics, and submission timing from bottom ashi garami.",
+    "description": "Defending the Ashi Garami Escape, hold the heel, ankle or foot and follow their hips. Backstep to the saddle, attack the heel or close your legs again.",
     "overview": "From the defender's perspective (the bottom player maintaining ashi garami), preventing the escape requires understanding the exact sequence your opponent will follow and disrupting it at each stage. The escaping player will attempt to establish frames, break your grips, create hip angle, clear your bottom leg, clear your top leg, and extract. Your job is to maintain connection points, advance position when the opponent creates openings during their escape attempt, and time submission attacks for moments when the escape creates vulnerable leg alignment.\n\nEffective ashi garami retention demands active grip management, constant hip following to deny the angle your opponent needs, and the tactical awareness to recognize when an escape attempt has created an opportunity to advance up the positional hierarchy to inside ashi, cross ashi, or saddle. The best defenders treat escape attempts not as threats but as opportunities, because the movements required to escape often momentarily expose the heel or create pathways for positional advancement that would not exist against a passive opponent.",
     "key_principles": [
       "Maintain constant grip contact on the trapped leg's heel, ankle, or foot to prevent clean extraction and preserve finishing options",

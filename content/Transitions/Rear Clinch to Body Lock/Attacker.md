@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Clinch to Body Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for converting standing rear clinch to body lock. Step-by-step grip transition mechanics, timing windows, and immediate attack integration for dominant standing control."
+description: "Rear Clinch to Body Lock changes your grip behind a standing opponent. Push the hips in, lower one arm to the waist, wrap the other and clasp your hands."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for converting standing rear clinch to bo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Clinch to Body Lock Attacker",
-  "description": "Complete attacking guide for converting standing rear clinch to body lock. Step-by-step grip transition mechanics, timing windows, and immediate attack integration for dominant standing control.",
+  "description": "Rear Clinch to Body Lock changes your grip behind a standing opponent. Push the hips in, lower one arm to the waist, wrap the other and clasp your hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

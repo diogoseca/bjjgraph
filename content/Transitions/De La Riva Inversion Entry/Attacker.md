@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva Inversion Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to invert from De La Riva into Inverted Guard in BJJ. Attacking perspective with setup, shoulder-roll mechanics, leg-attack chains, and counters."
+description: "De La Riva Inversion Entry follows a passer who pulls away: keep your hook, drop your head, roll over your shoulders and attack with your legs at once."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to invert from De La Riva into Inverted Guard in BJJ. Attackin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva Inversion Entry Attacker",
-  "description": "How to invert from De La Riva into Inverted Guard in BJJ. Attacking perspective with setup, shoulder-roll mechanics, leg-attack chains, and counters.",
+  "description": "De La Riva Inversion Entry follows a passer who pulls away: keep your hook, drop your head, roll over your shoulders and attack with your legs at once.",
   "alternateName": ["DLR Inversion to Inverted", "De La Riva Granby to Inverted Guard"],
   "isPartOf": {
     "@type": "WebSite",

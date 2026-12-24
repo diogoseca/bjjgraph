@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami to Ushiro Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute Inside Ashi-Garami to Ushiro Ashi as the attacker. Step-by-step guide covering rotation follow mechanics, heel control retention, and reversed finishing angle establishment."
+description: "With Inside Ashi-Garami to Ushiro Ashi, you turn your body the same way as their hips, cross your outside leg over their knee and slide the inside leg under it."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute Inside Ashi-Garami to Ushiro Ashi as the attacker
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami to Ushiro Ashi Attacker",
-  "description": "Learn to execute Inside Ashi-Garami to Ushiro Ashi as the attacker. Step-by-step guide covering rotation follow mechanics, heel control retention, and reversed finishing angle establishment.",
+  "description": "With Inside Ashi-Garami to Ushiro Ashi, you turn your body the same way as their hips, cross your outside leg over their knee and slide the inside leg under it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

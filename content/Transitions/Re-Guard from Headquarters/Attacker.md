@@ -4,7 +4,7 @@
 
 ---
 title: "Re-Guard from Headquarters Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Re-Guard from Headquarters in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Re-Guard from Headquarters rebuilds Open Guard from under their passing stance. Frames and a shrimp make room for a knee shield or butterfly hook."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Re-Guard from Headquarters in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Re-Guard from Headquarters Attacker",
-  "description": "How to execute Re-Guard from Headquarters in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Re-Guard from Headquarters rebuilds Open Guard from under their passing stance. Frames and a shrimp make room for a knee shield or butterfly hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Rolling to Guard in BJJ. Complete guide covering setup, execution steps, timing, and counters for recovering guard from turtle."
+description: "Rolling to Guard gets you out of Turtle. Frame for space, drop one shoulder, tuck your chin and roll your hips overhead to land with your legs facing them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Rolling to Guard in BJJ. Complete guide covering se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling to Guard Attacker",
-  "description": "How to execute Rolling to Guard in BJJ. Complete guide covering setup, execution steps, timing, and counters for recovering guard from turtle.",
+  "description": "Rolling to Guard gets you out of Turtle. Frame for space, drop one shoulder, tuck your chin and roll your hips overhead to land with your legs facing them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

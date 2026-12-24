@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Overhook Sweep from closed guard in BJJ. Step-by-step setup, execution, and chain attack options from overhook control."
+description: "The Overhook Sweep traps an arm they extend in your Closed Guard. Grip the collar, shift your hips away, hook with your outside leg and roll them over."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Overhook Sweep from closed guard in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Sweep Attacker",
-  "description": "How to execute the Overhook Sweep from closed guard in BJJ. Step-by-step setup, execution, and chain attack options from overhook control.",
+  "description": "The Overhook Sweep traps an arm they extend in your Closed Guard. Grip the collar, shift your hips away, hook with your outside leg and roll them over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

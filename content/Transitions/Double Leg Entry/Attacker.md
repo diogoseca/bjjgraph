@@ -4,7 +4,7 @@
 
 ---
 title: "Double Leg Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Double Leg Entry in BJJ. Attacking perspective with setup, execution steps, and counters for wrestling-based takedowns."
+description: "The Double Leg Entry opens with hand fighting to busy their arms. You drop your hips, step between their feet, set your head and shoot both arms to the legs."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Double Leg Entry in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Leg Entry Attacker",
-  "description": "How to execute Double Leg Entry in BJJ. Attacking perspective with setup, execution steps, and counters for wrestling-based takedowns.",
+  "description": "The Double Leg Entry opens with hand fighting to busy their arms. You drop your hips, step between their feet, set your head and shoot both arms to the legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

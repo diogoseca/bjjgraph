@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Control Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Overhook Control Sweep in BJJ. Recognition cues, defensive options, and counter strategies when opponent attempts to sweep from bottom overhook."
+description: "Against the Overhook Control Sweep from on top, post your free hand toward the side they sweep, or limp your trapped arm out before they angle the hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the Overhook Control Sweep in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Control Sweep Defender",
-  "description": "Master defending the Overhook Control Sweep in BJJ. Recognition cues, defensive options, and counter strategies when opponent attempts to sweep from bottom overhook.",
+  "description": "Against the Overhook Control Sweep from on top, post your free hand toward the side they sweep, or limp your trapped arm out before they angle the hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

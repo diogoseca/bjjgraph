@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Double Sleeve Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the omoplata from double sleeve guard. Step-by-step execution, grip control, and finishing mechanics for this shoulder lock submission."
+description: "The Omoplata from Double Sleeve Guard starts with both their arms held, so no free hand can post. Make an angle and pull one elbow past your hip to isolate it."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the omoplata from double sleeve guard. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Double Sleeve Guard Attacker",
-  "description": "Learn to attack the omoplata from double sleeve guard. Step-by-step execution, grip control, and finishing mechanics for this shoulder lock submission.",
+  "description": "The Omoplata from Double Sleeve Guard starts with both their arms held, so no free hand can post. Make an angle and pull one elbow past your hip to isolate it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

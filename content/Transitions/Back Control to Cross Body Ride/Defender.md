@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Cross Body Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the back control to cross body ride transition in BJJ. Recognition cues, escape timing, and guard recovery strategies against lateral pressure shifts."
+description: "Facing Back Control to Cross Body Ride, move while they are still rotating. Sit out toward their turn, hip escape the other way or stand up to get free."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and counter the back control to cross body ride tr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Cross Body Ride Defender",
-  "description": "Learn to defend and counter the back control to cross body ride transition in BJJ. Recognition cues, escape timing, and guard recovery strategies against lateral pressure shifts.",
+  "description": "Facing Back Control to Cross Body Ride, move while they are still rotating. Sit out toward their turn, hip escape the other way or stand up to get free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

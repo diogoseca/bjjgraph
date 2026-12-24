@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Z-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker guide for the Knee Slice from Z-Guard. Learn shield collapse techniques, passing mechanics, grip sequences, and how to chain with alternative passes."
+description: "On top of Z-Guard, the Knee Slice from Z-Guard begins with a crossface. Drive hips and chest down, pin the folded shin, cut and free your back leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacker guide for the Knee Slice from Z-Guard. Learn shi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Z-Guard Attacker",
-  "description": "Complete attacker guide for the Knee Slice from Z-Guard. Learn shield collapse techniques, passing mechanics, grip sequences, and how to chain with alternative passes.",
+  "description": "On top of Z-Guard, the Knee Slice from Z-Guard begins with a crossface. Drive hips and chest down, pin the folded shin, cut and free your back leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

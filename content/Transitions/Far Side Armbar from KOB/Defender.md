@@ -4,7 +4,7 @@
 
 ---
 title: "Far Side Armbar from KOB Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the far side armbar from knee on belly. Recognition cues, prevention tactics, and escape strategies for surviving and countering this dynamic submission attack."
+description: "Under knee on belly, you shut out the Far Side Armbar from KOB by keeping your far elbow home, gripping your collar or bridging as their leg swings."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the far side armbar from knee on belly. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Far Side Armbar from KOB Defender",
-  "description": "Master defending the far side armbar from knee on belly. Recognition cues, prevention tactics, and escape strategies for surviving and countering this dynamic submission attack.",
+  "description": "Under knee on belly, you shut out the Far Side Armbar from KOB by keeping your far elbow home, gripping your collar or bridging as their leg swings.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

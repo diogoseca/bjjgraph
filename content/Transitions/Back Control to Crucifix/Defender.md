@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Back Control to Crucifix in BJJ. Recognition cues, defensive options, and escape strategies from arm-trapping transitions."
+description: "Stopping Back Control to Crucifix means keeping your elbows glued to your ribs. When their top hook comes off, bridge and roll toward that side to face them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Back Control to Crucifix in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Crucifix Defender",
-  "description": "How to defend against Back Control to Crucifix in BJJ. Recognition cues, defensive options, and escape strategies from arm-trapping transitions.",
+  "description": "Stopping Back Control to Crucifix means keeping your elbows glued to your ribs. When their top hook comes off, bridge and roll toward that side to face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

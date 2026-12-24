@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Triangle from Back in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Triangle from Back begins with a choke threat in the harness. Control the far arm, remove the choking-side hook and swing that leg over their shoulder."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Triangle from Back in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Back Attacker",
-  "description": "How to execute Triangle from Back in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Triangle from Back begins with a choke threat in the harness. Control the far arm, remove the choking-side hook and swing that leg over their shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

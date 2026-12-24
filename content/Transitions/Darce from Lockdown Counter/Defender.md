@@ -4,7 +4,7 @@
 
 ---
 title: "Darce from Lockdown Counter Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Darce from Lockdown Counter in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Attacking with the Electric Chair exposes you to a Darce from Lockdown Counter. Pull your underhook back, tuck your chin or roll toward them to your knees."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Darce from Lockdown Counter in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce from Lockdown Counter Defender",
-  "description": "How to defend against Darce from Lockdown Counter in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Attacking with the Electric Chair exposes you to a Darce from Lockdown Counter. Pull your underhook back, tuck your chin or roll toward them to your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

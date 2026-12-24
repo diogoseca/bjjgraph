@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard to Butterfly Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Reguard to Butterfly Guard from the attacker perspective. Step-by-step guide to recovering full butterfly guard from compromised hook control through systematic hip mechanics, hook reinsertion, and grip recovery."
+description: "Reguard to Butterfly Guard starts once you notice your hooks failing. Make space with your forearms, restore the hooks and posture, then take new grips."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the Reguard to Butterfly Guard from the attacker perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard to Butterfly Guard Attacker",
-  "description": "Master the Reguard to Butterfly Guard from the attacker perspective. Step-by-step guide to recovering full butterfly guard from compromised hook control through systematic hip mechanics, hook reinsertion, and grip recovery.",
+  "description": "Reguard to Butterfly Guard starts once you notice your hooks failing. Make space with your forearms, restore the hooks and posture, then take new grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

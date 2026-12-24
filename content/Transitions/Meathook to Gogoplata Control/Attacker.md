@@ -4,7 +4,7 @@
 
 ---
 title: "Meathook to Gogoplata Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Meathook to Gogoplata Control in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Meathook to Gogoplata Control needs their forward drive, never a retreat. Move the shin straight from arm to neck, then hold the head and lift your hips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Meathook to Gogoplata Control in BJJ. Attacking per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Meathook to Gogoplata Control Attacker",
-  "description": "How to execute Meathook to Gogoplata Control in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Meathook to Gogoplata Control needs their forward drive, never a retreat. Move the shin straight from arm to neck, then hold the head and lift your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

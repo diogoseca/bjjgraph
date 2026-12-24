@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Reverse Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Bridge from Reverse Mount escape in BJJ. Step-by-step bridging mechanics, timing cues, and techniques to escape to turtle position."
+description: "For the Bridge from Reverse Mount, guard your neck, shrimp slightly to one side and set your feet. Explode up as they move and finish on hands and knees."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Bridge from Reverse Mount escape in BJJ. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Reverse Mount Attacker",
-  "description": "Learn to execute the Bridge from Reverse Mount escape in BJJ. Step-by-step bridging mechanics, timing cues, and techniques to escape to turtle position.",
+  "description": "For the Bridge from Reverse Mount, guard your neck, shrimp slightly to one side and set your feet. Explode up as they move and finish on hands and knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

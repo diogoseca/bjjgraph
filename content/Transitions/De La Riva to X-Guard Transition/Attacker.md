@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva to X-Guard Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute De La Riva to X-Guard Transition in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "De La Riva to X-Guard Transition starts underneath: turn your hips square across, take an underhook, insert the other leg and then move the first hook."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute De La Riva to X-Guard Transition in BJJ. Attacking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva to X-Guard Transition Attacker",
-  "description": "How to execute De La Riva to X-Guard Transition in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "De La Riva to X-Guard Transition starts underneath: turn your hips square across, take an underhook, insert the other leg and then move the first hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

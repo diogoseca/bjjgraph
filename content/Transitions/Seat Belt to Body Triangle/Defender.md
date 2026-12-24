@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt to Body Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and prevent the seat belt to body triangle transition. Recognition cues, timing-based defenses, and escape strategies to avoid the positional upgrade."
+description: "When they switch from Seat Belt to Body Triangle, move your hips while only one hook is in, block the crossing leg with both hands or turn into them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and prevent the seat belt to body triangle transit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt to Body Triangle Defender",
-  "description": "Learn to defend and prevent the seat belt to body triangle transition. Recognition cues, timing-based defenses, and escape strategies to avoid the positional upgrade.",
+  "description": "When they switch from Seat Belt to Body Triangle, move your hips while only one hook is in, block the crossing leg with both hands or turn into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

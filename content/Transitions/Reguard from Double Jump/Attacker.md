@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Double Jump Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the reguard from Double Jump bottom in BJJ. Learn defensive framing, hip escape mechanics, and guard closure timing to recover closed guard."
+description: "Reguard from Double Jump swaps a lively attacking guard for Closed Guard. Hands frame on chest and shoulders so your hips can move and your legs get free."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the reguard from Double Jump bottom in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Double Jump Attacker",
-  "description": "Complete guide to executing the reguard from Double Jump bottom in BJJ. Learn defensive framing, hip escape mechanics, and guard closure timing to recover closed guard.",
+  "description": "Reguard from Double Jump swaps a lively attacking guard for Closed Guard. Hands frame on chest and shoulders so your hips can move and your legs get free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

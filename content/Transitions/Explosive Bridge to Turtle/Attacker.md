@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Bridge to Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "For the Explosive Bridge to Turtle, pull your heels in, tuck your chin and drive your hips toward the trapped arm. Drag it free and keep rolling to knees."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Bridge to Turtle Attacker",
-  "description": "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "For the Explosive Bridge to Turtle, pull your heels in, tuck your chin and drive your hips toward the trapped arm. Drag it free and keep rolling to knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

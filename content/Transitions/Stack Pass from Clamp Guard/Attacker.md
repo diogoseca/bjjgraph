@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Clamp Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Stack Pass from Clamp Guard in BJJ. Step-by-step guide to breaking clamp control through stacking pressure, head positioning, and lateral passing to side control."
+description: "Stack Pass from Clamp Guard starts with your head away from the trapped arm. Drive in to fold them, walk sideways and free the arm as the clamp loosens."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Stack Pass from Clamp Guard in BJJ. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Clamp Guard Attacker",
-  "description": "Master executing the Stack Pass from Clamp Guard in BJJ. Step-by-step guide to breaking clamp control through stacking pressure, head positioning, and lateral passing to side control.",
+  "description": "Stack Pass from Clamp Guard starts with your head away from the trapped arm. Drive in to fold them, walk sideways and free the arm as the clamp loosens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

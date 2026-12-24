@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Butterfly Hook Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against butterfly hook control passes in BJJ. Recognition cues, defensive options, sweep timing, and guard retention strategies."
+description: "Defending against Pass Butterfly Hook Control, you stay upright with grips and active hooks. Hip escape to reset a pinned hook, or sweep as they commit."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending against butterfly hook control passes 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Butterfly Hook Control Defender",
-  "description": "Complete guide to defending against butterfly hook control passes in BJJ. Recognition cues, defensive options, sweep timing, and guard retention strategies.",
+  "description": "Defending against Pass Butterfly Hook Control, you stay upright with grips and active hooks. Hip escape to reset a pinned hook, or sweep as they commit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

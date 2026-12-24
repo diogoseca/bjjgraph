@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Sweep to Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Ringworm Sweep to Back Control in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping the Ringworm Sweep to Back Control means killing the lapel tension. Strip it with both hands, or drop your base away from your wrapped leg."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Ringworm Sweep to Back Control in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Sweep to Back Control Defender",
-  "description": "How to defend against Ringworm Sweep to Back Control in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping the Ringworm Sweep to Back Control means killing the lapel tension. Strip it with both hands, or drop your base away from your wrapped leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Leg Hook Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Counter Leg Hook from top position. Maintain hook control, prevent turtle escapes, and complete the pass when the bottom player attempts to counter."
+description: "Against the Counter Leg Hook, you on top deepen the hook and take back the crossface, or follow their hips out and finish the pass to Side Control."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Learn to defend against the Counter Leg Hook from top position. Ma
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Leg Hook Defender",
-  "description": "Learn to defend against the Counter Leg Hook from top position. Maintain hook control, prevent turtle escapes, and complete the pass when the bottom player attempts to counter.",
+  "description": "Against the Counter Leg Hook, you on top deepen the hook and take back the crossface, or follow their hips out and finish the pass to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

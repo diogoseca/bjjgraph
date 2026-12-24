@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the cross collar choke from closed guard with deep grip placement, posture breaking mechanics, and systematic finishing sequences for gi BJJ."
+description: "The Cross Collar Choke from Closed Guard begins with their posture broken. Feed a deep cross grip, add the second hand, drop your elbows and turn your wrists."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the cross collar choke from closed guard with dee
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Closed Guard Attacker",
-  "description": "Learn to execute the cross collar choke from closed guard with deep grip placement, posture breaking mechanics, and systematic finishing sequences for gi BJJ.",
+  "description": "The Cross Collar Choke from Closed Guard begins with their posture broken. Feed a deep cross grip, add the second hand, drop your elbows and turn your wrists.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Guard Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Z-Guard Pass from bottom position. Frame maintenance, sweep timing, and transition strategies to retain guard or reverse position."
+description: "Facing the Z-Guard Pass, keep your knee shield tense and your shoulders angled off the mat. Fight for the far underhook or drop into deep half as it folds."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending the Z-Guard Pass from bottom position.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Guard Pass Defender",
-  "description": "Complete guide to defending the Z-Guard Pass from bottom position. Frame maintenance, sweep timing, and transition strategies to retain guard or reverse position.",
+  "description": "Facing the Z-Guard Pass, keep your knee shield tense and your shoulders angled off the mat. Fight for the far underhook or drop into deep half as it folds.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Body Lock Pass in BJJ. Recognition cues, frame creation, guard retention, and escape strategies from bottom half guard."
+description: "Beat the Body Lock Pass before their hands meet. Wedge a knee shield, catch a wrist to stop the clasp or turn in for an underhook so you stay on your side."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Body Lock Pass in BJJ. Recognition cues, fra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock Pass Defender",
-  "description": "How to defend against Body Lock Pass in BJJ. Recognition cues, frame creation, guard retention, and escape strategies from bottom half guard.",
+  "description": "Beat the Body Lock Pass before their hands meet. Wedge a knee shield, catch a wrist to stop the clasp or turn in for an underhook so you stay on your side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

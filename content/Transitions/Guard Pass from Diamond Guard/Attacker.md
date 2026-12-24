@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Diamond Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to passing diamond guard in BJJ. Learn the sequential grip-stripping method, posture recovery mechanics, and systematic passing techniques against the overhook and head control frame."
+description: "A Guard Pass from Diamond Guard starts by circling your head free. Drive your hips in, strip the overhook, plant a foot to stand and pass at an angle."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to passing diamond guard in BJJ. Learn the sequenti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Diamond Guard Attacker",
-  "description": "Complete guide to passing diamond guard in BJJ. Learn the sequential grip-stripping method, posture recovery mechanics, and systematic passing techniques against the overhook and head control frame.",
+  "description": "A Guard Pass from Diamond Guard starts by circling your head free. Drive your hips in, strip the overhook, plant a foot to stand and pass at an angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

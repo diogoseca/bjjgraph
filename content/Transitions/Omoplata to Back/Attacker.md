@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata to Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Omoplata to Back transition in BJJ. Step-by-step attacking guide covering shoulder connection, hook timing, and seatbelt control."
+description: "Omoplata to Back asks you to stay joined to their rolling shoulder. Once their hips pass, hook them, take the seatbelt and drive your chest to their back."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute the Omoplata to Back transition in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata to Back Attacker",
-  "description": "How to execute the Omoplata to Back transition in BJJ. Step-by-step attacking guide covering shoulder connection, hook timing, and seatbelt control.",
+  "description": "Omoplata to Back asks you to stay joined to their rolling shoulder. Once their hips pass, hook them, take the seatbelt and drive your chest to their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

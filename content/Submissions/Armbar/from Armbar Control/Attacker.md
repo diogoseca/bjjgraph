@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Armbar Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Armbar Finish in BJJ. Attacking perspective with setup, execution steps, and counters from Armbar Control."
+description: "On the Armbar from Armbar Control, your hips rise while your hands draw the wrist to your chest. Check hip position first and add force gradually."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Armbar Finish in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Armbar Control Attacker",
-  "description": "How to execute the Armbar Finish in BJJ. Attacking perspective with setup, execution steps, and counters from Armbar Control.",
+  "description": "On the Armbar from Armbar Control, your hips rise while your hands draw the wrist to your chest. Check hip position first and add force gradually.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

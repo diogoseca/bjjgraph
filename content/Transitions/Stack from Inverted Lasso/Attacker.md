@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Inverted Lasso Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the stack pass from inverted lasso guard. Step-by-step guide covering pressure mechanics, arm extraction timing, and completion to dominant passing positions."
+description: "Stack from Inverted Lasso starts as their shoulders touch the mat. Grip the hips, fold them, draw your arm out of the slack lasso and settle on top."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the stack pass from inverted lasso guard. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Inverted Lasso Attacker",
-  "description": "Learn to execute the stack pass from inverted lasso guard. Step-by-step guide covering pressure mechanics, arm extraction timing, and completion to dominant passing positions.",
+  "description": "Stack from Inverted Lasso starts as their shoulders touch the mat. Grip the hips, fold them, draw your arm out of the slack lasso and settle on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

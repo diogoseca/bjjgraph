@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Flattened Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the half guard flattening technique to neutralize bottom player frames and establish dominant pressure for guard passing sequences."
+description: "Half Guard to Flattened Half Guard takes a crossface and their near arm, walks your hips up, collapses the knee shield and pins them chest to chest."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the half guard flattening technique to neutralize bottom pl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Flattened Half Guard Attacker",
-  "description": "Master the half guard flattening technique to neutralize bottom player frames and establish dominant pressure for guard passing sequences.",
+  "description": "Half Guard to Flattened Half Guard takes a crossface and their near arm, walks your hips up, collapses the knee shield and pins them chest to chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

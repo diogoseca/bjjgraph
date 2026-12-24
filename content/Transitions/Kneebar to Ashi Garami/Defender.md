@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar to Ashi Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide for resisting the kneebar to ashi-garami transition. Learn recognition cues, escape timing, and defensive strategies to prevent attacker from reconfiguring into inside ashi-garami."
+description: "Defending Kneebar to Ashi Garami, act when the kneebar pressure eases. Pull your leg out, block the inside leg with your hip or stand up out of it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide for resisting the kneebar to ashi-garami 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar to Ashi Garami Defender",
-  "description": "Complete defensive guide for resisting the kneebar to ashi-garami transition. Learn recognition cues, escape timing, and defensive strategies to prevent attacker from reconfiguring into inside ashi-garami.",
+  "description": "Defending Kneebar to Ashi Garami, act when the kneebar pressure eases. Pull your leg out, block the inside leg with your hip or stand up out of it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

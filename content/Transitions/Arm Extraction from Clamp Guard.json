@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Arm Extraction from Clamp Guard Attacker",
-    "description": "Learn to extract your trapped arm from clamp guard in BJJ. Step-by-step guide covering rotational mechanics, grip stripping, and safe extraction paths that avoid feeding submissions.",
+    "description": "Arm Extraction from Clamp Guard is for the top player. Put a hand on their hip, wedge your knee in, shift sideways away from the trapped arm and pull it out.",
     "overview": "As the top player caught in clamp guard, your immediate priority is freeing your trapped arm before the bottom player can deepen control and launch submissions. The extraction demands precise rotational mechanics rather than raw pulling force, because every linear escape direction feeds directly into the guard player's pre-loaded armbar, triangle, or omoplata entries. You must systematically address each layer of control — wrist grip, shin-on-bicep pressure, and hip angle — before committing to the extraction motion. Understanding that the clamp guard deteriorates for you with every passing second creates appropriate urgency: extract early while the clamp is shallow, or face increasingly dangerous submission threats as the guard player consolidates position and loads attacks.",
     "key_principles": [
       "Strip wrist grips before attempting extraction — the wrist grip is the anchor that prevents rotational escape and allows the guard player to redirect your arm into submissions",
@@ -376,7 +376,7 @@
   },
   "defender": {
     "name": "Arm Extraction from Clamp Guard Defender",
-    "description": "Learn to maintain clamp guard and counter arm extraction attempts in BJJ. Recognition cues, retention mechanics, and submission entries off opponent's failed extraction sequences.",
+    "description": "Defending Arm Extraction from Clamp Guard, follow them with your hips and keep the wrist. A straight pull from them can give you the armbar.",
     "overview": "As the bottom player maintaining clamp guard, your goal during the opponent's extraction attempt is to either retain the clamp or convert their escape effort into a submission entry. Every extraction method creates a specific vulnerability: linear pulling opens the armbar, outward circulation opens the triangle, and forward driving opens sweeps. Your defensive strategy is fundamentally offensive — you are not passively holding the clamp but actively reading the extraction direction and channeling it into your pre-loaded attacks. The longer you maintain the clamp and the more extraction attempts you force the opponent to make, the more fatigued their trapped arm becomes and the higher your submission conversion rate climbs with each failed extraction.",
     "key_principles": [
       "Maintain shin-on-bicep positioning by adjusting hip angle to follow the opponent's arm movement — never let the clamp slide to the forearm where retention drops significantly",

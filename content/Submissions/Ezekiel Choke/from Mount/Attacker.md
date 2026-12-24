@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sleeve grip setup, weight-driven finishing mechanics, and strategies for maintaining mount while threatening the choke."
+description: "For an Ezekiel Choke from Mount, widen your knees and keep your hips down against bridges. Hide the sleeve grip in your normal mount adjustments."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Mount Attacker",
-  "description": "Learn to attack with the Ezekiel Choke from mount. Step-by-step sleeve grip setup, weight-driven finishing mechanics, and strategies for maintaining mount while threatening the choke.",
+  "description": "For an Ezekiel Choke from Mount, widen your knees and keep your hips down against bridges. Hide the sleeve grip in your normal mount adjustments.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

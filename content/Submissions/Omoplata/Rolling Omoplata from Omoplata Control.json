@@ -188,7 +188,7 @@
   ],
   "attacker": {
     "name": "Rolling Omoplata Attacker",
-    "description": "How to execute Rolling Omoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Rolling Omoplata from Omoplata Control turns a scramble or failed sweep into a shoulder lock. Control their arm first, roll backward and drive your hips.",
     "overview": "The Rolling Omoplata is a dynamic shoulder lock submission that capitalizes on momentum and transition phases during scrambles, failed sweeps, or guard recovery situations. Unlike the traditional static omoplata from closed or open guard, this variation involves a rolling motion that allows the practitioner to capture the opponent's shoulder joint while both grapplers are in movement. This technique is particularly effective when transitioning from failed sweep attempts, inverting under pressure, or recovering guard against aggressive passing attempts. The rolling motion generates unexpected leverage on the shoulder while simultaneously off-balancing the opponent, making it difficult to defend once initiated. The technique requires excellent timing, spatial awareness, and flexibility, as the practitioner must coordinate their hip rotation with leg positioning while maintaining control of the opponent's trapped arm throughout the roll. The Rolling Omoplata represents modern BJJ's evolution toward dynamic, flow-based submissions that blur the lines between offense and defense, making it a favorite among competitors who emphasize movement-based games.",
     "key_principles": [
       "Momentum conversion - transform failed sweeps or transitions into submission opportunities",
@@ -544,7 +544,7 @@
   },
   "defender": {
     "name": "Rolling Omoplata Defender",
-    "description": "How to defend against Rolling Omoplata in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Rolling Omoplata from Omoplata Control starts when you feel the roll begin. Pull your elbow tight to your body and keep your head and spine up.",
     "overview": "Defending the Rolling Omoplata requires understanding that this submission develops through a rapid sequence of rolling momentum followed by shoulder isolation, making early recognition the single most important defensive skill. Unlike defending a traditional omoplata where you have clear visual cues from a static guard position, the rolling version emerges from scrambles and transitions with minimal warning. Your defensive priorities shift based on the stage of the attack: during the rolling phase, your goal is to prevent arm isolation and deny the roll completion; once the roll is completed and your shoulder is captured, your goal shifts to preventing the perpendicular angle and creating space to extract your arm or roll through to a neutral position. The dynamic nature of this attack means that timing-based defenses are more effective than strength-based resistance - understanding when to posture, when to turn, and when to roll through is critical for survival. Experienced defenders treat the rolling omoplata as a transitional problem rather than a static one, using the attacker's momentum against them to create scramble opportunities rather than fighting from a locked defensive position.",
     "key_principles": [
       "Early recognition - identify the rolling entry before the attacker completes the motion and isolates your shoulder",

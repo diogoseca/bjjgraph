@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to North-South Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag to North-South in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "As Leg Drag to North-South begins, their hold on your leg loosens. Turn in with frames, slide a knee between you or bridge and push at their hips."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Leg Drag to North-South in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to North-South Defender",
-  "description": "How to defend against Leg Drag to North-South in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "As Leg Drag to North-South begins, their hold on your leg loosens. Turn in with frames, slide a knee between you or bridge and push at their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Mounted Triangle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the triangle choke from mounted triangle. Step-by-step execution, angle adjustments, and counters to common defenses for BJJ competition and training."
+description: "The Triangle Choke from Mounted Triangle starts with a leg over their shoulder. Check that your ankle sits behind your knee, then pull their head in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the triangle choke from mounted triangle. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Mounted Triangle Attacker",
-  "description": "Learn to finish the triangle choke from mounted triangle. Step-by-step execution, angle adjustments, and counters to common defenses for BJJ competition and training.",
+  "description": "The Triangle Choke from Mounted Triangle starts with a leg over their shoulder. Check that your ankle sits behind your knee, then pull their head in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

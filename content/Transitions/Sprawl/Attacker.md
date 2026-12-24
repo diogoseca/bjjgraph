@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Sprawl in BJJ. Attacking perspective with setup, execution steps, and counters for defending takedowns."
+description: "The Sprawl answers their level change. Throw your hips back, put your chest on their shoulders, base on your hands and circle to the front headlock."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Sprawl in BJJ. Attacking perspective with setup, ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl Attacker",
-  "description": "How to execute Sprawl in BJJ. Attacking perspective with setup, execution steps, and counters for defending takedowns.",
+  "description": "The Sprawl answers their level change. Throw your hips back, put your chest on their shoulders, base on your hands and circle to the front headlock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

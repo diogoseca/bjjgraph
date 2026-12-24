@@ -4,7 +4,7 @@
 
 ---
 title: "Smash from Knee Shield Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Smash from Knee Shield as the attacking passer. Step-by-step guide covering crossface control, shield collapse mechanics, and follow-up passing sequences."
+description: "Smash from Knee Shield starts with a crossface and a grip on their shield ankle. You angle off, push that leg across, drop your hips and pin the shin."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Smash from Knee Shield as the attacking passe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash from Knee Shield Attacker",
-  "description": "Learn to execute the Smash from Knee Shield as the attacking passer. Step-by-step guide covering crossface control, shield collapse mechanics, and follow-up passing sequences.",
+  "description": "Smash from Knee Shield starts with a crossface and a grip on their shield ankle. You angle off, push that leg across, drop your hips and pin the shin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

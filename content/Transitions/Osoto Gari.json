@@ -100,7 +100,7 @@
   ],
   "attacker": {
     "name": "Osoto Gari Attacker",
-    "description": "How to execute Osoto Gari in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Osoto Gari loads their weight onto a leg with your collar and sleeve grips. Step beside it, swing your leg outside and reap as you drive them backward.",
     "overview": "Osoto Gari (Major Outer Reap) is a fundamental judo throw that has been successfully integrated into Brazilian Jiu-Jitsu as a high-percentage standing technique. This technique involves reaping your opponent's weight-bearing leg from the outside while simultaneously driving their upper body backward, creating a powerful off-balancing motion that results in a controlled takedown. The beauty of Osoto Gari lies in its simplicity and effectiveness - it requires minimal setup compared to other throws and can be executed from various gripping configurations. In the BJJ context, Osoto Gari is particularly valuable because it allows the practitioner to maintain upper body control throughout the throw, often landing directly in dominant positions such as Side Control or Scarf Hold (Kesa Gatame). The technique capitalizes on fundamental principles of off-balancing and leverage, making it accessible to practitioners of all levels while remaining effective at the highest levels of competition. Unlike many judo throws that require extensive kuzushi (off-balancing) preparation, Osoto Gari can be executed explosively when the opponent is slightly forward-weighted, making it an excellent counter-attacking technique.",
     "key_principles": [
       "Control opponent's upper body with strong collar and sleeve grips before attempting the throw",
@@ -394,7 +394,7 @@
   },
   "defender": {
     "name": "Osoto Gari Defender",
-    "description": "How to defend against Osoto Gari in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defend Osoto Gari by fighting the collar grip and keeping weight on both feet. When they step in, move the targeted leg back before the reap arrives.",
     "overview": "Defending Osoto Gari requires understanding the throw's mechanical sequence so you can disrupt it at the earliest possible stage. The technique relies on three simultaneous conditions: upper body control pulling you backward, your weight committed to the target leg, and the reaping leg removing your base. Eliminating any one of these three conditions neutralizes the throw. Effective Osoto Gari defense begins well before the throw is attempted - it starts with grip fighting that denies your opponent the collar and sleeve configuration they need. Once the throw is initiated, your defensive options narrow rapidly, making early recognition and proactive grip denial far more effective than reactive defense. The defender must train sensitivity to the specific weight shifts and distance closures that telegraph Osoto Gari, developing automatic defensive responses that fire before conscious recognition occurs. At the highest levels, skilled defenders convert failed Osoto Gari attempts into offensive opportunities through counter-throws and back takes, turning the attacker's commitment against them.",
     "key_principles": [
       "Deny the collar grip through active grip fighting - without deep collar control, Osoto Gari loses most of its upper body driving force",

@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak to Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Jailbreak to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters for escaping compressed half guard."
+description: "With Jailbreak to Turtle, you wait for the passer to push forward, turn your hips toward your trapped leg and roll on your shoulders until you kneel."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Jailbreak to Turtle in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak to Turtle Attacker",
-  "description": "How to execute Jailbreak to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters for escaping compressed half guard.",
+  "description": "With Jailbreak to Turtle, you wait for the passer to push forward, turn your hips toward your trapped leg and roll on your shoulders until you kneel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

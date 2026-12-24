@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Kimura from Kesa Gatame with expert grip transitions, rotational finishing mechanics, and submission chains for BJJ competition and training."
+description: "For a Kimura from Kesa Gatame, keep your chest pressure heavy while you change grips. Your head side arm leaves the headlock and takes their wrist."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the Kimura from Kesa Gatame with expert grip trans
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kesa Gatame Attacker",
-  "description": "Learn to attack the Kimura from Kesa Gatame with expert grip transitions, rotational finishing mechanics, and submission chains for BJJ competition and training.",
+  "description": "For a Kimura from Kesa Gatame, keep your chest pressure heavy while you change grips. Your head side arm leaves the headlock and takes their wrist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

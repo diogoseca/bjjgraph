@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Gift Wrap in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Gift Wrap starts in Mount with their wrist. Thread your other arm under their armpit, hand the wrist over and pull it high toward the far shoulder."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Gift Wrap in BJJ. Attacking perspective with setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Attacker",
-  "description": "How to execute Gift Wrap in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Gift Wrap starts in Mount with their wrist. Thread your other arm under their armpit, hand the wrist over and pull it high toward the far shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

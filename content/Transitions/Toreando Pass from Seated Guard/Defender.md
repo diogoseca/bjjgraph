@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando Pass from Seated Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Toreando Pass from Seated Guard. Recognition cues, grip fighting defense, and guard recovery techniques to maintain position against lateral passes."
+description: "Against the Toreando Pass from Seated Guard, grip their sleeves or collar first. Keep one leg free, hip escape to follow them or close your guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the Toreando Pass from Seated Guard. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando Pass from Seated Guard Defender",
-  "description": "Master defending the Toreando Pass from Seated Guard. Recognition cues, grip fighting defense, and guard recovery techniques to maintain position against lateral passes.",
+  "description": "Against the Toreando Pass from Seated Guard, grip their sleeves or collar first. Keep one leg free, hip escape to follow them or close your guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

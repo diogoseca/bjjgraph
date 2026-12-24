@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Maintenance Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to escape and survive the Truck position in BJJ. Systematic defense against boot pressure, leg entanglement, and submission threats with proven escape mechanics."
+description: "Under Truck Maintenance, guard your neck, then clear the boot from your hip. Only then turn your hips and pull the trapped leg out as the lock loosens."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to escape and survive the Truck position in BJJ. Systematic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Maintenance Defender",
-  "description": "Learn to escape and survive the Truck position in BJJ. Systematic defense against boot pressure, leg entanglement, and submission threats with proven escape mechanics.",
+  "description": "Under Truck Maintenance, guard your neck, then clear the boot from your hip. Only then turn your hips and pull the trapped leg out as the lock loosens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Armbar Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the back take from armbar position in BJJ. Recognize transition cues, block hook insertion, and exploit the grip change window to escape or prevent back exposure."
+description: "Defending the Back Take from Armbar, do not turn too far as you save your arm. Lie back flat, hip away during their grip change or pinch elbows to hips."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to defend the back take from armbar position in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Armbar Defender",
-  "description": "Learn to defend the back take from armbar position in BJJ. Recognize transition cues, block hook insertion, and exploit the grip change window to escape or prevent back exposure.",
+  "description": "Defending the Back Take from Armbar, do not turn too far as you save your arm. Lie back flat, hip away during their grip change or pinch elbows to hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

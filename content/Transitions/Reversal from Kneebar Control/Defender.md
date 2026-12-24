@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Kneebar Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the reversal from kneebar control in BJJ. Recognition cues, defensive options, and strategies for maintaining position against sweep attempts from leg entanglements."
+description: "On top in a kneebar, watch their hips for the reversal from kneebar control. Scoot back on your hands, pull your leg out as grips change or flatten them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend against the reversal from kneebar control in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Kneebar Control Defender",
-  "description": "Learn to defend against the reversal from kneebar control in BJJ. Recognition cues, defensive options, and strategies for maintaining position against sweep attempts from leg entanglements.",
+  "description": "On top in a kneebar, watch their hips for the reversal from kneebar control. Scoot back on your hands, pull your leg out as grips change or flatten them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

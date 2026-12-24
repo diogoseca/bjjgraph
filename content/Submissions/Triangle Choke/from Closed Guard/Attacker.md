@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Triangle from Closed Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Triangle Choke from Closed Guard presses your thigh and their own shoulder into the neck. Break their posture, lock your legs and fix your angle."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Triangle from Closed Guard in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Closed Guard Attacker",
-  "description": "How to execute Triangle from Closed Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Triangle Choke from Closed Guard presses your thigh and their own shoulder into the neck. Break their posture, lock your legs and fix your angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

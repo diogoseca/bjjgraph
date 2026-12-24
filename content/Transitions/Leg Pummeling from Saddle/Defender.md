@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Pummeling from Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Comprehensive guide to preventing and countering leg pummeling escapes while maintaining saddle control. Techniques for recognizing escape attempts and converting them into submission opportunities."
+description: "Against Leg Pummeling from Saddle, you press your hips into the trapped leg and lock the figure four again, attack the heel hook or leave to pass."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Comprehensive guide to preventing and countering leg pummeling esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Pummeling from Saddle Defender",
-  "description": "Comprehensive guide to preventing and countering leg pummeling escapes while maintaining saddle control. Techniques for recognizing escape attempts and converting them into submission opportunities.",
+  "description": "Against Leg Pummeling from Saddle, you press your hips into the trapped leg and lock the figure four again, attack the heel hook or leave to pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

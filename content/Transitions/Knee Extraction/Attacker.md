@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Extraction Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Knee Extraction in BJJ. Attacking perspective with setup, execution steps, and counters for escaping ankle lock control."
+description: "Knee Extraction is your way out of an ankle lock. Bend the knee early, strip the heel grip, turn your hip away from their legs and get distance."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Knee Extraction in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Extraction Attacker",
-  "description": "How to execute Knee Extraction in BJJ. Attacking perspective with setup, execution steps, and counters for escaping ankle lock control.",
+  "description": "Knee Extraction is your way out of an ankle lock. Bend the knee early, strip the heel grip, turn your hip away from their legs and get distance.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

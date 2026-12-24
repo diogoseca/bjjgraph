@@ -4,7 +4,7 @@
 
 ---
 title: "Uchi Mata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Uchi Mata in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Uchi Mata starts with grips that pull them forward. Step deep between their legs, load them onto your hip, sweep the inner thigh and land in Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Uchi Mata in BJJ. Attacking perspective with setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Uchi Mata Attacker",
-  "description": "How to execute Uchi Mata in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Uchi Mata starts with grips that pull them forward. Step deep between their legs, load them onto your hip, sweep the inner thigh and land in Side Control.",
   "alternateName": ["Inner Thigh Throw"],
   "isPartOf": {
     "@type": "WebSite",

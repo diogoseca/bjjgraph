@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Guillotine Counter Attacker",
-    "description": "How to execute Guillotine Counter in BJJ. Attacking perspective with setup, execution steps, and counters for escaping guillotine choke to Side Control.",
+    "description": "The Guillotine Counter begins with chin down and a grip on the choking arm. Drive forward, open their guard or base, circle away and take Side Control.",
     "overview": "The Guillotine Counter attacker is the practitioner caught in the guillotine who systematically works to neutralize the choke and advance to a dominant position. This requires immediate recognition of the threat, calm execution under pressure, and a precise sequence of posture management, hand control, forward pressure, and circular movement. The attacker must resist the instinct to pull away linearly and instead commit to driving into the opponent, using their own weight and structure to collapse the mechanics that make the guillotine effective. Success depends on maintaining composure while oxygen supply may be compromised, executing each defensive step in sequence, and completing the transition fully to side control rather than stopping once the choke pressure decreases. The technique rewards practitioners who drill it to automaticity, as the window for effective defense narrows rapidly once a guillotine is locked in.",
     "key_principles": [
       "Maintain strong posture with chin tucked to prevent deep choke penetration",
@@ -404,7 +404,7 @@
   },
   "defender": {
     "name": "Guillotine Counter Defender",
-    "description": "How to defend against your opponent's guillotine counter in BJJ. Maintain your guillotine choke through recognition cues, grip retention, and re-attack strategies.",
+    "description": "When they start the Guillotine Counter, raise your choking elbow and close your guard higher, or let go and take a deeper Front Headlock as they circle.",
     "overview": "The Guillotine Counter Defender is the practitioner who has secured a guillotine choke and must now deal with the opponent's systematic escape attempt. This is a critical phase where the guillotine holder must recognize the counter early, adjust grip mechanics, and make tactical decisions about whether to fight for the finish, transition to alternative attacks, or accept positional change. The defender's primary challenge is that the opponent's forward pressure and circular movement directly undermine the choking mechanics. Success requires understanding which adjustments preserve the choke's effectiveness — tightening the grip, elevating the elbow, closing guard higher on the back, or switching to a different submission entirely — versus which reactions waste energy on a lost cause. The best guillotine players treat the counter attempt as an expected phase of the submission sequence rather than a crisis, having pre-planned responses for each stage of the escape.",
     "key_principles": [
       "Recognize the counter initiation early through tactile cues before the opponent builds momentum with forward pressure",

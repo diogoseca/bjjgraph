@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Rodeo Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and prevent the Transition to Rodeo Ride from turtle bottom in BJJ. Recognition cues, prevention strategies, and escape sequences for maintaining defensive integrity against dynamic turtle attacks."
+description: "Facing Turtle to Rodeo Ride, deny the near arm first. When they start walking their hips, sit back to guard or granby roll toward their posted leg."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend and prevent the Transition to Rodeo Ride from turtle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Rodeo Ride Defender",
-  "description": "How to defend and prevent the Transition to Rodeo Ride from turtle bottom in BJJ. Recognition cues, prevention strategies, and escape sequences for maintaining defensive integrity against dynamic turtle attacks.",
+  "description": "Facing Turtle to Rodeo Ride, deny the near arm first. When they start walking their hips, sit back to guard or granby roll toward their posted leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

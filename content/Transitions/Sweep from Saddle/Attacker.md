@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Saddle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the sweep from saddle bottom in BJJ. Step-by-step guide covering bridge mechanics, timing windows, frame establishment, and position consolidation for leg entanglement reversals."
+description: "The Sweep from Saddle rolls the top player over from a leg lock. Hide your heel, frame on their hip, plant your free foot and bridge as their base slips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the sweep from saddle bottom in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Saddle Attacker",
-  "description": "Learn to execute the sweep from saddle bottom in BJJ. Step-by-step guide covering bridge mechanics, timing windows, frame establishment, and position consolidation for leg entanglement reversals.",
+  "description": "The Sweep from Saddle rolls the top player over from a leg lock. Hide your heel, frame on their hip, plant your free foot and bridge as their base slips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

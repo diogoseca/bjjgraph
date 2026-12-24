@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Reverse X-Guard Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "On top in Reverse X, keep your weight off their hooks to kill the Reverse X-Guard Sweep. Widen your stance, strip the near grip or backstep around."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Reverse X-Guard Sweep in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard Sweep Defender",
-  "description": "How to defend against Reverse X-Guard Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "On top in Reverse X, keep your weight off their hooks to kill the Reverse X-Guard Sweep. Widen your stance, strip the near grip or backstep around.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

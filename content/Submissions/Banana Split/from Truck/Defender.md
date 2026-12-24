@@ -4,7 +4,7 @@
 
 ---
 title: "Banana Split from Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Banana Split from the truck in BJJ. Recognition cues, escape paths, and defensive strategies for the player caught in the truck."
+description: "The Banana Split from Truck stretches your groin. Square your hips to them, pull the hooked knee to your chest and never give up the far leg."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against the Banana Split from the truck in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Banana Split from Truck Defender",
-  "description": "How to defend against the Banana Split from the truck in BJJ. Recognition cues, escape paths, and defensive strategies for the player caught in the truck.",
+  "description": "The Banana Split from Truck stretches your groin. Square your hips to them, pull the hooked knee to your chest and never give up the far leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

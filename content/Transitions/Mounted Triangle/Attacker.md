@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Mounted Triangle in BJJ. Attacking perspective with setup from Modified Mount, execution steps, and counter management."
+description: "The Mounted Triangle swings your posted leg over their head from Modified Mount. Isolate an arm first, close a figure four and hug that arm to your chest."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Mounted Triangle in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle Attacker",
-  "description": "How to execute Mounted Triangle in BJJ. Attacking perspective with setup from Modified Mount, execution steps, and counter management.",
+  "description": "The Mounted Triangle swings your posted leg over their head from Modified Mount. Isolate an arm first, close a figure four and hug that arm to your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

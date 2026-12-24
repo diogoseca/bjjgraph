@@ -4,7 +4,7 @@
 
 ---
 title: "Scissor Sweep from Open Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Scissor Sweep from Open Guard in BJJ. Recognition cues, defensive responses, and counter-passing strategies for the top player."
+description: "When you feel their shin on your middle, the Scissor Sweep from Open Guard is coming. Post your far hand, free your sleeve or stack their hips and legs."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and counter the Scissor Sweep from Open Guard in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scissor Sweep from Open Guard Defender",
-  "description": "Learn to defend and counter the Scissor Sweep from Open Guard in BJJ. Recognition cues, defensive responses, and counter-passing strategies for the top player.",
+  "description": "When you feel their shin on your middle, the Scissor Sweep from Open Guard is coming. Post your far hand, free your sleeve or stack their hips and legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

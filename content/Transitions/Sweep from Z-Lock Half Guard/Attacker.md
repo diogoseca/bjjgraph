@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Z-Lock Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Sweep from Z-Lock Half Guard. Step-by-step mechanics for coordinating lockdown tension with butterfly elevation to achieve side control."
+description: "Set up the Sweep from Z-Lock Half Guard with a deep far arm underhook and a small hip escape. Both legs then fire together to break their base two ways."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Sweep from Z-Lock Half Guard. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Z-Lock Half Guard Attacker",
-  "description": "Complete guide to executing the Sweep from Z-Lock Half Guard. Step-by-step mechanics for coordinating lockdown tension with butterfly elevation to achieve side control.",
+  "description": "Set up the Sweep from Z-Lock Half Guard with a deep far arm underhook and a small hip escape. Both legs then fire together to break their base two ways.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

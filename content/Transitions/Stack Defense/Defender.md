@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Defense Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to maintain and complete your stack pass against an opponent's stack defense in BJJ. Counter their frames and hip escapes to finish the pass."
+description: "Passing through Stack Defense means swimming inside their arm frames and pinning their ankles or pants, so the player under you cannot hip escape."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to maintain and complete your stack pass against an opponent's
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Defense Defender",
-  "description": "How to maintain and complete your stack pass against an opponent's stack defense in BJJ. Counter their frames and hip escapes to finish the pass.",
+  "description": "Passing through Stack Defense means swimming inside their arm frames and pinning their ankles or pants, so the player under you cannot hip escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

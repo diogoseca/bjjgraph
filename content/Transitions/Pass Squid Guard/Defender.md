@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Squid Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against Squid Guard passes as the bottom player. Retention strategies, re-gripping techniques, and counter-attacks to maintain guard or take the back."
+description: "To stop Pass Squid Guard, tighten the lapel wrap as they pull at it. If they lean forward, invert toward the back; if their base narrows, lift and sweep."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending against Squid Guard passes as the bott
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Squid Guard Defender",
-  "description": "Complete guide to defending against Squid Guard passes as the bottom player. Retention strategies, re-gripping techniques, and counter-attacks to maintain guard or take the back.",
+  "description": "To stop Pass Squid Guard, tighten the lapel wrap as they pull at it. If they lean forward, invert toward the back; if their base narrows, lift and sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

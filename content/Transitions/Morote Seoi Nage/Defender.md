@@ -4,7 +4,7 @@
 
 ---
 title: "Morote Seoi Nage Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Morote Seoi Nage in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against Morote Seoi Nage, stand tall with hips back and refuse the double sleeve grip. Sprawl with a whizzer, circle away as you strip grips or step behind."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Morote Seoi Nage in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Morote Seoi Nage Defender",
-  "description": "How to defend against Morote Seoi Nage in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against Morote Seoi Nage, stand tall with hips back and refuse the double sleeve grip. Sprawl with a whizzer, circle away as you strip grips or step behind.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

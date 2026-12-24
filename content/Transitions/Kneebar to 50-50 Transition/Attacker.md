@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar to 50-50 Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for the kneebar to 50-50 transition. Step-by-step execution, timing cues, grip sequences, and attack chains from established 50-50."
+description: "Kneebar to 50-50 Transition suits a kneebar they defend well. Set your hip angle, thread the inside leg then the outside one and move your arm grips."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacker perspective for the kneebar to 50-50 transitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar to 50-50 Transition Attacker",
-  "description": "Master the attacker perspective for the kneebar to 50-50 transition. Step-by-step execution, timing cues, grip sequences, and attack chains from established 50-50.",
+  "description": "Kneebar to 50-50 Transition suits a kneebar they defend well. Set your hip angle, thread the inside leg then the outside one and move your arm grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

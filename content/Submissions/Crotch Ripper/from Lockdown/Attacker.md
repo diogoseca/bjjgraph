@@ -4,7 +4,7 @@
 
 ---
 title: "Crotch Ripper from Lockdown Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Crotch Ripper in BJJ. Attacking perspective with setup, execution, and finishing mechanics from lockdown position."
+description: "For the Crotch Ripper from Lockdown, your free leg puts its knee in their groin while the lockdown holds. It squeezes muscle rather than bending a joint."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Crotch Ripper in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crotch Ripper from Lockdown Attacker",
-  "description": "How to execute Crotch Ripper in BJJ. Attacking perspective with setup, execution, and finishing mechanics from lockdown position.",
+  "description": "For the Crotch Ripper from Lockdown, your free leg puts its knee in their groin while the lockdown holds. It squeezes muscle rather than bending a joint.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

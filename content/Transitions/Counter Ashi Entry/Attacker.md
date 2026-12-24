@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Ashi Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Counter Ashi Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Counter Ashi Entry has you, with a leg caught, hold your base, slip your free leg inside as they adjust and sit your hips through into Outside Ashi-Garami."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Counter Ashi Entry in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Ashi Entry Attacker",
-  "description": "How to execute Counter Ashi Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Counter Ashi Entry has you, with a leg caught, hold your base, slip your free leg inside as they adjust and sit your hips through into Outside Ashi-Garami.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

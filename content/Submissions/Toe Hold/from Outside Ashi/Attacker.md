@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Outside Ashi Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking with the toe hold from Outside Ashi-Garami. Figure-four grip mechanics, rotational finishing sequence, counter-attack timing, and progressive training methodology for this powerful foot lock."
+description: "The Toe Hold from Outside Ashi turns a trap on your leg into an attack. Lock a figure four below their ankle, stop their hips turning and twist the foot inward."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master attacking with the toe hold from Outside Ashi-Garami. Figur
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Outside Ashi Attacker",
-  "description": "Master attacking with the toe hold from Outside Ashi-Garami. Figure-four grip mechanics, rotational finishing sequence, counter-attack timing, and progressive training methodology for this powerful foot lock.",
+  "description": "The Toe Hold from Outside Ashi turns a trap on your leg into an attack. Lock a figure four below their ankle, stop their hips turning and twist the foot inward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

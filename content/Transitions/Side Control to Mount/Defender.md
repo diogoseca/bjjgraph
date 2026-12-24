@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Side Control to Mount in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "To block Side Control to Mount, turn your hips in and bring a knee shield across, bridge toward the side their leg leaves, or turn away with elbow tight."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Mount Defender",
-  "description": "How to defend against Side Control to Mount in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "To block Side Control to Mount, turn your hips in and bring a knee shield across, bridge toward the side their leg leaves, or turn away with elbow tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

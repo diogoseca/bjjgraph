@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Diamond Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Sweep from Diamond Guard in BJJ. Recognition cues, base maintenance, posting defense, and counter-passing strategies for top players."
+description: "Defending the Sweep from Diamond Guard, sit back on your heels, post your free hand wide or circle the trapped arm free before their sit up starts."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Sweep from Diamond Guard in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Diamond Guard Defender",
-  "description": "Learn to defend the Sweep from Diamond Guard in BJJ. Recognition cues, base maintenance, posting defense, and counter-passing strategies for top players.",
+  "description": "Defending the Sweep from Diamond Guard, sit back on your heels, post your free hand wide or circle the trapped arm free before their sit up starts.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Forward Drive Sweep from Dogfight Attacker",
-    "description": "Learn to execute the Forward Drive Sweep from Dogfight in BJJ. Step-by-step guide covering underhook mechanics, drive timing, and chain attacks to achieve mount.",
+    "description": "For the Forward Drive Sweep from Dogfight, block their far side post with your free hand, set your outside foot behind and drive through the underhook.",
     "overview": "The Forward Drive Sweep is your primary direct offensive weapon from Dogfight. As the bottom player with an established underhook, you use coordinated forward pressure through your underhook arm, hip control with your free hand, and explosive leg drive to topple the top player backward and follow through to mount. This sweep punishes passive top players and creates the initial threat that makes all other Dogfight attacks viable through chain-attack sequences. Success depends on committing fully to the drive with proper angle and timing rather than relying on strength alone.",
     "key_principles": [
       "Drive with your entire body through the underhook, not just your arm - the power comes from your posting leg and core, channeled through the underhook contact point",
@@ -405,7 +405,7 @@
   },
   "defender": {
     "name": "Forward Drive Sweep from Dogfight Defender",
-    "description": "Learn to defend the Forward Drive Sweep from Dogfight in BJJ. Recognition cues, defensive timing, and counter techniques to maintain top position in the Dogfight.",
+    "description": "The Forward Drive Sweep from Dogfight stalls when you sprawl on a whizzer, turn their head with a crossface or post your far leg wide and sink your base.",
     "overview": "Defending the Forward Drive Sweep requires the top player to recognize the sweep setup early and deploy specific base-preservation techniques before the bottom player generates momentum. The defender's primary tools are the whizzer (overhook), crossface pressure, and active base management through far-leg posting. Understanding the attacker's mechanical requirements - deep underhook, far-side control, and diagonal drive angle - allows the defender to systematically deny these prerequisites. Early recognition and immediate defensive response are far more effective than attempting to resist the sweep once full forward momentum has been established.",
     "key_principles": [
       "Recognize the sweep setup before momentum builds - defend the prerequisites rather than the completed technique",

@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Guard Pass from Standing Guard Attacker",
-    "description": "Complete attacker guide to the standing guard pass in BJJ. Master grip control, leg management, angle creation, and pass completion techniques for systematic passing.",
+    "description": "A Guard Pass from Standing Guard needs grips stripped first. Hold both legs, read their defence, drive to one side and drop your chest across them.",
     "overview": "Executing the standing guard pass requires systematic progression through four distinct phases: grip neutralization, leg control establishment, directional commitment, and position consolidation. The passer must maintain an athletic upright stance with weight distributed through the balls of their feet while fighting for dominant grips on the guard player's legs, pants, or hips. The critical skill is reading the guard player's defensive structure to identify which side presents the weakest retention, then committing decisively to that direction with enough speed and pressure to overwhelm their adjustment capacity. Throughout the pass, the attacker must maintain awareness of sweep threats and adjust weight distribution to prevent being off-balanced during the commitment phase. Mastery comes from developing the ability to chain directional changes and passing styles together, creating cascading dilemmas that force the guard player into increasingly compromised defensive positions.",
     "key_principles": [
       "Strip opponent's grips before establishing your own—never attempt to pass against active controlling connections",
@@ -410,7 +410,7 @@
   },
   "defender": {
     "name": "Guard Pass from Standing Guard Defender",
-    "description": "Complete defensive guide for preventing the standing guard pass in BJJ. Recognition cues, guard retention techniques, and counter-attack strategies for all levels.",
+    "description": "Facing a Guard Pass from Standing Guard, turn your hips toward the passer, keep two points of contact and slide a shin or knee in as they commit.",
     "overview": "Defending against the standing guard pass requires early recognition of the passer's intentions and systematic guard retention that prevents them from establishing the bilateral leg control necessary to complete the pass. The defender operates from an open guard position facing a standing opponent who has broken their closed guard or achieved standing posture from the outset. The primary defensive strategy involves maintaining active connections to the passer's body through grips, hooks, and frames that prevent bilateral leg control and restrict their lateral movement. Successful defense creates opportunities to sweep, submit, or at minimum retain guard position and force the passer to expend energy resetting. The defender must prioritize grip fighting, hip mobility, and the creation of defensive angles that make the passer's chosen direction increasingly difficult to complete while threatening offensive consequences for overcommitment.",
     "key_principles": [
       "Maintain at least two points of connection to the passer at all times through grips, hooks, or frames to prevent free passing movement",

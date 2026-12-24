@@ -4,7 +4,7 @@
 
 ---
 title: "Head Extraction to Posture Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Head Extraction to Posture in BJJ. Recognition cues, defensive options, and strategies for maintaining gogoplata control against escape attempts."
+description: "Against Head Extraction to Posture, you hold the gogoplata. Lift your hips and pull your own foot deeper, or change to a triangle as the shin slips off."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against Head Extraction to Posture in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Head Extraction to Posture Defender",
-  "description": "How to defend against Head Extraction to Posture in BJJ. Recognition cues, defensive options, and strategies for maintaining gogoplata control against escape attempts.",
+  "description": "Against Head Extraction to Posture, you hold the gogoplata. Lift your hips and pull your own foot deeper, or change to a triangle as the shin slips off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

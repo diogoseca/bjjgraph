@@ -4,7 +4,7 @@
 
 ---
 title: "Pull Guard from Ground Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter ground guard pulls in BJJ. Recognition cues, sprawl timing, frame placement, and strategies for maintaining top position or forcing open guard."
+description: "On top, you stop Pull Guard from Ground by breaking their grips and keeping your hips back. Sprawl, post a straight arm on the hips or circle sideways."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to defend and counter ground guard pulls in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pull Guard from Ground Defender",
-  "description": "Learn to defend and counter ground guard pulls in BJJ. Recognition cues, sprawl timing, frame placement, and strategies for maintaining top position or forcing open guard.",
+  "description": "On top, you stop Pull Guard from Ground by breaking their grips and keeping your hips back. Sprawl, post a straight arm on the hips or circle sideways.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

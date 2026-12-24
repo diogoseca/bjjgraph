@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Reverse Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Escape Reverse Mount technique from bottom position. Learn hip escape mechanics, timing, and guard recovery to escape this dangerous transitional position."
+description: "To Escape Reverse Mount, tuck your chin, feel where their weight sits, shrimp away from their base leg and bridge to turn, sliding your inside knee across."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the Escape Reverse Mount technique from bottom position. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Reverse Mount Attacker",
-  "description": "Master the Escape Reverse Mount technique from bottom position. Learn hip escape mechanics, timing, and guard recovery to escape this dangerous transitional position.",
+  "description": "To Escape Reverse Mount, tuck your chin, feel where their weight sits, shrimp away from their base leg and bridge to turn, sliding your inside knee across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke from Back Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Rear Triangle Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Rear Triangle Choke from Back Control punishes both hands defending the neck. Trap one arm, keep the other outside, and cut your angle across the spine."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Rear Triangle Choke in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke from Back Control Attacker",
-  "description": "How to execute Rear Triangle Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Rear Triangle Choke from Back Control punishes both hands defending the neck. Trap one arm, keep the other outside, and cut your angle across the spine.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Leg Weave Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete Leg Weave Pass (attacker): Thread the arm through the available leg gap and connect to the lower thigh or knee. Use aligned shoulder pressure and chest pressure to bring the knees together without twisting the knee joint."
+description: "The Complete Leg Weave Pass is made from on top in Leg Weave. Use shoulder pressure to fold their knees and do not leave the weaving arm stretched out."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Complete Leg Weave Pass (attacker): Thread the arm through the ava
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Leg Weave Pass Attacker",
-  "description": "Complete Leg Weave Pass (attacker): Thread the arm through the available leg gap and connect to the lower thigh or knee. Use aligned shoulder pressure and chest pressure to bring the knees together without twisting the knee joint.",
+  "description": "The Complete Leg Weave Pass is made from on top in Leg Weave. Use shoulder pressure to fold their knees and do not leave the weaving arm stretched out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

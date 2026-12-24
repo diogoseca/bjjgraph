@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction to Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Extraction to Guard in BJJ. Recognition cues, counter-techniques, and strategies to maintain leg entanglement control."
+description: "As the top player in Ushiro Ashi-Garami facing Leg Extraction to Guard, step through to the saddle, attack the heel or drag them back by the hip or belt."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Extraction to Guard in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction to Guard Defender",
-  "description": "How to defend against Leg Extraction to Guard in BJJ. Recognition cues, counter-techniques, and strategies to maintain leg entanglement control.",
+  "description": "As the top player in Ushiro Ashi-Garami facing Leg Extraction to Guard, step through to the saddle, attack the heel or drag them back by the hip or belt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

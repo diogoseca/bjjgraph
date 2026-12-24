@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami to Toe Hold Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to enter Toe Hold Control from Ashi Garami in BJJ. Attacker guide to switching the ankle lock grip into a figure-four toe hold while keeping knee-line control."
+description: "The Ashi Garami to Toe Hold Control switches grips while your legs keep their knee. Open the ankle grip, reach over the instep and clasp a figure four."
 ---
 
 
@@ -116,7 +116,7 @@ description: "How to enter Toe Hold Control from Ashi Garami in BJJ. Attacker gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami to Toe Hold Control Attacker",
-  "description": "How to enter Toe Hold Control from Ashi Garami in BJJ. Attacker guide to switching the ankle lock grip into a figure-four toe hold while keeping knee-line control.",
+  "description": "The Ashi Garami to Toe Hold Control switches grips while your legs keep their knee. Open the ankle grip, reach over the instep and clasp a figure four.",
   "alternateName": ["Toe Hold Entry from Ashi Garami", "Ashi Garami Toe Hold Switch"],
   "isPartOf": {
     "@type": "WebSite",

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse De La Riva Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent Reverse De La Riva Recovery in BJJ. Recognition cues for when the bottom player is attempting to recover guard, and strategies to complete the pass."
+description: "Deny Reverse De La Riva Recovery while their guard is partly cleared: drive your shoulder in, block the near knee or backstep and return to Headquarters."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to prevent Reverse De La Riva Recovery in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse De La Riva Recovery Defender",
-  "description": "How to prevent Reverse De La Riva Recovery in BJJ. Recognition cues for when the bottom player is attempting to recover guard, and strategies to complete the pass.",
+  "description": "Deny Reverse De La Riva Recovery while their guard is partly cleared: drive your shoulder in, block the near knee or backstep and return to Headquarters.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

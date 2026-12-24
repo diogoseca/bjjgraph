@@ -4,7 +4,7 @@
 
 ---
 title: "Tarikoplata from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Tarikoplata in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Tarikoplata from Closed Guard means keeping your wrist from them. Clasp your hands, tuck it to your chest and do not roll forward once it is held."
 ---
 
 
@@ -90,7 +90,7 @@ description: "How to defend against Tarikoplata in BJJ. Recognition, escape path
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tarikoplata from Closed Guard Defender",
-  "description": "How to defend against Tarikoplata in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Tarikoplata from Closed Guard means keeping your wrist from them. Clasp your hands, tuck it to your chest and do not roll forward once it is held.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

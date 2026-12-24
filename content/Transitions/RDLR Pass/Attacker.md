@@ -4,7 +4,7 @@
 
 ---
 title: "RDLR Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the RDLR Pass in BJJ. Complete attacking guide covering grip setup, hook clearing mechanics, pressure application, and passing chains."
+description: "The RDLR Pass takes apart Reverse De La Riva Guard. Control their far hip, break the ankle grip, clear the hook and circle round to Side Control."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute the RDLR Pass in BJJ. Complete attacking guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "RDLR Pass Attacker",
-  "description": "How to execute the RDLR Pass in BJJ. Complete attacking guide covering grip setup, hook clearing mechanics, pressure application, and passing chains.",
+  "description": "The RDLR Pass takes apart Reverse De La Riva Guard. Control their far hip, break the ankle grip, clear the hook and circle round to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

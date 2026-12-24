@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Ashi Garami Escape in BJJ. Systematic leg extraction with grip fighting, hip positioning, and defensive awareness against leg locks."
+description: "The Ashi Garami Escape is worked from on top. Sit up, keep your toes pointed out, frame on their hips or knees and stand once the leg is free."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Ashi Garami Escape in BJJ. Systematic leg extractio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami Escape Attacker",
-  "description": "How to execute Ashi Garami Escape in BJJ. Systematic leg extraction with grip fighting, hip positioning, and defensive awareness against leg locks.",
+  "description": "The Ashi Garami Escape is worked from on top. Sit up, keep your toes pointed out, frame on their hips or knees and stand once the leg is free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Armbar from Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Stop the Armbar from Guard at the earliest step: keep your back upright and elbows in. Later you stack and stand, or turn the thumb and walk around."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Armbar from Guard in BJJ. Recognition, escap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Guard Defender",
-  "description": "How to defend against Armbar from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Stop the Armbar from Guard at the earliest step: keep your back upright and elbows in. Later you stack and stand, or turn the thumb and walk around.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

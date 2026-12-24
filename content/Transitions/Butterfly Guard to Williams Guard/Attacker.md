@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Williams Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to enter Williams Guard from Butterfly Guard. Attacker setup, overhook to figure-four shoulder lock steps, counters, and drills for the no-gi shoulder-lock guard."
+description: "For Butterfly Guard to Williams Guard, overhook from seated, let them reach in, drag the elbow across and thread a figure four before shrimping away."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to enter Williams Guard from Butterfly Guard. Attacker setup, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Williams Guard Attacker",
-  "description": "How to enter Williams Guard from Butterfly Guard. Attacker setup, overhook to figure-four shoulder lock steps, counters, and drills for the no-gi shoulder-lock guard.",
+  "description": "For Butterfly Guard to Williams Guard, overhook from seated, let them reach in, drag the elbow across and thread a figure four before shrimping away.",
   "alternateName": ["Butterfly to Shoulder Lock Guard"],
   "isPartOf": {
     "@type": "WebSite",

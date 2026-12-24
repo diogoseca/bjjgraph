@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Sweep to Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lapel Sweep to Back in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Lapel Sweep to Back, do not turn away while they still hold the lapel. Strip it early, sink into a wide base or free your sleeve and post."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lapel Sweep to Back in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Sweep to Back Defender",
-  "description": "How to defend against Lapel Sweep to Back in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Lapel Sweep to Back, do not turn away while they still hold the lapel. Strip it early, sink into a wide base or free your sleeve and post.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap to Technical Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Gift Wrap to Technical Mount in BJJ. Recognition cues, defensive options, and escape strategies for preventing mount advancement."
+description: "When Gift Wrap to Technical Mount starts, block the moving knee with your free arm and knee, or slide your bottom knee across their hip for Half Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Gift Wrap to Technical Mount in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap to Technical Mount Defender",
-  "description": "How to defend against Gift Wrap to Technical Mount in BJJ. Recognition cues, defensive options, and escape strategies for preventing mount advancement.",
+  "description": "When Gift Wrap to Technical Mount starts, block the moving knee with your free arm and knee, or slide your bottom knee across their hip for Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

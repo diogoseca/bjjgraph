@@ -4,7 +4,7 @@
 
 ---
 title: "Double Leg Finish Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Double Leg Finish in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Once they grip behind your knees, stopping the Double Leg Finish is urgent: sprawl and crossface, snatch a guillotine or whizzer and circle that way."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Double Leg Finish in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Leg Finish Defender",
-  "description": "How to defend against Double Leg Finish in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Once they grip behind your knees, stopping the Double Leg Finish is urgent: sprawl and crossface, snatch a guillotine or whizzer and circle that way.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

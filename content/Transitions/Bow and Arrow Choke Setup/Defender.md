@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Bow and Arrow Choke Setup in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Countering the Bow and Arrow Choke Setup, strip the collar hand before it sinks. Keep your chin down, raise that shoulder and turn in as they swap grips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Bow and Arrow Choke Setup in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke Setup Defender",
-  "description": "How to defend against Bow and Arrow Choke Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Countering the Bow and Arrow Choke Setup, strip the collar hand before it sinks. Keep your chin down, raise that shoulder and turn in as they swap grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

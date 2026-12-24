@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Squeeze Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the body triangle squeeze submission in BJJ. Step-by-step rib compression mechanics, pressure modulation, and finishing strategies from body triangle position."
+description: "With the Body Triangle Squeeze, seat the lock on their floating ribs, drive your hips forward and build pressure while your seat belt threatens the choke."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the body triangle squeeze submission i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Squeeze Attacker",
-  "description": "Complete guide to executing the body triangle squeeze submission in BJJ. Step-by-step rib compression mechanics, pressure modulation, and finishing strategies from body triangle position.",
+  "description": "With the Body Triangle Squeeze, seat the lock on their floating ribs, drive your hips forward and build pressure while your seat belt threatens the choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

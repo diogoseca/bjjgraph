@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Guard to Piranha Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Transition to Piranha Guard from Lapel Guard bottom. Step-by-step collar threading mechanics, grip management, and timing for this advanced guard evolution."
+description: "Lapel Guard to Piranha Guard turns an outside wrap into one between your legs. Set a second anchor first, open your knees, then feed the collar through fast."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Transition to Piranha Guard from Lapel Guard bo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Guard to Piranha Guard Attacker",
-  "description": "How to execute the Transition to Piranha Guard from Lapel Guard bottom. Step-by-step collar threading mechanics, grip management, and timing for this advanced guard evolution.",
+  "description": "Lapel Guard to Piranha Guard turns an outside wrap into one between your legs. Set a second anchor first, open your knees, then feed the collar through fast.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

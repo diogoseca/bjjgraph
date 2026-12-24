@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the arm triangle choke from turtle. Recognition cues, escape timing, and defensive techniques to prevent the finish."
+description: "Turtled against the Arm Triangle, tuck your chin, swim the trapped arm free before the grip locks, or sit through to guard as they move to finish."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to defend and escape the arm triangle choke from turtle. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Turtle Defender",
-  "description": "Learn to defend and escape the arm triangle choke from turtle. Recognition cues, escape timing, and defensive techniques to prevent the finish.",
+  "description": "Turtled against the Arm Triangle, tuck your chin, swim the trapped arm free before the grip locks, or sit through to guard as they move to finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

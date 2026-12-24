@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Armbar from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Rolling Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Rolling Armbar from Closed Guard uses momentum and timing: control one arm, tuck your chin, roll and finish with your hips tight to their shoulder."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Rolling Armbar in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Armbar from Closed Guard Attacker",
-  "description": "How to execute Rolling Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Rolling Armbar from Closed Guard uses momentum and timing: control one arm, tuck your chin, roll and finish with your hips tight to their shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Arm Drag in BJJ. Recognition cues, grip prevention, whizzer defense, and recovery strategies from the defender perspective."
+description: "Defending the Arm Drag, yank your arm back to your own hip and square up. A whizzer on their arm, or a sprawl while circling away, also guards your back."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against the Arm Drag in BJJ. Recognition cues, grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag Defender",
-  "description": "How to defend against the Arm Drag in BJJ. Recognition cues, grip prevention, whizzer defense, and recovery strategies from the defender perspective.",
+  "description": "Defending the Arm Drag, yank your arm back to your own hip and square up. A whizzer on their arm, or a sprawl while circling away, also guards your back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

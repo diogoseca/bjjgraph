@@ -4,7 +4,7 @@
 
 ---
 title: "Breadcutter Choke from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Breadcutter Choke from Side Control. Step-by-step collar grip setup, finishing mechanics, and counter strategies for this gi choke."
+description: "The Breadcutter Choke from Side Control starts by passing the far lapel behind the neck in small steps. Then cross grip, move toward the head and sprawl."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Breadcutter Choke from Side Control. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Breadcutter Choke from Side Control Attacker",
-  "description": "Learn to attack with the Breadcutter Choke from Side Control. Step-by-step collar grip setup, finishing mechanics, and counter strategies for this gi choke.",
+  "description": "The Breadcutter Choke from Side Control starts by passing the far lapel behind the neck in small steps. Then cross grip, move toward the head and sprawl.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Ashi Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the toe hold from Ashi Garami top position. Step-by-step figure-four grip setup, rotational mechanics, and competition finishing strategies."
+description: "The Toe Hold from Ashi Garami uses brief chances when the bottom player's foot comes near. Cup toes and ball together and control the knee before you twist."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to execute the toe hold from Ashi Garami top position. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Ashi Garami Attacker",
-  "description": "Learn to execute the toe hold from Ashi Garami top position. Step-by-step figure-four grip setup, rotational mechanics, and competition finishing strategies.",
+  "description": "The Toe Hold from Ashi Garami uses brief chances when the bottom player's foot comes near. Cup toes and ball together and control the knee before you twist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Basic Butterfly Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Basic Butterfly Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Basic Butterfly Sweep works on a forward leaning opponent. Grip collar and sleeve, angle your hips, then lift with the hook and pull them over you."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Basic Butterfly Sweep in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Basic Butterfly Sweep Attacker",
-  "description": "How to execute Basic Butterfly Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Basic Butterfly Sweep works on a forward leaning opponent. Grip collar and sleeve, angle your hips, then lift with the hook and pull them over you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

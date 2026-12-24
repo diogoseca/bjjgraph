@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva Inversion Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to stop the De La Riva inversion to Inverted Guard in BJJ. Recognition cues, back-take and pass options, and counters for the passing player."
+description: "Passing against the De La Riva Inversion Entry, clear their hook before you back away. If they roll, stack them flat or chase a hook onto their back."
 ---
 
 
@@ -88,7 +88,7 @@ description: "How to stop the De La Riva inversion to Inverted Guard in BJJ. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva Inversion Entry Defender",
-  "description": "How to stop the De La Riva inversion to Inverted Guard in BJJ. Recognition cues, back-take and pass options, and counters for the passing player.",
+  "description": "Passing against the De La Riva Inversion Entry, clear their hook before you back away. If they roll, stack them flat or chase a hook onto their back.",
   "alternateName": ["DLR Inversion to Inverted", "De La Riva Granby to Inverted Guard"],
   "isPartOf": {
     "@type": "WebSite",

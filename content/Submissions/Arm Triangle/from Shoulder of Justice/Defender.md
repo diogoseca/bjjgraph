@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Shoulder of Justice Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Arm Triangle from Shoulder of Justice. Recognize the transition from jaw pressure, prevent the head-and-arm lock, and escape to safe positions."
+description: "Caught in Shoulder of Justice, do not let your far arm cross your face to ease the jaw pain. That reach is what gives them the Arm Triangle on you."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Arm Triangle from Shoulder of Justice. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Shoulder of Justice Defender",
-  "description": "Learn to defend the Arm Triangle from Shoulder of Justice. Recognize the transition from jaw pressure, prevent the head-and-arm lock, and escape to safe positions.",
+  "description": "Caught in Shoulder of Justice, do not let your far arm cross your face to ease the jaw pain. That reach is what gives them the Arm Triangle on you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

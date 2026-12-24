@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock to Standing Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and capitalize on the Body Lock to Standing transition. Recognition cues, counter-attack timing, and strategies for when opponent releases body lock control."
+description: "Against Body Lock to Standing, attack while the grip opens. Shoot for their legs, catch a clinch of your own or take strong standing grips as they push off."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and capitalize on the Body Lock to Standing transi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock to Standing Defender",
-  "description": "Learn to defend and capitalize on the Body Lock to Standing transition. Recognition cues, counter-attack timing, and strategies for when opponent releases body lock control.",
+  "description": "Against Body Lock to Standing, attack while the grip opens. Shoot for their legs, catch a clinch of your own or take strong standing grips as they push off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

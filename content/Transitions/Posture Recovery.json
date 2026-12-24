@@ -99,7 +99,7 @@
   ],
   "attacker": {
     "name": "Posture Recovery Attacker",
-    "description": "How to execute Posture Recovery in BJJ. Step-by-step guide for regaining upright posture from broken position inside guard.",
+    "description": "Posture Recovery rebuilds your base after the guard player pulls you down. Check for submissions, frame on hips or biceps, then move your hips away.",
     "overview": "As the top player executing Posture Recovery, your objective is to systematically regain an upright, structurally sound position after your opponent has broken your posture inside their guard. This is fundamentally a defensive technique that transitions into offensive opportunity. The recovery must address grip control, base stability, and submission defense simultaneously. Your posture was broken because the guard player established dominant grips and used their legs to pull your upper body forward and down. Reversing this requires methodical frame establishment, explosive hip drive, and progressive spinal realignment from the hips upward. The technique demands patience and awareness because rushing the recovery exposes you to armbars, triangles, and sweeps that exploit extended arms and compromised balance. Successful recovery immediately shifts the positional dynamic in your favor, removing the guard player's offensive leverage and establishing the foundation for passing sequences.",
     "key_principles": [
       "Maintain wide base with knees spread for stability during recovery",
@@ -416,7 +416,7 @@
   },
   "defender": {
     "name": "Posture Recovery Defender",
-    "description": "How to prevent Posture Recovery in BJJ. Recognition cues, grip retention strategies, and attack timing from closed guard bottom.",
+    "description": "Against Posture Recovery from Closed Guard, pull on the collar and drive your heels into their back. Their attempt to rise can open an armbar or triangle.",
     "overview": "As the defender against Posture Recovery, you are the bottom guard player working to maintain broken posture and prevent the top player from re-establishing an upright, stable position. Your broken posture represents a significant tactical achievement that enables your entire offensive system of sweeps, submissions, and transitions. Allowing posture recovery neutralizes your guard game and returns the initiative to the top player, so maintaining broken posture is one of your highest defensive priorities.\n\nYour primary tools are grip retention, leg pressure, and attack timing. Deep collar grips combined with active heel pressure pulling the opponent's lower back create the strongest posture-breaking force. When the opponent begins their recovery attempt, this is actually a moment of vulnerability where their attention shifts to posture mechanics, creating windows for submission entries. The key is recognizing recovery attempts early through tactile cues and responding with either grip reinforcement to prevent recovery or offensive transitions that exploit the recovery movement. Skilled guard players view posture recovery attempts not as threats to defend against but as opportunities to attack.",
     "key_principles": [
       "Maintain constant pulling pressure through collar grips and heel drive into opponent's lower back to resist recovery",

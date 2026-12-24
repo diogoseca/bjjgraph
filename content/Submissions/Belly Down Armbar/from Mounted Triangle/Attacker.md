@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Mounted Triangle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the belly down armbar finish from mounted triangle. Step-by-step rotation mechanics, arm control, and high-percentage finishing details."
+description: "Your triangle guides the arm while you turn prone in the Belly Down Armbar from Mounted Triangle. Set your hips over the elbow and pull the wrist up."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to execute the belly down armbar finish from mounted triangl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Mounted Triangle Attacker",
-  "description": "Learn to execute the belly down armbar finish from mounted triangle. Step-by-step rotation mechanics, arm control, and high-percentage finishing details.",
+  "description": "Your triangle guides the arm while you turn prone in the Belly Down Armbar from Mounted Triangle. Set your hips over the elbow and pull the wrist up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

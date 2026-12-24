@@ -4,7 +4,7 @@
 
 ---
 title: "Shin Removal to Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Shin Removal to Pass in BJJ. Recognition cues, defensive options, and strategies for maintaining gogoplata control or recovering guard."
+description: "Stopping Shin Removal to Pass keeps your Gogoplata alive. Pull your foot deeper and raise your hips, switch to a triangle or drop back to Closed Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Shin Removal to Pass in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin Removal to Pass Defender",
-  "description": "How to defend against Shin Removal to Pass in BJJ. Recognition cues, defensive options, and strategies for maintaining gogoplata control or recovering guard.",
+  "description": "Stopping Shin Removal to Pass keeps your Gogoplata alive. Pull your foot deeper and raise your hips, switch to a triangle or drop back to Closed Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "With the Single Leg X Sweep you break their posture, lift the trapped leg with your bottom leg and rotate, then follow them down and come up on top."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Sweep Attacker",
-  "description": "How to execute Single Leg X Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "With the Single Leg X Sweep you break their posture, lift the trapped leg with your bottom leg and rotate, then follow them down and come up on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

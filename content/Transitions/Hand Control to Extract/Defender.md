@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Control to Extract Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Hand Control to Extract in BJJ. Maintain gogoplata control against grip fighting escape attempts with recognition cues and retention strategies."
+description: "Hand Control to Extract attacks your gogoplata grip. Set your foot deeper behind their head, keep your hips high or switch to a triangle if they break it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Hand Control to Extract in BJJ. Maintain gog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Control to Extract Defender",
-  "description": "How to defend against Hand Control to Extract in BJJ. Maintain gogoplata control against grip fighting escape attempts with recognition cues and retention strategies.",
+  "description": "Hand Control to Extract attacks your gogoplata grip. Set your foot deeper behind their head, keep your hips high or switch to a triangle if they break it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

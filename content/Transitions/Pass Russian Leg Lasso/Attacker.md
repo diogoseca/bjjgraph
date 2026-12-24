@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Russian Leg Lasso Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to passing the Russian Leg Lasso guard in BJJ. Systematic grip-breaking sequence, angle creation, and pass completion techniques for achieving side control."
+description: "Pass Russian Leg Lasso starts from a wide stance, holding their free leg. Break the collar grip, turn your wrist out of the sleeve grip and push the lasso off."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to passing the Russian Leg Lasso guard in BJJ. Syst
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Russian Leg Lasso Attacker",
-  "description": "Complete guide to passing the Russian Leg Lasso guard in BJJ. Systematic grip-breaking sequence, angle creation, and pass completion techniques for achieving side control.",
+  "description": "Pass Russian Leg Lasso starts from a wide stance, holding their free leg. Break the collar grip, turn your wrist out of the sleeve grip and push the lasso off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

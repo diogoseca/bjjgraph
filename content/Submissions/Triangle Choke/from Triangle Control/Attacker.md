@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Triangle Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete guide to finishing the triangle choke from triangle control. Step-by-step angle adjustments, hip mechanics, and squeeze optimization for consistent taps."
+description: "The Triangle Choke from Triangle Control is finished from the bottom. Set your ankle behind your knee, hold their head with both hands and bridge your hips up."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to finishing the triangle choke from triangle contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Triangle Control Attacker",
-  "description": "Complete guide to finishing the triangle choke from triangle control. Step-by-step angle adjustments, hip mechanics, and squeeze optimization for consistent taps.",
+  "description": "The Triangle Choke from Triangle Control is finished from the bottom. Set your ankle behind your knee, hold their head with both hands and bridge your hips up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Clamp Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for the Triangle from Clamp Guard. Step-by-step execution, timing cues, and chain attacks for converting clamp guard arm isolation into a locked triangle."
+description: "The Triangle from Clamp Guard begins with your shin on their bicep. As they circle that arm out, shoot your choking leg over and pull their wrist across."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the Triangle from Clamp Guard. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Clamp Guard Attacker",
-  "description": "Complete attacking guide for the Triangle from Clamp Guard. Step-by-step execution, timing cues, and chain attacks for converting clamp guard arm isolation into a locked triangle.",
+  "description": "The Triangle from Clamp Guard begins with your shin on their bicep. As they circle that arm out, shoot your choking leg over and pull their wrist across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

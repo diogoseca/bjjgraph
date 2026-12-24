@@ -4,7 +4,7 @@
 
 ---
 title: "Harness Escape to Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Harness Escape to Half Guard. Learn grip fighting sequences, hip escape mechanics, and leg threading technique to recover half guard from back control."
+description: "The Harness Escape to Half Guard starts with both hands on the choking arm. Then push the bottom hook off, shrimp diagonally and thread your leg between theirs."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Harness Escape to Half Guard. Lear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness Escape to Half Guard Attacker",
-  "description": "Complete guide to executing the Harness Escape to Half Guard. Learn grip fighting sequences, hip escape mechanics, and leg threading technique to recover half guard from back control.",
+  "description": "The Harness Escape to Half Guard starts with both hands on the choking arm. Then push the bottom hook off, shrimp diagonally and thread your leg between theirs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

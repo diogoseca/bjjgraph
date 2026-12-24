@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X to Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Reverse X to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Reverse X to Back Take follows an opponent who widens or pulls away. Control the near wrist, spin under them and finish chest to back with both hooks in."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Reverse X to Back Take in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X to Back Take Attacker",
-  "description": "How to execute Reverse X to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Reverse X to Back Take follows an opponent who widens or pulls away. Control the near wrist, spin under them and finish chest to back with both hooks in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

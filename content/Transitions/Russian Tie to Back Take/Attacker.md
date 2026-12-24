@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Tie to Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Russian Tie to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters from standing position."
+description: "The Russian Tie to Back Take starts with one of your hands on their wrist and the other on the tricep. Drive your forehead in, circle and take a seatbelt."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Russian Tie to Back Take in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Tie to Back Take Attacker",
-  "description": "How to execute Russian Tie to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters from standing position.",
+  "description": "The Russian Tie to Back Take starts with one of your hands on their wrist and the other on the tricep. Drive your forehead in, circle and take a seatbelt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

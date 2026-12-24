@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt Control Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Seat Belt Control Back in BJJ. Recognition cues, defensive options, and escape strategies from mounted crucifix."
+description: "Facing Seat Belt Control Back from their crucifix, keep your elbows tight, bridge and turn in as the legs let go, or frame on the hip to stop the slide."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Seat Belt Control Back in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt Control Back Defender",
-  "description": "How to defend against Seat Belt Control Back in BJJ. Recognition cues, defensive options, and escape strategies from mounted crucifix.",
+  "description": "Facing Seat Belt Control Back from their crucifix, keep your elbows tight, bridge and turn in as the legs let go, or frame on the hip to stop the slide.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

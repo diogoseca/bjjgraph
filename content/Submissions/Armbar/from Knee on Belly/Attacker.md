@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Knee on Belly Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking the armbar from knee on belly. Step-by-step execution guide covering grip control, leg positioning, hip mechanics, and finishing details for this high-percentage submission."
+description: "The Armbar from Knee on Belly punishes a push on your knee: catch that wrist with both hands, swing your far leg over the head, sit back and lift your hips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Master attacking the armbar from knee on belly. Step-by-step execu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Knee on Belly Attacker",
-  "description": "Master attacking the armbar from knee on belly. Step-by-step execution guide covering grip control, leg positioning, hip mechanics, and finishing details for this high-percentage submission.",
+  "description": "The Armbar from Knee on Belly punishes a push on your knee: catch that wrist with both hands, swing your far leg over the head, sit back and lift your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Defend Vaporizer Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to defend Vaporizer sweeps from top position. Step-by-step guide to base management, lockdown clearing, and systematic escape to half guard top against 10th Planet attacks."
+description: "Defend Vaporizer Sweep begins with reading which way they mean to roll you. Sprawl your free leg, shoulder into their chest and turn your caught knee down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to defend Vaporizer sweeps from top position. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defend Vaporizer Sweep Attacker",
-  "description": "Learn to defend Vaporizer sweeps from top position. Step-by-step guide to base management, lockdown clearing, and systematic escape to half guard top against 10th Planet attacks.",
+  "description": "Defend Vaporizer Sweep begins with reading which way they mean to roll you. Sprawl your free leg, shoulder into their chest and turn your caught knee down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

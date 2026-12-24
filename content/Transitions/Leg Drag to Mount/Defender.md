@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag to Mount in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping Leg Drag to Mount happens during the step over. Put your near knee in as a shield, frame and hip away, or turn in and fight for the underhook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Drag to Mount in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Mount Defender",
-  "description": "How to defend against Leg Drag to Mount in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping Leg Drag to Mount happens during the step over. Put your near knee in as a shield, frame and hip away, or turn in and fight for the underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

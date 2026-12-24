@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Extraction Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent Knee Extraction in BJJ. Maintain ankle lock control by consolidating leg position, grip retention, and transitioning to deeper entanglements."
+description: "Holding Straight Ankle Lock Control against Knee Extraction, cross your ankles round their thigh, keep the heel cupped and follow their hip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to prevent Knee Extraction in BJJ. Maintain ankle lock control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Extraction Defender",
-  "description": "How to prevent Knee Extraction in BJJ. Maintain ankle lock control by consolidating leg position, grip retention, and transitioning to deeper entanglements.",
+  "description": "Holding Straight Ankle Lock Control against Knee Extraction, cross your ankles round their thigh, keep the heel cupped and follow their hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

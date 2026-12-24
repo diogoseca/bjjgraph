@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Quarter Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Transition to Quarter Guard from Half Guard Top. Learn systematic leg extraction, crossface pressure, and weight distribution for advancing past half guard."
+description: "Half Guard to Quarter Guard is your slow pass from on top. Shut down their underhook, advance your hips a little at a time and take your knee past their hips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Complete guide to executing the Transition to Quarter Guard from H
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Quarter Guard Attacker",
-  "description": "Complete guide to executing the Transition to Quarter Guard from Half Guard Top. Learn systematic leg extraction, crossface pressure, and weight distribution for advancing past half guard.",
+  "description": "Half Guard to Quarter Guard is your slow pass from on top. Shut down their underhook, advance your hips a little at a time and take your knee past their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

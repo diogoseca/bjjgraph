@@ -4,7 +4,7 @@
 
 ---
 title: "Japanese Necktie Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Japanese Necktie Setup in BJJ. Recognition cues, defensive options, and escape strategies from front headlock."
+description: "Defending the Japanese Necktie Setup, you tuck your chin and keep elbows tight, then strip the wrist, block the roll with a posted hand or turn in."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Japanese Necktie Setup in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Japanese Necktie Setup Defender",
-  "description": "How to defend against Japanese Necktie Setup in BJJ. Recognition cues, defensive options, and escape strategies from front headlock.",
+  "description": "Defending the Japanese Necktie Setup, you tuck your chin and keep elbows tight, then strip the wrist, block the roll with a posted hand or turn in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

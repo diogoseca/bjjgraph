@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Knee on Belly Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the armbar from knee on belly. Recognition cues, prevention strategies, escape sequences, and guard recovery techniques for this common submission threat."
+description: "Under Knee on Belly, the arm you use to push the knee is the armbar's target. Frame on their hips instead, and pull a caught arm back to your middle."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Knee on Belly Defender",
-  "description": "Master defending the armbar from knee on belly. Recognition cues, prevention strategies, escape sequences, and guard recovery techniques for this common submission threat.",
+  "description": "Under Knee on Belly, the arm you use to push the knee is the armbar's target. Frame on their hips instead, and pull a caught arm back to your middle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

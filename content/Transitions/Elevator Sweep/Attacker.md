@@ -4,7 +4,7 @@
 
 ---
 title: "Elevator Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Elevator Sweep from butterfly guard in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions."
+description: "The Elevator Sweep is done sitting up: overhook one arm, put your head to their chest, shift your hips that way, then kick both hooks up as you pull."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute the Elevator Sweep from butterfly guard in BJJ. Att
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elevator Sweep Attacker",
-  "description": "How to execute the Elevator Sweep from butterfly guard in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions.",
+  "description": "The Elevator Sweep is done sitting up: overhook one arm, put your head to their chest, shift your hips that way, then kick both hooks up as you pull.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

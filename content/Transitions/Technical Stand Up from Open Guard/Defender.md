@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up from Open Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Technical Stand Up from Open Guard in BJJ. Recognition cues, pressure timing, and counter-strategies to prevent the bottom player from reaching standing position."
+description: "Stopping the Technical Stand Up from Open Guard means closing in at once. Grab the ankle of their base foot or drive them flat before the hips lift."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend against the Technical Stand Up from Open Guard in 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up from Open Guard Defender",
-  "description": "Learn to defend against the Technical Stand Up from Open Guard in BJJ. Recognition cues, pressure timing, and counter-strategies to prevent the bottom player from reaching standing position.",
+  "description": "Stopping the Technical Stand Up from Open Guard means closing in at once. Grab the ankle of their base foot or drive them flat before the hips lift.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

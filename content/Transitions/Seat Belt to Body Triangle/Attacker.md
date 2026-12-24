@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt to Body Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker's guide to transitioning from seat belt to body triangle. Step-by-step execution, timing windows, and error corrections for securing the figure-four lock from back control."
+description: "Seat Belt to Body Triangle swaps a hook for a lock. Cross that leg over their middle bit by bit, tuck the foot behind your other knee and start to squeeze."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker's guide to transitioning from seat belt to bod
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt to Body Triangle Attacker",
-  "description": "Master the attacker's guide to transitioning from seat belt to body triangle. Step-by-step execution, timing windows, and error corrections for securing the figure-four lock from back control.",
+  "description": "Seat Belt to Body Triangle swaps a hook for a lock. Cross that leg over their middle bit by bit, tuck the foot behind your other knee and start to squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

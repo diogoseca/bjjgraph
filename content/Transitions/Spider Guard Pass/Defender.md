@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Spider Guard Pass in BJJ. Recognition cues, defensive options, and escape strategies for retaining spider guard."
+description: "To keep Spider Guard against a Spider Guard Pass, hold a deep sleeve grip. Re-grip with foot pressure, switch to Lasso Guard or sweep as they drive."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against Spider Guard Pass in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard Pass Defender",
-  "description": "How to defend against Spider Guard Pass in BJJ. Recognition cues, defensive options, and escape strategies for retaining spider guard.",
+  "description": "To keep Spider Guard against a Spider Guard Pass, hold a deep sleeve grip. Re-grip with foot pressure, switch to Lasso Guard or sweep as they drive.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

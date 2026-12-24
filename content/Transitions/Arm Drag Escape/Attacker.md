@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Arm Drag Escape in BJJ. Attacking perspective with setup, execution steps, and counters for escaping front headlock via arm drag mechanics."
+description: "The Arm Drag Escape gets you out from under a Front Headlock. Tuck your chin, grip the choking wrist, drag, then switch your hips into guard or turtle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Arm Drag Escape in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag Escape Attacker",
-  "description": "How to execute Arm Drag Escape in BJJ. Attacking perspective with setup, execution steps, and counters for escaping front headlock via arm drag mechanics.",
+  "description": "The Arm Drag Escape gets you out from under a Front Headlock. Tuck your chin, grip the choking wrist, drag, then switch your hips into guard or turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

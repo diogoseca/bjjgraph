@@ -4,7 +4,7 @@
 
 ---
 title: "Headquarters Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Headquarters Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Headquarters Pass is your way from the top past Half Guard. Keep shoulder pressure and control the near leg to stop them turning back into guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Headquarters Pass in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Headquarters Pass Attacker",
-  "description": "How to execute Headquarters Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Headquarters Pass is your way from the top past Half Guard. Keep shoulder pressure and control the near leg to stop them turning back into guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

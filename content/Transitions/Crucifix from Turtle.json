@@ -128,7 +128,7 @@
   ],
   "attacker": {
     "name": "Crucifix from Turtle Attacker",
-    "description": "How to execute Crucifix from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters for trapping both arms from turtle top.",
+    "description": "Crucifix from Turtle is for you on top: control the near arm, hook with your near leg, drop the crossface to swim for the far arm and set your hips square.",
     "overview": "Executing the crucifix from turtle requires a methodical approach that prioritizes arm control sequencing over speed. The attacker must recognize the entry window when the opponent posts an arm or creates space between their elbow and knee, then systematically establish near-side arm control, insert a hook, swim for the far-side arm, and thread the leg over the shoulder to complete the crucifix configuration. Each phase builds on the previous one, and skipping steps leads to position loss. The key insight is that chest-to-back pressure must remain constant throughout the entire transition - any gap in pressure allows the opponent to sit to guard, roll, or stand. Advanced practitioners use this technique as the second prong of a back attack dilemma: threatening standard hooks forces arm exposure, and arm exposure feeds the crucifix entry.",
     "key_principles": [
       "Control the near-side arm before any other action - this is the non-negotiable foundation of the entire sequence",
@@ -442,7 +442,7 @@
   },
   "defender": {
     "name": "Crucifix from Turtle Defender",
-    "description": "How to defend against Crucifix from Turtle in BJJ. Recognition cues, early prevention, escape sequences, and position recovery strategies.",
+    "description": "Stopping the Crucifix from Turtle starts with elbows tight to knees. If an arm is taken, pull it back, sit to guard or roll before the leg goes over.",
     "overview": "Defending the crucifix from turtle requires a layered approach that begins with prevention and escalates through increasingly difficult escape sequences as the position consolidates. The primary defensive strategy is early recognition - identifying the crucifix entry attempt before bilateral arm control is established and shutting it down at the arm isolation phase rather than waiting until the leg is threaded. Once in turtle, the defender must maintain a tight defensive shell with elbows glued to knees, which eliminates the space the attacker needs to swim for the far arm. If the crucifix begins to take shape, the defender's priorities shift to immediate arm retraction, hip movement to disrupt the attacker's angle, and willingness to accept a lesser positional sacrifice (back control or scramble) rather than allowing full crucifix consolidation. Understanding that the crucifix is exponentially harder to escape once fully locked motivates aggressive early defense.",
     "key_principles": [
       "Keep elbows tight to knees in turtle - space between elbow and knee is the crucifix entry point",

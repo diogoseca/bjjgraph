@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and counter the Knee Slice Pass in BJJ. Recognition cues, defensive options, escape strategies, and counter-attacks from half guard bottom."
+description: "Against the Knee Slice Pass, stay on your side. Get a shin across before the slice begins, win the underhook or duck under into Deep Half Guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to defend and counter the Knee Slice Pass in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice Pass Defender",
-  "description": "How to defend and counter the Knee Slice Pass in BJJ. Recognition cues, defensive options, escape strategies, and counter-attacks from half guard bottom.",
+  "description": "Against the Knee Slice Pass, stay on your side. Get a shin across before the slice begins, win the underhook or duck under into Deep Half Guard.",
   "alternateName": ["Knee Cut Pass", "Knee Cut", "Knee Slide Pass", "Knee Through Pass", "Knee Slide", "Knee Cut Through"],
   "isPartOf": {
     "@type": "WebSite",

@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata from Gogoplata Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Gogoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "A Gogoplata from Gogoplata Control needs flexible hips to bring your shin under their chin. Pull the head forward so the shin presses the windpipe."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Gogoplata in BJJ. Attacking perspective with setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata from Gogoplata Control Attacker",
-  "description": "How to execute Gogoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "A Gogoplata from Gogoplata Control needs flexible hips to bring your shin under their chin. Pull the head forward so the shin presses the windpipe.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

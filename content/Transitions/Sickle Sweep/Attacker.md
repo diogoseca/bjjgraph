@@ -4,7 +4,7 @@
 
 ---
 title: "Sickle Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Sickle Sweep from De La Riva Guard in BJJ. Attacking perspective with setup, execution steps, and counter strategies."
+description: "The Sickle Sweep swings your De La Riva hook in a wide arc as you push the far hip and pull the collar. Once they fall, drop the hook and climb on top."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Sickle Sweep from De La Riva Guard in BJJ. Atta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sickle Sweep Attacker",
-  "description": "How to execute the Sickle Sweep from De La Riva Guard in BJJ. Attacking perspective with setup, execution steps, and counter strategies.",
+  "description": "The Sickle Sweep swings your De La Riva hook in a wide arc as you push the far hip and pull the collar. Once they fall, drop the hook and climb on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

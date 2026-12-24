@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface to Combat Base Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Crossface to Combat Base in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "As they work Crossface to Combat Base on you, fight for the underhook on the trapped side, clamp their leg tight and never let your back go flat."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Crossface to Combat Base in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface to Combat Base Defender",
-  "description": "How to defend against Crossface to Combat Base in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "As they work Crossface to Combat Base on you, fight for the underhook on the trapped side, clamp their leg tight and never let your back go flat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

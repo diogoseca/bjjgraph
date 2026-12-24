@@ -4,7 +4,7 @@
 
 ---
 title: "Return to Outside Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Return to Outside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Return to Outside Ashi needs firm inside leg control. Release your outside leg, push their trapped knee back to turn the hips, then cross yours over again."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Return to Outside Ashi in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Return to Outside Ashi Attacker",
-  "description": "How to execute Return to Outside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Return to Outside Ashi needs firm inside leg control. Release your outside leg, push their trapped knee back to turn the hips, then cross yours over again.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

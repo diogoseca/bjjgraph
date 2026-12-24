@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Knee on Belly Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Mount to Knee on Belly transition. Recognize setup cues, time defensive frames, and prevent establishment of dynamic KOB pressure from mount."
+description: "Against Mount to Knee on Belly, your moment is their weight shift. Frame on their hip and shrimp away, or catch the moving leg for Half Guard."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Learn to defend the Mount to Knee on Belly transition. Recognize s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Knee on Belly Defender",
-  "description": "Learn to defend the Mount to Knee on Belly transition. Recognize setup cues, time defensive frames, and prevent establishment of dynamic KOB pressure from mount.",
+  "description": "Against Mount to Knee on Belly, your moment is their weight shift. Frame on their hip and shrimp away, or catch the moving leg for Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

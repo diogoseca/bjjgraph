@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount to S Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the offensive transition from 3-4 Mount to S Mount. Step-by-step execution covering arm isolation, hip rotation mechanics, and maintaining control throughout the positional advancement."
+description: "The 3-4 Mount to S Mount starts with your posted leg already outside. Swing it over, plant the foot and drive your near hip tight against their shoulder."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the offensive transition from 3-4 Mount to S Mount. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount to S Mount Attacker",
-  "description": "Master the offensive transition from 3-4 Mount to S Mount. Step-by-step execution covering arm isolation, hip rotation mechanics, and maintaining control throughout the positional advancement.",
+  "description": "The 3-4 Mount to S Mount starts with your posted leg already outside. Swing it over, plant the foot and drive your near hip tight against their shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

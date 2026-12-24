@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Outside Ashi-Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the outside heel hook from outside ashi-garami covering recognition, escape timing, boot defense, and safe tapping protocols."
+description: "Defending the Outside Heel Hook from Outside Ashi-Garami goes in order: hide your heel behind the other knee, stop their rotation, then work to pull free."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the outside heel hook from outsid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Outside Ashi-Garami Defender",
-  "description": "Complete defensive guide against the outside heel hook from outside ashi-garami covering recognition, escape timing, boot defense, and safe tapping protocols.",
+  "description": "Defending the Outside Heel Hook from Outside Ashi-Garami goes in order: hide your heel behind the other knee, stop their rotation, then work to pull free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

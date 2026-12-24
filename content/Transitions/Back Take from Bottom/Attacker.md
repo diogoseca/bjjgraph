@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Bottom Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Back Take from Bottom in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Back Take from Bottom starts the moment they turn out of your guillotine. Thread your choking arm across their chest, open your guard and hook them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Back Take from Bottom in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Bottom Attacker",
-  "description": "How to execute Back Take from Bottom in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Back Take from Bottom starts the moment they turn out of your guillotine. Thread your choking arm across their chest, open your guard and hook them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

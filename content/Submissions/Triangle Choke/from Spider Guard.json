@@ -154,7 +154,7 @@
   ],
   "attacker": {
     "name": "from Spider Guard Attacker",
-    "description": "How to execute Triangle from Spider Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Triangle Choke from Spider Guard is a gi choke. After the lock, pull their head down and the trapped arm across, squeeze your knees and lift your hips.",
     "overview": "The Triangle from Spider Guard is a high-percentage finishing sequence that capitalizes on the distance control and posture breaking inherent to spider guard. By using the feet-on-biceps position to control opponent posture and arm placement, you create ideal conditions for triangle entry while preventing your opponent from establishing defensive grips or posture. This submission represents the natural evolution of spider guard control into a finishing position, where the same mechanical advantages that make spider guard effective for sweeps translate directly into submission opportunities. The key is understanding that spider guard already establishes many of the prerequisites for triangle success: broken posture, controlled arm positioning, and angles that favor the guard player. What makes this variation particularly effective is that opponents defending against spider guard sweeps often create the exact defensive reactions—posting hands, driving forward into guard—that expose them to the triangle. The transition from spider guard to triangle is fluid and natural, often catching opponents by surprise as they focus on passing rather than submission defense.",
     "key_principles": [
       "Use spider guard feet-on-biceps to break posture and control arm positioning before triangle entry",
@@ -513,7 +513,7 @@
   },
   "defender": {
     "name": "from Spider Guard Defender",
-    "description": "How to defend against Triangle from Spider Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Triangle Choke from Spider Guard means never giving up both arms. Recover posture and strip grips, or stack pass through to Side Control.",
     "overview": "Defending the triangle from spider guard requires understanding both the spider guard control system and the triangle entry mechanics so you can disrupt the sequence at the earliest possible moment. The most critical defensive window occurs before the triangle is locked—once a skilled opponent has the figure-four secured with proper angle, escape becomes extremely difficult. Your defensive strategy must therefore prioritize posture maintenance and grip fighting while in spider guard, recognizing the transition signals that indicate a triangle attempt, and executing immediate countermeasures during the entry phase. When caught in a locked triangle, defense shifts to posture recovery, arm extraction, and stacking mechanics that create enough space to either escape or force a positional reset. Understanding the attacker's finishing mechanics—angle, arm control, hip elevation—allows you to systematically deny each component and degrade the submission threat.",
     "key_principles": [
       "Maintain strong upright posture while in spider guard to prevent the broken posture that enables triangle entry",

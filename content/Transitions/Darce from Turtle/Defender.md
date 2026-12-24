@@ -4,7 +4,7 @@
 
 ---
 title: "Darce from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Darce from Turtle in BJJ. Recognition cues, escape timing windows, and systematic defensive strategies from turtle bottom."
+description: "Facing a Darce from Turtle, tuck your chin and turn into the choking arm. Sit through, free your far arm or granby roll before the grip locks."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Darce from Turtle in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce from Turtle Defender",
-  "description": "How to defend against the Darce from Turtle in BJJ. Recognition cues, escape timing windows, and systematic defensive strategies from turtle bottom.",
+  "description": "Facing a Darce from Turtle, tuck your chin and turn into the choking arm. Sit through, free your far arm or granby roll before the grip locks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

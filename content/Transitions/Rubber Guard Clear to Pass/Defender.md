@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard Clear to Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Rubber Guard Clear to Pass in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Rubber Guard Clear to Pass, hold on to your shin or foot. As their arm circles out, shoot for a triangle or pull back into Mission Control."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against Rubber Guard Clear to Pass in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard Clear to Pass Defender",
-  "description": "How to defend against Rubber Guard Clear to Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Rubber Guard Clear to Pass, hold on to your shin or foot. As their arm circles out, shoot for a triangle or pull back into Mission Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

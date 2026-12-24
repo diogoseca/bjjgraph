@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Arm Drag Escape in BJJ. Recognition cues, defensive options, and strategies for maintaining front headlock control against arm drag attempts."
+description: "Defending the Arm Drag Escape, stop their two hand grip: pull your elbow in and sprawl. You can also take a guillotine, or their back as they drag."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Arm Drag Escape in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag Escape Defender",
-  "description": "How to defend against Arm Drag Escape in BJJ. Recognition cues, defensive options, and strategies for maintaining front headlock control against arm drag attempts.",
+  "description": "Defending the Arm Drag Escape, stop their two hand grip: pull your elbow in and sprawl. You can also take a guillotine, or their back as they drag.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

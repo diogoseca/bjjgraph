@@ -4,7 +4,7 @@
 
 ---
 title: "Fallback to Inside Ashi-Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to recognize and exploit the transition window when your opponent falls back from Saddle to Inside Ashi-Garami. Defensive strategies for complete escape during leg reconfiguration."
+description: "Your chance against the Fallback to Inside Ashi-Garami is the loose moment. Shrimp out with a frame, pummel to keep their leg off your hip or peel the grip."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Learn to recognize and exploit the transition window when your opp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fallback to Inside Ashi-Garami Defender",
-  "description": "Learn to recognize and exploit the transition window when your opponent falls back from Saddle to Inside Ashi-Garami. Defensive strategies for complete escape during leg reconfiguration.",
+  "description": "Your chance against the Fallback to Inside Ashi-Garami is the loose moment. Shrimp out with a frame, pummel to keep their leg off your hip or peel the grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

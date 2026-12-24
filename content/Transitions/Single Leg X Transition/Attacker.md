@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Single Leg X Transition in BJJ. Attacking perspective with setup, execution steps, and counters from Inverted Guard."
+description: "In the Single Leg X Transition your hips stay glued to their leg. Grip the ankle, thread your outer leg behind the knee, then plant the inside foot on the hip."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Single Leg X Transition in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Transition Attacker",
-  "description": "How to execute Single Leg X Transition in BJJ. Attacking perspective with setup, execution steps, and counters from Inverted Guard.",
+  "description": "In the Single Leg X Transition your hips stay glued to their leg. Grip the ankle, thread your outer leg behind the knee, then plant the inside foot on the hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -99,7 +99,7 @@
   ],
   "attacker": {
     "name": "Mount to Armbar Attacker",
-    "description": "How to execute Mount to Armbar in BJJ. Attacking perspective with setup, execution steps, counters, and submission chains from mount.",
+    "description": "Mount to Armbar starts high on their chest. When they push, you isolate one arm, post your free hand, pivot toward their head and slide your leg over.",
     "overview": "The Mount to Armbar transition is one of the most fundamental and high-percentage submission setups in Brazilian Jiu-Jitsu. From the dominant Mount position, this technique capitalizes on the opponent's natural defensive reactions by converting their arm-framing attempts into submission opportunities. The transition requires precise weight distribution, controlled movement sequencing, and the ability to maintain dominant positioning throughout the execution. This technique exemplifies the principle of position before submission, as maintaining mount control throughout the transition is critical to success. The Mount to Armbar serves as a gateway technique that opens pathways to other submissions including the triangle choke, Americana, and back takes, making it an essential component of any complete mount attack system. Mastering the pivot mechanics, arm isolation timing, and leg slide across the face are the three technical pillars that separate successful execution from failed attempts that result in position loss.",
     "key_principles": [
       "Maintain heavy chest pressure throughout the transition to prevent opponent escape and force defensive framing",
@@ -406,7 +406,7 @@
   },
   "defender": {
     "name": "Mount to Armbar Defender",
-    "description": "How to defend against Mount to Armbar in BJJ. Recognition cues, defensive options, escape strategies, and guard recovery techniques.",
+    "description": "Defending Mount to Armbar means keeping your elbows tight under them. If they start to pivot, turn into them so their leg cannot cross over your face.",
     "overview": "Defending the Mount to Armbar requires recognizing the attack at the earliest possible moment and executing systematic defensive responses before the attacker completes the transition to armbar control. The defender starts in bottom mount - already a compromised position - and faces an escalating threat as the attacker isolates an arm and pivots. The critical defensive window exists between the moment the attacker begins arm isolation and the completion of the leg slide across your face. Once the attacker has fully established armbar control with hips tight and legs locked, escape becomes significantly more difficult.\n\nThe defender's strategy centers on three priorities in sequence: first, prevent arm isolation by keeping elbows tight and avoiding extended frames that expose the arm; second, if isolation begins, immediately address the pivot by turning into the attacker or creating structural barriers to the leg crossing the face; third, if the transition reaches the sit-back phase, employ armbar-specific defenses including the hitchhiker escape, stacking, or arm extraction to recover to a safer position. Energy management is critical because bottom mount already demands significant effort, and panic-driven responses to the armbar attempt accelerate exhaustion without improving defensive position.",
     "key_principles": [
       "Keep elbows tight to your body when framing from bottom mount to deny arm isolation opportunities",

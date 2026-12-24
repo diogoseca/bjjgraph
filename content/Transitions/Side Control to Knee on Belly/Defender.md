@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Knee on Belly Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Side Control to Knee on Belly transition. Learn recognition cues, frame timing, and escape sequences to prevent positional advancement from side control."
+description: "As Side Control to Knee on Belly lifts their chest off you, slip your elbow in, hip away into a knee shield or push the knee off once it lands."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending the Side Control to Knee on Belly transition. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Knee on Belly Defender",
-  "description": "Master defending the Side Control to Knee on Belly transition. Learn recognition cues, frame timing, and escape sequences to prevent positional advancement from side control.",
+  "description": "As Side Control to Knee on Belly lifts their chest off you, slip your elbow in, hip away into a knee shield or push the knee off once it lands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Through to Reversal Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Roll Through to Reversal in BJJ. Recognition cues, sprawl timing, base management, and counter-attacks from front headlock top."
+description: "When they try the Roll Through to Reversal on your Front Headlock, sprawl your hips back and press down with your chest, or step out to block the roll."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against Roll Through to Reversal in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Through to Reversal Defender",
-  "description": "How to defend against Roll Through to Reversal in BJJ. Recognition cues, sprawl timing, base management, and counter-attacks from front headlock top.",
+  "description": "When they try the Roll Through to Reversal on your Front Headlock, sprawl your hips back and press down with your chest, or step out to block the roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

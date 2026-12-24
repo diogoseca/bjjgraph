@@ -161,7 +161,7 @@
   ],
   "attacker": {
     "name": "Mir Lock Attacker",
-    "description": "How to execute Mir Lock in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Mir Lock from Side Control holds the near wrist in a figure four. Walk your hips toward their head, raise the elbow and press down with your body weight.",
     "overview": "The Mir Lock is a powerful shoulder lock submission that targets the glenohumeral joint through hyperextension and rotation. Named after UFC Hall of Famer Frank Mir, who famously used this technique to break an opponent's arm at UFC 48, this submission represents a devastating variation of the traditional Americana position. The mechanics involve isolating the opponent's arm while applying rotational pressure that combines external rotation with backward leverage against the shoulder's natural range of motion. Unlike the standard Americana which emphasizes figure-four control and lateral rotation, the Mir Lock utilizes a straight-arm position with the attacker's body weight driving the shoulder into dangerous hyperextension. This submission is most commonly applied from top control positions like side control, north-south, or modified mount, where the attacker has superior positioning and can effectively isolate one of the opponent's arms. The technique requires precise understanding of shoulder anatomy and careful application due to its potential for catastrophic injury. The Mir Lock exemplifies the principle that submissions should control the position first, establish the grip structure second, and only then apply finishing pressure with proper safety awareness.",
     "key_principles": [
       "Isolate the arm completely before attempting any rotational pressure on the shoulder",
@@ -522,7 +522,7 @@
   },
   "defender": {
     "name": "Mir Lock Defender",
-    "description": "How to defend against Mir Lock in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Mir Lock from Side Control means keeping your elbows tight. If an arm is caught, grip your belt, lapel or pants before they lift the elbow.",
     "overview": "Defending the Mir Lock requires early recognition and immediate preventive action, because this shoulder lock reaches a point of no return faster than most joint attacks due to the straight-arm mechanics and the attacker's body weight driving the hyperextension. Unlike the standard Americana where bending the arm deeper can buy time, the Mir Lock's extended-arm configuration means that once the elbow is elevated and the figure-four grip is locked, your defensive window shrinks rapidly. The critical defensive principle is preventing arm isolation in the first place by maintaining tight elbows and active hand fighting from bottom side control. If the arm is captured, your priority shifts to breaking the figure-four grip or creating enough body rotation to reduce the hyperextension angle before the attacker can apply finishing pressure. Bridge timing, grip fighting, and the ability to turn into the attacker are your primary survival tools. Successful defense often results in half guard recovery or, if timed with the attacker's weight commitment, a reversal back to a neutral position.",
     "key_principles": [
       "Keep elbows tight to your torso at all times when under side control to prevent arm isolation",

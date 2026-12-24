@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami Maintenance Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against Ashi Garami maintenance with systematic extraction sequences, heel protection mechanics, and counter-entanglement strategies."
+description: "Defending against Ashi Garami Maintenance, keep your heel safe and get a base first. Clear hooks one by one, pass your knee inside or entangle their leg."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending against Ashi Garami maintenance with systematic e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami Maintenance Defender",
-  "description": "Master defending against Ashi Garami maintenance with systematic extraction sequences, heel protection mechanics, and counter-entanglement strategies.",
+  "description": "Defending against Ashi Garami Maintenance, keep your heel safe and get a base first. Clear hooks one by one, pass your knee inside or entangle their leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

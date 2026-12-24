@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep from Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Underhook Sweep from Half in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Underhook Sweep from Half Guard uses an underhook on the side of their trapped leg. Set the angle, hold the far hip and drive up into Side Control."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Underhook Sweep from Half in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep from Half Attacker",
-  "description": "How to execute Underhook Sweep from Half in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Underhook Sweep from Half Guard uses an underhook on the side of their trapped leg. Set the angle, hold the far hip and drive up into Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

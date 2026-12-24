@@ -107,7 +107,7 @@
   ],
   "attacker": {
     "name": "Inversion Escape Attacker",
-    "description": "How to execute Inversion Escape from Honey Hole in BJJ. Complete attacking guide with setup requirements, step-by-step execution, and counter management.",
+    "description": "For the Inversion Escape, you are caught in the Honey Hole. Go as the inside triangle forms, turning your hips toward your trapped leg without holding back.",
     "overview": "The Inversion Escape is executed by the person trapped in Honey Hole bottom position, using explosive rotational movement to change the angle of their trapped leg relative to the opponent's inside leg triangle. The technique exploits the brief window between triangle establishment and heel hook grip, requiring committed, all-or-nothing explosive force from the posted free leg combined with precise shoulder roll mechanics. The attacker (escaping player) must maintain grips on the opponent's legs throughout the inversion to prevent them from following the rotation, and must immediately establish open guard frames upon extraction to prevent re-entanglement. Success depends entirely on timing - initiating within the first 1-2 seconds before the opponent settles weight and secures the heel.",
     "key_principles": [
       "Initiate escape before opponent establishes heel hook grip - timing is everything",
@@ -402,7 +402,7 @@
   },
   "defender": {
     "name": "Inversion Escape Defender",
-    "description": "How to defend against the Inversion Escape from Honey Hole in BJJ. Recognition cues, counter-strategies, and submission opportunities when opponent attempts to invert out of your leg entanglement.",
+    "description": "Against the Inversion Escape, you take the heel hook grip early, drive your hips forward to deny them space and follow the roll or switch to a kneebar.",
     "overview": "As the defender against the Inversion Escape, you are the Honey Hole top player whose opponent is attempting to invert and extract their trapped leg from your inside leg triangle. Your primary objectives are to recognize the escape attempt early, maintain your entanglement control through the rotation, and either prevent the extraction entirely or capitalize on the movement to secure a submission finish. The inversion creates a brief period of chaotic movement where your opponent's knee is particularly vulnerable - understanding this dynamic allows you to make critical decisions about whether to follow the rotation, secure the heel during movement, or transition to alternative attacks like kneebar.\n\nDefense against the Inversion Escape requires reading your opponent's preparatory movements - particularly the free leg posting and grip adjustments that telegraph the explosive rotation. The most effective counter-strategy is preventing the escape entirely by securing your heel hook grip before they can initiate, but if they begin inverting, you must decide instantly whether to follow their rotation with hip pressure or capitalize on the rotational exposure to finish a submission. Hesitation in either direction results in the escape succeeding.",
     "key_principles": [
       "Secure heel hook grip as rapidly as possible after establishing the triangle - eliminating the escape window entirely is the best defense",

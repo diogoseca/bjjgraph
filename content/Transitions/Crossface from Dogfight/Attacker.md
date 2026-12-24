@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface from Dogfight Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Crossface from Dogfight as the top player. Step-by-step shoulder pressure technique to flatten opponent and pass to side control."
+description: "Crossface from Dogfight is your tool on top: clamp the underhooking arm with your whizzer, drive your shoulder across their jaw and drop your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Crossface from Dogfight as the top
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface from Dogfight Attacker",
-  "description": "Complete guide to executing the Crossface from Dogfight as the top player. Step-by-step shoulder pressure technique to flatten opponent and pass to side control.",
+  "description": "Crossface from Dogfight is your tool on top: clamp the underhooking arm with your whizzer, drive your shoulder across their jaw and drop your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

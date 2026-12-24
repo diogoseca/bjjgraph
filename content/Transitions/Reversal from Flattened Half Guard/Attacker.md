@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Flattened Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the reversal from flattened half guard as the bottom player. Underhook mechanics, bridge timing, and sweep execution for achieving top position."
+description: "Reversal from Flattened Half Guard goes straight to Side Control. Shrimp a little to win the underhook, bridge toward that side and drive through to the top."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the reversal from flattened half guard as the bot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Flattened Half Guard Attacker",
-  "description": "Learn to execute the reversal from flattened half guard as the bottom player. Underhook mechanics, bridge timing, and sweep execution for achieving top position.",
+  "description": "Reversal from Flattened Half Guard goes straight to Side Control. Shrimp a little to win the underhook, bridge toward that side and drive through to the top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

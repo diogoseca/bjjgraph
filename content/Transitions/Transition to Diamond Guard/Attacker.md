@@ -4,7 +4,7 @@
 
 ---
 title: "Transition to Diamond Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for transitioning to Diamond Guard. Step-by-step guide to overhook establishment, head control sequencing, and diamond frame completion from closed guard bottom."
+description: "Transition to Diamond Guard builds a frame for triangles and omoplatas. Keep your legs closed, pull your elbow tight and check their head stays low."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for transitioning to Diamond Guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Transition to Diamond Guard Attacker",
-  "description": "Master the attacker perspective for transitioning to Diamond Guard. Step-by-step guide to overhook establishment, head control sequencing, and diamond frame completion from closed guard bottom.",
+  "description": "Transition to Diamond Guard builds a frame for triangles and omoplatas. Keep your legs closed, pull your elbow tight and check their head stays low.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

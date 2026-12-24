@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Standing Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against sweeps from Standing Guard in BJJ. Recognition cues, base recovery techniques, counter-passing strategies, and balance maintenance for standing guard passers facing sweep threats."
+description: "Facing a Sweep from Standing Guard, bend your knees, keep your chest upright and strip ankle grips early. Watch for changes in how their feet push your hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against sweeps from Standing Guard in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Standing Guard Defender",
-  "description": "Complete defensive guide against sweeps from Standing Guard in BJJ. Recognition cues, base recovery techniques, counter-passing strategies, and balance maintenance for standing guard passers facing sweep threats.",
+  "description": "Facing a Sweep from Standing Guard, bend your knees, keep your chest upright and strip ankle grips early. Watch for changes in how their feet push your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

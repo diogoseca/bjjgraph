@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from High Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to counter the Frame Escape from High Mount in BJJ. Strategies for maintaining high mount control, neutralizing frames, and advancing position when opponent attempts escape."
+description: "Stopping the Frame Escape from High Mount means keeping your weight forward. Pin their framing arms early, or step over an arm into S Mount."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to counter the Frame Escape from High Mount in BJJ. Strategi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from High Mount Defender",
-  "description": "Learn to counter the Frame Escape from High Mount in BJJ. Strategies for maintaining high mount control, neutralizing frames, and advancing position when opponent attempts escape.",
+  "description": "Stopping the Frame Escape from High Mount means keeping your weight forward. Pin their framing arms early, or step over an arm into S Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

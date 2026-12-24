@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Inversion Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Stack Pass from Inversion in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Meet a Stack Pass from Inversion while your legs are still free. Thread them into ashi garami, granby roll out or frame on the shoulders and push off."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Stack Pass from Inversion in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Inversion Defender",
-  "description": "How to defend against Stack Pass from Inversion in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Meet a Stack Pass from Inversion while your legs are still free. Thread them into ashi garami, granby roll out or frame on the shoulders and push off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Extraction Escape in BJJ. Attacking perspective with setup, execution steps, and counters for escaping gogoplata control."
+description: "The Leg Extraction Escape works against the foot locked behind your head. Deal with that foot before the shin on your neck, and never pull straight back."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Extraction Escape in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Escape Attacker",
-  "description": "How to execute Leg Extraction Escape in BJJ. Attacking perspective with setup, execution steps, and counters for escaping gogoplata control.",
+  "description": "The Leg Extraction Escape works against the foot locked behind your head. Deal with that foot before the shin on your neck, and never pull straight back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

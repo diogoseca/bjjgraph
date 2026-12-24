@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock from X-Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the ankle lock from X-Guard with expert technique. Setup, grip mechanics, finishing details, counters, and training progressions for BJJ practitioners."
+description: "The Ankle Lock from X-Guard starts as their weight shifts. Wrap the ankle before your hooks come off, turn across their leg and extend your hips to finish."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the ankle lock from X-Guard with expert technique
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock from X-Guard Attacker",
-  "description": "Learn to execute the ankle lock from X-Guard with expert technique. Setup, grip mechanics, finishing details, counters, and training progressions for BJJ practitioners.",
+  "description": "The Ankle Lock from X-Guard starts as their weight shifts. Wrap the ankle before your hooks come off, turn across their leg and extend your hips to finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -91,7 +91,7 @@
   ],
   "attacker": {
     "name": "Rolling Back Take Attacker",
-    "description": "How to execute Rolling Back Take in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Rolling Back Take loads your weight onto a turtled opponent and pulls the far shoulder as you go over. On landing, the near leg hooks inside first.",
     "overview": "The Rolling Back Take is a dynamic and highly effective transition from top turtle position to back control. This technique exploits the opponent's defensive posture by using momentum and timing to roll over their shoulder, landing directly on their back with control. Unlike static back takes that rely on breaking down the turtle position incrementally, the rolling back take uses explosive movement to bypass defensive frames entirely. This technique is particularly valuable when the opponent maintains a strong defensive turtle with their elbows tight to their knees, making traditional hook insertions difficult. The rolling back take requires precise timing, spatial awareness, and the ability to maintain connection throughout the roll. When executed correctly, it provides immediate access to high-value control positions and submission opportunities, making it a favorite among competitors at all levels.",
     "key_principles": [
       "Maintain constant connection with opponent's upper body throughout the roll",
@@ -406,7 +406,7 @@
   },
   "defender": {
     "name": "Rolling Back Take Defender",
-    "description": "How to defend against Rolling Back Take in BJJ. Recognition cues, defensive options, and escape strategies from turtle bottom.",
+    "description": "Facing the Rolling Back Take from Turtle, react when weight loads your upper back. Post your far arm wide, turn into them or strip the grip under your arm.",
     "overview": "Defending the Rolling Back Take requires early recognition and immediate defensive action from the turtle bottom position. The technique is dangerous precisely because it bypasses the incremental controls that give defenders time to react. Your primary defensive objective is to prevent the roll from initiating or, if it begins, to disrupt the rotation before your opponent can land with control. Understanding the attacker's weight loading patterns and grip sequences allows you to recognize the setup phase and deploy countermeasures before momentum becomes irrecoverable. Successful defense relies on maintaining structural integrity in your turtle, controlling at least one of the attacker's grips, and being prepared to transition to guard recovery or scramble positions when the roll is disrupted.",
     "key_principles": [
       "Recognize weight loading on your upper back as the primary pre-attack cue and react before the roll initiates",

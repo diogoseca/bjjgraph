@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Electric Chair Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Sweep from Electric Chair in BJJ. Step-by-step lockdown sweep mechanics with setup requirements, timing windows, and chain attack options."
+description: "The Sweep from Electric Chair forces them to deal with the split or be rolled. Sweep as they defend, without letting the lockdown loosen at any point."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master executing the Sweep from Electric Chair in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Electric Chair Attacker",
-  "description": "Master executing the Sweep from Electric Chair in BJJ. Step-by-step lockdown sweep mechanics with setup requirements, timing windows, and chain attack options.",
+  "description": "The Sweep from Electric Chair forces them to deal with the split or be rolled. Sweep as they defend, without letting the lockdown loosen at any point.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

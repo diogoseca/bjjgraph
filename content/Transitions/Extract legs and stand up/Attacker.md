@@ -4,7 +4,7 @@
 
 ---
 title: "Extract legs and stand up Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Extract legs and stand up in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Extract legs and stand up starts by turning your knee in to hide the heel. Strip their hands, shrimp away, post behind you and rise with the leg free."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Extract legs and stand up in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Extract legs and stand up Attacker",
-  "description": "How to execute Extract legs and stand up in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Extract legs and stand up starts by turning your knee in to hide the heel. Strip their hands, shrimp away, post behind you and rise with the leg free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

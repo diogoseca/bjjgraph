@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Shin-to-Shin Sweep in BJJ. Recognition cues, base recovery strategies, and counter-attacks to shut down sweep attempts."
+description: "Against the Shin-to-Shin Sweep, you are on top. Strip their grips, post your far hand with hips back, or step sideways over the shin that is lifting you."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and counter the Shin-to-Shin Sweep in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin Sweep Defender",
-  "description": "Learn to defend and counter the Shin-to-Shin Sweep in BJJ. Recognition cues, base recovery strategies, and counter-attacks to shut down sweep attempts.",
+  "description": "Against the Shin-to-Shin Sweep, you are on top. Strip their grips, post your far hand with hips back, or step sideways over the shin that is lifting you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

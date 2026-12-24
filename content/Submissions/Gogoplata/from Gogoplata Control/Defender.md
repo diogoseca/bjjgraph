@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata from Gogoplata Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Gogoplata in BJJ. Recognition, escape paths, and defensive strategies."
+description: "When a Gogoplata from Gogoplata Control threatens, get your posture back before the shin crosses. Turn your chin to their knee or drive your hips back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Gogoplata in BJJ. Recognition, escape paths,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata from Gogoplata Control Defender",
-  "description": "How to defend against Gogoplata in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "When a Gogoplata from Gogoplata Control threatens, get your posture back before the shin crosses. Turn your chin to their knee or drive your hips back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

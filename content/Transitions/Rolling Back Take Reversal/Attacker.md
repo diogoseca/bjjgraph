@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Back Take Reversal Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Rolling Back Take Reversal in BJJ. Attacking perspective with setup, execution steps, and counters for reversing body triangle back control."
+description: "The Rolling Back Take Reversal works out of their body triangle. Plant your far hand, roll when they reach for a choke and put your hooks in on landing."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Rolling Back Take Reversal in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Back Take Reversal Attacker",
-  "description": "How to execute Rolling Back Take Reversal in BJJ. Attacking perspective with setup, execution steps, and counters for reversing body triangle back control.",
+  "description": "The Rolling Back Take Reversal works out of their body triangle. Plant your far hand, roll when they reach for a choke and put your hooks in on landing.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

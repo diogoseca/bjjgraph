@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl and Disengage Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Sprawl and Disengage in BJJ. Recognition cues, defensive options, and escape strategies from the inverted guard bottom perspective."
+description: "As the inverted player, you meet Sprawl and Disengage by keeping one leg in contact. Pull them back with your hooks, roll after them or catch a heel."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Sprawl and Disengage in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl and Disengage Defender",
-  "description": "How to defend against Sprawl and Disengage in BJJ. Recognition cues, defensive options, and escape strategies from the inverted guard bottom perspective.",
+  "description": "As the inverted player, you meet Sprawl and Disengage by keeping one leg in contact. Pull them back with your hooks, roll after them or catch a heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

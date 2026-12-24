@@ -137,7 +137,7 @@
   ],
   "attacker": {
     "name": "from De La Riva Attacker",
-    "description": "How to execute Triangle from De La Riva in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Triangle Choke from De La Riva starts with a collar grip pulling their head down. Once you lock, grip behind the head and extend your locking leg.",
     "overview": "The Triangle from De La Riva is a sophisticated blood choke that capitalizes on the unique angular control provided by the De La Riva guard position. This submission represents a fundamental offensive option from one of modern BJJ's most dynamic open guard systems. The De La Riva hook on the opponent's leg creates natural off-balancing opportunities while the opposite leg controls posture and distance, establishing perfect conditions for transitioning to the triangle position. The technical challenge lies in transitioning from the linear De La Riva guard structure to the circular enclosure required for an effective triangle choke. Success depends on precise timing, grip manipulation, and understanding how to use the De La Riva hook as a pivot point rather than abandoning it prematurely. When executed correctly, this technique combines the sweeping threat inherent in De La Riva with a finishing submission, creating a true dilemma for the opponent.",
     "key_principles": [
       "Use De La Riva hook to off-balance opponent forward while controlling posture with opposite leg",
@@ -478,7 +478,7 @@
   },
   "defender": {
     "name": "from De La Riva Defender",
-    "description": "How to defend against Triangle from De La Riva in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Triangle Choke from De La Riva begins before the leg swims over: posture up and strip the hook. Later, stack them or draw your arm out.",
     "overview": "Defending the Triangle from De La Riva requires understanding the attack's progression from open guard to closed triangle configuration. The defense operates across three distinct windows: pre-entry (while still in De La Riva guard), mid-transition (as the leg swims over your shoulder), and post-lock (once the triangle is secured). Each window demands different defensive priorities and techniques. The most effective defense occurs in the earliest window, preventing the attacker from ever achieving the leg-over-shoulder position. Once the triangle is fully locked with proper angle and arm control, defensive options narrow significantly and the risk of unconsciousness increases. Defenders must develop the sensitivity to recognize the attack's setup cues and respond with immediate posture recovery or guard passing pressure rather than allowing the attacker to complete the multi-step entry sequence from De La Riva.",
     "key_principles": [
       "Maintain strong upright posture against the De La Riva hook to deny the broken posture needed for triangle entry",

@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook to Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Overhook to Half Guard transition as the top player. Recognize transition cues, prevent half guard establishment, and capitalize on the vulnerability window to advance position."
+description: "Stopping Overhook to Half Guard, you keep weight on their hips and block the inside knee. You can also backstep toward the overhook side as they move."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend against the Overhook to Half Guard transition as t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook to Half Guard Defender",
-  "description": "Learn to defend against the Overhook to Half Guard transition as the top player. Recognize transition cues, prevent half guard establishment, and capitalize on the vulnerability window to advance position.",
+  "description": "Stopping Overhook to Half Guard, you keep weight on their hips and block the inside knee. You can also backstep toward the overhook side as they move.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

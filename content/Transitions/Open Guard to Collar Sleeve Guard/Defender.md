@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Collar Sleeve Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent collar sleeve guard establishment from top position. Master grip stripping, posture maintenance, and proactive passing to deny the guard player's grip structure."
+description: "As the top player against Open Guard to Collar Sleeve Guard, keep your hips back and collar out of reach. Break that grip before they take your sleeve."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to prevent collar sleeve guard establishment from top positi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Collar Sleeve Guard Defender",
-  "description": "Learn to prevent collar sleeve guard establishment from top position. Master grip stripping, posture maintenance, and proactive passing to deny the guard player's grip structure.",
+  "description": "As the top player against Open Guard to Collar Sleeve Guard, keep your hips back and collar out of reach. Break that grip before they take your sleeve.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

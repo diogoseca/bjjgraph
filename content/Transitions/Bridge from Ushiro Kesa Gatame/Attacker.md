@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Ushiro Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the bridge escape from Ushiro Kesa Gatame. Step-by-step guide covering setup, timing, hip mechanics, and follow-up transitions to turtle or guard recovery."
+description: "With the Bridge from Ushiro Kesa Gatame, check where their weight sits, plant your heels, frame the hip or shoulder and fire your hips up diagonally."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the bridge escape from Ushiro Kesa Gatame. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Ushiro Kesa Gatame Attacker",
-  "description": "Learn to execute the bridge escape from Ushiro Kesa Gatame. Step-by-step guide covering setup, timing, hip mechanics, and follow-up transitions to turtle or guard recovery.",
+  "description": "With the Bridge from Ushiro Kesa Gatame, check where their weight sits, plant your heels, frame the hip or shoulder and fire your hips up diagonally.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

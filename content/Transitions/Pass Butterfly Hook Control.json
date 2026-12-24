@@ -119,7 +119,7 @@
   ],
   "attacker": {
     "name": "Pass Butterfly Hook Control Attacker",
-    "description": "Complete guide to executing the butterfly hook control pass in BJJ. Step-by-step instructions for neutralizing hooks, managing pressure, and arriving at side control.",
+    "description": "Pass Butterfly Hook Control begins with a collar grip and broken posture. Pin the near hook, push it clear, switch your hips and slide to Side Control.",
     "overview": "As the passer, your objective is to systematically dismantle the butterfly guard player's offensive structure before they can generate sweep momentum. The pass requires patience and methodical execution—rushing forward into active hooks invites sweeps. The key insight is that butterfly hooks become dangerous only when combined with upper body control and directional pulling. By winning the grip battle first and controlling the opponent's posture, you remove the directional component of their sweep threat, making the hooks far less dangerous. From there, you can address the hooks themselves through pressure, pinning, and hip switching to complete the pass to side control.",
     "key_principles": [
       "Win the upper body battle before addressing hooks—grips and posture control precede hook elimination",
@@ -415,7 +415,7 @@
   },
   "defender": {
     "name": "Pass Butterfly Hook Control Defender",
-    "description": "Complete guide to defending against butterfly hook control passes in BJJ. Recognition cues, defensive options, sweep timing, and guard retention strategies.",
+    "description": "Defending against Pass Butterfly Hook Control, you stay upright with grips and active hooks. Hip escape to reset a pinned hook, or sweep as they commit.",
     "overview": "As the butterfly guard player, defending against passes requires proactive hook management, posture maintenance, and timing awareness. Your primary defensive strategy is maintaining the structural integrity of your guard—upright posture, active hooks, and strong upper body grips—because the pass succeeds when any of these elements are compromised. When the passer begins to neutralize your hooks, you must decide between re-establishing your guard, committing to a sweep, or transitioning to an alternative guard position. The earlier you recognize the passing attempt, the more options you retain. Late recognition forces increasingly desperate defensive measures with lower success rates.",
     "key_principles": [
       "Maintain upright posture at all times—the passer cannot effectively neutralize your hooks while your seated posture remains strong and head stays elevated",

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back with Legs Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "For the Armbar from Back with Legs, keep the seatbelt while you pick an arm, then turn your hips fully across and draw the wrist in to your chest."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back with Legs Attacker",
-  "description": "How to execute Armbar from Back with Legs in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "For the Armbar from Back with Legs, keep the seatbelt while you pick an arm, then turn your hips fully across and draw the wrist in to your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

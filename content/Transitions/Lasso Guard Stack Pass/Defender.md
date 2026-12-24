@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Stack Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Lasso Guard Stack Pass in BJJ. Recognition cues, preventive hip escapes, counter-sweeps, and guard transitions to neutralize stacking pressure."
+description: "Defending the Lasso Guard Stack Pass means acting before your spine folds. Hip escape sideways, post a hand and bridge, or sweep them over your head."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Lasso Guard Stack Pass in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Stack Pass Defender",
-  "description": "Learn to defend the Lasso Guard Stack Pass in BJJ. Recognition cues, preventive hip escapes, counter-sweeps, and guard transitions to neutralize stacking pressure.",
+  "description": "Defending the Lasso Guard Stack Pass means acting before your spine folds. Hip escape sideways, post a hand and bridge, or sweep them over your head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

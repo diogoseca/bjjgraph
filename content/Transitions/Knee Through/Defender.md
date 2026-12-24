@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Through Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Knee Through pass in BJJ. Recognition cues, defensive options, escape strategies, and guard recovery techniques."
+description: "Against Knee Through, keep off your back. Win the near side underhook, put a knee shield across their chest or hips, or shrimp away to break their line."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the Knee Through pass in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Through Defender",
-  "description": "How to defend the Knee Through pass in BJJ. Recognition cues, defensive options, escape strategies, and guard recovery techniques.",
+  "description": "Against Knee Through, keep off your back. Win the near side underhook, put a knee shield across their chest or hips, or shrimp away to break their line.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

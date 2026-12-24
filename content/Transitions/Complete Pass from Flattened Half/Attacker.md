@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Pass from Flattened Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to complete the guard pass from flattened half guard. Expert techniques for leg extraction, pressure maintenance, and seamless transition to side control."
+description: "The Complete Pass from Flattened Half asks you, on top, to check the crossface first, then push their far hip down and shift toward the trapped leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to complete the guard pass from flattened half guard. Expert
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Pass from Flattened Half Attacker",
-  "description": "Learn to complete the guard pass from flattened half guard. Expert techniques for leg extraction, pressure maintenance, and seamless transition to side control.",
+  "description": "The Complete Pass from Flattened Half asks you, on top, to check the crossface first, then push their far hip down and shift toward the trapped leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

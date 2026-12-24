@@ -4,7 +4,7 @@
 
 ---
 title: "Mission Control Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Mission Control Recovery in BJJ. Recognition cues, defensive options, and escape strategies for preventing rubber guard re-establishment."
+description: "Countering Mission Control Recovery, act as the shin leaves your throat. Posture up hard, swim your arm out of the overhook or stack their hips down."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Mission Control Recovery in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mission Control Recovery Defender",
-  "description": "How to defend against Mission Control Recovery in BJJ. Recognition cues, defensive options, and escape strategies for preventing rubber guard re-establishment.",
+  "description": "Countering Mission Control Recovery, act as the shin leaves your throat. Posture up hard, swim your arm out of the overhook or stack their hips down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

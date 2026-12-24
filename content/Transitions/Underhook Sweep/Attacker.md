@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Underhook Sweep from Butterfly Guard in BJJ. Attacking perspective with setup, hook-elevation steps, and counter responses."
+description: "The Underhook Sweep from Butterfly Guard ties your shoulder line to theirs. Tip them to the underhook side, lift your hooking knee high and follow them on top."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Underhook Sweep from Butterfly Guard in BJJ. At
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep Attacker",
-  "description": "How to execute the Underhook Sweep from Butterfly Guard in BJJ. Attacking perspective with setup, hook-elevation steps, and counter responses.",
+  "description": "The Underhook Sweep from Butterfly Guard ties your shoulder line to theirs. Tip them to the underhook side, lift your hooking knee high and follow them on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

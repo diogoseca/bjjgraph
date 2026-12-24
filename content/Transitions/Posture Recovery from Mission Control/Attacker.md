@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Mission Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute posture recovery from Mission Control as the top player. Systematic approach to breaking rubber guard through grip fighting, weight redistribution, and progressive escape from shoulder isolation."
+description: "Trapped under rubber guard? Posture Recovery from Mission Control strips the head grip first, then moves your weight, frames on the hip and frees the arm."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute posture recovery from Mission Control as the top 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Mission Control Attacker",
-  "description": "Learn to execute posture recovery from Mission Control as the top player. Systematic approach to breaking rubber guard through grip fighting, weight redistribution, and progressive escape from shoulder isolation.",
+  "description": "Trapped under rubber guard? Posture Recovery from Mission Control strips the head grip first, then moves your weight, frames on the hip and frees the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

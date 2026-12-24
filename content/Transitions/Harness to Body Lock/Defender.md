@@ -4,7 +4,7 @@
 
 ---
 title: "Harness to Body Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Harness to Body Lock transition in BJJ. Grip fighting, frame creation, and escape timing to prevent your opponent from converting back control into standing body lock."
+description: "Harness to Body Lock is weakest as their locked hands slide down your torso. Grab their wrists then, or hip escape hard to break their chest off your back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the Harness to Body Lock transition in BJJ. Grip fig
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness to Body Lock Defender",
-  "description": "How to defend the Harness to Body Lock transition in BJJ. Grip fighting, frame creation, and escape timing to prevent your opponent from converting back control into standing body lock.",
+  "description": "Harness to Body Lock is weakest as their locked hands slide down your torso. Grab their wrists then, or hip escape hard to break their chest off your back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

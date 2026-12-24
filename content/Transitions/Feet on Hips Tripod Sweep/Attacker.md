@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips Tripod Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker's guide to the Feet on Hips Tripod Sweep. Step-by-step execution, timing windows, grip details, and combination strategies for this essential open guard sweep."
+description: "For the Feet on Hips Tripod Sweep, grip the far ankle, slide your foot on that side down to hook the near one, and straighten the leg still on their hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacker's guide to the Feet on Hips Tripod Sweep. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips Tripod Sweep Attacker",
-  "description": "Complete attacker's guide to the Feet on Hips Tripod Sweep. Step-by-step execution, timing windows, grip details, and combination strategies for this essential open guard sweep.",
+  "description": "For the Feet on Hips Tripod Sweep, grip the far ankle, slide your foot on that side down to hook the near one, and straighten the leg still on their hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Knee Shield Half Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the Kimura from Knee Shield Half Guard. Learn grip establishment, angle creation, finishing mechanics, and how to handle common defensive responses."
+description: "Your Kimura from Knee Shield Half Guard starts with their posting or reaching arm. Take the wrist, pass your far arm under the triceps and hip out."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Complete attacking guide for the Kimura from Knee Shield Half Guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Knee Shield Half Guard Attacker",
-  "description": "Complete attacking guide for the Kimura from Knee Shield Half Guard. Learn grip establishment, angle creation, finishing mechanics, and how to handle common defensive responses.",
+  "description": "Your Kimura from Knee Shield Half Guard starts with their posting or reaching arm. Take the wrist, pass your far arm under the triceps and hip out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

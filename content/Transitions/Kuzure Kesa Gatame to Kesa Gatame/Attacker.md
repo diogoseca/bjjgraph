@@ -4,7 +4,7 @@
 
 ---
 title: "Kuzure Kesa Gatame to Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Kuzure Kesa Gatame to Kesa Gatame transition. Complete attacker guide covering hip rotation mechanics, head control transfer, and arm trapping sequence."
+description: "Kuzure Kesa Gatame to Kesa Gatame turns a chest pin into a seated one. Keep two points of control, then post your far leg wide and pull their head in."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the Kuzure Kesa Gatame to Kesa Gatame transition. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kuzure Kesa Gatame to Kesa Gatame Attacker",
-  "description": "Master the Kuzure Kesa Gatame to Kesa Gatame transition. Complete attacker guide covering hip rotation mechanics, head control transfer, and arm trapping sequence.",
+  "description": "Kuzure Kesa Gatame to Kesa Gatame turns a chest pin into a seated one. Keep two points of control, then post your far leg wide and pull their head in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

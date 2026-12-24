@@ -104,7 +104,7 @@
   ],
   "attacker": {
     "name": "Single Leg Takedown Attacker",
-    "description": "How to execute Single Leg Takedown in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Single Leg Takedown opens with a feint or grip fight. You drop low, step in, pull their leg to your chest and drive so they hop, then finish.",
     "overview": "The Single Leg Takedown is one of the most fundamental and high-percentage takedowns in Brazilian Jiu-Jitsu and grappling arts, borrowed from wrestling. This technique involves attacking one of the opponent's legs while maintaining control of their upper body, creating an imbalance that forces them to the mat. The single leg is particularly effective in no-gi competition and MMA contexts, where traditional judo-style throws may be more difficult to execute. Unlike double leg takedowns that require deeper penetration and expose the practitioner to guillotine chokes, the single leg offers a more upright finishing position with multiple mechanical advantages. The technique's versatility lies in its numerous finishing variations - from the classic run-the-pipe to trips, dumps, and elevation finishes - allowing practitioners to adapt based on opponent reactions and defensive responses. Mastery of the single leg takedown provides a reliable method for taking the fight to the ground while maintaining dominant positioning, making it an essential skill for competitors at all levels who seek to control where and how the match is contested.",
     "key_principles": [
       "Achieve deep penetration on the initial shot with level change and forward drive",
@@ -444,7 +444,7 @@
   },
   "defender": {
     "name": "Single Leg Takedown Defender",
-    "description": "How to defend against Single Leg Takedown in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "When a Single Leg Takedown catches you, sprawl with a whizzer and crossface, or pull your leg out. Good stance and distance stop the shot before it lands.",
     "overview": "Defending the Single Leg Takedown requires a layered defensive framework that begins well before the opponent captures your leg. The first and most effective line of defense is prevention through proper stance, distance management, and recognition of pre-attack cues that telegraph the shot. When prevention fails and the opponent secures your leg, the defensive priority shifts to denying them finishing mechanics by controlling their head position, establishing a strong whizzer, and keeping your hips squared rather than allowing them to corner you. The critical principle is that every second you remain standing with your leg captured, the opponent gains momentum toward completion - so your defensive response must be immediate and decisive rather than passive. Effective single leg defense integrates wrestling-based sprawl mechanics with BJJ-specific options including guillotine counters and tactical guard pulls that convert a defensive situation into an offensive one. Understanding the attacker's finishing sequences allows you to anticipate their next adjustment and preemptively deny it, turning defense into a proactive exchange where you dictate the outcome rather than simply reacting to their pressure.",
     "key_principles": [
       "React immediately to any level change - the first two seconds after leg capture determine the outcome more than anything else",

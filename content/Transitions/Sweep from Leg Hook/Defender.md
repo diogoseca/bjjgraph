@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Leg Hook Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Sweep from Leg Hook in BJJ. Recognition cues, base retention strategies, and counter-passing techniques from the top position."
+description: "Stopping the Sweep from Leg Hook, keep your weight centered and hips low. Post your far hand, crossface and sprawl, or backstep to free the hooked leg."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and counter the Sweep from Leg Hook in BJJ. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Leg Hook Defender",
-  "description": "Learn to defend and counter the Sweep from Leg Hook in BJJ. Recognition cues, base retention strategies, and counter-passing techniques from the top position.",
+  "description": "Stopping the Sweep from Leg Hook, keep your weight centered and hips low. Post your far hand, crossface and sprawl, or backstep to free the hooked leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

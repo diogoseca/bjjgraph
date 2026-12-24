@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. Recognition cues, defensive options, and escape strategies for leg lock defense."
+description: "Defending the Kneebar from Backside 50-50, bend your knee at once and turn your hip toward them. Push them off with your free leg or roll into them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. R
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Defender",
-  "description": "How to defend and escape the Kneebar from Backside 50-50 in BJJ. Recognition cues, defensive options, and escape strategies for leg lock defense.",
+  "description": "Defending the Kneebar from Backside 50-50, bend your knee at once and turn your hip toward them. Push them off with your free leg or roll into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

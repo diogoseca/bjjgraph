@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "100% Sweep Attacker",
-    "description": "How to execute the 100% Sweep in BJJ. Attacking perspective with setup, execution steps, counters, and chain attacks.",
+    "description": "The 100% Sweep reverses Closed Guard from the bottom. Break their posture, overhook one arm across, open your legs, plant your foot and pull them over.",
     "overview": "The 100% Sweep is an advanced closed guard technique that reverses position from bottom to top by isolating the opponent's arm and using precise hip movement. This sweep exemplifies the principle of limb isolation to create sweeping leverage, demonstrating how technical control can overcome strength. The technique starts from closed guard bottom with the practitioner trapping one of the opponent's arms across their body while simultaneously breaking their posture and creating an optimal angle through hip movement. The 100% Sweep is particularly effective against opponents who posture aggressively or attempt to break the guard, making it a high-percentage competition technique. Success requires excellent timing, proper arm control, and dynamic hip mobility to roll the opponent over their trapped arm and shoulder. This sweep is essential for advanced practitioners developing a sophisticated closed guard game and understanding the mechanics of limb isolation sweeps.",
     "key_principles": [
       "Isolate opponent's arm across your body to create sweeping leverage and eliminate their ability to post defensively",
@@ -442,7 +442,7 @@
   },
   "defender": {
     "name": "100% Sweep Defender",
-    "description": "How to defend against the 100% Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top player's perspective.",
+    "description": "Defending the 100% Sweep, keep your arm from crossing their body. If it is caught, drive your hips back to pull it free, or widen your knees and drop low.",
     "overview": "Defending the 100% Sweep requires the top player in closed guard to recognize the arm trap and hip angle setup before the sweep reaches its point of no return. The 100% Sweep is dangerous precisely because it chains into submissions when defended improperly, so your defensive strategy must address the arm isolation without creating new vulnerabilities. The core defensive principle is maintaining strong posture and preventing your arm from being pinned across the opponent's centerline, as this arm trap is the single indispensable element of the sweep. If your arm gets trapped, you must act immediately to recover it or widen your base before they generate the hip drive that completes the roll. Understanding the mechanical requirements of this sweep allows you to disrupt the technique at multiple stages, from denying the initial arm trap through resisting the final rolling motion.",
     "key_principles": [
       "Maintain strong upright posture with elbows tight to prevent the initial arm isolation that enables the sweep",

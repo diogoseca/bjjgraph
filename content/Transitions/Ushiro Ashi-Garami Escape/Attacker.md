@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Ashi-Garami Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Ushiro Ashi-Garami Escape in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Ushiro Ashi-Garami Escape takes patience: flex your foot, grip their inside knee with both hands, frame with your free leg and clear one leg at a time."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Ushiro Ashi-Garami Escape in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Ashi-Garami Escape Attacker",
-  "description": "How to execute Ushiro Ashi-Garami Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Ushiro Ashi-Garami Escape takes patience: flex your foot, grip their inside knee with both hands, frame with your free leg and clear one leg at a time.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

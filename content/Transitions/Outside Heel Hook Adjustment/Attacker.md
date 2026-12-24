@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook Adjustment Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Outside Heel Hook Adjustment in BJJ. Attacking perspective with setup, execution steps, and counters from Ushiro Ashi-Garami."
+description: "Outside Heel Hook Adjustment first tightens your legs in Ushiro Ashi-Garami. You strip their grips, catch the heel, lock your hands and turn your hips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Outside Heel Hook Adjustment in BJJ. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook Adjustment Attacker",
-  "description": "How to execute Outside Heel Hook Adjustment in BJJ. Attacking perspective with setup, execution steps, and counters from Ushiro Ashi-Garami.",
+  "description": "Outside Heel Hook Adjustment first tightens your legs in Ushiro Ashi-Garami. You strip their grips, catch the heel, lock your hands and turn your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

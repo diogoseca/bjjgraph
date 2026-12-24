@@ -4,7 +4,7 @@
 
 ---
 title: "Posture from Williams Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing posture recovery from Williams Guard. Learn systematic arm extraction, weight redistribution, and posture mechanics to escape shoulder lock control and reach closed guard."
+description: "Posture from Williams Guard deals with the shoulder lock before you sit up. Guard the joint, loosen the grip with your elbow, then raise your chest."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing posture recovery from Williams Guard. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture from Williams Guard Attacker",
-  "description": "Complete guide to executing posture recovery from Williams Guard. Learn systematic arm extraction, weight redistribution, and posture mechanics to escape shoulder lock control and reach closed guard.",
+  "description": "Posture from Williams Guard deals with the shoulder lock before you sit up. Guard the joint, loosen the grip with your elbow, then raise your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

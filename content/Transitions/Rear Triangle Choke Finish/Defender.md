@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke Finish Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to survive and escape the Rear Triangle Choke Finish. Covers recognition cues, carotid protection, arm extraction mechanics, and systematic escape sequences for this dangerous back attack."
+description: "Caught as the Rear Triangle Choke Finish tightens, tuck your chin, grab the choking ankle and drag your trapped elbow along your ribs to free the arm."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to survive and escape the Rear Triangle Choke Finish. Covers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke Finish Defender",
-  "description": "Learn to survive and escape the Rear Triangle Choke Finish. Covers recognition cues, carotid protection, arm extraction mechanics, and systematic escape sequences for this dangerous back attack.",
+  "description": "Caught as the Rear Triangle Choke Finish tightens, tuck your chin, grab the choking ankle and drag your trapped elbow along your ribs to free the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

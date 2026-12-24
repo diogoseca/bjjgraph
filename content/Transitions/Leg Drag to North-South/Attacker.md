@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to North-South Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag to North-South in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Leg Drag to North-South swaps a blocked pass for a new angle. Pin their near arm, release the leg, walk past the shoulder line and settle chest to chest."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag to North-South in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to North-South Attacker",
-  "description": "How to execute Leg Drag to North-South in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Leg Drag to North-South swaps a blocked pass for a new angle. Pin their near arm, release the leg, walk past the shoulder line and settle chest to chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

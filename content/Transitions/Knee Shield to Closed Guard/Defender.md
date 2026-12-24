@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield to Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent the Knee Shield to Closed Guard recovery as the top player. Recognition cues, pressure strategies, and counter-techniques to maintain half guard top and prevent guard closure."
+description: "Passing against Knee Shield to Closed Guard, keep shoulder pressure on and collapse or redirect the shield. A hand on their near hip stops the shrimp."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Learn to prevent the Knee Shield to Closed Guard recovery as the t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield to Closed Guard Defender",
-  "description": "Learn to prevent the Knee Shield to Closed Guard recovery as the top player. Recognition cues, pressure strategies, and counter-techniques to maintain half guard top and prevent guard closure.",
+  "description": "Passing against Knee Shield to Closed Guard, keep shoulder pressure on and collapse or redirect the shield. A hand on their near hip stops the shrimp.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Setup from Standing Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master attacking with the Bow and Arrow Setup from Standing Back Control. Learn collar grip timing, controlled takedown mechanics, and the transition to grounded bow and arrow finishing position."
+description: "With the Bow and Arrow Setup from Standing Back, threaten a rear naked choke so they grab your arm. Take the collar and sit down on your choking side."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master attacking with the Bow and Arrow Setup from Standing Back C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Setup from Standing Back Attacker",
-  "description": "Master attacking with the Bow and Arrow Setup from Standing Back Control. Learn collar grip timing, controlled takedown mechanics, and the transition to grounded bow and arrow finishing position.",
+  "description": "With the Bow and Arrow Setup from Standing Back, threaten a rear naked choke so they grab your arm. Take the collar and sit down on your choking side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

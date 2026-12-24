@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Maintenance Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to maintain the Truck position in BJJ with boot pressure retention, leg entanglement control, and systematic adjustment of control points against escaping opponents."
+description: "Truck Maintenance holds you on top through boot pressure, a figure four and chest contact. Tighten loose legs and reset the boot as they try to clear it."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to maintain the Truck position in BJJ with boot pressure ret
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Maintenance Attacker",
-  "description": "Learn to maintain the Truck position in BJJ with boot pressure retention, leg entanglement control, and systematic adjustment of control points against escaping opponents.",
+  "description": "Truck Maintenance holds you on top through boot pressure, a figure four and chest contact. Tighten loose legs and reset the boot as they try to clear it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

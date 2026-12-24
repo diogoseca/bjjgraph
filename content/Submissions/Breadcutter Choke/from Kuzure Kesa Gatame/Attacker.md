@@ -4,7 +4,7 @@
 
 ---
 title: "Breadcutter Choke from Kuzure Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame including collar grip depth, forearm pressure mechanics, and competition finishing sequences."
+description: "Modified scarf hold keeps their arm out of the way for the Breadcutter Choke. Set the far collar four fingers deep and lay the forearm bone on the neck."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Breadcutter Choke from Kuzure Kesa Gatame Attacker",
-  "description": "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame including collar grip depth, forearm pressure mechanics, and competition finishing sequences.",
+  "description": "Modified scarf hold keeps their arm out of the way for the Breadcutter Choke. Set the far collar four fingers deep and lay the forearm bone on the neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

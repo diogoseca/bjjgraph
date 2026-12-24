@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Leg Entanglement Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the toe hold from leg entanglement. Step-by-step figure-four grip setup, rotational finishing mechanics, and chain attacks for BJJ competition."
+description: "The Toe Hold from Leg Entanglement starts with your near hand cupping the foot. Thread the far arm under, bring your hips flush to the ankle and rotate."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to attack with the toe hold from leg entanglement. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Leg Entanglement Attacker",
-  "description": "Learn to attack with the toe hold from leg entanglement. Step-by-step figure-four grip setup, rotational finishing mechanics, and chain attacks for BJJ competition.",
+  "description": "The Toe Hold from Leg Entanglement starts with your near hand cupping the foot. Thread the far arm under, bring your hips flush to the ankle and rotate.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

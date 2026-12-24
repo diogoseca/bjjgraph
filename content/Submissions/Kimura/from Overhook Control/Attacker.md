@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Overhook Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Kimura from overhook control. Step-by-step finishing sequence, grip transitions, counter-responses, and progressive training methods."
+description: "Turning an Overhook Control whizzer into a Kimura means keeping your armpit on their shoulder. Release the wrap and lock a figure four at the wrist."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Kimura from overhook control. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Overhook Control Attacker",
-  "description": "Learn to attack with the Kimura from overhook control. Step-by-step finishing sequence, grip transitions, counter-responses, and progressive training methods.",
+  "description": "Turning an Overhook Control whizzer into a Kimura means keeping your armpit on their shoulder. Release the wrap and lock a figure four at the wrist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

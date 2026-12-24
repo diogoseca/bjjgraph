@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Armbar Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Triangle from Armbar transition in BJJ. Recognize the switch from armbar to triangle and execute timely escapes during the transition window."
+description: "Facing a Triangle from Armbar, move as their legs start to open. Posture up, free your arm as they drop to one hand or catch the leg before it passes."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Triangle from Armbar transition in BJJ. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Armbar Defender",
-  "description": "Learn to defend the Triangle from Armbar transition in BJJ. Recognize the switch from armbar to triangle and execute timely escapes during the transition window.",
+  "description": "Facing a Triangle from Armbar, move as their legs start to open. Posture up, free your arm as they drop to one hand or catch the leg before it passes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

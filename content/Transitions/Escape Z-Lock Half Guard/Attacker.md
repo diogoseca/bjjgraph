@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Z-Lock Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Escape Z-Lock Half Guard. Learn when and how to disengage the Z-Lock configuration and recover standard Half Guard with proper sequencing."
+description: "Escape Z-Lock Half Guard is done in order: forearm frames, butterfly hook out, shrimp toward your underhook side, then unhook your ankle from the lockdown."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Escape Z-Lock Half Guard. Learn wh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Z-Lock Half Guard Attacker",
-  "description": "Complete guide to executing the Escape Z-Lock Half Guard. Learn when and how to disengage the Z-Lock configuration and recover standard Half Guard with proper sequencing.",
+  "description": "Escape Z-Lock Half Guard is done in order: forearm frames, butterfly hook out, shrimp toward your underhook side, then unhook your ankle from the lockdown.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker's approach to Cross Body to Side Control. Step-by-step guide to flattening turtled opponents using perpendicular pressure, weight transfer, and systematic position advancement."
+description: "Cross Body to Side Control has you hold their far hip, collapse the posting arm with your shoulder and walk your hips in as they flatten onto their back."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacker's approach to Cross Body to Side Control. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body to Side Control Attacker",
-  "description": "Master the attacker's approach to Cross Body to Side Control. Step-by-step guide to flattening turtled opponents using perpendicular pressure, weight transfer, and systematic position advancement.",
+  "description": "Cross Body to Side Control has you hold their far hip, collapse the posting arm with your shoulder and walk your hips in as they flatten onto their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

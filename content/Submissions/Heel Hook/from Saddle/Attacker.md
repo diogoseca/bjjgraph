@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Saddle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete guide to executing the heel hook from saddle position. Step-by-step finishing mechanics, grip configurations, counter-responses, and systematic training progressions for this high-percentage leg lock."
+description: "Finishing the Heel Hook from Saddle means position first. Confirm every control point, then join a figure four and turn the heel toward the little toe."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the heel hook from saddle position. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Saddle Attacker",
-  "description": "Complete guide to executing the heel hook from saddle position. Step-by-step finishing mechanics, grip configurations, counter-responses, and systematic training progressions for this high-percentage leg lock.",
+  "description": "Finishing the Heel Hook from Saddle means position first. Confirm every control point, then join a figure four and turn the heel toward the little toe.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

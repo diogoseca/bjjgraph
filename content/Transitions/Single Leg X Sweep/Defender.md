@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Single Leg X Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Facing a Single Leg X Sweep, keep low on a wide free leg. Clear the hook behind your knee, then step back and circle, crossface or post a hand."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Single Leg X Sweep in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Sweep Defender",
-  "description": "How to defend against Single Leg X Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Facing a Single Leg X Sweep, keep low on a wide free leg. Clear the hook behind your knee, then step back and circle, crossface or post a hand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

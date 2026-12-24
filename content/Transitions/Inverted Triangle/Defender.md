@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Inverted Triangle in BJJ. Recognition cues, defensive options, escape strategies, and recovery techniques."
+description: "Defending the Inverted Triangle, you act as their hips start to swing round. Straighten up, pull your trapped arm free or drive forward and stack them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Inverted Triangle in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Triangle Defender",
-  "description": "How to defend against the Inverted Triangle in BJJ. Recognition cues, defensive options, escape strategies, and recovery techniques.",
+  "description": "Defending the Inverted Triangle, you act as their hips start to swing round. Straighten up, pull your trapped arm free or drive forward and stack them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

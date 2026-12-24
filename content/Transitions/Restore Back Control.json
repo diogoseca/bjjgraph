@@ -85,7 +85,7 @@
   ],
   "attacker": {
     "name": "Restore Back Control Attacker",
-    "description": "How to execute Restore Back Control in BJJ. Attacking perspective with hook re-insertion, grip recovery, and hip adjustment techniques.",
+    "description": "Restore Back Control starts by reading which way they are escaping. Stick your chest to them, mirror their hips and renew the grip if the seatbelt fails.",
     "overview": "Restoring back control is the essential recovery skill that maintains the most dominant position in grappling when an opponent begins their escape sequence. The key insight is that escape attempts are not binary—they progress through stages, and each stage offers a specific recovery opportunity. By recognizing which element the opponent is attacking (hooks, seat belt, hip angle, or chest connection) and responding with the correct counter-adjustment, you can re-establish full control before the escape completes.\n\nThe restoration process follows a hierarchy: chest connection is the anchor, hooks are the frame, and grips are the tools. If chest connection is maintained, hooks can be re-inserted. If hooks remain, grips can be re-established. Understanding this hierarchy allows you to prioritize your recovery efforts and avoid wasting energy on lower-priority elements while higher-priority connections deteriorate.",
     "key_principles": [
       "Maintain chest-to-back connection as the primary anchor—this is the last element you should lose",
@@ -380,7 +380,7 @@
   },
   "defender": {
     "name": "Restore Back Control Defender",
-    "description": "How to defend against Restore Back Control in BJJ. Continue escape sequence when opponent attempts to re-establish back control.",
+    "description": "When they try to Restore Back Control, keep your escape moving. Break chest contact with your hips, turn to the underhook side or kick the new hook off.",
     "overview": "Defending against back control restoration means completing your escape before the attacker can re-establish their position. The key insight is that restoration attempts follow a predictable hierarchy—the attacker will try to maintain chest contact first, re-insert hooks second, and recover grips third. By understanding this sequence, you can target the most vulnerable element and accelerate your escape through the window before it closes.\n\nThe most critical defensive principle is continuous movement. Pausing during an escape attempt gives the attacker time to readjust and restore control elements. Once you commit to an escape direction, you must follow through with sustained effort rather than stopping after clearing a single hook or grip. Each element you clear should flow directly into attacking the next element in a chain that leads to complete escape.",
     "key_principles": [
       "Never pause during an escape—continuous movement prevents the attacker from readjusting",

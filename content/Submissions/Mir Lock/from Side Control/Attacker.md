@@ -4,7 +4,7 @@
 
 ---
 title: "Mir Lock from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Mir Lock in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Mir Lock from Side Control holds the near wrist in a figure four. Walk your hips toward their head, raise the elbow and press down with your body weight."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Mir Lock in BJJ. Attacking perspective with setup, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mir Lock from Side Control Attacker",
-  "description": "How to execute Mir Lock in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Mir Lock from Side Control holds the near wrist in a figure four. Walk your hips toward their head, raise the elbow and press down with your body weight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

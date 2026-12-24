@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inside Sankaku Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the heel hook from Inside Sankaku. Step-by-step grip mechanics, rotational finishing details, and responses to common defensive reactions."
+description: "The Inside Sankaku Heel Hook is built in layers: lock the legs, close the hips, own the knee, then free the heel. Grip your own wrist to finish."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to attack with the heel hook from Inside Sankaku. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inside Sankaku Attacker",
-  "description": "Learn to attack with the heel hook from Inside Sankaku. Step-by-step grip mechanics, rotational finishing details, and responses to common defensive reactions.",
+  "description": "The Inside Sankaku Heel Hook is built in layers: lock the legs, close the hips, own the knee, then free the heel. Grip your own wrist to finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

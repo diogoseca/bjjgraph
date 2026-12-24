@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Meathook Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against Posture Recovery from Meathook as the bottom player. Learn how to maintain shin hook control, counter extraction attempts, and transition to submissions or back takes during opponent's escape."
+description: "When the top player tries Posture Recovery from Meathook, tighten your shin hook and pull the shoulder forward. An arm coming free can feed a triangle."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending against Posture Recovery from Meathook as the bot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Meathook Defender",
-  "description": "Master defending against Posture Recovery from Meathook as the bottom player. Learn how to maintain shin hook control, counter extraction attempts, and transition to submissions or back takes during opponent's escape.",
+  "description": "When the top player tries Posture Recovery from Meathook, tighten your shin hook and pull the shoulder forward. An arm coming free can feed a triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

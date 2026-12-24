@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to continue your takedown against a sprawl in BJJ. Recognition cues, defensive options, and recovery strategies when your shot gets stuffed."
+description: "Your shot has met a Sprawl. Tuck your chin, keep knees under your hips, then switch to a single leg, or stand up and shoot again before you are wrapped."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to continue your takedown against a sprawl in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl Defender",
-  "description": "How to continue your takedown against a sprawl in BJJ. Recognition cues, defensive options, and recovery strategies when your shot gets stuffed.",
+  "description": "Your shot has met a Sprawl. Tuck your chin, keep knees under your hips, then switch to a single leg, or stand up and shoot again before you are wrapped.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

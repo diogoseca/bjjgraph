@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Kimura Trap Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defense guide against the Americana from Kimura Trap. Learn to recognize the Kimura-to-Americana redirect and escape before the shoulder lock is set."
+description: "Facing the Americana from Kimura Trap, watch for your wrist going to the mat instead of behind your back. Stop the elbow pin and keep the arm moving."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Complete defense guide against the Americana from Kimura Trap. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Kimura Trap Defender",
-  "description": "Complete defense guide against the Americana from Kimura Trap. Learn to recognize the Kimura-to-Americana redirect and escape before the shoulder lock is set.",
+  "description": "Facing the Americana from Kimura Trap, watch for your wrist going to the mat instead of behind your back. Stop the elbow pin and keep the arm moving.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

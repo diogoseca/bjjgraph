@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Shoulder of Justice Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Transition to Shoulder of Justice from side control. Step-by-step shoulder pressure insertion, angle adjustment, and position consolidation."
+description: "Side Control to Shoulder of Justice begins with their near arm controlled. You walk your chest forward, turn the shoulder blade into their jaw and drive."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Transition to Shoulder of Justice 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Shoulder of Justice Attacker",
-  "description": "Complete guide to executing the Transition to Shoulder of Justice from side control. Step-by-step shoulder pressure insertion, angle adjustment, and position consolidation.",
+  "description": "Side Control to Shoulder of Justice begins with their near arm controlled. You walk your chest forward, turn the shoulder blade into their jaw and drive.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

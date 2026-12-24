@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Russian Leg Lasso Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against the Russian Leg Lasso guard pass in BJJ. Guard retention techniques, sweep timing, grip management, and transition strategies to maintain bottom control."
+description: "Defending Pass Russian Leg Lasso, take the collar grip back whenever they break it. Sweep while both their hands are busy, or insert a knee for Half Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending against the Russian Leg Lasso guard pa
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Russian Leg Lasso Defender",
-  "description": "Complete guide to defending against the Russian Leg Lasso guard pass in BJJ. Guard retention techniques, sweep timing, grip management, and transition strategies to maintain bottom control.",
+  "description": "Defending Pass Russian Leg Lasso, take the collar grip back whenever they break it. Sweep while both their hands are busy, or insert a knee for Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

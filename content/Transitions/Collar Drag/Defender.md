@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Collar Drag in BJJ. Recognition cues, defensive options, and escape strategies for maintaining standing position."
+description: "Stopping the Collar Drag means denying the grips on your collar and opposite arm. Peel the hand off, or keep your elbow in, widen your base and stay square."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against Collar Drag in BJJ. Recognition cues, defens
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag Defender",
-  "description": "How to defend against Collar Drag in BJJ. Recognition cues, defensive options, and escape strategies for maintaining standing position.",
+  "description": "Stopping the Collar Drag means denying the grips on your collar and opposite arm. Peel the hand off, or keep your elbow in, widen your base and stay square.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

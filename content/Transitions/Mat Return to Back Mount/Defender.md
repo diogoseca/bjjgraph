@@ -4,7 +4,7 @@
 
 ---
 title: "Mat Return to Back Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Mat Return to Back Mount in BJJ. Recognition cues, defensive options, and escape strategies from standing back control bottom."
+description: "Defending the Mat Return to Back Mount, you stand wide with knees bent and keep shifting. Tear the harness with two hands or drop to turtle, elbows tight."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Mat Return to Back Mount in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mat Return to Back Mount Defender",
-  "description": "How to defend against Mat Return to Back Mount in BJJ. Recognition cues, defensive options, and escape strategies from standing back control bottom.",
+  "description": "Defending the Mat Return to Back Mount, you stand wide with knees bent and keep shifting. Tear the harness with two hands or drop to turtle, elbows tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

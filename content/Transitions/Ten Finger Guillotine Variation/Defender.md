@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine Variation Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Ten Finger Guillotine Variation. Recognition cues, escape timing during grip transition, and survival strategies when the interlaced grip locks."
+description: "Your chance against the Ten Finger Guillotine Variation is the moment they change grips. Tuck your chin and pull their fingers apart before they lock."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine Variation Defender",
-  "description": "Complete defensive guide against the Ten Finger Guillotine Variation. Recognition cues, escape timing during grip transition, and survival strategies when the interlaced grip locks.",
+  "description": "Your chance against the Ten Finger Guillotine Variation is the moment they change grips. Tuck your chin and pull their fingers apart before they lock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

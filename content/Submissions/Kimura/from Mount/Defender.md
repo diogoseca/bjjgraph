@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura from Mount in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Under a Mount Kimura, hold your belt, pants or other wrist so the arm cannot turn. Bridge toward the trapped side or hip away to get half guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Mount Defender",
-  "description": "How to defend against Kimura from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Under a Mount Kimura, hold your belt, pants or other wrist so the arm cannot turn. Bridge toward the trapped side or hip away to get half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

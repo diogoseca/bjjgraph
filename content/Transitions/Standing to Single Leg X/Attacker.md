@@ -4,7 +4,7 @@
 
 ---
 title: "Standing to Single Leg X Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Standing to Single Leg X in BJJ. Attacking perspective with setup, execution steps, and counters for guard pull entry."
+description: "Standing to Single Leg X is a guard pull. Take their sleeve or wrist, insert your inside hook as you drop, then lift the trapped leg to sweep at once."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Standing to Single Leg X in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing to Single Leg X Attacker",
-  "description": "How to execute Standing to Single Leg X in BJJ. Attacking perspective with setup, execution steps, and counters for guard pull entry.",
+  "description": "Standing to Single Leg X is a guard pull. Take their sleeve or wrist, insert your inside hook as you drop, then lift the trapped leg to sweep at once.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

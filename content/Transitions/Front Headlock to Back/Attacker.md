@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Front Headlock to Back Take in BJJ. Attacking perspective with setup, circling mechanics, hook insertion, and seat belt establishment."
+description: "Front Headlock to Back circles toward your choking arm. Your inside leg hooks first, your chest meets their back, then the second hook and a seat belt."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Front Headlock to Back Take in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Back Attacker",
-  "description": "How to execute Front Headlock to Back Take in BJJ. Attacking perspective with setup, circling mechanics, hook insertion, and seat belt establishment.",
+  "description": "Front Headlock to Back circles toward your choking arm. Your inside leg hooks first, your chest meets their back, then the second hook and a seat belt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Overhook Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to passing the Overhook Guard from the top position. Step-by-step execution covering grip stripping, pressure application, and pass completion to side control."
+description: "Pass Overhook Guard begins by getting posture and dealing with their overhook. Drive your shoulder in, walk your hips around and clear the legs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to passing the Overhook Guard from the top position
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Overhook Guard Attacker",
-  "description": "Complete guide to passing the Overhook Guard from the top position. Step-by-step execution covering grip stripping, pressure application, and pass completion to side control.",
+  "description": "Pass Overhook Guard begins by getting posture and dealing with their overhook. Drive your shoulder in, walk your hips around and clear the legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

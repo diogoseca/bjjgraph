@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Single Leg X Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "A Single Leg X Entry begins seated with your hips up. Grip their ankle, slide the inside hook in, set the outside leg across their hip and bridge."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Single Leg X Entry in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Entry Attacker",
-  "description": "How to execute Single Leg X Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "A Single Leg X Entry begins seated with your hips up. Grip their ankle, slide the inside hook in, set the outside leg across their hip and bridge.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

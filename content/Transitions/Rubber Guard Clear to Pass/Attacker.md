@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard Clear to Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Rubber Guard Clear to Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Rubber Guard Clear to Pass starts with your free hand on their far hip. Push their controlling leg down, circle your arm out and post on their hips."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Rubber Guard Clear to Pass in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard Clear to Pass Attacker",
-  "description": "How to execute Rubber Guard Clear to Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Rubber Guard Clear to Pass starts with your free hand on their far hip. Push their controlling leg down, circle your arm out and post on their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

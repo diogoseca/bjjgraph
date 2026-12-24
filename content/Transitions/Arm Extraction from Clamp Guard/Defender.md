@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction from Clamp Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to maintain clamp guard and counter arm extraction attempts in BJJ. Recognition cues, retention mechanics, and submission entries off opponent's failed extraction sequences."
+description: "Defending Arm Extraction from Clamp Guard, follow them with your hips and keep the wrist. A straight pull from them can give you the armbar."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to maintain clamp guard and counter arm extraction attempts 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction from Clamp Guard Defender",
-  "description": "Learn to maintain clamp guard and counter arm extraction attempts in BJJ. Recognition cues, retention mechanics, and submission entries off opponent's failed extraction sequences.",
+  "description": "Defending Arm Extraction from Clamp Guard, follow them with your hips and keep the wrist. A straight pull from them can give you the armbar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Escape Vaporizer Attacker",
-    "description": "Learn to execute the Escape Vaporizer in BJJ. Step-by-step guide to releasing lockdown control and transitioning to open guard when the Vaporizer position becomes unproductive.",
+    "description": "Escape Vaporizer lets a spent lockdown go in stages: forearm frame first, then uncross your feet, plant one on their hip and then the other, and shrimp.",
     "overview": "Executing the Escape Vaporizer requires the bottom player to recognize when their lockdown-based game has been neutralized and commit to a clean tactical reset. The attacker must coordinate the lockdown release with immediate frame establishment to prevent the opponent from capitalizing on the transitional vulnerability. This technique demands timing, awareness of the opponent's weight distribution, and the discipline to abandon a controlling position when it stops producing offensive returns. The key challenge is managing the brief window between releasing the lockdown and establishing open guard—this gap is where most failures occur, as the opponent's previously trapped leg suddenly becomes free to drive forward or initiate passing sequences. Mastering this transition turns a potential stalemate into a strategic repositioning that catches the opponent off-guard.",
     "key_principles": [
       "Time the lockdown release to coincide with a moment when the top player's weight is settled or committed to a specific defensive posture, never during active forward pressure",
@@ -376,7 +376,7 @@
   },
   "defender": {
     "name": "Escape Vaporizer Defender",
-    "description": "Learn to defend against and capitalize on the Escape Vaporizer in BJJ. Guide to recognizing lockdown release, preventing guard recovery, and advancing position during transition.",
+    "description": "You were caught in the Vaporizer and they are unhooking. Against Escape Vaporizer, drive in chest to chest, block their feet from your hips or knee slice.",
     "overview": "The Escape Vaporizer Defender is the top player in the Vaporizer who recognizes that the bottom player is attempting to release their lockdown and transition to open guard. While the lockdown release benefits the defender by freeing their trapped leg, the transition creates a tactical opportunity to advance position rather than passively allowing the bottom player to re-establish guard. The defender's primary objective is to capitalize on the brief vulnerability window during the lockdown release—this is the moment when the bottom player's defensive structure is weakest, and aggressive forward pressure or immediate passing attempts have the highest success rate. Understanding the mechanics of the bottom player's escape sequence allows the defender to time their counter-attacks precisely to exploit the transitional gaps between lockdown control and open guard establishment.",
     "key_principles": [
       "Recognize the early signs of lockdown release and prepare to advance position rather than passively accepting the transition to open guard",

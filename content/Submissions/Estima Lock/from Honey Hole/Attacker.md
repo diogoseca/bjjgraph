@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock from Honey Hole Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Estima Lock from Honey Hole position. Step-by-step execution, grip mechanics, and finishing details for this surprise foot lock attack."
+description: "From Honey Hole, the Estima Lock is your answer to heel hook defense. Keep the inside leg triangle tight while you swap grips and lock your hands."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the Estima Lock from Honey Hole position. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock from Honey Hole Attacker",
-  "description": "Learn to attack the Estima Lock from Honey Hole position. Step-by-step execution, grip mechanics, and finishing details for this surprise foot lock attack.",
+  "description": "From Honey Hole, the Estima Lock is your answer to heel hook defense. Keep the inside leg triangle tight while you swap grips and lock your hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

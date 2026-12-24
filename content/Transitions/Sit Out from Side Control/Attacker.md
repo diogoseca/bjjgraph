@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Out from Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the sit-out escape from BJJ side control. Step-by-step mechanics for hip rotation, hand posting, and scramble recovery."
+description: "Sit Out from Side Control begins with a forearm frame and a near knee in. Post your hand, push off the far foot, swing your legs under and face them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the sit-out escape from BJJ side contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Out from Side Control Attacker",
-  "description": "Complete guide to executing the sit-out escape from BJJ side control. Step-by-step mechanics for hip rotation, hand posting, and scramble recovery.",
+  "description": "Sit Out from Side Control begins with a forearm frame and a near knee in. Post your hand, push off the far foot, swing your legs under and face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

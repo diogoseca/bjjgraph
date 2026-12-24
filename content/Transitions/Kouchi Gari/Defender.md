@@ -4,7 +4,7 @@
 
 ---
 title: "Kouchi Gari Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kouchi Gari in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Kouchi Gari draws its power from the upper body pull. React to that first: stay upright, widen your stance or step the targeted leg back early."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kouchi Gari in BJJ. Recognition cues, defens
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kouchi Gari Defender",
-  "description": "How to defend against Kouchi Gari in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Kouchi Gari draws its power from the upper body pull. React to that first: stay upright, widen your stance or step the targeted leg back early.",
   "alternateName": ["Minor Inner Reap", "Ko Uchi Gari"],
   "isPartOf": {
     "@type": "WebSite",

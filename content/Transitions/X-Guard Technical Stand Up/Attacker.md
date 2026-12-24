@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Technical Stand Up Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the X-Guard Technical Stand Up with step-by-step posting mechanics, hip drive timing, and single leg control for reaching dominant standing position from X-Guard bottom."
+description: "The X-Guard Technical Stand Up lifts with both legs to stall them. Plant a hand, ease your inside hook lower, rise onto your free foot and attack the leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the X-Guard Technical Stand Up with step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Technical Stand Up Attacker",
-  "description": "Learn to execute the X-Guard Technical Stand Up with step-by-step posting mechanics, hip drive timing, and single leg control for reaching dominant standing position from X-Guard bottom.",
+  "description": "The X-Guard Technical Stand Up lifts with both legs to stall them. Plant a hand, ease your inside hook lower, rise onto your free foot and attack the leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

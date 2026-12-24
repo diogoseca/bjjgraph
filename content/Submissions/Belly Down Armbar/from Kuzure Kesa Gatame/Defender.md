@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Kuzure Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the belly down armbar from Kuzure Kesa Gatame. Recognition cues, early prevention, grip defense, and escape techniques for this prone armbar."
+description: "Under Kuzure Kesa Gatame, the grip change is your cue against the Belly Down Armbar. Pull your elbow back, turn into them or join your hands."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the belly down armbar from Kuzure Kesa Gatame. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Kuzure Kesa Gatame Defender",
-  "description": "How to defend the belly down armbar from Kuzure Kesa Gatame. Recognition cues, early prevention, grip defense, and escape techniques for this prone armbar.",
+  "description": "Under Kuzure Kesa Gatame, the grip change is your cue against the Belly Down Armbar. Pull your elbow back, turn into them or join your hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

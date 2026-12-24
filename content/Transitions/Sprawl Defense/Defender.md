@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl Defense Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to counter the sprawl in BJJ. Strategies for completing takedowns against the sprawl, recovering position, and avoiding front headlock submissions."
+description: "When your shot runs into the Sprawl Defense, protect your neck. Switch to a single leg, bring your hips back under and drive, or let go and stand up."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to counter the sprawl in BJJ. Strategies for completing takedo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl Defense Defender",
-  "description": "How to counter the sprawl in BJJ. Strategies for completing takedowns against the sprawl, recovering position, and avoiding front headlock submissions.",
+  "description": "When your shot runs into the Sprawl Defense, protect your neck. Switch to a single leg, bring your hips back under and drive, or let go and stand up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

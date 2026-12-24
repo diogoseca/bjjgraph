@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Kuzure Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and counter the transition from Kesa Gatame to Kuzure Kesa Gatame. Recognition cues, escape windows, and defensive techniques for bottom players."
+description: "Stopping Kesa Gatame to Kuzure Kesa Gatame: bridge and turn into them as their hips walk forward, or pull your near arm out when the squeeze loosens."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and counter the transition from Kesa Gatame to Kuzur
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Kuzure Kesa Gatame Defender",
-  "description": "How to defend and counter the transition from Kesa Gatame to Kuzure Kesa Gatame. Recognition cues, escape windows, and defensive techniques for bottom players.",
+  "description": "Stopping Kesa Gatame to Kuzure Kesa Gatame: bridge and turn into them as their hips walk forward, or pull your near arm out when the squeeze loosens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

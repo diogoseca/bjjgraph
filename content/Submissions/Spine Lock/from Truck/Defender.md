@@ -4,7 +4,7 @@
 
 ---
 title: "Spine Lock from Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Spine Lock in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Spine Lock from Truck starts with the leg hold that anchors it. Shift your hips off line, free the leg or roll through, and never bridge hard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Spine Lock in BJJ. Recognition, escape paths
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spine Lock from Truck Defender",
-  "description": "How to defend against Spine Lock in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Spine Lock from Truck starts with the leg hold that anchors it. Shift your hips off line, free the leg or roll through, and never bridge hard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

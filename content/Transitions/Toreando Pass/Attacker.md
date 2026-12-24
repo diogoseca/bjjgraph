@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Toreando Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "In the Toreando Pass, you push down on their legs, then swing them one way as you step the other. Drop chest pressure onto them to take Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Toreando Pass in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando Pass Attacker",
-  "description": "How to execute Toreando Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "In the Toreando Pass, you push down on their legs, then swing them one way as you step the other. Drop chest pressure onto them to take Side Control.",
   "alternateName": ["Bullfighter Pass", "Matador Pass", "Toreada Pass", "Toreador Pass"],
   "isPartOf": {
     "@type": "WebSite",

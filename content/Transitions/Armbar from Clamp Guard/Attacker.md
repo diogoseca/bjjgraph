@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Clamp Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the armbar from clamp guard with precision. Step-by-step breakdown of setup, execution, timing, and attack chains from shin-on-bicep control."
+description: "The Armbar from Clamp Guard starts with your shin already on their bicep. Hold the trapped wrist, swing the outside leg over and turn their thumb up."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the armbar from clamp guard with precision. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Clamp Guard Attacker",
-  "description": "Learn to execute the armbar from clamp guard with precision. Step-by-step breakdown of setup, execution, timing, and attack chains from shin-on-bicep control.",
+  "description": "The Armbar from Clamp Guard starts with your shin already on their bicep. Hold the trapped wrist, swing the outside leg over and turn their thumb up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

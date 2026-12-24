@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Clear to Toreando Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lapel Clear to Toreando Pass in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Lapel Clear to Toreando Pass, re-grip the lapel from new angles. Once it is gone, sit up into Closed Guard or invert to follow their step."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lapel Clear to Toreando Pass in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Clear to Toreando Pass Defender",
-  "description": "How to defend against Lapel Clear to Toreando Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Lapel Clear to Toreando Pass, re-grip the lapel from new angles. Once it is gone, sit up into Closed Guard or invert to follow their step.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

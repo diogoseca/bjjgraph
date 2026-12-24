@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Worm Guard Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping Worm Guard Entry means keeping your lapel tucked. Once it is out, strip it, backstep your lead leg from the weave or drive in to close the gap."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Worm Guard Entry in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard Entry Defender",
-  "description": "How to defend against Worm Guard Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping Worm Guard Entry means keeping your lapel tucked. Once it is out, strip it, backstep your lead leg from the weave or drive in to close the gap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

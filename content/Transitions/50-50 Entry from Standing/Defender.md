@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Entry from Standing Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against 50-50 Entry from Standing in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the 50-50 Entry from Standing, keep your lead leg away. Sprawl and circle, step it back, or knee slice through before the tangle is complete."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against 50-50 Entry from Standing in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Entry from Standing Defender",
-  "description": "How to defend against 50-50 Entry from Standing in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the 50-50 Entry from Standing, keep your lead leg away. Sprawl and circle, step it back, or knee slice through before the tangle is complete.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

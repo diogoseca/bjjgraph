@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Entry from Top Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Saddle Entry from Top in BJJ. Attacking perspective with setup, execution steps, and counters for entering the Saddle from passing positions."
+description: "The Saddle Entry from Top begins with control of the near leg in Headquarters or a knee slice. Step in by their hip, pass a leg over and under, lock your feet."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Saddle Entry from Top in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Entry from Top Attacker",
-  "description": "How to execute Saddle Entry from Top in BJJ. Attacking perspective with setup, execution steps, and counters for entering the Saddle from passing positions.",
+  "description": "The Saddle Entry from Top begins with control of the near leg in Headquarters or a knee slice. Step in by their hip, pass a leg over and under, lock your feet.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

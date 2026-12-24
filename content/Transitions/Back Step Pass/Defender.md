@@ -4,7 +4,7 @@
 
 ---
 title: "Back Step Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Back Step Pass in BJJ. Recognition cues, defensive options, and escape strategies from the inverted guard bottom perspective."
+description: "Countering the Back Step Pass from Inverted Guard, chase the leaving leg. Reinvert after it, tangle their base leg or frame and get your butterfly back."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Back Step Pass in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Step Pass Defender",
-  "description": "How to defend against Back Step Pass in BJJ. Recognition cues, defensive options, and escape strategies from the inverted guard bottom perspective.",
+  "description": "Countering the Back Step Pass from Inverted Guard, chase the leaving leg. Reinvert after it, tangle their base leg or frame and get your butterfly back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

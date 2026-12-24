@@ -4,7 +4,7 @@
 
 ---
 title: "Brabo Choke from Front Headlock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Brabo Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Brabo Choke from Front Headlock is a cousin of the Darce and Anaconda. Turn your body across their spine, press the shoulder and widen your chest."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Brabo Choke in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Brabo Choke from Front Headlock Attacker",
-  "description": "How to execute Brabo Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Brabo Choke from Front Headlock is a cousin of the Darce and Anaconda. Turn your body across their spine, press the shoulder and widen your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Maintenance Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master crucifix maintenance from the attacker perspective. Systematic control adjustments, escape prevention, and submission setup strategies for dominant arm-trapping retention in BJJ."
+description: "Crucifix Maintenance is your checklist on top: test the triangle on the near arm, secure the far arm, keep your hips at a right angle and add threats."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master crucifix maintenance from the attacker perspective. Systema
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Maintenance Attacker",
-  "description": "Master crucifix maintenance from the attacker perspective. Systematic control adjustments, escape prevention, and submission setup strategies for dominant arm-trapping retention in BJJ.",
+  "description": "Crucifix Maintenance is your checklist on top: test the triangle on the near arm, secure the far arm, keep your hips at a right angle and add threats.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

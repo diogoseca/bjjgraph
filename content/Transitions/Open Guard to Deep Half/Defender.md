@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Deep Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Open Guard to Deep Half in BJJ. Recognition cues, defensive options, and passing strategies when opponent dives underneath."
+description: "Stopping Open Guard to Deep Half is about denying the path under you. Sprawl with a crossface, step the near leg back or drop that knee to the mat."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Open Guard to Deep Half in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Deep Half Defender",
-  "description": "How to defend against Open Guard to Deep Half in BJJ. Recognition cues, defensive options, and passing strategies when opponent dives underneath.",
+  "description": "Stopping Open Guard to Deep Half is about denying the path under you. Sprawl with a crossface, step the near leg back or drop that knee to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to maintain New York Control and counter the Overhook Escape in BJJ. Recognition cues, grip retention tactics, and submission transitions."
+description: "Stopping the Overhook Escape from below, you pull their arm farther across and grab your shin or ankle. A moving arm can also open your triangle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to maintain New York Control and counter the Overhook Escape i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Escape Defender",
-  "description": "How to maintain New York Control and counter the Overhook Escape in BJJ. Recognition cues, grip retention tactics, and submission transitions.",
+  "description": "Stopping the Overhook Escape from below, you pull their arm farther across and grab your shin or ankle. A moving arm can also open your triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

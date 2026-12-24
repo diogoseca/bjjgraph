@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Single Leg X-Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the kneebar from Single Leg X-Guard Top in BJJ. Counter-attack perspective with backstep entry, finishing mechanics, and control sequences."
+description: "On top of Single Leg X-Guard, your Kneebar turns their hooks into a target. Widen your base, commit to the backstep and figure four the trapped leg."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the kneebar from Single Leg X-Guard Top in BJJ. Cou
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Single Leg X-Guard Attacker",
-  "description": "How to execute the kneebar from Single Leg X-Guard Top in BJJ. Counter-attack perspective with backstep entry, finishing mechanics, and control sequences.",
+  "description": "On top of Single Leg X-Guard, your Kneebar turns their hooks into a target. Widen your base, commit to the backstep and figure four the trapped leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

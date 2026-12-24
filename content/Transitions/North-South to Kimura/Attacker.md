@@ -4,7 +4,7 @@
 
 ---
 title: "North-South to Kimura Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute North-South to Kimura in BJJ. Attacking perspective with setup, execution steps, and counters for securing the Kimura Trap."
+description: "North-South to Kimura uses your hand under their near arm to isolate it. Pull the wrist across their body, take the figure four and shift toward their head."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute North-South to Kimura in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South to Kimura Attacker",
-  "description": "How to execute North-South to Kimura in BJJ. Attacking perspective with setup, execution steps, and counters for securing the Kimura Trap.",
+  "description": "North-South to Kimura uses your hand under their near arm to isolate it. Pull the wrist across their body, take the figure four and shift toward their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

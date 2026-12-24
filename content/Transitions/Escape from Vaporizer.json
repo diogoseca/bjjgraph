@@ -138,7 +138,7 @@
   ],
   "attacker": {
     "name": "Escape from Vaporizer Attacker",
-    "description": "Learn to escape the Vaporizer in BJJ. Step-by-step guide to clearing the lockdown, neutralizing the whip-up, and recovering top position against 10th Planet control.",
+    "description": "Escape from Vaporizer works from on top: widen your base, shoulder into them, whizzer the underhook and work your knee out of the lockdown to crossface.",
     "overview": "Executing the Escape from Vaporizer requires the top player to systematically dismantle a compound control system while resisting constant sweep and submission threats. The attacker must coordinate base stabilization, upper body control, and lockdown extraction in a specific sequence that prevents the bottom player from capitalizing on defensive gaps. The critical insight is that the lockdown's power derives from the coordination between the leg entanglement and the underhook—neutralizing the underhook first weakens the entire system and makes lockdown extraction dramatically easier. Rushing directly to leg extraction without addressing the upper body control is the most common and costly error, as it creates the exact space and momentum the bottom player needs for sweeps and transitions to more dangerous positions like the Electric Chair or Truck.",
     "key_principles": [
       "Widen base immediately by sprawling the free leg to resist whip-up motion—a narrow base is the prerequisite for every Vaporizer attack",
@@ -418,7 +418,7 @@
   },
   "defender": {
     "name": "Escape from Vaporizer Defender",
-    "description": "Learn to maintain the Vaporizer and counter escape attempts in BJJ. Recognition cues, re-tightening protocols, and capitalizing on escape failures.",
+    "description": "From the bottom, you stop the Escape from Vaporizer by tightening the lockdown and whipping up, hitting Old School as they widen or going to the back.",
     "overview": "The Escape from Vaporizer Defender is the bottom player who maintains the Vaporizer position and works to prevent the top player from clearing the lockdown and recovering a passing position. Defending against the escape is not purely reactive—it requires proactive tightening of controls, strategic attack sequencing that punishes escape attempts, and the awareness to capitalize on the positional vulnerabilities that escape movements inevitably create. The defender's advantage lies in the compound nature of the Vaporizer control: when the top player addresses one control point, other attack angles open. The defender must recognize which escape pathway the top player is pursuing and direct their energy toward the counter that exploits the specific defensive gap that pathway creates.",
     "key_principles": [
       "Maintain constant lockdown pressure by actively extending the trapped leg away when sensing any circulation attempts from the top player",

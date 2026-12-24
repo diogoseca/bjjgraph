@@ -4,7 +4,7 @@
 
 ---
 title: "Over-Under Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Over-Under Pass in BJJ. Recognition cues, defensive options, and escape strategies from bottom."
+description: "Stopping the Over-Under Pass means acting before both of their arms lock in. Use a knee shield, frame on the shoulder and keep your hips angled."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Over-Under Pass in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Over-Under Pass Defender",
-  "description": "How to defend against the Over-Under Pass in BJJ. Recognition cues, defensive options, and escape strategies from bottom.",
+  "description": "Stopping the Over-Under Pass means acting before both of their arms lock in. Use a knee shield, frame on the shoulder and keep your hips angled.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

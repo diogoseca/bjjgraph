@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke from Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Buggy Choke in BJJ. Recognition, escape paths, and defensive strategies."
+description: "On top in Half Guard, leaning forward opens you to the Buggy Choke. Keep your arm off your own neck, swim a trapped one to your hip or posture up hard."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Buggy Choke in BJJ. Recognition, escape path
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke from Half Guard Defender",
-  "description": "How to defend against Buggy Choke in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "On top in Half Guard, leaning forward opens you to the Buggy Choke. Keep your arm off your own neck, swim a trapped one to your hip or posture up hard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

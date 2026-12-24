@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Lasso Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Omoplata from Lasso Guard as the attacking bottom player. Step-by-step hip rotation mechanics, grip management, and chain attack sequences for converting lasso control into omoplata position."
+description: "The Omoplata from Lasso releases your lasso and swings that leg over their shoulder. Keep the sleeve, frame their hip with your other foot and rotate."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Omoplata from Lasso Guard as the attacking bo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Lasso Attacker",
-  "description": "Learn to execute the Omoplata from Lasso Guard as the attacking bottom player. Step-by-step hip rotation mechanics, grip management, and chain attack sequences for converting lasso control into omoplata position.",
+  "description": "The Omoplata from Lasso releases your lasso and swings that leg over their shoulder. Keep the sleeve, frame their hip with your other foot and rotate.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

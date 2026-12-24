@@ -4,7 +4,7 @@
 
 ---
 title: "Double Under Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Double Under Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Double Under Pass begins with breaking their grips and getting one arm, then the other, under their thighs. Your chest drops and you walk to the side."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Double Under Pass in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Under Pass Attacker",
-  "description": "How to execute Double Under Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Double Under Pass begins with breaking their grips and getting one arm, then the other, under their thighs. Your chest drops and you walk to the side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

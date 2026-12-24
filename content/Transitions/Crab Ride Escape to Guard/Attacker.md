@@ -4,7 +4,7 @@
 
 ---
 title: "Crab Ride Escape to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Crab Ride Escape to Guard as the bottom player. Step-by-step hook stripping, hip rotation, and guard establishment techniques for escaping crab ride control in BJJ."
+description: "Crab Ride Escape to Guard, for you underneath: tuck your chin, push their hooking foot to the mat, turn toward them and recover Closed or Half Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Crab Ride Escape to Guard as the bottom playe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crab Ride Escape to Guard Attacker",
-  "description": "Learn to execute the Crab Ride Escape to Guard as the bottom player. Step-by-step hook stripping, hip rotation, and guard establishment techniques for escaping crab ride control in BJJ.",
+  "description": "Crab Ride Escape to Guard, for you underneath: tuck your chin, push their hooking foot to the mat, turn toward them and recover Closed or Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

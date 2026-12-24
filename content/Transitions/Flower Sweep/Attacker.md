@@ -4,7 +4,7 @@
 
 ---
 title: "Flower Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Flower Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Flower Sweep asks you to open your ankles, turn your hips off line, slide one leg underneath and lift as you pull, then swing over to sit in Mount."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Flower Sweep in BJJ. Attacking perspective with set
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flower Sweep Attacker",
-  "description": "How to execute Flower Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Flower Sweep asks you to open your ankles, turn your hips off line, slide one leg underneath and lift as you pull, then swing over to sit in Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

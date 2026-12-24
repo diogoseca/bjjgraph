@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Choke from Anaconda Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Anaconda Choke in BJJ. Recognition cues, early prevention, escape paths, and systematic defensive strategies from the defender's perspective."
+description: "The Anaconda Choke against you takes several steps to set, and each second after the roll counts. Fight the grip early and straighten your trapped arm."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, ear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Choke from Anaconda Control Defender",
-  "description": "How to defend against Anaconda Choke in BJJ. Recognition cues, early prevention, escape paths, and systematic defensive strategies from the defender's perspective.",
+  "description": "The Anaconda Choke against you takes several steps to set, and each second after the roll counts. Fight the grip early and straighten your trapped arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

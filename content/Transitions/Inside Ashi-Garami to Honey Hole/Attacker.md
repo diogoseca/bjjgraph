@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami to Honey Hole Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Inside Ashi-Garami to Honey Hole in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Inside Ashi-Garami to Honey Hole begins with a grip on their heel and an ankle lock threat, so that their reaction gives your outside leg room to thread."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Inside Ashi-Garami to Honey Hole in BJJ. Attacking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami to Honey Hole Attacker",
-  "description": "How to execute Inside Ashi-Garami to Honey Hole in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Inside Ashi-Garami to Honey Hole begins with a grip on their heel and an ankle lock threat, so that their reaction gives your outside leg room to thread.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

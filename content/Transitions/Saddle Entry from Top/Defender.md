@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Entry from Top Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Saddle Entry from Top in BJJ. Recognition cues, defensive options, and escape strategies to prevent leg entanglement."
+description: "Stopping the Saddle Entry from Top, pull your knee to your chest and turn your hip away. You can also frame on their hip or sit up and take an underhook."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against Saddle Entry from Top in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Entry from Top Defender",
-  "description": "How to defend against Saddle Entry from Top in BJJ. Recognition cues, defensive options, and escape strategies to prevent leg entanglement.",
+  "description": "Stopping the Saddle Entry from Top, pull your knee to your chest and turn your hip away. You can also frame on their hip or sit up and take an underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Clear to Side Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle Clear to Side in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Keeping your Body Triangle means pulling the ankle deeper behind your knee. When their hand leaves the throat to work the lock, attack the choke."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Triangle Clear to Side in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Clear to Side Defender",
-  "description": "How to defend against Triangle Clear to Side in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Keeping your Body Triangle means pulling the ankle deeper behind your knee. When their hand leaves the throat to work the lock, attack the choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

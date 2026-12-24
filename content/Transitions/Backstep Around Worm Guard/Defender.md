@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep Around Worm Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Backstep Around Worm Guard in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Worm Guard players meeting Backstep Around Worm Guard should hold the sleeve, then pick one: sit up and take the back, or redirect the lapel to follow."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Backstep Around Worm Guard in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep Around Worm Guard Defender",
-  "description": "How to defend against Backstep Around Worm Guard in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Worm Guard players meeting Backstep Around Worm Guard should hold the sleeve, then pick one: sit up and take the back, or redirect the lapel to follow.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

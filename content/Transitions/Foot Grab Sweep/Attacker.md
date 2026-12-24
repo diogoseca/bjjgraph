@@ -4,7 +4,7 @@
 
 ---
 title: "Foot Grab Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Foot Grab Sweep in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions."
+description: "The Foot Grab Sweep pairs a sleeve grip with a quick hand to their foot. You pull them down, drive your hips up and turn until they fall, then come up on top."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute the Foot Grab Sweep in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Foot Grab Sweep Attacker",
-  "description": "How to execute the Foot Grab Sweep in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions.",
+  "description": "The Foot Grab Sweep pairs a sleeve grip with a quick hand to their foot. You pull them down, drive your hips up and turn until they fall, then come up on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

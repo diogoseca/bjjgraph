@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Escape from Entanglement Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Leg Extraction Escape execution from leg entanglements. Systematic guide to clearing hooks, stripping grips, and recovering guard position safely."
+description: "The Leg Extraction Escape from Entanglement ends with a push from your free foot and a sharp knee pull to your chest. Keep the trapped leg straight until then."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the Leg Extraction Escape execution from leg entanglements.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Escape from Entanglement Attacker",
-  "description": "Master the Leg Extraction Escape execution from leg entanglements. Systematic guide to clearing hooks, stripping grips, and recovering guard position safely.",
+  "description": "The Leg Extraction Escape from Entanglement ends with a push from your free foot and a sharp knee pull to your chest. Keep the trapped leg straight until then.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

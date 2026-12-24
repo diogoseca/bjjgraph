@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve to Lasso Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent and counter the Double Sleeve to Lasso guard transition. Recognition cues, arm retraction timing, grip defense, and counter-passing strategies from top position."
+description: "Against Double Sleeve to Lasso, you are on top. Pull the targeted elbow to your ribs and rotate the wrist free before their shin can cross over your arm."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to prevent and counter the Double Sleeve to Lasso guard tran
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve to Lasso Defender",
-  "description": "Learn to prevent and counter the Double Sleeve to Lasso guard transition. Recognition cues, arm retraction timing, grip defense, and counter-passing strategies from top position.",
+  "description": "Against Double Sleeve to Lasso, you are on top. Pull the targeted elbow to your ribs and rotate the wrist free before their shin can cross over your arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

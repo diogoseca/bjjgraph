@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Arm Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Gift Wrap Arm Recovery in BJJ. Recognition cues, counter-techniques, and strategies for maintaining Gift Wrap control when opponent attempts arm extraction."
+description: "As they try Gift Wrap Arm Recovery, stay chest to back and keep their arm high across. Flatten them, attack the neck or capture the free arm too."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Gift Wrap Arm Recovery in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Arm Recovery Defender",
-  "description": "How to defend against Gift Wrap Arm Recovery in BJJ. Recognition cues, counter-techniques, and strategies for maintaining Gift Wrap control when opponent attempts arm extraction.",
+  "description": "As they try Gift Wrap Arm Recovery, stay chest to back and keep their arm high across. Flatten them, attack the neck or capture the free arm too.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

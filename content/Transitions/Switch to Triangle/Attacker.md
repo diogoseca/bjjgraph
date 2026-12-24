@@ -4,7 +4,7 @@
 
 ---
 title: "Switch to Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Switch to Triangle in BJJ. Attacking perspective with setup, execution steps, and counters for chaining failed attacks into triangle."
+description: "With the Switch to Triangle, you treat their escape as your entry. Keep one point of control throughout and shift your hips well off to one side."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Switch to Triangle in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Switch to Triangle Attacker",
-  "description": "How to execute Switch to Triangle in BJJ. Attacking perspective with setup, execution steps, and counters for chaining failed attacks into triangle.",
+  "description": "With the Switch to Triangle, you treat their escape as your entry. Keep one point of control throughout and shift your hips well off to one side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Armbar Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Armbar Finish in BJJ. Recognition cues, defensive options, and escape strategies from Armbar Control."
+description: "Caught in Armbar Control, keep the arm bent and hold your own hand or lapel. The hitchhiker turns your thumb toward your head; stacking folds their hips."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Armbar Control Defender",
-  "description": "How to defend against the Armbar Finish in BJJ. Recognition cues, defensive options, and escape strategies from Armbar Control.",
+  "description": "Caught in Armbar Control, keep the arm bent and hold your own hand or lapel. The hitchhiker turns your thumb toward your head; stacking folds their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix from Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Crucifix from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters for trapping both arms from turtle top."
+description: "Crucifix from Turtle is for you on top: control the near arm, hook with your near leg, drop the crossface to swim for the far arm and set your hips square."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Crucifix from Turtle in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix from Turtle Attacker",
-  "description": "How to execute Crucifix from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters for trapping both arms from turtle top.",
+  "description": "Crucifix from Turtle is for you on top: control the near arm, hook with your near leg, drop the crossface to swim for the far arm and set your hips square.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

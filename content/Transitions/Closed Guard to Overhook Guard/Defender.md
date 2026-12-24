@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Overhook Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against overhook guard establishment from closed guard top. Recognition cues, grip prevention, extraction techniques, and counter-strategies."
+description: "Against Closed Guard to Overhook Guard, you are on top. Keep elbows in and posture up. If they catch an arm, spiral it out or stand up right away."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against overhook guard establishment from closed gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Overhook Guard Defender",
-  "description": "How to defend against overhook guard establishment from closed guard top. Recognition cues, grip prevention, extraction techniques, and counter-strategies.",
+  "description": "Against Closed Guard to Overhook Guard, you are on top. Keep elbows in and posture up. If they catch an arm, spiral it out or stand up right away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

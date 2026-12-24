@@ -4,7 +4,7 @@
 
 ---
 title: "Extract leg and establish Single Leg X Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against leg extraction to Single Leg X-Guard in BJJ. Recognition cues, retention tactics, and counter-attack strategies from Leg Knot Top."
+description: "Holding Leg Knot on top, you block Extract leg and establish Single Leg X by sprawling their hips flat, attacking as they pull or leaving to pass."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against leg extraction to Single Leg X-Guard in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Extract leg and establish Single Leg X Defender",
-  "description": "How to defend against leg extraction to Single Leg X-Guard in BJJ. Recognition cues, retention tactics, and counter-attack strategies from Leg Knot Top.",
+  "description": "Holding Leg Knot on top, you block Extract leg and establish Single Leg X by sprawling their hips flat, attacking as they pull or leaving to pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

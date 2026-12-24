@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the New York Control Escape from top position. Step-by-step overhook extraction, posture recovery, and guard passing mechanics against rubber guard."
+description: "The New York Control Escape starts with a wide, low base. Move your hips toward the trapped arm, rotate that shoulder forward and draw your elbow out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the New York Control Escape from top p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control Escape Attacker",
-  "description": "Complete guide to executing the New York Control Escape from top position. Step-by-step overhook extraction, posture recovery, and guard passing mechanics against rubber guard.",
+  "description": "The New York Control Escape starts with a wide, low base. Move your hips toward the trapped arm, rotate that shoulder forward and draw your elbow out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

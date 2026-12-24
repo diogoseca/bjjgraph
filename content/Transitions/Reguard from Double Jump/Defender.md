@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Double Jump Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to preventing the reguard from Double Jump top in BJJ. Learn pressure maintenance, hip control, and passing opportunities during opponent's guard recovery."
+description: "As the top player, block the Reguard from Double Jump by driving your chest forward, keeping their legs off your waist and passing while they shift."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to preventing the reguard from Double Jump top in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Double Jump Defender",
-  "description": "Complete guide to preventing the reguard from Double Jump top in BJJ. Learn pressure maintenance, hip control, and passing opportunities during opponent's guard recovery.",
+  "description": "As the top player, block the Reguard from Double Jump by driving your chest forward, keeping their legs off your waist and passing while they shift.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

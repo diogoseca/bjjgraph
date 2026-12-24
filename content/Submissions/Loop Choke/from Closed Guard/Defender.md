@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition cues, grip defense, and escape strategies for the top player caught in closed guard."
+description: "Defending the Loop Choke from Closed Guard means keeping upright in their guard. Protect your collar, strip the cross grip early and stop them turning under."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Closed Guard Defender",
-  "description": "How to defend the Loop Choke from Closed Guard in BJJ. Recognition cues, grip defense, and escape strategies for the top player caught in closed guard.",
+  "description": "Defending the Loop Choke from Closed Guard means keeping upright in their guard. Protect your collar, strip the cross grip early and stop them turning under.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

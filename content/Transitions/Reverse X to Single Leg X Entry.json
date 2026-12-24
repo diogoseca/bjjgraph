@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Reverse X to Single Leg X Entry Attacker",
-    "description": "How to execute Reverse X to Single Leg X Entry in BJJ. Attacking perspective with setup, execution steps, and counters for converting inverted hooks to linear leg control.",
+    "description": "Reverse X to Single Leg X Entry trades lifting hooks for tight control of one leg. Grip the ankle, free the far hook and turn your hips to face that leg.",
     "overview": "As the attacker executing Reverse X to Single Leg X Entry, your objective is to convert the inverted hook configuration of Reverse X-Guard into the linear control platform of Single Leg X-Guard. This transition capitalizes on your opponent's attempts to clear your hooks or disengage from Reverse X by following their movement with a rapid hook reconfiguration. The transition maintains continuous leg entanglement pressure, preventing the opponent from reaching a neutral passing position. Single Leg X offers superior sweeping angles and more direct pathways to heel hook entries compared to Reverse X in many situations, making this both a defensive recovery and an offensive upgrade depending on context.",
     "key_principles": [
       "Maintain constant connection with at least one hook throughout the transition to prevent opponent from completely disengaging",
@@ -399,7 +399,7 @@
   },
   "defender": {
     "name": "Reverse X to Single Leg X Entry Defender",
-    "description": "How to defend against Reverse X to Single Leg X Entry in BJJ. Recognition cues, defensive timing windows, and escape strategies for shutting down hook reconfiguration.",
+    "description": "Watch for the far hook leaving your knee: the Reverse X to Single Leg X Entry is weakest then. Sprawl, step your leg out or drive your knee to their hip.",
     "overview": "Defending against the Reverse X to Single Leg X Entry requires understanding the transitional vulnerability window that exists when the bottom player reconfigures their hooks. As the defender (top player), your objective is to exploit the brief moment when the attacker releases their far hook from behind your knee and has not yet established the Single Leg X configuration. This window represents the attacker's weakest structural point - they have committed to abandoning Reverse X but have not yet secured the new position. Effective defense requires recognizing the transition early through tactile and visual cues, then selecting the appropriate counter based on the attacker's stage of completion. The best defenders do not simply react to the transition but proactively create conditions that make the reconfiguration difficult or redirect it into positions favorable for passing.",
     "key_principles": [
       "Recognize the transition cues early - the attacker's hip rotation and far hook release signal the entry before it completes",

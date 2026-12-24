@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control Maintenance Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Back Control Maintenance in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Back Control Maintenance drives your heels in and your chest into their back. Drop your hips as they make space, or move to a body triangle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Back Control Maintenance in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control Maintenance Attacker",
-  "description": "How to execute Back Control Maintenance in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Back Control Maintenance drives your heels in and your chest into their back. Drop your hips as they make space, or move to a body triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

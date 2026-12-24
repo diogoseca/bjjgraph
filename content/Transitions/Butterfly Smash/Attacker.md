@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Smash Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Butterfly Smash in BJJ. Attacking perspective with setup, execution steps, and counters for pressure passing butterfly guard."
+description: "Butterfly Smash is your pass from on top: grip their collar or sleeves, pick the weaker hook and, once it clears, take a crossface and step over."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Butterfly Smash in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Smash Attacker",
-  "description": "How to execute Butterfly Smash in BJJ. Attacking perspective with setup, execution steps, and counters for pressure passing butterfly guard.",
+  "description": "Butterfly Smash is your pass from on top: grip their collar or sleeves, pick the weaker hook and, once it clears, take a crossface and step over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Push Knee and Reguard from Knee on Belly Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the push knee reguard escape from Knee on Belly. Counter strategies for maintaining top control when opponent pushes your knee and attempts guard recovery."
+description: "Their hands on your knee signal Push Knee and Reguard from Knee on Belly. Drive the knee back down, or let the push carry you across their torso to mount."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend against the push knee reguard escape from Knee on 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Push Knee and Reguard from Knee on Belly Defender",
-  "description": "Learn to defend against the push knee reguard escape from Knee on Belly. Counter strategies for maintaining top control when opponent pushes your knee and attempts guard recovery.",
+  "description": "Their hands on your knee signal Push Knee and Reguard from Knee on Belly. Drive the knee back down, or let the push carry you across their torso to mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

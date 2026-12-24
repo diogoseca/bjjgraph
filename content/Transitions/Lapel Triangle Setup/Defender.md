@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Triangle Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lapel Triangle Setup in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Lapel Triangle Setup, you deal with the lapel first. Keep both arms inside or both outside the wrap, stay upright and do not let one get cut off."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lapel Triangle Setup in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Triangle Setup Defender",
-  "description": "How to defend against Lapel Triangle Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Lapel Triangle Setup, you deal with the lapel first. Keep both arms inside or both outside the wrap, stay upright and do not let one get cut off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

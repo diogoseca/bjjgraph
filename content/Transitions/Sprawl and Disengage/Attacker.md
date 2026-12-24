@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl and Disengage Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Sprawl and Disengage in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Sprawl and Disengage starts when you spot their legs threading from underneath. Post on them, drive hips back, free your legs and step out of range."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Sprawl and Disengage in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl and Disengage Attacker",
-  "description": "How to execute Sprawl and Disengage in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Sprawl and Disengage starts when you spot their legs threading from underneath. Post on them, drive hips back, free your legs and step out of range.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

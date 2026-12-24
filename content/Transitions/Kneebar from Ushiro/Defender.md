@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Ushiro Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar from Ushiro in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Caught by the Kneebar from Ushiro, bend your leg as their hips pivot. Fight the ankle grip, turn toward them, then pull free or roll through to the top."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kneebar from Ushiro in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Ushiro Defender",
-  "description": "How to defend against Kneebar from Ushiro in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Caught by the Kneebar from Ushiro, bend your leg as their hips pivot. Fight the ankle grip, turn toward them, then pull free or roll through to the top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Rotation Defense Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to counter Hip Rotation Defense in BJJ from ankle lock control. Recognition cues, countering strategies, and transitions to maintain or advance leg entanglement."
+description: "Hip Rotation Defense tries to beat your ankle lock. Stay perpendicular, squeeze their leg with yours or follow the turn into another ashi garami."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to counter Hip Rotation Defense in BJJ from ankle lock control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Rotation Defense Defender",
-  "description": "How to counter Hip Rotation Defense in BJJ from ankle lock control. Recognition cues, countering strategies, and transitions to maintain or advance leg entanglement.",
+  "description": "Hip Rotation Defense tries to beat your ankle lock. Stay perpendicular, squeeze their leg with yours or follow the turn into another ashi garami.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

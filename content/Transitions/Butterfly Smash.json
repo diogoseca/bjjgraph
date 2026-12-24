@@ -94,7 +94,7 @@
   ],
   "attacker": {
     "name": "Butterfly Smash Attacker",
-    "description": "How to execute Butterfly Smash in BJJ. Attacking perspective with setup, execution steps, and counters for pressure passing butterfly guard.",
+    "description": "Butterfly Smash is your pass from on top: grip their collar or sleeves, pick the weaker hook and, once it clears, take a crossface and step over.",
     "overview": "The Butterfly Smash is a fundamental pressure passing technique designed to neutralize and collapse the butterfly guard structure. This pass exploits the inherent weakness of butterfly hooks when met with forward pressure and proper weight distribution. By driving your weight through specific points of control while systematically removing the bottom player's frames and hooks, you create a pathway to dominant top positions. The technique emphasizes pressure over speed, making it highly effective against technically proficient guard players who rely on maintaining distance and active hooks. Understanding the mechanics of hip pressure, shoulder positioning, and incremental advances makes this pass a cornerstone of any pressure-based passing system.",
     "key_principles": [
       "Forward pressure through the opponent's center line to collapse butterfly structure and eliminate upright posture",
@@ -402,7 +402,7 @@
   },
   "defender": {
     "name": "Butterfly Smash Defender",
-    "description": "How to defend against Butterfly Smash in BJJ. Recognition cues, defensive options, and escape strategies for butterfly guard retention.",
+    "description": "Stopping the Butterfly Smash means staying seated upright. Frame on their shoulder and bicep so their chest never meets yours, and keep your hooks lifting.",
     "overview": "Defending the Butterfly Smash requires understanding the attacker's systematic pressure approach and deploying proactive countermeasures before the pass reaches its critical stages. The defender's primary goal is to prevent the collapse of their butterfly guard structure by maintaining an upright seated posture, keeping hooks active with constant elevator pressure, and denying the passer chest-to-chest connection. Early recognition is essential because once the passer flattens you and begins clearing hooks, recovery becomes exponentially more difficult with each stage of the pass.\n\nThe defensive framework operates on a hierarchy: first, prevent the initial structure collapse by maintaining posture and active hooks; second, if posture is compromised, use frames and hip movement to create distance and recover seated position; third, if hooks are being cleared, transition to alternative guard positions like half guard, deep half guard, or X-guard rather than fighting to maintain a compromised butterfly guard. The most successful defenders combine active hook pressure with grip fighting to prevent the passer from establishing the control points needed to initiate the smash sequence.",
     "key_principles": [
       "Maintain upright seated posture at all costs - once flattened, the hooks lose all mechanical advantage for sweeping",

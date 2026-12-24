@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Counter Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Guillotine Counter in BJJ. Attacking perspective with setup, execution steps, and counters for escaping guillotine choke to Side Control."
+description: "The Guillotine Counter begins with chin down and a grip on the choking arm. Drive forward, open their guard or base, circle away and take Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Guillotine Counter in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Counter Attacker",
-  "description": "How to execute Guillotine Counter in BJJ. Attacking perspective with setup, execution steps, and counters for escaping guillotine choke to Side Control.",
+  "description": "The Guillotine Counter begins with chin down and a grip on the choking arm. Drive forward, open their guard or base, circle away and take Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

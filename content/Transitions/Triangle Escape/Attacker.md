@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Triangle Escape in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Triangle Escape posts your free hand, stacks their hips and steps the outside leg around. Once the legs open, pull your head out and pass."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Triangle Escape in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Escape Attacker",
-  "description": "How to execute Triangle Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Triangle Escape posts your free hand, stacks their hips and steps the outside leg around. Once the legs open, pull your head out and pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

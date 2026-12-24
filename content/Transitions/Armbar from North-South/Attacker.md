@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from North-South Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Armbar from North-South in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Armbar from North-South punishes an arm that leaves their body. Pinch the elbow in, pull the wrist to your chest with thumb up and raise your hips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Armbar from North-South in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from North-South Attacker",
-  "description": "How to execute Armbar from North-South in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Armbar from North-South punishes an arm that leaves their body. Pinch the elbow in, pull the wrist to your chest with thumb up and raise your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

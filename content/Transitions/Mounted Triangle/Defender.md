@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Mounted Triangle in BJJ. Recognition cues, defensive options, and escape strategies from bottom position."
+description: "Defending the Mounted Triangle starts before your arm is isolated: elbows tight and hands close. If the leg lifts, bridge toward the side it comes from."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Mounted Triangle in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle Defender",
-  "description": "How to defend against Mounted Triangle in BJJ. Recognition cues, defensive options, and escape strategies from bottom position.",
+  "description": "Defending the Mounted Triangle starts before your arm is isolated: elbows tight and hands close. If the leg lifts, bridge toward the side it comes from.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

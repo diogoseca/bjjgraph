@@ -4,7 +4,7 @@
 
 ---
 title: "Duck Under from Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Duck Under from Clinch in BJJ. Recognition cues, sprawl defense, whizzer counters, and techniques for preventing the back take from standing."
+description: "When they try a Duck Under from Clinch, keep your arms compact. Sprawl as they drop, whizzer the duck side or crossface and turn to face them again."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to defend the Duck Under from Clinch in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Duck Under from Clinch Defender",
-  "description": "Learn to defend the Duck Under from Clinch in BJJ. Recognition cues, sprawl defense, whizzer counters, and techniques for preventing the back take from standing.",
+  "description": "When they try a Duck Under from Clinch, keep your arms compact. Sprawl as they drop, whizzer the duck side or crossface and turn to face them again.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

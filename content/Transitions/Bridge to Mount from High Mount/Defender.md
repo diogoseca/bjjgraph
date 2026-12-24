@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge to Mount from High Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to maintain High Mount against bridge attempts. Base adjustment, pressure control, and counter-transitions to defend against explosive bridging escapes from bottom."
+description: "Against Bridge to Mount from High Mount, keep your knees at their armpits and post your hands wide. Hook their legs or slide a knee across into S Mount."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to maintain High Mount against bridge attempts. Base adjustm
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge to Mount from High Mount Defender",
-  "description": "Learn to maintain High Mount against bridge attempts. Base adjustment, pressure control, and counter-transitions to defend against explosive bridging escapes from bottom.",
+  "description": "Against Bridge to Mount from High Mount, keep your knees at their armpits and post your hands wide. Hook their legs or slide a knee across into S Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

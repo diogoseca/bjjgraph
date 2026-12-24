@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back with Legs Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Armbar from Back with Legs in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Armbar from Back with Legs, read the warnings: a hook comes out and your wrist is grabbed. Turn in before the leg crosses your face."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Armbar from Back with Legs in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back with Legs Defender",
-  "description": "How to defend against Armbar from Back with Legs in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Armbar from Back with Legs, read the warnings: a hook comes out and your wrist is grabbed. Turn in before the leg crosses your face.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

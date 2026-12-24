@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Single Leg X Transition in BJJ. Recognition cues, defensive options, and escape strategies from the top position against Inverted Guard entries."
+description: "When an inverted player tries the Single Leg X Transition, sprawl your hips back, post on their hips with straight arms or step away and strip the grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Single Leg X Transition in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Transition Defender",
-  "description": "How to defend against Single Leg X Transition in BJJ. Recognition cues, defensive options, and escape strategies from the top position against Inverted Guard entries.",
+  "description": "When an inverted player tries the Single Leg X Transition, sprawl your hips back, post on their hips with straight arms or step away and strip the grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

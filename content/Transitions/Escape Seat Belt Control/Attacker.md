@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Seat Belt Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the systematic seat belt escape from back control. Step-by-step grip breaking, hip movement sequences, and turtle recovery for escaping BJJ's most dominant position."
+description: "Escape Seat Belt Control means taking apart an over and under harness while your collar stays covered. Clear the bottom hook, then turn face down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the systematic seat belt escape from back control. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Seat Belt Control Attacker",
-  "description": "Master the systematic seat belt escape from back control. Step-by-step grip breaking, hip movement sequences, and turtle recovery for escaping BJJ's most dominant position.",
+  "description": "Escape Seat Belt Control means taking apart an over and under harness while your collar stays covered. Clear the bottom hook, then turn face down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

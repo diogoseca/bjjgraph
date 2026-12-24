@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Feet on Hips Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide to passing feet on hips guard in BJJ. Grip control sequences, frame-breaking methodology, and systematic passing chains from top position."
+description: "Pass Feet on Hips Guard grips both pants legs at the knees and drives forward. Redirect one foot, pin that leg, move the other and pass to the side."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete attacking guide to passing feet on hips guard in BJJ. Gri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Feet on Hips Guard Attacker",
-  "description": "Complete attacking guide to passing feet on hips guard in BJJ. Grip control sequences, frame-breaking methodology, and systematic passing chains from top position.",
+  "description": "Pass Feet on Hips Guard grips both pants legs at the knees and drives forward. Redirect one foot, pin that leg, move the other and pass to the side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

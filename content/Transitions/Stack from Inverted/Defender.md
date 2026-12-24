@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Inverted Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the stack pass from inverted guard. Recognition cues, defensive frames, escape timing, and counter-attacks to maintain guard or reverse position."
+description: "Holding inverted guard against Stack from Inverted, keep your feet framing their hips. Push them away, granby roll or hook the front leg to sweep."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the stack pass from inverted guard. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Inverted Defender",
-  "description": "Learn to defend the stack pass from inverted guard. Recognition cues, defensive frames, escape timing, and counter-attacks to maintain guard or reverse position.",
+  "description": "Holding inverted guard against Stack from Inverted, keep your feet framing their hips. Push them away, granby roll or hook the front leg to sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

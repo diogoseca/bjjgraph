@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Quarter Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Kimura from Quarter Guard top position. Step-by-step execution guide covering grip mechanics, finishing details, counter responses, and progressive training methods."
+description: "On top of Quarter Guard, your Kimura waits for their underhook or frame. Catch the wrist first, slide the crossface arm under and turn your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Kimura from Quarter Guard top position. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Quarter Guard Attacker",
-  "description": "Learn to attack with the Kimura from Quarter Guard top position. Step-by-step execution guide covering grip mechanics, finishing details, counter responses, and progressive training methods.",
+  "description": "On top of Quarter Guard, your Kimura waits for their underhook or frame. Catch the wrist first, slide the crossface arm under and turn your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

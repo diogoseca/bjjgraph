@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Rotation Defense Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Hip Rotation Defense in BJJ. Attacking perspective with setup, execution steps, and counters for escaping ankle lock control."
+description: "Hip Rotation Defense gets you out of an ankle lock. Read where their legs are, rotate in control with your knee bent, then recover guard or stand up."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Hip Rotation Defense in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Rotation Defense Attacker",
-  "description": "How to execute Hip Rotation Defense in BJJ. Attacking perspective with setup, execution steps, and counters for escaping ankle lock control.",
+  "description": "Hip Rotation Defense gets you out of an ankle lock. Read where their legs are, rotate in control with your knee bent, then recover guard or stand up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

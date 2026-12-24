@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Break from Z-Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to systematically break the Z-Lock lockdown from half guard top. Step-by-step extraction technique with pressure principles and counter-responses for all defensive reactions."
+description: "The Lockdown Break from Z-Lock takes apart two hooks in turn to get back plain Half Guard. Pull the leg clear and add pressure so it is not caught again."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to systematically break the Z-Lock lockdown from half guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Break from Z-Lock Attacker",
-  "description": "Learn to systematically break the Z-Lock lockdown from half guard top. Step-by-step extraction technique with pressure principles and counter-responses for all defensive reactions.",
+  "description": "The Lockdown Break from Z-Lock takes apart two hooks in turn to get back plain Half Guard. Pull the leg clear and add pressure so it is not caught again.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

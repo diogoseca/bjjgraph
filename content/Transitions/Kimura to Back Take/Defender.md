@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura to Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura to Back Take in BJJ. Recognition cues, defensive options, and escape strategies for preventing back exposure."
+description: "Facing the Kimura to Back Take, strip the figure four early with two hands. Elbows in and knees together deny the hooks if you have to turn or turtle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kimura to Back Take in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura to Back Take Defender",
-  "description": "How to defend against Kimura to Back Take in BJJ. Recognition cues, defensive options, and escape strategies for preventing back exposure.",
+  "description": "Facing the Kimura to Back Take, strip the figure four early with two hands. Elbows in and knees together deny the hooks if you have to turn or turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

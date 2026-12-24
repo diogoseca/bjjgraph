@@ -96,7 +96,7 @@
   ],
   "attacker": {
     "name": "Tai Otoshi Attacker",
-    "description": "How to execute Tai Otoshi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "For Tai Otoshi, pull them forward toward their weak corner and step your right foot across. Your left leg then bars their shins as your arms circle.",
     "overview": "Tai Otoshi, meaning 'body drop' in Japanese, is a fundamental judo throw that has been seamlessly integrated into modern Brazilian Jiu-Jitsu as a high-percentage standing technique. This throw exemplifies the principle of maximum efficiency with minimum effort, using timing, off-balancing, and mechanical advantage to project an opponent to the mat. Unlike many judo throws that rely heavily on hip positioning, Tai Otoshi uses the practitioner's leg as a blocking point while pulling the opponent forward and downward in a circular motion. The technique is particularly effective in no-gi grappling due to its reliance on body mechanics rather than gi grips, though traditional sleeve and lapel controls make it even more powerful in the gi. When executed correctly, Tai Otoshi allows a smaller practitioner to throw a significantly larger opponent by exploiting their forward momentum and breaking their base at precisely the right moment. The throw creates immediate scoring opportunities in competition and transitions naturally into dominant positions such as side control, knee on belly, or back control, making it a complete technique that bridges the standing and ground phases of combat.",
     "key_principles": [
       "Off-balance opponent forward and to their weak corner before attempting the throw",
@@ -449,7 +449,7 @@
   },
   "defender": {
     "name": "Tai Otoshi Defender",
-    "description": "How to defend against Tai Otoshi in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Stopping Tai Otoshi means keeping your hips back and fighting both grips. If they turn in, step over the blocking leg or circle hard toward their back.",
     "overview": "Defending Tai Otoshi requires understanding the throw's mechanical dependencies and recognizing early warning signs before the technique reaches its point of no return. The throw relies on three sequential elements - kuzushi (off-balancing), body rotation with blocking leg placement, and the final pull-through - and disrupting any one of these elements can neutralize the attack. The defender's primary objective is to deny the forward weight commitment that the thrower needs to make the blocking leg effective, either by maintaining a strong upright posture with hips back, breaking the grip configuration that enables the pull, or stepping around the blocking leg before rotation completes. Successful defense requires constant awareness of your own weight distribution and your opponent's grip intentions during standing exchanges. The best defenders do not simply react to the throw attempt but proactively manage distance, grip positioning, and stance to make Tai Otoshi entries difficult from the outset. When caught in a committed entry, immediate hip-level sprawling or circling toward the thrower's back can convert a dangerous situation into a neutral or advantageous position.",
     "key_principles": [
       "Maintain upright posture with hips back and weight centered over your feet to deny forward off-balancing",

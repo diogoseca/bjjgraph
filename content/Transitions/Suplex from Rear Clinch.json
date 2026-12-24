@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Suplex from Rear Clinch Attacker",
-    "description": "Complete guide to executing the Suplex from Rear Clinch. Covers grip mechanics, hip positioning, lifting technique, landing control, and safety protocols for BJJ competition.",
+    "description": "A Suplex from Rear Clinch lifts with your legs and hips, not your arms. Guide them down sideways under control, then sprawl into Side Control on top.",
     "overview": "As the attacker executing the Suplex from Rear Clinch, your objective is to convert superior standing back control into dominant ground position through explosive lifting and controlled landing mechanics. This technique requires precise sequencing of grip tightening, level change, hip drive, and directional control to safely arc your opponent from standing to the mat while maintaining your own positional advantage throughout the throw. The suplex rewards committed execution—half-measures result in failed attempts or worse, counters that leave you in inferior position. Understanding the biomechanical chain from grip to lift to landing is essential for both effectiveness and safety.",
     "key_principles": [
       "Commit fully to the lift once initiated—half-hearted suplex attempts are the most dangerous for both practitioners and have the lowest success rate",
@@ -393,7 +393,7 @@
   },
   "defender": {
     "name": "Suplex from Rear Clinch Defender",
-    "description": "Complete defensive guide against the Suplex from Rear Clinch. Covers recognition, base defense, grip breaks, and counter techniques to prevent high-amplitude takedowns.",
+    "description": "Stopping the Suplex from Rear Clinch starts before the lift: drop your hips, widen your feet, hook a leg and break the body lock around your midsection.",
     "overview": "As the defender against a Suplex from Rear Clinch, your immediate priority is preventing the opponent from generating the lifting force needed to execute the throw. This requires recognizing the suplex setup early through tactile and positional cues, then deploying specific defensive mechanics that neutralize the lift before it develops dangerous momentum. The suplex is one of the most difficult takedowns to defend once it has been fully initiated, making early recognition and proactive defense essential. Your defensive hierarchy should prioritize preventing the lift entirely, then if lifted, controlling the landing angle to minimize positional damage, and finally recovering to the best possible position if the throw completes.",
     "key_principles": [
       "Drop your center of gravity immediately when you feel the body lock tighten and the opponent's hips load beneath you—a low base prevents the lift from initiating",

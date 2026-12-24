@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Bow and Arrow Choke from back control. Recognition cues, grip fighting, escape sequences, and survival tactics against this powerful gi choke."
+description: "With someone on your back, strip the collar grip of the Bow and Arrow Choke before it goes deep, or turn into them as they drop a hook to reach your leg."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and escape the Bow and Arrow Choke from back contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Back Control Defender",
-  "description": "Learn to defend and escape the Bow and Arrow Choke from back control. Recognition cues, grip fighting, escape sequences, and survival tactics against this powerful gi choke.",
+  "description": "With someone on your back, strip the collar grip of the Bow and Arrow Choke before it goes deep, or turn into them as they drop a hook to reach your leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

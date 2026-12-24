@@ -173,7 +173,7 @@
   ],
   "attacker": {
     "name": "Rolling Armbar Attacker",
-    "description": "How to execute Rolling Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Rolling Armbar from Closed Guard uses momentum and timing: control one arm, tuck your chin, roll and finish with your hips tight to their shoulder.",
     "overview": "The Rolling Armbar represents one of the most dynamic and technically sophisticated submissions in Brazilian Jiu-Jitsu, combining rotational movement with precise joint control to attack the elbow. Unlike static armbars from established positions, the rolling variation capitalizes on momentum and timing, making it particularly effective during transitions and scrambles. This technique requires excellent body coordination, spatial awareness, and the ability to maintain arm control while rotating through space. The rolling armbar is most commonly executed from guard positions when the opponent attempts to posture or stack, though advanced practitioners can hit it from standing, during takedown attempts, or even as a counter to passing attempts. The technique's effectiveness lies in its ability to surprise opponents who are focused on other objectives, making it a high-percentage finish for those who master the rolling mechanics. The continuous rotation creates tremendous leverage on the elbow joint while limiting the opponent's defensive options, as they must defend the submission while managing their own balance during the roll.",
     "key_principles": [
       "Maintain unbreakable arm control throughout the entire rolling sequence",
@@ -518,7 +518,7 @@
   },
   "defender": {
     "name": "Rolling Armbar Defender",
-    "description": "How to defend against Rolling Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Facing a Rolling Armbar from Closed Guard, spot the two hands on one arm and the new angle. Circle your elbow out, stack them or follow the roll.",
     "overview": "Defending the Rolling Armbar requires early recognition and immediate reaction because the technique's rotational momentum makes late-stage escapes extremely difficult. The dynamic nature of this submission means the attacker is using movement and surprise rather than established positional control, which creates a narrow but exploitable window for defensive action. Your primary defensive objective is preventing the arm from being isolated across the attacker's centerline, because once the two-on-one grip is established and the rolling angle is created, the attacker has significant mechanical advantage.\n\nThe defender must understand that the rolling armbar attack typically emerges from guard positions or scrambles when the attacker senses forward commitment or a momentary lapse in elbow discipline. Recognizing the grip pattern and initial angle creation gives you the critical seconds needed to either deny the setup entirely, interrupt the rolling motion mid-technique, or escape the finishing position before extension is applied. Each phase of the attack presents different defensive priorities: during setup, focus on grip denial and posture; during the roll, focus on following the rotation and preventing arm isolation; during the finish, focus on hitchhiker escape mechanics and stacking counter-pressure.",
     "key_principles": [
       "Keep elbows tight to your body and never allow a single arm to be isolated across the attacker's centerline",

@@ -4,7 +4,7 @@
 
 ---
 title: "Mount Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Mount Control in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Escaping Mount Control takes small gains chained together. Guard neck and arms, shrimp to a knee shield, trap an arm and bridge, or frame on their hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Mount Control in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount Control Defender",
-  "description": "How to defend against Mount Control in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Escaping Mount Control takes small gains chained together. Guard neck and arms, shrimp to a knee shield, trap an arm and bridge, or frame on their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

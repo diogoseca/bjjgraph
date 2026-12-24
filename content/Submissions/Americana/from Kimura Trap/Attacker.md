@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Kimura Trap Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to finish the Americana from Kimura Trap position. Step-by-step guide to redirecting the Kimura grip into a high-percentage shoulder lock finish."
+description: "You threaten the Kimura from the Kimura Trap, feel them pull the elbow in, and switch to the Americana. Your grip stays; only the force changes direction."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to finish the Americana from Kimura Trap position. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Kimura Trap Attacker",
-  "description": "How to finish the Americana from Kimura Trap position. Step-by-step guide to redirecting the Kimura grip into a high-percentage shoulder lock finish.",
+  "description": "You threaten the Kimura from the Kimura Trap, feel them pull the elbow in, and switch to the Americana. Your grip stays; only the force changes direction.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

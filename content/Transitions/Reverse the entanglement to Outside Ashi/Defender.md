@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse the entanglement to Outside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Reverse the entanglement to Outside Ashi in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Holding Leg Knot Top, you counter Reverse the entanglement to Outside Ashi by hiding your far leg, posting wide, stacking them or moving on to Saddle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Reverse the entanglement to Outside Ashi in 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse the entanglement to Outside Ashi Defender",
-  "description": "How to defend against Reverse the entanglement to Outside Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Holding Leg Knot Top, you counter Reverse the entanglement to Outside Ashi by hiding your far leg, posting wide, stacking them or moving on to Saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

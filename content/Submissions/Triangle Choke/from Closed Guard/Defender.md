@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle from Closed Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Triangle Choke from Closed Guard means posture first: clasp your hands and stack them, or stand up and drive their hips down to the mat."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Closed Guard Defender",
-  "description": "How to defend against Triangle from Closed Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Triangle Choke from Closed Guard means posture first: clasp your hands and stack them, or stand up and drive their hips down to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

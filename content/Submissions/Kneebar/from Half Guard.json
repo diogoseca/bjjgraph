@@ -148,7 +148,7 @@
   ],
   "attacker": {
     "name": "Kneebar from Half Guard Attacker",
-    "description": "How to execute Kneebar from Half Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "A Half Guard Kneebar attacks from bottom. Once your legs isolate theirs, hold their hip, set the knee on your center line and extend your hips slowly into it.",
     "overview": "The Kneebar from Half Guard represents a powerful offensive submission option that capitalizes on the leg entanglement inherent to the half guard position. This technique targets the knee joint through hyperextension, creating mechanical stress on the posterior cruciate ligament, patellar tendon, and surrounding connective tissue. From bottom half guard, the practitioner transitions from controlling the opponent's upper body to attacking their trapped leg, using the half guard structure to prevent escape while isolating the limb. The position offers unique strategic advantages: the opponent's weight is often committed forward, their leg is already partially controlled by your lockdown or hooks, and defensive hand fighting is complicated by the need to maintain base. This creates a high-percentage finishing opportunity when proper mechanics are applied. The technique requires precise technical execution—controlling the opponent's hip to prevent rotation, achieving proper leg extension across the knee joint, and maintaining connection throughout the finish. Modern leg lock systems have elevated this submission from a surprise attack to a fundamental component of bottom half guard offense, particularly in no-gi grappling where the absence of gi grips makes leg attacks more viable.",
     "key_principles": [
       "Hip control prevents opponent rotation and escape—secure the hip before attacking the leg",
@@ -507,7 +507,7 @@
   },
   "defender": {
     "name": "Kneebar from Half Guard Defender",
-    "description": "How to defend against Kneebar from Half Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "On top in Half Guard, stop the Kneebar before they turn square. Crossface and drive forward, bend the knee inward or step over to pull your leg free.",
     "overview": "Defending the kneebar from half guard requires early recognition and decisive action before the attacker completes their perpendicular rotation and establishes leg isolation. The defender's primary advantage is that they start in top half guard—a position of relative superiority—and the attacker must execute a multi-step transition to reach the kneebar. Every phase of that transition presents defensive windows. The critical defensive principle is preventing the attacker from achieving perpendicular alignment and controlling your hip. Once full leg isolation and hip control are established, escape becomes exponentially more difficult and injury risk increases significantly. Early-stage defense focuses on posture maintenance, base recovery, and preventing the hip rotation that initiates the kneebar sequence. Late-stage defense shifts to knee rotation, grip fighting against the fulcrum, and controlled extraction of the trapped leg. Understanding the attacker's mechanical requirements—perpendicular angle, centerline fulcrum, hip control—allows the defender to systematically deny each element and force the attacker back to guard retention.",
     "key_principles": [
       "Recognize kneebar entries early by monitoring opponent's hip rotation and underhook angle changes from bottom half guard",

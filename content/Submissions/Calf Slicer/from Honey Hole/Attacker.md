@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Honey Hole Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the calf slicer from Honey Hole. Step-by-step compression setup, grip transitions from heel hook, finishing mechanics, and counters to defensive responses."
+description: "The Calf Slicer from Honey Hole opens up when they defend the heel hook. Fold their foot toward the buttock and drive your hips so your shin crushes the calf."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to attack with the calf slicer from Honey Hole. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Honey Hole Attacker",
-  "description": "Learn to attack with the calf slicer from Honey Hole. Step-by-step compression setup, grip transitions from heel hook, finishing mechanics, and counters to defensive responses.",
+  "description": "The Calf Slicer from Honey Hole opens up when they defend the heel hook. Fold their foot toward the buttock and drive your hips so your shin crushes the calf.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

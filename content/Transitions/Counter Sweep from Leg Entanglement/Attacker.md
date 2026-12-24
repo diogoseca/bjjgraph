@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Sweep from Leg Entanglement Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the counter sweep from leg entanglement. Step-by-step guide to reversing ashi garami attacks, timing the sweep, and establishing side control top position."
+description: "Counter Sweep from Leg Entanglement starts on the bottom: as they shift from control to finish, post a hand, rise into them and then clear your legs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the counter sweep from leg entanglement. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Sweep from Leg Entanglement Attacker",
-  "description": "Learn to execute the counter sweep from leg entanglement. Step-by-step guide to reversing ashi garami attacks, timing the sweep, and establishing side control top position.",
+  "description": "Counter Sweep from Leg Entanglement starts on the bottom: as they shift from control to finish, post a hand, rise into them and then clear your legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Clamp Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the offensive sweep from Clamp Guard. Learn to time sweep entries, exploit compromised base from arm isolation, and achieve mount through precise hip mechanics."
+description: "The Sweep from Clamp Guard waits until they drive forward or try to pull the arm free. Keep the clamp until they roll, then climb on top into Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the offensive sweep from Clamp Guard. Learn to time sweep e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Clamp Guard Attacker",
-  "description": "Master the offensive sweep from Clamp Guard. Learn to time sweep entries, exploit compromised base from arm isolation, and achieve mount through precise hip mechanics.",
+  "description": "The Sweep from Clamp Guard waits until they drive forward or try to pull the arm free. Keep the clamp until they roll, then climb on top into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

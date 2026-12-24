@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Gift Wrap Transition in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping the Gift Wrap Transition under High Mount: pull your arm in once they take the wrist, or strip the threading arm with both of your hands."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Gift Wrap Transition in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Transition Defender",
-  "description": "How to defend against Gift Wrap Transition in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping the Gift Wrap Transition under High Mount: pull your arm in once they take the wrist, or strip the threading arm with both of your hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

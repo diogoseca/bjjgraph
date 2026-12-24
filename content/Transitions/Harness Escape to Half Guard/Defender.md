@@ -4,7 +4,7 @@
 
 ---
 title: "Harness Escape to Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent and counter the Harness Escape to Half Guard from back control. Systematic retention strategies, counter-movements, and transition options for maintaining dominant position."
+description: "When they try the Harness Escape to Half Guard, keep your chest on their back, put cleared hooks back in or follow their turn and come on top in mount."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to prevent and counter the Harness Escape to Half Guard from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness Escape to Half Guard Defender",
-  "description": "Learn to prevent and counter the Harness Escape to Half Guard from back control. Systematic retention strategies, counter-movements, and transition options for maintaining dominant position.",
+  "description": "When they try the Harness Escape to Half Guard, keep your chest on their back, put cleared hooks back in or follow their turn and come on top in mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

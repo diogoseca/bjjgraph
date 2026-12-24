@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold to Straight Ankle Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking grip switch from toe hold to straight ankle lock. Step-by-step guide covering grip reconfiguration timing, leg control maintenance, and chain attack integration."
+description: "Toe Hold to Straight Ankle Lock starts by reading how their foot turns. Squeeze your legs, move your top hand first and keep the switch very short."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacking grip switch from toe hold to straight ankle l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold to Straight Ankle Lock Attacker",
-  "description": "Master the attacking grip switch from toe hold to straight ankle lock. Step-by-step guide covering grip reconfiguration timing, leg control maintenance, and chain attack integration.",
+  "description": "Toe Hold to Straight Ankle Lock starts by reading how their foot turns. Squeeze your legs, move your top hand first and keep the switch very short.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

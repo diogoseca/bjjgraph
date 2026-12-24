@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Rear Triangle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Bow and Arrow Choke from Rear Triangle. Step-by-step collar grip setup, leg extension finish, and counter-responses for gi BJJ practitioners."
+description: "Legs first in the Bow and Arrow Choke from Rear Triangle: pull their posture down to show the collar, reach behind the neck, then stretch and arch."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Bow and Arrow Choke from Rear Triangle. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Rear Triangle Attacker",
-  "description": "Learn to execute the Bow and Arrow Choke from Rear Triangle. Step-by-step collar grip setup, leg extension finish, and counter-responses for gi BJJ practitioners.",
+  "description": "Legs first in the Bow and Arrow Choke from Rear Triangle: pull their posture down to show the collar, reach behind the neck, then stretch and arch.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

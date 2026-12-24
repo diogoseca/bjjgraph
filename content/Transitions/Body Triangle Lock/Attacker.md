@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Body Triangle Lock in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "To set the Body Triangle Lock, hold the Gift Wrap, swap one hook for a shin across the belly and catch that ankle under your other knee by their far hip."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Body Triangle Lock in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Lock Attacker",
-  "description": "How to execute Body Triangle Lock in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "To set the Body Triangle Lock, hold the Gift Wrap, swap one hook for a shin across the belly and catch that ankle under your other knee by their far hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

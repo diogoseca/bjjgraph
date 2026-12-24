@@ -4,7 +4,7 @@
 
 ---
 title: "Roll from Vaporizer Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Roll from Vaporizer in BJJ. Recognition cues, counter-techniques, and strategies for preventing the lockdown-to-turtle transition and capitalizing on the attempt."
+description: "Against the Roll from Vaporizer, you are the top player. Sprawl to stall the roll, follow them into Turtle for your hooks, or strip the underhook and leave."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Learn to defend the Roll from Vaporizer in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll from Vaporizer Defender",
-  "description": "Learn to defend the Roll from Vaporizer in BJJ. Recognition cues, counter-techniques, and strategies for preventing the lockdown-to-turtle transition and capitalizing on the attempt.",
+  "description": "Against the Roll from Vaporizer, you are the top player. Sprawl to stall the roll, follow them into Turtle for your hooks, or strip the underhook and leave.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

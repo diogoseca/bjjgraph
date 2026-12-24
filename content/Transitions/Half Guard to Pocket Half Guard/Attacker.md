@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Pocket Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Transition to Pocket Half Guard from Half Guard Top. Step-by-step underhook establishment, flattening mechanics, and pressure control for BJJ."
+description: "Half Guard to Pocket Half Guard puts your underhook in the space between their hip and ribs. Flatten them with a crossface and test control before passing."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Transition to Pocket Half Guard from Half Guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Pocket Half Guard Attacker",
-  "description": "How to execute the Transition to Pocket Half Guard from Half Guard Top. Step-by-step underhook establishment, flattening mechanics, and pressure control for BJJ.",
+  "description": "Half Guard to Pocket Half Guard puts your underhook in the space between their hip and ribs. Flatten them with a crossface and test control before passing.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

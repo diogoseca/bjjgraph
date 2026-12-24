@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Choke Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Anaconda Choke in BJJ. Recognition cues, defensive options, and escape strategies from bottom position."
+description: "Defending the Anaconda Choke, pull the threading wrist away before their hands connect. Circle away from your trapped arm and keep that elbow close."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Choke Defender",
-  "description": "How to defend against Anaconda Choke in BJJ. Recognition cues, defensive options, and escape strategies from bottom position.",
+  "description": "Defending the Anaconda Choke, pull the threading wrist away before their hands connect. Circle away from your trapped arm and keep that elbow close.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

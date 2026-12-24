@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Inside Sankaku Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the kneebar from Inside Sankaku. Step-by-step execution guide with hip extension mechanics, grip transitions, and counter-responses for leg lock finishes."
+description: "The Inside Sankaku Kneebar turns a hidden heel into a chance. Keep the leg tangle, move your grip to the ankle and set your hips tight against their knee."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to attack the kneebar from Inside Sankaku. Step-by-step exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Inside Sankaku Attacker",
-  "description": "Learn to attack the kneebar from Inside Sankaku. Step-by-step execution guide with hip extension mechanics, grip transitions, and counter-responses for leg lock finishes.",
+  "description": "The Inside Sankaku Kneebar turns a hidden heel into a chance. Keep the leg tangle, move your grip to the ankle and set your hips tight against their knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

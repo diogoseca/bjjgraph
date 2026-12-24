@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Stack Pass in BJJ. Complete attacking guide with setup requirements, step-by-step execution, common counters, and drilling progressions."
+description: "A Stack Pass starts with grips that open the guard. Drive their knees to their chest until the hips lift, pinch the legs together and slide a knee through."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Stack Pass in BJJ. Complete attacking guide with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass Attacker",
-  "description": "How to execute Stack Pass in BJJ. Complete attacking guide with setup requirements, step-by-step execution, common counters, and drilling progressions.",
+  "description": "A Stack Pass starts with grips that open the guard. Drive their knees to their chest until the hips lift, pinch the legs together and slide a knee through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

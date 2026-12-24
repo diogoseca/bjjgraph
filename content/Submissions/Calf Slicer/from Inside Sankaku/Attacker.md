@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Inside Sankaku Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the calf slicer from inside sankaku. Step-by-step finishing guide with grip mechanics, timing windows, and heel hook chaining strategies."
+description: "A booted or hidden heel opens the Calf Slicer from Inside Sankaku. Your leg triangle holds the base while the near shin goes behind the knee crease."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to execute the calf slicer from inside sankaku. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Inside Sankaku Attacker",
-  "description": "Learn to execute the calf slicer from inside sankaku. Step-by-step finishing guide with grip mechanics, timing windows, and heel hook chaining strategies.",
+  "description": "A booted or hidden heel opens the Calf Slicer from Inside Sankaku. Your leg triangle holds the base while the near shin goes behind the knee crease.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Pass to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag Pass to Side Control in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Leg Drag Pass to Side Control turns a passing grip into a settled pin. Drive your hip in, push the dragged leg to the mat and drop your weight across them."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag Pass to Side Control in BJJ. Attacking per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Pass to Side Control Attacker",
-  "description": "How to execute Leg Drag Pass to Side Control in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Leg Drag Pass to Side Control turns a passing grip into a settled pin. Drive your hip in, push the dragged leg to the mat and drop your weight across them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

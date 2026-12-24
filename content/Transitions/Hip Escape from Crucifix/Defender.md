@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to counter the hip escape from crucifix in BJJ. Recognition cues, counter-techniques, and strategies for maintaining crucifix control against escape attempts."
+description: "Meeting the Hip Escape from Crucifix as the controller, you follow each shrimp, stay perpendicular, tighten your legs and attack the neck when it opens."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to counter the hip escape from crucifix in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Crucifix Defender",
-  "description": "Learn to counter the hip escape from crucifix in BJJ. Recognition cues, counter-techniques, and strategies for maintaining crucifix control against escape attempts.",
+  "description": "Meeting the Hip Escape from Crucifix as the controller, you follow each shrimp, stay perpendicular, tighten your legs and attack the neck when it opens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

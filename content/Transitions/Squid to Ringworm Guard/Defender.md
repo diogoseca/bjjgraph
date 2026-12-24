@@ -4,7 +4,7 @@
 
 ---
 title: "Squid to Ringworm Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Squid to Ringworm Guard transition in BJJ. Recognize reconfiguration cues, exploit vulnerability windows, and prevent lapel guard cycling."
+description: "Squid to Ringworm Guard leaves their lapel control loose for a moment. Strip the grip with both hands, drive forward or tie up their free hand."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend against the Squid to Ringworm Guard transition in 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid to Ringworm Guard Defender",
-  "description": "Learn to defend against the Squid to Ringworm Guard transition in BJJ. Recognize reconfiguration cues, exploit vulnerability windows, and prevent lapel guard cycling.",
+  "description": "Squid to Ringworm Guard leaves their lapel control loose for a moment. Strip the grip with both hands, drive forward or tie up their free hand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

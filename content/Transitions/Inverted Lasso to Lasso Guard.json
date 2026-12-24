@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Inverted Lasso to Lasso Guard Attacker",
-    "description": "Master executing the inverted lasso to lasso guard recovery. Learn grip maintenance, hip rotation mechanics, and transitional sweep threats for advanced guard play.",
+    "description": "With Inverted Lasso to Lasso Guard, your hips drive the return and your free leg acts as a rudder, while the hook and sleeve grip never go slack.",
     "overview": "As the attacker (bottom player), your objective is to return from the inverted lasso position to standard upright lasso guard while maintaining continuous control over the opponent's trapped arm. This transition requires precise coordination between your hip rotation, grip pressure, and leg positioning to prevent any slack in the lasso hook that would allow arm extraction. The key insight is that this is not merely a retreat from inversion but an offensive reset that creates new sweep angles and submission entries unavailable from the inverted position. Executed properly, the transition itself generates off-balancing force that can be channeled directly into a sweep attempt, making the recovery and the attack a single fluid motion.",
     "key_principles": [
       "Maintain constant lasso hook tension throughout the entire transition - even momentary slack enables arm extraction and complete guard loss",
@@ -371,7 +371,7 @@
   },
   "defender": {
     "name": "Inverted Lasso to Lasso Guard Defender",
-    "description": "Learn to counter the inverted lasso to lasso guard recovery. Guide to exploiting transition windows, arm extraction timing, and preventing guard re-establishment.",
+    "description": "Meeting Inverted Lasso to Lasso Guard from on top, you act mid turn: yank your arm free, drive in to stack them or step around the side and pass.",
     "overview": "As the defender (top player), you face a critical decision window when the bottom player attempts to recover from inverted lasso to standard lasso guard. This transition represents one of the most vulnerable moments in the lasso guard system because the bottom player must simultaneously change body orientation and maintain grip control, a coordination challenge that creates exploitable gaps. Your objective is to either extract your trapped arm during the transition, pass the guard by exploiting the positional instability, or at minimum prevent the bottom player from arriving in a well-structured standard lasso guard with immediate offensive threats. Recognizing the transition early and responding within the first second is essential, as the window of vulnerability is brief.",
     "key_principles": [
       "Attack the lasso structure during the rotation when grip angles are weakest - the transition creates momentary slack that does not exist in static positions",

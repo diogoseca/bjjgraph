@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Bump Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Hip Bump Sweep in BJJ. Recognition cues, defensive options, posture maintenance, and counter strategies from closed guard top."
+description: "Defending the Hip Bump Sweep inside their Closed Guard, you sit tall, fight their wrist grips and post a hand behind you or drive your hips back and down."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against Hip Bump Sweep in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Bump Sweep Defender",
-  "description": "How to defend against Hip Bump Sweep in BJJ. Recognition cues, defensive options, posture maintenance, and counter strategies from closed guard top.",
+  "description": "Defending the Hip Bump Sweep inside their Closed Guard, you sit tall, fight their wrist grips and post a hand behind you or drive your hips back and down.",
   "alternateName": ["Sit-up Sweep", "Sitting Up Sweep"],
   "isPartOf": {
     "@type": "WebSite",

@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Underhook Pass in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Underhook Pass, you are below in Half Guard. Stay on your side, pummel for your own underhook, raise a knee shield or hip escape to guard."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against Underhook Pass in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Pass Defender",
-  "description": "How to defend against Underhook Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Underhook Pass, you are below in Half Guard. Stay on your side, pummel for your own underhook, raise a knee shield or hip escape to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

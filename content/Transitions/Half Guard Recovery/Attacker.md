@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Half Guard Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for recovering guard from leg drag bottom."
+description: "From the bottom of Leg Drag Control, Half Guard Recovery puts your free shin on their hip and waits for them to move before you shrimp in toward them."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Half Guard Recovery in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Recovery Attacker",
-  "description": "How to execute Half Guard Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for recovering guard from leg drag bottom.",
+  "description": "From the bottom of Leg Drag Control, Half Guard Recovery puts your free shin on their hip and waits for them to move before you shrimp in toward them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

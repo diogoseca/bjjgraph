@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock to Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Estima Lock to Saddle in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Facing Estima Lock to Saddle, stop the backstep first. Post your free leg to block their path, straighten the caught one or sit up and frame their hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Estima Lock to Saddle in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock to Saddle Defender",
-  "description": "How to defend against Estima Lock to Saddle in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Facing Estima Lock to Saddle, stop the backstep first. Post your free leg to block their path, straighten the caught one or sit up and frame their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

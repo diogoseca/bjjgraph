@@ -4,7 +4,7 @@
 
 ---
 title: "Berimbolo Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Berimbolo Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Berimbolo Entry, keep your hips square and weight centered. Sit back to unload the hook, peel their hip grip or backstep over the leg."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against Berimbolo Entry in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Berimbolo Entry Defender",
-  "description": "How to defend against Berimbolo Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Berimbolo Entry, keep your hips square and weight centered. Sit back to unload the hook, peel their hip grip or backstep over the leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

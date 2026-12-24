@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against the Ushiro Kesa Gatame to Side Control transition. Learn to recognize rotation cues, exploit transition gaps, and recover half guard or prevent position consolidation."
+description: "Pinned during Ushiro Kesa Gatame to Side Control, act as their base narrows midway. Bridge, slide a knee in for half guard or frame off the crossface."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending against the Ushiro Kesa Gatame to Side Control tr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame to Side Control Defender",
-  "description": "Master defending against the Ushiro Kesa Gatame to Side Control transition. Learn to recognize rotation cues, exploit transition gaps, and recover half guard or prevent position consolidation.",
+  "description": "Pinned during Ushiro Kesa Gatame to Side Control, act as their base narrows midway. Bridge, slide a knee in for half guard or frame off the crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

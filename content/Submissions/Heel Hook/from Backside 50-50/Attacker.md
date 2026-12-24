@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Backside 50-50 Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the heel hook from Backside 50-50 bottom. Learn opportunistic timing, grip mechanics, finishing sequences, and how to manage risk while attacking from a disadvantaged leg entanglement position."
+description: "Backside 50-50 bottom leaves you turned away, so your Heel Hook is a timed counter. Grab the heel fast, or drop the attempt and recover at once."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the heel hook from Backside 50-50 bot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Backside 50-50 Attacker",
-  "description": "Complete attacking guide for the heel hook from Backside 50-50 bottom. Learn opportunistic timing, grip mechanics, finishing sequences, and how to manage risk while attacking from a disadvantaged leg entanglement position.",
+  "description": "Backside 50-50 bottom leaves you turned away, so your Heel Hook is a timed counter. Grab the heel fast, or drop the attempt and recover at once.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

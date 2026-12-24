@@ -4,7 +4,7 @@
 
 ---
 title: "Counter-entangle to 50-50 Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Counter-entangle to 50-50 Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Counter-entangle to 50-50 Guard begins with your foot framing on their hip in Leg Knot. When they adjust, pull that leg back and drive it between theirs."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Counter-entangle to 50-50 Guard in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter-entangle to 50-50 Guard Attacker",
-  "description": "How to execute Counter-entangle to 50-50 Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Counter-entangle to 50-50 Guard begins with your foot framing on their hip in Leg Knot. When they adjust, pull that leg back and drive it between theirs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

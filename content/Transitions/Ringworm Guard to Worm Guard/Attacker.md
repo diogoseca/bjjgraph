@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Guard to Worm Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Ringworm Guard to Worm Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Ringworm Guard to Worm Guard rethreads their lapel from around the leg to deep under it. Hip out, feed it under the thigh, wrap your shin and pull tight."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Ringworm Guard to Worm Guard in BJJ. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Guard to Worm Guard Attacker",
-  "description": "How to execute Ringworm Guard to Worm Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Ringworm Guard to Worm Guard rethreads their lapel from around the leg to deep under it. Hip out, feed it under the thigh, wrap your shin and pull tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

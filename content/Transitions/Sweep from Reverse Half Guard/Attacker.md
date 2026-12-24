@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Reverse Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Sweep from Reverse Half Guard. Step-by-step mechanics for timing, rotation, and completing the reversal to mount from inverted half guard."
+description: "The Sweep from Reverse Half Guard relies on timing more than strength. Turn your hips as they commit forward, then free your leg to settle the Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Sweep from Reverse Half Guard. Step-by-step m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Reverse Half Guard Attacker",
-  "description": "Master executing the Sweep from Reverse Half Guard. Step-by-step mechanics for timing, rotation, and completing the reversal to mount from inverted half guard.",
+  "description": "The Sweep from Reverse Half Guard relies on timing more than strength. Turn your hips as they commit forward, then free your leg to settle the Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

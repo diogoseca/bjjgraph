@@ -4,7 +4,7 @@
 
 ---
 title: "Scramble to Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Scramble to Guard in BJJ. Recognition cues, defensive options, and counter-strategies from Twister Control top."
+description: "As they Scramble to Guard from your Twister Control, tighten the leg hooks, catch their neck as they turn in or follow them and take the back with hooks."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Scramble to Guard in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scramble to Guard Defender",
-  "description": "How to defend against Scramble to Guard in BJJ. Recognition cues, defensive options, and counter-strategies from Twister Control top.",
+  "description": "As they Scramble to Guard from your Twister Control, tighten the leg hooks, catch their neck as they turn in or follow them and take the back with hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

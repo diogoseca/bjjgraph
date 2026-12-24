@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Ushiro Ashi-Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the outside heel hook from ushiro ashi-garami with expert finishing mechanics, reversed-angle grip details, and training progressions."
+description: "The Outside Heel Hook from Ushiro Ashi-Garami changes where your hands go, as their hip is reversed. Bring your hips in line with the trapped leg to extend."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the outside heel hook from ushiro ashi-garami with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Ushiro Ashi-Garami Attacker",
-  "description": "Learn to attack the outside heel hook from ushiro ashi-garami with expert finishing mechanics, reversed-angle grip details, and training progressions.",
+  "description": "The Outside Heel Hook from Ushiro Ashi-Garami changes where your hands go, as their hip is reversed. Bring your hips in line with the trapped leg to extend.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to K-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Transition to K-Guard from Half Guard Top. Recognition cues, prevention strategies, and counters for shutting down the inverted hook entry."
+description: "Facing Half Guard to K-Guard, keep your chest and crossface on them. Flatten their spine, or pull your trapped leg out as they release the hook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Transition to K-Guard from Half Guard To
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to K-Guard Defender",
-  "description": "How to defend against the Transition to K-Guard from Half Guard Top. Recognition cues, prevention strategies, and counters for shutting down the inverted hook entry.",
+  "description": "Facing Half Guard to K-Guard, keep your chest and crossface on them. Flatten their spine, or pull your trapped leg out as they release the hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

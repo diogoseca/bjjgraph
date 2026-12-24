@@ -4,7 +4,7 @@
 
 ---
 title: "Recovery from Failed Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to convert failed sweep attempts into productive scrambles from open guard bottom in BJJ. Master the timing, grip retention, and hip mechanics needed to fight for top position after a sweep is defended."
+description: "Recovery from Failed Sweep is for Open Guard attacks that get stuffed. Keep hold of them, post near your hip, grab an underhook and drive to your knees."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to convert failed sweep attempts into productive scrambles f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Recovery from Failed Sweep Attacker",
-  "description": "Learn to convert failed sweep attempts into productive scrambles from open guard bottom in BJJ. Master the timing, grip retention, and hip mechanics needed to fight for top position after a sweep is defended.",
+  "description": "Recovery from Failed Sweep is for Open Guard attacks that get stuffed. Keep hold of them, post near your hip, grab an underhook and drive to your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

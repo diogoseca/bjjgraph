@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and prevent the side control to Kesa Gatame transition in BJJ. Recognition cues, defensive timing, and escape strategies."
+description: "Against Side Control to Kesa Gatame, shrug and tuck your chin to stop the head wrap, frame your elbow on their hip or turn in toward their back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Kesa Gatame Defender",
-  "description": "How to defend and prevent the side control to Kesa Gatame transition in BJJ. Recognition cues, defensive timing, and escape strategies.",
+  "description": "Against Side Control to Kesa Gatame, shrug and tuck your chin to stop the head wrap, frame your elbow on their hip or turn in toward their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

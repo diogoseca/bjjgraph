@@ -4,7 +4,7 @@
 
 ---
 title: "Recover Knee Shield from Flattened Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent knee shield recovery from flattened half guard as the top player. Pressure maintenance, underhook denial, and passing strategies to exploit recovery attempts."
+description: "Keep them flat when they try to Recover Knee Shield from Flattened Half: follow every shrimp, deny the underhook and slice your knee into any new gap."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to prevent knee shield recovery from flattened half guard as
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Recover Knee Shield from Flattened Half Defender",
-  "description": "Learn to prevent knee shield recovery from flattened half guard as the top player. Pressure maintenance, underhook denial, and passing strategies to exploit recovery attempts.",
+  "description": "Keep them flat when they try to Recover Knee Shield from Flattened Half: follow every shrimp, deny the underhook and slice your knee into any new gap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

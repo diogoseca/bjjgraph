@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Float Passing Attacker",
-    "description": "How to execute Float Passing in BJJ. Attacking perspective with setup, execution steps, and counters for movement-based guard passing.",
+    "description": "Float Passing has you grip the pants and move side to side in small steps, redirecting their legs. When the frames split, commit and crossface.",
     "overview": "Float passing from the attacker's perspective is about maintaining constant lateral movement while staying light on your base, using grip control to manipulate the opponent's legs, and exploding through passing windows the instant they appear. The passer must resist the temptation to commit weight early, instead staying patient and mobile until the opponent's guard structure breaks down from constant angle changes. The floating phase is information gathering and structure breaking; the passing phase is explosive commitment. Success depends on reading the opponent's guard retention patterns, varying your movement rhythm to prevent anticipation, and transitioning immediately from floating to consolidated side control or knee on belly when the window opens. This passing style rewards practitioners with strong footwork, grip fighting ability, and the athletic capacity to sustain constant movement while maintaining precise leg control.",
     "key_principles": [
       "Maintain minimal pressure to stay mobile and responsive during the floating phase",
@@ -407,7 +407,7 @@
   },
   "defender": {
     "name": "Float Passing Defender",
-    "description": "How to defend against Float Passing in BJJ. Recognition cues, defensive options, and escape strategies for guard retention against movement-based passing.",
+    "description": "Guard players stop Float Passing by staying connected: take a collar or sleeve, keep both feet working and turn your hips to follow their circles.",
     "overview": "Defending against float passing requires a fundamentally different approach than defending against pressure passing. Because the float passer maintains light contact and constant movement, the defender cannot rely on framing against heavy pressure. Instead, the guard player must focus on maintaining active connection points, tracking the passer's lateral movement with hip adjustments, and creating dilemmas through grip fighting and offensive threats that force the passer to stop moving. The defender's primary objective is to prevent the passer from finding a clean window by keeping their legs active, hips angled, and grips engaged throughout the floating phase. When the passer does commit to passing, the defender must recognize the commitment instantly and either stuff the pass with a knee shield or use the passer's forward momentum to initiate a sweep.",
     "key_principles": [
       "Maintain active leg engagement at all times, never let both feet drop to the mat while the passer is circling",

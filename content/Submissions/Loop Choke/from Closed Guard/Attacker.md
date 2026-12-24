@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Loop Choke from Closed Guard in BJJ. Attacking perspective with collar grip setup, turning mechanics, and finishing details from bottom position."
+description: "The Loop Choke from Closed Guard needs their posture broken first. Feed four fingers past the throat, control the head, open your guard and rotate under."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Loop Choke from Closed Guard in BJJ. Attacking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Closed Guard Attacker",
-  "description": "How to execute the Loop Choke from Closed Guard in BJJ. Attacking perspective with collar grip setup, turning mechanics, and finishing details from bottom position.",
+  "description": "The Loop Choke from Closed Guard needs their posture broken first. Feed four fingers past the throat, control the head, open your guard and rotate under.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

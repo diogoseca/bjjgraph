@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Ashi to 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defensive responses to the Cross Ashi to 50-50 transition. Learn recognition cues, escape timing, and counter-entanglement strategies to prevent strategic position changes."
+description: "Against Cross Ashi to 50-50, use the moment their outside leg uncrosses: pull your knee in, sit up to frame on their hips or strip the heel grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defensive responses to the Cross Ashi to 50-50 transition. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Ashi to 50-50 Defender",
-  "description": "Master defensive responses to the Cross Ashi to 50-50 transition. Learn recognition cues, escape timing, and counter-entanglement strategies to prevent strategic position changes.",
+  "description": "Against Cross Ashi to 50-50, use the moment their outside leg uncrosses: pull your knee in, sit up to frame on their hips or strip the heel grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

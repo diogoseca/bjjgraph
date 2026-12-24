@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Trap to Ushiro Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Step-by-step hip rotation, pressure maintenance, and arm control retention for dominant pinning."
+description: "Kimura Trap to Ushiro Kesa Gatame suits an opponent defending the lock. Move your weight to your chest and step around in small steps, keeping the grip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Kimura Trap to Ushiro Kesa Gatame transition in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Trap to Ushiro Kesa Gatame Attacker",
-  "description": "How to execute the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Step-by-step hip rotation, pressure maintenance, and arm control retention for dominant pinning.",
+  "description": "Kimura Trap to Ushiro Kesa Gatame suits an opponent defending the lock. Move your weight to your chest and step around in small steps, keeping the grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

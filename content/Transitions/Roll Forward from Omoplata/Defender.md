@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Forward from Omoplata Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Roll Forward from Omoplata. Recognition cues, base maintenance, grip fighting, and recovery options to prevent the sweep from omoplata control."
+description: "Against the Roll Forward from Omoplata, your arm is already caught. Post your free hand wide and sprawl, or use that hand to strip their belt or hip grip."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending the Roll Forward from Omoplata. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Forward from Omoplata Defender",
-  "description": "Complete guide to defending the Roll Forward from Omoplata. Recognition cues, base maintenance, grip fighting, and recovery options to prevent the sweep from omoplata control.",
+  "description": "Against the Roll Forward from Omoplata, your arm is already caught. Post your free hand wide and sprawl, or use that hand to strip their belt or hip grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

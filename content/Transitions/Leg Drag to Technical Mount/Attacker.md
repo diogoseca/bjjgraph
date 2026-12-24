@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Technical Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag to Technical Mount in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Leg Drag to Technical Mount accepts that they are on their side. Keep crossface pressure as your knee goes behind, and sit your weight across the torso."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag to Technical Mount in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Technical Mount Attacker",
-  "description": "How to execute Leg Drag to Technical Mount in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Leg Drag to Technical Mount accepts that they are on their side. Keep crossface pressure as your knee goes behind, and sit your weight across the torso.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Spider Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Triangle from Spider Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Triangle Choke from Spider Guard is a gi choke. After the lock, pull their head down and the trapped arm across, squeeze your knees and lift your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Triangle from Spider Guard in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Spider Guard Attacker",
-  "description": "How to execute Triangle from Spider Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Triangle Choke from Spider Guard is a gi choke. After the lock, pull their head down and the trapped arm across, squeeze your knees and lift your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

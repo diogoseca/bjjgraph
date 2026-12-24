@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke Attack Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Short Choke Attack in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Short Choke Attack needs their arm high across the chest. Push your hips into their back, slide your free arm under the chin and grip your other arm."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Short Choke Attack in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke Attack Attacker",
-  "description": "How to execute Short Choke Attack in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Short Choke Attack needs their arm high across the chest. Push your hips into their back, slide your free arm under the chin and grip your other arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

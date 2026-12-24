@@ -96,7 +96,7 @@
   ],
   "attacker": {
     "name": "Guillotine Setup Attacker",
-    "description": "How to execute Guillotine Setup in BJJ. Attacking perspective with setup, execution steps, and counters from front headlock to guillotine control.",
+    "description": "The Guillotine Setup turns front headlock control into Guillotine Control. Thread your arm deep under the chin, clasp hands, step to an angle and pin the head.",
     "overview": "The Guillotine Setup from the attacker's perspective is a systematic process of converting front headlock control into an established guillotine choke configuration. This transition requires precise coordination of arm threading, grip selection, angle creation, and head pinning to build a choking structure that the opponent cannot easily dismantle. The attacker must maintain continuous pressure throughout the transition, never allowing a gap in control where the opponent could posture up or escape. The key differentiator between a successful and failed guillotine setup lies in the depth of the choking arm and the angle of the body—shallow placement and squared-up positioning are the two most common reasons this setup fails at intermediate levels. Mastering this transition means understanding that you are building a structural cage around the opponent's neck, not simply wrapping your arm and squeezing.",
     "key_principles": [
       "Secure deep arm placement around opponent's neck before attempting to finish—depth determines choking power",
@@ -402,7 +402,7 @@
   },
   "defender": {
     "name": "Guillotine Setup Defender",
-    "description": "How to defend against Guillotine Setup in BJJ. Recognition cues, defensive options, and escape strategies from front headlock guillotine attempts.",
+    "description": "The Guillotine Setup can be stopped before the grip locks. Tuck your chin, strip the choking wrist, and drive into their hips or circle away.",
     "overview": "Defending the guillotine setup from the front headlock requires immediate, disciplined action the moment you recognize the transition from general head control to specific choking intent. The defender's window of opportunity is narrow—once the attacker threads their arm deep, secures a grip, and steps to an angle, defensive options diminish rapidly. The critical insight is that defending the guillotine setup is fundamentally different from defending a locked-in guillotine choke. During the setup phase, the attacker is in transition between control positions, which means they have temporarily loosened certain aspects of their control to reconfigure their grips. This transitional vulnerability is the defender's primary opportunity. Successful defense requires a layered approach: first protect the neck by tucking the chin and preventing the deep arm thread, second disrupt the grip formation before it consolidates, and third either recover posture to neutralize the position or drive through to a more favorable position. Panic and explosive pulling away are the most common reasons defenders get caught—measured, technical responses that exploit the attacker's transitional moments are far more effective.",
     "key_principles": [
       "Chin tucked to chest at all times—preventing neck extension is the single most important defensive action",

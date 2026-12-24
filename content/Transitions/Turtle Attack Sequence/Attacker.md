@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle Attack Sequence Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to attack from Turtle top in BJJ. Systematic back take entries, front headlock transitions, and crucifix setups with execution steps and counters."
+description: "In the Turtle Attack Sequence you are on top. Keep your chest on their back and a knee at the near hip, then set your hooks before they can roll or stand up."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to attack from Turtle top in BJJ. Systematic back take entries
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle Attack Sequence Attacker",
-  "description": "How to attack from Turtle top in BJJ. Systematic back take entries, front headlock transitions, and crucifix setups with execution steps and counters.",
+  "description": "In the Turtle Attack Sequence you are on top. Keep your chest on their back and a knee at the near hip, then set your hooks before they can roll or stand up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

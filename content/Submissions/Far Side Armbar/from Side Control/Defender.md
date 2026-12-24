@@ -4,7 +4,7 @@
 
 ---
 title: "Far Side Armbar from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Far Side Armbar in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Against the Far Side Armbar from Side Control, keep your elbows to your torso. If they take your wrist, clasp your hands and turn toward them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Far Side Armbar from Side Control Defender",
-  "description": "How to defend against Far Side Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Against the Far Side Armbar from Side Control, keep your elbows to your torso. If they take your wrist, clasp your hands and turn toward them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

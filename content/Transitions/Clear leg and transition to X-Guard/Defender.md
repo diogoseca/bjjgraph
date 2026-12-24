@@ -4,7 +4,7 @@
 
 ---
 title: "Clear leg and transition to X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Clear Leg to X-Guard in BJJ. Recognition cues, defensive options to maintain leg entanglement, and strategies to prevent X-Guard establishment."
+description: "From the top of Leg Knot, you stop Clear leg and transition to X-Guard by flattening their hips, or backstep so the X-Guard hooks cannot land."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Clear Leg to X-Guard in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clear leg and transition to X-Guard Defender",
-  "description": "How to defend against Clear Leg to X-Guard in BJJ. Recognition cues, defensive options to maintain leg entanglement, and strategies to prevent X-Guard establishment.",
+  "description": "From the top of Leg Knot, you stop Clear leg and transition to X-Guard by flattening their hips, or backstep so the X-Guard hooks cannot land.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

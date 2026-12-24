@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Roll to Turtle in BJJ. Recognition cues, counter-strategies, and techniques for maintaining side control top or taking the back."
+description: "As they Roll to Turtle out of your Side Control, follow to a seatbelt and hooks, sprawl to flatten them mid turn, or drive the crossface harder to stop it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Roll to Turtle in BJJ. Recognition cues, cou
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Turtle Defender",
-  "description": "How to defend against Roll to Turtle in BJJ. Recognition cues, counter-strategies, and techniques for maintaining side control top or taking the back.",
+  "description": "As they Roll to Turtle out of your Side Control, follow to a seatbelt and hooks, sprawl to flatten them mid turn, or drive the crossface harder to stop it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

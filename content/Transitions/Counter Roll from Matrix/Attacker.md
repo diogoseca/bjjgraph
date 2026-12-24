@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Roll from Matrix Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Counter Roll from Matrix. Step-by-step guide to redirecting defended back take attempts into half guard recovery with timing and grip details."
+description: "Counter Roll from Matrix is for when your spin to the back is stopped: pivot on the posted shoulder, swing your legs down and clamp their near thigh."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Counter Roll from Matrix. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Roll from Matrix Attacker",
-  "description": "Learn to execute the Counter Roll from Matrix. Step-by-step guide to redirecting defended back take attempts into half guard recovery with timing and grip details.",
+  "description": "Counter Roll from Matrix is for when your spin to the back is stopped: pivot on the posted shoulder, swing your legs down and clamp their near thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

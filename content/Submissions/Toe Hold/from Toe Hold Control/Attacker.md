@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Toe Hold Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the toe hold from Toe Hold Control. Step-by-step finishing guide covering grip setup, progressive rotation, counter management, and safety."
+description: "The Toe Hold from Toe Hold Control checks every control point before the finish. Tighten the figure four, keep your chest on the shin and turn the foot inward."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the toe hold from Toe Hold Control. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Toe Hold Control Attacker",
-  "description": "Learn to execute the toe hold from Toe Hold Control. Step-by-step finishing guide covering grip setup, progressive rotation, counter management, and safety.",
+  "description": "The Toe Hold from Toe Hold Control checks every control point before the finish. Tighten the figure four, keep your chest on the shin and turn the foot inward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

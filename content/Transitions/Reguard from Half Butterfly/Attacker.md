@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Half Butterfly Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Reguard from Half Butterfly as the bottom player. Step-by-step guide to recovering full butterfly guard through hip escapes, framing, and leg extraction timing."
+description: "Reguard from Half Butterfly turns a lopsided guard into full Butterfly Guard. The first hook pushes up to move their weight while the other leg escapes."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Reguard from Half Butterfly as the bottom pla
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Half Butterfly Attacker",
-  "description": "Learn to execute the Reguard from Half Butterfly as the bottom player. Step-by-step guide to recovering full butterfly guard through hip escapes, framing, and leg extraction timing.",
+  "description": "Reguard from Half Butterfly turns a lopsided guard into full Butterfly Guard. The first hook pushes up to move their weight while the other leg escapes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

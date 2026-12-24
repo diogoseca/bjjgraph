@@ -4,7 +4,7 @@
 
 ---
 title: "100% Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the 100% Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top player's perspective."
+description: "Defending the 100% Sweep, keep your arm from crossing their body. If it is caught, drive your hips back to pull it free, or widen your knees and drop low."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the 100% Sweep in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "100% Sweep Defender",
-  "description": "How to defend against the 100% Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top player's perspective.",
+  "description": "Defending the 100% Sweep, keep your arm from crossing their body. If it is caught, drive your hips back to pull it free, or widen your knees and drop low.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

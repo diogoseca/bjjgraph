@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve to Spider Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Double Sleeve to Spider Guard transition. Step-by-step guide covering grip maintenance, foot placement sequence, and timing for establishing spider guard hooks."
+description: "Double Sleeve to Spider builds on your cuff grips: pull their arms long, move one foot from hip to bicep, extend it, then bring the second foot up."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Double Sleeve to Spider Guard transition. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve to Spider Attacker",
-  "description": "Learn to execute the Double Sleeve to Spider Guard transition. Step-by-step guide covering grip maintenance, foot placement sequence, and timing for establishing spider guard hooks.",
+  "description": "Double Sleeve to Spider builds on your cuff grips: pull their arms long, move one foot from hip to bicep, extend it, then bring the second foot up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

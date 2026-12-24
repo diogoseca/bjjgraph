@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse De La Riva Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Reverse De La Riva Recovery in BJJ. Step-by-step guide to re-establishing RDLR guard through hip escapes, framing, and hook reinsertion."
+description: "Reverse De La Riva Recovery keeps at least a hook or grip on them as you rebuild. Restore the inside hook first, then the other controls, and lift your hips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Reverse De La Riva Recovery in BJJ. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse De La Riva Recovery Attacker",
-  "description": "How to execute Reverse De La Riva Recovery in BJJ. Step-by-step guide to re-establishing RDLR guard through hip escapes, framing, and hook reinsertion.",
+  "description": "Reverse De La Riva Recovery keeps at least a hook or grip on them as you rebuild. Restore the inside hook first, then the other controls, and lift your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Extraction Escape from gogoplata control in BJJ. Recognition cues, retention strategies, and counter-attacks to maintain submission position."
+description: "Against the Leg Extraction Escape, you keep your hips high and pull your foot deeper behind their head, or switch to a triangle or back to Closed Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Extraction Escape from gogoplata control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Escape Defender",
-  "description": "How to defend against Leg Extraction Escape from gogoplata control in BJJ. Recognition cues, retention strategies, and counter-attacks to maintain submission position.",
+  "description": "Against the Leg Extraction Escape, you keep your hips high and pull your foot deeper behind their head, or switch to a triangle or back to Closed Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

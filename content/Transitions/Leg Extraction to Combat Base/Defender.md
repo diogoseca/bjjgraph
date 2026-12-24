@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction to Combat Base Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Extraction to Combat Base in BJJ. Recognition cues, defensive options, and strategies for maintaining lockdown or transitioning to favorable positions."
+description: "Stopping Leg Extraction to Combat Base, you pull their heel to your hip and fight for the underhook. Sweep as they try, or slide under into Deep Half Guard."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Leg Extraction to Combat Base in BJJ. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction to Combat Base Defender",
-  "description": "How to defend against Leg Extraction to Combat Base in BJJ. Recognition cues, defensive options, and strategies for maintaining lockdown or transitioning to favorable positions.",
+  "description": "Stopping Leg Extraction to Combat Base, you pull their heel to your hip and fight for the underhook. Sweep as they try, or slide under into Deep Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

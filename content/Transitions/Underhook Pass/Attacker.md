@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Underhook Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Underhook Pass starts from Half Guard Top. Dig a deep far-side underhook, crossface them flat, then free your trapped leg and step over to Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Underhook Pass in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Pass Attacker",
-  "description": "How to execute Underhook Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Underhook Pass starts from Half Guard Top. Dig a deep far-side underhook, crossface them flat, then free your trapped leg and step over to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

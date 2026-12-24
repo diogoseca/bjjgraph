@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kimura Trap Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Kimura from Kimura Trap. Recognition cues, grip defense techniques, and systematic escape pathways for BJJ practitioners at all levels."
+description: "Against a Kimura from Kimura Trap, keep your elbow on your ribs and clasp your hands before they find the angle, or straighten the arm and pull it out."
 ---
 
 
@@ -106,7 +106,7 @@ description: "Learn to defend and escape the Kimura from Kimura Trap. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kimura Trap Defender",
-  "description": "Learn to defend and escape the Kimura from Kimura Trap. Recognition cues, grip defense techniques, and systematic escape pathways for BJJ practitioners at all levels.",
+  "description": "Against a Kimura from Kimura Trap, keep your elbow on your ribs and clasp your hands before they find the angle, or straighten the arm and pull it out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

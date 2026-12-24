@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard to Single Leg X Defender | BJJ Defense Guide | BJJ Graph"
-description: "Comprehensive guide to defending and countering the X-Guard to Single Leg X transition. Learn recognition cues, timing windows for counter-attacks, and systematic prevention strategies from the top position."
+description: "Facing X-Guard to Single Leg X, attack their ankle grip and strike as the hooks come off: flatten them, angle your knee out to free your leg or backstep."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Comprehensive guide to defending and countering the X-Guard to Sin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard to Single Leg X Defender",
-  "description": "Comprehensive guide to defending and countering the X-Guard to Single Leg X transition. Learn recognition cues, timing windows for counter-attacks, and systematic prevention strategies from the top position.",
+  "description": "Facing X-Guard to Single Leg X, attack their ankle grip and strike as the hooks come off: flatten them, angle your knee out to free your leg or backstep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

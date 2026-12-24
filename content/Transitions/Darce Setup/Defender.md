@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Darce Setup in BJJ. Recognition cues, defensive options, and escape strategies from front headlock."
+description: "Against the Darce Setup, swim your trapped arm free before the threading starts. Later, circle toward the choking arm or stand while holding its wrist."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Darce Setup in BJJ. Recognition cues, defens
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Setup Defender",
-  "description": "How to defend against Darce Setup in BJJ. Recognition cues, defensive options, and escape strategies from front headlock.",
+  "description": "Against the Darce Setup, swim your trapped arm free before the threading starts. Later, circle toward the choking arm or stand while holding its wrist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

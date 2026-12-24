@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Z-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defender guide for the Knee Slice from Z-Guard. Learn recognition cues, defensive timing, deep half entries, and guard recovery strategies against knee slice passing."
+description: "Against the Knee Slice from Z-Guard, load your shield into their shoulder. Set it again before the cut, dive to Deep Half Guard or hip escape."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defender guide for the Knee Slice from Z-Guard. Learn rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Z-Guard Defender",
-  "description": "Complete defender guide for the Knee Slice from Z-Guard. Learn recognition cues, defensive timing, deep half entries, and guard recovery strategies against knee slice passing.",
+  "description": "Against the Knee Slice from Z-Guard, load your shield into their shoulder. Set it again before the cut, dive to Deep Half Guard or hip escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

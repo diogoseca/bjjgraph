@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Control Maintenance Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to maintaining top kneebar control in BJJ. Covers grip retention, hip adjustments, pressure cycling, and transition decision-making against active escape attempts."
+description: "Kneebar Control Maintenance is the work of keeping a kneebar. Alternate short bursts of pressure with settling your grips and watch which way they turn."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to maintaining top kneebar control in BJJ. Covers g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Control Maintenance Attacker",
-  "description": "Complete guide to maintaining top kneebar control in BJJ. Covers grip retention, hip adjustments, pressure cycling, and transition decision-making against active escape attempts.",
+  "description": "Kneebar Control Maintenance is the work of keeping a kneebar. Alternate short bursts of pressure with settling your grips and watch which way they turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

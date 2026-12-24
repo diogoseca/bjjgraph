@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defensive strategies against the Anaconda to Side Control gator roll. Learn recognition cues, roll prevention techniques, and counter-scrambling methods."
+description: "Defending the Anaconda to Side Control, post your far hand, sprawl your legs back and drive your hips away, or time their roll and scramble to the top."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defensive strategies against the Anaconda to Side Control g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda to Side Control Defender",
-  "description": "Master defensive strategies against the Anaconda to Side Control gator roll. Learn recognition cues, roll prevention techniques, and counter-scrambling methods.",
+  "description": "Defending the Anaconda to Side Control, post your far hand, sprawl your legs back and drive your hips away, or time their roll and scramble to the top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

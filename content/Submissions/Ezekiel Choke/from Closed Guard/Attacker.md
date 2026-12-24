@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Ezekiel Choke from closed guard top. Step-by-step sleeve grip setup, finishing mechanics, and strategies for handling defensive counters."
+description: "With the Ezekiel Choke from Closed Guard, you give up posture to attack. Disguise the sleeve grip, then sink your chest on them and your head to the mat."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Ezekiel Choke from closed guard top. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Closed Guard Attacker",
-  "description": "Learn to attack with the Ezekiel Choke from closed guard top. Step-by-step sleeve grip setup, finishing mechanics, and strategies for handling defensive counters.",
+  "description": "With the Ezekiel Choke from Closed Guard, you give up posture to attack. Disguise the sleeve grip, then sink your chest on them and your head to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

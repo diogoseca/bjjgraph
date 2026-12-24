@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up from Open Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for Technical Stand Up from Open Guard. Step-by-step execution covering posting mechanics, hip elevation, defensive frames, and timing for safely returning to standing from bottom position."
+description: "The Technical Stand Up from Open Guard lifts you on a posted hand and foot. Keep them off with your legs, sweep the other leg back under you and stand up."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up from Open Guard Attacker",
-  "description": "Master the attacker perspective for Technical Stand Up from Open Guard. Step-by-step execution covering posting mechanics, hip elevation, defensive frames, and timing for safely returning to standing from bottom position.",
+  "description": "The Technical Stand Up from Open Guard lifts you on a posted hand and foot. Keep them off with your legs, sweep the other leg back under you and stand up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

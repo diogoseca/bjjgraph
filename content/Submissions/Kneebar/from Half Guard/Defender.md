@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar from Half Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "On top in Half Guard, stop the Kneebar before they turn square. Crossface and drive forward, bend the knee inward or step over to pull your leg free."
 ---
 
 
@@ -82,7 +82,7 @@ description: "How to defend against Kneebar from Half Guard in BJJ. Recognition,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Half Guard Defender",
-  "description": "How to defend against Kneebar from Half Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "On top in Half Guard, stop the Kneebar before they turn square. Crossface and drive forward, bend the knee inward or step over to pull your leg free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

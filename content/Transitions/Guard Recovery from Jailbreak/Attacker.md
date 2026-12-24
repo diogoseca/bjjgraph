@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Jailbreak Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover open guard from a failed Jailbreak position in BJJ. Complete guide covering post-inversion framing, hip escape mechanics, and guard recomposition from scramble positions."
+description: "Guard Recovery from Jailbreak first checks which way your hips face. Frame on their upper body, shrimp until square, put a knee in and a foot on their hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to recover open guard from a failed Jailbreak position in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Jailbreak Attacker",
-  "description": "Learn to recover open guard from a failed Jailbreak position in BJJ. Complete guide covering post-inversion framing, hip escape mechanics, and guard recomposition from scramble positions.",
+  "description": "Guard Recovery from Jailbreak first checks which way your hips face. Frame on their upper body, shrimp until square, put a knee in and a foot on their hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

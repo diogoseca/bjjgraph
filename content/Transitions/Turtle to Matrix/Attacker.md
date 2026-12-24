@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Matrix Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Transition to Matrix entry from turtle top in BJJ. Setup mechanics, threading sequence, angle creation, and control establishment for the dynamic Matrix position."
+description: "Turtle to Matrix starts from heavy top control. Test their shell, move by small steps to the far side, thread arm and leg and settle across their body."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Transition to Matrix entry from turtle top in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Matrix Attacker",
-  "description": "How to execute the Transition to Matrix entry from turtle top in BJJ. Setup mechanics, threading sequence, angle creation, and control establishment for the dynamic Matrix position.",
+  "description": "Turtle to Matrix starts from heavy top control. Test their shell, move by small steps to the far side, thread arm and leg and settle across their body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

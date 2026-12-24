@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Vaporizer Position Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to passing the Vaporizer position from top. Learn lockdown clearing mechanics, whip-up neutralization, and systematic extraction to establish side control."
+description: "Pass Vaporizer Position takes you out of the Vaporizer from on top. Widen your free leg for base, loosen the lockdown and drive your knee across them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to passing the Vaporizer position from top. Learn l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Vaporizer Position Attacker",
-  "description": "Complete guide to passing the Vaporizer position from top. Learn lockdown clearing mechanics, whip-up neutralization, and systematic extraction to establish side control.",
+  "description": "Pass Vaporizer Position takes you out of the Vaporizer from on top. Widen your free leg for base, loosen the lockdown and drive your knee across them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

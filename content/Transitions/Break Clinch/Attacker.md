@@ -4,7 +4,7 @@
 
 ---
 title: "Break Clinch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the clinch break in BJJ. Learn frame creation, grip stripping, explosive separation, and lateral movement to escape clinch control and return to standing."
+description: "When you Break Clinch, pummel inside and deal with their main grip first. Sink your base, shove off their collarbones with both forearms and step off line."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the clinch break in BJJ. Learn frame c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Break Clinch Attacker",
-  "description": "Complete guide to executing the clinch break in BJJ. Learn frame creation, grip stripping, explosive separation, and lateral movement to escape clinch control and return to standing.",
+  "description": "When you Break Clinch, pummel inside and deal with their main grip first. Sink your base, shove off their collarbones with both forearms and step off line.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

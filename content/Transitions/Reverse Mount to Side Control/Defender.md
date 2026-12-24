@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Reverse Mount to Side Control transition. Recognition cues, timing windows, and counter techniques to prevent positional conversion or achieve reversal."
+description: "Mid spin is your moment against Reverse Mount to Side Control. Bridge, wedge your near knee between you or frame on the turning shoulder to stop the crossface."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Reverse Mount to Side Control transition. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount to Side Control Defender",
-  "description": "Learn to defend the Reverse Mount to Side Control transition. Recognition cues, timing windows, and counter techniques to prevent positional conversion or achieve reversal.",
+  "description": "Mid spin is your moment against Reverse Mount to Side Control. Bridge, wedge your near knee between you or frame on the turning shoulder to stop the crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

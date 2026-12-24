@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Spider Guard Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "A Spider Guard Pass begins with posture. You break the weaker grip, pin that knee, strip the other, flatten the hips, slide through and set a crossface."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Spider Guard Pass in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard Pass Attacker",
-  "description": "How to execute Spider Guard Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "A Spider Guard Pass begins with posture. You break the weaker grip, pin that knee, strip the other, flatten the hips, slide through and set a crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Back Step Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Back Step Pass in BJJ. Attacking perspective with setup, execution steps, and counters for passing Inverted Guard."
+description: "In the Back Step Pass, put your weight on the safe leg and step the threatened one back at an angle. Strip their legs, then drive forward into Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Back Step Pass in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Step Pass Attacker",
-  "description": "How to execute Back Step Pass in BJJ. Attacking perspective with setup, execution steps, and counters for passing Inverted Guard.",
+  "description": "In the Back Step Pass, put your weight on the safe leg and step the threatened one back at an angle. Strip their legs, then drive forward into Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Armbar from Crucifix in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Crucifix takes most of your tools before the armbar starts. Grab your own wrist or belt with the attacked arm and hip out as their leg comes across."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Armbar from Crucifix in BJJ. Recognition, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Crucifix Defender",
-  "description": "How to defend against Armbar from Crucifix in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Crucifix takes most of your tools before the armbar starts. Grab your own wrist or belt with the attacked arm and hip out as their leg comes across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

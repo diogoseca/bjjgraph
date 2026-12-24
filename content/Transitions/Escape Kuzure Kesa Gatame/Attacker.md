@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Kuzure Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the systematic frame-and-hip escape from Kuzure Kesa Gatame. Learn incremental space creation, frame positioning, and guard recovery techniques."
+description: "Escape Kuzure Kesa Gatame begins with turning your head from their chest. Your far forearm frames the hip, you shrimp in series and wedge a knee inside."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the systematic frame-and-hip escape fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Kuzure Kesa Gatame Attacker",
-  "description": "Complete guide to executing the systematic frame-and-hip escape from Kuzure Kesa Gatame. Learn incremental space creation, frame positioning, and guard recovery techniques.",
+  "description": "Escape Kuzure Kesa Gatame begins with turning your head from their chest. Your far forearm frames the hip, you shrimp in series and wedge a knee inside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

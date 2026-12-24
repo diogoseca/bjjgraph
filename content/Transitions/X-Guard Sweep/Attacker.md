@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute X-Guard Sweep in BJJ. Attacking perspective with setup, execution steps, and counters to common defenses."
+description: "The X-Guard Sweep works on both legs: the top hook stops them posting as the inside hook lifts. Pull the ankle, turn and rise into Combat Base on top."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute X-Guard Sweep in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Sweep Attacker",
-  "description": "How to execute X-Guard Sweep in BJJ. Attacking perspective with setup, execution steps, and counters to common defenses.",
+  "description": "The X-Guard Sweep works on both legs: the top hook stops them posting as the inside hook lifts. Pull the ankle, turn and rise into Combat Base on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

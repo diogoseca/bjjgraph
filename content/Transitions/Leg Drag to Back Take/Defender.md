@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag to Back Take in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping the Leg Drag to Back Take starts with not turning away. Face them for an underhook, frame and hip escape, or sit up on your far hand."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Drag to Back Take in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Back Take Defender",
-  "description": "How to defend against Leg Drag to Back Take in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping the Leg Drag to Back Take starts with not turning away. Face them for an underhook, frame and hip escape, or sit up on your far hand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

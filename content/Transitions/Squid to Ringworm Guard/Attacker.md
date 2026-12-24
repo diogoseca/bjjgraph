@@ -4,7 +4,7 @@
 
 ---
 title: "Squid to Ringworm Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Squid to Ringworm Guard transition in BJJ. Step-by-step lapel reconfiguration with grip management, timing windows, and advanced guard cycling strategies."
+description: "Squid to Ringworm Guard moves the lapel step by step: hold a second control, push with your free leg, loosen the wrap and send it around their leg."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Squid to Ringworm Guard transition in BJJ. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid to Ringworm Guard Attacker",
-  "description": "Learn to execute the Squid to Ringworm Guard transition in BJJ. Step-by-step lapel reconfiguration with grip management, timing windows, and advanced guard cycling strategies.",
+  "description": "Squid to Ringworm Guard moves the lapel step by step: hold a second control, push with your free leg, loosen the wrap and send it around their leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

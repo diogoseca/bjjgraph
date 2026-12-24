@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Triangle from Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Triangle from Guard, out of Mission Control, eases the head pull as bait. Cross your outside leg over their neck, tuck the ankle and cut a sharp angle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Triangle from Guard in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Guard Attacker",
-  "description": "How to execute Triangle from Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Triangle from Guard, out of Mission Control, eases the head pull as bait. Cross your outside leg over their neck, tuck the ankle and cut a sharp angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

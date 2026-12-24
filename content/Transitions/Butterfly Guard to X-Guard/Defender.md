@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Butterfly Guard to X-Guard in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "To counter Butterfly Guard to X-Guard, step the threatened leg back, drive that knee to the floor or frame on their hips so they cannot slide under you."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Butterfly Guard to X-Guard in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to X-Guard Defender",
-  "description": "How to defend against Butterfly Guard to X-Guard in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "To counter Butterfly Guard to X-Guard, step the threatened leg back, drive that knee to the floor or frame on their hips so they cannot slide under you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

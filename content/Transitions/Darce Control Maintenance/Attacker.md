@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Control Maintenance Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker's approach to maintaining Darce Control in BJJ. Learn grip retention mechanics, pressure cycling, and positional adjustments to keep the choke threat active while preventing escapes."
+description: "Darce Control Maintenance, for you on top: catch your own bicep, sprawl or hook their near hip, and alternate squeezing with holding your place."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker's approach to maintaining Darce Control in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Control Maintenance Attacker",
-  "description": "Master the attacker's approach to maintaining Darce Control in BJJ. Learn grip retention mechanics, pressure cycling, and positional adjustments to keep the choke threat active while preventing escapes.",
+  "description": "Darce Control Maintenance, for you on top: catch your own bicep, sprawl or hook their near hip, and alternate squeezing with holding your place.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Modified Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Cross Collar Choke from Modified Mount with proper grip depth, weight distribution, and systematic collar penetration techniques."
+description: "The Cross Collar Choke from Modified Mount has you feed one collar with your top hand and the other with your bottom hand, then close the scissor."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to finish the Cross Collar Choke from Modified Mount with pr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Modified Mount Attacker",
-  "description": "Learn to finish the Cross Collar Choke from Modified Mount with proper grip depth, weight distribution, and systematic collar penetration techniques.",
+  "description": "The Cross Collar Choke from Modified Mount has you feed one collar with your top hand and the other with your bottom hand, then close the scissor.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

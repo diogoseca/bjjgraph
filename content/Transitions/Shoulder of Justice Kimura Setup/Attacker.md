@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder of Justice Kimura Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Kimura setup from Shoulder of Justice top position. Step-by-step guide to converting jaw pressure into figure-four Kimura Trap control with systematic grip establishment."
+description: "For the Shoulder of Justice Kimura Setup, drive your shoulder in harder and wait for a real arm opening. Thread under near the elbow and grip your wrist."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Kimura setup from Shoulder of Justice top position. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder of Justice Kimura Setup Attacker",
-  "description": "Master the Kimura setup from Shoulder of Justice top position. Step-by-step guide to converting jaw pressure into figure-four Kimura Trap control with systematic grip establishment.",
+  "description": "For the Shoulder of Justice Kimura Setup, drive your shoulder in harder and wait for a real arm opening. Thread under near the elbow and grip your wrist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

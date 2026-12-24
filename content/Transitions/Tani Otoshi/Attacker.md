@@ -4,7 +4,7 @@
 
 ---
 title: "Tani Otoshi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Tani Otoshi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Tani Otoshi is a sacrifice throw with roots in Judo. Block at or below their knee and commit to the drop fully, or you end up in a worse position."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Tani Otoshi in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tani Otoshi Attacker",
-  "description": "How to execute Tani Otoshi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Tani Otoshi is a sacrifice throw with roots in Judo. Block at or below their knee and commit to the drop fully, or you end up in a worse position.",
   "alternateName": ["Valley Drop"],
   "isPartOf": {
     "@type": "WebSite",

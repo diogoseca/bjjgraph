@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Collar Drag in BJJ. Attacking perspective with setup, execution steps, and counters for back take from standing."
+description: "The Collar Drag pulls their collar or neck across their centerline while you hold the opposite arm. Step offline and circle around to their back."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Collar Drag in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag Attacker",
-  "description": "How to execute Collar Drag in BJJ. Attacking perspective with setup, execution steps, and counters for back take from standing.",
+  "description": "The Collar Drag pulls their collar or neck across their centerline while you hold the opposite arm. Step offline and circle around to their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

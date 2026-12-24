@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Fallback to Inside Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the controlled positional retreat from Saddle to Inside Ashi-Garami. Learn timing recognition, grip sequencing, and continuous control principles for preserving leg entanglement."
+description: "Saddle Fallback to Inside Ashi is a choice to make early. Grip the ankle, open the deeper leg entanglement, lay your inside leg over their hip and squeeze."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the controlled positional retreat from Saddle to Inside Ash
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Fallback to Inside Ashi Attacker",
-  "description": "Master the controlled positional retreat from Saddle to Inside Ashi-Garami. Learn timing recognition, grip sequencing, and continuous control principles for preserving leg entanglement.",
+  "description": "Saddle Fallback to Inside Ashi is a choice to make early. Grip the ankle, open the deeper leg entanglement, lay your inside leg over their hip and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

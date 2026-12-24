@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Seat Belt Control Back Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Rear Naked Choke from Seat Belt Control Back. Step-by-step grip transitions, arm placement, squeeze mechanics, and counter strategies."
+description: "The Rear Naked Choke from Seat Belt Control Back moves your over arm only a short way. Strip their hands with the under arm and wedge past their chin."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the Rear Naked Choke from Seat Belt Control Back. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Seat Belt Control Back Attacker",
-  "description": "Learn to finish the Rear Naked Choke from Seat Belt Control Back. Step-by-step grip transitions, arm placement, squeeze mechanics, and counter strategies.",
+  "description": "The Rear Naked Choke from Seat Belt Control Back moves your over arm only a short way. Strip their hands with the under arm and wedge past their chin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

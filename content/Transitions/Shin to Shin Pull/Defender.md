@@ -4,7 +4,7 @@
 
 ---
 title: "Shin to Shin Pull Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Shin to Shin Pull in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "To stop a Shin to Shin Pull as they sit, pull your lead leg back and strip the sleeve grip, drive into their upper body or circle away from that shin."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Shin to Shin Pull in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin to Shin Pull Defender",
-  "description": "How to defend against Shin to Shin Pull in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "To stop a Shin to Shin Pull as they sit, pull your lead leg back and strip the sleeve grip, drive into their upper body or circle away from that shin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

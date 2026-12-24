@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Backside 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the rotation from 50-50 Guard to Backside 50-50. Recognition cues, prevention tactics, and recovery options for bottom position."
+description: "Defending the 50-50 Guard to Backside 50-50, turn with your partner so your chest keeps facing them. Strip the grip on your heel or bridge into them."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending the rotation from 50-50 Guard to Backs
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Backside 50-50 Defender",
-  "description": "Complete guide to defending the rotation from 50-50 Guard to Backside 50-50. Recognition cues, prevention tactics, and recovery options for bottom position.",
+  "description": "Defending the 50-50 Guard to Backside 50-50, turn with your partner so your chest keeps facing them. Strip the grip on your heel or bridge into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

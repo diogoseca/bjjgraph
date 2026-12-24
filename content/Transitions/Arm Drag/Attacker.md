@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Arm Drag in BJJ. Attacking perspective with grip setup, execution steps, counters, and chain attacks to back control."
+description: "The Arm Drag sends their arm past their centerline in a circle while you move behind the shoulder. A seatbelt and both hooks complete the back take."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Arm Drag in BJJ. Attacking perspective with gri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag Attacker",
-  "description": "How to execute the Arm Drag in BJJ. Attacking perspective with grip setup, execution steps, counters, and chain attacks to back control.",
+  "description": "The Arm Drag sends their arm past their centerline in a circle while you move behind the shoulder. A seatbelt and both hooks complete the back take.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

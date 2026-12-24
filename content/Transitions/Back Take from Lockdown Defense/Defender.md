@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Lockdown Defense Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Back Take from Lockdown Defense in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Running an Electric Chair, you meet the Back Take from Lockdown Defense when they backstep. Clamp the lockdown, turn into them or let go for a knee shield."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Back Take from Lockdown Defense in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Lockdown Defense Defender",
-  "description": "How to defend against Back Take from Lockdown Defense in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Running an Electric Chair, you meet the Back Take from Lockdown Defense when they backstep. Clamp the lockdown, turn into them or let go for a knee shield.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

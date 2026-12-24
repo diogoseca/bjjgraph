@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Rear Naked Choke Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Rear Naked Choke Setup starts with a seatbelt grip. Peel off their defending hands, slip your arm beneath the chin, lock the figure four and hold the head."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Rear Naked Choke Setup in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke Setup Attacker",
-  "description": "How to execute Rear Naked Choke Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Rear Naked Choke Setup starts with a seatbelt grip. Peel off their defending hands, slip your arm beneath the chin, lock the figure four and hold the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

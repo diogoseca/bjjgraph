@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Rodeo Ride Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step execution from turtle control, setup requirements, counters and responses, and progressive training for this compression submission."
+description: "The Calf Slicer from Rodeo Ride slides your shin behind a turtled opponent's knee. Hold the foot, figure-four your legs and extend your hips to crush the calf."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Rodeo Ride Attacker",
-  "description": "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step execution from turtle control, setup requirements, counters and responses, and progressive training for this compression submission.",
+  "description": "The Calf Slicer from Rodeo Ride slides your shin behind a turtled opponent's knee. Hold the foot, figure-four your legs and extend your hips to crush the calf.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

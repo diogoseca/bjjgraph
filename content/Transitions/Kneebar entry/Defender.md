@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Kneebar entry from 50-50 Guard, bend your knee and pull the foot back. Turn your hips toward them and strip your foot from their armpit."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kneebar entry in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar entry Defender",
-  "description": "How to defend against Kneebar entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Kneebar entry from 50-50 Guard, bend your knee and pull the foot back. Turn your hips toward them and strip your foot from their armpit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

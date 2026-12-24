@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Cross Body Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Short Choke from Cross Body Ride. Recognition cues, grip fighting defense, escape paths, and systematic survival strategies against this high-percentage blood choke."
+description: "Defending the Short Choke from Cross Body, tuck your chin, put both hands on the choking arm and keep your hips moving. Recover half guard or turn into them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the Short Choke from Cross Body Ride. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Cross Body Defender",
-  "description": "Master defending the Short Choke from Cross Body Ride. Recognition cues, grip fighting defense, escape paths, and systematic survival strategies against this high-percentage blood choke.",
+  "description": "Defending the Short Choke from Cross Body, tuck your chin, put both hands on the choking arm and keep your hips moving. Recover half guard or turn into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

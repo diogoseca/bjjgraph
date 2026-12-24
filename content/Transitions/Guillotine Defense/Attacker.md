@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Defense Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Guillotine Defense in BJJ. Complete guide to escaping guillotine chokes with fulcrum control, hip distance, and systematic head extraction."
+description: "Guillotine Defense works at the wrist: push it down while your far hand holds their free one. Keep your spine rigid, circle to the choking side and slip out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Guillotine Defense in BJJ. Complete guide to escapi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Defense Attacker",
-  "description": "How to execute Guillotine Defense in BJJ. Complete guide to escaping guillotine chokes with fulcrum control, hip distance, and systematic head extraction.",
+  "description": "Guillotine Defense works at the wrist: push it down while your far hand holds their free one. Keep your spine rigid, circle to the choking side and slip out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

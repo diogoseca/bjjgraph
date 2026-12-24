@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Shin-to-Shin Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide to passing Shin-to-Shin Guard. Step-by-step shin clearing sequences, grip strategies, and passing progressions to achieve side control against modern open guard systems."
+description: "Pass Shin-to-Shin Guard wins the sleeves and upper body first. Circle away from the connected shin, clear it with your hips and cut your knee across."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide to passing Shin-to-Shin Guard. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Shin-to-Shin Guard Attacker",
-  "description": "Complete attacking guide to passing Shin-to-Shin Guard. Step-by-step shin clearing sequences, grip strategies, and passing progressions to achieve side control against modern open guard systems.",
+  "description": "Pass Shin-to-Shin Guard wins the sleeves and upper body first. Circle away from the connected shin, clear it with your hips and cut your knee across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

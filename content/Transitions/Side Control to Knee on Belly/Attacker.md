@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Knee on Belly Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master attacking the Side Control to Knee on Belly transition. Complete guide to timing, grip transfers, and explosive knee placement for seamless positional advancement from consolidated side control."
+description: "With Side Control to Knee on Belly, hold the crossface, shift your far grip and scoot toward their head. Then pop your hips up and land the knee on the torso."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master attacking the Side Control to Knee on Belly transition. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Knee on Belly Attacker",
-  "description": "Master attacking the Side Control to Knee on Belly transition. Complete guide to timing, grip transfers, and explosive knee placement for seamless positional advancement from consolidated side control.",
+  "description": "With Side Control to Knee on Belly, hold the crossface, shift your far grip and scoot toward their head. Then pop your hips up and land the knee on the torso.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

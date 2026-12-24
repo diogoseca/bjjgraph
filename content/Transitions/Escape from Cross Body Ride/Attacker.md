@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Cross Body Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Escape from Cross Body Ride in BJJ. Step-by-step guide covering frames, hip escapes, underhook establishment, and reversal mechanics to achieve side control top."
+description: "Escape from Cross Body Ride asks you to feel where their weight rests, post a forearm on their hip or thigh, switch your hips and underhook to reverse."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Escape from Cross Body Ride in BJJ. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Cross Body Ride Attacker",
-  "description": "Learn to execute the Escape from Cross Body Ride in BJJ. Step-by-step guide covering frames, hip escapes, underhook establishment, and reversal mechanics to achieve side control top.",
+  "description": "Escape from Cross Body Ride asks you to feel where their weight rests, post a forearm on their hip or thigh, switch your hips and underhook to reverse.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

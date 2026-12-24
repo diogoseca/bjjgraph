@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Knee Shield Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Sweep from Knee Shield in BJJ. Recognition cues, base management, and counter-passing strategies for the top player."
+description: "Against the Sweep from Knee Shield, the underhook is the thing to stop. Whizzer it, post your far hand wide or flatten them with a heavy crossface."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and counter the Sweep from Knee Shield in BJJ. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Knee Shield Defender",
-  "description": "Learn to defend and counter the Sweep from Knee Shield in BJJ. Recognition cues, base management, and counter-passing strategies for the top player.",
+  "description": "Against the Sweep from Knee Shield, the underhook is the thing to stop. Whizzer it, post your far hand wide or flatten them with a heavy crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

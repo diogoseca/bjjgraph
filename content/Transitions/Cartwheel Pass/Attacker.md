@@ -4,7 +4,7 @@
 
 ---
 title: "Cartwheel Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Cartwheel Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Cartwheel Pass is for you on top of Inverted Guard: step to the side, plant your lead hand beside their hip and swing your legs over theirs."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Cartwheel Pass in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cartwheel Pass Attacker",
-  "description": "How to execute Cartwheel Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Cartwheel Pass is for you on top of Inverted Guard: step to the side, plant your lead hand beside their hip and swing your legs over theirs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

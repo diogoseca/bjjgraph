@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Lasso Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for the Inverted Lasso Sweep. Step-by-step execution, timing cues, grip sequences, and chain attacks for sweeping from inverted lasso guard."
+description: "The Inverted Lasso Sweep throws them overhead into mount. Keep the lasso tight and the sleeve held, and extend your leg as they put weight forward."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for the Inverted Lasso Sweep. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Lasso Sweep Attacker",
-  "description": "Master the attacker perspective for the Inverted Lasso Sweep. Step-by-step execution, timing cues, grip sequences, and chain attacks for sweeping from inverted lasso guard.",
+  "description": "The Inverted Lasso Sweep throws them overhead into mount. Keep the lasso tight and the sleeve held, and extend your leg as they put weight forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

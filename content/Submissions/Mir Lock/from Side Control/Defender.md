@@ -4,7 +4,7 @@
 
 ---
 title: "Mir Lock from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Mir Lock in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Mir Lock from Side Control means keeping your elbows tight. If an arm is caught, grip your belt, lapel or pants before they lift the elbow."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Mir Lock in BJJ. Recognition, escape paths, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mir Lock from Side Control Defender",
-  "description": "How to defend against Mir Lock in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Mir Lock from Side Control means keeping your elbows tight. If an arm is caught, grip your belt, lapel or pants before they lift the elbow.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Rolling Back Take in BJJ. Recognition cues, defensive options, and escape strategies from turtle bottom."
+description: "Facing the Rolling Back Take from Turtle, react when weight loads your upper back. Post your far arm wide, turn into them or strip the grip under your arm."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Rolling Back Take in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Back Take Defender",
-  "description": "How to defend against Rolling Back Take in BJJ. Recognition cues, defensive options, and escape strategies from turtle bottom.",
+  "description": "Facing the Rolling Back Take from Turtle, react when weight loads your upper back. Post your far arm wide, turn into them or strip the grip under your arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

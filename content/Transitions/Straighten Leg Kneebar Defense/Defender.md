@@ -4,7 +4,7 @@
 
 ---
 title: "Straighten Leg Kneebar Defense Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to counter the straighten leg kneebar defense in BJJ. Technical guide covering grip maintenance, re-breaking mechanics, and transition attacks."
+description: "Against the Straighten Leg Kneebar Defense, you hold the leg. Pull it back into a bend, drive your hips higher up it or turn the foot into a heel hook."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to counter the straighten leg kneebar defense in BJJ. Techni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straighten Leg Kneebar Defense Defender",
-  "description": "Learn to counter the straighten leg kneebar defense in BJJ. Technical guide covering grip maintenance, re-breaking mechanics, and transition attacks.",
+  "description": "Against the Straighten Leg Kneebar Defense, you hold the leg. Pull it back into a bend, drive your hips higher up it or turn the foot into a heel hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

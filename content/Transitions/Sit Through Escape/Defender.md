@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Through Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Sit Through Escape in BJJ. Recognition cues, defensive options, and strategies for maintaining crab ride control."
+description: "The Sit Through Escape threatens your Crab Ride from below. Drive your chest into them, deepen the hook, circle with their turn or clamp a seat belt."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Sit Through Escape in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Through Escape Defender",
-  "description": "How to defend against Sit Through Escape in BJJ. Recognition cues, defensive options, and strategies for maintaining crab ride control.",
+  "description": "The Sit Through Escape threatens your Crab Ride from below. Drive your chest into them, deepen the hook, circle with their turn or clamp a seat belt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

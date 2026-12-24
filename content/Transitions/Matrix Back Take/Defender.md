@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Matrix Back Take in BJJ. Recognition cues, defensive options, timing windows, and escape strategies from turtle bottom."
+description: "Against the Matrix Back Take, you sit back on your heels with elbows on knees. If your armpit is threaded, turn into them, or granby roll away from the entry."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Matrix Back Take in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix Back Take Defender",
-  "description": "How to defend against the Matrix Back Take in BJJ. Recognition cues, defensive options, timing windows, and escape strategies from turtle bottom.",
+  "description": "Against the Matrix Back Take, you sit back on your heels with elbows on knees. If your armpit is threaded, turn into them, or granby roll away from the entry.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

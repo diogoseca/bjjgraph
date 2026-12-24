@@ -4,7 +4,7 @@
 
 ---
 title: "Counter from Estima Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for countering the Estima Lock in BJJ. Step-by-step guide to counter-rotation, grip breaking, framing, and guard recovery from inverted footlock."
+description: "Counter from Estima Lock is your way out from the bottom: counter-rotate the ankle, put your hands on their hips and hip escape as the grip comes apart."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for countering the Estima Lock in 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter from Estima Lock Attacker",
-  "description": "Master the attacker perspective for countering the Estima Lock in BJJ. Step-by-step guide to counter-rotation, grip breaking, framing, and guard recovery from inverted footlock.",
+  "description": "Counter from Estima Lock is your way out from the bottom: counter-rotate the ankle, put your hands on their hips and hip escape as the grip comes apart.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

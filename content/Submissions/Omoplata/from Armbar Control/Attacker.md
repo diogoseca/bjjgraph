@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Armbar Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the omoplata from armbar control position. Step-by-step execution guide with counters, common errors, and progressive training methods."
+description: "The Omoplata from Armbar Control turns their defense into your chance. As the arm bends, keep the wrist, open your legs and swing the far one over the head."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the omoplata from armbar control position. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Armbar Control Attacker",
-  "description": "Learn to attack the omoplata from armbar control position. Step-by-step execution guide with counters, common errors, and progressive training methods.",
+  "description": "The Omoplata from Armbar Control turns their defense into your chance. As the arm bends, keep the wrist, open your legs and swing the far one over the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

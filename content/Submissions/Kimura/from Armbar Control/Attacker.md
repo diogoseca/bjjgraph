@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Armbar Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Kimura from Armbar Control. Step-by-step guide covering grip transitions, figure-four setup, and rotational finishing details."
+description: "Switching to a Kimura from Armbar Control, keep hip contact and lock the figure four before you give up other holds. Shift your hips toward their head."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Kimura from Armbar Control. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Armbar Control Attacker",
-  "description": "Learn to attack with the Kimura from Armbar Control. Step-by-step guide covering grip transitions, figure-four setup, and rotational finishing details.",
+  "description": "Switching to a Kimura from Armbar Control, keep hip contact and lock the figure four before you give up other holds. Shift your hips toward their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

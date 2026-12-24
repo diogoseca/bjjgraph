@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak to Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Jailbreak to Back Take in BJJ. Recognition cues, defensive options, and escape strategies for the top player in half guard."
+description: "Against Jailbreak to Back Take, you choose early: kill the underhook, flatten them with a crossface or pull your hips back and let them reach turtle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Jailbreak to Back Take in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak to Back Take Defender",
-  "description": "How to defend against Jailbreak to Back Take in BJJ. Recognition cues, defensive options, and escape strategies for the top player in half guard.",
+  "description": "Against Jailbreak to Back Take, you choose early: kill the underhook, flatten them with a crossface or pull your hips back and let them reach turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

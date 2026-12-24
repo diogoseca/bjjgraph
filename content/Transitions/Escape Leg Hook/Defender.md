@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Leg Hook Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Escape Leg Hook from top position. Maintain hook control, prevent guard recovery, and advance the pass when the bottom player attempts systematic escape."
+description: "Keeping your hook against Escape Leg Hook takes chest pressure and control of their far hip. Sink the hook deeper as they angle out, or let go and pass."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Learn to defend against the Escape Leg Hook from top position. Mai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Leg Hook Defender",
-  "description": "Learn to defend against the Escape Leg Hook from top position. Maintain hook control, prevent guard recovery, and advance the pass when the bottom player attempts systematic escape.",
+  "description": "Keeping your hook against Escape Leg Hook takes chest pressure and control of their far hip. Sink the hook deeper as they angle out, or let go and pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

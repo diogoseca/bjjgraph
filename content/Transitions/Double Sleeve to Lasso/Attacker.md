@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve to Lasso Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Double Sleeve to Lasso guard transition. Step-by-step threading mechanics, grip management, timing windows, and chain attacks from lasso guard."
+description: "With Double Sleeve to Lasso, you hold both cuffs, pick an arm, lift and turn your hips and drive that shin across the tricep before straightening the leg."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Double Sleeve to Lasso guard transition. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve to Lasso Attacker",
-  "description": "Learn to execute the Double Sleeve to Lasso guard transition. Step-by-step threading mechanics, grip management, timing windows, and chain attacks from lasso guard.",
+  "description": "With Double Sleeve to Lasso, you hold both cuffs, pick an arm, lift and turn your hips and drive that shin across the tricep before straightening the leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

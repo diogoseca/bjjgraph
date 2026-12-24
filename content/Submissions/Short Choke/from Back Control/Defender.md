@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Short Choke from Back Control in BJJ. Recognition cues, grip stripping techniques, and escape sequences for this gi blood choke."
+description: "Defending the Short Choke from Back Control is about their first grip. As they reach, use two hands on the entering one, shrug and turn to the choking side."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Learn to defend and escape the Short Choke from Back Control in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Back Control Defender",
-  "description": "Learn to defend and escape the Short Choke from Back Control in BJJ. Recognition cues, grip stripping techniques, and escape sequences for this gi blood choke.",
+  "description": "Defending the Short Choke from Back Control is about their first grip. As they reach, use two hands on the entering one, shrug and turn to the choking side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Back Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Bow and Arrow Choke from back control. Step-by-step collar grip entry, leg leverage, finishing mechanics, and counter-strategies for this elite gi choke."
+description: "Bow and Arrow Choke from Back Control: hooks and seatbelt come first, the collar next. Holding collar and leg, you slide out sideways and extend."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the Bow and Arrow Choke from back control. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Back Control Attacker",
-  "description": "Learn to attack the Bow and Arrow Choke from back control. Step-by-step collar grip entry, leg leverage, finishing mechanics, and counter-strategies for this elite gi choke.",
+  "description": "Bow and Arrow Choke from Back Control: hooks and seatbelt come first, the collar next. Holding collar and leg, you slide out sideways and extend.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

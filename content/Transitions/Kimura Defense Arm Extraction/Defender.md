@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Defense Arm Extraction Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master the defender perspective against Kimura Defense Arm Extraction. Learn grip retention strategies, sweep timing, and counter-techniques to maintain Kimura Trap offensive pressure when opponents attempt arm extraction."
+description: "Against the Kimura Defense Arm Extraction, your figure four is under threat. Keep elbows tight and your grip deep, or take the back as they make space."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master the defender perspective against Kimura Defense Arm Extract
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Defense Arm Extraction Defender",
-  "description": "Master the defender perspective against Kimura Defense Arm Extraction. Learn grip retention strategies, sweep timing, and counter-techniques to maintain Kimura Trap offensive pressure when opponents attempt arm extraction.",
+  "description": "Against the Kimura Defense Arm Extraction, your figure four is under threat. Keep elbows tight and your grip deep, or take the back as they make space.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

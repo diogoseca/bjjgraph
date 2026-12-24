@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Lasso Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Russian Lasso Sweep. Learn recognition cues, prevention strategies, and recovery techniques when facing this rotational sweep from Russian Leg Lasso guard."
+description: "Facing the Russian Lasso Sweep, strip the collar grip with both hands, sprawl your hips back or post your free hand on the side they are tipping you to."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the Russian Lasso Sweep. Learn re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Lasso Sweep Defender",
-  "description": "Complete defensive guide against the Russian Lasso Sweep. Learn recognition cues, prevention strategies, and recovery techniques when facing this rotational sweep from Russian Leg Lasso guard.",
+  "description": "Facing the Russian Lasso Sweep, strip the collar grip with both hands, sprawl your hips back or post your free hand on the side they are tipping you to.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Body Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the cross collar choke from body triangle. Recognition cues, grip fighting strategies, and escape sequences to survive this attack."
+description: "Under the Cross Collar Choke from Body Triangle, keep a hand guarding your collar and your chin tucked. Strip their grip before the second one lands."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to defend the cross collar choke from body triangle. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Body Triangle Defender",
-  "description": "Learn to defend the cross collar choke from body triangle. Recognition cues, grip fighting strategies, and escape sequences to survive this attack.",
+  "description": "Under the Cross Collar Choke from Body Triangle, keep a hand guarding your collar and your chin tucked. Strip their grip before the second one lands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

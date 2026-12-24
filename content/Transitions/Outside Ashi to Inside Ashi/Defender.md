@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi to Inside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against the Outside Ashi to Inside Ashi counter-entanglement. Recognize, prevent, and counter opponent reversal attempts during leg lock exchanges."
+description: "Against Outside Ashi to Inside Ashi, you hold their leg and they want yours. Keep your leg triangle tight so their free leg has no room to thread."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending against the Outside Ashi to Inside Ashi counter-e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi to Inside Ashi Defender",
-  "description": "Master defending against the Outside Ashi to Inside Ashi counter-entanglement. Recognize, prevent, and counter opponent reversal attempts during leg lock exchanges.",
+  "description": "Against Outside Ashi to Inside Ashi, you hold their leg and they want yours. Keep your leg triangle tight so their free leg has no room to thread.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Drive Sweep from Dogfight Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Forward Drive Sweep from Dogfight in BJJ. Recognition cues, defensive timing, and counter techniques to maintain top position in the Dogfight."
+description: "The Forward Drive Sweep from Dogfight stalls when you sprawl on a whizzer, turn their head with a crossface or post your far leg wide and sink your base."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend the Forward Drive Sweep from Dogfight in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Drive Sweep from Dogfight Defender",
-  "description": "Learn to defend the Forward Drive Sweep from Dogfight in BJJ. Recognition cues, defensive timing, and counter techniques to maintain top position in the Dogfight.",
+  "description": "The Forward Drive Sweep from Dogfight stalls when you sprawl on a whizzer, turn their head with a crossface or post your far leg wide and sink your base.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

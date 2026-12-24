@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Kuzure Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the arm triangle from Kuzure Kesa Gatame. Recognize the arm repositioning, prevent the head-and-arm lock, and escape to safe positions."
+description: "In Kuzure Kesa Gatame your arm is already isolated, so the Arm Triangle needs only to raise it to your neck. Keep it low, against your body, or turn in."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the arm triangle from Kuzure Kesa Gatame. Recogniz
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Kuzure Kesa Gatame Defender",
-  "description": "Learn to defend the arm triangle from Kuzure Kesa Gatame. Recognize the arm repositioning, prevent the head-and-arm lock, and escape to safe positions.",
+  "description": "In Kuzure Kesa Gatame your arm is already isolated, so the Arm Triangle needs only to raise it to your neck. Keep it low, against your body, or turn in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

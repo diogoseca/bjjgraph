@@ -4,7 +4,7 @@
 
 ---
 title: "Distance Creation to Reset Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Distance Creation to Reset in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "As the Lapel Guard player facing Distance Creation to Reset, pull the wrap tighter, hold on with your gripping hand and chase the back as they step away."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Distance Creation to Reset in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Distance Creation to Reset Defender",
-  "description": "How to defend against Distance Creation to Reset in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "As the Lapel Guard player facing Distance Creation to Reset, pull the wrap tighter, hold on with your gripping hand and chase the back as they step away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

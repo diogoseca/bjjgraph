@@ -4,7 +4,7 @@
 
 ---
 title: "Boston Crab from Turtle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Boston Crab in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "A compression hold on the lower back, the Boston Crab from Turtle takes both ankles. Many competition rules restrict it, and release must be controlled."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Boston Crab in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boston Crab from Turtle Attacker",
-  "description": "How to execute Boston Crab in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "A compression hold on the lower back, the Boston Crab from Turtle takes both ankles. Many competition rules restrict it, and release must be controlled.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

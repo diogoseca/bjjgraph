@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Guillotine Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the guillotine choke from guillotine control. Recognition cues, escape mechanics, and survival strategies."
+description: "Stuck in the Guillotine Choke from Guillotine Control, tuck your chin and fight the clasp with both hands. Posting on their hips can help free your head."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the guillotine choke from guillot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Guillotine Control Defender",
-  "description": "Complete defensive guide against the guillotine choke from guillotine control. Recognition cues, escape mechanics, and survival strategies.",
+  "description": "Stuck in the Guillotine Choke from Guillotine Control, tuck your chin and fight the clasp with both hands. Posting on their hips can help free your head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

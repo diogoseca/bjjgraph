@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and escape the North-South Choke from Kesa Gatame. Recognition cues, early-stage prevention, escape timing, and guard recovery techniques."
+description: "Defending the North-South Choke from Kesa Gatame is timed for their rotation. Frame on the shoulder, tuck your chin and get your knees in to regain guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and escape the North-South Choke from Kesa Gatame. R
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Kesa Gatame Defender",
-  "description": "How to defend and escape the North-South Choke from Kesa Gatame. Recognition cues, early-stage prevention, escape timing, and guard recovery techniques.",
+  "description": "Defending the North-South Choke from Kesa Gatame is timed for their rotation. Frame on the shoulder, tuck your chin and get your knees in to regain guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Cross Ashi-Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the toe hold from cross ashi-garami. Step-by-step grip setup, rotational finishing mechanics, and counter strategies for common defenses."
+description: "The Toe Hold from Cross Ashi-Garami has your top hand reach over the toes to your own wrist. Pull the foot snug to your body and rotate from the core."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to attack with the toe hold from cross ashi-garami. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Cross Ashi-Garami Attacker",
-  "description": "Learn to attack with the toe hold from cross ashi-garami. Step-by-step grip setup, rotational finishing mechanics, and counter strategies for common defenses.",
+  "description": "The Toe Hold from Cross Ashi-Garami has your top hand reach over the toes to your own wrist. Pull the foot snug to your body and rotate from the core.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

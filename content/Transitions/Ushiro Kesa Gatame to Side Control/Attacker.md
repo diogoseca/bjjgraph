@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Ushiro Kesa Gatame to Side Control transition from the attacker perspective. Step-by-step rotation mechanics, pressure maintenance, and grip transitions for securing standard side control."
+description: "Going from Ushiro Kesa Gatame to Side Control keeps their near arm trapped as you turn. Slide your near knee to the hip line, then settle chest to chest."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Ushiro Kesa Gatame to Side Control transition from the 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame to Side Control Attacker",
-  "description": "Master the Ushiro Kesa Gatame to Side Control transition from the attacker perspective. Step-by-step rotation mechanics, pressure maintenance, and grip transitions for securing standard side control.",
+  "description": "Going from Ushiro Kesa Gatame to Side Control keeps their near arm trapped as you turn. Slide your near knee to the hip line, then settle chest to chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

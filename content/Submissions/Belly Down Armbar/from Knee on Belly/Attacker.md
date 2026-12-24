@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Knee on Belly Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the belly down armbar finish from knee on belly. Step-by-step attacking guide with arm isolation, rotation mechanics, and finishing details."
+description: "Knee on Belly makes them push to breathe, and that arm starts your Belly Down Armbar. Two hands on the wrist, then keep pulling through every step."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the belly down armbar finish from knee on belly. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Knee on Belly Attacker",
-  "description": "Learn to execute the belly down armbar finish from knee on belly. Step-by-step attacking guide with arm isolation, rotation mechanics, and finishing details.",
+  "description": "Knee on Belly makes them push to breathe, and that arm starts your Belly Down Armbar. Two hands on the wrist, then keep pulling through every step.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

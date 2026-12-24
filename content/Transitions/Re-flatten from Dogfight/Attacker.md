@@ -4,7 +4,7 @@
 
 ---
 title: "Re-flatten from Dogfight Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Re-flatten from Dogfight as the top player. Detailed crossface, whizzer, and hip drive mechanics to collapse opponent's dogfight posture and return to half guard top."
+description: "Re-flatten from Dogfight works from your knees on top. Thread a whizzer, press your shoulder across their jaw and twist them down off their posting leg."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Re-flatten from Dogfight as the top player. D
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Re-flatten from Dogfight Attacker",
-  "description": "Learn to execute the Re-flatten from Dogfight as the top player. Detailed crossface, whizzer, and hip drive mechanics to collapse opponent's dogfight posture and return to half guard top.",
+  "description": "Re-flatten from Dogfight works from your knees on top. Thread a whizzer, press your shoulder across their jaw and twist them down off their posting leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

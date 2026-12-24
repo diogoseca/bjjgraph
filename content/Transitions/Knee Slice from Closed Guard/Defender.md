@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the knee slice pass from closed guard bottom. Recognition cues, guard retention, counter-sweeps, and knee shield defense strategies."
+description: "Defending the Knee Slice from Closed Guard happens as your guard opens. Lock your ankles again, set a shin across their hip or underhook and sweep."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to defend and counter the knee slice pass from closed guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Closed Guard Defender",
-  "description": "Learn to defend and counter the knee slice pass from closed guard bottom. Recognition cues, guard retention, counter-sweeps, and knee shield defense strategies.",
+  "description": "Defending the Knee Slice from Closed Guard happens as your guard opens. Lock your ankles again, set a shin across their hip or underhook and sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

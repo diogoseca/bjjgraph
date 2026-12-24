@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Double Sleeve Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide for retaining Double Sleeve Guard against passing attempts. Recognition cues, guard retention techniques, and sweep opportunities for the bottom player."
+description: "To stop the pass on your Double Sleeve Guard, keep tension in both sleeve grips and your feet active. Re-grip as soon as they break one and follow their angle."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide for retaining Double Sleeve Guard against
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Double Sleeve Guard Defender",
-  "description": "Complete defensive guide for retaining Double Sleeve Guard against passing attempts. Recognition cues, guard retention techniques, and sweep opportunities for the bottom player.",
+  "description": "To stop the pass on your Double Sleeve Guard, keep tension in both sleeve grips and your feet active. Re-grip as soon as they break one and follow their angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

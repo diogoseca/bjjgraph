@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from North-South Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Armbar from North-South in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Armbar from North-South, clasp your hands before they spin. If caught, bend the arm, or bridge into them and slip your near knee between."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Armbar from North-South in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from North-South Defender",
-  "description": "How to defend against Armbar from North-South in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Armbar from North-South, clasp your hands before they spin. If caught, bend the arm, or bridge into them and slip your near knee between.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

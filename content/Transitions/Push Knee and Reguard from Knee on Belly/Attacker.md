@@ -4,7 +4,7 @@
 
 ---
 title: "Push Knee and Reguard from Knee on Belly Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the push knee and reguard escape from Knee on Belly. Step-by-step guide covering hand placement, timing, hip escape mechanics, and guard recovery."
+description: "Push Knee and Reguard from Knee on Belly takes three actions at once: shove the knee off, move your hips away and slide your legs in to rebuild guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the push knee and reguard escape from Knee on Bel
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Push Knee and Reguard from Knee on Belly Attacker",
-  "description": "Learn to execute the push knee and reguard escape from Knee on Belly. Step-by-step guide covering hand placement, timing, hip escape mechanics, and guard recovery.",
+  "description": "Push Knee and Reguard from Knee on Belly takes three actions at once: shove the knee off, move your hips away and slide your legs in to rebuild guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

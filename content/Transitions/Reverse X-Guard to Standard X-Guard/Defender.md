@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard to Standard X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Reverse X-Guard to Standard X-Guard in BJJ. Recognition cues, defensive options, and escape strategies for the top player."
+description: "As they switch from Reverse X-Guard to Standard X-Guard, their hooks go light. Backstep your leg out, smash their hips flat or strip the sleeve grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Reverse X-Guard to Standard X-Guard in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard to Standard X-Guard Defender",
-  "description": "How to defend against Reverse X-Guard to Standard X-Guard in BJJ. Recognition cues, defensive options, and escape strategies for the top player.",
+  "description": "As they switch from Reverse X-Guard to Standard X-Guard, their hooks go light. Backstep your leg out, smash their hips flat or strip the sleeve grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

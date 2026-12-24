@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura on Trapped Arm Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura on Trapped Arm in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Kimura on Trapped Arm means acting before their figure four closes. Straighten the wrapped arm, grab your own belt or bridge to face them."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Kimura on Trapped Arm in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura on Trapped Arm Defender",
-  "description": "How to defend against Kimura on Trapped Arm in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Kimura on Trapped Arm means acting before their figure four closes. Straighten the wrapped arm, grab your own belt or bridge to face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

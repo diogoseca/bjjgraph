@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap to Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Gift Wrap to Back in BJJ. Recognition cues, defensive options, and escape strategies from the bottom perspective."
+description: "Defending Gift Wrap to Back under S Mount: do not turn away. Keep your arm from crossing your body and face them before the wrap locks on your neck."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Gift Wrap to Back in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap to Back Defender",
-  "description": "How to defend against Gift Wrap to Back in BJJ. Recognition cues, defensive options, and escape strategies from the bottom perspective.",
+  "description": "Defending Gift Wrap to Back under S Mount: do not turn away. Keep your arm from crossing your body and face them before the wrap locks on your neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Armbar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Triangle from Armbar as the attacker. Learn to read armbar defense patterns and execute smooth leg reconfiguration into a locked triangle choke from armbar control."
+description: "Using Triangle from Armbar, you stop fighting their defence and change attacks. Seat your knee behind the neck and walk your shoulders into an angle."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the Triangle from Armbar as the attacker. Learn to read arm
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Armbar Attacker",
-  "description": "Master the Triangle from Armbar as the attacker. Learn to read armbar defense patterns and execute smooth leg reconfiguration into a locked triangle choke from armbar control.",
+  "description": "Using Triangle from Armbar, you stop fighting their defence and change attacks. Seat your knee behind the neck and walk your shoulders into an angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Rear Triangle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete guide to finishing the Rear Naked Choke from Rear Triangle. Learn grip sequences, arm threading, and pressure application with triangle leg control."
+description: "The Rear Naked Choke from Rear Triangle leaves both your hands free, as the legs do the holding. Set the choking arm deep, then squeeze the triangle too."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Complete guide to finishing the Rear Naked Choke from Rear Triangl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Rear Triangle Attacker",
-  "description": "Complete guide to finishing the Rear Naked Choke from Rear Triangle. Learn grip sequences, arm threading, and pressure application with triangle leg control.",
+  "description": "The Rear Naked Choke from Rear Triangle leaves both your hands free, as the legs do the holding. Set the choking arm deep, then squeeze the triangle too.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Break from Mission Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend your Mission Control against the top player's posture break attempt. Grip retention, transition timing to New York and Zombie, and counterattack strategies for rubber guard players."
+description: "Stopping the Posture Break from Mission Control takes constant head control and high hips. Grip again each time they strip a hand, and attack as they rise."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend your Mission Control against the top player's post
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Break from Mission Control Defender",
-  "description": "Learn to defend your Mission Control against the top player's posture break attempt. Grip retention, transition timing to New York and Zombie, and counterattack strategies for rubber guard players.",
+  "description": "Stopping the Posture Break from Mission Control takes constant head control and high hips. Grip again each time they strip a hand, and attack as they rise.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

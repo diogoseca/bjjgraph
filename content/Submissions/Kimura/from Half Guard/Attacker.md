@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Half Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kimura from Half Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "From bottom Half Guard, your Kimura can finish, sweep or take the back. Keep hips joined so they cannot roll out, and pick by how they defend."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kimura from Half Guard in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Half Guard Attacker",
-  "description": "How to execute Kimura from Half Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "From bottom Half Guard, your Kimura can finish, sweep or take the back. Keep hips joined so they cannot roll out, and pick by how they defend.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

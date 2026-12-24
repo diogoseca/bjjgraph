@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Double Jump Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Transition to Double Jump from Half Guard Bottom. Recognition cues, prevention strategies, and counter-techniques to avoid bilateral hook establishment."
+description: "Turning to Turtle invites Half Guard to Double Jump. Keep your knees tight and hips low, or sit back into butterfly hooks before theirs go in."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against the Transition to Double Jump from Half Guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Double Jump Defender",
-  "description": "How to defend against the Transition to Double Jump from Half Guard Bottom. Recognition cues, prevention strategies, and counter-techniques to avoid bilateral hook establishment.",
+  "description": "Turning to Turtle invites Half Guard to Double Jump. Keep your knees tight and hips low, or sit back into butterfly hooks before theirs go in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

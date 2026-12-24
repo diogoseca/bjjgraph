@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape to Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Hip Escape to Turtle from body triangle in BJJ. Step-by-step escape with breathing management, lock clearing, and turtle transition."
+description: "With Hip Escape to Turtle, you breathe shallow under the Body Triangle, turn your hips toward the triangle side and wedge an elbow in once the lock opens."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Hip Escape to Turtle from body triangle in BJJ. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape to Turtle Attacker",
-  "description": "How to execute Hip Escape to Turtle from body triangle in BJJ. Step-by-step escape with breathing management, lock clearing, and turtle transition.",
+  "description": "With Hip Escape to Turtle, you breathe shallow under the Body Triangle, turn your hips toward the triangle side and wedge an elbow in once the lock opens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

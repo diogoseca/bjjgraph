@@ -4,7 +4,7 @@
 
 ---
 title: "Tomoe Nage Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Tomoe Nage in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Facing Tomoe Nage, keep your hips behind your feet and fight the grips. Sprawl as they drop, circle out of the arc or flatten them before the kick."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Tomoe Nage in BJJ. Recognition cues, defensi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tomoe Nage Defender",
-  "description": "How to defend against Tomoe Nage in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Facing Tomoe Nage, keep your hips behind your feet and fight the grips. Sprawl as they drop, circle out of the arc or flatten them before the kick.",
   "alternateName": ["Circle Throw", "Wheel Throw"],
   "isPartOf": {
     "@type": "WebSite",

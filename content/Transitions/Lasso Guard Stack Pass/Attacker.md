@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Stack Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Lasso Guard Stack Pass. Step-by-step guide to stacking pressure, neutralizing lasso control, clearing the guard, and completing the pass to side control."
+description: "The Lasso Guard Stack Pass answers the lasso with pressure, not grip breaking. Grip the pants at their free knee, step in and stack their hips up high."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master executing the Lasso Guard Stack Pass. Step-by-step guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Stack Pass Attacker",
-  "description": "Master executing the Lasso Guard Stack Pass. Step-by-step guide to stacking pressure, neutralizing lasso control, clearing the guard, and completing the pass to side control.",
+  "description": "The Lasso Guard Stack Pass answers the lasso with pressure, not grip breaking. Grip the pants at their free knee, step in and stack their hips up high.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

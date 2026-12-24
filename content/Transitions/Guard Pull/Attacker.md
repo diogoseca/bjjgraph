@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pull Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Guard Pull in BJJ. Attacking perspective with setup, execution steps, and counters for pulling to your preferred guard."
+description: "The Guard Pull starts standing with firm grips. Tug their posture forward, lower your hips to the mat and set your feet and legs as you land."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Guard Pull in BJJ. Attacking perspective with setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pull Attacker",
-  "description": "How to execute Guard Pull in BJJ. Attacking perspective with setup, execution steps, and counters for pulling to your preferred guard.",
+  "description": "The Guard Pull starts standing with firm grips. Tug their posture forward, lower your hips to the mat and set your feet and legs as you land.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

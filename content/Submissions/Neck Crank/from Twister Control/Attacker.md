@@ -4,7 +4,7 @@
 
 ---
 title: "Neck Crank from Twister Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the neck crank from Twister Control. Step-by-step execution covering grip mechanics, progressive pressure application, and safe finishing protocols."
+description: "The Neck Crank from Twister Control loads a spine the position has already rotated. Keep leg control, take the head and pull slowly, releasing on the tap."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the neck crank from Twister Control. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Neck Crank from Twister Control Attacker",
-  "description": "Learn to attack with the neck crank from Twister Control. Step-by-step execution covering grip mechanics, progressive pressure application, and safe finishing protocols.",
+  "description": "The Neck Crank from Twister Control loads a spine the position has already rotated. Keep leg control, take the head and pull slowly, releasing on the tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

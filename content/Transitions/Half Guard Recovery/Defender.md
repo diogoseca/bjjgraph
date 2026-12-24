@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent Half Guard Recovery in BJJ. Top player strategies for maintaining leg drag control, shutting down guard recovery, and advancing to dominant positions."
+description: "Keeping Leg Drag Control against Half Guard Recovery: pin their near hip with your chest, strip the arm frame, or backstep behind as they turn."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to prevent Half Guard Recovery in BJJ. Top player strategies f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Recovery Defender",
-  "description": "How to prevent Half Guard Recovery in BJJ. Top player strategies for maintaining leg drag control, shutting down guard recovery, and advancing to dominant positions.",
+  "description": "Keeping Leg Drag Control against Half Guard Recovery: pin their near hip with your chest, strip the arm frame, or backstep behind as they turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

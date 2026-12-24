@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Kuzure Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the bridge escape from Kuzure Kesa Gatame bottom. Learn explosive hip mechanics, directional bridging, timing windows, and half guard recovery sequences."
+description: "On the Bridge Escape from Kuzure Kesa Gatame, turn your head for air and set your feet close. Lift your hips as they regrip, then jam a knee in quickly."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the bridge escape from Kuzure Kesa Gat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Kuzure Kesa Gatame Attacker",
-  "description": "Complete guide to executing the bridge escape from Kuzure Kesa Gatame bottom. Learn explosive hip mechanics, directional bridging, timing windows, and half guard recovery sequences.",
+  "description": "On the Bridge Escape from Kuzure Kesa Gatame, turn your head for air and set your feet close. Lift your hips as they regrip, then jam a knee in quickly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

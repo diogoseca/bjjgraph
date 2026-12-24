@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the kneebar from Saddle in BJJ. Recognition of the heel-hook-to-kneebar transition, escape paths, and safety-first defensive strategy."
+description: "Trapped in the Saddle, meet the Kneebar as their grip leaves your heel. Curl your leg back, hold your shin and break their prayer grip at your ankle."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against the kneebar from Saddle in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Saddle Defender",
-  "description": "How to defend against the kneebar from Saddle in BJJ. Recognition of the heel-hook-to-kneebar transition, escape paths, and safety-first defensive strategy.",
+  "description": "Trapped in the Saddle, meet the Kneebar as their grip leaves your heel. Curl your leg back, hold your shin and break their prayer grip at your ankle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

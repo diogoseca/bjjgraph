@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Arm Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Gift Wrap Arm Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for freeing the trapped arm."
+description: "Gift Wrap Arm Recovery guards your neck with the free hand. On your side, relax the trapped arm, shrimp, turn that shoulder to the mat and withdraw."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Gift Wrap Arm Recovery in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Arm Recovery Attacker",
-  "description": "How to execute Gift Wrap Arm Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for freeing the trapped arm.",
+  "description": "Gift Wrap Arm Recovery guards your neck with the free hand. On your side, relax the trapped arm, shrimp, turn that shoulder to the mat and withdraw.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

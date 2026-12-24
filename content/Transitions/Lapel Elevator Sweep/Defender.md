@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Elevator Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lapel Elevator Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "On top against the Lapel Elevator Sweep, remove the lapel, hook or sleeve grip. Unwind the cloth, post wide with your weight toward the hook, or stand tall."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lapel Elevator Sweep in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Elevator Sweep Defender",
-  "description": "How to defend against Lapel Elevator Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "On top against the Lapel Elevator Sweep, remove the lapel, hook or sleeve grip. Unwind the cloth, post wide with your weight toward the hook, or stand tall.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

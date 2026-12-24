@@ -4,7 +4,7 @@
 
 ---
 title: "Spine Lock from Truck Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Spine Lock in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Spine Lock from Truck squeezes the lower back with your hips set right above it. Hold the near leg, curve the spine further and keep the pressure steady."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Spine Lock in BJJ. Attacking perspective with setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spine Lock from Truck Attacker",
-  "description": "How to execute Spine Lock in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Spine Lock from Truck squeezes the lower back with your hips set right above it. Hold the near leg, curve the spine further and keep the pressure steady.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

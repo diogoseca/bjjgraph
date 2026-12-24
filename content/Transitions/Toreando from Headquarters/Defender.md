@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando from Headquarters Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Toreando pass from Headquarters. Recognition cues, timing-based defenses, guard recovery techniques, and counter-sweep strategies."
+description: "Facing a Toreando from Headquarters, pull your knees to your chest, hold the passer by the collar or hip escape and slip your near knee between you."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the Toreando pass from Headquarte
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando from Headquarters Defender",
-  "description": "Complete defensive guide against the Toreando pass from Headquarters. Recognition cues, timing-based defenses, guard recovery techniques, and counter-sweep strategies.",
+  "description": "Facing a Toreando from Headquarters, pull your knees to your chest, hold the passer by the collar or hip escape and slip your near knee between you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

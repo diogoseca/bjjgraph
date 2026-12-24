@@ -185,7 +185,7 @@
   ],
   "attacker": {
     "name": "from Half Guard Attacker",
-    "description": "How to execute Kimura from Half Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "From bottom Half Guard, your Kimura can finish, sweep or take the back. Keep hips joined so they cannot roll out, and pick by how they defend.",
     "overview": "The **Kimura from Half Guard** is one of the most versatile shoulder locks in Brazilian Jiu-Jitsu, applicable from both top and bottom positions. From bottom half guard, the Kimura serves as a powerful sweep, back take, and submission threat that capitalizes on the opponent's commitment to passing. The technique exploits the natural underhook battle that occurs in half guard, transforming defensive frames into offensive attack chains. The submission targets the shoulder joint through a figure-four grip configuration, creating rotational pressure on the glenohumeral joint and surrounding connective tissue. What makes this variation particularly effective is its capacity to create dilemmas: opponents must choose between defending the submission, preventing the sweep, or stopping the back take. This multi-threat system exemplifies modern half guard strategy, where single techniques branch into complete attacking sequences based on defensive reactions.",
     "key_principles": [
       "**Control before submission** - Establish figure-four grip and positional control before applying rotational pressure",
@@ -696,7 +696,7 @@
   },
   "defender": {
     "name": "from Half Guard Defender",
-    "description": "How to defend against Kimura from Half Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Kimura from Half Guard starts with your elbow tight to your ribs. Peel their grip off your wrist, crossface them flat or grab your own thigh.",
     "overview": "Defending the **Kimura from Half Guard** requires early recognition, disciplined arm positioning, and systematic grip defense before the figure-four is fully locked. The Kimura from half guard is particularly dangerous because the attacker can branch into sweeps and back takes if you defend the submission incorrectly, creating a trilemma that punishes reactive defense. As the top player in half guard, you must understand that the underhook battle is the gateway to the Kimura - every time the bottom player secures wrist control on your posting arm, the Kimura sequence has begun. Successful defense starts before the figure-four is completed by maintaining strong elbow discipline, keeping your arm tight to your body, and denying the angle change that creates finishing leverage. Once the figure-four is locked, your defensive options narrow significantly, making early intervention critical. The defender must also understand which escapes lead to favorable positions versus those that expose the back or create sweep opportunities for the attacker.",
     "key_principles": [
       "**Elbow discipline** - Keep your elbow tight to your ribs and never let it extend away from your body when in half guard top",

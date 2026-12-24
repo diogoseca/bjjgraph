@@ -4,7 +4,7 @@
 
 ---
 title: "Counter heel hook Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Counter heel hook in BJJ. Recognition cues, defensive options, and escape strategies when opponent counters your heel hook."
+description: "Meeting a Counter heel hook while attacking from the top of 50-50 Guard, strip their grip early or give up your own attack and pull your heel out."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Counter heel hook in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter heel hook Defender",
-  "description": "How to defend against Counter heel hook in BJJ. Recognition cues, defensive options, and escape strategies when opponent counters your heel hook.",
+  "description": "Meeting a Counter heel hook while attacking from the top of 50-50 Guard, strip their grip early or give up your own attack and pull your heel out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

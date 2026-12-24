@@ -4,7 +4,7 @@
 
 ---
 title: "Strip Russian Leg Lasso Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against Strip Russian Leg Lasso in BJJ. Learn to maintain your Russian Leg Lasso guard, counter strip attempts, and capitalize on openings."
+description: "Keeping your lasso against Strip Russian Leg Lasso means catching each grip again, driving your foot past their shoulder or sweeping as they break a grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending against Strip Russian Leg Lasso in BJJ. Learn to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Strip Russian Leg Lasso Defender",
-  "description": "Master defending against Strip Russian Leg Lasso in BJJ. Learn to maintain your Russian Leg Lasso guard, counter strip attempts, and capitalize on openings.",
+  "description": "Keeping your lasso against Strip Russian Leg Lasso means catching each grip again, driving your foot past their shoulder or sweeping as they break a grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

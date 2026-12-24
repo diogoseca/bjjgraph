@@ -97,7 +97,7 @@
   ],
   "attacker": {
     "name": "Lasso Guard Pass Attacker",
-    "description": "How to execute Lasso Guard Pass in BJJ. Attacking perspective with setup, execution steps, and counters for defeating lasso hooks.",
+    "description": "Attacking with the Lasso Guard Pass, do not fight the lever head on. Stand, step your outside leg past, clear the hook and drive your knee into their hip.",
     "overview": "The Lasso Guard Pass from the attacker's perspective is about systematically dismantling one of the most mechanically strong open guard controls in gi BJJ. The passer must understand that the lasso creates a lever system through the trapped arm, and that fighting this lever head-on wastes energy while creating sweep opportunities for the guard player. Instead, the pass follows a precise sequence: control the sleeve to limit the guard player's offensive options, stand to reduce the lasso's mechanical advantage, step outside the lasso leg to change the angle of the lever, clear the hook through shoulder rotation, and immediately secure hip control before completing the pass to side control. Each step builds on the previous one, and skipping steps typically results in the guard player recovering or sweeping.",
     "key_principles": [
       "Control the lassoed arm to prevent opponent from maintaining distance and angle",
@@ -381,7 +381,7 @@
   },
   "defender": {
     "name": "Lasso Guard Pass Defender",
-    "description": "How to defend against Lasso Guard Pass in BJJ. Recognition cues, defensive options, guard retention, and sweep counters from lasso bottom.",
+    "description": "Against the Lasso Guard Pass, you keep the lasso stretched and your hips side on. Turn with their step, post your free foot on their hip or switch guards.",
     "overview": "Defending the Lasso Guard Pass means you are the lasso guard player whose guard is being passed. Your primary objective is maintaining the structural integrity of your lasso control while recognizing and countering the passer's systematic attempts to dismantle it. The defender holds a significant mechanical advantage through the lasso hook and sleeve grip, but this advantage erodes rapidly once the passer establishes proper angles and begins clearing the hook. Effective defense requires proactive grip management, hip mobility, and the ability to threaten sweeps and submissions that punish the passer for committing to the pass. Understanding the passer's step-by-step sequence allows you to identify which phase they are in and apply the appropriate counter at each stage, turning their passing attempt into your attacking opportunity.",
     "key_principles": [
       "Maintain constant tension on the sleeve grip and lasso leg extension to preserve the mechanical advantage of the position",

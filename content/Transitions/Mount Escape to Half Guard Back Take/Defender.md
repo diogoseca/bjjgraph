@@ -4,7 +4,7 @@
 
 ---
 title: "Mount Escape to Half Guard Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Mount Escape to Half Guard Back Take chain in BJJ. Prevent the back take after recovering mount or settling into half guard top."
+description: "Mount Escape to Half Guard Back Take is aimed at your back. Once your Mount is lost, crossface them and deny the underhook before they can come up on it."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against the Mount Escape to Half Guard Back Take cha
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount Escape to Half Guard Back Take Defender",
-  "description": "How to defend against the Mount Escape to Half Guard Back Take chain in BJJ. Prevent the back take after recovering mount or settling into half guard top.",
+  "description": "Mount Escape to Half Guard Back Take is aimed at your back. Once your Mount is lost, crossface them and deny the underhook before they can come up on it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

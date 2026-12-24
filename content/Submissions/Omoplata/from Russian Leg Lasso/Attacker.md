@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Russian Leg Lasso Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the omoplata from Russian Leg Lasso. Expert guide covering lasso-to-shoulder-lock conversion with systematic execution steps and counters."
+description: "The Omoplata from Russian Leg Lasso reuses the leg wound around their arm. Plant your other foot to sit up, take hip control and lean over the trapped arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the omoplata from Russian Leg Lasso. Expert guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Russian Leg Lasso Attacker",
-  "description": "Learn to attack the omoplata from Russian Leg Lasso. Expert guide covering lasso-to-shoulder-lock conversion with systematic execution steps and counters.",
+  "description": "The Omoplata from Russian Leg Lasso reuses the leg wound around their arm. Plant your other foot to sit up, take hip control and lean over the trapped arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Inversion Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Stack Pass from Inversion in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "A Stack Pass from Inversion pins their legs together first. You drop low, drive your hips in to fold them, then turn the legs aside and slide past."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Stack Pass from Inversion in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Inversion Attacker",
-  "description": "How to execute Stack Pass from Inversion in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "A Stack Pass from Inversion pins their legs together first. You drop low, drive your hips in to fold them, then turn the legs aside and slide past.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

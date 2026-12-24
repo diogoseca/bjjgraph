@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Shoulder Lock from Williams Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Williams Shoulder Lock from Williams Guard. Step-by-step execution, grip mechanics, common counters, and training drills."
+description: "The Williams Shoulder Lock from Williams Guard rotates the shoulder outward from the bottom. Use your legs to stop them stacking, and release with care."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Williams Shoulder Lock from Williams Guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Williams Shoulder Lock from Williams Guard Attacker",
-  "description": "Learn to attack with the Williams Shoulder Lock from Williams Guard. Step-by-step execution, grip mechanics, common counters, and training drills.",
+  "description": "The Williams Shoulder Lock from Williams Guard rotates the shoulder outward from the bottom. Use your legs to stop them stacking, and release with care.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

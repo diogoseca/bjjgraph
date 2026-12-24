@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from New York Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Kimura from New York Control rubber guard position. Step-by-step setup, grip transitions, finishing mechanics, and counter responses."
+description: "The New York Control Kimura is a backup when they post. It is not your first threat: gogoplata, omoplata and triangle lead, so switch as the arm shows."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Kimura from New York Control rubber guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from New York Control Attacker",
-  "description": "Learn to attack with the Kimura from New York Control rubber guard position. Step-by-step setup, grip transitions, finishing mechanics, and counter responses.",
+  "description": "The New York Control Kimura is a backup when they post. It is not your first threat: gogoplata, omoplata and triangle lead, so switch as the arm shows.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

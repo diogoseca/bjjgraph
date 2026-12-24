@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Top Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Arm Triangle from Top in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Arm Triangle from Top is a blood choke using their own arm. Lock your hands behind the head, walk to the finishing side, sprawl low and squeeze."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Arm Triangle from Top in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Top Attacker",
-  "description": "How to execute Arm Triangle from Top in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Arm Triangle from Top is a blood choke using their own arm. Lock your hands behind the head, walk to the finishing side, sprawl low and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

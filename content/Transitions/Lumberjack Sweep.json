@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "Lumberjack Sweep Attacker",
-    "description": "How to execute Lumberjack Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Lumberjack Sweep uses a chopping hip lift on an opponent who leans too far forward. Turn toward the underhook, block their base and roll them over.",
     "overview": "The Lumberjack Sweep is a fundamental half guard sweep that capitalizes on underhook control to off-balance and sweep an opponent who is attempting to pass. Named for the chopping motion used to break down the opponent's base, this technique is particularly effective against opponents who overcommit their weight forward or fail to establish proper crossface control. The sweep combines hip movement, underhook leverage, and precise timing to elevate the opponent and transition to a dominant top position. This technique serves as a cornerstone of modern half guard systems, providing a reliable option when the opponent is pressuring into your half guard. The Lumberjack Sweep's effectiveness lies in its ability to exploit the opponent's forward momentum, turning their pressure into a liability. By controlling the underhook and creating the proper angle, the bottom player can generate significant leverage despite being in an inferior position. This sweep integrates seamlessly with other half guard attacks, forming part of a comprehensive sweeping system that keeps opponents defensive and hesitant to engage.",
     "key_principles": [
       "Establish and maintain deep underhook control on the opponent's far side",
@@ -427,7 +427,7 @@
   },
   "defender": {
     "name": "Lumberjack Sweep Defender",
-    "description": "How to defend against Lumberjack Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against the Lumberjack Sweep as the passer, crossface them flat before the underhook lands, post your near hand and sprawl, or free your leg and pass.",
     "overview": "Defending the Lumberjack Sweep requires the top player to recognize the setup early and address the two pillars that make the sweep possible: the deep underhook and the angular hip displacement beneath your center of gravity. As the passer in half guard top, your primary defensive framework centers on denying the underhook through aggressive crossface pressure or whizzer control, and preventing the bottom player from creating the 45-degree angle that generates sweeping leverage. When the sweep is already in motion, the defender must act decisively by posting, sprawling, or extracting the trapped leg rather than trying to resist the rotational force directly. Understanding the mechanical triggers of this sweep allows the top player to shut it down before it develops momentum, or to transition to dominant positions when the bottom player overcommits to the sweep attempt.",
     "key_principles": [
       "Deny the underhook through aggressive crossface pressure and shoulder driving to flatten the bottom player before the sweep setup develops",

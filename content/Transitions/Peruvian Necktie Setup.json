@@ -94,7 +94,7 @@
   ],
   "attacker": {
     "name": "Peruvian Necktie Setup Attacker",
-    "description": "How to execute Peruvian Necktie Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Peruvian Necktie Setup puts you beneath a turtled opponent. After the overhook, thread your outside leg under their chest and triangle your legs.",
     "overview": "The Peruvian Necktie Setup is an advanced submission transition that exploits opponent's defensive turtle position or failed takedown attempts. This technique combines elements of front headlock control with creative body positioning to establish a powerful choking mechanism. The setup requires precise timing and exceptional understanding of weight distribution, as the practitioner must maintain control while transitioning their body underneath the opponent. Unlike traditional front headlock attacks, the Peruvian Necktie utilizes the opponent's own shoulder as a fulcrum point, creating a unique choking mechanism that attacks both the carotid arteries and applies pressure to the neck. The technique gained prominence in modern no-gi competition and represents the evolution of front headlock finishing sequences. Success with this setup demands strong grip control, flexibility to maneuver underneath the opponent, and the ability to recognize the precise moment when defensive posture creates the necessary opening for entry.",
     "key_principles": [
       "Establish dominant front headlock control before attempting the setup",
@@ -432,7 +432,7 @@
   },
   "defender": {
     "name": "Peruvian Necktie Setup Defender",
-    "description": "How to defend against Peruvian Necktie Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against the Peruvian Necktie Setup, act early: posture up before the overhook lands, or pull your near arm free. Keep your chin tucked to protect the neck.",
     "overview": "Defending the Peruvian Necktie Setup demands early recognition and immediate action, because this choke becomes nearly inescapable once the leg triangle is locked and hip rotation begins. Your defensive timeline is compressed into three critical windows: the front headlock phase, the overhook establishment phase, and the leg threading phase. Missing all three means you are fighting a fully locked blood choke with diminishing returns on every escape attempt. The defense centers on preventing the attacker from completing the sequential chain of controls that make the Peruvian Necktie work. Your near arm must stay free, your posture must be recovered or at minimum maintained, and you must create lateral movement rather than pulling backward into the choking pressure. Understanding the biomechanics of this choke reveals that the attacker needs three structural elements in place simultaneously: head control, arm trap via overhook, and leg triangle lock. Disrupting any single element collapses the entire attack. Prioritize arm extraction above all else during the early phases, and if the triangle is locked with bilateral carotid pressure, tap immediately rather than risking unconsciousness from a technique with one of the highest finishing rates in modern grappling.",
     "key_principles": [
       "Defend at the earliest phase possible - each completed phase dramatically reduces escape probability",

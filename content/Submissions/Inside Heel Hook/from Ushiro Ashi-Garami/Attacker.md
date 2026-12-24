@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Ushiro Ashi-Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the inside heel hook from ushiro ashi-garami. Step-by-step guide covering grip mechanics, finishing details, and counter responses."
+description: "When they spin out of Ashi Garami, follow into the Inside Heel Hook from Ushiro Ashi-Garami. Cup the heel from the new side and drive it toward their buttock."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the inside heel hook from ushiro ashi-garami.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Ushiro Ashi-Garami Attacker",
-  "description": "Learn to attack with the inside heel hook from ushiro ashi-garami. Step-by-step guide covering grip mechanics, finishing details, and counter responses.",
+  "description": "When they spin out of Ashi Garami, follow into the Inside Heel Hook from Ushiro Ashi-Garami. Cup the heel from the new side and drive it toward their buttock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

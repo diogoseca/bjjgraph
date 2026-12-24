@@ -4,7 +4,7 @@
 
 ---
 title: "Spinning Armbar from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Spinning Armbar from Closed Guard in BJJ. Recognition cues, escape paths, and defensive strategies."
+description: "Defending the Spinning Armbar from Closed Guard means acting before the spin ends. Drive your elbow to your hip, step around with them or stack their hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Spinning Armbar from Closed Guard in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spinning Armbar from Closed Guard Defender",
-  "description": "How to defend against the Spinning Armbar from Closed Guard in BJJ. Recognition cues, escape paths, and defensive strategies.",
+  "description": "Defending the Spinning Armbar from Closed Guard means acting before the spin ends. Drive your elbow to your hip, step around with them or stack their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine Variation Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of the Ten Finger Guillotine Variation. Step-by-step grip transition, finishing compression, and counters to common defensive responses from top guillotine control."
+description: "The Ten Finger Guillotine Variation means letting go of a grip to lace your fingers. Sprawl harder first, with your hips pressing and their head controlled."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine Variation Attacker",
-  "description": "Master the attacking mechanics of the Ten Finger Guillotine Variation. Step-by-step grip transition, finishing compression, and counters to common defensive responses from top guillotine control.",
+  "description": "The Ten Finger Guillotine Variation means letting go of a grip to lace your fingers. Sprawl harder first, with your hips pressing and their head controlled.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

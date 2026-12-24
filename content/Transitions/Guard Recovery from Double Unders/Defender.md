@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Double Unders Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against guard recovery from double unders. Complete guide to maintaining bilateral underhook pressure, countering frame creation, and advancing to pass completion when opponent attempts guard recovery."
+description: "Against Guard Recovery from Double Unders you keep both underhooks. Squeeze your elbows in, drive your chest into their thighs and walk your knees past."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending against guard recovery from double unders. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Double Unders Defender",
-  "description": "Master defending against guard recovery from double unders. Complete guide to maintaining bilateral underhook pressure, countering frame creation, and advancing to pass completion when opponent attempts guard recovery.",
+  "description": "Against Guard Recovery from Double Unders you keep both underhooks. Squeeze your elbows in, drive your chest into their thighs and walk your knees past.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

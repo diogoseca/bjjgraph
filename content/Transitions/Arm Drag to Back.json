@@ -89,7 +89,7 @@
   ],
   "attacker": {
     "name": "Arm Drag to Back Attacker",
-    "description": "How to execute Arm Drag to Back in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Arm Drag to Back starts in Butterfly Guard. Drag their arm across their centerline, hip escape the other way and circle behind to a seat belt grip.",
     "overview": "The Arm Drag to Back from the attacker's perspective is about converting grip control and hip movement into dominant back position. The technique operates on a simple mechanical principle: by pulling the opponent's arm across their centerline while simultaneously hip escaping in the opposite direction, you create an angular displacement that makes it nearly impossible for them to face you. From butterfly guard, this technique is particularly potent because your hooks provide the platform to momentarily elevate and unweight the opponent during the drag, removing their ability to post and resist. The attacker must understand that the arm drag is not a strength move but a timing and coordination move - the explosive hip escape is what drives the rotation behind the opponent, not brute pulling force on the arm. Mastering this technique requires drilling the coordination between upper body pull and lower body hip escape until they fire as a single unit, and developing the sensitivity to recognize when the opponent's arm is available and their weight distribution is forward enough to be exploited.",
     "key_principles": [
       "Control the opponent's wrist and triceps simultaneously for maximum leverage on the drag",
@@ -423,7 +423,7 @@
   },
   "defender": {
     "name": "Arm Drag to Back Defender",
-    "description": "How to defend against Arm Drag to Back in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the Arm Drag to Back from Butterfly Guard, pull your elbow to your hip. A whizzer with forward weight, or turning in to square up, stops them.",
     "overview": "Defending the arm drag to back requires understanding the attacker's mechanical sequence and intervening at the earliest possible stage. The arm drag operates on a chain of events: grip establishment, diagonal pull across centerline, hip escape to create angle, and circular rotation to the back. As the defender, your highest-percentage interventions occur early in this chain, specifically at the grip fighting and initial pull phases. Once the attacker has crossed your arm past your centerline and achieved a perpendicular angle, recovery becomes exponentially more difficult. The defender must prioritize arm retraction and posture maintenance over reactive scrambling. Effective defense requires understanding that the arm drag exploits forward weight commitment, so managing your weight distribution and keeping your arms in a protected position are the primary preventive measures. When the drag is initiated despite your prevention efforts, the critical defensive window is the first two seconds: you must either recover your dragged arm, establish a whizzer to block rotation, or immediately turn to face the attacker before they complete the circle to your back.",
     "key_principles": [
       "Maintain elbow-tight arm positioning to deny the attacker accessible grip targets on your wrist and triceps",

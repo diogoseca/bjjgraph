@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook from Knee Shield Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Underhook from Knee Shield in BJJ. Learn recognition cues, crossface timing, whizzer mechanics, and proactive controls that deny the underhook entry entirely."
+description: "Stop the Underhook from Knee Shield by pinning their near arm before it swims in. If it gets through, whizzer it or crossface them before they rise."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Master defending the Underhook from Knee Shield in BJJ. Learn reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook from Knee Shield Defender",
-  "description": "Master defending the Underhook from Knee Shield in BJJ. Learn recognition cues, crossface timing, whizzer mechanics, and proactive controls that deny the underhook entry entirely.",
+  "description": "Stop the Underhook from Knee Shield by pinning their near arm before it swims in. If it gets through, whizzer it or crossface them before they rise.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

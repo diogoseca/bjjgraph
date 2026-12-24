@@ -4,7 +4,7 @@
 
 ---
 title: "Whizzer Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Whizzer overhook in BJJ. Complete attacking guide with setup, execution steps, counters, and transition chains to back control."
+description: "A Whizzer is an overhook you keep tight with your elbow against their underhook. It jams that arm and opens Back Control, kimuras and reversal sweeps."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Whizzer overhook in BJJ. Complete attacking gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Whizzer Attacker",
-  "description": "How to execute the Whizzer overhook in BJJ. Complete attacking guide with setup, execution steps, counters, and transition chains to back control.",
+  "description": "A Whizzer is an overhook you keep tight with your elbow against their underhook. It jams that arm and opens Back Control, kimuras and reversal sweeps.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

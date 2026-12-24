@@ -4,7 +4,7 @@
 
 ---
 title: "Piranha Guard Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Piranha Guard Sweep in BJJ. Step-by-step guide covering lapel threading mechanics, sweep timing, hip movement coordination, and mount completion."
+description: "The Piranha Guard Sweep tips them over with their own lapel, threaded through your legs. Pull it across you, lift a thigh with your hook and roll up to Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Piranha Guard Sweep in BJJ. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Piranha Guard Sweep Attacker",
-  "description": "Learn to execute the Piranha Guard Sweep in BJJ. Step-by-step guide covering lapel threading mechanics, sweep timing, hip movement coordination, and mount completion.",
+  "description": "The Piranha Guard Sweep tips them over with their own lapel, threaded through your legs. Pull it across you, lift a thigh with your hook and roll up to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

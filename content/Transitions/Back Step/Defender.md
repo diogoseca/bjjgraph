@@ -4,7 +4,7 @@
 
 ---
 title: "Back Step Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Back Step in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Holding Outside Ashi-Garami against the Back Step, tighten your leg triangle and threaten a heel hook, or sit up and post on your far hand to stay upright."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Back Step in BJJ. Recognition cues, defensiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Step Defender",
-  "description": "How to defend against Back Step in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Holding Outside Ashi-Garami against the Back Step, tighten your leg triangle and threaten a heel hook, or sit up and post on your far hand to stay upright.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

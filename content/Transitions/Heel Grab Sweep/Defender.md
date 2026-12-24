@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Grab Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Heel Grab Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top player perspective."
+description: "Facing the Heel Grab Sweep, you stand with one leg caught. Push their hands off your heel, sit your hips down and step your free leg wide and back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Heel Grab Sweep in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Grab Sweep Defender",
-  "description": "How to defend against Heel Grab Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top player perspective.",
+  "description": "Facing the Heel Grab Sweep, you stand with one leg caught. Push their hands off your heel, sit your hips down and step your free leg wide and back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

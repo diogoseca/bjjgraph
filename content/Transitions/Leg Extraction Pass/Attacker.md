@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Leg Extraction Pass. Learn to systematically free your trapped leg from entanglements and advance to dominant top position."
+description: "The Leg Extraction Pass drives your trapped knee to the mat, which straightens the leg and strips their hooks. Post your free leg wide, then switch your hips."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Leg Extraction Pass. Learn to syst
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Pass Attacker",
-  "description": "Complete guide to executing the Leg Extraction Pass. Learn to systematically free your trapped leg from entanglements and advance to dominant top position.",
+  "description": "The Leg Extraction Pass drives your trapped knee to the mat, which straightens the leg and strips their hooks. Post your free leg wide, then switch your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

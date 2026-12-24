@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Ringworm Guard to Worm Guard Attacker",
-    "description": "How to execute Ringworm Guard to Worm Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Ringworm Guard to Worm Guard rethreads their lapel from around the leg to deep under it. Hip out, feed it under the thigh, wrap your shin and pull tight.",
     "overview": "The Ringworm Guard to Worm Guard transition is executed by the bottom player to upgrade their lapel control from the Ringworm configuration into the deeper, more mechanically advantageous Worm Guard. This reconfiguration involves rethreading the lapel under and through the opponent's leg rather than around the outside, creating a tighter connection that restricts movement more severely and opens superior sweeping and submission pathways.\n\nThe attacker must coordinate hip movement with lapel manipulation while maintaining continuous control throughout the transition. The key challenge is the brief vulnerable window during the rethreading where lapel tension is momentarily reduced. Skilled execution minimizes this window through practiced hand transitions and simultaneous hip escaping that creates threading space. The transition is most effective when timed to the opponent's upward weight shifts or backward movement, converting their defensive reactions into the space needed for the deeper lapel weave.",
     "key_principles": [
       "Maintain constant lapel tension throughout the transition to prevent opponent from extracting their leg",
@@ -389,7 +389,7 @@
   },
   "defender": {
     "name": "Ringworm Guard to Worm Guard Defender",
-    "description": "How to defend against Ringworm Guard to Worm Guard in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Ringworm Guard to Worm Guard goes slack for a moment. As the top player, peel the loosened lapel off your leg with both hands or drive in to flatten them.",
     "overview": "Defending the Ringworm Guard to Worm Guard transition requires the top player to recognize the reconfiguration attempt early and exploit the brief vulnerability window when lapel tension is reduced. The bottom player must momentarily loosen their Ringworm wrap to rethread the lapel into the deeper Worm Guard configuration, and this is the critical defensive moment. A successful defense either strips the lapel entirely during the rethreading, forces the bottom player to abort and return to Ringworm Guard, or pressures through the weakened control to initiate a guard pass.\n\nThe defender must understand that allowing the transition to complete puts them in a significantly worse position. Worm Guard provides deeper mechanical control, more powerful sweeps, and greater submission threats than Ringworm Guard. Defensive awareness and early intervention are far more effective than attempting to deal with an established Worm Guard after the fact. The top player should maintain constant pressure on the lapel grip and monitor for the telltale signs of an incoming transition attempt.",
     "key_principles": [
       "Monitor the bottom player's lapel hand constantly for grip adjustments that signal an incoming transition attempt",

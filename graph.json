@@ -797815,7 +797815,7 @@
     },
     "darce-choke": {
       "name": "Darce Choke",
-      "description": "Master the Darce Choke in BJJ. Complete guide covering setup requirements, finishing mechanics, safety protocols, and defensive strategies from multiple positions.",
+      "description": "The Darce Choke threads one arm under their near armpit and across the neck. A figure four closes it, using their trapped shoulder against their neck.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -797877,7 +797877,7 @@
     },
     "heel-hook": {
       "name": "Heel Hook",
-      "description": "Master the Heel Hook in BJJ. Complete safety-first guide covering inside/outside variations, setup from Ashi Garami positions, anatomical targets, and defensive counters.",
+      "description": "The Heel Hook is a rotational leg lock that loads the knee and ankle at once through the heel. It is attacked from tangles such as Ashi Garami or Saddle.",
       "category": "Joint Lock",
       "type": "Leg Lock",
       "targetArea": "Ankle joint, knee ligaments (ACL/MCL/LCL), and lower leg structural integrity",
@@ -797962,7 +797962,7 @@
     },
     "breadcutter-choke": {
       "name": "Breadcutter Choke",
-      "description": "Master the Breadcutter Choke in BJJ. Devastating collar choke from turtle and back control using the gi. Complete guide with setup, finishing mechanics, and defense.",
+      "description": "The Breadcutter Choke is a gi choke that draws their own collar tight across the neck. From Turtle, Back Control or a side pin, body weight finishes it.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -797999,7 +797999,7 @@
     },
     "ezekiel-choke": {
       "name": "Ezekiel Choke",
-      "description": "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based blood choke mechanics, bilateral pressure, safety protocols, and finishing from mount and side control.",
+      "description": "The Ezekiel Choke uses your own gi sleeve as a fulcrum to squeeze the neck. It works from Mount, Side Control and other top pins, even with their hands free.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -798050,7 +798050,7 @@
     },
     "kesa-gatame-arm-crush": {
       "name": "Kesa Gatame Arm Crush",
-      "description": "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering execution, defense, and safety for this powerful compression lock from scarf hold position.",
+      "description": "The Kesa Gatame Arm Crush needs no grip on the jacket. From scarf hold, their near arm lies across your body and your hip and ribs press into the elbow.",
       "category": "Compression",
       "type": "Arm Crush",
       "targetArea": "Elbow/Forearm",
@@ -798075,7 +798075,7 @@
     },
     "mir-lock": {
       "name": "Mir Lock",
-      "description": "Master the Mir Lock shoulder submission in BJJ. Complete guide with safety protocols, setup from top control, execution, and defensive strategies for all levels.",
+      "description": "The Mir Lock is a shoulder lock on a straightened arm, applied from on top. Body weight drives the joint backward and outward once one arm is isolated.",
       "category": "Joint Lock",
       "type": "Shoulder Lock",
       "targetArea": "Shoulder joint (glenohumeral joint)",
@@ -798100,7 +798100,7 @@
     },
     "inverted-triangle": {
       "name": "Inverted Triangle",
-      "description": "Master the Inverted Triangle choke in BJJ. Complete guide covering setup from guard and scrambles, perpendicular finishing mechanics, and defensive counters.",
+      "description": "The Inverted Triangle is a choke from a reversed angle. Your legs catch one of their arms across their own neck, often after a missed armbar or in a scramble.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -798225,7 +798225,7 @@
     },
     "omoplata": {
       "name": "Omoplata",
-      "description": "Master the Omoplata shoulder lock in BJJ. Complete guide covering setup, execution, safety protocols, and variations from guard positions with sweep options.",
+      "description": "The Omoplata traps an arm with your legs and turns the shoulder as you sit up and drive your chest forward. It also opens sweeps and chances to take the back.",
       "category": "Joint Lock",
       "type": "Shoulder Lock",
       "targetArea": "Shoulder joint (rotator cuff, capsule, AC joint)",
@@ -798460,7 +798460,7 @@
     },
     "clock-choke": {
       "name": "Clock Choke",
-      "description": "Master the Clock Choke in BJJ. Gi-based blood choke from turtle using lapel control and circular walking pressure to compress carotid arteries.",
+      "description": "The Clock Choke is a gi choke from the top of Turtle. Feed a deep grip on their collar, then walk in a circle around their head to tighten the lapel.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and jugular veins",
@@ -798485,7 +798485,7 @@
     },
     "toe-hold": {
       "name": "Toe Hold",
-      "description": "Master the Toe Hold leg lock in BJJ. Complete guide with safety protocols, setup from leg entanglements, execution mechanics, and defense strategies.",
+      "description": "The Toe Hold is a twisting foot lock. Grip the toes and forefoot, brace the heel and turn the foot inward to load the ankle and midfoot with little warning.",
       "category": "Joint Lock",
       "type": "Leg Lock",
       "targetArea": "Ankle, toes, and foot ligaments",
@@ -798660,7 +798660,7 @@
     },
     "paper-cutter-choke": {
       "name": "Paper Cutter Choke",
-      "description": "Master Paper Cutter Choke in BJJ. Complete guide with safety protocols, setup from side control, execution details and defensive strategies for all levels.",
+      "description": "The Paper Cutter Choke is a gi choke from Side Control and other top pins. You take a deep cross collar grip and saw your forearm across the neck.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries (bilateral compression)",
@@ -798760,7 +798760,7 @@
     },
     "short-choke": {
       "name": "Short Choke",
-      "description": "Master the Short Choke in BJJ. Devastating lapel strangle from top positions with minimal space. Complete guide with finishing mechanics, defense, and safety.",
+      "description": "The Short Choke is a hidden gi lapel choke with a short grip behind the neck. It fits tight spots on top and at the back where deeper collar grips have no room.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries",
@@ -798820,7 +798820,7 @@
     },
     "williams-shoulder-lock": {
       "name": "Williams Shoulder Lock",
-      "description": "Master the Williams Shoulder Lock in BJJ. Complete guide covering safety protocols, setup from Williams Guard, execution steps, and defensive strategies.",
+      "description": "The Williams Shoulder Lock uses an overhook in Williams Guard to isolate one arm and twist the shoulder. It ends in a tap or a move on to the Omoplata.",
       "category": "Joint Lock",
       "type": "Shoulder Lock",
       "targetArea": "Shoulder joint (glenohumeral joint and rotator cuff)",
@@ -798845,7 +798845,7 @@
     },
     "cross-collar-choke": {
       "name": "Cross Collar Choke",
-      "description": "Master the Cross Collar Choke in BJJ. Complete guide covering gi grips, proper hand placement, finishing mechanics, and defense strategies for all levels.",
+      "description": "The Cross Collar Choke crosses your two grips on their lapels and turns the forearms into the neck. It works from guard, Mount, Side Control and behind.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries",
@@ -798954,7 +798954,7 @@
     },
     "achilles-lock": {
       "name": "Achilles Lock",
-      "description": "Master the Achilles Lock leg submission in BJJ. Complete guide covering setup mechanics, finishing details, and safety protocols from Ashi Garami positions.",
+      "description": "The Achilles Lock wedges your forearm or wrist bone across their Achilles tendon. Extending your hips then compresses the tendon and overextends the ankle.",
       "category": "Joint Lock",
       "type": "Leg Lock",
       "targetArea": "Achilles tendon and ankle joint",
@@ -799015,7 +799015,7 @@
     },
     "peruvian-necktie": {
       "name": "Peruvian Necktie",
-      "description": "Master the Peruvian Necktie in BJJ. Complete guide covering front headlock setup, leg threading mechanics, finishing sequence, and defensive escapes with safety protocols.",
+      "description": "The Peruvian Necktie is a choke from Front Headlock, often on someone in Turtle. A leg thrown over their back helps lever your forearm into the neck.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -799040,7 +799040,7 @@
     },
     "tarikoplata": {
       "name": "Tarikoplata",
-      "description": "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submission combining omoplata mechanics with wrist control for devastating compound shoulder attacks.",
+      "description": "The Tarikoplata is a shoulder lock from guard that grows out of the Omoplata. Wrist control adds a second lever and answers the posture and roll escapes.",
       "category": "Joint Lock",
       "type": "Shoulder Lock",
       "targetArea": "Shoulder joint and rotator cuff",
@@ -799090,7 +799090,7 @@
     },
     "belly-down-armbar": {
       "name": "Belly Down Armbar",
-      "description": "Master the Belly Down Armbar in BJJ. Complete guide with safety protocols, precise setup from turtle and scrambles, and finishing mechanics for this high-percentage joint lock.",
+      "description": "The Belly Down Armbar finishes face down, stretching an exposed arm against the mat. It shows up on turtled opponents and in scrambles as they defend.",
       "category": "Joint Lock",
       "type": "Arm Lock",
       "targetArea": "Elbow joint and shoulder girdle",
@@ -799204,7 +799204,7 @@
     },
     "anaconda-choke": {
       "name": "Anaconda Choke",
-      "description": "Master the Anaconda Choke in BJJ. Complete guide covering setup from turtle and front headlock, finishing mechanics, safety protocols, and defensive strategies.",
+      "description": "The Anaconda Choke traps their head and near arm in a figure four. Their own shoulder presses one side of the neck while your forearm presses the other.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and trachea",
@@ -799256,7 +799256,7 @@
     },
     "arm-crush": {
       "name": "Arm Crush",
-      "description": "Master the Arm Crush submission in BJJ. Learn shoulder lock mechanics, setup from side control, and safe application for training and competition.",
+      "description": "The Arm Crush is a family of shoulder locks from pins like Side Control. Body weight compresses the trapped shoulder while a figure four twists the joint.",
       "category": "Joint Lock",
       "type": "Shoulder Lock",
       "targetArea": "Shoulder joint and rotator cuff",
@@ -799428,7 +799428,7 @@
     },
     "armbar": {
       "name": "Armbar",
-      "description": "Master the Armbar submission in BJJ. Complete guide covering setups from mount, guard, back control, and side control with detailed mechanics and defense strategies.",
+      "description": "The Armbar traps the opponent's straightened arm between your legs. Your hips act as the fulcrum against the elbow, and bridging them up forces the tap.",
       "category": "Joint Lock",
       "type": "Arm Lock",
       "targetArea": "Elbow joint",
@@ -799652,7 +799652,7 @@
     },
     "baratoplata": {
       "name": "Baratoplata",
-      "description": "Master the Baratoplata shoulder lock in BJJ. Advanced submission from rubber guard combining omoplata mechanics with arm weave isolation for devastating finishing pressure.",
+      "description": "The Baratoplata, a shoulder lock of the omoplata family, weaves your arm through their trapped one. It is usually set up from positions in rubber guard.",
       "category": "Joint Lock",
       "type": "Shoulder Lock",
       "targetArea": "Shoulder joint and rotator cuff",
@@ -799679,7 +799679,7 @@
     },
     "calf-slicer": {
       "name": "Calf Slicer",
-      "description": "Master the Calf Slicer in BJJ. Complete guide with safety protocols, setup from 50-50 and Truck, execution steps, and defense strategies for this compression lock.",
+      "description": "The Calf Slicer puts your shin behind their knee and folds the lower leg over it. The calf and Achilles are crushed against that wedge until they tap.",
       "category": "Compression",
       "type": "Leg Compression",
       "targetArea": "Calf muscle and Achilles tendon",
@@ -799824,7 +799824,7 @@
     },
     "straight-ankle-lock": {
       "name": "Straight Ankle Lock",
-      "description": "Master the Straight Ankle Lock in BJJ. Complete guide with safety protocols, setup from Ashi Garami, finishing mechanics, and defensive strategies for all levels.",
+      "description": "The Straight Ankle Lock pins their foot against your chest while your hips bridge forward. You control the leg in Ashi Garami and attack the ankle joint.",
       "category": "Joint Lock",
       "type": "Ankle Lock",
       "targetArea": "Ankle joint, Achilles tendon, and foot ligaments",
@@ -799849,7 +799849,7 @@
     },
     "outside-heel-hook": {
       "name": "Outside Heel Hook",
-      "description": "Master Outside Heel Hook in BJJ. Safety guide covering proper application, knee rotation mechanics, injury prevention, and defensive strategies from leg entanglements.",
+      "description": "The Outside Heel Hook twists the heel sideways to torque the knee and its ligaments. You control the leg from its outer side, as you do in Outside Ashi-Garami.",
       "category": "Joint Lock",
       "type": "Leg Lock",
       "targetArea": "Knee joint, ankle joint, and surrounding ligaments",
@@ -799969,7 +799969,7 @@
     },
     "guillotine-choke": {
       "name": "Guillotine Choke",
-      "description": "Master the Guillotine Choke in BJJ with step-by-step execution, safety protocols, and variations. Complete guide for attacking and defending this versatile choke.",
+      "description": "The Guillotine Choke wraps your forearm under their chin to press on the neck and windpipe. You can use it from guard, standing or when their posture breaks.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and windpipe",
@@ -800049,7 +800049,7 @@
     },
     "loop-choke": {
       "name": "Loop Choke",
-      "description": "Master the Loop Choke in BJJ - deceptive collar choke from guard, mount, side control, turtle. Technical execution with grip mechanics and body positioning.",
+      "description": "The Loop Choke is a gi strangle that looks like a plain collar tie. A lapel and your forearm circle the neck like a noose, then you snap their head down.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries via deep collar grip and body positioning",
@@ -800113,7 +800113,7 @@
     },
     "mounted-crucifix-armbar": {
       "name": "Mounted Crucifix Armbar",
-      "description": "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm isolation finishing mechanics, step-by-step execution, escape defense, and safety protocols.",
+      "description": "The Mounted Crucifix Armbar attacks an arm your legs have already trapped. Their frames are weak, so you skip the usual armbar fight and extend the elbow.",
       "category": "Joint Lock",
       "type": "Arm Lock",
       "targetArea": "Shoulder and elbow joint",
@@ -800138,7 +800138,7 @@
     },
     "kneebar": {
       "name": "Kneebar",
-      "description": "Master the Kneebar in BJJ. Complete guide covering safety protocols, setup from ashi garami, finishing mechanics, and defensive escapes for all skill levels.",
+      "description": "The Kneebar traps their leg against your body and drives your hips forward to straighten the knee too far. It grows out of Ashi Garami and similar leg holds.",
       "category": "Joint Lock",
       "type": "Leg Lock",
       "targetArea": "Knee joint (primarily posterior cruciate ligament, medial collateral ligament, and joint capsule)",
@@ -800274,7 +800274,7 @@
     },
     "spinning-armbar": {
       "name": "Spinning Armbar",
-      "description": "Master the Spinning Armbar in BJJ. Dynamic rotational submission targeting the elbow from guard, mount, and scrambles. Complete guide with attack and defense.",
+      "description": "The Spinning Armbar is a family of armbars where you turn your whole body around their trapped arm. The spin makes a new angle on the elbow when others fail.",
       "category": "Joint Lock",
       "type": "Arm Lock",
       "targetArea": "Elbow joint",
@@ -800299,7 +800299,7 @@
     },
     "twister": {
       "name": "Twister",
-      "description": "Master the Twister spinal lock in BJJ. Complete guide covering Truck position setup, spine rotation mechanics, safety protocols, and defense strategies for advanced practitioners.",
+      "description": "The Twister is a spinal lock from the Truck position. Their lower body is pinned by a lockdown or body triangle while you turn their upper body the other way.",
       "category": "Joint Lock",
       "type": "Spinal Lock",
       "targetArea": "Cervical and thoracic spine, shoulder girdle",
@@ -800860,7 +800860,7 @@
     },
     "rear-triangle-choke": {
       "name": "Rear Triangle Choke",
-      "description": "Master the Rear Triangle Choke in BJJ. Complete guide to finishing mechanics, defensive escapes, and safety protocols for this high-percentage back attack.",
+      "description": "The Rear Triangle Choke wraps your legs in a figure-four around the neck and one arm from behind. Both hands stay free to fight grips and control posture.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Neck",
@@ -800895,7 +800895,7 @@
     },
     "spine-lock": {
       "name": "Spine Lock",
-      "description": "Master the Spine Lock submission in BJJ. Learn advanced spinal compression techniques from truck and twister control positions targeting the lumbar spine.",
+      "description": "The Spine Lock is a family of submissions from the Truck and Twister positions. It bends or twists the whole spine rather than one joint until they tap.",
       "category": "Compression",
       "type": "Spinal Compression",
       "targetArea": "Lumbar spine, thoracic vertebrae, spinal column",
@@ -800920,7 +800920,7 @@
     },
     "triangle-choke-side": {
       "name": "Triangle Choke Side",
-      "description": "Master Triangle Choke Side from top position in BJJ. Complete safety guide covering setup from side control, execution mechanics, and defense patterns.",
+      "description": "The Triangle Choke Side is a triangle from on top, as in Side Control. One of their arms is trapped across the neck and your legs close at a right angle.",
       "category": "Choke",
       "type": "Blood Choke",
       "targetArea": "Carotid arteries and jugular veins",
@@ -800947,7 +800947,7 @@
     },
     "kimura": {
       "name": "Kimura",
-      "description": "Master the Kimura shoulder lock in BJJ. Complete guide covering grip mechanics, finishing technique, defensive escapes, and applications from multiple positions.",
+      "description": "The Kimura locks their arm with a figure four and turns it behind their back to attack the shoulder. It works as a finish or as a grip to control them.",
       "category": "Joint Lock",
       "type": "Shoulder Lock",
       "targetArea": "Shoulder joint, rotator cuff, and shoulder capsule",
@@ -822594,7 +822594,7 @@
     }
   },
   "meta": {
-    "generated": "2026-12-24T12:10:28.640678Z",
+    "generated": "2026-12-24T14:20:59.362512Z",
     "positionCount": 400,
     "transitionCount": 3033,
     "submissionCount": 923,

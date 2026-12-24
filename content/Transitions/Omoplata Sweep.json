@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Omoplata Sweep Attacker",
-    "description": "How to execute the Omoplata Sweep in BJJ. Attacking perspective with setup requirements, step-by-step execution, and counter-responses.",
+    "description": "Omoplata Sweep starts from Closed Guard. You open your legs, turn across, swing a leg over their shoulder and use their defense to roll them to Mount.",
     "overview": "The Omoplata Sweep attacks from closed guard by threatening the omoplata shoulder lock and converting the opponent's defensive reaction into a sweep to mount. The technique is fundamentally reaction-based rather than force-based, meaning it relies on creating genuine submission pressure that forces a defensive commitment, then redirecting that energy into positional reversal. Your perpendicular body angle relative to the opponent creates mechanical advantage where hip rotation and leg leverage do the work rather than upper body strength. The trapped arm eliminates their primary base recovery tool, while your hooking right leg prevents backward retreat. Mastery of this sweep requires understanding the timing window between the opponent recognizing the omoplata threat and committing to their defensive pattern. The sweep is most effective when you can read whether they will drive forward, attempt to roll, or try to posture, and match your sweep timing to the moment their weight shifts off their base.",
     "key_principles": [
       "Create genuine omoplata submission pressure first to force a defensive reaction that compromises base",
@@ -458,7 +458,7 @@
   },
   "defender": {
     "name": "Omoplata Sweep Defender",
-    "description": "How to defend the Omoplata Sweep in BJJ. Recognition cues, defensive options, posture recovery, and escape strategies from the top position.",
+    "description": "Defending the Omoplata Sweep starts with calm, since your reaction powers it. Keep your posture, bend the trapped arm and pull it out before they set up.",
     "overview": "Defending the omoplata sweep requires recognizing the attack early and understanding that it is fundamentally a reaction-based technique. The attacker needs your defensive movement to generate sweep momentum, which means controlled, measured responses beat panicked reactions. Your primary defensive tools are posture maintenance, arm extraction, and base management. The critical insight is that the omoplata sweep only works when your arm is trapped and your base is compromised, so addressing either of these factors neutralizes the technique. Early recognition gives you time to extract your arm before the position is fully locked. If the position is established, maintaining heavy base and refusing to commit weight forward denies the attacker the reaction they need. Advanced defenders learn to use the omoplata position against the attacker by timing their counter-movements to pass the guard or reverse the position entirely.",
     "key_principles": [
       "Recognize the omoplata setup early through grip and hip movement indicators before the leg swings over",

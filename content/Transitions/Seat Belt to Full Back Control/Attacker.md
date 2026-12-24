@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt to Full Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master hook insertion from seat belt back control. Learn systematic sequences for converting grip control into dominant 4-point back position with both hooks secured."
+description: "Seat Belt to Full Back Control is built leg by leg. Keep your chest on their back, angle the leg near the mat, hook, then bring in the top foot and squeeze."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master hook insertion from seat belt back control. Learn systemati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt to Full Back Control Attacker",
-  "description": "Master hook insertion from seat belt back control. Learn systematic sequences for converting grip control into dominant 4-point back position with both hooks secured.",
+  "description": "Seat Belt to Full Back Control is built leg by leg. Keep your chest on their back, angle the leg near the mat, hook, then bring in the top foot and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

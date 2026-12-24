@@ -4,7 +4,7 @@
 
 ---
 title: "Baseball Bat Choke from Knee on Belly Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Baseball Bat Choke from Knee on Belly. Learn early recognition, grip prevention, and escape strategies before the spin."
+description: "Against the Baseball Bat Choke, the first collar grip matters most. Strip it with both hands, sit up into them or escape your hips as the knee lifts."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the Baseball Bat Choke from Knee 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Baseball Bat Choke from Knee on Belly Defender",
-  "description": "Complete defensive guide against the Baseball Bat Choke from Knee on Belly. Learn early recognition, grip prevention, and escape strategies before the spin.",
+  "description": "Against the Baseball Bat Choke, the first collar grip matters most. Strip it with both hands, sit up into them or escape your hips as the knee lifts.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

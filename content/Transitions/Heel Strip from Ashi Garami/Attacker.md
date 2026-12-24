@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Strip from Ashi Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the heel strip escape from Ashi Garami. Two-on-one grip breaking, heel protection mechanics, and guard recovery sequences for effective leg lock defense."
+description: "In Heel Strip from Ashi Garami, you find the hand that holds your heel, point your toes to hide it and peel that hand off before you pull your leg out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the heel strip escape from Ashi Garami. Two-on-on
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Strip from Ashi Garami Attacker",
-  "description": "Learn to execute the heel strip escape from Ashi Garami. Two-on-one grip breaking, heel protection mechanics, and guard recovery sequences for effective leg lock defense.",
+  "description": "In Heel Strip from Ashi Garami, you find the hand that holds your heel, point your toes to hide it and peel that hand off before you pull your leg out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

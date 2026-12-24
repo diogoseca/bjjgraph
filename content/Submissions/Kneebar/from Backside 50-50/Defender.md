@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Backside 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the kneebar from Backside 50-50 in BJJ. Recognition cues, escape timing, and defensive strategies for the bottom player."
+description: "Under a Kneebar from Backside 50-50, act when their heel grip appears and hips pivot. Hold your own shin or sit up and follow as their knee line control eases."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against the kneebar from Backside 50-50 in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Backside 50-50 Defender",
-  "description": "How to defend against the kneebar from Backside 50-50 in BJJ. Recognition cues, escape timing, and defensive strategies for the bottom player.",
+  "description": "Under a Kneebar from Backside 50-50, act when their heel grip appears and hips pivot. Hold your own shin or sit up and follow as their knee line control eases.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

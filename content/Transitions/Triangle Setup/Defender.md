@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle Setup in BJJ. Recognition cues, defensive options, and escape strategies from inside closed guard."
+description: "Against a Triangle Setup in Closed Guard, keep your elbows tight. Push your hands into their hips, pull a caught elbow back or stack them as the leg rises."
 ---
 
 
@@ -118,7 +118,7 @@ description: "How to defend against Triangle Setup in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Setup Defender",
-  "description": "How to defend against Triangle Setup in BJJ. Recognition cues, defensive options, and escape strategies from inside closed guard.",
+  "description": "Against a Triangle Setup in Closed Guard, keep your elbows tight. Push your hands into their hips, pull a caught elbow back or stack them as the leg rises.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

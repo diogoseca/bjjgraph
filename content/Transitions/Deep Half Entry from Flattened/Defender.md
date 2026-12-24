@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Entry from Flattened Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent the Deep Half Entry from Flattened Half Guard. Recognition cues, defensive strategies, and passing opportunities when your opponent attempts to dive underneath your hips."
+description: "Against the Deep Half Entry from Flattened, you are on top. Drive the crossface and sprawl your hips back, or whizzer the arm threading for the underhook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to prevent the Deep Half Entry from Flattened Half Guard. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Entry from Flattened Defender",
-  "description": "Learn to prevent the Deep Half Entry from Flattened Half Guard. Recognition cues, defensive strategies, and passing opportunities when your opponent attempts to dive underneath your hips.",
+  "description": "Against the Deep Half Entry from Flattened, you are on top. Drive the crossface and sprawl your hips back, or whizzer the arm threading for the underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

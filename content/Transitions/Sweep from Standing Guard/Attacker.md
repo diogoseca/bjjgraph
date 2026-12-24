@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Standing Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker guide for executing sweeps from Standing Guard in BJJ. Step-by-step tripod and sickle sweep mechanics, timing windows, and follow-through techniques for achieving top position against standing opponents."
+description: "From Standing Guard, your feet push the standing passer's hips while your hands pull the ankles or upper body. They topple, and you come up on top."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete attacker guide for executing sweeps from Standing Guard i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Standing Guard Attacker",
-  "description": "Complete attacker guide for executing sweeps from Standing Guard in BJJ. Step-by-step tripod and sickle sweep mechanics, timing windows, and follow-through techniques for achieving top position against standing opponents.",
+  "description": "From Standing Guard, your feet push the standing passer's hips while your hands pull the ankles or upper body. They topple, and you come up on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Cartwheel Escape from Omoplata Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to preventing the Cartwheel Escape from Omoplata in BJJ. Recognition cues, hip control techniques, and follow-through strategies for maintaining omoplata control."
+description: "Holding an omoplata against the Cartwheel Escape, you take their belt or hip early to stop the roll, or you ride it over into a sweep to Mount."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to preventing the Cartwheel Escape from Omoplata in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cartwheel Escape from Omoplata Defender",
-  "description": "Complete guide to preventing the Cartwheel Escape from Omoplata in BJJ. Recognition cues, hip control techniques, and follow-through strategies for maintaining omoplata control.",
+  "description": "Holding an omoplata against the Cartwheel Escape, you take their belt or hip early to stop the roll, or you ride it over into a sweep to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

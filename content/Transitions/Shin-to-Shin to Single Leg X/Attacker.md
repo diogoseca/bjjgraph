@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin to Single Leg X Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Shin-to-Shin to Single Leg X-Guard entry. Step-by-step guide covering shin pressure management, leg threading mechanics, and hook establishment for BJJ."
+description: "Shin-to-Shin to Single Leg X keeps the shin pushing until your inside leg goes around their ankle. With both hooks set, raise your hips to lift them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Shin-to-Shin to Single Leg X-Guard entry. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin to Single Leg X Attacker",
-  "description": "Learn to execute the Shin-to-Shin to Single Leg X-Guard entry. Step-by-step guide covering shin pressure management, leg threading mechanics, and hook establishment for BJJ.",
+  "description": "Shin-to-Shin to Single Leg X keeps the shin pushing until your inside leg goes around their ankle. With both hooks set, raise your hips to lift them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Modified Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Kimura from Modified Mount. Step-by-step grip sequences, finishing mechanics, and counter-responses for this dominant shoulder lock position."
+description: "From Modified Mount, your Kimura takes the near arm. Control the wrist before you reach under the elbow, and keep your posted leg out so no bridge rolls you."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Kimura from Modified Mount. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Modified Mount Attacker",
-  "description": "Learn to attack with the Kimura from Modified Mount. Step-by-step grip sequences, finishing mechanics, and counter-responses for this dominant shoulder lock position.",
+  "description": "From Modified Mount, your Kimura takes the near arm. Control the wrist before you reach under the elbow, and keep your posted leg out so no bridge rolls you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

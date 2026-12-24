@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent and counter the Ashi Garami Escape in BJJ. Retention techniques, recomposition tactics, and submission timing from bottom ashi garami."
+description: "Defending the Ashi Garami Escape, hold the heel, ankle or foot and follow their hips. Backstep to the saddle, attack the heel or close your legs again."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to prevent and counter the Ashi Garami Escape in BJJ. Retentio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami Escape Defender",
-  "description": "How to prevent and counter the Ashi Garami Escape in BJJ. Retention techniques, recomposition tactics, and submission timing from bottom ashi garami.",
+  "description": "Defending the Ashi Garami Escape, hold the heel, ankle or foot and follow their hips. Backstep to the saddle, attack the heel or close your legs again.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

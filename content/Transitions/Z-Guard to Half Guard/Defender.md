@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Guard to Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Z-Guard to Half Guard transition as the top player. Recognize transition cues, capitalize on knee shield withdrawal, and prevent underhook establishment."
+description: "As the top player, watch for the underhook digging deeper in Z-Guard. When the knee shield drops, drive the crossface and flatten them before they settle."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Learn to defend against the Z-Guard to Half Guard transition as th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Guard to Half Guard Defender",
-  "description": "Learn to defend against the Z-Guard to Half Guard transition as the top player. Recognize transition cues, capitalize on knee shield withdrawal, and prevent underhook establishment.",
+  "description": "As the top player, watch for the underhook digging deeper in Z-Guard. When the knee shield drops, drive the crossface and flatten them before they settle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Escape via Posture Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against the Guillotine Escape via Posture. Learn to recognize posture attempts early, maintain guillotine control, and counter with sweeps or grip adjustments."
+description: "Defending your choke against a Guillotine Escape via Posture: lock your ankles, pull your knees in, lift the choking elbow or use a Hip Bump Sweep."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Master defending against the Guillotine Escape via Posture. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Escape via Posture Defender",
-  "description": "Master defending against the Guillotine Escape via Posture. Learn to recognize posture attempts early, maintain guillotine control, and counter with sweeps or grip adjustments.",
+  "description": "Defending your choke against a Guillotine Escape via Posture: lock your ankles, pull your knees in, lift the choking elbow or use a Hip Bump Sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

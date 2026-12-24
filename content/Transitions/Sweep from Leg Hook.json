@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Sweep from Leg Hook Attacker",
-    "description": "Learn to execute the Sweep from Leg Hook in BJJ. Step-by-step mechanics, timing cues, grip strategies, and chain attacks for reversing from half guard bottom to mount.",
+    "description": "The Sweep from Leg Hook makes your underhook and leg hook one motion. Pull their weight onto the side you sweep to, then go as they lean forward or sideways.",
     "overview": "Executing the Sweep from Leg Hook requires coordinated upper and lower body mechanics that transform the leg hook from a passive retention tool into an active sweeping lever. The attacker's primary objective is to unify their underhook or overhook control with the leg hook elevation to generate a single sweeping force vector that displaces the opponent's base beyond recovery. Success depends on loading the opponent's weight onto the sweep-side before initiating the roll, reading the opponent's weight distribution to identify the optimal sweep window, and following through decisively to establish mount control immediately upon completion. The technique rewards patience during the setup phase and explosive commitment during the execution phase, with timing being the single most important variable separating successful sweeps from failed attempts that waste energy and expose the bottom player to passing counters.",
     "key_principles": [
       "Unify upper body control and leg hook into a single coordinated sweeping system rather than treating them as independent controls",
@@ -389,7 +389,7 @@
   },
   "defender": {
     "name": "Sweep from Leg Hook Defender",
-    "description": "Learn to defend and counter the Sweep from Leg Hook in BJJ. Recognition cues, base retention strategies, and counter-passing techniques from the top position.",
+    "description": "Stopping the Sweep from Leg Hook, keep your weight centered and hips low. Post your far hand, crossface and sprawl, or backstep to free the hooked leg.",
     "overview": "Defending the Sweep from Leg Hook requires the top player to recognize the setup cues early and address them before the sweep becomes loaded and inevitable. The defender's primary strategy centers on maintaining a centered base that resists lateral displacement, controlling the distance to prevent the bottom player from establishing the underhook depth needed for the sweep, and actively working to extract the hooked leg or neutralize its leverage. Understanding that the sweep requires coordinated upper and lower body connection from the bottom player reveals the defensive principle: disrupting either the underhook or the leg hook breaks the unified control system and prevents the sweep from generating sufficient force. Successful defense converts the opponent's sweep attempt into a passing opportunity by exploiting the space and angle changes they create during their setup.",
     "key_principles": [
       "Maintain centered base with weight distributed evenly to resist lateral displacement in any direction",

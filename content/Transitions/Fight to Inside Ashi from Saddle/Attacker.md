@@ -4,7 +4,7 @@
 
 ---
 title: "Fight to Inside Ashi from Saddle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to fighting from Saddle bottom to Inside Ashi-Garami. Systematic leg pummeling, grip fighting, and hip clearing techniques for degrading dangerous leg entanglements."
+description: "Fight to Inside Ashi from Saddle is damage control: guard your heel, brace a foot on their hip, break the grips, bridge toward them and pummel inside."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to fighting from Saddle bottom to Inside Ashi-Garam
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fight to Inside Ashi from Saddle Attacker",
-  "description": "Complete guide to fighting from Saddle bottom to Inside Ashi-Garami. Systematic leg pummeling, grip fighting, and hip clearing techniques for degrading dangerous leg entanglements.",
+  "description": "Fight to Inside Ashi from Saddle is damage control: guard your heel, brace a foot on their hip, break the grips, bridge toward them and pummel inside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

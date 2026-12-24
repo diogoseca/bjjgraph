@@ -4,7 +4,7 @@
 
 ---
 title: "Whizzer from Deep Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective of the Whizzer from Deep Half Guard. Learn overhook mechanics, sprawl pressure, and systematic leg extraction to pass deep half guard to side control."
+description: "Using the Whizzer from Deep Half, overhook early, then post your free leg before you sprawl. Flatten them, clear the grips and hooks and pass to Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective of the Whizzer from Deep Half Guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Whizzer from Deep Half Attacker",
-  "description": "Master the attacker perspective of the Whizzer from Deep Half Guard. Learn overhook mechanics, sprawl pressure, and systematic leg extraction to pass deep half guard to side control.",
+  "description": "Using the Whizzer from Deep Half, overhook early, then post your free leg before you sprawl. Flatten them, clear the grips and hooks and pass to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

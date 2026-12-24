@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Distance Creation Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Frame and Distance Creation in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Frame and Distance Creation frees your foot from a Straight Ankle Lock. Knee to chest, frame their upper body, push them off, then turn the hip and pull."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Frame and Distance Creation in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Distance Creation Attacker",
-  "description": "How to execute Frame and Distance Creation in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Frame and Distance Creation frees your foot from a Straight Ankle Lock. Knee to chest, frame their upper body, push them off, then turn the hip and pull.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

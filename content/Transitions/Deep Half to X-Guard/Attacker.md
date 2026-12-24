@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half to X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Deep Half to X-Guard transition with precise timing, hook mechanics, and grip transitions. Complete attacker guide with step-by-step execution and training drills."
+description: "Deep Half to X-Guard answers a top player pulling their leg out. Rotate your hips, hook deep behind the near leg and set your outside leg across the far hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Deep Half to X-Guard transition with precise 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half to X-Guard Attacker",
-  "description": "Learn to execute the Deep Half to X-Guard transition with precise timing, hook mechanics, and grip transitions. Complete attacker guide with step-by-step execution and training drills.",
+  "description": "Deep Half to X-Guard answers a top player pulling their leg out. Rotate your hips, hook deep behind the near leg and set your outside leg across the far hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

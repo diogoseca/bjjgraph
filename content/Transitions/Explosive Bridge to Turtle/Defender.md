@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Bridge to Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Explosive Bridge to Turtle in BJJ. Recognition cues, defensive options, and strategies for maintaining mounted crucifix control."
+description: "From Mounted Crucifix, you counter the Explosive Bridge to Turtle by dropping your chest, squeezing your knees on the arms or following to their back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Explosive Bridge to Turtle in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Bridge to Turtle Defender",
-  "description": "How to defend against Explosive Bridge to Turtle in BJJ. Recognition cues, defensive options, and strategies for maintaining mounted crucifix control.",
+  "description": "From Mounted Crucifix, you counter the Explosive Bridge to Turtle by dropping your chest, squeezing your knees on the arms or following to their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

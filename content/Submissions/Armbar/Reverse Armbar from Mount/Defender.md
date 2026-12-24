@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Armbar from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Reverse Armbar in BJJ. Recognition, escape paths, and defensive strategies."
+description: "The Reverse Armbar from Mount changes the direction of the force on your elbow. Keep the arm bent, hold your lapel or biceps and roll the way they rotate."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Reverse Armbar in BJJ. Recognition, escape p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Armbar from Mount Defender",
-  "description": "How to defend against Reverse Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "The Reverse Armbar from Mount changes the direction of the force on your elbow. Keep the arm bent, hold your lapel or biceps and roll the way they rotate.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Straighten Leg Defense from Electric Chair Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to counter the Straighten Leg Defense when attacking from Electric Chair bottom. Maintain lockdown control, prevent leg extraction, and chain to sweeps."
+description: "Against the Straighten Leg Defense from Electric Chair, you are below. Bend their leg back in, switch to Old School or finish your extension first."
 ---
 
 
@@ -82,7 +82,7 @@ description: "Learn to counter the Straighten Leg Defense when attacking from El
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straighten Leg Defense from Electric Chair Defender",
-  "description": "Learn to counter the Straighten Leg Defense when attacking from Electric Chair bottom. Maintain lockdown control, prevent leg extraction, and chain to sweeps.",
+  "description": "Against the Straighten Leg Defense from Electric Chair, you are below. Bend their leg back in, switch to Old School or finish your extension first.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

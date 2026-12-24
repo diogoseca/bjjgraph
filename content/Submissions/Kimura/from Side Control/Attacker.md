@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kimura from Side Control in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "For a Side Control Kimura, reach under the near arm, set your knee by their hip and raise the elbow. Walk toward their head if the finish needs it."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Kimura from Side Control in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Side Control Attacker",
-  "description": "How to execute Kimura from Side Control in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "For a Side Control Kimura, reach under the near arm, set your knee by their hip and raise the elbow. Walk toward their head if the finish needs it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Snap Down to Front Headlock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Snap Down to Front Headlock in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Snap Down to Front Headlock takes the back of the head and a second control, loads their weight forward and drags them down below your chest."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Snap Down to Front Headlock in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Snap Down to Front Headlock Attacker",
-  "description": "How to execute Snap Down to Front Headlock in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Snap Down to Front Headlock takes the back of the head and a second control, loads their weight forward and drags them down below your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Whizzer from Deep Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against the Whizzer from Deep Half Guard. Learn to recognize the overhook, maintain sweep leverage, and counter with transitions to retain or improve position."
+description: "When your underhook meets the Whizzer from Deep Half, do not stay still. Pump it deeper with hips high, or switch to electric chair or X-Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending against the Whizzer from Deep Half Guard. Learn t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Whizzer from Deep Half Defender",
-  "description": "Master defending against the Whizzer from Deep Half Guard. Learn to recognize the overhook, maintain sweep leverage, and counter with transitions to retain or improve position.",
+  "description": "When your underhook meets the Whizzer from Deep Half, do not stay still. Pump it deeper with hips high, or switch to electric chair or X-Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

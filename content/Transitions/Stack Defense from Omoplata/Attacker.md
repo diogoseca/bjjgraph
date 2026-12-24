@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Defense from Omoplata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for stack defense from omoplata. Learn hip angle adjustments, grip control, and counter-sweep mechanics to convert stack escapes into top position."
+description: "With Stack Defense from Omoplata, you answer their forward drive from the bottom. Angle your hips away, grip the belt and tip them sideways to end on top."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for stack defense from omoplata. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Defense from Omoplata Attacker",
-  "description": "Master the attacker perspective for stack defense from omoplata. Learn hip angle adjustments, grip control, and counter-sweep mechanics to convert stack escapes into top position.",
+  "description": "With Stack Defense from Omoplata, you answer their forward drive from the bottom. Angle your hips away, grip the belt and tip them sideways to end on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

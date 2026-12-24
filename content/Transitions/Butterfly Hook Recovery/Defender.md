@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Hook Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Butterfly Hook Recovery in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against Butterfly Hook Recovery you are on top with Double Unders. Keep elbows tight and hips low, and drive in as soon as you feel their frame forming."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Butterfly Hook Recovery in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Hook Recovery Defender",
-  "description": "How to defend against Butterfly Hook Recovery in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against Butterfly Hook Recovery you are on top with Double Unders. Keep elbows tight and hips low, and drive in as soon as you feel their frame forming.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

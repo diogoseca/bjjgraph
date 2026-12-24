@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Top Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Arm Triangle from Top in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "When the Arm Triangle from Top is coming, pull your near arm back to your hip. If the grip is set, turn into them and walk your hips away from the choke."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Arm Triangle from Top in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Top Defender",
-  "description": "How to defend against Arm Triangle from Top in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "When the Arm Triangle from Top is coming, pull your near arm back to your hip. If the grip is set, turn into them and walk your hips away from the choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

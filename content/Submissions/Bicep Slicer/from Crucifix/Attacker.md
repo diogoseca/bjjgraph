@@ -4,7 +4,7 @@
 
 ---
 title: "Bicep Slicer from Crucifix Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Bicep Slicer in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Bicep Slicer from Crucifix crushes the biceps against the bone. Your shin is the wedge; hold the wrist so the arm stays bent, then pull it toward you."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Bicep Slicer in BJJ. Attacking perspective with set
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bicep Slicer from Crucifix Attacker",
-  "description": "How to execute Bicep Slicer in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Bicep Slicer from Crucifix crushes the biceps against the bone. Your shin is the wedge; hold the wrist so the arm stays bent, then pull it toward you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

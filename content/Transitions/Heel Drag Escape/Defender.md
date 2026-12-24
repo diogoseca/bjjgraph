@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Drag Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent and counter the Heel Drag Escape from mount. Foot placement strategies, early recognition cues, and transition options for maintaining dominant mount control in BJJ."
+description: "Defending the Heel Drag Escape from Mount means watching your feet. Lift the hooked one and raise that knee, or wrap their legs with grapevine hooks."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to prevent and counter the Heel Drag Escape from mount. Foot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Drag Escape Defender",
-  "description": "Learn to prevent and counter the Heel Drag Escape from mount. Foot placement strategies, early recognition cues, and transition options for maintaining dominant mount control in BJJ.",
+  "description": "Defending the Heel Drag Escape from Mount means watching your feet. Lift the hooked one and raise that knee, or wrap their legs with grapevine hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

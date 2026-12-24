@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to K-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Transition to K-Guard from Half Guard Bottom. Setup, execution steps, and counters for establishing the inverted hook K-Guard configuration."
+description: "Half Guard to K-Guard loads their weight on the trapped leg, releases your inside hook to invert it across that leg, and sets a butterfly hook at hip height."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute the Transition to K-Guard from Half Guard Bottom. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to K-Guard Attacker",
-  "description": "How to execute the Transition to K-Guard from Half Guard Bottom. Setup, execution steps, and counters for establishing the inverted hook K-Guard configuration.",
+  "description": "Half Guard to K-Guard loads their weight on the trapped leg, releases your inside hook to invert it across that leg, and sets a butterfly hook at hip height.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

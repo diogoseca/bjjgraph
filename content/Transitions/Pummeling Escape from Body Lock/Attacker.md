@@ -4,7 +4,7 @@
 
 ---
 title: "Pummeling Escape from Body Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the pummeling escape from body lock. Learn underhook fighting mechanics, timing windows, and chained pummel entries to break free from standing body lock control."
+description: "Pummeling Escape from Body Lock starts with bent knees and a wide stance. Find the weak side of their grip, work one elbow inside, then the other arm."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the pummeling escape from body lock. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pummeling Escape from Body Lock Attacker",
-  "description": "Complete guide to executing the pummeling escape from body lock. Learn underhook fighting mechanics, timing windows, and chained pummel entries to break free from standing body lock control.",
+  "description": "Pummeling Escape from Body Lock starts with bent knees and a wide stance. Find the weak side of their grip, work one elbow inside, then the other arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

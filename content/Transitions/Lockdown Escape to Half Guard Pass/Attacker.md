@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Escape to Half Guard Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lockdown Escape to Half Guard Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Lockdown Escape to Half Guard Pass frees you from the figure four. Go slack, unhook their feet by hand, then drive the knee to their near hip and across."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Lockdown Escape to Half Guard Pass in BJJ. Attackin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Escape to Half Guard Pass Attacker",
-  "description": "How to execute Lockdown Escape to Half Guard Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Lockdown Escape to Half Guard Pass frees you from the figure four. Go slack, unhook their feet by hand, then drive the knee to their near hip and across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

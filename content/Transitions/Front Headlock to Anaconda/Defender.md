@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Anaconda Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Front Headlock to Anaconda in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Front Headlock to Anaconda: clamp your near arm to your body, fight their choking wrist and tuck your chin before the loop can close on you."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Front Headlock to Anaconda in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Anaconda Defender",
-  "description": "How to defend against Front Headlock to Anaconda in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Front Headlock to Anaconda: clamp your near arm to your body, fight their choking wrist and tuck your chin before the loop can close on you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

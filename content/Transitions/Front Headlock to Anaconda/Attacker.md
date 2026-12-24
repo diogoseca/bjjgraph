@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Anaconda Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Front Headlock to Anaconda in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Front Headlock to Anaconda threads your choking arm across their neck with their near arm inside. Lock a figure four, roll to your back and squeeze."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Front Headlock to Anaconda in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Anaconda Attacker",
-  "description": "How to execute Front Headlock to Anaconda in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Front Headlock to Anaconda threads your choking arm across their neck with their near arm inside. Lock a figure four, roll to your back and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

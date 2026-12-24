@@ -155,7 +155,7 @@
   ],
   "attacker": {
     "name": "Reverse Armbar Attacker",
-    "description": "How to execute Reverse Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "Reverse Armbar from Mount: you turn all the way to face their feet, so their usual armbar defense meets pressure from another side. Turn before extending.",
     "overview": "The Reverse Armbar is an advanced elbow hyperextension technique distinguished by its inverted body positioning relative to the standard armbar. Unlike the traditional armbar where you face toward your opponent's head, the reverse armbar requires you to rotate your body 180 degrees so your hips face toward their feet while maintaining control of their arm. This submission is particularly effective in scramble situations, failed standard armbar attempts, or when opponents defend the conventional armbar by turning their thumb down. The reverse mechanics create unexpected leverage angles that catch even experienced practitioners off-guard, as defensive instincts trained for standard armbars often fail against this variation. The technique demands precise hip positioning, tight arm isolation, and careful rotational control to prevent escape while maintaining submission pressure. Success hinges on understanding how the reversed body angle changes the leverage dynamics—your legs must control their shoulder and head differently, and your hip placement becomes critical for generating breaking force without losing control.",
     "key_principles": [
       "Hip rotation must precede extension to establish proper angle",
@@ -490,7 +490,7 @@
   },
   "defender": {
     "name": "Reverse Armbar Defender",
-    "description": "How to defend against Reverse Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "The Reverse Armbar from Mount changes the direction of the force on your elbow. Keep the arm bent, hold your lapel or biceps and roll the way they rotate.",
     "overview": "Defending the Reverse Armbar requires a fundamentally different approach than defending the standard armbar because the attacker's body rotation changes the direction of breaking pressure and eliminates many conventional defensive responses. The inverted positioning means that standard armbar defenses—such as turning the thumb down, stacking, or clasping hands together—are far less effective against the reverse variation. The defender must recognize the rotation early and act during the transitional phase, as once the attacker completes the 180-degree rotation and reestablishes leg control, escape options become extremely limited. The primary defensive window exists during the rotation itself, when the attacker is most vulnerable to losing arm control. Successful defense depends on preventing full arm extension, disrupting the rotation before it completes, and exploiting the momentary instability that the attacker experiences while transitioning between standard and reverse positions. Understanding the attacker's sequential mechanics—pin, rotate, reestablish, extend—allows the defender to identify which phase they are in and apply the appropriate counter for that specific moment.",
     "key_principles": [
       "Bend the trapped arm immediately and grip your own lapel or opposite bicep to resist extension at all costs",

@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Stand Up from Combat Base Attacker",
-    "description": "Learn to execute the stand up from combat base in BJJ. Step-by-step guide covering weight management, grip control, and timing for transitioning to standing guard passing position.",
+    "description": "Stand Up from Combat Base grips their pants, shifts weight forward and brings up the back foot. Extend your legs, widen your stance and strip hooks.",
     "overview": "As the executing practitioner, your goal is to elevate from a kneeling combat base posture to a standing position while maintaining forward pressure and grip control on your opponent's lower body. The critical challenge is managing the transition window—the brief moment when your base shifts from three contact points to two feet—without allowing the guard player to exploit the weight shift for sweeps, guard closures, or leg entanglements. Success depends on loading your weight forward through your controlling grips before driving the hips upward, ensuring your center of gravity never travels backward during the elevation. The stand up must be decisive and committed: hesitation in the half-standing position invites the worst defensive responses from the guard player.",
     "key_principles": [
       "Load weight forward through controlling grips before lifting the posted knee to maintain downward pressure throughout the transition",
@@ -370,7 +370,7 @@
   },
   "defender": {
     "name": "Stand Up from Combat Base Defender",
-    "description": "Learn to defend against the stand up from combat base in BJJ. Recognition cues, timing windows, and defensive responses to prevent opponent from reaching standing guard passing position.",
+    "description": "When they Stand Up from Combat Base, strike while their base is changing. Lock your ankles behind them, attack the posted leg or add a De La Riva hook.",
     "overview": "As the guard player facing an opponent standing up from combat base, your primary objective is to exploit the transitional instability or, failing that, immediately establish a strong open guard system suited to defending against a standing passer. The stand-up creates a critical 1-2 second window where the top player's base is compromised during weight transfer from three contact points to two feet. Recognizing the stand-up initiation early—through shifts in grip configuration, hip pressure changes, and weight distribution—allows you to time counterattacks during this vulnerability window. If the stand up completes, your strategy shifts to rapidly establishing grips and guard hooks appropriate for standing guard engagement, prioritizing distance management guards like De La Riva or feet-on-hips over close-range guards.",
     "key_principles": [
       "Recognize the stand-up initiation through grip changes and weight shifts before the opponent commits to the transition",

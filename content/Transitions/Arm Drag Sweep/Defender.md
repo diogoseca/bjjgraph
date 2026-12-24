@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Arm Drag Sweep in BJJ. Recognition cues, defensive options, posture recovery, and escape strategies from the top position."
+description: "Defending the Arm Drag Sweep, pull your elbow back to your ribs and drive your hips down. You can also turn toward the drag or stand up to strip it."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against the Arm Drag Sweep in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag Sweep Defender",
-  "description": "How to defend against the Arm Drag Sweep in BJJ. Recognition cues, defensive options, posture recovery, and escape strategies from the top position.",
+  "description": "Defending the Arm Drag Sweep, pull your elbow back to your ribs and drive your hips down. You can also turn toward the drag or stand up to strip it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine from Guillotine Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the arm-in guillotine from guillotine control. Recognition cues, defensive priorities, and escape techniques to survive this dangerous choke."
+description: "Stuck in Guillotine Control with your arm inside, act before they reset the grip. Post on their hip, pull at their hands or drive forward and stack them."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Learn to defend and escape the arm-in guillotine from guillotine c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine from Guillotine Control Defender",
-  "description": "Learn to defend and escape the arm-in guillotine from guillotine control. Recognition cues, defensive priorities, and escape techniques to survive this dangerous choke.",
+  "description": "Stuck in Guillotine Control with your arm inside, act before they reset the grip. Post on their hip, pull at their hands or drive forward and stack them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

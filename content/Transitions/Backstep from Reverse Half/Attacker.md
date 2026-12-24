@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Reverse Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the backstep back take from reverse half guard. Step-by-step guide covering seatbelt grip establishment, stepping arc mechanics, hook insertion sequence, and responses to common defensive reactions."
+description: "Backstep from Reverse Half locks your seat belt before the leg moves. Ride their turn, swing over, set one hook, pull the stuck leg out and add the other."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master executing the backstep back take from reverse half guard. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Reverse Half Attacker",
-  "description": "Master executing the backstep back take from reverse half guard. Step-by-step guide covering seatbelt grip establishment, stepping arc mechanics, hook insertion sequence, and responses to common defensive reactions.",
+  "description": "Backstep from Reverse Half locks your seat belt before the leg moves. Ride their turn, swing over, set one hook, pull the stuck leg out and add the other.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

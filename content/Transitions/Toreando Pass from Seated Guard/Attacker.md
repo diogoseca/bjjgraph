@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando Pass from Seated Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Toreando Pass from Seated Guard. Step-by-step guide to grip fighting, leg redirection, and lateral movement for completing the pass to side control."
+description: "Beating Seated Guard with a Toreando relies on footwork more than muscle. Push their legs past the hip line, then land chest on chest with a crossface."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Toreando Pass from Seated Guard. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando Pass from Seated Guard Attacker",
-  "description": "Master executing the Toreando Pass from Seated Guard. Step-by-step guide to grip fighting, leg redirection, and lateral movement for completing the pass to side control.",
+  "description": "Beating Seated Guard with a Toreando relies on footwork more than muscle. Push their legs past the hip line, then land chest on chest with a crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

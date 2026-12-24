@@ -4,7 +4,7 @@
 
 ---
 title: "Basic Butterfly Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Basic Butterfly Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "To shut down the Basic Butterfly Sweep, post a hand on the sweeping side, sprawl your hips back off the hook or step a leg over it into Headquarters."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Basic Butterfly Sweep in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Basic Butterfly Sweep Defender",
-  "description": "How to defend against Basic Butterfly Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "To shut down the Basic Butterfly Sweep, post a hand on the sweeping side, sprawl your hips back off the hook or step a leg over it into Headquarters.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

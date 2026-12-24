@@ -4,7 +4,7 @@
 
 ---
 title: "Limp Leg Escape to Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Limp Leg Escape to Pass in BJJ. Recognition cues, defensive options, and strategies to retain Electric Chair control."
+description: "As the bottom player facing the Limp Leg Escape to Pass, stretch the Lockdown when their leg goes slack, dive to Deep Half Guard or hit the Old School sweep."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Limp Leg Escape to Pass in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Limp Leg Escape to Pass Defender",
-  "description": "How to defend against Limp Leg Escape to Pass in BJJ. Recognition cues, defensive options, and strategies to retain Electric Chair control.",
+  "description": "As the bottom player facing the Limp Leg Escape to Pass, stretch the Lockdown when their leg goes slack, dive to Deep Half Guard or hit the Old School sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

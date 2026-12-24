@@ -4,7 +4,7 @@
 
 ---
 title: "Two-on-One to Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Two-on-One to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters from standing clinch."
+description: "The Two-on-One to Back Take starts on a wrist in the Clinch. Pull that arm across, move your head past it, step behind or duck under, then add your hooks."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Two-on-One to Back Take in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Two-on-One to Back Take Attacker",
-  "description": "How to execute Two-on-One to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters from standing clinch.",
+  "description": "The Two-on-One to Back Take starts on a wrist in the Clinch. Pull that arm across, move your head past it, step behind or duck under, then add your hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

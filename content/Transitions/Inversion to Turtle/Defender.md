@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion to Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Inversion to Turtle in BJJ. Recognition cues, defensive options, and strategies for maintaining leg entanglement control."
+description: "Countering Inversion to Turtle, you are the leg locker. Watch for hands reaching to your knee, then finish the heel hook or follow them onto the back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Inversion to Turtle in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion to Turtle Defender",
-  "description": "How to defend against Inversion to Turtle in BJJ. Recognition cues, defensive options, and strategies for maintaining leg entanglement control.",
+  "description": "Countering Inversion to Turtle, you are the leg locker. Watch for hands reaching to your knee, then finish the heel hook or follow them onto the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

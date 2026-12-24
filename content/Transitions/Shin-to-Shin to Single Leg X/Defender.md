@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin to Single Leg X Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Shin-to-Shin to Single Leg X-Guard entry. Recognition cues, defensive timing, and counter-passing strategies for BJJ top position."
+description: "Facing Shin-to-Shin to Single Leg X, circle your trapped leg back to clear the shin, flatten them before the leg threads or strip their grips first."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and counter the Shin-to-Shin to Single Leg X-Guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin to Single Leg X Defender",
-  "description": "Learn to defend and counter the Shin-to-Shin to Single Leg X-Guard entry. Recognition cues, defensive timing, and counter-passing strategies for BJJ top position.",
+  "description": "Facing Shin-to-Shin to Single Leg X, circle your trapped leg back to clear the shin, flatten them before the leg threads or strip their grips first.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Roll from Vaporizer Attacker",
-    "description": "Learn to execute the Roll from Vaporizer in BJJ. Step-by-step guide for transitioning from lockdown control to turtle position for continued back attack sequences.",
+    "description": "The Roll from Vaporizer suits a stalled attack. Thread your underhook deeper, unlock the lockdown, turn and roll under them, then rise on hands and knees.",
     "overview": "As the attacker executing the Roll from Vaporizer, your objective is to transition from the Vaporizer lockdown position to turtle while maintaining offensive momentum. This technique is employed when your primary Vaporizer attacks—Electric Chair and Old School sweep—are being effectively defended and you need to change the angle of engagement rather than fighting for diminishing returns. The roll requires precise timing and coordination: you must release the lockdown at the correct moment while maintaining enough upper body connection to control the direction of the transition. Successfully completing this roll puts you in turtle where you can immediately pursue truck entries, crab ride, or back control sequences. The key is treating turtle not as a destination but as a brief waypoint in your offensive chain, moving through it with purpose rather than settling into a static defensive shell.",
     "key_principles": [
       "Release the lockdown only when you have committed to the roll—premature release gives the opponent freedom to pass or flatten you",
@@ -375,7 +375,7 @@
   },
   "defender": {
     "name": "Roll from Vaporizer Defender",
-    "description": "Learn to defend the Roll from Vaporizer in BJJ. Recognition cues, counter-techniques, and strategies for preventing the lockdown-to-turtle transition and capitalizing on the attempt.",
+    "description": "Against the Roll from Vaporizer, you are the top player. Sprawl to stall the roll, follow them into Turtle for your hooks, or strip the underhook and leave.",
     "overview": "As the defender—the top player in the Vaporizer—your goal is to prevent the bottom player from successfully rolling to turtle and continuing their offensive chain toward truck entries and back attacks. The Roll from Vaporizer is typically employed when you have successfully defended the primary Vaporizer attacks (Electric Chair and Old School sweep), making it a somewhat predictable transition. Recognizing the setup cues early allows you to shut down the roll before it develops, either maintaining the current Vaporizer configuration where you can continue working your lockdown escape, or capitalizing on the failed roll attempt to improve your own position significantly. The most effective defensive strategy combines early recognition with heavy weight distribution and underhook control rather than reactive scrambling after the roll is already in motion.",
     "key_principles": [
       "Maintain heavy downward chest pressure through your torso and hips to make generating rolling momentum mechanically difficult for the bottom player",

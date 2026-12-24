@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Triangle Escape Attacker",
-    "description": "How to execute Triangle Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Triangle Escape posts your free hand, stacks their hips and steps the outside leg around. Once the legs open, pull your head out and pass.",
     "overview": "The Triangle Escape is a critical defensive technique for escaping one of Brazilian Jiu-Jitsu's most dominant submission positions. When caught in a triangle choke, the defender faces a race against time as blood flow to the brain becomes restricted. Understanding the mechanics of the triangle allows practitioners to identify escape windows and execute proper defensive sequences. The escape requires a combination of posture management, pressure redirection, and strategic positioning to break the configuration before the choke becomes fully locked. Early recognition and immediate defensive action dramatically increase escape success rates, making this skill essential for all practitioners. The triangle escape encompasses multiple strategies depending on the stage of the attack, from preventing the initial lock to escaping fully secured positions. Advanced practitioners develop sensitivity to triangle entries and can abort attacks before they materialize, while beginners must focus on fundamental escape mechanics and preventing the worst-case scenario of a fully locked submission.",
     "key_principles": [
       "Prevent leg lock completion by keeping trapped arm tight to body",
@@ -402,7 +402,7 @@
   },
   "defender": {
     "name": "Triangle Escape Defender",
-    "description": "How to defend against Triangle Escape in BJJ. Recognition cues, defensive options, and strategies to maintain triangle control when opponent attempts to escape.",
+    "description": "Holding your choke against the Triangle Escape, pull their head down and shift your hips as they circle to keep the angle. If they posture up, go to an armbar.",
     "overview": "The Triangle Escape Defender perspective covers the bottom player's strategy for maintaining triangle control when the trapped opponent initiates escape sequences. As the person holding the triangle, your objective is to recognize escape attempts early and counter them before they develop momentum. The defender in this context is the triangle holder who must protect their submission position against systematic posture recovery, stacking pressure, and circular movement. Successful triangle retention requires active hip management, constant angle adjustment, and the ability to transition to secondary attacks when the primary choke is compromised. Understanding the escaper's sequence allows you to anticipate each step and insert defensive counters at the most effective moments, transforming failed escape attempts into deeper submission threats or transition opportunities to armbar, omoplata, or back control.",
     "key_principles": [
       "Maintain constant downward pressure on the escaper's head using grips on the back of the skull or collar to prevent posture recovery",

@@ -4,7 +4,7 @@
 
 ---
 title: "Cartwheel Escape from Omoplata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Cartwheel Escape from Omoplata in BJJ. Step-by-step forward roll mechanics, timing recognition, and landing positions for escaping shoulder lock control."
+description: "The Cartwheel Escape from Omoplata has you plant your free hand, tuck your chin and roll, pulling the trapped arm out as their leg clears your back."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Cartwheel Escape from Omoplata in 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cartwheel Escape from Omoplata Attacker",
-  "description": "Complete guide to executing the Cartwheel Escape from Omoplata in BJJ. Step-by-step forward roll mechanics, timing recognition, and landing positions for escaping shoulder lock control.",
+  "description": "The Cartwheel Escape from Omoplata has you plant your free hand, tuck your chin and roll, pulling the trapped arm out as their leg clears your back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag Pass in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "When a Leg Drag Pass starts on you, break the grip on your pants at once. Keep your legs between you and the passer and frame on their shoulder and hip."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against Leg Drag Pass in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Pass Defender",
-  "description": "How to defend against Leg Drag Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "When a Leg Drag Pass starts on you, break the grip on your pants at once. Keep your legs between you and the passer and frame on their shoulder and hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Uchi Mata Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Uchi Mata in BJJ. Recognition cues, defensive options, and escape strategies for the inner thigh throw."
+description: "Stopping Uchi Mata begins with hand fighting and low hips. When the entry step comes, sprawl your hips back or post your outside leg wide and circle away."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Uchi Mata in BJJ. Recognition cues, defensiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Uchi Mata Defender",
-  "description": "How to defend against Uchi Mata in BJJ. Recognition cues, defensive options, and escape strategies for the inner thigh throw.",
+  "description": "Stopping Uchi Mata begins with hand fighting and low hips. When the entry step comes, sprawl your hips back or post your outside leg wide and circle away.",
   "alternateName": ["Inner Thigh Throw"],
   "isPartOf": {
     "@type": "WebSite",

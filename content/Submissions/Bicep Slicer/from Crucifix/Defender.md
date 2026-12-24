@@ -4,7 +4,7 @@
 
 ---
 title: "Bicep Slicer from Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Bicep Slicer in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Spot the shin going behind your elbow: that is the Bicep Slicer. Straighten the arm at once, push the shin off with your free hand or roll into them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Bicep Slicer in BJJ. Recognition, escape pat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bicep Slicer from Crucifix Defender",
-  "description": "How to defend against Bicep Slicer in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Spot the shin going behind your elbow: that is the Bicep Slicer. Straighten the arm at once, push the shin off with your free hand or roll into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

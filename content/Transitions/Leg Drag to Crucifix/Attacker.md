@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Crucifix Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag to Crucifix in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Leg Drag to Crucifix catches their far arm above the elbow as they post or frame. Step your lead leg over, then drop the dragged leg to trap the near arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Leg Drag to Crucifix in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Crucifix Attacker",
-  "description": "How to execute Leg Drag to Crucifix in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Leg Drag to Crucifix catches their far arm above the elbow as they post or frame. Step your lead leg over, then drop the dragged leg to trap the near arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

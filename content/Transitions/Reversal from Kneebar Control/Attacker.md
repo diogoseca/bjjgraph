@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Kneebar Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the reversal from kneebar control bottom in BJJ. Complete guide covering sweep mechanics, timing windows, and transitions to side control top."
+description: "A reversal from kneebar control starts with a real threat to their knee. When they post to defend, change your leg hooks and drive forward to come up."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the reversal from kneebar control bottom in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Kneebar Control Attacker",
-  "description": "Learn to execute the reversal from kneebar control bottom in BJJ. Complete guide covering sweep mechanics, timing windows, and transitions to side control top.",
+  "description": "A reversal from kneebar control starts with a real threat to their knee. When they post to defend, change your leg hooks and drive forward to come up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

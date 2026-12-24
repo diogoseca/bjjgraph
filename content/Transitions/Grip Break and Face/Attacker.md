@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Break and Face Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Grip Break and Face in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Grip Break and Face starts with your chin tucked. Two hands peel the choking arm across your body, then your hips rotate until you are chest to chest."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Grip Break and Face in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Break and Face Attacker",
-  "description": "How to execute Grip Break and Face in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Grip Break and Face starts with your chin tucked. Two hands peel the choking arm across your body, then your hips rotate until you are chest to chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

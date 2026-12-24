@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from New York Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the armbar from New York rubber guard. Recognize setup cues, apply stacking defense, and recover to safer positions against rubber guard attacks."
+description: "Defending the Armbar from New York, watch for them letting go of the shin. Stack forward, pull your bent arm out, or block the leg from crossing your face."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and escape the armbar from New York rubber guard. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from New York Defender",
-  "description": "Learn to defend and escape the armbar from New York rubber guard. Recognize setup cues, apply stacking defense, and recover to safer positions against rubber guard attacks.",
+  "description": "Defending the Armbar from New York, watch for them letting go of the shin. Stack forward, pull your bent arm out, or block the leg from crossing your face.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

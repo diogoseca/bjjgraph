@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kimura Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Rolling Kimura in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions from Kimura Trap bottom."
+description: "The Rolling Kimura waits for them to drive forward. Turn to your side, roll diagonally over your own shoulder with the grip tight and come up behind or on top."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Rolling Kimura in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kimura Attacker",
-  "description": "How to execute the Rolling Kimura in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions from Kimura Trap bottom.",
+  "description": "The Rolling Kimura waits for them to drive forward. Turn to your side, roll diagonally over your own shoulder with the grip tight and come up behind or on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

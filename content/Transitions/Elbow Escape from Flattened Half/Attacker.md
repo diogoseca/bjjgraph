@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape from Flattened Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the elbow escape from flattened half guard. Systematic frame insertion technique for recovering active half guard position under heavy top pressure in BJJ."
+description: "The Elbow Escape from Flattened Half starts with a small turn onto your side and a fight for the underhook. Wedge your elbow, shrimp and fill each gap."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the elbow escape from flattened half guard. Syste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape from Flattened Half Attacker",
-  "description": "Learn to execute the elbow escape from flattened half guard. Systematic frame insertion technique for recovering active half guard position under heavy top pressure in BJJ.",
+  "description": "The Elbow Escape from Flattened Half starts with a small turn onto your side and a fight for the underhook. Wedge your elbow, shrimp and fill each gap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

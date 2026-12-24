@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Pocket Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Transition to Pocket Half Guard from Half Guard Bottom. Recognition cues, prevention strategies, and escape options for BJJ practitioners."
+description: "Stop Half Guard to Pocket Half Guard by winning the underhook first, wedging a knee across their chest or hip, or shrimping under into Deep Half Guard."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend the Transition to Pocket Half Guard from Half Guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Pocket Half Guard Defender",
-  "description": "How to defend the Transition to Pocket Half Guard from Half Guard Bottom. Recognition cues, prevention strategies, and escape options for BJJ practitioners.",
+  "description": "Stop Half Guard to Pocket Half Guard by winning the underhook first, wedging a knee across their chest or hip, or shrimping under into Deep Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

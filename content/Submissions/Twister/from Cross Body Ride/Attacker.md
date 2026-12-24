@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Cross Body Ride Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Twister from Cross Body Ride with step-by-step finishing mechanics, grip details, and competition-proven strategies for advanced grapplers."
+description: "The Twister from Cross Body Ride is a spinal lock. Check your leg triangle or lockdown on their far leg before the chin strap, then turn them slowly."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Twister from Cross Body Ride with step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Cross Body Ride Attacker",
-  "description": "Learn to execute the Twister from Cross Body Ride with step-by-step finishing mechanics, grip details, and competition-proven strategies for advanced grapplers.",
+  "description": "The Twister from Cross Body Ride is a spinal lock. Check your leg triangle or lockdown on their far leg before the chin strap, then turn them slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

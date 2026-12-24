@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Guard Pull Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Rolling Guard Pull in BJJ. Recognition cues, counter-strategies, and techniques to deny guard establishment."
+description: "Facing a Rolling Guard Pull, react the moment their hips drop. Strip the grips and step back, circle to the side or drive down on them before they finish."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Rolling Guard Pull in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Guard Pull Defender",
-  "description": "How to defend against the Rolling Guard Pull in BJJ. Recognition cues, counter-strategies, and techniques to deny guard establishment.",
+  "description": "Facing a Rolling Guard Pull, react the moment their hips drop. Strip the grips and step back, circle to the side or drive down on them before they finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

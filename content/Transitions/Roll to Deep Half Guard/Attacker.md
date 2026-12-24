@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Deep Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Roll to Deep Half Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping buggy choke."
+description: "Roll to Deep Half Guard starts with a frame from your near arm in the buggy choke. Drive your hips, tuck your chin and pull their trapped leg to your chest."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Roll to Deep Half Guard in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Deep Half Guard Attacker",
-  "description": "How to execute Roll to Deep Half Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping buggy choke.",
+  "description": "Roll to Deep Half Guard starts with a frame from your near arm in the buggy choke. Drive your hips, tuck your chin and pull their trapped leg to your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

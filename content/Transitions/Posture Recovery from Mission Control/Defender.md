@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Mission Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against posture recovery from Mission Control. Maintain rubber guard control through grip retention, hip elevation adjustments, and counter-transitions to advanced positions when escape progresses."
+description: "Holding rubber guard against Posture Recovery from Mission Control means pulling the head back down, keeping your hips high and threatening submissions."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Master defending against posture recovery from Mission Control. Ma
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Mission Control Defender",
-  "description": "Master defending against posture recovery from Mission Control. Maintain rubber guard control through grip retention, hip elevation adjustments, and counter-transitions to advanced positions when escape progresses.",
+  "description": "Holding rubber guard against Posture Recovery from Mission Control means pulling the head back down, keeping your hips high and threatening submissions.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

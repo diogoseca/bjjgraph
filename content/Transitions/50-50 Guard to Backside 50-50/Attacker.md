@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Backside 50-50 Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the rotation from 50-50 Guard to Backside 50-50. Step-by-step mechanics, grip sequences, and timing windows for dominant leg entanglement."
+description: "The 50-50 Guard to Backside 50-50 puts you behind the trapped leg. Grip first, then walk your outside hip round while they are busy defending the heel."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the rotation from 50-50 Guard to Backs
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Backside 50-50 Attacker",
-  "description": "Complete guide to executing the rotation from 50-50 Guard to Backside 50-50. Step-by-step mechanics, grip sequences, and timing windows for dominant leg entanglement.",
+  "description": "The 50-50 Guard to Backside 50-50 puts you behind the trapped leg. Grip first, then walk your outside hip round while they are busy defending the heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

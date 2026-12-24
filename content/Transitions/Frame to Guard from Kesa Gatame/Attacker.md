@@ -4,7 +4,7 @@
 
 ---
 title: "Frame to Guard from Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the frame to guard escape from Kesa Gatame bottom. Step-by-step guide covering frame placement, hip escape timing, and guard recovery for BJJ practitioners."
+description: "Frame to Guard from Kesa Gatame begins with your far forearm on their jaw and neck. Free your near arm, shrimp, thread a knee shield and set your grips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the frame to guard escape from Kesa Gatame bottom. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame to Guard from Kesa Gatame Attacker",
-  "description": "Master the frame to guard escape from Kesa Gatame bottom. Step-by-step guide covering frame placement, hip escape timing, and guard recovery for BJJ practitioners.",
+  "description": "Frame to Guard from Kesa Gatame begins with your far forearm on their jaw and neck. Free your near arm, shrimp, thread a knee shield and set your grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Out from Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the sit out from turtle position in BJJ. Step-by-step guide covering posting mechanics, hip rotation timing, guard recovery, and chain attacks from turtle bottom."
+description: "A Sit Out from Turtle depends on where their weight is. As it shifts forward, load your posting hand, thread the far leg under and set guard frames."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Out from Turtle Attacker",
-  "description": "Learn to execute the sit out from turtle position in BJJ. Step-by-step guide covering posting mechanics, hip rotation timing, guard recovery, and chain attacks from turtle bottom.",
+  "description": "A Sit Out from Turtle depends on where their weight is. As it shifts forward, load your posting hand, thread the far leg under and set guard frames.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

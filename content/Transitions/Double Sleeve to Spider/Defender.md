@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve to Spider Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Double Sleeve to Spider Guard transition. Recognition cues, grip stripping timing, and forward pressure strategies to prevent spider guard establishment."
+description: "Stopping Double Sleeve to Spider is about the moment a foot leaves your hip. Keep your elbows in, then strip a grip, drive forward or circle to one side."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Double Sleeve to Spider Guard transition. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve to Spider Defender",
-  "description": "Learn to defend the Double Sleeve to Spider Guard transition. Recognition cues, grip stripping timing, and forward pressure strategies to prevent spider guard establishment.",
+  "description": "Stopping Double Sleeve to Spider is about the moment a foot leaves your hip. Keep your elbows in, then strip a grip, drive forward or circle to one side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

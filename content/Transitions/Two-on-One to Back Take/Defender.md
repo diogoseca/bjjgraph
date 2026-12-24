@@ -4,7 +4,7 @@
 
 ---
 title: "Two-on-One to Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Two-on-One to Back Take in BJJ. Recognition cues, grip stripping, defensive options, and escape strategies from standing clinch."
+description: "Caught by the Two-on-One to Back Take, peel their hand off your wrist first. Keep your hips square, pull the elbow to your ribs or shoot on their legs."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Two-on-One to Back Take in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Two-on-One to Back Take Defender",
-  "description": "How to defend against Two-on-One to Back Take in BJJ. Recognition cues, grip stripping, defensive options, and escape strategies from standing clinch.",
+  "description": "Caught by the Two-on-One to Back Take, peel their hand off your wrist first. Keep your hips square, pull the elbow to your ribs or shoot on their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

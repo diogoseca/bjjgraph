@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Half Guard Pass in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Half Guard Pass: stay off your back and fight for the underhook on the trapped leg side. A knee shield keeps their chest away from yours."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against Half Guard Pass in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Pass Defender",
-  "description": "How to defend against Half Guard Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Half Guard Pass: stay off your back and fight for the underhook on the trapped leg side. A knee shield keeps their chest away from yours.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

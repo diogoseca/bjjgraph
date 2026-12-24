@@ -4,7 +4,7 @@
 
 ---
 title: "Over-Under Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Over-Under Pass in BJJ. Attacking perspective with setup, execution steps, and counters for pressure passing."
+description: "The Over-Under Pass puts one arm over a leg and the other under the opposite leg. Drive your shoulder in, stack the hips and circle past to Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Over-Under Pass in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Over-Under Pass Attacker",
-  "description": "How to execute the Over-Under Pass in BJJ. Attacking perspective with setup, execution steps, and counters for pressure passing.",
+  "description": "The Over-Under Pass puts one arm over a leg and the other under the opposite leg. Drive your shoulder in, stack the hips and circle past to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

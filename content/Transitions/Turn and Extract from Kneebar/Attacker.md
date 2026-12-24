@@ -4,7 +4,7 @@
 
 ---
 title: "Turn and Extract from Kneebar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the turn and extract escape from kneebar control. Step-by-step guide covering hip rotation mechanics, leg extraction technique, and safe transition to turtle position."
+description: "With the Turn and Extract from Kneebar, post your free hand and turn toward the attacker. Pull your heel to your glute, clear their hips and build a turtle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the turn and extract escape from kneebar control. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn and Extract from Kneebar Attacker",
-  "description": "Master the turn and extract escape from kneebar control. Step-by-step guide covering hip rotation mechanics, leg extraction technique, and safe transition to turtle position.",
+  "description": "With the Turn and Extract from Kneebar, post your free hand and turn toward the attacker. Pull your heel to your glute, clear their hips and build a turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

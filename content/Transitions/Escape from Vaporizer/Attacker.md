@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Vaporizer Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to escape the Vaporizer in BJJ. Step-by-step guide to clearing the lockdown, neutralizing the whip-up, and recovering top position against 10th Planet control."
+description: "Escape from Vaporizer works from on top: widen your base, shoulder into them, whizzer the underhook and work your knee out of the lockdown to crossface."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to escape the Vaporizer in BJJ. Step-by-step guide to cleari
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Vaporizer Attacker",
-  "description": "Learn to escape the Vaporizer in BJJ. Step-by-step guide to clearing the lockdown, neutralizing the whip-up, and recovering top position against 10th Planet control.",
+  "description": "Escape from Vaporizer works from on top: widen your base, shoulder into them, whizzer the underhook and work your knee out of the lockdown to crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

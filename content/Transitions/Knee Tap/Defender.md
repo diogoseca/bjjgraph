@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Tap Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Knee Tap in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defend the Knee Tap by denying the collar tie. Step the targeted leg back, sprawl with a crossface or wrap their head as they drop their level."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Knee Tap in BJJ. Recognition cues, defensive
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Tap Defender",
-  "description": "How to defend against Knee Tap in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defend the Knee Tap by denying the collar tie. Step the targeted leg back, sprawl with a crossface or wrap their head as they drop their level.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

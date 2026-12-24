@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Heel Hook Counter Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Reverse Heel Hook Counter in BJJ. Recognition cues, defensive options, and strategies to maintain your heel hook attack."
+description: "Your heel hook attack can be turned around by the Reverse Heel Hook Counter. Keep inside position, hide your heel, or finish before they entangle you."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Reverse Heel Hook Counter in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Heel Hook Counter Defender",
-  "description": "How to defend against Reverse Heel Hook Counter in BJJ. Recognition cues, defensive options, and strategies to maintain your heel hook attack.",
+  "description": "Your heel hook attack can be turned around by the Reverse Heel Hook Counter. Keep inside position, hide your heel, or finish before they entangle you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

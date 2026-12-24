@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against the bottom player's framing attempts from Side Control top. Complete guide to frame collapse, pressure maintenance, and positional advancement."
+description: "When they Frame from Side Control, drop your chest and add crossface pressure. You can also swim an underhook past the frame or step over to Mount."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Master defending against the bottom player's framing attempts from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Side Control Defender",
-  "description": "Master defending against the bottom player's framing attempts from Side Control top. Complete guide to frame collapse, pressure maintenance, and positional advancement.",
+  "description": "When they Frame from Side Control, drop your chest and add crossface pressure. You can also swim an underhook past the frame or step over to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

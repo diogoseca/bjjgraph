@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard to Closed Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Rubber Guard to Closed Guard transition from the bottom player's perspective. Learn grip replacement sequences, leg repositioning mechanics, and timing for safe positional resets within the 10th Planet system."
+description: "Rubber Guard to Closed Guard trades specialized arm control for a steadier position. Take new grips, let go of your foot and lock your ankles at the waist."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Rubber Guard to Closed Guard transition from the bottom
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard to Closed Guard Attacker",
-  "description": "Master the Rubber Guard to Closed Guard transition from the bottom player's perspective. Learn grip replacement sequences, leg repositioning mechanics, and timing for safe positional resets within the 10th Planet system.",
+  "description": "Rubber Guard to Closed Guard trades specialized arm control for a steadier position. Take new grips, let go of your foot and lock your ankles at the waist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

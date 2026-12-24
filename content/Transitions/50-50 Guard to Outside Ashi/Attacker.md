@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Outside Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute 50-50 Guard to Outside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The 50-50 Guard to Outside Ashi takes you to the bottom of an uneven tangle. Keep your heel grip, set the outside hook and turn to an angle on their leg."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute 50-50 Guard to Outside Ashi in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Outside Ashi Attacker",
-  "description": "How to execute 50-50 Guard to Outside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The 50-50 Guard to Outside Ashi takes you to the bottom of an uneven tangle. Keep your heel grip, set the outside hook and turn to an angle on their leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

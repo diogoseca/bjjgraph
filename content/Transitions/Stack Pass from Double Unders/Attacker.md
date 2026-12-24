@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Double Unders Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Stack Pass from Double Unders in BJJ. Step-by-step guide covering grip mechanics, stacking pressure, and pass completion to side control."
+description: "For the Stack Pass from Double Unders, press your chest into their thighs and walk your knees in until their body folds, then pick a side and clear the legs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Stack Pass from Double Unders in BJJ. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Double Unders Attacker",
-  "description": "Learn to execute the Stack Pass from Double Unders in BJJ. Step-by-step guide covering grip mechanics, stacking pressure, and pass completion to side control.",
+  "description": "For the Stack Pass from Double Unders, press your chest into their thighs and walk your knees in until their body folds, then pick a side and clear the legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

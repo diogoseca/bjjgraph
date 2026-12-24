@@ -4,7 +4,7 @@
 
 ---
 title: "Turn to Turtle from Knee on Belly Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Turn to Turtle escape from Knee on Belly. Step-by-step guide covering rotational mechanics, timing, and immediate back defense protocols."
+description: "Turn to Turtle from Knee on Belly frames your near forearm on their hip. A short bridge breaks their balance, then your hips turn away until your knees land."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Turn to Turtle escape from Knee on Belly. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn to Turtle from Knee on Belly Attacker",
-  "description": "Learn to execute the Turn to Turtle escape from Knee on Belly. Step-by-step guide covering rotational mechanics, timing, and immediate back defense protocols.",
+  "description": "Turn to Turtle from Knee on Belly frames your near forearm on their hip. A short bridge breaks their balance, then your hips turn away until your knees land.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

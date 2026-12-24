@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke from Rear Triangle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete guide to finishing the rear triangle choke from rear triangle position. Master squeeze mechanics, hip angles, and systematic tightening for BJJ competition."
+description: "The Rear Triangle Choke from Rear Triangle starts by checking the figure four. Squeeze your knees, curl their head forward and only then extend your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to finishing the rear triangle choke from rear tria
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke from Rear Triangle Attacker",
-  "description": "Complete guide to finishing the rear triangle choke from rear triangle position. Master squeeze mechanics, hip angles, and systematic tightening for BJJ competition.",
+  "description": "The Rear Triangle Choke from Rear Triangle starts by checking the figure four. Squeeze your knees, curl their head forward and only then extend your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

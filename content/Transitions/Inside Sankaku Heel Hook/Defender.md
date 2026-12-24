@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku Heel Hook Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defender guide for surviving the Inside Sankaku Heel Hook. Recognition cues, grip defense sequences, escape mechanics, and critical safety awareness for defending against inside heel hooks."
+description: "Defending the Inside Sankaku Heel Hook begins with hiding your heel against your own hip, toes turned in. Then strip their grip off with both hands."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defender guide for surviving the Inside Sankaku Heel Hook
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku Heel Hook Defender",
-  "description": "Complete defender guide for surviving the Inside Sankaku Heel Hook. Recognition cues, grip defense sequences, escape mechanics, and critical safety awareness for defending against inside heel hooks.",
+  "description": "Defending the Inside Sankaku Heel Hook begins with hiding your heel against your own hip, toes turned in. Then strip their grip off with both hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

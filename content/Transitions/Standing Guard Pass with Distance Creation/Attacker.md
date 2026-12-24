@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Guard Pass with Distance Creation Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Standing Guard Pass with Distance Creation in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Standing Guard Pass with Distance Creation has you post the free leg, rise, take the lapel in both hands, circle it off and pass before they regrip."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Standing Guard Pass with Distance Creation in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Guard Pass with Distance Creation Attacker",
-  "description": "How to execute Standing Guard Pass with Distance Creation in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Standing Guard Pass with Distance Creation has you post the free leg, rise, take the lapel in both hands, circle it off and pass before they regrip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

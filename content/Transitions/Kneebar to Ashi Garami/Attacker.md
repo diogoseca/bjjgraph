@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar to Ashi Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker's approach to transitioning from defended kneebar control into inside ashi-garami. Step-by-step leg reconfiguration mechanics, grip management, and systematic flow to expanded leg attack options."
+description: "Kneebar to Ashi Garami answers a knee they have bent hard. Tighten your arms, stop the hip drive, rethread your legs and finish by securing the heel."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker's approach to transitioning from defended knee
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar to Ashi Garami Attacker",
-  "description": "Master the attacker's approach to transitioning from defended kneebar control into inside ashi-garami. Step-by-step leg reconfiguration mechanics, grip management, and systematic flow to expanded leg attack options.",
+  "description": "Kneebar to Ashi Garami answers a knee they have bent hard. Tighten your arms, stop the hip drive, rethread your legs and finish by securing the heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Extract leg and establish Single Leg X Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute leg extraction from Leg Knot to Single Leg X-Guard in BJJ. Step-by-step attacking mechanics with setup, timing, and counter-responses."
+description: "To Extract leg and establish Single Leg X, angle your hips, let the caught leg go limp and draw it out, then hook with your inside foot and sit up."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute leg extraction from Leg Knot to Single Leg X-Guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Extract leg and establish Single Leg X Attacker",
-  "description": "How to execute leg extraction from Leg Knot to Single Leg X-Guard in BJJ. Step-by-step attacking mechanics with setup, timing, and counter-responses.",
+  "description": "To Extract leg and establish Single Leg X, angle your hips, let the caught leg go limp and draw it out, then hook with your inside foot and sit up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

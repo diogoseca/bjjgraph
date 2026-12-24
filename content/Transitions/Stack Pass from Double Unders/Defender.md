@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Double Unders Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Stack Pass from Double Unders in BJJ. Recognition cues, frame creation, deep half entries, and reversal timing against stacking pressure."
+description: "When a Stack Pass from Double Unders begins, turn to a side at once. Extend your legs off hip frames, dive to Deep Half Guard or take a granby roll."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Stack Pass from Double Unders in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Double Unders Defender",
-  "description": "Learn to defend the Stack Pass from Double Unders in BJJ. Recognition cues, frame creation, deep half entries, and reversal timing against stacking pressure.",
+  "description": "When a Stack Pass from Double Unders begins, turn to a side at once. Extend your legs off hip frames, dive to Deep Half Guard or take a granby roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

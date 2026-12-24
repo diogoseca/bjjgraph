@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Rotation from Toe Hold Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Counter Rotation from Toe Hold. Step-by-step guide covering rotational mechanics, timing, and safe transition from toe hold danger into 50-50 Guard."
+description: "Counter Rotation from Toe Hold starts with you on the bottom: post on an elbow, turn your hips the way the foot is twisted and end in 50-50 Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Counter Rotation from Toe Hold. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Rotation from Toe Hold Attacker",
-  "description": "Learn to execute the Counter Rotation from Toe Hold. Step-by-step guide covering rotational mechanics, timing, and safe transition from toe hold danger into 50-50 Guard.",
+  "description": "Counter Rotation from Toe Hold starts with you on the bottom: post on an elbow, turn your hips the way the foot is twisted and end in 50-50 Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

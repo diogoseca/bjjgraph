@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Through to Reversal Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Roll Through to Reversal in BJJ. Complete attacking guide with setup, execution steps, timing cues, and counter responses."
+description: "The Roll Through to Reversal turns their forward drive against them. Keep your neck protected as you roll, then drive your chest down in Front Headlock."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Roll Through to Reversal in BJJ. Complete attacking
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Through to Reversal Attacker",
-  "description": "How to execute Roll Through to Reversal in BJJ. Complete attacking guide with setup, execution steps, timing cues, and counter responses.",
+  "description": "The Roll Through to Reversal turns their forward drive against them. Keep your neck protected as you roll, then drive your chest down in Front Headlock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

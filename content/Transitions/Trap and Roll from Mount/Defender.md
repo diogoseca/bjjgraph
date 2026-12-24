@@ -4,7 +4,7 @@
 
 ---
 title: "Trap and Roll from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Trap and Roll reversal from top mount. Recognition cues, posting defense, base retention, and counter-attacking strategies in BJJ."
+description: "Holding Mount against the Trap and Roll, never leave an arm resting in reach. Post your free hand on the bridge side or climb your knees to the armpits."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend against the Trap and Roll reversal from top mount.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Trap and Roll from Mount Defender",
-  "description": "Learn to defend against the Trap and Roll reversal from top mount. Recognition cues, posting defense, base retention, and counter-attacking strategies in BJJ.",
+  "description": "Holding Mount against the Trap and Roll, never leave an arm resting in reach. Post your free hand on the bridge side or climb your knees to the armpits.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion to Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Inversion to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "With Inversion to Turtle, you turn out of the reversed leg entanglement into a tight turtle. Commit to the whole turn and keep your toes pulled up throughout."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Inversion to Turtle in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion to Turtle Attacker",
-  "description": "How to execute Inversion to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "With Inversion to Turtle, you turn out of the reversed leg entanglement into a tight turtle. Commit to the whole turn and keep your toes pulled up throughout.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

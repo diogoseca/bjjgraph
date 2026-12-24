@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and escape the Ten Finger Guillotine from Front Headlock. Recognition cues, escape timing, and survival techniques for this high-percentage choke."
+description: "Defending the Ten Finger Guillotine from Front Headlock is easiest before their fingers lace. Put both hands on their free one, raise your head and posture up."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and escape the Ten Finger Guillotine from Front Head
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine from Front Headlock Defender",
-  "description": "How to defend and escape the Ten Finger Guillotine from Front Headlock. Recognition cues, escape timing, and survival techniques for this high-percentage choke.",
+  "description": "Defending the Ten Finger Guillotine from Front Headlock is easiest before their fingers lace. Put both hands on their free one, raise your head and posture up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

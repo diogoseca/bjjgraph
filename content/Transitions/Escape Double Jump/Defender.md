@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Double Jump Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Escape Double Jump as the top player. Counter the bottom player's retreat to maintain pressure and capitalize with passes to side control."
+description: "As the top player, you meet Escape Double Jump while their legs are on the way out: crossface them flat, backstep past or cut your knee through."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend against the Escape Double Jump as the top player. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Double Jump Defender",
-  "description": "Learn to defend against the Escape Double Jump as the top player. Counter the bottom player's retreat to maintain pressure and capitalize with passes to side control.",
+  "description": "As the top player, you meet Escape Double Jump while their legs are on the way out: crossface them flat, backstep past or cut your knee through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

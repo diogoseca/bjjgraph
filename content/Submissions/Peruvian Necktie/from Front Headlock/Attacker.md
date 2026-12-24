@@ -4,7 +4,7 @@
 
 ---
 title: "Peruvian Necktie from Front Headlock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Peruvian Necktie from front headlock. Step-by-step execution, grip mechanics, counters, and finishing details for BJJ."
+description: "The Peruvian Necktie from Front Headlock locks a gable grip under the neck, steps a leg over the back of the head and sits through to tighten the choke."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Peruvian Necktie from front headlock. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peruvian Necktie from Front Headlock Attacker",
-  "description": "Learn to attack with the Peruvian Necktie from front headlock. Step-by-step execution, grip mechanics, counters, and finishing details for BJJ.",
+  "description": "The Peruvian Necktie from Front Headlock locks a gable grip under the neck, steps a leg over the back of the head and sits through to tighten the choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

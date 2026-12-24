@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Anaconda from Turtle in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Anaconda from Turtle, tuck your elbow to your knee before the arm is caught. Stand up before the roll, or roll with it and fight the grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Anaconda from Turtle in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda from Turtle Defender",
-  "description": "How to defend against Anaconda from Turtle in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Anaconda from Turtle, tuck your elbow to your knee before the arm is caught. Stand up before the roll, or roll with it and fight the grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

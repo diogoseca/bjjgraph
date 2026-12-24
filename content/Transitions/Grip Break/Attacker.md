@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Break Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Grip Break in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "A Grip Break starts by picking the most dangerous grip. Put two hands on that one, set an angle, push against the thumb and grip back right away."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Grip Break in BJJ. Attacking perspective with setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Break Attacker",
-  "description": "How to execute Grip Break in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "A Grip Break starts by picking the most dangerous grip. Put two hands on that one, set an angle, push against the thumb and grip back right away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

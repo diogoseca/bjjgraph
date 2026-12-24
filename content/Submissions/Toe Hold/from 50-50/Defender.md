@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Toe Hold from 50-50 in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Toe Hold from 50-50 starts with breaking their figure four before the chest joins it. Pull your foot back, or turn with a partly locked twist."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Toe Hold from 50-50 in BJJ. Recognition, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from 50-50 Defender",
-  "description": "How to defend against Toe Hold from 50-50 in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Toe Hold from 50-50 starts with breaking their figure four before the chest joins it. Pull your foot back, or turn with a partly locked twist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

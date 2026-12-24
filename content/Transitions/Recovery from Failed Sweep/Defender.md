@@ -4,7 +4,7 @@
 
 ---
 title: "Recovery from Failed Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against scramble attempts after stuffing sweeps in BJJ. Maintain top position through sprawl pressure, crossface control, and capitalize on exposed scramble entries to advance past guard."
+description: "You have stuffed their sweep, and now Recovery from Failed Sweep is coming. Crossface at once with heavy hips, sprawl, or backstep into a knee slice."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend against scramble attempts after stuffing sweeps in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Recovery from Failed Sweep Defender",
-  "description": "Learn to defend against scramble attempts after stuffing sweeps in BJJ. Maintain top position through sprawl pressure, crossface control, and capitalize on exposed scramble entries to advance past guard.",
+  "description": "You have stuffed their sweep, and now Recovery from Failed Sweep is coming. Crossface at once with heavy hips, sprawl, or backstep into a knee slice.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

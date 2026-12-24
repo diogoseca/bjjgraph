@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Truck Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Turtle to Truck Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Turtle to Truck Entry means stopping the hook before the legs lock. Sit back onto your heels, pull the far leg free or do a granby roll."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Turtle to Truck Entry in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Truck Entry Defender",
-  "description": "How to defend against Turtle to Truck Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Turtle to Truck Entry means stopping the hook before the legs lock. Sit back onto your heels, pull the far leg free or do a granby roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

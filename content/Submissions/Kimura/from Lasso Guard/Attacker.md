@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Lasso Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Kimura shoulder lock from Lasso Guard top. Complete guide covering grip setup, arm isolation, finishing mechanics, and counter responses."
+description: "The Kimura from Lasso Guard takes the arm they are not using for the lasso. Press your chest down, thread a figure four and turn the arm behind their back."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to execute the Kimura shoulder lock from Lasso Guard top. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Lasso Guard Attacker",
-  "description": "Learn to execute the Kimura shoulder lock from Lasso Guard top. Complete guide covering grip setup, arm isolation, finishing mechanics, and counter responses.",
+  "description": "The Kimura from Lasso Guard takes the arm they are not using for the lasso. Press your chest down, thread a figure four and turn the arm behind their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

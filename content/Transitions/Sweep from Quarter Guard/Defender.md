@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Quarter Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Sweep from Quarter Guard as the top player. Recognition cues, base retention, and counter-passing strategies to maintain dominant position."
+description: "Facing the Sweep from Quarter Guard with your pass nearly done, sprawl and crossface, post your far hand wide or overhook their arm to kill the lever."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend against the Sweep from Quarter Guard as the top pl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Quarter Guard Defender",
-  "description": "Learn to defend against the Sweep from Quarter Guard as the top player. Recognition cues, base retention, and counter-passing strategies to maintain dominant position.",
+  "description": "Facing the Sweep from Quarter Guard with your pass nearly done, sprawl and crossface, post your far hand wide or overhook their arm to kill the lever.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

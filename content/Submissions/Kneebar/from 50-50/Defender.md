@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar from 50-50 in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Escaping a Kneebar from 50-50, keep your foot out of their armpit and turn your knee. Sit up to face them, or threaten their own leg in return."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kneebar from 50-50 in BJJ. Recognition, esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from 50-50 Defender",
-  "description": "How to defend against Kneebar from 50-50 in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Escaping a Kneebar from 50-50, keep your foot out of their armpit and turn your knee. Sit up to face them, or threaten their own leg in return.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "50-50 Pass Attacker",
-    "description": "How to execute 50-50 Pass in BJJ. Attacking perspective with setup, execution steps, and counters for systematic leg extraction.",
+    "description": "The 50-50 Pass goes from top to Side Control. After the bottom leg comes out, step the other over them, flatten them and slide your knee across.",
     "overview": "The 50-50 Pass is a critical escape and passing sequence from one of Brazilian Jiu-Jitsu's most complex entanglement positions. When trapped in the 50-50 Guard, both practitioners have mirrored leg entanglements with similar attacking opportunities, creating a symmetrical dilemma. The pass requires systematic leg extraction, hip control, and pressure application to break the entanglement and establish top position. This technique is essential for modern no-gi competition where 50-50 entries are common from various guard positions. The 50-50 Pass emphasizes defensive leg lock awareness while simultaneously creating passing opportunities. Understanding this sequence is crucial because remaining static in 50-50 Guard exposes you to heel hooks, toe holds, and other leg attacks. The pass transitions you from a dangerous entanglement to a dominant passing position where you can attack or consolidate control.",
     "key_principles": [
       "Protect your own heel from inside heel hook by controlling opponent's grip before initiating any passing movement",
@@ -451,7 +451,7 @@
   },
   "defender": {
     "name": "50-50 Pass Defender",
-    "description": "How to defend against 50-50 Pass in BJJ. Recognition cues, defensive options, and strategies to retain guard or counter from 50-50.",
+    "description": "Defending the 50-50 Pass means keeping the tangle. Sit up into their shoulder pressure, follow their hips with yours and attack the heel as they extract.",
     "overview": "Defending the 50-50 Pass requires maintaining the leg entanglement while preventing the passer from establishing upper body control and extracting their legs. As the defender, your goal is to keep the 50-50 structure intact, which preserves your attacking opportunities including heel hooks, toe holds, and kneebars. The pass attempt actually creates vulnerabilities in the passer's defense that you can exploit - as they focus on extraction, their heel protection often lapses and their base becomes compromised. Effective defense combines active hip engagement to follow the passer's movement, persistent grip fighting to maintain entanglement, and the ability to recognize when the passer's extraction attempt has created a counter-attack window. The defender who understands both the passing mechanics and the available counters can transform a defensive situation into an offensive opportunity.",
     "key_principles": [
       "Maintain hip-to-hip connection by following the passer's movement with your own hips to prevent space creation at the entanglement point",

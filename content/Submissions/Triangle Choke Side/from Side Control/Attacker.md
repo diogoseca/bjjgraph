@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke Side from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Triangle Choke Side in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Triangle Choke Side from Side Control is a blood choke with your legs. Trap their near arm, lock a figure four, pin the free arm and squeeze."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Triangle Choke Side in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke Side from Side Control Attacker",
-  "description": "How to execute Triangle Choke Side in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Triangle Choke Side from Side Control is a blood choke with your legs. Trap their near arm, lock a figure four, pin the free arm and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

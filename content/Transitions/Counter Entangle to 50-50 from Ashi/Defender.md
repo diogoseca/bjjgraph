@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Entangle to 50-50 from Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and prevent the counter entangle to 50-50 from ashi garami. Recognition cues, defensive timing, and escape strategies to maintain positional advantage."
+description: "Your leg is caught in their Inside Ashi-Garami. To stop the Counter Entangle to 50-50 from Ashi, keep your legs tight and strip their grip on your heel."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and prevent the counter entangle to 50-50 from ash
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Entangle to 50-50 from Ashi Defender",
-  "description": "Learn to defend and prevent the counter entangle to 50-50 from ashi garami. Recognition cues, defensive timing, and escape strategies to maintain positional advantage.",
+  "description": "Your leg is caught in their Inside Ashi-Garami. To stop the Counter Entangle to 50-50 from Ashi, keep your legs tight and strip their grip on your heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

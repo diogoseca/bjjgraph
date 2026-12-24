@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando Pass from De La Riva Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for the Toreando Pass from De La Riva Guard. Master DLR hook removal, grip sequencing, explosive footwork, and pass completion to side control."
+description: "Toreando Pass from De La Riva runs in three parts: clear the hook system, take both pant legs, then flatten their hips and circle around their legs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the Toreando Pass from De La Riva Gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando Pass from De La Riva Attacker",
-  "description": "Complete attacking guide for the Toreando Pass from De La Riva Guard. Master DLR hook removal, grip sequencing, explosive footwork, and pass completion to side control.",
+  "description": "Toreando Pass from De La Riva runs in three parts: clear the hook system, take both pant legs, then flatten their hips and circle around their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

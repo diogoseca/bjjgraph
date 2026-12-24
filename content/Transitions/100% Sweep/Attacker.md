@@ -4,7 +4,7 @@
 
 ---
 title: "100% Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the 100% Sweep in BJJ. Attacking perspective with setup, execution steps, counters, and chain attacks."
+description: "The 100% Sweep reverses Closed Guard from the bottom. Break their posture, overhook one arm across, open your legs, plant your foot and pull them over."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute the 100% Sweep in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "100% Sweep Attacker",
-  "description": "How to execute the 100% Sweep in BJJ. Attacking perspective with setup, execution steps, counters, and chain attacks.",
+  "description": "The 100% Sweep reverses Closed Guard from the bottom. Break their posture, overhook one arm across, open your legs, plant your foot and pull them over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

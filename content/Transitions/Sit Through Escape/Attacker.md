@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Through Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Sit Through Escape in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Sit Through Escape breaks out of Crab Ride with momentum. Time it as they lean forward or change grips, swing the trapped leg through into Open Guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Sit Through Escape in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Through Escape Attacker",
-  "description": "How to execute Sit Through Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Sit Through Escape breaks out of Crab Ride with momentum. Time it as they lean forward or change grips, swing the trapped leg through into Open Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Back Door Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Back Door Escape in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Back Door Escape gets you out of Darce Control. Push off their hip with your free hand, tuck your chin and back out through the space behind the choke."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Back Door Escape in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Door Escape Attacker",
-  "description": "How to execute Back Door Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Back Door Escape gets you out of Darce Control. Push off their hip with your free hand, tuck your chin and back out through the space behind the choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

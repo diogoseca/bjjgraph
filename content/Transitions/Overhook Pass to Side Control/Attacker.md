@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Pass to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Overhook Pass to Side Control. Systematic guide covering setup, hip mechanics, leg clearance, and consolidation for converting whizzer control into dominant side position."
+description: "Overhook Pass to Side Control flattens them with your hips while the whizzer holds their arm. Walk toward their head, clear the guard and change grips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Overhook Pass to Side Control. Systematic gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Pass to Side Control Attacker",
-  "description": "Master executing the Overhook Pass to Side Control. Systematic guide covering setup, hip mechanics, leg clearance, and consolidation for converting whizzer control into dominant side position.",
+  "description": "Overhook Pass to Side Control flattens them with your hips while the whizzer holds their arm. Walk toward their head, clear the guard and change grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

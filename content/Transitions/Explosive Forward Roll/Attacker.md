@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Forward Roll Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Explosive Forward Roll in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Explosive Forward Roll begins with a grip on the choking wrist and the other arm. Fold at the waist, chin down, and roll diagonally over one shoulder."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Explosive Forward Roll in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Forward Roll Attacker",
-  "description": "How to execute Explosive Forward Roll in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Explosive Forward Roll begins with a grip on the choking wrist and the other arm. Fold at the waist, chin down, and roll diagonally over one shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

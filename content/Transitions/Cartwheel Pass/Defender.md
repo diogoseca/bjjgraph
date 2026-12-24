@@ -4,7 +4,7 @@
 
 ---
 title: "Cartwheel Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Cartwheel Pass in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Facing the Cartwheel Pass while inverted, you keep turning to track the passer and hold one leg out at their hip or shoulder line as a barrier."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Cartwheel Pass in BJJ. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cartwheel Pass Defender",
-  "description": "How to defend against Cartwheel Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Facing the Cartwheel Pass while inverted, you keep turning to track the passer and hold one leg out at their hip or shoulder line as a barrier.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

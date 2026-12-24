@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from Darce Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Frame Escape from Darce Control in BJJ. Step-by-step framing techniques, timing, and recovery sequences for escaping the Darce choke."
+description: "The Frame Escape from Darce places your forearm against their hip or shoulder. Shrimp away, work the trapped arm out and bring your knee in for Half Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Frame Escape from Darce Control in BJJ. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from Darce Attacker",
-  "description": "Learn to execute the Frame Escape from Darce Control in BJJ. Step-by-step framing techniques, timing, and recovery sequences for escaping the Darce choke.",
+  "description": "The Frame Escape from Darce places your forearm against their hip or shoulder. Shrimp away, work the trapped arm out and bring your knee in for Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

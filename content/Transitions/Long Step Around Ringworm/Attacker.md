@@ -4,7 +4,7 @@
 
 ---
 title: "Long Step Around Ringworm Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Long Step Around Ringworm in BJJ. Attacking perspective with setup, execution steps, and counters for passing ringworm guard."
+description: "Long Step Around Ringworm steps wide enough to leave the blocked lanes behind. Drive forward as the foot lands, drag the back leg free and take the pin."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Long Step Around Ringworm in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Long Step Around Ringworm Attacker",
-  "description": "How to execute Long Step Around Ringworm in BJJ. Attacking perspective with setup, execution steps, and counters for passing ringworm guard.",
+  "description": "Long Step Around Ringworm steps wide enough to leave the blocked lanes behind. Drive forward as the foot lands, drag the back leg free and take the pin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

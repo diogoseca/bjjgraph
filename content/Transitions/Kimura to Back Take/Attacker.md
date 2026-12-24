@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura to Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kimura to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters for converting grip control to back position."
+description: "For the Kimura to Back Take, lock the figure four on the bent arm and pressure it. Hold that grip through their roll and add the seat belt afterwards."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kimura to Back Take in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura to Back Take Attacker",
-  "description": "How to execute Kimura to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters for converting grip control to back position.",
+  "description": "For the Kimura to Back Take, lock the figure four on the bent arm and pressure it. Hold that grip through their roll and add the seat belt afterwards.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

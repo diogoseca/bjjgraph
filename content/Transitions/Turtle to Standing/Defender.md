@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Standing Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent the Turtle to Standing escape in BJJ. Recognition cues, control strategies, and counter-attacks from the top turtle position."
+description: "Against Turtle to Standing, keep your chest heavy and get grips early. As they post, drive them down, lock a seatbelt or circle to a front headlock."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to prevent the Turtle to Standing escape in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Standing Defender",
-  "description": "How to prevent the Turtle to Standing escape in BJJ. Recognition cues, control strategies, and counter-attacks from the top turtle position.",
+  "description": "Against Turtle to Standing, keep your chest heavy and get grips early. As they post, drive them down, lock a seatbelt or circle to a front headlock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

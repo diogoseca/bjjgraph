@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Open Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the belly down armbar finish from open guard. Step-by-step grip isolation, hip angle creation, prone rotation mechanics, and progressive finishing pressure."
+description: "Belly Down Armbar from Open Guard: put two hands on the reaching arm, turn square across their body, then roll face down and never let the pull go slack."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Open Guard Attacker",
-  "description": "Learn to attack the belly down armbar finish from open guard. Step-by-step grip isolation, hip angle creation, prone rotation mechanics, and progressive finishing pressure.",
+  "description": "Belly Down Armbar from Open Guard: put two hands on the reaching arm, turn square across their body, then roll face down and never let the pull go slack.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

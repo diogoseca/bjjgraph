@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Ashi Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the heel hook from outside Ashi Garami with proper grip configuration, knee line control, rotational finishing mechanics, and hierarchy advancement strategy."
+description: "The Heel Hook from Ashi Garami is taken when a chance opens, not forced. Pinch your knees around their thigh, then turn the heel with hips and shoulders."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the heel hook from outside Ashi Garami with proper
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Ashi Garami Attacker",
-  "description": "Learn to attack the heel hook from outside Ashi Garami with proper grip configuration, knee line control, rotational finishing mechanics, and hierarchy advancement strategy.",
+  "description": "The Heel Hook from Ashi Garami is taken when a chance opens, not forced. Pinch your knees around their thigh, then turn the heel with hips and shoulders.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

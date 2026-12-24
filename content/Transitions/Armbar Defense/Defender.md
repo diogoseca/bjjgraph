@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Defense Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to maintain armbar control and prevent escape in BJJ. Counter the defender's escape attempts with grip adjustments, hip repositioning, and submission chains."
+description: "Defending against Armbar Defense, peel their clasped hands apart and keep your legs heavy. If they rotate in to stack, you can switch to a triangle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to maintain armbar control and prevent escape in BJJ. Counter 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Defense Defender",
-  "description": "How to maintain armbar control and prevent escape in BJJ. Counter the defender's escape attempts with grip adjustments, hip repositioning, and submission chains.",
+  "description": "Defending against Armbar Defense, peel their clasped hands apart and keep your legs heavy. If they rotate in to stack, you can switch to a triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

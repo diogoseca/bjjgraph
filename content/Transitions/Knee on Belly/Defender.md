@@ -4,7 +4,7 @@
 
 ---
 title: "Knee on Belly Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Knee on Belly in BJJ. Recognition cues, defensive options, and escape strategies from the bottom position."
+description: "Caught under Knee on Belly, keep your elbows tight and turn to face them. Frame on the knee and shrimp, or bridge toward the foot they have posted."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Knee on Belly in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee on Belly Defender",
-  "description": "How to defend against Knee on Belly in BJJ. Recognition cues, defensive options, and escape strategies from the bottom position.",
+  "description": "Caught under Knee on Belly, keep your elbows tight and turn to face them. Frame on the knee and shrimp, or bridge toward the foot they have posted.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

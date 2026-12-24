@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Forward from Omoplata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Roll Forward from Omoplata. Step-by-step mechanics for converting omoplata control into side control through forward rolling momentum and belt grip steering."
+description: "Roll Forward from Omoplata sweeps from bottom to Side Control. Grip the belt or hip, drive your hips forward and roll over the shoulder you have trapped."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Roll Forward from Omoplata. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Forward from Omoplata Attacker",
-  "description": "Complete guide to executing the Roll Forward from Omoplata. Step-by-step mechanics for converting omoplata control into side control through forward rolling momentum and belt grip steering.",
+  "description": "Roll Forward from Omoplata sweeps from bottom to Side Control. Grip the belt or hip, drive your hips forward and roll over the shoulder you have trapped.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

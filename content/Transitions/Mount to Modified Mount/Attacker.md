@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Modified Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the offensive mechanics of converting standard mount into modified mount. Learn to post the leg, climb the hips high, and pre-load armbar and triangle attacks."
+description: "From standard Mount, Mount to Modified Mount walks your knees toward their armpits. You crossface, free a leg, post it wide and turn toward their shoulder."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the offensive mechanics of converting standard mount into m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Modified Mount Attacker",
-  "description": "Master the offensive mechanics of converting standard mount into modified mount. Learn to post the leg, climb the hips high, and pre-load armbar and triangle attacks.",
+  "description": "From standard Mount, Mount to Modified Mount walks your knees toward their armpits. You crossface, free a leg, post it wide and turn toward their shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

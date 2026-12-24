@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Deep Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Open Guard to Deep Half in BJJ. Attacking perspective with setup, execution steps, and counters to opponent defenses."
+description: "Open Guard to Deep Half starts with your inside leg as a butterfly hook to manage distance. Turn your hips away, slip below their near leg and then sweep."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Open Guard to Deep Half in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Deep Half Attacker",
-  "description": "How to execute Open Guard to Deep Half in BJJ. Attacking perspective with setup, execution steps, and counters to opponent defenses.",
+  "description": "Open Guard to Deep Half starts with your inside leg as a butterfly hook to manage distance. Turn your hips away, slip below their near leg and then sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

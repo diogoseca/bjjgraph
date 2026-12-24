@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Pick Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Ankle Pick Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the standing passer's perspective."
+description: "Defending the Ankle Pick Sweep, strip the grip on your upper body and circle away. If they have your ankle, sprawl it back, or post a hand to recover."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Ankle Pick Sweep in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Pick Sweep Defender",
-  "description": "How to defend against Ankle Pick Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the standing passer's perspective.",
+  "description": "Defending the Ankle Pick Sweep, strip the grip on your upper body and circle away. If they have your ankle, sprawl it back, or post a hand to recover.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Shin-to-Shin Sweep in BJJ. Step-by-step guide covering grip setup, hip mechanics, elevation timing, and chain attacks when sweep is defended."
+description: "The Shin-to-Shin Sweep is timed to their forward weight. Sit up to load your hips, pull hard with your grips, lift with the shin and settle heavy on top."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Shin-to-Shin Sweep in BJJ. Step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin Sweep Attacker",
-  "description": "Master executing the Shin-to-Shin Sweep in BJJ. Step-by-step guide covering grip setup, hip mechanics, elevation timing, and chain attacks when sweep is defended.",
+  "description": "The Shin-to-Shin Sweep is timed to their forward weight. Sit up to load your hips, pull hard with your grips, lift with the shin and settle heavy on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

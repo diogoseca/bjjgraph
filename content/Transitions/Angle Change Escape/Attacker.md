@@ -4,7 +4,7 @@
 
 ---
 title: "Angle Change Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Angle Change Escape in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Angle Change Escape frees you from a gogoplata. Turn your chin to breathe, hold their hip, drive sideways toward the attacking leg and pull your head out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Angle Change Escape in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Angle Change Escape Attacker",
-  "description": "How to execute Angle Change Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Angle Change Escape frees you from a gogoplata. Turn your chin to breathe, hold their hip, drive sideways toward the attacking leg and pull your head out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

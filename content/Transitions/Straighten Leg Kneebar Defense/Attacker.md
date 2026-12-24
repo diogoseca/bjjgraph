@@ -4,7 +4,7 @@
 
 ---
 title: "Straighten Leg Kneebar Defense Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the straighten leg kneebar defense execution in BJJ. Step-by-step guide to leg extension mechanics, timing, and escape transitions from kneebar."
+description: "The Straighten Leg Kneebar Defense first keeps the knee bent while you read their grip. Extend only as they adjust it, then come up on top in Half Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the straighten leg kneebar defense execution in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straighten Leg Kneebar Defense Attacker",
-  "description": "Master the straighten leg kneebar defense execution in BJJ. Step-by-step guide to leg extension mechanics, timing, and escape transitions from kneebar.",
+  "description": "The Straighten Leg Kneebar Defense first keeps the knee bent while you read their grip. Extend only as they adjust it, then come up on top in Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

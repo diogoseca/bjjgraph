@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape to Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent and counter the Elbow Escape to Guard in BJJ. Recognition cues, grip retention strategies, and transition options for the buggy choke top player."
+description: "From on top, you counter the Elbow Escape to Guard by driving the choking forearm deeper, keeping your chest heavy and following their hips, or take the back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to prevent and counter the Elbow Escape to Guard in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape to Guard Defender",
-  "description": "How to prevent and counter the Elbow Escape to Guard in BJJ. Recognition cues, grip retention strategies, and transition options for the buggy choke top player.",
+  "description": "From on top, you counter the Elbow Escape to Guard by driving the choking forearm deeper, keeping your chest heavy and following their hips, or take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

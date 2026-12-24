@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar to 50-50 Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the kneebar to 50-50 transition in BJJ. Recognition cues, prevention timing, escape techniques, and counter-opportunities during the transition window."
+description: "Once you have bent your knee, the Kneebar to 50-50 Transition is the next threat. Post a hand on their hip to block the legs or pull free as grips change."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the kneebar to 50-50 transition in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar to 50-50 Transition Defender",
-  "description": "Master defending the kneebar to 50-50 transition in BJJ. Recognition cues, prevention timing, escape techniques, and counter-opportunities during the transition window.",
+  "description": "Once you have bent your knee, the Kneebar to 50-50 Transition is the next threat. Post a hand on their hip to block the legs or pull free as grips change.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Stand and Circle Away Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Stand and Circle Away escape in BJJ. Recognition cues, counter strategies, and methods to maintain front headlock control or take the back."
+description: "As they try Stand and Circle Away from your front headlock, sprawl and snap them down, deepen into a guillotine or let go of the head and take the back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Stand and Circle Away escape in BJJ. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stand and Circle Away Defender",
-  "description": "How to defend against the Stand and Circle Away escape in BJJ. Recognition cues, counter strategies, and methods to maintain front headlock control or take the back.",
+  "description": "As they try Stand and Circle Away from your front headlock, sprawl and snap them down, deepen into a guillotine or let go of the head and take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

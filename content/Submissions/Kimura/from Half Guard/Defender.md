@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura from Half Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Kimura from Half Guard starts with your elbow tight to your ribs. Peel their grip off your wrist, crossface them flat or grab your own thigh."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Kimura from Half Guard in BJJ. Recognition, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Half Guard Defender",
-  "description": "How to defend against Kimura from Half Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Kimura from Half Guard starts with your elbow tight to your ribs. Peel their grip off your wrist, crossface them flat or grab your own thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

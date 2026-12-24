@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Elevator Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lapel Elevator Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Lapel Elevator Sweep sets a butterfly hook inside their lead thigh. Hold the sleeve or wrist, break them forward and elevate them over into Mount."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Lapel Elevator Sweep in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Elevator Sweep Attacker",
-  "description": "How to execute Lapel Elevator Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Lapel Elevator Sweep sets a butterfly hook inside their lead thigh. Hold the sleeve or wrist, break them forward and elevate them over into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

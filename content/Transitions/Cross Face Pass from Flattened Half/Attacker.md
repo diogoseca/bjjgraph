@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Face Pass from Flattened Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the cross face pass from flattened half guard as the top player. Step-by-step execution covering crossface mechanics, angle creation, leg extraction, and side control consolidation."
+description: "The Cross Face Pass from Flattened Half is yours on top: drive shoulder and forearm across their jaw, pin their thigh with your hip and pull free."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the cross face pass from flattened half guard as the top pl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Face Pass from Flattened Half Attacker",
-  "description": "Master the cross face pass from flattened half guard as the top player. Step-by-step execution covering crossface mechanics, angle creation, leg extraction, and side control consolidation.",
+  "description": "The Cross Face Pass from Flattened Half is yours on top: drive shoulder and forearm across their jaw, pin their thigh with your hip and pull free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

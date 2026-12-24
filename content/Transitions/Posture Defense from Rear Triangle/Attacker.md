@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Defense from Rear Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the posture defense escape from rear triangle bottom position. Learn systematic posture recovery, frame creation, and triangle structure disruption techniques."
+description: "Posture Defense from Rear Triangle protects your neck while you work from below. Turn your face, grip the locking ankle and frame once your spine is up."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the posture defense escape from rear triangle bottom positi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Defense from Rear Triangle Attacker",
-  "description": "Master the posture defense escape from rear triangle bottom position. Learn systematic posture recovery, frame creation, and triangle structure disruption techniques.",
+  "description": "Posture Defense from Rear Triangle protects your neck while you work from below. Turn your face, grip the locking ankle and frame once your spine is up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

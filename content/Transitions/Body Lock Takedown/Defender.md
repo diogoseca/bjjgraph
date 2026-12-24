@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock Takedown Defender | BJJ Defense Guide | BJJ Graph"
-description: "Comprehensive defensive guide against the Body Lock Takedown. Recognition cues, sprawl techniques, reversal options, and controlled guard pull strategies for preventing the takedown or minimizing positional loss."
+description: "When someone has you in a Body Lock Takedown, sprawl early and widen your stance. You can also switch your hips to reverse it or pull them into your guard."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Comprehensive defensive guide against the Body Lock Takedown. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock Takedown Defender",
-  "description": "Comprehensive defensive guide against the Body Lock Takedown. Recognition cues, sprawl techniques, reversal options, and controlled guard pull strategies for preventing the takedown or minimizing positional loss.",
+  "description": "When someone has you in a Body Lock Takedown, sprawl early and widen your stance. You can also switch your hips to reverse it or pull them into your guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

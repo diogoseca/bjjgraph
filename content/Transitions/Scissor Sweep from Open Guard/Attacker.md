@@ -4,7 +4,7 @@
 
 ---
 title: "Scissor Sweep from Open Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the offensive execution of the Scissor Sweep from Open Guard. Step-by-step guide covering grip setup, posture breaking, scissoring mechanics, and mount consolidation."
+description: "Scissor Sweep from Open Guard sets your top shin across their midsection while your bottom leg sweeps their near knee. Break posture first, then turn fully."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the offensive execution of the Scissor Sweep from Open Guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scissor Sweep from Open Guard Attacker",
-  "description": "Master the offensive execution of the Scissor Sweep from Open Guard. Step-by-step guide covering grip setup, posture breaking, scissoring mechanics, and mount consolidation.",
+  "description": "Scissor Sweep from Open Guard sets your top shin across their midsection while your bottom leg sweeps their near knee. Break posture first, then turn fully.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

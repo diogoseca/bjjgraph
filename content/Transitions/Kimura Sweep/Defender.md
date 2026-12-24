@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top player's perspective inside Closed Guard."
+description: "Stopping the Kimura Sweep from inside Closed Guard means dealing with the grip too. Pull your elbow back to your hip or post your hand wide for base."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kimura Sweep in BJJ. Recognition cues, defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Sweep Defender",
-  "description": "How to defend against Kimura Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top player's perspective inside Closed Guard.",
+  "description": "Stopping the Kimura Sweep from inside Closed Guard means dealing with the grip too. Pull your elbow back to your hip or post your hand wide for base.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

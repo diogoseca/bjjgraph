@@ -4,7 +4,7 @@
 
 ---
 title: "Flying Kneebar from Standing Position Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Flying Kneebar in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Facing a Flying Kneebar from Standing Position, pull the lead leg back as they set up. If caught, keep that knee bent and turn toward the trapped leg."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Flying Kneebar in BJJ. Recognition, escape p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flying Kneebar from Standing Position Defender",
-  "description": "How to defend against Flying Kneebar in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Facing a Flying Kneebar from Standing Position, pull the lead leg back as they set up. If caught, keep that knee bent and turn toward the trapped leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

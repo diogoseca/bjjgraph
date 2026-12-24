@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Armbar from Back in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Armbar from Back grows out of choke defense. Take the arm they grip you with, swing your top leg over their head, pinch your knees and extend your hips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Armbar from Back in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back Attacker",
-  "description": "How to execute Armbar from Back in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Armbar from Back grows out of choke defense. Take the arm they grip you with, swing your top leg over their head, pinch your knees and extend your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

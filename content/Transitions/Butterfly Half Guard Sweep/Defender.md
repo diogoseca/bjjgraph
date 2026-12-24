@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Half Guard Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending and countering the Butterfly Half Guard Sweep. Recognition cues, defensive options, and counter-strategies for the top player facing this sweep from butterfly half guard."
+description: "Flatten the Butterfly Half Guard Sweep before it starts. Sprawl with a crossface, whizzer their underhook or post your far hand out where they push you."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending and countering the Butterfly Half Guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Half Guard Sweep Defender",
-  "description": "Complete guide to defending and countering the Butterfly Half Guard Sweep. Recognition cues, defensive options, and counter-strategies for the top player facing this sweep from butterfly half guard.",
+  "description": "Flatten the Butterfly Half Guard Sweep before it starts. Sprawl with a crossface, whizzer their underhook or post your far hand out where they push you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

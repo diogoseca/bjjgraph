@@ -99,7 +99,7 @@
   ],
   "attacker": {
     "name": "Back Control to Crucifix Attacker",
-    "description": "How to execute Back Control to Crucifix in BJJ. Attacking perspective with setup, execution steps, and counters for arm-trapping control.",
+    "description": "Back Control to Crucifix opens when they reach to defend your choke. Take out your top hook, pin that arm with your shin and tuck the far one in your armpit.",
     "overview": "The Back Control to Crucifix transition converts standard rear mount dominance into a superior control platform by systematically isolating both of the opponent's arms. The attacker exploits the opponent's choke defense posture, using the extended arms as entry points for leg and hand traps that eliminate all defensive capability. The sequence follows a strict order: threaten the choke to force arm extension, pin the near arm with the shin, then capture the far arm under the armpit. This methodical approach transforms the opponent's defensive reactions into the mechanism for their own entrapment, creating one of the highest-percentage submission platforms in grappling. Mastery of this transition requires precise timing, patient setup, and the discipline to maintain positional control throughout the vulnerable transition phases rather than rushing to capture both arms simultaneously.",
     "key_principles": [
       "Maintain at least one hook throughout the transition to preserve back control and prevent escape",
@@ -417,7 +417,7 @@
   },
   "defender": {
     "name": "Back Control to Crucifix Defender",
-    "description": "How to defend against Back Control to Crucifix in BJJ. Recognition cues, defensive options, and escape strategies from arm-trapping transitions.",
+    "description": "Stopping Back Control to Crucifix means keeping your elbows glued to your ribs. When their top hook comes off, bridge and roll toward that side to face them.",
     "overview": "Defending the back control to crucifix transition requires early recognition and decisive action during the narrow window before the attacker consolidates dual arm control. Once the crucifix is fully established, escape success rates drop dramatically, making prevention the highest-priority defensive strategy. The defender must recognize the specific sequence of events that signal crucifix entry: the attacker removing a hook, shifting weight, and attempting to thread a knee over the near-side arm. Each of these phases presents a distinct defensive opportunity that becomes progressively harder to exploit as the sequence advances.\n\nThe defensive framework operates on three principles: deny the arm extension that enables entry, prevent the knee from crossing over the arm, and extract the trapped arm before the far arm is captured. Defenders who keep their elbows tight to their body and avoid overcommitting both hands to choke defense significantly reduce the attacker's crucifix opportunities. When the entry has already begun, explosive hip movement and immediate arm retraction represent the last reliable escape windows before full consolidation makes escape primarily a matter of incremental micro-adjustments rather than decisive positional recovery.",
     "key_principles": [
       "Keep elbows tight to ribcage when defending chokes to deny the space needed for knee insertion over the arm",

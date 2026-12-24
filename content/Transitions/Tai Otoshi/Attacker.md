@@ -4,7 +4,7 @@
 
 ---
 title: "Tai Otoshi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Tai Otoshi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "For Tai Otoshi, pull them forward toward their weak corner and step your right foot across. Your left leg then bars their shins as your arms circle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Tai Otoshi in BJJ. Attacking perspective with setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tai Otoshi Attacker",
-  "description": "How to execute Tai Otoshi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "For Tai Otoshi, pull them forward toward their weak corner and step your right foot across. Your left leg then bars their shins as your arms circle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

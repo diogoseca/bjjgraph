@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Flattened Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and prevent the reversal from flattened half guard as the top player. Recognize sweep attempts, maintain base, and counter to advance position."
+description: "On top of a flat half guard, stop Reversal from Flattened Half Guard with a whizzer, a wide post on the underhook side or hips back and a heavy crossface."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and prevent the reversal from flattened half guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Flattened Half Guard Defender",
-  "description": "Learn to defend and prevent the reversal from flattened half guard as the top player. Recognize sweep attempts, maintain base, and counter to advance position.",
+  "description": "On top of a flat half guard, stop Reversal from Flattened Half Guard with a whizzer, a wide post on the underhook side or hips back and a heavy crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

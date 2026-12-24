@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Through from Quarter Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Knee Through from Quarter Guard attack. Step-by-step guide to driving past remaining leg control with precise pressure coordination to achieve full mount."
+description: "With Knee Through from Quarter, clear their frames and add crossface weight just before the drive, then plant the knee and set up your base in Mount."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the Knee Through from Quarter Guard attack. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Through from Quarter Attacker",
-  "description": "Master the Knee Through from Quarter Guard attack. Step-by-step guide to driving past remaining leg control with precise pressure coordination to achieve full mount.",
+  "description": "With Knee Through from Quarter, clear their frames and add crossface weight just before the drive, then plant the knee and set up your base in Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

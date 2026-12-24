@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard to Single Leg X Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the X-Guard to Single Leg X transition. Learn the staggered leg reconfiguration, grip management, and follow-up attacks from the bottom position."
+description: "For X-Guard to Single Leg X, anchor the ankle and wrap it with your inside leg before the knee hook leaves. Move the outside foot to their hip and bridge."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the X-Guard to Single Leg X transition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard to Single Leg X Attacker",
-  "description": "Complete guide to executing the X-Guard to Single Leg X transition. Learn the staggered leg reconfiguration, grip management, and follow-up attacks from the bottom position.",
+  "description": "For X-Guard to Single Leg X, anchor the ankle and wrap it with your inside leg before the knee hook leaves. Move the outside foot to their hip and bridge.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

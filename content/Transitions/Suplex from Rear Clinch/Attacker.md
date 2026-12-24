@@ -4,7 +4,7 @@
 
 ---
 title: "Suplex from Rear Clinch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Suplex from Rear Clinch. Covers grip mechanics, hip positioning, lifting technique, landing control, and safety protocols for BJJ competition."
+description: "A Suplex from Rear Clinch lifts with your legs and hips, not your arms. Guide them down sideways under control, then sprawl into Side Control on top."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Suplex from Rear Clinch. Covers gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Suplex from Rear Clinch Attacker",
-  "description": "Complete guide to executing the Suplex from Rear Clinch. Covers grip mechanics, hip positioning, lifting technique, landing control, and safety protocols for BJJ competition.",
+  "description": "A Suplex from Rear Clinch lifts with your legs and hips, not your arms. Guide them down sideways under control, then sprawl into Side Control on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

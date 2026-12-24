@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard to Russian Leg Lasso Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the transition to Russian Leg Lasso. Recognition cues, arm retraction timing, grip defense, and prevention strategies against double-lasso threading."
+description: "Against Lasso Guard to Russian Leg Lasso, watch for them letting go of your collar. Pull your free arm in, strip the first sleeve grip or step over the lasso."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the transition to Russian Leg Lasso. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard to Russian Leg Lasso Defender",
-  "description": "How to defend the transition to Russian Leg Lasso. Recognition cues, arm retraction timing, grip defense, and prevention strategies against double-lasso threading.",
+  "description": "Against Lasso Guard to Russian Leg Lasso, watch for them letting go of your collar. Pull your free arm in, strip the first sleeve grip or step over the lasso.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Banana Split from Truck Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Banana Split from the truck in BJJ. Attacking perspective with the twister-hook setup, execution mechanics, and finishing details."
+description: "The Banana Split from Truck works by opposing forces: the twister hook anchors their near leg as you draw the other away until the groin stretch gets a tap."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Banana Split from Truck Attacker",
-  "description": "How to execute the Banana Split from the truck in BJJ. Attacking perspective with the twister-hook setup, execution mechanics, and finishing details.",
+  "description": "The Banana Split from Truck works by opposing forces: the twister hook anchors their near leg as you draw the other away until the groin stretch gets a tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

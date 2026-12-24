@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag to Mount in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Leg Drag to Mount steps over a flat opponent. Press your shoulder down as the far leg swings wide, keep your near knee tight to them and sink your weight."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag to Mount in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Mount Attacker",
-  "description": "How to execute Leg Drag to Mount in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Leg Drag to Mount steps over a flat opponent. Press your shoulder down as the far leg swings wide, keep your near knee tight to them and sink your weight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Distance Creation to Reset Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Distance Creation to Reset in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Distance Creation to Reset gets you out of a tangled Lapel Guard. Control their gripping hand, unwind the main wrap, then step back to standing and start over."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Distance Creation to Reset in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Distance Creation to Reset Attacker",
-  "description": "How to execute Distance Creation to Reset in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Distance Creation to Reset gets you out of a tangled Lapel Guard. Control their gripping hand, unwind the main wrap, then step back to standing and start over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

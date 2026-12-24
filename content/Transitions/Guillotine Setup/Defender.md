@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Guillotine Setup in BJJ. Recognition cues, defensive options, and escape strategies from front headlock guillotine attempts."
+description: "The Guillotine Setup can be stopped before the grip locks. Tuck your chin, strip the choking wrist, and drive into their hips or circle away."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Guillotine Setup in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Setup Defender",
-  "description": "How to defend against Guillotine Setup in BJJ. Recognition cues, defensive options, and escape strategies from front headlock guillotine attempts.",
+  "description": "The Guillotine Setup can be stopped before the grip locks. Tuck your chin, strip the choking wrist, and drive into their hips or circle away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

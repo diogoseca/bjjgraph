@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Technical Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the bridge escape from technical mount bottom. Step-by-step mechanics, timing windows, directional bridging, and guard recovery techniques for BJJ practitioners."
+description: "On the Bridge from Technical Mount, hide your arms first and wait for their weight to come forward. Bridge, shrimp and wedge your knee to recover guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the bridge escape from technical mount
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Technical Mount Attacker",
-  "description": "Complete guide to executing the bridge escape from technical mount bottom. Step-by-step mechanics, timing windows, directional bridging, and guard recovery techniques for BJJ practitioners.",
+  "description": "On the Bridge from Technical Mount, hide your arms first and wait for their weight to come forward. Bridge, shrimp and wedge your knee to recover guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

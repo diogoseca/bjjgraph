@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Escape to Closed Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag Escape to Closed Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Leg Drag Escape to Closed Guard starts at their shoulder. Frame there and on the hip, bridge a little, shrimp hard and free the knee to close your legs."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag Escape to Closed Guard in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Escape to Closed Guard Attacker",
-  "description": "How to execute Leg Drag Escape to Closed Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Leg Drag Escape to Closed Guard starts at their shoulder. Frame there and on the hip, bridge a little, shrimp hard and free the knee to close your legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

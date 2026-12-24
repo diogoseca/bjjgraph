@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge to Mount from High Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the explosive Bridge to Mount from High Mount bottom. Complete guide covering hip mechanics, timing windows, and escape sequencing for positional regression."
+description: "Bridge to Mount from High Mount calls for feet close and elbows in. When their weight shifts, drive up slightly sideways and hold it until the knees slip."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the explosive Bridge to Mount from High Mount bot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge to Mount from High Mount Attacker",
-  "description": "Learn to execute the explosive Bridge to Mount from High Mount bottom. Complete guide covering hip mechanics, timing windows, and escape sequencing for positional regression.",
+  "description": "Bridge to Mount from High Mount calls for feet close and elbows in. When their weight shifts, drive up slightly sideways and hold it until the knees slip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

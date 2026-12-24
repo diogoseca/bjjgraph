@@ -4,7 +4,7 @@
 
 ---
 title: "Crab Ride to Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Crab Ride to Back in BJJ. Attacking perspective with setup, execution steps, and counters for this high-percentage back take."
+description: "Crab Ride to Back starts on top of a turtled player: insert one hook, work your arms into a seatbelt and add the second hook as you move behind."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Crab Ride to Back in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crab Ride to Back Attacker",
-  "description": "How to execute Crab Ride to Back in BJJ. Attacking perspective with setup, execution steps, and counters for this high-percentage back take.",
+  "description": "Crab Ride to Back starts on top of a turtled player: insert one hook, work your arms into a seatbelt and add the second hook as you move behind.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

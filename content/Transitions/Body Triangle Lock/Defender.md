@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Body Triangle Lock in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Your chance against the Body Triangle Lock is when they drop a hook. Bridge and shrimp away, turn into them or push the crossing ankle off your far hip."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Body Triangle Lock in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Lock Defender",
-  "description": "How to defend against Body Triangle Lock in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Your chance against the Body Triangle Lock is when they drop a hook. Bridge and shrimp away, turn into them or push the crossing ankle off your far hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

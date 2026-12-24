@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction from Clamp Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to extract your trapped arm from clamp guard in BJJ. Step-by-step guide covering rotational mechanics, grip stripping, and safe extraction paths that avoid feeding submissions."
+description: "Arm Extraction from Clamp Guard is for the top player. Put a hand on their hip, wedge your knee in, shift sideways away from the trapped arm and pull it out."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to extract your trapped arm from clamp guard in BJJ. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction from Clamp Guard Attacker",
-  "description": "Learn to extract your trapped arm from clamp guard in BJJ. Step-by-step guide covering rotational mechanics, grip stripping, and safe extraction paths that avoid feeding submissions.",
+  "description": "Arm Extraction from Clamp Guard is for the top player. Put a hand on their hip, wedge your knee in, shift sideways away from the trapped arm and pull it out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

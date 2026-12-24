@@ -4,7 +4,7 @@
 
 ---
 title: "Harness to Body Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Harness to Body Lock transition in BJJ. Grip switching mechanics, timing windows, and chest connection for maintaining back control when opponent stands."
+description: "With Harness to Body Lock, you post your feet as they shift to stand, drive your chest into their back and lock your grip at their waist, hips forward."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Harness to Body Lock transition in BJJ. Grip sw
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness to Body Lock Attacker",
-  "description": "How to execute the Harness to Body Lock transition in BJJ. Grip switching mechanics, timing windows, and chest connection for maintaining back control when opponent stands.",
+  "description": "With Harness to Body Lock, you post your feet as they shift to stand, drive your chest into their back and lock your grip at their waist, hips forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

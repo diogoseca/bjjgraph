@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from New York Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against guard pass attempts from New York Control. Maintain rubber guard structure, retain position, and counter with submissions."
+description: "Keeping New York Control against the Guard Pass means a deep overhook and a heavy leg on their back. Attack a triangle when the arm starts to leave."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending against guard pass attempts from New Y
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from New York Control Defender",
-  "description": "Complete guide to defending against guard pass attempts from New York Control. Maintain rubber guard structure, retain position, and counter with submissions.",
+  "description": "Keeping New York Control against the Guard Pass means a deep overhook and a heavy leg on their back. Attack a triangle when the arm starts to leave.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Lapel Wrap Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Extraction from Lapel Wrap in BJJ. Systematic grip breaking, slack creation, and leg extraction to escape Ringworm Guard and restore neutral passing position."
+description: "Leg Extraction from Lapel Wrap begins by reading how the cloth runs round your leg. Fight the grips before you pass, and keep your shoulders from turning."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Leg Extraction from Lapel Wrap in BJJ. Systematic g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Lapel Wrap Attacker",
-  "description": "How to execute Leg Extraction from Lapel Wrap in BJJ. Systematic grip breaking, slack creation, and leg extraction to escape Ringworm Guard and restore neutral passing position.",
+  "description": "Leg Extraction from Lapel Wrap begins by reading how the cloth runs round your leg. Fight the grips before you pass, and keep your shoulders from turning.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

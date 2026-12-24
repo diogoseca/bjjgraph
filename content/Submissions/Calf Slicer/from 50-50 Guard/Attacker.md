@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from 50-50 Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the calf slicer from 50-50 Guard with step-by-step execution, setup requirements, counters, and finishing mechanics for this compression lock."
+description: "In 50-50 Guard, a Calf Slicer waits when they bend the knee against Heel Hooks. Your shin is already across the calf; pull the foot and extend your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the calf slicer from 50-50 Guard with step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from 50-50 Guard Attacker",
-  "description": "Learn to attack the calf slicer from 50-50 Guard with step-by-step execution, setup requirements, counters, and finishing mechanics for this compression lock.",
+  "description": "In 50-50 Guard, a Calf Slicer waits when they bend the knee against Heel Hooks. Your shin is already across the calf; pull the foot and extend your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

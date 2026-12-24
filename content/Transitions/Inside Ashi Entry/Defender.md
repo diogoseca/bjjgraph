@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Inside Ashi Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Inside Ashi Entry, you act on the first grip at your ankle or knee. Sprawl forward, or step that leg back hard and strip their hands off it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Inside Ashi Entry in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi Entry Defender",
-  "description": "How to defend against Inside Ashi Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Inside Ashi Entry, you act on the first grip at your ankle or knee. Sprawl forward, or step that leg back hard and strip their hands off it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

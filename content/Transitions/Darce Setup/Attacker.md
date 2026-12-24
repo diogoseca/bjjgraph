@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Darce Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Darce Setup takes you from a front headlock to Darce Control: step across, pin their far arm with your chest, thread your arm through and drop your hip."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Darce Setup in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Setup Attacker",
-  "description": "How to execute Darce Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Darce Setup takes you from a front headlock to Darce Control: step across, pin their far arm with your chest, thread your arm through and drop your hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Diamond Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Sweep from Diamond Guard in BJJ. Step-by-step guide to leveraging overhook and head control for explosive sit-up sweeps to mount."
+description: "Set up the Sweep from Diamond Guard by angling your hips to the overhook side and planting your far foot. The head grip turns their drive into a roll."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Sweep from Diamond Guard in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Diamond Guard Attacker",
-  "description": "Learn to execute the Sweep from Diamond Guard in BJJ. Step-by-step guide to leveraging overhook and head control for explosive sit-up sweeps to mount.",
+  "description": "Set up the Sweep from Diamond Guard by angling your hips to the overhook side and planting your far foot. The head grip turns their drive into a roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

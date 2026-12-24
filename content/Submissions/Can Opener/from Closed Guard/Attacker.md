@@ -4,7 +4,7 @@
 
 ---
 title: "Can Opener from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Can Opener in BJJ. Attacking perspective with setup, execution, and finishing mechanics for educational awareness."
+description: "The Can Opener is banned in most rule sets for the harm it can do to the neck. Inside Closed Guard, your forearms press as your elbows close in."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Can Opener in BJJ. Attacking perspective with setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Can Opener from Closed Guard Attacker",
-  "description": "How to execute Can Opener in BJJ. Attacking perspective with setup, execution, and finishing mechanics for educational awareness.",
+  "description": "The Can Opener is banned in most rule sets for the harm it can do to the neck. Inside Closed Guard, your forearms press as your elbows close in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

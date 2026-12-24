@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix to S Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Mounted Crucifix to S Mount in BJJ. Recognition cues, defensive options, and escape strategies for when opponent reconfigures from crucifix."
+description: "Mounted Crucifix to S Mount gives you an escape window while their legs move. Bridge toward the leg coming out, or pull your trapped arm to your center."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Mounted Crucifix to S Mount in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix to S Mount Defender",
-  "description": "How to defend against Mounted Crucifix to S Mount in BJJ. Recognition cues, defensive options, and escape strategies for when opponent reconfigures from crucifix.",
+  "description": "Mounted Crucifix to S Mount gives you an escape window while their legs move. Bridge toward the leg coming out, or pull your trapped arm to your center.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

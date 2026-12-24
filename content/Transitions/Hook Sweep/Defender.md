@@ -4,7 +4,7 @@
 
 ---
 title: "Hook Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Hook Sweep from Butterfly Guard in BJJ. Recognition cues, base defense, posting, and counter-passing strategies."
+description: "Stopping the Hook Sweep means keeping your hips back and posture up. Post a hand on the side you are being tipped to, or sprawl away from their hooks."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against the Hook Sweep from Butterfly Guard in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hook Sweep Defender",
-  "description": "How to defend against the Hook Sweep from Butterfly Guard in BJJ. Recognition cues, base defense, posting, and counter-passing strategies.",
+  "description": "Stopping the Hook Sweep means keeping your hips back and posture up. Post a hand on the side you are being tipped to, or sprawl away from their hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

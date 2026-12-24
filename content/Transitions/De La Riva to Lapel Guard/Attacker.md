@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva to Lapel Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to enter lapel guard from De La Riva in BJJ. Attacking perspective with lapel extraction, threading mechanics, worm guard establishment, and counters."
+description: "De La Riva to Lapel Guard is a gi change from the bottom: free their lapel with one hand, feed it under your hooking leg and regrip on the far side."
 ---
 
 
@@ -116,7 +116,7 @@ description: "How to enter lapel guard from De La Riva in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva to Lapel Guard Attacker",
-  "description": "How to enter lapel guard from De La Riva in BJJ. Attacking perspective with lapel extraction, threading mechanics, worm guard establishment, and counters.",
+  "description": "De La Riva to Lapel Guard is a gi change from the bottom: free their lapel with one hand, feed it under your hooking leg and regrip on the far side.",
   "alternateName": ["De La Riva Worm Guard Entry", "DLR Lapel Extraction"],
   "isPartOf": {
     "@type": "WebSite",

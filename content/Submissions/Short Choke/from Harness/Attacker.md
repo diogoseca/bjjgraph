@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Harness Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking the Short Choke from Harness in BJJ. Step-by-step grip threading, sleeve mechanics, and finishing sequences from seatbelt back control."
+description: "The Short Choke from Harness works around a tucked chin. Slide your forearm across the neck, push that hand into your other sleeve and close both arms."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Master attacking the Short Choke from Harness in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Harness Attacker",
-  "description": "Master attacking the Short Choke from Harness in BJJ. Step-by-step grip threading, sleeve mechanics, and finishing sequences from seatbelt back control.",
+  "description": "The Short Choke from Harness works around a tucked chin. Slide your forearm across the neck, push that hand into your other sleeve and close both arms.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

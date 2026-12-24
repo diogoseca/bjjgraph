@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body to Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defensive strategies against Cross Body to Back Control. Learn recognition cues, escape timing, sit-through techniques, and counter-movements to prevent back takes from perpendicular turtle ride."
+description: "Stopping Cross Body to Back Control, act while they rotate: keep elbows on your ribs, sit through toward their near hip or granby roll the other way."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defensive strategies against Cross Body to Back Control. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body to Back Control Defender",
-  "description": "Master defensive strategies against Cross Body to Back Control. Learn recognition cues, escape timing, sit-through techniques, and counter-movements to prevent back takes from perpendicular turtle ride.",
+  "description": "Stopping Cross Body to Back Control, act while they rotate: keep elbows on your ribs, sit through toward their near hip or granby roll the other way.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

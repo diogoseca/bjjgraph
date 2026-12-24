@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Z-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to passing Z-Guard as the top player. Systematic knee shield collapse, underhook battles, and angular passing techniques for BJJ competitors."
+description: "Pass Z-Guard begins with your grips and base. Fight for position up top, angle your shoulder into the knee shield, collapse it and settle into Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to passing Z-Guard as the top player. Systematic kn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Z-Guard Attacker",
-  "description": "Complete guide to passing Z-Guard as the top player. Systematic knee shield collapse, underhook battles, and angular passing techniques for BJJ competitors.",
+  "description": "Pass Z-Guard begins with your grips and base. Fight for position up top, angle your shoulder into the knee shield, collapse it and settle into Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

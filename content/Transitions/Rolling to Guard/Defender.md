@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling to Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Rolling to Guard in BJJ. Recognition cues, counters, and strategies for maintaining top control when opponent attempts guard recovery."
+description: "As the top player facing Rolling to Guard, sprawl onto their lower back, circle with the roll into a seatbelt, or post a hand to block their shoulder."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling to Guard Defender",
-  "description": "How to defend against Rolling to Guard in BJJ. Recognition cues, counters, and strategies for maintaining top control when opponent attempts guard recovery.",
+  "description": "As the top player facing Rolling to Guard, sprawl onto their lower back, circle with the roll into a seatbelt, or post a hand to block their shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

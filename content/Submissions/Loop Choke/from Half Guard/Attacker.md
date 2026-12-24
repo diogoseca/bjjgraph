@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Half Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Loop Choke from Half Guard Top in BJJ. Attacking perspective with collar grip timing, sprawl finish, and half guard passing integration."
+description: "The Loop Choke from Half Guard starts on top with a crossface and a deep grip in their far collar. Their move toward an underhook is your cue to thread it."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Loop Choke from Half Guard Top in BJJ. Attackin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Half Guard Attacker",
-  "description": "How to execute the Loop Choke from Half Guard Top in BJJ. Attacking perspective with collar grip timing, sprawl finish, and half guard passing integration.",
+  "description": "The Loop Choke from Half Guard starts on top with a crossface and a deep grip in their far collar. Their move toward an underhook is your cue to thread it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

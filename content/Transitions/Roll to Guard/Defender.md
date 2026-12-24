@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Roll to Guard in BJJ. Recognition cues, defensive options, and strategies for maintaining back control when opponent attempts forward roll escape."
+description: "Roll to Guard threatens your back control. Spread your weight to flatten them, follow the roll with your hips, or let go and circle to a Front Headlock."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Roll to Guard in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Guard Defender",
-  "description": "How to defend against Roll to Guard in BJJ. Recognition cues, defensive options, and strategies for maintaining back control when opponent attempts forward roll escape.",
+  "description": "Roll to Guard threatens your back control. Spread your weight to flatten them, follow the roll with your hips, or let go and circle to a Front Headlock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

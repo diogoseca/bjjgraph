@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard to Russian Leg Lasso Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the transition to Russian Leg Lasso. Step-by-step threading mechanics, grip sequencing, timing windows, and training methods for double-leg lasso entry."
+description: "Lasso Guard to Russian Leg Lasso is timed for when their free arm is busy. Take that sleeve before your second leg goes through, then stretch both shins out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the transition to Russian Leg Lasso. Step-by-step t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard to Russian Leg Lasso Attacker",
-  "description": "How to execute the transition to Russian Leg Lasso. Step-by-step threading mechanics, grip sequencing, timing windows, and training methods for double-leg lasso entry.",
+  "description": "Lasso Guard to Russian Leg Lasso is timed for when their free arm is busy. Take that sleeve before your second leg goes through, then stretch both shins out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge and Roll Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and counter the Bridge and Roll escape from mount in BJJ. Recognition cues, base maintenance, and counter-attack strategies."
+description: "Beat the Bridge and Roll from Mount by keeping one arm ready to post. Base your hand wide, pull the caught arm free or grapevine their legs."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend and counter the Bridge and Roll escape from mount in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge and Roll Defender",
-  "description": "How to defend and counter the Bridge and Roll escape from mount in BJJ. Recognition cues, base maintenance, and counter-attack strategies.",
+  "description": "Beat the Bridge and Roll from Mount by keeping one arm ready to post. Base your hand wide, pull the caught arm free or grapevine their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

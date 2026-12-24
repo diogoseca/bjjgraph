@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Guard to Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Z-Guard to Half Guard transition as the bottom player. Master knee shield withdrawal timing, underhook establishment, and immediate offensive threats from standard half guard position."
+description: "Z-Guard to Half Guard gives up distance on purpose. Win the underhook, hold the far side, angle your hips and bring the knee down as they press forward."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Z-Guard to Half Guard transition as the botto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Guard to Half Guard Attacker",
-  "description": "Learn to execute the Z-Guard to Half Guard transition as the bottom player. Master knee shield withdrawal timing, underhook establishment, and immediate offensive threats from standard half guard position.",
+  "description": "Z-Guard to Half Guard gives up distance on purpose. Win the underhook, hold the far side, angle your hips and bring the knee down as they press forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

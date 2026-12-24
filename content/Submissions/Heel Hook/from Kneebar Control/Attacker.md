@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Kneebar Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking the heel hook from kneebar control. Grip transition mechanics, finishing sequences, common counters, and progressive training for leg lock chains."
+description: "A Heel Hook from Kneebar Control keeps real kneebar pressure until the heel shows. Secure it before you let the kneebar go, and never open your legs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master attacking the heel hook from kneebar control. Grip transiti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Kneebar Control Attacker",
-  "description": "Master attacking the heel hook from kneebar control. Grip transition mechanics, finishing sequences, common counters, and progressive training for leg lock chains.",
+  "description": "A Heel Hook from Kneebar Control keeps real kneebar pressure until the heel shows. Secure it before you let the kneebar go, and never open your legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel to De La Riva Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lapel to De La Riva in BJJ. Recognition cues, defensive options, and escape strategies for preventing DLR hook establishment."
+description: "Against Lapel to De La Riva, you can step your lead leg back out of range, drive heavy with low hips, or circle away from the hook while stripping the lapel."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lapel to De La Riva in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel to De La Riva Defender",
-  "description": "How to defend against Lapel to De La Riva in BJJ. Recognition cues, defensive options, and escape strategies for preventing DLR hook establishment.",
+  "description": "Against Lapel to De La Riva, you can step your lead leg back out of range, drive heavy with low hips, or circle away from the hook while stripping the lapel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

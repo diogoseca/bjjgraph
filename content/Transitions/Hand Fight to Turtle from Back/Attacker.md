@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fight to Turtle from Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the hand fight to turtle escape from back control. Step-by-step grip stripping, hip mechanics, and systematic escape sequences for BJJ practitioners."
+description: "In Hand Fight to Turtle from Back, your grip work goes in order: the choking arm, then the harness, then the hooks, so that you can turn out from under them."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the hand fight to turtle escape from back control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fight to Turtle from Back Attacker",
-  "description": "Learn to execute the hand fight to turtle escape from back control. Step-by-step grip stripping, hip mechanics, and systematic escape sequences for BJJ practitioners.",
+  "description": "In Hand Fight to Turtle from Back, your grip work goes in order: the choking arm, then the harness, then the hooks, so that you can turn out from under them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

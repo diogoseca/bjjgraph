@@ -4,7 +4,7 @@
 
 ---
 title: "Flying Kneebar from Standing Position Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Flying Kneebar in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "With the Flying Kneebar from Standing Position, jump off your back leg, drive your inside hip into their leg and tuck your chin for the fall."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Flying Kneebar in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flying Kneebar from Standing Position Attacker",
-  "description": "How to execute Flying Kneebar in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "With the Flying Kneebar from Standing Position, jump off your back leg, drive your inside hip into their leg and tuck your chin for the fall.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

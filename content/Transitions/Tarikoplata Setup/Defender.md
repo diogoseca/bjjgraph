@@ -4,7 +4,7 @@
 
 ---
 title: "Tarikoplata Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Tarikoplata Setup in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Staying still in Meathook invites the Tarikoplata Setup. Posture up hard, pull your arm out or stack forward before their leg clears your shoulder."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Tarikoplata Setup in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tarikoplata Setup Defender",
-  "description": "How to defend against Tarikoplata Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Staying still in Meathook invites the Tarikoplata Setup. Posture up hard, pull your arm out or stack forward before their leg clears your shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -118,7 +118,7 @@
   ],
   "attacker": {
     "name": "Sweep from Standing Guard Attacker",
-    "description": "Complete attacker guide for executing sweeps from Standing Guard in BJJ. Step-by-step tripod and sickle sweep mechanics, timing windows, and follow-through techniques for achieving top position against standing opponents.",
+    "description": "From Standing Guard, your feet push the standing passer's hips while your hands pull the ankles or upper body. They topple, and you come up on top.",
     "overview": "Executing sweeps from Standing Guard requires understanding the biomechanical vulnerabilities of a standing opponent and the coordinated push-pull mechanics needed to exploit them. The attacker operates from a supine position with feet placed on the opponent's hips, using this connection as both a distance management tool and the primary lever for generating sweeping force. The fundamental principle is asymmetric force application: the feet push the opponent's hips in one direction while the hands pull their upper body or ankles in the opposing direction, creating a rotational force that overcomes their base. Mastery requires developing sensitivity to weight shifts through foot contact, precise timing of the sweep launch, and immediate follow-through to top position before the opponent can recover. The attacker must also maintain contingency plans for failed attempts, flowing seamlessly into alternative guard positions rather than remaining in a compromised posture.",
     "key_principles": [
       "Control distance with feet on hips before initiating any sweep attempt to prevent the opponent from closing range and establishing passing grips",
@@ -387,7 +387,7 @@
   },
   "defender": {
     "name": "Sweep from Standing Guard Defender",
-    "description": "Complete defensive guide against sweeps from Standing Guard in BJJ. Recognition cues, base recovery techniques, counter-passing strategies, and balance maintenance for standing guard passers facing sweep threats.",
+    "description": "Facing a Sweep from Standing Guard, bend your knees, keep your chest upright and strip ankle grips early. Watch for changes in how their feet push your hips.",
     "overview": "Defending against sweeps from Standing Guard is essential for any practitioner who employs standing guard passing. The standing position offers significant passing advantages but creates inherent vulnerability to sweep attacks that exploit the elevated center of gravity and relatively narrow base. Effective defense requires anticipating sweep attempts before they develop, maintaining base width and weight distribution that resist off-balancing forces, and having immediate counter-responses prepared for each sweep variant. The defender must balance their passing objectives with constant awareness of sweep threats, developing the ability to address sweep mechanics early in their development rather than fighting fully committed sweep attempts. Understanding the attacker's grip requirements and force vectors allows the defender to disrupt sweep setups before they reach the point of execution, making early recognition and proactive grip fighting the most energy-efficient defensive strategy.",
     "key_principles": [
       "Maintain a wide base with weight distributed through the balls of both feet, keeping the center of gravity low enough to resist off-balancing while high enough to maintain passing mobility",

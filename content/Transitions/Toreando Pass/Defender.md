@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Toreando Pass in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "To stop the Toreando Pass, strip the knee grips early and keep a foot on their hip or bicep. Turn your hips with them or drag the collar as they step."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against Toreando Pass in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando Pass Defender",
-  "description": "How to defend against Toreando Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "To stop the Toreando Pass, strip the knee grips early and keep a foot on their hip or bicep. Turn your hips with them or drag the collar as they step.",
   "alternateName": ["Bullfighter Pass", "Matador Pass", "Toreada Pass", "Toreador Pass"],
   "isPartOf": {
     "@type": "WebSite",

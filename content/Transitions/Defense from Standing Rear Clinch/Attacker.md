@@ -4,7 +4,7 @@
 
 ---
 title: "Defense from Standing Rear Clinch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master escaping the standing rear clinch in BJJ. Step-by-step grip breaking, base lowering, hip switching, and reversal techniques to neutralize standing back control."
+description: "Defense from Standing Rear Clinch starts at their clasped hands. You bend your knees, peel the grip two on one, step behind and pivot to face them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master escaping the standing rear clinch in BJJ. Step-by-step grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defense from Standing Rear Clinch Attacker",
-  "description": "Master escaping the standing rear clinch in BJJ. Step-by-step grip breaking, base lowering, hip switching, and reversal techniques to neutralize standing back control.",
+  "description": "Defense from Standing Rear Clinch starts at their clasped hands. You bend your knees, peel the grip two on one, step behind and pivot to face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

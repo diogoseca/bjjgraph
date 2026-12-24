@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak to Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Jailbreak to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters for converting half guard escape into back control."
+description: "With Jailbreak to Back Take, you read whether the top player follows your roll. If they do, keep turning with your underhook arm and end behind them."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Jailbreak to Back Take in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak to Back Take Attacker",
-  "description": "How to execute Jailbreak to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters for converting half guard escape into back control.",
+  "description": "With Jailbreak to Back Take, you read whether the top player follows your roll. If they do, keep turning with your underhook arm and end behind them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

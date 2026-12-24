@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Recovery to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Arm Recovery to Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Arm Recovery to Guard takes you from under Kuzure Kesa Gatame to guard. Frame on their hip, bridge, free your elbow, hip away and insert a knee."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Arm Recovery to Guard in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Recovery to Guard Attacker",
-  "description": "How to execute Arm Recovery to Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Arm Recovery to Guard takes you from under Kuzure Kesa Gatame to guard. Frame on their hip, bridge, free your elbow, hip away and insert a knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Smash from Butterfly Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker's perspective for smashing through butterfly half guard. Step-by-step guide to killing the butterfly hook, applying systematic pressure, and completing the pass to side control."
+description: "Smash from Butterfly Half takes upper body control first. You post the free leg wide, break their posture, pin the hook with your hips and slide out."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacker's perspective for smashing through butterfly h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash from Butterfly Half Attacker",
-  "description": "Master the attacker's perspective for smashing through butterfly half guard. Step-by-step guide to killing the butterfly hook, applying systematic pressure, and completing the pass to side control.",
+  "description": "Smash from Butterfly Half takes upper body control first. You post the free leg wide, break their posture, pin the hook with your hips and slide out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Body Triangle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the cross collar choke from body triangle. Step-by-step grip mechanics, finishing sequences, and how to overcome common defenses."
+description: "The Cross Collar Choke from Body Triangle lets your legs hold them while your hands fight for the collar. Get four fingers deep on the first grip."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to execute the cross collar choke from body triangle. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Body Triangle Attacker",
-  "description": "Learn to execute the cross collar choke from body triangle. Step-by-step grip mechanics, finishing sequences, and how to overcome common defenses.",
+  "description": "The Cross Collar Choke from Body Triangle lets your legs hold them while your hands fight for the collar. Get four fingers deep on the first grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

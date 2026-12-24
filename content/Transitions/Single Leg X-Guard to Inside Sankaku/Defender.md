@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X-Guard to Inside Sankaku Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Single Leg X-Guard to Inside Sankaku entry in BJJ. Recognition cues, base management, hook stripping, and escaping before the figure-four locks."
+description: "In Single Leg X-Guard to Inside Sankaku your leg is the target. Drop your weight, post your free foot, strip the hook behind your knee or stand clear."
 ---
 
 
@@ -88,7 +88,7 @@ description: "How to defend the Single Leg X-Guard to Inside Sankaku entry in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X-Guard to Inside Sankaku Defender",
-  "description": "How to defend the Single Leg X-Guard to Inside Sankaku entry in BJJ. Recognition cues, base management, hook stripping, and escaping before the figure-four locks.",
+  "description": "In Single Leg X-Guard to Inside Sankaku your leg is the target. Drop your weight, post your free foot, strip the hook behind your knee or stand clear.",
   "alternateName": ["SLX to Honey Hole", "Single Leg X to 411"],
   "isPartOf": {
     "@type": "WebSite",

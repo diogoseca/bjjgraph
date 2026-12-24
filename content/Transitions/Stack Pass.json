@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "Stack Pass Attacker",
-    "description": "How to execute Stack Pass in BJJ. Complete attacking guide with setup requirements, step-by-step execution, common counters, and drilling progressions.",
+    "description": "A Stack Pass starts with grips that open the guard. Drive their knees to their chest until the hips lift, pinch the legs together and slide a knee through.",
     "overview": "The Stack Pass is a fundamental pressure passing technique that uses vertical pressure and weight distribution to break through the guard. By driving the opponent's knees toward their chest and stacking their hips over their shoulders, you create a mechanical disadvantage that makes guard retention extremely difficult. This pass is particularly effective against opponents who rely on active guard retention, as the stacking pressure limits their hip mobility and ability to create defensive frames. The technique requires excellent base, timing, and the ability to maintain heavy top pressure while navigating past the legs. When executed properly, the Stack Pass transitions seamlessly into dominant side control or mount positions.",
     "key_principles": [
       "Drive opponent's knees toward their chest to invert their spine and eliminate hip mobility",
@@ -422,7 +422,7 @@
   },
   "defender": {
     "name": "Stack Pass Defender",
-    "description": "How to defend against Stack Pass in BJJ. Recognition cues, defensive options, and escape strategies for maintaining guard or countering the pass.",
+    "description": "Facing a Stack Pass, act before your hips are lifted. Keep the ankles locked, frame and shrimp away, or threaten a guillotine or Triangle Choke.",
     "overview": "Defending the stack pass requires early recognition and proactive response before the passer establishes full stacking pressure. Once your hips are elevated and your weight is driven onto your shoulders, your defensive options become severely limited because the fundamental tools of guard retention - hip movement, framing, and leg pummeling - are all compromised by the inverted spinal position. The key defensive principle is prevention over reaction: addressing the stack pass in its early stages is dramatically more effective than attempting to escape once fully stacked.\n\nThe defender must understand the three critical windows for defense: before the guard is broken (maintaining closure and grip control), during the initial driving phase (creating frames and angles before hips leave the mat), and during the stacking phase itself (threatening submissions and using inversion to create scrambles). Each window requires different technical responses, and the defender must develop the ability to recognize which phase they are in and apply the appropriate defensive strategy without hesitation.",
     "key_principles": [
       "Prevent the guard break entirely through active ankle lock maintenance and grip fighting to deny initial stacking opportunity",

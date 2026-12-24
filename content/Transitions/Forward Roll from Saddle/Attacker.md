@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Roll from Saddle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the forward roll escape execution from saddle position. Step-by-step rolling mechanics, timing windows, leg extraction technique, and post-roll recovery for escaping dangerous leg entanglements."
+description: "A Forward Roll from Saddle needs a post: plant a hand on the caught side, push their hip with your free foot, tuck your chin, roll and draw your own heel out."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the forward roll escape execution from saddle position. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Roll from Saddle Attacker",
-  "description": "Master the forward roll escape execution from saddle position. Step-by-step rolling mechanics, timing windows, leg extraction technique, and post-roll recovery for escaping dangerous leg entanglements.",
+  "description": "A Forward Roll from Saddle needs a post: plant a hand on the caught side, push their hip with your free foot, tuck your chin, roll and draw your own heel out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Step Over Escape in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Step Over Escape leaves Darce Control when their weight drops or their hips walk. Frame with your free hand, step over their head and hook with that leg."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Step Over Escape in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over Escape Attacker",
-  "description": "How to execute Step Over Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Step Over Escape leaves Darce Control when their weight drops or their hips walk. Frame with your free hand, step over their head and hook with that leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

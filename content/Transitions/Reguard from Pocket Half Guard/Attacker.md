@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Pocket Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Reguard from Pocket Half Guard as the bottom player. Step-by-step guide to recovering standard half guard through frame creation, hip escapes, and knee shield insertion."
+description: "Reguard from Pocket Half Guard is a planned step back. Swap the underhook for frames without a gap, shrimp, and thread your top knee across their middle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Reguard from Pocket Half Guard as the bottom 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Pocket Half Guard Attacker",
-  "description": "Learn to execute the Reguard from Pocket Half Guard as the bottom player. Step-by-step guide to recovering standard half guard through frame creation, hip escapes, and knee shield insertion.",
+  "description": "Reguard from Pocket Half Guard is a planned step back. Swap the underhook for frames without a gap, shrimp, and thread your top knee across their middle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

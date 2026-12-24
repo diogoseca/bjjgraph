@@ -87,7 +87,7 @@
   ],
   "attacker": {
     "name": "Roll to Turtle Attacker",
-    "description": "How to execute Roll to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Roll to Turtle is for when other exits from Side Control are blocked. Frame on their near hip, drive your hips away and slide your near knee under you.",
     "overview": "Roll to Turtle is a fundamental defensive escape technique executed from Side Control Bottom when other escape options are blocked or unavailable. This technique involves turning away from the opponent and assuming the turtle position, which serves as a transitional platform for guard recovery or standing. Unlike shrimping escapes that require space creation, the roll to turtle works by accepting the turn but establishing a strong defensive posture before the opponent can secure back control.\n\nThe strategic value of this escape lies in its reliability when the opponent has established heavy crossface pressure that prevents traditional hip escapes. By turning into the pressure rather than fighting against it, you redirect the opponent's energy and create a momentary window to establish defensive frames. The turtle position, while exposing your back, provides a stable base from which you can execute granby rolls, sit-outs, or technical standups.\n\nTiming is critical for this technique - the roll must be explosive enough to create separation but controlled enough to immediately establish the tight defensive turtle structure with elbows to knees and chin tucked. Executing this escape too slowly allows the opponent to follow and establish back control with hooks, negating the escape entirely.",
     "key_principles": [
       "Turn explosively into the opponent's crossface pressure rather than fighting against it",
@@ -392,7 +392,7 @@
   },
   "defender": {
     "name": "Roll to Turtle Defender",
-    "description": "How to defend against Roll to Turtle in BJJ. Recognition cues, counter-strategies, and techniques for maintaining side control top or taking the back.",
+    "description": "As they Roll to Turtle out of your Side Control, follow to a seatbelt and hooks, sprawl to flatten them mid turn, or drive the crossface harder to stop it.",
     "overview": "As the Side Control top player, defending against the Roll to Turtle means preventing your opponent from successfully turning away to establish turtle position, or capitalizing on their turn to secure an even more dominant position like back control. Your goal is to recognize the escape attempt early, shut down their frames, and either flatten them back to side control or follow their rotation to take the back with hooks and seatbelt. The defender holds the initiative here because the escaping player must commit to the turn, and that commitment creates predictable movement patterns you can exploit.\n\nThe critical defensive window occurs between the moment your opponent initiates their turn and the moment they complete their turtle structure. During this window, their back is exposed but their defensive shell is not yet formed. If you can maintain chest-to-back contact and thread your arms for control during this transition phase, you convert their escape attempt into a worse position for them. Understanding the biomechanics of the roll allows you to anticipate the movement and position yourself to either prevent or capitalize on it.",
     "key_principles": [
       "Maintain heavy crossface and hip pressure to detect early movement cues before the roll initiates",

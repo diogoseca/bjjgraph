@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Escape from Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Stack Escape from Triangle in BJJ. Learn posture recovery, stacking mechanics, grip positioning, and pass completion from the top position."
+description: "Stack Escape from Triangle runs from a chin tuck to grips on their hips, a posted foot, a forward drive and a shoulder pin, then the legs come open."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Stack Escape from Triangle in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Escape from Triangle Attacker",
-  "description": "Complete guide to executing the Stack Escape from Triangle in BJJ. Learn posture recovery, stacking mechanics, grip positioning, and pass completion from the top position.",
+  "description": "Stack Escape from Triangle runs from a chin tuck to grips on their hips, a posted foot, a forward drive and a shoulder pin, then the legs come open.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

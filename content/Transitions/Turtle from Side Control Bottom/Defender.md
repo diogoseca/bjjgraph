@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle from Side Control Bottom Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent the turtle turn escape from side control top. Complete guide to maintaining control, blocking turns, and capitalizing on failed escape attempts."
+description: "To block Turtle from Side Control Bottom, drive a heavy crossface, keep your hips on theirs and control their near arm. If they turn, take the seatbelt."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to prevent the turtle turn escape from side control top. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle from Side Control Bottom Defender",
-  "description": "Learn to prevent the turtle turn escape from side control top. Complete guide to maintaining control, blocking turns, and capitalizing on failed escape attempts.",
+  "description": "To block Turtle from Side Control Bottom, drive a heavy crossface, keep your hips on theirs and control their near arm. If they turn, take the seatbelt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

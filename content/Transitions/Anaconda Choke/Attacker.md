@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Choke Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Anaconda Choke in BJJ. Attacking perspective with setup, execution steps, and counters from front headlock."
+description: "The Anaconda Choke is a no-gi strangle that squeezes their neck against their own trapped arm. Clasp your hands, step over their back and gator roll to finish."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Anaconda Choke in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Choke Attacker",
-  "description": "How to execute Anaconda Choke in BJJ. Attacking perspective with setup, execution steps, and counters from front headlock.",
+  "description": "The Anaconda Choke is a no-gi strangle that squeezes their neck against their own trapped arm. Clasp your hands, step over their back and gator roll to finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar from Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "On top of their guard, stop the Kneebar by keeping posture as their hips pivot. Grab your knee or shin, or drive in and strip the grip on your heel."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Kneebar from Guard in BJJ. Recognition, esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Guard Defender",
-  "description": "How to defend against Kneebar from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "On top of their guard, stop the Kneebar by keeping posture as their hips pivot. Grab your knee or shin, or drive in and strip the grip on your heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

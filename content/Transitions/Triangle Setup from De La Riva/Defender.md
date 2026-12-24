@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Setup from De La Riva Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Triangle Setup from De La Riva Guard. Recognition cues, defensive timing, and escape strategies when opponent threatens triangle entry from DLR bottom."
+description: "Defending the Triangle Setup from De La Riva, keep your elbows inside their legs. Strip the sleeve grip, posture up or pass as they release the hook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Triangle Setup from De La Riva Guard. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Setup from De La Riva Defender",
-  "description": "Learn to defend the Triangle Setup from De La Riva Guard. Recognition cues, defensive timing, and escape strategies when opponent threatens triangle entry from DLR bottom.",
+  "description": "Defending the Triangle Setup from De La Riva, keep your elbows inside their legs. Strip the sleeve grip, posture up or pass as they release the hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

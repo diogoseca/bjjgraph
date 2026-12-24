@@ -4,7 +4,7 @@
 
 ---
 title: "Balloon Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Balloon Sweep from Closed Guard in BJJ. Attacking perspective with setup requirements, step-by-step execution, counters, and chain attacks."
+description: "For the Balloon Sweep, grip the collar, uncross your ankles and slide a foot inside. Lift with your hips as they press in and tip them over you into Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Balloon Sweep from Closed Guard in BJJ. Attacki
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Balloon Sweep Attacker",
-  "description": "How to execute the Balloon Sweep from Closed Guard in BJJ. Attacking perspective with setup requirements, step-by-step execution, counters, and chain attacks.",
+  "description": "For the Balloon Sweep, grip the collar, uncross your ankles and slide a foot inside. Lift with your hips as they press in and tip them over you into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

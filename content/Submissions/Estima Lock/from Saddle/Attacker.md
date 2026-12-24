@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock from Saddle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master the Estima Lock attack from Saddle with step-by-step execution, grip mechanics, common counters, and progressive training drills for competition."
+description: "A Saddle Estima Lock begins with a real heel hook threat. When they turn the knee in and flex the ankle, reach over the foot and trap it under your arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Estima Lock attack from Saddle with step-by-step execut
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock from Saddle Attacker",
-  "description": "Master the Estima Lock attack from Saddle with step-by-step execution, grip mechanics, common counters, and progressive training drills for competition.",
+  "description": "A Saddle Estima Lock begins with a real heel hook threat. When they turn the knee in and flex the ankle, reach over the foot and trap it under your arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

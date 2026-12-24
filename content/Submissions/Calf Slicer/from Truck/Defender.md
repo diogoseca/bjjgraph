@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Calf Slicer from Truck in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Caught in the Truck, straighten your leg to take the squeeze out of the Calf Slicer. Then clear the foot on your hip or roll into them to undo the twist."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Calf Slicer from Truck in BJJ. Recognition, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Truck Defender",
-  "description": "How to defend against Calf Slicer from Truck in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Caught in the Truck, straighten your leg to take the squeeze out of the Calf Slicer. Then clear the foot on your hip or roll into them to undo the twist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

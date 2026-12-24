@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against the New York Control Escape. Maintain rubber guard position through overhook re-engagement, submission threats, and sweep counters from bottom."
+description: "Against the New York Control Escape, you keep their arm in your overhook from below. Deepen it as they pull, or shoot a leg around their neck instead."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending against the New York Control Escape. Maintain rub
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control Escape Defender",
-  "description": "Master defending against the New York Control Escape. Maintain rubber guard position through overhook re-engagement, submission threats, and sweep counters from bottom.",
+  "description": "Against the New York Control Escape, you keep their arm in your overhook from below. Deepen it as they pull, or shoot a leg around their neck instead.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

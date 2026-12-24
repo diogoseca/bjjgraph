@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kimura Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Rolling Kimura Escape in BJJ. Complete guide to timing, rolling mechanics, guard recovery, and decision-making for this advanced escape."
+description: "The Rolling Kimura Escape starts with one arm locked. Tuck your chin, set your free arm, roll forward over the trapped shoulder and frame with your legs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Rolling Kimura Escape in BJJ. Complete guide to tim
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kimura Escape Attacker",
-  "description": "How to execute Rolling Kimura Escape in BJJ. Complete guide to timing, rolling mechanics, guard recovery, and decision-making for this advanced escape.",
+  "description": "The Rolling Kimura Escape starts with one arm locked. Tuck your chin, set your free arm, roll forward over the trapped shoulder and frame with your legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

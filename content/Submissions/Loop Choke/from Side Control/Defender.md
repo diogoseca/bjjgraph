@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Loop Choke from Side Control in BJJ. Recognition cues, collar grip defense, escape timing, and recovery strategies from bottom."
+description: "Defending the Loop Choke from Side Control means watching their crossface hand. Block it with your near hand and chin before it slides into your collar."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the Loop Choke from Side Control in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Side Control Defender",
-  "description": "How to defend the Loop Choke from Side Control in BJJ. Recognition cues, collar grip defense, escape timing, and recovery strategies from bottom.",
+  "description": "Defending the Loop Choke from Side Control means watching their crossface hand. Block it with your near hand and chin before it slides into your collar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

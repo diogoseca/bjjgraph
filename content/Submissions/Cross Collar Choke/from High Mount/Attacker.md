@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from High Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking the Cross Collar Choke from High Mount. Step-by-step grip placement, finishing mechanics, chain attacks, and pressure strategies for this high-percentage gi submission."
+description: "A Cross Collar Choke from High Mount puts your hands at their collar. Keep your chest forward and turn your wrist blades into the sides of their neck."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master attacking the Cross Collar Choke from High Mount. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from High Mount Attacker",
-  "description": "Master attacking the Cross Collar Choke from High Mount. Step-by-step grip placement, finishing mechanics, chain attacks, and pressure strategies for this high-percentage gi submission.",
+  "description": "A Cross Collar Choke from High Mount puts your hands at their collar. Keep your chest forward and turn your wrist blades into the sides of their neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

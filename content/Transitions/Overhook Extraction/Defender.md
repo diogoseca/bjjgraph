@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Extraction Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Overhook Extraction in BJJ. Maintain New York control when opponent attempts arm extraction with recognition cues and retention strategies."
+description: "To beat Overhook Extraction, you keep your shoulder tight to their armpit and hold the shin grip. Their elbow turning downward is your cue to act."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Overhook Extraction in BJJ. Maintain New Yor
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Extraction Defender",
-  "description": "How to defend against Overhook Extraction in BJJ. Maintain New York control when opponent attempts arm extraction with recognition cues and retention strategies.",
+  "description": "To beat Overhook Extraction, you keep your shoulder tight to their armpit and hold the shin grip. Their elbow turning downward is your cue to act.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

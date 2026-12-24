@@ -4,7 +4,7 @@
 
 ---
 title: "Morote Seoi Nage Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Morote Seoi Nage in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Morote Seoi Nage is a shoulder throw that keeps both sleeves all the way through. Pivot on your lead foot deep under them, then straighten your legs to throw."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Morote Seoi Nage in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Morote Seoi Nage Attacker",
-  "description": "How to execute Morote Seoi Nage in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Morote Seoi Nage is a shoulder throw that keeps both sleeves all the way through. Pivot on your lead foot deep under them, then straighten your legs to throw.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

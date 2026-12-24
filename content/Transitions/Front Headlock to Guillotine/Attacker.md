@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Guillotine Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Front Headlock to Guillotine in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Front Headlock to Guillotine uses their escape attempt. Slide your choking arm deeper, clasp it from below, then sit back or stay up and crunch."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Front Headlock to Guillotine in BJJ. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Guillotine Attacker",
-  "description": "How to execute Front Headlock to Guillotine in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Front Headlock to Guillotine uses their escape attempt. Slide your choking arm deeper, clasp it from below, then sit back or stay up and crunch.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

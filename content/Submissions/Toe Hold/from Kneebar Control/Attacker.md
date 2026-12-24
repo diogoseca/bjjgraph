@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Kneebar Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the toe hold from kneebar control. Step-by-step grip transitions, execution sequence, and finishing mechanics for BJJ leg lock practitioners."
+description: "The Toe Hold from Kneebar Control only works if the kneebar is a real threat. Keep your hips connected, let go of that grip and catch the foot quickly."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the toe hold from kneebar control. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Kneebar Control Attacker",
-  "description": "Learn to attack with the toe hold from kneebar control. Step-by-step grip transitions, execution sequence, and finishing mechanics for BJJ leg lock practitioners.",
+  "description": "The Toe Hold from Kneebar Control only works if the kneebar is a real threat. Keep your hips connected, let go of that grip and catch the foot quickly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

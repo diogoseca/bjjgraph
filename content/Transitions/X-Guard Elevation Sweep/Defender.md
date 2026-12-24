@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Elevation Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against X-Guard Elevation Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the X-Guard Elevation Sweep, stop the hooks early by circling your legs. If they get in, drop your hips, step your near leg free or post behind."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against X-Guard Elevation Sweep in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Elevation Sweep Defender",
-  "description": "How to defend against X-Guard Elevation Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the X-Guard Elevation Sweep, stop the hooks early by circling your legs. If they get in, drop your hips, step your near leg free or post behind.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

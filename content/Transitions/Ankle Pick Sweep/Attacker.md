@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Pick Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Ankle Pick Sweep in BJJ. Attacking perspective with setup, execution steps, and counters from seated guard."
+description: "The Ankle Pick Sweep turns Seated Guard into Headquarters Position on top. Pull their upper body diagonally as their weight shifts and scoop the ankle away."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Ankle Pick Sweep in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Pick Sweep Attacker",
-  "description": "How to execute Ankle Pick Sweep in BJJ. Attacking perspective with setup, execution steps, and counters from seated guard.",
+  "description": "The Ankle Pick Sweep turns Seated Guard into Headquarters Position on top. Pull their upper body diagonally as their weight shifts and scoop the ankle away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

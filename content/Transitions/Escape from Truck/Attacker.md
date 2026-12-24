@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Truck Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Escape from Truck as the attacker. Step-by-step boot clearing, leg extraction, and granby roll mechanics for escaping truck bottom position in BJJ."
+description: "The Escape from Truck opens with your chin tucked and a near hand on their grips. Peel their boot off your hip, draw the leg out and granby to recover."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Escape from Truck as the attacker. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Truck Attacker",
-  "description": "Learn to execute the Escape from Truck as the attacker. Step-by-step boot clearing, leg extraction, and granby roll mechanics for escaping truck bottom position in BJJ.",
+  "description": "The Escape from Truck opens with your chin tucked and a near hand on their grips. Peel their boot off your hip, draw the leg out and granby to recover.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

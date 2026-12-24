@@ -4,7 +4,7 @@
 
 ---
 title: "Combat Base to Headquarters Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Combat Base to Headquarters transition. Early recognition cues, frame maintenance, hook insertion, and counter-sweep techniques."
+description: "As Combat Base to Headquarters starts on your legs, keep them moving. A knee shield, butterfly hook or both feet on their hips can stop the knee drive."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending the Combat Base to Headquarters transi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Combat Base to Headquarters Defender",
-  "description": "Complete guide to defending the Combat Base to Headquarters transition. Early recognition cues, frame maintenance, hook insertion, and counter-sweep techniques.",
+  "description": "As Combat Base to Headquarters starts on your legs, keep them moving. A knee shield, butterfly hook or both feet on their hips can stop the knee drive.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

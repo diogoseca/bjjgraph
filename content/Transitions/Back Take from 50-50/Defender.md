@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Back Take from 50-50 in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "To stop the Back Take from 50-50, turn your hips toward them as soon as they give up the leg attack. Frame their shoulder or go after their exposed legs."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Back Take from 50-50 in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from 50-50 Defender",
-  "description": "How to defend against Back Take from 50-50 in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "To stop the Back Take from 50-50, turn your hips toward them as soon as they give up the leg attack. Frame their shoulder or go after their exposed legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

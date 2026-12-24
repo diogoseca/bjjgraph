@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair from Deep Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Electric Chair in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Stopping the Electric Chair from Deep Half Guard means acting early. Post your far hand wide, fight the underhook and draw your trapped leg back in."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Electric Chair in BJJ. Recognition, escape p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair from Deep Half Guard Defender",
-  "description": "How to defend against Electric Chair in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Stopping the Electric Chair from Deep Half Guard means acting early. Post your far hand wide, fight the underhook and draw your trapped leg back in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

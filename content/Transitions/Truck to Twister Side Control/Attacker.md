@@ -4,7 +4,7 @@
 
 ---
 title: "Truck to Twister Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Truck to Twister Side Control transition as the attacking player. Complete guide covering rotation mechanics, leg hook adjustment, and shoulder pressure establishment."
+description: "Truck to Twister Side Control moves you to their side. Let go of the wrist or collar, circle their head, reshape the leg hook and drive your chest down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Truck to Twister Side Control transition as the attacki
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck to Twister Side Control Attacker",
-  "description": "Master the Truck to Twister Side Control transition as the attacking player. Complete guide covering rotation mechanics, leg hook adjustment, and shoulder pressure establishment.",
+  "description": "Truck to Twister Side Control moves you to their side. Let go of the wrist or collar, circle their head, reshape the leg hook and drive your chest down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

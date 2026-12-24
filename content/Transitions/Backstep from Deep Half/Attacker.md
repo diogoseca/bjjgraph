@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Deep Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the backstep from deep half guard as the top player. Step-by-step guide covering setup, mechanics, timing, and common mistakes for this back take transition."
+description: "With the Backstep from Deep Half, you crossface, post a hand on the far side and arc your free leg over their body, then hook in before they can turn."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the backstep from deep half guard as the top play
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Deep Half Attacker",
-  "description": "Learn to execute the backstep from deep half guard as the top player. Step-by-step guide covering setup, mechanics, timing, and common mistakes for this back take transition.",
+  "description": "With the Backstep from Deep Half, you crossface, post a hand on the far side and arc your free leg over their body, then hook in before they can turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

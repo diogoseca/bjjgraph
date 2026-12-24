@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Pummeling from Clinch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of underhook pummeling from the disadvantaged clinch. Learn swim motion technique, timing, consolidation, and follow-up chains."
+description: "Underhook Pummeling from Clinch reads their grips first, then uses a push or feint to open a lane. Once your arm is through, put your forehead on that side."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacking mechanics of underhook pummeling from the dis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Pummeling from Clinch Attacker",
-  "description": "Master the attacking mechanics of underhook pummeling from the disadvantaged clinch. Learn swim motion technique, timing, consolidation, and follow-up chains.",
+  "description": "Underhook Pummeling from Clinch reads their grips first, then uses a push or feint to open a lane. Once your arm is through, put your forehead on that side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

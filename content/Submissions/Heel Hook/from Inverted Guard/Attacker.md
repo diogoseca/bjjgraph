@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inverted Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the heel hook from inverted guard. Step-by-step inverted entry mechanics, grip techniques, finishing details, and competition strategies."
+description: "The Heel Hook from Inverted Guard depends on holding the heel before you leave the inversion. Cup it with both hands, then switch hips into Ashi Garami."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the heel hook from inverted guard. Step-by-step i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inverted Guard Attacker",
-  "description": "Learn to execute the heel hook from inverted guard. Step-by-step inverted entry mechanics, grip techniques, finishing details, and competition strategies.",
+  "description": "The Heel Hook from Inverted Guard depends on holding the heel before you leave the inversion. Cup it with both hands, then switch hips into Ashi Garami.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

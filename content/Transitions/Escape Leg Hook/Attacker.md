@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Leg Hook Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Escape Leg Hook from bottom position. Systematic frames, hip escape, and leg extraction to recover standard half guard from leg hook control."
+description: "With Escape Leg Hook, you set a forearm frame, work out how their leg wraps yours, shrimp twice to loosen it, pull free and put your knee between you."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Escape Leg Hook from bottom position. Systema
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Leg Hook Attacker",
-  "description": "Learn to execute the Escape Leg Hook from bottom position. Systematic frames, hip escape, and leg extraction to recover standard half guard from leg hook control.",
+  "description": "With Escape Leg Hook, you set a forearm frame, work out how their leg wraps yours, shrimp twice to loosen it, pull free and put your knee between you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

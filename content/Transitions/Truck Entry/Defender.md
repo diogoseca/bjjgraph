@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Truck Entry in BJJ. Recognition cues, defensive options, and escape strategies from turtle bottom."
+description: "To shut down the Truck Entry from turtle, keep your hips flat or low, fight the seatbelt early and keep moving. A granby roll goes away from the hook side."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Truck Entry in BJJ. Recognition cues, defens
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Entry Defender",
-  "description": "How to defend against Truck Entry in BJJ. Recognition cues, defensive options, and escape strategies from turtle bottom.",
+  "description": "To shut down the Truck Entry from turtle, keep your hips flat or low, fight the seatbelt early and keep moving. A granby roll goes away from the hook side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

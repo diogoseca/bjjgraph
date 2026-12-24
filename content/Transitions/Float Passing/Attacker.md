@@ -4,7 +4,7 @@
 
 ---
 title: "Float Passing Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Float Passing in BJJ. Attacking perspective with setup, execution steps, and counters for movement-based guard passing."
+description: "Float Passing has you grip the pants and move side to side in small steps, redirecting their legs. When the frames split, commit and crossface."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Float Passing in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Float Passing Attacker",
-  "description": "How to execute Float Passing in BJJ. Attacking perspective with setup, execution steps, and counters for movement-based guard passing.",
+  "description": "Float Passing has you grip the pants and move side to side in small steps, redirecting their legs. When the frames split, commit and crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

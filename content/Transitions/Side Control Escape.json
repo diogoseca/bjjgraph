@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Side Control Escape Attacker",
-    "description": "How to execute Side Control Escape in BJJ. Systematic frame-based escape with bridge-shrimp mechanics, hip rotation, and guard recovery sequences.",
+    "description": "For a Side Control Escape, set your bottom forearm on their hip and keep your chin tucked. Bridge off your feet, shrimp out and rebuild guard in stages.",
     "overview": "The Side Control Escape from the attacker's perspective is a systematic defensive technique where the bottom player uses precise framing, bridging, and hip movement to create space and recover guard position. This is not an explosive, single-movement escape but rather a methodical sequence where each step builds on the previous one. The attacker must first establish defensive frames that prevent the opponent's weight from settling, then use a powerful bridge to momentarily disrupt base, immediately follow with a hip escape to create distance, rotate the hips to face the opponent, and finally insert knee shield or butterfly hooks to reestablish guard structure. The technique demands patience, controlled breathing under pressure, and the tactical awareness to time escape attempts during windows when the opponent shifts weight or initiates transitions. Advanced execution involves chaining multiple escape variations together, reading the opponent's counters in real time, and flowing between standard escape, ghost escape, underhook recovery, and knee push variations based on the opponent's defensive reactions.",
     "key_principles": [
       "Create strong defensive frames using skeletal structure rather than muscular pushing to prevent opponent's weight from settling",
@@ -430,7 +430,7 @@
   },
   "defender": {
     "name": "Side Control Escape Defender",
-    "description": "How to maintain side control against escape attempts in BJJ. Recognition cues, retention strategies, and counters to common escape mechanics.",
+    "description": "A Side Control Escape builds in stages against you on top. Crush the frames with your crossface, step over to Mount or switch to Knee on Belly as they move.",
     "overview": "The Side Control Escape Defender is the top player working to maintain dominant side control position while the bottom player attempts to escape and recover guard. Defending against side control escapes requires understanding the bottom player's escape mechanics so you can preemptively shut down each stage of their sequence - framing, bridging, hip escape, hip rotation, and guard recovery. Effective retention combines heavy crossface pressure to prevent hip rotation, hip-to-hip connection to eliminate shrimping space, and near-side arm control to limit the bottom player's framing options. The defender must recognize early indicators of escape attempts and apply appropriate counters before the escape sequence gains momentum, because once the bottom player successfully turns their hips and inserts a knee shield, re-establishing side control becomes extremely difficult. The best defenders use the bottom player's escape reactions as triggers for position advancement to mount or knee on belly, or as openings for submission attacks, transforming the opponent's defensive movements into offensive opportunities.",
     "key_principles": [
       "Maintain heavy crossface pressure to control the bottom player's head position and prevent hip rotation toward you",

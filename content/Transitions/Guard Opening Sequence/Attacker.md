@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Opening Sequence Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute guard opening in BJJ. Step-by-step posture, grip fighting, and opening mechanics to break closed guard and transition to passing."
+description: "The Guard Opening Sequence goes from posture to stripping grips, taking your own, making distance and pressing their guard open so a pass can begin."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute guard opening in BJJ. Step-by-step posture, grip fi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Opening Sequence Attacker",
-  "description": "How to execute guard opening in BJJ. Step-by-step posture, grip fighting, and opening mechanics to break closed guard and transition to passing.",
+  "description": "The Guard Opening Sequence goes from posture to stripping grips, taking your own, making distance and pressing their guard open so a pass can begin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

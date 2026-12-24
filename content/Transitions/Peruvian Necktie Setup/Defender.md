@@ -4,7 +4,7 @@
 
 ---
 title: "Peruvian Necktie Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Peruvian Necktie Setup in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Peruvian Necktie Setup, act early: posture up before the overhook lands, or pull your near arm free. Keep your chin tucked to protect the neck."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Peruvian Necktie Setup in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peruvian Necktie Setup Defender",
-  "description": "How to defend against Peruvian Necktie Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Peruvian Necktie Setup, act early: posture up before the overhook lands, or pull your near arm free. Keep your chin tucked to protect the neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

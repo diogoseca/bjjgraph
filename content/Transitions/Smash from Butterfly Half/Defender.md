@@ -4,7 +4,7 @@
 
 ---
 title: "Smash from Butterfly Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the smash pass from butterfly half guard. Learn to recognize early pressure cues, maintain your butterfly hook, and counter with sweeps or guard transitions."
+description: "From the bottom, Smash from Butterfly Half must be met early. Lift with the hook to threaten a sweep, frame and hip escape, or underhook and come up."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the smash pass from butterfly half guard. Learn t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash from Butterfly Half Defender",
-  "description": "Master defending the smash pass from butterfly half guard. Learn to recognize early pressure cues, maintain your butterfly hook, and counter with sweeps or guard transitions.",
+  "description": "From the bottom, Smash from Butterfly Half must be met early. Lift with the hook to threaten a sweep, frame and hip escape, or underhook and come up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

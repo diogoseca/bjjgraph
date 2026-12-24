@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Deep Half Entry in BJJ. Recognition cues, defensive options, and strategies to prevent opponents from establishing deep half guard."
+description: "Against the Deep Half Entry, you are on top. Keep your hips heavy, control their bottom arm and drive a crossface so their head cannot drop under your hips."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Deep Half Entry in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Entry Defender",
-  "description": "How to defend against Deep Half Entry in BJJ. Recognition cues, defensive options, and strategies to prevent opponents from establishing deep half guard.",
+  "description": "Against the Deep Half Entry, you are on top. Keep your hips heavy, control their bottom arm and drive a crossface so their head cannot drop under your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

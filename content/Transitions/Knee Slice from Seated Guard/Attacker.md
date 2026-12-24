@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Seated Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the knee slice pass from seated guard in BJJ. Step-by-step technique breakdown with grip setups, timing windows, and chain passing strategies."
+description: "The Knee Slice from Seated Guard starts standing or kneeling over them. Grip the collar and pants before you drive, and end up in Half Guard on top."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the knee slice pass from seated guard in BJJ. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Seated Guard Attacker",
-  "description": "Learn to execute the knee slice pass from seated guard in BJJ. Step-by-step technique breakdown with grip setups, timing windows, and chain passing strategies.",
+  "description": "The Knee Slice from Seated Guard starts standing or kneeling over them. Grip the collar and pants before you drive, and end up in Half Guard on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

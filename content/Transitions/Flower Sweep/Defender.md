@@ -4,7 +4,7 @@
 
 ---
 title: "Flower Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Flower Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "To stop the Flower Sweep, post a free hand on the falling side, drive forward and strip the sleeve grip or stand up to break your way out of the guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Flower Sweep in BJJ. Recognition cues, defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flower Sweep Defender",
-  "description": "How to defend against Flower Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "To stop the Flower Sweep, post a free hand on the falling side, drive forward and strip the sleeve grip or stand up to break your way out of the guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

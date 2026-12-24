@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Omoplata from Omoplata Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Rolling Omoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Rolling Omoplata from Omoplata Control turns a scramble or failed sweep into a shoulder lock. Control their arm first, roll backward and drive your hips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Rolling Omoplata in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Omoplata from Omoplata Control Attacker",
-  "description": "How to execute Rolling Omoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Rolling Omoplata from Omoplata Control turns a scramble or failed sweep into a shoulder lock. Control their arm first, roll backward and drive your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Neck Crank from Mounted Crucifix Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Neck Crank from Mounted Crucifix. Step-by-step head control, grip mechanics, and progressive force application for safe taps."
+description: "The Neck Crank from Mounted Crucifix starts by checking both arm traps. Put your weight on their chest, anchor your elbows and draw the head to one side."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to finish the Neck Crank from Mounted Crucifix. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Neck Crank from Mounted Crucifix Attacker",
-  "description": "Learn to finish the Neck Crank from Mounted Crucifix. Step-by-step head control, grip mechanics, and progressive force application for safe taps.",
+  "description": "The Neck Crank from Mounted Crucifix starts by checking both arm traps. Put your weight on their chest, anchor your elbows and draw the head to one side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

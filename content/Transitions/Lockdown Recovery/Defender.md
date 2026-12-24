@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lockdown Recovery in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against Lockdown Recovery from Modified Mount, watch their hips turn to your posted leg. Pull that leg back to Mount, crush the space or attack the near arm."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lockdown Recovery in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Recovery Defender",
-  "description": "How to defend against Lockdown Recovery in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against Lockdown Recovery from Modified Mount, watch their hips turn to your posted leg. Pull that leg back to Mount, crush the space or attack the near arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

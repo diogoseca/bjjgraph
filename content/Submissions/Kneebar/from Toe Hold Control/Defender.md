@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Toe Hold Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the kneebar from toe hold control. Recognition cues, defensive timing, knee curl mechanics, and escape pathways to recover guard position safely."
+description: "Defending the Kneebar from Toe Hold Control starts as they release the foot. Bend your knee hard, pull your heel in and strip their hands from your shin."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the kneebar from toe hold control. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Toe Hold Control Defender",
-  "description": "Learn to defend the kneebar from toe hold control. Recognition cues, defensive timing, knee curl mechanics, and escape pathways to recover guard position safely.",
+  "description": "Defending the Kneebar from Toe Hold Control starts as they release the foot. Bend your knee hard, pull your heel in and strip their hands from your shin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

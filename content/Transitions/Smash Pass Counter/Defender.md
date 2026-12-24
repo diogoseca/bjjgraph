@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass Counter Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Smash Pass Counter in BJJ. Recognition cues, defensive options, and escape strategies from bottom Ringworm Guard."
+description: "From Ringworm Guard, meet the Smash Pass Counter early. Lift your hips as they commit, turn in for the back or swap the lapel grip for a collar grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Smash Pass Counter in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass Counter Defender",
-  "description": "How to defend against Smash Pass Counter in BJJ. Recognition cues, defensive options, and escape strategies from bottom Ringworm Guard.",
+  "description": "From Ringworm Guard, meet the Smash Pass Counter early. Lift your hips as they commit, turn in for the back or swap the lapel grip for a collar grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

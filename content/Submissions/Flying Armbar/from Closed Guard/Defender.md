@@ -4,7 +4,7 @@
 
 ---
 title: "Flying Armbar from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Flying Armbar in BJJ. Recognition, escape paths, and defensive strategies."
+description: "To stop a Flying Armbar from Closed Guard, pull your arm back when both their hands take it. If they jump, sprawl your hips or stack them mid turn."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Flying Armbar in BJJ. Recognition, escape pa
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flying Armbar from Closed Guard Defender",
-  "description": "How to defend against Flying Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "To stop a Flying Armbar from Closed Guard, pull your arm back when both their hands take it. If they jump, sprawl your hips or stack them mid turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

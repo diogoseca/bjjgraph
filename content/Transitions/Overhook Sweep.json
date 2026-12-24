@@ -99,7 +99,7 @@
   ],
   "attacker": {
     "name": "Overhook Sweep Attacker",
-    "description": "How to execute the Overhook Sweep from closed guard in BJJ. Step-by-step setup, execution, and chain attack options from overhook control.",
+    "description": "The Overhook Sweep traps an arm they extend in your Closed Guard. Grip the collar, shift your hips away, hook with your outside leg and roll them over.",
     "overview": "The Overhook Sweep is a fundamental attacking technique from closed guard that capitalizes on controlling one of the opponent's arms with an overhook grip. This sweep is particularly effective when the opponent posts their hand on the mat or extends their arm, creating the opportunity to trap it and use their own base against them. The technique combines off-balancing principles with leverage mechanics to elevate and roll the opponent, transitioning from a bottom position to a dominant top position. The overhook sweep is highly reliable because it works with the opponent's natural defensive reactions - when they post to maintain base, they inadvertently create the exact weakness needed for the sweep. This makes it an excellent choice for practitioners at all levels, from beginners learning fundamental sweeping mechanics to advanced competitors using it as part of a sophisticated closed guard attacking system. The sweep can be executed both in gi and no-gi scenarios, though grip configurations differ slightly between the two contexts.",
     "key_principles": [
       "Establish a strong overhook control before attempting the sweep - the grip must eliminate all space between their arm and your torso",
@@ -414,7 +414,7 @@
   },
   "defender": {
     "name": "Overhook Sweep Defender",
-    "description": "How to defend against the Overhook Sweep in BJJ. Recognition cues, posture recovery, arm extraction, and counter-strategies from top closed guard.",
+    "description": "Against the Overhook Sweep, keep your elbows in and posture tall. If caught, circle your elbow down and out, drive your hips in or stand to strip it.",
     "overview": "Defending the overhook sweep requires understanding both the mechanical prerequisites the bottom player needs and the windows where those prerequisites can be disrupted. As the top player in closed guard, your opponent's overhook attempt signals a specific attacking chain that you must neutralize systematically. The defense begins before the sweep is initiated - maintaining strong posture and avoiding extended arm positions prevents the overhook from being established in the first place. Once caught in the overhook, the defense shifts to extracting the trapped arm, re-establishing posture, and preventing the angle creation that makes the sweep mechanically viable. Successful defense requires proactive grip management, posture recovery discipline, and the ability to recognize the sweep setup early enough to respond before the bottom player has coordinated all the necessary elements.",
     "key_principles": [
       "Maintain strong upright posture with elbows tight to prevent arm extension that creates overhook opportunities",

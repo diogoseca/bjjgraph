@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Armbar from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Armbar from Guard attacks the elbow from your back: pull the arm across your middle, open your guard, turn sideways and raise your hips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Armbar from Guard in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Guard Attacker",
-  "description": "How to execute Armbar from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Armbar from Guard attacks the elbow from your back: pull the arm across your middle, open your guard, turn sideways and raise your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

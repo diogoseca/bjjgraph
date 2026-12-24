@@ -100,7 +100,7 @@
   ],
   "attacker": {
     "name": "Rolling to Guard Attacker",
-    "description": "How to execute Rolling to Guard in BJJ. Complete guide covering setup, execution steps, timing, and counters for recovering guard from turtle.",
+    "description": "Rolling to Guard gets you out of Turtle. Frame for space, drop one shoulder, tuck your chin and roll your hips overhead to land with your legs facing them.",
     "overview": "As the attacker executing Rolling to Guard, your objective is to convert the defensive turtle position into an offensive guard position through controlled rotational movement. The technique begins with frame creation to generate space, transitions through a shoulder-driven roll with hips arcing overhead, and concludes with immediate guard establishment. Your success depends on reading the top player's weight distribution to select the optimal moment for the roll, maintaining spatial awareness throughout the rotation to emerge facing your opponent, and transitioning seamlessly from rolling motion into active guard control. This is not a desperation move but a calculated positional reset that, when executed with proper timing and mechanics, leaves you in a stronger position than before the roll while disrupting your opponent's control sequence entirely.",
     "key_principles": [
       "Create initial space with frames before committing to the roll",
@@ -411,7 +411,7 @@
   },
   "defender": {
     "name": "Rolling to Guard Defender",
-    "description": "How to defend against Rolling to Guard in BJJ. Recognition cues, counters, and strategies for maintaining top control when opponent attempts guard recovery.",
+    "description": "As the top player facing Rolling to Guard, sprawl onto their lower back, circle with the roll into a seatbelt, or post a hand to block their shoulder.",
     "overview": "As the defender against Rolling to Guard, you are the top player in turtle who must prevent the bottom player from converting your dominant position into a guard-based exchange that favors them. Your primary objective is to recognize the roll attempt early through telltale body mechanics - frame creation, shoulder loading, and hip shifting - and respond with appropriate counters that either maintain your turtle top control or advance to a superior position like back control. The defensive game here is fundamentally about denying space and maintaining connection: the roll requires separation to execute, so your strategy centers on eliminating the space the bottom player needs while keeping your weight and grips attached to their body. Understanding the attacker's mechanics allows you to predict their rolling direction and either follow with maintained pressure or exploit the transitional moment to advance your own position. The best defenders do not simply react to the roll but create conditions that make the roll unattractive, forcing the bottom player into slower escape options that are easier to control.",
     "key_principles": [
       "Deny space by maintaining constant chest-to-back pressure and heavy hip connection",

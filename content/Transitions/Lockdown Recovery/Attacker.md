@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lockdown Recovery in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Lockdown Recovery gets you out from under Modified Mount. Catch their posted leg between yours, wrap it in a figure-four and stretch it into Lockdown."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Lockdown Recovery in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Recovery Attacker",
-  "description": "How to execute Lockdown Recovery in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Lockdown Recovery gets you out from under Modified Mount. Catch their posted leg between yours, wrap it in a figure-four and stretch it into Lockdown.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

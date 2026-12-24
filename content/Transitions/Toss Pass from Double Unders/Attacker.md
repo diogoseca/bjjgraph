@@ -4,7 +4,7 @@
 
 ---
 title: "Toss Pass from Double Unders Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Toss Pass attacker strategy from Double Unders. Step-by-step execution with grip mechanics, hip rotation timing, and follow-through techniques for explosive lateral guard passing."
+description: "The Toss Pass starts in Double Unders like a stack. Drive forward, then turn your hips and fling the trapped legs to one side to land in Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Toss Pass attacker strategy from Double Unders. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toss Pass from Double Unders Attacker",
-  "description": "Master the Toss Pass attacker strategy from Double Unders. Step-by-step execution with grip mechanics, hip rotation timing, and follow-through techniques for explosive lateral guard passing.",
+  "description": "The Toss Pass starts in Double Unders like a stack. Drive forward, then turn your hips and fling the trapped legs to one side to land in Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

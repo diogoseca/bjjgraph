@@ -4,7 +4,7 @@
 
 ---
 title: "Headquarters Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Headquarters Pass in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping the Headquarters Pass means staying on your side from underneath. Win the underhook before the crossface lands, or wedge a knee against their chest."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Headquarters Pass in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Headquarters Pass Defender",
-  "description": "How to defend against Headquarters Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping the Headquarters Pass means staying on your side from underneath. Win the underhook before the crossface lands, or wedge a knee against their chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Switch Defense Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn how to defend the standing switch as the controlling player in a BJJ rear clinch. Step-by-step execution covering hip pressure, base widening, grip retention, and transition options after neutralizing the switch."
+description: "With Standing Switch Defense you feel their hips drop, widen your feet, drive your hips into their back, trap the reaching hand and follow any turn."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn how to defend the standing switch as the controlling player 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Switch Defense Attacker",
-  "description": "Learn how to defend the standing switch as the controlling player in a BJJ rear clinch. Step-by-step execution covering hip pressure, base widening, grip retention, and transition options after neutralizing the switch.",
+  "description": "With Standing Switch Defense you feel their hips drop, widen your feet, drive your hips into their back, trap the reaching hand and follow any turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

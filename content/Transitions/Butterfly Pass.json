@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Butterfly Pass Attacker",
-    "description": "How to execute Butterfly Pass in BJJ. Attacking perspective with setup, execution steps, and counters for passing butterfly guard.",
+    "description": "The Butterfly Pass starts on top of Butterfly Guard: keep your knees wide, press your chest toward their upper body and clear the more dangerous hook first.",
     "overview": "The Butterfly Pass is a fundamental guard passing technique designed to neutralize and overcome the butterfly guard's sweeping threats. This pass relies on superior base, weight distribution, and methodical pressure application to eliminate your opponent's hooks while advancing to a dominant position. The technique represents the essential answer to butterfly guard retention, combining defensive posture with offensive advancement. Understanding this pass is critical because butterfly guard is one of the most dynamic and threatening guard positions in modern BJJ. The passer must simultaneously defend against powerful sweeps while creating angles to pass. Success depends on recognizing when butterfly hooks are vulnerable, maintaining proper base through strategic weight shifting, and exploiting the opponent's reactions to secure dominant control. This pass serves as the foundation for all butterfly guard passing strategies.",
     "key_principles": [
       "Establish and maintain wide, stable base to resist sweep attempts",
@@ -432,7 +432,7 @@
   },
   "defender": {
     "name": "Butterfly Pass Defender",
-    "description": "How to defend against Butterfly Pass in BJJ. Recognition cues, defensive options, and escape strategies for retaining butterfly guard.",
+    "description": "As the Butterfly Pass comes at your guard, sit upright and keep lifting with your hooks. Fight for upper body grips before they can take your collar.",
     "overview": "Defending the butterfly pass requires understanding the passer's sequential pressure system and disrupting it before hooks are neutralized. As the butterfly guard player, your defensive framework centers on maintaining upright posture, keeping hooks active with constant elevator pressure, and controlling the passer's upper body to prevent them from establishing the forward pressure that enables hook clearing. The defender holds a significant structural advantage when butterfly guard is properly maintained - inside position via hooks, superior leverage geometry, and multiple offensive threats that force the passer to divide attention between passing and defending sweeps. Effective defense is not purely reactive. The best butterfly guard retention combines proactive grip fighting to prevent the passer from establishing dominant controls with immediate counter-attacks whenever the passer commits weight to clearing a hook. Each passing attempt creates a brief window where the passer's base is compromised by the weight shift required to flatten a hook, and a prepared defender can exploit these windows with sweeps, back takes, or transitions to X-Guard and deep half guard. The goal is to make the passer pay a positional cost for every passing attempt, creating a dilemma where committing to the pass exposes them to counter-attacks.",
     "key_principles": [
       "Maintain upright seated posture with active core engagement to preserve sweeping leverage and prevent being flattened",

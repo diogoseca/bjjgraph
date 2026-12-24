@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Pocket Half Pass Attacker",
-    "description": "Master executing the Pocket Half Pass in BJJ. Step-by-step guide to completing the guard pass from pocket half guard top using systematic pressure, leg extraction, and side control consolidation.",
+    "description": "The Pocket Half Pass needs them flat first. Keep pulling on the underhook, rotate your trapped foot out, drop your hips to theirs and hold the crossface.",
     "overview": "The Pocket Half Pass attacker has already won the critical underhook battle and established flattening pressure from pocket half guard top. The primary challenge now is completing the pass by extracting the trapped leg while maintaining all existing control points. This requires patience, systematic progression through defined phases, and the ability to read the bottom player's defensive adjustments to select the optimal extraction method. The attacker must coordinate upper body pulling pressure through the underhook with lower body extraction mechanics, ensuring that the bottom player cannot exploit the momentary instability of leg movement to recover guard, insert frames, or execute sweeps. Success comes from treating the pass as a sequential process rather than a single explosive movement.",
     "key_principles": [
       "Maintain underhook pulling pressure throughout the entire pass - releasing even momentarily allows the defender to recover frames and angle",
@@ -367,7 +367,7 @@
   },
   "defender": {
     "name": "Pocket Half Pass Defender",
-    "description": "Master defending the Pocket Half Pass in BJJ. Recognition cues, defensive options, and recovery techniques to prevent guard passing from pocket half guard bottom.",
+    "description": "Under the Pocket Half Pass, do not let them flatten you. When their weight shifts to free the leg, bridge, slide to Deep Half or put your shin across.",
     "overview": "Defending the Pocket Half Pass requires recognizing the specific moment when the top player commits to extracting their trapped leg and transitioning from positional control to active passing. The defender's window of opportunity is narrow but well-defined: once the passer shifts weight to begin extraction, they create brief moments of instability that can be exploited for guard recovery, sweep attempts, or positional transitions. The key defensive principle is preventing the flattening that precedes the pass rather than trying to stop the extraction itself. If the defender allows complete flattening with underhook and crossface control, the pass becomes extremely difficult to prevent. Proactive defense through maintaining hip mobility, frame creation, and threatening offensive responses forces the passer to address defensive actions rather than focusing on pass completion.",
     "key_principles": [
       "Prevent complete flattening at all costs - maintaining hip angle and mobility is the primary defensive priority before the pass attempt begins",

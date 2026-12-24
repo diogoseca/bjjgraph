@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Bridge Escape from Ushiro Kesa Gatame. Recognition cues, base adjustments, and counter-techniques for maintaining top control position."
+description: "On top against the Bridge Escape from Ushiro Kesa Gatame, widen your base and sink your hips, ride the lift to Mount or attack the near arm with a kimura."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend against the Bridge Escape from Ushiro Kesa Gatame.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Ushiro Kesa Gatame Defender",
-  "description": "Learn to defend against the Bridge Escape from Ushiro Kesa Gatame. Recognition cues, base adjustments, and counter-techniques for maintaining top control position.",
+  "description": "On top against the Bridge Escape from Ushiro Kesa Gatame, widen your base and sink your hips, ride the lift to Mount or attack the near arm with a kimura.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

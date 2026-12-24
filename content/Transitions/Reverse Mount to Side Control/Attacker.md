@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker's approach to converting Reverse Mount into Side Control. Learn hip rotation mechanics, weight transfer timing, and crossface establishment for reliable positional conversion."
+description: "Reverse Mount to Side Control turns you from facing their legs to chest on chest. Block the far hip, rotate your hips and bring in the crossface."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacker's approach to converting Reverse Mount into Si
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount to Side Control Attacker",
-  "description": "Master the attacker's approach to converting Reverse Mount into Side Control. Learn hip rotation mechanics, weight transfer timing, and crossface establishment for reliable positional conversion.",
+  "description": "Reverse Mount to Side Control turns you from facing their legs to chest on chest. Block the far hip, rotate your hips and bring in the crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

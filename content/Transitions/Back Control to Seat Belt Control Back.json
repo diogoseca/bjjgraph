@@ -122,7 +122,7 @@
   ],
   "attacker": {
     "name": "Back Control to Seat Belt Control Back Attacker",
-    "description": "Master establishing the seat belt grip from back control in BJJ. Step-by-step guide to threading the over-under harness configuration for systematic back attacks.",
+    "description": "With Back Control to Seat Belt Control Back, keep your chest glued on and your hooks working. Thread over the shoulder first, then under the far armpit.",
     "overview": "From the attacker's perspective, transitioning from general back control to seat belt configuration is the most important grip upgrade in the back attack system. The seat belt's diagonal over-under structure creates opposing force vectors that prevent the opponent's rotation in either direction, establishing the mechanical foundation for rear naked choke, armbar, and bow and arrow attacks. This transition requires maintaining complete positional control while systematically threading each arm into position, connecting hands, and consolidating the grip before the opponent can exploit the momentary vulnerability inherent in any grip change. The attacker must balance urgency with precision—rushing creates defensive windows, while hesitation allows the opponent to fortify their defensive frames.",
     "key_principles": [
       "Maintain chest-to-back connection throughout the entire grip transition to prevent opponent from exploiting the grip change window",
@@ -398,7 +398,7 @@
   },
   "defender": {
     "name": "Back Control to Seat Belt Control Back Defender",
-    "description": "How to prevent seat belt establishment from back control in BJJ. Learn grip fighting, hand positioning, and escape timing to defend the harness transition.",
+    "description": "Against Back Control to Seat Belt Control Back, fight one arm at a time. Strip the arm coming over your shoulder with both hands and keep your elbows in.",
     "overview": "Defending against seat belt establishment from back control is a critical skill that can significantly reduce your opponent's offensive capability. While you are already in a disadvantaged position with your opponent on your back, preventing them from upgrading to the seat belt grip keeps their attacks disorganized and maintains wider escape options. The seat belt is the structural prerequisite for all high-percentage back submissions, so denying this grip is nearly as important as defending the choke itself. Your defensive focus should center on aggressive hand fighting to prevent arm threading, maintaining tight elbow position to block the under-arm path, and recognizing timing windows where the opponent's grip transition creates momentary vulnerability for escape attempts. Every second you spend in general back control without the seat belt is a second with better escape probability than you would have once the grip completes.",
     "key_principles": [
       "Fight each arm individually as it attempts to thread, preventing the over-under configuration from completing",

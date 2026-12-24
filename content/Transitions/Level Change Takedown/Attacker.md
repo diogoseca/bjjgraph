@@ -4,7 +4,7 @@
 
 ---
 title: "Level Change Takedown Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the level change takedown. Step-by-step guide covering penetration mechanics, finishing details, chain wrestling, and defeating sprawl defense."
+description: "The Level Change Takedown hides the shot behind grip fighting and feints. Keep your back straight, head inside their hip, and clear the legs as they land."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the level change takedown. Step-by-step guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Level Change Takedown Attacker",
-  "description": "Master executing the level change takedown. Step-by-step guide covering penetration mechanics, finishing details, chain wrestling, and defeating sprawl defense.",
+  "description": "The Level Change Takedown hides the shot behind grip fighting and feints. Keep your back straight, head inside their hip, and clear the legs as they land.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

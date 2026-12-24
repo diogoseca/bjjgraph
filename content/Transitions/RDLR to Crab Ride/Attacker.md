@@ -4,7 +4,7 @@
 
 ---
 title: "RDLR to Crab Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for RDLR to Crab Ride in BJJ. Step-by-step inversion mechanics, hook insertion timing, and consolidation techniques for converting reverse De La Riva into dominant crab ride control."
+description: "RDLR to Crab Ride uses your inside hook as a fulcrum. Hold the far ankle, tuck your chin, spin under them and slip in a new hook as you come out."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacker perspective for RDLR to Crab Ride in BJJ. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "RDLR to Crab Ride Attacker",
-  "description": "Master the attacker perspective for RDLR to Crab Ride in BJJ. Step-by-step inversion mechanics, hook insertion timing, and consolidation techniques for converting reverse De La Riva into dominant crab ride control.",
+  "description": "RDLR to Crab Ride uses your inside hook as a fulcrum. Hold the far ankle, tuck your chin, spin under them and slip in a new hook as you come out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

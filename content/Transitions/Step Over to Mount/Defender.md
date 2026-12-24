@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over to Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Step Over to Mount in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping Step Over to Mount from Inverted Guard, you can entangle the stepping leg, catch it with a knee shield or invert again to upset their balance."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Step Over to Mount in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over to Mount Defender",
-  "description": "How to defend against Step Over to Mount in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping Step Over to Mount from Inverted Guard, you can entangle the stepping leg, catch it with a knee shield or invert again to upset their balance.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Inside Sankaku Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the toe hold from Inside Sankaku with expert grip mechanics, figure-four finishing details, chain attacks, and safe application protocols."
+description: "The Toe Hold from Inside Sankaku attacks when they hide the heel. Keep the legs entangled, lock a figure four on the foot and twist slowly toward their hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the toe hold from Inside Sankaku with expert grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Inside Sankaku Attacker",
-  "description": "Learn to attack the toe hold from Inside Sankaku with expert grip mechanics, figure-four finishing details, chain attacks, and safe application protocols.",
+  "description": "The Toe Hold from Inside Sankaku attacks when they hide the heel. Keep the legs entangled, lock a figure four on the foot and twist slowly toward their hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

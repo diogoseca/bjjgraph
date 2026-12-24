@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel to Spider Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lapel to Spider Transition in BJJ. Attacking perspective with setup, execution steps, and counters for converting lapel guard to spider control."
+description: "The Lapel to Spider Guard switch turns their grip strip into your cue. Time your feet to their clearing motion, then stretch your legs with both sleeves held."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Lapel to Spider Transition in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel to Spider Guard Attacker",
-  "description": "How to execute Lapel to Spider Transition in BJJ. Attacking perspective with setup, execution steps, and counters for converting lapel guard to spider control.",
+  "description": "The Lapel to Spider Guard switch turns their grip strip into your cue. Time your feet to their clearing motion, then stretch your legs with both sleeves held.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Up from Ashi Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against an opponent standing up from Ashi Garami. Recognition cues, counter-strategies, and techniques to maintain or improve position during disengagement."
+description: "If they try Standing Up from Ashi Garami, pull their hips back with tighter hooks, sit up into Open Guard or rise with them and win the grips."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend against an opponent standing up from Ashi Garami. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Up from Ashi Garami Defender",
-  "description": "Learn to defend against an opponent standing up from Ashi Garami. Recognition cues, counter-strategies, and techniques to maintain or improve position during disengagement.",
+  "description": "If they try Standing Up from Ashi Garami, pull their hips back with tighter hooks, sit up into Open Guard or rise with them and win the grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Front Headlock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Kimura from front headlock position. Step-by-step grip transitions, rotation mechanics, and counters to common defenses for BJJ practitioners."
+description: "The Kimura from Front Headlock takes the near arm when they defend the neck. Grip the wrist, lock the figure four, pin the elbow and turn the shoulder."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the Kimura from front headlock position. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Front Headlock Attacker",
-  "description": "Learn to attack the Kimura from front headlock position. Step-by-step grip transitions, rotation mechanics, and counters to common defenses for BJJ practitioners.",
+  "description": "The Kimura from Front Headlock takes the near arm when they defend the neck. Grip the wrist, lock the figure four, pin the elbow and turn the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

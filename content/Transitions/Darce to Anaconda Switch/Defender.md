@@ -4,7 +4,7 @@
 
 ---
 title: "Darce to Anaconda Switch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Darce to Anaconda Switch in BJJ. Recognize the grip transition window, exploit the control gap, and recover to safer positions."
+description: "When they attempt the Darce to Anaconda Switch, move as the grip opens: hip escape your arm out, block the re-threading arm or granby roll to guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and escape the Darce to Anaconda Switch in BJJ. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce to Anaconda Switch Defender",
-  "description": "Learn to defend and escape the Darce to Anaconda Switch in BJJ. Recognize the grip transition window, exploit the control gap, and recover to safer positions.",
+  "description": "When they attempt the Darce to Anaconda Switch, move as the grip opens: hip escape your arm out, block the re-threading arm or granby roll to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

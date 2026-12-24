@@ -4,7 +4,7 @@
 
 ---
 title: "Ouchi Gari Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Ouchi Gari in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping Ouchi Gari takes upright posture and light feet. When their leg comes inside, step the attacked leg back, sprawl or circle away from the reap."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Ouchi Gari in BJJ. Recognition cues, defensi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ouchi Gari Defender",
-  "description": "How to defend against Ouchi Gari in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping Ouchi Gari takes upright posture and light feet. When their leg comes inside, step the attacked leg back, sprawl or circle away from the reap.",
   "alternateName": ["Major Inner Reap", "O Uchi Gari"],
   "isPartOf": {
     "@type": "WebSite",

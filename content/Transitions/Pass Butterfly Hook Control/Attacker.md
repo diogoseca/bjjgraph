@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Butterfly Hook Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the butterfly hook control pass in BJJ. Step-by-step instructions for neutralizing hooks, managing pressure, and arriving at side control."
+description: "Pass Butterfly Hook Control begins with a collar grip and broken posture. Pin the near hook, push it clear, switch your hips and slide to Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the butterfly hook control pass in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Butterfly Hook Control Attacker",
-  "description": "Complete guide to executing the butterfly hook control pass in BJJ. Step-by-step instructions for neutralizing hooks, managing pressure, and arriving at side control.",
+  "description": "Pass Butterfly Hook Control begins with a collar grip and broken posture. Pin the near hook, push it clear, switch your hips and slide to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

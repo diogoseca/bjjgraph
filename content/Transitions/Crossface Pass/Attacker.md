@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Crossface Pass in BJJ. Attacking perspective with setup, execution steps, and counters from half guard top."
+description: "Crossface Pass is a Half Guard pass from on top: set your forearm on their jaw, underhook or pin the far arm and swing your trapped knee out in an arc."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Crossface Pass in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface Pass Attacker",
-  "description": "How to execute Crossface Pass in BJJ. Attacking perspective with setup, execution steps, and counters from half guard top.",
+  "description": "Crossface Pass is a Half Guard pass from on top: set your forearm on their jaw, underhook or pin the far arm and swing your trapped knee out in an arc.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

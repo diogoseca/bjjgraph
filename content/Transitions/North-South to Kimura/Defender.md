@@ -4,7 +4,7 @@
 
 ---
 title: "North-South to Kimura Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against North-South to Kimura in BJJ. Recognition cues, defensive options, and escape strategies from bottom position."
+description: "Defending North-South to Kimura, you pinch your elbows to your ribs and grip your belt, shorts or own hands so your arm cannot be fed across your body."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against North-South to Kimura in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South to Kimura Defender",
-  "description": "How to defend against North-South to Kimura in BJJ. Recognition cues, defensive options, and escape strategies from bottom position.",
+  "description": "Defending North-South to Kimura, you pinch your elbows to your ribs and grip your belt, shorts or own hands so your arm cannot be fed across your body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

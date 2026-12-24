@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Backside 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the heel hook from Backside 50-50 bottom. Learn recognition cues, heel defense mechanics, grip stripping, and how to capitalize on opponent's commitment to advance your position."
+description: "On top in Backside 50-50, you stop the Heel Hook by hiding your heel and breaking their grip early. You can also leave the tangle and take the back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the heel hook from Backside 50-50
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Backside 50-50 Defender",
-  "description": "Complete defensive guide against the heel hook from Backside 50-50 bottom. Learn recognition cues, heel defense mechanics, grip stripping, and how to capitalize on opponent's commitment to advance your position.",
+  "description": "On top in Backside 50-50, you stop the Heel Hook by hiding your heel and breaking their grip early. You can also leave the tangle and take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

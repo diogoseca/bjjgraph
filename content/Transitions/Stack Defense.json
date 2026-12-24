@@ -146,7 +146,7 @@
   ],
   "attacker": {
     "name": "Stack Defense Attacker",
-    "description": "How to execute Stack Defense in BJJ. Attacking perspective with setup, execution steps, and counters for the guard player defending the stack pass.",
+    "description": "Stack Defense has to start early, with both hands on their hips before you are folded. Escape sideways, not straight back, then take new grips at once.",
     "overview": "As the guard player executing stack defense, your objective is to prevent the top player from completing their stack pass by neutralizing their forward driving pressure and recovering your guard structure. This requires a systematic approach combining frame management, hip escape mechanics, and active leg engagement. The critical insight is that you must act early, before the stack becomes fully consolidated, because defensive options diminish exponentially as your spine compresses and hip mobility decreases. Your frames create the initial space, your hip escapes generate the angle, and your leg re-engagement secures the recovered guard position. Mastery of this defensive sequence transforms a dangerous passing situation into an opportunity for offensive transitions.",
     "key_principles": [
       "Establish frames early before opponent achieves full stacking position to maintain space",
@@ -466,7 +466,7 @@
   },
   "defender": {
     "name": "Stack Defense Defender",
-    "description": "How to maintain and complete your stack pass against an opponent's stack defense in BJJ. Counter their frames and hip escapes to finish the pass.",
+    "description": "Passing through Stack Defense means swimming inside their arm frames and pinning their ankles or pants, so the player under you cannot hip escape.",
     "overview": "As the top player attempting to complete a stack pass against an opponent who is implementing stack defense, your challenge is to maintain forward pressure, neutralize their frames, prevent their hip escapes, and consolidate a passing position. The stack passer must understand that the guard player's defensive sequence follows a predictable pattern: frames first, then hip escape, then guard recovery. By disrupting any link in this chain, you can complete your pass. Your primary weapons are sustained pressure to limit their mobility, grip control to prevent frame establishment, and directional changes to exploit the angles they create during hip escapes. Understanding the defender's perspective means recognizing their defensive patterns and having prepared counters for each stage of their escape sequence.",
     "key_principles": [
       "Maintain constant forward driving pressure to prevent the guard player from establishing effective frames",

@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Honey Hole Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master outside heel hook attacking technique from Honey Hole. Grip transitions, rotational finishing mechanics, chain attacks, and systematic training for leg lock proficiency."
+description: "The Outside Heel Hook from Honey Hole keeps your inside triangle through the grip change. Lock a figure four and turn your torso, elbows pinned to your chest."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master outside heel hook attacking technique from Honey Hole. Grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Honey Hole Attacker",
-  "description": "Master outside heel hook attacking technique from Honey Hole. Grip transitions, rotational finishing mechanics, chain attacks, and systematic training for leg lock proficiency.",
+  "description": "The Outside Heel Hook from Honey Hole keeps your inside triangle through the grip change. Lock a figure four and turn your torso, elbows pinned to your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

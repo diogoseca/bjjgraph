@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Pressure Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Pressure Pass starts upright in Combat Base. Push their knees down, settle your chest on them, control the upper body and step over the cleared leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Pressure Pass in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Pass Attacker",
-  "description": "How to execute Pressure Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Pressure Pass starts upright in Combat Base. Push their knees down, settle your chest on them, control the upper body and step over the cleared leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

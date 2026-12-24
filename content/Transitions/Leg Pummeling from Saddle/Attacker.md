@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Pummeling from Saddle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing leg pummeling escapes from saddle position. Step-by-step mechanics for replacing opponent's controlling hooks with defensive positioning to reach inside ashi-garami."
+description: "Leg Pummeling from Saddle goes after their inside leg first. Post on their knees or shins, thread your free leg in and break the figure four apart."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing leg pummeling escapes from saddle posi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Pummeling from Saddle Attacker",
-  "description": "Complete guide to executing leg pummeling escapes from saddle position. Step-by-step mechanics for replacing opponent's controlling hooks with defensive positioning to reach inside ashi-garami.",
+  "description": "Leg Pummeling from Saddle goes after their inside leg first. Post on their knees or shins, thread your free leg in and break the figure four apart.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

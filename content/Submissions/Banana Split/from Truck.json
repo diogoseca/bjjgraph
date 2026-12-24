@@ -148,7 +148,7 @@
   ],
   "attacker": {
     "name": "Banana Split Attacker",
-    "description": "How to execute the Banana Split from the truck in BJJ. Attacking perspective with the twister-hook setup, execution mechanics, and finishing details.",
+    "description": "The Banana Split from Truck works by opposing forces: the twister hook anchors their near leg as you draw the other away until the groin stretch gets a tap.",
     "overview": "The Banana Split from Truck requires establishing opposing forces on the opponent's legs to create splitting pressure through their groin and hip adductors. From the truck, the attacker already controls the near leg with the twister hook - the calf wedged deep behind the opponent's thigh and the foot hooking the shin - which serves as the fixed anchor of the split. With that leg pinned, the attacker reaches across to isolate and pull the far leg in the opposite direction, driving the trapped leg with the twister hook while pulling the free leg away. The attacker's hips and torso form the wedge between the opponent's thighs, and extending the twister-hook leg amplifies the splitting force. This submission is uniquely dangerous because it attacks muscle groups with no clear structural stopping point - adductors simply tear when overstretched. The attacker must combine a deep twister hook, precise far-leg isolation, and progressive pressure application. The banana split integrates naturally into the truck attacking system, creating dilemmas where defending the split opens the back take, the calf slicer, and twister entries.",
     "key_principles": [
       "Keep the twister hook deep behind the thigh as the fixed anchor for the near leg",
@@ -497,7 +497,7 @@
   },
   "defender": {
     "name": "Banana Split Defender",
-    "description": "How to defend against the Banana Split from the truck in BJJ. Recognition cues, escape paths, and defensive strategies for the player caught in the truck.",
+    "description": "The Banana Split from Truck stretches your groin. Square your hips to them, pull the hooked knee to your chest and never give up the far leg.",
     "overview": "Defending the Banana Split from the truck requires early recognition and immediate action, as this compression submission becomes exponentially harder to escape once the splitting angle is established. The defender is the player caught in the truck with one leg trapped by the attacker's twister hook; the primary objective is preventing the attacker from isolating the far leg and creating the opposing forces that generate the split. Because the banana split targets muscle groups without a clear structural stopping point, late defense carries significant injury risk. Unlike defending a joint lock where you can feel the submission building incrementally, the banana split can go from uncomfortable to dangerous very quickly once the attacker achieves the correct angle. Defense begins with recognizing the twister hook as the foundation of the attack, then systematically addressing the far-leg isolation and the attacker's hip connection that enables the split. The best defensive window is before the far leg is fully controlled - once both legs are managed and the attacker has established their wedge, escaping without conceding the tap becomes extremely difficult.",
     "key_principles": [
       "Deny far leg isolation at all costs - this is the critical defensive priority before the split loads",

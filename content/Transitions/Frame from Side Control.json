@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Frame from Side Control Attacker",
-    "description": "Master the offensive frame technique from Side Control bottom. Complete guide to frame construction, pressure disruption mechanics, and transitioning to escape sequences.",
+    "description": "To Frame from Side Control, time your forearm onto their hip as they exhale, wedge your elbow at their shoulder and hip escape a little to back it up.",
     "overview": "As the attacker executing this frame, you are the bottom player trapped under Side Control. Your objective is not a full escape but an incremental positional improvement: establishing structural frames that prevent the top player from completing their consolidation and degrading their control enough to return to standard side control bottom. This requires precise placement of forearm bones against the opponent's load-bearing structures, strategic timing aligned with their breathing and adjustment cycles, and the discipline to build frames progressively rather than wasting energy on explosive movements that get immediately re-crushed. The frame is your first weapon in the escape hierarchy, and its quality determines whether subsequent escape attempts succeed or fail.",
     "key_principles": [
       "Use skeletal structures (ulna bone, forearm flat) rather than muscular effort to create frames that sustain under pressure without energy drain",
@@ -383,7 +383,7 @@
   },
   "defender": {
     "name": "Frame from Side Control Defender",
-    "description": "Master defending against the bottom player's framing attempts from Side Control top. Complete guide to frame collapse, pressure maintenance, and positional advancement.",
+    "description": "When they Frame from Side Control, drop your chest and add crossface pressure. You can also swim an underhook past the frame or step over to Mount.",
     "overview": "As the defender, you are the top player in Side Control attempting to complete your consolidation against the bottom player's framing attempts. Your goal is to prevent effective frames from being established, collapse any frames that do get inserted, and either re-establish full consolidation or capitalize on the bottom player's movement to advance to a more dominant position. Understanding the biomechanics of framing allows you to anticipate where frames will be placed and preemptively shut down insertion angles. The key insight is that frames are most vulnerable during insertion and immediately after; once a frame is structurally locked with skeletal alignment and hip angle, collapsing it requires significantly more effort than preventing it in the first place.",
     "key_principles": [
       "Preemptive arm control prevents frame construction before it begins, targeting the far arm and near elbow simultaneously",

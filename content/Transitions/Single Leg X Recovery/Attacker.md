@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Single Leg X Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for extracting from Ushiro Ashi-Garami."
+description: "Single Leg X Recovery frees your trapped leg in Ushiro Ashi-Garami. Guard the heel, push their inside knee away, turn your hips and set up Single Leg X-Guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Single Leg X Recovery in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Recovery Attacker",
-  "description": "How to execute Single Leg X Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for extracting from Ushiro Ashi-Garami.",
+  "description": "Single Leg X Recovery frees your trapped leg in Ushiro Ashi-Garami. Guard the heel, push their inside knee away, turn your hips and set up Single Leg X-Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

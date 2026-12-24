@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle from Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against turtle escapes from back control in BJJ. Learn to recognize escape attempts, maintain hook control, and counter with submissions or mount transitions."
+description: "Stopping the escape called Turtle from Back Control means driving your heels deeper and keeping the seatbelt. If they turn, follow with your hips to Mount."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending against turtle escapes from back control in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle from Back Control Defender",
-  "description": "Master defending against turtle escapes from back control in BJJ. Learn to recognize escape attempts, maintain hook control, and counter with submissions or mount transitions.",
+  "description": "Stopping the escape called Turtle from Back Control means driving your heels deeper and keeping the seatbelt. If they turn, follow with your hips to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

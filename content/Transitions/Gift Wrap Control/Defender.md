@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Gift Wrap Control in BJJ. Recognition cues, defensive options, and escape strategies from Kuzure Kesa Gatame arm wrap."
+description: "Against Gift Wrap Control, stop the arm before it crosses your throat. Frame on their hip, straighten the far arm or bridge as they change grips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Gift Wrap Control in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Control Defender",
-  "description": "How to defend against Gift Wrap Control in BJJ. Recognition cues, defensive options, and escape strategies from Kuzure Kesa Gatame arm wrap.",
+  "description": "Against Gift Wrap Control, stop the arm before it crosses your throat. Frame on their hip, straighten the far arm or bridge as they change grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

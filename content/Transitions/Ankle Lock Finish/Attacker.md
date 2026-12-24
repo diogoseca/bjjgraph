@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock Finish Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Ankle Lock Finish in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Ankle Lock Finish attacks the Achilles tendon. Set your forearm on it, tighten your figure four legs and apply back arch and hip drive together."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Ankle Lock Finish in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock Finish Attacker",
-  "description": "How to execute Ankle Lock Finish in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Ankle Lock Finish attacks the Achilles tendon. Set your forearm on it, tighten your figure four legs and apply back arch and hip drive together.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

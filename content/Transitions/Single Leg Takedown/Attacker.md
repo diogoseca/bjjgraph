@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg Takedown Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Single Leg Takedown in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Single Leg Takedown opens with a feint or grip fight. You drop low, step in, pull their leg to your chest and drive so they hop, then finish."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Single Leg Takedown in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg Takedown Attacker",
-  "description": "How to execute Single Leg Takedown in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Single Leg Takedown opens with a feint or grip fight. You drop low, step in, pull their leg to your chest and drive so they hop, then finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

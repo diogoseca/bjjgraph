@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Single Leg X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute 50-50 Guard to Single Leg X-Guard in BJJ. Complete attacking perspective with setup, execution steps, timing windows, and counter management."
+description: "The 50-50 Guard to Single Leg X-Guard keeps hold of their trapped leg while you leave the tangle. Your inside leg becomes the X hook under their base."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute 50-50 Guard to Single Leg X-Guard in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Single Leg X-Guard Attacker",
-  "description": "How to execute 50-50 Guard to Single Leg X-Guard in BJJ. Complete attacking perspective with setup, execution steps, timing windows, and counter management.",
+  "description": "The 50-50 Guard to Single Leg X-Guard keeps hold of their trapped leg while you leave the tangle. Your inside leg becomes the X hook under their base.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

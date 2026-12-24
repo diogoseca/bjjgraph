@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock Counter Roll Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent and counter the Estima Lock Counter Roll. Recognition cues, base adjustments, and transition strategies to maintain leg entanglement control against rolling escapes."
+description: "You hold the Estima Lock, and the Estima Lock Counter Roll is coming. Drive your hips in, backstep to Saddle with their turn or base wide and block it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to prevent and counter the Estima Lock Counter Roll. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock Counter Roll Defender",
-  "description": "Learn to prevent and counter the Estima Lock Counter Roll. Recognition cues, base adjustments, and transition strategies to maintain leg entanglement control against rolling escapes.",
+  "description": "You hold the Estima Lock, and the Estima Lock Counter Roll is coming. Drive your hips in, backstep to Saddle with their turn or base wide and block it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

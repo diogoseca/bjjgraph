@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Back Take Reversal Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Rolling Back Take Reversal in BJJ. Recognition cues, defensive options, and strategies for maintaining body triangle back control."
+description: "When they try the Rolling Back Take Reversal, you hold the body triangle. Post your free arm as your choking arm is pulled, or flatten them and squeeze."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Rolling Back Take Reversal in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Back Take Reversal Defender",
-  "description": "How to defend against Rolling Back Take Reversal in BJJ. Recognition cues, defensive options, and strategies for maintaining body triangle back control.",
+  "description": "When they try the Rolling Back Take Reversal, you hold the body triangle. Post your free arm as your choking arm is pulled, or flatten them and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

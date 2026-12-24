@@ -4,7 +4,7 @@
 
 ---
 title: "Ouchi Gari Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Ouchi Gari in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Ouchi Gari starts with collar and sleeve grips that pull them off balance. You step in close, reap between their legs and follow them down to the mat."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Ouchi Gari in BJJ. Attacking perspective with setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ouchi Gari Attacker",
-  "description": "How to execute Ouchi Gari in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Ouchi Gari starts with collar and sleeve grips that pull them off balance. You step in close, reap between their legs and follow them down to the mat.",
   "alternateName": ["Major Inner Reap", "O Uchi Gari"],
   "isPartOf": {
     "@type": "WebSite",

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing up in Base Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Standing up in Base from turtle bottom in BJJ. Step-by-step base-building, framing, and standup execution with counters."
+description: "Standing up in Base gets you out of Turtle. Post a hand, frame with the other arm, plant a foot and lift your hips, then step through into Standing Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Standing up in Base from turtle bottom in BJJ. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing up in Base Attacker",
-  "description": "How to execute Standing up in Base from turtle bottom in BJJ. Step-by-step base-building, framing, and standup execution with counters.",
+  "description": "Standing up in Base gets you out of Turtle. Post a hand, frame with the other arm, plant a foot and lift your hips, then step through into Standing Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

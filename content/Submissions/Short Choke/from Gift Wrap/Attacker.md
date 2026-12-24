@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Gift Wrap Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Short Choke from Gift Wrap. Step-by-step forearm threading, shoulder pressure mechanics, and grip adjustments for high-percentage choke finishes."
+description: "The Short Choke from Gift Wrap leaves one hand to fight you. When it pushes elsewhere, slide your wrist under the chin and drop your shoulder behind the head."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the Short Choke from Gift Wrap. Step-by-step forea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Gift Wrap Attacker",
-  "description": "Learn to finish the Short Choke from Gift Wrap. Step-by-step forearm threading, shoulder pressure mechanics, and grip adjustments for high-percentage choke finishes.",
+  "description": "The Short Choke from Gift Wrap leaves one hand to fight you. When it pushes elsewhere, slide your wrist under the chin and drop your shoulder behind the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

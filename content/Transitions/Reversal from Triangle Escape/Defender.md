@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Triangle Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the reversal from triangle escape in BJJ. Learn to maintain triangle integrity, prevent guard passing during escape attempts, and counter stack-to-pass techniques."
+description: "Your triangle is loosening and the Reversal from Triangle Escape is next. Pull the head down to lock again, switch to omoplata or recover your guard."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending the reversal from triangle escape in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Triangle Escape Defender",
-  "description": "Complete guide to defending the reversal from triangle escape in BJJ. Learn to maintain triangle integrity, prevent guard passing during escape attempts, and counter stack-to-pass techniques.",
+  "description": "Your triangle is loosening and the Reversal from Triangle Escape is next. Pull the head down to lock again, switch to omoplata or recover your guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

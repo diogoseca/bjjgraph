@@ -4,7 +4,7 @@
 
 ---
 title: "Sumi Gaeshi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Sumi Gaeshi in BJJ. Attacking perspective with setup, execution steps, and counters for this sacrifice throw."
+description: "For Sumi Gaeshi, put your lifting foot on their hip or thigh, not the knee. Commit your whole weight to the drop and keep your grips as they roll over."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Sumi Gaeshi in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sumi Gaeshi Attacker",
-  "description": "How to execute Sumi Gaeshi in BJJ. Attacking perspective with setup, execution steps, and counters for this sacrifice throw.",
+  "description": "For Sumi Gaeshi, put your lifting foot on their hip or thigh, not the knee. Commit your whole weight to the drop and keep your grips as they roll over.",
   "alternateName": ["Corner Throw", "Corner Reversal"],
   "isPartOf": {
     "@type": "WebSite",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defense guide for the Kimura from Kesa Gatame covering recognition cues, grip defense, escape timing, and safe tapping protocols for BJJ."
+description: "Pinned in Kesa Gatame, expect the Kimura when they drop head control to take your wrist. Clasp your hands right then, or bridge and turn into them."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Complete defense guide for the Kimura from Kesa Gatame covering re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kesa Gatame Defender",
-  "description": "Complete defense guide for the Kimura from Kesa Gatame covering recognition cues, grip defense, escape timing, and safe tapping protocols for BJJ.",
+  "description": "Pinned in Kesa Gatame, expect the Kimura when they drop head control to take your wrist. Clasp your hands right then, or bridge and turn into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

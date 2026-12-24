@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Entry to Opponent's Leg Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Counter Entry to Opponent's Leg in BJJ. Attacking perspective with setup, execution steps, and counters for entering 50-50 from ankle lock defense."
+description: "Counter Entry to Opponent's Leg answers an ankle lock on you: push their bottom leg down, thread your free leg through and grab their far leg for 50-50 Guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Counter Entry to Opponent's Leg in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Entry to Opponent's Leg Attacker",
-  "description": "How to execute Counter Entry to Opponent's Leg in BJJ. Attacking perspective with setup, execution steps, and counters for entering 50-50 from ankle lock defense.",
+  "description": "Counter Entry to Opponent's Leg answers an ankle lock on you: push their bottom leg down, thread your free leg through and grab their far leg for 50-50 Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

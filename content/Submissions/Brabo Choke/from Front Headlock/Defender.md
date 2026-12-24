@@ -4,7 +4,7 @@
 
 ---
 title: "Brabo Choke from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Brabo Choke in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Against the Brabo Choke, keep your elbows tight so no arm can thread under. If it starts, grab that wrist, posture up or circle away and free your arm."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Brabo Choke in BJJ. Recognition, escape path
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Brabo Choke from Front Headlock Defender",
-  "description": "How to defend against Brabo Choke in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Against the Brabo Choke, keep your elbows tight so no arm can thread under. If it starts, grab that wrist, posture up or circle away and free your arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

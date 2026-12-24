@@ -4,7 +4,7 @@
 
 ---
 title: "Switch to Darce Configuration Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Switch to Darce Configuration in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Switch to Darce Configuration starts under Side Control with a Buggy Choke. When they press up, reach under their stomach first, then let go of your leg."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Switch to Darce Configuration in BJJ. Attacking per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Switch to Darce Configuration Attacker",
-  "description": "How to execute Switch to Darce Configuration in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Switch to Darce Configuration starts under Side Control with a Buggy Choke. When they press up, reach under their stomach first, then let go of your leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

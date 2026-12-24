@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount to Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Technical Mount to Back Control transition. Complete attacking guide with hook insertion timing, seatbelt grip mechanics, and responses to defensive reactions."
+description: "From the top, Technical Mount to Back Control begins when their shoulders start to turn. Hold the wrist and drive your hips into their lower back."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Technical Mount to Back Control transition. C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount to Back Control Attacker",
-  "description": "Learn to execute the Technical Mount to Back Control transition. Complete attacking guide with hook insertion timing, seatbelt grip mechanics, and responses to defensive reactions.",
+  "description": "From the top, Technical Mount to Back Control begins when their shoulders start to turn. Hold the wrist and drive your hips into their lower back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

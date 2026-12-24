@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Triangle from Mount in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Triangle from Mount uses the posted leg of 3-4 Mount. Pin one arm inside, lift that leg over the shoulder, hook your ankle and turn your hips off line."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Triangle from Mount in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Mount Attacker",
-  "description": "How to execute Triangle from Mount in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Triangle from Mount uses the posted leg of 3-4 Mount. Pin one arm inside, lift that leg over the shoulder, hook your ankle and turn your hips off line.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

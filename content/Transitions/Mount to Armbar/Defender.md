@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Armbar Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Mount to Armbar in BJJ. Recognition cues, defensive options, escape strategies, and guard recovery techniques."
+description: "Defending Mount to Armbar means keeping your elbows tight under them. If they start to pivot, turn into them so their leg cannot cross over your face."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Armbar Defender",
-  "description": "How to defend against Mount to Armbar in BJJ. Recognition cues, defensive options, escape strategies, and guard recovery techniques.",
+  "description": "Defending Mount to Armbar means keeping your elbows tight under them. If they start to pivot, turn into them so their leg cannot cross over your face.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

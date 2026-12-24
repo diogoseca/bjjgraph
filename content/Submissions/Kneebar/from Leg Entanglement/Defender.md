@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the kneebar from leg entanglement in BJJ. Recognition cues, escape techniques, and defensive strategies for ashi garami kneebar defense."
+description: "Caught in a Leg Entanglement, watch their hips swing off your foot toward the Kneebar. Bend the knee hard, grab your shin or sit up to strip the grip."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend the kneebar from leg entanglement in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Leg Entanglement Defender",
-  "description": "How to defend the kneebar from leg entanglement in BJJ. Recognition cues, escape techniques, and defensive strategies for ashi garami kneebar defense.",
+  "description": "Caught in a Leg Entanglement, watch their hips swing off your foot toward the Kneebar. Bend the knee hard, grab your shin or sit up to strip the grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

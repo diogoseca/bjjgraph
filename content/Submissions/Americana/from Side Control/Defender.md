@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Americana from Side Control in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Under Side Control, stop the Americana early by holding your own collar, belt or biceps with the near hand, and turn toward them if they reach for it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Americana from Side Control in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Side Control Defender",
-  "description": "How to defend against Americana from Side Control in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Under Side Control, stop the Americana early by holding your own collar, belt or biceps with the near hand, and turn toward them if they reach for it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

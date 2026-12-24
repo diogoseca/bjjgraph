@@ -4,7 +4,7 @@
 
 ---
 title: "Chin Strap Guillotine from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Chin Strap Guillotine in BJJ. Recognition, escape paths, and defensive strategies from front headlock bottom position."
+description: "Stop the Chin Strap Guillotine by tucking your chin and fighting the wrist before the figure four locks. Frame on hip or shoulder to make room at your neck."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Chin Strap Guillotine in BJJ. Recognition, e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chin Strap Guillotine from Front Headlock Defender",
-  "description": "How to defend against Chin Strap Guillotine in BJJ. Recognition, escape paths, and defensive strategies from front headlock bottom position.",
+  "description": "Stop the Chin Strap Guillotine by tucking your chin and fighting the wrist before the figure four locks. Frame on hip or shoulder to make room at your neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

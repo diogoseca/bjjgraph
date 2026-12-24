@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Reverse Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the backstep back take from reverse half guard. Recognition cues, timing-based defensive responses, and systematic escape strategies when the backstep succeeds."
+description: "Defending the Backstep from Reverse Half starts with reading their weight shift. Bridge into them, block the stepping leg or hip away and clamp again."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the backstep back take from reverse half guard. R
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Reverse Half Defender",
-  "description": "Master defending the backstep back take from reverse half guard. Recognition cues, timing-based defensive responses, and systematic escape strategies when the backstep succeeds.",
+  "description": "Defending the Backstep from Reverse Half starts with reading their weight shift. Bridge into them, block the stepping leg or hip away and clamp again.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

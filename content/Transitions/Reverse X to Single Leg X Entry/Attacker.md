@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X to Single Leg X Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Reverse X to Single Leg X Entry in BJJ. Attacking perspective with setup, execution steps, and counters for converting inverted hooks to linear leg control."
+description: "Reverse X to Single Leg X Entry trades lifting hooks for tight control of one leg. Grip the ankle, free the far hook and turn your hips to face that leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Reverse X to Single Leg X Entry in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X to Single Leg X Entry Attacker",
-  "description": "How to execute Reverse X to Single Leg X Entry in BJJ. Attacking perspective with setup, execution steps, and counters for converting inverted hooks to linear leg control.",
+  "description": "Reverse X to Single Leg X Entry trades lifting hooks for tight control of one leg. Grip the ankle, free the far hook and turn your hips to face that leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

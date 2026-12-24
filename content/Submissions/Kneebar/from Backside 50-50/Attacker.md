@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Backside 50-50 Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the kneebar from Backside 50-50 in BJJ. Setup, execution, and finishing mechanics from the dominant top leg entanglement position."
+description: "With the Kneebar from Backside 50-50, your hips swing from facing away to square across the leg. Keep hold of it and use your free leg to control their body."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the kneebar from Backside 50-50 in BJJ. Setup, exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Backside 50-50 Attacker",
-  "description": "How to execute the kneebar from Backside 50-50 in BJJ. Setup, execution, and finishing mechanics from the dominant top leg entanglement position.",
+  "description": "With the Kneebar from Backside 50-50, your hips swing from facing away to square across the leg. Keep hold of it and use your free leg to control their body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

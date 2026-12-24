@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape from Flattened Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent and counter the elbow escape from flattened half guard. Pressure maintenance techniques and passing strategies to capitalize when opponent attempts frame recovery."
+description: "Passing on top, you meet the Elbow Escape from Flattened Half by driving your hips into the wedge, keeping the crossface or slicing your knee as they move."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to prevent and counter the elbow escape from flattened half 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape from Flattened Half Defender",
-  "description": "Learn to prevent and counter the elbow escape from flattened half guard. Pressure maintenance techniques and passing strategies to capitalize when opponent attempts frame recovery.",
+  "description": "Passing on top, you meet the Elbow Escape from Flattened Half by driving your hips into the wedge, keeping the crossface or slicing your knee as they move.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

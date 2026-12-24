@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent Posture Recovery in BJJ. Recognition cues, grip retention strategies, and attack timing from closed guard bottom."
+description: "Against Posture Recovery from Closed Guard, pull on the collar and drive your heels into their back. Their attempt to rise can open an armbar or triangle."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to prevent Posture Recovery in BJJ. Recognition cues, grip ret
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery Defender",
-  "description": "How to prevent Posture Recovery in BJJ. Recognition cues, grip retention strategies, and attack timing from closed guard bottom.",
+  "description": "Against Posture Recovery from Closed Guard, pull on the collar and drive your heels into their back. Their attempt to rise can open an armbar or triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

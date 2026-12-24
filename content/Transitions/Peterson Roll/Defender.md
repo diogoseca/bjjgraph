@@ -4,7 +4,7 @@
 
 ---
 title: "Peterson Roll Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Peterson Roll in BJJ. Recognition cues, defensive options, and strategies for maintaining turtle top control."
+description: "On top of a turtle, a wrist grab warns of the Peterson Roll. Post your free hand, drop your hips back and pull the caught arm toward your own hip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Peterson Roll in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peterson Roll Defender",
-  "description": "How to defend against Peterson Roll in BJJ. Recognition cues, defensive options, and strategies for maintaining turtle top control.",
+  "description": "On top of a turtle, a wrist grab warns of the Peterson Roll. Post your free hand, drop your hips back and pull the caught arm toward your own hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

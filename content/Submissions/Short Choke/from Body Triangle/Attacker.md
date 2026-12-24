@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Body Triangle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the short choke from body triangle. Step-by-step lapel feeding, grip mechanics, finishing sequences, and counters to common defensive responses."
+description: "The Short Choke from Body Triangle frees both hands for the gi. Pull slack from their lapel, run it along the jawline and finish as your chest expands."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Complete attacking guide for the short choke from body triangle. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Body Triangle Attacker",
-  "description": "Complete attacking guide for the short choke from body triangle. Step-by-step lapel feeding, grip mechanics, finishing sequences, and counters to common defensive responses.",
+  "description": "The Short Choke from Body Triangle frees both hands for the gi. Pull slack from their lapel, run it along the jawline and finish as your chest expands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

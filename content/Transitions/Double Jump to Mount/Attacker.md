@@ -4,7 +4,7 @@
 
 ---
 title: "Double Jump to Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Double Jump to Mount transition. Step-by-step guide covering hook extraction, weight transfer, and mount establishment from turtle top."
+description: "Double Jump to Mount trades your turtle hooks for Mount. Keep hold of their upper body, take out one hook, step over and drop your hips onto them."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Double Jump to Mount transition. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Jump to Mount Attacker",
-  "description": "Learn to execute the Double Jump to Mount transition. Step-by-step guide covering hook extraction, weight transfer, and mount establishment from turtle top.",
+  "description": "Double Jump to Mount trades your turtle hooks for Mount. Keep hold of their upper body, take out one hook, step over and drop your hips onto them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

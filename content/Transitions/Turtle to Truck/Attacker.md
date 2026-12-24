@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Truck Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Turtle to Truck in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Turtle to Truck takes you from beside their turtle to the Truck. Lock your legs around their far leg, roll to your side and press your boot into their hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Turtle to Truck in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Truck Attacker",
-  "description": "How to execute Turtle to Truck in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Turtle to Truck takes you from beside their turtle to the Truck. Lock your legs around their far leg, roll to your side and press your boot into their hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

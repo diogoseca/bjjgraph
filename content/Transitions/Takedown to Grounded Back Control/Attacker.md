@@ -4,7 +4,7 @@
 
 ---
 title: "Takedown to Grounded Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Takedown to Grounded Back Control in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "In the Takedown to Grounded Back Control, pull their base to the side or rear, never forward. Land them on their side and add the second hook at once."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Takedown to Grounded Back Control in BJJ. Attacking
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Takedown to Grounded Back Control Attacker",
-  "description": "How to execute Takedown to Grounded Back Control in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "In the Takedown to Grounded Back Control, pull their base to the side or rear, never forward. Land them on their side and add the second hook at once.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

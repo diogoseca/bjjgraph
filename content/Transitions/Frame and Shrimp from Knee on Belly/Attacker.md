@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp from Knee on Belly Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn how to execute the Frame and Shrimp escape from Knee on Belly as the bottom player. Step-by-step guide covering framing mechanics, hip escape timing, and half guard recovery."
+description: "In Frame and Shrimp from Knee on Belly you frame, turn onto your side, bridge and shrimp. The near knee goes in and your legs lock up Half Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn how to execute the Frame and Shrimp escape from Knee on Bell
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp from Knee on Belly Attacker",
-  "description": "Learn how to execute the Frame and Shrimp escape from Knee on Belly as the bottom player. Step-by-step guide covering framing mechanics, hip escape timing, and half guard recovery.",
+  "description": "In Frame and Shrimp from Knee on Belly you frame, turn onto your side, bridge and shrimp. The near knee goes in and your legs lock up Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

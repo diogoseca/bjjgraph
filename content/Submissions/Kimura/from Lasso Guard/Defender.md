@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Lasso Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defense guide for the Kimura from Lasso Guard. Learn early recognition cues, arm protection mechanics, escape paths, and safe recovery strategies."
+description: "Playing Lasso Guard, your free arm is the Kimura target. Keep that elbow on your hip, and if they take the wrist, pull back and grip your own lapel."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defense guide for the Kimura from Lasso Guard. Learn earl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Lasso Guard Defender",
-  "description": "Complete defense guide for the Kimura from Lasso Guard. Learn early recognition cues, arm protection mechanics, escape paths, and safe recovery strategies.",
+  "description": "Playing Lasso Guard, your free arm is the Kimura target. Keep that elbow on your hip, and if they take the wrist, pull back and grip your own lapel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

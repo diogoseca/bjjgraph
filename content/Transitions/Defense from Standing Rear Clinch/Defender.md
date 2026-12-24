@@ -4,7 +4,7 @@
 
 ---
 title: "Defense from Standing Rear Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master maintaining the standing rear clinch against escape attempts in BJJ. Grip retention, pressure maintenance, and counter techniques to prevent opponent escape."
+description: "Against the Defense from Standing Rear Clinch, you hold their back. Lock your hands again, drive your chest in and match each side step so no angle opens."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master maintaining the standing rear clinch against escape attempt
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defense from Standing Rear Clinch Defender",
-  "description": "Master maintaining the standing rear clinch against escape attempts in BJJ. Grip retention, pressure maintenance, and counter techniques to prevent opponent escape.",
+  "description": "Against the Defense from Standing Rear Clinch, you hold their back. Lock your hands again, drive your chest in and match each side step so no angle opens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

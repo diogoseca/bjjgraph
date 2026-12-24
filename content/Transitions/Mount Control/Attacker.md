@@ -4,7 +4,7 @@
 
 ---
 title: "Mount Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Mount Control in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Mount Control keeps your weight low through their changes of direction. Widen against side escapes, narrow to press, and hook your feet inside their thighs."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Mount Control in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount Control Attacker",
-  "description": "How to execute Mount Control in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Mount Control keeps your weight low through their changes of direction. Widen against side escapes, narrow to press, and hook your feet inside their thighs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

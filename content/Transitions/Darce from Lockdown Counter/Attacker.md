@@ -4,7 +4,7 @@
 
 ---
 title: "Darce from Lockdown Counter Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Darce from Lockdown Counter in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Darce from Lockdown Counter is for you on top, caught in Electric Chair: as their underhook reaches out, thread across the neck and walk around."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Darce from Lockdown Counter in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce from Lockdown Counter Attacker",
-  "description": "How to execute Darce from Lockdown Counter in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Darce from Lockdown Counter is for you on top, caught in Electric Chair: as their underhook reaches out, thread across the neck and walk around.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Boot Defense from Toe Hold Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn the Boot Defense from Toe Hold attacker execution. Step-by-step ankle rigidity technique, grip breaking mechanics, and recovery sequences for BJJ leg lock defense."
+description: "Boot Defense from Toe Hold buys only a short window. Stiffen your foot at once, take their wrist with both hands, split the figure four and pull your leg free."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn the Boot Defense from Toe Hold attacker execution. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boot Defense from Toe Hold Attacker",
-  "description": "Learn the Boot Defense from Toe Hold attacker execution. Step-by-step ankle rigidity technique, grip breaking mechanics, and recovery sequences for BJJ leg lock defense.",
+  "description": "Boot Defense from Toe Hold buys only a short window. Stiffen your foot at once, take their wrist with both hands, split the figure four and pull your leg free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

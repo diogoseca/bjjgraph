@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Inside Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute 50-50 Guard to Inside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The 50-50 Guard to Inside Ashi breaks a mirrored tangle. Free your inside leg, drive it across their near hip, then face the trapped leg and tighten up."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute 50-50 Guard to Inside Ashi in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Inside Ashi Attacker",
-  "description": "How to execute 50-50 Guard to Inside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The 50-50 Guard to Inside Ashi breaks a mirrored tangle. Free your inside leg, drive it across their near hip, then face the trapped leg and tighten up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

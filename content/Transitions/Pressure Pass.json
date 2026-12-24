@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Pressure Pass Attacker",
-    "description": "How to execute Pressure Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Pressure Pass starts upright in Combat Base. Push their knees down, settle your chest on them, control the upper body and step over the cleared leg.",
     "overview": "The Pressure Pass is a fundamental guard passing technique that relies on controlled, heavy pressure to pin the opponent's hips and progressively advance past their legs. Unlike speed-based passes that seek to quickly bypass the guard, pressure passing emphasizes control, weight distribution, and methodical advancement. This approach is particularly effective against flexible opponents or those with strong retention, as it limits their mobility and forces them to carry your weight while you systematically break down their defensive structure. The Pressure Pass can be initiated from various guard positions including closed guard, half guard, and open guard variations. The key principle is establishing chest-to-chest or chest-to-hip pressure while controlling the opponent's hips and preventing them from creating space or recovering their guard. This pass is highly effective in gi and no-gi contexts and forms the foundation of many modern guard passing systems. The technique requires patience, proper weight distribution, and the ability to maintain pressure while advancing position incrementally.",
     "key_principles": [
       "Maintain constant downward pressure through chest and hips to limit opponent's movement",
@@ -407,7 +407,7 @@
   },
   "defender": {
     "name": "Pressure Pass Defender",
-    "description": "How to defend against Pressure Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Stop the Pressure Pass before their chest weight settles. Frame on their shoulders, shrimp so your hips never stay flat and keep your elbows close.",
     "overview": "Defending against the Pressure Pass requires early recognition and proactive frame management before the passer consolidates heavy chest pressure. The defender's primary objective is to prevent the passer from flattening their hips and establishing crossface control, which together create the pinning mechanism that makes pressure passes so effective. Once the passer settles their weight, escape becomes exponentially more difficult because every movement must fight against gravity and body weight. The defensive framework operates on a timing hierarchy: the earliest interventions (preventing initial pressure contact) have the highest success rate, while late-stage defenses (escaping after crossface and hip pin are established) require significantly more effort and carry greater risk. Successful defense combines proactive framing with hip movement, grip fighting, and the ability to transition between guard recovery and sweep attempts based on how the passer adjusts their weight. Understanding the passer's incremental progression allows the defender to identify the specific stage of the pass and apply the appropriate counter at each phase rather than relying on a single explosive escape attempt.",
     "key_principles": [
       "Establish frames early before the passer settles weight - forearms against their shoulders and hips create the primary defensive structure",

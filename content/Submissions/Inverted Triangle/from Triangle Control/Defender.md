@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Triangle from Triangle Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Inverted Triangle from Triangle Control. Recognition cues, escape timing, and defensive techniques for this advanced choke."
+description: "Stopping the Inverted Triangle from Triangle Control hinges on their hip swing. Posture up, pull your arm out or stack forward before the new lock closes."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Triangle from Triangle Control Defender",
-  "description": "Learn to defend and escape the Inverted Triangle from Triangle Control. Recognition cues, escape timing, and defensive techniques for this advanced choke.",
+  "description": "Stopping the Inverted Triangle from Triangle Control hinges on their hip swing. Posture up, pull your arm out or stack forward before the new lock closes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

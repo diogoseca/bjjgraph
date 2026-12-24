@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Kimura from Standing Position Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Reverse Kimura in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Reverse Kimura from Standing Position starts before the grip locks. Keep your elbow on your ribs and turn toward them, or strip your wrist free."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Reverse Kimura in BJJ. Recognition, escape p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Kimura from Standing Position Defender",
-  "description": "How to defend against Reverse Kimura in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Reverse Kimura from Standing Position starts before the grip locks. Keep your elbow on your ribs and turn toward them, or strip your wrist free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield from Quarter Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover Knee Shield Half Guard from compromised Quarter Guard. Essential BJJ technique covering frame creation, hip escape timing, and knee insertion mechanics for guard retention."
+description: "Knee Shield from Quarter Guard starts with your forearm on their chest when the pass is nearly done. Hip escape, bring the knee past their middle, then grip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to recover Knee Shield Half Guard from compromised Quarter G
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield from Quarter Guard Attacker",
-  "description": "Learn to recover Knee Shield Half Guard from compromised Quarter Guard. Essential BJJ technique covering frame creation, hip escape timing, and knee insertion mechanics for guard retention.",
+  "description": "Knee Shield from Quarter Guard starts with your forearm on their chest when the pass is nearly done. Hip escape, bring the knee past their middle, then grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

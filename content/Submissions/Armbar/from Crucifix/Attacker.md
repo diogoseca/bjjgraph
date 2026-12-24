@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Crucifix Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Armbar from Crucifix in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "Armbar from Crucifix: your legs already hold one arm, so both hands can work on the far one. Move your hips to that shoulder and squeeze your knees."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Armbar from Crucifix in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Crucifix Attacker",
-  "description": "How to execute Armbar from Crucifix in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "Armbar from Crucifix: your legs already hold one arm, so both hands can work on the far one. Move your hips to that shoulder and squeeze your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

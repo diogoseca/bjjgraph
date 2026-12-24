@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Crossface Pass in BJJ. Recognition cues, defensive options, escape timing, and guard recovery strategies."
+description: "Facing the Crossface Pass from the bottom, block the crossface first: underhook and turn in, add a knee shield or catch their leg in a lockdown."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against the Crossface Pass in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface Pass Defender",
-  "description": "How to defend against the Crossface Pass in BJJ. Recognition cues, defensive options, escape timing, and guard recovery strategies.",
+  "description": "Facing the Crossface Pass from the bottom, block the crossface first: underhook and turn in, add a knee shield or catch their leg in a lockdown.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

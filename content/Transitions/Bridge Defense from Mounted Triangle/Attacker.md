@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Defense from Mounted Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the bridge defense escape from mounted triangle. Step-by-step bridging mechanics, timing windows, and follow-up sequences for escaping triangle control from bottom."
+description: "In Bridge Defense from Mounted Triangle, tuck your chin, set your feet by your hips and drive up diagonally as they lean in to finish. Then pull free."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the bridge defense escape from mounted triangle. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Defense from Mounted Triangle Attacker",
-  "description": "Master the bridge defense escape from mounted triangle. Step-by-step bridging mechanics, timing windows, and follow-up sequences for escaping triangle control from bottom.",
+  "description": "In Bridge Defense from Mounted Triangle, tuck your chin, set your feet by your hips and drive up diagonally as they lean in to finish. Then pull free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Toe Hold Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the kneebar from toe hold control. Step-by-step guide covering grip transitions, hip placement, and progressive finishing mechanics for knee hyperextension."
+description: "The Kneebar from Toe Hold Control opens when they straighten or turn the trapped leg to defend. Hold their thigh with your knees before you drop the foot."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the kneebar from toe hold control. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Toe Hold Control Attacker",
-  "description": "Learn to attack the kneebar from toe hold control. Step-by-step guide covering grip transitions, hip placement, and progressive finishing mechanics for knee hyperextension.",
+  "description": "The Kneebar from Toe Hold Control opens when they straighten or turn the trapped leg to defend. Hold their thigh with your knees before you drop the foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

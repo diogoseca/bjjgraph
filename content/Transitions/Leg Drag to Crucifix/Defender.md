@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag to Crucifix in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Your turn-in from Leg Drag Control is what feeds Leg Drag to Crucifix. Keep your elbows tight, or turn away and give up the back to save both arms."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Leg Drag to Crucifix in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Crucifix Defender",
-  "description": "How to defend against Leg Drag to Crucifix in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Your turn-in from Leg Drag Control is what feeds Leg Drag to Crucifix. Keep your elbows tight, or turn away and give up the back to save both arms.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

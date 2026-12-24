@@ -4,7 +4,7 @@
 
 ---
 title: "Controlled Descent Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to counter your opponent's Controlled Descent in BJJ. Recognition cues, strategies for maintaining back control during ground transition."
+description: "When they use Controlled Descent, you have their back. Stay chest to back on the way down, then flatten them, add hooks or move to a front headlock."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to counter your opponent's Controlled Descent in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Controlled Descent Defender",
-  "description": "How to counter your opponent's Controlled Descent in BJJ. Recognition cues, strategies for maintaining back control during ground transition.",
+  "description": "When they use Controlled Descent, you have their back. Stay chest to back on the way down, then flatten them, add hooks or move to a front headlock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

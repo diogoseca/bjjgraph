@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Through Squid Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn systematic pressure passing through Squid Guard. Step-by-step guide to neutralizing lapel entanglements, applying shoulder pressure, and advancing to half guard with methodical technique."
+description: "Pressure Through Squid Guard lines your weight up with their lapel pull. Widen your base, stop the free hand helping and work the wrap loose as you press."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn systematic pressure passing through Squid Guard. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Through Squid Guard Attacker",
-  "description": "Learn systematic pressure passing through Squid Guard. Step-by-step guide to neutralizing lapel entanglements, applying shoulder pressure, and advancing to half guard with methodical technique.",
+  "description": "Pressure Through Squid Guard lines your weight up with their lapel pull. Widen your base, stop the free hand helping and work the wrap loose as you press.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute 50-50 Pass in BJJ. Attacking perspective with setup, execution steps, and counters for systematic leg extraction."
+description: "The 50-50 Pass goes from top to Side Control. After the bottom leg comes out, step the other over them, flatten them and slide your knee across."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute 50-50 Pass in BJJ. Attacking perspective with setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Pass Attacker",
-  "description": "How to execute 50-50 Pass in BJJ. Attacking perspective with setup, execution steps, and counters for systematic leg extraction.",
+  "description": "The 50-50 Pass goes from top to Side Control. After the bottom leg comes out, step the other over them, flatten them and slide your knee across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

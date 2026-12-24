@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In and Face Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Turn In and Face in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Turn In and Face escapes the Buggy Choke from the bottom. Grip their threading wrist, post your far hand, swing your near knee under and rebuild your guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Turn In and Face in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In and Face Attacker",
-  "description": "How to execute Turn In and Face in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Turn In and Face escapes the Buggy Choke from the bottom. Grip their threading wrist, post your far hand, swing your near knee under and rebuild your guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

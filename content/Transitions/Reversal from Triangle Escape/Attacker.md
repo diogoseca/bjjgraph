@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Triangle Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the reversal from triangle escape in BJJ. Learn stack-to-pass mechanics, timing windows, and lateral pressure vectors to convert triangle defense into dominant side control."
+description: "Reversal from Triangle Escape begins with a deep stack from your legs. Step around as the choke loosens, pull your arm out and put your chest across theirs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the reversal from triangle escape in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Triangle Escape Attacker",
-  "description": "Complete guide to executing the reversal from triangle escape in BJJ. Learn stack-to-pass mechanics, timing windows, and lateral pressure vectors to convert triangle defense into dominant side control.",
+  "description": "Reversal from Triangle Escape begins with a deep stack from your legs. Step around as the choke loosens, pull your arm out and put your chest across theirs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Half Butterfly Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Transition to Half Butterfly in BJJ. Systematic hook clearing to convert butterfly guard into a favorable passing position."
+description: "Butterfly Guard to Half Butterfly picks on the weaker hook. Take a crossface or collar grip, load that side, lower your knee and slide your leg through."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Transition to Half Butterfly in BJJ. Systematic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Half Butterfly Attacker",
-  "description": "How to execute the Transition to Half Butterfly in BJJ. Systematic hook clearing to convert butterfly guard into a favorable passing position.",
+  "description": "Butterfly Guard to Half Butterfly picks on the weaker hook. Take a crossface or collar grip, load that side, lower your knee and slide your leg through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Harai Goshi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Harai Goshi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Harai Goshi is your hip throw from standing. Take the grips, step across them, turn your hips in low and sweep your leg back into the leg that holds them up."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Harai Goshi in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harai Goshi Attacker",
-  "description": "How to execute Harai Goshi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Harai Goshi is your hip throw from standing. Take the grips, step across them, turn your hips in low and sweep your leg back into the leg that holds them up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

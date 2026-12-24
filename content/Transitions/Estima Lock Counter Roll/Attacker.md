@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock Counter Roll Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Estima Lock Counter Roll from bottom position. Step-by-step rolling escape mechanics, timing windows, and follow-up transitions to half guard top."
+description: "The Estima Lock Counter Roll needs an early start: plant your free foot and far hand, turn toward the caught foot and drive your hips through to the top."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Estima Lock Counter Roll from bottom position
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock Counter Roll Attacker",
-  "description": "Learn to execute the Estima Lock Counter Roll from bottom position. Step-by-step rolling escape mechanics, timing windows, and follow-up transitions to half guard top.",
+  "description": "The Estima Lock Counter Roll needs an early start: plant your free foot and far hand, turn toward the caught foot and drive your hips through to the top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

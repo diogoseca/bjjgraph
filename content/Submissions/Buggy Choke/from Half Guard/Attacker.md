@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke from Half Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Buggy Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Buggy Choke from Half Guard suits moments when they try to flatten you. Hold your own leg to lock it, set your head on the other side and crunch."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Buggy Choke in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke from Half Guard Attacker",
-  "description": "How to execute Buggy Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Buggy Choke from Half Guard suits moments when they try to flatten you. Hold your own leg to lock it, set your head on the other side and crunch.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

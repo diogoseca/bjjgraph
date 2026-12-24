@@ -4,7 +4,7 @@
 
 ---
 title: "Reestablish Side Control from Jailbreak Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master reestablishing Side Control from Jailbreak as the top player. Complete guide covering crossface pressure, underhook neutralization, and systematic hip repositioning to counter explosive escape attempts."
+description: "Reestablish Side Control from Jailbreak answers their underhook and inversion. Press the head down, wrap the underhook arm and circle back to a side angle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master reestablishing Side Control from Jailbreak as the top playe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reestablish Side Control from Jailbreak Attacker",
-  "description": "Master reestablishing Side Control from Jailbreak as the top player. Complete guide covering crossface pressure, underhook neutralization, and systematic hip repositioning to counter explosive escape attempts.",
+  "description": "Reestablish Side Control from Jailbreak answers their underhook and inversion. Press the head down, wrap the underhook arm and circle back to a side angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

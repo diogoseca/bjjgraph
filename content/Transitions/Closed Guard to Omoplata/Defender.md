@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Omoplata Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Closed Guard to Omoplata in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against Closed Guard to Omoplata, pull the targeted elbow back to your hip and posture. Deeper in, you can stack them or roll over the trapped shoulder."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Closed Guard to Omoplata in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Omoplata Defender",
-  "description": "How to defend against Closed Guard to Omoplata in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against Closed Guard to Omoplata, pull the targeted elbow back to your hip and posture. Deeper in, you can stack them or roll over the trapped shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

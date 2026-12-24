@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Old School Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and prevent the Transition to Old School in BJJ half guard. Recognition cues, counter-timing, and techniques to shut down lockdown-based entries."
+description: "Against Half Guard to Old School, you are on top and must act early. Crossface and whizzer before they collect the lockdown, underhook and head control."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and prevent the Transition to Old School in BJJ half
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Old School Defender",
-  "description": "How to defend and prevent the Transition to Old School in BJJ half guard. Recognition cues, counter-timing, and techniques to shut down lockdown-based entries.",
+  "description": "Against Half Guard to Old School, you are on top and must act early. Crossface and whizzer before they collect the lockdown, underhook and head control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Spider Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Triangle from Spider Guard in BJJ. Recognition cues, prevention strategies, and escape sequences when caught in the entry."
+description: "Defending the Triangle from Spider Guard starts when their foot leaves your bicep. Posture up, draw that elbow to your hip or strip the pulling sleeve grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending the Triangle from Spider Guard in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Spider Guard Defender",
-  "description": "Complete guide to defending the Triangle from Spider Guard in BJJ. Recognition cues, prevention strategies, and escape sequences when caught in the entry.",
+  "description": "Defending the Triangle from Spider Guard starts when their foot leaves your bicep. Posture up, draw that elbow to your hip or strip the pulling sleeve grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

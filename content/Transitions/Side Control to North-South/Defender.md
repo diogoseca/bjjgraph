@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to North-South Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Side Control to North-South in BJJ. Recognition cues, defensive options, and escape strategies for preventing positional advancement."
+description: "Against Side Control to North-South, act before the rotation ends: frame on their hip and chest, underhook their far leg or turn with them toward Turtle."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to North-South Defender",
-  "description": "How to defend against Side Control to North-South in BJJ. Recognition cues, defensive options, and escape strategies for preventing positional advancement.",
+  "description": "Against Side Control to North-South, act before the rotation ends: frame on their hip and chest, underhook their far leg or turn with them toward Turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

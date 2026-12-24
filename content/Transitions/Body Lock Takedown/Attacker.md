@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock Takedown Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Body Lock Takedown from the attacker's perspective. Detailed execution mechanics, angle selection, grip management, and landing transitions for converting body lock control into side control."
+description: "In the Body Lock Takedown, check your lock and read their weight. Step to the angle, dig your head into the far shoulder, then trip the near leg and drive."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Body Lock Takedown from the attacker's perspective. Det
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock Takedown Attacker",
-  "description": "Master the Body Lock Takedown from the attacker's perspective. Detailed execution mechanics, angle selection, grip management, and landing transitions for converting body lock control into side control.",
+  "description": "In the Body Lock Takedown, check your lock and read their weight. Step to the angle, dig your head into the far shoulder, then trip the near leg and drive.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

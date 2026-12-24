@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Reversal from Triangle Escape Attacker",
-    "description": "Complete guide to executing the reversal from triangle escape in BJJ. Learn stack-to-pass mechanics, timing windows, and lateral pressure vectors to convert triangle defense into dominant side control.",
+    "description": "Reversal from Triangle Escape begins with a deep stack from your legs. Step around as the choke loosens, pull your arm out and put your chest across theirs.",
     "overview": "As the attacker executing the Reversal from Triangle Escape, your objective is to convert your defensive triangle escape sequence into an offensive guard pass that lands you directly in side control. This requires recognizing the precise moment when the triangle structure weakens during your stacking escape, then redirecting your energy from extraction into a lateral passing movement. The technique demands confidence to commit to the pass rather than simply disengaging, understanding that the partially broken triangle creates a unique window where the opponent's guard recovery is compromised by the position of their own legs. Mastery of this reversal transforms triangle defense from a pure survivability exercise into an offensive weapon that punishes opponents for committing to triangles without perfect control.",
     "key_principles": [
       "Maintain unbroken forward pressure throughout the entire escape-to-pass sequence without any pause between phases",
@@ -375,7 +375,7 @@
   },
   "defender": {
     "name": "Reversal from Triangle Escape Defender",
-    "description": "Complete guide to defending the reversal from triangle escape in BJJ. Learn to maintain triangle integrity, prevent guard passing during escape attempts, and counter stack-to-pass techniques.",
+    "description": "Your triangle is loosening and the Reversal from Triangle Escape is next. Pull the head down to lock again, switch to omoplata or recover your guard.",
     "overview": "As the defender against the Reversal from Triangle Escape, you are the triangle holder whose opponent is converting their escape attempt into a guard pass. Your goal is to maintain the triangle lock's structural integrity or, if the lock is compromised, recover guard position before the opponent completes the pass to side control. Recognition of the reversal attempt is critical because the responses required to counter it differ from standard triangle finishing adjustments. You must identify when the opponent shifts from pure escape to offensive passing and respond by either re-tightening the triangle, transitioning to alternative submissions, or using sweeping opportunities created by the opponent's forward weight commitment. The reversal is most dangerous when you fail to distinguish it from a standard escape until the pass is already underway.",
     "key_principles": [
       "Monitor hip control constantly - the opponent's free hand pressing actively on your far hip signals a reversal attempt rather than a standard escape",

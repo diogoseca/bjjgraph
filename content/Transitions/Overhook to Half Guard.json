@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Overhook to Half Guard Attacker",
-    "description": "Learn to execute the Overhook to Half Guard transition from bottom position. Step-by-step guide covering hip mechanics, leg threading, and grip transitions for converting whizzer control into half guard offense.",
+    "description": "Overhook to Half Guard replaces a fading whizzer with a leg hook. You escape your hips diagonally, slide your inside leg through and turn to face them.",
     "overview": "As the bottom player executing the Overhook to Half Guard transition, your objective is to convert a diminishing or tactically suboptimal overhook control position into an established half guard where you have access to systematic sweeps, back takes, and submission entries. This transition requires precise timing to thread your inside leg into the half guard entanglement while using the existing overhook as a controlling frame that prevents the top player from passing during the brief vulnerability window. The key insight is that you are not retreating from overhook to half guard defensively - you are strategically repositioning to a platform that offers superior offensive sustainability and more diverse attack chains. Successful execution demands smooth hip escape mechanics, controlled grip transitions, and immediate offensive engagement once half guard is established.",
     "key_principles": [
       "Maintain overhook control as a frame throughout the transition - release only after half guard hooks are fully secured to prevent the top player from capitalizing on the grip change",
@@ -375,7 +375,7 @@
   },
   "defender": {
     "name": "Overhook to Half Guard Defender",
-    "description": "Learn to defend against the Overhook to Half Guard transition as the top player. Recognize transition cues, prevent half guard establishment, and capitalize on the vulnerability window to advance position.",
+    "description": "Stopping Overhook to Half Guard, you keep weight on their hips and block the inside knee. You can also backstep toward the overhook side as they move.",
     "overview": "As the top player defending against the Overhook to Half Guard transition, your primary objective is preventing the bottom player from converting their diminishing overhook control into a more sustainable half guard position. The transition represents a critical moment where the bottom player is vulnerable because they must temporarily compromise their existing control structure to establish new hooks and frames. Recognizing the initiation cues and responding within the 2-3 second transition window is essential for capitalizing on this vulnerability. Your defensive strategy combines maintaining forward pressure to deny the hip escape space, controlling the bottom player's knee line to prevent leg insertion, and being prepared to advance position through passing when the bottom player's guard structure is weakened during the conversion attempt.",
     "key_principles": [
       "Maintain constant forward pressure on the bottom player's hips to eliminate the space needed for the diagonal hip escape that initiates the transition",

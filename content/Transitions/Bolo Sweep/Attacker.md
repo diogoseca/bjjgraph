@@ -4,7 +4,7 @@
 
 ---
 title: "Bolo Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Bolo Sweep in BJJ. Complete attacking guide with inversion mechanics, grip sequences, finishing options, and chain attacks from De La Riva guard."
+description: "For the Bolo Sweep, pull their shoulders forward at an angle, then roll under the hooked leg with your De La Riva hook steering until you come out behind."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Bolo Sweep in BJJ. Complete attacking guide wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bolo Sweep Attacker",
-  "description": "How to execute the Bolo Sweep in BJJ. Complete attacking guide with inversion mechanics, grip sequences, finishing options, and chain attacks from De La Riva guard.",
+  "description": "For the Bolo Sweep, pull their shoulders forward at an angle, then roll under the hooked leg with your De La Riva hook steering until you come out behind.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

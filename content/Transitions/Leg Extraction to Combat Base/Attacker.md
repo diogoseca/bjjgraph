@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction to Combat Base Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Extraction to Combat Base in BJJ. Attacking perspective with setup, execution steps, and counters for freeing your trapped leg from lockdown."
+description: "Leg Extraction to Combat Base frees you from Lockdown with a wide posted leg and round hip motion. Once the foot is out, plant it in front of you."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Leg Extraction to Combat Base in BJJ. Attacking per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction to Combat Base Attacker",
-  "description": "How to execute Leg Extraction to Combat Base in BJJ. Attacking perspective with setup, execution steps, and counters for freeing your trapped leg from lockdown.",
+  "description": "Leg Extraction to Combat Base frees you from Lockdown with a wide posted leg and round hip motion. Once the foot is out, plant it in front of you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

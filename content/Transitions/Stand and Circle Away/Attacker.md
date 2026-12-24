@@ -4,7 +4,7 @@
 
 ---
 title: "Stand and Circle Away Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Stand and Circle Away in BJJ. Attacking perspective with setup, execution steps, and counters for escaping front headlock to standing."
+description: "Stand and Circle Away starts with your chin tucked and hands fighting. Post, rise on your legs, hand on their hip, and step away from the choking arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Stand and Circle Away in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stand and Circle Away Attacker",
-  "description": "How to execute Stand and Circle Away in BJJ. Attacking perspective with setup, execution steps, and counters for escaping front headlock to standing.",
+  "description": "Stand and Circle Away starts with your chin tucked and hands fighting. Post, rise on your legs, hand on their hip, and step away from the choking arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

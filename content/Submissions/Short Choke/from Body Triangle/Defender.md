@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Body Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defense guide against the short choke from body triangle. Recognition cues, grip prevention, escape sequences, and survival strategies under dual pressure."
+description: "Defending the Short Choke from Body Triangle, guard the neck before anything and breathe in short, calm breaths. Strip the lapel before it crosses your neck."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defense guide against the short choke from body triangle.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Body Triangle Defender",
-  "description": "Complete defense guide against the short choke from body triangle. Recognition cues, grip prevention, escape sequences, and survival strategies under dual pressure.",
+  "description": "Defending the Short Choke from Body Triangle, guard the neck before anything and breathe in short, calm breaths. Strip the lapel before it crosses your neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

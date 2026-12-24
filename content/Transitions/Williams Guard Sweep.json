@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Williams Guard Sweep Attacker",
-    "description": "Master the Williams Guard Sweep execution in BJJ. Step-by-step guide covering shoulder lock grip mechanics, butterfly hook elevation, and sweep follow-through to mount position.",
+    "description": "For the Williams Guard Sweep, hip escape toward their trapped arm, set a butterfly hook and load them onto it. Drive the lock forward as you lift them.",
     "overview": "Executing the Williams Guard Sweep requires precise coordination between shoulder lock control and butterfly hook mechanics. The sweep operates within the Williams Guard threat system where the shoulder lock creates a submission threat that forces the opponent into defensive reactions, each of which opens a specific sweeping opportunity. The attacker must maintain constant shoulder lock pressure throughout the sweep sequence, using it both as a control mechanism preventing the opponent from posting and as a driving force that shifts their weight toward the compromised base side. The butterfly hook provides the elevation, the shoulder lock removes posting ability, and the hip angle determines sweep direction—all three elements must work in concert for successful execution. Advanced practitioners learn to read which defensive reaction the opponent chooses and adjust the sweep timing accordingly, making the technique increasingly reliable against experienced grapplers who understand the shoulder lock threat.",
     "key_principles": [
       "Maintain unbroken shoulder lock pressure throughout the entire sweep sequence to prevent the opponent from posting their controlled arm",
@@ -417,7 +417,7 @@
   },
   "defender": {
     "name": "Williams Guard Sweep Defender",
-    "description": "Learn to defend and counter the Williams Guard Sweep in BJJ. Recognition cues, base defense, and counter-techniques to prevent being swept to mount from shoulder lock guard.",
+    "description": "Against the Williams Guard Sweep, stay low on a wide base or step your near leg back from the hook. Keep the trapped shoulder safe as you work the grip off.",
     "overview": "Defending the Williams Guard Sweep requires understanding the integrated threat system connecting the shoulder lock and sweep. The defender faces a positional dilemma where defending the submission opens the sweep and defending the sweep tightens the lock. Successful defense begins with recognizing the sweep setup cues—specifically the hip angle change and butterfly hook insertion that precede the elevation. The primary defensive strategy centers on maintaining a wide, heavy base with the free hand posted correctly to prevent being loaded onto the hook, while simultaneously working to extract the trapped arm from the shoulder lock configuration. Understanding that the sweep is powered by the butterfly hook elevation rather than the shoulder lock alone is critical—neutralizing the hook by stepping back or dropping weight removes the elevation mechanism even if the shoulder lock remains in place. The defender must address both threats systematically rather than panicking and creating additional openings through desperate movements.",
     "key_principles": [
       "Maintain wide base with weight distributed low to resist elevation from butterfly hook",

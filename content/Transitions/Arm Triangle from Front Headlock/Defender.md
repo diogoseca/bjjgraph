@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Arm Triangle from Front Headlock in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Arm Triangle from Front Headlock, reach your near arm to the mat and circle away. You can also shrimp a knee inside or roll through."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Arm Triangle from Front Headlock in BJJ. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Front Headlock Defender",
-  "description": "How to defend against Arm Triangle from Front Headlock in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Arm Triangle from Front Headlock, reach your near arm to the mat and circle away. You can also shrimp a knee inside or roll through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

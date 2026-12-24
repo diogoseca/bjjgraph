@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Gift Wrap Control in BJJ. Attacking perspective with setup, execution steps, and counters from Kuzure Kesa Gatame."
+description: "Gift Wrap Control takes their far wrist, pins the elbow with your chest and feeds the arm across their throat, then you grip your bicep under it."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Gift Wrap Control in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Control Attacker",
-  "description": "How to execute Gift Wrap Control in BJJ. Attacking perspective with setup, execution steps, and counters from Kuzure Kesa Gatame.",
+  "description": "Gift Wrap Control takes their far wrist, pins the elbow with your chest and feeds the arm across their throat, then you grip your bicep under it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

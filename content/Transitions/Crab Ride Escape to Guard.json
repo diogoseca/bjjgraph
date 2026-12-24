@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Crab Ride Escape to Guard Attacker",
-    "description": "Learn to execute the Crab Ride Escape to Guard as the bottom player. Step-by-step hook stripping, hip rotation, and guard establishment techniques for escaping crab ride control in BJJ.",
+    "description": "Crab Ride Escape to Guard, for you underneath: tuck your chin, push their hooking foot to the mat, turn toward them and recover Closed or Half Guard.",
     "overview": "Executing the Crab Ride Escape to Guard requires systematic dismantling of the top player's control architecture. As the person trapped in crab ride bottom, your primary objective is to neutralize the hooking leg, rotate your hips toward the opponent, and establish a guard position that puts you back in an offensive framework. The escape demands patience and precise timing rather than explosive athleticism, making it accessible to practitioners of all body types. Success depends on understanding the top player's control hierarchy and attacking each element in the correct sequence - address the hook before rotating, rotate before pulling into guard. Rushing any phase typically results in the opponent advancing to full back control, which represents the worst-case outcome. The methodical nature of this escape makes it reliable under fatigue, as each phase can be paused and resumed without losing progress.",
     "key_principles": [
       "Protect the neck first before attempting any escape movement - sacrificing neck safety for positional escape creates worse outcomes than remaining in crab ride",
@@ -402,7 +402,7 @@
   },
   "defender": {
     "name": "Crab Ride Escape to Guard Defender",
-    "description": "Learn to defend against the Crab Ride Escape to Guard as the top player. Maintain crab ride control, shut down hook strips, and convert escape attempts into back control advancement.",
+    "description": "Against the Crab Ride Escape to Guard, drive your hook deeper and sprawl your chest onto their upper back, or follow their turn and stay attached.",
     "overview": "Defending against the Crab Ride Escape to Guard means maintaining your crab ride control while the bottom player systematically works to strip your hook, rotate their hips, and pull you into their guard. Your role as the crab ride top player is to recognize each phase of the escape attempt early and shut it down before it progresses to the next phase. The escape follows a predictable sequence - neck protection, hook stripping, hip rotation, guard establishment - and each phase presents specific counter-opportunities. Your most powerful defensive tool is maintaining constant pressure and hook depth while being prepared to advance to full back control when the bottom player creates space during their escape attempts. Understanding these escape mechanics allows you to anticipate movements and convert failed escape attempts into positional advancement rather than simply maintaining the status quo.",
     "key_principles": [
       "Recognize escape initiation early by monitoring for hook stripping pressure and lateral hip shifting that precedes rotation",

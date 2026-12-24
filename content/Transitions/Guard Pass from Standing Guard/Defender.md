@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Standing Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide for preventing the standing guard pass in BJJ. Recognition cues, guard retention techniques, and counter-attack strategies for all levels."
+description: "Facing a Guard Pass from Standing Guard, turn your hips toward the passer, keep two points of contact and slide a shin or knee in as they commit."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide for preventing the standing guard pass in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Standing Guard Defender",
-  "description": "Complete defensive guide for preventing the standing guard pass in BJJ. Recognition cues, guard retention techniques, and counter-attack strategies for all levels.",
+  "description": "Facing a Guard Pass from Standing Guard, turn your hips toward the passer, keep two points of contact and slide a shin or knee in as they commit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

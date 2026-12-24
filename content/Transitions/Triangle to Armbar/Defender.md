@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Armbar Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle to Armbar in BJJ. Recognition cues, defensive options, and escape strategies when opponent transitions from triangle choke to armbar."
+description: "Defending Triangle to Armbar means pulling the trapped arm back before they pivot. Keep that elbow tight, stack them, or turn in and drive your shoulder."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Triangle to Armbar in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Armbar Defender",
-  "description": "How to defend against Triangle to Armbar in BJJ. Recognition cues, defensive options, and escape strategies when opponent transitions from triangle choke to armbar.",
+  "description": "Defending Triangle to Armbar means pulling the trapped arm back before they pivot. Keep that elbow tight, stack them, or turn in and drive your shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Arm Triangle Setup in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Arm Triangle Setup, keep your near elbow on your ribs. If they are moving to the side, bridge into them or wedge a knee for half guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Arm Triangle Setup in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle Setup Defender",
-  "description": "How to defend against Arm Triangle Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Arm Triangle Setup, keep your near elbow on your ribs. If they are moving to the side, bridge into them or wedge a knee for half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

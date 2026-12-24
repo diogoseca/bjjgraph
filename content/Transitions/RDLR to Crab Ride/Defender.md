@@ -4,7 +4,7 @@
 
 ---
 title: "RDLR to Crab Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master the defensive perspective against RDLR to Crab Ride in BJJ. Recognition cues, sprawl timing, grip strip techniques, and counter-passing strategies to prevent crab ride establishment from reverse De La Riva."
+description: "Raised hips below you warn of RDLR to Crab Ride. Sprawl to flatten them, break the ankle grip before they spin, or backstep out of the hook and circle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master the defensive perspective against RDLR to Crab Ride in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "RDLR to Crab Ride Defender",
-  "description": "Master the defensive perspective against RDLR to Crab Ride in BJJ. Recognition cues, sprawl timing, grip strip techniques, and counter-passing strategies to prevent crab ride establishment from reverse De La Riva.",
+  "description": "Raised hips below you warn of RDLR to Crab Ride. Sprawl to flatten them, break the ankle grip before they spin, or backstep out of the hook and circle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

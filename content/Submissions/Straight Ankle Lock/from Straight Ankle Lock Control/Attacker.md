@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock from Straight Ankle Lock Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to finish the straight ankle lock from ankle lock control. Step-by-step grip mechanics, hip extension technique, and counter-transition strategies."
+description: "The Straight Ankle Lock from Straight Ankle Lock Control wraps their leg with yours. Set your hips square, hug the foot with tight elbows and arch back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to finish the straight ankle lock from ankle lock control. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock from Straight Ankle Lock Control Attacker",
-  "description": "How to finish the straight ankle lock from ankle lock control. Step-by-step grip mechanics, hip extension technique, and counter-transition strategies.",
+  "description": "The Straight Ankle Lock from Straight Ankle Lock Control wraps their leg with yours. Set your hips square, hug the foot with tight elbows and arch back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

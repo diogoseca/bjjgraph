@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Armbar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Triangle to Armbar in BJJ. Attacking perspective with setup, execution steps, and counters for this high-percentage submission chain."
+description: "Triangle to Armbar turns a defended choke into an arm attack. Take a deep overhook, pivot your hips out, swing a leg over the face and extend as you fall back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Triangle to Armbar in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Armbar Attacker",
-  "description": "How to execute Triangle to Armbar in BJJ. Attacking perspective with setup, execution steps, and counters for this high-percentage submission chain.",
+  "description": "Triangle to Armbar turns a defended choke into an arm attack. Take a deep overhook, pivot your hips out, swing a leg over the face and extend as you fall back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

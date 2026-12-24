@@ -4,7 +4,7 @@
 
 ---
 title: "Monoplata from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Monoplata from Mount in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Monoplata from Mount centers on the leg swinging over your head. Grab it with your free hand, or bridge toward the trapped arm as it threads."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Monoplata from Mount in BJJ. Recognition, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Monoplata from Mount Defender",
-  "description": "How to defend against Monoplata from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Monoplata from Mount centers on the leg swinging over your head. Grab it with your free hand, or bridge toward the trapped arm as it threads.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

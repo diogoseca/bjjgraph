@@ -4,7 +4,7 @@
 
 ---
 title: "Squid Guard Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Squid Guard Entry in BJJ. Attacking perspective with setup, execution steps, and counters for lapel arm wrap."
+description: "The Squid Guard Entry is timed to a pressure pass. As they drive in, feed the lapel under the posting arm, tighten the wrap and turn your hips toward that arm."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Squid Guard Entry in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid Guard Entry Attacker",
-  "description": "How to execute Squid Guard Entry in BJJ. Attacking perspective with setup, execution steps, and counters for lapel arm wrap.",
+  "description": "The Squid Guard Entry is timed to a pressure pass. As they drive in, feed the lapel under the posting arm, tighten the wrap and turn your hips toward that arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

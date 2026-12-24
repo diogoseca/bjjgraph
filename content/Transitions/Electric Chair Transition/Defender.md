@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Electric Chair Transition in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "On top in Lockdown, you block the Electric Chair Transition with a crossface and sprawled hips, pulling your ankle free before they can hoist that leg."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Electric Chair Transition in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair Transition Defender",
-  "description": "How to defend against Electric Chair Transition in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "On top in Lockdown, you block the Electric Chair Transition with a crossface and sprawled hips, pulling your ankle free before they can hoist that leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

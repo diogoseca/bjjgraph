@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Half Guard to Back Take in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Shutting down Half Guard to Back Take: flatten them with a crossface, whizzer the underhook arm and keep your hips heavy before they make an angle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Half Guard to Back Take in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Back Take Defender",
-  "description": "How to defend against Half Guard to Back Take in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Shutting down Half Guard to Back Take: flatten them with a crossface, whizzer the underhook arm and keep your hips heavy before they make an angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

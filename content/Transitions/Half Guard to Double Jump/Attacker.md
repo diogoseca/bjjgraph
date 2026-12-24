@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Double Jump Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Transition to Double Jump from Half Guard Top. Step-by-step guide covering timing, hook insertion, and upper body control for bilateral leg hook establishment."
+description: "Half Guard to Double Jump reads their turn to Turtle. Secure the upper body, pull your leg out, ride the rotation and hook both thighs to hold them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Transition to Double Jump from Half Guard Top. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Double Jump Attacker",
-  "description": "How to execute the Transition to Double Jump from Half Guard Top. Step-by-step guide covering timing, hook insertion, and upper body control for bilateral leg hook establishment.",
+  "description": "Half Guard to Double Jump reads their turn to Turtle. Secure the upper body, pull your leg out, ride the rotation and hook both thighs to hold them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

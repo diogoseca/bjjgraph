@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Guard to Worm Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Ringworm Guard to Worm Guard in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Ringworm Guard to Worm Guard goes slack for a moment. As the top player, peel the loosened lapel off your leg with both hands or drive in to flatten them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Ringworm Guard to Worm Guard in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Guard to Worm Guard Defender",
-  "description": "How to defend against Ringworm Guard to Worm Guard in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Ringworm Guard to Worm Guard goes slack for a moment. As the top player, peel the loosened lapel off your leg with both hands or drive in to flatten them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

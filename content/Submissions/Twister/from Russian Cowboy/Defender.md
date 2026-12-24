@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Russian Cowboy Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Twister Finish in BJJ. Recognition cues, defensive options, and escape strategies from Russian Cowboy."
+description: "Defending the Twister from Russian Cowboy, grip your own leg to block their free leg. Turn into them early and keep your shoulders in line with your hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Twister Finish in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Russian Cowboy Defender",
-  "description": "How to defend against the Twister Finish in BJJ. Recognition cues, defensive options, and escape strategies from Russian Cowboy.",
+  "description": "Defending the Twister from Russian Cowboy, grip your own leg to block their free leg. Turn into them early and keep your shoulders in line with your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

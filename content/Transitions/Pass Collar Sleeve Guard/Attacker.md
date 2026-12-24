@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Collar Sleeve Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the systematic approach to passing collar sleeve guard. Learn grip-breaking sequences, forward pressure timing, and centerline passing mechanics to reach side control."
+description: "Pass Collar Sleeve Guard breaks the collar grip with both hands on their wrist. Stop the re-grip, strip the sleeve while driving in and clear the legs."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the systematic approach to passing collar sleeve guard. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Collar Sleeve Guard Attacker",
-  "description": "Master the systematic approach to passing collar sleeve guard. Learn grip-breaking sequences, forward pressure timing, and centerline passing mechanics to reach side control.",
+  "description": "Pass Collar Sleeve Guard breaks the collar grip with both hands on their wrist. Stop the re-grip, strip the sleeve while driving in and clear the legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

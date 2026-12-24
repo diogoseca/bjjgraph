@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Butterfly Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the top player's technique for clearing butterfly hooks to reach butterfly half guard. Step-by-step execution with grip sequences, hip positioning, and timing for systematic butterfly guard advancement."
+description: "For Butterfly Guard to Butterfly Half Guard, crossface, squeeze their hooks between your knees, then pin one knee with your hips and step past that side."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the top player's technique for clearing butterfly hooks to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Butterfly Half Guard Attacker",
-  "description": "Master the top player's technique for clearing butterfly hooks to reach butterfly half guard. Step-by-step execution with grip sequences, hip positioning, and timing for systematic butterfly guard advancement.",
+  "description": "For Butterfly Guard to Butterfly Half Guard, crossface, squeeze their hooks between your knees, then pin one knee with your hips and step past that side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

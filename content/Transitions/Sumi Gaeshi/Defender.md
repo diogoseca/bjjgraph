@@ -4,7 +4,7 @@
 
 ---
 title: "Sumi Gaeshi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Sumi Gaeshi in BJJ. Recognition cues, defensive options, and escape strategies for the sacrifice throw."
+description: "Stopping Sumi Gaeshi starts when they step to the side. Stay upright, sit your hips back, post on their shoulder or circle away and strip the grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Sumi Gaeshi in BJJ. Recognition cues, defens
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sumi Gaeshi Defender",
-  "description": "How to defend against Sumi Gaeshi in BJJ. Recognition cues, defensive options, and escape strategies for the sacrifice throw.",
+  "description": "Stopping Sumi Gaeshi starts when they step to the side. Stay upright, sit your hips back, post on their shoulder or circle away and strip the grip.",
   "alternateName": ["Corner Throw", "Corner Reversal"],
   "isPartOf": {
     "@type": "WebSite",

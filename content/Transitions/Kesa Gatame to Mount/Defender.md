@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Kesa Gatame to Mount transition in BJJ. Recognition cues, knee insertion timing, bridge counters, and half guard recovery techniques for preventing mount establishment."
+description: "Defending Kesa Gatame to Mount, you watch for their head control letting go. Wedge your far knee in, or bridge toward the stepping side as the leg lifts."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and counter the Kesa Gatame to Mount transition in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Mount Defender",
-  "description": "Learn to defend and counter the Kesa Gatame to Mount transition in BJJ. Recognition cues, knee insertion timing, bridge counters, and half guard recovery techniques for preventing mount establishment.",
+  "description": "Defending Kesa Gatame to Mount, you watch for their head control letting go. Wedge your far knee in, or bridge toward the stepping side as the leg lifts.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

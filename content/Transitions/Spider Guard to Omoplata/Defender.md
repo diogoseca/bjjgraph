@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard to Omoplata Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Spider Guard to Omoplata in BJJ. Recognition cues, early prevention, and escape strategies for the top player."
+description: "When Spider Guard to Omoplata threatens your shoulder, pull the elbow in, stack and pass, or roll through. Strip the grips before the leg ever swings."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the Spider Guard to Omoplata in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard to Omoplata Defender",
-  "description": "How to defend the Spider Guard to Omoplata in BJJ. Recognition cues, early prevention, and escape strategies for the top player.",
+  "description": "When Spider Guard to Omoplata threatens your shoulder, pull the elbow in, stack and pass, or roll through. Strip the grips before the leg ever swings.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

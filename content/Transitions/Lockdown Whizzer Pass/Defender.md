@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Whizzer Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Lockdown Whizzer Pass from lockdown bottom. Learn to recognize the overhook counter, maintain offensive underhook position, and prevent being flattened to preserve your lockdown attacks."
+description: "Defending the Lockdown Whizzer Pass, stay on your side and react early. Dig the underhook past their back, whip up as they shift or drop to Deep Half Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending the Lockdown Whizzer Pass from lockdow
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Whizzer Pass Defender",
-  "description": "Complete guide to defending the Lockdown Whizzer Pass from lockdown bottom. Learn to recognize the overhook counter, maintain offensive underhook position, and prevent being flattened to preserve your lockdown attacks.",
+  "description": "Defending the Lockdown Whizzer Pass, stay on your side and react early. Dig the underhook past their back, whip up as they shift or drop to Deep Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

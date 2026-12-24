@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Through to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Sit Through to Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping turtle to guard."
+description: "With Sit Through to Guard you wait for their weight to come forward, then post an arm, frame with the other and thread your near knee through to guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Sit Through to Guard in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Through to Guard Attacker",
-  "description": "How to execute Sit Through to Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping turtle to guard.",
+  "description": "With Sit Through to Guard you wait for their weight to come forward, then post an arm, frame with the other and thread your near knee through to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Spider Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Triangle from Spider Guard in BJJ. Step-by-step setup, push-pull mechanics, hip elevation timing, and chain attacks when blocked."
+description: "The Triangle from Spider Guard keeps a sleeve grip as one foot leaves the bicep. That leg swings over the shoulder and your other foot braces on their hip."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Triangle from Spider Guard in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Spider Guard Attacker",
-  "description": "Complete guide to executing the Triangle from Spider Guard in BJJ. Step-by-step setup, push-pull mechanics, hip elevation timing, and chain attacks when blocked.",
+  "description": "The Triangle from Spider Guard keeps a sleeve grip as one foot leaves the bicep. That leg swings over the shoulder and your other foot braces on their hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

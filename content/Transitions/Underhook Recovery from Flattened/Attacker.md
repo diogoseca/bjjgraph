@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Recovery from Flattened Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover the underhook from flattened half guard bottom. Step-by-step technique for frame creation, hip escapes, and underhook insertion to restore active half guard offense."
+description: "Underhook Recovery from Flattened works by small hip escapes, not big bridges. Reach deep toward their far shoulder blade, rise onto your side and get set."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to recover the underhook from flattened half guard bottom. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Recovery from Flattened Attacker",
-  "description": "Learn to recover the underhook from flattened half guard bottom. Step-by-step technique for frame creation, hip escapes, and underhook insertion to restore active half guard offense.",
+  "description": "Underhook Recovery from Flattened works by small hip escapes, not big bridges. Reach deep toward their far shoulder blade, rise onto your side and get set.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

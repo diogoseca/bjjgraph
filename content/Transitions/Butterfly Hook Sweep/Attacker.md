@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Hook Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Butterfly Hook Sweep. Step-by-step mechanics, grip strategies, timing windows, and chain attacks for finishing the sweep to mount."
+description: "The Butterfly Hook Sweep, for you on the bottom: seat your instep on their inner thigh, scoot your hips to one side, then lift and pull at the same time."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Butterfly Hook Sweep. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Hook Sweep Attacker",
-  "description": "Complete guide to executing the Butterfly Hook Sweep. Step-by-step mechanics, grip strategies, timing windows, and chain attacks for finishing the sweep to mount.",
+  "description": "The Butterfly Hook Sweep, for you on the bottom: seat your instep on their inner thigh, scoot your hips to one side, then lift and pull at the same time.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

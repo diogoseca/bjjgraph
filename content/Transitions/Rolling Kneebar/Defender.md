@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kneebar Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Rolling Kneebar in BJJ. Recognition cues, defensive options, and escape strategies when opponent rolls for kneebar from Inverted Guard."
+description: "Stopping the Rolling Kneebar starts when their hips shift sideways. Post a hand and sprawl, step your free leg over them or drive in to flatten the guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Rolling Kneebar in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kneebar Defender",
-  "description": "How to defend against Rolling Kneebar in BJJ. Recognition cues, defensive options, and escape strategies when opponent rolls for kneebar from Inverted Guard.",
+  "description": "Stopping the Rolling Kneebar starts when their hips shift sideways. Post a hand and sprawl, step your free leg over them or drive in to flatten the guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Half Butterfly to Dogfight Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Half Butterfly to Dogfight transition. Recognition cues, crossface timing, whizzer mechanics, and flattening techniques to shut down the elevation."
+description: "Stopping Half Butterfly to Dogfight means denying the underhook. Crossface hard, drive your hips low and forward, or add a whizzer if they get it."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Learn to defend the Half Butterfly to Dogfight transition. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Butterfly to Dogfight Defender",
-  "description": "Learn to defend the Half Butterfly to Dogfight transition. Recognition cues, crossface timing, whizzer mechanics, and flattening techniques to shut down the elevation.",
+  "description": "Stopping Half Butterfly to Dogfight means denying the underhook. Crossface hard, drive your hips low and forward, or add a whizzer if they get it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

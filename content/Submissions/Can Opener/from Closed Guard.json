@@ -157,7 +157,7 @@
   ],
   "attacker": {
     "name": "Can Opener Attacker",
-    "description": "How to execute Can Opener in BJJ. Attacking perspective with setup, execution, and finishing mechanics for educational awareness.",
+    "description": "The Can Opener is banned in most rule sets for the harm it can do to the neck. Inside Closed Guard, your forearms press as your elbows close in.",
     "overview": "The Can Opener attack is documented here strictly for educational and defensive awareness purposes, as this technique is banned under IBJJF rules and most competition rulesets due to its extreme injury potential to the cervical spine. The attacker applies this neck crank from inside the opponent's closed guard by interlacing fingers behind the head and using forearm pressure against the neck while pulling the head forward and down, creating dangerous compression on the cervical vertebrae. The technique exploits a mechanical trap where the defender's own closed guard prevents them from creating the distance needed to relieve pressure. Understanding the attacker's mechanics is critical for developing effective prevention and early-stage defense, but practitioners should invest their training time in legal guard-breaking alternatives such as standing breaks, toreando passing, and pressure-based methods that develop proper fundamentals without endangering training partners.",
     "key_principles": [
       "Neck compression creates intense discomfort forcing guard opening",
@@ -536,7 +536,7 @@
   },
   "defender": {
     "name": "Can Opener Defender",
-    "description": "How to defend against Can Opener in BJJ. Recognition, escape paths, and defensive strategies for cervical safety.",
+    "description": "Your neck is at stake in the Can Opener, so do not wait it out. Deny the hands with grips, pull them down or open your guard and frame on their hips.",
     "overview": "Defending the Can Opener is among the most safety-critical defensive skills in Brazilian Jiu-Jitsu, because unlike most submissions where you can progressively gauge danger and fight for position, the Can Opener targets the cervical spine with compression forces that can cause catastrophic injury with minimal warning. The defender's primary objective is prevention - maintaining grip discipline and posture control from closed guard bottom that denies the attacker the hand positioning required to initiate the technique. When prevention fails, the defender must prioritize immediate pressure relief over positional preservation, because no guard position is worth risking cervical spine damage. The defensive framework progresses through three phases: prevention through proactive grip fighting, early-stage disruption when hands reach behind the head, and emergency escape when compression begins. At every phase, the defender should be prepared to open their guard voluntarily and sacrifice position rather than absorb neck pressure. Understanding these defensive layers transforms a dangerous vulnerability into a manageable situation where the defender maintains control over their safety.",
     "key_principles": [
       "Prevention through grip discipline is the primary defense - deny hand access behind your head at all costs by maintaining strong collar and sleeve grips",

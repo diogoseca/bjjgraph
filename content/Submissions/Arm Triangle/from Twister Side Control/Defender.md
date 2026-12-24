@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Twister Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Arm Triangle from Twister Side Control. Recognize the grip transition, prevent the head-and-arm lock, and escape to safe positions."
+description: "Framing on the twist in Twister Side Control is what hands over the Arm Triangle. Pull that frame back before their grip changes, or turn in to your knees."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Arm Triangle from Twister Side Control. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Twister Side Control Defender",
-  "description": "Learn to defend the Arm Triangle from Twister Side Control. Recognize the grip transition, prevent the head-and-arm lock, and escape to safe positions.",
+  "description": "Framing on the twist in Twister Side Control is what hands over the Arm Triangle. Pull that frame back before their grip changes, or turn in to your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

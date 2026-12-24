@@ -4,7 +4,7 @@
 
 ---
 title: "Sitting Guard Pull Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Sitting Guard Pull in BJJ. Attacking perspective with setup, execution steps, and counters for guard establishment."
+description: "A Sitting Guard Pull takes grips before anything else. Angle off, bend your knees, sit down under control and set your feet as soon as you land."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Sitting Guard Pull in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sitting Guard Pull Attacker",
-  "description": "How to execute Sitting Guard Pull in BJJ. Attacking perspective with setup, execution steps, and counters for guard establishment.",
+  "description": "A Sitting Guard Pull takes grips before anything else. Angle off, bend your knees, sit down under control and set your feet as soon as you land.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

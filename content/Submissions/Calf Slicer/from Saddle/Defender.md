@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the calf slicer from saddle including early recognition, escape protocols, and safety-first tap awareness for leg lock defense."
+description: "The Calf Slicer from Saddle adds a second threat to Heel Hooks. Straighten your leg early, strip the hands from your foot or push their hips away."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the calf slicer from saddle inclu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Saddle Defender",
-  "description": "Complete defensive guide against the calf slicer from saddle including early recognition, escape protocols, and safety-first tap awareness for leg lock defense.",
+  "description": "The Calf Slicer from Saddle adds a second threat to Heel Hooks. Straighten your leg early, strip the hands from your foot or push their hips away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

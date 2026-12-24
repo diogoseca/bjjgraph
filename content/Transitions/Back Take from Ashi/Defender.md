@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Back Take from Ashi in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stay low and compact to deny the Back Take from Ashi. Once they let your leg go, turn in and close your legs around their waist, stand up or go to turtle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Back Take from Ashi in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Ashi Defender",
-  "description": "How to defend against Back Take from Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stay low and compact to deny the Back Take from Ashi. Once they let your leg go, turn in and close your legs around their waist, stand up or go to turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

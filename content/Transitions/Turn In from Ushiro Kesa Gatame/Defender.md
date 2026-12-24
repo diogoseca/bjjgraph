@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent and counter the Turn In escape from Ushiro Kesa Gatame. Recognition cues, weight adjustment strategies, and transitions to mount when the bottom player attempts to turn in."
+description: "To stop Turn In from Ushiro Kesa Gatame, keep your hips low on their ribs and control their far arm. If they rotate, drive forward or step over to mount."
 ---
 
 
@@ -82,7 +82,7 @@ description: "Learn to prevent and counter the Turn In escape from Ushiro Kesa G
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In from Ushiro Kesa Gatame Defender",
-  "description": "Learn to prevent and counter the Turn In escape from Ushiro Kesa Gatame. Recognition cues, weight adjustment strategies, and transitions to mount when the bottom player attempts to turn in.",
+  "description": "To stop Turn In from Ushiro Kesa Gatame, keep your hips low on their ribs and control their far arm. If they rotate, drive forward or step over to mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

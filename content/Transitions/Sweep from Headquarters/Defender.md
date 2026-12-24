@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Headquarters Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against sweeps from headquarters as the top player. Maintain passing position, recognize sweep setups early, and counter effectively to advance position."
+description: "To keep Headquarters against a sweep, post your leg wide and stay centered. Strip the underhook and crossface, or drive through the sweep into Mount."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend against sweeps from headquarters as the top player
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Headquarters Defender",
-  "description": "Learn to defend against sweeps from headquarters as the top player. Maintain passing position, recognize sweep setups early, and counter effectively to advance position.",
+  "description": "To keep Headquarters against a sweep, post your leg wide and stay centered. Strip the underhook and crossface, or drive through the sweep into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

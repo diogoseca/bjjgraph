@@ -93,7 +93,7 @@
   ],
   "attacker": {
     "name": "Standing to Single Leg X Attacker",
-    "description": "How to execute Standing to Single Leg X in BJJ. Attacking perspective with setup, execution steps, and counters for guard pull entry.",
+    "description": "Standing to Single Leg X is a guard pull. Take their sleeve or wrist, insert your inside hook as you drop, then lift the trapped leg to sweep at once.",
     "overview": "The Standing to Single Leg X transition is a fundamental guard pull entry that converts standing engagement into a powerful leg entanglement position. This technique allows the bottom player to bypass traditional guard establishment and immediately threaten sweeps and leg attacks from a mechanically advantageous position. The Single Leg X position provides superior control of one leg while maintaining distance management and sweep opportunities. Unlike traditional seated guard pulls, this entry creates immediate offensive pressure by compromising the opponent's base and posture simultaneously. The technique is particularly effective in no-gi grappling and modern sport BJJ competition, where dynamic guard pulling has become essential. Success depends on timing the entry during opponent movement, maintaining proper body positioning throughout the transition, and securing critical grips before the opponent can establish defensive posture.",
     "key_principles": [
       "Time entry when opponent steps forward or shifts weight onto lead leg",
@@ -409,7 +409,7 @@
   },
   "defender": {
     "name": "Standing to Single Leg X Defender",
-    "description": "How to defend against Standing to Single Leg X in BJJ. Recognition cues, defensive options, and escape strategies for the standing player.",
+    "description": "Against Standing to Single Leg X, you stay upright and fight the grips. When their level drops, sprawl, drive in with a crossface or circle sideways.",
     "overview": "Defending the Standing to Single Leg X entry requires early recognition and decisive action before the bottom player can establish their hooks and begin sweeping. As the standing player, your primary advantage is mobility and the ability to disengage before the entanglement is locked in. The critical defensive window occurs between the moment the opponent initiates their level change and the moment they secure their inside hook behind your knee. Once the full Single Leg X position is established with both hooks active, defensive options narrow significantly and you are primarily reacting to sweep and leg attack threats. Effective defense therefore depends on recognizing pre-entry cues, maintaining strong posture and base, and executing immediate counters during the transition phase rather than after the position is consolidated. Understanding the attacker's grip requirements and timing dependencies reveals specific vulnerabilities you can exploit to shut down the entry entirely.",
     "key_principles": [
       "Recognize pre-entry cues early and react before hooks are established",

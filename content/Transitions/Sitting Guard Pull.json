@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Sitting Guard Pull Attacker",
-    "description": "How to execute Sitting Guard Pull in BJJ. Attacking perspective with setup, execution steps, and counters for guard establishment.",
+    "description": "A Sitting Guard Pull takes grips before anything else. Angle off, bend your knees, sit down under control and set your feet as soon as you land.",
     "overview": "The Sitting Guard Pull from the attacker's perspective is about controlling the transition from standing to your preferred guard system. The technique requires disciplined sequencing: grips must precede the sit, the descent must be controlled rather than a fall, and guard structure must be established immediately upon landing. The attacker dictates the terms of engagement by choosing when to sit, which guard to establish, and how to use grips to prevent the opponent from capitalizing on the transition. Advanced practitioners use the sitting guard pull not as a passive retreat to bottom position but as an aggressive entry into sweep and submission chains, pulling directly into offensive sequences rather than settling into a neutral seated guard.",
     "key_principles": [
       "Establish grips before initiating the sit to maintain connection and control throughout the transition",
@@ -383,7 +383,7 @@
   },
   "defender": {
     "name": "Sitting Guard Pull Defender",
-    "description": "How to defend against Sitting Guard Pull in BJJ. Recognition cues, defensive options, and passing strategies when opponent sits to guard.",
+    "description": "Against a Sitting Guard Pull, the moment they start down is yours. Strip grips and back off, drive in with an underhook or circle and grab both ankles.",
     "overview": "Defending against the Sitting Guard Pull requires recognizing the technique early and exploiting the brief window of vulnerability during your opponent's descent. The moment an opponent commits to sitting, they sacrifice their standing base and mobility for a brief period. A prepared defender can capitalize on this transition by either preventing the guard establishment entirely through grip breaks and disengagement, or by immediately initiating a passing sequence before the guard player can settle into their preferred configuration. The defender's primary advantage is that they retain standing mobility while the guard puller is mid-transition, but this advantage is fleeting - once the opponent establishes grips, foot placement, and guard structure, the defender faces a fully functional guard game.",
     "key_principles": [
       "Recognize the guard pull setup early through grip patterns and body positioning cues to react before the opponent completes the sit",

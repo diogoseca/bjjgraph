@@ -4,7 +4,7 @@
 
 ---
 title: "Switch to Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Switch to Triangle in BJJ. Recognition cues, defensive options, and escape strategies when opponent chains into triangle."
+description: "Defending the Switch to Triangle, watch their hips shift sideways. Keep your posture, frame on the rising leg or stack your shoulder into their thigh."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against Switch to Triangle in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Switch to Triangle Defender",
-  "description": "How to defend against Switch to Triangle in BJJ. Recognition cues, defensive options, and escape strategies when opponent chains into triangle.",
+  "description": "Defending the Switch to Triangle, watch their hips shift sideways. Keep your posture, frame on the rising leg or stack your shoulder into their thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

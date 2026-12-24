@@ -133,7 +133,7 @@
   ],
   "attacker": {
     "name": "Escape Kuzure Kesa Gatame Attacker",
-    "description": "Complete guide to executing the systematic frame-and-hip escape from Kuzure Kesa Gatame. Learn incremental space creation, frame positioning, and guard recovery techniques.",
+    "description": "Escape Kuzure Kesa Gatame begins with turning your head from their chest. Your far forearm frames the hip, you shrimp in series and wedge a knee inside.",
     "overview": "Executing the frame-and-hip escape from Kuzure Kesa Gatame requires disciplined, incremental space creation rather than explosive power. The bottom player uses structural frames against the opponent's hip and shoulder to convert each hip escape movement into cumulative positional improvement. Unlike the bridge escape that relies on timing a single explosive movement, this technique rewards patience and mechanical precision, making it the higher-percentage option against larger opponents and pressure specialists. Success depends on establishing effective frames before moving the hips, maintaining those frames through each shrimp cycle, and recognizing the moment when enough space exists to insert a knee and recover guard. The technique is the cornerstone of Kuzure Kesa Gatame defense because it provides consistent forward progress with minimal energy expenditure and lower counter risk than explosive alternatives.",
     "key_principles": [
       "Frames create space, hip escapes preserve it - never move your hips without structural frames supporting the space you have created",
@@ -401,7 +401,7 @@
   },
   "defender": {
     "name": "Escape Kuzure Kesa Gatame Defender",
-    "description": "Learn to maintain Kuzure Kesa Gatame against frame-and-hip escape attempts. Master pressure adjustment, frame neutralization, and transition timing to deny systematic escapes.",
+    "description": "Stopping the Kuzure Kesa Gatame escape means collapsing the frame on your hip early, then following each shrimp so your chest stays on the bottom player.",
     "overview": "Defending against the frame-and-hip escape from Kuzure Kesa Gatame requires the top player to recognize and neutralize incremental space creation before it accumulates into a viable escape pathway. Unlike defending bridge escapes which demand explosive counter-reactions, defending frame escapes requires patient pressure maintenance, active frame destruction, and the ability to follow hip movement without losing chest-to-chest contact. The top player must address each component of the escape system: collapse the frames before they become structural, follow each hip escape with corresponding pressure adjustment, and block knee insertion attempts that convert space into guard recovery. The defender who understands the frame escape mechanics can preemptively deny the escape by eliminating the setup conditions rather than reacting to completed movements. This requires maintaining dynamic pressure that prevents the bottom player from establishing the structural frames necessary to initiate the hip escape sequence.",
     "key_principles": [
       "Collapse the free arm frame before it becomes structural - swim past or pin the elbow before the opponent loads the frame against your hip",

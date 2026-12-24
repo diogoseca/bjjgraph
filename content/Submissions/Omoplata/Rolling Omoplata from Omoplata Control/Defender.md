@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Omoplata from Omoplata Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Rolling Omoplata in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Rolling Omoplata from Omoplata Control starts when you feel the roll begin. Pull your elbow tight to your body and keep your head and spine up."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Rolling Omoplata in BJJ. Recognition, escape
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Omoplata from Omoplata Control Defender",
-  "description": "How to defend against Rolling Omoplata in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Rolling Omoplata from Omoplata Control starts when you feel the roll begin. Pull your elbow tight to your body and keep your head and spine up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

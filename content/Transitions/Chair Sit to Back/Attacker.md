@@ -4,7 +4,7 @@
 
 ---
 title: "Chair Sit to Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Chair Sit to Back in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions."
+description: "Chair Sit to Back starts on top of Turtle. Take their near hip, sit with your shin as a barrier and break them onto their side before adding hooks."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Chair Sit to Back in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chair Sit to Back Attacker",
-  "description": "How to execute Chair Sit to Back in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions.",
+  "description": "Chair Sit to Back starts on top of Turtle. Take their near hip, sit with your shin as a barrier and break them onto their side before adding hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

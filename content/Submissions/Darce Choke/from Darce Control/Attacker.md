@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Darce Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Darce Choke from established Darce Control. Step-by-step finishing mechanics, grip details, hip positioning, and counters to common defensive responses."
+description: "The Darce Choke from Darce Control begins with your arm already threaded. Check the forearm sits across the neck, then drive your shoulder into the head."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Darce Control Attacker",
-  "description": "Learn to finish the Darce Choke from established Darce Control. Step-by-step finishing mechanics, grip details, hip positioning, and counters to common defensive responses.",
+  "description": "The Darce Choke from Darce Control begins with your arm already threaded. Check the forearm sits across the neck, then drive your shoulder into the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

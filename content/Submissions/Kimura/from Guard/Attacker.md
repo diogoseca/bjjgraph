@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kimura from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "A Kimura from Guard locks a figure four on one arm from the bottom. Hip out, keep their elbow fixed to your chest and turn the wrist slowly behind their back."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kimura from Guard in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Guard Attacker",
-  "description": "How to execute Kimura from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "A Kimura from Guard locks a figure four on one arm from the bottom. Hip out, keep their elbow fixed to your chest and turn the wrist slowly behind their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

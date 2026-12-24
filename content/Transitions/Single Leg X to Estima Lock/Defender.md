@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X to Estima Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Estima Lock entry from Single Leg X-Guard in BJJ. Recognition cues, foot extraction, knee-circle defense, and counter passing for the top player."
+description: "Single Leg X to Estima Lock targets your foot. The moment your heel is cupped, boot free or circle your knee to the mat, before your calf is clamped."
 ---
 
 
@@ -82,7 +82,7 @@ description: "How to defend the Estima Lock entry from Single Leg X-Guard in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X to Estima Lock Defender",
-  "description": "How to defend the Estima Lock entry from Single Leg X-Guard in BJJ. Recognition cues, foot extraction, knee-circle defense, and counter passing for the top player.",
+  "description": "Single Leg X to Estima Lock targets your foot. The moment your heel is cupped, boot free or circle your knee to the mat, before your calf is clamped.",
   "alternateName": ["SLX to Estima Lock", "Single Leg X Estima Entry"],
   "isPartOf": {
     "@type": "WebSite",

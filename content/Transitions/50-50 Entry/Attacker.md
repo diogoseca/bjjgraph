@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute 50-50 Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The 50-50 Entry rolls from guard into a mirrored leg tangle. After threading, cross your inside leg over their thigh, pinch your knees and expose the heel."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute 50-50 Entry in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Entry Attacker",
-  "description": "How to execute 50-50 Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The 50-50 Entry rolls from guard into a mirrored leg tangle. After threading, cross your inside leg over their thigh, pinch your knees and expose the heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

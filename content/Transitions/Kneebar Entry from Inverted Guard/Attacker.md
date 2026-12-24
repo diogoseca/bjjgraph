@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Entry from Inverted Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "From Inverted Guard, the Kneebar Entry sends your outside leg behind their lead leg. Catch heel and ankle, squeeze the thigh and only then extend."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Entry from Inverted Guard Attacker",
-  "description": "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "From Inverted Guard, the Kneebar Entry sends your outside leg behind their lead leg. Catch heel and ankle, squeeze the thigh and only then extend.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

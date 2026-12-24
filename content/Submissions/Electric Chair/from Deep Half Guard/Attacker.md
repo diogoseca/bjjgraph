@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair from Deep Half Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Electric Chair in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "An Electric Chair from Deep Half Guard stretches their trapped leg as you invert and turn away. Keep the lockdown tight, and stop as soon as they tap."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Electric Chair in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair from Deep Half Guard Attacker",
-  "description": "How to execute Electric Chair in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "An Electric Chair from Deep Half Guard stretches their trapped leg as you invert and turn away. Keep the lockdown tight, and stop as soon as they tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

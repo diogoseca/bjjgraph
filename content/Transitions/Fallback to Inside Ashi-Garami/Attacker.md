@@ -4,7 +4,7 @@
 
 ---
 title: "Fallback to Inside Ashi-Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the controlled retreat from Saddle to Inside Ashi-Garami. Learn when and how to fall back to preserve leg entanglement when saddle control is compromised."
+description: "The Fallback to Inside Ashi-Garami trades the Saddle for a hold you can keep: grip the foot, open your legs, cross their hip and hook behind their knee."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the controlled retreat from Saddle to Inside Ashi-Garami. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fallback to Inside Ashi-Garami Attacker",
-  "description": "Master the controlled retreat from Saddle to Inside Ashi-Garami. Learn when and how to fall back to preserve leg entanglement when saddle control is compromised.",
+  "description": "The Fallback to Inside Ashi-Garami trades the Saddle for a hold you can keep: grip the foot, open your legs, cross their hip and hook behind their knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

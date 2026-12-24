@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl Defense Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Sprawl Defense in BJJ. Attacking perspective with setup, execution steps, and counters for takedown defense mastery."
+description: "Sprawl Defense is for a shot at your legs: hips back and down, legs kicked straight out, chest on their back, arm around the head and far arm held."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Sprawl Defense in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl Defense Attacker",
-  "description": "How to execute Sprawl Defense in BJJ. Attacking perspective with setup, execution steps, and counters for takedown defense mastery.",
+  "description": "Sprawl Defense is for a shot at your legs: hips back and down, legs kicked straight out, chest on their back, arm around the head and far arm held.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

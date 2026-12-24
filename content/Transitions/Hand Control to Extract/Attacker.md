@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Control to Extract Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Hand Control to Extract in BJJ. Attacking perspective with setup, execution steps, and counters for escaping gogoplata."
+description: "With Hand Control to Extract, you turn your chin toward the choking shin, peel their fingers off their own foot and take your head out toward the side."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Hand Control to Extract in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Control to Extract Attacker",
-  "description": "How to execute Hand Control to Extract in BJJ. Attacking perspective with setup, execution steps, and counters for escaping gogoplata.",
+  "description": "With Hand Control to Extract, you turn your chin toward the choking shin, peel their fingers off their own foot and take your head out toward the side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

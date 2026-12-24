@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Extract to Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Frame and Extract to Half Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Frame and Extract to Half Guard escapes Inside Sankaku. Press your heel to your hip, frame their hip and knee, shrimp away and close around their leg."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Frame and Extract to Half Guard in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Extract to Half Guard Attacker",
-  "description": "How to execute Frame and Extract to Half Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Frame and Extract to Half Guard escapes Inside Sankaku. Press your heel to your hip, frame their hip and knee, shrimp away and close around their leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

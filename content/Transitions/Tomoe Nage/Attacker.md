@@ -4,7 +4,7 @@
 
 ---
 title: "Tomoe Nage Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Tomoe Nage in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Tomoe Nage is a sacrifice throw from standing. Grip the collar, sit back, plant a foot on their hip and launch them overhead into Mount or Closed Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Tomoe Nage in BJJ. Attacking perspective with setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tomoe Nage Attacker",
-  "description": "How to execute Tomoe Nage in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Tomoe Nage is a sacrifice throw from standing. Grip the collar, sit back, plant a foot on their hip and launch them overhead into Mount or Closed Guard.",
   "alternateName": ["Circle Throw", "Wheel Throw"],
   "isPartOf": {
     "@type": "WebSite",

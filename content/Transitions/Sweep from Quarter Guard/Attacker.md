@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Quarter Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Sweep from Quarter Guard as the bottom player. Step-by-step guide covering underhook mechanics, timing windows, hip drive, and transitions to top position."
+description: "In the Sweep from Quarter Guard, your planted free foot gives the drive. Move your hips away before lifting, since flat hips cannot make the sweep."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Sweep from Quarter Guard as the bottom player
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Quarter Guard Attacker",
-  "description": "Learn to execute the Sweep from Quarter Guard as the bottom player. Step-by-step guide covering underhook mechanics, timing windows, hip drive, and transitions to top position.",
+  "description": "In the Sweep from Quarter Guard, your planted free foot gives the drive. Move your hips away before lifting, since flat hips cannot make the sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

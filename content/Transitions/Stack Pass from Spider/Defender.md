@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Spider Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Stack Pass from Spider Guard. Comprehensive guide covering recognition cues, framing techniques, guard recovery, and counter-sweeps for the guard player."
+description: "Each attack from Spider Guard can open you to a Stack Pass from Spider. Keep a foot or frame on them, hip escape early or invert to recover guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Stack Pass from Spider Guard. Comprehensive gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Spider Defender",
-  "description": "Learn to defend the Stack Pass from Spider Guard. Comprehensive guide covering recognition cues, framing techniques, guard recovery, and counter-sweeps for the guard player.",
+  "description": "Each attack from Spider Guard can open you to a Stack Pass from Spider. Keep a foot or frame on them, hip escape early or invert to recover guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

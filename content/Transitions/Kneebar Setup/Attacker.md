@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kneebar Setup in BJJ. Attacking perspective with setup, execution steps, and counters from Outside Ashi-Garami."
+description: "For the Kneebar Setup, wait for them to stack you from above. Turn across the straightened leg, pull the foot to your chest and lift your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Kneebar Setup in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Setup Attacker",
-  "description": "How to execute Kneebar Setup in BJJ. Attacking perspective with setup, execution steps, and counters from Outside Ashi-Garami.",
+  "description": "For the Kneebar Setup, wait for them to stack you from above. Turn across the straightened leg, pull the foot to your chest and lift your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the hip escape from back control bottom in BJJ. Detailed guide covering neck defense, seatbelt stripping, hook removal, and systematic guard recovery for escaping the most dominant position."
+description: "In Hip Escape from Back Control, you keep your chin down, clear the top hook as your hips slide toward their feet and end with their leg in your Half Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master executing the hip escape from back control bottom in BJJ. D
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Back Control Attacker",
-  "description": "Master executing the hip escape from back control bottom in BJJ. Detailed guide covering neck defense, seatbelt stripping, hook removal, and systematic guard recovery for escaping the most dominant position.",
+  "description": "In Hip Escape from Back Control, you keep your chin down, clear the top hook as your hips slide toward their feet and end with their leg in your Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

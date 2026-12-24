@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge and Roll Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Bridge and Roll escape from mount in BJJ. Complete attacking guide with setup, trapping mechanics, bridging execution, and counter responses."
+description: "For the Bridge and Roll, frame on hips or biceps, pick the weaker side, pin that arm and foot, then drive off your other foot diagonally over the shoulder."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge and Roll Attacker",
-  "description": "How to execute the Bridge and Roll escape from mount in BJJ. Complete attacking guide with setup, trapping mechanics, bridging execution, and counter responses.",
+  "description": "For the Bridge and Roll, frame on hips or biceps, pick the weaker side, pin that arm and foot, then drive off your other foot diagonally over the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

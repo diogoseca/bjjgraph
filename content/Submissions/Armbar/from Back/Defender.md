@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Armbar from Back in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Armbar from Back Control hits when you are already in a bad spot. Keep your hands joined by your chin, and if a leg swings over, turn and stack them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Armbar from Back in BJJ. Recognition, escape
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back Defender",
-  "description": "How to defend against Armbar from Back in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Armbar from Back Control hits when you are already in a bad spot. Keep your hands joined by your chin, and if a leg swings over, turn and stack them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

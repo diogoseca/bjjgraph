@@ -4,7 +4,7 @@
 
 ---
 title: "Tani Otoshi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Tani Otoshi in BJJ. Recognition cues, defensive options, and escape strategies from the valley drop sacrifice throw."
+description: "Defending Tani Otoshi, keep your weight centered or back. As they drop, sprawl your hips, take a wide step over the blocking leg or post your free hand."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Tani Otoshi in BJJ. Recognition cues, defens
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tani Otoshi Defender",
-  "description": "How to defend against Tani Otoshi in BJJ. Recognition cues, defensive options, and escape strategies from the valley drop sacrifice throw.",
+  "description": "Defending Tani Otoshi, keep your weight centered or back. As they drop, sprawl your hips, take a wide step over the blocking leg or post your free hand.",
   "alternateName": ["Valley Drop"],
   "isPartOf": {
     "@type": "WebSite",

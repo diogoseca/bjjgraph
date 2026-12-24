@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Twister Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the calf slicer from twister side control, including early recognition cues, escape sequences, and survival strategies for bottom players."
+description: "The Calf Slicer from Twister Side Control comes fast once a shin is behind your knee. Straighten the leg, guard your foot with both hands or hip out."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Complete guide to defending the calf slicer from twister side cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Twister Side Control Defender",
-  "description": "Complete guide to defending the calf slicer from twister side control, including early recognition cues, escape sequences, and survival strategies for bottom players.",
+  "description": "The Calf Slicer from Twister Side Control comes fast once a shin is behind your knee. Straighten the leg, guard your foot with both hands or hip out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

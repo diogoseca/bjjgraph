@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Knee Shield Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide for stopping the knee slice pass from knee shield half guard. Learn recognition cues, frame maintenance, hip escape timing, and counter sweep opportunities."
+description: "Keep your shield up against the Knee Slice from Knee Shield. Protect your head and ankle, hip escape to angle the shield again or sweep as they lean in."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide for stopping the knee slice pass from kne
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Knee Shield Defender",
-  "description": "Complete defensive guide for stopping the knee slice pass from knee shield half guard. Learn recognition cues, frame maintenance, hip escape timing, and counter sweep opportunities.",
+  "description": "Keep your shield up against the Knee Slice from Knee Shield. Protect your head and ankle, hip escape to angle the shield again or sweep as they lean in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

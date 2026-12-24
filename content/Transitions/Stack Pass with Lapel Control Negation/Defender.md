@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass with Lapel Control Negation Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Stack Pass with Lapel Control Negation in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "From Ringworm Guard, answer Stack Pass with Lapel Control Negation early: hip escape to tighten the lapel, frame with your free leg or load a sweep."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Stack Pass with Lapel Control Negation in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass with Lapel Control Negation Defender",
-  "description": "How to defend against Stack Pass with Lapel Control Negation in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "From Ringworm Guard, answer Stack Pass with Lapel Control Negation early: hip escape to tighten the lapel, frame with your free leg or load a sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

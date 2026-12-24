@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Guard from Truck Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Roll to Guard escape from Truck bottom. Master the timing, rolling mechanics, leg extraction, and guard recovery to escape this dangerous position."
+description: "Roll to Guard from Truck asks you to tuck your chin, push their boot away and post a hand. Then roll over your shoulder and face them with your frames."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Roll to Guard escape from Truck bo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Guard from Truck Attacker",
-  "description": "Complete guide to executing the Roll to Guard escape from Truck bottom. Master the timing, rolling mechanics, leg extraction, and guard recovery to escape this dangerous position.",
+  "description": "Roll to Guard from Truck asks you to tuck your chin, push their boot away and post a hand. Then roll over your shoulder and face them with your frames.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

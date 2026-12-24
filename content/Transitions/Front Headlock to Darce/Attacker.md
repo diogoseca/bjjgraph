@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Darce Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Front Headlock to Darce in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Front Headlock to Darce digs an underhook below their near arm and locks a figure four. Circle toward the choking side and drop your hip to the mat."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Front Headlock to Darce in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Darce Attacker",
-  "description": "How to execute Front Headlock to Darce in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Front Headlock to Darce digs an underhook below their near arm and locks a figure four. Circle toward the choking side and drop your hip to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

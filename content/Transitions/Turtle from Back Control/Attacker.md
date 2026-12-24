@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle from Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the back control to turtle escape in BJJ. Learn systematic hook removal, hip escape mechanics, neck defense priorities, and sequential escape methodology for escaping the most dominant position."
+description: "Turtle from Back Control is a patient escape: fight the choking hand, peel the seatbelt, clear the near hook, hip escape and bring your knees under you."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the back control to turtle escape in BJJ. Learn systematic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle from Back Control Attacker",
-  "description": "Master the back control to turtle escape in BJJ. Learn systematic hook removal, hip escape mechanics, neck defense priorities, and sequential escape methodology for escaping the most dominant position.",
+  "description": "Turtle from Back Control is a patient escape: fight the choking hand, peel the seatbelt, clear the near hook, hip escape and bring your knees under you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

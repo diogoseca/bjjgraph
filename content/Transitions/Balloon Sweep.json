@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Balloon Sweep Attacker",
-    "description": "How to execute the Balloon Sweep from Closed Guard in BJJ. Attacking perspective with setup requirements, step-by-step execution, counters, and chain attacks.",
+    "description": "For the Balloon Sweep, grip the collar, uncross your ankles and slide a foot inside. Lift with your hips as they press in and tip them over you into Mount.",
     "overview": "The Balloon Sweep is executed from closed guard bottom by combining an explosive upward hip extension with a coordinated upper body pull to vertically displace and sweep the opponent to mount. The technique exploits the opponent's forward pressure by loading their weight onto a butterfly hook or posting foot, then launching them over your center line with a synchronized lift-and-pull motion. Unlike lateral sweeps that require angular hip movement, the Balloon Sweep uses vertical displacement as its primary off-balancing mechanism, making it uniquely effective against opponents who maintain strong low bases and resist traditional sweep directions. Mastery of this technique requires developing sensitivity to weight distribution, precise timing of the explosive phase, and the ability to maintain upper body control throughout the entire sweeping arc into the mount transition.",
     "key_principles": [
       "Maintain strong upper body control through collar and sleeve grips throughout the entire sweep",
@@ -421,7 +421,7 @@
   },
   "defender": {
     "name": "Balloon Sweep Defender",
-    "description": "How to defend against the Balloon Sweep in BJJ. Recognition cues, defensive options, posture recovery, and counter strategies from closed guard top.",
+    "description": "Kill the Balloon Sweep early by keeping your head over your hips. Break their collar grip, post a leg wide and drive your hips back, or stand in base.",
     "overview": "Defending the Balloon Sweep requires the top player in closed guard to recognize the sweep's loading sequence early and disrupt it before the explosive phase generates enough vertical force to displace your base. The Balloon Sweep is particularly dangerous because it exploits the forward weight distribution that many guard top players adopt to maintain pressure, turning your offensive posture into a vulnerability. Effective defense begins with posture awareness: if your weight is loaded forward onto your hands and your head is near the opponent's chest, you are already in the sweep's danger zone. The defensive priority hierarchy is: maintain structural posture first, deny the collar grip second, prevent hook insertion third, and counter the lift direction last. Understanding this progression allows you to intervene at the earliest possible stage rather than fighting the sweep once it has full momentum.",
     "key_principles": [
       "Maintain upright posture with head over hips to prevent forward weight loading that enables the sweep",

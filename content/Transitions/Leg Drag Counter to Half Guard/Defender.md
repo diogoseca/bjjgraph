@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Counter to Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag Counter to Half Guard in BJJ. Recognition cues, defensive options, and strategies to maintain leg drag control."
+description: "Stopping the Leg Drag Counter to Half Guard as the passer: press your hips in and keep the dragged leg tight, or move on to Side Control or the back."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Leg Drag Counter to Half Guard in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Counter to Half Guard Defender",
-  "description": "How to defend against Leg Drag Counter to Half Guard in BJJ. Recognition cues, defensive options, and strategies to maintain leg drag control.",
+  "description": "Stopping the Leg Drag Counter to Half Guard as the passer: press your hips in and keep the dragged leg tight, or move on to Side Control or the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

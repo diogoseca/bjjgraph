@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine from Guillotine Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and escape the Ten Finger Guillotine from Guillotine Control. Recognition cues, escape timing, and survival techniques."
+description: "Defending the Ten Finger Guillotine from Guillotine Control, stop the second hand joining the first. If it does, turn your chin in and swim an arm inside."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and escape the Ten Finger Guillotine from Guillotine
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine from Guillotine Control Defender",
-  "description": "How to defend and escape the Ten Finger Guillotine from Guillotine Control. Recognition cues, escape timing, and survival techniques.",
+  "description": "Defending the Ten Finger Guillotine from Guillotine Control, stop the second hand joining the first. If it does, turn your chin in and swim an arm inside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

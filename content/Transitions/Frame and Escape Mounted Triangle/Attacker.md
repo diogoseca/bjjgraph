@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Escape Mounted Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the frame and escape technique from mounted triangle bottom. Step-by-step defensive methodology for creating space through structural framing and recovering guard position."
+description: "Frame and Escape Mounted Triangle starts with your chin tucked and a forearm on their hip. Shrimp again and again, add a knee shield and draw your arm out."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the frame and escape technique from mounted triangle bottom
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Escape Mounted Triangle Attacker",
-  "description": "Master the frame and escape technique from mounted triangle bottom. Step-by-step defensive methodology for creating space through structural framing and recovering guard position.",
+  "description": "Frame and Escape Mounted Triangle starts with your chin tucked and a forearm on their hip. Shrimp again and again, add a knee shield and draw your arm out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -104,7 +104,7 @@
   ],
   "attacker": {
     "name": "Sweep from Clamp Guard Attacker",
-    "description": "Master the offensive sweep from Clamp Guard. Learn to time sweep entries, exploit compromised base from arm isolation, and achieve mount through precise hip mechanics.",
+    "description": "The Sweep from Clamp Guard waits until they drive forward or try to pull the arm free. Keep the clamp until they roll, then climb on top into Mount.",
     "overview": "Executing the Sweep from Clamp Guard requires understanding how arm isolation fundamentally compromises your opponent's balance architecture. With one arm trapped, your opponent's ability to post and base is reduced by half, creating directional vulnerabilities that do not exist against a fully-based opponent. The key is reading when your opponent's remaining base is weakest — typically when they drive forward, reach with their free arm, or attempt to extract the trapped arm — and timing your sweep to exploit that precise moment of maximum instability. The sweep becomes a systemic weapon when combined with submission threats: each armbar or triangle attempt forces defensive reactions that degrade base, creating the exact conditions the sweep requires.",
     "key_principles": [
       "Exploit the single-arm base deficit by directing sweep force toward the side where the opponent cannot post due to the clamp",
@@ -372,7 +372,7 @@
   },
   "defender": {
     "name": "Sweep from Clamp Guard Defender",
-    "description": "Learn to defend and counter the Sweep from Clamp Guard. Recognition cues, base maintenance strategies, and counter-attack options for the top player caught in clamp.",
+    "description": "Facing a Sweep from Clamp Guard with your arm caught, save the free hand for posting. Widen your base, stay low and do not drive into the clamp.",
     "overview": "Defending the Sweep from Clamp Guard begins with recognizing that your compromised base from the arm trap makes you inherently vulnerable to directional sweeps. The primary defensive priority is maintaining your free arm as a dedicated posting point rather than committing it to extraction or attacks. Base width, hip positioning, and weight distribution become critical when only one arm is available for structural support. Understanding the sweep triggers — forward weight shift, free arm commitment, and posture changes — allows you to avoid the positions where the sweep becomes high-percentage. The most effective defense operates on two levels simultaneously: preventing the sweep through base management while actively working to extract the trapped arm and escape the clamp entirely.",
     "key_principles": [
       "Keep your free arm available for basing at all times — never commit it to extraction or offense when sweep threat is active",

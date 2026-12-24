@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Jailbreak Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to enter the Jailbreak from bottom half guard. Underhook timing, chin tuck, inversion load, and the chain into the explosive 10th Planet escape junction."
+description: "Half Guard to Jailbreak uses their crossface pressure against them. Win the same side underhook, tuck your chin and turn toward your trapped leg side."
 ---
 
 
@@ -116,7 +116,7 @@ description: "How to enter the Jailbreak from bottom half guard. Underhook timin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Jailbreak Attacker",
-  "description": "How to enter the Jailbreak from bottom half guard. Underhook timing, chin tuck, inversion load, and the chain into the explosive 10th Planet escape junction.",
+  "description": "Half Guard to Jailbreak uses their crossface pressure against them. Win the same side underhook, tuck your chin and turn toward your trapped leg side.",
   "alternateName": ["Half Guard Jailbreak Entry", "Underhook to Jailbreak"],
   "isPartOf": {
     "@type": "WebSite",

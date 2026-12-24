@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock from Estima Lock Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Estima Lock finish from Estima Lock control. Step-by-step guide covering grip mechanics, dorsiflexion pressure, and competition strategy."
+description: "With the Estima Lock already held in Estima Lock Control, check your figure four, deal with their free leg and keep their heel fixed as you press."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Estima Lock finish from Estima Lock control. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock from Estima Lock Control Attacker",
-  "description": "Learn to execute the Estima Lock finish from Estima Lock control. Step-by-step guide covering grip mechanics, dorsiflexion pressure, and competition strategy.",
+  "description": "With the Estima Lock already held in Estima Lock Control, check your figure four, deal with their free leg and keep their heel fixed as you press.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

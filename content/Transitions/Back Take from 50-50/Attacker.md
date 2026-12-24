@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from 50-50 Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Back Take from 50-50 in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "With the Back Take from 50-50, reach over for an upper body hold and grab their near hip before untangling. Then rotate around them and lock a seat belt."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Back Take from 50-50 in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from 50-50 Attacker",
-  "description": "How to execute Back Take from 50-50 in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "With the Back Take from 50-50, reach over for an upper body hold and grab their near hip before untangling. Then rotate around them and lock a seat belt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

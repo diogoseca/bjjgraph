@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Armbar from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "On the Armbar from Mount, go after the arm they push you with. Their thumb should point up, and your knees pinch once your leg is over the head."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Armbar from Mount in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Mount Attacker",
-  "description": "How to execute Armbar from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "On the Armbar from Mount, go after the arm they push you with. Their thumb should point up, and your knees pinch once your leg is over the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

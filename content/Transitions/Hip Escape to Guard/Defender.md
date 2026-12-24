@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape to Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent the Hip Escape to Guard in BJJ. Recognition cues, retention strategies, and counters for maintaining Gift Wrap control against escape attempts."
+description: "Stopping Hip Escape to Guard from the Gift Wrap: drive your hips after theirs, keep your chest on their back and attack the neck when their hand leaves it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to prevent the Hip Escape to Guard in BJJ. Recognition cues, r
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape to Guard Defender",
-  "description": "How to prevent the Hip Escape to Guard in BJJ. Recognition cues, retention strategies, and counters for maintaining Gift Wrap control against escape attempts.",
+  "description": "Stopping Hip Escape to Guard from the Gift Wrap: drive your hips after theirs, keep your chest on their back and attack the neck when their hand leaves it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi to Leg Knot Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the weave from outside ashi-garami into the Leg Knot in BJJ. Recognition cues, leg extraction, spinning to single leg X, and counter strategy."
+description: "Defending Outside Ashi to Leg Knot means stopping the over-step. Kick the trapped leg out, frame on their knee or spin in before the foot goes under."
 ---
 
 
@@ -82,7 +82,7 @@ description: "How to defend the weave from outside ashi-garami into the Leg Knot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi to Leg Knot Defender",
-  "description": "How to defend the weave from outside ashi-garami into the Leg Knot in BJJ. Recognition cues, leg extraction, spinning to single leg X, and counter strategy.",
+  "description": "Defending Outside Ashi to Leg Knot means stopping the over-step. Kick the trapped leg out, frame on their knee or spin in before the foot goes under.",
   "alternateName": ["Leg Weave to Leg Knot", "Cross-Leg Entry to Leg Knot"],
   "isPartOf": {
     "@type": "WebSite",

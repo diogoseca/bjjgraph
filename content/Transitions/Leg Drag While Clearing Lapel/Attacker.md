@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag While Clearing Lapel Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag While Clearing Lapel in BJJ. Attacking perspective with setup, execution steps, and counters for passing lapel guard systems."
+description: "Leg Drag While Clearing Lapel uses the drag itself to help strip the wrap. Finish with your chest on their near hip and take a crossface or underhook."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Leg Drag While Clearing Lapel in BJJ. Attacking per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag While Clearing Lapel Attacker",
-  "description": "How to execute Leg Drag While Clearing Lapel in BJJ. Attacking perspective with setup, execution steps, and counters for passing lapel guard systems.",
+  "description": "Leg Drag While Clearing Lapel uses the drag itself to help strip the wrap. Finish with your chest on their near hip and take a crossface or underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

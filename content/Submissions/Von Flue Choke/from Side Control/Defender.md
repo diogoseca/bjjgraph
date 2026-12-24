@@ -4,7 +4,7 @@
 
 ---
 title: "Von Flue Choke from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Von Flue Choke in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Von Flue Choke from Side Control starts by letting go of your own guillotine. Then frame on their chest or turn in and push their hips away."
 ---
 
 
@@ -106,7 +106,7 @@ description: "How to defend against Von Flue Choke in BJJ. Recognition, escape p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Von Flue Choke from Side Control Defender",
-  "description": "How to defend against Von Flue Choke in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Von Flue Choke from Side Control starts by letting go of your own guillotine. Then frame on their chest or turn in and push their hips away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

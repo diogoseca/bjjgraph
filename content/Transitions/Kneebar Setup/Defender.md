@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar Setup in BJJ. Recognition cues, defensive options, and escape strategies from Outside Ashi-Garami."
+description: "On top in Outside Ashi-Garami, stop the Kneebar Setup by bending your knee and hiding the heel. Step over toward them or stack them before it locks."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kneebar Setup in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Setup Defender",
-  "description": "How to defend against Kneebar Setup in BJJ. Recognition cues, defensive options, and escape strategies from Outside Ashi-Garami.",
+  "description": "On top in Outside Ashi-Garami, stop the Kneebar Setup by bending your knee and hiding the heel. Step over toward them or stack them before it locks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

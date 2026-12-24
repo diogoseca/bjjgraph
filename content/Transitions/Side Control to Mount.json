@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Side Control to Mount Attacker",
-    "description": "How to execute Side Control to Mount in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Side Control to Mount depends on timing. Hold their near arm, move your hips toward the head, lift the near knee over in a high arc and settle your weight.",
     "overview": "As the top player, your objective is to convert a stable side control pin into mount by isolating the near-side arm, collapsing the opponent's frames, and stepping your near leg over their body in a wide, high arc while never letting your chest pressure leak. The transition lives or dies on timing: you advance when frames collapse, when the opponent turns into you to recover guard, or in the exhausted moment immediately after they finish a bridge. Maintaining a crossface and constant shoulder weight throughout the step-over is what prevents the two primary failure modes - the opponent turning away to turtle, or catching your trailing leg in half guard - so treat the movement as dragging your chest across their sternum rather than lifting and reaching with the leg. Done correctly, this is one of the highest-percentage advances in jiu-jitsu and the gateway to the mount submission system.",
     "key_principles": [
       "Maintain heavy shoulder pressure throughout the transition to prevent opponent creating space",
@@ -446,7 +446,7 @@
   },
   "defender": {
     "name": "Side Control to Mount Defender",
-    "description": "How to defend against Side Control to Mount in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "To block Side Control to Mount, turn your hips in and bring a knee shield across, bridge toward the side their leg leaves, or turn away with elbow tight.",
     "overview": "Defending the side control to mount transition is one of the most critical defensive skills in Brazilian Jiu-Jitsu, as allowing mount represents a significant positional downgrade that dramatically increases submission vulnerability and scoring deficit. The defender's primary objective is to recognize the transition attempt early through tactile and visual cues, then deploy the appropriate defensive response before the top player completes the step-over. Effective defense requires understanding that the transition has distinct phases - hip shift, arm isolation, leg step-over, and consolidation - each offering a different window for defensive intervention. The earlier you disrupt the sequence, the higher your success rate. Late-stage defense (once the first leg is already over) becomes exponentially harder and often results in half guard at best. Training this defense systematically builds the proprioceptive awareness needed to feel the weight shift that precedes every mount transition attempt, allowing you to launch preemptive frames and hip movement before the top player commits to the step-over.",
     "key_principles": [
       "Maintain active frames at all times in side control - your near-side forearm against their hip and far-side hand controlling their shoulder or bicep prevents the step-over setup",

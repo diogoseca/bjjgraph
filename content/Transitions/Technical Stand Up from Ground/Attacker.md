@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up from Ground Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Technical Stand Up from Ground. Step-by-step mechanics covering hand posting, kick-through, defensive framing, and safe return to standing in BJJ."
+description: "With the Technical Stand Up from Ground, post a hand behind your hip, lift on your support foot and kick a leg through, keeping your other arm as a frame."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Technical Stand Up from Ground. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up from Ground Attacker",
-  "description": "Learn to execute the Technical Stand Up from Ground. Step-by-step mechanics covering hand posting, kick-through, defensive framing, and safe return to standing in BJJ.",
+  "description": "With the Technical Stand Up from Ground, post a hand behind your hip, lift on your support foot and kick a leg through, keeping your other arm as a frame.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

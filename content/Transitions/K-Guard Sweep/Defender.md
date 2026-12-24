@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the K-Guard Sweep in BJJ. Recognition cues, defensive options, and systematic approaches to neutralizing inverted hook sweeps and advancing position."
+description: "Against the K-Guard Sweep, you keep your hips back and low, backstep the trapped leg out of the hook or crossface them flat before the hooks load."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending the K-Guard Sweep in BJJ. Recognition cues, defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard Sweep Defender",
-  "description": "Master defending the K-Guard Sweep in BJJ. Recognition cues, defensive options, and systematic approaches to neutralizing inverted hook sweeps and advancing position.",
+  "description": "Against the K-Guard Sweep, you keep your hips back and low, backstep the trapped leg out of the hook or crossface them flat before the hooks load.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Fallback to Inside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to recognize and exploit the transition window when your opponent retreats from Saddle to Inside Ashi. Defensive strategies for escaping during leg reconfiguration."
+description: "When they use the Saddle Fallback to Inside Ashi, their hold loosens. Hip out, block the leg from crossing your hip or strip the ankle grip with both hands."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Learn to recognize and exploit the transition window when your opp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Fallback to Inside Ashi Defender",
-  "description": "Learn to recognize and exploit the transition window when your opponent retreats from Saddle to Inside Ashi. Defensive strategies for escaping during leg reconfiguration.",
+  "description": "When they use the Saddle Fallback to Inside Ashi, their hold loosens. Hip out, block the leg from crossing your hip or strip the ankle grip with both hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

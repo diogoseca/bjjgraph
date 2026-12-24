@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Russian Cowboy Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the Bow and Arrow Choke from Russian Cowboy. Learn collar grip setups, leg extension mechanics, and finishing details from single-hook back control."
+description: "With one hook already in from Russian Cowboy, the Bow and Arrow Choke mostly needs the collar. Go to your back, extend that leg and arch away."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Complete attacking guide for the Bow and Arrow Choke from Russian 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Russian Cowboy Attacker",
-  "description": "Complete attacking guide for the Bow and Arrow Choke from Russian Cowboy. Learn collar grip setups, leg extension mechanics, and finishing details from single-hook back control.",
+  "description": "With one hook already in from Russian Cowboy, the Bow and Arrow Choke mostly needs the collar. Go to your back, extend that leg and arch away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

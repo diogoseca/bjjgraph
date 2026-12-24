@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Armbar from Side Control in BJJ. Attacking perspective covering setup, arm isolation, step-over transition, and finishing mechanics."
+description: "The Armbar from Side Control starts by trapping the near arm. Step over the head only once it is fully isolated, and keep your hips tight to the shoulder."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Armbar from Side Control in BJJ. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Side Control Attacker",
-  "description": "How to execute the Armbar from Side Control in BJJ. Attacking perspective covering setup, arm isolation, step-over transition, and finishing mechanics.",
+  "description": "The Armbar from Side Control starts by trapping the near arm. Step over the head only once it is fully isolated, and keep your hips tight to the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

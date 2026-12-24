@@ -118,7 +118,7 @@
   ],
   "attacker": {
     "name": "Shin-to-Shin Sweep Attacker",
-    "description": "Master executing the Shin-to-Shin Sweep in BJJ. Step-by-step guide covering grip setup, hip mechanics, elevation timing, and chain attacks when sweep is defended.",
+    "description": "The Shin-to-Shin Sweep is timed to their forward weight. Sit up to load your hips, pull hard with your grips, lift with the shin and settle heavy on top.",
     "overview": "Executing the Shin-to-Shin Sweep requires precise coordination of three biomechanical elements: shin-driven elevation through the perpendicular connection, upper body pulling to break opponent's posture, and explosive hip extension to generate sweeping force. The attacker must read the opponent's weight distribution to select the optimal sweep direction — directly backward when weight is centered, or laterally when weight shifts to one side. The sweep's effectiveness depends heavily on timing the explosive phase to coincide with the opponent's forward weight commitment, turning their own pressure into the momentum that completes the technique. Mastery involves developing sensitivity to weight shifts through the shin connection, establishing dominant grips before initiating the sweep, and maintaining sweep pressure even during partial success to prevent the opponent from recovering base.",
     "key_principles": [
       "Generate three simultaneous forces: shin elevation, upper body pull, and hip extension working together",
@@ -401,7 +401,7 @@
   },
   "defender": {
     "name": "Shin-to-Shin Sweep Defender",
-    "description": "Learn to defend and counter the Shin-to-Shin Sweep in BJJ. Recognition cues, base recovery strategies, and counter-attacks to shut down sweep attempts.",
+    "description": "Against the Shin-to-Shin Sweep, you are on top. Strip their grips, post your far hand with hips back, or step sideways over the shin that is lifting you.",
     "overview": "Defending the Shin-to-Shin Sweep requires understanding the three forces driving the technique — shin elevation, upper body pull, and hip extension — and systematically removing at least one of them before the explosive phase begins. The defender (top player) must recognize the sweep setup through changes in shin pressure, grip establishment patterns, and the guard player's postural adjustment from reclined to seated. Early recognition is the most effective defense, as once all three forces coordinate simultaneously, even excellent base becomes difficult to maintain. The defender's strategic priority is neutralizing the sweep threat without over-committing to a defense that opens secondary attacks like single leg X entries or back takes.",
     "key_principles": [
       "Recognize the sweep setup early through changes in shin pressure direction and opponent sitting up to load hips",

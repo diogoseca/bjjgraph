@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Vaporizer Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to maintain the Vaporizer and counter escape attempts in BJJ. Recognition cues, re-tightening protocols, and capitalizing on escape failures."
+description: "From the bottom, you stop the Escape from Vaporizer by tightening the lockdown and whipping up, hitting Old School as they widen or going to the back."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to maintain the Vaporizer and counter escape attempts in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Vaporizer Defender",
-  "description": "Learn to maintain the Vaporizer and counter escape attempts in BJJ. Recognition cues, re-tightening protocols, and capitalizing on escape failures.",
+  "description": "From the bottom, you stop the Escape from Vaporizer by tightening the lockdown and whipping up, hitting Old School as they widen or going to the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

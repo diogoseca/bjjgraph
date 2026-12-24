@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura from Side Control in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Under a Side Control Kimura, glue your near elbow to your ribs. Hold your belt before the elbow lifts, or turn toward their legs to ease the shoulder."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kimura from Side Control in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Side Control Defender",
-  "description": "How to defend against Kimura from Side Control in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Under a Side Control Kimura, glue your near elbow to your ribs. Hold your belt before the elbow lifts, or turn toward their legs to ease the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

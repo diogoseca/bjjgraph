@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Single Leg X Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "To stop a Single Leg X Entry, deny the ankle grip. Backstep your leg out before the hook lands, sprawl onto their hip frame or circle and strip the grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Single Leg X Entry in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Entry Defender",
-  "description": "How to defend against Single Leg X Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "To stop a Single Leg X Entry, deny the ankle grip. Backstep your leg out before the hook lands, sprawl onto their hip frame or circle and strip the grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Gogoplata in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Gogoplata starts before their foot locks behind your head: posture and stack. Turn your chin into the knee crook and never pull straight back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Gogoplata in BJJ. Recognition cues, defensiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata Defender",
-  "description": "How to defend against Gogoplata in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Gogoplata starts before their foot locks behind your head: posture and stack. Turn your chin into the knee crook and never pull straight back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

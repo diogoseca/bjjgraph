@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Distance Creation Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Frame and Distance Creation in BJJ. Recognition cues, defensive options, and strategies for maintaining ankle lock control against framing escapes."
+description: "Frame and Distance Creation threatens your Straight Ankle Lock. Keep your chest tight to their leg, swim inside the frames or move to inside ashi-garami."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Frame and Distance Creation in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Distance Creation Defender",
-  "description": "How to defend against Frame and Distance Creation in BJJ. Recognition cues, defensive options, and strategies for maintaining ankle lock control against framing escapes.",
+  "description": "Frame and Distance Creation threatens your Straight Ankle Lock. Keep your chest tight to their leg, swim inside the frames or move to inside ashi-garami.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

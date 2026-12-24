@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from Darce Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to counter the Frame Escape from Darce in BJJ. Techniques for maintaining Darce control, defeating frames, and transitioning when escape is attempted."
+description: "Defending the Frame Escape from Darce means breaking their frames early. Press with your shoulder, keep your elbows pinched and drive your hips into them."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to counter the Frame Escape from Darce in BJJ. Techniques fo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from Darce Defender",
-  "description": "Learn to counter the Frame Escape from Darce in BJJ. Techniques for maintaining Darce control, defeating frames, and transitioning when escape is attempted.",
+  "description": "Defending the Frame Escape from Darce means breaking their frames early. Press with your shoulder, keep your elbows pinched and drive your hips into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

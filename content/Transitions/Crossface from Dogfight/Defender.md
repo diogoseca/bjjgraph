@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface from Dogfight Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Crossface from Dogfight in BJJ. Recognition cues, defensive techniques, and counter-attacks for the bottom player in dogfight."
+description: "Against the Crossface from Dogfight, tuck your chin toward your underhook side and keep driving forward, or duck under the crossface and take the back."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and counter the Crossface from Dogfight in BJJ. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface from Dogfight Defender",
-  "description": "Learn to defend and counter the Crossface from Dogfight in BJJ. Recognition cues, defensive techniques, and counter-attacks for the bottom player in dogfight.",
+  "description": "Against the Crossface from Dogfight, tuck your chin toward your underhook side and keep driving forward, or duck under the crossface and take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

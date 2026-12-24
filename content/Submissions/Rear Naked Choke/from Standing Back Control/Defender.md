@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Standing Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the rear naked choke from standing back control. Covers recognition cues, grip fighting, escape sequences, and safe tapping protocols."
+description: "Defending the Rear Naked Choke from Standing Back Control means holding your balance as you guard the neck. Put both hands up, tuck your chin and turn to them."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to defend and escape the rear naked choke from standing back
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Standing Back Control Defender",
-  "description": "Learn to defend and escape the rear naked choke from standing back control. Covers recognition cues, grip fighting, escape sequences, and safe tapping protocols.",
+  "description": "Defending the Rear Naked Choke from Standing Back Control means holding your balance as you guard the neck. Put both hands up, tuck your chin and turn to them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

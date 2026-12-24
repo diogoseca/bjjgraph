@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda from Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Anaconda from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Anaconda from Turtle is a setup from on top that ends in Anaconda Control. Lock a figure four before rolling, then squeeze and adjust your angle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Anaconda from Turtle in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda from Turtle Attacker",
-  "description": "How to execute Anaconda from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Anaconda from Turtle is a setup from on top that ends in Anaconda Control. Lock a figure four before rolling, then squeeze and adjust your angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

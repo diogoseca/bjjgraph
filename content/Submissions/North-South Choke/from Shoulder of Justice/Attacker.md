@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Shoulder of Justice Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the North-South Choke from Shoulder of Justice. Step-by-step guide covering grip transition, hip positioning, and finishing mechanics."
+description: "The North-South Choke from Shoulder of Justice keeps your chest on them while the crossface becomes a neck wrap. Creep your hips round so no frame gets in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the North-South Choke from Shoulder of Justice. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Shoulder of Justice Attacker",
-  "description": "Learn to execute the North-South Choke from Shoulder of Justice. Step-by-step guide covering grip transition, hip positioning, and finishing mechanics.",
+  "description": "The North-South Choke from Shoulder of Justice keeps your chest on them while the crossface becomes a neck wrap. Creep your hips round so no frame gets in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

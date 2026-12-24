@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Japanese Necktie Setup Attacker",
-    "description": "How to execute Japanese Necktie Setup in BJJ. Attacking perspective with setup, execution steps, and counters from front headlock position.",
+    "description": "The Japanese Necktie Setup is your choke on a turtled opponent. Keep your choking elbow pointing down and step your far leg over their back to roll.",
     "overview": "The Japanese Necktie Setup is a sophisticated transition from Front Headlock control that capitalizes on the opponent's defensive turtle position. This technique creates a powerful blood choke by threading the arm under the opponent's neck while establishing a specific body configuration that amplifies pressure. Unlike traditional front chokes that rely purely on arm strength, the Japanese Necktie uses body positioning and weight distribution to generate overwhelming force. The setup phase is critical—proper arm threading, head positioning, and hip placement determine whether the submission becomes viable. When executed correctly, this transition catches opponents off-guard because it appears to be a standard front headlock attack until the choking mechanism suddenly materializes. The technique gained prominence in modern no-gi competition due to its effectiveness against defensive turtling and its ability to finish from seemingly neutral scramble positions.",
     "key_principles": [
       "Establish dominant front headlock control before attempting arm thread",
@@ -426,7 +426,7 @@
   },
   "defender": {
     "name": "Japanese Necktie Setup Defender",
-    "description": "How to defend against Japanese Necktie Setup in BJJ. Recognition cues, defensive options, and escape strategies from front headlock.",
+    "description": "Defending the Japanese Necktie Setup, you tuck your chin and keep elbows tight, then strip the wrist, block the roll with a posted hand or turn in.",
     "overview": "Defending the Japanese Necktie Setup requires immediate recognition and decisive action from the moment the attacker begins threading their arm under your neck. This is a time-critical defensive situation because once the arm is deep and hands are locked, the subsequent roll and choke finish become extremely difficult to stop. Your primary defensive window exists during the arm-threading phase and before the attacker captures your far arm—once both controls are established, escape probability drops dramatically.\n\nThe defender's strategic priority follows a clear hierarchy: first, prevent the arm from threading deep under the neck by keeping elbows tight and chin tucked; second, fight to keep the far arm free so you can post and block the roll; third, if the setup is partially established, create angles and movement to disrupt the attacker's body alignment before they can initiate the roll. Understanding that the Japanese Necktie requires a very specific body configuration to finish means that disrupting any single element—arm depth, far arm control, or rolling angle—can neutralize the entire attack.",
     "key_principles": [
       "Tuck chin immediately and drive it toward your chest to block arm threading depth under your neck",

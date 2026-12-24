@@ -88,7 +88,7 @@
   ],
   "attacker": {
     "name": "Turtle Flatten to Side Control Attacker",
-    "description": "How to execute Turtle Flatten to Side Control in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Turtle Flatten to Side Control skips the hook battle of a back take. Drive your chest and near knee sideways until they go flat, then circle to the side.",
     "overview": "From turtle top, the flatten is your structural answer to an opponent who is shutting down the back take. Where the back take asks you to win the hand fight, establish a seatbelt, and insert hooks against a moving target, the flatten ignores that race entirely and instead attacks the geometry of the four-point base, collapsing it laterally so the opponent ends up belly-down with no platform for granby rolls, sit-throughs, or stand-ups. Your job as the attacker is to win two control points — a hip anchor and an upper-body tie — and then convert lateral drive into a seamless circle to crossface-and-underhook side control before the opponent can reorganize. Done correctly, it trades the volatility of a back-take scramble for the reliability of a pin, which is exactly why it shines in competition when you need guaranteed positional advancement over a low-percentage finish chase.",
     "key_principles": [
       "Control the near hip to prevent re-turtling and block guard recovery attempts",
@@ -395,7 +395,7 @@
   },
   "defender": {
     "name": "Turtle Flatten to Side Control Defender",
-    "description": "How to defend against Turtle Flatten to Side Control in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Under Turtle Flatten to Side Control, keep a compact turtle that never sits still. As the drive starts, roll away, sit through or post your far hand and stand.",
     "overview": "Defending against the turtle flatten requires understanding the attacker's mechanical goal: collapsing your four-point base laterally to drive you flat, then circling to establish side control. As the defender in turtle, your primary objective is to recognize the flatten attempt early and respond before the attacker generates enough lateral momentum to collapse your structure. The defender's advantage lies in the fact that the flatten requires the attacker to commit their weight in a specific direction, which creates opportunities for sit-throughs, granby rolls, and standup attempts that exploit that directional commitment.\n\nThe most critical defensive window occurs between the attacker establishing their grip configuration and initiating the drive. Once the lateral drive begins with full commitment, defending becomes significantly harder because the structural mechanics favor the attacker. Effective defense therefore emphasizes early recognition of setup cues — the hip grip, the knee wedge positioning, the shift in chest pressure angle — and immediate preemptive action before the drive phase begins. If you miss the early window and are already being driven flat, the defensive priority shifts to inserting a knee or hip to recover half guard rather than attempting to re-turtle, since re-turtling against an attacker who has already broken your base is far lower percentage than accepting the partial pass and recovering guard from half guard bottom.",
     "key_principles": [
       "Recognize the flatten setup early by monitoring the attacker's grip changes, knee positioning, and pressure angle shifts before they commit to the drive",

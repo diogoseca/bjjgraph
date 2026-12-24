@@ -4,7 +4,7 @@
 
 ---
 title: "Break Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to preventing clinch breaks in BJJ. Learn grip maintenance, re-engagement timing, snap-down counters, and pressure techniques to maintain clinch control against separation attempts."
+description: "When they try to Break Clinch on you, keep an anchor grip and step after them. Pummel back inside or snap them down while their arms reach to push off."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to preventing clinch breaks in BJJ. Learn grip main
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Break Clinch Defender",
-  "description": "Complete guide to preventing clinch breaks in BJJ. Learn grip maintenance, re-engagement timing, snap-down counters, and pressure techniques to maintain clinch control against separation attempts.",
+  "description": "When they try to Break Clinch on you, keep an anchor grip and step after them. Pummel back inside or snap them down while their arms reach to push off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

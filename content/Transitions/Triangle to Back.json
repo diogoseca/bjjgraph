@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Triangle to Back Attacker",
-    "description": "How to execute Triangle to Back in BJJ. Attacking perspective with setup, execution steps, timing cues, and counter responses.",
+    "description": "Triangle to Back follows them as they turn away from your triangle. Take a grip on the far shoulder, swing your leg over, add hooks and close a seat belt.",
     "overview": "The Triangle to Back transition represents an advanced positional flow that capitalizes on opponent defensive reactions within triangle control. When an opponent attempts to defend the triangle choke by posturing, stacking, or turning away, the attacker can redirect their control toward back exposure rather than forcing a low-percentage finish. This transition exemplifies the principle of following your opponent's energy rather than opposing it directly, converting a defended submission attempt into superior positional control. The technique is particularly valuable in competition scenarios where opponents are well-versed in triangle defense but may not anticipate the immediate shift to back attacks. By maintaining connection through the legs and upper body grips while rotating around the opponent's defensive posture, the practitioner creates a seamless pathway to the most dominant position in Brazilian Jiu-Jitsu.",
     "key_principles": [
       "Follow opponent's defensive rotation rather than forcing the triangle finish against committed defense",
@@ -408,7 +408,7 @@
   },
   "defender": {
     "name": "Triangle to Back Defender",
-    "description": "How to defend against Triangle to Back in BJJ. Recognition cues, defensive options, and escape strategies when opponent transitions from triangle to back take.",
+    "description": "Against Triangle to Back, you are in their triangle as they start circling behind. Turn back to face them, post your free hand or stand and stack them.",
     "overview": "Defending the triangle to back transition requires recognizing the moment your opponent abandons the choke finish and redirects toward your back. This is a critical defensive window because the transition involves your opponent releasing their most secure control mechanism, the triangle lock, in exchange for hooks and upper body grips. The defender who recognizes this shift early has a significant advantage, as the transition phase creates brief moments of reduced control that can be exploited to either escape entirely or return to a more manageable defensive position. Understanding the mechanics of how the triangle converts to back control allows you to disrupt the sequence at its most vulnerable points rather than reacting after back control is fully established.\n\nThe defensive strategy centers on preventing the opponent from completing all three phases of the transition: the grip change to your far shoulder, the leg swing over your hip, and the hook insertion. Disrupting any single phase forces the opponent to either abort the back take and return to triangle, or scramble through a weakened transition where you can create escape opportunities. The most effective defensive timing is during the opponent's grip change phase, when they must release head control to establish the far shoulder grip, creating a brief window where their upper body control is compromised.",
     "key_principles": [
       "Recognize the transition initiation early by monitoring opponent's hip angle changes and grip adjustments on your shoulder",

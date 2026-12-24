@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Turn Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Frame and Turn escape in BJJ. Recognition cues, counter-strategies, and retention techniques from Twister Control Top."
+description: "Keeping Twister Control against Frame and Turn starts with your legs. Deepen your hold as they frame, and threaten the neck or back when they turn."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Frame and Turn escape in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Turn Defender",
-  "description": "How to defend against Frame and Turn escape in BJJ. Recognition cues, counter-strategies, and retention techniques from Twister Control Top.",
+  "description": "Keeping Twister Control against Frame and Turn starts with your legs. Deepen your hold as they frame, and threaten the neck or back when they turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

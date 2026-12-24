@@ -4,7 +4,7 @@
 
 ---
 title: "High Elbow Guillotine from Front Headlock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the High Elbow Guillotine from Front Headlock with elevated elbow mechanics, rotational hip pressure, and progressive finishing sequences."
+description: "A High Elbow Guillotine from Front Headlock starts by pulling guard. Back the grip with your free hand, walk the elbow up and drive through your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the High Elbow Guillotine from Front Headlock with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Elbow Guillotine from Front Headlock Attacker",
-  "description": "Learn to finish the High Elbow Guillotine from Front Headlock with elevated elbow mechanics, rotational hip pressure, and progressive finishing sequences.",
+  "description": "A High Elbow Guillotine from Front Headlock starts by pulling guard. Back the grip with your free hand, walk the elbow up and drive through your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

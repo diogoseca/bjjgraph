@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Guard to Piranha Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and counter the Transition to Piranha Guard in BJJ. Recognize the threading attempt, strip grips, and capitalize on the attacker's vulnerable reconfiguration window."
+description: "As they move from Lapel Guard to Piranha Guard, one grip comes off. Posture up and strip the collar, smother the gap between their legs or backstep away."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and counter the Transition to Piranha Guard in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Guard to Piranha Guard Defender",
-  "description": "How to defend and counter the Transition to Piranha Guard in BJJ. Recognize the threading attempt, strip grips, and capitalize on the attacker's vulnerable reconfiguration window.",
+  "description": "As they move from Lapel Guard to Piranha Guard, one grip comes off. Posture up and strip the collar, smother the gap between their legs or backstep away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

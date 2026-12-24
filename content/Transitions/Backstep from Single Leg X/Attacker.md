@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Single Leg X Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Backstep from Single Leg X-Guard. Master rotational passing mechanics, hip rotation timing, hook clearance, and side control consolidation."
+description: "For the Backstep from Single Leg X, step your free leg wide, then drive it behind you. Turn your hips all the way over and grab theirs to stop a reguard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Backstep from Single Leg X-Guard. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Single Leg X Attacker",
-  "description": "Complete guide to executing the Backstep from Single Leg X-Guard. Master rotational passing mechanics, hip rotation timing, hook clearance, and side control consolidation.",
+  "description": "For the Backstep from Single Leg X, step your free leg wide, then drive it behind you. Turn your hips all the way over and grab theirs to stop a reguard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Spider Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Stack Pass from Spider Guard as the passer. Learn timing, forward drive mechanics, leg control, and passing sequences to capitalize on spider guard attack openings."
+description: "Stack Pass from Spider strikes as their feet leave your biceps to attack. Drive your hips under, fold them, hold the legs and walk toward the head."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the Stack Pass from Spider Guard as the passer. Learn timin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Spider Attacker",
-  "description": "Master the Stack Pass from Spider Guard as the passer. Learn timing, forward drive mechanics, leg control, and passing sequences to capitalize on spider guard attack openings.",
+  "description": "Stack Pass from Spider strikes as their feet leave your biceps to attack. Drive your hips under, fold them, hold the legs and walk toward the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

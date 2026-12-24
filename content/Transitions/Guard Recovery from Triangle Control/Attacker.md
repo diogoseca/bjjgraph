@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Triangle Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover guard position from triangle control as the trapped top player in BJJ. Complete guide covering posture management, hand fighting, and systematic extraction from the triangle to reestablish closed guard top."
+description: "Guard Recovery from Triangle Control gets the trapped top player out. Posture up, grip the locking ankle, turn to your caught arm, stack and free your head."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to recover guard position from triangle control as the trapp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Triangle Control Attacker",
-  "description": "Learn to recover guard position from triangle control as the trapped top player in BJJ. Complete guide covering posture management, hand fighting, and systematic extraction from the triangle to reestablish closed guard top.",
+  "description": "Guard Recovery from Triangle Control gets the trapped top player out. Posture up, grip the locking ankle, turn to your caught arm, stack and free your head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

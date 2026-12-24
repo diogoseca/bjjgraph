@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Turtle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kimura from Turtle in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "On top of Turtle, the Kimura also opens the back. Thread your arm under the exposed one, lock a figure four, turn square to them and rotate slowly."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Kimura from Turtle in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Turtle Attacker",
-  "description": "How to execute Kimura from Turtle in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "On top of Turtle, the Kimura also opens the back. Thread your arm under the exposed one, lock a figure four, turn square to them and rotate slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Clear leg and transition to X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Clear Leg to X-Guard in BJJ. Attacking perspective with setup from Leg Knot Bottom, execution steps, and counter responses."
+description: "Clear leg and transition to X-Guard starts in Leg Knot: grip their near ankle, turn your hips and add a butterfly hook before the freed leg hooks across."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Clear Leg to X-Guard in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clear leg and transition to X-Guard Attacker",
-  "description": "How to execute Clear Leg to X-Guard in BJJ. Attacking perspective with setup from Leg Knot Bottom, execution steps, and counter responses.",
+  "description": "Clear leg and transition to X-Guard starts in Leg Knot: grip their near ankle, turn your hips and add a butterfly hook before the freed leg hooks across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

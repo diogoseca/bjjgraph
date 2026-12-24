@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Arm Triangle from Kesa Gatame. Recognize the grip transition from scarf hold, prevent the head-and-arm lock, and escape to safe positions."
+description: "The Arm Triangle from Kesa Gatame threatens you once they push your near arm to your neck and let go of your head. Pull that arm in or turn into them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Arm Triangle from Kesa Gatame. Recognize the g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Kesa Gatame Defender",
-  "description": "Learn to defend the Arm Triangle from Kesa Gatame. Recognize the grip transition from scarf hold, prevent the head-and-arm lock, and escape to safe positions.",
+  "description": "The Arm Triangle from Kesa Gatame threatens you once they push your near arm to your neck and let go of your head. Pull that arm in or turn into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Defense Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kimura Defense in BJJ. Step-by-step escape mechanics covering grip breaking, arm circling, rolling escapes, and counter-attacks."
+description: "In Kimura Defense you are escaping the lock. Spot the wrist grab early, pull your elbow in and keep the figure four from closing around your arm."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kimura Defense in BJJ. Step-by-step escape mechanic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Defense Attacker",
-  "description": "How to execute Kimura Defense in BJJ. Step-by-step escape mechanics covering grip breaking, arm circling, rolling escapes, and counter-attacks.",
+  "description": "In Kimura Defense you are escaping the lock. Spot the wrist grab early, pull your elbow in and keep the figure four from closing around your arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

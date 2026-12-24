@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Honey Hole Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-step finishing mechanics, grip sequences, and systematic attacking methodology for BJJ leg locks."
+description: "For an Inside Heel Hook from Honey Hole, check the inside leg triangle and strip their grips first. Draw your elbows to your chest without any jerk."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Honey Hole Attacker",
-  "description": "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-step finishing mechanics, grip sequences, and systematic attacking methodology for BJJ leg locks.",
+  "description": "For an Inside Heel Hook from Honey Hole, check the inside leg triangle and strip their grips first. Draw your elbows to your chest without any jerk.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

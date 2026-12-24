@@ -4,7 +4,7 @@
 
 ---
 title: "S-Mount Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute S-Mount Transition in BJJ. Attacking perspective with setup, execution steps, and counters from Modified Mount."
+description: "For the S-Mount Transition, take their near wrist, load your hands on their chest and move your legs one at a time, then pinch your knees around them."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute S-Mount Transition in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S-Mount Transition Attacker",
-  "description": "How to execute S-Mount Transition in BJJ. Attacking perspective with setup, execution steps, and counters from Modified Mount.",
+  "description": "For the S-Mount Transition, take their near wrist, load your hands on their chest and move your legs one at a time, then pinch your knees around them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

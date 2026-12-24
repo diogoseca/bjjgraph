@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Defense Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Armbar Defense in BJJ. Attacking perspective with setup, execution steps, and counters for escaping the armbar."
+description: "Armbar Defense takes you from the bottom to the top. A gable grip keeps your arm bent while you stack them, clear their legs and come up inside their guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Armbar Defense in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Defense Attacker",
-  "description": "How to execute Armbar Defense in BJJ. Attacking perspective with setup, execution steps, and counters for escaping the armbar.",
+  "description": "Armbar Defense takes you from the bottom to the top. A gable grip keeps your arm bent while you stack them, clear their legs and come up inside their guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

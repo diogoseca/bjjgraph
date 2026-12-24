@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape from Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the elbow escape from back control. Learn the systematic sequence of neck defense, elbow framing, hip escape, and half guard recovery used to escape the most dangerous position in BJJ."
+description: "An Elbow Escape from Back protects your neck, peels away the underhooking arm and wedges your elbow on their top hook so your hips can slide down past it."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the elbow escape from back control. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape from Back Attacker",
-  "description": "Complete guide to executing the elbow escape from back control. Learn the systematic sequence of neck defense, elbow framing, hip escape, and half guard recovery used to escape the most dangerous position in BJJ.",
+  "description": "An Elbow Escape from Back protects your neck, peels away the underhooking arm and wedges your elbow on their top hook so your hips can slide down past it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

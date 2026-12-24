@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock Finish Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Ankle Lock Finish in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Ankle Lock Finish, strip their grip before the forearm reaches your Achilles. Flex your foot, turn your hips toward them and bend your knee."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Ankle Lock Finish in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock Finish Defender",
-  "description": "How to defend against Ankle Lock Finish in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Ankle Lock Finish, strip their grip before the forearm reaches your Achilles. Flex your foot, turn your hips toward them and bend your knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

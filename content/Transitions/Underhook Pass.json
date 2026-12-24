@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Underhook Pass Attacker",
-    "description": "How to execute Underhook Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Underhook Pass starts from Half Guard Top. Dig a deep far-side underhook, crossface them flat, then free your trapped leg and step over to Side Control.",
     "overview": "The Underhook Pass is a fundamental pressure passing technique used to advance from half guard top position to side control. This pass exploits the powerful control provided by securing an underhook on the bottom player's far side, combined with strategic weight distribution and hip pressure to flatten the opponent and clear the leg entanglement. The technique is built on the principle of controlling the opponent's shoulder and hip simultaneously, creating a cross-body pressure system that limits their defensive frames and movement options. The underhook provides both offensive control and defensive protection, preventing the bottom player from establishing their own underhook or recovering full guard. This pass is particularly effective against players who rely on knee shield or traditional half guard retention, as it addresses their primary defensive structures through systematic breakdown and methodical advancement.",
     "key_principles": [
       "Secure underhook on far side before initiating pass",
@@ -458,7 +458,7 @@
   },
   "defender": {
     "name": "Underhook Pass Defender",
-    "description": "How to defend against Underhook Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against the Underhook Pass, you are below in Half Guard. Stay on your side, pummel for your own underhook, raise a knee shield or hip escape to guard.",
     "overview": "Defending the Underhook Pass from half guard bottom requires understanding the precise sequence of events that lead to being passed and intervening at the earliest possible stage. The pass depends on three sequential achievements by the top player: winning the underhook battle, flattening your posture from side-facing to back-flat, and extracting their trapped leg. Your defensive strategy must target these stages in reverse priority - preventing the underhook is far easier than recovering once flattened. The critical defensive window exists before you are flattened; once both shoulder blades touch the mat with the top player's crossface established, your defensive options narrow dramatically and energy expenditure increases exponentially. Effective defense therefore emphasizes proactive underhook fighting, aggressive frame maintenance, and early intervention rather than reactive escapes from compromised positions.",
     "key_principles": [
       "Fight for your own underhook before the top player secures theirs - the underhook battle determines the entire exchange",

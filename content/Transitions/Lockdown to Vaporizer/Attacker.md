@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown to Vaporizer Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Transition to Vaporizer from Lockdown bottom. Learn underhook mechanics, whip-up timing, and hip drive coordination for this 10th Planet positional advancement."
+description: "Lockdown to Vaporizer turns a holding position into an attack. Squeeze your knees, get the underhook and drive from your hips and core, not your arms."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Transition to Vaporizer from Lockd
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown to Vaporizer Attacker",
-  "description": "Complete guide to executing the Transition to Vaporizer from Lockdown bottom. Learn underhook mechanics, whip-up timing, and hip drive coordination for this 10th Planet positional advancement.",
+  "description": "Lockdown to Vaporizer turns a holding position into an attack. Squeeze your knees, get the underhook and drive from your hips and core, not your arms.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

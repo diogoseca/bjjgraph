@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Turtle Attack Sequence Attacker",
-    "description": "How to attack from Turtle top in BJJ. Systematic back take entries, front headlock transitions, and crucifix setups with execution steps and counters.",
+    "description": "In the Turtle Attack Sequence you are on top. Keep your chest on their back and a knee at the near hip, then set your hooks before they can roll or stand up.",
     "overview": "As the top player attacking turtle, your objective is converting positional advantage into back control, submission entries, or superior pin positions before the defender can escape. The turtle top position is inherently time-sensitive because the defender is actively working granby rolls, sit-throughs, and technical standups to recover guard or stand. Your attacking methodology follows a priority hierarchy: establish dominant upper body control through seat belt or harness grip, prevent the defender's hips from moving through chest pressure and weight distribution, then systematically insert hooks or transition to front headlock attacks based on the defender's reactions. The most common error at this position is rushing hook insertion before securing upper body control, which allows the defender to spin out or sit through. Patient grip establishment followed by explosive positional advancement yields the highest conversion rate from turtle to back control.",
     "key_principles": [
       "Establish seat belt or harness grip before attempting hook insertion to prevent defender from spinning out during back take",
@@ -418,7 +418,7 @@
   },
   "defender": {
     "name": "Turtle Attack Sequence Defender",
-    "description": "How to defend against Turtle attacks in BJJ. Recognition cues, grip fighting, escape sequences, and guard recovery strategies from bottom turtle position.",
+    "description": "Defending the Turtle Attack Sequence, keep your elbows inside your knees and fight each grip. Keep moving: granby roll or sit through before hooks arrive.",
     "overview": "As the defender in bottom turtle, you are in a time-critical position where the top player is working to establish back control, front headlock submissions, or crucifix entries. Your survival depends on maintaining a tight defensive shell while actively creating escape opportunities before the attacker consolidates dominant grips. The defensive methodology follows a strict priority sequence: prevent seat belt and harness establishment through aggressive grip fighting, maintain structural integrity with elbows inside knees and chin tucked, then execute explosive escapes during the attacker's grip transitions or weight shifts. Bottom turtle is never a resting position. Every second spent static increases the attacker's probability of establishing back control. Your goal is to transition through turtle as quickly as possible, recovering guard, achieving standing position, or reversing to top position within 3-5 seconds of entering the turtle posture.",
     "key_principles": [
       "Maintain tight defensive shell with elbows inside knees and chin tucked to prevent grip penetration and neck attacks",

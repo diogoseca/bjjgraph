@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Counter Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Counter Sweep is your answer on top to a guard sweep: read their grips and hips, set a wide base and drive your weight against the sweep as they commit."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Counter Sweep in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Sweep Attacker",
-  "description": "How to execute Counter Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Counter Sweep is your answer on top to a guard sweep: read their grips and hips, set a wide base and drive your weight against the sweep as they commit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Triangle from Triangle Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Inverted Triangle from Triangle Control. Step-by-step finishing guide with hip rotation mechanics, timing, and counters to common defenses."
+description: "An Inverted Triangle from Triangle Control starts by reading their defense. Keep a hand behind their head, lock the new figure four and pull the arm across."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Inverted Triangle from Triangle Control. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Triangle from Triangle Control Attacker",
-  "description": "Learn to execute the Inverted Triangle from Triangle Control. Step-by-step finishing guide with hip rotation mechanics, timing, and counters to common defenses.",
+  "description": "An Inverted Triangle from Triangle Control starts by reading their defense. Keep a hand behind their head, lock the new figure four and pull the arm across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

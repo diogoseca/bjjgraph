@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Bridge to Guard Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Explosive Bridge to Guard Recovery in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Explosive Bridge to Guard Recovery is timed, not forced: feet flat, elbows in, bridge toward their knees, frame on their hips and pull your knees in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Explosive Bridge to Guard Recovery in BJJ. Attackin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Bridge to Guard Recovery Attacker",
-  "description": "How to execute Explosive Bridge to Guard Recovery in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Explosive Bridge to Guard Recovery is timed, not forced: feet flat, elbows in, bridge toward their knees, frame on their hips and pull your knees in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

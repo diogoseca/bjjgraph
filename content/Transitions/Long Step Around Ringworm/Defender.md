@@ -4,7 +4,7 @@
 
 ---
 title: "Long Step Around Ringworm Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Long Step Around Ringworm in BJJ. Recognition cues, defensive options, and escape strategies from ringworm guard bottom."
+description: "As the Ringworm Guard player facing Long Step Around Ringworm, chase with your hips, keep a sleeve or collar, sit up to their back or slip hooks back in."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Long Step Around Ringworm in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Long Step Around Ringworm Defender",
-  "description": "How to defend against Long Step Around Ringworm in BJJ. Recognition cues, defensive options, and escape strategies from ringworm guard bottom.",
+  "description": "As the Ringworm Guard player facing Long Step Around Ringworm, chase with your hips, keep a sleeve or collar, sit up to their back or slip hooks back in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

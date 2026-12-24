@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Half Guard to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Half Guard to Back Take turns your body across theirs with the far underhook. A knee blocks the hip, then your inside leg unlocks and hooks in as you climb."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Half Guard to Back Take in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Back Take Attacker",
-  "description": "How to execute Half Guard to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Half Guard to Back Take turns your body across theirs with the far underhook. A knee blocks the hip, then your inside leg unlocks and hooks in as you climb.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

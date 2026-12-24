@@ -4,7 +4,7 @@
 
 ---
 title: "Consolidate Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Consolidate Mount in BJJ. Recognition cues, defensive options, and escape strategies from bottom mount."
+description: "Caught as they Consolidate Mount, move at once: bridge and shrimp before the grapevines go in, or frame on their hips to slide a knee between you."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Consolidate Mount Defender",
-  "description": "How to defend against Consolidate Mount in BJJ. Recognition cues, defensive options, and escape strategies from bottom mount.",
+  "description": "Caught as they Consolidate Mount, move at once: bridge and shrimp before the grapevines go in, or frame on their hips to slide a knee between you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

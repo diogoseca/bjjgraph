@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Reverse Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to pass Reverse Half Guard as the attacker. Step-by-step leg extraction, pressure management, and passing techniques to consolidate side control position."
+description: "Pass Reverse Half puts your chest toward their hips. Reach across for a crossface, block the far hip, switch your hips and pull the trapped knee through."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to pass Reverse Half Guard as the attacker. Step-by-step leg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Reverse Half Attacker",
-  "description": "Learn to pass Reverse Half Guard as the attacker. Step-by-step leg extraction, pressure management, and passing techniques to consolidate side control position.",
+  "description": "Pass Reverse Half puts your chest toward their hips. Reach across for a crossface, block the far hip, switch your hips and pull the trapped knee through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

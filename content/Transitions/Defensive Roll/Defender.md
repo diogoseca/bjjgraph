@@ -4,7 +4,7 @@
 
 ---
 title: "Defensive Roll Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent the Defensive Roll escape from Twister Control. Recognition cues, counter-strategies, and maintaining control."
+description: "Stopping the Defensive Roll from Twister Control means pinning their posting wrist and tightening your legs, or riding the roll with them to take the back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to prevent the Defensive Roll escape from Twister Control. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defensive Roll Defender",
-  "description": "How to prevent the Defensive Roll escape from Twister Control. Recognition cues, counter-strategies, and maintaining control.",
+  "description": "Stopping the Defensive Roll from Twister Control means pinning their posting wrist and tightening your legs, or riding the roll with them to take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

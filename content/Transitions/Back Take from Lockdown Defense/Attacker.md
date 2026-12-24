@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Lockdown Defense Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Back Take from Lockdown Defense in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "In the Back Take from Lockdown Defense, crossface and drive your chest forward, then circle your caught leg backward and hook behind their near thigh."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Back Take from Lockdown Defense in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Lockdown Defense Attacker",
-  "description": "How to execute Back Take from Lockdown Defense in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "In the Back Take from Lockdown Defense, crossface and drive your chest forward, then circle your caught leg backward and hook behind their near thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

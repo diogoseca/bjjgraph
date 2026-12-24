@@ -4,7 +4,7 @@
 
 ---
 title: "Boston Crab from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Boston Crab in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Stopping the Boston Crab is about your legs. Stay compact in Turtle, pull your knees to your chest, roll as they step over or kick one foot free."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Boston Crab in BJJ. Recognition, escape path
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boston Crab from Turtle Defender",
-  "description": "How to defend against Boston Crab in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Stopping the Boston Crab is about your legs. Stay compact in Turtle, pull your knees to your chest, roll as they step over or kick one foot free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

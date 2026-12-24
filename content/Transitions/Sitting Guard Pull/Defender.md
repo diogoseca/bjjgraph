@@ -4,7 +4,7 @@
 
 ---
 title: "Sitting Guard Pull Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Sitting Guard Pull in BJJ. Recognition cues, defensive options, and passing strategies when opponent sits to guard."
+description: "Against a Sitting Guard Pull, the moment they start down is yours. Strip grips and back off, drive in with an underhook or circle and grab both ankles."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Sitting Guard Pull in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sitting Guard Pull Defender",
-  "description": "How to defend against Sitting Guard Pull in BJJ. Recognition cues, defensive options, and passing strategies when opponent sits to guard.",
+  "description": "Against a Sitting Guard Pull, the moment they start down is yours. Strip grips and back off, drive in with an underhook or circle and grab both ankles.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

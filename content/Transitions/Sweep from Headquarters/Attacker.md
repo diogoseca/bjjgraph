@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Headquarters Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Sweep from Headquarters as the bottom player. Learn systematic techniques to reverse headquarters guard passing control using underhooks, hooks, and precise timing."
+description: "As a passer shifts between passes, the Sweep from Headquarters adds a butterfly hook or shin to your grip and topples them diagonally into Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Sweep from Headquarters as the bottom player.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Headquarters Attacker",
-  "description": "Master executing the Sweep from Headquarters as the bottom player. Learn systematic techniques to reverse headquarters guard passing control using underhooks, hooks, and precise timing.",
+  "description": "As a passer shifts between passes, the Sweep from Headquarters adds a butterfly hook or shin to your grip and topples them diagonally into Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

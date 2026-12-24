@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Back Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Short Choke from Back Control. Step-by-step cross-collar grip setup, finishing mechanics, and counter responses for this gi blood choke."
+description: "The Short Choke from Back Control sets two cross collar grips close behind the neck. Take the first from over the shoulder, the second with your underhook hand."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the Short Choke from Back Control. Step-by-step cr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Back Control Attacker",
-  "description": "Learn to attack the Short Choke from Back Control. Step-by-step cross-collar grip setup, finishing mechanics, and counter responses for this gi blood choke.",
+  "description": "The Short Choke from Back Control sets two cross collar grips close behind the neck. Take the first from over the shoulder, the second with your underhook hand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

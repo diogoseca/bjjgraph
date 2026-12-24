@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from DLR Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Knee Slice from De La Riva Guard as the passer. Step-by-step DLR hook removal, knee cut mechanics, crossface pressure, and passing chains."
+description: "The Knee Slice from DLR starts with a collar or lapel grip. Free your ankle, push the hooked knee out, pin their far knee and slide through."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Knee Slice from De La Riva Guard as the passe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from DLR Attacker",
-  "description": "Learn to execute the Knee Slice from De La Riva Guard as the passer. Step-by-step DLR hook removal, knee cut mechanics, crossface pressure, and passing chains.",
+  "description": "The Knee Slice from DLR starts with a collar or lapel grip. Free your ankle, push the hooked knee out, pin their far knee and slide through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

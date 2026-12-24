@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Guard Pull Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Standing Guard Pull as the attacker. Step-by-step mechanics for grip setup, committed descent, and establishing immediate guard control from standing."
+description: "A Standing Guard Pull takes a collar grip, draws their posture forward, puts your lead foot between their legs and sits you to a hip with a hook."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Standing Guard Pull as the attacker. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Guard Pull Attacker",
-  "description": "Learn to execute the Standing Guard Pull as the attacker. Step-by-step mechanics for grip setup, committed descent, and establishing immediate guard control from standing.",
+  "description": "A Standing Guard Pull takes a collar grip, draws their posture forward, puts your lead foot between their legs and sits you to a hip with a hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Butterfly Pass in BJJ. Attacking perspective with setup, execution steps, and counters for passing butterfly guard."
+description: "The Butterfly Pass starts on top of Butterfly Guard: keep your knees wide, press your chest toward their upper body and clear the more dangerous hook first."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Butterfly Pass in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Pass Attacker",
-  "description": "How to execute Butterfly Pass in BJJ. Attacking perspective with setup, execution steps, and counters for passing butterfly guard.",
+  "description": "The Butterfly Pass starts on top of Butterfly Guard: keep your knees wide, press your chest toward their upper body and clear the more dangerous hook first.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

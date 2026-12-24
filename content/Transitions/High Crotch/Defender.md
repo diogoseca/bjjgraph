@@ -4,7 +4,7 @@
 
 ---
 title: "High Crotch Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against High Crotch takedown in BJJ. Recognition cues, sprawl defense, guillotine counters, and escape strategies from standing."
+description: "Defending the High Crotch, you sprawl with your hips back and your hands on their head and shoulders, or hook their near arm with a whizzer and circle away."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against High Crotch takedown in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Crotch Defender",
-  "description": "How to defend against High Crotch takedown in BJJ. Recognition cues, sprawl defense, guillotine counters, and escape strategies from standing.",
+  "description": "Defending the High Crotch, you sprawl with your hips back and your hands on their head and shoulders, or hook their near arm with a whizzer and circle away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

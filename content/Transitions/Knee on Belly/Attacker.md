@@ -4,7 +4,7 @@
 
 ---
 title: "Knee on Belly Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Knee on Belly in BJJ. Attacking perspective with setup, execution steps, and counters from Side Control."
+description: "The Knee on Belly transition lifts your chest off them for a moment. Keep a grip, raise your hips, place the near knee and stay ready to adjust."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Knee on Belly in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee on Belly Attacker",
-  "description": "How to execute Knee on Belly in BJJ. Attacking perspective with setup, execution steps, and counters from Side Control.",
+  "description": "The Knee on Belly transition lifts your chest off them for a moment. Keep a grip, raise your hips, place the near knee and stay ready to adjust.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

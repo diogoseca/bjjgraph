@@ -4,7 +4,7 @@
 
 ---
 title: "Standing to Single Leg X Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Standing to Single Leg X in BJJ. Recognition cues, defensive options, and escape strategies for the standing player."
+description: "Against Standing to Single Leg X, you stay upright and fight the grips. When their level drops, sprawl, drive in with a crossface or circle sideways."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Standing to Single Leg X in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing to Single Leg X Defender",
-  "description": "How to defend against Standing to Single Leg X in BJJ. Recognition cues, defensive options, and escape strategies for the standing player.",
+  "description": "Against Standing to Single Leg X, you stay upright and fight the grips. When their level drops, sprawl, drive in with a crossface or circle sideways.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

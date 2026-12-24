@@ -4,7 +4,7 @@
 
 ---
 title: "High Mount Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the High Mount Transition from Gogoplata Control in BJJ. Recognition cues, defensive options, and strategies for preventing mount establishment."
+description: "Against the High Mount Transition, you feel the shin leave your throat. Frame on their hips at once, or trap the swinging leg to get back to Half Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the High Mount Transition from Gogoplata Con
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Mount Transition Defender",
-  "description": "How to defend against the High Mount Transition from Gogoplata Control in BJJ. Recognition cues, defensive options, and strategies for preventing mount establishment.",
+  "description": "Against the High Mount Transition, you feel the shin leave your throat. Frame on their hips at once, or trap the swinging leg to get back to Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

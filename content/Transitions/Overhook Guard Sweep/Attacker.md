@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Guard Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of the Overhook Guard Sweep. Learn setup sequencing, hip angle creation, and sweep execution to reliably achieve mount from closed guard overhook control."
+description: "The Overhook Guard Sweep begins in Closed Guard. You pull their posture down, hold the free wrist, turn to the overhook side and drive off a planted foot."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacking mechanics of the Overhook Guard Sweep. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Guard Sweep Attacker",
-  "description": "Master the attacking mechanics of the Overhook Guard Sweep. Learn setup sequencing, hip angle creation, and sweep execution to reliably achieve mount from closed guard overhook control.",
+  "description": "The Overhook Guard Sweep begins in Closed Guard. You pull their posture down, hold the free wrist, turn to the overhook side and drive off a planted foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

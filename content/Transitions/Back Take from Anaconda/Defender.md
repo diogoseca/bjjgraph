@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Anaconda Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defensive strategies against the Back Take from Anaconda. Learn recognition cues, prevention timing, and escape techniques to deny back control from front headlock positions."
+description: "Escaping the Back Take from Anaconda hinges on the grip swap. Turn to face them right then, or flatten your hips and sprawl so no hooks can get inside."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defensive strategies against the Back Take from Anaconda. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Anaconda Defender",
-  "description": "Master defensive strategies against the Back Take from Anaconda. Learn recognition cues, prevention timing, and escape techniques to deny back control from front headlock positions.",
+  "description": "Escaping the Back Take from Anaconda hinges on the grip swap. Turn to face them right then, or flatten your hips and sprawl so no hooks can get inside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

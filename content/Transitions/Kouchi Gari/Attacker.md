@@ -4,7 +4,7 @@
 
 ---
 title: "Kouchi Gari Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kouchi Gari in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Kouchi Gari needs a collar grip and a sleeve or wrist. Step deep with your base leg, reap their ankle and keep driving your hips into the top pin."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kouchi Gari in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kouchi Gari Attacker",
-  "description": "How to execute Kouchi Gari in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Kouchi Gari needs a collar grip and a sleeve or wrist. Step deep with your base leg, reap their ankle and keep driving your hips into the top pin.",
   "alternateName": ["Minor Inner Reap", "Ko Uchi Gari"],
   "isPartOf": {
     "@type": "WebSite",

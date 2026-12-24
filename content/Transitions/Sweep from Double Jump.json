@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Sweep from Double Jump Attacker",
-    "description": "Master executing the Sweep from Double Jump in BJJ. Step-by-step guide to converting bottom Double Jump position into mount through explosive hip mechanics and directional sweeping technique.",
+    "description": "In the Sweep from Double Jump, check that both feet have passed their far hip. Angle toward the arm you control, since that side cannot brace them.",
     "overview": "Executing the Sweep from Double Jump requires precise coordination of hip extension, leg elevation, and upper body control from an already-established Double Jump bottom position. The attacker has successfully inserted both legs underneath the opponent's hips and must now convert this structural advantage into a complete positional reversal. The key mechanical insight is that the sweep does not rely on raw strength but on eliminating the opponent's posting capability while simultaneously displacing their center of gravity beyond their base of support. Timing the hip bridge to coincide with the opponent's forward weight commitment amplifies the sweeping force exponentially, making the technique feel effortless when properly executed against a pressure-committed opponent.",
     "key_principles": [
       "Control the near arm before initiating the sweep to eliminate the opponent's primary posting defense",
@@ -400,7 +400,7 @@
   },
   "defender": {
     "name": "Sweep from Double Jump Defender",
-    "description": "Master defending the Sweep from Double Jump in BJJ. Learn recognition cues, base recovery techniques, and counter-passing strategies to neutralize explosive sweeps from bottom Double Jump position.",
+    "description": "Facing the Sweep from Double Jump, guard your posting arm. Pull the elbow tight, sprawl your hips back or crossface them while you free your legs.",
     "overview": "Defending the Sweep from Double Jump requires the top player to recognize the sweep initiation before full commitment and respond with appropriate base recovery or counter-passing actions. The defender's primary challenge is that the Double Jump bottom position has already compromised their base through bilateral leg insertion, meaning prevention of the sweep must begin before the bottom player initiates the hip bridge. Effective defense combines early recognition of sweep setup cues, immediate base widening or posting responses, and systematic counter-passing to convert a defensive moment into an offensive passing opportunity. The most critical principle is maintaining posture and posting capability throughout—the sweep only succeeds when the defender's posting arm is controlled and their weight is committed forward without escape routes.",
     "key_principles": [
       "Protect posting arm at all costs—the sweep requires near arm control, so keeping your posting hand free is the primary defensive priority",

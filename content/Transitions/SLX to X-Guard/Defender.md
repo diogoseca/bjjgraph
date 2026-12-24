@@ -4,7 +4,7 @@
 
 ---
 title: "SLX to X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and prevent the SLX to X-Guard transition from top position. Recognition cues, hook prevention, and counter-passing strategies against the guard upgrade."
+description: "To deny SLX to X-Guard as the top player, step your free leg back, flatten them when their foot leaves your hip or backstep over the leg and start passing."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and prevent the SLX to X-Guard transition from top
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "SLX to X-Guard Defender",
-  "description": "Learn to defend and prevent the SLX to X-Guard transition from top position. Recognition cues, hook prevention, and counter-passing strategies against the guard upgrade.",
+  "description": "To deny SLX to X-Guard as the top player, step your free leg back, flatten them when their foot leaves your hip or backstep over the leg and start passing.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

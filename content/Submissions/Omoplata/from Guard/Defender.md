@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Omoplata from Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Omoplata from Guard depends on how far it has gone. Posture up before the leg crosses, roll over the shoulder, or stack them before they sit up."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Omoplata from Guard in BJJ. Recognition, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Guard Defender",
-  "description": "How to defend against Omoplata from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Omoplata from Guard depends on how far it has gone. Posture up before the leg crosses, roll over the shoulder, or stack them before they sit up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

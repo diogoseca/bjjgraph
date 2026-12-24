@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Single Leg Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Single Leg Entry starts with hand fighting or grips. You change levels, step deep, wrap their thigh, press your head in and rise to drive them down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Single Leg Entry in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg Entry Attacker",
-  "description": "How to execute Single Leg Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Single Leg Entry starts with hand fighting or grips. You change levels, step deep, wrap their thigh, press your head in and rise to drive them down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

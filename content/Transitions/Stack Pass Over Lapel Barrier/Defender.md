@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass Over Lapel Barrier Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Stack Pass Over Lapel Barrier in BJJ. Recognition cues, defensive options, and escape strategies for lapel guard players facing stack pressure."
+description: "Your lapel wrap alone will not stop Stack Pass Over Lapel Barrier. Frame the shoulder and angle your hips, sit up to the back or close your guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Stack Pass Over Lapel Barrier in BJJ. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass Over Lapel Barrier Defender",
-  "description": "How to defend against Stack Pass Over Lapel Barrier in BJJ. Recognition cues, defensive options, and escape strategies for lapel guard players facing stack pressure.",
+  "description": "Your lapel wrap alone will not stop Stack Pass Over Lapel Barrier. Frame the shoulder and angle your hips, sit up to the back or close your guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

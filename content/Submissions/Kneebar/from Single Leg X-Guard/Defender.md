@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Single Leg X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. Recognition, hook retraction, escape paths, and defensive strategies for the guard player."
+description: "In Single Leg X-Guard, a Kneebar starts with them grabbing your foot, so pull your hooks back at once. If they step round, sit up and bend that knee deeply."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Single Leg X-Guard Defender",
-  "description": "How to defend against the kneebar from Single Leg X-Guard in BJJ. Recognition, hook retraction, escape paths, and defensive strategies for the guard player.",
+  "description": "In Single Leg X-Guard, a Kneebar starts with them grabbing your foot, so pull your hooks back at once. If they step round, sit up and bend that knee deeply.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

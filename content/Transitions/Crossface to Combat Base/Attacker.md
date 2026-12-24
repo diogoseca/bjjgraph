@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface to Combat Base Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Crossface to Combat Base in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Crossface to Combat Base starts in Half Guard with you on top: take their far arm, walk your free foot toward their head and arc your knee out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Crossface to Combat Base in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface to Combat Base Attacker",
-  "description": "How to execute Crossface to Combat Base in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Crossface to Combat Base starts in Half Guard with you on top: take their far arm, walk your free foot toward their head and arc your knee out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

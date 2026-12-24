@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Ashi to 50-50 Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of Cross Ashi to 50-50. Complete guide covering leg repositioning, grip management, and transitional timing for strategic entanglement changes in leg lock systems."
+description: "Cross Ashi to 50-50 is made in one smooth move: cup their heel, uncross, slide your hips sideways, triangle your legs and drive your hips down."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacking mechanics of Cross Ashi to 50-50. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Ashi to 50-50 Attacker",
-  "description": "Master the attacking mechanics of Cross Ashi to 50-50. Complete guide covering leg repositioning, grip management, and transitional timing for strategic entanglement changes in leg lock systems.",
+  "description": "Cross Ashi to 50-50 is made in one smooth move: cup their heel, uncross, slide your hips sideways, triangle your legs and drive your hips down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

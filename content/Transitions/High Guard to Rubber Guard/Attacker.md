@@ -4,7 +4,7 @@
 
 ---
 title: "High Guard to Rubber Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the High Guard to Rubber Guard transition as the bottom player. Learn to climb guard, establish Mission Control, and enter the 10th Planet submission system from closed guard."
+description: "High Guard to Rubber Guard turns your Closed Guard into Rubber Guard. Pull them down, climb to the ribs, angle your hips and hold your shin across their back."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the High Guard to Rubber Guard transition as the bottom pla
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Guard to Rubber Guard Attacker",
-  "description": "Master the High Guard to Rubber Guard transition as the bottom player. Learn to climb guard, establish Mission Control, and enter the 10th Planet submission system from closed guard.",
+  "description": "High Guard to Rubber Guard turns your Closed Guard into Rubber Guard. Pull them down, climb to the ribs, angle your hips and hold your shin across their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

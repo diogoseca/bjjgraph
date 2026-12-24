@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Drive Sweep from Dogfight Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Forward Drive Sweep from Dogfight in BJJ. Step-by-step guide covering underhook mechanics, drive timing, and chain attacks to achieve mount."
+description: "For the Forward Drive Sweep from Dogfight, block their far side post with your free hand, set your outside foot behind and drive through the underhook."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Forward Drive Sweep from Dogfight in BJJ. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Drive Sweep from Dogfight Attacker",
-  "description": "Learn to execute the Forward Drive Sweep from Dogfight in BJJ. Step-by-step guide covering underhook mechanics, drive timing, and chain attacks to achieve mount.",
+  "description": "For the Forward Drive Sweep from Dogfight, block their far side post with your free hand, set your outside foot behind and drive through the underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

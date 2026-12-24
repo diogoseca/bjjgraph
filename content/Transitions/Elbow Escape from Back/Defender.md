@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape from Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against the elbow escape from your back control position. Learn recognition cues, hook retention techniques, and mount transition options to maintain dominance."
+description: "When your opponent starts the Elbow Escape from Back, tighten the seat belt and dig in both hooks, switch to a body triangle or follow their turn to mount."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Complete guide to defending against the elbow escape from your bac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape from Back Defender",
-  "description": "Complete guide to defending against the elbow escape from your back control position. Learn recognition cues, hook retention techniques, and mount transition options to maintain dominance.",
+  "description": "When your opponent starts the Elbow Escape from Back, tighten the seat belt and dig in both hooks, switch to a body triangle or follow their turn to mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

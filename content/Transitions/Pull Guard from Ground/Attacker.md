@@ -4,7 +4,7 @@
 
 ---
 title: "Pull Guard from Ground Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing guard pulls from ground position in BJJ. Step-by-step guide covering grip setup, hip mechanics, timing windows, and immediate closed guard consolidation."
+description: "Pull Guard from Ground turns a seated or kneeling start into Closed Guard. Grip the collar, add a second hold, pull as they step and bridge your hips up."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master executing guard pulls from ground position in BJJ. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pull Guard from Ground Attacker",
-  "description": "Master executing guard pulls from ground position in BJJ. Step-by-step guide covering grip setup, hip mechanics, timing windows, and immediate closed guard consolidation.",
+  "description": "Pull Guard from Ground turns a seated or kneeling start into Closed Guard. Grip the collar, add a second hold, pull as they step and bridge your hips up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

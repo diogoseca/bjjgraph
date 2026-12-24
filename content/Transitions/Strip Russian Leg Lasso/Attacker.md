@@ -4,7 +4,7 @@
 
 ---
 title: "Strip Russian Leg Lasso Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for Strip Russian Leg Lasso. Complete guide to systematic grip breaking, lasso extraction, and transitioning to open guard passing."
+description: "Strip Russian Leg Lasso is patient work from the top: secure your base, read their grips and remove the helping ones before you attack the lasso itself."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for Strip Russian Leg Lasso. Compl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Strip Russian Leg Lasso Attacker",
-  "description": "Master the attacker perspective for Strip Russian Leg Lasso. Complete guide to systematic grip breaking, lasso extraction, and transitioning to open guard passing.",
+  "description": "Strip Russian Leg Lasso is patient work from the top: secure your base, read their grips and remove the helping ones before you attack the lasso itself.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

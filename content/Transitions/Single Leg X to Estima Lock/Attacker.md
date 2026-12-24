@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X to Estima Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to enter the Estima Lock from Single Leg X-Guard in BJJ. Attacker setup, figure-four inversion, ankle isolation, chain attacks, and counters."
+description: "Single Leg X to Estima Lock traps their near foot to your chest. You cup the heel, blade your forearm over the foot and turn it until the heel is high."
 ---
 
 
@@ -116,7 +116,7 @@ description: "How to enter the Estima Lock from Single Leg X-Guard in BJJ. Attac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X to Estima Lock Attacker",
-  "description": "How to enter the Estima Lock from Single Leg X-Guard in BJJ. Attacker setup, figure-four inversion, ankle isolation, chain attacks, and counters.",
+  "description": "Single Leg X to Estima Lock traps their near foot to your chest. You cup the heel, blade your forearm over the foot and turn it until the heel is high.",
   "alternateName": ["SLX to Estima Lock", "Single Leg X Estima Entry"],
   "isPartOf": {
     "@type": "WebSite",

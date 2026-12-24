@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Saddle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the kneebar from Saddle position in BJJ. Attacking perspective with setup from leg entanglement, finishing mechanics, and submission dilemma integration."
+description: "For a Saddle Kneebar, you already have the square angle. Slide their knee above your hip crease, squeeze the thigh and control with the free leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the kneebar from Saddle position in BJJ. Attacking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Saddle Attacker",
-  "description": "How to execute the kneebar from Saddle position in BJJ. Attacking perspective with setup from leg entanglement, finishing mechanics, and submission dilemma integration.",
+  "description": "For a Saddle Kneebar, you already have the square angle. Slide their knee above your hip crease, squeeze the thigh and control with the free leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

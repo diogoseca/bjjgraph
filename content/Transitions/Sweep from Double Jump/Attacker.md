@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Double Jump Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Sweep from Double Jump in BJJ. Step-by-step guide to converting bottom Double Jump position into mount through explosive hip mechanics and directional sweeping technique."
+description: "In the Sweep from Double Jump, check that both feet have passed their far hip. Angle toward the arm you control, since that side cannot brace them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Sweep from Double Jump in BJJ. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Double Jump Attacker",
-  "description": "Master executing the Sweep from Double Jump in BJJ. Step-by-step guide to converting bottom Double Jump position into mount through explosive hip mechanics and directional sweeping technique.",
+  "description": "In the Sweep from Double Jump, check that both feet have passed their far hip. Angle toward the arm you control, since that side cannot brace them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

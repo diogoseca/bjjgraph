@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Cross Body Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking the Short Choke from Cross Body Ride. Step-by-step forearm choke execution, grip fighting strategies, common counters, and progressive training methods for finishing from the cross body position."
+description: "The Short Choke from Cross Body begins from a ride across their back. Cup the head with your near arm and inch the far forearm under, past their grips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master attacking the Short Choke from Cross Body Ride. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Cross Body Attacker",
-  "description": "Master attacking the Short Choke from Cross Body Ride. Step-by-step forearm choke execution, grip fighting strategies, common counters, and progressive training methods for finishing from the cross body position.",
+  "description": "The Short Choke from Cross Body begins from a ride across their back. Cup the head with your near arm and inch the far forearm under, past their grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

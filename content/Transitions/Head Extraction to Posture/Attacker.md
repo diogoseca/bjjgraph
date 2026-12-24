@@ -4,7 +4,7 @@
 
 ---
 title: "Head Extraction to Posture Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Head Extraction to Posture in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Head Extraction to Posture frees you from a gogoplata. Set both hands on their hips, drive your hips forward, loosen the foot and slide your head out."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Head Extraction to Posture in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Head Extraction to Posture Attacker",
-  "description": "How to execute Head Extraction to Posture in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Head Extraction to Posture frees you from a gogoplata. Set both hands on their hips, drive your hips forward, loosen the foot and slide your head out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

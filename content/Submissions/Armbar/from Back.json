@@ -155,7 +155,7 @@
   ],
   "attacker": {
     "name": "from Back Attacker",
-    "description": "How to execute Armbar from Back in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Armbar from Back grows out of choke defense. Take the arm they grip you with, swing your top leg over their head, pinch your knees and extend your hips.",
     "overview": "The Armbar from Back Control represents one of the most devastating finishing sequences in Brazilian Jiu-Jitsu, combining positional dominance with precise joint manipulation. From the back mount position, where you already control the most advantageous position in grappling, the armbar becomes available when the opponent defends the rear naked choke by gripping their hands together or tucking their chin. This submission targets the elbow joint through hip extension and leg control, creating a mechanical advantage that makes escape nearly impossible once properly locked. The transition from back control to armbar requires careful weight distribution and timing, as abandoning the back position prematurely can result in losing dominant control. Elite grapplers use this technique as part of a systematic attack chain, forcing opponents into defensive dilemmas where defending the choke opens the arm, and protecting the arm exposes the neck. The armbar from back is particularly effective in competition because it maintains control throughout the transition, preventing opponents from improving position even if they defend the initial submission attempt.",
     "key_principles": [
       "Control the back position completely before attempting arm isolation",
@@ -515,7 +515,7 @@
   },
   "defender": {
     "name": "from Back Defender",
-    "description": "How to defend against Armbar from Back in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Armbar from Back Control hits when you are already in a bad spot. Keep your hands joined by your chin, and if a leg swings over, turn and stack them.",
     "overview": "Defending the armbar from back control is one of the most challenging defensive scenarios in Brazilian Jiu-Jitsu because you are already in the worst positional disadvantage when the attack begins. The opponent has established back control and is now transitioning to isolate your arm for a joint lock, meaning you must simultaneously address the positional threat and the submission threat. Your defensive priorities shift through distinct phases: first, prevent arm isolation by maintaining tight defensive posture with elbows connected to your body and hands protecting your neck; second, if the arm is partially isolated, fight to keep the elbow bent and prevent full extension; third, if the leg swings over your head, address the finishing position by turning into your opponent and creating space to extract the arm before hips extend. Understanding these phases and recognizing when each defense applies is the difference between successful escape and a tap. The defender who recognizes the armbar transition early enough can often prevent the attack entirely by maintaining disciplined hand position and denying the initial arm isolation, forcing the attacker to abandon the armbar and return to choke attempts.",
     "key_principles": [
       "Keep elbows tight to your body and hands connected near your chin to deny arm isolation opportunities",

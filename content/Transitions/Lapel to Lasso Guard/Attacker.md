@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel to Lasso Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lapel to Lasso Transition in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Lapel to Lasso Guard turns a dying lapel grip into a lasso. Act as soon as the wrap starts to fail, using their clearing motion, and never free the sleeve."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Lapel to Lasso Transition in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel to Lasso Guard Attacker",
-  "description": "How to execute Lapel to Lasso Transition in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Lapel to Lasso Guard turns a dying lapel grip into a lasso. Act as soon as the wrap starts to fail, using their clearing motion, and never free the sleeve.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

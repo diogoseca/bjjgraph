@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Half Butterfly Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Pass Half Butterfly in BJJ. Recognition cues, defensive options, sweep counters, and guard retention strategies from half butterfly bottom."
+description: "Against Pass Half Butterfly, lift with your hook before their weight settles. Fight for the underhook, stay on your side and dive to deep half if open."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending the Pass Half Butterfly in BJJ. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Half Butterfly Defender",
-  "description": "Complete guide to defending the Pass Half Butterfly in BJJ. Recognition cues, defensive options, sweep counters, and guard retention strategies from half butterfly bottom.",
+  "description": "Against Pass Half Butterfly, lift with your hook before their weight settles. Fight for the underhook, stay on your side and dive to deep half if open.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

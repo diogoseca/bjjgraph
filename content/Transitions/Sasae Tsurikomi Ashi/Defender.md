@@ -4,7 +4,7 @@
 
 ---
 title: "Sasae Tsurikomi Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Sasae Tsurikomi Ashi in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Sasae Tsurikomi Ashi needs your balance broken forward. As the target, bend your knees, pull your foot back and circle away, or break the collar grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Sasae Tsurikomi Ashi in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sasae Tsurikomi Ashi Defender",
-  "description": "How to defend against Sasae Tsurikomi Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Sasae Tsurikomi Ashi needs your balance broken forward. As the target, bend your knees, pull your foot back and circle away, or break the collar grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

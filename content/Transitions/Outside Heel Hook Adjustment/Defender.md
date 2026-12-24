@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook Adjustment Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Outside Heel Hook Adjustment in BJJ. Recognition cues, defensive options, and escape strategies from Ushiro Ashi-Garami."
+description: "Defending the Outside Heel Hook Adjustment starts with flexing your foot. While their hands move to the heel, strip the grip or keep rolling to turtle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Outside Heel Hook Adjustment in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook Adjustment Defender",
-  "description": "How to defend against Outside Heel Hook Adjustment in BJJ. Recognition cues, defensive options, and escape strategies from Ushiro Ashi-Garami.",
+  "description": "Defending the Outside Heel Hook Adjustment starts with flexing your foot. While their hands move to the heel, strip the grip or keep rolling to turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

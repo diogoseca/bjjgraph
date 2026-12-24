@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard to Standard X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Reverse X-Guard to Standard X-Guard in BJJ. Attacking perspective with setup, execution steps, and counters for hook reconfiguration."
+description: "Reverse X-Guard to Standard X-Guard keeps a hook on them while you switch. Load their weight, turn your hips and move the main hook, then add the other."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Reverse X-Guard to Standard X-Guard in BJJ. Attacki
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard to Standard X-Guard Attacker",
-  "description": "How to execute Reverse X-Guard to Standard X-Guard in BJJ. Attacking perspective with setup, execution steps, and counters for hook reconfiguration.",
+  "description": "Reverse X-Guard to Standard X-Guard keeps a hook on them while you switch. Load their weight, turn your hips and move the main hook, then add the other.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

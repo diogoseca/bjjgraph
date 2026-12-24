@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke from Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Rear Triangle Choke in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Rear Triangle Choke from Back Control is about acting before it locks. Keep your arms below their legs and turn in as their hips shift."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Rear Triangle Choke in BJJ. Recognition, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke from Back Control Defender",
-  "description": "How to defend against Rear Triangle Choke in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Rear Triangle Choke from Back Control is about acting before it locks. Keep your arms below their legs and turn in as their hips shift.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

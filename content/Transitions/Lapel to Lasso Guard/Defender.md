@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel to Lasso Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lapel to Lasso Transition in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "When Lapel to Lasso Guard comes as you clear the wrap, step over the threading shin, drop your chest onto them or peel their fingers off your wrist."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lapel to Lasso Transition in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel to Lasso Guard Defender",
-  "description": "How to defend against Lapel to Lasso Transition in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "When Lapel to Lasso Guard comes as you clear the wrap, step over the threading shin, drop your chest onto them or peel their fingers off your wrist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

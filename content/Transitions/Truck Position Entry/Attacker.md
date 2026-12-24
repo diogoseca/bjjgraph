@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Position Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Truck Position Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Truck Position Entry uses their drop from standing. Ride them down with your chest, thread a hook as their knees land and roll to take the Truck."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Truck Position Entry in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Position Entry Attacker",
-  "description": "How to execute Truck Position Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Truck Position Entry uses their drop from standing. Ride them down with your chest, thread a hook as their knees land and roll to take the Truck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

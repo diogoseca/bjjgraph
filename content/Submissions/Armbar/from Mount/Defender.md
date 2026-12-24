@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Armbar from Mount in BJJ. Recognition, escape paths, and defensive strategies."
+description: "To survive the Armbar from Mount, keep your elbows tight and clasp your hands early. If the leg swings, turn toward the caught arm and roll to your knees."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Mount Defender",
-  "description": "How to defend against Armbar from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "To survive the Armbar from Mount, keep your elbows tight and clasp your hands early. If the leg swings, turn toward the caught arm and roll to your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

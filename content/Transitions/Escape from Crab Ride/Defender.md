@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Crab Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to counter the Escape from Crab Ride in BJJ. Guide covering hook retention, pressure maintenance, and position advancement when your opponent attempts to escape crab ride."
+description: "Riding on top, you counter Escape from Crab Ride by digging your hook deeper, adding the second as their hips move or sprawling them flat with a crossface."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to counter the Escape from Crab Ride in BJJ. Guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Crab Ride Defender",
-  "description": "Learn to counter the Escape from Crab Ride in BJJ. Guide covering hook retention, pressure maintenance, and position advancement when your opponent attempts to escape crab ride.",
+  "description": "Riding on top, you counter Escape from Crab Ride by digging your hook deeper, adding the second as their hips move or sprawling them flat with a crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

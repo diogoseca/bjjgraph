@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Outside Ashi-Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the outside heel hook from outside ashi-garami covering grip mechanics, hip extension, rotational finishing, and safety protocols."
+description: "With the Outside Heel Hook from Outside Ashi-Garami, your near hand takes the heel and the far hand locks under it. Pull your inside leg tight before rotating."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Complete attacking guide for the outside heel hook from outside as
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Outside Ashi-Garami Attacker",
-  "description": "Complete attacking guide for the outside heel hook from outside ashi-garami covering grip mechanics, hip extension, rotational finishing, and safety protocols.",
+  "description": "With the Outside Heel Hook from Outside Ashi-Garami, your near hand takes the heel and the far hand locks under it. Pull your inside leg tight before rotating.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

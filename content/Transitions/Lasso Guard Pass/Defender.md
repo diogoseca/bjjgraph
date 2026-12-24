@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lasso Guard Pass in BJJ. Recognition cues, defensive options, guard retention, and sweep counters from lasso bottom."
+description: "Against the Lasso Guard Pass, you keep the lasso stretched and your hips side on. Turn with their step, post your free foot on their hip or switch guards."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lasso Guard Pass in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Pass Defender",
-  "description": "How to defend against Lasso Guard Pass in BJJ. Recognition cues, defensive options, guard retention, and sweep counters from lasso bottom.",
+  "description": "Against the Lasso Guard Pass, you keep the lasso stretched and your hips side on. Turn with their step, post your free foot on their hip or switch guards.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

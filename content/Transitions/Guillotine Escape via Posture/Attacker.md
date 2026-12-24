@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Escape via Posture Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for Guillotine Escape via Posture. Step-by-step posture recovery mechanics, grip breaking sequences, and head extraction techniques to escape bottom guillotine chokes."
+description: "Guillotine Escape via Posture: grip the choking wrist with your near hand, post the far one, walk your knees past their hips and straighten your spine."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacker perspective for Guillotine Escape via Posture.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Escape via Posture Attacker",
-  "description": "Master the attacker perspective for Guillotine Escape via Posture. Step-by-step posture recovery mechanics, grip breaking sequences, and head extraction techniques to escape bottom guillotine chokes.",
+  "description": "Guillotine Escape via Posture: grip the choking wrist with your near hand, post the far one, walk your knees past their hips and straighten your spine.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

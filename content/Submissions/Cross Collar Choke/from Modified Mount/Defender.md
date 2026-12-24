@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Modified Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to recognize and defend the Cross Collar Choke from Modified Mount. Essential grip stripping, posture defense, and escape techniques."
+description: "To defend the Cross Collar Choke from Modified Mount, use both hands on the first collar grip before it goes deep, then escape toward the posted leg."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to recognize and defend the Cross Collar Choke from Modified
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Modified Mount Defender",
-  "description": "Learn to recognize and defend the Cross Collar Choke from Modified Mount. Essential grip stripping, posture defense, and escape techniques.",
+  "description": "To defend the Cross Collar Choke from Modified Mount, use both hands on the first collar grip before it goes deep, then escape toward the posted leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

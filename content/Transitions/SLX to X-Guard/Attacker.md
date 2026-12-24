@@ -4,7 +4,7 @@
 
 ---
 title: "SLX to X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the SLX to X-Guard transition. Step-by-step leg threading mechanics, timing cues, and grip sequences for upgrading from single leg X to full X-Guard."
+description: "SLX to X-Guard adds their free leg. Scoot toward it, lift them with your inside hook to unbalance them and thread when their weight is on the trapped leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the SLX to X-Guard transition. Step-by-step leg t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "SLX to X-Guard Attacker",
-  "description": "Learn to execute the SLX to X-Guard transition. Step-by-step leg threading mechanics, timing cues, and grip sequences for upgrading from single leg X to full X-Guard.",
+  "description": "SLX to X-Guard adds their free leg. Scoot toward it, lift them with your inside hook to unbalance them and thread when their weight is on the trapped leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

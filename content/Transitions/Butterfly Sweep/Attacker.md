@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Butterfly Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Butterfly Sweep is yours from the bottom: sit up, take underhooks or a collar grip, post the free hand and fall to that side as your hook lifts."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Butterfly Sweep in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Sweep Attacker",
-  "description": "How to execute Butterfly Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Butterfly Sweep is yours from the bottom: sit up, take underhooks or a collar grip, post the free hand and fall to that side as your hook lifts.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

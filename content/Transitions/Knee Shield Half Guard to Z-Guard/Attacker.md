@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield Half Guard to Z-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Transition to Z-Guard from Knee Shield Half Guard. Step-by-step guide to elevating your knee shield for superior framing and sweep access."
+description: "Knee Shield Half Guard to Z-Guard is timed to their weight shifting. Bridge to make room, raise the shin from hip to shoulder and hook your foot."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Transition to Z-Guard from Knee Shield Half Gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield Half Guard to Z-Guard Attacker",
-  "description": "How to execute the Transition to Z-Guard from Knee Shield Half Guard. Step-by-step guide to elevating your knee shield for superior framing and sweep access.",
+  "description": "Knee Shield Half Guard to Z-Guard is timed to their weight shifting. Bridge to make room, raise the shin from hip to shoulder and hook your foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

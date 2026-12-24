@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Triangle Escape Position Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the defensive transition into triangle escape position from half guard top. Step-by-step guide covering recognition, posture recovery, and escape structure."
+description: "In Half Guard to Triangle Escape Position, you feel their legs on your neck while passing. Tuck your chin, widen your knees and press down on their hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the defensive transition into triangle escape position from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Triangle Escape Position Attacker",
-  "description": "Master the defensive transition into triangle escape position from half guard top. Step-by-step guide covering recognition, posture recovery, and escape structure.",
+  "description": "In Half Guard to Triangle Escape Position, you feel their legs on your neck while passing. Tuck your chin, widen your knees and press down on their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

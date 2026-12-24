@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass Over Lapel Barrier Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Stack Pass Over Lapel Barrier in BJJ. Attacking perspective with setup, execution steps, and counters for defeating lapel guard configurations."
+description: "Stack Pass Over Lapel Barrier leaves the lapel wrap alone. Grip the collar deep, drive a shoulder into their thigh, walk in until they fold, then go around."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Stack Pass Over Lapel Barrier in BJJ. Attacking per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass Over Lapel Barrier Attacker",
-  "description": "How to execute Stack Pass Over Lapel Barrier in BJJ. Attacking perspective with setup, execution steps, and counters for defeating lapel guard configurations.",
+  "description": "Stack Pass Over Lapel Barrier leaves the lapel wrap alone. Grip the collar deep, drive a shoulder into their thigh, walk in until they fold, then go around.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

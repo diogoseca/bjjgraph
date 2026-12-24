@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Rear Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defense guide against Rear Naked Choke from Rear Triangle. Learn to recognize the threat, protect the neck, fight grips, and escape to safety."
+description: "Defending the Rear Naked Choke from Rear Triangle means stopping the forearm first. Tuck your chin, fight the wrist and turn away from their choking arm."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defense guide against Rear Naked Choke from Rear Triangle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Rear Triangle Defender",
-  "description": "Complete defense guide against Rear Naked Choke from Rear Triangle. Learn to recognize the threat, protect the neck, fight grips, and escape to safety.",
+  "description": "Defending the Rear Naked Choke from Rear Triangle means stopping the forearm first. Tuck your chin, fight the wrist and turn away from their choking arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

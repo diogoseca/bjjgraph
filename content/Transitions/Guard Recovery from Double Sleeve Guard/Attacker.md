@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Double Sleeve Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover closed guard from double sleeve guard as the bottom player in BJJ. Complete guide covering grip transition, leg retraction, and closed guard reestablishment when sleeve control is compromised."
+description: "When your Double Sleeve Guard grips get stripped, Guard Recovery keeps any sleeve left, retracts the near leg and swings the far one around them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to recover closed guard from double sleeve guard as the bott
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Double Sleeve Guard Attacker",
-  "description": "Learn to recover closed guard from double sleeve guard as the bottom player in BJJ. Complete guide covering grip transition, leg retraction, and closed guard reestablishment when sleeve control is compromised.",
+  "description": "When your Double Sleeve Guard grips get stripped, Guard Recovery keeps any sleeve left, retracts the near leg and swings the far one around them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

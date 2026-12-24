@@ -4,7 +4,7 @@
 
 ---
 title: "Mat Return to Back Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Mat Return to Back Mount in BJJ. Attacking perspective with setup, execution steps, and counters from standing back control."
+description: "The Mat Return to Back Mount picks a direction from their weight, then kicks out or lifts a leg to tip them. Your harness stays locked all the way down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Mat Return to Back Mount in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mat Return to Back Mount Attacker",
-  "description": "How to execute Mat Return to Back Mount in BJJ. Attacking perspective with setup, execution steps, and counters from standing back control.",
+  "description": "The Mat Return to Back Mount picks a direction from their weight, then kicks out or lifts a leg to tip them. Your harness stays locked all the way down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

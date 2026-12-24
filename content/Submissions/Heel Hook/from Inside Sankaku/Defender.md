@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inside Sankaku Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the heel hook from Inside Sankaku. Recognition cues, escape protocols, counter-attack options, and injury prevention for this dangerous position."
+description: "When a Heel Hook from Inside Sankaku comes, save the heel before you try to escape. Press it to your own hip, then hip out while they change grips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the heel hook from Inside Sankaku. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inside Sankaku Defender",
-  "description": "Learn to defend the heel hook from Inside Sankaku. Recognition cues, escape protocols, counter-attack options, and injury prevention for this dangerous position.",
+  "description": "When a Heel Hook from Inside Sankaku comes, save the heel before you try to escape. Press it to your own hip, then hip out while they change grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

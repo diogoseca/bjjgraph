@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Opening Sequence Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against guard opening in BJJ. Recognition cues, guard retention strategies, sweeps, and submissions to punish opening attempts."
+description: "Against a Guard Opening Sequence, pull their posture down with collar and heels. If they sit back or stand, hunt the Hip Bump or Elevator Sweep."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against guard opening in BJJ. Recognition cues, guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Opening Sequence Defender",
-  "description": "How to defend against guard opening in BJJ. Recognition cues, guard retention strategies, sweeps, and submissions to punish opening attempts.",
+  "description": "Against a Guard Opening Sequence, pull their posture down with collar and heels. If they sit back or stand, hunt the Hip Bump or Elevator Sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

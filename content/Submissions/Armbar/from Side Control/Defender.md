@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and escape the Armbar from Side Control in BJJ. Recognition cues, escape timing, and defensive strategies for survival."
+description: "The Armbar from Side Control takes time to build, so act as your arm is isolated. Join your hands, keep elbows in and turn toward them on the step."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Side Control Defender",
-  "description": "How to defend and escape the Armbar from Side Control in BJJ. Recognition cues, escape timing, and defensive strategies for survival.",
+  "description": "The Armbar from Side Control takes time to build, so act as your arm is isolated. Join your hands, keep elbows in and turn toward them on the step.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

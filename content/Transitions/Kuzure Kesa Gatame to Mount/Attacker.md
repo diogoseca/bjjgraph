@@ -4,7 +4,7 @@
 
 ---
 title: "Kuzure Kesa Gatame to Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Modified Kesa Gatame to Mount transition. Step-by-step weight transfer mechanics, crossface control, and timing to secure the highest-scoring position in BJJ."
+description: "Kuzure Kesa Gatame to Mount swings your free leg over the pinned opponent. Keep the crossface, control the near arm and plant both knees beside their torso."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Modified Kesa Gatame to Mount transition. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kuzure Kesa Gatame to Mount Attacker",
-  "description": "Learn to execute the Modified Kesa Gatame to Mount transition. Step-by-step weight transfer mechanics, crossface control, and timing to secure the highest-scoring position in BJJ.",
+  "description": "Kuzure Kesa Gatame to Mount swings your free leg over the pinned opponent. Keep the crossface, control the near arm and plant both knees beside their torso.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

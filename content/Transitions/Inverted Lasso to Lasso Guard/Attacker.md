@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Lasso to Lasso Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the inverted lasso to lasso guard recovery. Learn grip maintenance, hip rotation mechanics, and transitional sweep threats for advanced guard play."
+description: "With Inverted Lasso to Lasso Guard, your hips drive the return and your free leg acts as a rudder, while the hook and sleeve grip never go slack."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the inverted lasso to lasso guard recovery. Learn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Lasso to Lasso Guard Attacker",
-  "description": "Master executing the inverted lasso to lasso guard recovery. Learn grip maintenance, hip rotation mechanics, and transitional sweep threats for advanced guard play.",
+  "description": "With Inverted Lasso to Lasso Guard, your hips drive the return and your free leg acts as a rudder, while the hook and sleeve grip never go slack.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

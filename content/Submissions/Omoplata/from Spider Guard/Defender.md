@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Spider Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Omoplata from Spider Guard. Recognition cues, prevention strategies, escape techniques, and recovery methods for BJJ."
+description: "Defending the Omoplata from Spider Guard starts when one arm is pulled harder than the other. Posture, keep your elbows in and strip the grip on your sleeve."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and escape the Omoplata from Spider Guard. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Spider Guard Defender",
-  "description": "Learn to defend and escape the Omoplata from Spider Guard. Recognition cues, prevention strategies, escape techniques, and recovery methods for BJJ.",
+  "description": "Defending the Omoplata from Spider Guard starts when one arm is pulled harder than the other. Posture, keep your elbows in and strip the grip on your sleeve.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

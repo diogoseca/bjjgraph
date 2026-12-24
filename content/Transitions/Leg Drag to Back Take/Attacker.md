@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Leg Drag to Back Take reads the turn at the hips. Once they rotate away, drop the leg grip, slide your arm under theirs and stay chest to back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Leg Drag to Back Take in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Back Take Attacker",
-  "description": "How to execute Leg Drag to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Leg Drag to Back Take reads the turn at the hips. Once they rotate away, drop the leg grip, slide your arm under theirs and stay chest to back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

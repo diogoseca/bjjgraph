@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Squid Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to passing Squid Guard as the top player. Systematic lapel clearing, posture management, and passing execution against advanced lapel-based guard systems."
+description: "Pass Squid Guard starts upright with their free hand controlled. Strip the lapel from your body, clear the threading hook and commit to a direction."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to passing Squid Guard as the top player. Systemati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Squid Guard Attacker",
-  "description": "Complete guide to passing Squid Guard as the top player. Systematic lapel clearing, posture management, and passing execution against advanced lapel-based guard systems.",
+  "description": "Pass Squid Guard starts upright with their free hand controlled. Strip the lapel from your body, clear the threading hook and commit to a direction.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

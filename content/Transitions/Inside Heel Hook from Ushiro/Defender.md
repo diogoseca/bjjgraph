@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Ushiro Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Inside Heel Hook from Ushiro in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Surviving the Inside Heel Hook from Ushiro: flex your foot, turn your knee inward and fight their hands before they can pin your heel to their chest."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Inside Heel Hook from Ushiro in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Ushiro Defender",
-  "description": "How to defend against Inside Heel Hook from Ushiro in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Surviving the Inside Heel Hook from Ushiro: flex your foot, turn your knee inward and fight their hands before they can pin your heel to their chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

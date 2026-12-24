@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock from Estima Lock Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Estima Lock finish from Estima Lock control. Recognition cues, escape sequences, grip defense, and safe tap protocols for this foot lock."
+description: "Caught in the Estima Lock from Estima Lock Control, turn your ankle against it early and use your free leg to push their hips away off your calf."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend against the Estima Lock finish from Estima Lock co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock from Estima Lock Control Defender",
-  "description": "Learn to defend against the Estima Lock finish from Estima Lock control. Recognition cues, escape sequences, grip defense, and safe tap protocols for this foot lock.",
+  "description": "Caught in the Estima Lock from Estima Lock Control, turn your ankle against it early and use your free leg to push their hips away off your calf.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from K-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Backstep from K-Guard as the top player. Step-by-step leg extraction mechanics, timing windows, and follow-up passing sequences for clearing the inverted hook system."
+description: "The Backstep from K-Guard pulls your trapped leg back in a circle around their inverted hook. Pin their far hip first, then settle into a passing position."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Backstep from K-Guard as the top player. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from K-Guard Attacker",
-  "description": "Learn to execute the Backstep from K-Guard as the top player. Step-by-step leg extraction mechanics, timing windows, and follow-up passing sequences for clearing the inverted hook system.",
+  "description": "The Backstep from K-Guard pulls your trapped leg back in a circle around their inverted hook. Pin their far hip first, then settle into a passing position.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

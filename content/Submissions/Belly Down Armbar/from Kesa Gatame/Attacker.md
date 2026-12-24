@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the belly down armbar from Kesa Gatame. Step-by-step guide covering setup, rotation mechanics, and finishing details for the prone armbar."
+description: "The Belly Down Armbar from Kesa Gatame turns scarf hold into a face down finish. Bring your far leg over their head, then squeeze knees and arch down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the belly down armbar from Kesa Gatame. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Kesa Gatame Attacker",
-  "description": "Learn to attack with the belly down armbar from Kesa Gatame. Step-by-step guide covering setup, rotation mechanics, and finishing details for the prone armbar.",
+  "description": "The Belly Down Armbar from Kesa Gatame turns scarf hold into a face down finish. Bring your far leg over their head, then squeeze knees and arch down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

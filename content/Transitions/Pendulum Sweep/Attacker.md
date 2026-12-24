@@ -4,7 +4,7 @@
 
 ---
 title: "Pendulum Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Pendulum Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "For the Pendulum Sweep you open Closed Guard and swing your outside leg down in an arc, pulling with both grips so an upright opponent rolls under you."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Pendulum Sweep in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pendulum Sweep Attacker",
-  "description": "How to execute Pendulum Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "For the Pendulum Sweep you open Closed Guard and swing your outside leg down in an arc, pulling with both grips so an upright opponent rolls under you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

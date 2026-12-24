@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Gogoplata in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Finishing the Gogoplata is about angle. With your foot threaded over their shoulder, link your hands behind the head, hip out away from that leg and pull."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Gogoplata in BJJ. Attacking perspective with setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata Attacker",
-  "description": "How to execute Gogoplata in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Finishing the Gogoplata is about angle. With your foot threaded over their shoulder, link your hands behind the head, hip out away from that leg and pull.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

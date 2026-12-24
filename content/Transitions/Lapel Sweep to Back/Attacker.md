@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Sweep to Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lapel Sweep to Back in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "For the Lapel Sweep to Back, control their far sleeve and load a real sweep. Follow their turn with the lapel grip and set a seatbelt and hooks."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Lapel Sweep to Back in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Sweep to Back Attacker",
-  "description": "How to execute Lapel Sweep to Back in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "For the Lapel Sweep to Back, control their far sleeve and load a real sweep. Follow their turn with the lapel grip and set a seatbelt and hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

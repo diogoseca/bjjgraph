@@ -4,7 +4,7 @@
 
 ---
 title: "Chin Strap Guillotine from Front Headlock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Chin Strap Guillotine in BJJ. Attacking perspective with setup, execution, and finishing mechanics from front headlock control."
+description: "The Chin Strap Guillotine puts their head to one side of you and your choking hand on your other biceps. Hold their hips and expand your chest to finish."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Chin Strap Guillotine in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chin Strap Guillotine from Front Headlock Attacker",
-  "description": "How to execute Chin Strap Guillotine in BJJ. Attacking perspective with setup, execution, and finishing mechanics from front headlock control.",
+  "description": "The Chin Strap Guillotine puts their head to one side of you and your choking hand on your other biceps. Hold their hips and expand your chest to finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

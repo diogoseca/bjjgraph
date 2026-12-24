@@ -4,7 +4,7 @@
 
 ---
 title: "Extract legs and stand up Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Extract legs and stand up in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "On top in 50-50 Guard, you meet Extract legs and stand up by attacking the heel while they fight grips, chasing their hips or changing entanglements."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Extract legs and stand up in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Extract legs and stand up Defender",
-  "description": "How to defend against Extract legs and stand up in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "On top in 50-50 Guard, you meet Extract legs and stand up by attacking the heel while they fight grips, chasing their hips or changing entanglements.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

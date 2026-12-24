@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Williams Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to passing Williams Guard from top position. Learn systematic arm extraction, shoulder lock neutralization, and high-percentage passing sequences to side control."
+description: "Guard Pass from Williams Guard starts by rotating your trapped arm in a circle, then driving the shoulder in. Once free, control their legs and pass."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to passing Williams Guard from top position. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Williams Guard Attacker",
-  "description": "Complete guide to passing Williams Guard from top position. Learn systematic arm extraction, shoulder lock neutralization, and high-percentage passing sequences to side control.",
+  "description": "Guard Pass from Williams Guard starts by rotating your trapped arm in a circle, then driving the shoulder in. Once free, control their legs and pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

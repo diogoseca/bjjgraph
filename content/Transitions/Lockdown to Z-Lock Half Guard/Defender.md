@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown to Z-Lock Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against the Z-Lock Half Guard transition from Lockdown bottom. Maintain lockdown control and prevent the top player from establishing dominant Z-Lock position."
+description: "Lockdown to Z-Lock Half Guard breaks the Lockdown you hold from the bottom. Stay on your side, squeeze as their knee turns, whip up or shrimp away from it."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending against the Z-Lock Half Guard transiti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown to Z-Lock Half Guard Defender",
-  "description": "Complete guide to defending against the Z-Lock Half Guard transition from Lockdown bottom. Maintain lockdown control and prevent the top player from establishing dominant Z-Lock position.",
+  "description": "Lockdown to Z-Lock Half Guard breaks the Lockdown you hold from the bottom. Stay on your side, squeeze as their knee turns, whip up or shrimp away from it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

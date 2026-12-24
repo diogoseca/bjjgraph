@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Truck Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Turtle to Truck Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Turtle to Truck Entry is timed for weight on their hands. Set chest pressure, grip the far knee as your near leg threads in, then roll onto your hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Turtle to Truck Entry in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Truck Entry Attacker",
-  "description": "How to execute Turtle to Truck Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Turtle to Truck Entry is timed for weight on their hands. Set chest pressure, grip the far knee as your near leg threads in, then roll onto your hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

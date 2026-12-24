@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Defense from Anaconda Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Roll Defense from Anaconda as the defender caught in anaconda control. Master posting timing, hip positioning, and base mechanics to deny the roll-through finish."
+description: "Roll Defense from Anaconda starts as their weight shifts to roll you over. Plant your free hand on that side, spread your knees and drive your hips away."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Roll Defense from Anaconda as the defender ca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Defense from Anaconda Attacker",
-  "description": "Learn to execute the Roll Defense from Anaconda as the defender caught in anaconda control. Master posting timing, hip positioning, and base mechanics to deny the roll-through finish.",
+  "description": "Roll Defense from Anaconda starts as their weight shifts to roll you over. Plant your free hand on that side, spread your knees and drive your hips away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

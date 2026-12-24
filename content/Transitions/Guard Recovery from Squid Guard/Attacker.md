@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Squid Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover closed guard from Squid Guard as the bottom player in BJJ. Complete guide covering lapel grip release, leg withdrawal, and closed guard reestablishment when the advanced guard configuration is compromised."
+description: "Guard Recovery from Squid Guard drops the lapel cleanly, tightens your collar and sleeve grips, then hip escapes so both legs can close around them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to recover closed guard from Squid Guard as the bottom playe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Squid Guard Attacker",
-  "description": "Learn to recover closed guard from Squid Guard as the bottom player in BJJ. Complete guide covering lapel grip release, leg withdrawal, and closed guard reestablishment when the advanced guard configuration is compromised.",
+  "description": "Guard Recovery from Squid Guard drops the lapel cleanly, tightens your collar and sleeve grips, then hip escapes so both legs can close around them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

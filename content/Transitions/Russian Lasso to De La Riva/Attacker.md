@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Lasso to De La Riva Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Russian Lasso to De La Riva transition. Detailed guide covering grip sequencing, leg extraction, and DLR hook establishment for effective guard switching."
+description: "Russian Lasso to De La Riva changes guards as they commit to clearing the lasso. Keep the collar, free that leg smoothly and hook behind their lead knee."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Russian Lasso to De La Riva transition. Detai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Lasso to De La Riva Attacker",
-  "description": "Learn to execute the Russian Lasso to De La Riva transition. Detailed guide covering grip sequencing, leg extraction, and DLR hook establishment for effective guard switching.",
+  "description": "Russian Lasso to De La Riva changes guards as they commit to clearing the lasso. Keep the collar, free that leg smoothly and hook behind their lead knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

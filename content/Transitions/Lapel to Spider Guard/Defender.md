@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel to Spider Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Lapel to Spider Transition in BJJ. Recognition cues, defensive options, and escape strategies for preventing spider guard establishment."
+description: "Lapel to Spider Guard comes right after you strip their lapel. Pass at once, break their sleeve grips, or pin your elbows and crowd the space at their hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Lapel to Spider Transition in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel to Spider Guard Defender",
-  "description": "How to defend against Lapel to Spider Transition in BJJ. Recognition cues, defensive options, and escape strategies for preventing spider guard establishment.",
+  "description": "Lapel to Spider Guard comes right after you strip their lapel. Pass at once, break their sleeve grips, or pin your elbows and crowd the space at their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

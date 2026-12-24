@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Ushiro Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kneebar from Ushiro in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Kneebar from Ushiro punishes a leg straightened to hide the heel. From Ushiro Ashi-Garami, set their knee over your hip and pull the ankle in."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kneebar from Ushiro in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Ushiro Attacker",
-  "description": "How to execute Kneebar from Ushiro in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Kneebar from Ushiro punishes a leg straightened to hide the heel. From Ushiro Ashi-Garami, set their knee over your hip and pull the ankle in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

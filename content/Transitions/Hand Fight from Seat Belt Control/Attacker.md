@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fight from Seat Belt Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the hand fight from seat belt back control bottom position. Step-by-step grip-breaking methodology, two-on-one technique, and escape integration for BJJ defensive mastery."
+description: "Hand Fight from Seat Belt Control starts underneath with your chin tucked. Find which arm crosses your shoulder and grab that wrist with both of your hands."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the hand fight from seat belt back control bottom position.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fight from Seat Belt Control Attacker",
-  "description": "Master the hand fight from seat belt back control bottom position. Step-by-step grip-breaking methodology, two-on-one technique, and escape integration for BJJ defensive mastery.",
+  "description": "Hand Fight from Seat Belt Control starts underneath with your chin tucked. Find which arm crosses your shoulder and grab that wrist with both of your hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -146,7 +146,7 @@
   ],
   "attacker": {
     "name": "Buggy Choke Attacker",
-    "description": "How to execute Buggy Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Buggy Choke from Half Guard suits moments when they try to flatten you. Hold your own leg to lock it, set your head on the other side and crunch.",
     "overview": "The Buggy Choke is a devastating compression choke originating from half guard bottom positions, particularly effective when the opponent attempts to flatten you out or consolidate side control. This submission creates a unique angle of attack by combining upper body pressure with leg positioning to trap the opponent's head and arm, cutting off blood flow to the carotid arteries. The technique gained prominence in modern BJJ as a highly effective counter-attack from defensive positions, allowing smaller practitioners to finish larger opponents through precise mechanics rather than brute strength. What makes the Buggy Choke particularly dangerous is its deceptive setup—opponents often don't recognize the threat until the choke is deeply locked, making escape extremely difficult. The submission can be finished from various half guard configurations and transitions seamlessly into other attacks when defended properly.",
     "key_principles": [
       "Create a tight angle between your body and opponent's neck using leg positioning",
@@ -625,7 +625,7 @@
   },
   "defender": {
     "name": "Buggy Choke Defender",
-    "description": "How to defend against Buggy Choke in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "On top in Half Guard, leaning forward opens you to the Buggy Choke. Keep your arm off your own neck, swim a trapped one to your hip or posture up hard.",
     "overview": "Defending the Buggy Choke requires early recognition and immediate action, because once the choke is fully locked with the arm trapped and the angle established, escape becomes extremely difficult. As the top player in half guard, your primary vulnerability to the Buggy Choke occurs when you commit your weight forward and allow the bottom player to create an angle against your neck. The defense centers on three phases: preventing the initial setup by maintaining proper posture and denying the arm trap, disrupting the choke mid-setup by extracting your trapped arm and creating distance, and emergency escapes when the choke is already locked by posturing aggressively or completing the guard pass to change the angle. Understanding the attacker's mechanics is essential—the choke requires your arm to be trapped, a specific body angle, and shoulder-to-neck compression. Removing any one of these three elements neutralizes the threat. The most common defensive failure is ignoring the setup because the bottom half guard position appears non-threatening, allowing the attacker to lock the configuration before you recognize the danger.",
     "key_principles": [
       "Recognize the threat early by monitoring opponent's arm threading and body angle changes from bottom half guard",

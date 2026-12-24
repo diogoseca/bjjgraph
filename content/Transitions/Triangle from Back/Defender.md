@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle from Back in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Triangle from Back, raise your shoulder and tuck your chin. If their hook withdraws, hip escape and turn toward that side before the legs lock."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Triangle from Back in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Back Defender",
-  "description": "How to defend against Triangle from Back in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Triangle from Back, raise your shoulder and tuck your chin. If their hook withdraws, hip escape and turn toward that side before the legs lock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

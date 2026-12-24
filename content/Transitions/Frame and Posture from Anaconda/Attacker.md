@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Posture from Anaconda Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Frame and Posture escape from Anaconda Control. Systematic framing techniques and posture recovery for transitioning from anaconda bottom to front headlock defense."
+description: "Frame and Posture from Anaconda begins with your chin tucked. Frame their shoulder, not the choking arm, shift your hips away and slide your head out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Frame and Posture escape from Anaconda Contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Posture from Anaconda Attacker",
-  "description": "Learn to execute the Frame and Posture escape from Anaconda Control. Systematic framing techniques and posture recovery for transitioning from anaconda bottom to front headlock defense.",
+  "description": "Frame and Posture from Anaconda begins with your chin tucked. Frame their shoulder, not the choking arm, shift your hips away and slide your head out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

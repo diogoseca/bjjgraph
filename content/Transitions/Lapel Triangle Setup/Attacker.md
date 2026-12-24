@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Triangle Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lapel Triangle Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Lapel Triangle Setup from Lapel Guard: check one arm is cut off, break their posture, shrimp to an angle and raise the leg on the trapped arm's side."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Lapel Triangle Setup in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Triangle Setup Attacker",
-  "description": "How to execute Lapel Triangle Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Lapel Triangle Setup from Lapel Guard: check one arm is cut off, break their posture, shrimp to an angle and raise the leg on the trapped arm's side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Long Step Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Long Step Pass in BJJ. Attacking perspective with setup, execution steps, counters, and combination passing sequences."
+description: "The Long Step Pass is a standing pressure pass. Angle off, step deep past their hip, hold the near leg so no knee shield gets in and drive a shoulder across."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Long Step Pass in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Long Step Pass Attacker",
-  "description": "How to execute Long Step Pass in BJJ. Attacking perspective with setup, execution steps, counters, and combination passing sequences.",
+  "description": "The Long Step Pass is a standing pressure pass. Angle off, step deep past their hip, hold the near leg so no knee shield gets in and drive a shoulder across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

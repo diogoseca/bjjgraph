@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Knee Shield Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Sweep from Knee Shield in BJJ. Learn underhook mechanics, angle creation, timing windows, and follow-through techniques for finishing on top from half guard."
+description: "To start the Sweep from Knee Shield, set your top shin across their body and hip escape into an angle. Underhook depth decides how much power you get."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master executing the Sweep from Knee Shield in BJJ. Learn underhoo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Knee Shield Attacker",
-  "description": "Master executing the Sweep from Knee Shield in BJJ. Learn underhook mechanics, angle creation, timing windows, and follow-through techniques for finishing on top from half guard.",
+  "description": "To start the Sweep from Knee Shield, set your top shin across their body and hip escape into an angle. Underhook depth decides how much power you get.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

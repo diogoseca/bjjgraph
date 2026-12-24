@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Anaconda Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Anaconda Setup attacks a turtle. Pull their near arm so it cannot post, shoot your arm under the neck and drive their weight onto the trapped arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Anaconda Setup in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Setup Attacker",
-  "description": "How to execute Anaconda Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Anaconda Setup attacks a turtle. Pull their near arm so it cannot post, shoot your arm under the neck and drive their weight onto the trapped arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

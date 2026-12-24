@@ -87,7 +87,7 @@
   ],
   "attacker": {
     "name": "Muscle Sweep Attacker",
-    "description": "How to execute Muscle Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Muscle Sweep needs their posture broken first. From Closed Guard, take collar and sleeve, turn your hips out, lift and pull, then follow to Mount.",
     "overview": "The Muscle Sweep is a fundamental attacking technique from Closed Guard that exploits the opponent's forward pressure and broken posture. Unlike more technical sweeps that rely on precise leverage points, the Muscle Sweep uses a combination of hip movement, upper body control, and explosive power to drive the opponent backward and sweep them to Mount position. This sweep is particularly effective when the opponent is defending other attacks and their weight is distributed forward, or when they attempt to posture up from a broken-down position. The technique requires good timing and the ability to coordinate upper body pulling with lower body hip elevation. While often considered a 'strength-based' technique by its name, proper execution relies more on timing the opponent's weight distribution and creating the correct angle of attack. The Muscle Sweep serves as an excellent foundational sweep for beginners while remaining effective at advanced levels when combined with other guard attacks.",
     "key_principles": [
       "Break opponent's posture completely before initiating the sweep",
@@ -397,7 +397,7 @@
   },
   "defender": {
     "name": "Muscle Sweep Defender",
-    "description": "How to defend against Muscle Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Stopping the Muscle Sweep inside their Closed Guard means upright posture and early grip fighting. Post your free hand on the side they roll you toward.",
     "overview": "Defending the Muscle Sweep requires the top player inside closed guard to recognize the sweep setup early and address its prerequisites before the explosive phase begins. The Muscle Sweep relies on broken posture, sleeve control, and a 45-degree hip angle from the bottom player, so your defensive strategy targets these three pillars. The most critical defensive window occurs during the setup phase when the bottom player is shifting their hips and establishing grips. Once the explosive hip drive initiates with proper angle and control, defensive options narrow significantly. Effective defense combines proactive posture maintenance, systematic grip fighting to deny the sleeve control that prevents posting, and base adjustments that widen your support structure against the diagonal sweeping vector. Understanding the sweep's mechanics allows you to feel the weight shift and angle creation before the explosive phase, giving you time to counter rather than react.",
     "key_principles": [
       "Maintain strong upright posture with head over hips to deny the broken posture the sweep requires as its primary prerequisite",

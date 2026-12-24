@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Whizzer Counter Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Half Guard Whizzer Counter in BJJ. Top-game perspective: overhook the bottom player's underhook, establish overhook control, flatten, and pass."
+description: "The Half Guard Whizzer Counter catches their arm as it goes under yours. Overhook it, seal your armpit over their shoulder and walk your chest down."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Half Guard Whizzer Counter in BJJ. Top-game per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Whizzer Counter Attacker",
-  "description": "How to execute the Half Guard Whizzer Counter in BJJ. Top-game perspective: overhook the bottom player's underhook, establish overhook control, flatten, and pass.",
+  "description": "The Half Guard Whizzer Counter catches their arm as it goes under yours. Overhook it, seal your armpit over their shoulder and walk your chest down.",
   "alternateName": ["Half Guard Overhook Counter", "Whizzer over the Underhook"],
   "isPartOf": {
     "@type": "WebSite",

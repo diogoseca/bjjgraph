@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Outside Ashi Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Outside Ashi Entry drops your level while you hold their leg. Pull it tight as you turn, lower your outside hip and then close your legs around it."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Outside Ashi Entry in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi Entry Attacker",
-  "description": "How to execute Outside Ashi Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Outside Ashi Entry drops your level while you hold their leg. Pull it tight as you turn, lower your outside hip and then close your legs around it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

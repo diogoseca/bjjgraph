@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Roll to Top Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Counter Roll to Top reversal from Gift Wrap Bottom in BJJ. Step-by-step bridge mechanics, timing windows, and post-roll control."
+description: "Counter Roll to Top turns Gift Wrap over: wait for their weight to commit, plant both feet, bridge and roll over your shoulder, then take their arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Counter Roll to Top reversal from Gift Wrap Bottom 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Roll to Top Attacker",
-  "description": "How to execute Counter Roll to Top reversal from Gift Wrap Bottom in BJJ. Step-by-step bridge mechanics, timing windows, and post-roll control.",
+  "description": "Counter Roll to Top turns Gift Wrap over: wait for their weight to commit, plant both feet, bridge and roll over your shoulder, then take their arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

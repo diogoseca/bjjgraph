@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Hindulotine Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover guard from Hindulotine as the bottom player in BJJ. Complete guide covering hip realignment, grip conversion, and open guard reestablishment after a failed rotational guillotine."
+description: "Guard Recovery from Hindulotine must fix your turned hips. Block with a leg, keep an overhook or collar grip, square up and bring the far leg back in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to recover guard from Hindulotine as the bottom player in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Hindulotine Attacker",
-  "description": "Learn to recover guard from Hindulotine as the bottom player in BJJ. Complete guide covering hip realignment, grip conversion, and open guard reestablishment after a failed rotational guillotine.",
+  "description": "Guard Recovery from Hindulotine must fix your turned hips. Block with a leg, keep an overhook or collar grip, square up and bring the far leg back in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

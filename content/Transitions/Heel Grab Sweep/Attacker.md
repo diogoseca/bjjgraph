@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Grab Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Heel Grab Sweep from Single Leg X Guard. Attacking perspective with setup, execution steps, timing cues, and counters."
+description: "For the Heel Grab Sweep, you set your inside leg deep, shift your hips away from it, then push with both legs while your hands drag their heel back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Heel Grab Sweep from Single Leg X Guard. Attack
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Grab Sweep Attacker",
-  "description": "How to execute the Heel Grab Sweep from Single Leg X Guard. Attacking perspective with setup, execution steps, timing cues, and counters.",
+  "description": "For the Heel Grab Sweep, you set your inside leg deep, shift your hips away from it, then push with both legs while your hands drag their heel back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

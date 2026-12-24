@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Backstep Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Lasso Guard Backstep Pass. Recognition cues, timing windows, defensive options, and guard recovery strategies for maintaining lasso guard control."
+description: "Facing the Lasso Guard Backstep Pass, tighten the sleeve and stretch the lasso, follow their turn with your hips and a hook, or invert under and take the back."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend the Lasso Guard Backstep Pass. Recognition cues, t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Backstep Pass Defender",
-  "description": "Learn to defend the Lasso Guard Backstep Pass. Recognition cues, timing windows, defensive options, and guard recovery strategies for maintaining lasso guard control.",
+  "description": "Facing the Lasso Guard Backstep Pass, tighten the sleeve and stretch the lasso, follow their turn with your hips and a hook, or invert under and take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

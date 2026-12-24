@@ -4,7 +4,7 @@
 
 ---
 title: "RDLR Backstep Counter Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the RDLR Backstep Counter from the attacker perspective. Step-by-step guide to neutralizing the Reverse De La Riva hook through precise backstep mechanics, grip management, and Headquarters establishment for systematic guard passing."
+description: "The RDLR Backstep Counter gets you out of Reverse De La Riva from on top. Control their upper body, free your ankle and circle the hooked leg behind you."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the RDLR Backstep Counter from the attacker perspective. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "RDLR Backstep Counter Attacker",
-  "description": "Master the RDLR Backstep Counter from the attacker perspective. Step-by-step guide to neutralizing the Reverse De La Riva hook through precise backstep mechanics, grip management, and Headquarters establishment for systematic guard passing.",
+  "description": "The RDLR Backstep Counter gets you out of Reverse De La Riva from on top. Control their upper body, free your ankle and circle the hooked leg behind you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Ippon Seoi Nage Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Ippon Seoi Nage in BJJ. Attacking perspective covering kuzushi, entry mechanics, loading, throwing execution, and ground transition."
+description: "For Ippon Seoi Nage, you grip the sleeve and lapel, step your lead foot across, swing the back leg around and bend forward to throw them over you."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Ippon Seoi Nage in BJJ. Attacking perspective cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ippon Seoi Nage Attacker",
-  "description": "How to execute Ippon Seoi Nage in BJJ. Attacking perspective covering kuzushi, entry mechanics, loading, throwing execution, and ground transition.",
+  "description": "For Ippon Seoi Nage, you grip the sleeve and lapel, step your lead foot across, swing the back leg around and bend forward to throw them over you.",
   "alternateName": ["One-Arm Shoulder Throw"],
   "isPartOf": {
     "@type": "WebSite",

@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak to Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Jailbreak to Turtle in BJJ. Recognition cues, defensive options, and strategies for preventing the rolling escape from half guard top."
+description: "Against Jailbreak to Turtle, you keep your hips behind your shoulders and base wide, whizzer the underhook or pin the free leg they push off with."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Jailbreak to Turtle in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak to Turtle Defender",
-  "description": "How to defend against Jailbreak to Turtle in BJJ. Recognition cues, defensive options, and strategies for preventing the rolling escape from half guard top.",
+  "description": "Against Jailbreak to Turtle, you keep your hips behind your shoulders and base wide, whizzer the underhook or pin the free leg they push off with.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

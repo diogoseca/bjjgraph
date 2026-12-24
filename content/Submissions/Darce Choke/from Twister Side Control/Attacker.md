@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Twister Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Darce Choke from Twister Side Control with detailed setup, execution steps, and counter-responses for competition-level grapplers."
+description: "In Twister Side Control, the Darce Choke slides your near arm palm up under their chin. Pin their near shoulder and keep your leg hook deep throughout."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to attack the Darce Choke from Twister Side Control with det
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Twister Side Control Attacker",
-  "description": "Learn to attack the Darce Choke from Twister Side Control with detailed setup, execution steps, and counter-responses for competition-level grapplers.",
+  "description": "In Twister Side Control, the Darce Choke slides your near arm palm up under their chin. Pin their near shoulder and keep your leg hook deep throughout.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Invert from Reverse Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the inversion from reverse half guard. Step-by-step guide covering granby roll execution, timing windows, and guard recovery mechanics for BJJ."
+description: "Invert from Reverse Half Guard rolls you out of a bad angle. Time the roll to their forward weight, then extend your legs toward them to rebuild Open Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the inversion from reverse half guard. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invert from Reverse Half Guard Attacker",
-  "description": "Learn to execute the inversion from reverse half guard. Step-by-step guide covering granby roll execution, timing windows, and guard recovery mechanics for BJJ.",
+  "description": "Invert from Reverse Half Guard rolls you out of a bad angle. Time the roll to their forward weight, then extend your legs toward them to rebuild Open Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

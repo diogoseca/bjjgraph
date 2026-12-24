@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the arm-in guillotine from front headlock. Recognition cues, defensive priorities, and escape techniques to survive this dangerous choke."
+description: "A trapped arm takes away many Guillotine defenses. Against the Arm in Guillotine from Front Headlock, use the free arm to frame on the hip or shoulder."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Learn to defend and escape the arm-in guillotine from front headlo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine from Front Headlock Defender",
-  "description": "Learn to defend and escape the arm-in guillotine from front headlock. Recognition cues, defensive priorities, and escape techniques to survive this dangerous choke.",
+  "description": "A trapped arm takes away many Guillotine defenses. Against the Arm in Guillotine from Front Headlock, use the free arm to frame on the hip or shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

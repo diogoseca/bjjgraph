@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Guard Pull Attacker",
-    "description": "How to execute Guard Pull in BJJ. Attacking perspective with setup, execution steps, and counters for pulling to your preferred guard.",
+    "description": "The Guard Pull starts standing with firm grips. Tug their posture forward, lower your hips to the mat and set your feet and legs as you land.",
     "overview": "The Guard Pull is a fundamental BJJ transition that allows practitioners to move from standing position directly into their guard game, bypassing the takedown exchange entirely. This technique is particularly valuable in sport BJJ contexts where bottom guard position offers numerous attacking opportunities and where takedown exchanges may not align with a practitioner's strengths. The guard pull requires precise grip establishment, proper body positioning, and excellent timing to execute safely and effectively. When performed correctly, it allows the practitioner to immediately begin implementing their guard strategy while controlling distance and grips. The technique has become increasingly sophisticated in modern competition, with various entries designed to land directly into specific guard positions rather than a generic seated guard. Understanding when and how to pull guard effectively is essential for building a complete competition game.",
     "key_principles": [
       "Establish strong grips before committing to the pull - grips are your lifeline throughout the entire transition",
@@ -396,7 +396,7 @@
   },
   "defender": {
     "name": "Guard Pull Defender",
-    "description": "How to defend against Guard Pull in BJJ. Recognition cues, defensive options, and strategies for denying guard establishment.",
+    "description": "Defending the Guard Pull: strip their grips and step back, drive into them and hold their hips, or circle so they land with no angle to work from.",
     "overview": "Defending the guard pull requires reading your opponent's grip intentions, recognizing the moment they commit to sitting, and executing an immediate response that either denies guard establishment entirely or allows you to begin passing before they can consolidate position. The defender's primary advantage is that the guard puller must commit their body weight downward, creating a brief window where they cannot change direction or recover to standing. Capitalizing on this window through distance management, grip stripping, or immediate passing pressure is the core defensive strategy. Experienced defenders understand that the guard pull is most dangerous when the puller lands in their preferred guard with strong grips intact, so the defensive priority is disrupting either the grip connection or the landing position to force the puller into a reactive rather than offensive guard configuration.",
     "key_principles": [
       "Deny the grips that enable the pull - without connection the puller falls to a disadvantaged seated position with no guard structure",

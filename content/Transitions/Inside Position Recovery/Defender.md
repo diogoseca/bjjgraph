@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Position Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Inside Position Recovery in BJJ. Maintain leg drag control by shutting down frames, preventing hook insertion, and advancing position."
+description: "Facing Inside Position Recovery from on top in Leg Drag Control, you drive your shoulder into their hip, hold the leg tight or move on to take the back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Inside Position Recovery in BJJ. Maintain le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Position Recovery Defender",
-  "description": "How to defend against Inside Position Recovery in BJJ. Maintain leg drag control by shutting down frames, preventing hook insertion, and advancing position.",
+  "description": "Facing Inside Position Recovery from on top in Leg Drag Control, you drive your shoulder into their hip, hold the leg tight or move on to take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

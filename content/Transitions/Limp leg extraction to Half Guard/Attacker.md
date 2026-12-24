@@ -4,7 +4,7 @@
 
 ---
 title: "Limp leg extraction to Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Limp Leg Extraction to Half Guard in BJJ. Complete guide to escaping leg entanglements through strategic relaxation, hip movement, and immediate guard establishment."
+description: "The Limp leg extraction to Half Guard waits for them to shift their grip. Then push off their hip, slide the slack leg out and put it back between their legs."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Limp Leg Extraction to Half Guard in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Limp leg extraction to Half Guard Attacker",
-  "description": "How to execute Limp Leg Extraction to Half Guard in BJJ. Complete guide to escaping leg entanglements through strategic relaxation, hip movement, and immediate guard establishment.",
+  "description": "The Limp leg extraction to Half Guard waits for them to shift their grip. Then push off their hip, slide the slack leg out and put it back between their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

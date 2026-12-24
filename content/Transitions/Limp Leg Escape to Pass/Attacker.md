@@ -4,7 +4,7 @@
 
 ---
 title: "Limp Leg Escape to Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Limp Leg Escape to Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Limp Leg Escape to Pass answers the Electric Chair by not pulling. Slack muscles leave their Lockdown little to work on, so your knee can slide through."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Limp Leg Escape to Pass in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Limp Leg Escape to Pass Attacker",
-  "description": "How to execute Limp Leg Escape to Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Limp Leg Escape to Pass answers the Electric Chair by not pulling. Slack muscles leave their Lockdown little to work on, so your knee can slide through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

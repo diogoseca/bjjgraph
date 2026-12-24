@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Smash Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Butterfly Smash in BJJ. Recognition cues, defensive options, and escape strategies for butterfly guard retention."
+description: "Stopping the Butterfly Smash means staying seated upright. Frame on their shoulder and bicep so their chest never meets yours, and keep your hooks lifting."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Butterfly Smash in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Smash Defender",
-  "description": "How to defend against Butterfly Smash in BJJ. Recognition cues, defensive options, and escape strategies for butterfly guard retention.",
+  "description": "Stopping the Butterfly Smash means staying seated upright. Frame on their shoulder and bicep so their chest never meets yours, and keep your hooks lifting.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Turtle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Loop Choke from Turtle in BJJ. Attacking perspective with cross-collar grip setup, rolling finish mechanics, and turtle-specific strategies."
+description: "The Loop Choke from Turtle sets the grip before any roll. Hold their head with your free hand, move to the grip side and roll forward with the collar taut."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Loop Choke from Turtle in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Turtle Attacker",
-  "description": "How to execute the Loop Choke from Turtle in BJJ. Attacking perspective with cross-collar grip setup, rolling finish mechanics, and turtle-specific strategies.",
+  "description": "The Loop Choke from Turtle sets the grip before any roll. Hold their head with your free hand, move to the grip side and roll forward with the collar taut.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

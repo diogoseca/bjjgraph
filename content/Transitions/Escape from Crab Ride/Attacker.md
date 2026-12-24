@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Crab Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Escape from Crab Ride in BJJ. Step-by-step guide covering hook stripping, hip movement, guard recovery, and defensive positioning against crab ride control."
+description: "Escape from Crab Ride has you tuck in, find which side is hooked, handle their grips, drive your hips away and cup the hook off before turning."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Escape from Crab Ride in BJJ. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Crab Ride Attacker",
-  "description": "Learn to execute the Escape from Crab Ride in BJJ. Step-by-step guide covering hook stripping, hip movement, guard recovery, and defensive positioning against crab ride control.",
+  "description": "Escape from Crab Ride has you tuck in, find which side is hooked, handle their grips, drive your hips away and cup the hook off before turning.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

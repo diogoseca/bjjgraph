@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Inverted Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the omoplata from inverted guard. Recognition cues, escape timing, and defensive strategies to prevent the shoulder lock."
+description: "Defending the Omoplata from Inverted Guard means reacting before they swing to the side. Pull your arm back and posture, stack through, or roll forward."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Learn to defend and escape the omoplata from inverted guard. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Inverted Guard Defender",
-  "description": "Learn to defend and escape the omoplata from inverted guard. Recognition cues, escape timing, and defensive strategies to prevent the shoulder lock.",
+  "description": "Defending the Omoplata from Inverted Guard means reacting before they swing to the side. Pull your arm back and posture, stack through, or roll forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

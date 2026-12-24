@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine Variation Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and escape the arm-in guillotine from bottom position. Recognition cues, defensive sequences, and counter strategies for BJJ."
+description: "Defending the Arm in Guillotine Variation, tuck your chin and turn it to the choking arm. Free your trapped arm, or post your free hand and posture up."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and escape the arm-in guillotine from bottom positio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine Variation Defender",
-  "description": "How to defend and escape the arm-in guillotine from bottom position. Recognition cues, defensive sequences, and counter strategies for BJJ.",
+  "description": "Defending the Arm in Guillotine Variation, tuck your chin and turn it to the choking arm. Free your trapped arm, or post your free hand and posture up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

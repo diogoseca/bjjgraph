@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against 50-50 Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the 50-50 Entry, move your lead leg before the roller can hook it. Backstep, stack their shoulders to the mat, or straighten the leg and circle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against 50-50 Entry in BJJ. Recognition cues, defens
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Entry Defender",
-  "description": "How to defend against 50-50 Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the 50-50 Entry, move your lead leg before the roller can hook it. Backstep, stack their shoulders to the mat, or straighten the leg and circle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

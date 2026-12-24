@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to preventing guard recovery from leg entanglement. Retention techniques, re-pummeling, and advancement strategies to maintain ashi garami control."
+description: "When they work Guard Recovery from Leg Entanglement, win back the heel grip and inside hook, scoot after their hips or move to Inside Ashi-Garami."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Complete guide to preventing guard recovery from leg entanglement.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Leg Entanglement Defender",
-  "description": "Complete guide to preventing guard recovery from leg entanglement. Retention techniques, re-pummeling, and advancement strategies to maintain ashi garami control.",
+  "description": "When they work Guard Recovery from Leg Entanglement, win back the heel grip and inside hook, scoot after their hips or move to Inside Ashi-Garami.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

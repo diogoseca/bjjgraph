@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Darce Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Darce Choke from Darce Control. Recognition cues, escape timing windows, arm extraction methods, and recovery paths for survival."
+description: "Escaping the Darce Choke from Darce Control is urgent. Turn into the attacker, never away, pull your trapped arm free, or step over their head and roll."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and escape the Darce Choke from Darce Control. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Darce Control Defender",
-  "description": "Learn to defend and escape the Darce Choke from Darce Control. Recognition cues, escape timing windows, arm extraction methods, and recovery paths for survival.",
+  "description": "Escaping the Darce Choke from Darce Control is urgent. Turn into the attacker, never away, pull your trapped arm free, or step over their head and roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

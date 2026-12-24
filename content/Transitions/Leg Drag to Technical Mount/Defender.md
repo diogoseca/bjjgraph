@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Technical Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag to Technical Mount in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Leg Drag to Technical Mount, move before your back is crowded. Get a knee shield, turn away to turtle, or bridge while trapping their posting arm."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Drag to Technical Mount in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Technical Mount Defender",
-  "description": "How to defend against Leg Drag to Technical Mount in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Leg Drag to Technical Mount, move before your back is crowded. Get a knee shield, turn away to turtle, or bridge while trapping their posting arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

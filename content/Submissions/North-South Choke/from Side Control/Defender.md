@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the North-South Choke from Side Control. Recognition cues, prevention timing, escape techniques, and guard recovery strategies."
+description: "Defending the North-South Choke from Side Control means stopping their walk toward your head. Frame on their hips, shrimp away and keep your near arm tight."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the North-South Choke from Side C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Side Control Defender",
-  "description": "Complete defensive guide against the North-South Choke from Side Control. Recognition cues, prevention timing, escape techniques, and guard recovery strategies.",
+  "description": "Defending the North-South Choke from Side Control means stopping their walk toward your head. Frame on their hips, shrimp away and keep your near arm tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

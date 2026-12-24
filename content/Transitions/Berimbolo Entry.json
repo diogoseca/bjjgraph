@@ -97,7 +97,7 @@
   ],
   "attacker": {
     "name": "Berimbolo Entry Attacker",
-    "description": "How to execute Berimbolo Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "To run the Berimbolo Entry, set a deep hook, pull their far hip as you push, then post a hand and spin through. Arrive behind them and add both hooks.",
     "overview": "The Berimbolo Entry is a revolutionary back-taking technique that emerged from the modern sport jiu-jitsu evolution, fundamentally changing how practitioners approach De La Riva guard. This dynamic movement combines inversion mechanics with precise grip control to spin underneath the opponent, emerging directly onto their back. The technique exploits the opponent's base by creating a rotational momentum that makes defending against the back take extremely difficult once the movement is initiated.\n\nThe berimbolo represents a paradigm shift in guard play, prioritizing movement and angles over traditional sweeping mechanics. By inverting underneath the opponent, the practitioner creates a unique angle of attack that bypasses conventional passing defenses. The technique requires excellent hip mobility, timing, and spatial awareness, but when executed properly, it offers one of the highest percentage paths to back control in modern jiu-jitsu. The entry phase is crucial - proper De La Riva hook placement and grip control determine whether the inversion will be successful or if the opponent can counter-rotate to prevent the back take.",
     "key_principles": [
       "Maintain active De La Riva hook throughout the entire rotation",
@@ -431,7 +431,7 @@
   },
   "defender": {
     "name": "Berimbolo Entry Defender",
-    "description": "How to defend against Berimbolo Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against the Berimbolo Entry, keep your hips square and weight centered. Sit back to unload the hook, peel their hip grip or backstep over the leg.",
     "overview": "Defending the berimbolo entry requires the top player to recognize the attack early, maintain hip alignment, and shut down the inversion before rotational momentum develops. As the passer facing De La Riva guard, you must understand that the berimbolo threat intensifies the moment the bottom player secures both a deep DLR hook and a far hip grip simultaneously. Your defensive strategy centers on preventing these two control points from working together, denying the forward weight shift the attacker needs to initiate their inversion, and counter-attacking with passing pressure when the berimbolo attempt stalls or fails. Effective berimbolo defense transforms the attacker's commitment into a passing opportunity for you, since the inversion leaves the bottom player temporarily unable to retain guard if the rotation is stopped mid-movement.",
     "key_principles": [
       "Keep your hips square and weight centered to deny the forward loading the attacker needs to initiate rotation",

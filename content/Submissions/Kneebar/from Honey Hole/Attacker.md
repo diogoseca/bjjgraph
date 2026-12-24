@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Honey Hole Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the kneebar from Honey Hole position. Step-by-step execution, hip extension mechanics, counter-responses, and progressive training drills."
+description: "The Honey Hole Kneebar keeps the inside leg triangle, which already holds their hip. Do not force a denied heel grip: trap the leg and extend in a steady push."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the kneebar from Honey Hole position. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Honey Hole Attacker",
-  "description": "Learn to attack the kneebar from Honey Hole position. Step-by-step execution, hip extension mechanics, counter-responses, and progressive training drills.",
+  "description": "The Honey Hole Kneebar keeps the inside leg triangle, which already holds their hip. Do not force a denied heel grip: trap the leg and extend in a steady push.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Feet on Hips Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the transition to feet on hips guard in BJJ. Step-by-step mechanics for establishing distance control frames from open guard bottom."
+description: "Open Guard to Feet on Hips Guard lifts your hips first, then sets both feet on their hip bones. Extend your legs at once and fight for upper body grips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the transition to feet on hips guard in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Feet on Hips Guard Attacker",
-  "description": "How to execute the transition to feet on hips guard in BJJ. Step-by-step mechanics for establishing distance control frames from open guard bottom.",
+  "description": "Open Guard to Feet on Hips Guard lifts your hips first, then sets both feet on their hip bones. Extend your legs at once and fight for upper body grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

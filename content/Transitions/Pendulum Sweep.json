@@ -85,7 +85,7 @@
   ],
   "attacker": {
     "name": "Pendulum Sweep Attacker",
-    "description": "How to execute Pendulum Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "For the Pendulum Sweep you open Closed Guard and swing your outside leg down in an arc, pulling with both grips so an upright opponent rolls under you.",
     "overview": "The Pendulum Sweep is a fundamental and highly effective attack from closed guard that exploits the opponent's defensive posture when they post their hand to the mat. Named for the pendulum-like leg motion that generates sweeping momentum, this technique is one of the first sweeps taught to beginners due to its mechanical efficiency and high success rate. The sweep works by creating a powerful lever system using your legs while controlling the opponent's upper body, making it extremely difficult to defend once properly initiated. Unlike many sweeps that require breaking the opponent's posture forward, the Pendulum Sweep actually works best when the opponent maintains upright posture or even leans back, making it an ideal complement to other closed guard attacks. The technique's effectiveness comes from the combination of hip movement, proper gripping, and the pendulum motion of the outside leg, which creates overwhelming rotational force that dumps the opponent directly into mount position. Mastering this sweep provides practitioners with a reliable path from defensive bottom position to dominant top position.",
     "key_principles": [
       "Control opponent's sleeve and collar to break their base structure",
@@ -401,7 +401,7 @@
   },
   "defender": {
     "name": "Pendulum Sweep Defender",
-    "description": "How to defend against Pendulum Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Stop the Pendulum Sweep before their leg is swinging. From inside the guard, strip the sleeve grip, keep your hips centered and widen your knee base.",
     "overview": "Defending the Pendulum Sweep requires understanding its mechanical prerequisites and recognizing the setup before the sweeping motion begins, because once the pendulum leg is fully chambered and swinging, the technique becomes extremely difficult to stop. As the top player inside closed guard, your primary defensive tools are posture maintenance, grip fighting, and base awareness. The Pendulum Sweep exploits specific conditions: your opponent needs to establish controlling grips, create a hip angle perpendicular to your centerline, and chamber the pendulum leg high before executing the arc. Each of these prerequisites represents a defensive checkpoint where intervention is most effective. Your defense should focus on denying these conditions systematically rather than trying to resist the sweep after it has been initiated. Grip denial and base management are your highest-percentage defensive strategies, while reactive defenses like posting become necessary fallbacks when early prevention fails.",
     "key_principles": [
       "Deny the angle by keeping your hips square and centered over the opponent, preventing them from shifting perpendicular to your body",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kneebar from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "From the bottom, your Kneebar from Guard begins by breaking posture. Once they are bent, open up, swing square and use your free leg on their upper body."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kneebar from Guard in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Guard Attacker",
-  "description": "How to execute Kneebar from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "From the bottom, your Kneebar from Guard begins by breaking posture. Once they are bent, open up, swing square and use your free leg on their upper body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

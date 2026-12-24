@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from 50-50 Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Toe Hold from 50-50 pins their hips with yours. Lock a figure four, set the foot at a right angle, hold it on your chest and turn it toward their midline."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from 50-50 Attacker",
-  "description": "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Toe Hold from 50-50 pins their hips with yours. Lock a figure four, set the foot at a right angle, hold it on your chest and turn it toward their midline.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

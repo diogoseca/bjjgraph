@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Knee on Belly Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag to Knee on Belly in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Leg Drag to Knee on Belly happens as they let go of your leg. Frame on their hip, pull your knee back to your chest or hip escape into a knee shield."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Drag to Knee on Belly in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Knee on Belly Defender",
-  "description": "How to defend against Leg Drag to Knee on Belly in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Leg Drag to Knee on Belly happens as they let go of your leg. Frame on their hip, pull your knee back to your chest or hip escape into a knee shield.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

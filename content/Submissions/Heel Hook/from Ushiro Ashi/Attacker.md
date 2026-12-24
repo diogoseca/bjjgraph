@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Ushiro Ashi Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master the attacking mechanics of the Heel Hook from Ushiro Ashi-Garami. Grip adjustments, hip positioning, and controlled finishing sequences for the reversed leg entanglement."
+description: "In Ushiro Ashi, the Heel Hook needs a compact grip because their hips face away. Strip their hands off the heel and keep your hips joined to their thigh."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacking mechanics of the Heel Hook from Ushiro Ashi-G
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Ushiro Ashi Attacker",
-  "description": "Master the attacking mechanics of the Heel Hook from Ushiro Ashi-Garami. Grip adjustments, hip positioning, and controlled finishing sequences for the reversed leg entanglement.",
+  "description": "In Ushiro Ashi, the Heel Hook needs a compact grip because their hips face away. Strip their hands off the heel and keep your hips joined to their thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

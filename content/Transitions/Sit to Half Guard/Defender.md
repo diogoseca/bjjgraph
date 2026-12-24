@@ -4,7 +4,7 @@
 
 ---
 title: "Sit to Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Sit to Half Guard escape in BJJ. Recognition cues, defensive options, and strategies for maintaining top control when opponent sits."
+description: "Sit to Half Guard is their way out of your Buggy Choke control. Watch the posting hand, then sprawl, follow with hooks or drive them flat by crossface."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Sit to Half Guard escape in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit to Half Guard Defender",
-  "description": "How to defend against the Sit to Half Guard escape in BJJ. Recognition cues, defensive options, and strategies for maintaining top control when opponent sits.",
+  "description": "Sit to Half Guard is their way out of your Buggy Choke control. Watch the posting hand, then sprawl, follow with hooks or drive them flat by crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
