@@ -561,7 +561,7 @@ export const controls = [
     [['_footPress(t,e){this._modalBack=t.detail?null:t.currentTarget,', '_footPress(t,e){this._modalBack=t.currentTarget,']],
     "a tap's Settings hands no focus back to the badge"],
   ['foot-focus-key', 'sidebar.spec.ts', 'keyboard: Tab walks the foot, every control once',
-    [['this._modalBack?.focus({preventScroll:!0}),this._modalBack=null}closeModalIfOpen', 'this._modalBack=null}closeModalIfOpen']],
+    [['this._modalBack?.focus({preventScroll:!0}),this._modalBack=null,this._seatGone()}closeModalIfOpen', 'this._modalBack=null,this._seatGone()}closeModalIfOpen']],
     'focus is back on the cog'],
   // the foot grew 24 px under the card for the last line (`--ng-you-pb` 12 -> 48: 36 in the design, and 12 of air above the line by the orchestrator's ruling); the map's player must follow it, not keep 12
   ['foot-pb', 'belt-avatar.spec.ts', 'the player opens the sidebar: on the foot avatar', [], 'on the very spot of the foot',
