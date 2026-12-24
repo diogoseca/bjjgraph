@@ -107,7 +107,7 @@ The cross collar choke from 3-4 mount exploits the asymmetric weight distributio
 
 Strategically, this submission functions as a high-pressure finishing tool within the 3-4 mount attack chain. The choke creates a powerful dilemma for the bottom player: defending the collar grips exposes the arms to Americana and armbar attacks, while protecting the arms leaves the neck vulnerable. Advanced practitioners set up the cross collar choke as the primary threat to open secondary submissions, making it central to the 3-4 mount submission system. The gi collar serves as a natural choking mechanism, with the cross-grip configuration compressing both carotid arteries simultaneously for a blood choke finish.
 
-The 3-4 mount also allows the attacker to use their posted leg to drive forward pressure during the finishing sequence, amplifying the choking force while maintaining balance. This makes the choke particularly dangerous against opponents who rely on bridging as their primary mount escape, since the bridge actually tightens the collar across the neck when grips are already established. Competition footage consistently shows this as a high-percentage finish at the purple belt level and above.
+The 3-4 mount also allows the attacker to use their posted leg to drive forward pressure during the finishing sequence, amplifying the choking force while maintaining balance. This makes the choke particularly dangerous against opponents who rely on bridging as their primary mount escape, since the bridge actually tightens the collar across the neck when grips are already established. It is a strong finish at the purple belt level and above.
 
 **Starting Position**: [[Positions/Mount/3-4 Mount]] · **From**: [[Positions/Mount/3-4 Mount]] (Top)
 

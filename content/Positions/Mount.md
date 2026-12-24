@@ -99,7 +99,7 @@ The position's mechanical effectiveness derives from the top practitioner's abil
 
 From bottom Mount, the position represents the most urgent defensive crisis in the positional hierarchy, demanding systematic escape knowledge, composure under extreme duress, and precise technical execution. Effective mount defense follows a strict hierarchy: prevent further advancement first, establish frames to create incremental space, then execute hip-based escapes to recover guard. The escape methodology prioritizes energy-efficient movement patterns over explosive strength, recognizing that the bottom player cannot win an attrition battle from this position.
 
-Understanding Mount from both perspectives is essential for complete grappling development. The position sits at the intersection of positional control and submission finishing ability, rewarding practitioners who combine patience with systematic pressure on top and technical precision with composure on the bottom. Competition data consistently shows that mount is among the highest-converting positions to submission finish, making proficiency from both roles a non-negotiable requirement for serious competitors.
+Understanding Mount from both perspectives is essential for complete grappling development. The position sits at the intersection of positional control and submission finishing ability, rewarding practitioners who combine patience with systematic pressure on top and technical precision with composure on the bottom. Mount is among the strongest positions to finish a submission from, making proficiency from both roles a non-negotiable requirement for serious competitors.
 
 </section>
 

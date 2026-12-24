@@ -96,7 +96,7 @@ The Rear Naked Choke from Body Triangle combines the highest-percentage submissi
 
 Unlike the standard RNC from hooks where the attacker must constantly manage leg positioning, the body triangle frees both arms entirely for neck attack. The locked legs cannot be cleared through hip escaping or hook removal, meaning the defender must first solve the triangle problem before addressing the choke — a two-layered defensive challenge that dramatically reduces escape success rates. The breathing restriction from the triangle also forces the defender to work urgently, often leading to defensive errors that expose the neck.
 
-The finishing mechanics remain identical to the standard RNC — the choking arm slides under the chin with the bicep and forearm compressing both carotid arteries — but the body triangle provides a force multiplier. The squeeze from the legs restricts the defender's ability to expand their chest and generate the power needed for effective hand fighting. Competition data consistently shows that RNC attempts from body triangle convert at significantly higher rates than from standard hooks, making this one of the most feared finishing combinations in modern grappling.
+The finishing mechanics remain identical to the standard RNC — the choking arm slides under the chin with the bicep and forearm compressing both carotid arteries — but the body triangle provides a force multiplier. The squeeze from the legs restricts the defender's ability to expand their chest and generate the power needed for effective hand fighting. This is one of the most feared finishing combinations in modern grappling.
 
 **Starting Position**: [[Positions/Back Control/Body Triangle]] · **From**: [[Positions/Back Control/Body Triangle]] (Top)
 

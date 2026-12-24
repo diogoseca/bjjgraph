@@ -89,7 +89,7 @@ Consolidate Mount is the critical transition between achieving mount position an
 
 By patiently consolidating first, you create a stable attacking platform while simultaneously draining your opponent's defensive resources. The sequence follows a strict progression: drop weight to pin hips, insert grapevines to neutralize lower body movement, systematically swim inside frames, isolate arms, and then incrementally walk knees toward the armpits. Each phase builds on the previous, and skipping steps invariably leads to lost position.
 
-This methodical approach transforms a fleeting positional achievement into a suffocating dominant position where submissions become inevitable rather than hopeful. Competition data consistently shows that practitioners who spend 5-10 seconds consolidating before attacking have dramatically higher submission rates from mount than those who immediately hunt for finishes.
+This methodical approach transforms a fleeting positional achievement into a suffocating dominant position where submissions become inevitable rather than hopeful. Spend 5-10 seconds consolidating before attacking rather than immediately hunting for finishes.
 
 **From Position**: [[Positions/Mount]] (Top)
 **Success Rate**: 58%

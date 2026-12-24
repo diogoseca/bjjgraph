@@ -93,7 +93,7 @@ description: "Learn to finish the Rear Naked Choke from Rodeo Ride. Step-by-step
       "name": "Why must near-arm control be established before initiating the choke entry from Rodeo Ride?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The near arm is the opponent's most effective defensive tool from turtle bottom. A free near arm allows the opponent to post on the mat creating frames that generate space, reach back to fight your choking hand with two-on-one grips, and create the structural foundation for standing escapes or rolls. Removing near-arm control before attacking the neck eliminates these defensive options simultaneously, leaving the opponent with far fewer tools to prevent the choke from being established. Statistically, choke completion rates from Rodeo Ride more than double when near-arm control is secured first."
+        "text": "The near arm is the opponent's most effective defensive tool from turtle bottom. A free near arm allows the opponent to post on the mat creating frames that generate space, reach back to fight your choking hand with two-on-one grips, and create the structural foundation for standing escapes or rolls. Removing near-arm control before attacking the neck eliminates these defensive options simultaneously, leaving the opponent with far fewer tools to prevent the choke from being established."
       }
     },
     {

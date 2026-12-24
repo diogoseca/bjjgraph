@@ -272,7 +272,7 @@ Advanced practitioners use hand fighting not merely as passive defense but as an
 
 ## Position Integration
 
-Hand fighting from back represents the foundational defensive layer in the back control escape system, integrating with all subsequent escape techniques. This technique creates the breathing room necessary to execute hip escapes, hook removal, and positional transitions. Without effective hand fighting, advanced escapes become impossible as immediate submission threat prevents any movement. In the broader BJJ defensive hierarchy, hand fighting connects back control bottom to turtle recovery, half guard retention, and eventually closed guard recomposition. Mastery of this skill directly improves your overall back survival time, which competition data shows is one of the strongest predictors of match outcomes when back control is conceded.
+Hand fighting from back represents the foundational defensive layer in the back control escape system, integrating with all subsequent escape techniques. This technique creates the breathing room necessary to execute hip escapes, hook removal, and positional transitions. Without effective hand fighting, advanced escapes become impossible as immediate submission threat prevents any movement. In the broader BJJ defensive hierarchy, hand fighting connects back control bottom to turtle recovery, half guard retention, and eventually closed guard recomposition. Mastery of this skill directly improves your overall back survival time when back control is conceded.
 
 </section>
 

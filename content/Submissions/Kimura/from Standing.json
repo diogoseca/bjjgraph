@@ -488,9 +488,9 @@
       },
       {
         "question": "How often does a standing Kimura tap versus advance position, and how should that guide you?",
-        "answer": "In competition, approximately 70-80% of standing Kimura attempts result in positional advancement (takedown, back take, or ground transition) rather than direct standing tap. This statistic should inform strategy significantly: prioritize the Kimura as a control mechanism that creates dilemmas rather than expecting immediate submission finish. When opponent begins escaping standing pressure, immediately transition to takedown or back take rather than fighting to maintain failing submission. The standing Kimura's true value is forcing opponents to choose between defending the arm (allowing takedown) or defending takedown (allowing submission progress). Success means capitalizing on whichever option opponent abandons.",
+        "answer": "A standing Kimura leads to positional advancement (takedown, back take, or ground transition) more often than to a direct standing tap. Prioritize the Kimura as a control mechanism that creates dilemmas rather than expecting immediate submission finish. When opponent begins escaping standing pressure, immediately transition to takedown or back take rather than fighting to maintain failing submission. The standing Kimura's true value is forcing opponents to choose between defending the arm (allowing takedown) or defending takedown (allowing submission progress). Success means capitalizing on whichever option opponent abandons.",
         "safety_critical": false,
-        "answer_line": "~75% advance position, not tap",
+        "answer_line": "More often position than a tap",
         "distractors": {
           "plausible": [
             "Most attempts end in submission",
