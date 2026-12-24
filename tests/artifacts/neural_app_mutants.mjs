@@ -57,6 +57,13 @@ const controls = [
     [['r&&(G=[]),t.textBaseline', 't.textBaseline']], 'TURN'],
   ['open-submission-landing-ends-it', 'opening-once.spec.ts', 'a submission.s own page, phone late choices',
     [['x&&(x.mine=!0),this.enterLand(t,e,s)', 'this.enterLand(t,e,s)']], 'the opening is still on'],
+  // (v1.422.0, the reader's second look) an answer to a question nobody has seen; the section's focus, asked for while its heading was hidden
+  ['open-answered-unseen-front', 'opening-once.spec.ts', 'the front page: UNSEEN',
+    [['||this.wrapRef?.current?.dataset?.ngOpen==="faint"||', '||']], 'nothing is graded and nothing is stored'],
+  ['open-answered-unseen-place', 'opening-once.spec.ts', 'place.s own page: UNSEEN',
+    [['||this.wrapRef?.current?.dataset?.ngOpen==="faint"||', '||']], 'nothing is graded and nothing is stored'],
+  ['open-focus-not-asked-again', 'opening-once.spec.ts', 'its article in before the board',
+    [['try{this._reader?.anchor(location.hash)}catch{}', ';']], 'the section named in the address has it'],
   // MAPL1 (v1.417.0): the lights that show direction, on their own layer over the map. (What needs no browser: the 25 in the header
   // of tests/map_lights.test.mjs.)
   ['lights-layer-a-control', 'map-lights.spec.ts', 'the names stand',
@@ -476,10 +483,12 @@ const controls = [
   // with that wait gone, at the label's own deadline.
   ['winbar3-m10-no-deadline-timer', 'map-sleeps.spec.ts', "due: the pointer's label goes half a second",
     [['this._zzTo=setTimeout(', 'this._zzTo=(()=>0)(']], 'the name goes'],
-  // the hover's pulse and the roll's, held to the browser's own frames (`browserFrames`): one that skips frames, one that stops short.
+  // the hover's pulse and the roll's, held to the browser's own frames (`browserFrames`): one that skips frames, one that stops short,
+  // one that begins 0.3 s late with the map awake (so in its right place from then on: only its first frame tells).
   ...[['hover', 'hoverpulse: a resting mouse sends a pulse'], ['roll', 'rollpulse: over a roll']].flatMap(([k, title]) => [
     ['map-sleeps-pulse-skips-' + k, 'map-sleeps.spec.ts', title, [['this._live("hoverpulse")', 'this._due(this.now+.05,"hoverpulse")']], 'its whole way, on every frame the browser drew'],
     ['map-sleeps-pulse-short-' + k, 'map-sleeps.spec.ts', title, [['%2.6<1.1?', '%2.6<.98?']], 'its whole way, on every frame the browser drew'],
+    ['map-sleeps-pulse-late-' + k, 'map-sleeps.spec.ts', title, [['H>=0&&H%2.6<1.1?H%2.6/1.1:-1', 'H%2.6>.3&&H%2.6<1.1?H%2.6/1.1:-1'], ['$>=0?this._live("hoverpulse")', 'H>=0&&H%2.6<1.1?this._live("hoverpulse")']], 'its whole way, on every frame the browser drew'],
   ]),
   // the drawer's slide, there in one frame: opened, closed by its key, closed by a press on the map (`recordSlide`).
   ['map-sleeps-drawer-opens-at-once', 'map-sleeps.spec.ts', 'the drawer opened at rest', [['*(1-Math.exp(-t/.4))', '*(e?1:1-Math.exp(-t/.4))']], 'no frame of the slide jumps ({"n"'],

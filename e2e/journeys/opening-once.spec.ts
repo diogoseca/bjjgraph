@@ -16,6 +16,8 @@ import { test, expect, type Page } from "@playwright/test"
  *   STEADY  ...and the name stands beside its dot in one layout: it never jumps (it moves only as its orbs grow)
  *   LIMIT   no wait is without an end (v1.421.0): choices that do not come leave the article and the line that says so on the screen
  *   FOCUS   a section named in the address takes the keyboard's focus with the board, unless the player has pressed something by then
+ *   UNSEEN  an answer key does nothing while the board is out of sight: nothing is graded, nothing stored, and the question's clock starts
+ *           with the board
  *   SAID    ...and the loading line, not painted, is said to a screen reader while the board is hidden
  *   LINE    the line under "Your moves" says the win chances are being prepared until they have failed; then it offers Retry
  *   SOON    it is named with more than half of the zoom still to come (read on the last frame that does not name it yet)
@@ -31,8 +33,8 @@ import { test, expect, type Page } from "@playwright/test"
  * `open-*` of tests/artifacts/neural_app_mutants.mjs): the board let in unplaced (ONCE), its question's file not waited for (ONCE), the
  * glide as long as the zoom (TURN), the moves named in the glide (TURN), the place named at its end (SOON), the film's file asked late
  * (EARLY), reduced motion ignored (CALM), a submission's second step ending the opening; by hand in
- * reader.js, the loading line drawn (WORDS); by hand in neural.js, a focus taken whoever holds it (FOCUS). LIMIT, FOCUS, SAID and LINE
- * were red on this change's first head.
+ * reader.js, the loading line drawn (WORDS); by hand in neural.js, a focus taken whoever holds it (FOCUS), and rows too: an answer taken unseen
+ * (UNSEEN), the focus not asked for again (FOCUS). LIMIT, FOCUS, SAID, LINE and UNSEEN were red on this change's first heads.
  * NOT HELD HERE: the article not waited for (in this suite it is in before the board is placed) and a failed reader waited for, both red
  * in tests/camera_opening.test.mjs; the label's layout switched in flight (4 to 10 px, inside STEADY's 12, which a busy machine's frames
  * need).
@@ -195,6 +197,52 @@ test("an address with a section: its heading takes the keyboard's focus when the
   await expect(page.locator("[data-ng-open=faint]").getByRole("status").filter({ hasText: "Loading the complete article" }), "SAID: the line is there for a screen reader while the board is hidden").toHaveCount(1, { timeout: 30_000 })
   await page.waitForFunction(() => { const a = (window as W).__neural; return a?._reader?.root.dataset.readerReady === "true" && !a._camOpen }, undefined, { timeout: 30_000 })
   await expect(page.getByRole("status").filter({ hasText: "Loading the complete article" }), "...and gone once the article is in").toHaveCount(0)
+  expect(await page.evaluate(() => { const f = document.activeElement as HTMLElement; return [f.closest(".ng-section-card")?.querySelector("[data-source-id=key-offensive-principles]") != null, f.checkVisibility()] }), "FOCUS: the section named in the address has it").toEqual([true, true])
+})
+
+// AN ANSWER TO A QUESTION NOBODY HAS SEEN. In a tab where one question was taken up the next comes open with its hand, so on a reload it lay
+// ready behind a board still out of sight, and an A pressed there graded it and stored the miss (this change's own: v1.417.0 held the card back until it showed)
+for (const [name, path, clocked] of [["the front page", "/", true], ["a place's own page", PLACE, false]] as const)
+  test(`${name}: UNSEEN: an answer key does nothing while the board is out of sight, and counts on the board${clocked ? "; the question's clock starts with it" : ""}`, async ({ page }) => {
+    // the article late, so that the board waits its 0.8 s for it
+    await page.route(/\/Positions\/[^.]*$/, async (r) => { if (r.request().resourceType() !== "document") await new Promise((d) => setTimeout(d, 2500)); await r.continue().catch(() => {}) })
+    await page.addInitScript(() => {
+      const w = window as W; sessionStorage.setItem("ng-land-opted-in", "1"); let u = 0.37; Math.random = () => (u = (u * 9301 + 0.49297) % 1)
+      const board = () => w.__neural?.wrapRef?.current?.dataset.ngOpen ?? "shown", keys: string[] = (w.__keys = []), clock: W[] = (w.__clock = [])
+      addEventListener("keydown", () => keys.push(board()), true)
+      const tick = () => { const d = w.__neural?._decision; if (d) clock.push({ board: board(), left: d.remaining, total: d.total }); requestAnimationFrame(tick) }
+      requestAnimationFrame(tick)
+    })
+    const look = () => page.evaluate(() => { const a = (window as W).__neural; return { answered: !!a._landQ?.answered, graded: a._landResolved || 0, stored: JSON.stringify((({ stage, srs, rec, dayLog }) => ({ stage, srs, rec, dayLog }))(JSON.parse(localStorage.getItem("bjj-neural-owner:guest:progress") || "{}").blob || { stage: {}, srs: {}, rec: {}, dayLog: {} })) } })   // (what a grade writes)
+    let before: W = null
+    for (let i = 0; i < 4; i++) {   // (a key takes its time to arrive: on a busy machine the board may have come first)
+      await page.goto(path, { waitUntil: "commit" })
+      await page.waitForFunction(() => { const a = (window as W).__neural; return a?.wrapRef?.current?.dataset.ngOpen === "faint" && a._landEl && !a._landEl.hasAttribute("data-reader-pending") && a._mc?.answer && a._mc.surface === "land" }, undefined, { timeout: 30_000, polling: "raf" })
+      before = await look(); await page.keyboard.press("a")
+      if ((await page.evaluate(() => (window as W).__keys))[0] === "faint") break
+    }
+    expect(await page.evaluate(() => (window as W).__keys), "premise: the key was pressed while the board was out of sight").toEqual(["faint"])
+    expect(await look(), "UNSEEN: nothing is graded and nothing is stored").toEqual({ ...before, answered: false, graded: 0 })
+    await page.waitForFunction(() => { const a = (window as W).__neural; return !a._camOpen && !a.wrapRef.current.dataset.ngOpen }, undefined, { timeout: 30_000 })
+    const shown = await look(); expect([shown.answered, shown.graded], "...nor once the board has come").toEqual([false, 0])
+    const clock = await page.evaluate(() => (window as W).__clock), on = clock.filter((c: W) => c.left != null)
+    expect(clock.filter((c: W) => c.board === "faint").length, "premise: frames with the board out of sight").toBeGreaterThan(5)
+    expect(on.filter((c: W) => c.board === "faint").length, "CLOCK: frames on which it ran unseen").toBe(0)
+    // (the key was the player's first act, which is what the clock waits for beside the board; on a place's own page, read before it is
+    // played, no question has a clock: `_engage`)
+    if (clocked) expect(on.length && on[0].left > on[0].total - 200, `...and it starts with the board, whole (${JSON.stringify(on[0])})`).toBeTruthy()
+    else expect(on.length, "...nor at all on a page that is read").toBe(0)
+    await page.keyboard.press("a"); await expect.poll(async () => { const r = await look(); return [r.answered, r.graded, r.stored !== shown.stored] }, { message: "on the board the same key counts, and is stored" }).toEqual([true, 1, true])
+  })
+
+// (the test above holds the article back, so the board is out before it and the heading can be focused as it is read in, asked again or not: green
+// without the second ask. With the article in first, the heading was hidden when it was asked for)
+test("an address with a section, its article in before the board: its heading takes the keyboard's focus as the board shows", async ({ page }) => {
+  await page.addInitScript(() => { const w = window as W; w.__at = []; const tick = () => { const a = w.__neural; if (a?._reader) w.__at.push([a.wrapRef.current.dataset.ngOpen ?? "shown", a._reader.root.dataset.readerReady === "true", document.activeElement === document.body]); requestAnimationFrame(tick) }; requestAnimationFrame(tick) })
+  await page.goto(PLACE + "#key-offensive-principles", { waitUntil: "commit" })
+  await page.waitForFunction(() => { const a = (window as W).__neural; return a?._reader?.root.dataset.readerReady === "true" && !a._camOpen }, undefined, { timeout: 30_000 })
+  const at = await page.evaluate(() => (window as W).__at)
+  expect(at.some((f: W) => f[0] === "faint" && f[1] && f[2]), "premise: the article was in while the board was out of sight, and nothing had the focus").toBe(true)
   expect(await page.evaluate(() => { const f = document.activeElement as HTMLElement; return [f.closest(".ng-section-card")?.querySelector("[data-source-id=key-offensive-principles]") != null, f.checkVisibility()] }), "FOCUS: the section named in the address has it").toEqual([true, true])
 })
 

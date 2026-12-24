@@ -15515,8 +15515,10 @@ class Component extends DCLogic {
     // instant the user acts; a style is only true once the animation says so.
     // Pane, tray/replay and independent practice own input. Only a pointer reaching an
     // exposed landing surface may bypass the pane; practice still owns its question. A card the
-    // reader still holds (D-351, data-reader-pending) is hidden until it publishes.
-    return !this._landEl || this._landEl.hasAttribute("data-reader-pending") || (!exposedPointer && !!this._landPaneHid) || !!this._traySup;
+    // reader still holds (D-351, data-reader-pending) is hidden until it publishes. So is one whose board has not come yet
+    // (`_openingBoard`, v1.422.0): in a tab that had taken a question up the next one lies open behind it, and an A pressed there
+    // graded what nobody had seen and stored the miss; its clock had started too.
+    return !this._landEl || this.wrapRef?.current?.dataset?.ngOpen === "faint" || this._landEl.hasAttribute("data-reader-pending") || (!exposedPointer && !!this._landPaneHid) || !!this._traySup;
   }
   _suppressLand(hide) {
     const surfaces = this._landSurfaces(); if (!surfaces.length) return;

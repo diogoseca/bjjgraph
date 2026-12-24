@@ -727,32 +727,53 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
    *  not one frame of the browser's without its dash, and the old measure red in all 8 runs. What it does not see: work of the map's own
    *  that holds the browser up, since that takes the frame from both.
    *  Mutants (rows `map-sleeps-pulse-*` of tests/artifacts/neural_app_mutants.mjs, each on both tests): a pulse that sleeps between two
-   *  of its frames, and one that ends at 0.89 of its way; both red at "on every frame the browser drew". */
+   *  of its frames, and one that ends at 0.89 of its way; both red at "on every frame the browser drew". One 0.3 s late: the measure's own
+   *  test, below, at 60, 47, 20 and 10 frames a second. */
   const browserFrames = (page: Page) => page.evaluate(() => {
     const B: number[] = ((window as any).__raf = [])
     const tick = (ms: number) => { B.push(ms / 1000); if ((window as any).__raf === B) requestAnimationFrame(tick) }
     requestAnimationFrame(tick)
   })
-  /** three pulses from a rest at `rest`, each against the browser's frames of its 1.1 s: how many there were, how many had passed when
-   *  the dash first showed (its timer wakes the map), how many after that had no dash, and how far its place was from the clock's */
+  type Pulse = { frames: number; soon: number; first: number; missed: number; off: number }
+  /** three pulses from a rest at `rest`, each against the browser's frames of its 1.1 s (`all`; `dash`, the map's with a dash, and where it
+   *  was): how many there were, and in its first 0.15 s; how many had passed when the dash first showed (its timer wakes the map),
+   *  how many after that had no dash, and how far its place was from the clock's */
+  const readPulses = (all: number[], dash: [number, number][], rest: number): Pulse[] => [0, 1, 2].map((i) => {
+    const k = new Map(dash), from = rest + 0.35 + 2.6 * i, B = all.filter((t) => t > from && t < from + 1.1), first = B.findIndex((t) => k.has(t)), on = first < 0 ? [] : B.slice(first)
+    return { frames: B.length, soon: B.filter((t) => t < from + 0.15).length, first, missed: on.filter((t) => !k.has(t)).length, off: +Math.max(0, ...on.filter((t) => k.has(t)).map((t) => Math.abs(k.get(t)! - (t - from) / 1.1))).toFixed(3) }
+  })
+  /** on time, frames missed, in its place. On time: after no more frames than its first 0.15 s had (9 at 60 a second, 3 at 20; a fixed 9 was
+   *  most of a pulse on a slow machine, so one 0.3 s late passed), and one frame always: a timer that comes due while the browser is held
+   *  up is heard after the first frame that follows */
+  const verdict = (f: Pulse) => [f.first >= 0 && f.first <= Math.max(1, f.soon), f.missed, f.off < 0.01]
+
+  test("the pulse's measure, on frames made up: a correct pulse passes at any speed and through a stall, a late, short or broken one does not", () => {
+    const rest = 100, read = (fps: number, { late = 0, end = 1.1, stall = [0, 0], deaf = 0, skip = 0 } = {}) => {
+      const all: number[] = []; for (let t = rest - 1; t < rest + 10; t += 1 / fps) if (t - rest <= stall[0] || t - rest >= stall[1]) all.push(t)
+      const after = all.find((t) => t - rest >= stall[1])   // (`deaf`: the first frame after a stall, drawn before the timer is heard)
+      const dash = all.map((t) => [t, (t - rest - 0.35) % 2.6 / 1.1] as [number, number]).filter(([t, k], n) => t > rest + 0.35 && k * 1.1 > late && k * 1.1 < end && !(deaf && t === after) && !(skip && n % skip === 0))
+      return readPulses(all, dash, rest).every((f) => JSON.stringify(verdict(f)) === "[true,0,true]")
+    }
+    for (const fps of [60, 47, 20, 10, 5]) {
+      expect(read(fps), `a correct pulse, ${fps} frames a second`).toBe(true)
+      expect(read(fps, { stall: [0.2, 0.6], deaf: 1 }), `...the machine held up as it begins, ${fps}`).toBe(true); expect(read(fps, { stall: [6.5, 6.8] }), `...and over its end, ${fps}`).toBe(true)
+      if (fps < 10) continue   // (under 10 a second 0.3 s is a frame or two: nobody could tell)
+      expect(read(fps, { late: 0.3 }), `0.3 s late, ${fps}`).toBe(false); expect(read(fps, { skip: 4 }), `every fourth frame without it, ${fps}`).toBe(false)
+      if (fps > 10) expect(read(fps, { end: 0.98 }), `ends at 0.89 of its way, ${fps}`).toBe(false)
+    }
+  })
   const pulsesOf = async (page: Page, rest: number) => {
-    const pulses = await page.evaluate((rest) => {
-      const w = window as any, all: number[] = w.__raf, k = new Map<number, number>(w.__neural.__hp.filter((f: any) => f.k != null && f.k >= 0).map((f: any) => [f.t, f.k]))
-      w.__raf = null
-      if (!(all[0] < rest)) throw Error("the browser's frames must be recorded from before the rest (browserFrames)")
-      return [0, 1, 2].map((i) => {
-        const from = rest + 0.35 + 2.6 * i, B = all.filter((t) => t > from && t < from + 1.1), first = B.findIndex((t) => k.has(t)), on = first < 0 ? [] : B.slice(first)
-        return { frames: B.length, first, missed: on.filter((t) => !k.has(t)).length, off: +Math.max(0, ...on.filter((t) => k.has(t)).map((t) => Math.abs(k.get(t)! - (t - from) / 1.1))).toFixed(3) }
-      })
-    }, rest)
+    const [all, dash] = await page.evaluate(() => { const w = window as any, all = w.__raf; w.__raf = null; return [all, w.__neural.__hp.filter((f: any) => f.k != null && f.k >= 0).map((f: any) => [f.t, f.k])] }) as [number[], [number, number][]]
+    if (!(all[0] < rest)) throw Error("the browser's frames must be recorded from before the rest (browserFrames)")
+    const pulses = readPulses(all, dash, rest)
     // (66 at 60 a second; 5 to 47 seen on a busy machine. Asked here and not beside the claim: the mutants' harness looks for a claim's
     // words in the whole message, and Playwright prints the lines around the one that failed)
     expect(Math.min(...pulses.map((f) => f.frames)), `premise: the browser drew frames during each pulse: ${JSON.stringify(pulses)}`).toBeGreaterThan(2)
     return pulses
   }
-  /** ...each begins within 0.15 s of its time (9 frames), is on every frame from there to its end, and is where the clock says */
-  const wholeWay = (pulses: { frames: number; first: number; missed: number; off: number }[]) => pulses.forEach((f, i) => {
-    expect([f.first >= 0 && f.first < 9, f.missed, f.off < 0.01], `pulse ${i + 1} on time and its whole way, on every frame the browser drew: ${JSON.stringify(pulses)}`).toEqual([true, 0, true])
+  /** ...each begins within 0.15 s of its time, is on every frame from there to its end, and is where the clock says */
+  const wholeWay = (pulses: Pulse[]) => pulses.forEach((f, i) => {
+    expect(verdict(f), `pulse ${i + 1} on time and its whole way, on every frame the browser drew: ${JSON.stringify(pulses)}`).toEqual([true, 0, true])
   })
   const framesSince = (page: Page, n: number) => page.evaluate((n) => (window as any).__neural.__hp.slice(n), n)
   /** a point of the canvas where the picker names nothing (the mouse's way out) */
