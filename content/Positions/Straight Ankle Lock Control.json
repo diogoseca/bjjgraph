@@ -403,7 +403,7 @@
         "transition": "Counter Entry to Opponent's Leg",
         "attempt_probability": {
           "gi": 10,
-          "nogi": 13
+          "nogi": 14
         }
       },
       {
@@ -430,7 +430,7 @@
       {
         "transition": "Pass to Side Control",
         "attempt_probability": {
-          "gi": 14,
+          "gi": 13,
           "nogi": 13
         }
       },
@@ -442,10 +442,10 @@
         }
       },
       {
-        "transition": "Straight Ankle Lock from Straight Ankle Lock Control",
+        "transition": "Ankle Lock Escape to Standing",
         "attempt_probability": {
-          "gi": 9,
-          "nogi": 10
+          "gi": 10,
+          "nogi": 9
         }
       }
     ],
@@ -816,7 +816,7 @@
       {
         "transition": "X-Guard to Ashi Garami",
         "attempt_probability": {
-          "gi": 14,
+          "gi": 15,
           "nogi": 13
         }
       },
@@ -824,7 +824,7 @@
         "transition": "Single Leg X Entry",
         "attempt_probability": {
           "gi": 13,
-          "nogi": 14
+          "nogi": 13
         }
       },
       {
@@ -842,17 +842,17 @@
         }
       },
       {
-        "transition": "Ankle Lock Escape to Standing",
-        "attempt_probability": {
-          "gi": 11,
-          "nogi": 10
-        }
-      },
-      {
         "transition": "Kneebar from Straight Ankle Lock Control",
         "attempt_probability": {
           "gi": 12,
           "nogi": 13
+        }
+      },
+      {
+        "transition": "Straight Ankle Lock from Straight Ankle Lock Control",
+        "attempt_probability": {
+          "gi": 10,
+          "nogi": 11
         }
       }
     ],

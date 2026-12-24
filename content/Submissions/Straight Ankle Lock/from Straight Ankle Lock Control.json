@@ -17,7 +17,7 @@
   "submission_type": "Ankle Lock",
   "target_area": "Ankle joint, Achilles tendon, and foot ligaments",
   "starting_position": "Straight Ankle Lock Control",
-  "from_position": "Straight Ankle Lock Control/Top",
+  "from_position": "Straight Ankle Lock Control/Bottom",
   "success_rate": {
     "gi": 58,
     "nogi": 58

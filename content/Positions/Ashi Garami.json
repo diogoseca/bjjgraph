@@ -106,7 +106,7 @@
       {
         "transition": "Ashi Garami Escape",
         "attempt_probability": {
-          "gi": 23,
+          "gi": 22,
           "nogi": 13
         }
       },
@@ -114,13 +114,13 @@
         "transition": "Counter Ashi Entry",
         "attempt_probability": {
           "gi": 12,
-          "nogi": 17
+          "nogi": 16
         }
       },
       {
         "transition": "Pass to Side Control",
         "attempt_probability": {
-          "gi": 20,
+          "gi": 19,
           "nogi": 14
         },
         "deal_here": true,
@@ -165,7 +165,7 @@
       {
         "transition": "Back Step Pass",
         "attempt_probability": {
-          "gi": 15,
+          "gi": 14,
           "nogi": 13
         }
       },
@@ -173,7 +173,7 @@
         "transition": "Toe Hold from Ashi Garami",
         "attempt_probability": {
           "gi": 9,
-          "nogi": 14
+          "nogi": 13
         }
       },
       {
@@ -188,6 +188,13 @@
         "attempt_probability": {
           "gi": 9,
           "nogi": 13
+        }
+      },
+      {
+        "transition": "Heel Strip from Ashi Garami",
+        "attempt_probability": {
+          "gi": 3,
+          "nogi": 2
         }
       }
     ],
@@ -437,8 +444,8 @@
       {
         "transition": "Inside Ashi Entry",
         "attempt_probability": {
-          "gi": 15,
-          "nogi": 19
+          "gi": 16,
+          "nogi": 20
         },
         "deal_here": true,
         "success_rate": {
@@ -484,20 +491,20 @@
         "transition": "Heel Hook from Ashi Garami",
         "attempt_probability": {
           "gi": 1,
-          "nogi": 19
+          "nogi": 20
         }
       },
       {
         "transition": "Straight Ankle Lock Entry",
         "attempt_probability": {
-          "gi": 23,
+          "gi": 24,
           "nogi": 14
         }
       },
       {
         "transition": "50-50 Entry",
         "attempt_probability": {
-          "gi": 15,
+          "gi": 16,
           "nogi": 9
         },
         "deal_here": true,
@@ -559,13 +566,6 @@
         "attempt_probability": {
           "gi": 14,
           "nogi": 13
-        }
-      },
-      {
-        "transition": "Heel Strip from Ashi Garami",
-        "attempt_probability": {
-          "gi": 3,
-          "nogi": 2
         }
       },
       {

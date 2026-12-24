@@ -15,7 +15,7 @@
   "from_position": "Toe Hold Control/Top",
   "outcomes": [
     {
-      "to": "Straight Ankle Lock Control/Top",
+      "to": "Straight Ankle Lock Control/Bottom",
       "probability": {
         "gi": 55,
         "nogi": 55
