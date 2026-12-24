@@ -358,7 +358,7 @@ export function ngChoiceValueImmediate(kind, chance, followUp) {
 }
 
 /**
- * WHICH CARD THE BADGE IS ON (v1.421.0): the solver's pick. When he has not played that move in a roll and another card of the hand
+ * WHICH CARD THE BADGE IS ON (v1.422.0): the solver's pick. When he has not played that move in a roll and another card of the hand
  * has exactly its figures (win, loss, no result and their bounds, bit for bit; two that only round to the same percent are not a tie),
  * the badge goes to the one he has played. Display only: the solve, the cards' numbers and `ngChoiceValueOrder` never read it.
  *   bindings  the hand's {opt, actionId}; rolled()  the roll ledger summed, {hand: {ordinal: [tries, lands]}} (`flowCounts`),

@@ -18,7 +18,7 @@ test('bounded primary suggestion does not claim verified secondary optimum or re
   assert.deepEqual(ngChoiceValueOrder(['b','a'],s),['b','a']);
 });
 test('an exact tie: the badge is on the card he has played, and only then',()=>{
-  // `a` is the solver's pick, `b` has the same figures bit for bit; ordinals 11 and 22 (v1.421.0, THE DEEPER PLAN)
+  // `a` is the solver's pick, `b` has the same figures bit for bit; ordinals 11 and 22 (v1.422.0, THE DEEPER PLAN)
   const bind=[{actionId:'a',opt:{node:{o:11}}},{actionId:'b',opt:{node:{o:22}}}],badge=(f,rolled,b=bind)=>{
     assert.equal(f.c.accept(f.token,f.response),true);const s=f.c.snapshot();
     assert.deepEqual(ngChoiceValueOrder(['a','b'],s),['a','b'],'the order of the cards never reads it');
