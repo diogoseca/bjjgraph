@@ -1,4 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
+import { readFileSync } from "node:fs"
+import { resolve } from "node:path"
 import { journey } from "../dsl"
 
 /**
@@ -17,6 +19,13 @@ const mode = (page: Page) => page.evaluate(() => (window as any).__neural._giMod
 /** the player's own cards as they stand on the screen, by name */
 const cards = (page: Page) => page.evaluate(() => [...document.querySelectorAll('[data-choice-group="you"] [data-tech]')].map((c) => c.getAttribute("data-tech") as string).sort())
 const rolls = (page: Page) => page.evaluate(() => { const a = (window as any).__neural; return a.beats.filter((b: any) => b.beat === "seat_refused_ruleset").length as number })
+
+/** a guest with every unit of the White belt complete (a belt test starts for nobody else, `startBeltTest`) and two tests lost */
+function whiteReady() {
+  const white = JSON.parse(readFileSync(resolve(__dirname, "../../source/public/static/neural/curriculum.json"), "utf8")).belts[0], prep: Record<string, number> = {}, units: Record<string, unknown> = {}
+  for (const u of white.units) { units[`${white.id}/${u.id}`] = { checkpoint: true, t: 1 }; for (const l of u.lessons) prep[l.deckKey] = 3 }
+  return { v: 2, prep, rec: { ...prep }, stage: {}, units, belts: { won: {}, held: { id: white.id, t: 1 }, gf: 1, attempts: { white: 2 } }, tut: { done: {} }, challenges: {}, badges: {}, coins: {}, days: {}, settings: {}, settingsAt: {}, updatedAt: 1 }
+}
 
 type J = ReturnType<typeof journey>
 async function openGeneral(page: Page, j: J) {
@@ -84,17 +93,19 @@ test("a guard no-gi does not have: pressed back before closing nothing has happe
 })
 
 test("a belt test on such a guard: closing Settings in no-gi leaves it exactly as New roll does, and nothing is written", async ({ page }) => {
-  const j = journey(page); await j.boot("/"); await seated(page, j, "gi", "Mount Top")
+  const j = journey(page); await j.boot("/", { initialState: whiteReady() }); await seated(page, j, "gi", "Mount Top")
   await page.waitForFunction(() => !!(window as any).__neural?.curriculum, null, { timeout: 30_000 })
   // the fixture is authored: no belt test starts on a place that needs the gi, so White's start is moved to one
   await page.evaluate(() => { const t = (window as any).__neural.curriculum.belts[0].test; t.startNodeId = "Positions/Spider-Guard"; t.startDeckKey = "Spider Guard|Bottom" })
-  const written = () => page.evaluate(() => { const a = (window as any).__neural; return { belts: JSON.stringify(a.belts || null), verdicts: a.beats.filter((b: any) => /^belt_test_(won|lost)$/.test(b.beat)).length, ladder: JSON.stringify(a.ladderState()) } })
+  const written = () => page.evaluate(() => { const a = (window as any).__neural; a._flushSave()
+    const kept = JSON.parse(localStorage.getItem("bjj-neural-owner:guest:progress") || "null")?.blob?.belts
+    return { attempts: [a.belts?.attempts, kept?.attempts], won: [a.belts?.won, kept?.won], verdicts: a.beats.filter((b: any) => /^belt_test_(won|lost)$/.test(b.beat)).length, ladder: JSON.stringify(a.ladderState()) } })
   const begin = async (what: string) => {
     await page.evaluate(() => (window as any).__neural.startBeltTest("white"))
     await expect.poll(async () => { await j.advance(300); return (await cards(page)).length > 0 && (await state(page)).at }, { message: `${what}: the test's hand`, timeout: 45_000 }).toBe("Spider Guard Top")
     expect((await state(page)).test, `${what}: a belt test`).toBe(true)
   }
-  const before = await written()
+  const before = await written(); expect([before.attempts, before.won], "premise: two tests lost, none won, in the app and as stored").toEqual([[{ white: 2 }, { white: 2 }], [{}, {}]])
   await begin("New roll"); await page.evaluate(() => (window as any).__neural.resetRoll()); await j.advance(300)
   const byHand = { ...(await written()), test: (await state(page)).test }; expect(byHand, "New roll: the test is cancelled, nothing is written").toEqual({ ...before, test: false })
   await begin("the switch"); await openGeneral(page, j); await press(page, "No-gi"); expect((await state(page)).test, "the press alone leaves the test").toBe(true)
