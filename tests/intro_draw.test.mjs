@@ -344,7 +344,8 @@ test("17. a story that kills its page comes back twice, then never; an end that 
   const f = device(), g = f.page({ u: [U.light] }), write = f.store.setItem; await g.draw("auto"); g.begin(); g.stand(true); f.store.setItem = () => { throw new Error("full"); }; g.leave("skip"); g.stand(false);
   assert.equal(f.key.d, 0, "premise: the end was not kept"); assert.equal(g.owed(), null); assert.equal(g.begin(), false);
   const h = f.page({ same: g }); assert.equal(h.owed(), null, "nor for a new app in the page"); assert.equal(h.begin(), false);
-  f.store.removeItem(NG_INTRO_KEY); f.store.setItem = write; assert.equal(await h.draw("auto"), null, "nor drawn again there, the key cleared");
+  f.store.setItem = write; assert.deepEqual([g.begin(), h.begin(), f.key.r], [false, false, 1], "also once the storage takes values again");
+  f.store.removeItem(NG_INTRO_KEY); assert.equal(await h.draw("auto"), null, "nor drawn again there, the key cleared");
   for (const refuse of [() => { throw new Error("full"); }, () => {}]) { const x = device(); await x.page({ u: [U.film] }).draw("auto"); x.store.setItem = refuse; const y = x.page(); assert.equal(y.owed().s, 0); assert.equal(y.begin(), false); }
 });
 
@@ -361,7 +362,7 @@ test("18. an app taken down in the middle takes the marks with it, and the new o
 
 test("19. two tabs, the library late in the first: its events all arrive, in order, and the second sends none before the draw", async () => {
   const d = device(), p = d.page({ stats: "coming", u: [U.film] }); await p.draw("auto"); p.begin(); p.stand(true); p.pass(1);
-  const q = d.page({ stats: "coming" }); q.owed(); const second = q.land(); q.send("beside"); q.pass(2);
+  const q = d.page({ stats: "coming" }); q.owed(); assert.equal(q.begin(), true); q.stand(true); const second = q.land();   // the story stands in both q.send("beside"); q.pass(2);
   assert.deepEqual(names(four(second.out)), [], "the draw is still in the first tab's queue"); const waiting = d.key.c;
   const lib = p.land(); for (let n = 3; n <= 6; n++) p.pass(n); p.done();
   assert.deepEqual(four(lib.out).map((e) => names([e])[0] + (e.properties.step || "")), ["drawn", "step1", "step3", "step4", "step5", "step6", "done"]); assert.deepEqual([waiting, d.key.c], [1, 2], "only the tab that holds the draw could say it was taken");
