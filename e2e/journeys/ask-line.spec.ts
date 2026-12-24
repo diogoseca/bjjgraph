@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handSettled, journey } from "../dsl"
 
 // VIDEO3: real authored questions and native text line boxes, not layout arithmetic.
 // The harness omits remote fonts/provider media; all bounds are relative to the
@@ -58,7 +58,8 @@ async function geometry(page: Page) {
 
 for (const width of [1024, 1440, 1920]) {
   test(`VIDEO3 at ${width}px the collapsed question is one hint line inside the choices band`, async ({ page }) => {
-    const j = await boot(page, width), g = await geometry(page)
+    const j = await boot(page, width); await handSettled(page)   // every card's place is kept below
+    const g = await geometry(page)
     await test.info().attach("collapsed-question", { body: JSON.stringify(g), contentType: "application/json" })
     expect(g.lines, "VIDEO3 the collapsed question and Answer for Points occupy one line").toHaveLength(1)
     expect(g.text).toHaveLength(1)
