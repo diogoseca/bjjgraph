@@ -11,6 +11,8 @@ import { journey } from "../dsl";
  * THE SLIDE IS SEEKED, NOT RACED: every animation of `translate` is stopped as it starts, and the test sets its time. What is asked is
  * where each card stands at the start (where it stood), at the end (on its layout to the pixel's hundredth) and when it is broken off.
  *
+ * THE DICE of the roll (the opponent's strength, its length) are fixed, as in press-after-sort.spec.ts: the order hangs on them.
+ *
  * MUTANTS (tests/artifacts/neural_app_mutants.mjs, `sort-slide-`):
  *   the rising card not lifted                → "over the others if it rises"
  *   a touched hand lets the slide run on      → "every card is on its layout", the wheel and the button
@@ -40,6 +42,7 @@ async function hand(page: Page, map = false) {
       return x;
     };
   });
+  await page.addInitScript(() => { (window as W).__NEURAL_RIG = { "ai-skill": [0.5], "max-moves": [0.5] }; });   // the roll's two dice (header)
   let free!: () => void;
   const held = new Promise<void>((r) => (free = r));
   await page.route(/\/app\/game-values\.js(?:\?|$)/, async (route) => { await held; await route.continue(); });

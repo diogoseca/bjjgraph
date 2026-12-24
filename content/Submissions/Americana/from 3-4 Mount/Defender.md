@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from 3-4 Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Americana from 3-4 Mount in BJJ. Recognition cues, grip prevention, escape timing, and guard recovery techniques to survive this shoulder lock attack."
+description: "Against the Americana from 3-4 Mount, pull your near elbow to your ribs before the grip locks. Bridge toward the attacking side or recover half guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Americana from 3-4 Mount in BJJ. Recognition cues, grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from 3-4 Mount Defender",
-  "description": "Defend the Americana from 3-4 Mount in BJJ. Recognition cues, grip prevention, escape timing, and guard recovery techniques to survive this shoulder lock attack.",
+  "description": "Against the Americana from 3-4 Mount, pull your near elbow to your ribs before the grip locks. Bridge toward the attacking side or recover half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

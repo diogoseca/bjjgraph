@@ -4,7 +4,7 @@
 
 ---
 title: "Hitchhiker Escape from Armbar Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to recognize the thumb rotation, counter with knee squeeze and hip adjustments, and transition to belly-down armbar or mount."
+description: "A Hitchhiker Escape from Armbar begins when their thumb turns to their head. Squeeze your knees and raise your hips, or follow them to a belly-down armbar."
 ---
 
 
@@ -106,7 +106,7 @@ description: "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hitchhiker Escape from Armbar Defender",
-  "description": "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to recognize the thumb rotation, counter with knee squeeze and hip adjustments, and transition to belly-down armbar or mount.",
+  "description": "A Hitchhiker Escape from Armbar begins when their thumb turns to their head. Squeeze your knees and raise your hips, or follow them to a belly-down armbar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

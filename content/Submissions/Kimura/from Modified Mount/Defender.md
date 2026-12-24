@@ -244,7 +244,7 @@ Defending the Kimura from Modified Mount requires understanding that the opponen
 - You feel the attacker's second hand sliding under your elbow or tricep area, attempting to thread the figure-four grip
 - Attacker begins incrementally walking your wrist away from your body using small hand-over-hand movements (paint brush technique)
 - You feel the figure-four grip lock around your arm — your wrist controlled by one hand and the attacker's other hand gripping their own wrist under your elbow
-- Attacker drives your wrist toward the mat beside your head while increasing chest pressure to prevent you from turning
+- Attacker drives your wrist toward the mat beside your hip while increasing chest pressure to prevent you from turning
 
 
 </section>

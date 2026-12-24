@@ -304,7 +304,7 @@ Executing the arm-in guillotine from top position requires recognizing the trapp
 - **Opponent postures up forcefully with their free arm to break choking angle and create space** (Effectiveness: Medium) - Your Response: Sprawl your hips harder while pulling the head down with your choking arm. Use your chest to drive into the back of their head, preventing posture recovery. If they create significant space, follow by walking your hips forward and re-establishing heavy top pressure before they can fully extend. → Leads to [[Positions/Guillotine Control]]
 - **Opponent attempts to extract the trapped arm by turning toward the choking arm and circling their hips** (Effectiveness: High) - Your Response: Increase hip pressure on the trapped-arm side while elevating your choking elbow higher. If the arm begins sliding out, immediately decide: increase torque to re-trap it, or let the arm clear and transition to a standard high-elbow guillotine. Do not chase a half-trapped arm—commit to one configuration. → Leads to [[Positions/Guillotine Control]]
 - **Opponent drives forward aggressively to stack and walks to the choking-arm side to reduce compression angle** (Effectiveness: Medium) - Your Response: Use their forward pressure against them by sitting to your hip on the non-choking side and pulling to closed guard while maintaining the grip. The transition to guard often tightens the choke as their forward momentum feeds into your body extension. Alternatively, backstep and re-establish top position with adjusted angle. → Leads to [[Positions/Guillotine Control]]
-- **Opponent pulls you into closed guard while tucking chin and applying Von Flue shoulder pressure** (Effectiveness: High) - Your Response: If they pull you into guard, immediately elevate your elbow higher and adjust your wrist angle to attack behind their chin tuck. Walk your hips away from the Von Flue pressure side. If the Von Flue pressure becomes significant, release the guillotine and posture up to address the guard position rather than risk losing consciousness to the counter-choke. → Leads to [[Positions/Closed Guard]]
+- **Opponent pulls you into closed guard while tucking chin** (Effectiveness: High) - Your Response: If they pull you into guard, immediately elevate your elbow higher and adjust your wrist angle to attack behind their chin tuck. If the choke does not tighten, release the guillotine and posture up to address the guard position. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -337,7 +337,7 @@ Executing the arm-in guillotine from top position requires recognizing the trapp
 
 ### 5. Neglecting hip pressure and allowing the opponent to close guard around you during the finishing attempt
 
-- **Consequence**: Opponent uses closed guard to control your posture, break your body alignment, and set up Von Flue counter or stacking escape. Your top position advantage is neutralized.
+- **Consequence**: Opponent uses closed guard to control your posture, break your body alignment, and work their head free. Your top position advantage is neutralized.
 - **Correction**: Keep your hips sprawled back with legs wide throughout the finishing sequence from top. Actively prevent guard closure by stepping your legs wide and keeping your hips lower than the opponent's. If they do close guard, immediately address it by backstopping or adjusting before they establish control.
 
 ### 6. Applying the choke with sudden jerking or spiking motions rather than smooth progressive pressure

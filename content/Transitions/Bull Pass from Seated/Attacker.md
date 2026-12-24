@@ -4,7 +4,7 @@
 
 ---
 title: "Bull Pass from Seated Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Bull Pass from Seated Guard with expert technique. Step-by-step guide covering grip placement, forward driving mechanics, and side control consolidation."
+description: "For the Bull Pass from Seated, grip both of their legs before you drive. Push them to one side, not straight down, and sprawl heavy once you are past."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Bull Pass from Seated Guard with expert technique. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bull Pass from Seated Attacker",
-  "description": "Execute the Bull Pass from Seated Guard with expert technique. Step-by-step guide covering grip placement, forward driving mechanics, and side control consolidation.",
+  "description": "For the Bull Pass from Seated, grip both of their legs before you drive. Push them to one side, not straight down, and sprawl heavy once you are past.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

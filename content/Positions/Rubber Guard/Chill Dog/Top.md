@@ -4,7 +4,7 @@
 
 ---
 title: "Chill Dog Top | BJJ Position Guide | BJJ Graph"
-description: "Chill Dog top perspective: Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape."
+description: "Chill Dog Top has one arm isolated and a leg high across your back. Keep your free hand framing and stop their second leg from closing high behind you."
 ---
 
 
@@ -97,7 +97,7 @@ description: "Chill Dog top perspective: Keep the free hand available for framin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chill Dog Top",
-  "description": "Chill Dog top perspective: Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape.",
+  "description": "Chill Dog Top has one arm isolated and a leg high across your back. Keep your free hand framing and stop their second leg from closing high behind you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

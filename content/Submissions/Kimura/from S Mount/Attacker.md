@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from S Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Attack with the Kimura from S Mount in BJJ. Step-by-step execution guide covering figure-four grip setup, rotational finishing mechanics, and responses to common defenses."
+description: "In the Kimura from S Mount, your hips stay heavy on their shoulder. When the arm bends, thread your near hand under their wrist and lock a figure four."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Attack with the Kimura from S Mount in BJJ. Step-by-step execution
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from S Mount Attacker",
-  "description": "Attack with the Kimura from S Mount in BJJ. Step-by-step execution guide covering figure-four grip setup, rotational finishing mechanics, and responses to common defenses.",
+  "description": "In the Kimura from S Mount, your hips stay heavy on their shoulder. When the arm bends, thread your near hand under their wrist and lock a figure four.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

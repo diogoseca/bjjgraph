@@ -111,7 +111,7 @@
       {
         "step_number": 3,
         "action": "Thread arm across throat",
-        "description": "Pull opponent's wrist toward their far shoulder while your chest pins their elbow. Their forearm should cross directly over their throat, with their elbow pointing toward their trapped-arm side."
+        "description": "Pull opponent's wrist toward their near shoulder while your chest pins their elbow. Their forearm should cross directly over their throat, with their elbow pointing toward their trapped-arm side."
       },
       {
         "step_number": 4,
@@ -581,7 +581,7 @@
     },
     {
       "variant_name": "Deep Gift Wrap (Shoulder Lock Variation)",
-      "description": "Thread arm deeper so opponent's wrist reaches past their far shoulder. This creates shoulder lock pressure in addition to control, potentially finishing without further transition.",
+      "description": "Thread arm deeper so opponent's wrist reaches past their near shoulder. This creates shoulder lock pressure in addition to control, potentially finishing without further transition.",
       "when_to_use": "Against flexible opponents who tolerate standard wrap pressure without tapping"
     }
   ],

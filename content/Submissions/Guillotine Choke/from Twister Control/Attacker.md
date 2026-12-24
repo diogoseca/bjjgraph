@@ -57,7 +57,7 @@ description: "A Guillotine Choke from Twister Control is timed to the turn. Drop
     {
       "@type": "HowToStep",
       "name": "Complete the finish",
-      "text": "Continue tightening by shrinking the space between your elbows and your body. If the opponent attempts to posture, use your legs to break their posture back down. Maintain steady pressure until the tap, verbal submission, or referee stoppage. Release immediately upon any submission signal.",
+      "text": "Continue tightening by shrinking the space between your elbows and your body. If the opponent attempts to posture, use your legs to break their posture back down. Maintain steady pressure until the tap, verbal submission, or referee stoppage; if they go limp, let go at once. Release immediately upon any submission signal.",
       "position": 7
     }
   ],
@@ -278,7 +278,7 @@ Attacking with the guillotine from Twister Control requires reading the opponent
 4. **Secure the guillotine grip**: Clasp your hands together in a high-elbow guillotine grip, with the blade of your choking wrist pressed firmly against the carotid artery. Your non-choking hand grabs your choking wrist or clasps in a gable grip. Pull the grip tight against the neck before the opponent can posture. (Timing: 1 second to lock the grip)
 5. **Adjust hip position and angle**: Shift your hips slightly to the choking arm side to create the optimal angle for arterial compression. If your leg entanglement is loosening, consider pulling guard by hooking your legs around the opponent's waist to establish a stable finishing platform. (Timing: 1-2 seconds for adjustment)
 6. **Apply progressive choking pressure**: Curl your torso forward and pull your elbows toward your ribcage, using your entire upper body to compress the carotid arteries. Arch your back slightly to drive the blade of your wrist deeper into the neck. Apply pressure progressively over three to five seconds. (Timing: 3-5 seconds progressive application)
-7. **Complete the finish**: Continue tightening by shrinking the space between your elbows and your body. If the opponent attempts to posture, use your legs to break their posture back down. Maintain steady pressure until the tap, verbal submission, or referee stoppage. Release immediately upon any submission signal. (Timing: Until tap or stoppage)
+7. **Complete the finish**: Continue tightening by shrinking the space between your elbows and your body. If the opponent attempts to posture, use your legs to break their posture back down. Maintain steady pressure until the tap, verbal submission, or referee stoppage; if they go limp, let go at once. Release immediately upon any submission signal. (Timing: Until tap or stoppage)
 
 
 </section>

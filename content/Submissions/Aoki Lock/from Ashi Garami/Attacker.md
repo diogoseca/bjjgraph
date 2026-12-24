@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock from Ashi Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Aoki Lock from Ashi Garami (attacker): Identify the turned-out foot without forcing it to rotate against resistance. Bring the instep under the upper arm and support the heel/Achilles region with the forearm."
+description: "In Ashi Garami, a foot offered on your hip can open the Aoki Lock. See that it is turned outward, enclose it under your upper arm and let go on any tap."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Aoki Lock from Ashi Garami (attacker): Identify the turned-out foo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock from Ashi Garami Attacker",
-  "description": "Aoki Lock from Ashi Garami (attacker): Identify the turned-out foot without forcing it to rotate against resistance. Bring the instep under the upper arm and support the heel/Achilles region with the forearm.",
+  "description": "In Ashi Garami, a foot offered on your hip can open the Aoki Lock. See that it is turned outward, enclose it under your upper arm and let go on any tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

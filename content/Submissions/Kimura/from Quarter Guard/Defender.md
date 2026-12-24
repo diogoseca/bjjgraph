@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Quarter Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from Quarter Guard. Learn recognition cues, grip breaking, escape techniques, and recovery strategies to survive this shoulder lock attack."
+description: "Your underhook or frame in Quarter Guard can give them the Kimura. Straighten the arm, keep its elbow at your ribs and fight the grip before it locks."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Kimura from Quarter Guard. Learn recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Quarter Guard Defender",
-  "description": "Defend against the Kimura from Quarter Guard. Learn recognition cues, grip breaking, escape techniques, and recovery strategies to survive this shoulder lock attack.",
+  "description": "Your underhook or frame in Quarter Guard can give them the Kimura. Straighten the arm, keep its elbow at your ribs and fight the grip before it locks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

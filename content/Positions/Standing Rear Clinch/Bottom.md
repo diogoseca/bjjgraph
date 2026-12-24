@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Rear Clinch Bottom | BJJ Position Guide | BJJ Graph"
-description: "Escape the Standing Rear Clinch in BJJ. Defensive guide to surviving standing back exposure: defend the neck, fight hands, lower your base, and switch or turn to face your opponent."
+description: "Standing Rear Clinch Bottom means they are behind you while you stand. Guard the neck, fight the hands, bend your knees and step sideways, not forward."
 ---
 
 
@@ -97,7 +97,7 @@ description: "Escape the Standing Rear Clinch in BJJ. Defensive guide to survivi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Rear Clinch Bottom",
-  "description": "Escape the Standing Rear Clinch in BJJ. Defensive guide to surviving standing back exposure: defend the neck, fight hands, lower your base, and switch or turn to face your opponent.",
+  "description": "Standing Rear Clinch Bottom means they are behind you while you stand. Guard the neck, fight the hands, bend your knees and step sideways, not forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

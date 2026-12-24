@@ -176,7 +176,7 @@
     "setup_requirements": [
       "Establish closed guard or open guard with at least one sleeve grip and posture control",
       "Break opponent's posture forward to prevent them from stacking or posturing out",
-      "Control opponent's arm with same-side grip (right hand controls their right arm for right-side Omoplata)",
+      "Control opponent's arm with same-side grip (left hand controls their right arm for right-side Omoplata)",
       "Create angle by shifting hips away from the controlled arm side",
       "Have enough hip flexibility to swing leg over opponent's shoulder while maintaining guard connection",
       "Establish overhook or deep grip on controlled arm to prevent early extraction",
@@ -186,25 +186,25 @@
       {
         "step_number": 1,
         "action": "Establish initial control and break posture",
-        "description": "From closed guard or open guard, secure a same-side sleeve grip (right hand to opponent's right wrist) and use your legs or opposite hand to break their posture forward. Pull their head down or use your legs to prevent them from sitting back. The goal is to get their weight forward and their arm isolated.",
+        "description": "From closed guard or open guard, secure a same-side sleeve grip (left hand to opponent's right wrist) and use your legs or opposite hand to break their posture forward. Pull their head down or use your legs to prevent them from sitting back. The goal is to get their weight forward and their arm isolated.",
         "timing": "2-3 seconds to establish solid control"
       },
       {
         "step_number": 2,
-        "action": "Swim arm under for overhook control",
-        "description": "Release or adjust your gripping hand and swim your same-side arm underneath their controlled arm to establish a deep overhook. Your armpit should be tight to their tricep with your hand reaching toward their opposite lat or belt. This overhook prevents them from extracting their arm during the leg swing.",
+        "action": "Wrap arm over for overhook control",
+        "description": "Release or adjust your gripping hand and wrap your same-side arm over their controlled arm to establish a deep overhook. Your armpit should be tight to their tricep with your hand reaching toward their opposite lat or belt. This overhook prevents them from extracting their arm during the leg swing.",
         "timing": "1-2 seconds, must be quick before they posture"
       },
       {
         "step_number": 3,
         "action": "Create angle and swing leg over shoulder",
-        "description": "Shift your hips significantly to the side opposite the controlled arm (if controlling their right arm, shift hips to your left). Open your guard and swing your same-side leg (right leg for right-side Omoplata) over their shoulder and neck, with your calf landing across their upper back. Keep your overhook tight as you swing to prevent arm extraction.",
+        "description": "Shift your hips significantly to the side opposite the controlled arm (if controlling their right arm, shift hips to your right). Open your guard and swing your same-side leg (left leg for their right arm) over their shoulder and neck, with your calf landing across their upper back. Keep your overhook tight as you swing to prevent arm extraction.",
         "timing": "One fluid motion, 2-3 seconds"
       },
       {
         "step_number": 4,
         "action": "Establish leg triangle and hip connection",
-        "description": "Bring your opposite leg (left leg for right-side Omoplata) up and triangle your legs by placing your left ankle behind your right knee or by crossing your feet. Simultaneously, ensure your hips are tight to their back with no space. This connection prevents them from rolling forward to escape and creates the control frame for finishing.",
+        "description": "Bring your opposite leg (right leg for their right arm) up and triangle your legs by placing your left ankle behind your right knee or by crossing your feet. Simultaneously, ensure your hips are tight to their back with no space. This connection prevents them from rolling forward to escape and creates the control frame for finishing.",
         "timing": "2-3 seconds to secure triangle"
       },
       {
@@ -216,7 +216,7 @@
       {
         "step_number": 6,
         "action": "Extend hips forward to apply shoulder lock",
-        "description": "With your base established and hips connected to their back, slowly extend your hips forward (not upward) while maintaining the leg triangle. This creates external rotation and extension pressure on their shoulder joint. The finish is progressive - extend only until you feel resistance, then pause for the tap. Keep their arm trapped with your leg controlling above the elbow.",
+        "description": "With your base established and hips connected to their back, slowly extend your hips forward (not upward) while maintaining the leg triangle. This creates internal rotation and extension pressure on their shoulder joint. The finish is progressive - extend only until you feel resistance, then pause for the tap. Keep their arm trapped with your leg controlling above the elbow.",
         "timing": "3-5 seconds SLOW progressive pressure"
       },
       {
@@ -400,7 +400,7 @@
       },
       {
         "question": "Why is the omoplata especially dangerous for partners with prior shoulder injury or instability?",
-        "answer": "The Omoplata applies rotational force and external rotation pressure directly to the shoulder joint and rotator cuff complex, which are commonly injured areas in grappling. Partners with previous shoulder dislocations often have permanent instability and reduced tolerance for rotational pressure, meaning they can suffer re-injury with much less force than someone with healthy shoulders. Additionally, rotator cuff injuries may not be fully healed even after returning to training, and the Omoplata's specific pressure vector can re-tear partially healed tissue. Training partners must communicate shoulder injury history, and practitioners should avoid finishing Omoplatas on partners with shoulder issues.",
+        "answer": "The Omoplata applies rotational force and internal rotation pressure directly to the shoulder joint and rotator cuff complex, which are commonly injured areas in grappling. Partners with previous shoulder dislocations often have permanent instability and reduced tolerance for rotational pressure, meaning they can suffer re-injury with much less force than someone with healthy shoulders. Additionally, rotator cuff injuries may not be fully healed even after returning to training, and the Omoplata's specific pressure vector can re-tear partially healed tissue. Training partners must communicate shoulder injury history, and practitioners should avoid finishing Omoplatas on partners with shoulder issues.",
         "safety_critical": true,
         "answer_line": "Rotational force on the shoulder",
         "distractors": {
@@ -445,9 +445,9 @@
       },
       {
         "question": "Which structures does the omoplata attack, and what sensations signal the breaking point?",
-        "answer": "The Omoplata primarily attacks the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the glenohumeral joint capsule through forced external rotation and extension. Secondary stress is placed on the AC joint and labrum. The breaking point approaches when the defender feels deep rotational tension in the posterior shoulder, sharp pain at the joint line, and inability to further rotate the shoulder internally. The attacker should feel increased resistance to hip extension and may notice the defender's body starting to twist to relieve pressure - these are signals to stop in training.",
+        "answer": "The Omoplata primarily attacks the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the glenohumeral joint capsule through forced internal rotation and extension. Secondary stress is placed on the AC joint and labrum. The breaking point is near when the shoulder cannot turn any further. The attacker feels increased resistance to hip extension and may notice the defender's body starting to twist to relieve pressure - these are signals to stop, hold, and wait for the tap. Sharp pain at the joint line comes late, so do not wait for it.",
         "safety_critical": true,
-        "answer_line": "Rotator cuff strain, sharp pain",
+        "answer_line": "Rotator cuff; shoulder stops turning",
         "distractors": {
           "plausible": [
             "Only bicep tension signals limit",
@@ -475,7 +475,7 @@
       },
       {
         "question": "What defines the omoplata's point of no escape, and how do you recognize your opponent passed it?",
-        "answer": "The point of no escape occurs when your leg triangle is fully secured with hips flush against their back, their trapped arm is bent at approximately 90 degrees with elbow past their hip line, and their far arm is controlled preventing the posting escape. Visual indicators include: opponent's face is turned toward the mat (not toward you), their trapped shoulder is already in external rotation, and their body weight has shifted forward onto their trapped side. At this point, even minimal hip extension creates submission pressure. In training, this is actually where you should stop - recognizing the submission is secured without needing to finish with pressure.",
+        "answer": "The point of no escape occurs when your leg triangle is fully secured with hips flush against their back, their trapped arm is bent at approximately 90 degrees with elbow past their hip line, and their far arm is controlled preventing the posting escape. Visual indicators include: opponent's face is turned toward the mat (not toward you), their trapped shoulder is already in internal rotation, and their body weight has shifted forward onto their trapped side. At this point, even minimal hip extension creates submission pressure. In training, this is actually where you should stop - recognizing the submission is secured without needing to finish with pressure.",
         "safety_critical": false,
         "answer_line": "Legs locked, hips flush, face down",
         "distractors": {
@@ -664,7 +664,7 @@
       },
       {
         "question": "What posture maintenance habits prevent the Omoplata from being initiated in the first place?",
-        "answer": "Maintain head over hips with spine straight at all times in closed guard - this prevents the posture break that precedes every Omoplata entry. Fight overhook attempts aggressively by swimming your arm back to the inside immediately when you feel the opponent threading under your arm. Keep elbows tight to your body rather than posting wide, which prevents arm isolation. When you feel your posture being pulled forward, drive hips back and push chest forward rather than fighting with neck strength alone. Break collar grips early before they develop full pulling power. These proactive habits eliminate the setup conditions the attacker needs.",
+        "answer": "Maintain head over hips with spine straight at all times in closed guard - this prevents the posture break that precedes every Omoplata entry. Fight overhook attempts aggressively by swimming your arm back to the inside immediately when you feel the opponent wrapping their arm over yours. Keep elbows tight to your body rather than posting wide, which prevents arm isolation. When you feel your posture being pulled forward, drive hips back and push chest forward rather than fighting with neck strength alone. Break collar grips early before they develop full pulling power. These proactive habits eliminate the setup conditions the attacker needs.",
         "safety_critical": false,
         "answer_line": "Keep head over hips, fight overhook",
         "distractors": {

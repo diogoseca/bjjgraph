@@ -191,7 +191,7 @@
       {
         "step_number": 6,
         "action": "Apply Progressive Finishing Pressure",
-        "description": "Sit up tall and lean forward over the opponent's trapped arm while maintaining hip control. The combination of your body weight, perpendicular hip position, and leg pressure creates rotational torque on the shoulder joint. Apply pressure slowly and progressively over 4-6 seconds until the opponent taps.",
+        "description": "Sit up tall and lean forward over the opponent's trapped arm while maintaining hip control. The combination of your body weight, perpendicular hip position, and leg pressure creates rotational torque on the shoulder joint. Apply pressure slowly and progressively over 4-6 seconds; as soon as the shoulder resists, hold there and wait for the tap.",
         "timing": "4-6 seconds minimum for safe pressure application"
       }
     ],
@@ -337,7 +337,7 @@
       },
       {
         "question": "What cues show the omoplata has reached the shoulder's end range and a tap is imminent?",
-        "answer": "As you walk your hips away and lean forward, the opponent's shoulder reaches its rotational limit when their elbow points upward and the upper arm can no longer internally rotate. Their torso pins flat with the trapped arm wound tight; at this point even small increments of forward lean generate sharp pressure, so apply the final degrees slowly and expect the tap immediately.",
+        "answer": "As you walk your hips away and lean forward, the opponent's shoulder reaches its rotational limit when their elbow points upward and the upper arm can no longer internally rotate. Their torso pins flat with the trapped arm wound tight; at this point even small increments of forward lean generate sharp pressure, so stop leaning, hold, and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Elbow up, torso flat, arm wound",
         "distractors": {

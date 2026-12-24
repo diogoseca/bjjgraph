@@ -1,6 +1,6 @@
 {
   "name": "Bicep Slicer from Crucifix",
-  "description": "The Bicep Slicer from Crucifix uses your shin as the wedge behind a trapped elbow. Hold the wrist, close the angle, then add hip pressure bit by bit.",
+  "description": "The Bicep Slicer from Crucifix wedges your shin into the crook of a trapped elbow. Hold the wrist, close the angle, then add hip pressure bit by bit.",
   "tags": [
     "bjj",
     "submission",
@@ -513,7 +513,7 @@
   },
   "defender": {
     "name": "Bicep Slicer Defender",
-    "description": "Spot the shin going behind your elbow: that is the Bicep Slicer. Straighten the arm at once, push the shin off with your free hand or roll into them.",
+    "description": "Spot the shin going into the crook of your elbow: that is the Bicep Slicer. Straighten the arm at once or push the shin off. If it is already tight, tap.",
     "overview": "Defending the Bicep Slicer requires early recognition and decisive action, as this compression lock attacks both the bicep muscle and elbow joint simultaneously with rapidly escalating damage potential. The defender's primary challenge is that the bicep slicer is typically applied from highly dominant positions—crucifix, truck, or modified mount—where defensive options are already severely limited. The bicep slicer creates a two-fold threat: crushing compression on the bicep belly and hyperextension of the elbow, meaning the window between discomfort and injury is dangerously narrow. Successful defense depends on preventing the three-point connection—shin in the crook of the elbow, wrist control secured, and chest pressure closing the distance. If all three are established, escape becomes extremely difficult and tapping early is the safest option. The defender must prioritize straightening the trapped arm before the fulcrum is fully seated, as this single action eliminates the entire mechanical basis of the submission. Understanding when to fight and when to tap is perhaps the most critical defensive skill, as the bicep slicer can cause severe, lasting damage if resistance continues past the point of no return.",
     "key_principles": [
       "Straighten the trapped arm immediately—extending the elbow removes the fulcrum and eliminates the compression mechanism entirely",
@@ -547,7 +547,7 @@
       },
       {
         "action": "Roll toward the attacker while pulling the trapped arm free during the positional scramble",
-        "when_to_use": "When positional control begins to loosen during the submission attempt, particularly when the attacker commits weight to the compression and reduces their base stability.",
+        "when_to_use": "When positional control begins to loosen during the submission attempt, particularly when the attacker reduces their base stability, and always before the compression begins.",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates a scramble that disrupts both the submission and the dominant position, potentially recovering to half guard or turtle.",
         "risk": "Rolling incorrectly can tighten the submission. If the attacker follows the roll and maintains shin-elbow connection, the bicep slicer may finish in the new position."
@@ -666,7 +666,7 @@
       },
       {
         "question": "What makes rolling escapes risky when defending the bicep slicer, and when should you attempt them?",
-        "answer": "Rolling escapes are risky because the rolling motion can actually tighten the bicep slicer if the attacker maintains shin-elbow-wrist connection throughout the movement. The rotation may increase compression on the bicep or change the angle to make the hyperextension worse. Rolling should only be attempted when the attacker's base is compromised—specifically when they commit weight to the finishing pressure and reduce their stabilizing controls. The roll must be explosive and committed, aiming to disrupt the entire positional structure rather than just changing the angle of the submission.",
+        "answer": "Rolling escapes are risky because the rolling motion can actually tighten the bicep slicer if the attacker maintains shin-elbow-wrist connection throughout the movement. The rotation may increase compression on the bicep or change the angle to make the hyperextension worse. Rolling should only be attempted when the attacker's base is compromised and the compression has not begun. Once the shin is seated, the wrist is held and the compression begins, do not roll: tap. An early roll must be committed, aiming to disrupt the entire positional structure rather than just changing the angle of the submission.",
         "safety_critical": false,
         "answer_line": "Only roll if their base is broken",
         "distractors": {

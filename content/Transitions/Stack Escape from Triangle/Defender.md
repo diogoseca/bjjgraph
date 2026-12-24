@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Escape from Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Stack Escape from Triangle in BJJ. Learn to maintain triangle control, adjust choking angles, and transition to omoplata when the opponent commits to stacking."
+description: "When they answer with the Stack Escape from Triangle, keep your angle. Hip escape to the choking leg side and pull the head down, or switch to an omoplata."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend against the Stack Escape from Triangle in BJJ. Learn to mai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Escape from Triangle Defender",
-  "description": "Defend against the Stack Escape from Triangle in BJJ. Learn to maintain triangle control, adjust choking angles, and transition to omoplata when the opponent commits to stacking.",
+  "description": "When they answer with the Stack Escape from Triangle, keep your angle. Hip escape to the choking leg side and pull the head down, or switch to an omoplata.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

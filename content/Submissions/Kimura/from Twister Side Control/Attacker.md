@@ -57,7 +57,7 @@ description: "Your Twister Side Control Kimura strikes when they frame or post. 
     {
       "@type": "HowToStep",
       "name": "Complete the finish or transition",
-      "text": "Continue controlled rotation until you feel the tap or until their shoulder reaches the mechanical limit. If they defend by gripping their own leg or shorts, maintain the figure-four position and work to break the defensive grip before reapplying rotation. Be prepared to transition to other attacks if the Kimura is fully defended.",
+      "text": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap: never go to the mechanical limit of the shoulder. If they defend by gripping their own leg or shorts, maintain the figure-four position and work to break the defensive grip before reapplying rotation. Be prepared to transition to other attacks if the Kimura is fully defended.",
       "position": 7
     }
   ],
@@ -278,7 +278,7 @@ Attacking the Kimura from Twister Side Control requires recognizing the moment t
 4. **Pin the elbow to their body**: Drive their elbow tight against their ribcage using your figure-four structure. This eliminates the space they need to straighten the arm or grip their own body for defense. Maintain your chest on their shoulder to prevent any turning movement. (Timing: 1-2 seconds - consolidation phase)
 5. **Adjust hip position for optimal rotation angle**: Shift your hips slightly toward their head to create a perpendicular angle between your body and their trapped arm. This adjustment maximizes the rotational torque you can apply to the shoulder while your leg hook continues to restrict their hip movement. (Timing: 1-2 seconds - subtle adjustment)
 6. **Apply controlled rotational pressure**: Slowly rotate their wrist toward their lower back while simultaneously lifting their elbow away from the mat using your figure-four grip as a lever. The rotation should be smooth and progressive, never jerking or spiking. The leg entanglement prevents them from rolling to relieve pressure. (Timing: 3-5 seconds minimum - slow controlled finish)
-7. **Complete the finish or transition**: Continue controlled rotation until you feel the tap or until their shoulder reaches the mechanical limit. If they defend by gripping their own leg or shorts, maintain the figure-four position and work to break the defensive grip before reapplying rotation. Be prepared to transition to other attacks if the Kimura is fully defended. (Timing: Variable - maintain patience and control throughout)
+7. **Complete the finish or transition**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap: never go to the mechanical limit of the shoulder. If they defend by gripping their own leg or shorts, maintain the figure-four position and work to break the defensive grip before reapplying rotation. Be prepared to transition to other attacks if the Kimura is fully defended. (Timing: Variable - maintain patience and control throughout)
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Crackhead Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "A triangle from Crackhead Control requires changing the two-leg high clinch into a head-and-one-arm enclosure, establishing the angle, and releasing immediately at a tap."
+description: "For the Triangle Choke from Crackhead Control, leave only their head and one arm between your legs. Put a leg across the shoulder line, lock it and angle off."
 ---
 
 
@@ -124,7 +124,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Crackhead Control Attacker",
-  "description": "A triangle from Crackhead Control requires changing the two-leg high clinch into a head-and-one-arm enclosure, establishing the angle, and releasing immediately at a tap.",
+  "description": "For the Triangle Choke from Crackhead Control, leave only their head and one arm between your legs. Put a leg across the shoulder line, lock it and angle off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

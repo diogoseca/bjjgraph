@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Crackhead Control Entry (attacker): Establish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle."
+description: "For Crackhead Control Entry, support your first high leg by hand, then raise the second. Work from your hips, do not pull the feet, and open if they stack you."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Crackhead Control Entry (attacker): Establish the first high leg a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control Entry Attacker",
-  "description": "Crackhead Control Entry (attacker): Establish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle.",
+  "description": "For Crackhead Control Entry, support your first high leg by hand, then raise the second. Work from your hips, do not pull the feet, and open if they stack you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

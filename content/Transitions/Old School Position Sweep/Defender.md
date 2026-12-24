@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Position Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Old School Position Sweep from half guard top. Recognition cues, counter-techniques, and systematic approaches to maintaining top position against lockdown sweeps."
+description: "On top against the Old School Position Sweep, wrap a deep whizzer on the underhook. Crossface them flat, post your free leg wide and sprawl your hips back."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend the Old School Position Sweep from half guard top. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Position Sweep Defender",
-  "description": "Defend the Old School Position Sweep from half guard top. Recognition cues, counter-techniques, and systematic approaches to maintaining top position against lockdown sweeps.",
+  "description": "On top against the Old School Position Sweep, wrap a deep whizzer on the underhook. Crossface them flat, post your free leg wide and sprawl your hips back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

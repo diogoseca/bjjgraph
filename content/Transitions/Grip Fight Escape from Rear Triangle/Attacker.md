@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Fight Escape from Rear Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the grip fight escape from rear triangle bottom. Step-by-step hand fighting sequence targeting the ankle-knee connection to break the figure-four lock and extract the trapped arm for turtle recovery."
+description: "The Grip Fight Escape from Rear Triangle goes grip by grip with your free hand. Tuck your chin, loosen the ankle lock, thread the arm out and shrimp to turtle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the grip fight escape from rear triangle bottom. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Fight Escape from Rear Triangle Attacker",
-  "description": "Execute the grip fight escape from rear triangle bottom. Step-by-step hand fighting sequence targeting the ankle-knee connection to break the figure-four lock and extract the trapped arm for turtle recovery.",
+  "description": "The Grip Fight Escape from Rear Triangle goes grip by grip with your free hand. Tuck your chin, loosen the ankle lock, thread the arm out and shrimp to turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

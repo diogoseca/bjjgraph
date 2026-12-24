@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from High Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Americana shoulder lock from High Mount. Recognition cues, escape timing, and defensive techniques to survive this dominant position submission attack."
+description: "When the Americana comes from High Mount, clasp your hands or grab your lapel before the wrist is pinned. Once you cannot stop the rotation, tap early."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Americana shoulder lock from High Mount. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from High Mount Defender",
-  "description": "Defend the Americana shoulder lock from High Mount. Recognition cues, escape timing, and defensive techniques to survive this dominant position submission attack.",
+  "description": "When the Americana comes from High Mount, clasp your hands or grab your lapel before the wrist is pinned. Once you cannot stop the rotation, tap early.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

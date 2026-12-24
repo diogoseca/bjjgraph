@@ -253,7 +253,7 @@ The Americana from Side Control exemplifies the principle of positional dominanc
 
 - Opponent's near-side hand slides underneath your elbow or grabs your wrist while maintaining side control, indicating the beginning of arm isolation
 
-- Opponent shifts their weight forward and removes their cross-face to bring their far arm over your trapped arm, signaling figure-four grip establishment
+- Opponent shifts their weight forward and removes their cross-face to slide their far arm under your trapped arm, signaling figure-four grip establishment
 
 - You feel your wrist being pinned to the mat while simultaneous pressure appears under your elbow from their forearm threading through
 

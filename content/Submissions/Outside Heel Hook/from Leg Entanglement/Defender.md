@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the outside heel hook from leg entanglement. Recognition cues, escape techniques, and safety-first defensive strategies for all BJJ practitioners."
+description: "Against the Outside Heel Hook from Leg Entanglement, curl your toes and turn the foot inward. Hip escape until your knee is free, and tap if it twists."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend against the outside heel hook from leg entanglement. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Leg Entanglement Defender",
-  "description": "Defend against the outside heel hook from leg entanglement. Recognition cues, escape techniques, and safety-first defensive strategies for all BJJ practitioners.",
+  "description": "Against the Outside Heel Hook from Leg Entanglement, curl your toes and turn the foot inward. Hip escape until your knee is free, and tap if it twists.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

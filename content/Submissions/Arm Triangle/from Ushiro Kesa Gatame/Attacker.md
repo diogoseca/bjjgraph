@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Ushiro Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the Arm Triangle from Ushiro Kesa Gatame. Learn to exploit natural arm isolation, grip transitions, and finishing angles from reverse scarf hold."
+description: "The reverse scarf hold, Ushiro Kesa Gatame, clamps their far arm for the Arm Triangle. Keep chest pressure on as you thread, then walk to a right angle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Ushiro Kesa 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Ushiro Kesa Gatame Attacker",
-  "description": "Step-by-step guide to finishing the Arm Triangle from Ushiro Kesa Gatame. Learn to exploit natural arm isolation, grip transitions, and finishing angles from reverse scarf hold.",
+  "description": "The reverse scarf hold, Ushiro Kesa Gatame, clamps their far arm for the Arm Triangle. Keep chest pressure on as you thread, then walk to a right angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

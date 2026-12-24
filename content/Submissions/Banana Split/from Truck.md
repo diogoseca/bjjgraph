@@ -232,7 +232,7 @@ The Banana Split integrates naturally into the truck attacking system alongside 
 
 - **Applying splitting pressure too quickly or explosively**
   - Consequence: High risk of causing groin muscle tears or severe strains before partner can tap
-  - Correction: Always apply pressure progressively over minimum 5-7 seconds. The banana split should feel like slowly increasing discomfort, not sudden pain. Communication with training partners is essential.
+  - Correction: Always apply pressure progressively over minimum 5-7 seconds. Do not use your partner's discomfort as the gauge: as soon as the legs resist, hold there and wait for the tap. Communication with training partners is essential.
 
 - **Failing to stay connected to the opponent's hips before loading the split**
   - Consequence: Opponent rolls or squares out of the truck and escapes the position entirely

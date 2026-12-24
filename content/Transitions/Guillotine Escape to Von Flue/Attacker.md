@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Escape to Von Flue Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Guillotine Escape to Von Flue choke. Step-by-step guide to escaping bottom guillotine and countering with shoulder pressure submission from side control."
+description: "In the Guillotine Escape to Von Flue, tuck your chin and walk your hips round to clear their legs. Set your shoulder on the neck below the jaw, then sprawl."
 ---
 
 
@@ -26,8 +26,8 @@ description: "Execute the Guillotine Escape to Von Flue choke. Step-by-step guid
     },
     {
       "@type": "HowToStep",
-      "name": "Walk hips toward the choking arm side",
-      "text": "Begin lateral movement by walking your hips and feet toward the side where the opponent's choking arm is positioned. This direction is absolutely critical—passing to the wrong side eliminates the Von Flue possibility entirely. Use small, controlled steps while maintaining your chin tuck and forward pressure.",
+      "name": "Walk hips away from the choking arm",
+      "text": "Begin lateral movement by walking your hips and feet to the side away from the opponent's choking arm, opposite your trapped head. This direction is absolutely critical—passing to the wrong side eliminates the Von Flue possibility entirely. Use small, controlled steps while maintaining your chin tuck and forward pressure.",
       "position": 2
     },
     {
@@ -77,7 +77,7 @@ description: "Execute the Guillotine Escape to Von Flue choke. Step-by-step guid
       "name": "What side must you pass to when executing the Guillotine Escape to Von Flue?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You must pass to the choking arm side—the side where the opponent's forearm crosses your neck. This positions your shoulder against the carotid artery on the side opposite from where their arm compresses, creating bilateral neck compression. Passing to the wrong side eliminates the Von Flue opportunity entirely and wastes the passing effort."
+        "text": "You must pass to the side away from the choking arm, opposite the side where your head is trapped. This positions your shoulder against the carotid artery on the side opposite from where their arm compresses, creating bilateral neck compression. Passing to the wrong side eliminates the Von Flue opportunity entirely and wastes the passing effort."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the Guillotine Escape to Von Flue choke. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Escape to Von Flue Attacker",
-  "description": "Execute the Guillotine Escape to Von Flue choke. Step-by-step guide to escaping bottom guillotine and countering with shoulder pressure submission from side control.",
+  "description": "In the Guillotine Escape to Von Flue, tuck your chin and walk your hips round to clear their legs. Set your shoulder on the neck below the jaw, then sprawl.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -215,7 +215,7 @@ description: "Execute the Guillotine Escape to Von Flue choke. Step-by-step guid
 
 <section id="overview" class="content-section">
 
-As the attacker in the Guillotine Escape to Von Flue, you are the practitioner caught in a guillotine from the bottom player's guard who transforms this defensive crisis into a submission opportunity. Your objective is to methodically pass to side control on the choking arm side while your opponent maintains their guillotine grip. Once you establish side control, your shoulder drives directly into the exposed side of their neck—the same side their own arm is compressing from the opposite direction. This bilateral compression creates an extremely efficient blood choke that can produce unconsciousness within seconds. The technique demands precise understanding of passing angles, shoulder placement, and composure under pressure, as you must remain calm while being actively choked during the initial passing phase. Mastery of this counter fundamentally changes how opponents approach guillotine attacks against you, creating a deterrent that improves your entire front headlock defense.
+As the attacker in the Guillotine Escape to Von Flue, you are the practitioner caught in a guillotine from the bottom player's guard who transforms this defensive crisis into a submission opportunity. Your objective is to methodically pass to side control on the side away from the choking arm while your opponent maintains their guillotine grip. Once you establish side control, your shoulder drives directly into the exposed side of their neck, the one their own arm does not cover. This bilateral compression creates an extremely efficient blood choke that can produce unconsciousness within seconds. The technique demands precise understanding of passing angles, shoulder placement, and composure under pressure, as you must remain calm while being actively choked during the initial passing phase. Mastery of this counter fundamentally changes how opponents approach guillotine attacks against you, creating a deterrent that improves your entire front headlock defense.
 
 **From Position**: [[Positions/Guillotine Control]] (Bottom)
 
@@ -257,7 +257,7 @@ As the attacker in the Guillotine Escape to Von Flue, you are the practitioner c
 
 <p class="section-subtitle">What are the key principles for executing Guillotine Escape to Von Flue?</p>
 
-- Pass to the choking arm side exclusively—this is the only side where Von Flue choke mechanics function, as your shoulder must compress the carotid opposite the opponent's forearm
+- Pass to the side away from the choking arm, opposite your trapped head—this is the only side where Von Flue choke mechanics function, as your shoulder must compress the carotid opposite the opponent's forearm
 - Maintain forward pressure throughout the guard pass to prevent opponent from adjusting their grip, switching variations, or re-establishing guard structure
 - Drive your shoulder into the opponent's neck at the carotid artery below the jaw line, not into the chest or chin, targeting the soft tissue between jaw and collarbone
 - Keep your hips low and sprawled once in side control to prevent guard recovery and maximize the gravitational force channeled through your shoulder
@@ -289,7 +289,7 @@ As the attacker in the Guillotine Escape to Von Flue, you are the practitioner c
 <p class="section-subtitle">How do you execute Guillotine Escape to Von Flue step by step?</p>
 
 1. **Tuck chin and protect airway**: Tuck your chin tightly against the opponent's chest to reduce choking pressure on your trachea. Create just enough posture to begin moving laterally without fully breaking their grip. Focus on protecting the airway while preparing to pass—the chin tuck buys critical seconds during the transition.
-2. **Walk hips toward the choking arm side**: Begin lateral movement by walking your hips and feet toward the side where the opponent's choking arm is positioned. This direction is absolutely critical—passing to the wrong side eliminates the Von Flue possibility entirely. Use small, controlled steps while maintaining your chin tuck and forward pressure.
+2. **Walk hips away from the choking arm**: Begin lateral movement by walking your hips and feet to the side away from the opponent's choking arm, opposite your trapped head. This direction is absolutely critical—passing to the wrong side eliminates the Von Flue possibility entirely. Use small, controlled steps while maintaining your chin tuck and forward pressure.
 3. **Clear opponent's legs and pass guard**: Use your nearside arm to control the opponent's hip and prevent guard retention while your hips drive past their legs. Push their top knee down with your hand or forearm as you step over their thigh. Speed matters during this phase—the longer you take, the more time the guillotine choke has to work against you.
 4. **Drive shoulder into opponent's neck**: Once past the guard, immediately drive your shoulder into the side of the opponent's neck at the carotid artery below the jaw line. Your shoulder should press into the side that their own choking arm is not compressing—this creates bilateral neck compression using their guillotine grip structure against them.
 5. **Sprawl hips and settle body weight**: Sprawl your hips back and drive your weight downward through your shoulder into the opponent's neck. Your body should form an angle where gravity amplifies the shoulder pressure naturally. Keep your hips low and heavy against the mat to prevent any guard recovery attempts and seal the position.
@@ -332,10 +332,10 @@ As the attacker in the Guillotine Escape to Von Flue, you are the practitioner c
 
 <p class="section-subtitle">What mistakes should you avoid when executing Guillotine Escape to Von Flue?</p>
 
-### 1. Passing to the wrong side, away from the choking arm
+### 1. Passing to the wrong side, toward the choking arm
 
 - **Consequence**: Von Flue mechanics cannot work because your shoulder is on the wrong side of their neck—you end up in side control with no submission threat while having endured the guillotine choke during the entire passing sequence
-- **Correction**: Always identify which arm is the choking arm before initiating the pass. Your shoulder must press into the side of the neck opposite from where the opponent's forearm compresses—this requires passing toward the choking arm.
+- **Correction**: Always identify which arm is the choking arm before initiating the pass. Your shoulder must press into the side of the neck opposite from where the opponent's forearm compresses—this requires passing away from the choking arm.
 
 ### 2. Attempting to strip the guillotine grip before passing guard
 
@@ -376,7 +376,7 @@ As the attacker in the Guillotine Escape to Von Flue, you are the practitioner c
 Practice establishing Von Flue shoulder pressure from side control with a cooperative partner who holds a loose guillotine grip. Focus on finding the exact shoulder position that creates carotid compression. No resistance—pure positional awareness and anatomical understanding.
 
 **Phase 2: Guard Passing Under Choke Pressure** - Completing the lateral pass while being guillotined
-Partner applies moderate guillotine pressure while you practice the lateral passing sequence to the choking arm side. Focus on chin tuck, posture management, and timing of the pass. Partner increases guillotine intensity progressively across rounds.
+Partner applies moderate guillotine pressure while you practice the lateral passing sequence, away from the choking arm. Focus on chin tuck, posture management, and timing of the pass. Partner increases guillotine intensity progressively across rounds.
 
 **Phase 3: Seamless Integration** - Connecting the escape to the choke as one fluid movement
 Combine the guard pass and Von Flue setup into a single continuous sequence. Partner applies full guillotine pressure and defends the pass at 70% resistance. Develop timing and confidence in committing to the pass while being actively choked.

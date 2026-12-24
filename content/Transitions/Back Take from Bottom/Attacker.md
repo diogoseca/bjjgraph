@@ -57,7 +57,7 @@ description: "The Back Take from Bottom starts the moment they turn out of your 
     {
       "@type": "HowToStep",
       "name": "Consolidate position",
-      "text": "Adjust your hook depth to ensure feet are crossed inside opponent's thighs near groin, tighten seatbelt grip, and establish chest-to-back pressure for complete control",
+      "text": "Adjust your hook depth to ensure both feet are inside opponent's thighs near groin, never crossed, tighten seatbelt grip, and establish chest-to-back pressure for complete control",
       "position": 7
     }
   ],
@@ -240,7 +240,7 @@ The back take from bottom Hindulotine is particularly effective because the oppo
 4. **Open guard and follow**: Uncross your ankles and open your guard, using your legs to follow opponent's rotation while maintaining hip connection and preventing any separation distance
 5. **Insert first hook**: As opponent completes their turn exposing their back, insert your bottom-side leg hook inside their thigh, keeping your foot active with toes pointing outward for control
 6. **Secure back control**: Insert your second hook on the opposite side while pulling opponent into your chest, establishing full back control with both hooks in and seatbelt maintained
-7. **Consolidate position**: Adjust your hook depth to ensure feet are crossed inside opponent's thighs near groin, tighten seatbelt grip, and establish chest-to-back pressure for complete control
+7. **Consolidate position**: Adjust your hook depth to ensure both feet are inside opponent's thighs near groin, never crossed, tighten seatbelt grip, and establish chest-to-back pressure for complete control
 
 
 </section>

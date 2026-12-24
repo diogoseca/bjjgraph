@@ -83,7 +83,7 @@ description: "Sasae Tsurikomi Ashi needs your balance broken forward. As the tar
       "name": "When is pulling guard the correct defensive response to Sasae Tsurikomi Ashi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pulling guard is appropriate when the kuzushi has already caught you partially off-balance and you cannot recover standing base in time. Rather than being thrown flat and conceding a clean takedown with your opponent landing in top position, you control the descent by gripping sleeves, sitting through, and establishing a guard like De La Riva before you hit the mat. This converts a potential three-point score into a contested guard engagement."
+        "text": "Pulling guard is appropriate when the kuzushi has already caught you partially off-balance and you cannot recover standing base in time. Rather than being thrown flat and conceding a clean takedown with your opponent landing in top position, you control the descent by gripping sleeves, sitting through, and establishing a guard like De La Riva before you hit the mat. This converts a potential two-point takedown into a contested guard engagement."
       }
     },
     {

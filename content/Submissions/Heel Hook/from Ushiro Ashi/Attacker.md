@@ -93,7 +93,7 @@ description: "In Ushiro Ashi, the Heel Hook needs a compact grip because their h
       "name": "How do you recognize that the opponent's heel is approaching the breaking point during the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Breaking point indicators include the opponent's knee beginning to rotate independently of their hip, a sudden change in the resistance profile where the ligament tension shifts from elastic to rigid, and the opponent's body visibly tensing or attempting emergency escape movements. However, the critical safety reality is that knee ligaments often provide NO pain warning before catastrophic failure. This means you must apply force so slowly and progressively that the opponent has ample time to feel any discomfort and tap before structural damage occurs. Never rely on the opponent's reaction as your only safety measure."
+        "text": "Breaking point indicators include the opponent's knee beginning to rotate independently of their hip, a sudden change in the resistance profile where the ligament tension shifts from elastic to rigid, and the opponent's body visibly tensing or attempting emergency escape movements. However, the critical safety reality is that knee ligaments often provide NO pain warning before catastrophic failure. This means you must apply force slowly, stop well before these signs, hold, and wait for the tap. Never rely on the opponent's reaction as your only safety measure."
       }
     },
     {

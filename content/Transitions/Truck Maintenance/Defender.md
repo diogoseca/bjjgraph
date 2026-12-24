@@ -274,7 +274,7 @@ Defending against truck maintenance requires a systematic approach to dismantlin
 - **When to use**: After boot pressure has been partially cleared or when attacker's leg entanglement loosens during a submission attempt transition
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Recovers lower body mobility and enables guard recovery to half guard or open guard position
-- **Risk**: Extending leg during extraction attempt can be exploited for calf slicer if timing is incorrect
+- **Risk**: A knee left bent during the extraction attempt can be exploited for calf slicer if timing is incorrect
 
 ### 3. Execute granby roll escape using forward hip momentum to break through entanglement
 

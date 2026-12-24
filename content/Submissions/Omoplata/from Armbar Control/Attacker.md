@@ -57,7 +57,7 @@ description: "The Omoplata from Armbar Control turns their defense into your cha
     {
       "@type": "HowToStep",
       "name": "Apply progressive finishing pressure",
-      "text": "With the opponent flattened and hip controlled, lean your torso forward gradually while keeping your legs tight around their trapped shoulder. The finishing pressure comes from your body weight driving their arm into forced internal rotation while your hip acts as the fulcrum against their shoulder capsule. Build pressure over four to six seconds minimum.",
+      "text": "With the opponent flattened and hip controlled, lean your torso forward gradually while keeping your legs tight around their trapped shoulder. The finishing pressure comes from your body weight driving their arm into forced internal rotation while your hip acts as the fulcrum against their shoulder capsule. Build pressure over four to six seconds minimum, and at firm resistance hold there and wait for the tap.",
       "position": 7
     }
   ],
@@ -278,7 +278,7 @@ Attacking the omoplata from armbar control requires recognizing the precise mome
 4. **Swing far leg over head and shoulder**: Drive your far leg in a committed arc over the opponent's head, threading your knee past their ear and positioning your hamstring across the back of their neck and trapped shoulder. Your shin should drape across their upper back as the leg completes the full arc and your calf hooks their far shoulder. (Timing: 1-2 seconds, executed as one fluid motion)
 5. **Sit up and establish omoplata angle**: Explosively sit up by posting your free hand on the mat and driving your torso upright, rotating your hips 90 degrees so your body faces the same direction as your opponent. Maintain the leg triangle configuration trapping their shoulder and immediately shift both hands to control their far hip and belt line. (Timing: 1-2 seconds, explosive transition)
 6. **Control far hip to block forward roll**: Grip the opponent's far hip or belt with both hands, pulling them toward you to prevent the forward roll escape. This grip is the single most important control point for the omoplata finish and must be established before applying any shoulder rotation pressure. (Timing: Immediate upon sitting up)
-7. **Apply progressive finishing pressure**: With the opponent flattened and hip controlled, lean your torso forward gradually while keeping your legs tight around their trapped shoulder. The finishing pressure comes from your body weight driving their arm into forced internal rotation while your hip acts as the fulcrum against their shoulder capsule. Build pressure over four to six seconds minimum. (Timing: 4-6 seconds progressive application)
+7. **Apply progressive finishing pressure**: With the opponent flattened and hip controlled, lean your torso forward gradually while keeping your legs tight around their trapped shoulder. The finishing pressure comes from your body weight driving their arm into forced internal rotation while your hip acts as the fulcrum against their shoulder capsule. Build pressure over four to six seconds minimum, and at firm resistance hold there and wait for the tap. (Timing: 4-6 seconds progressive application)
 
 
 </section>

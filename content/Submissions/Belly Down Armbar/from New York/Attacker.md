@@ -56,8 +56,8 @@ description: "Execute the belly down armbar from New York rubber guard. Step-by-
     },
     {
       "@type": "HowToStep",
-      "name": "Finish with hip elevation",
-      "text": "With your face toward the mat and the opponent's arm trapped thumb-up between your thighs, elevate your hips upward in a controlled bridge motion while pulling their wrist toward your chest. This creates hyperextension pressure against the elbow joint using your hip line as the fulcrum. Apply pressure gradually and progressively, allowing adequate time for the tap signal. The prone position generates extreme mechanical advantage, so minimal hip elevation produces significant force on the joint.",
+      "name": "Finish with hip pressure",
+      "text": "With your face toward the mat and the opponent's arm trapped thumb-up between your thighs, press your hips down in a controlled motion while pulling their wrist toward your chest. This creates hyperextension pressure against the elbow joint using your hip line as the fulcrum. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. The prone position generates extreme mechanical advantage, so minimal hip pressure produces significant force on the joint.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Execute the belly down armbar from New York rubber guard. Step-by-
       "name": "Which joint does the belly down armbar attack, and why is belly down so dangerous for it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary target is the elbow joint, specifically hyperextending it to stress the ulnar collateral ligament and joint capsule. The belly down position is particularly dangerous because the prone orientation creates a mechanical advantage ratio exceeding 5:1 against the elbow joint. Unlike a standard supine armbar where the attacker must lift their hips against gravity, the belly down position allows gravity to assist the extension force, meaning even small hip elevations generate significant hyperextension pressure. This amplified leverage means damage can occur much faster than practitioners expect."
+        "text": "The primary target is the elbow joint, specifically hyperextending it to stress the ulnar collateral ligament and joint capsule. The belly down position is particularly dangerous because the prone orientation creates a mechanical advantage ratio exceeding 5:1 against the elbow joint. Unlike a standard supine armbar where the attacker must lift their hips against gravity, the belly down position allows gravity to assist the extension force, meaning even small hip movements generate significant hyperextension pressure. This amplified leverage means damage can occur much faster than practitioners expect."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Execute the belly down armbar from New York rubber guard. Step-by-
       "name": "Your opponent clasps their hands after you complete the belly down rotation—how do you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The belly down position makes hand clasping a delay rather than an escape. Maintain patient position and use small incremental hip bridges to gradually stress the grip until it breaks. Alternatively, use one hand to peel the clasping fingers while maintaining hip pressure with the other hand controlling the wrist. You can also walk your hips slightly higher toward the opponent's shoulder to increase the lever angle, which multiplies force against the clasped grip without requiring additional strength. Never rush or jerk against a clasped grip as this risks injury."
+        "text": "The belly down position makes hand clasping a delay rather than an escape. Maintain patient position and use small incremental hip presses to gradually stress the grip until it breaks. Alternatively, use one hand to peel the clasping fingers while maintaining hip pressure with the other hand controlling the wrist. You can also walk your hips slightly higher toward the opponent's shoulder to increase the lever angle, which multiplies force against the clasped grip without requiring additional strength. Never rush or jerk against a clasped grip as this risks injury."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Execute the belly down armbar from New York rubber guard. Step-by-
       "name": "What is the fulcrum for the belly down armbar finish, and how do you check its placement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The critical fulcrum is the line of your hip bones pressing against the back of the opponent's elbow. Verify correct positioning by feeling the bony point of their elbow directly against your hip crease before initiating finishing pressure. If the elbow is too high (toward your waist), the lever is inefficient and the opponent can resist. If too low (toward your thighs), you risk the arm slipping free during extension. The correct position is confirmed when a very small hip bridge produces immediate and clear pressure on the opponent's elbow joint."
+        "text": "The critical fulcrum is the line of your hip bones pressing against the back of the opponent's elbow. Verify correct positioning by feeling the bony point of their elbow directly against your hip crease before initiating finishing pressure. If the elbow is too high (toward your waist), the lever is inefficient and the opponent can resist. If too low (toward your thighs), you risk the arm slipping free during extension. The correct position is confirmed when a very small press of the hips produces immediate and clear pressure on the opponent's elbow joint."
       }
     },
     {
@@ -264,7 +264,7 @@ Attacking the belly down armbar from New York requires converting your existing 
 - Squeeze knees together throughout the entire sequence to maintain arm isolation during all transition phases
 - Control the wrist with both hands before rotating - losing wrist control during the turn allows the opponent to bend their elbow and escape
 - Use hip movement rather than upper body torque to drive the belly down rotation for maximum control retention
-- Apply finishing pressure through hip elevation against the mat, not by pulling the arm - let gravity assist the hyperextension
+- Finish by pressing the hips into the mat, not by pulling the arm - let gravity assist the hyperextension
 
 
 </section>
@@ -298,7 +298,7 @@ Attacking the belly down armbar from New York requires converting your existing 
 4. **Secure two-on-one wrist control**: Release the overhook grip and immediately secure the opponent's wrist with both hands, pulling the arm tight against your chest. Use a two-on-one grip with your thumbs pointing toward their fingers and your palms wrapping the wrist. This bilateral wrist control prevents them from bending their elbow to relieve pressure and is essential before initiating the belly down rotation where grip security becomes critical. (Timing: 1 second transition from overhook to wrist grip)
 5. **Hip escape to perpendicular angle**: Shrimp your hips away from the opponent while maintaining the thigh clamp and wrist control, creating an angle perpendicular to their body. This angular displacement increases your leverage on the elbow and removes the opponent's ability to stack you by driving forward. Keep constant tension pulling the wrist toward your chest throughout the hip escape to prevent any elbow bend during your repositioning movement. (Timing: 1-2 seconds of controlled hip movement)
 6. **Rotate belly down**: Commit to the belly down rotation by turning face-down toward the mat while keeping the arm pinned tightly between your thighs. Drive the rotation with your hips rather than your shoulders to maintain leg squeeze pressure throughout the turn. The rotation must be smooth and continuous, not jerky, to prevent the opponent from finding an extraction window during the transition. Your chest should end facing the mat with the opponent's arm still thumb-up between your legs. (Timing: 1-2 seconds for complete rotation)
-7. **Finish with hip elevation**: With your face toward the mat and the opponent's arm trapped thumb-up between your thighs, elevate your hips upward in a controlled bridge motion while pulling their wrist toward your chest. This creates hyperextension pressure against the elbow joint using your hip line as the fulcrum. Apply pressure gradually and progressively, allowing adequate time for the tap signal. The prone position generates extreme mechanical advantage, so minimal hip elevation produces significant force on the joint. (Timing: 2-3 seconds of gradual progressive pressure until tap)
+7. **Finish with hip pressure**: With your face toward the mat and the opponent's arm trapped thumb-up between your thighs, press your hips down in a controlled motion while pulling their wrist toward your chest. This creates hyperextension pressure against the elbow joint using your hip line as the fulcrum. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. The prone position generates extreme mechanical advantage, so minimal hip pressure produces significant force on the joint. (Timing: 2-3 seconds of slow pressure, then hold)
 
 
 </section>
@@ -325,7 +325,7 @@ Attacking the belly down armbar from New York requires converting your existing 
 - **Arm extraction before leg clamp - opponent pulls elbow back toward their hip as you release the shin grip** (Effectiveness: High) - Your Response: Maintain overhook pressure until the leg is fully over their head before releasing. If they begin extraction, immediately re-secure the overhook and reset to New York rather than chasing a loose arm. Alternatively, transition to triangle setup since their arm withdrawal creates the inside position needed for the triangle lock. → Leads to [[Positions/Rubber Guard/New York]]
 - **Stack and pressure pass - opponent drives forward explosively during the transition to flatten the attacker and pass guard** (Effectiveness: Medium) - Your Response: If they stack before you complete the belly down rotation, use the stacking momentum to accelerate your rotation in the opposite direction, pulling them into the belly down position. Keep your legs clamped and wrist control tight through the stack. If the stack is too strong, release and recover to closed guard to prevent the pass. → Leads to [[Positions/Closed Guard]]
 - **Hitchhiker escape - opponent rotates their thumb toward the mat and spins their body toward the trapped arm during or after the belly down rotation** (Effectiveness: Medium) - Your Response: Follow their rotation by adjusting your hip angle to maintain perpendicular alignment to their arm. Squeeze your knees tighter and re-center the elbow against your hip fulcrum. The belly down position actually makes the hitchhiker less effective than against a standard armbar because you can pin their rotating shoulder with your body weight. → Leads to [[Positions/Rubber Guard/New York]]
-- **Hand clasping defense - opponent grabs their own wrist or bicep to prevent arm extension** (Effectiveness: Low) - Your Response: The belly down position makes hand clasping a temporary delay rather than an escape. Maintain the position patiently and use small incremental hip bridges to gradually break the grip. You can also peel the clasping hand using your free hand while maintaining hip pressure, or walk your hips higher to increase the lever angle against the clasped grip. → Leads to [[Positions/Rubber Guard/New York]]
+- **Hand clasping defense - opponent grabs their own wrist or bicep to prevent arm extension** (Effectiveness: Low) - Your Response: The belly down position makes hand clasping a temporary delay rather than an escape. Maintain the position patiently and use small incremental hip presses to gradually break the grip. You can also peel the clasping hand using your free hand while maintaining hip pressure, or walk your hips higher to increase the lever angle against the clasped grip. → Leads to [[Positions/Rubber Guard/New York]]
 
 
 </section>
@@ -354,7 +354,7 @@ Attacking the belly down armbar from New York requires converting your existing 
 ### 4. Jerking or spiking the arm extension for the finish rather than applying gradual progressive pressure
 
 - **Consequence**: Extremely high risk of serious elbow injury including ligament rupture and joint capsule damage, especially since the belly down position amplifies force significantly
-- **Correction**: Apply extension through slow controlled hip elevation, progressively increasing pressure over 2-3 seconds and pausing at each increment to allow time for the tap
+- **Correction**: Apply extension through slow controlled hip pressure, progressively increasing pressure over 2-3 seconds and pausing at each increment to allow time for the tap
 
 ### 5. Attempting the belly down rotation without first establishing perpendicular hip angle
 

@@ -27,7 +27,7 @@ description: "For Inside Ashi Entry, you take their near leg with both hands fro
     {
       "@type": "HowToStep",
       "name": "Thread inside leg",
-      "text": "Simultaneously as you pull their leg, thread your inside leg (the leg on the same side as the leg you're attacking) between their legs, driving your knee and shin through the gap between their thighs. Your shin should end up across their far hip, creating a wedge that prevents hip rotation.",
+      "text": "Simultaneously as you pull their leg, thread your inside leg (the leg on the same side as the leg you're attacking) between their legs, driving your knee and shin through the gap between their thighs. Your shin should end up across their near hip, creating a wedge that prevents hip rotation.",
       "position": 2
     },
     {
@@ -71,7 +71,7 @@ description: "For Inside Ashi Entry, you take their near leg with both hands fro
       "name": "Inside ashi: where does your inside shin sit on their hips?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The inside position is defined by having your outside leg positioned between your opponent's legs, creating a wedge across their far hip. This inside leg acts as a blocking mechanism that prevents hip rotation and escape, distinguishing inside ashi from outside ashi where your legs are positioned on the outside of their leg."
+        "text": "The inside position is defined by having your inside leg positioned between your opponent's legs, creating a wedge across their near hip. This inside leg acts as a blocking mechanism that prevents hip rotation and escape, distinguishing inside ashi from outside ashi where your legs are positioned on the outside of their leg."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "For Inside Ashi Entry, you take their near leg with both hands fro
       "name": "Inside Ashi: what do your inside leg and your outside leg each do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The inside leg (shin across opponent's far hip) serves as the primary wedge that prevents hip rotation and escape, creating the defining inside position. The outside leg (hooked behind opponent's near thigh or calf) acts as a secondary control that prevents circular escape and creates a pinching effect. Together they trap the leg between two points of control, making escape very difficult."
+        "text": "The inside leg (shin across opponent's near hip) serves as the primary wedge that prevents hip rotation and escape, creating the defining inside position. The outside leg (hooked behind opponent's near thigh or calf) acts as a secondary control that prevents circular escape and creates a pinching effect. Together they trap the leg between two points of control, making escape very difficult."
       }
     },
     {
@@ -227,7 +227,7 @@ Inside Ashi Entry is a fundamental transition in modern leg lock systems that es
 <p class="section-subtitle">How do you execute Inside Ashi Entry step by step?</p>
 
 1. **Establish leg control**: From open guard, secure a two-on-one grip on your opponent's near leg, with one hand controlling the ankle and the other hand gripping behind the knee or on the calf. Pull this leg slightly toward you to break their base and prevent them from stepping back.
-2. **Thread inside leg**: Simultaneously as you pull their leg, thread your inside leg (the leg on the same side as the leg you're attacking) between their legs, driving your knee and shin through the gap between their thighs. Your shin should end up across their far hip, creating a wedge that prevents hip rotation.
+2. **Thread inside leg**: Simultaneously as you pull their leg, thread your inside leg (the leg on the same side as the leg you're attacking) between their legs, driving your knee and shin through the gap between their thighs. Your shin should end up across their near hip, creating a wedge that prevents hip rotation.
 3. **Hook outside leg**: Swing your outside leg over and around their near hip, hooking your foot behind their thigh or calf. This leg acts as a secondary control mechanism that prevents them from circling away or extracting their trapped leg. Keep this leg active with constant backward pressure.
 4. **Break posture and create angle**: Pull down on the trapped leg while simultaneously scooting your hips away at a 45-90 degree angle relative to your opponent's leg line. This off-angle position is critical for control and prevents your opponent from jumping over your guard or driving forward with pressure.
 5. **Secure heel grip**: Transition your ankle grip to a heel control, cupping the heel with your near-side hand with fingers pointing toward the toes. Your far-side hand should maintain control of their knee line or transition to a cross grip on the heel, creating a pocket for potential heel hook attacks.
@@ -270,10 +270,10 @@ Inside Ashi Entry is a fundamental transition in modern leg lock systems that es
 
 <p class="section-subtitle">What mistakes should you avoid when executing Inside Ashi Entry?</p>
 
-### 1. Threading inside leg too shallow, failing to wedge across opponent's far hip
+### 1. Threading inside leg too shallow, failing to wedge across opponent's near hip
 
 - **Consequence**: Opponent easily rotates their hip away and extracts their leg, or drives forward to pass your guard. You lose all control and end up in a scramble or defensive position.
-- **Correction**: Drive your inside knee and shin all the way through until your shin is firmly across their far hip. Feel for the wedge pressure that prevents hip rotation. Your knee should be visible past their far thigh.
+- **Correction**: Drive your inside knee and shin all the way through until your shin is firmly across their near hip. Feel for the wedge pressure that prevents hip rotation. Your knee should be visible past their far thigh.
 
 ### 2. Staying square to opponent instead of creating proper off-angle position
 
@@ -311,7 +311,7 @@ Inside Ashi Entry is a fundamental transition in modern leg lock systems that es
 <p class="section-subtitle">How do you train Inside Ashi Entry (Attacker)?</p>
 
 **Phase 1: Fundamental Mechanics (Weeks 1-2)** - Learn basic leg threading and inside position establishment
-Practice the inside leg threading motion in isolation with a static partner. Focus on getting your shin fully across their far hip and creating the wedge. Partner offers no resistance but maintains standing posture. Drill 20-30 repetitions per side daily, emphasizing proper leg placement and angle creation.
+Practice the inside leg threading motion in isolation with a static partner. Focus on getting your shin fully across their near hip and creating the wedge. Partner offers no resistance but maintains standing posture. Drill 20-30 repetitions per side daily, emphasizing proper leg placement and angle creation.
 
 **Phase 2: Grip and Control Integration (Weeks 3-4)** - Add proper gripping sequences and heel control to positional entry
 Partner adds light resistance by attempting to step back when you thread your leg. Practice securing grips on ankle and knee, transitioning to heel control, and establishing the outside leg hook. Work on smooth coordination between leg positioning and grip transitions. Drill entries from various open guard configurations.

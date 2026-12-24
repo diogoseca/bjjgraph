@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Shoulder of Justice Defender | BJJ Defense Guide | BJJ Graph"
-description: "Maintain Shoulder of Justice control against escape attempts. Complete guide to reading escape timing, adjusting pressure, and capitalizing on defensive reactions."
+description: "To stop the Escape Shoulder of Justice, keep your hips tight to theirs. A near arm that strays offers you a kimura, and a hip escape the step over to mount."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Maintain Shoulder of Justice control against escape attempts. Comp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Shoulder of Justice Defender",
-  "description": "Maintain Shoulder of Justice control against escape attempts. Complete guide to reading escape timing, adjusting pressure, and capitalizing on defensive reactions.",
+  "description": "To stop the Escape Shoulder of Justice, keep your hips tight to theirs. A near arm that strays offers you a kimura, and a hip escape the step over to mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

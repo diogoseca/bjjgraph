@@ -4,7 +4,7 @@
 
 ---
 title: "Boot Defense from Toe Hold Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the Boot Defense from Toe Hold as the attacking grappler. Angle adjustments, grip retention strategies, and leg lock transitions to defeat rigid ankle defenses in BJJ."
+description: "Boot Defense from Toe Hold makes their ankle rigid but leaves your leg entanglement in place. Keep the grip and turn your hips across their leg for a kneebar."
 ---
 
 
@@ -59,7 +59,7 @@ description: "Counter the Boot Defense from Toe Hold as the attacking grappler. 
       "name": "How do you recognize that your opponent has deployed the boot defense against your toe hold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The immediate indicators are sudden rigidity in the foot with toes firmly pointed and the shin rotating inward. You will feel significant resistance to your rotational pressure that was absent before, and the opponent's hands will begin reaching for your wrists to initiate grip fighting. Recognizing these cues within the first second of deployment is critical for implementing effective counters before the defense stabilizes."
+        "text": "The immediate indicators are sudden rigidity in the foot with the toes pulled up toward the shin and the knee turning inward. You will feel significant resistance to your rotational pressure that was absent before, and the opponent's hands will begin reaching for your wrists to initiate grip fighting. Recognizing these cues within the first second of deployment is critical for implementing effective counters before the defense stabilizes."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Counter the Boot Defense from Toe Hold as the attacking grappler. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boot Defense from Toe Hold Defender",
-  "description": "Counter the Boot Defense from Toe Hold as the attacking grappler. Angle adjustments, grip retention strategies, and leg lock transitions to defeat rigid ankle defenses in BJJ.",
+  "description": "Boot Defense from Toe Hold makes their ankle rigid but leaves your leg entanglement in place. Keep the grip and turn your hips across their leg for a kneebar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -164,10 +164,10 @@ When your opponent deploys the Boot Defense against your toe hold, you face a ti
 
 <p class="section-subtitle">How do you know when someone is attempting Boot Defense from Toe Hold?</p>
 
-- Opponent's foot suddenly becomes rigid with toes firmly pointed, creating palpable resistance to rotational force that was not present moments before
+- Opponent's foot suddenly becomes rigid with the toes pulled up toward the shin, creating palpable resistance to rotational force that was not present moments before
 - Opponent reaches for your wrists with both hands, indicating transition from passive defense to active grip fighting phase
 - Opponent's free leg begins pushing against your hips or hooking your far leg, signaling the framing phase of the escape sequence
-- Opponent's shin rotates inward as they engage internal rotation to hide the lateral ankle from your rotational leverage angle
+- Opponent's knee and shin turn inward, so that the whole leg follows your rotation and the ankle takes less of it
 - Opponent's upper body begins posting up from flat position, generating the posture needed for effective grip fighting leverage
 
 
@@ -181,7 +181,7 @@ When your opponent deploys the Boot Defense against your toe hold, you face a ti
 
 - Maintain grip pressure continuously—the boot defense requires the opponent to split attention between foot rigidity and grip fighting
 - Adjust hip angle perpendicular to the trapped leg to circumvent boot rigidity rather than fighting through it directly with force
-- Recognize boot deployment instantly through sudden rigidity and toe pointing, allowing preemptive counter-adjustment within one second
+- Recognize boot deployment instantly through sudden rigidity and toes pulled up toward the shin, allowing preemptive counter-adjustment within one second
 - Use progressive rotational pressure to test and erode boot structure rather than explosive force that risks partner injury
 - Keep backup attack chains ready—kneebar from straightened leg, ankle lock from loosened grip, or position maintenance through angle control
 - Control the opponent's free leg to prevent the framing that creates space for grip fighting and escape sequences

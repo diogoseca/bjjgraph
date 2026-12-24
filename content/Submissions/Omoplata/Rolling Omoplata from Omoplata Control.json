@@ -242,7 +242,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled shoulder pressure",
-        "description": "Drive your hips forward and slightly downward into the opponent's shoulder joint while simultaneously pulling their wrist or controlling their arm extension. The pressure should be gradual and progressive, applied through hip extension rather than jerking movements. Watch for the tap signal carefully as the opponent may have limited ability to tap with the trapped arm. Maintain control of their head with your leg to prevent them from turning into the submission and escaping.",
+        "description": "Drive your hips forward and slightly downward into the opponent's shoulder joint while simultaneously pulling their wrist or controlling their arm extension. The pressure should be gradual and progressive, applied through hip extension rather than jerking movements. At firm resistance, hold there and watch carefully for the tap, as the opponent may have limited ability to tap with the trapped arm. Maintain control of their head with your leg to prevent them from turning into the submission and escaping.",
         "timing": "2-4 seconds - gradual pressure application"
       }
     ],
@@ -445,7 +445,7 @@
       },
       {
         "question": "What anatomical structures does the Rolling Omoplata attack, and what is the breaking mechanism?",
-        "answer": "The Rolling Omoplata primarily attacks the shoulder joint through external rotation of the humerus while the shoulder is internally rotated and abducted. The primary targets are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The breaking mechanism works by pinning the opponent's torso with your leg across their head while driving your hips forward into their shoulder, creating rotational torque that hyperextends the shoulder joint. The arm acts as a lever, and your hip pressure multiplies the force applied to the shoulder structures. This is why gradual pressure is essential - the ligaments and tendons can be damaged rapidly once the breaking point is approached.",
+        "answer": "The Rolling Omoplata primarily attacks the shoulder joint through internal rotation of the humerus while the shoulder is abducted. The primary targets are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The breaking mechanism works by pinning the opponent's torso with your leg across their head while driving your hips forward into their shoulder, creating rotational torque that hyperextends the shoulder joint. The arm acts as a lever, and your hip pressure multiplies the force applied to the shoulder structures. This is why gradual pressure is essential - the ligaments and tendons can be damaged rapidly once the breaking point is approached.",
         "safety_critical": true,
         "answer_line": "Shoulder joint, rotator cuff",
         "distractors": {

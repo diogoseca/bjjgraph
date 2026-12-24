@@ -41,7 +41,7 @@
       "type": "string",
       "description": "SEO meta description 140-160 characters",
       "minLength": 140,
-      "maxLength": 180,
+      "maxLength": 160,
       "examples": [
         "The Armbar from Mount holds the pin while you isolate an arm. Take the wrist with both hands, shift your angle and swing a leg over the head."
       ]

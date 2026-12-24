@@ -275,7 +275,7 @@ Time a knee shield insertion to the exact moment the attacker's weight lightens 
 ### 4. Attempting to turn to turtle during the rotation rather than fighting for guard
 
 - **Consequence**: Turning to turtle while the attacker is mid-rotation often results in giving up back control as the attacker adjusts their rotation to follow you and insert hooks
-- **Correction**: Prioritize knee shield insertion or guard recovery over turtle escape. Half guard with a knee shield is a superior defensive outcome compared to turtle against an attacker who was already positioned on your back in reverse mount.
+- **Correction**: Prioritize knee shield insertion or guard recovery over turtle escape. Half guard with a knee shield is a superior defensive outcome compared to turtle, where the attacker can take your back at once.
 
 
 

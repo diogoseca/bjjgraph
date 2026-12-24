@@ -4,7 +4,7 @@
 
 ---
 title: "Bodylock Pass from Seated Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Bodylock Pass from Seated Guard with recognition cues, frame defense, sweeping counters, and guard recovery transitions. Complete defensive guide."
+description: "Facing the Bodylock Pass from Seated, put a forearm across their neck and shoulder before they close in. Butterfly hooks or standing up also deny the lock."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Bodylock Pass from Seated Guard with recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bodylock Pass from Seated Defender",
-  "description": "Defend against the Bodylock Pass from Seated Guard with recognition cues, frame defense, sweeping counters, and guard recovery transitions. Complete defensive guide.",
+  "description": "Facing the Bodylock Pass from Seated, put a forearm across their neck and shoulder before they close in. Butterfly hooks or standing up also deny the lock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

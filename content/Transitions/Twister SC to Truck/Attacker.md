@@ -4,7 +4,7 @@
 
 ---
 title: "Twister SC to Truck Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Twister Side Control to Truck transition with systematic leg entanglement deepening, perpendicular rotation, and figure-four completion for dominant back attack control."
+description: "In Twister SC to Truck, finish one stage before the next. Keep your pressure on as you rotate behind them, lock the figure four, then take back control grips."
 ---
 
 
@@ -85,7 +85,7 @@ description: "Execute the Twister Side Control to Truck transition with systemat
       "name": "They straighten the trapped leg as you thread the figure-four for the truck — how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately threaten a calf slicer or knee compression attack on the straightened leg, which forces the opponent to re-bend to relieve the pressure. As they bend the leg defensively, capitalize on that bending motion to complete the figure-four threading before they can straighten again. This converts their defensive reaction into an offensive opportunity rather than fighting against the straight leg directly."
+        "text": "Immediately threaten a straight ankle lock on the straightened leg, which makes the opponent re-bend to hide the ankle. As they bend the leg defensively, capitalize on that bending motion to complete the figure-four threading before they can straighten again. This converts their defensive reaction into an offensive opportunity rather than fighting against the straight leg directly."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the Twister Side Control to Truck transition with systemat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister SC to Truck Attacker",
-  "description": "Execute the Twister Side Control to Truck transition with systematic leg entanglement deepening, perpendicular rotation, and figure-four completion for dominant back attack control.",
+  "description": "In Twister SC to Truck, finish one stage before the next. Keep your pressure on as you rotate behind them, lock the figure four, then take back control grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -301,7 +301,7 @@ From the attacker's perspective, the Twister Side Control to Truck transition is
 - **Opponent clears boot from hip before entanglement deepens, removing the primary torque mechanism** (Effectiveness: High) - Your Response: If boot is cleared early, immediately re-insert or abandon the truck attempt and consolidate back to full Twister Side Control rather than fighting for a compromised position. Re-establish shoulder pressure and leg hook before reattempting. → Leads to [[Positions/Twister Control/Twister Side Control]]
 - **Opponent executes granby roll during the rotation phase, using transitional instability to create distance and recover guard** (Effectiveness: Medium) - Your Response: Follow the roll by maintaining whatever leg control you have and immediately pursue back control rather than forcing the truck. If you lose leg contact entirely, be prepared to work from half guard top or scramble to re-engage. → Leads to [[Positions/Half Guard]]
 - **Opponent creates strong frames against your rotation to prevent perpendicular alignment, keeping you in lateral TSC** (Effectiveness: Medium) - Your Response: Do not force the rotation against strong frames. Instead, return to threatening the twister or darce from TSC, which will force the opponent to redirect their defensive frames away from blocking rotation and create a new window for the truck entry. → Leads to [[Positions/Twister Control/Twister Side Control]]
-- **Opponent straightens trapped leg during figure-four threading, preventing the entanglement from locking and creating space to extract the leg entirely** (Effectiveness: High) - Your Response: Attack the straightened leg with an immediate calf slicer or knee compression threat to force the opponent to re-bend, then capitalize on the bending motion to complete the figure-four thread. Alternatively, transition to a straight ankle lock position if the leg is fully extended. → Leads to [[Positions/Twister Control/Twister Side Control]]
+- **Opponent straightens trapped leg during figure-four threading, preventing the entanglement from locking and creating space to extract the leg entirely** (Effectiveness: High) - Your Response: Attack the straightened leg with an immediate straight ankle lock threat to force the opponent to re-bend, then capitalize on the bending motion to complete the figure-four thread. Alternatively, finish the straight ankle lock if the leg stays fully extended. → Leads to [[Positions/Twister Control/Twister Side Control]]
 
 
 </section>

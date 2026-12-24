@@ -216,7 +216,7 @@
     ],
     "common_counters": [
       {
-        "counter": "Boot defense - defender points toes and rotates the foot inward to prevent the forearm from seating against the Achilles tendon",
+        "counter": "Boot defense - defender pulls toes toward the shin and rotates the foot inward to prevent the forearm from seating against the Achilles tendon",
         "effectiveness": "High",
         "your_response": "Re-seat your wrist by pulling the heel deeper into your armpit while using your grip hand to strip the foot back into position. If boot defense is strong, transition to belly-down finish where gravity helps maintain forearm pressure against the rotation.",
         "targets_outcome": "Straight Ankle Lock Control/Bottom"
@@ -311,7 +311,7 @@
         }
       },
       {
-        "question": "They point their toes and rotate the foot in for boot defense: how do you stop the escape?",
+        "question": "They pull their toes up and rotate the foot in for boot defense: how do you stop the escape?",
         "answer": "Pull the heel deeper into your armpit pocket while squeezing your elbows tighter against your ribs to eliminate the rotational space the boot defense requires. Use your grip hand to strip the foot back into the correct position. If the boot defense is well-established and the foot has rotated significantly, transition to the belly-down finish variation where gravity assists in maintaining forearm pressure against the rotation and the prone position makes it harder for the defender to continue fighting the grip.",
         "safety_critical": false,
         "answer_line": "Pull heel deeper, squeeze elbows",
@@ -323,7 +323,8 @@
           "trap": [
             "Open the legs to re-grip"
           ]
-        }
+        },
+        "id": "f607d0f8"
       },
       {
         "question": "What three simultaneous movements generate the breaking pressure in the straight ankle lock?",
@@ -613,7 +614,7 @@
     "overview": "Defending the straight ankle lock from ankle lock control requires immediate recognition that the attacker has secured a mechanically sound finishing position. The defender's primary concern is preventing the attacker from completing the breaking mechanics—hip extension combined with back arch—that generate dangerous pressure on the Achilles tendon and ankle ligaments. Every defensive action must serve dual purposes: relieving immediate submission pressure while simultaneously creating the conditions for full escape. Boot defense, grip fighting, and hip rotation are the three core defensive tools, and the timing and sequencing of their deployment determines whether the escape succeeds or the attacker advances to a more dominant leg entanglement. The critical window for escape is the first 5-12 seconds after the attacker establishes control, before they can consolidate grips and complete their leg wrap around the trapped leg.",
     "key_principles": [
       "Address the submission threat immediately—every second of delay allows the attacker to improve grip placement and tighten leg control",
-      "Activate boot defense by pointing toes and turning the foot inward to prevent the forearm from seating cleanly against the Achilles tendon",
+      "Activate boot defense by pulling your toes toward your shin and turning the foot inward to prevent the forearm from seating cleanly against the Achilles tendon",
       "Fight the controlling grip with two-on-one grip breaks targeting the thumb line before the attacker can establish the figure-four or Gable grip",
       "Maintain bent knee position throughout all defensive actions to preserve hip rotation capability and prevent dangerous full leg extension",
       "Rotate hips in the direction that complicates the attacker's planned transitions rather than facilitating advancement to worse positions",
@@ -627,7 +628,7 @@
     ],
     "defensive_options": [
       {
-        "action": "Boot defense with immediate grip fighting - point toes, rotate foot inward, and use both hands to strip the attacker's grip off the ankle",
+        "action": "Boot defense with immediate grip fighting - pull your toes toward your shin, rotate foot inward, and use both hands to strip the attacker's grip off the ankle",
         "when_to_use": "As soon as you feel the forearm making contact with the Achilles tendon, before the attacker can clamp the foot and establish a locked grip",
         "targets_outcome": "Straight Ankle Lock Control/Bottom",
         "if_successful": "Prevents the submission finish and creates time to work a full escape sequence from the control position",

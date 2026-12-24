@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Rodeo Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Bow and Arrow Choke from Rodeo Ride. Recognition cues, grip fighting defense, and escape techniques to prevent the choke and recover guard position."
+description: "Against the Bow and Arrow Choke from Rodeo Ride, peel the collar grip with both hands. Keep your legs tucked so the far one is not taken, or sit to guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Bow and Arrow Choke from Rodeo Ride. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Rodeo Ride Defender",
-  "description": "Defend against the Bow and Arrow Choke from Rodeo Ride. Recognition cues, grip fighting defense, and escape techniques to prevent the choke and recover guard position.",
+  "description": "Against the Bow and Arrow Choke from Rodeo Ride, peel the collar grip with both hands. Keep your legs tucked so the far one is not taken, or sit to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

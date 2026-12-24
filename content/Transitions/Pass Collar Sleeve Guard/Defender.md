@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Collar Sleeve Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against collar sleeve guard passes in BJJ. Learn grip retention, re-gripping windows, counter-sweeps, and guard recovery techniques to maintain your collar sleeve guard."
+description: "When a passer works to Pass Collar Sleeve Guard, take each broken grip back at once. Keep feet on hips and biceps, or close your legs around the waist."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against collar sleeve guard passes in BJJ. Learn grip reten
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Collar Sleeve Guard Defender",
-  "description": "Defend against collar sleeve guard passes in BJJ. Learn grip retention, re-gripping windows, counter-sweeps, and guard recovery techniques to maintain your collar sleeve guard.",
+  "description": "When a passer works to Pass Collar Sleeve Guard, take each broken grip back at once. Keep feet on hips and biceps, or close your legs around the waist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

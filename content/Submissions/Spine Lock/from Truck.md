@@ -144,7 +144,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 
 - **Increase spinal curvature**: As you maintain hip pressure, use your upper body positioning to increase the spinal curvature. You ...
 
-- **Maintain compression until tap**: Hold steady, sustained pressure without sudden increases. The discomfort should build gradually unti...
+- **Maintain compression until tap**: Hold steady, sustained pressure without sudden increases. Do not wait for discomfort: as soon as the...
 
 
 ### Common Mistakes
@@ -224,7 +224,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 **Twister to Spine Lock transition**: From Twister control position, if opponent defends the neck or you cannot secure the face crank, transition pressure to pure spinal compression by maintaining leg control and adjusting hip position to drive into lower back. (When to use: When opponent successfully defends Twister grip on upper body but remains trapped in leg control)
 
 
-**Calf Slicer to Spine Lock combination**: Begin with calf slicer pressure on trapped leg from Truck. If opponent is flexible or tough and doesn't tap to leg compression, maintain position and transition to spine lock by shifting hip pressure to their lower back while keeping leg secured. (When to use: Against flexible opponents who can tolerate calf compression but are vulnerable to spinal pressure)
+**Calf Slicer to Spine Lock combination**: Begin with calf slicer pressure on trapped leg from Truck. If the leg compression brings no tap, add nothing to it: take the pressure off the calf, keep the leg secured, and move your hip pressure slowly to their lower back for the spine lock. (When to use: Against flexible opponents who can tolerate calf compression but are vulnerable to spinal pressure)
 
 
 **Electric Chair to Spine Lock**: From Electric Chair position in half guard, if sweep is defended, transition to Truck and establish spine lock by maintaining leg control while inverting opponent and applying spinal compression. (When to use: When opponent posts and prevents Electric Chair sweep, creating opportunity for back exposure)

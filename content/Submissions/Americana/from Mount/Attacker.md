@@ -51,7 +51,7 @@ description: "The Americana from Mount waits for a hand on your chest or hip. Ta
     {
       "@type": "HowToStep",
       "name": "Apply Rotational Pressure",
-      "text": "Keeping their shoulder pinned, slowly rotate their wrist toward their head (external rotation of the shoulder) while maintaining the 90-degree elbow angle. The pressure should come from your entire upper body rotating as a unit, not just your arms. Move in a slow, controlled arc until they tap.",
+      "text": "Keeping their shoulder pinned, slowly slide their wrist toward their hip (external rotation of the shoulder) while maintaining the 90-degree elbow angle. The pressure should come from your entire upper body rotating as a unit, not just your arms. Move in a slow, controlled arc until they tap.",
       "position": 6
     }
   ],
@@ -296,7 +296,7 @@ The Americana from Mount serves as a cornerstone technique in any top game arsen
 3. **Walk the Arm to Position**: Using your grip on their wrist, walk their arm across their body and toward the mat beside their head, creating a 90-degree angle at the elbow. Their palm should be facing up or toward their head. Post your opposite foot out wide for base if needed to maintain balance during this transition. (Timing: 1-2 seconds with controlled movement)
 4. **Establish Figure-Four Grip**: Thread your free hand under their elbow and grasp your own wrist, creating a figure-four configuration. Your forearm should be positioned across the back of their upper arm, just above the elbow. Ensure your grip is tight and your elbows are pulled toward your centerline for maximum control. (Timing: 1-2 seconds to secure proper grip)
 5. **Create Base and Alignment**: Adjust your body position so that your chest is over their shoulder and your weight is distributed through their shoulder complex to the mat. Your hips should be heavy on their torso, and you may need to post your opposite leg out for balance. Ensure their elbow remains at or below shoulder level. (Timing: 1 second positional adjustment)
-6. **Apply Rotational Pressure**: Keeping their shoulder pinned, slowly rotate their wrist toward their head (external rotation of the shoulder) while maintaining the 90-degree elbow angle. The pressure should come from your entire upper body rotating as a unit, not just your arms. Move in a slow, controlled arc until they tap. (Timing: 3-5 seconds from initial pressure to tap)
+6. **Apply Rotational Pressure**: Keeping their shoulder pinned, slowly slide their wrist toward their hip (external rotation of the shoulder) while maintaining the 90-degree elbow angle. The pressure should come from your entire upper body rotating as a unit, not just your arms. Move in a slow, controlled arc until they tap. (Timing: 3-5 seconds from initial pressure to tap)
 
 
 </section>

@@ -194,7 +194,7 @@
       {
         "step_number": 6,
         "action": "Apply rotational pressure",
-        "description": "Slowly twist the foot toward the opponent's same-side hip using your entire body rotation rather than arm strength alone, while maintaining the Inside Sankaku leg entanglement to prevent any escape attempt.",
+        "description": "Slowly twist the foot toward the opponent's opposite hip using your entire body rotation rather than arm strength alone, while maintaining the Inside Sankaku leg entanglement to prevent any escape attempt.",
         "timing": "3-5 seconds gradual increase"
       },
       {
@@ -393,7 +393,7 @@
       },
       {
         "question": "How do you alternate heel hook and toe hold threats to build a real dilemma?",
-        "answer": "Alternate your grip attacks based on the opponent's foot positioning. When they hide their heel by pressing it against their hip, their toes become exposed for the toe hold. When they defend the toe hold by curling their toes and pointing their foot, their heel opens for the heel hook. Maintain constant contact with the foot during transitions so the opponent never gets a free moment to reset both defenses simultaneously.",
+        "answer": "Alternate your grip attacks based on the opponent's foot positioning. When they hide their heel by pressing it against their hip, their toes become exposed for the toe hold. When they defend the toe hold by curling their toes and pulling the foot up, their heel opens for the heel hook. Maintain constant contact with the foot during transitions so the opponent never gets a free moment to reset both defenses simultaneously.",
         "safety_critical": false,
         "answer_line": "Attack exposed grip, stay attached",
         "distractors": {
@@ -462,7 +462,7 @@
     "description": "Defend the toe hold from Inside Sankaku with grip fighting, body rotation counters, escape protocols, and recognition cues to prevent ankle damage.",
     "overview": "Defending the toe hold from Inside Sankaku demands immediate recognition and proactive grip fighting before the figure-four establishes. The Inside Sankaku entanglement limits your leg mobility, making traditional toe hold defenses like retracting the foot far more difficult. Your primary defensive strategy combines foot positioning to deny grip access with active hand fighting to strip the toe hold grip. Understanding the heel hook to toe hold chain is essential, as the defensive posture for one submission can expose you to the other, requiring you to balance protection of both your heel and your toes throughout the exchange.",
     "key_principles": [
-      "Deny the figure-four grip by curling toes and pointing your foot downward before the opponent can wrap your forefoot",
+      "Deny the figure-four grip by curling your toes and pulling the foot up toward your shin before the opponent can wrap your forefoot",
       "Address the grip early - stripping hands during initial contact is far easier than breaking a locked figure-four",
       "Rotate your body in the direction of the toe hold pressure to neutralize rotational force on the ankle",
       "Maintain awareness of both heel hook and toe hold threats simultaneously to avoid defending one and exposing the other",
@@ -579,12 +579,12 @@
       },
       {
         "question": "When trapped in Inside Sankaku, how do you defend both the heel hook and toe hold simultaneously?",
-        "answer": "Adopt a combined defensive posture by hiding your heel against your own hip while simultaneously curling your toes and pointing your foot downward to deny toe hold grip access. Keep your near-side hand ready to fight grips on either your heel or toes depending on which attack the opponent pursues. This combined posture is energy-intensive to maintain, so use it to buy time while working positional escape protocols.",
+        "answer": "Adopt a combined defensive posture by hiding your heel against your own hip while simultaneously curling your toes and pulling your foot up toward your shin to deny toe hold grip access. Keep your near-side hand ready to fight grips on either your heel or toes depending on which attack the opponent pursues. This combined posture is energy-intensive to maintain, so use it to buy time while working positional escape protocols.",
         "safety_critical": false,
-        "answer_line": "Hide heel, curl toes down",
+        "answer_line": "Hide heel, pull toes up",
         "distractors": {
           "plausible": [
-            "Point foot straight and flex",
+            "Point the toes straight down",
             "Only defend heel hook"
           ],
           "trap": [

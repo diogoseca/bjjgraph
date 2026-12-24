@@ -79,7 +79,7 @@ description: "For the Crotch Ripper from Lockdown, your free leg puts its knee i
       "name": "What does the Crotch Ripper target, and why does that differ from a joint lock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Crotch Ripper targets the hip flexor muscles (particularly the iliopsoas), the adductor muscle group (adductor longus, brevis, and magnus), and the soft tissue where the inner thigh meets the hip. Unlike joint locks that attack ligaments and joint capsules at specific mechanical limits, the Crotch Ripper creates muscular compression without a clear mechanical endpoint. This means the submission relies on pain compliance from muscle tissue being compressed, which can be damaged without obvious warning signs beyond increasing pain."
+        "text": "The Crotch Ripper targets the hip flexor muscles (particularly the iliopsoas), the adductor muscle group (adductor longus, brevis, and magnus), and the soft tissue where the inner thigh meets the hip. Unlike joint locks that attack ligaments and joint capsules at specific mechanical limits, the Crotch Ripper creates muscular compression without a clear mechanical endpoint. This means nothing stops you mechanically, and the muscle can be damaged without an obvious warning: apply it slowly, stop adding pressure early, hold, and wait for the tap."
       }
     },
     {

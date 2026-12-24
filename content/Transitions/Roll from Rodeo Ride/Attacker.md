@@ -4,7 +4,7 @@
 
 ---
 title: "Roll from Rodeo Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Roll from Rodeo Ride escape in BJJ. Step-by-step rolling mechanics, timing cues, and guard recovery techniques from bottom turtle under Rodeo Ride pressure."
+description: "Under a heavy rider, Roll from Rodeo Ride turns you out to face them. Post your free arm to steer, keep the chin tucked and take grips as soon as you land."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Roll from Rodeo Ride escape in BJJ. Step-by-step rolli
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll from Rodeo Ride Attacker",
-  "description": "Execute the Roll from Rodeo Ride escape in BJJ. Step-by-step rolling mechanics, timing cues, and guard recovery techniques from bottom turtle under Rodeo Ride pressure.",
+  "description": "Under a heavy rider, Roll from Rodeo Ride turns you out to face them. Post your free arm to steer, keep the chin tucked and take grips as soon as you land.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -217,7 +217,7 @@
       {
         "step_number": 6,
         "action": "Apply Progressive Pressure",
-        "description": "Increase the compression slowly and progressively over 5-7 seconds minimum. Pull their heel closer to their hamstring while driving your shin deeper across the calf. Add hip pressure by driving your top leg over their hip, which rotates them further away and prevents escape. Monitor constantly for tap signals - calf slicers can cause muscle tears before pain becomes unbearable, so early taps are common. If they don't tap within 7-8 seconds of moderate pressure, consider transitioning to alternative attacks rather than forcing the submission.",
+        "description": "Increase the compression slowly and progressively over 5-7 seconds minimum. Pull their heel closer to their hamstring while driving your shin deeper across the calf. Add hip pressure by driving your top leg over their hip, which rotates them further away and prevents escape. At firm resistance, hold there and wait for the tap: calf slicers can cause muscle tears before pain becomes unbearable, so early taps are common. If they don't tap within 7-8 seconds of moderate pressure, consider transitioning to alternative attacks rather than forcing the submission.",
         "timing": "5-7 seconds minimum"
       },
       {
@@ -341,7 +341,7 @@
       },
       {
         "question": "What are the three main calf slicer injury risks, and why is progressive application critical?",
-        "answer": "The three primary risks are calf muscle tear, posterior knee ligament (PCL) damage, and compartment syndrome from extreme compression. Specifically: (1) tear or rupture of the gastrocnemius/soleus from excessive compression force, (2) posterior knee ligament damage, particularly to the PCL, from hyperflexion under load, and (3) compartment syndrome from extreme muscle compression causing swelling within the fascial compartment. Progressive application over 5-7 seconds is critical because muscle and nerve tissue need time to signal distress to the brain; sudden, explosive application can cause tissue damage before pain signals register, meaning the opponent taps after injury has already occurred rather than before. Slow application allows the pain response to build proportionally with the mechanical stress, ensuring the tap occurs before the tissue failure threshold is reached.",
+        "answer": "The three primary risks are calf muscle tear, posterior knee ligament (PCL) damage, and compartment syndrome from extreme compression. Specifically: (1) tear or rupture of the gastrocnemius/soleus from excessive compression force, (2) posterior knee ligament damage, particularly to the PCL, from hyperflexion under load, and (3) compartment syndrome from extreme muscle compression causing swelling within the fascial compartment. Progressive application over 5-7 seconds is critical because the tissue can be damaged before pain signals register: a tap that waits for pain comes too late. Slow application gives your partner time to tap as soon as the slicer is locked, and gives you time to stop.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -431,7 +431,7 @@
       },
       {
         "question": "Why must calf slicer application always stay slower in training than in competition?",
-        "answer": "Training application must always keep the 5-7 second progressive window; only actual competition justifies full-speed application. In competition, the calf slicer can be applied at full speed once the position is secured, with the understanding that the opponent accepts competition-level risk. The difference exists because: (1) training partners didn't sign up for competition-level injury risk during regular practice, (2) repeated high-speed applications create cumulative muscle damage even without acute injury, (3) a reputation as a safe training partner is essential for long-term development, and (4) learning precise mechanics requires slow application anyway. Even in competition-simulation rounds, maintain training speed — training should always prioritize partner safety over submission completion rates.",
+        "answer": "Training application must always keep the 5-7 second progressive window. In competition, the calf slicer can be applied sooner once the position is secured, but still with steady pressure and never with a jerk. The difference exists because: (1) training partners didn't sign up for competition-level injury risk during regular practice, (2) repeated high-speed applications create cumulative muscle damage even without acute injury, (3) a reputation as a safe training partner is essential for long-term development, and (4) learning precise mechanics requires slow application anyway. Even in competition-simulation rounds, maintain training speed — training should always prioritize partner safety over submission completion rates.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -567,7 +567,7 @@
       }
     ],
     "escape_paths": [
-      "Straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle",
+      "Before the shin wedge is locked in, straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle",
       "Roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck",
       "Clear the boot (attacker's foot on your hip) using your free hand, then use the resulting space to rotate your hips back to neutral alignment and extract your leg from the entanglement to recover half guard"
     ],

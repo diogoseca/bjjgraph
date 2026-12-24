@@ -191,7 +191,7 @@ In competition and training contexts, the Gift Wrap serves as a transitional hub
 
 - **Pin elbow with chest**: Shift your chest weight onto opponent's far-side elbow, pinning it to the mat. This creates the mech...
 
-- **Thread arm across throat**: Pull opponent's wrist toward their far shoulder while your chest pins their elbow. Their forearm sho...
+- **Thread arm across throat**: Pull opponent's wrist toward their near shoulder while your chest pins their elbow. Their forearm sh...
 
 - **Secure the wrap**: Release the wrist grip and reach under opponent's wrapped arm to grab your own bicep (or their far s...
 
@@ -276,7 +276,7 @@ In competition and training contexts, the Gift Wrap serves as a transitional hub
 **Gift Wrap from Mount**: Establish wrap from mount position by trapping opponent's defensive arm as they frame against your chest. Same wrapping mechanics but with gravity assistance and immediate access to mounted chokes. (When to use: When opponent frames with bent arm from mount bottom—convert their defense into Gift Wrap control)
 
 
-**Deep Gift Wrap (Shoulder Lock Variation)**: Thread arm deeper so opponent's wrist reaches past their far shoulder. This creates shoulder lock pressure in addition to control, potentially finishing without further transition. (When to use: Against flexible opponents who tolerate standard wrap pressure without tapping)
+**Deep Gift Wrap (Shoulder Lock Variation)**: Thread arm deeper so opponent's wrist reaches past their near shoulder. This creates shoulder lock pressure in addition to control, potentially finishing without further transition. (When to use: Against flexible opponents who tolerate standard wrap pressure without tapping)
 
 
 

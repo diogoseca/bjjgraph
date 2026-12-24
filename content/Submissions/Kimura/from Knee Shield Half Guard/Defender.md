@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Knee Shield Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from Knee Shield Half Guard. Recognition cues, grip defense, escape techniques, and prevention strategies for this bottom half guard shoulder lock attack."
+description: "The Kimura from Knee Shield Half Guard comes from below at an arm you post. Pull your elbow in, clasp your hands and drive forward to collapse the shield."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Defend against the Kimura from Knee Shield Half Guard. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Knee Shield Half Guard Defender",
-  "description": "Defend against the Kimura from Knee Shield Half Guard. Recognition cues, grip defense, escape techniques, and prevention strategies for this bottom half guard shoulder lock attack.",
+  "description": "The Kimura from Knee Shield Half Guard comes from below at an arm you post. Pull your elbow in, clasp your hands and drive forward to collapse the shield.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

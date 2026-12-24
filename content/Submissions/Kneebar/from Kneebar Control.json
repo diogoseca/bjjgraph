@@ -138,7 +138,7 @@
     },
     {
       "variation_name": "Belly-Down Kneebar Finish",
-      "description": "The attacker rotates to a prone position while maintaining the leg, using chest pressure against the back of the knee and body weight to create extension. This variation is particularly effective from top kneebar entries and provides stronger control against rotation escapes.",
+      "description": "The attacker rotates to a prone position while maintaining the leg, using hip pressure just above the kneecap and body weight to create extension. This variation is particularly effective from top kneebar entries and provides stronger control against rotation escapes.",
       "when_to_use": "When attacking from top position entries like half guard or turtle, where belly-down alignment creates superior leverage and prevents the opponent from using frames to create distance."
     },
     {
@@ -161,7 +161,7 @@
     ],
     "setup_requirements": [
       "Kneebar control position established with opponent's leg secured across your torso using figure-four or gable grip",
-      "Hips positioned directly against the back of opponent's knee joint with minimal gap",
+      "Hips positioned just above opponent's kneecap, on the front of the leg, with minimal gap",
       "At least one leg entangling opponent's body to prevent hip rotation and create control framework",
       "Opponent's ability to immediately extract their leg neutralized through grip and entanglement configuration",
       "Assessment complete that kneebar is legal under current ruleset and appropriate for training context"
@@ -176,7 +176,7 @@
       {
         "step_number": 2,
         "action": "Establish hip connection",
-        "description": "Drive your hips forward until they make firm contact with the opponent's knee joint, closing any remaining gap between your hip and the back of their knee. Your hip bone should sit directly against their knee, creating the fulcrum point necessary for hyperextension leverage.",
+        "description": "Drive your hips forward until they make firm contact with the opponent's knee joint, closing any remaining gap between your hip and the front of their leg. Your hip bone should sit just above their kneecap, creating the fulcrum point necessary for hyperextension leverage.",
         "timing": "1-2 seconds"
       },
       {
@@ -194,13 +194,13 @@
       {
         "step_number": 5,
         "action": "Execute hip extension",
-        "description": "With the leg substantially straightened, drive your hips forcefully forward while simultaneously arching your back and pulling the leg tight to your chest. This three-point force application creates maximum hyperextension pressure against the posterior cruciate ligament and joint capsule.",
+        "description": "With the leg substantially straightened, drive your hips slowly forward while simultaneously arching your back and pulling the leg tight to your chest. This three-point force application creates maximum hyperextension pressure against the posterior cruciate ligament and joint capsule.",
         "timing": "1-3 seconds"
       },
       {
         "step_number": 6,
         "action": "Complete the finish with controlled pressure",
-        "description": "Apply progressive, steadily increasing pressure through continued hip drive until the opponent taps. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence.",
+        "description": "Drive the hips slowly until the leg is straight, then hold there and wait for the tap. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence.",
         "timing": "1-3 seconds to tap"
       }
     ],
@@ -318,7 +318,7 @@
       },
       {
         "question": "Kneebar Control, top: what control do you need before you finish?",
-        "answer": "Before committing to the finish, you must have: tight arm control around the lower leg near the ankle with elbows squeezed together, hips positioned directly against the back of the opponent's knee with no gap, at least one leg entangling the opponent's body to prevent hip rotation, and the opponent's defensive posture at least partially compromised through initial pulling pressure. Attempting the finish without these prerequisites results in low-percentage attacks that waste positional advantage.",
+        "answer": "Before committing to the finish, you must have: tight arm control around the lower leg near the ankle with elbows squeezed together, hips set just above the opponent's kneecap with no gap, at least one leg entangling the opponent's body to prevent hip rotation, and the opponent's defensive posture at least partially compromised through initial pulling pressure. Attempting the finish without these prerequisites results in low-percentage attacks that waste positional advantage.",
         "safety_critical": false,
         "answer_line": "Full arm, hip, and leg control",
         "distractors": {
@@ -428,7 +428,7 @@
   },
   "defender": {
     "name": "from Kneebar Control Defender",
-    "description": "Defend against the kneebar from kneebar control position. Recognition cues, bent-knee defense, hip rotation escapes, and safe tap protocols for all practitioners.",
+    "description": "Facing the Kneebar from Kneebar Control, keep your knee bent with the hamstrings. Turn your hips toward them and push with the free leg to pull out.",
     "overview": "Defending against the kneebar from kneebar control demands immediate recognition of the threat followed by systematic disruption of the attacker's finishing mechanics. The defender's primary objective is to prevent full leg extension by maintaining a strong bent-knee position while simultaneously working to rotate the hips and create angles necessary for escape. Early intervention before the attacker consolidates grip and hip position offers the highest survival rate—once full extension begins, the window for safe defense narrows rapidly, making proactive posture maintenance and hip movement essential survival skills. Understanding when defense is still viable versus when the tap becomes necessary to prevent injury separates intelligent defense from dangerous stubbornness.",
     "key_principles": [
       "Maintain strong bent-knee position as the primary defensive structure - a bent knee cannot be hyperextended",
@@ -440,7 +440,7 @@
     ],
     "recognition_cues": [
       "Opponent secures both arms around your lower leg in a tight grip configuration near your ankle with elbows squeezed together",
-      "You feel increasing hip pressure against the back of your knee joint as attacker drives their hips forward into contact",
+      "You feel increasing hip pressure on the front of your leg, just above the kneecap, as attacker drives their hips forward into contact",
       "Your leg entanglement tightens as the attacker consolidates their legs around your body, restricting your hip rotation",
       "Attacker begins pulling your leg toward their chest while extending their body to straighten your captured leg"
     ],
@@ -502,7 +502,7 @@
     "flashcards": [
       {
         "question": "Kneebar Control: what cues show the kneebar is being set up?",
-        "answer": "Key recognition cues include the opponent wrapping both arms around your lower leg near the ankle with elbows squeezed tight, feeling their hips driving into contact with the back of your knee joint, and sensing their legs tightening around your body to restrict hip rotation. The earlier you recognize these cues, the more defensive options remain available. Once the grip is consolidated and hip pressure established, defensive difficulty increases dramatically.",
+        "answer": "Key recognition cues include the opponent wrapping both arms around your lower leg near the ankle with elbows squeezed tight, feeling their hips driving into contact just above your kneecap, and sensing their legs tightening around your body to restrict hip rotation. The earlier you recognize these cues, the more defensive options remain available. Once the grip is consolidated and hip pressure established, defensive difficulty increases dramatically.",
         "safety_critical": false,
         "answer_line": "Arm wrap, hip pressure on knee",
         "distractors": {

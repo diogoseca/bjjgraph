@@ -4,7 +4,7 @@
 
 ---
 title: "Progression to Zombie Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Progression to Zombie (attacker): Maintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward."
+description: "For Progression to Zombie you free an arm to pummel while keeping their posture down. Work through the gap by the hand and keep your high knee supported."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Progression to Zombie (attacker): Maintain posture control while f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Progression to Zombie Attacker",
-  "description": "Progression to Zombie (attacker): Maintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward.",
+  "description": "For Progression to Zombie you free an arm to pummel while keeping their posture down. Work through the gap by the hand and keep your high knee supported.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

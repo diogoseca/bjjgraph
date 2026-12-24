@@ -300,10 +300,10 @@ Strategically, the calf slicer adds a compression dimension to the rotational at
 **Heel Defense Transition**: When opponent hides their heel to defend the heel hook, shift your grip from cupping the heel to controlling the top of the foot and ankle. Thread your near arm under their ankle to capture the foot, then fold it toward their buttock while maintaining triangle pressure. (When to use: When opponent successfully defends heel hook by hiding heel deep behind their body or in their armpit)
 
 
-**Hip Drive Power Finish**: After securing the foot fold, drive your hips explosively forward and slightly upward to maximize compression across the shin fulcrum. This variation uses hip extension as the primary force generator rather than relying on arm strength to fold the foot. (When to use: When opponent has strong leg straightening defense and arm-based folding alone is insufficient to complete the compression)
+**Hip Drive Power Finish**: After securing the foot fold, drive your hips slowly forward and slightly upward to build compression across the shin fulcrum. This variation uses hip extension as the primary force generator rather than relying on arm strength to fold the foot. (When to use: When opponent has strong leg straightening defense and arm-based folding alone is insufficient to complete the compression)
 
 
-**Triangle Squeeze Assist**: Tighten the inside leg triangle aggressively while simultaneously folding the foot. The combined triangle compression and foot fold creates dual pressure points on the calf and behind the knee, overwhelming the opponent's ability to resist on a single axis. (When to use: Against larger or stronger opponents where single-axis compression is insufficient for the finish)
+**Triangle Squeeze Assist**: Tighten the inside leg triangle gradually while folding the foot. The combined triangle compression and foot fold creates dual pressure points on the calf and behind the knee, overwhelming the opponent's ability to resist on a single axis. (When to use: Against larger or stronger opponents where single-axis compression is insufficient for the finish)
 
 
 

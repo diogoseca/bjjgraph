@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix to Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Matrix follow-through back take. Recognition cues, defensive options, and escape sequences for when your Matrix rotation is countered by a following top player."
+description: "Matrix to Back Control turns your own Matrix roll against you. If you feel their weight follow, stop and return to turtle, or pull your knees in for half guard."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Matrix follow-through back take. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix to Back Control Defender",
-  "description": "Defend against the Matrix follow-through back take. Recognition cues, defensive options, and escape sequences for when your Matrix rotation is countered by a following top player.",
+  "description": "Matrix to Back Control turns your own Matrix roll against you. If you feel their weight follow, stop and return to turtle, or pull your knees in for half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

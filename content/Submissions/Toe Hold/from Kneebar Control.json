@@ -441,7 +441,7 @@
   },
   "defender": {
     "name": "Toe Hold from Kneebar Control Defender",
-    "description": "Defend the toe hold from kneebar control in BJJ. Recognition cues, grip stripping techniques, escape paths, and survival strategies for effective leg lock defense.",
+    "description": "The Toe Hold from Kneebar Control leaves a gap while their hands change. Flex your ankle, pull the foot away or turn your hips toward them and sit up.",
     "overview": "Defending the toe hold from kneebar control demands early recognition of the grip transition and immediate action during the brief window when the attacker switches configurations. The defender's primary advantage is that the grip change creates a moment of reduced control where the attacker's hands are between positions. Effective defense begins with preventing the toe hold grip from being established by managing foot position, dorsiflexing the ankle, and hiding the toes. If the grip is secured, the defender must address the rotational pressure through hip rotation toward the attacker while working to disentangle their leg. Understanding when to tap is critical, as toe holds can cause sudden, catastrophic ankle damage with less warning than many other submissions.",
     "key_principles": [
       "Recognize the grip transition early - the moment the attacker releases their kneebar grip is the best escape window before the toe hold establishes",
@@ -466,7 +466,8 @@
         "risk": "If grip stripping fails, you have less time to defend the toe hold and may have worsened your foot position"
       },
       {
-        "action": "Straighten leg explosively to break the toe hold grip by extending the knee and creating distance between foot and attacker's chest",
+        "id": "516213ec",
+        "action": "Straighten the leg briefly, then bend it again: only until their grip breaks, and only before the figure-four locks",
         "when_to_use": "When toe hold grip is partially established but figure-four is not yet fully locked - the extension force can strip an incomplete grip",
         "targets_outcome": "Kneebar Control/Top",
         "if_successful": "Toe hold grip breaks, but you are now in kneebar danger with an extended leg - immediately re-bend knee and address kneebar defense",
@@ -546,7 +547,7 @@
       },
       {
         "question": "What defensive options are available at each stage of the toe hold from kneebar control?",
-        "answer": "During the grip transition (highest percentage window): dorsiflexion and foot retraction to prevent grip establishment. During partial grip (medium window): explosive leg extension to strip the incomplete figure-four, with immediate preparation to defend the kneebar. During full figure-four lock (lowest percentage window): hip rotation toward the attacker to relieve ankle torque while working to disentangle legs and recover guard. At each stage, earlier intervention provides better escape probability.",
+        "answer": "During the grip transition (highest percentage window): dorsiflexion and foot retraction to prevent grip establishment. During partial grip (medium window): a short leg extension to strip the incomplete figure-four, with the knee bent again at once against the kneebar. During full figure-four lock (lowest percentage window): hip rotation toward the attacker to relieve ankle torque while working to disentangle legs and recover guard. At each stage, earlier intervention provides better escape probability.",
         "safety_critical": false,
         "answer_line": "Dorsiflex and retract before grip",
         "distractors": {
@@ -625,7 +626,7 @@
     ],
     "escape_clips": [
       {
-        "escape": "Straighten leg explosively",
+        "escape": "Straighten the leg briefly, then bend it again",
         "clips": [
           {
             "id": "o6SEub-V5bw",

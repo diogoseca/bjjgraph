@@ -175,7 +175,7 @@
       "**Figure-four grip construction** - Lock wrist control with opposite hand creating unbreakable mechanical advantage before attempting rotation",
       "**Elbow height control** - Elevate opponent's elbow above shoulder height to maximize rotational leverage and prevent defensive posturing",
       "**Hip positioning and base** - Maintain wide, staggered stance with hips lower than opponent's to generate upward lifting pressure while staying balanced",
-      "**Controlled descent management** - Use Kimura control to guide opponent safely to ground, transitioning submission pressure throughout the takedown",
+      "**Controlled descent management** - Use Kimura control to guide opponent safely to ground, with the grip kept and the rotation off until you both land",
       "**Progressive rotation application** - Apply shoulder rotation incrementally in 10-15 degree segments, monitoring resistance and tap signals constantly",
       "**Integration with takedown threats** - Combine Kimura grip with forward pressure, trips, and off-balancing to create submission-or-takedown dilemmas",
       "**Grip security over speed** - Prioritize unbreakable grip establishment and control maintenance rather than rushing to finishing position"
@@ -217,7 +217,7 @@
       {
         "step_number": 5,
         "action": "Takedown integration or submission finish",
-        "description": "As rotation pressure increases, opponent typically attempts to relieve pressure by lowering their body or turning away. Follow their movement by stepping through with inside leg, driving forward pressure, or executing outside trip. Control their descent using Kimura grip as handle, maintaining submission pressure throughout fall. Alternative: if standing finish is appropriate (competition, defensive scenario), continue progressive rotation until tap - NEVER SPIKE.",
+        "description": "As rotation pressure increases, opponent typically attempts to relieve pressure by lowering their body or turning away. Follow their movement by stepping through with inside leg, driving forward pressure, or executing outside trip. Control their descent using the Kimura grip as a handle, and take the rotation off while they fall. Alternative: if standing finish is appropriate (competition, defensive scenario), rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap - NEVER SPIKE.",
         "timing": "2-3 seconds - transition or finish phase"
       },
       {
@@ -295,7 +295,7 @@
       {
         "error": "Failing to control opponent's descent when they drop to knees/ground",
         "consequence": "Opponent crashes uncontrolled to mat potentially causing head, neck, or spine injury from standing height. Lost positional control and submission opportunity",
-        "correction": "Anticipate opponent's descent and actively guide them to ground using Kimura grip as steering mechanism. Maintain submission pressure throughout controlled descent, landing in dominant position with grip intact."
+        "correction": "Anticipate opponent's descent and actively guide them to ground using Kimura grip as steering mechanism. Keep the grip but take the rotation off during the descent, and land in a dominant position with the grip intact."
       },
       {
         "error": "Releasing Kimura grip during scramble or transition",
@@ -587,7 +587,7 @@
     ],
     "escape_paths": [
       "Strip wrist control using two-on-one grip break (both hands peel attacker's grip finger by finger) before figure-four is established, then retract elbow tight to ribs and circle away to reset standing position",
-      "Counter-rotate toward trapped arm side while lowering base, then explosively straighten the trapped arm downward to break the figure-four structure, following with immediate distance creation and stance reset",
+      "Counter-rotate toward trapped arm side while lowering base, then, before they begin to rotate, straighten the trapped arm steadily downward to break the figure-four structure, following with immediate distance creation and stance reset",
       "Pull guard deliberately to closed guard by sitting and wrapping legs around attacker's waist, removing standing fall risk and transitioning defense to ground-based Kimura escape protocols where mat provides bracing"
     ],
     "favorable_outcomes": [

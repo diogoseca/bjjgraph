@@ -214,7 +214,7 @@
       {
         "step_number": 6,
         "action": "Complete the finish with bridge and rotation",
-        "description": "Bridge your hips upward while continuing to turn the heel, adding your body weight and hip drive to the rotational pressure. Maintain constant awareness of your partner's tap signals throughout this phase. The finish comes from the combined force of hip extension, heel rotation, and bridge pressure creating irresistible torque on the knee joint. Release immediately upon any tap signal.",
+        "description": "Bridge your hips upward slowly while you keep the heel turned: the bridge only takes up the last slack. When the slack is gone, hold there and wait for the tap. Bridge and heel rotation load the knee ligaments together, so very little is needed. Release immediately upon any tap signal.",
         "timing": "2-4 seconds to complete, with immediate release on tap"
       }
     ],
@@ -391,7 +391,7 @@
       },
       {
         "question": "Why must heel hooks be applied slowly and progressively rather than explosively in training?",
-        "answer": "Heel hooks attack the knee's ligaments which have a delayed pain response compared to joint locks that compress nerves. The defender may not feel significant pain until after ligament damage has already occurred. Explosive application can cause ACL tears, MCL ruptures, or meniscus damage before the defender has any opportunity to tap. Recovery from these injuries requires 3-12 months of rehabilitation and potentially surgical reconstruction. Slow application gives the defender time to recognize pressure and tap before damage occurs.",
+        "answer": "Heel hooks attack the knee's ligaments which have a delayed pain response. The defender may not feel significant pain until after ligament damage has already occurred. Explosive application can cause ACL tears, MCL ruptures, or meniscus damage before the defender has any opportunity to tap. Recovery from these injuries requires 3-12 months of rehabilitation and potentially surgical reconstruction. Slow application gives the defender time to recognize pressure and tap before damage occurs.",
         "safety_critical": true,
         "answer_line": "Ligaments tear before pain warns",
         "distractors": {
@@ -451,7 +451,7 @@
       },
       {
         "question": "Which knee structures does the inside heel hook attack, and why is it uniquely dangerous?",
-        "answer": "The inside heel hook targets the medial collateral ligament (MCL), anterior cruciate ligament (ACL), and meniscus of the knee joint through rotational force transmitted via the heel. The submission is uniquely dangerous because these knee structures have extremely poor proprioceptive feedback for rotational stress—the defender literally cannot feel the submission tightening progressively the way they can with an armbar or choke. Multiple ligaments can fail simultaneously in under one second once the breaking threshold is reached, often requiring surgical reconstruction and 9-12 months of recovery.",
+        "answer": "The inside heel hook targets the medial collateral ligament (MCL), anterior cruciate ligament (ACL), and meniscus of the knee joint through rotational force transmitted via the heel. The submission is uniquely dangerous because these knee structures have extremely poor proprioceptive feedback for rotational stress—the defender often cannot feel the submission tightening until the damage is done. Multiple ligaments can fail simultaneously in under one second once the breaking threshold is reached, often requiring surgical reconstruction and 9-12 months of recovery.",
         "safety_critical": true,
         "answer_line": "Poor rotational proprioception",
         "distractors": {
@@ -543,7 +543,7 @@
       },
       {
         "question": "Why apply the inside heel hook slowly in training, and what injuries does fast application cause?",
-        "answer": "The inside heel hook must always be applied slowly because the knee joint has virtually no proprioceptive feedback for rotational stress—the defender cannot feel progressive tightening the way they can with a shoulder lock or choke. Fast application causes complete MCL and ACL tears, meniscus destruction, and potential LCL damage in under one second. These injuries require surgical reconstruction (ACL replacement using hamstring or patellar tendon graft) and 9-12 months of rehabilitation. A single explosive crank in training can end a partner's competitive career permanently. There is zero justification for fast application in any training context.",
+        "answer": "The inside heel hook must always be applied slowly because the knee joint has virtually no proprioceptive feedback for rotational stress—the defender often cannot feel it tighten until the damage is done. Fast application causes complete MCL and ACL tears, meniscus destruction, and potential LCL damage in under one second. These injuries require surgical reconstruction (ACL replacement using hamstring or patellar tendon graft) and 9-12 months of rehabilitation. A single explosive crank in training can end a partner's competitive career permanently. There is zero justification for fast application in any training context.",
         "safety_critical": true,
         "answer_line": "Knee cannot sense rotation loading",
         "distractors": {

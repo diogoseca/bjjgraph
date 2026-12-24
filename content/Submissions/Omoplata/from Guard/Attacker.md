@@ -21,25 +21,25 @@ description: "The Omoplata from Guard wraps their arm in a deep overhook, then m
     {
       "@type": "HowToStep",
       "name": "Establish initial control and break posture",
-      "text": "From closed guard or open guard, secure a same-side sleeve grip (right hand to opponent's right wrist) and use your legs or opposite hand to break their posture forward. Pull their head down or use your legs to prevent them from sitting back. The goal is to get their weight forward and their arm isolated.",
+      "text": "From closed guard or open guard, secure a same-side sleeve grip (left hand to opponent's right wrist) and use your legs or opposite hand to break their posture forward. Pull their head down or use your legs to prevent them from sitting back. The goal is to get their weight forward and their arm isolated.",
       "position": 1
     },
     {
       "@type": "HowToStep",
-      "name": "Swim arm under for overhook control",
-      "text": "Release or adjust your gripping hand and swim your same-side arm underneath their controlled arm to establish a deep overhook. Your armpit should be tight to their tricep with your hand reaching toward their opposite lat or belt. This overhook prevents them from extracting their arm during the leg swing.",
+      "name": "Wrap arm over for overhook control",
+      "text": "Release or adjust your gripping hand and wrap your same-side arm over their controlled arm to establish a deep overhook. Your armpit should be tight to their tricep with your hand reaching toward their opposite lat or belt. This overhook prevents them from extracting their arm during the leg swing.",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Create angle and swing leg over shoulder",
-      "text": "Shift your hips significantly to the side opposite the controlled arm (if controlling their right arm, shift hips to your left). Open your guard and swing your same-side leg (right leg for right-side Omoplata) over their shoulder and neck, with your calf landing across their upper back. Keep your overhook tight as you swing to prevent arm extraction.",
+      "text": "Shift your hips significantly to the side opposite the controlled arm (if controlling their right arm, shift hips to your right). Open your guard and swing your same-side leg (left leg for their right arm) over their shoulder and neck, with your calf landing across their upper back. Keep your overhook tight as you swing to prevent arm extraction.",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Establish leg triangle and hip connection",
-      "text": "Bring your opposite leg (left leg for right-side Omoplata) up and triangle your legs by placing your left ankle behind your right knee or by crossing your feet. Simultaneously, ensure your hips are tight to their back with no space. This connection prevents them from rolling forward to escape and creates the control frame for finishing.",
+      "text": "Bring your opposite leg (right leg for their right arm) up and triangle your legs by placing your left ankle behind your right knee or by crossing your feet. Simultaneously, ensure your hips are tight to their back with no space. This connection prevents them from rolling forward to escape and creates the control frame for finishing.",
       "position": 4
     },
     {
@@ -51,7 +51,7 @@ description: "The Omoplata from Guard wraps their arm in a deep overhook, then m
     {
       "@type": "HowToStep",
       "name": "Extend hips forward to apply shoulder lock",
-      "text": "With your base established and hips connected to their back, slowly extend your hips forward (not upward) while maintaining the leg triangle. This creates external rotation and extension pressure on their shoulder joint. The finish is progressive - extend only until you feel resistance, then pause for the tap. Keep their arm trapped with your leg controlling above the elbow.",
+      "text": "With your base established and hips connected to their back, slowly extend your hips forward (not upward) while maintaining the leg triangle. This creates internal rotation and extension pressure on their shoulder joint. The finish is progressive - extend only until you feel resistance, then pause for the tap. Keep their arm trapped with your leg controlling above the elbow.",
       "position": 6
     },
     {
@@ -117,7 +117,7 @@ description: "The Omoplata from Guard wraps their arm in a deep overhook, then m
       "name": "Why is the omoplata especially dangerous for partners with prior shoulder injury or instability?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Omoplata applies rotational force and external rotation pressure directly to the shoulder joint and rotator cuff complex, which are commonly injured areas in grappling. Partners with previous shoulder dislocations often have permanent instability and reduced tolerance for rotational pressure, meaning they can suffer re-injury with much less force than someone with healthy shoulders. Additionally, rotator cuff injuries may not be fully healed even after returning to training, and the Omoplata's specific pressure vector can re-tear partially healed tissue. Training partners must communicate shoulder injury history, and practitioners should avoid finishing Omoplatas on partners with shoulder issues."
+        "text": "The Omoplata applies rotational force and internal rotation pressure directly to the shoulder joint and rotator cuff complex, which are commonly injured areas in grappling. Partners with previous shoulder dislocations often have permanent instability and reduced tolerance for rotational pressure, meaning they can suffer re-injury with much less force than someone with healthy shoulders. Additionally, rotator cuff injuries may not be fully healed even after returning to training, and the Omoplata's specific pressure vector can re-tear partially healed tissue. Training partners must communicate shoulder injury history, and practitioners should avoid finishing Omoplatas on partners with shoulder issues."
       }
     }
   ]
@@ -277,7 +277,7 @@ The Omoplata from Guard is a versatile shoulder lock that attacks the opponent's
 
 - Establish closed guard or open guard with at least one sleeve grip and posture control
 - Break opponent's posture forward to prevent them from stacking or posturing out
-- Control opponent's arm with same-side grip (right hand controls their right arm for right-side Omoplata)
+- Control opponent's arm with same-side grip (left hand controls their right arm for right-side Omoplata)
 - Create angle by shifting hips away from the controlled arm side
 - Have enough hip flexibility to swing leg over opponent's shoulder while maintaining guard connection
 - Establish overhook or deep grip on controlled arm to prevent early extraction
@@ -294,12 +294,12 @@ The Omoplata from Guard is a versatile shoulder lock that attacks the opponent's
 
 <p class="section-subtitle">How do you execute Omoplata from Guard step by step?</p>
 
-1. **Establish initial control and break posture**: From closed guard or open guard, secure a same-side sleeve grip (right hand to opponent's right wrist) and use your legs or opposite hand to break their posture forward. Pull their head down or use your legs to prevent them from sitting back. The goal is to get their weight forward and their arm isolated. (Timing: 2-3 seconds to establish solid control)
-2. **Swim arm under for overhook control**: Release or adjust your gripping hand and swim your same-side arm underneath their controlled arm to establish a deep overhook. Your armpit should be tight to their tricep with your hand reaching toward their opposite lat or belt. This overhook prevents them from extracting their arm during the leg swing. (Timing: 1-2 seconds, must be quick before they posture)
-3. **Create angle and swing leg over shoulder**: Shift your hips significantly to the side opposite the controlled arm (if controlling their right arm, shift hips to your left). Open your guard and swing your same-side leg (right leg for right-side Omoplata) over their shoulder and neck, with your calf landing across their upper back. Keep your overhook tight as you swing to prevent arm extraction. (Timing: One fluid motion, 2-3 seconds)
-4. **Establish leg triangle and hip connection**: Bring your opposite leg (left leg for right-side Omoplata) up and triangle your legs by placing your left ankle behind your right knee or by crossing your feet. Simultaneously, ensure your hips are tight to their back with no space. This connection prevents them from rolling forward to escape and creates the control frame for finishing. (Timing: 2-3 seconds to secure triangle)
+1. **Establish initial control and break posture**: From closed guard or open guard, secure a same-side sleeve grip (left hand to opponent's right wrist) and use your legs or opposite hand to break their posture forward. Pull their head down or use your legs to prevent them from sitting back. The goal is to get their weight forward and their arm isolated. (Timing: 2-3 seconds to establish solid control)
+2. **Wrap arm over for overhook control**: Release or adjust your gripping hand and wrap your same-side arm over their controlled arm to establish a deep overhook. Your armpit should be tight to their tricep with your hand reaching toward their opposite lat or belt. This overhook prevents them from extracting their arm during the leg swing. (Timing: 1-2 seconds, must be quick before they posture)
+3. **Create angle and swing leg over shoulder**: Shift your hips significantly to the side opposite the controlled arm (if controlling their right arm, shift hips to your right). Open your guard and swing your same-side leg (left leg for their right arm) over their shoulder and neck, with your calf landing across their upper back. Keep your overhook tight as you swing to prevent arm extraction. (Timing: One fluid motion, 2-3 seconds)
+4. **Establish leg triangle and hip connection**: Bring your opposite leg (right leg for their right arm) up and triangle your legs by placing your left ankle behind your right knee or by crossing your feet. Simultaneously, ensure your hips are tight to their back with no space. This connection prevents them from rolling forward to escape and creates the control frame for finishing. (Timing: 2-3 seconds to secure triangle)
 5. **Adjust base and sit up for finishing position**: Post your far hand on the mat for base and sit up perpendicular to your opponent. Walk your hips closer to their back if needed. Your leg over their shoulder should maintain downward pressure while your hips stay glued to their back. Break their opposite arm grip on the mat if they're posting, or control their far hip to prevent rolling. (Timing: 3-4 seconds to establish stable position)
-6. **Extend hips forward to apply shoulder lock**: With your base established and hips connected to their back, slowly extend your hips forward (not upward) while maintaining the leg triangle. This creates external rotation and extension pressure on their shoulder joint. The finish is progressive - extend only until you feel resistance, then pause for the tap. Keep their arm trapped with your leg controlling above the elbow. (Timing: 3-5 seconds SLOW progressive pressure)
+6. **Extend hips forward to apply shoulder lock**: With your base established and hips connected to their back, slowly extend your hips forward (not upward) while maintaining the leg triangle. This creates internal rotation and extension pressure on their shoulder joint. The finish is progressive - extend only until you feel resistance, then pause for the tap. Keep their arm trapped with your leg controlling above the elbow. (Timing: 3-5 seconds SLOW progressive pressure)
 7. **Control far arm and prevent escape adjustments**: Throughout the finish, use your free hand to control their far arm at the wrist or grabbing their belt/pants at the far hip. This prevents them from posting or rolling forward to escape. If they attempt to roll, you can ride the roll to sweep to mount or take their back. Maintain constant connection between your hips and their back. (Timing: Continuous throughout finish)
 
 

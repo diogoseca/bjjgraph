@@ -346,15 +346,15 @@
       },
       {
         "question": "Your opponent posts their hand on the mat as you initiate Kosoto Gari - how do you adjust?",
-        "answer": "When opponent posts their hand, they are attempting to create a tripod base to prevent the throw. Increase your forward driving pressure through your chest while accelerating the sweep. The posted hand cannot support their weight if you drive their upper body past the point where the arm can provide meaningful resistance. Alternatively, if they commit heavily to the post, release sleeve grip momentarily to strip their posting arm, then immediately re-engage and complete the throw.",
-        "answer_line": "Drive chest through, strip post",
+        "answer": "When opponent posts their hand, they are attempting to create a tripod base to prevent the throw. Do not drive your chest on over it: a straight arm under a whole fall is how wrists and elbows break. Keep the collar grip, stop the sweep, and take the posting arm off the mat by the sleeve or the wrist. Then finish slowly, or let them sit down and follow to the top.",
+        "answer_line": "Take that hand off the mat first",
         "distractors": {
           "plausible": [
-            "Stop and reset the grips",
-            "Pull harder on sleeve only"
+            "Drive the chest through the arm",
+            "Sweep the leg again, faster"
           ],
           "trap": [
-            "Ease pressure, let them post"
+            "Let go of the collar as they fall"
           ]
         }
       },
@@ -628,7 +628,7 @@
     },
     {
       "variant_name": "Inside Grip Kosoto Gari",
-      "description": "Establish same-side collar grip (right hand to right collar) with deep underhook on opposite side. Creates superior upper body control and prevents opponent from framing. Reaping motion targets opposite leg from traditional version. Highly effective in gi.",
+      "description": "Establish same-side collar grip (right hand to left collar) with deep underhook on opposite side. Creates superior upper body control and prevents opponent from framing. Reaping motion targets opposite leg from traditional version. Highly effective in gi.",
       "when_to_use": "When you secure dominant inside position in grip fighting, particularly effective in gi competition"
     },
     {

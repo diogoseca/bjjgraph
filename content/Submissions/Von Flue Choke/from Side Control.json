@@ -165,13 +165,13 @@
       {
         "step_number": 1,
         "action": "Secure side control position",
-        "description": "As you pass the guard or establish side control against an opponent holding a guillotine, ensure your chest is heavy on their chest and your hips are low. Your head should be on the far side of their body, away from the arm executing the guillotine grip. Do not try to pull your head out of any partial guillotine pressure—instead, accept the position and focus on establishing dominant control.",
+        "description": "As you pass the guard or establish side control against an opponent holding a guillotine, ensure your chest is heavy on their chest and your hips are low. Your head should be on the far side of their body, under the arm executing the guillotine grip. Do not try to pull your head out of any partial guillotine pressure—instead, accept the position and focus on establishing dominant control.",
         "timing": "2-3 seconds"
       },
       {
         "step_number": 2,
         "action": "Position your shoulder against their neck",
-        "description": "Drive your near-side shoulder (the shoulder closest to their head) directly into the side of their neck on the same side as their gripping arm. This shoulder should make contact with the soft tissue of the neck, not the jaw or chin. Your shoulder becomes the primary pressure point that will compress one carotid artery. Ensure your posture is tight with your head connected to their far shoulder.",
+        "description": "Drive your near-side shoulder (the shoulder closest to their head) directly into the side of their neck away from their gripping arm. This shoulder should make contact with the soft tissue of the neck, not the jaw or chin. Your shoulder becomes the primary pressure point that will compress one carotid artery. Ensure your posture is tight with your head connected to their far shoulder.",
         "timing": "1-2 seconds"
       },
       {
@@ -201,7 +201,7 @@
       {
         "step_number": 7,
         "action": "Maintain position until tap or release",
-        "description": "Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip.",
+        "description": "Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal, and at once if they go limp. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip.",
         "timing": "Hold until tap"
       }
     ],
@@ -483,9 +483,9 @@
       },
       {
         "question": "They have a tight guillotine as you pass — which direction do you pass to set up the Von Flue?",
-        "answer": "You pass toward the choking arm, not away from it, dropping your near-side shoulder onto the exposed carotid so their wrapping arm completes the strangle. Passing away frees their guillotine and removes the choke entirely.",
+        "answer": "You pass away from the choking arm, opposite your trapped head, dropping your near-side shoulder onto the exposed carotid so their wrapping arm completes the strangle. Passing toward the choking arm puts your shoulder on the side their own arm already covers, tightens their guillotine and removes the choke entirely.",
         "safety_critical": false,
-        "answer_line": "Pass toward the choking arm",
+        "answer_line": "Pass away from the choking arm",
         "distractors": {
           "plausible": [
             "Drop your far-side shoulder",
@@ -498,7 +498,7 @@
       },
       {
         "question": "What must be established before driving shoulder pressure to finish the Von Flue?",
-        "answer": "You need chest-to-chest connection on the choking-arm side, your shoulder and jaw seated on the carotid, a heavy forward head posture to deny their guillotine, and a low advancing base so body weight supplies the pressure.",
+        "answer": "You need chest-to-chest connection on the side away from the choking arm, your shoulder and jaw seated on the carotid, a heavy forward head posture to deny their guillotine, and a low advancing base so body weight supplies the pressure.",
         "safety_critical": false,
         "answer_line": "Chest connection, heavy forward head",
         "distractors": {
@@ -558,12 +558,12 @@
       },
       {
         "question": "What is the most common error that turns a Von Flue attempt into getting guillotined yourself?",
-        "answer": "Posturing up and lifting your head, or passing away from the choking arm, both free the opponent's guillotine and let them elevate their hips to finish on you. Keep a heavy head and pass toward the choking arm.",
+        "answer": "Posturing up and lifting your head, or passing toward the choking arm, both feed the opponent's guillotine and let them elevate their hips to finish on you. Keep a heavy head and pass away from the choking arm.",
         "safety_critical": false,
-        "answer_line": "Heavy head, pass toward choking arm",
+        "answer_line": "Heavy head, pass away from the arm",
         "distractors": {
           "plausible": [
-            "Circle out to the free-arm side",
+            "Circle out to the choking-arm side",
             "Sprawl hips back, then pass"
           ],
           "trap": [
@@ -588,12 +588,12 @@
       },
       {
         "question": "No-gi, they jump a guillotine from bottom and won't let go — how do you turn that into a finish?",
-        "answer": "Recognize the Von Flue is available, pass toward the choking arm, drop your shoulder onto the exposed carotid, establish chest pressure with a heavy head, and walk your hips in to finish. The threat also deters future deep guillotines.",
+        "answer": "Recognize the Von Flue is available, pass away from the choking arm, drop your shoulder onto the exposed carotid, establish chest pressure with a heavy head, and walk your hips in to finish. The threat also deters future deep guillotines.",
         "safety_critical": false,
-        "answer_line": "Pass toward arm, seat shoulder",
+        "answer_line": "Pass away from arm, seat shoulder",
         "distractors": {
           "plausible": [
-            "Pass away then switch to armbar",
+            "Pass toward it, switch to armbar",
             "Stack them to break the grip"
           ],
           "trap": [
@@ -603,7 +603,7 @@
       },
       {
         "question": "How do you identify the choking arm that completes the Von Flue strangle?",
-        "answer": "Trace the opponent's arm that wraps under their own chin and around your neck; that is the choking arm. You then seat your shoulder on the carotid on that same side, letting their arm seal the opposite carotid.",
+        "answer": "Trace the opponent's arm that wraps under their own chin and around your neck; that is the choking arm. You then seat your shoulder on the carotid on the other side of their neck, letting their arm seal the side it wraps.",
         "safety_critical": false,
         "answer_line": "The arm wrapping under their chin",
         "distractors": {
@@ -807,7 +807,7 @@
       },
       {
         "question": "Guillotine, they pass: what do you feel that warns of a Von Flue?",
-        "answer": "You feel the passing opponent drive their shoulder and jaw into the side of your neck where your own arm wraps, with rising pressure on that carotid and sudden light-headedness — a sign your guillotine has become the seal on your own choke.",
+        "answer": "You feel the passing opponent drive their shoulder and jaw into the side of your neck that your own arm does not cover, with rising pressure on that carotid and sudden light-headedness — a sign your guillotine has become the seal on your own choke.",
         "safety_critical": false,
         "answer_line": "Shoulder pressure, light-headed",
         "distractors": {

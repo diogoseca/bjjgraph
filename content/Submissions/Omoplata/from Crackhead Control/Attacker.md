@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Crackhead Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "An omoplata from Crackhead Control requires releasing the reinforcing clinch, isolating one shoulder with the leg, and establishing finishing control before applying pressure."
+description: "Open your second high leg for the Omoplata from Crackhead Control, but keep hold of their upper body. Enclose one shoulder, control the hip and load slowly."
 ---
 
 
@@ -124,7 +124,7 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Crackhead Control Attacker",
-  "description": "An omoplata from Crackhead Control requires releasing the reinforcing clinch, isolating one shoulder with the leg, and establishing finishing control before applying pressure.",
+  "description": "Open your second high leg for the Omoplata from Crackhead Control, but keep hold of their upper body. Enclose one shoulder, control the hip and load slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

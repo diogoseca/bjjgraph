@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Entry from Outside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Saddle Entry counter-entanglement from Outside Ashi-Garami. Recognition cues, prevention strategies, and recovery protocols for maintaining leg control."
+description: "You hold the leg when the Saddle Entry from Outside Ashi comes. Tighten your triangle, watch for their free leg posting and attack the heel if it shows."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Saddle Entry counter-entanglement from Outside 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Entry from Outside Ashi Defender",
-  "description": "Defend against the Saddle Entry counter-entanglement from Outside Ashi-Garami. Recognition cues, prevention strategies, and recovery protocols for maintaining leg control.",
+  "description": "You hold the leg when the Saddle Entry from Outside Ashi comes. Tighten your triangle, watch for their free leg posting and attack the heel if it shows.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

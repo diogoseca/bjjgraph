@@ -218,7 +218,7 @@
       {
         "step_number": 7,
         "action": "Apply Progressive Finishing Pressure",
-        "description": "Increase the compression gradually by continuing to extend your hips and pulling the trapped foot closer to their buttock. Monitor for tap signals throughout the finishing sequence. Arch your back slightly to maximize hip extension and increase the compression angle. The submission should be applied with controlled, steady pressure rather than explosive jerking—the compression builds progressively and the tap will come as the pain threshold is reached.",
+        "description": "Increase the compression gradually by continuing to extend your hips and pulling the trapped foot closer to their buttock. Monitor for tap signals throughout the finishing sequence. Arch your back slightly to maximize hip extension and increase the compression angle. The submission should be applied with controlled, steady pressure rather than explosive jerking—when the calf is fully compressed, hold there and wait for the tap.",
         "timing": "3-5 seconds of controlled finishing pressure, monitoring for tap"
       }
     ],
@@ -390,7 +390,7 @@
       },
       {
         "question": "Rodeo ride calf slicer: they start straightening the trapped leg—how do you adjust?",
-        "answer": "If the leg begins to straighten, immediately increase downward pressure on the foot by pulling it more aggressively toward their glute, using both hands if necessary. Simultaneously, tighten the figure-four by squeezing your knees together and driving your hips lower toward the mat to reduce the space available for leg extension. If the foot is slipping from your grip, switch to an armpit trap by tucking their foot under your armpit and clamping your elbow down. If the leg continues to straighten despite these adjustments, the submission is lost—release the figure-four and immediately transition back to rodeo ride or turtle top control before the opponent can capitalize.",
+        "answer": "If the leg begins to straighten, immediately increase downward pressure on the foot by pulling it more firmly toward their glute, using both hands if necessary. Simultaneously, tighten the figure-four by squeezing your knees together and driving your hips lower toward the mat to reduce the space available for leg extension. If the foot is slipping from your grip, switch to an armpit trap by tucking their foot under your armpit and clamping your elbow down. If the leg continues to straighten despite these adjustments, the submission is lost—release the figure-four and immediately transition back to rodeo ride or turtle top control before the opponent can capitalize.",
         "safety_critical": false,
         "answer_line": "Pull foot harder toward the glute",
         "distractors": {
@@ -485,7 +485,7 @@
   },
   "defender": {
     "name": "from Rodeo Ride Defender",
-    "description": "Defend the Calf Slicer from Rodeo Ride in BJJ. Recognition cues, escape techniques, and defensive strategies to survive this compression lock from turtle position.",
+    "description": "If a shin slides behind your knee in turtle, the Calf Slicer from Rodeo Ride is coming. Drive that foot back and straighten the leg, and tap early if caught.",
     "overview": "Defending the Calf Slicer from Rodeo Ride requires immediate recognition of the leg threading attempt and rapid response to prevent the compression lock from being established. The defender's primary goal is to straighten the targeted leg before the attacker can secure the figure-four configuration, denying the mechanical advantage needed to finish the submission. When prevention fails, the defender must manage the compression by rolling toward the attacker to reduce pressure while working to extract the trapped leg. Understanding the progression from rodeo ride to calf slicer entry is critical—the earlier the defense begins in the attack sequence, the higher the probability of successful escape. The defense integrates with broader turtle defense principles: constant movement, grip fighting, and awareness of the attacker's weight distribution all contribute to preventing the calf slicer entry from developing.",
     "key_principles": [
       "Maintain straight or near-straight legs whenever possible in turtle to deny the knee bend angle needed for shin threading",

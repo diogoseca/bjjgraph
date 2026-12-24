@@ -288,7 +288,7 @@ Critically, the Twister is a submission where tapping early is not optional but 
 - **When to use**: After the figure-four has been established but before the attacker secures head and shoulder control for the rotational finish
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: The figure-four loosens or breaks entirely, allowing you to extract your trapped leg and recover to half guard or scramble to turtle position
-- **Risk**: If extension fails to break the figure-four, you have straightened your leg into a position vulnerable to calf slicer attack and expended significant energy without improving position
+- **Risk**: If extension fails to break the figure-four, you have expended significant energy without improving position
 
 ### 4. Tuck both arms tight to your body and deny the attacker's top arm access to your far wrist or shoulder, preventing the cross-body pull needed for spinal rotation
 

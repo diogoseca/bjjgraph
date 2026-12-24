@@ -72,22 +72,35 @@ const dealt = (a, sub, body) => {
 };
 const subs = (a) => [...new Map(a.nodes.filter((n) => n.ty === "submissions").map((n) => a.submissionNode(n)).filter((s) => s && DETAILS[s.t]).map((s) => [s.idx, s])).values()];
 
-test("today's key, every escape: each escape the app deals from the real wire files under \"e\" + its label's hash", () => {
+/** THE ESCAPES THAT KEEP AN OLD KEY: reworded since they were first dealt, so the wire carries `k` = the hash of the name a player learned them under.
+    The exact list, as LEFT in card_carry.test.mjs: a name that changes without its line here is red, and so is a line that keeps nothing. */
+const KEPT = [
+  ["Toe Hold from Honey Hole", "Curl toes and maximally plantar flex foot", "Pull the foot up toward your shin, toes curled"],   // v1.426.0: pointing the toes helps the lock
+  ["Toe Hold from Kneebar Control", "Straighten leg explosively", "Straighten the leg briefly, then bend it again"],   // v1.426.0: no burst out of a lock that is closing
+];
+
+test("every escape's key: each escape the app deals from the real wire files under \"e\" + its label's hash, but for the ones that keep an old key", () => {
   const a = boot({});
-  let n = 0, wire = 0;
+  const kept = new Map(KEPT.map(([t, was, now]) => [t + "|" + now, H(was)]));
+  let n = 0, wire = 0, old = 0;
   for (const s of subs(a)) {
     wire += DETAILS[s.t].choices.length;
     for (const o of dealt(a, s, DETAILS[s.t])) {
       const k = a._moveKey(o);
       assert.ok(k, `${s.t}: ${o.label} has a key`);
-      assert.equal(k[1], "e" + H(o.label), `${s.t}: ${o.label}`);
+      const was = kept.get(s.t + "|" + o.label);
+      assert.equal(k[1], "e" + (was || H(o.label)), `${s.t}: ${o.label}`);
+      if (was) old++;
       n++;
     }
   }
   const shipped = Object.values(DETAILS).reduce((t, b) => t + b.choices.length, 0);
   assert.equal(wire, shipped, "every submission the wire ships is a node the app reads");
   assert.ok(n > 0.9 * shipped, `premise: the app deals most escapes in gi (${n} of ${shipped}; the rest lead where gi does not go)`);
-  assert.ok(Object.values(DETAILS).every((b) => b.choices.every((c) => !("k" in c) && !("id" in c))), "no choice on the wire carries a key yet");
+  assert.equal(old, KEPT.length, "every escape that keeps an old key is dealt, under that key");
+  const keyed = Object.entries(DETAILS).flatMap(([t, b]) => b.choices.filter((c) => "k" in c).map((c) => [t, c.label, c.k]));
+  assert.deepEqual(keyed.sort(), KEPT.map(([t, was, now]) => [t, now, H(was)]).sort(), "the wire carries a key on exactly these, and no other");
+  assert.ok(Object.values(DETAILS).every((b) => b.choices.every((c) => !("id" in c))), "no choice on the wire carries an id");
 });
 
 test("one rule, three places: the app's _moveKey, the gate's _escape_key and the emitter's escape_k agree; the wire field is k, never id", () => {

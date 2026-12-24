@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Diamond Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from Diamond Guard in BJJ. Recognition cues, escape timing, and defensive strategies for the top player caught in a Kimura grip transition from diamond guard."
+description: "Against the Kimura from Diamond Guard, pull your arm out as they let go of your head. If the grip locks, hold your belt or lapel and guard against the sweep."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Kimura from Diamond Guard in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Diamond Guard Defender",
-  "description": "Defend against the Kimura from Diamond Guard in BJJ. Recognition cues, escape timing, and defensive strategies for the top player caught in a Kimura grip transition from diamond guard.",
+  "description": "Against the Kimura from Diamond Guard, pull your arm out as they let go of your head. If the grip locks, hold your belt or lapel and guard against the sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

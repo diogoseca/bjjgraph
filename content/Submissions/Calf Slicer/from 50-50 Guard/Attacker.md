@@ -57,7 +57,7 @@ description: "In 50-50 Guard, a Calf Slicer waits when they bend the knee agains
     {
       "@type": "HowToStep",
       "name": "Adjust Angle and Finish",
-      "text": "Fine-tune the compression angle by making micro-adjustments to your hip position and shin placement. If the opponent is absorbing the pressure, rotate your shin slightly to find the softest part of their calf muscle and increase hip extension incrementally until the opponent taps or verbally submits.",
+      "text": "Fine-tune the compression angle by making micro-adjustments to your hip position and shin placement. If the pressure misses the calf, turn your shin slightly to seat it. When the calf is fully compressed, stop the hip extension, hold, and wait for the tap.",
       "position": 7
     }
   ],
@@ -296,7 +296,7 @@ Attacking the calf slicer from 50-50 Guard requires converting the existing leg 
 4. **Secure Foot Control**: Grip the opponent's foot or ankle with both hands, pulling it firmly toward your chest to prevent them from straightening their leg or extracting from the entanglement. Cup the heel with one hand and control the ankle with the other, maintaining constant inward pressure on the foot. (Timing: 1-2 seconds)
 5. **Establish Figure-Four Lock**: Triangle or figure-four your legs by placing your free foot behind your own knee, creating a closed-loop structure around the opponent's leg. This lock prevents the opponent from simply pulling their leg free and maximizes the mechanical leverage available for the compression finish. (Timing: 1-2 seconds)
 6. **Apply Controlled Hip Extension**: Drive your hips forward in a controlled, steady motion while maintaining the foot grip and figure-four lock. Your shin acts as a fulcrum compressing the calf muscle against the opponent's own femur. Apply pressure gradually over five to seven seconds, never jerking or spiking the movement. (Timing: 5-7 seconds minimum)
-7. **Adjust Angle and Finish**: Fine-tune the compression angle by making micro-adjustments to your hip position and shin placement. If the opponent is absorbing the pressure, rotate your shin slightly to find the softest part of their calf muscle and increase hip extension incrementally until the opponent taps or verbally submits. (Timing: 2-4 seconds of adjustment)
+7. **Adjust Angle and Finish**: Fine-tune the compression angle by making micro-adjustments to your hip position and shin placement. If the pressure misses the calf, turn your shin slightly to seat it. When the calf is fully compressed, stop the hip extension, hold, and wait for the tap. (Timing: 2-4 seconds of adjustment)
 
 
 </section>

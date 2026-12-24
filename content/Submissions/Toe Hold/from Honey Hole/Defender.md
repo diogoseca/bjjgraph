@@ -38,7 +38,7 @@ description: "Defend the toe hold from Honey Hole in BJJ. Recognition cues, esca
     },
     {
       "@type": "HowToStep",
-      "name": "Curl toes and maximally plantar flex foot",
+      "name": "Pull the foot up toward your shin, toes curled",
       "text": "As a delay tactic while planning primary escape when opponent is reaching for toes If successful: Delays figure-four grip establishment by 5-10 seconds, buying time for positional escape",
       "position": 4
     }
@@ -267,7 +267,7 @@ Defending the toe hold from Honey Hole requires recognizing the grip transition 
 - **If successful**: Extract trapped leg from entanglement and establish guard to recover position
 - **Risk**: Straightening the leg can improve opponent's toe hold mechanics if the triangle remains tight
 
-### 4. Curl toes and maximally plantar flex foot
+### 4. Pull the foot up toward your shin, toes curled
 
 - **When to use**: As a delay tactic while planning primary escape when opponent is reaching for toes
 - **Targets**: [[Positions/Ashi Garami/Honey Hole]]

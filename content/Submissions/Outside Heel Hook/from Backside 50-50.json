@@ -73,7 +73,7 @@
     "training_restrictions": [
       "Heel hooks should only be trained with partners who understand rotational leg lock mechanics and tap early",
       "New practitioners (white and blue belts) should drill grip mechanics and positioning without applying rotational finishing pressure",
-      "Never apply this submission at full speed during positional sparring—reserve competition-speed application for competition only",
+      "Never apply this submission at full speed, neither in positional sparring nor in competition",
       "Partners with prior knee injuries should communicate limitations before leg lock training begins",
       "Avoid training heel hooks when fatigued, as reduced proprioception increases injury risk for both practitioners"
     ]
@@ -174,7 +174,7 @@
   ],
   "attacker": {
     "name": "from Backside 50-50 Attacker",
-    "description": "Execute the Outside Heel Hook from Backside 50-50 with systematic precision. Step-by-step attacking guide covering grip mechanics, rotational finishing, and training progressions.",
+    "description": "In Backside 50-50 you sit behind the trapped leg for the Outside Heel Hook. Cup the heel, elbow inside their thigh, turn it slowly and wait for the tap.",
     "overview": "Executing the Outside Heel Hook from Backside 50-50 requires systematic control establishment before committing to the finish. The attacking sequence begins with consolidating knee-line and hip control to neutralize defensive hip mobility, then progresses through heel isolation, grip reinforcement, elbow positioning inside the thigh, and finally controlled lateral rotation combined with hip extension. The backside angle provides a significant mechanical advantage over standard 50-50 heel hook attempts because your body weight pins the opponent's hips, preventing the rotational escapes that commonly defuse heel hooks from symmetric positions. Success depends on patient grip establishment and reading the opponent's defensive reactions to choose between finishing the heel hook, transitioning to alternative leg attacks, or advancing to back control. The dual-threat nature of backside 50-50—legs and back—creates a defensive dilemma that makes the outside heel hook particularly effective when the opponent prioritizes back defense over heel protection.",
     "key_principles": [
       "Maintain the knee-line clamp and inside-foot frame while capturing the exposed heel; follow the opponent's movement without forcing rotation through the knee",
@@ -237,7 +237,7 @@
       {
         "step_number": 8,
         "action": "Complete submission and release on tap",
-        "description": "Hold the finishing position with controlled, steady pressure until your opponent taps verbally, physically, or shows any sign of distress. Do not release and re-apply the submission in a pumping motion, as this dramatically increases injury risk. Upon receiving any tap signal, immediately release all rotational pressure first, then disengage your heel grip, and finally separate from the leg entanglement in a controlled manner.",
+        "description": "When the slack is gone, add nothing: hold the position until your opponent taps verbally, physically, or shows any sign of distress. Do not release and re-apply the submission in a pumping motion, as this dramatically increases injury risk. Upon receiving any tap signal, immediately release all rotational pressure first, then disengage your heel grip, and finally separate from the leg entanglement in a controlled manner.",
         "timing": "Immediate release upon tap signal, controlled separation over 2-3 seconds"
       }
     ],
@@ -419,9 +419,9 @@
       },
       {
         "question": "Why is explosive outside heel hook application more dangerous than an armbar?",
-        "answer": "Knee ligaments targeted by heel hooks offer almost no graduated pain response. The ligaments can tear before the defender experiences significant discomfort. Additionally, rotational forces on the knee can damage multiple structures simultaneously (LCL, ACL, meniscus, posterolateral corner), creating compound injuries far more severe than a single-structure failure. Explosive application eliminates the defender's already-narrow window to recognize danger and tap.",
+        "answer": "The knee ligaments can tear before the defender experiences significant discomfort, and rotational forces can damage multiple structures simultaneously (LCL, ACL, meniscus, posterolateral corner), creating compound injuries far more severe than a single-structure failure. An armbar gives no reliable warning either, so never apply one explosively. Explosive application eliminates the defender's already-narrow window to recognize danger and tap.",
         "safety_critical": true,
-        "answer_line": "No graduated warning like armbars",
+        "answer_line": "It twists several ligaments at once",
         "distractors": {
           "plausible": [
             "Pain builds steadily as you crank",
@@ -471,7 +471,7 @@
   },
   "defender": {
     "name": "from Backside 50-50 Defender",
-    "description": "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete guide covering recognition cues, heel protection, grip stripping, escape paths, and survival strategies.",
+    "description": "The Outside Heel Hook from Backside 50-50 finds you turned away from them. Turn the knee inward to hide the heel, keep your hips moving and face them.",
     "overview": "Defending the Outside Heel Hook from Backside 50-50 is one of the most challenging defensive scenarios in modern leg lock grappling. The defender faces the dual threat of a high-percentage submission combined with significant positional disadvantage—they are turned away with their trapped knee line controlled with limited visual feedback on the attacker's grip progression. Survival depends on early recognition of the attack sequence, immediate heel protection through internal knee rotation, aggressive grip fighting to prevent the attacker from establishing the finishing configuration, and systematic work toward position improvement or leg extraction. The window for successful defense narrows rapidly once the attacker secures a clean two-handed heel grip, making preemptive defensive habits and early recognition essential. Defenders must accept that tapping early to heel hooks in training is not weakness but intelligent self-preservation, given the minimal pain warning these submissions provide before catastrophic knee injury.",
     "key_principles": [
       "Heel protection as absolute priority: Hide your heel immediately through internal knee rotation and toe retraction before addressing any other defensive concern, as heel exposure enables rapid submission finish",

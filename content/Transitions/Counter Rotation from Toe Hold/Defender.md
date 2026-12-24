@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Rotation from Toe Hold Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Counter Rotation from Toe Hold escape. Recognition cues, grip retention strategies, and follow-up transitions when opponent attempts rotational escape."
+description: "When they spin with Counter Rotation from Toe Hold, turn with them and keep your figure four grip tight. You can also block the hip or let go for the saddle."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Defend against the Counter Rotation from Toe Hold escape. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Rotation from Toe Hold Defender",
-  "description": "Defend against the Counter Rotation from Toe Hold escape. Recognition cues, grip retention strategies, and follow-up transitions when opponent attempts rotational escape.",
+  "description": "When they spin with Counter Rotation from Toe Hold, turn with them and keep your figure four grip tight. You can also block the hip or let go for the saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

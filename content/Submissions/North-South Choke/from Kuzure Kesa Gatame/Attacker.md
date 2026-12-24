@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Kuzure Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the North-South Choke from Kuzure Kesa Gatame. Learn entry mechanics, shoulder placement, hip sprawl finishing, and how to counter common defensive responses."
+description: "From Kuzure Kesa Gatame, your near arm goes deep under the neck. The North-South Choke then comes from turning round, dropping the shoulder and sprawling."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Step-by-step guide to finishing the North-South Choke from Kuzure 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Kuzure Kesa Gatame Attacker",
-  "description": "Step-by-step guide to finishing the North-South Choke from Kuzure Kesa Gatame. Learn entry mechanics, shoulder placement, hip sprawl finishing, and how to counter common defensive responses.",
+  "description": "From Kuzure Kesa Gatame, your near arm goes deep under the neck. The North-South Choke then comes from turning round, dropping the shoulder and sprawling.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

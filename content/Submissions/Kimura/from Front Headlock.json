@@ -204,7 +204,7 @@
       {
         "step_number": 7,
         "action": "Complete the finish and release on tap",
-        "description": "Continue the controlled rotation until the opponent signals submission. Their hand travels in an arc behind their back as the shoulder reaches its rotational limit. Maintain chest pressure to prevent them from rolling to relieve pressure. Release immediately upon feeling or hearing any tap signal.",
+        "description": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. Their hand travels in an arc behind their back as the shoulder reaches its rotational limit. Maintain chest pressure to prevent them from rolling to relieve pressure. Release immediately upon feeling or hearing any tap signal.",
         "timing": "Release within 1 second of tap signal"
       }
     ],
@@ -341,12 +341,12 @@
       },
       {
         "question": "You have the front headlock Kimura locked and they roll toward you — how do you finish?",
-        "answer": "Follow their roll by stepping over with your far leg and transitioning to a belly-down Kimura finish position. As they roll, maintain your grip and let their rotation actually tighten the submission rather than fighting to keep them flat. You can also step over to mount while keeping the Kimura grip, which gives you gravity assistance for the finish. The key principle is not resisting their roll but adapting your body position to maintain and increase the rotational pressure throughout their movement.",
+        "answer": "Follow their roll by stepping over with your far leg and transitioning to a belly-down Kimura finish position. As they roll, keep your grip and move with them rather than fighting to keep them flat; their own turn can load the shoulder, so add no rotation during the roll. You can also step over to mount while keeping the Kimura grip, which gives you gravity assistance for the finish. The key principle is not resisting their roll but adapting your body position, and finishing slowly once they stop.",
         "safety_critical": false,
         "answer_line": "Ride the roll, step over to finish",
         "distractors": {
           "plausible": [
-            "Wait until they settle flat",
+            "Turn the arm more while they roll",
             "Switch to an armbar mid-roll"
           ],
           "trap": [
@@ -356,9 +356,9 @@
       },
       {
         "question": "What indicators show the shoulder is nearing its rotational limit during the Kimura?",
-        "answer": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. In training, you should feel a firm mechanical stop as the shoulder reaches its anatomical limit. Slow down and wait for the tap at this point rather than forcing through the barrier.",
+        "answer": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. In training, stop at the first firm resistance, before the shoulder reaches its anatomical limit. Hold there and wait for the tap.",
         "safety_critical": false,
-        "answer_line": "Firm mechanical stop, body twisting",
+        "answer_line": "Firm resistance, body twisting",
         "distractors": {
           "plausible": [
             "Opponent goes limp and stops moving",
@@ -468,7 +468,7 @@
   },
   "defender": {
     "name": "from Front Headlock Defender",
-    "description": "Defend against the Kimura from front headlock in BJJ. Recognize grip changes, prevent figure-four locks, and escape to safe positions using proven defensive methods.",
+    "description": "The Kimura from Front Headlock begins when their grip moves from your head to your near arm. Pin your elbows to your ribs and clasp your hands tight.",
     "overview": "Defending the Kimura from front headlock requires recognizing the moment your opponent transitions from head control to arm control. The primary danger window occurs when they release or adjust their head grip to reach for your near arm. Keeping your elbows tight to your body and your hands clasped or gripping your own leg prevents the initial wrist isolation that starts the submission sequence. If the figure-four is locked, your defensive priority shifts to preventing the rotation by driving your elbow toward your hip and turning into your opponent. Early recognition and immediate arm protection are far more effective than attempting to escape after the grip is fully secured.",
     "key_principles": [
       "Keep elbows pinned tight to your ribs at all times to prevent wrist isolation for the figure-four grip",

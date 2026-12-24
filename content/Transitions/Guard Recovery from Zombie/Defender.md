@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Zombie Defender | BJJ Defense Guide | BJJ Graph"
-description: "Guard Recovery from Zombie (defender): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed."
+description: "You face Guard Recovery from Zombie from the top. Keep a forearm between you, move elbow and hand as a unit, and react when a hand digs under yours."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Guard Recovery from Zombie (defender): Keep a useful forearm betwe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Zombie Defender",
-  "description": "Guard Recovery from Zombie (defender): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed.",
+  "description": "You face Guard Recovery from Zombie from the top. Keep a forearm between you, move elbow and hand as a unit, and react when a hand digs under yours.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

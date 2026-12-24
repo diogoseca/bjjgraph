@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Matrix Position Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Matrix escape when your back take rotation stalls. Step-by-step guide to recognizing failed rotations, recovering to turtle, and preventing opponent capitalization."
+description: "Once your rotation is blocked, Escape Matrix Position needs full commitment. Guard your neck, pull your hips down and use the rest of the roll to reach Turtle."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Matrix escape when your back take rotation stalls. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Matrix Position Attacker",
-  "description": "Execute the Matrix escape when your back take rotation stalls. Step-by-step guide to recognizing failed rotations, recovering to turtle, and preventing opponent capitalization.",
+  "description": "Once your rotation is blocked, Escape Matrix Position needs full commitment. Guard your neck, pull your hips down and use the rest of the roll to reach Turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

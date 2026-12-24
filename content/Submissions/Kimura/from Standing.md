@@ -177,7 +177,7 @@ The Kimura from Standing represents one of the most versatile shoulder lock appl
 
 - **Hip positioning and base** - Maintain wide, staggered stance with hips lower than opponent's to generate upward lifting pressure while staying balanced
 
-- **Controlled descent management** - Use Kimura control to guide opponent safely to ground, transitioning submission pressure throughout the takedown
+- **Controlled descent management** - Use Kimura control to guide opponent safely to ground, with the grip kept and the rotation off until you both land
 
 - **Progressive rotation application** - Apply shoulder rotation incrementally in 10-15 degree segments, monitoring resistance and tap signals constantly
 
@@ -265,7 +265,7 @@ The Kimura from Standing represents one of the most versatile shoulder lock appl
 
 - Strip wrist control using two-on-one grip break (both hands peel attacker's grip finger by finger) before figure-four is established, then retract elbow tight to ribs and circle away to reset standing position
 
-- Counter-rotate toward trapped arm side while lowering base, then explosively straighten the trapped arm downward to break the figure-four structure, following with immediate distance creation and stance reset
+- Counter-rotate toward trapped arm side while lowering base, then, before they begin to rotate, straighten the trapped arm steadily downward to break the figure-four structure, following with immediate distance creation and stance reset
 
 - Pull guard deliberately to closed guard by sitting and wrapping legs around attacker's waist, removing standing fall risk and transitioning defense to ground-based Kimura escape protocols where mat provides bracing
 

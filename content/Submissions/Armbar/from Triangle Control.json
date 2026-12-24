@@ -147,7 +147,7 @@
       {
         "step_number": 5,
         "action": "Apply controlled finishing pressure",
-        "description": "Increase pressure progressively only while the joint alignment and control remain established."
+        "description": "Increase pressure progressively only while the joint alignment and control remain established. When the arm is straight, hold there and wait for the tap."
       },
       {
         "step_number": 6,
@@ -257,7 +257,7 @@
   },
   "defender": {
     "name": "Armbar from Triangle Control Defender",
-    "description": "Defend the arm attack while addressing the retained triangle entanglement.",
+    "description": "Caught in Triangle Control, treat the Armbar as the first danger and the neck as the next. Clasp your hands, and pull the arm out when their grip loosens.",
     "overview": "The triangle entanglement remains in place while the attacker changes the active threat to the arm. Protect the joint first, keep the neck defended, and recover posture only after the immediate arm threat is addressed.",
     "key_principles": [
       "Recognize the change from neck attack to arm attack.",

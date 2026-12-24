@@ -793,7 +793,7 @@
       },
       {
         "question": "Bottom kneebar control: how do you apply the finishing pressure?",
-        "answer": "Effective finishing pressure comes from hip drive and back arch rather than arm strength. Pull the leg tight to your chest with arms, then bridge your hips forward while arching your back to create hyperextension against their knee. Your hips should be positioned slightly below their knee joint to create optimal leverage. The finish is a full-body movement - arms hold, hips and back drive. Pinch your knees together during the finish for additional control.",
+        "answer": "Effective finishing pressure comes from hip drive and back arch rather than arm strength. Pull the leg tight to your chest with arms, then bridge your hips forward while arching your back to create hyperextension against their knee. Your hips should sit just above their kneecap, on the front of the leg, to create optimal leverage. The finish is a full-body movement - arms hold, hips and back drive. Pinch your knees together during the finish for additional control.",
         "answer_line": "Arch back, drive hips forward",
         "distractors": {
           "plausible": [
@@ -801,7 +801,7 @@
             "Sit up straight to finish"
           ],
           "trap": [
-            "Let hips drift above the knee"
+            "Let your hips slide down the shin"
           ]
         },
         "id": "03a7f0d0"
@@ -857,7 +857,7 @@
   "flashcards_position": [
     {
       "question": "Kneebar Control: what setup defines it, whoever is on top?",
-      "answer": "Kneebar control exists whenever one leg is isolated across the controller's torso with the knee joint aligned against a fulcrum, most commonly the controller's hip or thigh. The arms wrap the lower leg near the calf and ankle in a figure-four or gable grip to prevent extraction, while the hips press against the back of the knee to threaten hyperextension. This alignment of joint, fulcrum, and lever exists on a spectrum from loose control to full extension. It is the geometry of the knee stacked against a hard pivot point, not the top-or-bottom orientation, that makes the position what it is.",
+      "answer": "Kneebar control exists whenever one leg is isolated across the controller's torso with the knee joint aligned against a fulcrum, most commonly the controller's hip or thigh. The arms wrap the lower leg near the calf and ankle in a figure-four or gable grip to prevent extraction, while the hips press on the front of the leg, just above the kneecap, to threaten hyperextension. This alignment of joint, fulcrum, and lever exists on a spectrum from loose control to full extension. It is the geometry of the knee stacked against a hard pivot point, not the top-or-bottom orientation, that makes the position what it is.",
       "answer_line": "Knee joint loaded against fulcrum",
       "distractors": {
         "plausible": [
@@ -872,7 +872,7 @@
     },
     {
       "question": "Kneebar Control: why do both players fight over hip-to-knee contact?",
-      "answer": "The kneebar generates its finishing force by hyperextending the knee over a fixed fulcrum, and that fulcrum is the controller's hip pressed tight against the joint line. Any gap between hip and knee lets the defender bend the knee, rotate, or slide the leg out, collapsing both the control and the submission threat. This is why the shared maxim holds that distance equals escape: the entire position lives or dies on maintaining that connection. Both players fight over this single point, one to preserve it and one to open even a few centimeters of space.",
+      "answer": "The kneebar generates its finishing force by hyperextending the knee over a fixed fulcrum, and that fulcrum is the controller's hip pressed tight against the front of the knee. Any gap between hip and knee lets the defender bend the knee, rotate, or slide the leg out, collapsing both the control and the submission threat. This is why the shared maxim holds that distance equals escape: the entire position lives or dies on maintaining that connection. Both players fight over this single point, one to preserve it and one to open even a few centimeters of space.",
       "answer_line": "Hip-knee gap lets leg escape",
       "distractors": {
         "plausible": [
@@ -957,7 +957,7 @@
     },
     {
       "question": "What separates kneebar control from a neutral, contested 50-50 with no attack loaded?",
-      "answer": "A neutral entanglement establishes leg-versus-leg connection and hip control but does not yet align one knee against a fulcrum with the lever loaded. Kneebar control is the specific moment that entanglement is weaponized: the leg is pulled across the torso, the hip drives into the joint line, and hyperextension becomes an active threat. The same 50-50 can sit in stalemate or convert into kneebar control depending on whether that knee-to-fulcrum alignment is achieved. The defining difference is the presence of a loaded lever on the knee, not merely tangled legs.",
+      "answer": "A neutral entanglement establishes leg-versus-leg connection and hip control but does not yet align one knee against a fulcrum with the lever loaded. Kneebar control is the specific moment that entanglement is weaponized: the leg is pulled across the torso, the hip drives into the front of the knee, and hyperextension becomes an active threat. The same 50-50 can sit in stalemate or convert into kneebar control depending on whether that knee-to-fulcrum alignment is achieved. The defining difference is the presence of a loaded lever on the knee, not merely tangled legs.",
       "answer_line": "Loaded lever on knee, not just legs",
       "distractors": {
         "plausible": [

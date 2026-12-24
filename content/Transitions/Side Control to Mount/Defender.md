@@ -288,7 +288,7 @@ Disrupt the mount transition early by maintaining active frames, bridging during
 
 ### → [[Positions/Half Guard]]
 
-Insert your near-side knee between your bodies as the top player's first leg steps over, catching their second leg between yours before they can complete the mount. This requires timing the knee insertion during the brief window between first and second leg crossing. Even if you cannot prevent the first leg from clearing, trapping the second leg in half guard is a significant defensive success that returns you to a guard position.
+Insert your near-side knee between your bodies as the top player's first leg steps over, catching their second leg between yours before they can complete the mount. This requires timing the knee insertion during the brief window between the first leg crossing and the second knee closing in. Even if you cannot prevent the first leg from clearing, trapping the second leg in half guard is a significant defensive success that returns you to a guard position.
 
 
 

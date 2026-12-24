@@ -75,7 +75,7 @@ description: "Facing the Sweep from Double Jump, guard your posting arm. Pull th
       "name": "How do you convert a successful sweep defense into a guard passing opportunity?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "After neutralizing the sweep through base posting and arm recovery, transition to offensive passing by driving heavy crossface pressure while systematically extracting the opponent's leg hooks from underneath your hips. Use your freed near arm to control their hip and prevent re-insertion of hooks. As hooks release, drive your hips through their guard to complete the pass into side control, converting the defensive moment into two points and dominant position."
+        "text": "After neutralizing the sweep through base posting and arm recovery, transition to offensive passing by driving heavy crossface pressure while systematically extracting the opponent's leg hooks from underneath your hips. Use your freed near arm to control their hip and prevent re-insertion of hooks. As hooks release, drive your hips through their guard to complete the pass into side control, converting the defensive moment into three points and a dominant position."
       }
     },
     {

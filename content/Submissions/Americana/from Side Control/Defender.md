@@ -27,7 +27,7 @@ description: "Under Side Control, stop the Americana early by holding your own c
     {
       "@type": "HowToStep",
       "name": "Bridge and turn into your opponent while they establish the figure-four, threading your trapped arm across their body",
-      "text": "During the grip transition phase when the opponent lifts their weight to bring their far arm over yours, creating a momentary base weakness If successful: You recover to closed guard or half guard by using their submission commitment to create space for hip escape",
+      "text": "During the grip transition phase when the opponent lifts their weight to slide their far arm under yours, creating a momentary base weakness If successful: You recover to closed guard or half guard by using their submission commitment to create space for hip escape",
       "position": 2
     },
     {
@@ -83,7 +83,7 @@ description: "Under Side Control, stop the Americana early by holding your own c
       "name": "Americana, wrist caught but no figure-four yet: how do you stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With only wrist control established, you have a critical window before the figure-four locks. First, immediately grip your own opposite bicep or collar with the captured hand, creating a two-on-one defensive structure they must break. Second, use your free arm to frame against their hip and begin a hip escape to create distance. Third, bridge toward them to prevent them from sliding their far arm over yours to complete the figure-four. The combination of defensive grip, hip movement, and closing the distance makes it extremely difficult for them to complete the grip configuration needed for the submission."
+        "text": "With only wrist control established, you have a critical window before the figure-four locks. First, immediately grip your own opposite bicep or collar with the captured hand, creating a two-on-one defensive structure they must break. Second, use your free arm to frame against their hip and begin a hip escape to create distance. Third, bridge toward them to prevent them from sliding their far arm under yours to complete the figure-four. The combination of defensive grip, hip movement, and closing the distance makes it extremely difficult for them to complete the grip configuration needed for the submission."
       }
     },
     {
@@ -235,7 +235,7 @@ The critical defensive window is during the grip establishment phase. Once your 
 <p class="section-subtitle">How do you know when someone is attempting Americana from Side Control?</p>
 
 - Opponent's near-side hand slides underneath your elbow or grabs your wrist while maintaining side control, indicating the beginning of arm isolation
-- Opponent shifts their weight forward and removes their cross-face to bring their far arm over your trapped arm, signaling figure-four grip establishment
+- Opponent shifts their weight forward and removes their cross-face to slide their far arm under your trapped arm, signaling figure-four grip establishment
 - You feel your wrist being pinned to the mat while simultaneous pressure appears under your elbow from their forearm threading through
 - Opponent begins walking their grip toward your head, repositioning your elbow in line with your shoulder to create the 90-degree angle
 
@@ -275,7 +275,7 @@ The critical defensive window is during the grip establishment phase. Once your 
 
 ### 2. Bridge and turn into your opponent while they establish the figure-four, threading your trapped arm across their body
 
-- **When to use**: During the grip transition phase when the opponent lifts their weight to bring their far arm over yours, creating a momentary base weakness
+- **When to use**: During the grip transition phase when the opponent lifts their weight to slide their far arm under yours, creating a momentary base weakness
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You recover to closed guard or half guard by using their submission commitment to create space for hip escape
 - **Risk**: If mistimed, the turn can accelerate the submission by placing your shoulder in a worse angle for the lock

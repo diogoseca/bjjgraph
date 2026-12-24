@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook Defense Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against heel hook escape attempts from Honey Hole top. Control maintenance strategies, escape prevention techniques, and submission transitions during active defense."
+description: "In the Heel Hook Defense Escape you are the one holding the heel. Keep your leg triangle tight, regrip the heel if it slips and follow the roll with your hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against heel hook escape attempts from Honey Hole top. Cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook Defense Escape Defender",
-  "description": "Defend against heel hook escape attempts from Honey Hole top. Control maintenance strategies, escape prevention techniques, and submission transitions during active defense.",
+  "description": "In the Heel Hook Defense Escape you are the one holding the heel. Keep your leg triangle tight, regrip the heel if it slips and follow the roll with your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

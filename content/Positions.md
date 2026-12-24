@@ -1049,19 +1049,19 @@ Technical Mount steps one leg up near the opponent's head and keeps mount with t
 
 ### [[Positions/Rubber Guard/Carni|Carni]]
 
-Carni is a rubber-guard shoulder-lock configuration in which the bottom player clears a leg around the head, clamps the shoulder, and controls the arm while turning partly belly down.
+Carni is a Rubber Guard shoulder lock setup. One leg clears the head, the shoulder is clamped, and the guard player holds the arm and turns partly belly down.
 
 ### [[Positions/Rubber Guard/Chill Dog|Chill Dog]]
 
-Chill Dog is a rubber-guard control reached after New York by clearing the head-side grip around the neck while keeping the trapped arm isolated and the controlling knee hugged close.
+Chill Dog follows New York in Rubber Guard. The bottom player moves an arm around the opponent's head, keeps one of theirs trapped and hugs the raised knee.
 
 ### [[Positions/Rubber Guard/Crackhead Control|Crackhead Control]]
 
-Crackhead Control is a high rubber-guard clinch that reinforces Mission Control by bringing the second leg high behind the opponent's head, helping retain posture control while the arms remain inside.
+Crackhead Control adds a second high leg to Mission Control. It comes up behind the opponent's head to help keep their posture broken, with both arms inside.
 
 ### [[Positions/Rubber Guard/Invisible Collar|Invisible Collar]]
 
-Invisible Collar is a high rubber-guard clinch in which the bottom player keeps an arm isolated and closes the second leg high behind the opponent's head to reinforce posture control.
+The Invisible Collar closes a second leg high behind the opponent's head in the Rubber Guard. One arm is already isolated, and the knee hug stays on.
 
 ### [[Positions/Rubber Guard/Meathook|Meathook]]
 
@@ -1085,7 +1085,7 @@ Rubber Guard is a system that builds on closed guard. A high leg across the back
 
 ### [[Positions/Rubber Guard/Zombie|Zombie]]
 
-Zombie is the rubber-guard arm-pummeling action that moves the opponent's hand to the mat from Mission Control so the bottom player can hug the knee and establish New York.
+Zombie is a Rubber Guard step from Mission Control to New York. The bottom player's free arm pummels inside and moves the opponent's hand to the mat.
 
 
 ## Side Control
@@ -1156,7 +1156,7 @@ Anaconda Control is a front headlock hold: the top player's arms circle the neck
 
 ### [[Positions/Aoki Lock Control|Aoki Lock Control]]
 
-Aoki Lock Control captures a turned-out foot against the attacker's upper body while the legs manage the opponent's hip, preparing a rotational foot lock that can also stress the knee.
+Aoki Lock Control holds a turned-out foot near the armpit while the legs manage the hip. It prepares a rotational foot lock that can also stress the knee.
 
 ### [[Positions/Armbar Control|Armbar Control]]
 
@@ -1168,7 +1168,7 @@ The Body Lock is a standing clinch with both arms clasped around the torso. It t
 
 ### [[Positions/Buggy Choke|Buggy Choke]]
 
-Buggy Choke control is a bottom-side-control head-and-arm enclosure in which the bottom player connects an arm to the same-side leg and uses that loop to threaten a choke on the top player.
+The Buggy Choke comes from under side control. The bottom player joins an arm to the same-side leg and closes that loop around the top player's head and arm.
 
 ### [[Positions/Clamp Guard|Clamp Guard]]
 
@@ -1204,7 +1204,7 @@ Darce Control threads an arm under the near armpit and across the neck into a fi
 
 ### [[Positions/Dead Orchard Control|Dead Orchard Control]]
 
-Dead Orchard Control is Nathan Orchard's high rubber-guard trap in which the bottom player triangles the legs around the opponent's shoulders with both arms inside, creating short arm-lock opportunities.
+Dead Orchard Control is a high Rubber Guard trap. The bottom player's legs form a figure four around the shoulders with both arms inside, open to arm locks.
 
 ### [[Positions/Demi Guard|Demi Guard]]
 
@@ -1260,7 +1260,7 @@ In Headquarters Position the passer holds one leg between the knees and reads th
 
 ### [[Positions/Hindulotine|Hindulotine]]
 
-Hindulotine control is the rubber-guard Hindu configuration in which the bottom player loops an arm over the raised foot and around the opponent's shoulder to set a leg-in guillotine.
+Hindulotine is a Rubber Guard control that sets up a leg-in guillotine. The bottom player loops an arm over the raised foot and around the opponent's shoulder.
 
 ### [[Positions/Inside Sankaku|Inside Sankaku]]
 
@@ -1312,7 +1312,7 @@ Leg Knot weaves both players' legs together so neither clearly leads. Heel hook,
 
 ### [[Positions/Leg Weave|Leg Weave]]
 
-Leg Weave is a passing control in which the top player threads an arm between the guard player's legs and controls the lower thigh or knee, bringing the knees together to clear the guard.
+The Leg Weave is a passing control against a knee shield. The top player threads an arm between the legs to the thigh or knee and brings both knees together.
 
 ### [[Positions/Matrix|Matrix]]
 

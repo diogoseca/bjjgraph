@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Shoulder of Justice Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the Kimura from Shoulder of Justice with precision. Step-by-step finishing guide covering shoulder pressure setup, figure-four grip mechanics, and multiple finishing pathways."
+description: "Your jaw pressure opens the Kimura from Shoulder of Justice. Take the wrist with your crossface hand, pin it, then thread your far arm under their triceps."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Kimura from Shoulder of Justice with precision. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Shoulder of Justice Attacker",
-  "description": "Execute the Kimura from Shoulder of Justice with precision. Step-by-step finishing guide covering shoulder pressure setup, figure-four grip mechanics, and multiple finishing pathways.",
+  "description": "Your jaw pressure opens the Kimura from Shoulder of Justice. Take the wrist with your crossface hand, pin it, then thread your far arm under their triceps.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

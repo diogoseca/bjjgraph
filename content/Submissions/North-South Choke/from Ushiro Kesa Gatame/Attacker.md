@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Ushiro Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Complete attacker guide covering setup mechanics, arm threading technique, hip transition, and finishing pressure for this high-percentage blood choke."
+description: "The North-South Choke from Ushiro Kesa Gatame is finished by shoulder and chest, not by the arms. Walk in an arc, drop your shoulder and join your palms."
 ---
 
 
@@ -39,7 +39,7 @@ description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Comple
     {
       "@type": "HowToStep",
       "name": "Begin Hip Transition to North-South",
-      "text": "While maintaining the arm beneath the neck, begin shifting your hips from the reverse scarf hold angle toward a north-south alignment. Walk your feet in an arc so that your body moves from a reverse-lateral position to a perpendicular chest-to-chest orientation. Maintain chest pressure throughout this transition by keeping your weight forward and down.",
+      "text": "While maintaining the arm beneath the neck, begin shifting your hips from the reverse scarf hold angle toward a north-south alignment. Walk your feet in an arc so that your body moves from a reverse-lateral position to an in-line, chest-to-chest orientation. Maintain chest pressure throughout this transition by keeping your weight forward and down.",
       "position": 4
     },
     {
@@ -136,7 +136,7 @@ description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Ushiro Kesa Gatame Attacker",
-  "description": "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Complete attacker guide covering setup mechanics, arm threading technique, hip transition, and finishing pressure for this high-percentage blood choke.",
+  "description": "The North-South Choke from Ushiro Kesa Gatame is finished by shoulder and chest, not by the arms. Walk in an arc, drop your shoulder and join your palms.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -300,7 +300,7 @@ Attacking the North-South Choke from Ushiro Kesa Gatame Hold requires understand
 1. **Consolidate Ushiro Kesa Gatame Control**: Ensure your chest pressure is heavy on the opponent's upper chest with their near arm trapped tightly across their body. Your hips should be low and your base wide. Confirm that the opponent is flat on their back and not actively creating frames before initiating the choke sequence. (Timing: 2-5 seconds to settle and confirm control)
 2. **Control the Far Arm**: Use your far hand to pin the opponent's far arm to the mat or across their body. This prevents them from establishing a frame against your chest during the upcoming arm thread. If the far arm is free, the opponent will push against your shoulder and create enough space to defend the choke entry. (Timing: 1-3 seconds to secure arm control)
 3. **Thread Choking Arm Beneath the Neck**: Slide your near arm (the arm closest to the opponent's head) beneath their neck from the side, driving your forearm and bicep deep under the neck until your bicep is positioned directly against the carotid artery on the near side. The deeper you thread the arm, the tighter the eventual choke will be. Your palm should face upward or toward the ceiling during insertion. (Timing: 2-4 seconds for controlled arm threading)
-4. **Begin Hip Transition to North-South**: While maintaining the arm beneath the neck, begin shifting your hips from the reverse scarf hold angle toward a north-south alignment. Walk your feet in an arc so that your body moves from a reverse-lateral position to a perpendicular chest-to-chest orientation. Maintain chest pressure throughout this transition by keeping your weight forward and down. (Timing: 3-5 seconds for controlled hip walk)
+4. **Begin Hip Transition to North-South**: While maintaining the arm beneath the neck, begin shifting your hips from the reverse scarf hold angle toward a north-south alignment. Walk your feet in an arc so that your body moves from a reverse-lateral position to an in-line, chest-to-chest orientation. Maintain chest pressure throughout this transition by keeping your weight forward and down. (Timing: 3-5 seconds for controlled hip walk)
 5. **Drop Shoulder and Head to Lock Position**: As you reach north-south alignment, drop your shoulder on the choking-arm side directly into the opponent's neck on the far-side carotid. Simultaneously drop your head to the mat on the opposite side of the choking arm. This creates a locked triangle of pressure between your bicep, shoulder, and chest that compresses both carotid arteries simultaneously. (Timing: 1-2 seconds for shoulder drop and head placement)
 6. **Establish Grip Lock**: Connect your choking hand to your free hand using a palm-to-palm grip, gable grip, or by grabbing your own bicep to lock the choking structure in place. The grip prevents the opponent from pulling your arm out and maintains the depth of the choke. Choose whichever grip allows you to maintain the deepest arm position beneath the neck. (Timing: 1-2 seconds to establish grip)
 7. **Sprawl and Drive Hips Forward**: Extend your legs behind you in a sprawl and drive your hips forward toward the opponent's head. This sprawling action increases the downward pressure through your shoulder and chest into the neck without requiring you to squeeze harder with your arms. Your bodyweight becomes the primary compression force through structural alignment. (Timing: 1-3 seconds for sprawl and pressure engagement)

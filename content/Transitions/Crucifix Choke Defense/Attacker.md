@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Choke Defense Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute choke defense from crucifix bottom. Step-by-step grip fighting, chin defense, and escape integration techniques for surviving BJJ's most dangerous arm-trapped position."
+description: "Crucifix Choke Defense puts your neck before the escape. Tuck your chin, raise your shoulders, strip the choking hand and then shrimp your way out to Turtle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute choke defense from crucifix bottom. Step-by-step grip figh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Choke Defense Attacker",
-  "description": "Execute choke defense from crucifix bottom. Step-by-step grip fighting, chin defense, and escape integration techniques for surviving BJJ's most dangerous arm-trapped position.",
+  "description": "Crucifix Choke Defense puts your neck before the escape. Tuck your chin, raise your shoulders, strip the choking hand and then shrimp your way out to Turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

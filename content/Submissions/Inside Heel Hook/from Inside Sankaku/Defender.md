@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Inside Sankaku Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the Inside Sankaku heel hook finish with early recognition cues, systematic heel protection, proven escape paths, and critical safety awareness for training."
+description: "The Inside Heel Hook from Inside Sankaku can hurt the knee before you feel pain. Press the heel to your hip, toes turned in, and strip the grip first."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend and escape the Inside Sankaku heel hook finish with early r
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Inside Sankaku Defender",
-  "description": "Defend and escape the Inside Sankaku heel hook finish with early recognition cues, systematic heel protection, proven escape paths, and critical safety awareness for training.",
+  "description": "The Inside Heel Hook from Inside Sankaku can hurt the knee before you feel pain. Press the heel to your hip, toes turned in, and strip the grip first.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -147,7 +147,7 @@
   ],
   "attacker": {
     "name": "Kimura from S Mount Attacker",
-    "description": "Attack with the Kimura from S Mount in BJJ. Step-by-step execution guide covering figure-four grip setup, rotational finishing mechanics, and responses to common defenses.",
+    "description": "In the Kimura from S Mount, your hips stay heavy on their shoulder. When the arm bends, thread your near hand under their wrist and lock a figure four.",
     "overview": "Attacking with the Kimura from S Mount leverages the perpendicular body angle and hip-to-shoulder connection to create devastating rotational force on the shoulder joint. The figure-four grip, secured when the opponent bends their arm to defend the armbar, transforms S Mount from a single-threat armbar position into a dual-threat attacking platform. Your control over the opponent's torso through leg positioning means they cannot roll through or create the space needed for standard Kimura defenses. The submission finish relies on using your entire body to generate rotational force rather than arm strength, making it effective even against larger, stronger opponents when proper mechanics are applied.",
     "key_principles": [
       "Secure figure-four grip only after confirming hip-to-shoulder connection is tight and opponent cannot create space",
@@ -416,7 +416,7 @@
       },
       {
         "question": "What are the key indicators that the Kimura has reached the point of no escape for the defender?",
-        "answer": "The submission is past the point of no escape when the figure-four is locked, the elbow is pinned to the mat, and the opponent's hand has been rotated past the plane of their body toward their back. At this stage, the only remaining defense is to tap. Any further rotation will cause damage to the shoulder joint. The attacker should still apply slowly since the defender may not yet realize the position is finished.",
+        "answer": "The submission is past the point of no escape when the figure-four is locked, the elbow is pinned to the mat, and the opponent's hand has been rotated past the plane of their body toward their back. At this stage, the only remaining defense is to tap. Any further rotation will cause damage to the shoulder joint. The attacker should add nothing and ask for the tap, or let go, since the defender may not yet realize the position is finished.",
         "safety_critical": true,
         "answer_line": "Grip locked, hand past body plane",
         "distractors": {
@@ -468,7 +468,7 @@
   },
   "defender": {
     "name": "Kimura from S Mount Defender",
-    "description": "Defend against the Kimura from S Mount in BJJ. Recognition cues, arm protection strategies, escape techniques, and critical safety principles for grapplers at all levels.",
+    "description": "Against the Kimura from S Mount, grip your own collar or belt and pin the elbow to your ribs. Frame on their near hip with the free hand and hip escape.",
     "overview": "Defending against the Kimura from S Mount is one of the most challenging defensive scenarios in BJJ because the attacker combines positional dominance with joint lock mechanics simultaneously. The key defensive principle is preventing the figure-four grip from being established in the first place, since once the grip is locked, your options narrow dramatically and the window for escape shrinks with each passing second. Early recognition of the Kimura setup, combined with disciplined arm protection and explosive hip escape timing, gives you the best chance of surviving this position and recovering to a more defensible state. If the figure-four is secured and rotation begins, tap early rather than risk catastrophic shoulder injury.",
     "key_principles": [
       "Prevent the figure-four grip above all else - once locked, the submission is extremely difficult to escape",

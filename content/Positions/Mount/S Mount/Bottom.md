@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount Bottom | BJJ Position Guide | BJJ Graph"
-description: "Defend against S Mount attacks in BJJ. Critical escape techniques, arm protection strategies, and survival principles when trapped in this dangerous submission position."
+description: "S Mount Bottom means saving the isolated arm first. Keep it bent, hold their near leg with your free hand and hip escape toward their legs to recover guard."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Defend against S Mount attacks in BJJ. Critical escape techniques,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount Bottom",
-  "description": "Defend against S Mount attacks in BJJ. Critical escape techniques, arm protection strategies, and survival principles when trapped in this dangerous submission position.",
+  "description": "S Mount Bottom means saving the isolated arm first. Keep it bent, hold their near leg with your free hand and hip escape toward their legs to recover guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -240,7 +240,7 @@ Mental composure under pressure is perhaps the most critical factor in S Mount b
 <p class="section-subtitle">What are the key principles for defending S Mount?</p>
 
 - Protect the isolated arm first - never allow full extension as this guarantees submission
-- Keep trapped arm bent at 90 degrees or greater - straightened arms are indefensible against armbar
+- Keep trapped arm bent at a right angle or tighter - straightened arms are indefensible against armbar
 - Use free hand to control opponent's near leg preventing full step-over to complete armbar
 - Create frames against opponent's hips with free arm to generate space for escape timing
 - Hip escape toward opponent's legs while maintaining arm protection to recover guard position

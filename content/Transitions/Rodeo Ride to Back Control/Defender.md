@@ -4,7 +4,7 @@
 
 ---
 title: "Rodeo Ride to Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Rodeo Ride to Back Control transition. Learn recognition cues, escape timing, and defensive strategies to prevent hook insertion and back control establishment from turtle bottom."
+description: "From Turtle you stop Rodeo Ride to Back Control by closing the space for hooks. Keep your knees and thighs tight, strip the near-arm grip and sit back to guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Rodeo Ride to Back Control transition. Learn recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rodeo Ride to Back Control Defender",
-  "description": "Defend the Rodeo Ride to Back Control transition. Learn recognition cues, escape timing, and defensive strategies to prevent hook insertion and back control establishment from turtle bottom.",
+  "description": "From Turtle you stop Rodeo Ride to Back Control by closing the space for hooks. Keep your knees and thighs tight, strip the near-arm grip and sit back to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

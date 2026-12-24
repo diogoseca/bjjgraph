@@ -200,13 +200,13 @@ description: "North-South Top keeps your hips low and base wide against bridge a
 </aside>
 <section id="overview" class="content-section">
 
-North-South top is one of Brazilian Jiu-Jitsu's most dominant pinning positions, characterized by perpendicular chest-to-chest alignment where you distribute your entire body weight across your opponent's upper body while your heads point in opposite directions. This position offers exceptional control with relatively low energy expenditure once properly established, making it ideal for recovering stamina while maintaining offensive pressure.
+North-South top is one of Brazilian Jiu-Jitsu's most dominant pinning positions, characterized by in-line, chest-to-chest alignment where you distribute your entire body weight across your opponent's upper body while your heads point in opposite directions. This position offers exceptional control with relatively low energy expenditure once properly established, making it ideal for recovering stamina while maintaining offensive pressure.
 
-The strategic value of North-South top lies in its dual functionality as both a control position and a submission platform. The crushing chest pressure restricts your opponent's breathing and movement while your hands remain free to isolate arms, set up chokes, or control the head. Unlike parallel positions like side control, the perpendicular alignment provides unique leverage for specific submissions like the North-South choke while making certain escapes more difficult for the bottom player.
+The strategic value of North-South top lies in its dual functionality as both a control position and a submission platform. The crushing chest pressure restricts your opponent's breathing and movement while your hands remain free to isolate arms, set up chokes, or control the head. Unlike side control, the in-line alignment provides unique leverage for specific submissions like the North-South choke while making certain escapes more difficult for the bottom player.
 
 Establishing effective North-South control requires precise weight distribution and arm control. Your chest must create continuous downward pressure across the opponent's chest and shoulders, not their stomach or hips. The pressure should restrict their rib expansion and breathing while your weight distribution prevents them from bridging effectively. Hand positioning varies based on your control strategy - you can secure underhooks, control arms directly, or establish grips for submission setups.
 
-The position serves as a critical checkpoint during guard passing sequences and transitions between dominant positions. Skilled practitioners flow seamlessly from side control to North-South to mount, using the perpendicular alignment to consolidate control or set up submissions. Understanding when to maintain North-South versus when to transition is crucial - the position excels at control and specific submissions but may not be optimal for all finishing sequences. Mastery requires balancing pressure maintenance with transition timing and submission recognition.
+The position serves as a critical checkpoint during guard passing sequences and transitions between dominant positions. Skilled practitioners flow seamlessly from side control to North-South to mount, using the in-line alignment to consolidate control or set up submissions. Understanding when to maintain North-South versus when to transition is crucial - the position excels at control and specific submissions but may not be optimal for all finishing sequences. Mastery requires balancing pressure maintenance with transition timing and submission recognition.
 
 **Other side**: [[Positions/North-South/Bottom|North-South from the bottom]] · **Both sides**: [[Positions/North-South|North-South]]
 
@@ -246,7 +246,7 @@ The position serves as a critical checkpoint during guard passing sequences and 
 
 <p class="section-subtitle">What is North-South (Top)?</p>
 
-- Top player's chest maintains continuous downward pressure across bottom player's chest and shoulder area, with body weight distributed to compress their rib cage and restrict breathing while heads align perpendicular to each other
+- Top player's chest maintains continuous downward pressure across bottom player's chest and shoulder area, with body weight distributed to compress their rib cage and restrict breathing while the two bodies lie in one line, the top player's head over the bottom player's belly
 - Top player's hips remain relatively low and base-wide to prevent bridging escapes, with weight forward over opponent's upper body rather than sitting back toward their legs where control weakens significantly
 - Top player controls or restricts bottom player's arms through underhooks, overhooks, or direct arm control to prevent defensive frame creation that would create escape space and reduce pressure effectiveness
 
@@ -260,7 +260,7 @@ The position serves as a critical checkpoint during guard passing sequences and 
 <p class="section-subtitle">What do you need before playing North-South (Top)?</p>
 
 - Bottom player's back is flat on mat with guard passed or position entered from side control
-- Top player has achieved perpendicular body alignment with chest over opponent's chest
+- Top player has achieved in-line body alignment with chest over opponent's chest
 - Top player controls or restricts at least one of bottom player's arms
 - Top player has established base and pressure to prevent immediate escape
 

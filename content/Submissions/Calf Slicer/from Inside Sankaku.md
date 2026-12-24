@@ -204,7 +204,7 @@ The technique carries particular strategic value in competition because opponent
 
 - Chain the calf slicer with heel hook attempts to create genuine dilemmas where defending one attack exposes the other
 
-- Apply pressure gradually in training — the calf slicer produces pain faster than most opponents expect
+- Apply pressure gradually in training — the slicer can tear the calf before pain gives a warning
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)

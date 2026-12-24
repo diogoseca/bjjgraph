@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Outside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the toe hold from Outside Ashi-Garami in BJJ. Recognition cues, grip defense, escape techniques, and counter-advancement strategies for complete leg lock defense."
+description: "Your own foot is the target when the Toe Hold from Outside Ashi comes from the top. Keep your feet moving, strip the grip or turn your hips with the twist."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend the toe hold from Outside Ashi-Garami in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Outside Ashi Defender",
-  "description": "Defend the toe hold from Outside Ashi-Garami in BJJ. Recognition cues, grip defense, escape techniques, and counter-advancement strategies for complete leg lock defense.",
+  "description": "Your own foot is the target when the Toe Hold from Outside Ashi comes from the top. Keep your feet moving, strip the grip or turn your hips with the twist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -63,7 +63,7 @@ description: "The Americana from Kesa Gatame changes your grips without giving u
     {
       "@type": "HowToStep",
       "name": "Apply Finishing Pressure for Tap",
-      "text": "Continue the paint motion with steady, incremental pressure, driving their forearm toward the mat beside their hip. The shoulder reaches end-range lateral rotation as the forearm approaches horizontal. Maintain the figure-four tension and be prepared to release immediately upon any tap signal. The finish should feel like steady mechanical pressure, not an explosive crank.",
+      "text": "Continue the paint motion with steady, incremental pressure, driving their forearm toward the mat beside their hip. The shoulder reaches end-range lateral rotation as the forearm approaches horizontal. At firm resistance in the shoulder, hold there with the figure-four tight and wait for the tap, ready to release immediately. The finish should feel like steady mechanical pressure, not an explosive crank.",
       "position": 8
     }
   ],
@@ -304,7 +304,7 @@ Executing the Americana from Kesa Gatame requires precise sequencing of grip tra
 5. **Position Arm at Ninety Degrees**: Adjust the opponent's arm so their elbow is bent at approximately ninety degrees with their forearm perpendicular to the mat. If the arm is too straight, use your chest weight to compress it into the bent position. The elbow must contact the mat firmly to serve as the fulcrum for the rotational finishing force. (Timing: 12-15 seconds)
 6. **Drive Chest Pressure and Stabilize Base**: Settle your full chest weight onto the opponent's torso to flatten them and prevent bridging or turning. Keep your hips low and heavy with the base leg posted wide. This chest pressure serves the dual purpose of positional control and restricting the opponent's breathing to limit explosive defensive movements. (Timing: 15-18 seconds)
 7. **Begin Paint Motion Toward Mat**: Slowly slide the opponent's wrist in an arc toward the mat, moving their forearm from vertical toward horizontal while keeping their elbow pinned to the mat as a stationary fulcrum. The motion resembles painting a line on the mat with their fingers. Maintain constant figure-four tension throughout the movement to prevent any slack. (Timing: 18-25 seconds)
-8. **Apply Finishing Pressure for Tap**: Continue the paint motion with steady, incremental pressure, driving their forearm toward the mat beside their hip. The shoulder reaches end-range lateral rotation as the forearm approaches horizontal. Maintain the figure-four tension and be prepared to release immediately upon any tap signal. The finish should feel like steady mechanical pressure, not an explosive crank. (Timing: 25-30 seconds (slow and controlled))
+8. **Apply Finishing Pressure for Tap**: Continue the paint motion with steady, incremental pressure, driving their forearm toward the mat beside their hip. The shoulder reaches end-range lateral rotation as the forearm approaches horizontal. At firm resistance in the shoulder, hold there with the figure-four tight and wait for the tap, ready to release immediately. The finish should feel like steady mechanical pressure, not an explosive crank. (Timing: 25-30 seconds (slow and controlled))
 
 
 </section>

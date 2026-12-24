@@ -51,7 +51,7 @@ description: "The Armbar from Side Control starts by trapping the near arm. Step
     {
       "@type": "HowToStep",
       "name": "Extend hips for the finish",
-      "text": "With the arm secured and thumb pointing up, initiate the finish by lifting your hips smoothly upward while pulling their wrist toward your chest. The extension should come primarily from hip elevation, not from pulling with your arms. Apply pressure gradually and progressively, giving your training partner ample time to tap. Squeeze your knees together to prevent rolling or arm extraction. The moment you feel the elbow beginning to straighten, slow your application and be ready to release immediately upon the tap.",
+      "text": "With the arm secured and thumb pointing up, initiate the finish by lifting your hips smoothly upward while pulling their wrist toward your chest. The extension should come primarily from hip elevation, not from pulling with your arms. Apply pressure gradually and progressively, giving your training partner ample time to tap. Squeeze your knees together to prevent rolling or arm extraction. As the elbow straightens, slow down; when it is straight, hold there and wait for the tap, ready to release at once.",
       "position": 6
     }
   ],
@@ -274,7 +274,7 @@ The Armbar from Side Control represents a high-percentage submission from one of
 3. **Step over the head**: While maintaining control of the isolated arm, step your leg nearest to the opponent's head over their face. Your shin should rest across their forehead or neck area, with your knee pointing toward their far shoulder. This step must be deliberate and controlled—do not jump or rush. Keep constant downward pressure with your chest to prevent them from following you or sitting up. Your other leg may post out temporarily for base during this transition. (Timing: 1-2 seconds for controlled transition)
 4. **Secure the arm across your hips**: Bring the opponent's arm across your lower abdomen and hips with their thumb pointing upward. Grip their wrist with both hands, pulling it tight to your body. Your legs should now be in position with one leg across their face and the other positioned to control their far side. Ensure the back of their elbow (tricep side) presses against your hips, not the front. Pinch your knees together to control their head and prevent them from turning into you. (Timing: 1-2 seconds to secure proper position)
 5. **Position hips perpendicular**: Adjust your body position so your hips are perpendicular to the opponent's torso, forming a T-shape. Your back should be near or on the mat with the opponent's arm extended across your hips. Ensure your hips are as high on their shoulder as possible while maintaining control. The opponent's elbow should be positioned directly over your hip bones, creating the fulcrum point for the submission. Keep their wrist pulled tight to your chest. (Timing: 1 second adjustment)
-6. **Extend hips for the finish**: With the arm secured and thumb pointing up, initiate the finish by lifting your hips smoothly upward while pulling their wrist toward your chest. The extension should come primarily from hip elevation, not from pulling with your arms. Apply pressure gradually and progressively, giving your training partner ample time to tap. Squeeze your knees together to prevent rolling or arm extraction. The moment you feel the elbow beginning to straighten, slow your application and be ready to release immediately upon the tap. (Timing: 3-5 seconds of progressive pressure)
+6. **Extend hips for the finish**: With the arm secured and thumb pointing up, initiate the finish by lifting your hips smoothly upward while pulling their wrist toward your chest. The extension should come primarily from hip elevation, not from pulling with your arms. Apply pressure gradually and progressively, giving your training partner ample time to tap. Squeeze your knees together to prevent rolling or arm extraction. As the elbow straightens, slow down; when it is straight, hold there and wait for the tap, ready to release at once. (Timing: 3-5 seconds of progressive pressure)
 
 
 </section>
@@ -346,7 +346,7 @@ The Armbar from Side Control represents a high-percentage submission from one of
 ### 7. Releasing control too early in training
 
 - **Consequence**: Creates unsafe training habits and potential for injury if timing is misjudged
-- **Correction**: Maintain all control positions and pressure until the tap is complete and acknowledged. Only then release in the prescribed protocol. Never rush the release.
+- **Correction**: At the first tap take all pressure off at once, then lower your hips, open your legs, and guide the arm down with your hands so that it does not drop.
 
 
 

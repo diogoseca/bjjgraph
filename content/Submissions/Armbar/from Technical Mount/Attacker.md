@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Technical Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the Armbar from Technical Mount with precision. Step-by-step attacking guide covering arm isolation, swing-over mechanics, hip positioning, grip sequences, and finishing pressure for this high-percentage BJJ submission."
+description: "In Technical Mount the Armbar starts with both hands on wrist and elbow. Move your hips close to the shoulder, swing a leg over the face and clamp your knees."
 ---
 
 
@@ -85,7 +85,7 @@ description: "Execute the Armbar from Technical Mount with precision. Step-by-st
       "name": "From technical mount, what indicates the armbar is at the breaking point and you must slow down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's arm reaching near-full extension with visible muscle trembling as they resist, the defender's body beginning to lift off the mat as they follow the pressure, any audible popping or clicking from the elbow joint, sudden loss of resistance indicating potential ligament failure, and the defender's verbal or physical expressions of pain. The elbow reaches its breaking point within 2-3 degrees of full extension under load. As the attacker, you must apply pressure slowly enough to recognize these signs and allow adequate tap time before injury occurs."
+        "text": "Key indicators include the opponent's arm reaching near-full extension with visible muscle trembling as they resist and the defender's body beginning to lift off the mat as they follow the pressure. A popping or clicking sound, a sudden loss of resistance or an expression of pain comes too late: the ligament may already be damaged. The elbow reaches its breaking point within 2-3 degrees of full extension under load. As the attacker, stop adding pressure at the first sign, hold, and wait for the tap."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the Armbar from Technical Mount with precision. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Technical Mount Attacker",
-  "description": "Execute the Armbar from Technical Mount with precision. Step-by-step attacking guide covering arm isolation, swing-over mechanics, hip positioning, grip sequences, and finishing pressure for this high-percentage BJJ submission.",
+  "description": "In Technical Mount the Armbar starts with both hands on wrist and elbow. Move your hips close to the shoulder, swing a leg over the face and clamp your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

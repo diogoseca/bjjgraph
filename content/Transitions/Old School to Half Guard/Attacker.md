@@ -4,7 +4,7 @@
 
 ---
 title: "Old School to Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Old School to Half Guard transition in BJJ. Step-by-step guide to safely release lockdown and recover standard half guard for diverse offensive options."
+description: "In Old School to Half Guard you never let go of everything at once. Keep their leg between yours throughout, and shrimp away once the knee shield is in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Old School to Half Guard transition in BJJ. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School to Half Guard Attacker",
-  "description": "Execute the Old School to Half Guard transition in BJJ. Step-by-step guide to safely release lockdown and recover standard half guard for diverse offensive options.",
+  "description": "In Old School to Half Guard you never let go of everything at once. Keep their leg between yours throughout, and shrimp away once the knee shield is in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

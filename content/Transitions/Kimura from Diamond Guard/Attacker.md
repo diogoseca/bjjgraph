@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Diamond Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Kimura from Diamond Guard as the bottom player. Step-by-step guide to converting overhook control into Kimura grip for sweeps and submissions from closed guard."
+description: "The Kimura from Diamond Guard never lets go of the overhook. Once the grip is locked, open your guard, hip escape for angle and sweep off your outside foot."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Kimura from Diamond Guard as the bottom player. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Diamond Guard Attacker",
-  "description": "Execute the Kimura from Diamond Guard as the bottom player. Step-by-step guide to converting overhook control into Kimura grip for sweeps and submissions from closed guard.",
+  "description": "The Kimura from Diamond Guard never lets go of the overhook. Once the grip is locked, open your guard, hip escape for angle and sweep off your outside foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

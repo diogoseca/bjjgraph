@@ -4,7 +4,7 @@
 
 ---
 title: "Backside 50-50 Entry from Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Backside 50-50 Entry from Inside Ashi Garami with precise rotation mechanics, leg threading sequences, and consolidation strategies for dominant control."
+description: "In the Backside 50-50 Entry from Ashi, the tangled leg is your pivot. Drive your hips forward, withdraw the inside leg and circle behind without losing hold."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Backside 50-50 Entry from Inside Ashi Garami with prec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backside 50-50 Entry from Ashi Attacker",
-  "description": "Execute the Backside 50-50 Entry from Inside Ashi Garami with precise rotation mechanics, leg threading sequences, and consolidation strategies for dominant control.",
+  "description": "In the Backside 50-50 Entry from Ashi, the tangled leg is your pivot. Drive your hips forward, withdraw the inside leg and circle behind without losing hold.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

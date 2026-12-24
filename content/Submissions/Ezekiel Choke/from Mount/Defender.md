@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip setups, prevent forearm placement, and counter with bridge sweeps exploiting the attacker's arm commitment."
+description: "Under Mount, the Ezekiel Choke ties up both of the attacker's arms. Block the forearm at your throat with both hands, then bridge while they cannot post."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Mount Defender",
-  "description": "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip setups, prevent forearm placement, and counter with bridge sweeps exploiting the attacker's arm commitment.",
+  "description": "Under Mount, the Ezekiel Choke ties up both of the attacker's arms. Block the forearm at your throat with both hands, then bridge while they cannot post.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -51,7 +51,7 @@ description: "The Armbar from Back grows out of choke defense. Take the arm they
     {
       "@type": "HowToStep",
       "name": "Complete the finish with hip extension",
-      "text": "Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly and progressively until opponent taps.",
+      "text": "Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly; when the arm is straight, hold there and wait for the tap.",
       "position": 6
     }
   ],
@@ -79,7 +79,7 @@ description: "The Armbar from Back grows out of choke defense. Take the arm they
       "name": "What is the minimum time you should take to apply an armbar from back in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should take a minimum of 3-5 seconds to apply the armbar progressively in training. This slow, controlled application allows your training partner sufficient time to recognize the submission, feel the pressure building, and tap safely before injury occurs. Explosive or fast armbars should only be used in competition, never in training, as they dramatically increase injury risk and violate training safety protocols."
+        "text": "You should take a minimum of 3-5 seconds to apply the armbar progressively in training. This slow, controlled application allows your training partner sufficient time to recognize the submission, feel the pressure building, and tap safely before injury occurs. Explosive armbars dramatically increase injury risk: in competition you may extend sooner, but steadily and never with a jerk."
       }
     },
     {
@@ -311,7 +311,7 @@ The Armbar from Back Control represents one of the most devastating finishing se
 3. **Isolate the defending arm**: As opponent grips their hands together or grabs your choking arm, use your non-choking hand to grip their defending wrist. If they're using a grip break defense, wait for the moment when one arm extends slightly. Cup their wrist from underneath with your palm up, thumb on the inside of their wrist. Your choking arm wraps over their shoulder to help control the isolated arm. (Timing: 1-2 seconds to establish wrist control)
 4. **Transition leg position while maintaining back control**: Remove the top hook (the hook on the same side as the arm you're attacking) and swing that leg over opponent's head, placing the shin across their face and upper chest. Keep your bottom hook in and hip glued to opponent's back to prevent them from rolling away. Your body should rotate slightly, but your hips stay heavy on their back. (Timing: 2-3 seconds for smooth leg transition)
 5. **Secure arm position with both hands and proper alignment**: Grip opponent's wrist with both hands in a C-grip configuration (thumbs together, fingers wrapped around their wrist). Pull the arm tight to your chest, ensuring their thumb points upward toward the ceiling. This alignment is critical—if their thumb points down, the elbow won't properly extend. Keep the arm tight across your chest, with their tricep in contact with your sternum. (Timing: 1-2 seconds to establish two-handed wrist control)
-6. **Complete the finish with hip extension**: Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly and progressively until opponent taps. (Timing: 3-5 seconds minimum for safe application)
+6. **Complete the finish with hip extension**: Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly; when the arm is straight, hold there and wait for the tap. (Timing: 3-5 seconds minimum for safe application)
 
 
 </section>
@@ -368,7 +368,7 @@ The Armbar from Back Control represents one of the most devastating finishing se
 ### 4. Jerking or spiking the armbar explosively in training
 
 - **Consequence**: CRITICAL INJURY RISK: Can cause immediate elbow dislocation, ligament rupture, or permanent joint damage to training partner
-- **Correction**: ALWAYS apply armbars slowly and progressively in training, taking minimum 3-5 seconds to reach full extension. Save explosive finishes for competition only. Your training partner's safety is paramount.
+- **Correction**: ALWAYS apply armbars slowly and progressively in training, taking minimum 3-5 seconds to reach full extension. In competition too, extend steadily and never with a jerk. Your training partner's safety is paramount.
 
 ### 5. Knees too far apart, allowing opponent to pull arm free
 

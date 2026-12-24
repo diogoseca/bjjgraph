@@ -93,7 +93,7 @@ description: "The Toe Hold from Saddle is a second threat behind the Heel Hook. 
       "name": "What physical indicators tell you the toe hold is reaching the breaking point and a tap is imminent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's foot beginning to rotate past its natural range of motion, visible tension in the ankle joint area, the opponent's body stiffening as they instinctively try to resist the rotation, and increasing defensive urgency in their grip fighting. You may also feel the structural resistance of the joint change from elastic resistance to a harder end-feel. At any of these signs, maintain pressure but do not increase it sharply, giving the opponent time to tap."
+        "text": "Key indicators include the opponent's foot nearing the end of its natural range of motion, visible tension in the ankle joint area, the opponent's body stiffening as they instinctively try to resist the rotation, and increasing defensive urgency in their grip fighting. You may also feel the structural resistance of the joint change from elastic resistance to a harder end-feel. At any of these signs, hold the pressure without increasing it, and wait for the tap."
       }
     },
     {

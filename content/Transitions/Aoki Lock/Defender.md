@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Aoki Lock (defender): Treat an outward-turned foot caught by the upper body as a rotational lock rather than an ordinary straight ankle lock. Hand fight and recover foot position before the attacker connects around the foot."
+description: "Treat the Aoki Lock as a twist on your foot, not as a straight ankle lock. Fight the hands before they close, and never turn your body without the leg."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Aoki Lock (defender): Treat an outward-turned foot caught by the u
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock Defender",
-  "description": "Aoki Lock (defender): Treat an outward-turned foot caught by the upper body as a rotational lock rather than an ordinary straight ankle lock. Hand fight and recover foot position before the attacker connects around the foot.",
+  "description": "Treat the Aoki Lock as a twist on your foot, not as a straight ankle lock. Fight the hands before they close, and never turn your body without the leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

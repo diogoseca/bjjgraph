@@ -51,7 +51,7 @@ description: "With the Outside Heel Hook from Outside Ashi-Garami, your near han
     {
       "@type": "HowToStep",
       "name": "Apply controlled lateral rotation",
-      "text": "While maintaining hip extension, rotate the heel laterally toward the outside of the opponent's knee using your entire upper body, not just your arms. The rotation should be slow, progressive, and controlled over a minimum of 5-7 seconds in training. Feel for the breaking point and stop immediately upon tap. The lateral rotation attacks the LCL and ACL simultaneously.",
+      "text": "While maintaining hip extension, rotate the heel laterally toward the outside of the opponent's knee using your entire upper body, not just your arms. The rotation should be slow, progressive, and controlled over a minimum of 5-7 seconds in training. When the slack is gone, hold there and wait for the tap. The lateral rotation attacks the LCL and ACL simultaneously.",
       "position": 6
     }
   ],
@@ -291,7 +291,7 @@ Attacking the outside heel hook from outside ashi-garami requires establishing p
 3. **Clamp elbows to ribcage**: Pull both elbows tight against your ribcage to eliminate any gap between your arms and body. This connects the heel hook grip to your core, ensuring that torso rotation translates directly into rotational pressure on the heel. Loose elbows allow the opponent to create space and strip the grip before the finish. (Timing: Immediate)
 4. **Tighten the leg triangle**: Squeeze your figure-four leg configuration by pulling your inside foot back toward your buttocks and pressing your outside leg down across their thigh. This eliminates the last remaining space and prevents the opponent from extracting their leg during the finishing sequence. The legs provide the positional anchor while your upper body executes the submission. (Timing: Simultaneous with step 3)
 5. **Initiate hip extension**: Drive your hips forward toward the opponent's trapped leg, creating extension pressure that straightens their leg against your body. This hip extension is the primary power source for the heel hook - it locks their leg in a straight line that cannot absorb rotational force. Without hip extension, the submission lacks the structural pressure needed to finish. (Timing: 2-3 seconds progressive drive)
-6. **Apply controlled lateral rotation**: While maintaining hip extension, rotate the heel laterally toward the outside of the opponent's knee using your entire upper body, not just your arms. The rotation should be slow, progressive, and controlled over a minimum of 5-7 seconds in training. Feel for the breaking point and stop immediately upon tap. The lateral rotation attacks the LCL and ACL simultaneously. (Timing: 5-7 seconds minimum progressive rotation)
+6. **Apply controlled lateral rotation**: While maintaining hip extension, rotate the heel laterally toward the outside of the opponent's knee using your entire upper body, not just your arms. The rotation should be slow, progressive, and controlled over a minimum of 5-7 seconds in training. When the slack is gone, hold there and wait for the tap. The lateral rotation attacks the LCL and ACL simultaneously. (Timing: 5-7 seconds minimum progressive rotation)
 
 
 </section>

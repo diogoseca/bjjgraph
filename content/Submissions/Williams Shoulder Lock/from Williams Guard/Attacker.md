@@ -51,7 +51,7 @@ description: "The Williams Shoulder Lock from Williams Guard rotates the shoulde
     {
       "@type": "HowToStep",
       "name": "Finish with Progressive Pressure",
-      "text": "Complete the submission by continuing gradual internal rotation while maintaining all control points. The finish comes from sustained increasing pressure not sudden force. Watch for tap signals continuously as the opponent should feel progressive discomfort building steadily with clear opportunity to tap.",
+      "text": "Complete the submission by continuing gradual internal rotation while maintaining all control points. The finish comes from slow, steady pressure, not sudden force. When you feel firm resistance in the joint, hold there and wait for the tap. Watch for tap signals continuously, and do not count on pain to warn your partner.",
       "position": 6
     },
     {
@@ -278,7 +278,7 @@ The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint th
 3. **Pin Elbow to Chest**: Pull the opponent's elbow tight against your sternum using the figure-four grip. This creates the fulcrum point for the shoulder lock—their elbow becomes the pivot around which their shoulder rotates internally as the forearm is driven upward. Without this pinning action the lock lacks sufficient mechanical advantage to generate finishing pressure. (Timing: 3-5 seconds)
 4. **Engage Core and Begin Rotation**: Engage your entire posterior chain—core, hips, and legs—to begin rotating the opponent's shoulder internally, driving the forearm upward and the humerus rearward. The movement is a controlled progressive squeeze rather than a sudden jerk. Think of tightening a wrench slowly as the pressure builds through your body structure rather than through arm strength alone. (Timing: 5-8 seconds)
 5. **Close Escape Angles with Leg Pressure**: As you apply rotational pressure use your legs to prevent the opponent from circling away or driving forward to relieve pressure. Your outside leg controls their hip while your inside leg frames against their shoulder or armpit. These frames ensure the opponent cannot change angle to neutralize the torque. (Timing: 6-10 seconds)
-6. **Finish with Progressive Pressure**: Complete the submission by continuing gradual internal rotation while maintaining all control points. The finish comes from sustained increasing pressure not sudden force. Watch for tap signals continuously as the opponent should feel progressive discomfort building steadily with clear opportunity to tap. (Timing: 8-15 seconds)
+6. **Finish with Progressive Pressure**: Complete the submission by continuing gradual internal rotation while maintaining all control points. The finish comes from slow, steady pressure, not sudden force. When you feel firm resistance in the joint, hold there and wait for the tap. Watch for tap signals continuously, and do not count on pain to warn your partner. (Timing: 8-15 seconds)
 7. **Monitor and Release Safely**: Throughout the finish maintain verbal awareness and watch for all tap signals including verbal and physical taps. The moment any tap signal occurs immediately stop rotational pressure and guide the arm back to a neutral anatomical position slowly. Never release suddenly as this can injure an already-stressed joint. (Timing: Immediate on tap)
 
 

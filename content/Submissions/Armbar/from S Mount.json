@@ -157,7 +157,7 @@
   ],
   "attacker": {
     "name": "from S Mount Attacker",
-    "description": "Execute the Armbar from S Mount with precision. Step-by-step finishing mechanics, grip sequences, counter-responses, and progressive training methods for this high-percentage submission.",
+    "description": "For the Armbar from S Mount, pin their free arm to the chest and break any clasped hands. Keep your hips tight to the shoulder until you lean back.",
     "overview": "Attacking the armbar from S Mount is among the most mechanically advantageous submissions in Brazilian Jiu-Jitsu. The position provides a pre-built fulcrum at the opponent's shoulder, leg control over their head and torso, and arm isolation that makes the finish nearly inevitable when proper technique is applied. The attacker's primary focus shifts from positional setup to finishing execution—controlling the wrist, squeezing the knees for retention, and applying progressive hip extension to hyperextend the elbow joint.\n\nThe key to high-percentage finishing from S Mount lies in maintaining continuous control throughout the entire sequence. The wrist grip is non-negotiable from setup through tap. The knees must remain squeezed to prevent the opponent from pulling the arm free. And the hip-to-shoulder connection must stay tight until the moment you lean back to finish, ensuring no space exists for defensive movement. Rushing any phase—particularly releasing wrist control to adjust position or leaning back before the arm is fully extended across your hips—is the primary cause of failed armbar attempts from this dominant position.",
     "key_principles": [
       "Maintain continuous two-on-one wrist control from arm isolation through submission finish",
@@ -328,9 +328,9 @@
       },
       {
         "question": "What are the breaking point indicators that tell you the submission is close to causing injury?",
-        "answer": "The primary indicators include the opponent's arm reaching near-full extension with visible muscle trembling as they resist, any audible popping or clicking sound from the elbow joint, sudden loss of resistance indicating ligament failure, and the opponent's verbal or physical expressions of pain. The elbow reaches its breaking point within 2-3 degrees of full extension under load. As the attacker, you must apply pressure slowly enough to recognize these signs and allow adequate tap time before injury occurs.",
+        "answer": "The sign to act on is the opponent's arm reaching near-full extension with visible muscle trembling as they resist. A popping or clicking sound, a sudden loss of resistance or an expression of pain comes too late: the ligament may already be damaged. The elbow reaches its breaking point within 2-3 degrees of full extension under load. As the attacker, stop adding pressure at the first sign, hold, and wait for the tap.",
         "safety_critical": true,
-        "answer_line": "Popping sound or sudden give",
+        "answer_line": "Arm almost straight and trembling",
         "distractors": {
           "plausible": [
             "Opponent's face flushes red",
@@ -441,13 +441,13 @@
       },
       {
         "question": "Your partner hasn't tapped but you feel their elbow at its limit — what is the correct procedure?",
-        "answer": "Stop applying additional pressure immediately and hold the current position without releasing. Verbally ask your partner if they want to tap. If they do not respond or seem unaware of the danger, release the submission entirely and communicate that the armbar was fully locked. Never continue applying pressure past the point where you feel structural resistance decreasing—this indicates ligament failure is beginning. In training, your partner's safety always takes priority over finishing the submission. Report any unusual sounds or feelings to your instructor immediately.",
+        "answer": "Stop applying additional pressure immediately and hold the current position. Verbally ask your partner if they want to tap. If they do not respond or seem unaware of the danger, release the submission entirely and communicate that the armbar was fully locked. Do not keep adding until the resistance drops: by then the ligament is already failing. If it drops, let go at once. In training, your partner's safety always takes priority over finishing the submission. Report any unusual sounds or feelings to your instructor immediately.",
         "safety_critical": true,
         "answer_line": "Stop, hold, ask, then release",
         "distractors": {
           "plausible": [
             "Ease pressure, finish slowly",
-            "Release instantly without warning"
+            "Lift a little to test the joint"
           ],
           "trap": [
             "Keep applying until they tap"
@@ -477,10 +477,10 @@
   },
   "defender": {
     "name": "from S Mount Defender",
-    "description": "Defend and escape the Armbar from S Mount in BJJ. Recognition cues, arm protection strategies, escape timing, and survival techniques against this high-percentage submission.",
-    "overview": "Defending the armbar from S Mount is one of the most challenging defensive scenarios in Brazilian Jiu-Jitsu, as the attacker has already established the dominant position and arm isolation that precedes the finish. The defender's priority hierarchy is strict: protect the trapped arm first by keeping it bent and gripped to the body, control the attacker's near leg to prevent full step-over completion, and create escape opportunities through precisely timed hip movement during the attacker's transitions.\n\nThe critical defensive principle is that a bent arm cannot be armbarred. As long as the defender maintains their elbow at 90 degrees or greater with the hand gripping their own collar, lapel, or opposite shoulder, the attacker cannot complete the hyperextension. Every defensive action—framing, escaping, grip fighting—must be performed while maintaining this bent-arm protection. The moment the arm straightens under the attacker's control, the submission is functionally complete and the tap becomes inevitable. Understanding this timing distinction between defensible and finished is the foundation of armbar survival from S Mount.",
+    "description": "The Armbar from S Mount finds your arm already isolated. Keep it bent, grip your own collar, then bridge and turn to face them or hip escape to their legs.",
+    "overview": "Defending the armbar from S Mount is one of the most challenging defensive scenarios in Brazilian Jiu-Jitsu, as the attacker has already established the dominant position and arm isolation that precedes the finish. The defender's priority hierarchy is strict: protect the trapped arm first by keeping it bent and gripped to the body, control the attacker's near leg to prevent full step-over completion, and create escape opportunities through precisely timed hip movement during the attacker's transitions.\n\nThe critical defensive principle is that a bent arm cannot be armbarred. As long as the defender keeps their elbow bent at a right angle or tighter with the hand gripping their own collar, lapel, or opposite shoulder, the attacker cannot complete the hyperextension. Every defensive action—framing, escaping, grip fighting—must be performed while maintaining this bent-arm protection. The moment the arm straightens under the attacker's control, the submission is functionally complete and the tap becomes inevitable. Understanding this timing distinction between defensible and finished is the foundation of armbar survival from S Mount.",
     "key_principles": [
-      "Keep the trapped arm bent at 90 degrees or greater at all times—a straight arm is an armbar",
+      "Keep the trapped arm bent at a right angle or tighter at all times—a straight arm is an armbar",
       "Grip your own collar or lapel with the trapped hand to create a structural connection that resists extension",
       "Use your free hand to control the attacker's near leg, preventing full step-over and armbar completion",
       "Time escape attempts during the attacker's grip transitions or weight shifts, not during settled control",
@@ -571,7 +571,7 @@
     "flashcards": [
       {
         "question": "S Mount, you feel the armbar being set up: what do you do first?",
-        "answer": "Immediately grip your own collar or lapel with the trapped hand, keeping the elbow bent at 90 degrees or greater. This bent-arm position is structurally resistant to extension and buys time for secondary defensive actions. The grip must be established before the attacker secures full wrist control—once they have two-on-one on your wrist with the arm extended, the submission is effectively complete.",
+        "answer": "Immediately grip your own collar or lapel with the trapped hand, keeping the elbow bent at a right angle or tighter. This bent-arm position is structurally resistant to extension and buys time for secondary defensive actions. The grip must be established before the attacker secures full wrist control—once they have two-on-one on your wrist with the arm extended, the submission is effectively complete.",
         "safety_critical": true,
         "answer_line": "Grip own collar, bend elbow",
         "distractors": {

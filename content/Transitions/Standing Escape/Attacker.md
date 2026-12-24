@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Standing Escape (attacker): The escaping top player faces a bottom guard player whose high legs control the head. One arm is isolated by the New York and neck-clearing sequence. Address the head-and-arm enclosure before rising; stop and tap if the neck or isolated arm is already loaded."
+description: "In the Standing Escape, do not rise while your neck is loaded. Make slack at their hip and thigh, bring your forearm frames back inside and stand facing them."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Standing Escape (attacker): The escaping top player faces a bottom
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape Attacker",
-  "description": "Standing Escape (attacker): The escaping top player faces a bottom guard player whose high legs control the head. One arm is isolated by the New York and neck-clearing sequence. Address the head-and-arm enclosure before rising; stop and tap if the neck or isolated arm is already loaded.",
+  "description": "In the Standing Escape, do not rise while your neck is loaded. Make slack at their hip and thigh, bring your forearm frames back inside and stand facing them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

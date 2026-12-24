@@ -220,7 +220,7 @@ From a system perspective, the arm-in guillotine connects directly to the broade
 
 - Address the choke grip before attempting to change levels or stand up, since standing into a locked arm-in guillotine dramatically increases finishing pressure
 
-- Consider the Von Flue counter-choke when the attacker pulls guard with the arm-in locked, driving your shoulder into their neck to reverse the choking pressure
+- When the attacker pulls guard with the arm-in locked, consider the Von Flue counter-choke only after you have passed their legs: from side control your shoulder in their neck reverses the choking pressure
 
 
 ### Recognition Cues
@@ -242,7 +242,7 @@ From a system perspective, the arm-in guillotine connects directly to the broade
 
 - **Posture up explosively while driving your trapped-arm shoulder into the attacker's chest, using your free arm to post on the mat and your legs to generate upward driving force** - When: When the attacker has not yet pulled guard and is attempting to finish from standing or sprawled position. Works best when you still have a solid base with your feet underneath you.
 
-- **Apply Von Flue counter-choke by driving your free shoulder into the attacker's neck while stacking your weight forward and walking hips to the choking-arm side** - When: When the attacker has pulled closed guard with the arm-in guillotine and you are in their guard with the choke applied but not yet producing unconsciousness. Requires being in their closed guard.
+- **Pass the attacker's legs to the side away from the choking arm, then apply the Von Flue counter-choke by driving your free shoulder into their neck** - When: When the attacker has pulled guard with the arm-in guillotine, the choke is not yet tight and their legs are open or can be opened. Requires getting past the legs first.
 
 
 </section>

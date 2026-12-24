@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Mounted Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the belly down armbar finish from mounted triangle. Recognition cues, prevention strategies, and survival techniques for this high-danger submission."
+description: "A grip on your wrist warns of the Belly Down Armbar from Mounted Triangle. Bend the trapped arm to your ribs and follow their turn to recover guard."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend and escape the belly down armbar finish from mounted triang
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Mounted Triangle Defender",
-  "description": "Defend and escape the belly down armbar finish from mounted triangle. Recognition cues, prevention strategies, and survival techniques for this high-danger submission.",
+  "description": "A grip on your wrist warns of the Belly Down Armbar from Mounted Triangle. Bend the trapped arm to your ribs and follow their turn to recover guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

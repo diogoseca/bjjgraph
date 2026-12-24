@@ -57,7 +57,7 @@ description: "Execute the Armbar from High Mount in BJJ. Step-by-step mechanics 
     {
       "@type": "HowToStep",
       "name": "Elevate hips for controlled finish",
-      "text": "With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure progressively and steadily, giving your training partner time to recognize the submission and tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure.",
+      "text": "With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure.",
       "position": 7
     }
   ],
@@ -316,7 +316,7 @@ Attacking the Armbar from High Mount is a systematic process that begins well be
 4. **Swing your far leg over the defender's head**: Using your posted hand and planted foot as a stable base, swing your far leg over the defender's face and head in a controlled arc. The leg should clear the head completely and the calf should land across the defender's throat and upper chest area. Keep the swing tight to your body to avoid losing balance or creating space for the defender to sit up or turn away. (Timing: 1-2 seconds for leg swing)
 5. **Sit back while pinching knees together**: Lower your hips to the mat while maintaining the trapped arm between your thighs. Pinch your knees together firmly to control the arm angle and prevent the defender from rotating their elbow to escape. Your sitting motion should be controlled and progressive—do not throw yourself backward as this creates space for escape. The defender's thumb should be pointing toward the ceiling. (Timing: 2-3 seconds for controlled descent)
 6. **Secure the arm across your chest with both hands**: Clasp both hands around the defender's wrist, pulling the arm tight to your chest just below your chin. The arm should be positioned so the elbow joint rests directly against your hip line. Verify that the defender's thumb is pointing upward and that the elbow crease faces your hips. This alignment ensures the hyperextension force is applied correctly to the joint. (Timing: 1-2 seconds for grip consolidation)
-7. **Elevate hips for controlled finish**: With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure progressively and steadily, giving your training partner time to recognize the submission and tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure. (Timing: 2-4 seconds for controlled application)
+7. **Elevate hips for controlled finish**: With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure. (Timing: 2-4 seconds for controlled application)
 
 
 </section>

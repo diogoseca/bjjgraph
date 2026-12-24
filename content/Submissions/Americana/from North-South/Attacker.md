@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from North-South Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Your ribcage in North-South holds their elbow while your hands build the Americana. Keep your chest on theirs and increase the arc if no tap comes."
+description: "In North-South your ribcage holds their elbow while your hands build the Americana. Turn it slowly to firm resistance, then hold and wait for the tap."
 ---
 
 
@@ -56,8 +56,8 @@ description: "Your ribcage in North-South holds their elbow while your hands bui
     },
     {
       "@type": "HowToStep",
-      "name": "Increase Leverage if Needed",
-      "text": "If the initial arc does not produce a tap, increase the rotational force by slightly walking your base toward the defender's head to change the attack angle on the shoulder joint. Press your chest more heavily onto the pinned elbow to prevent any upward escape of the arm. Maintain constant awareness of the defender's tap signals throughout this intensification phase.",
+      "name": "Check the Lock if No Tap Comes",
+      "text": "If you feel firm resistance in the joint, add no force: hold there and wait for the tap. If the arm still turns freely, the elbow has slipped: press your chest onto it, walk your base slightly toward the defender's head, and turn slowly again. Watch for tap signals throughout.",
       "position": 7
     }
   ],
@@ -130,7 +130,7 @@ description: "Your ribcage in North-South holds their elbow while your hands bui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from North-South Attacker",
-  "description": "Your ribcage in North-South holds their elbow while your hands build the Americana. Keep your chest on theirs and increase the arc if no tap comes.",
+  "description": "In North-South your ribcage holds their elbow while your hands build the Americana. Turn it slowly to firm resistance, then hold and wait for the tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -226,7 +226,7 @@ description: "Your ribcage in North-South holds their elbow while your hands bui
 
 <section id="overview" class="content-section">
 
-Attacking with the Americana from North-South requires capitalizing on the crushing chest pressure inherent to the position while isolating the defender's near arm for the figure-four lock. The perpendicular body alignment creates a unique angle of attack where your ribcage weight naturally pins the defender's elbow while you secure the wrist and rotate the shoulder into submission. Success depends on maintaining positional dominance throughout the entire attack sequence, because any loss of chest pressure during the grip work allows defensive escapes. The key mechanical insight is that your body structure generates the finishing force, not your arms.
+Attacking with the Americana from North-South requires capitalizing on the crushing chest pressure inherent to the position while isolating the defender's near arm for the figure-four lock. The in-line body alignment creates a unique angle of attack where your ribcage weight naturally pins the defender's elbow while you secure the wrist and rotate the shoulder into submission. Success depends on maintaining positional dominance throughout the entire attack sequence, because any loss of chest pressure during the grip work allows defensive escapes. The key mechanical insight is that your body structure generates the finishing force, not your arms.
 
 **From Position**: [[Positions/North-South]] (Top)
 
@@ -316,7 +316,7 @@ Attacking with the Americana from North-South requires capitalizing on the crush
 4. **Secure Figure-Four Wrist Grip**: With the elbow pinned under your chest, use your near-side hand to control the defender's wrist with a firm C-grip wrapping around the outside. Thread your far-side arm underneath the defender's elbow and connect your palm to your own wrist, completing the figure-four configuration. Maintain chest pressure throughout this grip work to prevent arm retraction. (Timing: 2-3 seconds for grip work)
 5. **Position Arm for Rotation**: With the figure-four secured, ensure the defender's upper arm sits perpendicular to their body with the elbow at approximately ninety degrees of flexion. If their arm is too straight, use the figure-four leverage to bend it to the proper angle. The elbow must remain pinned at or below shoulder level for the rotational mechanics to work effectively. (Timing: 1-2 seconds adjustment)
 6. **Apply Paint-Brush Finish**: Drive the defender's hand toward the mat in a smooth controlled arc by rotating your grip assembly while maintaining the elbow pin. The motion resembles painting a fence where the hand moves in a semicircular path toward the mat while the elbow stays fixed. Apply pressure progressively over three to five seconds allowing time for the defender to recognize danger and tap safely. (Timing: 3-5 seconds to finish)
-7. **Increase Leverage if Needed**: If the initial arc does not produce a tap, increase the rotational force by slightly walking your base toward the defender's head to change the attack angle on the shoulder joint. Press your chest more heavily onto the pinned elbow to prevent any upward escape of the arm. Maintain constant awareness of the defender's tap signals throughout this intensification phase. (Timing: 2-3 seconds additional pressure)
+7. **Check the Lock if No Tap Comes**: If you feel firm resistance in the joint, add no force: hold there and wait for the tap. If the arm still turns freely, the elbow has slipped: press your chest onto it, walk your base slightly toward the defender's head, and turn slowly again. Watch for tap signals throughout. (Timing: Hold, without adding pressure)
 
 
 </section>
@@ -343,7 +343,7 @@ Attacking with the Americana from North-South requires capitalizing on the crush
 - **Straightening the trapped arm to prevent figure-four completion** (Effectiveness: High) - Your Response: Transition to an armbar attempt by hooking their straightened wrist and rotating to attack the extended elbow. The straight arm from North-South provides excellent armbar leverage since your chest is already positioned near their elbow. → Leads to [[Positions/North-South]]
 - **Gripping own shorts or connecting hands to resist shoulder rotation** (Effectiveness: Medium) - Your Response: Increase chest pressure to compress the defensive grip point, or reposition your figure-four higher on their wrist for increased peeling leverage. Alternatively switch to a kimura by reversing the attack direction, which often breaks the defensive connection. → Leads to [[Positions/North-South]]
 - **Explosive bridge to create space and retract the trapped arm** (Effectiveness: Low) - Your Response: Ride the bridge by sprawling your hips and widening your base. Maintain the figure-four grip throughout the bridge. As the defender returns to the mat after their bridge fails, immediately re-apply rotational pressure before they establish a secondary defense. → Leads to [[Positions/North-South]]
-- **Hip escaping to change body angle and reduce shoulder rotation vulnerability** (Effectiveness: Medium) - Your Response: Follow their hip escape by adjusting your perpendicular angle to maintain chest-over-elbow alignment. If they create significant space, consolidate back to North-South control before re-attacking. Their hip escape often exposes the far arm for a kimura transition. → Leads to [[Positions/Half Guard]]
+- **Hip escaping to change body angle and reduce shoulder rotation vulnerability** (Effectiveness: Medium) - Your Response: Follow their hip escape by adjusting your angle to maintain chest-over-elbow alignment. If they create significant space, consolidate back to North-South control before re-attacking. Their hip escape often exposes the far arm for a kimura transition. → Leads to [[Positions/Half Guard]]
 
 
 </section>

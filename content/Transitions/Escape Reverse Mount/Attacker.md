@@ -21,13 +21,13 @@ description: "To Escape Reverse Mount, tuck your chin, feel where their weight s
     {
       "@type": "HowToStep",
       "name": "Establish Defensive Posture",
-      "text": "Immediately tuck chin and bring both hands to defend the collar and throat area. Keep elbows tight to ribs to prevent arm isolation. This defensive shell must be maintained throughout the escape sequence as the primary protection against chokes and arm attacks from behind.",
+      "text": "Immediately pull your elbows tight to your ribs to prevent arm isolation, bring both hands close to your chest and tuck your chin. This defensive shell must be maintained throughout the escape sequence as the protection against the armbar now, and against chokes once you turn.",
       "position": 1
     },
     {
       "@type": "HowToStep",
       "name": "Assess Opponent Center of Gravity",
-      "text": "Using proprioception and feel, determine where the opponent's weight is concentrated. Identify whether they are heavy on your upper back, centered on your torso, or leaning toward your hips. This assessment determines whether to bridge, shrimp, or combine both movements for the escape initiation.",
+      "text": "Using proprioception and feel, determine where the opponent's weight is concentrated. Identify whether they are heavy on your upper chest, centered on your torso, or leaning toward your hips. This assessment determines whether to bridge, shrimp, or combine both movements for the escape initiation.",
       "position": 2
     },
     {
@@ -45,7 +45,7 @@ description: "To Escape Reverse Mount, tuck your chin, feel where their weight s
     {
       "@type": "HowToStep",
       "name": "Turn to Face Opponent",
-      "text": "As the opponent's weight shifts during the bridge, turn your shoulders and torso toward them using the space created. Lead with your inside shoulder and drive the turn with your hips. This is the critical moment where you transition from back-exposed to facing the opponent. Move decisively and commit fully to the turning direction.",
+      "text": "As the opponent's weight shifts during the bridge, turn your shoulders and torso toward them using the space created. Lead with your inside shoulder and drive the turn with your hips. This is the critical moment where you transition from flat on your back to facing the opponent. Move decisively and commit fully to the turning direction.",
       "position": 5
     },
     {
@@ -83,7 +83,7 @@ description: "To Escape Reverse Mount, tuck your chin, feel where their weight s
       "name": "What is your first priority in reverse mount bottom before starting any escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Protect your neck immediately by tucking your chin and bringing both hands to defend the collar and throat area with elbows tight to your ribs. This defensive posture must be established before any escape movement because the rear naked choke is the most immediate and dangerous threat from this position. Sacrificing neck defense for escape speed can result in a tap."
+        "text": "Pull your elbows tight to your ribs, bring both hands close to your chest and tuck your chin. This defensive posture must be established before any escape movement, because an arm away from your body is what they can attack from here: they reach behind them and fall into the armbar. The tucked chin protects your neck once you turn. Only after your arms are secure should you begin hip escapes and turning movements."
       }
     },
     {
@@ -210,7 +210,7 @@ description: "To Escape Reverse Mount, tuck your chin, feel where their weight s
 
 <section id="overview" class="content-section">
 
-As the bottom player trapped in reverse mount, your primary objective is to escape to half guard through systematic hip escapes and turning movements that exploit the inherent instability of your opponent's backward-facing position. The escape begins with neck protection and defensive posture, progresses through angle creation via hip escapes, and culminates in a controlled turn that recovers guard. Success depends on reading your opponent's weight distribution, timing your movements to their adjustments, and maintaining composure under pressure rather than panicking into explosive but poorly timed escape attempts that expose your back to hooks and chokes.
+As the bottom player trapped in reverse mount, your primary objective is to escape to half guard through systematic hip escapes and turning movements that exploit the inherent instability of your opponent's backward-facing position. The escape begins with tight elbows and a tucked chin, progresses through angle creation via hip escapes, and culminates in a controlled turn that recovers guard. Success depends on reading your opponent's weight distribution, timing your movements to their adjustments, and maintaining composure under pressure rather than panicking into explosive but poorly timed escape attempts that expose your back to hooks and chokes.
 
 **From Position**: [[Positions/Reverse Mount]] (Bottom)
 
@@ -244,7 +244,7 @@ As the bottom player trapped in reverse mount, your primary objective is to esca
 
 <p class="section-subtitle">What are the key principles for executing Escape Reverse Mount?</p>
 
-- Protect the neck first and always — chin tucked, hands guarding collar before any escape movement
+- Protect the arms first and the neck as you turn: elbows tight, hands close to the chest, chin tucked
 - Create angles through incremental hip escapes before committing to the full turn
 - Time escape movements to opponent's weight shifts and grip adjustments for maximum effectiveness
 - Trap opponent's leg during the turn to immediately establish half guard control
@@ -261,7 +261,7 @@ As the bottom player trapped in reverse mount, your primary objective is to esca
 
 <p class="section-subtitle">What do you need before attempting Escape Reverse Mount?</p>
 
-- Neck protection established with chin tucked and hands defending collar area
+- Elbows tight to the ribs, hands close to the chest, chin tucked
 - At least one hip mobile enough to initiate shrimping movement despite opponent's weight
 - Opponent has not yet inserted hooks or secured seatbelt control for back take
 - Sufficient space exists between your hips and the mat to initiate bridging or shrimping
@@ -276,11 +276,11 @@ As the bottom player trapped in reverse mount, your primary objective is to esca
 
 <p class="section-subtitle">How do you execute Escape Reverse Mount step by step?</p>
 
-1. **Establish Defensive Posture**: Immediately tuck chin and bring both hands to defend the collar and throat area. Keep elbows tight to ribs to prevent arm isolation. This defensive shell must be maintained throughout the escape sequence as the primary protection against chokes and arm attacks from behind.
-2. **Assess Opponent Center of Gravity**: Using proprioception and feel, determine where the opponent's weight is concentrated. Identify whether they are heavy on your upper back, centered on your torso, or leaning toward your hips. This assessment determines whether to bridge, shrimp, or combine both movements for the escape initiation.
+1. **Establish Defensive Posture**: Immediately pull your elbows tight to your ribs to prevent arm isolation, bring both hands close to your chest and tuck your chin. This defensive shell must be maintained throughout the escape sequence as the protection against the armbar now, and against chokes once you turn.
+2. **Assess Opponent Center of Gravity**: Using proprioception and feel, determine where the opponent's weight is concentrated. Identify whether they are heavy on your upper chest, centered on your torso, or leaning toward your hips. This assessment determines whether to bridge, shrimp, or combine both movements for the escape initiation.
 3. **Initiate Hip Escape**: Begin shrimping your hips away from the opponent's base leg, creating an angle between your torso and the mat. Use small, controlled hip movements rather than one explosive motion to avoid telegraphing the escape. Each shrimp should move your hips incrementally, building cumulative space for the turn.
 4. **Create Space with Angled Bridge**: Once sufficient angle is created through hip escapes, execute a controlled bridge to lift the opponent's weight momentarily. Direct the bridge at a 30-45 degree angle matching your hip escape direction rather than straight up, which would only return the opponent to center. The angled bridge creates displacement that facilitates the turn.
-5. **Turn to Face Opponent**: As the opponent's weight shifts during the bridge, turn your shoulders and torso toward them using the space created. Lead with your inside shoulder and drive the turn with your hips. This is the critical moment where you transition from back-exposed to facing the opponent. Move decisively and commit fully to the turning direction.
+5. **Turn to Face Opponent**: As the opponent's weight shifts during the bridge, turn your shoulders and torso toward them using the space created. Lead with your inside shoulder and drive the turn with your hips. This is the critical moment where you transition from flat on your back to facing the opponent. Move decisively and commit fully to the turning direction.
 6. **Insert Knee for Half Guard**: During the turning motion, drive your inside knee across the opponent's thigh line to trap their near leg. The knee insertion must happen simultaneously with the turn, not sequentially. Clamp your legs around their trapped leg immediately to establish half guard entanglement before they can extract the leg or re-mount.
 7. **Establish Frames and Underhook**: Once half guard is secured, immediately establish a frame against the opponent's shoulder or chest with your top arm while fighting for the underhook with your bottom arm. These upper body controls prevent the opponent from re-establishing mount or transitioning to side control pressure passing.
 8. **Consolidate Half Guard Position**: Angle your body to face the opponent fully, secure your half guard grips, and begin working your offensive half guard game. Ensure the trapped leg is secure between your legs with proper knee pinch, frames are established, and sufficient distance exists to prevent immediate pressure passing. The escape is complete when you have full offensive half guard positioning.

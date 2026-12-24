@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from front headlock in BJJ. Recognize grip changes, prevent figure-four locks, and escape to safe positions using proven defensive methods."
+description: "The Kimura from Front Headlock begins when their grip moves from your head to your near arm. Pin your elbows to your ribs and clasp your hands tight."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Kimura from front headlock in BJJ. Recognize gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Front Headlock Defender",
-  "description": "Defend against the Kimura from front headlock in BJJ. Recognize grip changes, prevent figure-four locks, and escape to safe positions using proven defensive methods.",
+  "description": "The Kimura from Front Headlock begins when their grip moves from your head to your near arm. Pin your elbows to your ribs and clasp your hands tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

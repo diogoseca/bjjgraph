@@ -4,7 +4,7 @@
 
 ---
 title: "Progression to Zombie Defender | BJJ Defense Guide | BJJ Graph"
-description: "Progression to Zombie (defender): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed."
+description: "Progression to Zombie starts with a hand working under yours. Keep a forearm between you, move the whole arm as one and get back inside before the knee hug."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Progression to Zombie (defender): Keep a useful forearm between th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Progression to Zombie Defender",
-  "description": "Progression to Zombie (defender): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed.",
+  "description": "Progression to Zombie starts with a hand working under yours. Keep a forearm between you, move the whole arm as one and get back inside before the knee hug.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

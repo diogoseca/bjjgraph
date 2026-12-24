@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami to Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the transition to leg entanglement when your opponent counters your Ashi Garami with their own leg threading. Recognition, prevention, and recovery."
+description: "In Ashi Garami to Leg Entanglement, the threat is their free leg threading in. Keep your knees pinched, block it with a knee shield or hip away."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Defend against the transition to leg entanglement when your oppone
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami to Leg Entanglement Defender",
-  "description": "Defend against the transition to leg entanglement when your opponent counters your Ashi Garami with their own leg threading. Recognition, prevention, and recovery.",
+  "description": "In Ashi Garami to Leg Entanglement, the threat is their free leg threading in. Keep your knees pinched, block it with a knee shield or hip away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

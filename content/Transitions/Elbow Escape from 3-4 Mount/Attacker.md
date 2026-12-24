@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape from 3-4 Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Elbow Escape from 3-4 Mount with proper hip mechanics, frame creation, and timing. Step-by-step guide for bottom players to recover half guard from asymmetric mount."
+description: "For the Elbow Escape from 3-4 Mount, frame with bent elbows and hold the near wrist so they cannot post. Bridge at the heavy side, then shrimp to the light one."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Elbow Escape from 3-4 Mount with proper hip mechanics,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape from 3-4 Mount Attacker",
-  "description": "Execute the Elbow Escape from 3-4 Mount with proper hip mechanics, frame creation, and timing. Step-by-step guide for bottom players to recover half guard from asymmetric mount.",
+  "description": "For the Elbow Escape from 3-4 Mount, frame with bent elbows and hold the near wrist so they cannot post. Bridge at the heavy side, then shrimp to the light one.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

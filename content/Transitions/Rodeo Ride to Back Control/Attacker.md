@@ -4,7 +4,7 @@
 
 ---
 title: "Rodeo Ride to Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Rodeo Ride to Back Control transition with systematic hook insertion, seat belt mechanics, and weight management strategies for converting turtle control into dominant back position."
+description: "In Rodeo Ride to Back Control your first hook is the anchor. Press your chest on the upper back, turn until you are in line behind them, then add the far hook."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Rodeo Ride to Back Control transition with systematic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rodeo Ride to Back Control Attacker",
-  "description": "Execute the Rodeo Ride to Back Control transition with systematic hook insertion, seat belt mechanics, and weight management strategies for converting turtle control into dominant back position.",
+  "description": "In Rodeo Ride to Back Control your first hook is the anchor. Press your chest on the upper back, turn until you are in line behind them, then add the far hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

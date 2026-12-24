@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the belly down armbar from turtle position. Learn recognition cues for the step-over, arm protection techniques, prevention timing, and escape strategies."
+description: "Two hands on your wrist in Turtle warn of the Belly Down Armbar. Keep elbows to knees, and pull the arm back or turn toward it as they step over."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend the belly down armbar from turtle position. Learn recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Turtle Defender",
-  "description": "Defend the belly down armbar from turtle position. Learn recognition cues for the step-over, arm protection techniques, prevention timing, and escape strategies.",
+  "description": "Two hands on your wrist in Turtle warn of the Belly Down Armbar. Keep elbows to knees, and pull the arm back or turn toward it as they step over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

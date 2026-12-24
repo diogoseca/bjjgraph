@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from S Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues, arm protection strategies, escape timing, and survival techniques against this high-percentage submission."
+description: "The Armbar from S Mount finds your arm already isolated. Keep it bent, grip your own collar, then bridge and turn to face them or hip escape to their legs."
 ---
 
 
@@ -59,7 +59,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
       "name": "S Mount, you feel the armbar being set up: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately grip your own collar or lapel with the trapped hand, keeping the elbow bent at 90 degrees or greater. This bent-arm position is structurally resistant to extension and buys time for secondary defensive actions. The grip must be established before the attacker secures full wrist control—once they have two-on-one on your wrist with the arm extended, the submission is effectively complete."
+        "text": "Immediately grip your own collar or lapel with the trapped hand, keeping the elbow bent at a right angle or tighter. This bent-arm position is structurally resistant to extension and buys time for secondary defensive actions. The grip must be established before the attacker secures full wrist control—once they have two-on-one on your wrist with the arm extended, the submission is effectively complete."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from S Mount Defender",
-  "description": "Defend and escape the Armbar from S Mount in BJJ. Recognition cues, arm protection strategies, escape timing, and survival techniques against this high-percentage submission.",
+  "description": "The Armbar from S Mount finds your arm already isolated. Keep it bent, grip your own collar, then bridge and turn to face them or hip escape to their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -210,7 +210,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
 
 Defending the armbar from S Mount is one of the most challenging defensive scenarios in Brazilian Jiu-Jitsu, as the attacker has already established the dominant position and arm isolation that precedes the finish. The defender's priority hierarchy is strict: protect the trapped arm first by keeping it bent and gripped to the body, control the attacker's near leg to prevent full step-over completion, and create escape opportunities through precisely timed hip movement during the attacker's transitions.
 
-The critical defensive principle is that a bent arm cannot be armbarred. As long as the defender maintains their elbow at 90 degrees or greater with the hand gripping their own collar, lapel, or opposite shoulder, the attacker cannot complete the hyperextension. Every defensive action—framing, escaping, grip fighting—must be performed while maintaining this bent-arm protection. The moment the arm straightens under the attacker's control, the submission is functionally complete and the tap becomes inevitable. Understanding this timing distinction between defensible and finished is the foundation of armbar survival from S Mount.
+The critical defensive principle is that a bent arm cannot be armbarred. As long as the defender keeps their elbow bent at a right angle or tighter with the hand gripping their own collar, lapel, or opposite shoulder, the attacker cannot complete the hyperextension. Every defensive action—framing, escaping, grip fighting—must be performed while maintaining this bent-arm protection. The moment the arm straightens under the attacker's control, the submission is functionally complete and the tap becomes inevitable. Understanding this timing distinction between defensible and finished is the foundation of armbar survival from S Mount.
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
@@ -276,7 +276,7 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 
 <p class="section-subtitle">What are the key principles for defending Armbar from S Mount?</p>
 
-- Keep the trapped arm bent at 90 degrees or greater at all times—a straight arm is an armbar
+- Keep the trapped arm bent at a right angle or tighter at all times—a straight arm is an armbar
 - Grip your own collar or lapel with the trapped hand to create a structural connection that resists extension
 - Use your free hand to control the attacker's near leg, preventing full step-over and armbar completion
 - Time escape attempts during the attacker's grip transitions or weight shifts, not during settled control

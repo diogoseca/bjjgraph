@@ -6,8 +6,8 @@
    "scripts/rewrite_questions.py may read it to reword a listed text as one unit, every copy keeping its key"
   ],
   "how_to_change": "Add a row only after reading every copy's full answer and wrong options: one fact (no answer wrong on another copy's card) stays one card; two facts are split (each copy names its move; the card met most in gi keeps the key, every other takes an id of its own). Remove a row when its copies are split. When a listed copy's answer line changes, read the copies again: one fact, store the new line; two facts, split.",
-  "rows": 54,
-  "copies": 113
+  "rows": 53,
+  "copies": 111
  },
  "rows": [
   {
@@ -378,36 +378,6 @@
       6
      ],
      "answer_line": "Stop pressure, lower arm slowly"
-    }
-   ]
-  },
-  {
-   "key": "e4c05779",
-   "question": "How should you release the belly down armbar after receiving a tap signal?",
-   "verdict": "one fact",
-   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Belly Down Armbar) from 2 starts: the finish is the same.",
-   "copies": [
-    {
-     "file": "content/Submissions/Belly Down Armbar/from Knee on Belly.json",
-     "array": "attacker/flashcards",
-     "index": 6,
-     "path": [
-      "attacker",
-      "flashcards",
-      6
-     ],
-     "answer_line": "Lower wrist, then open knees"
-    },
-    {
-     "file": "content/Submissions/Belly Down Armbar/from New York.json",
-     "array": "attacker/flashcards",
-     "index": 8,
-     "path": [
-      "attacker",
-      "flashcards",
-      8
-     ],
-     "answer_line": "Drop hips and wrist, then knees"
     }
    ]
   },
