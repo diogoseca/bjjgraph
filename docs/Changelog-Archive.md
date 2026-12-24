@@ -29389,7 +29389,7 @@ New cards come by what they add to winning (v1.340.0), and that price is worked 
 | phone, processor 4 times slower | 0.38 / 0.44 | 1.27 / 1.48 | 3.1 / 3.5 | 1.27 / 1.48 |
 | phone, 6 times slower | 0.58 / 0.62 | 2.16 / 2.63 | 4.9 / 5.2 | 2.16 / 2.63 |
 
-With something due nothing waits (0.44 and 0.61 s on the two phones, as before). The 3 seconds of the frame ran out in none of the 45 runs. A shorter limit would show a slow phone a card sooner, and it could be the wrong first one again.
+With something due nothing waits (0.44 and 0.61 s on the two phones, as before). The 3 seconds of the frame ran out in none of the 45 runs. So no test met that moment either: with the card that opens then taken out, all of them stayed green, a gap until v1.424.6, whose test holds the price back past the 3 seconds (`practice-card-frame.spec.ts`, 10). A shorter limit would show a slow phone a card sooner, and it could be the wrong first one again.
 
 **What due first changes over time.** Simulated players in pairs, the old order against this one, with the same luck, forgetting included. For one who answers all 20 of the day nothing changes (30 pairs, 90 days, the same to the last card): the order only decides what is left out. For one who stops after 8 of 20 the day goes to what is due first. After 90 days (120 pairs, 95% ranges) he has started 1.2 fewer new things of 134 (0.3 to 2.2) and so remembers 1.1 fewer of 130 (0.1 to 2.0); the share he still remembers is the same 97%, and so is the chance of winning. His first stripe comes 8 days sooner, on day 181 instead of 189 (40 pairs, 2 to 13 days).
 
@@ -29413,7 +29413,31 @@ That sign-in replaces the app's instance, so what was asked must outlive it. A c
 
 **Tests.** `tests/master_cloze.test.mjs`, `tests/press_hold.test.mjs`, `tests/list_door.test.mjs` 6 to 14 (two tabs with one storage, each writing 0.4 s after a change, as for a player); `e2e/journeys/card-faults.spec.ts` ("gi changed to no-gi in mid-session"), `e2e/journeys/list-door.spec.ts` 14 and 15. Red on the app before, each at its own claim: the unit cases, the ruleset's journey (the same walk, card for card, and no end card) and 14.
 
-## In no-gi a move lands in the finish it names (24 Dec 2026)
+## v1.424.6 — The tests' `pick()` freezes the hand when it scrolls, as a wheel or a finger does (24 Dec 2026)
+
+An untouched hand sorts itself once, when its win chances land from a worker, 2.6 to 3.1 s after the hand on a GitHub runner. `pick()` (`e2e/dsl.ts`, 51 files of `e2e/journeys`) scrolls to a card and presses it; the browser's own scroll does not touch the hand, so a sort could fall between the two and carry the card out of the row. One shard of the PR before was red by it: the press was measured on the page's index beside the row. A player's scroll touches the hand, so `pick()` now does too, and that test's wait for the sorted hand, v1.424.0's first cure, is gone: on a machine so slow that the solver reached its own limit, the wait was itself red. The app is unchanged.
+
+The same wait went into one test that kept the hand's cards too early. `e2e/journeys/article-sections.spec.ts` ("choices precede section cards") takes the cards when the article is ready and asks at the end for the same elements in the same order, so a hand that sorted itself in between read as a hand built again. It now takes them once the line says "Sorted by win chance", or "Win chance unavailable", after which a hand sorts itself no more; what it asks at the end is as strict as before.
+
+## v1.424.7 — The browser suite runs in ten groups, and a promotion counts them (24 Dec 2026)
+
+Tests and workflow only; the app is unchanged.
+
+**Ten shards in place of five.** On six runs of `e2e-full.yml` of 24 Dec (51590685742, 51595507414, 51597468098, 51601576710, 51603943146, 51611127659) the build took 6 to 8 minutes, a shard waited 5 to 196 s for a machine and took 1 to 1.5 minutes to its first test, and the longest of five took 33 to 42 minutes; the first shard to end stood 6.5 to 21 minutes before the last. The same measured seconds, cut anew (longest shard with its setup, median of the six runs; machine minutes of all shards): 5: 33.6 and 153; 6: 27.9 and 154; 8: 22.1 and 157; 10: 18.1 and 159; 12: 14.7 and 162. Twenty machines serve the whole repository. In a model of that day's jobs, twelve answer a minute sooner than ten at the median, and later when two pull requests come together. The weights are the medians of the six runs, the files below at their new times. `tests/artifacts/_shard_weights.py` sorted a run's shards by name, which from ten on puts "10/10" before "2/10" and so deals the files in a wrong order; it sorts by number.
+
+**A missing shard is not a green one.** GitHub calls a run green when every job it has is green or was skipped, so a matrix that lost a number leaves a tenth of the suite unrun in a green run, and the production gate (`scripts/deploy_gate.mjs promotion`) asked for nothing more than the green. It now reads the run's jobs and lets it vouch only when the build, the generated suite and every shard the shards' own names speak of ("E2E shard 3/10": ten) are there once, each green; jobs that cannot be read fail closed. The number is read from the names, so runs of five and of ten are each judged by their own. The workflow says its number in four places (the matrix, the names, the command, the weights): `tests/deploy_gate.test.mjs` holds them to one.
+
+**Four waits for nothing**, about 3 of the 149 minutes the suite takes:
+
+- `boot()` (`e2e/dsl.ts`) gives `curriculum.json` up to 15 s to land. Nine journeys forbid that file themselves (`{ never: true }`), so each stood there for all of it: `esc-leaves-roll` (the intro, four), `early-presses` (two), `coldstart-late-payload` (two), `harness-contract`. A boot no longer waits for a file it forbids; one that is only late is waited for as before.
+- `restart-notice`: the polls that move the game's clock themselves paused up to a second of real time between two looks. They pause 50 ms; the limits are the same.
+- `card-faults` ("gi changed to no-gi in mid-session"): 0.7 s after every grade, now until the next card is open, at most the same 0.7 s.
+
+What stays slow stays for a reason: `map-sleeps` counts three pulses 2.6 s apart, `map-lights` and `settings-tabs` watch real glides, `hidden-sections` a message of 5 s, `card-faults` holds of 400 ms; `map-gold`, `roll-execution`, `opening-camera` and `defending-landing` compute.
+
+**Tests.** `tests/deploy_gate.test.mjs` (two PROMOTION tests, the workflow's number), `e2e/journeys/harness-contract.spec.ts` ("a boot does not wait for the file it forbids"). Browser rows: `wait-*`.
+
+## v1.424.12 — In no-gi a move lands in the finish it names (24 Dec 2026)
 
 **What came.** In no-gi, whoever landed "Inside Sankaku Heel Hook" stood in the finish "Inside Heel Hook from Inside Sankaku" with no card, and a second later the roll began again somewhere else.
 
