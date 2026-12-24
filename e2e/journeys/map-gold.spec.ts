@@ -67,7 +67,12 @@ type W = any
 const RS = [2.0, 2.8, 3.2, 5, 8]
 const STATES = ["none", "out", "in", "both"] as const
 
-const shoot = (page: Page) => page.evaluate(([RS, STATES]) => {
+// how often the camera's search halves its range (v1.424.10; it was 40, 80 drawings of the map a size beside the four that are judged).
+// The range is 8.7 in the width's logarithm, so 20 leave the width known to 1 part in 120,000: at rs 3.2, where the inside has to be full,
+// that is 0.00003 px, and an inside that is full only from 3.201 is still red (the mutant row `gold-inside-full-a-hair-late`)
+const HALVINGS = 20
+
+const shoot = (page: Page) => page.evaluate(([RS, STATES, HALVINGS]) => {
   const a = (window as W).__neural, live = a.ctx, dpr = a.dpr || 1, base = a._rulesetMask()
   a.setPaused(true)
   // the specimens: a circle (position), a diamond (transition) and a triangle (submission), each a drawn member that is
@@ -104,7 +109,7 @@ const shoot = (page: Page) => page.evaluate(([RS, STATES]) => {
         // the camera on the orb, its width searched until the published rs hits the target (rs falls as the view widens)
         set("out")
         let lo = Math.log(a.graphW * 0.001), hi = Math.log(a.graphW * 6), got: W = null
-        for (let k = 0; k < 40; k++) {
+        for (let k = 0; k < HALVINGS; k++) {
           const mid = (lo + hi) / 2, vw = Math.exp(mid)
           a.cam.vw = vw; a.cam.lvw = mid; a.cam.cx = n.x; a.cam.cy = a._LY ? n.y : n.y
           a.draw(); a.cam.cy = a._LY(n); a.draw()
@@ -138,7 +143,7 @@ const shoot = (page: Page) => page.evaluate(([RS, STATES]) => {
     a.focusIdx = keep.focus; a.optionIdxs = keep.opts; Object.assign(a.cam, keep.cam); a.setPaused(false)
   }
   return { specimens: specimens.map((s) => ({ ...s, col: undefined })), out, dpr }
-}, [RS, STATES] as const)
+}, [RS, STATES, HALVINGS] as const)
 
 // where the inside is FULL below dpr 2: the smallest rs whose gold has two device pixels of room inside the border, from each
 // shape's inradius (circle 1, diamond 0.8344, triangle 0.7442 rs) and the border (`max(2 / dpr, min(2.2, 0.32 rs))`), and not
