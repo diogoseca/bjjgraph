@@ -376,7 +376,7 @@ jobs:
   # the ledger's: e2e/gen-ledger-reporter.ts fails on any red e2e/gen/ledger.json does not name as
   # `known-red`, and on a named one that passes (stale row). A red here is fixed in the PR that
   # caused it, or named in the ledger with a reason and an owner — never silently tolerated.
-  # It reads only the built site (the artifact) and node_modules: no Quartz deps, no history.
+  # The suite reads only the built site (the artifact) and node_modules; the keyed gate after it also needs Quartz's deps and history.
   # .github/workflows/e2e-gen.yml still runs it weekly against dev, which a PR job cannot see
   # (direct pushes, merges of merges).
   # ONE JOB, MEASURED AT THE STEP (PR #254). The suite step took 284 s at 1 worker, against 353-562 s
@@ -393,6 +393,9 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          # The curated set's publication journeys read complete history, as in the shards.
+          fetch-depth: 0
 
       - name: Setup Node
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
@@ -402,6 +405,11 @@ jobs:
 
       - name: Install test dependencies
         run: npm ci --ignore-scripts
+
+      # For the keyed gate below: the emitter that writes the key, and the publication journeys' real renderer.
+      - name: Install source dependencies for the keyed gate
+        run: npm ci --ignore-scripts
+        working-directory: source
 
       # Same artifact the shards test; download- and upload-artifact are bumped as a PAIR (see the
       # shard job's note).
@@ -454,6 +462,18 @@ jobs:
       # it, and who owns it.
       - name: Run the generated suite against the ledger
         run: npm run e2e:gen
+
+      # THE DEPLOY'S OWN GATE, ON A SITE KEYED AS A DEPLOY IS (v1.418.1). A deploy is built with the accounts' address and a PR's
+      # build is not, so what the app does only where there are accounts first met the `@curated` set in the deploy, after the
+      # merge: v1.418.0 was green here and red there. scripts/key_tested_site.mjs gives this job's copy of the site a fixture
+      # address (no secret, no network), in the one file that carries it, and the same command as the deploys' runs on it. The
+      # shards run the same journeys without a key. Last, because it changes the site the suite above has just read. About four
+      # minutes in a job of seven, beside shards of 17 to 36 (run 51311271383).
+      - name: Key the tested site as a deploy is keyed
+        run: node scripts/key_tested_site.mjs source/public
+
+      - name: Run the deploy gate on the keyed site
+        run: npm run test:curated
 
       - name: Upload failure artifacts
         if: failure()
