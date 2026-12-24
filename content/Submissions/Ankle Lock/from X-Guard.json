@@ -37,7 +37,7 @@
         "recovery_time": "4-12 weeks depending on grade of sprain"
       },
       {
-        "injury": "Achilles tendon strain or partial tear from excessive dorsiflexion pressure",
+        "injury": "Achilles tendon strain or partial tear from excessive compression and ankle extension",
         "severity": "CRITICAL",
         "recovery_time": "3-6 months for partial tear, 6-12 months for complete rupture"
       },
@@ -221,7 +221,7 @@
       {
         "step_number": 8,
         "action": "Adjust for Defense and Secure the Finish",
-        "description": "If the opponent rotates their knee inward or points their toes to relieve pressure, adjust by angling your body slightly to follow their knee line and sliding your wrist higher on the Achilles. If they begin extracting their foot, tighten your legs and follow their movement with your hips. Release immediately upon any tap signal, verify your partner's condition, and only continue if both parties are ready.",
+        "description": "If the opponent rotates their knee inward or pulls their toes up to relieve pressure, adjust by angling your body slightly to follow their knee line and sliding your wrist higher on the Achilles. If they begin extracting their foot, tighten your legs and follow their movement with your hips. Release immediately upon any tap signal, verify your partner's condition, and only continue if both parties are ready.",
         "timing": "Continuous adjustment until tap or transition"
       }
     ],
@@ -239,9 +239,9 @@
         "targets_outcome": "Open Guard/Bottom"
       },
       {
-        "counter": "Opponent rotates knee inward and points toes aggressively to relieve Achilles pressure and prevent the finish",
+        "counter": "Opponent rotates knee inward and pulls toes up aggressively to relieve Achilles pressure and prevent the finish",
         "effectiveness": "Medium",
-        "your_response": "Adjust your angle to follow their knee rotation and slide your wrist higher on the Achilles where toe pointing provides less protection, or transition to a toe hold using their rigid foot position as leverage",
+        "your_response": "Adjust your angle to follow their knee rotation and slide your wrist higher on the Achilles where the flexed foot gives less protection, or transition to a toe hold using their rigid foot position as leverage",
         "targets_outcome": "X-Guard/Bottom"
       },
       {
@@ -297,7 +297,7 @@
       {
         "phase": "Phase 3: Finishing Mechanics",
         "focus": "Hip extension pressure and body angle management",
-        "description": "From established ankle lock grip with Ashi Garami legs, drill the finishing sequence against 50% resistance. Partner provides specific defenses (knee rotation, toe pointing, foot extraction attempts) while you practice hip extension finishing and angle adjustments. Emphasize slow progressive pressure and safety protocol compliance."
+        "description": "From established ankle lock grip with Ashi Garami legs, drill the finishing sequence against 50% resistance. Partner provides specific defenses (knee rotation, pulling the toes up, foot extraction attempts) while you practice hip extension finishing and angle adjustments. Emphasize slow progressive pressure and safety protocol compliance."
       },
       {
         "phase": "Phase 4: Positional Sparring",
@@ -308,7 +308,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the ankle lock from X-Guard primarily attack?",
-        "answer": "The straight ankle lock primarily attacks the Achilles tendon and the ankle joint (talocrural joint). The blade of the forearm presses against the Achilles tendon while the figure-four grip creates a fulcrum behind the heel. Hip extension then hyperextends the ankle joint beyond its natural range of dorsiflexion, creating intense pressure on the tendon and the anterior ankle ligaments, particularly the anterior talofibular ligament. Secondary stress affects the midfoot joints if the grip drifts toward the foot.",
+        "answer": "The straight ankle lock primarily attacks the Achilles tendon and the ankle joint (talocrural joint). The blade of the forearm presses against the Achilles tendon while the figure-four grip creates a fulcrum behind the heel. Hip extension then hyperextends the ankle joint beyond its natural range, creating intense pressure on the tendon and the anterior ankle ligaments, particularly the anterior talofibular ligament. Secondary stress affects the midfoot joints if the grip drifts toward the foot.",
         "safety_critical": false,
         "answer_line": "Achilles tendon and ankle joint",
         "distractors": {
@@ -382,8 +382,8 @@
         }
       },
       {
-        "question": "They point their toes to relieve Achilles pressure — how do you adjust your ankle lock grip?",
-        "answer": "Slide your wrist deeper behind the ankle so the blade contacts the Achilles higher, near the calf-tendon junction where toe pointing protects less. Simultaneously, angle your body slightly toward their toes to apply a combined dorsiflexion and compression force that toe-pointing defense cannot fully address. If these grip adjustments remain insufficient, transition to a toe hold by redirecting your grip to their rigid foot, using their pointed-toe position as leverage for the rotational toe hold attack.",
+        "question": "They pull their toes up to relieve Achilles pressure — how do you adjust your ankle lock grip?",
+        "answer": "Slide your wrist deeper behind the ankle so the blade contacts the Achilles higher, near the calf-tendon junction where the flexed foot protects less. Simultaneously, angle your body slightly toward their toes to apply a combined extension and compression force that the flexed foot cannot fully resist. If these grip adjustments remain insufficient, transition to a toe hold by redirecting your grip to their rigid foot, using that rigid position as leverage for the rotational toe hold attack.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -394,7 +394,8 @@
             "Let go and reset position"
           ]
         },
-        "answer_line": "Slide grip deeper, angle to toes"
+        "answer_line": "Slide grip deeper, angle to toes",
+        "id": "1b56b4bc"
       },
       {
         "question": "Why is the straight ankle lock safer than a heel hook, and what injury risks remain?",
@@ -485,7 +486,7 @@
       "Recognize the transition from sweep threat to submission attempt through attacker grip changes and hip repositioning as early as possible",
       "Address the ankle lock attempt immediately — waiting allows the attacker to improve grip quality and transition to more dangerous leg entanglements",
       "Keep the knee of the trapped leg bent and pulled toward your body to reduce ankle extension leverage and limit the attacker's finishing angle",
-      "Use boot defense (pointing toes, flexing foot) as a secondary measure while working primary escapes through foot extraction or positional advancement",
+      "Use boot defense (foot flexed, toes pulled toward your shin) as a secondary measure while working primary escapes through foot extraction or positional advancement",
       "Maintain composure and execute systematic defense rather than explosive panicked movements that often worsen positioning and expose the knee to rotational attacks",
       "Prioritize complete disengagement from the leg entanglement over winning grip fights — escaping the position entirely is safer than neutralizing one submission while remaining entangled"
     ],
@@ -504,7 +505,7 @@
         "risk": "If timed too late, pulling the foot back can actually tighten the attacker's grip and accelerate the transition to Ashi Garami"
       },
       {
-        "action": "Boot defense with toe pointing combined with knee rotation to neutralize Achilles pressure",
+        "action": "Boot defense with toes pulled up, combined with knee rotation to neutralize Achilles pressure",
         "when_to_use": "When the figure-four grip is already partially or fully secured but the attacker has not yet achieved perpendicular alignment or begun hip extension",
         "targets_outcome": "X-Guard/Bottom",
         "if_successful": "You stall the submission and force the attacker to release or transition, buying time for a more complete escape or grip strip",
@@ -580,9 +581,9 @@
       },
       {
         "question": "They have a figure-four grip on your ankle — what is your defensive sequence?",
-        "answer": "Begin boot defense by pointing your toes and flexing your foot to create space between the Achilles tendon and the attacker's wrist blade. Simultaneously rotate your knee inward toward the attacker to reduce ankle extension leverage. With your free leg, post on the attacker's hip or bicep to create a frame preventing them from achieving full hip extension. If these defenses stall the submission, work to strip the figure-four grip by inserting your free hand between their clasped hands and peeling the top hand away. Throughout this sequence remain ready to tap immediately if pressure becomes dangerous to your ankle or Achilles tendon.",
+        "answer": "Begin boot defense by flexing your foot and pulling your toes toward your shin to create space between the Achilles tendon and the attacker's wrist blade. Simultaneously rotate your knee inward toward the attacker to reduce ankle extension leverage. With your free leg, post on the attacker's hip or bicep to create a frame preventing them from achieving full hip extension. If these defenses stall the submission, work to strip the figure-four grip by inserting your free hand between their clasped hands and peeling the top hand away. Throughout this sequence remain ready to tap immediately if pressure becomes dangerous to your ankle or Achilles tendon.",
         "safety_critical": true,
-        "answer_line": "Point toes, frame hip, strip grip",
+        "answer_line": "Toes up, frame hip, strip grip",
         "distractors": {
           "plausible": [
             "Squeeze knees and ride it out",

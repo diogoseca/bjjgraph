@@ -129,7 +129,7 @@
       {
         "step_number": 5,
         "action": "Apply breaking pressure",
-        "description": "Simultaneously arch your back strongly, extend your hips upward, and pull the heel toward your shoulder. The pressure comes from your entire body coordination, not arm strength alone. Dorsiflex the ankle by driving toes toward shin."
+        "description": "Simultaneously arch your back strongly, extend your hips upward, and pull the heel toward your shoulder. The pressure comes from your entire body coordination, not arm strength alone. It forces the foot straight, toes away from their shin."
       },
       {
         "step_number": 6,
@@ -139,7 +139,7 @@
     ],
     "common_counters": [
       {
-        "counter": "Boot defense - opponent flexes foot strongly and points toes to protect heel",
+        "counter": "Boot defense - opponent flexes foot strongly and pulls toes toward the shin to protect the ankle",
         "effectiveness": "High",
         "your_response": "Switch to Estima Lock grip or transition to heel hook if rules permit",
         "targets_outcome": "Ushiro Ashi-Garami/Top"
@@ -258,7 +258,7 @@
         }
       },
       {
-        "question": "Ankle Lock Finish, they flex the foot, toes pointed: how do you adapt?",
+        "question": "Ankle Lock Finish, they flex the foot, toes up: how do you adapt?",
         "answer": "When the opponent employs boot defense, switch to an Estima Lock grip where your hands clasp on top of their foot rather than the heel. Alternatively, if rules permit, transition to a heel hook attack since their flexed foot creates heel exposure from a different angle. The key is recognizing that continued pressure on the same configuration will be ineffective.",
         "answer_line": "Switch to an Estima lock grip",
         "distractors": {
@@ -274,7 +274,7 @@
       },
       {
         "question": "What breaking mechanics generate effective pressure for the finish?",
-        "answer": "The break comes from arching your back and extending your hips while pulling the heel tight to your chest — not from arm strength alone. Coordinate the full body: arch strongly as you pull the heel to your chest, extend your hips upward to drive downward pressure into the ankle, and dorsiflex the joint by driving their toes toward their shin. Hip extension and back arch working together produce the finishing force.",
+        "answer": "The break comes from arching your back and extending your hips while pulling the heel tight to your chest — not from arm strength alone. Coordinate the full body: arch strongly as you pull the heel to your chest and extend your hips upward to drive downward pressure into the ankle, so that the foot is forced straight, toes away from their shin. Hip extension and back arch working together produce the finishing force.",
         "distractors": {
           "plausible": [
             "Squeeze knees and hold still",
