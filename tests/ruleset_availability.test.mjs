@@ -262,7 +262,7 @@ test("exclusion costs the no-gi hand no probability mass", () => {
 // ── 2b: WHERE A DEALT MOVE LANDS IS THERE ──────────────────────────────────────────────────
 
 test("every landing of a move the game deals is a place its ruleset has, and a finish it lands in can be finished", () => {
-  // Until v1.424.12 the walk followed a move into positions only, never into a finish, so "Inside Heel Hook from Inside Sankaku"
+  // Until v1.425.3 the walk followed a move into positions only, never into a finish, so "Inside Heel Hook from Inside Sankaku"
   // was absent in no-gi while 34 of 100 attempts at Inside Sankaku led there: whoever landed the move got no cards.
   // The landing is resolved as the roll resolves it (`resolveOutcomeTo`, `canonicalState`), over the hand it deals. (The escapes of
   // whoever is caught come from a file loaded at the landing, `loadSubmissionChoices`: not read here.)

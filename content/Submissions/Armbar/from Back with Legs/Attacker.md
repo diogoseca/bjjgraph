@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back with Legs Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "For the Armbar from Back with Legs, keep the seatbelt while you pick an arm, then turn your hips fully across and draw the wrist in to your chest."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back with Legs Attacker",
-  "description": "How to execute Armbar from Back with Legs in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "For the Armbar from Back with Legs, keep the seatbelt while you pick an arm, then turn your hips fully across and draw the wrist in to your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspe
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Back with Legs",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back-with-Legs"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back-with-Legs"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back-with-Legs/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back-with-Legs/Attacker"
     }
   ]
 }

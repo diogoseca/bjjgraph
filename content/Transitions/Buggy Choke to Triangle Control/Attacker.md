@@ -149,7 +149,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

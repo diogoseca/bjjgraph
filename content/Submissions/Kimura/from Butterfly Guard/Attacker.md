@@ -133,7 +133,7 @@ description: "Execute the Kimura from Butterfly Guard with precise grip mechanic
   "mainEntityOfPage": {
     "@type": "CollectionPage",
     "name": "Kimura",
-    "url": "https://bjjgraph.org/Families/kimura"
+    "url": "https://bjjgraph.org/Submissions/Kimura"
   }
 }
 </script>
@@ -154,19 +154,19 @@ description: "Execute the Kimura from Butterfly Guard with precise grip mechanic
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Butterfly Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Butterfly-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Butterfly-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Butterfly-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Butterfly-Guard/Attacker"
     }
   ]
 }

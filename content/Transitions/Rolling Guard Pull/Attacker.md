@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Guard Pull Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Rolling Guard Pull in BJJ. Complete attacking guide with setup, step-by-step execution, counters, and training progressions."
+description: "The Rolling Guard Pull lands you in Closed or De La Riva Guard. Hold their sleeve, collar or belt, drop your hips and commit fully, then start attacking."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Rolling Guard Pull in BJJ. Complete attacking g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Guard Pull Attacker",
-  "description": "How to execute the Rolling Guard Pull in BJJ. Complete attacking guide with setup, step-by-step execution, counters, and training progressions.",
+  "description": "The Rolling Guard Pull lands you in Closed or De La Riva Guard. Hold their sleeve, collar or belt, drop your hips and commit fully, then start attacking.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the Rolling Guard Pull in BJJ. Complete attacking g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

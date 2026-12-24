@@ -115,7 +115,7 @@ description: "Execute the leg extraction from truck to recover turtle position. 
       "name": "Your opponent attacks a calf slicer during your leg extraction from the truck — what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately bend your knee sharply to reduce compression on the joint and prevent injury. Then assess whether the calf slicer attack has changed the geometry of the figure-four in your favor—the opponent extending your leg for the slicer often loosens the hook configuration around the ankle. If so, accelerate extraction through the new angle. If compression is significant and increasing, tap immediately to preserve training longevity rather than fighting through a locked submission."
+        "text": "Straighten the trapped leg at once, with steady force and not with a jerk: the slicer folds your knee over their shin, and a straight leg cannot be compressed. Keep your chin tucked and your far arm tight against the twister, then continue the extraction. If you cannot straighten the leg, or the pressure builds and you cannot relieve it, tap immediately rather than fighting through a locked submission."
       }
     },
     {
@@ -161,7 +161,7 @@ description: "Execute the leg extraction from truck to recover turtle position. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -269,7 +269,7 @@ Your extraction mechanics must work against the opponent's hook configuration wh
 <p class="section-subtitle">How might your opponent counter Leg Extraction from Truck?</p>
 
 - **Opponent tightens figure-four entanglement and squeezes hooks when they feel ankle rotation beginning** (Effectiveness: High) - Your Response: Pause extraction, return to fighting boot pressure, and attempt from a different angle once the opponent relaxes. Alternatively, use the ankle rotation as a feint and chain into a granby roll while their attention is focused on maintaining leg control. → Leads to [[Positions/Twister Control/Truck]]
-- **Opponent attacks calf slicer by extending your leg during the extraction attempt** (Effectiveness: Medium) - Your Response: Immediately bend the knee sharply to reduce compression on the joint. The calf slicer attack often loosens the figure-four configuration, so use the changed geometry to accelerate extraction through the new angle. Tap immediately if compression becomes dangerous. → Leads to [[Positions/Twister Control/Truck]]
+- **Opponent attacks calf slicer during the extraction attempt** (Effectiveness: Medium) - Your Response: Straighten the trapped leg at once, chin tucked and far arm tight. The calf slicer attack often loosens the figure-four configuration, so continue the extraction with the leg straight. If you cannot straighten it, tap immediately. → Leads to [[Positions/Twister Control/Truck]]
 - **Opponent transitions to back control by inserting hooks as the leg comes free from the entanglement** (Effectiveness: Medium) - Your Response: Speed up the turtle-up sequence and immediately address any hooks being inserted. Kick your legs back to strip shallow hooks before they set. If back control is established, transition to standard back defense protocol. → Leads to [[Positions/Back Control]]
 - **Opponent increases chest pressure and flattens you to prevent the hip rotation needed for extraction** (Effectiveness: High) - Your Response: Use elbow frames against their chest to create enough separation for hip movement. If flattening is complete, switch to granby roll or hip escape variant rather than continuing extraction from a flattened position where hip rotation is impossible. → Leads to [[Positions/Twister Control/Truck]]
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook control into a powerful Kimura grip attack for sweeps and submission entries from closed guard."
+description: "Kimura from Diamond Guard builds on your overhook. Let go of the head, take their wrist, close the figure four and hip bump them before you finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Diamond Guard",
-  "description": "Master the Kimura from Diamond Guard in BJJ. Convert overhook control into a powerful Kimura grip attack for sweeps and submission entries from closed guard.",
+  "description": "Kimura from Diamond Guard builds on your overhook. Let go of the head, take their wrist, close the figure four and hip bump them before you finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook cont
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura from Diamond Guard", "item": "https://bjjgraph.org/Transitions/Kimura-from-Diamond-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook cont
   "@type": "DefinedTerm",
   "name": "Kimura from Diamond Guard",
   "description": "The Kimura from Diamond Guard is a bottom closed-guard attack that converts the diamond frame's existing overhook into a figure-four shoulder lock on the trapped arm, using the opponent's broken posture to power a hip-bump sweep into Kimura Trap top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Crucifix | BJJ Submission | BJJ Graph"
-description: "Master Armbar from Crucifix in BJJ. Complete guide with safety protocols, setup, execution steps, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "The Armbar from Crucifix keeps the crucifix hold until the end. Isolate the target arm, set your hips, thread a leg across and press slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Armbar from Crucifix in BJJ. Complete guide with safety pro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Crucifix",
-  "description": "Master Armbar from Crucifix in BJJ. Complete guide with safety protocols, setup, execution steps, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Armbar from Crucifix keeps the crucifix hold until the end. Isolate the target arm, set your hips, thread a leg across and press slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Armbar from Crucifix in BJJ. Complete guide with safety pro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Crucifix", "item": "https://bjjgraph.org/Submissions/Armbar-from-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Crucifix", "item": "https://bjjgraph.org/Submissions/Armbar/from-Crucifix" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master Armbar from Crucifix in BJJ. Complete guide with safety pro
   "@type": "DefinedTerm",
   "name": "Armbar from Crucifix",
   "description": "The Armbar from Crucifix is a joint lock finished from the crucifix, where the opponent's near arm is trapped by your legs while you isolate and extend the far arm, then drive your hips up to hyperextend the elbow against almost no defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Defensive Roll Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Defensive Roll escape from Twister Control in BJJ. Step-by-step execution, timing windows, and counters."
+description: "The Defensive Roll is your way out of Twister Control: tuck your chin, post your free arm, drive your hips with the twist and pull your trapped leg clear."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Defensive Roll escape from Twister Control in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defensive Roll Attacker",
-  "description": "How to execute the Defensive Roll escape from Twister Control in BJJ. Step-by-step execution, timing windows, and counters.",
+  "description": "The Defensive Roll is your way out of Twister Control: tuck your chin, post your free arm, drive your hips with the twist and pull your trapped leg clear.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the Defensive Roll escape from Twister Control in B
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

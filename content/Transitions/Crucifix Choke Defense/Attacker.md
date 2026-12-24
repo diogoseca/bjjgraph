@@ -155,7 +155,7 @@ description: "Execute choke defense from crucifix bottom. Step-by-step grip figh
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

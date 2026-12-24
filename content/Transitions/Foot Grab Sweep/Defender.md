@@ -4,7 +4,7 @@
 
 ---
 title: "Foot Grab Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Foot Grab Sweep in BJJ. Recognition cues, defensive options, escape strategies, and counter-attacks from the passer's perspective."
+description: "Standing over an open guard, you beat the Foot Grab Sweep by pulling that foot back and circling, leaning them flat or peeling the grip off your sleeve."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Foot Grab Sweep in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Foot Grab Sweep Defender",
-  "description": "How to defend against the Foot Grab Sweep in BJJ. Recognition cues, defensive options, escape strategies, and counter-attacks from the passer's perspective.",
+  "description": "Standing over an open guard, you beat the Foot Grab Sweep by pulling that foot back and circling, leaning them flat or peeling the grip off your sleeve.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Foot Grab Sweep in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

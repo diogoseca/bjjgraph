@@ -79,7 +79,7 @@ description: "Refine a familiar technique by removing unnecessary movement, test
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Making Smaller Circles", "item": "https://bjjgraph.org/Principles/Making-Smaller-Circles"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Refine a familiar technique by removing unnecessary movement, test
   "@type": "DefinedTerm",
   "name": "Making Smaller Circles",
   "description": "Making smaller circles is a practice method that refines one technique’s essential movements before adding closely related variations.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

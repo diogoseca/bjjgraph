@@ -155,7 +155,7 @@ description: "Execute the Sweep from Pocket Half Guard as the bottom player. Dee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

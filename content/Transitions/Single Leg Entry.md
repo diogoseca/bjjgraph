@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg Entry | BJJ Technique | BJJ Graph"
-description: "Master the Single Leg Entry in BJJ. Complete guide to level changes, penetration steps, and leg capture from standing. Covers setups, finishes, and defenses."
+description: "The Single Leg Entry drops your level from standing, steps deep, wraps one of their thighs with your head tight, then lifts and drives to get on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Single Leg Entry in BJJ. Complete guide to level change
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg Entry",
-  "description": "Master the Single Leg Entry in BJJ. Complete guide to level changes, penetration steps, and leg capture from standing. Covers setups, finishes, and defenses.",
+  "description": "The Single Leg Entry drops your level from standing, steps deep, wraps one of their thighs with your head tight, then lifts and drives to get on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Single Leg Entry in BJJ. Complete guide to level change
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg Entry", "item": "https://bjjgraph.org/Transitions/Single-Leg-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Single Leg Entry in BJJ. Complete guide to level change
   "@type": "DefinedTerm",
   "name": "Single Leg Entry",
   "description": "The Single Leg Entry is a wrestling-based takedown from standing where you change levels, step deep into your opponent's base, and capture one leg against your chest to break their balance and establish top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

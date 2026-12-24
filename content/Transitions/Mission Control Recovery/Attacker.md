@@ -4,7 +4,7 @@
 
 ---
 title: "Mission Control Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Mission Control Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for returning to rubber guard dominance."
+description: "Mission Control Recovery saves your position before the gogoplata is fully lost. Put your foot back behind their shoulder and grab your shin to lock it."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Mission Control Recovery in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mission Control Recovery Attacker",
-  "description": "How to execute Mission Control Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for returning to rubber guard dominance.",
+  "description": "Mission Control Recovery saves your position before the gogoplata is fully lost. Put your foot back behind their shoulder and grab your shin to lock it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Mission Control Recovery in BJJ. Attacking perspect
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

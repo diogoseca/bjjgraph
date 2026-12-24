@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X-Guard to Inside Sankaku | BJJ Technique | BJJ Graph"
-description: "Master the Single Leg X-Guard to Inside Sankaku entry in BJJ. Elevate, off-balance, and spin under to lock the Honey Hole figure-four with inside heel exposure."
+description: "Single Leg X-Guard to Inside Sankaku off-balances them, spins you underneath and folds your outside leg over the trapped one to lock a figure-four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Single Leg X-Guard to Inside Sankaku entry in BJJ. Elev
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X-Guard to Inside Sankaku",
-  "description": "Master the Single Leg X-Guard to Inside Sankaku entry in BJJ. Elevate, off-balance, and spin under to lock the Honey Hole figure-four with inside heel exposure.",
+  "description": "Single Leg X-Guard to Inside Sankaku off-balances them, spins you underneath and folds your outside leg over the trapped one to lock a figure-four.",
   "alternateName": ["SLX to Honey Hole", "Single Leg X to 411"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Single Leg X-Guard to Inside Sankaku entry in BJJ. Elev
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg X-Guard to Inside Sankaku", "item": "https://bjjgraph.org/Transitions/Single-Leg-X-Guard-to-Inside-Sankaku" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master the Single Leg X-Guard to Inside Sankaku entry in BJJ. Elev
   "@type": "DefinedTerm",
   "name": "Single Leg X-Guard to Inside Sankaku",
   "description": "The Single Leg X-Guard to Inside Sankaku is a leg-entanglement entry in which the bottom player elevates and off-balances the standing opponent, then spins underneath to fold their own top leg over the trapped leg, locking the Honey Hole figure-four with the inside heel exposed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Defense from Omoplata | BJJ Technique | BJJ Graph"
-description: "Master the stack defense from omoplata in BJJ. Complete guide covering hip angle adjustments, grip control against stacking, and counter-sweep techniques."
+description: "Stack Defense from Omoplata turns a stacking escape against the person doing it. Their forward drive is steered sideways until the bottom player comes up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the stack defense from omoplata in BJJ. Complete guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Defense from Omoplata",
-  "description": "Master the stack defense from omoplata in BJJ. Complete guide covering hip angle adjustments, grip control against stacking, and counter-sweep techniques.",
+  "description": "Stack Defense from Omoplata turns a stacking escape against the person doing it. Their forward drive is steered sideways until the bottom player comes up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the stack defense from omoplata in BJJ. Complete guide cove
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Defense from Omoplata", "item": "https://bjjgraph.org/Transitions/Stack-Defense-from-Omoplata" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the stack defense from omoplata in BJJ. Complete guide cove
   "@type": "DefinedTerm",
   "name": "Stack Defense from Omoplata",
   "description": "Stack Defense from Omoplata is a bottom-player counter to the opponent's stacking escape that redirects their forward drive laterally using hip-angle changes and belt or hip control, converting the stack attempt into a sweep to top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

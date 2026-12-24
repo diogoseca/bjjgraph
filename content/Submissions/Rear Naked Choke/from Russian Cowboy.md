@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Russian Cowboy | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Russian Cowboy. Learn setup mechanics, chin clearing, grip transitions, and finishing details from single-hook back control."
+description: "The Rear Naked Choke from Russian Cowboy uses a single leg hook to stretch them on a diagonal and open the neck while your arm slides across from the seatbelt."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Russian Cowboy. Learn setup mecha
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Russian Cowboy",
-  "description": "Master the Rear Naked Choke from Russian Cowboy. Learn setup mechanics, chin clearing, grip transitions, and finishing details from single-hook back control.",
+  "description": "The Rear Naked Choke from Russian Cowboy uses a single leg hook to stretch them on a diagonal and open the neck while your arm slides across from the seatbelt.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rear Naked Choke from Russian Cowboy. Learn setup mecha
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Russian-Cowboy" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Russian-Cowboy" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Rear Naked Choke from Russian Cowboy. Learn setup mecha
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Russian Cowboy",
   "description": "The Rear Naked Choke from Russian Cowboy is a blood strangle applied from asymmetric single-hook back control, using the leg hook's diagonal stretch to expose the neck while the choking arm closes both carotid arteries for the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

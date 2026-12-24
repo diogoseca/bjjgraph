@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame | BJJ Position Guide | BJJ Graph"
-description: "Master Ushiro Kesa Gatame in BJJ. Strategic guide covering pin mechanics, escape techniques, and submission attacks from both bottom and top perspectives."
+description: "Ushiro Kesa Gatame turns the scarf hold around: you face the opponent's legs. Their frames cannot reach your face or neck, and the far arm is isolated."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ushiro Kesa Gatame in BJJ. Strategic guide covering pin mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame",
-  "description": "Master Ushiro Kesa Gatame in BJJ. Strategic guide covering pin mechanics, escape techniques, and submission attacks from both bottom and top perspectives.",
+  "description": "Ushiro Kesa Gatame turns the scarf hold around: you face the opponent\u0027s legs. Their frames cannot reach your face or neck, and the far arm is isolated.",
   "alternateName": ["Reverse Scarf Hold", "Reverse Kesa Gatame"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,8 +28,8 @@ description: "Master Ushiro Kesa Gatame in BJJ. Strategic guide covering pin mec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Positions/Ushiro-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Positions/Side-Control/Ushiro-Kesa-Gatame" }
   ]
 }
 </script>
@@ -78,7 +78,7 @@ description: "Master Ushiro Kesa Gatame in BJJ. Strategic guide covering pin mec
   "@type": "DefinedTerm",
   "name": "Ushiro Kesa Gatame",
   "description": "Ushiro Kesa Gatame is a perpendicular scarf-hold pin where the top player faces the opponent's legs rather than their head, naturally isolating the far arm and denying the bottom player frames against the face and neck.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

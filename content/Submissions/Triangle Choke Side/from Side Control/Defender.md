@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke Side from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle Choke Side in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Triangle Choke Side from Side Control starts early: pull your trapped elbow to your ribs, or wedge your free hand by your neck before the lock."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Triangle Choke Side in BJJ. Recognition, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke Side from Side Control Defender",
-  "description": "How to defend against Triangle Choke Side in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Triangle Choke Side from Side Control starts early: pull your trapped elbow to your ribs, or wedge your free hand by your neck before the lock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Triangle Choke Side in BJJ. Recognition, esc
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke Side from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side/from-Side-Control/Defender"
     }
   ]
 }

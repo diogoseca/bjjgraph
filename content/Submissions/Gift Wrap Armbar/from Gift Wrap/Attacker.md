@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Armbar from Gift Wrap Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation mechanics, transitional timing, finishing details, and submission chains from gift wrap control."
+description: "The Gift Wrap Armbar asks you to hold their trapped arm while your hips move under the other elbow. Draw that wrist to your chest and extend the arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Armbar from Gift Wrap Attacker",
-  "description": "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation mechanics, transitional timing, finishing details, and submission chains from gift wrap control.",
+  "description": "The Gift Wrap Armbar asks you to hold their trapped arm while your hips move under the other elbow. Draw that wrist to your chest and extend the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Gift Wrap Armbar from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap/Attacker"
     }
   ]
 }

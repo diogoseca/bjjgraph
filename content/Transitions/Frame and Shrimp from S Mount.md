@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp from S Mount | BJJ Technique | BJJ Graph"
-description: "Master the Frame and Shrimp escape from S Mount in BJJ. Essential hip escape technique to recover half guard using frames and systematic shrimping mechanics."
+description: "Frame and Shrimp from S Mount first hides your threatened arm by gripping your own collar, then frames their hip and shrimps away from that side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Frame and Shrimp escape from S Mount in BJJ. Essential 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp from S Mount",
-  "description": "Master the Frame and Shrimp escape from S Mount in BJJ. Essential hip escape technique to recover half guard using frames and systematic shrimping mechanics.",
+  "description": "Frame and Shrimp from S Mount first hides your threatened arm by gripping your own collar, then frames their hip and shrimps away from that side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Frame and Shrimp escape from S Mount in BJJ. Essential 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Shrimp from S Mount", "item": "https://bjjgraph.org/Transitions/Frame-and-Shrimp-from-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Frame and Shrimp escape from S Mount in BJJ. Essential 
   "@type": "DefinedTerm",
   "name": "Frame and Shrimp from S Mount",
   "description": "Frame and Shrimp from S Mount is a fundamental bottom escape that uses forearm frames against the opponent's hips combined with lateral shrimping to create space, insert a knee, and recover half guard from this armbar-threatening position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

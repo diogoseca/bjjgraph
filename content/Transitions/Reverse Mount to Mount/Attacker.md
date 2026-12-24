@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount to Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the rotation from reverse mount to standard mount. Learn weight transfer mechanics, spin direction selection, and control retention during the 180-degree conversion."
+description: "Reverse Mount to Mount trades a backward seat for a forward one. Keep your weight down, anchor the inside knee by their ribs and drop into a crossface."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the rotation from reverse mount to standard mount. Learn we
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount to Mount Attacker",
-  "description": "Master the rotation from reverse mount to standard mount. Learn weight transfer mechanics, spin direction selection, and control retention during the 180-degree conversion.",
+  "description": "Reverse Mount to Mount trades a backward seat for a forward one. Keep your weight down, anchor the inside knee by their ribs and drop into a crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the rotation from reverse mount to standard mount. Learn we
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

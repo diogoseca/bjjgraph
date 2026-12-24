@@ -1,7 +1,7 @@
 {
   "name": "Crotch Ripper from Lockdown",
   "summary": "The Crotch Ripper is a 10th Planet compression submission from Lockdown half guard that wedges the attacker's knee into the opponent's groin and inner-thigh adductors, forcing a tap through muscular compression rather than joint damage.",
-  "description": "Master the Crotch Ripper leg lock in BJJ. Groin compression submission from lockdown with safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.",
+  "description": "The Crotch Ripper from Lockdown needs a secure lockdown and a deep underhook. Turn to your side, set the knee on the groin and extend the hips slowly.",
   "tags": [
     "bjj",
     "submission",
@@ -149,7 +149,7 @@
   ],
   "attacker": {
     "name": "Crotch Ripper Attacker",
-    "description": "How to execute Crotch Ripper in BJJ. Attacking perspective with setup, execution, and finishing mechanics from lockdown position.",
+    "description": "For the Crotch Ripper from Lockdown, your free leg puts its knee in their groin while the lockdown holds. It squeezes muscle rather than bending a joint.",
     "overview": "The Crotch Ripper is a compression-based submission executed from the lockdown position in half guard. This technique applies intense pressure to the opponent's groin, hip flexors, and inner thigh muscles through a combination of lockdown control and strategic knee positioning. Unlike traditional joint locks that target specific joints, the Crotch Ripper creates painful muscular compression that forces the opponent to tap due to strain rather than joint damage. The submission is particularly effective in no-gi grappling where the lockdown can be secured without gi grips interfering with leg positioning. The Crotch Ripper transforms a traditionally defensive half guard position into a legitimate finishing threat, and when combined with the Electric Chair sweep, creates a powerful dilemma system where each defense opens a different attack.",
     "key_principles": [
       "Lockdown security must be established before attempting submission pressure",
@@ -502,7 +502,7 @@
   },
   "defender": {
     "name": "Crotch Ripper Defender",
-    "description": "How to defend against Crotch Ripper in BJJ. Recognition, escape paths, and defensive strategies against lockdown groin compression.",
+    "description": "Caught in the Crotch Ripper from Lockdown, drive your weight forward with a crossface and strip the underhook first, then push their knee off your groin.",
     "overview": "Defending the Crotch Ripper requires understanding that this compression submission operates differently from joint locks - there is no clear mechanical endpoint, and damage occurs along a continuous spectrum of pressure. As the defender trapped in the top position of lockdown, your primary objective is to neutralize the three pillars of the attack: the lockdown figure-four controlling your leg, the underhook creating the attacker's angle, and the knee positioning that delivers the compression. Early recognition is critical because once all three elements are established and hip extension begins, escape becomes extremely difficult. The defense prioritizes preventing the attacker from establishing their side angle, as without this rotation the knee cannot generate meaningful compression regardless of lockdown tightness. Your defensive strategy should integrate seamlessly with your overall lockdown top escape system, treating the Crotch Ripper threat as one element of the lockdown dilemma rather than an isolated submission to defend.",
     "key_principles": [
       "Drive weight forward through crossface and shoulder pressure to prevent attacker from rotating onto their side - the flat angle kills the compression mechanics",

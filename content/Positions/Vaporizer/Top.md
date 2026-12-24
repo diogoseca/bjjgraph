@@ -4,7 +4,7 @@
 
 ---
 title: "Vaporizer Top | BJJ Position Guide | BJJ Graph"
-description: "Master Vaporizer top defense in BJJ. Complete guide to escaping lockdown whip-up control with counters and passes. Beginner 30%, Intermediate 45%, Advanced 60% escape success."
+description: "Vaporizer Top is stuck in the lockdown while the bottom player whips up. Widen your base, sink your weight, clear the lockdown, then use the Smash Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Vaporizer top defense in BJJ. Complete guide to escaping lo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Vaporizer Top",
-  "description": "Master Vaporizer top defense in BJJ. Complete guide to escaping lockdown whip-up control with counters and passes. Beginner 30%, Intermediate 45%, Advanced 60% escape success.",
+  "description": "Vaporizer Top is stuck in the lockdown while the bottom player whips up. Widen your base, sink your weight, clear the lockdown, then use the Smash Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Vaporizer top defense in BJJ. Complete guide to escaping lo
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Vaporizer Top",
-      "item": "https://bjjgraph.org/Positions/Vaporizer-Top"
+      "item": "https://bjjgraph.org/Positions/Vaporizer/Top"
     }
   ]
 }

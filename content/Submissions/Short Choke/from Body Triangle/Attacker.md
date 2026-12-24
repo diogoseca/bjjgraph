@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Body Triangle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the short choke from body triangle. Step-by-step lapel feeding, grip mechanics, finishing sequences, and counters to common defensive responses."
+description: "The Short Choke from Body Triangle frees both hands for the gi. Pull slack from their lapel, run it along the jawline and finish as your chest expands."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Complete attacking guide for the short choke from body triangle. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Body Triangle Attacker",
-  "description": "Complete attacking guide for the short choke from body triangle. Step-by-step lapel feeding, grip mechanics, finishing sequences, and counters to common defensive responses.",
+  "description": "The Short Choke from Body Triangle frees both hands for the gi. Pull slack from their lapel, run it along the jawline and finish as your chest expands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Complete attacking guide for the short choke from body triangle. S
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Body Triangle",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Body-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Body-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Body-Triangle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Body-Triangle/Attacker"
     }
   ]
 }

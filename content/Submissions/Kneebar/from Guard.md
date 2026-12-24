@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Guard | BJJ Submission | BJJ Graph"
-description: "Master Kneebar from Guard in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Kneebar from Guard opens the guard and turns your hips square to the opponent's leg. Triangle your legs around it, hold the heel and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kneebar from Guard in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Guard",
-  "description": "Master Kneebar from Guard in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Kneebar from Guard opens the guard and turns your hips square to the opponent\u0027s leg. Triangle your legs around it, hold the heel and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Kneebar from Guard in BJJ. Complete guide with safety proto
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Guard", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Guard", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master Kneebar from Guard in BJJ. Complete guide with safety proto
   "@type": "DefinedTerm",
   "name": "Kneebar from Guard",
   "description": "Kneebar from Guard is a bottom-position leg lock where the guard player pivots perpendicular to an isolated leg, traps it with a figure-four, and hyperextends the knee by driving the hips upward while pinning the heel tight to the chest.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 {
   "name": "Lapel Guard to Piranha Guard",
-  "description": "Learn how to transition from Lapel Guard to Piranha Guard in BJJ. Thread the collar through your legs for powerful sweeps, back takes, and control.",
+  "description": "Lapel Guard to Piranha Guard feeds their collar through your own legs. You catch it behind your hip, keep both hands tight on it and close your legs.",
   "tags": [
     "lapel-guard",
     "piranha-guard",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Lapel Guard to Piranha Guard Attacker",
-    "description": "How to execute the Transition to Piranha Guard from Lapel Guard bottom. Step-by-step collar threading mechanics, grip management, and timing for this advanced guard evolution.",
+    "description": "Lapel Guard to Piranha Guard turns an outside wrap into one between your legs. Set a second anchor first, open your knees, then feed the collar through fast.",
     "overview": "Executing the Transition to Piranha Guard requires reconfiguring your existing lapel control from standard external wrapping to an internal threading through your own legs. The key challenge is managing the vulnerable window where you must partially release your primary lapel grip to feed the collar between your legs while preventing the opponent from advancing position. Success depends on establishing strong secondary controls before initiating the thread, executing the feed with decisive speed, and immediately re-establishing tension once the collar passes through your legs. This is fundamentally a timing and grip management problem rather than a strength-based technique.",
     "key_principles": [
       "Establish secondary control before releasing primary lapel grip — never let go of your anchor without a backup",
@@ -358,7 +358,7 @@
   },
   "defender": {
     "name": "Lapel Guard to Piranha Guard Defender",
-    "description": "How to defend and counter the Transition to Piranha Guard in BJJ. Recognize the threading attempt, strip grips, and capitalize on the attacker's vulnerable reconfiguration window.",
+    "description": "As they move from Lapel Guard to Piranha Guard, one grip comes off. Posture up and strip the collar, smother the gap between their legs or backstep away.",
     "overview": "Defending the Transition to Piranha Guard requires recognizing the brief window when the bottom player releases their standard Lapel Guard grip to thread the collar through their legs. This reconfiguration phase represents the guard player's most vulnerable moment — their primary control is temporarily offline while they execute the feed. Effective defense means either preventing the thread from completing by stripping the collar or capitalizing on the momentary loss of control to advance your passing position. Understanding what the bottom player needs to accomplish during this transition allows you to disrupt each phase systematically rather than reacting after the Piranha Guard is already established.",
     "key_principles": [
       "Recognize the grip transfer — the moment the bottom player releases their primary lapel grip is your window to act",

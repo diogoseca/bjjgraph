@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from S Mount | BJJ Submission | BJJ Graph"
-description: "Master the Armbar from S Mount in BJJ. Step-by-step guide covering setup, execution mechanics, finishing details, and defensive strategies for all levels."
+description: "In S Mount the Armbar finds your leg already set over their head. Hold the wrist with both hands, pinch your knees, lean back and raise your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from S Mount in BJJ. Step-by-step guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from S Mount",
-  "description": "Master the Armbar from S Mount in BJJ. Step-by-step guide covering setup, execution mechanics, finishing details, and defensive strategies for all levels.",
+  "description": "In S Mount the Armbar finds your leg already set over their head. Hold the wrist with both hands, pinch your knees, lean back and raise your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Armbar from S Mount in BJJ. Step-by-step guide covering
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from S Mount", "item": "https://bjjgraph.org/Submissions/Armbar-from-S-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from S Mount", "item": "https://bjjgraph.org/Submissions/Armbar/from-S-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Armbar from S Mount in BJJ. Step-by-step guide covering
   "@type": "DefinedTerm",
   "name": "Armbar from S Mount",
   "description": "The Armbar from S Mount is a high-percentage joint lock that hyperextends the opponent's elbow by isolating their near arm between the legs in the perpendicular S Mount and driving the hips upward against the trapped joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -250,7 +250,7 @@ Defensively, the armbar from S Mount presents an extremely challenging scenario.
 
 - Never expose both arms simultaneously—always maintain one defensive grip while the other frames
 
-- If the arm reaches full extension with the attacker's hips engaged, tap immediately to prevent injury
+- If your arm is pulled straight and you cannot bend it again at once, tap immediately to prevent injury
 
 
 ### Recognition Cues

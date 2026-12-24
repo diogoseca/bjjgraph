@@ -123,19 +123,19 @@ description: "Defend the heel hook from inverted guard. Recognition cues, escape
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Inverted Guard",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inverted-Guard"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inverted-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inverted-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inverted-Guard/Defender"
     }
   ]
 }

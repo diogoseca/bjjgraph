@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Rear Triangle Choke in BJJ. Complete guide to finishing mechanics, defensive escapes, and safety protocols for this high-percentage back attack."
+description: "The Rear Triangle Choke wraps your legs in a figure-four around the neck and one arm from behind. Both hands stay free to fight grips and control posture."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Triangle Choke in BJJ. Complete guide to finishing
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Rear Triangle Choke",
-  "description": "Master the Rear Triangle Choke in BJJ. Complete guide to finishing mechanics, defensive escapes, and safety protocols for this high-percentage back attack.",
+  "description": "The Rear Triangle Choke wraps your legs in a figure-four around the neck and one arm from behind. Both hands stay free to fight grips and control posture.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Rear Triangle Choke in BJJ. Complete guide to finishing
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master the Rear Triangle Choke in BJJ. Complete guide to finishing
   "@type": "DefinedTerm",
   "name": "Rear Triangle Choke",
   "description": "The Rear Triangle Choke is a back-attack blood choke in which the attacker figure-fours their legs around the opponent's neck and one trapped arm from behind, sealing both carotid arteries at a posterior angle that defeats standard chin defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

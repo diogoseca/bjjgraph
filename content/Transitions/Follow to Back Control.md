@@ -4,7 +4,7 @@
 
 ---
 title: "Follow to Back Control | BJJ Technique | BJJ Graph"
-description: "Master Follow to Back Control from Ushiro Ashi-Garami. Learn timing, hip positioning, and hook insertion for this critical leg-to-back transition."
+description: "Follow to Back Control lets the heel go when they invert and turn away from Ushiro Ashi-Garami. Your hips chase theirs and you lock a seat belt."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Follow to Back Control from Ushiro Ashi-Garami. Learn timin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Follow to Back Control",
-  "description": "Master Follow to Back Control from Ushiro Ashi-Garami. Learn timing, hip positioning, and hook insertion for this critical leg-to-back transition.",
+  "description": "Follow to Back Control lets the heel go when they invert and turn away from Ushiro Ashi-Garami. Your hips chase theirs and you lock a seat belt.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Follow to Back Control from Ushiro Ashi-Garami. Learn timin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Follow to Back Control", "item": "https://bjjgraph.org/Transitions/Follow-to-Back-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Follow to Back Control from Ushiro Ashi-Garami. Learn timin
   "@type": "DefinedTerm",
   "name": "Follow to Back Control",
   "description": "Follow to Back Control is a leg-entanglement-to-back transition where, as the opponent inverts and turns away to escape Ushiro Ashi-Garami, the attacker abandons the degrading heel hook and follows the rotation to secure dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kneebar | BJJ Technique | BJJ Graph"
-description: "Master the Rolling Kneebar Entry from Inverted Guard Guard. Dynamic leg attack using rotational momentum and inversion to capture the knee for hyperextension."
+description: "The Rolling Kneebar starts in Inverted Guard. You hook behind their knee, roll underneath them and thread your legs, ending belly down to extend the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Kneebar Entry from Inverted Guard Guard. Dynami
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kneebar",
-  "description": "Master the Rolling Kneebar Entry from Inverted Guard Guard. Dynamic leg attack using rotational momentum and inversion to capture the knee for hyperextension.",
+  "description": "The Rolling Kneebar starts in Inverted Guard. You hook behind their knee, roll underneath them and thread your legs, ending belly down to extend the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Rolling Kneebar Entry from Inverted Guard Guard. Dynami
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling Kneebar", "item": "https://bjjgraph.org/Transitions/Rolling-Kneebar" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Rolling Kneebar Entry from Inverted Guard Guard. Dynami
   "@type": "DefinedTerm",
   "name": "Rolling Kneebar",
   "description": "The Rolling Kneebar is a dynamic leg attack from Inverted Guard where the bottom player uses rotational momentum to roll through the opponent's base, capturing and hyperextending the knee in a belly-down finishing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

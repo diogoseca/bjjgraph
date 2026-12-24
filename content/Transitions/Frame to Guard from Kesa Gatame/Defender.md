@@ -115,7 +115,7 @@ description: "Counter the frame to guard escape from Kesa Gatame top. Guide cove
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

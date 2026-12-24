@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Triangle Control | BJJ Submission | BJJ Graph"
-description: "Learn Armbar from Triangle Control: retain the triangle entanglement while attacking the arm, recognize defensive responses, and connect the finish to other attacks."
+description: "The Armbar from Triangle Control keeps your triangle on while you straighten their arm from below. Hold the wrist, support the elbow and add pressure."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Armbar from Triangle Control: retain the triangle entangleme
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Triangle Control",
-  "description": "Learn Armbar from Triangle Control: retain the triangle entanglement while attacking the arm, recognize defensive responses, and connect the finish to other attacks.",
+  "description": "The Armbar from Triangle Control keeps your triangle on while you straighten their arm from below. Hold the wrist, support the elbow and add pressure.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn Armbar from Triangle Control: retain the triangle entangleme
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Triangle Control", "item": "https://bjjgraph.org/Submissions/Armbar-from-Triangle-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Triangle Control", "item": "https://bjjgraph.org/Submissions/Armbar/from-Triangle-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Learn Armbar from Triangle Control: retain the triangle entangleme
   "@type": "DefinedTerm",
   "name": "Armbar from Triangle Control",
   "description": "A straight arm lock from the bottom player’s established triangle entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Leg Attack | BJJ Technique | BJJ Graph"
-description: "Learn Counter Leg Attack from Inside Sankaku Bottom. Turn defense into offense by attacking opponent's free leg to reach 50-50 Guard or Ashi Garami."
+description: "The Counter Leg Attack from Inside Sankaku hides your trapped heel and threads your free leg around their spare one, into 50-50 Guard or Ashi Garami."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Counter Leg Attack from Inside Sankaku Bottom. Turn defense 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Leg Attack",
-  "description": "Learn Counter Leg Attack from Inside Sankaku Bottom. Turn defense into offense by attacking opponent\u0027s free leg to reach 50-50 Guard or Ashi Garami.",
+  "description": "The Counter Leg Attack from Inside Sankaku hides your trapped heel and threads your free leg around their spare one, into 50-50 Guard or Ashi Garami.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Counter Leg Attack from Inside Sankaku Bottom. Turn defense 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Leg Attack", "item": "https://bjjgraph.org/Transitions/Counter-Leg-Attack" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Counter Leg Attack from Inside Sankaku Bottom. Turn defense 
   "@type": "DefinedTerm",
   "name": "Counter Leg Attack",
   "description": "The Counter Leg Attack is a leg-lock counter from Inside Sankaku bottom where you entangle the opponent's free leg to neutralize their heel-hook control, reaching a mutual 50-50 Guard or your own Ashi Garami.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

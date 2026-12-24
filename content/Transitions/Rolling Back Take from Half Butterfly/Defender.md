@@ -129,7 +129,7 @@ description: "Defend the Rolling Back Take from Half Butterfly with early recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

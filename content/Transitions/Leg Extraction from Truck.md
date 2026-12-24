@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Truck | BJJ Technique | BJJ Graph"
-description: "Master the leg extraction escape from Truck position in BJJ. Complete guide to freeing trapped legs, clearing boot pressure, and recovering to Turtle position."
+description: "Leg Extraction from Truck frees you from their figure four. Protect your neck, clear the boot, circle your ankle, push the knee out and turtle up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the leg extraction escape from Truck position in BJJ. Compl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Truck",
-  "description": "Master the leg extraction escape from Truck position in BJJ. Complete guide to freeing trapped legs, clearing boot pressure, and recovering to Turtle position.",
+  "description": "Leg Extraction from Truck frees you from their figure four. Protect your neck, clear the boot, circle your ankle, push the knee out and turtle up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the leg extraction escape from Truck position in BJJ. Compl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction from Truck", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Truck" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the leg extraction escape from Truck position in BJJ. Compl
   "@type": "DefinedTerm",
   "name": "Leg Extraction from Truck",
   "description": "Leg Extraction from Truck is a defensive escape in which the bottom player frees their trapped leg from the figure-four entanglement using circular ankle, knee, and hip rotation, then immediately turtles up to neutralize the truck's submission threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

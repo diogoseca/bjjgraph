@@ -4,7 +4,7 @@
 
 ---
 title: "Hitchhiker Escape from Armbar | BJJ Technique | BJJ Graph"
-description: "Master the Hitchhiker Escape from Armbar in BJJ. Learn the rotational escape mechanics, thumb positioning, and body rotation to safely free your arm and recover guard."
+description: "Hitchhiker Escape from Armbar turns your thumb toward your head. Hold their top leg, bridge and roll that way until your elbow slides free of the lock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Hitchhiker Escape from Armbar in BJJ. Learn the rotatio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hitchhiker Escape from Armbar",
-  "description": "Master the Hitchhiker Escape from Armbar in BJJ. Learn the rotational escape mechanics, thumb positioning, and body rotation to safely free your arm and recover guard.",
+  "description": "Hitchhiker Escape from Armbar turns your thumb toward your head. Hold their top leg, bridge and roll that way until your elbow slides free of the lock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Hitchhiker Escape from Armbar in BJJ. Learn the rotatio
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hitchhiker Escape from Armbar", "item": "https://bjjgraph.org/Transitions/Hitchhiker-Escape-from-Armbar" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Hitchhiker Escape from Armbar in BJJ. Learn the rotatio
   "@type": "DefinedTerm",
   "name": "Hitchhiker Escape from Armbar",
   "description": "Hitchhiker Escape from Armbar is a rotational armbar defense where the trapped arm's thumb turns toward your own head and a committed full-body spin in that direction slides the elbow free perpendicular to the armbar's finishing plane, recovering guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -96,7 +96,7 @@ description: "Master the Hitchhiker Escape from Armbar in BJJ. Learn the rotatio
 
 **Hitchhiker Escape from Armbar is a rotational armbar defense where the trapped arm's thumb turns toward your own head and a committed full-body spin in that direction slides the elbow free perpendicular to the armbar's finishing plane, recovering guard.**
 
-The Hitchhiker Escape is one of the most reliable armbar defense techniques in Brazilian Jiu-Jitsu, named for the distinctive thumb-up hand position that initiates the escape sequence. When caught in an armbar from the bottom position, the defender rotates their trapped arm so the thumb points toward their own head, then uses a coordinated bridge and body rotation to spin their entire body in the direction of the thumb. This rotational movement exploits a fundamental weakness in armbar mechanics: the armbar controls extension in one plane, but rotation perpendicular to that plane creates an escape vector that is extremely difficult to counter with simple squeezing.
+The Hitchhiker Escape is one of the most reliable armbar defense techniques in Brazilian Jiu-Jitsu, named for the hitchhiker's thumb, turned toward your own head, that initiates the escape sequence. When caught in an armbar from the bottom position, the defender rotates their trapped arm so the thumb points toward their own head, then uses a coordinated bridge and body rotation to spin their entire body in the direction of the thumb. This rotational movement exploits a fundamental weakness in armbar mechanics: the armbar controls extension in one plane, but rotation perpendicular to that plane creates an escape vector that is extremely difficult to counter with simple squeezing.
 
 The technique demands precise timing and full commitment. Initiating the escape too early, before the opponent has committed to the finish, wastes the element of surprise. Starting too late, after the arm is fully extended, risks joint injury. The optimal window opens when the opponent begins to elevate their hips for the finish but has not yet achieved full extension. At this moment, the defender's arm retains enough bend to generate rotational force, and the opponent's commitment to the finish creates predictable pressure that can be redirected through the rotation.
 

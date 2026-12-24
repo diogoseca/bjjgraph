@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Inside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from Inside Ashi-Garami. Complete guide to grip mechanics, rotational finishing pressure, and safe training progression for leg locks."
+description: "The Toe Hold from Inside Ashi-Garami follows a defended Straight Ankle Lock. Your outside hand takes the toes and your inside arm completes the grip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from Inside Ashi-Garami. Complete guide to gri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Inside Ashi-Garami",
-  "description": "Master the toe hold from Inside Ashi-Garami. Complete guide to grip mechanics, rotational finishing pressure, and safe training progression for leg locks.",
+  "description": "The Toe Hold from Inside Ashi-Garami follows a defended Straight Ankle Lock. Your outside hand takes the toes and your inside arm completes the grip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the toe hold from Inside Ashi-Garami. Complete guide to gri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Ashi-Garami" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the toe hold from Inside Ashi-Garami. Complete guide to gri
   "@type": "DefinedTerm",
   "name": "Toe Hold from Inside Ashi-Garami",
   "description": "The toe hold from Inside Ashi-Garami is a rotational foot lock that uses a figure-four grip on the toes and forefoot to twist the ankle inward, forcing a tap when the opponent has defended the straight ankle lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

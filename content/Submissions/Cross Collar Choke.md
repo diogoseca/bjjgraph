@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Cross Collar Choke in BJJ. Complete guide covering gi grips, proper hand placement, finishing mechanics, and defense strategies for all levels."
+description: "The Cross Collar Choke crosses your two grips on their lapels and turns the forearms into the neck. It works from guard, Mount, Side Control and behind."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cross Collar Choke in BJJ. Complete guide covering gi g
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Cross Collar Choke",
-  "description": "Master the Cross Collar Choke in BJJ. Complete guide covering gi grips, proper hand placement, finishing mechanics, and defense strategies for all levels.",
+  "description": "The Cross Collar Choke crosses your two grips on their lapels and turns the forearms into the neck. It works from guard, Mount, Side Control and behind.",
   "alternateName": ["Cross Choke", "Juji Jime", "X-Choke"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Cross Collar Choke in BJJ. Complete guide covering gi g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke" }
   ]
 }
@@ -100,7 +100,7 @@ description: "Master the Cross Collar Choke in BJJ. Complete guide covering gi g
   "@type": "DefinedTerm",
   "name": "Cross Collar Choke",
   "description": "The Cross Collar Choke is a fundamental gi blood choke that crosses both lapel grips and rotates the forearms to compress the carotid arteries, finishing from positions such as closed guard, mount, side control, and back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 {
   "name": "Gift Wrap",
-  "description": "Master the Gift Wrap setup from Mount in BJJ. Complete guide to arm isolation technique trapping opponent's arm across their body for back takes and submissions.",
+  "description": "The Gift Wrap traps one of their arms from Mount. Take the wrist, pull the arm high across their chest and hold it there for back takes and armbars.",
   "summary": "The Gift Wrap from Mount is an arm-trapping transition where the top player threads an arm under the opponent's armpit and pins it high across their chest, stripping half their defense and opening back takes, chokes, and armbars.",
   "tags": [
     "bjj",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Gift Wrap Attacker",
-    "description": "How to execute Gift Wrap in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Gift Wrap starts in Mount with their wrist. Thread your other arm under their armpit, hand the wrist over and pull it high toward the far shoulder.",
     "overview": "The Gift Wrap is a fundamental arm-trapping transition executed from Mount that establishes dominant control by wrapping one of the opponent's arms across their own body and securing it with your grip. This technique systematically removes half of the opponent's defensive capability in a single action, transforming the already dominant mount position into a submission-rich control configuration. The position derives its name from the visual appearance of the trapped arm being 'wrapped' like a present across the defender's chest.\n\nStrategically, the Gift Wrap serves as a critical transitional hub within the mount attack system. Once the arm is trapped across the opponent's chest toward their opposite shoulder, multiple high-percentage attack paths become available: the rear naked choke becomes substantially easier due to reduced hand fighting, back control transitions open as the opponent is forced to turn away, and the free arm becomes an isolated target for armbar attacks. The Gift Wrap exemplifies modern positional methodology where control is refined before submission attempts.\n\nThe key to successful Gift Wrap entries lies in understanding opponent reactions. When you threaten submissions from mount—armbars, collar chokes, or Ezekiels—the opponent naturally extends or repositions their arms defensively. These defensive movements create the arm isolation opportunities that facilitate the Gift Wrap entry. Patient practitioners who set up the wrap through positional pressure and submission threats achieve significantly higher success rates than those who attempt to force the arm across.",
     "key_principles": [
       "Isolate the target arm before attempting to wrap—chasing the arm without isolation leads to failure",
@@ -431,7 +431,7 @@
   },
   "defender": {
     "name": "Gift Wrap Defender",
-    "description": "How to defend against Gift Wrap in BJJ. Recognition cues, defensive options, and escape strategies from mount bottom.",
+    "description": "Defending the Gift Wrap from the bottom of Mount: keep your elbows at your ribs and pull your arm back as soon as they take the wrist, before they thread.",
     "overview": "Defending the Gift Wrap from mount bottom is one of the most time-sensitive defensive challenges in Brazilian Jiu-Jitsu. The Gift Wrap transition strips away half of your defensive tools by trapping one arm across your own body, so your defensive window is narrow and diminishes rapidly as the wrap consolidates. The critical insight for defenders is that prevention is far more effective than escape—once the arm is fully wrapped high across the chest with secondary head control established, recovery becomes extremely difficult.\n\nThe defender's strategy operates on a timeline of decreasing options. During the initial wrist control phase, the defender retains the most escape routes: retracting the arm, grip-fighting the controlling hand, or bridging to disrupt the attacker's base. As the threading progresses, options narrow to shoulder rotation and explosive arm recovery. Once the wrap is locked with arm pulled high, the defender must shift entirely to positional escape (hip escape to half guard recovery) rather than arm recovery, since the mechanical advantage heavily favors the attacker. Understanding where you are on this timeline dictates which defensive response is appropriate.\n\nThe defender must also recognize that the Gift Wrap is a gateway position—the attacker will use it to advance to back control, Technical Mount, or direct submission attacks. Defensive priorities therefore extend beyond simply freeing the arm: preventing the attacker from using the wrap to transition to an even worse position is equally important. Maintaining hip positioning, preventing the turn that leads to back exposure, and keeping frames active with the free arm are all concurrent defensive tasks that must be managed alongside arm recovery attempts.",
     "key_principles": [
       "Prevention is the strongest defense—keep elbows tight to ribs and arms close to centerline to deny the initial arm isolation",

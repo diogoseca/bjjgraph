@@ -155,7 +155,7 @@ description: "Execute the High Mount to S Mount transition to isolate the arm an
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

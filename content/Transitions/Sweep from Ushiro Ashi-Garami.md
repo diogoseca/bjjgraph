@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Ushiro Ashi-Garami | BJJ Technique | BJJ Graph"
-description: "Master the sweep from Ushiro Ashi-Garami bottom position. Expert guide to reversing leg entanglements using timing and hip mechanics to achieve mount."
+description: "The Sweep from Ushiro Ashi-Garami catches a top player leaning forward to finish a heel hook. Control their posting hand, drive your hips and end in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the sweep from Ushiro Ashi-Garami bottom position. Expert g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Ushiro Ashi-Garami",
-  "description": "Master the sweep from Ushiro Ashi-Garami bottom position. Expert guide to reversing leg entanglements using timing and hip mechanics to achieve mount.",
+  "description": "The Sweep from Ushiro Ashi-Garami catches a top player leaning forward to finish a heel hook. Control their posting hand, drive your hips and end in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the sweep from Ushiro Ashi-Garami bottom position. Expert g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Transitions/Sweep-from-Ushiro-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the sweep from Ushiro Ashi-Garami bottom position. Expert g
   "@type": "DefinedTerm",
   "name": "Sweep from Ushiro Ashi-Garami",
   "description": "The Sweep from Ushiro Ashi-Garami is a bottom-position reversal that exploits a leg-lock attacker's forward weight commitment during heel hook finishes, using posting-hand control and hip drive to rotate through the reversed entanglement into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -67,7 +67,7 @@ The Sweep from Ushiro Ashi-Garami exploits one of the fundamental vulnerabilitie
 
 This sweep becomes available when the top player shifts weight forward to establish finishing grips on the heel, temporarily compromising their base stability. The bottom player capitalizes on this weight distribution by controlling the opponent's posting hand, driving hips into the off-balanced opponent, and rotating through the entanglement to achieve top position. The reversed orientation actually provides unique sweeping leverage unavailable from standard ashi-garami positions, as the inverted hip angle creates rotational force multipliers when properly channeled through the entangled legs.
 
-The sweep integrates into a broader ushiro ashi-garami escape system where it functions as a high-reward option alongside more conservative escapes to turtle or deep half guard. While the success rate is moderate given the difficulty of sweeping from an inverted leg entanglement, the payoff of achieving mount from what was a severely disadvantaged position makes it a valuable weapon for practitioners who develop the timing and mechanical proficiency required. Competition footage from major no-gi events consistently shows this sweep catching experienced leg lock specialists who overcommit to finishes without maintaining adequate base.
+The sweep integrates into a broader ushiro ashi-garami escape system where it functions as a high-reward option alongside more conservative escapes to turtle or deep half guard. While the success rate is moderate given the difficulty of sweeping from an inverted leg entanglement, the payoff of achieving mount from what was a severely disadvantaged position makes it a valuable weapon for practitioners who develop the timing and mechanical proficiency required. This sweep catches experienced leg lock specialists who overcommit to finishes without maintaining adequate base.
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 **Success Rate**: 30%

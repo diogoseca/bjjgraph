@@ -4,7 +4,7 @@
 
 ---
 title: "Scissor Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Scissor Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping a Scissor Sweep from inside Closed Guard, post your free hand behind you, drive your knee over their shin or free your sleeve and press forward."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Scissor Sweep in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scissor Sweep Defender",
-  "description": "How to defend against Scissor Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping a Scissor Sweep from inside Closed Guard, post your free hand behind you, drive your knee over their shin or free your sleeve and press forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Scissor Sweep in BJJ. Recognition cues, defe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

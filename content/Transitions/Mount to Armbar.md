@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Armbar | BJJ Technique | BJJ Graph"
-description: "Master the Mount to Armbar transition in BJJ. Complete guide to executing the armbar from mount with setup, pivot mechanics, and submission chains."
+description: "Mount to Armbar pins one of their pushing arms to your chest. You turn toward their head, slide a leg across the face and sit back into Armbar Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mount to Armbar transition in BJJ. Complete guide to ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Armbar",
-  "description": "Master the Mount to Armbar transition in BJJ. Complete guide to executing the armbar from mount with setup, pivot mechanics, and submission chains.",
+  "description": "Mount to Armbar pins one of their pushing arms to your chest. You turn toward their head, slide a leg across the face and sit back into Armbar Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Mount to Armbar transition in BJJ. Complete guide to ex
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount to Armbar", "item": "https://bjjgraph.org/Transitions/Mount-to-Armbar" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Mount to Armbar transition in BJJ. Complete guide to ex
   "@type": "DefinedTerm",
   "name": "Mount to Armbar",
   "description": "Mount to Armbar is a high-percentage submission setup where the top player isolates a framing arm from mount and pivots perpendicular into armbar control, sliding one leg across the opponent's face to threaten elbow hyperextension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

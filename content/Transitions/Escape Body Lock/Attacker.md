@@ -155,7 +155,7 @@ description: "Execute the Escape Body Lock technique in BJJ. Step-by-step guide 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Defend against the Underhook Sweep from Dogfight in BJJ. Learn to 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

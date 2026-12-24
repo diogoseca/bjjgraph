@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Overhook Guard Top position in BJJ. Control opponent's arm while maintaining guard top position with 60% pass success rate at advanced levels."
+description: "Overhook Guard Top traps an arm with an overhook while you deal with the guard. Lean the shoulder into it so it cannot slip out, then pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Overhook Guard Top position in BJJ. Control opponent's arm 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Guard Top",
-  "description": "Master Overhook Guard Top position in BJJ. Control opponent's arm while maintaining guard top position with 60% pass success rate at advanced levels.",
+  "description": "Overhook Guard Top traps an arm with an overhook while you deal with the guard. Lean the shoulder into it so it cannot slip out, then pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Overhook Guard Top position in BJJ. Control opponent's arm 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Overhook Guard Top",
-      "item": "https://bjjgraph.org/Positions/Overhook-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Overhook-Guard/Top"
     }
   ]
 }

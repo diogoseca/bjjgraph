@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Pin from X-Guard | BJJ Technique | BJJ Graph"
-description: "Learn the Knee Pin from X-Guard pass in BJJ. Detailed guide covering hook neutralization, knee pinning mechanics, weight transfer, and Half Guard entry."
+description: "The Knee Pin from X-Guard is a pressure pass against a deep inside hook. The top player forces that knee to the mat and frees the trapped leg into Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Knee Pin from X-Guard pass in BJJ. Detailed guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Pin from X-Guard",
-  "description": "Learn the Knee Pin from X-Guard pass in BJJ. Detailed guide covering hook neutralization, knee pinning mechanics, weight transfer, and Half Guard entry.",
+  "description": "The Knee Pin from X-Guard is a pressure pass against a deep inside hook. The top player forces that knee to the mat and frees the trapped leg into Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Knee Pin from X-Guard pass in BJJ. Detailed guide coveri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Pin from X-Guard", "item": "https://bjjgraph.org/Transitions/Knee-Pin-from-X-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn the Knee Pin from X-Guard pass in BJJ. Detailed guide coveri
   "@type": "DefinedTerm",
   "name": "Knee Pin from X-Guard",
   "description": "The Knee Pin from X-Guard is a pressure-based guard pass in which the top player drives the bottom player's inside hooking knee to the mat, collapsing the X-structure to extract the trapped leg and advance into Half Guard Top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

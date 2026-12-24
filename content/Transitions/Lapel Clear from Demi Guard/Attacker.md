@@ -141,7 +141,7 @@ description: "Execute Lapel Clear from Demi Guard with the right starting contro
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

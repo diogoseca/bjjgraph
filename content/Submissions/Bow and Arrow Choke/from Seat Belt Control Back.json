@@ -1,6 +1,6 @@
 {
   "name": "Bow and Arrow Choke from Seat Belt Control Back",
-  "description": "Master the Bow and Arrow Choke from Seat Belt back control. Learn gi lapel grip mechanics, leg extension finishing details, and systematic submission chain strategies.",
+  "description": "The Bow and Arrow Choke from Seat Belt Control Back swaps the seat belt for a collar grip. Take the near knee, hook the thigh and drive your leg out.",
   "tags": [
     "bjj",
     "submission",
@@ -149,7 +149,7 @@
   ],
   "attacker": {
     "name": "from Seat Belt Control Back Attacker",
-    "description": "Learn to attack with the Bow and Arrow Choke from Seat Belt back control. Step-by-step gi lapel gripping, leg extension mechanics, and counter-responses for finishing.",
+    "description": "Seat Belt Control Back becomes a Bow and Arrow Choke when your top hand takes the collar, your low hand the near knee, and you pull and push at once.",
     "overview": "Attacking with the Bow and Arrow Choke from Seat Belt Control Back requires a precise sequence of grip transitions, body repositioning, and coordinated extension that transforms the existing seat belt control into one of the most powerful finishing positions in gi grappling. The attacker must manage the critical transition window where the seat belt grip is partially released to obtain the cross-collar grip, maintaining enough positional control through hooks and chest pressure to prevent escape during this vulnerable moment. Once both grips are secured and the leg is hooked, the attacker enters a mechanically dominant finishing position where the opponent's defensive options narrow dramatically. The key to high-percentage finishing lies in establishing grip depth on the collar before committing to the extension, and in coordinating the collar pull with leg drive so that pressure builds simultaneously from both directions.",
     "key_principles": [
       "Grip depth determines everything - the deeper the cross-collar grip penetrates behind the neck, the more effective and inescapable the choke becomes",
@@ -567,12 +567,12 @@
       },
       {
         "question": "When should you tap to the Bow and Arrow Choke to prevent injury?",
-        "answer": "Tap immediately when you feel bilateral pressure on both sides of your neck combined with the attacker's full extension and you cannot address any of the three control points (collar, pants, leg hook). The bow and arrow compresses both carotid arteries simultaneously, and unconsciousness can occur within 5-10 seconds of full application. Do not wait until you feel dizzy or see visual disturbances - these are signs that blood flow is already critically restricted. Tap early and tap clearly using hand tap, verbal tap, or foot tap. There is no shame in tapping to a fully locked bow and arrow.",
+        "answer": "Tap immediately when you feel pressure on both sides of your neck that you cannot relieve. Do not wait for the attacker's full extension. The bow and arrow compresses both carotid arteries simultaneously, and unconsciousness can occur within 5-10 seconds of full application. Do not wait until you feel dizzy or see visual disturbances - these are signs that blood flow is already critically restricted. Tap early and tap clearly using hand tap, verbal tap, or foot tap. There is no shame in tapping to a fully locked bow and arrow.",
         "safety_critical": true,
         "answer_line": "As soon as both sides compress",
         "distractors": {
           "plausible": [
-            "When you can no longer bridge",
+            "When you cannot breathe at all",
             "After trying one escape attempt"
           ],
           "trap": [

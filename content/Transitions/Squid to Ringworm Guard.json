@@ -1,7 +1,7 @@
 {
   "name": "Squid to Ringworm Guard",
   "summary": "Squid to Ringworm Guard is a bottom-player lapel reconfiguration that reroutes the gi lapel from the Squid wrap into the Ringworm wrap around the opponent's leg, opening new sweep and back-take angles while the opponent re-adapts.",
-  "description": "Master the Squid to Ringworm Guard transition in BJJ. Learn lapel reconfiguration, timing, and grip management for advanced open guard cycling.",
+  "description": "Squid to Ringworm Guard reroutes the gi lapel from one wrap into the other around the opponent's leg. It opens new angles for sweeps and back takes.",
   "tags": [
     "bjj",
     "transition",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Squid to Ringworm Guard Attacker",
-    "description": "Learn to execute the Squid to Ringworm Guard transition in BJJ. Step-by-step lapel reconfiguration with grip management, timing windows, and advanced guard cycling strategies.",
+    "description": "Squid to Ringworm Guard moves the lapel step by step: hold a second control, push with your free leg, loosen the wrap and send it around their leg.",
     "overview": "The Squid to Ringworm Guard transition from the attacker's perspective involves a deliberate reconfiguration of the lapel wrap while maintaining positional control from bottom guard. The attacker must manage the critical vulnerability window where the lapel is being rethreaded by maintaining secondary control points and creating distractions through leg frame adjustments. Successful execution requires understanding the mechanical differences between both guard configurations, the precise hand movements needed to adjust the lapel path without losing tension, and the ability to exploit the opponent's momentary confusion as the guard structure changes beneath them. The key challenge is performing the reconfiguration smoothly enough that the opponent cannot strip the lapel during the transitional gap.",
     "key_principles": [
       "Never release all control points simultaneously during the reconfiguration—maintain at least one secondary grip throughout the entire transition",
@@ -372,7 +372,7 @@
   },
   "defender": {
     "name": "Squid to Ringworm Guard Defender",
-    "description": "Learn to defend against the Squid to Ringworm Guard transition in BJJ. Recognize reconfiguration cues, exploit vulnerability windows, and prevent lapel guard cycling.",
+    "description": "Squid to Ringworm Guard leaves their lapel control loose for a moment. Strip the grip with both hands, drive forward or tie up their free hand.",
     "overview": "Defending the Squid to Ringworm Guard transition requires the top player to recognize the reconfiguration attempt early and exploit the brief vulnerability window where the bottom player's guard structure is compromised. During the transition, the bottom player must momentarily loosen their lapel control to reroute the fabric, creating a gap in their defensive structure that an alert defender can capitalize on. The defender's primary objectives are to either strip the lapel entirely during the reconfiguration window, drive pressure to prevent the guard change from completing, or disengage from the guard system altogether. Understanding the mechanical requirements of this transition allows the defender to identify the telltale grip adjustments and hip movements that signal the reconfiguration is beginning, enabling preemptive defensive responses rather than reactive ones.",
     "key_principles": [
       "Monitor the bottom player's lapel hand constantly for the grip adjustments that signal a reconfiguration attempt is beginning",

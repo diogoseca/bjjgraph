@@ -1,7 +1,7 @@
 {
   "name": "Butterfly Guard to Butterfly Hook Control",
   "summary": "Butterfly Guard to Butterfly Hook Control is the bottom player's consolidation transition that converts a loose butterfly guard into locked hook control by deepening both hooks to the hip crease, recovering upright seated posture, and securing upper-body grips for sweeps and back takes.",
-  "description": "Master the transition to Butterfly Hook Control in BJJ. Learn to consolidate double hooks from butterfly guard for powerful sweeps and back takes.",
+  "description": "Butterfly Guard to Butterfly Hook Control tightens a loose guard. Sit up, drive both hooks deep toward the hip crease and lock down your upper body grips.",
   "tags": [
     "butterfly guard",
     "hook control",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Butterfly Guard to Butterfly Hook Control Attacker",
-    "description": "Learn to execute the transition to Butterfly Hook Control. Step-by-step guide for consolidating butterfly hooks, establishing posture, and creating sweep threats.",
+    "description": "In Butterfly Guard to Butterfly Hook Control, grab an anchor grip, post a hand to sit tall, sink the stronger hook first and then test them with a sweep.",
     "overview": "As the attacker executing this transition, your goal is to convert a general butterfly guard configuration into the locked, combat-ready butterfly hook control position. This requires simultaneous attention to three systems: deepening your hooks to optimal placement at the crease of the opponent's hips, establishing upright seated posture with engaged core, and securing upper body grips that connect to your hook elevation system. The transition is not a single movement but a coordinated adjustment across all three systems, often executed in rapid sequence during brief windows when the opponent is adjusting their own position or grips.\n\nSuccess depends on recognizing when the opponent's weight distribution creates openings for hook deepening and posture recovery. The most common window occurs when the top player shifts weight to establish a grip or begins a passing movement, momentarily unloading the pressure that keeps your hooks shallow.",
     "key_principles": [
       "Coordinate hook deepening with upper body grip establishment so each reinforces the other",
@@ -369,7 +369,7 @@
   },
   "defender": {
     "name": "Butterfly Guard to Butterfly Hook Control Defender",
-    "description": "Learn to defend against butterfly hook consolidation in BJJ. Recognition cues, timing windows, and techniques to prevent the bottom player from establishing deep hook control.",
+    "description": "Interrupt Butterfly Guard to Butterfly Hook Control early. Flatten them with a crossface, pinch your knees to keep the hooks shallow or stand up and pass.",
     "overview": "As the defender against this transition, you are the top player working to prevent the bottom player from converting their general butterfly guard into the locked, dangerous butterfly hook control position. Your window to intervene is narrow but critical—once the bottom player achieves deep hooks, upright posture, and controlling grips, your passing options become significantly limited and sweep danger increases dramatically. Effective defense requires recognizing the consolidation attempt early and disrupting the sequence before all three elements come together.\n\nThe most effective defensive strategy is proactive rather than reactive. Rather than waiting for the bottom player to consolidate and then trying to deal with a fully loaded butterfly hook control, you should constantly apply pressure that prevents the consolidation from completing. This means maintaining forward pressure that prevents the sit-up, actively working to shallow or clear hooks, and fighting grips to deny the upper body connections that complete the position.",
     "key_principles": [
       "Recognize consolidation attempts early by monitoring the bottom player's posture, hook depth, and grip changes",

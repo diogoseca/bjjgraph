@@ -129,19 +129,19 @@ description: "Defend against the outside heel hook from saddle with recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Saddle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Saddle/Defender"
     }
   ]
 }

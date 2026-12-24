@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata | BJJ Submission Family | BJJ Graph"
-description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%."
+description: "The Gogoplata is a shin choke from the rubber guard. The shin lies across the throat while you pull the head forward, and it asks for flexibility."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Gogoplata",
-  "description": "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.",
+  "description": "The Gogoplata is a shin choke from the rubber guard. The shin lies across the throat while you pull the head forward, and it asks for flexibility.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Gogoplata", "item": "https://bjjgraph.org/Submissions/Gogoplata" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety
   "@type": "DefinedTerm",
   "name": "Gogoplata",
   "description": "The Gogoplata is an advanced shin choke—most associated with the 10th Planet rubber guard system—in which the attacker threads a shin bone across the opponent's throat while pulling the head forward to compress the trachea.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

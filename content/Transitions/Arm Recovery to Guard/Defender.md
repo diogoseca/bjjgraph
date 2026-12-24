@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Recovery to Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Arm Recovery to Guard in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Arm Recovery to Guard, clamp their upper arm in your armpit and drop your chest. Armbar the arm as it comes out, or follow their hips closely."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Arm Recovery to Guard in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Recovery to Guard Defender",
-  "description": "How to defend against Arm Recovery to Guard in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Arm Recovery to Guard, clamp their upper arm in your armpit and drop your chest. Armbar the arm as it comes out, or follow their hips closely.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Arm Recovery to Guard in BJJ. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

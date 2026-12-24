@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Open Guard | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from open guard in BJJ. Learn grip isolation, hip rotation mechanics, and prone finishing details for this high-percentage arm lock."
+description: "The Belly Down Armbar from Open Guard catches an arm a passer extends. Cut your hips away, swing a leg over their head and roll toward their thumb."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from open guard in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Open Guard",
-  "description": "Master the belly down armbar finish from open guard in BJJ. Learn grip isolation, hip rotation mechanics, and prone finishing details for this high-percentage arm lock.",
+  "description": "The Belly Down Armbar from Open Guard catches an arm a passer extends. Cut your hips away, swing a leg over their head and roll toward their thumb.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the belly down armbar finish from open guard in BJJ. Learn 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Open Guard", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Open Guard", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the belly down armbar finish from open guard in BJJ. Learn 
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Open Guard",
   "description": "The Belly Down Armbar from Open Guard isolates a passing opponent's extended arm, swings a leg over their head to lock the armbar, then rotates belly-down so gravity and a hip bridge force a high-percentage elbow hyperextension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

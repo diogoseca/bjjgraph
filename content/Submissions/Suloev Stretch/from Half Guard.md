@@ -28,8 +28,8 @@ description: "The Suloev Stretch from a rear tripod captures the elevated oppone
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Suloev Stretch from Half Guard", "item": "https://bjjgraph.org/Submissions/Suloev-Stretch-from-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Suloev Stretch from Half Guard", "item": "https://bjjgraph.org/Submissions/Suloev-Stretch/from-Half-Guard" }
   ]
 }
 </script>
@@ -67,7 +67,7 @@ description: "The Suloev Stretch from a rear tripod captures the elevated oppone
   "@type": "DefinedTerm",
   "name": "Suloev Stretch from Half Guard",
   "description": "The Suloev Stretch from a rear tripod captures the elevated opponent's ankle while retaining rear torso control, extending the leg with controlled hamstring tension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

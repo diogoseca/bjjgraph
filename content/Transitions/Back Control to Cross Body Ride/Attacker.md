@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Cross Body Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the transition from back control to cross body ride. Learn grip retention, weight shifting mechanics, and perpendicular pressure establishment for dominant turtle control."
+description: "Back Control to Cross Body Ride rescues a slipping position. Clamp your harness, swing your hips out to the side and drop your shoulder across their back."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Master executing the transition from back control to cross body ri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Cross Body Ride Attacker",
-  "description": "Master executing the transition from back control to cross body ride. Learn grip retention, weight shifting mechanics, and perpendicular pressure establishment for dominant turtle control.",
+  "description": "Back Control to Cross Body Ride rescues a slipping position. Clamp your harness, swing your hips out to the side and drop your shoulder across their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Master executing the transition from back control to cross body ri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

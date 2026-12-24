@@ -4,7 +4,7 @@
 
 ---
 title: "Return to Outside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Return to Outside Ashi in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Halfway out of their leg lock, you face Return to Outside Ashi. Keep spinning, post your free leg on their hip or the mat and guard your heel."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Return to Outside Ashi in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Return to Outside Ashi Defender",
-  "description": "How to defend against Return to Outside Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Halfway out of their leg lock, you face Return to Outside Ashi. Keep spinning, post your free leg on their hip or the mat and guard your heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "How to defend against Return to Outside Ashi in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

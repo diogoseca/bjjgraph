@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura from Turtle in BJJ. Recognition, escape paths, and defensive strategies."
+description: "In Turtle, hold your own wrist, lapel or belt to block the Kimura. Rolling toward the trapped side or sitting back into them can get you to guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kimura from Turtle in BJJ. Recognition, esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Turtle Defender",
-  "description": "How to defend against Kimura from Turtle in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "In Turtle, hold your own wrist, lapel or belt to block the Kimura. Rolling toward the trapped side or sitting back into them can get you to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Kimura from Turtle in BJJ. Recognition, esca
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Turtle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Turtle/Defender"
     }
   ]
 }

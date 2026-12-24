@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Guillotine Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for finishing the guillotine choke from established guillotine control. Step-by-step finishing mechanics and counter-responses."
+description: "Finishing a Guillotine Choke from Guillotine Control means leaving no gap. Set the forearm blade across their neck and follow with your hips if they move."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for finishing the guillotine choke from e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Guillotine Control Attacker",
-  "description": "Complete attacking guide for finishing the guillotine choke from established guillotine control. Step-by-step finishing mechanics and counter-responses.",
+  "description": "Finishing a Guillotine Choke from Guillotine Control means leaving no gap. Set the forearm blade across their neck and follow with your hips if they move.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Complete attacking guide for finishing the guillotine choke from e
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Guillotine Control",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Guillotine-Control"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Guillotine-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Guillotine-Control/Attacker"
     }
   ]
 }

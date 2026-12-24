@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Inverted Lasso Guard | BJJ Technique | BJJ Graph"
-description: "Master passing the inverted lasso guard in BJJ. Complete guide to arm extraction, stack passes, and counter-inversion techniques for defeating advanced sport guard systems."
+description: "Pass Inverted Lasso Guard begins by holding their free leg. You break the sleeve grip, press to flatten them, pull your arm out of the lasso and clear the legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing the inverted lasso guard in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Inverted Lasso Guard",
-  "description": "Master passing the inverted lasso guard in BJJ. Complete guide to arm extraction, stack passes, and counter-inversion techniques for defeating advanced sport guard systems.",
+  "description": "Pass Inverted Lasso Guard begins by holding their free leg. You break the sleeve grip, press to flatten them, pull your arm out of the lasso and clear the legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master passing the inverted lasso guard in BJJ. Complete guide to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Inverted Lasso Guard", "item": "https://bjjgraph.org/Transitions/Pass-Inverted-Lasso-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master passing the inverted lasso guard in BJJ. Complete guide to 
   "@type": "DefinedTerm",
   "name": "Pass Inverted Lasso Guard",
   "description": "Passing the Inverted Lasso Guard is a top-game sequence that neutralizes the bottom player's inversion by controlling the free leg, weakening the lasso, then extracting the trapped arm or stacking the hips to clear the legs and reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

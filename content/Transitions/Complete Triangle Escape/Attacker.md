@@ -21,7 +21,7 @@ description: "Execute the complete triangle escape as the trapped practitioner. 
     {
       "@type": "HowToStep",
       "name": "Consolidate defensive posture and verify base stability",
-      "text": "Before initiating the escape sequence, verify that your spine is as vertical as possible, your trapped arm elbow is pinned tightly against your ribs, your free hand is controlling the opponent's hip, and your knees are spread wide for base. Take one controlled breath to confirm you have adequate blood flow and consciousness to execute the full sequence. This verification prevents initiating an escape from an unstable foundation that collapses mid-execution.",
+      "text": "Before initiating the escape sequence, verify that your spine is as vertical as possible, your trapped arm elbow is pinned tightly against your ribs, your free hand is controlling the opponent's hip, and your knees are spread wide for base. Check that this posture relieves the pressure on both sides of your neck; if it does not, tap. That you can breathe proves nothing: a triangle stops the blood, not the breath. This verification prevents initiating an escape from an unstable foundation that collapses mid-execution.",
       "position": 1
     },
     {
@@ -161,7 +161,7 @@ description: "Execute the complete triangle escape as the trapped practitioner. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -296,7 +296,7 @@ As the person executing the Complete Triangle Escape, your objective is converti
 
 <p class="section-subtitle">How do you execute Complete Triangle Escape step by step?</p>
 
-1. **Consolidate defensive posture and verify base stability**: Before initiating the escape sequence, verify that your spine is as vertical as possible, your trapped arm elbow is pinned tightly against your ribs, your free hand is controlling the opponent's hip, and your knees are spread wide for base. Take one controlled breath to confirm you have adequate blood flow and consciousness to execute the full sequence. This verification prevents initiating an escape from an unstable foundation that collapses mid-execution.
+1. **Consolidate defensive posture and verify base stability**: Before initiating the escape sequence, verify that your spine is as vertical as possible, your trapped arm elbow is pinned tightly against your ribs, your free hand is controlling the opponent's hip, and your knees are spread wide for base. Check that this posture relieves the pressure on both sides of your neck; if it does not, tap. That you can breathe proves nothing: a triangle stops the blood, not the breath. This verification prevents initiating an escape from an unstable foundation that collapses mid-execution.
 2. **Intensify forward stacking pressure to compress opponent's structure**: Drive your hips forward and your weight aggressively onto the opponent's hips, aiming to fold their weight onto their own shoulders and upper back. This stacking pressure serves dual purposes: it reduces the effectiveness of the choke by changing the angle of leg pressure on your neck, and it limits the opponent's hip mobility which prevents them from readjusting angle during your escape. Drive through your legs and toes, not just your upper body, to maintain balance throughout.
 3. **Begin circular stepping toward the trapped arm side**: With stacking pressure maintained, begin stepping laterally in a circular arc toward the side of your trapped arm. Each step should be small and controlled, maintaining your base width throughout the movement. This circular motion mechanically opens the triangle lock by changing the angle of your body relative to the locked legs, progressively creating slack in the triangle configuration. Never cross your feet or narrow your base during the stepping sequence.
 4. **Create extraction window through combined stack and circle**: As the circular stepping accumulates angular change, the triangle lock will begin to loosen perceptibly. You will feel the pressure on your neck decrease and space appear between the opponent's thigh and your trapped shoulder. This is the critical moment where the combined effect of stacking pressure and angular change has sufficiently compromised the triangle structure. Continue the stack and circle until the looseness is unmistakable rather than attempting extraction at the first hint of space.
@@ -414,7 +414,7 @@ Full sparring sessions starting from triangle position with partner applying ful
 
 <p class="section-subtitle">What are the safety concerns for Complete Triangle Escape?</p>
 
-While the Complete Triangle Escape does not directly apply submission force, it occurs within an active triangle choke scenario where consciousness loss is a genuine risk. Practitioners must tap immediately if vision narrows, hearing distorts, or lightheadedness develops rather than continuing escape attempts. Training partners applying the triangle should maintain awareness of the defender's responsiveness and release immediately if the defender goes limp or stops actively defending. During drilling, partners should apply triangle pressure progressively and communicate openly about pressure levels. The stacking mechanics used in the escape can strain the opponent's cervical spine, so the escaping practitioner must stack gradually rather than explosively, particularly in training scenarios.
+While the Complete Triangle Escape does not directly apply submission force, it occurs within an active triangle choke scenario where consciousness loss is a genuine risk. Practitioners must tap as soon as the choke is locked and they cannot relieve it, rather than continuing escape attempts. Narrowing vision, distorted hearing, or lightheadedness mean the tap is already late. Training partners applying the triangle should maintain awareness of the defender's responsiveness and release immediately if the defender goes limp or stops actively defending. During drilling, partners should apply triangle pressure progressively and communicate openly about pressure levels. The stacking mechanics used in the escape can strain the opponent's cervical spine, so the escaping practitioner must stack gradually rather than explosively, particularly in training scenarios.
 
 </section>
 

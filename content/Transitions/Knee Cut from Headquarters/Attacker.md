@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Cut from Headquarters Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Knee Cut from Headquarters. Step-by-step guide to the highest-percentage guard pass including setup, mechanics, and counter-responses."
+description: "In the Knee Cut from Headquarters you secure a crossface or underhook, then cut across the thigh and slide your shin through into Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Knee Cut from Headquarters. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Cut from Headquarters Attacker",
-  "description": "Master executing the Knee Cut from Headquarters. Step-by-step guide to the highest-percentage guard pass including setup, mechanics, and counter-responses.",
+  "description": "In the Knee Cut from Headquarters you secure a crossface or underhook, then cut across the thigh and slide your shin through into Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master executing the Knee Cut from Headquarters. Step-by-step guid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

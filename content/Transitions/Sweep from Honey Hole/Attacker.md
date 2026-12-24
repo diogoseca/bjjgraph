@@ -161,7 +161,7 @@ description: "Execute the Sweep from Honey Hole to reverse dangerous leg entangl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

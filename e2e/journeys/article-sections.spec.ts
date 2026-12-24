@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
-import { journey } from '../dsl'
+import { handSettled, journey } from '../dsl'
 
 // Sections are a view of the served article, not a second content pipeline.
 // U65 b (owner, 2026-10-29) changes the occlusion claim: the current node stays stationary while
@@ -116,9 +116,8 @@ for (const width of [1366, 390]) {
     await j.boot(LOOP)
     await expect(page.locator(READY)).toBeVisible()
     // An untouched hand sorts itself once, when its win chances land, and the article can be ready before that. So the cards are
-    // kept once no sort is to come: any other order, or another element, at the end is then a hand that was built again. "Win chance
-    // unavailable" is the other end of it, on a machine so slow that the solver meets its own limit (landing-reveal.spec.ts).
-    await expect(page.locator('[data-choice-value-status]').first(), 'premise: the hand has sorted itself, or never will').toHaveText(/^(Sorted by win chance|Win chance unavailable)$/, { timeout: 30_000 })
+    // kept once no sort is to come: any other order, or another element, at the end is then a hand that was built again.
+    await handSettled(page)
     const snapshot = await page.evaluate(() => {
       const a = (window as any).__neural; (window as any).__sectionsHand = a.optionsRef.current;
       (window as any).__sectionsCards = [...a.optionsRef.current.querySelectorAll('.ngchoice-title')]
@@ -203,6 +202,14 @@ for (const width of [1366, 390]) {
     expect(await state(page)).toMatchObject({ paused: true, played: false, misses: 0 })
   })
 }
+
+/** Is a reward's screen up? It goes by itself, 4.8 s of WALL clock after it came, which can fall between this look and the press on its ✕:
+ * the look that finds it stops that timer (as readingOtherHalf in the DSL does). */
+const rewardStays = (page: Page) => page.evaluate(() => {
+  const el = document.querySelector('[data-reward-close]')
+  if (el) clearTimeout((window as any).__neural._challengeRewardTimer)
+  return !!el
+})
 
 test('optional chrome frame preserves the node band and every flow gap', async ({ page }) => {
   await page.setViewportSize({ width: 1366, height: 1600 })
@@ -443,7 +450,7 @@ test('current node stays centred while the native article crosses it at every wi
     await j.advance(3000); await page.evaluate(() => document.body.offsetHeight); await j.advance(3000)
     // Repeated reading can mint White Foundations. Its deliberate phone overlay
     // covers the node band; dismiss it natively before testing article occlusion.
-    if (await page.locator('[data-reward-close]').isVisible()) await j.clickByMouse('[data-reward-close]')
+    if (await rewardStays(page)) await j.clickByMouse('[data-reward-close]')
     if (width >= 1350) await expect(page.locator('.ng-reader-toc')).toBeVisible() // U97 b
     else await expect(page.locator('.ng-reader-toc')).toBeHidden()
     const board = await tocCanvasGeometry(page)
@@ -603,7 +610,7 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
     // The fixture can earn White Foundations while toggling the sections. Its
     // temporary reward screen deliberately covers the phone map; close it by
     // mouse, then retain the unchanged orb reachability assertion below.
-    if (await page.locator('[data-reward-close]').isVisible()) await j.clickByMouse('[data-reward-close]')
+    if (await rewardStays(page)) await j.clickByMouse('[data-reward-close]')
     const other = await page.evaluate(() => {
       const a = (window as any).__neural, n = a.nodes[a.nodes[a.focusIdx].pi], scale = a.W / a.cam.vw
       const x = a.W / 2 + (n.x - a.cam.cx) * scale, y = a.H / 2 + (a._LY(n) - a.cam.cy) * scale

@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master Omoplata Control Top in BJJ. Dominant shoulder lock control with 70% submission rate. Complete guide covering control mechanics and transitions."
+description: "Omoplata Control Top traps the arm with your leg and keeps the shin tight across the back. Stay close with the hips so they cannot roll, then finish."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Master Omoplata Control Top in BJJ. Dominant shoulder lock control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata Control Top",
-  "description": "Master Omoplata Control Top in BJJ. Dominant shoulder lock control with 70% submission rate. Complete guide covering control mechanics and transitions.",
+  "description": "Omoplata Control Top traps the arm with your leg and keeps the shin tight across the back. Stay close with the hips so they cannot roll, then finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -134,13 +134,13 @@ description: "Master Omoplata Control Top in BJJ. Dominant shoulder lock control
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata Control Top",
-      "item": "https://bjjgraph.org/Positions/Omoplata-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Omoplata-Control/Top"
     }
   ]
 }
@@ -177,7 +177,7 @@ description: "Master Omoplata Control Top in BJJ. Dominant shoulder lock control
 
 <section id="overview" class="content-section">
 
-Omoplata Control Top represents a dominant shoulder lock position where the top practitioner has established deep control over the opponent's shoulder joint using their legs while maintaining superior positioning. This position occurs when you have successfully secured the omoplata configuration with your leg over the opponent's shoulder and arm trapped, creating immense pressure on the shoulder capsule and rotator cuff. The position offers exceptional control and high-percentage submission opportunities, though it requires precise technique and patience to maintain effectively. From the top position in omoplata control, you possess multiple pathways to finish the submission, transition to back control, or sweep to more dominant positions. The mechanics rely heavily on hip positioning, leg pressure distribution, and precise shoulder isolation. Unlike many other submission positions, omoplata control from top allows you to maintain the attack while simultaneously controlling posture and preventing escape, making it one of the most reliable shoulder lock positions in modern Brazilian Jiu-Jitsu. The position is particularly effective in both gi and no-gi contexts, though the gi provides additional grip options for control refinement. Understanding the biomechanical principles of shoulder rotation and the opponent's defensive instincts is crucial for maximizing effectiveness from this position. Modern competition data shows that practitioners who achieve omoplata control top finish the submission approximately 70% of the time at advanced levels, making it one of the highest-percentage attacks from guard positions.
+Omoplata Control Top represents a dominant shoulder lock position where the top practitioner has established deep control over the opponent's shoulder joint using their legs while maintaining superior positioning. This position occurs when you have successfully secured the omoplata configuration with your leg over the opponent's shoulder and arm trapped, creating immense pressure on the shoulder capsule and rotator cuff. The position offers exceptional control and high-percentage submission opportunities, though it requires precise technique and patience to maintain effectively. From the top position in omoplata control, you possess multiple pathways to finish the submission, transition to back control, or sweep to more dominant positions. The mechanics rely heavily on hip positioning, leg pressure distribution, and precise shoulder isolation. Unlike many other submission positions, omoplata control from top allows you to maintain the attack while simultaneously controlling posture and preventing escape, making it one of the most reliable shoulder lock positions in modern Brazilian Jiu-Jitsu. The position is particularly effective in both gi and no-gi contexts, though the gi provides additional grip options for control refinement. Understanding the biomechanical principles of shoulder rotation and the opponent's defensive instincts is crucial for maximizing effectiveness from this position. The omoplata is one of the strongest attacks from guard positions.
 
 **Other side**: [[Positions/Omoplata Control/Bottom|Omoplata Control from the bottom]] · **Both sides**: [[Positions/Omoplata Control|Omoplata Control]]
 

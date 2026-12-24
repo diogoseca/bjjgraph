@@ -4,7 +4,7 @@
 
 ---
 title: "Diamond Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Diamond Guard in BJJ. Closed guard variation using overhook and head control to create a diamond frame for posture breaking, triangle setups, and omoplata chains."
+description: "Diamond Guard is a closed guard that joins an overhook on one arm with control of the head. It breaks posture and links triangle, omoplata and kimura."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Diamond Guard in BJJ. Closed guard variation using overhook
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Diamond Guard",
-  "description": "Master Diamond Guard in BJJ. Closed guard variation using overhook and head control to create a diamond frame for posture breaking, triangle setups, and omoplata chains.",
+  "description": "Diamond Guard is a closed guard that joins an overhook on one arm with control of the head. It breaks posture and links triangle, omoplata and kimura.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Diamond Guard in BJJ. Closed guard variation using overhook
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Diamond Guard", "item": "https://bjjgraph.org/Positions/Diamond-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Diamond Guard", "item": "https://bjjgraph.org/Positions/Closed-Guard/Diamond-Guard" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Diamond Guard in BJJ. Closed guard variation using overhook
   "@type": "DefinedTerm",
   "name": "Diamond Guard",
   "description": "Diamond Guard is a closed guard variation that pairs an overhook on one arm with head control to build a diamond-shaped frame, amplifying posture breaks and chaining triangle, omoplata, and kimura attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

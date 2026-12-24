@@ -4,7 +4,7 @@
 
 ---
 title: "Diamond Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Diamond Guard in BJJ. Closed guard variation using overhook and head control to create a diamond frame for posture breaking, triangle setups, and omoplata chains."
+description: "Diamond Guard Bottom holds an overhook and the head while your legs stay closed. If either grip goes the frame weakens, so keep both and change attacks."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Diamond Guard in BJJ. Closed guard variation using overhook
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Diamond Guard Bottom",
-  "description": "Master Diamond Guard in BJJ. Closed guard variation using overhook and head control to create a diamond frame for posture breaking, triangle setups, and omoplata chains.",
+  "description": "Diamond Guard Bottom holds an overhook and the head while your legs stay closed. If either grip goes the frame weakens, so keep both and change attacks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Diamond Guard in BJJ. Closed guard variation using overhook
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Diamond Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Diamond-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Closed-Guard/Diamond-Guard/Bottom"
     }
   ]
 }

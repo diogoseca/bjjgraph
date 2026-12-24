@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction | BJJ Technique | BJJ Graph"
-description: "Master Arm Extraction escape from Side Control. Learn systematic arm removal to recover guard. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "Arm Extraction frees a trapped arm under Side Control. Frames go in first, the shoulder turns to make space, and a knee shield brings the guard back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Arm Extraction escape from Side Control. Learn systematic a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction",
-  "description": "Master Arm Extraction escape from Side Control. Learn systematic arm removal to recover guard. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "Arm Extraction frees a trapped arm under Side Control. Frames go in first, the shoulder turns to make space, and a knee shield brings the guard back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Arm Extraction escape from Side Control. Learn systematic a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Extraction", "item": "https://bjjgraph.org/Transitions/Arm-Extraction" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Arm Extraction escape from Side Control. Learn systematic a
   "@type": "DefinedTerm",
   "name": "Arm Extraction",
   "description": "Arm Extraction is a Side Control escape in which the bottom player frees their trapped arm from the opponent's crossface or underhook, then uses the resulting shoulder-rotation and framing space to recover half guard or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

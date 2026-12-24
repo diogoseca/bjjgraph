@@ -4,7 +4,7 @@
 
 ---
 title: "S-Mount Transition | BJJ Technique | BJJ Graph"
-description: "Master S-Mount Transition in BJJ. Step-by-step execution from Modified Mount to S Mount for armbar setups with complete attacker and defender guides."
+description: "The S-Mount Transition leaves Modified Mount by sliding one leg under their far shoulder and swinging the other over their head to isolate the near arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master S-Mount Transition in BJJ. Step-by-step execution from Modi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S-Mount Transition",
-  "description": "Master S-Mount Transition in BJJ. Step-by-step execution from Modified Mount to S Mount for armbar setups with complete attacker and defender guides.",
+  "description": "The S-Mount Transition leaves Modified Mount by sliding one leg under their far shoulder and swinging the other over their head to isolate the near arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master S-Mount Transition in BJJ. Step-by-step execution from Modi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "S-Mount Transition", "item": "https://bjjgraph.org/Transitions/S-Mount-Transition" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master S-Mount Transition in BJJ. Step-by-step execution from Modi
   "@type": "DefinedTerm",
   "name": "S-Mount Transition",
   "description": "S-Mount Transition advances from Modified Mount by sliding one leg under the opponent's far shoulder and swinging the other over their head, rotating perpendicular into S-Mount to isolate the near arm for a high-percentage armbar finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

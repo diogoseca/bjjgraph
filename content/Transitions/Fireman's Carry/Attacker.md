@@ -4,7 +4,7 @@
 
 ---
 title: "Fireman's Carry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Fireman's Carry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Fireman's Carry starts from a clinch: drop, step deep between their legs, put your head under the held arm, lift them on your shoulders and roll them off."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Fireman's Carry in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fireman's Carry Attacker",
-  "description": "How to execute Fireman's Carry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Fireman's Carry starts from a clinch: drop, step deep between their legs, put your head under the held arm, lift them on your shoulders and roll them off.",
   "alternateName": ["Kata Guruma", "Shoulder Wheel"],
   "isPartOf": {
     "@type": "WebSite",
@@ -156,7 +156,7 @@ description: "How to execute Fireman's Carry in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

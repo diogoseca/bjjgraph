@@ -4,7 +4,7 @@
 
 ---
 title: "Spinning Armbar from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master the Spinning Armbar from Closed Guard in BJJ. Complete guide to this dynamic rotational armbar entry with attack strategies and defensive counters."
+description: "The Spinning Armbar from Closed Guard begins with both hands on one arm. Pull them forward, spin your hips underneath toward that side and extend the elbow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spinning Armbar from Closed Guard in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spinning Armbar from Closed Guard",
-  "description": "Master the Spinning Armbar from Closed Guard in BJJ. Complete guide to this dynamic rotational armbar entry with attack strategies and defensive counters.",
+  "description": "The Spinning Armbar from Closed Guard begins with both hands on one arm. Pull them forward, spin your hips underneath toward that side and extend the elbow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Spinning Armbar from Closed Guard in BJJ. Complete guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Spinning Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Spinning-Armbar-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Spinning Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Spinning-Armbar/from-Closed-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Spinning Armbar from Closed Guard in BJJ. Complete guid
   "@type": "DefinedTerm",
   "name": "Spinning Armbar from Closed Guard",
   "description": "The Spinning Armbar from Closed Guard is a dynamic bottom attack where you isolate the opponent's arm, break their posture, and rotate your hips underneath to finish a hyperextending elbow lock when standard armbar entries are stuffed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

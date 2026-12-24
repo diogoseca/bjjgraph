@@ -155,7 +155,7 @@ description: "Execute the Guillotine Escape to Von Flue choke. Step-by-step guid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

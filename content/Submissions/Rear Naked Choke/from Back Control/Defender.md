@@ -129,19 +129,19 @@ description: "Defend and escape the rear naked choke from back control. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Back Control",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Back-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Back-Control/Defender"
     }
   ]
 }

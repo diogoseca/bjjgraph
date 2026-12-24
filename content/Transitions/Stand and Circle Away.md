@@ -4,7 +4,7 @@
 
 ---
 title: "Stand and Circle Away | BJJ Technique | BJJ Graph"
-description: "Learn Stand and Circle Away escape from Front Headlock. Step-by-step technique to regain standing position with angular movement and grip stripping."
+description: "Stand and Circle Away escapes a front headlock. With your chin tucked, you drive up with your legs and step away from the choking arm to strip it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Stand and Circle Away escape from Front Headlock. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stand and Circle Away",
-  "description": "Learn Stand and Circle Away escape from Front Headlock. Step-by-step technique to regain standing position with angular movement and grip stripping.",
+  "description": "Stand and Circle Away escapes a front headlock. With your chin tucked, you drive up with your legs and step away from the choking arm to strip it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Stand and Circle Away escape from Front Headlock. Step-by-st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stand and Circle Away", "item": "https://bjjgraph.org/Transitions/Stand-and-Circle-Away" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Stand and Circle Away escape from Front Headlock. Step-by-st
   "@type": "DefinedTerm",
   "name": "Stand and Circle Away",
   "description": "Stand and Circle Away is a front headlock escape where the bottom player rebuilds posture, drives to standing while keeping the chin tucked, then circles away from the choking arm to strip the grip and reach neutral standing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

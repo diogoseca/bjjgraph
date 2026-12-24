@@ -79,7 +79,7 @@ description: "Use clear starting controls, paired objectives, and repeatable res
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Positional Sparring", "item": "https://bjjgraph.org/Principles/Positional-Sparring"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Use clear starting controls, paired objectives, and repeatable res
   "@type": "DefinedTerm",
   "name": "Positional Sparring",
   "description": "Positional sparring is practice that starts from an agreed position, gives each partner a specific objective, and resets when either objective is reached.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

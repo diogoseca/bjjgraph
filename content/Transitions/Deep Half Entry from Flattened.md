@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Entry from Flattened | BJJ Technique | BJJ Graph"
-description: "Master the Deep Half Entry from Flattened Half Guard. Complete guide to escaping crushing pressure by diving underneath your opponent into deep half guard."
+description: "Deep Half Entry from Flattened waits for their weight to shift, then dives under their hips and hugs the far leg, so their pressure works for you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Deep Half Entry from Flattened Half Guard. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Entry from Flattened",
-  "description": "Master the Deep Half Entry from Flattened Half Guard. Complete guide to escaping crushing pressure by diving underneath your opponent into deep half guard.",
+  "description": "Deep Half Entry from Flattened waits for their weight to shift, then dives under their hips and hugs the far leg, so their pressure works for you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Deep Half Entry from Flattened Half Guard. Complete gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Deep Half Entry from Flattened", "item": "https://bjjgraph.org/Transitions/Deep-Half-Entry-from-Flattened" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Deep Half Entry from Flattened Half Guard. Complete gui
   "@type": "DefinedTerm",
   "name": "Deep Half Entry from Flattened",
   "description": "Deep Half Entry from Flattened is a bottom half-guard escape where the pinned player times the top player's weight shift to dive beneath their hips, securing a deep underhook on the far leg to convert crushing pressure into offensive deep half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

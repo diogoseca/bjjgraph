@@ -123,19 +123,19 @@ description: "Defend against the kneebar from kneebar control position. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Kneebar Control",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Kneebar-Control"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Kneebar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Kneebar-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Kneebar-Control/Defender"
     }
   ]
 }

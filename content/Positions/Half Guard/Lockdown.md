@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown | BJJ Position Guide | BJJ Graph"
-description: "Master Lockdown position in BJJ. 10th Planet's revolutionary half guard control system with leg entanglement. Complete guide covering bottom sweeps and top defense strategies."
+description: "Lockdown is a Half Guard where the bottom player triangles a leg around the trapped leg. It holds that leg still for sweeps, back takes and Electric Chair."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lockdown position in BJJ. 10th Planet's revolutionary half 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown",
-  "description": "Master Lockdown position in BJJ. 10th Planet\u0027s revolutionary half guard control system with leg entanglement. Complete guide covering bottom sweeps and top defense strategies.",
+  "description": "Lockdown is a Half Guard where the bottom player triangles a leg around the trapped leg. It holds that leg still for sweeps, back takes and Electric Chair.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Lockdown position in BJJ. 10th Planet's revolutionary half 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Lockdown", "item": "https://bjjgraph.org/Positions/Lockdown" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Lockdown", "item": "https://bjjgraph.org/Positions/Half-Guard/Lockdown" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Lockdown position in BJJ. 10th Planet's revolutionary half 
   "@type": "DefinedTerm",
   "name": "Lockdown",
   "description": "Lockdown is 10th Planet's signature half guard variation where the bottom player triangles a leg around the opponent's trapped leg, immobilizing it to power sweeps, back takes, and the Electric Chair.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

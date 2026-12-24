@@ -4,7 +4,7 @@
 
 ---
 title: "Von Flue Choke from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Von Flue Choke in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Von Flue Choke from Side Control starts by letting go of your own guillotine. Then frame on their chest or turn in and push their hips away."
 ---
 
 
@@ -85,7 +85,7 @@ description: "How to defend against Von Flue Choke in BJJ. Recognition, escape p
       "name": "Von Flue, shoulder on your neck: what is the emergency escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is an emergency requiring immediate action in this order: 1) Release the guillotine grip completely and without hesitation—every fraction of a second you hold it deepens the choke. 2) Use the freed arm closest to their hips to push against their hip or thigh to create distance. 3) Bridge explosively toward them to disrupt their shoulder pressure and create space. 4) Insert your knee between your bodies to establish half guard. 5) If you cannot insert the knee, continue bridging and framing until you create enough space to turn toward them and recover guard. The critical first step is always releasing the guillotine—nothing else works while you are holding the grip that creates half the choke against yourself. In training, if you feel lightheaded at any point during this sequence, tap immediately."
+        "text": "This is an emergency requiring immediate action in this order: 1) Release the guillotine grip completely and without hesitation—every fraction of a second you hold it deepens the choke. 2) Use the freed arm closest to their hips to push against their hip or thigh to create distance. 3) Bridge explosively toward them to disrupt their shoulder pressure and create space. 4) Insert your knee between your bodies to establish half guard. 5) If you cannot insert the knee, continue bridging and framing until you create enough space to turn toward them and recover guard. The critical first step is always releasing the guillotine—nothing else works while you are holding the grip that creates half the choke against yourself. In training, tap as soon as letting go and framing do not relieve the pressure at once; feeling lightheaded means you are already late."
       }
     },
     {
@@ -106,7 +106,7 @@ description: "How to defend against Von Flue Choke in BJJ. Recognition, escape p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Von Flue Choke from Side Control Defender",
-  "description": "How to defend against Von Flue Choke in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Von Flue Choke from Side Control starts by letting go of your own guillotine. Then frame on their chest or turn in and push their hips away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -131,19 +131,19 @@ description: "How to defend against Von Flue Choke in BJJ. Recognition, escape p
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Von Flue Choke from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke/from-Side-Control/Defender"
     }
   ]
 }

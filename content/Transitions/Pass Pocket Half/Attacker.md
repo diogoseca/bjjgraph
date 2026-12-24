@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Pocket Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to pass the Pocket Half Guard with systematic pressure techniques. Step-by-step execution for completing the pass to side control from underhook dominance."
+description: "Pass Pocket Half deepens your underhook and drives your hips down. Flatten them first, then free your trapped leg and slide the knee across to Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to pass the Pocket Half Guard with systematic pressure techn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Pocket Half Attacker",
-  "description": "Learn to pass the Pocket Half Guard with systematic pressure techniques. Step-by-step execution for completing the pass to side control from underhook dominance.",
+  "description": "Pass Pocket Half deepens your underhook and drives your hips down. Flatten them first, then free your trapped leg and slide the knee across to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to pass the Pocket Half Guard with systematic pressure techn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Counter heel hook Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Counter heel hook in BJJ. Attacking perspective with setup, execution steps, and counters from 50-50 Guard Bottom."
+description: "Counter heel hook is used from the bottom of 50-50 Guard: turn your knee in, cup their heel with your outside hand and bring the inside arm under their leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Counter heel hook in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter heel hook Attacker",
-  "description": "How to execute Counter heel hook in BJJ. Attacking perspective with setup, execution steps, and counters from 50-50 Guard Bottom.",
+  "description": "Counter heel hook is used from the bottom of 50-50 Guard: turn your knee in, cup their heel with your outside hand and bring the inside arm under their leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Counter heel hook in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

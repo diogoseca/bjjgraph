@@ -67,7 +67,7 @@ description: "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition
       "name": "When should you tap to the Kimura from Gift Wrap to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel rotational pressure on your shoulder that exceeds your comfortable range of motion and your defensive anchors are failing. The shoulder joint transitions rapidly from discomfort to injury under Kimura rotation, with very little warning before damage occurs. Never wait to see if you can escape once significant rotation has begun. Use any available tap signal."
+        "text": "Tap as soon as you feel rotational pressure on your shoulder that you cannot stop. The shoulder joint transitions rapidly from discomfort to injury under Kimura rotation, with very little warning before damage occurs. Never wait to see if you can escape once significant rotation has begun. Use any available tap signal."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap/Defender"
     }
   ]
 }

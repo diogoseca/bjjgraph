@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag from Headquarters Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide for surviving the leg drag pass from headquarters. Learn recognition cues, escape timing, guard recovery techniques, and counter strategies to prevent being passed."
+description: "Against the Leg Drag from Headquarters, bend your knee and pull the heel back before the leg is pinned, or frame on their shoulder and hip away."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide for surviving the leg drag pass from head
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag from Headquarters Defender",
-  "description": "Complete defensive guide for surviving the leg drag pass from headquarters. Learn recognition cues, escape timing, guard recovery techniques, and counter strategies to prevent being passed.",
+  "description": "Against the Leg Drag from Headquarters, bend your knee and pull the heel back before the leg is pinned, or frame on their shoulder and hip away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defensive guide for surviving the leg drag pass from head
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

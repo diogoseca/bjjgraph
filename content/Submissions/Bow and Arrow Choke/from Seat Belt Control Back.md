@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Seat Belt Control Back | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from Seat Belt back control. Learn gi lapel grip mechanics, leg extension finishing details, and systematic submission chain strategies."
+description: "The Bow and Arrow Choke from Seat Belt Control Back swaps the seat belt for a collar grip. Take the near knee, hook the thigh and drive your leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from Seat Belt back control. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Seat Belt Control Back",
-  "description": "Master the Bow and Arrow Choke from Seat Belt back control. Learn gi lapel grip mechanics, leg extension finishing details, and systematic submission chain strategies.",
+  "description": "The Bow and Arrow Choke from Seat Belt Control Back swaps the seat belt for a collar grip. Take the near knee, hook the thigh and drive your leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Bow and Arrow Choke from Seat Belt back control. Learn 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Seat-Belt-Control-Back" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Seat-Belt-Control-Back" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Bow and Arrow Choke from Seat Belt back control. Learn 
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Seat Belt Control Back",
   "description": "The Bow and Arrow Choke from Seat Belt Control Back is a gi strangle that converts the seat belt grip into a deep cross-collar lapel grip, then drives opposing leg-and-collar extension to scissor both carotid arteries shut from back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

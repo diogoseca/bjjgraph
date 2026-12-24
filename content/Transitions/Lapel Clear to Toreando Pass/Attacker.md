@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Clear to Toreando Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Lapel Clear to Toreando Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "In the Lapel Clear to Toreando Pass, first control the hand holding your lapel. Step back, unthread the cloth, grip their pants and move their legs aside."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Lapel Clear to Toreando Pass in BJJ. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Clear to Toreando Pass Attacker",
-  "description": "How to execute Lapel Clear to Toreando Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "In the Lapel Clear to Toreando Pass, first control the hand holding your lapel. Step back, unthread the cloth, grip their pants and move their legs aside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Lapel Clear to Toreando Pass in BJJ. Attacking pers
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

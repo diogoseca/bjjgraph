@@ -4,7 +4,7 @@
 
 ---
 title: "Banana Split from Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Banana Split from the truck in BJJ. Recognition cues, escape paths, and defensive strategies for the player caught in the truck."
+description: "The Banana Split from Truck stretches your groin. Square your hips to them, pull the hooked knee to your chest and never give up the far leg."
 ---
 
 
@@ -33,7 +33,7 @@ description: "How to defend against the Banana Split from the truck in BJJ. Reco
     {
       "@type": "HowToStep",
       "name": "Forward roll or granby over the attacker to escape the truck entanglement",
-      "text": "When the split is partially loaded and you cannot free your legs through direct extraction. This is a late-stage escape that uses momentum to clear the leg entanglement. If successful: You clear the truck entanglement entirely and recover a guard, conceding a degraded position but escaping the submission. Preferable to taking the tap.",
+      "text": "When the split is partially loaded and you cannot free your legs through direct extraction. This is a late-stage escape that uses momentum to clear the leg entanglement. If successful: You clear the truck entanglement entirely and recover a guard, conceding a degraded position but escaping the submission. If the split is already deep, tap instead.",
       "position": 3
     }
   ],
@@ -61,7 +61,7 @@ description: "How to defend against the Banana Split from the truck in BJJ. Reco
       "name": "Why must you tap early in a banana split instead of fighting the pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The banana split targets muscle groups (hip adductors and groin) that have no clear structural stopping point before tissue damage occurs. Unlike a joint lock where you can feel the ligament reaching its limit and have a brief window to tap, the adductors simply tear when overstretched with no warning sensation. The transition from severe discomfort to actual muscle tear can happen in less than a second, making early tapping essential for long-term training health."
+        "text": "The banana split targets muscle groups (hip adductors and groin) that have no clear structural stopping point before tissue damage occurs. The adductors simply tear when overstretched with no warning sensation. The transition from severe discomfort to actual muscle tear can happen in less than a second, making early tapping essential for long-term training health."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "How to defend against the Banana Split from the truck in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Banana Split from Truck Defender",
-  "description": "How to defend against the Banana Split from the truck in BJJ. Recognition cues, escape paths, and defensive strategies for the player caught in the truck.",
+  "description": "The Banana Split from Truck stretches your groin. Square your hips to them, pull the hooked knee to your chest and never give up the far leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend against the Banana Split from the truck in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Banana Split from Truck",
-      "item": "https://bjjgraph.org/Submissions/Banana-Split-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Banana-Split/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Banana-Split-from-Truck/Defender"
+      "item": "https://bjjgraph.org/Submissions/Banana-Split/from-Truck/Defender"
     }
   ]
 }
@@ -183,7 +183,7 @@ description: "How to defend against the Banana Split from the truck in BJJ. Reco
 
 <section id="overview" class="content-section">
 
-Defending the Banana Split from the truck requires early recognition and immediate action, as this compression submission becomes exponentially harder to escape once the splitting angle is established. The defender is the player caught in the truck with one leg trapped by the attacker's twister hook; the primary objective is preventing the attacker from isolating the far leg and creating the opposing forces that generate the split. Because the banana split targets muscle groups without a clear structural stopping point, late defense carries significant injury risk. Unlike defending a joint lock where you can feel the submission building incrementally, the banana split can go from uncomfortable to dangerous very quickly once the attacker achieves the correct angle. Defense begins with recognizing the twister hook as the foundation of the attack, then systematically addressing the far-leg isolation and the attacker's hip connection that enables the split. The best defensive window is before the far leg is fully controlled - once both legs are managed and the attacker has established their wedge, escaping without conceding the tap becomes extremely difficult.
+Defending the Banana Split from the truck requires early recognition and immediate action, as this compression submission becomes exponentially harder to escape once the splitting angle is established. The defender is the player caught in the truck with one leg trapped by the attacker's twister hook; the primary objective is preventing the attacker from isolating the far leg and creating the opposing forces that generate the split. Because the banana split targets muscle groups without a clear structural stopping point, late defense carries significant injury risk. The banana split can go from uncomfortable to dangerous very quickly once the attacker achieves the correct angle. Defense begins with recognizing the twister hook as the foundation of the attack, then systematically addressing the far-leg isolation and the attacker's hip connection that enables the split. The best defensive window is before the far leg is fully controlled - once both legs are managed and the attacker has established their wedge, escaping without conceding the tap becomes extremely difficult.
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Top)
 
@@ -278,7 +278,7 @@ Defending the Banana Split from the truck requires early recognition and immedia
 
 - **When to use**: When the split is partially loaded and you cannot free your legs through direct extraction. This is a late-stage escape that uses momentum to clear the leg entanglement.
 - **Targets**: [[Positions/Half Guard]]
-- **If successful**: You clear the truck entanglement entirely and recover a guard, conceding a degraded position but escaping the submission. Preferable to taking the tap.
+- **If successful**: You clear the truck entanglement entirely and recover a guard, conceding a degraded position but escaping the submission. If the split is already deep, tap instead.
 - **Risk**: Attacker may follow your roll and re-establish the truck or take the back. The roll itself can cause injury if the split is already deep and you roll against the stretching direction.
 
 

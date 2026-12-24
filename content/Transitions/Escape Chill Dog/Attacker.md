@@ -149,7 +149,7 @@ description: "Escape Chill Dog (attacker): The bottom player is on the back or h
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

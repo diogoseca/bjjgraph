@@ -1,6 +1,6 @@
 {
   "name": "Smash from Knee Shield",
-  "description": "Master the Smash from Knee Shield pass in BJJ. Complete guide to collapsing knee shield frames using angled pressure, grip control, and weight distribution techniques.",
+  "description": "A Smash from Knee Shield grips their shield ankle, angles your body and drives your shoulder down, pushing the shin across until you sit in Half Guard.",
   "summary": "The Smash from Knee Shield is a pressure-based half guard pass where the top player uses a 45-degree angle, crossface, and ankle control to collapse the bottom player's shin frame and advance to standard half guard top.",
   "tags": [
     "guard passing",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Smash from Knee Shield Attacker",
-    "description": "Learn to execute the Smash from Knee Shield as the attacking passer. Step-by-step guide covering crossface control, shield collapse mechanics, and follow-up passing sequences.",
+    "description": "Smash from Knee Shield starts with a crossface and a grip on their shield ankle. You angle off, push that leg across, drop your hips and pin the shin.",
     "overview": "Playing as the attacker in the Smash from Knee Shield, your objective is to systematically collapse the opponent's defensive shin frame using angled pressure and grip control. The technique demands patience—rushing into the shield generates counterproductive force that the bottom player can redirect into sweeps. Success depends on establishing crossface control, securing the knee shield ankle, and driving compressive pressure from a 45-degree angle that bypasses the shield's strongest resistance axis. The smash transitions you from the stalled knee shield top position into standard half guard top where your full passing arsenal becomes available, making it an essential gateway technique in the pressure passing system.",
     "key_principles": [
       "Angle your body at 45 degrees to the knee shield rather than driving straight into it—this redirects the frame's force away from your centerline and reduces its structural effectiveness",

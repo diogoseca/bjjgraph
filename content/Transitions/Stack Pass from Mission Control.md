@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Mission Control | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass from Mission Control in BJJ. Learn stacking pressure mechanics to collapse rubber guard and advance to half guard top position."
+description: "The Stack Pass from Mission Control drives your hips forward with elbows tight until the high guard collapses, then frees your arm and clears to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass from Mission Control in BJJ. Learn stacking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Mission Control",
-  "description": "Master the Stack Pass from Mission Control in BJJ. Learn stacking pressure mechanics to collapse rubber guard and advance to half guard top position.",
+  "description": "The Stack Pass from Mission Control drives your hips forward with elbows tight until the high guard collapses, then frees your arm and clears to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Stack Pass from Mission Control in BJJ. Learn stacking 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass from Mission Control", "item": "https://bjjgraph.org/Transitions/Stack-Pass-from-Mission-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Stack Pass from Mission Control in BJJ. Learn stacking 
   "@type": "DefinedTerm",
   "name": "Stack Pass from Mission Control",
   "description": "The Stack Pass from Mission Control is a top-player escape that drives forward stacking pressure to fold the bottom player's hips over their shoulders, collapsing the rubber guard's high-guard structure and advancing into half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

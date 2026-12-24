@@ -123,7 +123,7 @@ description: "Defend against the hip rotation escape from Electric Chair in BJJ.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

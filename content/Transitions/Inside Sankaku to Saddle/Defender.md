@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku to Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to recognize and defend the Inside Sankaku to Saddle transition. Systematic protocols for preventing positional upgrades in leg entanglements and exploiting transition windows for escape."
+description: "Against Inside Sankaku to Saddle, you act as their legs open. Frame on their hips with both hands or shrimp away, and never turn into them from underneath."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to recognize and defend the Inside Sankaku to Saddle transit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku to Saddle Defender",
-  "description": "Learn to recognize and defend the Inside Sankaku to Saddle transition. Systematic protocols for preventing positional upgrades in leg entanglements and exploiting transition windows for escape.",
+  "description": "Against Inside Sankaku to Saddle, you act as their legs open. Frame on their hips with both hands or shrimp away, and never turn into them from underneath.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to recognize and defend the Inside Sankaku to Saddle transit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

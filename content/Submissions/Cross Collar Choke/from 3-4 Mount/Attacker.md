@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from 3-4 Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the cross collar choke from 3-4 mount. Detailed grip sequences, weight distribution, and finishing mechanics for gi submission attacks."
+description: "With one leg posted in 3-4 Mount, you can give both hands to the Cross Collar Choke. Never move that leg while gripping, and drop your elbows to finish."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the cross collar choke from 3-4 mount. Detailed g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from 3-4 Mount Attacker",
-  "description": "Learn to execute the cross collar choke from 3-4 mount. Detailed grip sequences, weight distribution, and finishing mechanics for gi submission attacks.",
+  "description": "With one leg posted in 3-4 Mount, you can give both hands to the Cross Collar Choke. Never move that leg while gripping, and drop your elbows to finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the cross collar choke from 3-4 mount. Detailed g
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from 3-4 Mount",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-3-4-Mount"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-3-4-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-3-4-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-3-4-Mount/Attacker"
     }
   ]
 }

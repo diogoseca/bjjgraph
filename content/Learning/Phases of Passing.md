@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "guard-passing", "phases", "top-game", "disentangle", 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Finish the pass you started", "item": "https://bjjgraph.org/Learning/Phases-of-Passing"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "strategy", "guard-passing", "phases", "top-game", "disentangle", 
   "@type": "DefinedTerm",
   "name": "Finish the pass you started",
   "description": "A useful passing checklist is to remove obstructing connections, get beyond the legs, and establish control that survives the first escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

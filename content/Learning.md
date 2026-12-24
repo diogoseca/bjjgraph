@@ -10,7 +10,7 @@ description: "Level up your BJJ with strategy, training methods, and competition
   "@type": "WebPage",
   "name": "Learning | BJJ Strategy & Training Guide",
   "description": "Level up your BJJ with strategy, training methods, and competition tactics. Learn technique chaining, probabilistic thinking, training intensity, and more.",
-  "url": "https://bjjgraph.org/learning",
+  "url": "https://bjjgraph.org/Learning",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -30,157 +30,157 @@ description: "Level up your BJJ with strategy, training methods, and competition
       "@type": "ListItem",
       "position": 1,
       "name": "Choose the exchange",
-      "url": "https://bjjgraph.org/Learning/asymmetric-warfare"
+      "url": "https://bjjgraph.org/Learning/Asymmetric-Warfare"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Your first useful steps in BJJ",
-      "url": "https://bjjgraph.org/Learning/bjj-for-beginners-roadmap"
+      "url": "https://bjjgraph.org/Learning/BJJ-For-Beginners-Roadmap"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Choose a guard you can use",
-      "url": "https://bjjgraph.org/Learning/bjj-guard-types-explained"
+      "url": "https://bjjgraph.org/Learning/BJJ-Guard-Types-Explained"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Understand the position you are in",
-      "url": "https://bjjgraph.org/Learning/bjj-position-hierarchy-explained"
+      "url": "https://bjjgraph.org/Learning/BJJ-Position-Hierarchy-Explained"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "Attack with a fallback",
-      "url": "https://bjjgraph.org/Learning/committed-techniques"
+      "url": "https://bjjgraph.org/Learning/Committed-Techniques"
     },
     {
       "@type": "ListItem",
       "position": 6,
       "name": "Know what you are looking for",
-      "url": "https://bjjgraph.org/Learning/conscious-mastery"
+      "url": "https://bjjgraph.org/Learning/Conscious-Mastery"
     },
     {
       "@type": "ListItem",
       "position": 7,
       "name": "Give your defense a next step",
-      "url": "https://bjjgraph.org/Learning/defend-with-purpose"
+      "url": "https://bjjgraph.org/Learning/Defend-With-Purpose"
     },
     {
       "@type": "ListItem",
       "position": 8,
       "name": "Build around a reliable game",
-      "url": "https://bjjgraph.org/Learning/double-down-on-strengths"
+      "url": "https://bjjgraph.org/Learning/Double-Down-on-Strengths"
     },
     {
       "@type": "ListItem",
       "position": 9,
       "name": "Make each movement count",
-      "url": "https://bjjgraph.org/Learning/economy-of-motion"
+      "url": "https://bjjgraph.org/Learning/Economy-of-Motion"
     },
     {
       "@type": "ListItem",
       "position": 10,
       "name": "Narrow their options",
-      "url": "https://bjjgraph.org/Learning/funneling"
+      "url": "https://bjjgraph.org/Learning/Funneling"
     },
     {
       "@type": "ListItem",
       "position": 11,
       "name": "Make a bad round useful",
-      "url": "https://bjjgraph.org/Learning/investing-in-loss"
+      "url": "https://bjjgraph.org/Learning/Investing-in-Loss"
     },
     {
       "@type": "ListItem",
       "position": 12,
       "name": "Keep a barrier between you",
-      "url": "https://bjjgraph.org/Learning/layers-of-guard"
+      "url": "https://bjjgraph.org/Learning/Layers-of-Guard"
     },
     {
       "@type": "ListItem",
       "position": 13,
       "name": "Hide the next attack",
-      "url": "https://bjjgraph.org/Learning/mask-your-intentions"
+      "url": "https://bjjgraph.org/Learning/Mask-Your-Intentions"
     },
     {
       "@type": "ListItem",
       "position": 14,
       "name": "Work around the defense",
-      "url": "https://bjjgraph.org/Learning/path-of-least-resistance"
+      "url": "https://bjjgraph.org/Learning/Path-of-Least-Resistance"
     },
     {
       "@type": "ListItem",
       "position": 15,
       "name": "Change the rhythm",
-      "url": "https://bjjgraph.org/Learning/pattern-interrupts"
+      "url": "https://bjjgraph.org/Learning/Pattern-Interrupts"
     },
     {
       "@type": "ListItem",
       "position": 16,
       "name": "Know what your guard needs",
-      "url": "https://bjjgraph.org/Learning/phases-of-guard"
+      "url": "https://bjjgraph.org/Learning/Phases-of-Guard"
     },
     {
       "@type": "ListItem",
       "position": 17,
       "name": "Finish the pass you started",
-      "url": "https://bjjgraph.org/Learning/phases-of-passing"
+      "url": "https://bjjgraph.org/Learning/Phases-of-Passing"
     },
     {
       "@type": "ListItem",
       "position": 18,
       "name": "Keep control while you attack",
-      "url": "https://bjjgraph.org/Learning/position-over-submission"
+      "url": "https://bjjgraph.org/Learning/Position-Over-Submission"
     },
     {
       "@type": "ListItem",
       "position": 19,
       "name": "Read the response",
-      "url": "https://bjjgraph.org/Learning/predictable-responses"
+      "url": "https://bjjgraph.org/Learning/Predictable-Responses"
     },
     {
       "@type": "ListItem",
       "position": 20,
       "name": "Notice trouble earlier",
-      "url": "https://bjjgraph.org/Learning/prevention-over-cure"
+      "url": "https://bjjgraph.org/Learning/Prevention-Over-Cure"
     },
     {
       "@type": "ListItem",
       "position": 21,
       "name": "Choose with the downside in mind",
-      "url": "https://bjjgraph.org/Learning/probabilistic-thinking"
+      "url": "https://bjjgraph.org/Learning/Probabilistic-Thinking"
     },
     {
       "@type": "ListItem",
       "position": 22,
       "name": "Hold when you can, move when you need to",
-      "url": "https://bjjgraph.org/Learning/static-vs-dynamic-control"
+      "url": "https://bjjgraph.org/Learning/Static-vs-Dynamic-Control"
     },
     {
       "@type": "ListItem",
       "position": 23,
       "name": "Connect your attacks",
-      "url": "https://bjjgraph.org/Learning/technique-chaining"
+      "url": "https://bjjgraph.org/Learning/Technique-Chaining"
     },
     {
       "@type": "ListItem",
       "position": 24,
       "name": "Recognize the opening",
-      "url": "https://bjjgraph.org/Learning/timing-windows"
+      "url": "https://bjjgraph.org/Learning/Timing-Windows"
     },
     {
       "@type": "ListItem",
       "position": 25,
       "name": "Choose the right pace",
-      "url": "https://bjjgraph.org/Learning/training-intensity"
+      "url": "https://bjjgraph.org/Learning/Training-Intensity"
     },
     {
       "@type": "ListItem",
       "position": 26,
       "name": "Learn from different partners",
-      "url": "https://bjjgraph.org/Learning/training-partner-diversity"
+      "url": "https://bjjgraph.org/Learning/Training-Partner-Diversity"
     }
   ]
 }
@@ -201,7 +201,7 @@ description: "Level up your BJJ with strategy, training methods, and competition
       "@type": "ListItem",
       "position": 2,
       "name": "Learning",
-      "item": "https://bjjgraph.org/learning"
+      "item": "https://bjjgraph.org/Learning"
     }
   ]
 }
@@ -285,7 +285,7 @@ Connect BJJ submissions to the controls they need, recognize when an entry gives
 
 ### [[Learning/Predictable Responses|Read the response]]
 
-Learn to recognize a partner’s actual response to your attack instead of assuming a reflex. Practice clear cues, two useful follow-ups, and a reset when control is lost.
+Predictable Responses is about building follow-ups on what you can see. You practice two likely reactions and the body position that opens each next move.
 
 ### [[Learning/Prevention Over Cure|Notice trouble earlier]]
 
@@ -297,7 +297,7 @@ Compare BJJ options by the control you have, the responses you expect, and where
 
 ### [[Learning/Static vs Dynamic Control|Hold when you can, move when you need to]]
 
-Learn when to settle a pin and when to change position as frames appear. Practice staying connected through transitions without turning every escape into a scramble.
+Static vs Dynamic Control is about holding top position. You practice settling a useful pin, adjusting it, and moving when an escape makes it hard to keep.
 
 ### [[Learning/Technique Chaining|Connect your attacks]]
 

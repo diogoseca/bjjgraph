@@ -27,7 +27,7 @@ description: "The top player opens the high Invisible Collar enclosure before re
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Invisible Collar Posture Recovery", "item": "https://bjjgraph.org/Transitions/Invisible-Collar-Posture-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The top player opens the high Invisible Collar enclosure before re
   "@type": "DefinedTerm",
   "name": "Invisible Collar Posture Recovery",
   "description": "The top player opens the high Invisible Collar enclosure before recovering posture, then identifies closed or open guard with the head and shoulders safely released.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

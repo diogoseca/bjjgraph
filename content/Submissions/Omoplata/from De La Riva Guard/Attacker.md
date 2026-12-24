@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from De La Riva Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the omoplata from De La Riva Guard with DLR leg swing entry, shoulder isolation, and high-percentage finishing mechanics for advanced grapplers."
+description: "The Omoplata from De La Riva Guard uses your cross grip to hold the target arm while the hook pulls them forward. Their posting hand lets your leg swing over."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to attack the omoplata from De La Riva Guard with DLR leg sw
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from De La Riva Guard Attacker",
-  "description": "Learn to attack the omoplata from De La Riva Guard with DLR leg swing entry, shoulder isolation, and high-percentage finishing mechanics for advanced grapplers.",
+  "description": "The Omoplata from De La Riva Guard uses your cross grip to hold the target arm while the hook pulls them forward. Their posting hand lets your leg swing over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,19 +161,19 @@ description: "Learn to attack the omoplata from De La Riva Guard with DLR leg sw
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from De La Riva Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-De-La-Riva-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-De-La-Riva-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-De-La-Riva-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-De-La-Riva-Guard/Attacker"
     }
   ]
 }

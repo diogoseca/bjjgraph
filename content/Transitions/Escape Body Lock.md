@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Body Lock | BJJ Technique | BJJ Graph"
-description: "Master the Escape Body Lock in BJJ. Complete guide to breaking locked grip control, creating space with hip movement, and recovering position from body lock."
+description: "Escape Body Lock fights a rear clasp while you are standing: widen your base, pull on the weak side of their grip and switch your hips to break free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape Body Lock in BJJ. Complete guide to breaking loc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Body Lock",
-  "description": "Master the Escape Body Lock in BJJ. Complete guide to breaking locked grip control, creating space with hip movement, and recovering position from body lock.",
+  "description": "Escape Body Lock fights a rear clasp while you are standing: widen your base, pull on the weak side of their grip and switch your hips to break free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Escape Body Lock in BJJ. Complete guide to breaking loc
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Body Lock", "item": "https://bjjgraph.org/Transitions/Escape-Body-Lock" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Escape Body Lock in BJJ. Complete guide to breaking loc
   "@type": "DefinedTerm",
   "name": "Escape Body Lock",
   "description": "The Escape Body Lock is a standing defensive transition where the trapped grappler breaks an opponent's clasped rear torso grip through hand fighting and explosive hip switching, recovering to clinch or turtle before a takedown or back take lands.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

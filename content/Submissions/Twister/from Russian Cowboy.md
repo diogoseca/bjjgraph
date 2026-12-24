@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Russian Cowboy | BJJ Submission | BJJ Graph"
-description: "Learn the Twister Finish from Russian Cowboy in BJJ. Spinal lock submission with step-by-step execution, defense strategies, and safety protocols."
+description: "The Twister from Russian Cowboy builds on a single hook. Swing your free leg over for a figure four, anchor the hips and then pull the head and far shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Twister Finish from Russian Cowboy in BJJ. Spinal lock s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Russian Cowboy",
-  "description": "Learn the Twister Finish from Russian Cowboy in BJJ. Spinal lock submission with step-by-step execution, defense strategies, and safety protocols.",
+  "description": "The Twister from Russian Cowboy builds on a single hook. Swing your free leg over for a figure four, anchor the hips and then pull the head and far shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the Twister Finish from Russian Cowboy in BJJ. Spinal lock s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Twister from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Twister-from-Russian-Cowboy" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Twister from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Twister/from-Russian-Cowboy" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "Learn the Twister Finish from Russian Cowboy in BJJ. Spinal lock s
   "@type": "DefinedTerm",
   "name": "Twister from Russian Cowboy",
   "description": "Twister from Russian Cowboy is an advanced spinal-lock finish that converts the position's single-leg ride into a figure-four entanglement, then rotates the trapped opponent's shoulders against their anchored hips to compress the thoracic spine until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

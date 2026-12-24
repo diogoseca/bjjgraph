@@ -149,7 +149,7 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

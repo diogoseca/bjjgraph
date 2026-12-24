@@ -1,7 +1,7 @@
 {
   "name": "Roll Through to Reversal",
   "summary": "The Roll Through to Reversal is a momentum-based front headlock escape in which the bottom player redirects an over-committed opponent's forward pressure into a forward shoulder roll, inverting the position to land on top in front headlock control.",
-  "description": "Learn Roll Through to Reversal from Front Headlock in BJJ. Escape technique that reverses position using opponent's forward momentum for complete control.",
+  "description": "The Roll Through to Reversal escapes a Front Headlock as they lean in. Hold the choking arm, post your inside hand, tuck your chin and roll to end up on top.",
   "tags": [
     "bjj",
     "transition",
@@ -91,7 +91,7 @@
   ],
   "attacker": {
     "name": "Roll Through to Reversal Attacker",
-    "description": "How to execute Roll Through to Reversal in BJJ. Complete attacking guide with setup, execution steps, timing cues, and counter responses.",
+    "description": "The Roll Through to Reversal turns their forward drive against them. Keep your neck protected as you roll, then drive your chest down in Front Headlock.",
     "overview": "As the attacker executing the Roll Through to Reversal, you are converting a defensive crisis into an offensive opportunity by exploiting your opponent's forward weight commitment. Your role requires reading weight distribution accurately, maintaining neck protection throughout the transition, and consolidating top position immediately upon completion. This technique transforms the front headlock escape game from a purely defensive endeavor into one where you can achieve complete positional reversal, gaining access to the entire front headlock submission system.\n\nThe execution demands a specific combination of timing, body mechanics, and grip management that distinguishes it from other rolling escapes. Unlike a Granby roll which aims to recover guard, the roll through specifically targets positional reversal by maintaining connection to the opponent throughout the rotation. Your arm control on their choking limb serves as the tether that keeps you connected and prevents them from disengaging during the roll. The technique rewards practitioners who develop sensitivity to weight shifts and the courage to commit fully once the window opens.",
     "key_principles": [
       "Timing is everything—execute when opponent commits weight forward, not when they're settled with wide base",
@@ -378,7 +378,7 @@
   },
   "defender": {
     "name": "Roll Through to Reversal Defender",
-    "description": "How to defend against Roll Through to Reversal in BJJ. Recognition cues, sprawl timing, base management, and counter-attacks from front headlock top.",
+    "description": "When they try the Roll Through to Reversal on your Front Headlock, sprawl your hips back and press down with your chest, or step out to block the roll.",
     "overview": "As the defender against the Roll Through to Reversal, you are the front headlock top player who must prevent your opponent from using your forward pressure against you. Your primary challenge is maintaining offensive pressure on the trapped opponent while keeping your base wide enough and your weight distributed properly to prevent being rolled. This requires a nuanced understanding of where your center of gravity sits relative to your base of support—too far forward and you become rollable, too far back and your front headlock control weakens.\n\nDefending the roll through is fundamentally about base awareness and reactive sprawling. You need to develop the sensitivity to feel when your opponent loads their hips underneath them and begins the rolling motion, then respond instantly with hip sprawl, base widening, or positional adjustment. The best defense is proactive: maintaining a front headlock control style that never gives the opponent the forward weight commitment they need to initiate the roll. This means using skeletal structure and body positioning rather than driving forward with muscular effort, keeping your attacking pressure downward rather than forward.",
     "key_principles": [
       "Maintain wide base with hips back rather than driving weight directly forward over opponent's centerline",

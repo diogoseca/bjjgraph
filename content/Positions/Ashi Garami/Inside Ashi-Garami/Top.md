@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami Top | BJJ Position Guide | BJJ Graph"
-description: "Foundational leg entanglement for ankle locks and heel hooks. Entry to advanced positions with 70% retention rate at advanced level."
+description: "Inside Ashi-Garami Top holds a leg between yours with your own leg across the hip. That stops the turn and opens heel hooks, toe holds and the back."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Foundational leg entanglement for ankle locks and heel hooks. Entr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami Top",
-  "description": "Foundational leg entanglement for ankle locks and heel hooks. Entry to advanced positions with 70% retention rate at advanced level.",
+  "description": "Inside Ashi-Garami Top holds a leg between yours with your own leg across the hip. That stops the turn and opens heel hooks, toe holds and the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Foundational leg entanglement for ankle locks and heel hooks. Entr
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Ashi-Garami Top",
-      "item": "https://bjjgraph.org/Positions/Inside-Ashi-Garami-Top"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Inside-Ashi-Garami/Top"
     }
   ]
 }

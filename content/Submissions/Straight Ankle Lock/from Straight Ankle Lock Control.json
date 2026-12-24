@@ -1,7 +1,7 @@
 {
   "name": "Straight Ankle Lock from Straight Ankle Lock Control",
   "summary": "The straight ankle lock from straight ankle lock control is a leg-lock finish that hyperextends the ankle and compresses the Achilles tendon by clamping the trapped foot tight and bridging with hip extension from an already-established leg entanglement.",
-  "description": "Complete guide to the straight ankle lock finish from ankle lock control. Breaking mechanics, grip placement, defensive counters, and safety protocols.",
+  "description": "The Straight Ankle Lock from Straight Ankle Lock Control sets your wrist bone on the Achilles. Clamp the foot to your chest, then bridge your hips and arch.",
   "tags": [
     "bjj",
     "submission",
@@ -153,7 +153,7 @@
   ],
   "attacker": {
     "name": "from Straight Ankle Lock Control Attacker",
-    "description": "How to finish the straight ankle lock from ankle lock control. Step-by-step grip mechanics, hip extension technique, and counter-transition strategies.",
+    "description": "The Straight Ankle Lock from Straight Ankle Lock Control wraps their leg with yours. Set your hips square, hug the foot with tight elbows and arch back.",
     "overview": "Finishing the straight ankle lock from established control requires mastering the coordination between grip placement, hip extension, and back arch that generates breaking pressure on the Achilles tendon and ankle joint. From ankle lock control, the attacker must balance immediate finishing pressure with awareness of the defender's escape attempts, using the submission threat to maintain offensive initiative while remaining ready to transition when the finish is unavailable. The key distinction between novice ankle lock attempts and expert-level finishing is the integration of leg control throughout the entire sequence—your legs actively prevent the hip rotation that would relieve pressure rather than passively holding position. Every element of the finish works as an interconnected system where grip security, leg wrapping, hip alignment, and breaking mechanics must function together to produce the tap.",
     "key_principles": [
       "Secure perpendicular hip alignment before initiating any finishing pressure to maximize mechanical advantage against the ankle joint",
@@ -522,7 +522,7 @@
       },
       {
         "question": "What structure does the Achilles lock target, and what type of force produces the tap?",
-        "answer": "The Achilles Lock targets the Achilles tendon - the thick connective tissue band connecting the calf muscles (gastrocnemius and soleus) to the heel bone (calcaneus). The tap comes from compression and hyperextension forces applied to the tendon against the fulcrum point. Unlike heel hooks which attack rotational integrity, the Achilles Lock applies straight-line pressure that creates intense pain in the tendon before structural damage occurs, giving practitioners warning to tap safely.",
+        "answer": "The Achilles Lock targets the Achilles tendon - the thick connective tissue band connecting the calf muscles (gastrocnemius and soleus) to the heel bone (calcaneus). The tap comes from compression and hyperextension forces applied to the tendon against the fulcrum point. Unlike heel hooks which attack rotational integrity, the Achilles Lock applies straight-line pressure to the tendon. Do not count on pain as a warning: apply it slowly and let go at the tap.",
         "safety_critical": false,
         "answer_line": "Achilles tendon, straight pressure",
         "distractors": {
@@ -698,9 +698,9 @@
       },
       {
         "question": "What is the safest way to tap to the straight ankle lock and when should you tap?",
-        "answer": "Tap clearly and decisively using verbal signal, physical hand tap on the opponent or mat with at least two firm taps, or foot tap with the free leg. Tap as soon as you feel sharp pain in the Achilles tendon area or recognize that the attacker has achieved full control with the breaking mechanics engaged and your defensive options are exhausted. Do not wait until the pain becomes severe—the ankle lock can cause Achilles tendon damage that requires months of recovery. Tapping early preserves your ability to train the next day.",
+        "answer": "Tap clearly and decisively using verbal signal, physical hand tap on the opponent or mat with at least two firm taps, or foot tap with the free leg. Tap as soon as you recognize that the attacker has achieved full control with the breaking mechanics engaged and you cannot relieve the pressure at once. Do not wait for pain—the ankle lock can cause Achilles tendon damage that requires months of recovery. Tapping early preserves your ability to train the next day.",
         "safety_critical": true,
-        "answer_line": "Tap early - pain or full control",
+        "answer_line": "Tap early and firmly, before pain",
         "distractors": {
           "plausible": [
             "Tap only when it truly hurts",
@@ -818,13 +818,13 @@
       },
       {
         "question": "At what stage of the Achilles Lock should you accept that escape is no longer safe and tap instead?",
-        "answer": "You should tap when all three finishing conditions are established simultaneously: the attacker's hips are extended creating the bow-and-arrow shape, the fulcrum is positioned on your Achilles tendon with the heel trapped in their armpit, and their knees are squeezed tight preventing leg extraction. Once progressive pressure begins from this locked position, attempting escape risks Achilles tendon rupture because any movement you make will either increase compression or damage the tendon against the fulcrum. Tapping early preserves your training longevity.",
+        "answer": "You should tap when the fulcrum is positioned on your Achilles tendon with the heel trapped in their armpit, and their knees are squeezed tight so that you cannot pull the leg out. Do not wait until their hips extend: that is the finish. Once progressive pressure begins from this locked position, attempting escape risks Achilles tendon rupture because any movement you make will either increase compression or damage the tendon against the fulcrum. Tapping early preserves your training longevity.",
         "safety_critical": true,
         "answer_line": "All conditions locked, tap now",
         "distractors": {
           "plausible": [
-            "Once you feel the fulcrum",
-            "When hips start extending"
+            "Once the tendon really hurts",
+            "After one more pull on the foot"
           ],
           "trap": [
             "Fight until pressure spikes"

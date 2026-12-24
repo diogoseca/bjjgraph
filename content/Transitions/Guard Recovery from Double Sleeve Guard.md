@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Double Sleeve Guard | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from Double Sleeve Guard in BJJ. Step-by-step guide covering grip transitions, leg retraction, and closed guard reestablishment."
+description: "Guard Recovery from Double Sleeve Guard is for stripped grips: pull your near leg back, use any sleeve still held and lock your ankles behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from Double Sleeve Guard in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Double Sleeve Guard",
-  "description": "Master guard recovery from Double Sleeve Guard in BJJ. Step-by-step guide covering grip transitions, leg retraction, and closed guard reestablishment.",
+  "description": "Guard Recovery from Double Sleeve Guard is for stripped grips: pull your near leg back, use any sleeve still held and lock your ankles behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master guard recovery from Double Sleeve Guard in BJJ. Step-by-ste
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Double Sleeve Guard", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Double-Sleeve-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master guard recovery from Double Sleeve Guard in BJJ. Step-by-ste
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Double Sleeve Guard",
   "description": "Guard Recovery from Double Sleeve Guard is a defensive transition where the bottom player, after sleeve grips are stripped, retracts the legs and closes guard around the passer's torso before they can establish combat base or complete a pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

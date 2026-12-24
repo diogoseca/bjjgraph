@@ -1,7 +1,7 @@
 {
   "name": "Heel Hook from Honey Hole",
   "summary": "The Heel Hook from Honey Hole is a rotational knee submission finished from the inside leg triangle: you cup the exposed heel and rotate it toward the little toe, twisting the knee ligaments while the entanglement blocks the defensive rotation.",
-  "description": "Master the heel hook finish from Honey Hole. Step-by-step guide with grip mechanics, rotational breaking details, safety protocols, and escape defense.",
+  "description": "The Heel Hook from Honey Hole starts by tightening the inside leg triangle on their thigh. Free the heel, cup it, turn it to the little toe and lift your hips.",
   "tags": [
     "bjj",
     "submission",
@@ -146,7 +146,7 @@
   ],
   "attacker": {
     "name": "Heel Hook from Honey Hole Attacker",
-    "description": "Learn to finish the heel hook from Honey Hole with precise grip mechanics, rotational breaking details, and systematic control-to-submission progressions.",
+    "description": "The Heel Hook from Honey Hole blocks their escape spin with the inside leg triangle. Hold the far leg, wrap four fingers round the heel and bridge to finish.",
     "overview": "The heel hook from Honey Hole is the premier finishing technique in modern leg lock systems. The inside leg triangle configuration creates mechanical imprisonment that prevents the primary rotational escape, giving the attacker direct, unobstructed access to the heel. Your task from this position is methodical: consolidate control, expose the heel, establish the cup grip, and apply progressive rotational force while maintaining the triangle throughout. The position's asymmetric advantage means that once control is established and the heel is captured, the finishing window is measured in seconds. Patience in control and precision in grip placement separate reliable finishers from those who lose position chasing the submission.",
     "key_principles": [
       "Maintain inside leg triangle integrity throughout the entire finishing sequence — any looseness in the triangle allows rotational escape",
@@ -584,7 +584,7 @@
         "distractors": {
           "plausible": [
             "When sharp pain sets in",
-            "Once your foot is exposed"
+            "After one more pull on the foot"
           ],
           "trap": [
             "Spin hard to beat the finish"

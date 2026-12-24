@@ -121,7 +121,7 @@ description: "Defend against the bridge escape from mounted crucifix in BJJ. Lea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

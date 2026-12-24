@@ -77,7 +77,7 @@ description: "Defend the Omoplata from Butterfly Guard with early recognition, p
       "name": "What defensive options are available at each stage of the Omoplata from Butterfly Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Early stage: fight the overhook by keeping elbows tight and posturing up. Mid stage: stack forward aggressively to prevent the leg from clearing over your shoulder. Late stage: forward roll over the trapped shoulder before hip control is established. Final stage: turn into the attacker to reduce the rotation angle, or tap immediately if pressure becomes dangerous to your shoulder joint."
+        "text": "Early stage: fight the overhook by keeping elbows tight and posturing up. Mid stage: stack forward aggressively to prevent the leg from clearing over your shoulder. Late stage: forward roll over the trapped shoulder before hip control is established. Final stage: turn into the attacker to reduce the rotation angle, or tap immediately once you feel pressure on your shoulder joint that you cannot relieve."
       }
     }
   ]
@@ -115,19 +115,19 @@ description: "Defend the Omoplata from Butterfly Guard with early recognition, p
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Butterfly Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Butterfly-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Butterfly-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Butterfly-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Butterfly-Guard/Defender"
     }
   ]
 }

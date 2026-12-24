@@ -4,7 +4,7 @@
 
 ---
 title: "Extract leg and establish Single Leg X | BJJ Technique | BJJ Graph"
-description: "Learn leg extraction from Leg Knot to Single Leg X-Guard in BJJ. Escape entanglement and establish offensive guard control with systematic technique."
+description: "When you Extract leg and establish Single Leg X, you relax the caught leg, slide it out of Leg Knot and hook their leg with your inside foot at once."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn leg extraction from Leg Knot to Single Leg X-Guard in BJJ. E
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Extract leg and establish Single Leg X",
-  "description": "Learn leg extraction from Leg Knot to Single Leg X-Guard in BJJ. Escape entanglement and establish offensive guard control with systematic technique.",
+  "description": "When you Extract leg and establish Single Leg X, you relax the caught leg, slide it out of Leg Knot and hook their leg with your inside foot at once.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn leg extraction from Leg Knot to Single Leg X-Guard in BJJ. E
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Extract leg and establish Single Leg X", "item": "https://bjjgraph.org/Transitions/Extract-leg-and-establish-Single-Leg-X" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn leg extraction from Leg Knot to Single Leg X-Guard in BJJ. E
   "@type": "DefinedTerm",
   "name": "Extract leg and establish Single Leg X",
   "description": "Extract leg and establish Single Leg X is a defensive leg-entanglement transition from Leg Knot Bottom where you clear the trapped leg with limp-leg mechanics and immediately build Single Leg X-Guard, converting a compromised position into an offensive sweeping platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

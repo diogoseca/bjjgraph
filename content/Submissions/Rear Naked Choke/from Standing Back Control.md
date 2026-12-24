@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Standing Back Control | BJJ Submission | BJJ Graph"
-description: "Master the rear naked choke from standing back control in BJJ. Complete guide covering grip mechanics, finishing sequences, and defensive counters for all levels."
+description: "The Rear Naked Choke from Standing Back Control is done while you both stay on your feet. If they drop their weight, you may follow them down to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the rear naked choke from standing back control in BJJ. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Standing Back Control",
-  "description": "Master the rear naked choke from standing back control in BJJ. Complete guide covering grip mechanics, finishing sequences, and defensive counters for all levels.",
+  "description": "The Rear Naked Choke from Standing Back Control is done while you both stay on your feet. If they drop their weight, you may follow them down to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the rear naked choke from standing back control in BJJ. Com
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Standing Back Control", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Standing-Back-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Standing Back Control", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Standing-Back-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the rear naked choke from standing back control in BJJ. Com
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Standing Back Control",
   "description": "The rear naked choke from standing back control is a figure-four blood choke applied to a standing opponent, compressing both carotid arteries from harness control while threatening a simultaneous mat return to grounded back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Up from Triangle | BJJ Technique | BJJ Graph"
-description: "Master the Posture Up from Triangle escape in BJJ. Break triangle control with systematic posture recovery to reach open guard safely and effectively."
+description: "Posture Up from Triangle starts with your hands connected behind their hips. Tuck your chin, drive your hips forward and up, and pull your head free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Posture Up from Triangle escape in BJJ. Break triangle 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Up from Triangle",
-  "description": "Master the Posture Up from Triangle escape in BJJ. Break triangle control with systematic posture recovery to reach open guard safely and effectively.",
+  "description": "Posture Up from Triangle starts with your hands connected behind their hips. Tuck your chin, drive your hips forward and up, and pull your head free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Posture Up from Triangle escape in BJJ. Break triangle 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Up from Triangle", "item": "https://bjjgraph.org/Transitions/Posture-Up-from-Triangle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Posture Up from Triangle escape in BJJ. Break triangle 
   "@type": "DefinedTerm",
   "name": "Posture Up from Triangle",
   "description": "Posture Up from Triangle is a top-position triangle escape where the trapped player connects their hands behind the opponent's hips and drives spinal extension through the posterior chain to relieve carotid pressure and recover to open guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

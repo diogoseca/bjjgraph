@@ -61,7 +61,7 @@ description: "Defend the straight ankle lock from ankle lock control. Boot defen
       "name": "What is the safest way to tap to the straight ankle lock and when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap clearly and decisively using verbal signal, physical hand tap on the opponent or mat with at least two firm taps, or foot tap with the free leg. Tap as soon as you feel sharp pain in the Achilles tendon area or recognize that the attacker has achieved full control with the breaking mechanics engaged and your defensive options are exhausted. Do not wait until the pain becomes severe—the ankle lock can cause Achilles tendon damage that requires months of recovery. Tapping early preserves your ability to train the next day."
+        "text": "Tap clearly and decisively using verbal signal, physical hand tap on the opponent or mat with at least two firm taps, or foot tap with the free leg. Tap as soon as you recognize that the attacker has achieved full control with the breaking mechanics engaged and you cannot relieve the pressure at once. Do not wait for pain—the ankle lock can cause Achilles tendon damage that requires months of recovery. Tapping early preserves your ability to train the next day."
       }
     },
     {
@@ -131,19 +131,19 @@ description: "Defend the straight ankle lock from ankle lock control. Boot defen
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Straight Ankle Lock from Straight Ankle Lock Control",
-      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock-from-Straight-Ankle-Lock-Control"
+      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock/from-Straight-Ankle-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock-from-Straight-Ankle-Lock-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock/from-Straight-Ankle-Lock-Control/Defender"
     }
   ]
 }

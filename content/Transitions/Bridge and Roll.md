@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge and Roll | BJJ Technique | BJJ Graph"
-description: "Master the Bridge and Roll escape from Mount in BJJ. Complete breakdown of hip elevation, trapping mechanics, and 45-degree bridging angle for reliable mount reversals."
+description: "The Bridge and Roll, or Upa, traps their arm and foot on one side, then bridges over that shoulder. They roll and you come up on top inside their guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bridge and Roll escape from Mount in BJJ. Complete brea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge and Roll",
-  "description": "Master the Bridge and Roll escape from Mount in BJJ. Complete breakdown of hip elevation, trapping mechanics, and 45-degree bridging angle for reliable mount reversals.",
+  "description": "The Bridge and Roll, or Upa, traps their arm and foot on one side, then bridges over that shoulder. They roll and you come up on top inside their guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Bridge and Roll escape from Mount in BJJ. Complete brea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge and Roll", "item": "https://bjjgraph.org/Transitions/Bridge-and-Roll" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Bridge and Roll escape from Mount in BJJ. Complete brea
   "@type": "DefinedTerm",
   "name": "Bridge and Roll",
   "description": "The Bridge and Roll, or Upa, is the fundamental mount escape in which the bottom player traps the opponent's same-side arm and foot, then bridges explosively over that shoulder to reverse the position and land inside their guard on top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Through from Quarter Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Knee Through from Quarter Guard in BJJ. Learn recognition cues, frame defense, and guard recovery techniques to prevent mount establishment."
+description: "Defend the Knee Through from Quarter before the knee drives. Put your knee back between you, hip escape away or come up on an underhook as they commit."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the Knee Through from Quarter Guard in BJJ. Learn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Through from Quarter Defender",
-  "description": "Master defending the Knee Through from Quarter Guard in BJJ. Learn recognition cues, frame defense, and guard recovery techniques to prevent mount establishment.",
+  "description": "Defend the Knee Through from Quarter before the knee drives. Put your knee back between you, hip escape away or come up on an underhook as they commit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Master defending the Knee Through from Quarter Guard in BJJ. Learn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

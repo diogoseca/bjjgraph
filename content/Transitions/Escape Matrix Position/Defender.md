@@ -129,7 +129,7 @@ description: "Prevent the Matrix escape and capitalize on your opponent's stalle
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

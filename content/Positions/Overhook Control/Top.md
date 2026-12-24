@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master overhook control from top positions. Wrestling-based whizzer for submissions, back takes, and passing. Success rates: Beginner 42%, Intermediate 58%, Advanced 72%."
+description: "Overhook Control Top is the whizzer from wrestling. Seal the armpit over the shoulder with no gap, then go for the Kimura, the Darce or the back."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master overhook control from top positions. Wrestling-based whizze
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Control Top",
-  "description": "Master overhook control from top positions. Wrestling-based whizzer for submissions, back takes, and passing. Success rates: Beginner 42%, Intermediate 58%, Advanced 72%.",
+  "description": "Overhook Control Top is the whizzer from wrestling. Seal the armpit over the shoulder with no gap, then go for the Kimura, the Darce or the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master overhook control from top positions. Wrestling-based whizze
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Overhook Control Top",
-      "item": "https://bjjgraph.org/Positions/Overhook-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Overhook-Control/Top"
     }
   ]
 }

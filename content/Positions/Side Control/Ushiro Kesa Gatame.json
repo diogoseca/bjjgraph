@@ -1,7 +1,7 @@
 {
   "name": "Ushiro Kesa Gatame",
   "slug": "ushiro-kesa-gatame",
-  "description": "Master Ushiro Kesa Gatame in BJJ. Strategic guide covering pin mechanics, escape techniques, and submission attacks from both bottom and top perspectives.",
+  "description": "Ushiro Kesa Gatame turns the scarf hold around: you face the opponent's legs. Their frames cannot reach your face or neck, and the far arm is isolated.",
   "aliases": [
     "Reverse Scarf Hold",
     "Reverse Kesa Gatame"
@@ -58,7 +58,7 @@
   ],
   "top": {
     "name": "Ushiro Kesa Gatame Top",
-    "description": "Master Ushiro Kesa Gatame Top in BJJ. Complete guide covering control, pressure, submissions, and transitions with 70% advanced retention rate.",
+    "description": "Ushiro Kesa Gatame Top pins while you face away from the opponent's head. Their frames lose your face and neck, and the far arm is there to attack.",
     "tags": [
       "bjj",
       "position",
@@ -470,7 +470,7 @@
   },
   "bottom": {
     "name": "Ushiro Kesa Gatame Bottom",
-    "description": "Master Ushiro Kesa Gatame Bottom escape techniques. Complete defensive guide covering frames, hip escapes, and transitions with systematic approach to guard recovery.",
+    "description": "Ushiro Kesa Gatame Bottom calls for early frames with your free arm. Tuck your chin, shrimp away from their weight and bridge to disrupt their base.",
     "tags": [
       "bjj",
       "position",

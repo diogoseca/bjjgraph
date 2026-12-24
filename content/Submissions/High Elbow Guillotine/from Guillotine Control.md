@@ -4,7 +4,7 @@
 
 ---
 title: "High Elbow Guillotine from Guillotine Control | BJJ Submission | BJJ Graph"
-description: "Master the High Elbow Guillotine from Guillotine Control. Complete guide covering ceiling-elbow mechanics, carotid compression, and proven defensive counters."
+description: "The High Elbow Guillotine from Guillotine Control sends your choking elbow toward the ceiling, getting past a tucked chin. Anchor them with your guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Elbow Guillotine from Guillotine Control. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Elbow Guillotine from Guillotine Control",
-  "description": "Master the High Elbow Guillotine from Guillotine Control. Complete guide covering ceiling-elbow mechanics, carotid compression, and proven defensive counters.",
+  "description": "The High Elbow Guillotine from Guillotine Control sends your choking elbow toward the ceiling, getting past a tucked chin. Anchor them with your guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the High Elbow Guillotine from Guillotine Control. Complete
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "High Elbow Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Guillotine-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "High Elbow Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Guillotine-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the High Elbow Guillotine from Guillotine Control. Complete
   "@type": "DefinedTerm",
   "name": "High Elbow Guillotine from Guillotine Control",
   "description": "The High Elbow Guillotine from Guillotine Control is a blood-choke finish that drives the choking elbow skyward to clamp both carotid arteries beneath the jawline, bypassing the chin-tuck defense that neutralizes the standard guillotine.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Crab Ride Escape to Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Crab Ride Escape to Guard as the top player. Maintain crab ride control, shut down hook strips, and convert escape attempts into back control advancement."
+description: "Against the Crab Ride Escape to Guard, drive your hook deeper and sprawl your chest onto their upper back, or follow their turn and stay attached."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend against the Crab Ride Escape to Guard as the top p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crab Ride Escape to Guard Defender",
-  "description": "Learn to defend against the Crab Ride Escape to Guard as the top player. Maintain crab ride control, shut down hook strips, and convert escape attempts into back control advancement.",
+  "description": "Against the Crab Ride Escape to Guard, drive your hook deeper and sprawl your chest onto their upper back, or follow their turn and stay attached.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to defend against the Crab Ride Escape to Guard as the top p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Seat Belt Control Back Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Bow and Arrow Choke from Seat Belt back control. Step-by-step gi lapel gripping, leg extension mechanics, and counter-responses for finishing."
+description: "Seat Belt Control Back becomes a Bow and Arrow Choke when your top hand takes the collar, your low hand the near knee, and you pull and push at once."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Bow and Arrow Choke from Seat Belt back c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Seat Belt Control Back Attacker",
-  "description": "Learn to attack with the Bow and Arrow Choke from Seat Belt back control. Step-by-step gi lapel gripping, leg extension mechanics, and counter-responses for finishing.",
+  "description": "Seat Belt Control Back becomes a Bow and Arrow Choke when your top hand takes the collar, your low hand the near knee, and you pull and push at once.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Bow and Arrow Choke from Seat Belt back c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Seat Belt Control Back",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Seat-Belt-Control-Back"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Seat-Belt-Control-Back/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Seat-Belt-Control-Back/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive survival from Rear Triangle Bottom. Learn arm extraction mechanics, chin protection, and systematic escape sequences. Advanced escape rate 40%."
+description: "Rear Triangle Bottom is an emergency: the choke is nearly on. Fix your posture, make space by the choking leg, guard the chin and free the arm."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Master defensive survival from Rear Triangle Bottom. Learn arm ext
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Bottom",
-  "description": "Master defensive survival from Rear Triangle Bottom. Learn arm extraction mechanics, chin protection, and systematic escape sequences. Advanced escape rate 40%.",
+  "description": "Rear Triangle Bottom is an emergency: the choke is nearly on. Fix your posture, make space by the choking leg, guard the chin and free the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -134,13 +134,13 @@ description: "Master defensive survival from Rear Triangle Bottom. Learn arm ext
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Triangle Bottom",
-      "item": "https://bjjgraph.org/Positions/Rear-Triangle-Bottom"
+      "item": "https://bjjgraph.org/Positions/Triangle-Control/Rear-Triangle/Bottom"
     }
   ]
 }

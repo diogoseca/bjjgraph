@@ -4,7 +4,7 @@
 
 ---
 title: "Can Opener | BJJ Submission Family | BJJ Graph"
-description: "Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%."
+description: "The Can Opener is a neck crank used inside closed guard, more to force the guard open than to finish. Know its risks, its legality and the counters."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Understand Can Opener neck crank in BJJ: safety risks, legal statu
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Can Opener",
-  "description": "Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%.",
+  "description": "The Can Opener is a neck crank used inside closed guard, more to force the guard open than to finish. Know its risks, its legality and the counters.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Understand Can Opener neck crank in BJJ: safety risks, legal statu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Can Opener", "item": "https://bjjgraph.org/Submissions/Can-Opener" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Understand Can Opener neck crank in BJJ: safety risks, legal statu
   "@type": "DefinedTerm",
   "name": "Can Opener",
   "description": "The Can Opener is a cervical neck crank applied from inside an opponent's closed guard, interlacing the hands behind their head and driving the forearms down to bend the neck forward—used mainly to force the guard open, and banned under most competition rulesets.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies from Reverse Mount Bottom. Learn systematic escapes, re-guards, and survival tactics from this critical defensive position."
+description: "Reverse Mount Bottom is a survival spot. Tuck your chin, keep your elbows tight, make space with hip escapes and never let them flatten you out completely."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive strategies from Reverse Mount Bottom. Learn syste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount Bottom",
-  "description": "Master defensive strategies from Reverse Mount Bottom. Learn systematic escapes, re-guards, and survival tactics from this critical defensive position.",
+  "description": "Reverse Mount Bottom is a survival spot. Tuck your chin, keep your elbows tight, make space with hip escapes and never let them flatten you out completely.",
   "disambiguatingDescription": "Often confused with Mount \u2014 Mount faces toward your opponent, not away.",
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master defensive strategies from Reverse Mount Bottom. Learn syste
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Mount Bottom",
-      "item": "https://bjjgraph.org/Positions/Reverse-Mount-Bottom"
+      "item": "https://bjjgraph.org/Positions/Reverse-Mount/Bottom"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Guard in BJJ. Complete guide covering setup, execution, and finishing mechanics from closed guard with safety protocols and defensive strategies."
+description: "The Kimura from Guard starts by gripping a wrist and breaking posture. Wrap your other arm over theirs, open your guard, angle out and turn the arm back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Guard in BJJ. Complete guide covering setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Guard",
-  "description": "Master the Kimura from Guard in BJJ. Complete guide covering setup, execution, and finishing mechanics from closed guard with safety protocols and defensive strategies.",
+  "description": "The Kimura from Guard starts by gripping a wrist and breaking posture. Wrap your other arm over theirs, open your guard, angle out and turn the arm back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Guard in BJJ. Complete guide covering setup
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Kimura from Guard in BJJ. Complete guide covering setup
   "@type": "DefinedTerm",
   "name": "Kimura from Guard",
   "description": "The Kimura from Guard is a figure-four shoulder lock applied from bottom guard positions that isolates and internally rotates the opponent's arm (wrist driven behind their back toward the lower back), threatening submission while doubling as a control hub for sweeps, back takes, and the Kimura trap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

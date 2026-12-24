@@ -1,7 +1,7 @@
 {
   "name": "SLX to X-Guard",
   "summary": "SLX to X-Guard is a positional upgrade where the bottom player threads their outside foot behind a standing opponent's free knee, capturing the second leg to convert single-leg X control into the higher-leverage double-leg X-Guard.",
-  "description": "Master the SLX to X-Guard transition in BJJ. Learn leg threading mechanics, hook placement, and how to upgrade from single leg X to full X-Guard control.",
+  "description": "SLX to X-Guard keeps your inside hook on their trapped leg while your outside foot leaves their hip and threads behind the free knee to hook both legs.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "SLX to X-Guard Attacker",
-    "description": "Learn to execute the SLX to X-Guard transition. Step-by-step leg threading mechanics, timing cues, and grip sequences for upgrading from single leg X to full X-Guard.",
+    "description": "SLX to X-Guard adds their free leg. Scoot toward it, lift them with your inside hook to unbalance them and thread when their weight is on the trapped leg.",
     "overview": "The SLX to X-Guard transition is executed by the bottom player who already has Single Leg X-Guard established and seeks to capture the opponent's free leg to create the more powerful X-Guard configuration. The attacker's primary objective is threading their outside foot behind the opponent's free knee while maintaining existing SLX control on the trapped leg. This requires coordinating hip elevation, perpendicular angle creation, and grip management to open the window needed for the leg thread. The transition capitalizes on the opponent's need to base with their free leg, using their defensive weight distribution against them to establish bilateral control. Success depends on reading the opponent's balance and timing the thread to coincide with moments when the free leg is stationary and loaded.",
     "key_principles": [
       "Maintain strong inside hook control on the trapped leg throughout the entire transition to prevent guard collapse during the threading sequence",
@@ -404,7 +404,7 @@
   },
   "defender": {
     "name": "SLX to X-Guard Defender",
-    "description": "Learn to defend and prevent the SLX to X-Guard transition from top position. Recognition cues, hook prevention, and counter-passing strategies against the guard upgrade.",
+    "description": "To deny SLX to X-Guard as the top player, step your free leg back, flatten them when their foot leaves your hip or backstep over the leg and start passing.",
     "overview": "Defending the SLX to X-Guard transition requires the top player to recognize the bottom player's preparatory movements and intervene before the outside leg thread is completed. The defender's primary objective is preventing the upgrade from single-leg to double-leg control, which dramatically increases the bottom player's sweeping power and directional attack options. Successful defense combines proactive base management with active free leg positioning and strategic weight distribution to deny the bottom player the angle and space needed for the leg thread. Early recognition is essential because once the full X-Guard configuration is established with deep bilateral hooks, defensive options become significantly more limited and energy-intensive. Containing the position in SLX rather than allowing the upgrade is a sound strategic choice, as SLX offers the top player more escape paths and fewer sweep angles than full X-Guard.",
     "key_principles": [
       "Keep free leg mobile and positioned away from the bottom player's outside foot threading range through constant micro-movement",

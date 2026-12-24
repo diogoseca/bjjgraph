@@ -155,7 +155,7 @@ description: "Execute the Guard Pass from Leg Entanglement as the top player. St
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

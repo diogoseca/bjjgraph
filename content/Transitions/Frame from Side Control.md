@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Side Control | BJJ Technique | BJJ Graph"
-description: "Master the defensive frame from Side Control in BJJ. Complete guide to disrupting opponent's control, creating defensive space, and enabling escape sequences."
+description: "Frame from Side Control puts your forearm on their hip and your other elbow at their shoulder before they settle, keeping room to breathe and move."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the defensive frame from Side Control in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Side Control",
-  "description": "Master the defensive frame from Side Control in BJJ. Complete guide to disrupting opponent\u0027s control, creating defensive space, and enabling escape sequences.",
+  "description": "Frame from Side Control puts your forearm on their hip and your other elbow at their shoulder before they settle, keeping room to breathe and move.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the defensive frame from Side Control in BJJ. Complete guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame from Side Control", "item": "https://bjjgraph.org/Transitions/Frame-from-Side-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the defensive frame from Side Control in BJJ. Complete guid
   "@type": "DefinedTerm",
   "name": "Frame from Side Control",
   "description": "Frame from Side Control is a defensive micro-transition where the bottom player wedges forearm-bone frames against the opponent's hip and shoulder to halt consolidation, preserve breathing and hip space, and re-open escape pathways back to neutral side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

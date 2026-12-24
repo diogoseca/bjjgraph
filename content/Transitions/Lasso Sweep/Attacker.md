@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Lasso Sweep from bottom position. Learn grip sequences, hip mechanics, timing windows, and chain attacks for this high-percentage lasso guard sweep to mount."
+description: "The Lasso Sweep from Lasso Guard: thread your shin across their arm, plant your other foot on their hip, pull them in and drive your hips to the lasso side."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Lasso Sweep from bottom position. Learn grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Sweep Attacker",
-  "description": "Master executing the Lasso Sweep from bottom position. Learn grip sequences, hip mechanics, timing windows, and chain attacks for this high-percentage lasso guard sweep to mount.",
+  "description": "The Lasso Sweep from Lasso Guard: thread your shin across their arm, plant your other foot on their hip, pull them in and drive your hips to the lasso side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master executing the Lasso Sweep from bottom position. Learn grip 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

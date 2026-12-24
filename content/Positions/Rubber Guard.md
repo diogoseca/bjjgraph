@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Rubber Guard in BJJ. Complete guide to 10th Planet system covering Mission Control, New York, Invisible Collar progressions and submission chains."
+description: "Rubber Guard is a system that builds on closed guard. A high leg across the back traps an arm and breaks posture for triangles and gogoplatas."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Rubber Guard in BJJ. Complete guide to 10th Planet system c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard",
-  "description": "Master Rubber Guard in BJJ. Complete guide to 10th Planet system covering Mission Control, New York, Invisible Collar progressions and submission chains.",
+  "description": "Rubber Guard is a system that builds on closed guard. A high leg across the back traps an arm and breaks posture for triangles and gogoplatas.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Rubber Guard in BJJ. Complete guide to 10th Planet system c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Rubber Guard", "item": "https://bjjgraph.org/Positions/Rubber-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Rubber Guard in BJJ. Complete guide to 10th Planet system c
   "@type": "DefinedTerm",
   "name": "Rubber Guard",
   "description": "Rubber Guard is a flexibility-dependent 10th Planet guard system in which the bottom player uses a leg threaded high across the opponent's back to trap an arm and break posture, opening triangles, omoplatas, and gogoplatas.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

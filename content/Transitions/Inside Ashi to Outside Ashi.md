@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi to Outside Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Inside Ashi to Outside Ashi transition in BJJ. Learn systematic leg reconfiguration for outside heel hook access and advanced entanglement control."
+description: "Moving from Inside Ashi to Outside Ashi, you keep the heel, rotate your hips outward, take your inside leg off their hip and lock the triangle anew."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Ashi to Outside Ashi transition in BJJ. Learn sy
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi to Outside Ashi",
-  "description": "Master the Inside Ashi to Outside Ashi transition in BJJ. Learn systematic leg reconfiguration for outside heel hook access and advanced entanglement control.",
+  "description": "Moving from Inside Ashi to Outside Ashi, you keep the heel, rotate your hips outward, take your inside leg off their hip and lock the triangle anew.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Inside Ashi to Outside Ashi transition in BJJ. Learn sy
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Ashi to Outside Ashi", "item": "https://bjjgraph.org/Transitions/Inside-Ashi-to-Outside-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Inside Ashi to Outside Ashi transition in BJJ. Learn sy
   "@type": "DefinedTerm",
   "name": "Inside Ashi to Outside Ashi",
   "description": "Inside Ashi to Outside Ashi is a leg-lock transition where the attacker rotates the figure-four around the trapped leg from the inside angle to the outside, opening outside heel hook and ankle lock finishes without releasing heel control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

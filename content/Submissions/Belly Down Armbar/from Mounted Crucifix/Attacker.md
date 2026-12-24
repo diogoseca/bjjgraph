@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Mounted Crucifix Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the belly down armbar finish from mounted crucifix. Step-by-step prone armbar mechanics, rotation timing, and finishing details for this high-percentage submission."
+description: "From Mounted Crucifix there is no grip fight for the Belly Down Armbar. Choose a trapped arm, turn face down over it and pinch your knees on the upper arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the belly down armbar finish from mounted crucifi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Mounted Crucifix Attacker",
-  "description": "Learn to execute the belly down armbar finish from mounted crucifix. Step-by-step prone armbar mechanics, rotation timing, and finishing details for this high-percentage submission.",
+  "description": "From Mounted Crucifix there is no grip fight for the Belly Down Armbar. Choose a trapped arm, turn face down over it and pinch your knees on the upper arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the belly down armbar finish from mounted crucifi
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Crucifix/Attacker"
     }
   ]
 }

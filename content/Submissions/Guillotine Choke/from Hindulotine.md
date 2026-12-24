@@ -27,8 +27,8 @@ description: "Guillotine Choke from Hindulotine changes the neck enclosure. Clea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Hindulotine", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Hindulotine" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Hindulotine", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Hindulotine" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Guillotine Choke from Hindulotine changes the neck enclosure. Clea
   "@type": "DefinedTerm",
   "name": "Guillotine Choke from Hindulotine",
   "description": "The Guillotine Choke encloses the neck from the front with a choking arm and supporting hand, using head control and body position to remove space before pressure is applied.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

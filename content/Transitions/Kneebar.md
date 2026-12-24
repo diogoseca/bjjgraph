@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar | BJJ Technique | BJJ Graph"
-description: "Master the Kneebar from Backside 50-50 in BJJ. Complete technique guide covering execution steps, defensive counters, and leg lock system integration for competition."
+description: "The Kneebar from Backside 50-50 traps their leg against your hips. You pin their hip, turn across the leg and arch into it to straighten the knee too far."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar from Backside 50-50 in BJJ. Complete technique 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar",
-  "description": "Master the Kneebar from Backside 50-50 in BJJ. Complete technique guide covering execution steps, defensive counters, and leg lock system integration for competition.",
+  "description": "The Kneebar from Backside 50-50 traps their leg against your hips. You pin their hip, turn across the leg and arch into it to straighten the knee too far.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kneebar from Backside 50-50 in BJJ. Complete technique 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar", "item": "https://bjjgraph.org/Transitions/Kneebar" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Kneebar from Backside 50-50 in BJJ. Complete technique 
   "@type": "DefinedTerm",
   "name": "Kneebar",
   "description": "The Kneebar is a leg-lock submission attacked from Backside 50-50 Top that hyperextends the opponent's knee by trapping their leg against your hips and arching to drive straight-line breaking pressure against the joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

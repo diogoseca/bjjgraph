@@ -1,6 +1,6 @@
 {
   "name": "Roll to Deep Half Guard",
-  "description": "Learn Roll to Deep Half Guard escape from Buggy Choke. Defensive transition using momentum to enter Deep Half Guard with sweep opportunities and leg attacks.",
+  "description": "Roll to Deep Half Guard escapes a buggy choke by rolling toward their near leg. Catch that leg with your far arm, then slide your hooks in underneath them.",
   "summary": "Roll to Deep Half Guard is a counterattacking escape from the bottom of a buggy choke, using rotational momentum toward the attacker's near leg to burrow into deep half guard with immediate sweep and back-take options.",
   "tags": [
     "bjj",
@@ -94,7 +94,7 @@
   ],
   "attacker": {
     "name": "Roll to Deep Half Guard Attacker",
-    "description": "How to execute Roll to Deep Half Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping buggy choke.",
+    "description": "Roll to Deep Half Guard starts with a frame from your near arm in the buggy choke. Drive your hips, tuck your chin and pull their trapped leg to your chest.",
     "overview": "The Roll to Deep Half Guard is executed by the bottom player caught in a buggy choke, using rotational momentum to escape choking pressure while establishing an advantageous guard position. This technique exploits the structural weakness inherent in the buggy choke grip configuration—when the attacker commits both arms to the choke, their base becomes compromised and vulnerable to directional rolling attacks. The rolling motion must travel toward the opponent's trapped leg rather than away from pressure, using the choke grip structure against the attacker.\n\nUnlike sitting to half guard or granby rolling to closed guard, the deep half entry creates immediate offensive opportunities upon completion. The bottom player transitions from pure defense to a position with sweeping potential and leg entanglement options. This transition is particularly valuable when the buggy choke grips are established but body pressure hasn't fully consolidated, punishing overly aggressive finishing attempts with a counterattacking escape.",
     "key_principles": [
       "Roll toward opponent's trapped leg rather than away from choking pressure to utilize structural mechanics against the attacker",
@@ -377,7 +377,7 @@
   },
   "defender": {
     "name": "Roll to Deep Half Guard Defender",
-    "description": "How to defend against Roll to Deep Half Guard in BJJ. Recognition cues, defensive options, and strategies for maintaining buggy choke or transitioning.",
+    "description": "Stopping the Roll to Deep Half Guard falls to you, the choke holder. Sprawl before it builds, drop the choke for their back, or post your far leg wide.",
     "overview": "Defending against the Roll to Deep Half Guard requires the buggy choke attacker to recognize the bottom player's escape attempt before it develops momentum. The defender's primary advantage is that this escape requires specific conditions—forward weight commitment, established grips without consolidated pressure—which the defender can deny by adjusting their base and pressure application. Understanding the rolling mechanics from the defender's perspective transforms a potentially dangerous escape into a predictable movement that can be countered or used to transition to back control.\n\nThe key defensive insight is that the roll travels toward your near leg. By monitoring the bottom player's hip movement and frame creation, you can anticipate the escape and either sprawl to block the rolling angle, release grips to take the back during the roll, or post your far leg wide to deny deep half entry. Each defensive response carries different positional trade-offs, and selecting the appropriate counter depends on the stage of the escape attempt and your own positional priorities.",
     "key_principles": [
       "Monitor bottom player's hip movement and frame creation for early warning signs of the rolling escape attempt",

@@ -4,7 +4,7 @@
 
 ---
 title: "Scissor Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, defense strategies, and systematic integration for sweeping to Mount."
+description: "The Scissor Sweep starts by breaking their posture in Closed Guard. You angle off, then drive one shin while chopping with the other leg to reach Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scissor Sweep",
-  "description": "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, defense strategies, and systematic integration for sweeping to Mount.",
+  "description": "The Scissor Sweep starts by breaking their posture in Closed Guard. You angle off, then drive one shin while chopping with the other leg to reach Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Scissor Sweep", "item": "https://bjjgraph.org/Transitions/Scissor-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Scissor Sweep",
   "description": "The Scissor Sweep is a fundamental closed-guard reversal where the bottom player breaks posture, angles off, and scissors the legs—one shin driving the hips back, the other knee chopping behind the shoulder—to topple the opponent into Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

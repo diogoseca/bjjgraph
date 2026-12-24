@@ -129,7 +129,7 @@ description: "Defend against the Trap and Roll escape from S Mount. Recognize br
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

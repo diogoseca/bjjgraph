@@ -161,7 +161,7 @@ description: "Execute the Kimura from Diamond Guard as the bottom player. Step-b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

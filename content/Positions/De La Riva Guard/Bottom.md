@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master De La Riva Guard Bottom in BJJ. Hook-based offensive guard with berimbolo entries, sweeps, and back takes. Complete guide with 65% advanced success."
+description: "De La Riva Guard Bottom lives on a tight hook: pull your knee to your chest and keep it there. Then the berimbolo, the sweeps and the back takes can start."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master De La Riva Guard Bottom in BJJ. Hook-based offensive guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva Guard Bottom",
-  "description": "Master De La Riva Guard Bottom in BJJ. Hook-based offensive guard with berimbolo entries, sweeps, and back takes. Complete guide with 65% advanced success.",
+  "description": "De La Riva Guard Bottom lives on a tight hook: pull your knee to your chest and keep it there. Then the berimbolo, the sweeps and the back takes can start.",
   "alternateName": ["De La Riva", "DLR Guard", "DLR"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master De La Riva Guard Bottom in BJJ. Hook-based offensive guard 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "De La Riva Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/De-La-Riva-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/De-La-Riva-Guard/Bottom"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Outside Heel Hook from Outside Ashi-Garami",
-  "description": "Master the outside heel hook from outside ashi-garami with complete finishing mechanics, defensive strategies, and safety protocols for leg lock practitioners.",
+  "description": "The Outside Heel Hook from Outside Ashi-Garami is worked from underneath. Cup the heel, lock a figure four, clamp your elbows and lift your hips as you twist.",
   "summary": "The outside heel hook from outside ashi-garami is a rotational knee submission that twists the trapped heel laterally from a figure-four entanglement, attacking the ACL and LCL to produce one of no-gi grappling's highest-percentage leg-lock finishes.",
   "tags": [
     "bjj",
@@ -173,7 +173,7 @@
   ],
   "attacker": {
     "name": "from Outside Ashi-Garami Attacker",
-    "description": "Complete attacking guide for the outside heel hook from outside ashi-garami covering grip mechanics, hip extension, rotational finishing, and safety protocols.",
+    "description": "With the Outside Heel Hook from Outside Ashi-Garami, your near hand takes the heel and the far hand locks under it. Pull your inside leg tight before rotating.",
     "overview": "Attacking the outside heel hook from outside ashi-garami requires establishing proper heel access while maintaining the figure-four leg triangle configuration. The attacker must manage the tension between maintaining positional control through their legs and committing their upper body to the heel hook grip. Success depends on proper sequencing: secure the heel cup, establish rotational control, extend the hips to create breaking pressure, and apply slow controlled rotation. The outside angle provides natural leverage against the lateral knee structures, but the opponent's free far leg creates escape opportunities that demand precise timing. The finish is most effective when the opponent is occupied defending position rather than actively working leg extraction.",
     "key_principles": [
       "Secure heel access before committing to the finish - premature rotation without proper grip wastes the attempt and alerts the opponent",
@@ -377,7 +377,7 @@
       },
       {
         "question": "Why must rotation be applied progressively over 5-7 seconds minimum during training?",
-        "answer": "Heel hooks cause ligament damage at speeds faster than the human nervous system can register pain. Unlike joint locks where increasing pain provides a clear warning signal before structural damage, the heel hook can tear ligaments before the defender feels significant discomfort. Progressive 5-7 second rotation gives the defender time to recognize pressure buildup and tap before structural damage occurs. Explosive rotation in training creates unacceptable injury risk because the damage occurs before any tap signal is possible.",
+        "answer": "Heel hooks cause ligament damage at speeds faster than the human nervous system can register pain. The heel hook can tear ligaments before the defender feels significant discomfort. Progressive 5-7 second rotation gives the defender time to recognize pressure buildup and tap before structural damage occurs. Explosive rotation in training creates unacceptable injury risk because the damage occurs before any tap signal is possible.",
         "safety_critical": true,
         "answer_line": "Damage precedes pain signal",
         "distractors": {
@@ -488,7 +488,7 @@
   },
   "defender": {
     "name": "from Outside Ashi-Garami Defender",
-    "description": "Complete defensive guide against the outside heel hook from outside ashi-garami covering recognition, escape timing, boot defense, and safe tapping protocols.",
+    "description": "Defending the Outside Heel Hook from Outside Ashi-Garami goes in order: hide your heel behind the other knee, stop their rotation, then work to pull free.",
     "overview": "Defending the outside heel hook from outside ashi-garami requires immediate recognition and prioritized defensive responses executed in the correct sequence. The defender must first protect their heel from being accessed by the attacker, then prevent rotational control from being established, and finally work systematic escape sequences that address both the leg entanglement and the submission grip. Defense before the heel is cupped is dramatically more effective than defense after rotation begins, making early recognition the single most important defensive skill. Once rotation engages the knee ligaments, the only safe response is an immediate tap - there is no reliable late-stage escape from a locked outside heel hook.",
     "key_principles": [
       "Defend the heel first and foremost - hide it behind your opposite knee or tuck it against your body before the attacker can establish a grip",
@@ -523,10 +523,10 @@
       },
       {
         "action": "Roll with rotation and counter-entangle - roll in the direction of the heel hook rotation while establishing your own leg control",
-        "when_to_use": "When the attacker has established grip and begun rotation, as a last resort before tapping",
+        "when_to_use": "As the attacker takes the grip, before the rotation reaches your knee; once your knee is being turned, tap",
         "targets_outcome": "Outside Ashi-Garami/Bottom",
         "if_successful": "Reduces rotational pressure on knee and may create a scramble or mutual leg entanglement situation",
-        "risk": "If rotation has already engaged the ligaments significantly, rolling may not relieve enough pressure and you should tap instead"
+        "risk": "If the rotation is already on your knee, rolling may not relieve enough pressure: tap instead"
       },
       {
         "action": "Standing posture escape - post on free leg and drive upward to create height advantage and extraction angle",
@@ -591,7 +591,7 @@
       },
       {
         "question": "When is the correct time to tap to an outside heel hook and why is early tapping critical?",
-        "answer": "Tap immediately at the first sensation of rotational pressure on your knee joint. Unlike other submissions where increasing pain provides a gradual warning before structural damage, heel hooks can tear knee ligaments faster than the nervous system can register pain. By the time you feel significant pain, the ACL or other ligaments may already be compromised. Develop the habit of tapping as soon as you feel rotational engagement on the knee, not when pain becomes severe.",
+        "answer": "Tap immediately at the first sensation of rotational pressure on your knee joint. Heel hooks can tear knee ligaments faster than the nervous system can register pain. By the time you feel significant pain, the ACL or other ligaments may already be compromised. Develop the habit of tapping as soon as you feel rotational engagement on the knee, not when pain becomes severe.",
         "safety_critical": true,
         "answer_line": "Tap at first rotational pressure",
         "distractors": {
@@ -606,7 +606,7 @@
       },
       {
         "question": "What defensive options are available against the outside heel hook from outside ashi-garami?",
-        "answer": "The primary defense is the boot defense, hiding your heel behind your opposite knee before the attacker can grip it. If they have a partial grip, strip it while straightening your leg to extract from the entanglement. If they have begun rotation, you can attempt to roll with the direction of rotation to reduce pressure, but if significant rotational force is engaged, the only safe option is an immediate tap. Standing posture escape works when the leg triangle is loose enough to allow upward movement.",
+        "answer": "The primary defense is the boot defense, hiding your heel behind your opposite knee before the attacker can grip it. If they have a partial grip, strip it while straightening your leg to extract from the entanglement. You can roll with the direction of the rotation before it reaches your knee; once your knee is being turned, the only safe option is an immediate tap. Standing posture escape works when the leg triangle is loose enough to allow upward movement.",
         "safety_critical": false,
         "answer_line": "Boot defense before grip locks",
         "distractors": {

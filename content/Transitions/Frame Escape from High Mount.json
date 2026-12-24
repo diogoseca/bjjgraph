@@ -1,6 +1,6 @@
 {
   "name": "Frame Escape from High Mount",
-  "description": "Master the Frame Escape from High Mount in BJJ. Learn frame creation, hip movement, and timing to reduce positional severity and create escape opportunities.",
+  "description": "The Frame Escape from High Mount sets short forearm frames in their hip creases and walks them down from your armpits until your knees can block.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Frame Escape from High Mount Attacker",
-    "description": "Learn to execute the Frame Escape from High Mount in BJJ. Step-by-step guide to frame creation, hip movement timing, and converting high mount to standard mount for escape.",
+    "description": "The Frame Escape from High Mount starts with your chin tucked. Wait for their weight to shift, frame their hips, bump, then shrimp until a knee gets in.",
     "overview": "As the bottom player trapped in high mount, your immediate priority is reducing positional severity before attempting a full escape. The Frame Escape uses rigid skeletal structures—forearms, elbows, and hip movement—to push the top player's base back from your upper chest to your waist, converting the near-impossible-to-escape high mount into standard mount where your full escape toolkit becomes available. Success requires precise timing during the top player's transitions and the discipline to use short frames that do not expose your arms to submission attacks. This is not a flashy technique but a methodical positional improvement that experienced practitioners recognize as the essential first step in any high mount escape sequence.",
     "key_principles": [
       "Use skeletal structure for frames rather than muscular pushing to maintain sustainability against the opponent's gravity advantage",
@@ -399,7 +399,7 @@
   },
   "defender": {
     "name": "Frame Escape from High Mount Defender",
-    "description": "Learn to counter the Frame Escape from High Mount in BJJ. Strategies for maintaining high mount control, neutralizing frames, and advancing position when opponent attempts escape.",
+    "description": "Stopping the Frame Escape from High Mount means keeping your weight forward. Pin their framing arms early, or step over an arm into S Mount.",
     "overview": "As the top player in high mount, defending against frame escapes requires understanding the mechanical principles your opponent uses and preemptively eliminating their tools. The bottom player will attempt to insert forearm frames against your hips during your weight shifts, then combine hip movement with frame pressure to walk your base back down their torso. Your defensive strategy centers on maintaining forward pressure, controlling or neutralizing framing arms before they establish structure, and capitalizing on frame attempts by advancing to S Mount or attacking exposed limbs. Patience and positional awareness prevent the bottom player from creating the windows they need for frame insertion, while active arm control eliminates the frames before they can generate meaningful force.",
     "key_principles": [
       "Maintain constant forward weight distribution to eliminate space between your hips and the opponent's upper chest area",

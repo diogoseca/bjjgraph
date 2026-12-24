@@ -67,7 +67,7 @@ description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognit
       "name": "Technical Mount armbar: when do you tap rather than keep defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when your arm reaches full extension with the attacker's hips engaged against your elbow and their knees squeezed together. At this point, the mechanical advantage is overwhelming and continued resistance will result in elbow ligament damage within seconds. Other mandatory tap indicators include any popping sensation in the elbow joint, sudden sharp pain, or the feeling that the attacker's hip elevation is driving your elbow past its natural range. Training tomorrow is always more important than defending a mechanically finished submission."
+        "text": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. Do not wait for the attacker's hips to press against your elbow: from there, the mechanical advantage is overwhelming and continued resistance will result in elbow ligament damage within seconds. A popping sensation, sudden sharp pain or an elbow driven past its natural range means you are already late. Training tomorrow is always more important than defending a mechanically finished submission."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Technical Mount",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Technical-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Technical-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Technical-Mount/Defender"
     }
   ]
 }

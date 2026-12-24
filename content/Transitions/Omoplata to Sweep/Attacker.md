@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata to Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Omoplata to Sweep in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions."
+description: "The Omoplata to Sweep secures their free arm first. Then raise your hips, extend your top leg and pull them over the trapped shoulder as you follow."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Omoplata to Sweep in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata to Sweep Attacker",
-  "description": "How to execute Omoplata to Sweep in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions.",
+  "description": "The Omoplata to Sweep secures their free arm first. Then raise your hips, extend your top leg and pull them over the trapped shoulder as you follow.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Omoplata to Sweep in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

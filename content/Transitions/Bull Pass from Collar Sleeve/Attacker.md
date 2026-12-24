@@ -155,7 +155,7 @@ description: "Execute the Bull Pass from Collar Sleeve Guard. Step-by-step guide
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

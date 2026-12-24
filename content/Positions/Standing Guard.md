@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Standing Guard in BJJ. Strategic guide covering defensive structure, distance management, and transitions from upright posture with perspective analysis."
+description: "Standing Guard is the upright contest of grips and distance. Both players decide whether to pull guard, shoot a takedown or keep trading on the feet."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Standing Guard in BJJ. Strategic guide covering defensive s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Guard",
-  "description": "Master Standing Guard in BJJ. Strategic guide covering defensive structure, distance management, and transitions from upright posture with perspective analysis.",
+  "description": "Standing Guard is the upright contest of grips and distance. Both players decide whether to pull guard, shoot a takedown or keep trading on the feet.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Standing Guard in BJJ. Strategic guide covering defensive s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Guard", "item": "https://bjjgraph.org/Positions/Standing-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Standing Guard in BJJ. Strategic guide covering defensive s
   "@type": "DefinedTerm",
   "name": "Standing Guard",
   "description": "Standing Guard is the neutral upright engagement where both grapplers contest grips and manage distance, deciding whether to pull guard, shoot a takedown, or continue standup exchanges before committing to the ground.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

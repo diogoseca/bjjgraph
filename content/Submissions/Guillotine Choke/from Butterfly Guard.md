@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Butterfly Guard | BJJ Submission | BJJ Graph"
-description: "Master the Guillotine Choke from Butterfly Guard. Learn hook elevation setups, grip mechanics, and finishing details for this high-percentage blood choke."
+description: "From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, fall back and lift with your hooks to stretch their body."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guillotine Choke from Butterfly Guard. Learn hook eleva
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Butterfly Guard",
-  "description": "Master the Guillotine Choke from Butterfly Guard. Learn hook elevation setups, grip mechanics, and finishing details for this high-percentage blood choke.",
+  "description": "From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, fall back and lift with your hooks to stretch their body.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Guillotine Choke from Butterfly Guard. Learn hook eleva
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Butterfly Guard", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Butterfly-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Butterfly Guard", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Butterfly-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Guillotine Choke from Butterfly Guard. Learn hook eleva
   "@type": "DefinedTerm",
   "name": "Guillotine Choke from Butterfly Guard",
   "description": "The Guillotine Choke from Butterfly Guard is a front-headlock blood choke launched from seated bottom, where active butterfly hooks drive the opponent's head down and elevate their hips to stretch the torso while the choking arm compresses both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

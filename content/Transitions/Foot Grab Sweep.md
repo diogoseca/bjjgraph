@@ -4,7 +4,7 @@
 
 ---
 title: "Foot Grab Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Foot Grab Sweep from seated guard. Step-by-step execution covering grip control, off-balancing mechanics, and follow-through to top position."
+description: "The Foot Grab Sweep catches one of their feet from your open guard while you pull their posture down, taking away a base point so they topple over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Foot Grab Sweep from seated guard. Step-by-step executi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Foot Grab Sweep",
-  "description": "Master the Foot Grab Sweep from seated guard. Step-by-step execution covering grip control, off-balancing mechanics, and follow-through to top position.",
+  "description": "The Foot Grab Sweep catches one of their feet from your open guard while you pull their posture down, taking away a base point so they topple over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Foot Grab Sweep from seated guard. Step-by-step executi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Foot Grab Sweep", "item": "https://bjjgraph.org/Transitions/Foot-Grab-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Foot Grab Sweep from seated guard. Step-by-step executi
   "@type": "DefinedTerm",
   "name": "Foot Grab Sweep",
   "description": "The Foot Grab Sweep is an open-guard reversal where the bottom player captures one of a standing or kneeling opponent's feet while breaking their posture, removing a base point to topple them and advance to a dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

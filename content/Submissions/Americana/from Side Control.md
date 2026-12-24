@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Americana from Side Control in BJJ. Complete guide to setup, execution, defense, and safety for this fundamental shoulder lock submission."
+description: "From Side Control, the Americana isolates their near arm under a heavy cross-body pin. Bend it at a right angle, hold the elbow down and rotate the hand."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana from Side Control in BJJ. Complete guide to s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Side Control",
-  "description": "Master the Americana from Side Control in BJJ. Complete guide to setup, execution, defense, and safety for this fundamental shoulder lock submission.",
+  "description": "From Side Control, the Americana isolates their near arm under a heavy cross-body pin. Bend it at a right angle, hold the elbow down and rotate the hand.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Americana from Side Control in BJJ. Complete guide to s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Side Control", "item": "https://bjjgraph.org/Submissions/Americana-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Side Control", "item": "https://bjjgraph.org/Submissions/Americana/from-Side-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Americana from Side Control in BJJ. Complete guide to s
   "@type": "DefinedTerm",
   "name": "Americana from Side Control",
   "description": "The Americana from Side Control is a figure-four shoulder lock that pins the opponent's bent near arm to the mat and externally rotates the shoulder until they tap, while you maintain a heavy cross-body pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

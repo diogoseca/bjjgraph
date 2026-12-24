@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Twister Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the guillotine choke from Twister Control. Step-by-step execution, grip mechanics, and counter-responses for finishing this blood choke."
+description: "A Guillotine Choke from Twister Control is timed to the turn. Drop the upper Twister grip, clasp with a high elbow and curl your torso forward."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the guillotine choke from Twister Control. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Twister Control Attacker",
-  "description": "Learn to attack with the guillotine choke from Twister Control. Step-by-step execution, grip mechanics, and counter-responses for finishing this blood choke.",
+  "description": "A Guillotine Choke from Twister Control is timed to the turn. Drop the upper Twister grip, clasp with a high elbow and curl your torso forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the guillotine choke from Twister Control. St
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Twister Control",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Twister-Control"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Twister-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Twister-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Twister-Control/Attacker"
     }
   ]
 }

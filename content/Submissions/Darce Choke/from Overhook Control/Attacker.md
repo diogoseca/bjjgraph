@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Overhook Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Darce Choke from Overhook Control with expert setup mechanics, grip transitions, and finishing details for this high-percentage choke."
+description: "The Darce Choke from Overhook Control turns your overhook into a choke. Thread your arm under their neck, lock a figure four, sprawl and squeeze."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to execute the Darce Choke from Overhook Control with expert
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Overhook Control Attacker",
-  "description": "Learn to execute the Darce Choke from Overhook Control with expert setup mechanics, grip transitions, and finishing details for this high-percentage choke.",
+  "description": "The Darce Choke from Overhook Control turns your overhook into a choke. Thread your arm under their neck, lock a figure four, sprawl and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to execute the Darce Choke from Overhook Control with expert
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Overhook Control",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Overhook-Control"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Overhook-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Overhook-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Overhook-Control/Attacker"
     }
   ]
 }

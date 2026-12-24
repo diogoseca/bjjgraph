@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Rear Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defense guide against Rear Naked Choke from Rear Triangle. Learn to recognize the threat, protect the neck, fight grips, and escape to safety."
+description: "Defending the Rear Naked Choke from Rear Triangle means stopping the forearm first. Tuck your chin, fight the wrist and turn away from their choking arm."
 ---
 
 
@@ -83,7 +83,7 @@ description: "Complete defense guide against Rear Naked Choke from Rear Triangle
       "name": "They squeeze the rear triangle harder while setting up the RNC — how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the triangle squeeze intensifies, immediately grip the opponent's top leg at the ankle or behind the knee with your free hand to resist further tightening. Turn your chin toward the non-choking side and press your trapped arm's elbow against the inner thigh of the bottom triangle leg to create a wedge. Use short controlled breaths through your nose to manage the restricted blood flow. These combined actions prevent the triangle from finishing on its own and maintain enough defensive structure to fight the incoming RNC."
+        "text": "When the triangle squeeze intensifies, immediately grip the opponent's top leg at the ankle or behind the knee with your free hand to resist further tightening. Turn your chin toward the non-choking side and press your trapped arm's elbow against the inner thigh of the bottom triangle leg to create a wedge. Use short controlled breaths through your nose to stay calm; breathing does not undo a blood choke. These combined actions prevent the triangle from finishing on its own and maintain enough defensive structure to fight the incoming RNC."
       }
     }
   ]
@@ -96,7 +96,7 @@ description: "Complete defense guide against Rear Naked Choke from Rear Triangle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Rear Triangle Defender",
-  "description": "Complete defense guide against Rear Naked Choke from Rear Triangle. Learn to recognize the threat, protect the neck, fight grips, and escape to safety.",
+  "description": "Defending the Rear Naked Choke from Rear Triangle means stopping the forearm first. Tuck your chin, fight the wrist and turn away from their choking arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Complete defense guide against Rear Naked Choke from Rear Triangle
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Rear Triangle",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rear-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rear-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rear-Triangle/Defender"
     }
   ]
 }

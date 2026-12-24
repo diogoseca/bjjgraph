@@ -4,7 +4,7 @@
 
 ---
 title: "Turn into Opponent from Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the turn into opponent escape from back control in BJJ. Step-by-step rotation mechanics, hand fighting sequences, and guard recovery."
+description: "Turn into Opponent from Back is an escape: scoot your hips to the underhook side, push off the bottom hook, rotate to face them and close your guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the turn into opponent escape from back control i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn into Opponent from Back Attacker",
-  "description": "Learn to execute the turn into opponent escape from back control in BJJ. Step-by-step rotation mechanics, hand fighting sequences, and guard recovery.",
+  "description": "Turn into Opponent from Back is an escape: scoot your hips to the underhook side, push off the bottom hook, rotate to face them and close your guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the turn into opponent escape from back control i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

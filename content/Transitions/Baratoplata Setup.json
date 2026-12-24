@@ -1,7 +1,7 @@
 {
   "name": "Baratoplata Setup",
   "summary": "The Baratoplata Setup is a rotational shoulder-lock entry from the Meathook position that threads the attacker's arm through the opponent's isolated limb to build a figure-four grip, attacking the shoulder through internal rotation rather than the elbow.",
-  "description": "Master the Baratoplata Setup from Meathook. Step-by-step shoulder lock entry using shin control and figure-four grip for rotational shoulder attack.",
+  "description": "The Baratoplata Setup starts from the Meathook with your shin pressing their arm. You thread your arm through, grab your own wrist and turn toward that side.",
   "tags": [
     "bjj",
     "transition",
@@ -98,7 +98,7 @@
   ],
   "attacker": {
     "name": "Baratoplata Setup Attacker",
-    "description": "How to execute Baratoplata Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "From the Meathook, the Baratoplata Setup builds a figure four around their trapped arm, then turns your hips and pulls to rotate the shoulder inward.",
     "overview": "The Baratoplata Setup is an advanced shoulder lock entry that capitalizes on the arm isolation inherent in the Meathook position. This technique transforms the Meathook's control advantage into a devastating rotational shoulder attack by threading your arm through the opponent's trapped limb and creating a figure-four configuration that attacks the shoulder joint through internal rotation.\n\nStrategically, the Baratoplata Setup exploits the fundamental weakness of Meathook escape attempts. When opponents try to extract their trapped arm by pulling backward or rotating, they inadvertently create the space and angle needed for the Baratoplata entry. This makes the technique particularly effective as a secondary attack when primary options like the Gogoplata or Triangle are defended. The setup essentially punishes the escape attempt that most opponents instinctively choose.\n\nThe technique requires precise timing and mechanical understanding. Unlike straight armlocks that attack the elbow through hyperextension, the Baratoplata attacks the shoulder through internal rotation combined with extension. This creates a submission that is difficult to defend through strength alone, as the rotational component bypasses the larger muscle groups that typically protect against arm attacks. For purple and brown belt practitioners, the Baratoplata represents an evolution beyond basic Rubber Guard attacks into the system's deeper submission chains.",
     "key_principles": [
       "The shin hook must maintain constant tricep pressure throughout the setup to prevent arm extraction",
@@ -408,7 +408,7 @@
   },
   "defender": {
     "name": "Baratoplata Setup Defender",
-    "description": "How to defend against Baratoplata Setup in BJJ. Recognition cues, defensive options, and escape strategies from rotational shoulder lock.",
+    "description": "Break up the Baratoplata Setup while their arm is still threading. Straighten yours and posture up, stack into them or turn your shoulder away from the lock.",
     "overview": "Defending the Baratoplata Setup requires early recognition and decisive action before the figure-four grip is secured. Once the attacker threads their arm and establishes the figure-four configuration, escape options diminish rapidly as the rotational shoulder mechanics become extremely difficult to counter through strength alone. The defender's primary advantage lies in the narrow timing window during the threading phase, where the attacker must temporarily compromise their Meathook control to create space for arm insertion.\n\nThe defensive approach centers on two strategies depending on timing: prevention (stopping the thread before it completes) and escape (extracting the arm after partial setup). Prevention is far more reliable, involving arm straightening, posture recovery, or explosive rotation before the figure-four locks in. Escape from a completed Baratoplata requires addressing the rotational angle through counter-rotation and stacking, which is energy-intensive and lower percentage. Defenders must understand that the Baratoplata punishes the most natural Meathook escape—backward arm extraction—so conventional escape instincts actually feed the attack. The correct response is counterintuitive: address the threading arm directly rather than pulling the trapped arm away.",
     "key_principles": [
       "Recognize the setup during the threading phase before the figure-four is established—once locked, escape probability drops dramatically",

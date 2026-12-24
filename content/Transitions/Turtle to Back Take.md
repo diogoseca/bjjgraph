@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Turtle to Back Take in BJJ. Complete guide covering seatbelt control, hook insertion sequence, and securing dominant back mount from turtle."
+description: "In the Turtle to Back Take you hook over their near hip, slide the bottom leg underneath, clear the way with your free leg and bring the top hook in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Turtle to Back Take in BJJ. Complete guide covering sea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Back Take",
-  "description": "Master the Turtle to Back Take in BJJ. Complete guide covering seatbelt control, hook insertion sequence, and securing dominant back mount from turtle.",
+  "description": "In the Turtle to Back Take you hook over their near hip, slide the bottom leg underneath, clear the way with your free leg and bring the top hook in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Turtle to Back Take in BJJ. Complete guide covering sea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Back Take", "item": "https://bjjgraph.org/Transitions/Turtle-to-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Turtle to Back Take in BJJ. Complete guide covering sea
   "@type": "DefinedTerm",
   "name": "Turtle to Back Take",
   "description": "The Turtle to Back Take is a high-percentage BJJ transition where the top player attacks a turtled opponent's exposed back, securing seatbelt control and inserting hooks in sequence to establish dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -276,7 +276,7 @@ The positional hierarchy in BJJ places back control as the highest-value positio
 
 ## Position Integration
 
-The turtle to back take serves as a critical connecting technique within the broader BJJ positional hierarchy. Turtle position frequently appears during guard passing sequences when the bottom player turns away to prevent being passed, after failed takedown attempts where one person ends up in turtle, during scrambles when both grapplers are transitioning between positions, and as an escape position from side control or mount. Mastering this back take dramatically increases your submission rate because back control is statistically the highest finishing position in BJJ, scoring 4 points in competition and offering the best submission percentages. The technique integrates with multiple systems including the crucifix system, crab ride control, truck position entries, and traditional back control attacks. Understanding this transition also improves your turtle defense, as you will recognize the mechanics opponents use against you. The position connects forward to rear naked choke, bow and arrow choke, armbar from back, and numerous other back attack submissions.
+The turtle to back take serves as a critical connecting technique within the broader BJJ positional hierarchy. Turtle position frequently appears during guard passing sequences when the bottom player turns away to prevent being passed, after failed takedown attempts where one person ends up in turtle, during scrambles when both grapplers are transitioning between positions, and as an escape position from side control or mount. Mastering this back take matters because back control is one of the strongest finishing positions in BJJ, scoring 4 points in competition. The technique integrates with multiple systems including the crucifix system, crab ride control, truck position entries, and traditional back control attacks. Understanding this transition also improves your turtle defense, as you will recognize the mechanics opponents use against you. The position connects forward to rear naked choke, bow and arrow choke, armbar from back, and numerous other back attack submissions.
 
 </section>
 

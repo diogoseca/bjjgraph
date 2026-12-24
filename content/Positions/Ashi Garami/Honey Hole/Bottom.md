@@ -4,7 +4,7 @@
 
 ---
 title: "Honey Hole Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Honey Hole defense in BJJ. Escape techniques, heel hook defense, counter-entanglement strategies, and survival protocols for inside leg entanglement."
+description: "Honey Hole Bottom is a dangerous spot: your leg is trapped and your heel exposed. Escape at once, never fight a tightening heel hook, and tap when caught."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Honey Hole defense in BJJ. Escape techniques, heel hook def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Honey Hole Bottom",
-  "description": "Master Honey Hole defense in BJJ. Escape techniques, heel hook defense, counter-entanglement strategies, and survival protocols for inside leg entanglement.",
+  "description": "Honey Hole Bottom is a dangerous spot: your leg is trapped and your heel exposed. Escape at once, never fight a tightening heel hook, and tap when caught.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Honey Hole defense in BJJ. Escape techniques, heel hook def
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Honey Hole Bottom",
-      "item": "https://bjjgraph.org/Positions/Honey-Hole-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Honey-Hole/Bottom"
     }
   ]
 }

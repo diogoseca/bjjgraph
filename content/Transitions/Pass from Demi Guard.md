@@ -27,7 +27,7 @@ description: "Pass from Demi Guard in gi BJJ: learn the starting controls, movem
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass from Demi Guard", "item": "https://bjjgraph.org/Transitions/Pass-from-Demi-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Pass from Demi Guard in gi BJJ: learn the starting controls, movem
   "@type": "DefinedTerm",
   "name": "Pass from Demi Guard",
   "description": "Passing Demi Guard combines a controlled lapel clear with leg clearance and upper-body stabilization, advancing the gi passer to side control when every barrier has been removed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -128,13 +128,13 @@ description: "Chill Dog bottom perspective: Keep the opposing hand on the mat an
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Chill Dog Bottom",
-      "item": "https://bjjgraph.org/Positions/Chill-Dog-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Chill-Dog/Bottom"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Turn and Extract from Kneebar | BJJ Technique | BJJ Graph"
-description: "Learn the turn and extract escape from kneebar control in BJJ. Complete guide covering rotation mechanics, leg extraction timing, and defensive transitions to turtle."
+description: "Caught in a kneebar, the Turn and Extract has you rotate your hips toward them first, bend the trapped knee, pull it free and settle into Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the turn and extract escape from kneebar control in BJJ. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn and Extract from Kneebar",
-  "description": "Learn the turn and extract escape from kneebar control in BJJ. Complete guide covering rotation mechanics, leg extraction timing, and defensive transitions to turtle.",
+  "description": "Caught in a kneebar, the Turn and Extract has you rotate your hips toward them first, bend the trapped knee, pull it free and settle into Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the turn and extract escape from kneebar control in BJJ. Com
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn and Extract from Kneebar", "item": "https://bjjgraph.org/Transitions/Turn-and-Extract-from-Kneebar" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn the turn and extract escape from kneebar control in BJJ. Com
   "@type": "DefinedTerm",
   "name": "Turn and Extract from Kneebar",
   "description": "The turn and extract from kneebar is a defensive escape in which the trapped player rotates their hips toward the kneebar attacker to collapse the hyperextension angle, then frees the captured leg to reach turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -67,7 +67,7 @@ Within the broader landscape of leg lock defense, the turn and extract occupies 
 
 The mechanics rely on two coordinated actions: rotation and extraction. The rotation component involves turning the hips and torso toward the kneebar attacker, which collapses the extension angle and immediately relieves submission pressure. This must happen before the attacker achieves full extension, making timing the decisive factor. The extraction phase requires using the freed rotation angle to pull the knee past the attacker's hip line while posting with the hands to create a base for movement into turtle position.
 
-Strategically, the turn and extract occupies a specific window in the kneebar defense hierarchy. It sits between early prevention and last-resort defenses like the boot defense or straightening the leg against the finish. The technique works best in the mid-phase of kneebar attacks, after control is established but before the attacker has broken defensive posture and achieved full extension. Practitioners who master this escape force kneebar attackers to commit more fully to control before attempting the finish, which in turn opens other defensive options and transitional pathways.
+Strategically, the turn and extract occupies a specific window in the kneebar defense hierarchy. It sits between early prevention and the tap. Straightening the leg is not a defense: it finishes the kneebar. The technique works best in the mid-phase of kneebar attacks, after control is established but before the attacker has broken defensive posture and achieved full extension. Practitioners who master this escape force kneebar attackers to commit more fully to control before attempting the finish, which in turn opens other defensive options and transitional pathways.
 
 **From Position**: [[Positions/Kneebar Control]] (Bottom)
 **Success Rate**: 45%
@@ -120,7 +120,7 @@ Strategically, the turn and extract occupies a specific window in the kneebar de
 
 - Maintain defensive foot position throughout to prevent the attacker from switching to heel hook during rotation
 
-- Speed of execution matters more than strength - explosive committed rotation defeats grip strength
+- Speed matters more than strength, but only while the knee is bent: never turn fast on a straight leg
 
 
 ### Execution Steps
@@ -216,9 +216,6 @@ Strategically, the turn and extract occupies a specific window in the kneebar de
 **Inside Turn Extraction**: Rotate toward the inside of the attacker's body, threading your torso between their legs as you extract. This variation works best when the attacker has inside ashi garami control and their outside leg is relatively loose, allowing you to turn through the gap between their legs. (When to use: When attacker has inside ashi control with a loose outside leg configuration)
 
 
-**Outside Spin Extraction**: Rotate to the outside of the attacker's body, spinning away from their leg entanglement while pulling the knee free. Requires more explosive hip movement but avoids threading through the attacker's legs, reducing the risk of getting caught in saddle during the turn. (When to use: When attacker has outside ashi control or when inside turn path is blocked by tight entanglement)
-
-
 **Standing Extract**: Combine the rotation with an upward drive to standing position rather than dropping to turtle. Post on both hands, rotate and extract the leg, then drive up to a standing base. Higher risk but avoids the vulnerable turtle position entirely. (When to use: When attacker's leg entanglement is loose and you have strong base to drive upward during extraction)
 
 
@@ -231,7 +228,7 @@ Strategically, the turn and extract occupies a specific window in the kneebar de
 
 ## Position Integration
 
-The turn and extract escape connects the kneebar control position to turtle recovery within the broader leg lock defense framework. It serves as the primary positional escape from kneebar attacks, complementing submission-specific defenses like the straighten leg defense and boot-style defenses. Within a complete leg lock defense system, this escape is the go-to option when prevention has failed but the submission has not yet been locked tight. It chains naturally into turtle recovery sequences and guard re-establishment, making it a critical link between leg entanglement defense and positional recovery. The technique also integrates with broader scramble awareness, as a well-timed turn and extract can create momentum for immediate guard recovery rather than settling in turtle.
+The turn and extract escape connects the kneebar control position to turtle recovery within the broader leg lock defense framework. It serves as the primary positional escape from kneebar attacks, beside the Straighten Leg Kneebar Defense, which keeps the knee bent despite its name and ends in half guard top. Within a complete leg lock defense system, this escape is the go-to option when prevention has failed but the submission has not yet been locked tight. It chains naturally into turtle recovery sequences and guard re-establishment, making it a critical link between leg entanglement defense and positional recovery. The technique also integrates with broader scramble awareness, as a well-timed turn and extract can create momentum for immediate guard recovery rather than settling in turtle.
 
 </section>
 
@@ -247,7 +244,7 @@ The turn and extract escape connects the kneebar control position to turtle reco
 
 - [[Positions/Ashi Garami/Saddle]] - Counter position attacker may achieve if turn exposes leg threading opportunity
 
-- [[Transitions/Straighten Leg Kneebar Defense]] - Alternative kneebar defense using linear resistance rather than rotation
+- [[Transitions/Straighten Leg Kneebar Defense]] - The same turn with the knee bent, ending in half guard top instead of turtle
 
 - [[Transitions/Kneebar Control Maintenance]] - Attacker's technique for preventing this escape
 
@@ -255,7 +252,7 @@ The turn and extract escape connects the kneebar control position to turtle reco
 
 - [[Transitions/Ashi Garami Escape]] - Related leg entanglement escape sharing similar defensive principles
 
-- [[Transitions/Reversal from Kneebar Control]] - Alternative escape option that reverses position rather than extracting to turtle
+- [[Transitions/Reversal from Kneebar Control]] - The sweep of the player who holds the kneebar, for when the finish is well defended
 
 - [[Transitions/Kneebar to Ashi Garami]] - Attacker's transition option when kneebar control weakens during escape attempt
 

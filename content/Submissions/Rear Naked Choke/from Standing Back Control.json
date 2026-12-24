@@ -1,7 +1,7 @@
 {
   "name": "Rear Naked Choke from Standing Back Control",
   "summary": "The rear naked choke from standing back control is a figure-four blood choke applied to a standing opponent, compressing both carotid arteries from harness control while threatening a simultaneous mat return to grounded back control.",
-  "description": "Master the rear naked choke from standing back control in BJJ. Complete guide covering grip mechanics, finishing sequences, and defensive counters for all levels.",
+  "description": "The Rear Naked Choke from Standing Back Control is done while you both stay on your feet. If they drop their weight, you may follow them down to the mat.",
   "tags": [
     "bjj",
     "submission",
@@ -158,7 +158,7 @@
   ],
   "attacker": {
     "name": "from Standing Back Control Attacker",
-    "description": "Learn to finish the rear naked choke from standing back control. Step-by-step guide covering arm threading, grip sequences, squeeze mechanics, and standing-to-ground transitions.",
+    "description": "Your Rear Naked Choke from Standing Back Control needs chest on back at all times. Clear their hands, slide under the chin and lock behind the head.",
     "overview": "Attacking the rear naked choke from standing back control requires coordinating upper body choking mechanics with dynamic balance management. Unlike the grounded version where you can settle into position, the standing variant demands that you create and exploit brief defensive windows while maintaining chest-to-back pressure against a mobile opponent. The key insight is that the standing position actually generates more finishing opportunities than most practitioners realize — the opponent must divide their attention between balance, grip defense, and fall prevention, creating gaps in neck protection that a prepared attacker can exploit with decisive arm threading and immediate structural compression.",
     "key_principles": [
       "Maintain constant chest-to-back pressure throughout the entire choking sequence — separation kills the attack",
@@ -478,7 +478,7 @@
   },
   "defender": {
     "name": "from Standing Back Control Defender",
-    "description": "Learn to defend and escape the rear naked choke from standing back control. Covers recognition cues, grip fighting, escape sequences, and safe tapping protocols.",
+    "description": "Defending the Rear Naked Choke from Standing Back Control means holding your balance as you guard the neck. Put both hands up, tuck your chin and turn to them.",
     "overview": "Defending the rear naked choke from standing back control is one of the most urgent defensive scenarios in grappling. The standing position compounds the danger because you must simultaneously protect your neck, maintain balance, and prevent forceful takedowns while your attacker has structural advantages behind you. The primary survival principle is straightforward — your hands must stay on your neck until the immediate choke threat is neutralized. Every other defensive action is secondary to preventing the choking arm from threading under your chin and locking the figure-four configuration that produces bilateral carotid compression.",
     "key_principles": [
       "Protect the neck first and always — both hands create a defensive shell before any escape attempt begins",
@@ -575,7 +575,7 @@
       },
       {
         "question": "When should you tap to a rear naked choke rather than continuing to fight the escape?",
-        "answer": "Tap immediately when you feel the figure-four locked behind your head and bilateral pressure on both carotid arteries, or when you notice any vision changes such as tunnel vision or darkening. In training, there is no benefit to fighting a fully locked blood choke — loss of consciousness occurs within 4-10 seconds and continuing to fight risks going unconscious without tapping. Tap early, learn from the positional failure, and drill the earlier defensive windows.",
+        "answer": "Tap immediately when you feel the figure-four locked behind your head and pressure on both sides of your neck. Tunnel vision or darkening mean you are already late. In training, there is no benefit to fighting a fully locked blood choke — loss of consciousness occurs within 4-10 seconds and continuing to fight risks going unconscious without tapping. Tap early, learn from the positional failure, and drill the earlier defensive windows.",
         "safety_critical": true,
         "answer_line": "Tap once figure-four is locked",
         "distractors": {
@@ -665,9 +665,9 @@
       },
       {
         "question": "How do you tell a blood choke needing an immediate tap from a jaw or neck crank?",
-        "answer": "A properly applied blood choke produces a sensation of lightheadedness, visual narrowing or tunnel vision, and a feeling of fading consciousness without necessarily causing sharp pain. A jaw crank or neck crank produces localized pain in the jaw, teeth, or cervical spine without the lightheadedness. However, in training you should tap to both — a crank can cause injury and a choke can render you unconscious within seconds. The distinction matters for defensive positioning: against a blood choke, immediate grip stripping is paramount; against a crank, adjusting head angle can relieve pressure while you work the escape.",
+        "answer": "A blood choke squeezes both sides of the neck, often without sharp pain; lightheadedness and tunnel vision come late, so do not wait for them. A jaw crank or neck crank presses on one place: the jaw, the teeth or the cervical spine. However, in training you should tap to both — a crank can cause injury and a choke can render you unconscious within seconds. The distinction matters for defensive positioning: against a blood choke, immediate grip stripping is paramount; against a crank, adjusting head angle can relieve pressure while you work the escape.",
         "safety_critical": true,
-        "answer_line": "Lightheaded vs localized pain",
+        "answer_line": "Both neck sides vs one sore spot",
         "distractors": {
           "plausible": [
             "Both cause identical pain",

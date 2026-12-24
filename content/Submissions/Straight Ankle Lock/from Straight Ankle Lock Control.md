@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock from Straight Ankle Lock Control | BJJ Submission | BJJ Graph"
-description: "Complete guide to the straight ankle lock finish from ankle lock control. Breaking mechanics, grip placement, defensive counters, and safety protocols."
+description: "The Straight Ankle Lock from Straight Ankle Lock Control sets your wrist bone on the Achilles. Clamp the foot to your chest, then bridge your hips and arch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Complete guide to the straight ankle lock finish from ankle lock c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock from Straight Ankle Lock Control",
-  "description": "Complete guide to the straight ankle lock finish from ankle lock control. Breaking mechanics, grip placement, defensive counters, and safety protocols.",
+  "description": "The Straight Ankle Lock from Straight Ankle Lock Control sets your wrist bone on the Achilles. Clamp the foot to your chest, then bridge your hips and arch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Complete guide to the straight ankle lock finish from ankle lock c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Straight Ankle Lock from Straight Ankle Lock Control", "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock-from-Straight-Ankle-Lock-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Straight Ankle Lock from Straight Ankle Lock Control", "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock/from-Straight-Ankle-Lock-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Complete guide to the straight ankle lock finish from ankle lock c
   "@type": "DefinedTerm",
   "name": "Straight Ankle Lock from Straight Ankle Lock Control",
   "description": "The straight ankle lock from straight ankle lock control is a leg-lock finish that hyperextends the ankle and compresses the Achilles tendon by clamping the trapped foot tight and bridging with hip extension from an already-established leg entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

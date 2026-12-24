@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Cross Ashi-Garami | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Cross Ashi-Garami in BJJ. Complete guide to reversing leg entanglements and reaching Side Control using systematic leverage principles."
+description: "The Sweep from Cross Ashi-Garami starts with upper body control. Post your free foot, bridge or sit up to topple them, then free your trapped leg on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Cross Ashi-Garami in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Cross Ashi-Garami",
-  "description": "Master the Sweep from Cross Ashi-Garami in BJJ. Complete guide to reversing leg entanglements and reaching Side Control using systematic leverage principles.",
+  "description": "The Sweep from Cross Ashi-Garami starts with upper body control. Post your free foot, bridge or sit up to topple them, then free your trapped leg on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Cross Ashi-Garami in BJJ. Complete guide to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Cross Ashi-Garami", "item": "https://bjjgraph.org/Transitions/Sweep-from-Cross-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Sweep from Cross Ashi-Garami in BJJ. Complete guide to 
   "@type": "DefinedTerm",
   "name": "Sweep from Cross Ashi-Garami",
   "description": "The Sweep from Cross Ashi-Garami is a bottom-player reversal that exploits the seated top player's narrow base and occupied hands, using upper-body control plus a timed bridge or sit-up to topple them and come up into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

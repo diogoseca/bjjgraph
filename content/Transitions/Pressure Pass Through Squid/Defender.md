@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Pass Through Squid Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Pressure Pass Through Squid in BJJ. Recognition cues, defensive options, and escape strategies from the squid guard bottom perspective."
+description: "Pressure Pass Through Squid gives you a link to their wrapped arm. Sit up to the back as they lean in, or move the lapel to their leg for Worm Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Pressure Pass Through Squid in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Pass Through Squid Defender",
-  "description": "How to defend against Pressure Pass Through Squid in BJJ. Recognition cues, defensive options, and escape strategies from the squid guard bottom perspective.",
+  "description": "Pressure Pass Through Squid gives you a link to their wrapped arm. Sit up to the back as they lean in, or move the lapel to their leg for Worm Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Pressure Pass Through Squid in BJJ. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

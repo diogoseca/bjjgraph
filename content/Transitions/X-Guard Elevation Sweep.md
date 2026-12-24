@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Elevation Sweep | BJJ Technique | BJJ Graph"
-description: "Learn X-Guard Elevation Sweep from Inverted Guard in BJJ. Step-by-step hip elevation mechanics to Mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The X-Guard Elevation Sweep goes from Inverted Guard to Mount. The hooks go in without a pause, the hips load under the opponent's weight and then lift."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn X-Guard Elevation Sweep from Inverted Guard in BJJ. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Elevation Sweep",
-  "description": "Learn X-Guard Elevation Sweep from Inverted Guard in BJJ. Step-by-step hip elevation mechanics to Mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The X-Guard Elevation Sweep goes from Inverted Guard to Mount. The hooks go in without a pause, the hips load under the opponent\u0027s weight and then lift.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn X-Guard Elevation Sweep from Inverted Guard in BJJ. Step-by-
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "X-Guard Elevation Sweep", "item": "https://bjjgraph.org/Transitions/X-Guard-Elevation-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn X-Guard Elevation Sweep from Inverted Guard in BJJ. Step-by-
   "@type": "DefinedTerm",
   "name": "X-Guard Elevation Sweep",
   "description": "X-Guard Elevation Sweep is a high-amplitude reversal from Inverted Guard where the bottom player threads X-Guard hooks beneath a standing opponent and explosively extends the hips to topple them backward, landing directly in Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

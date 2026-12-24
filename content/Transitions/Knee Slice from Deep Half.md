@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Deep Half | BJJ Technique | BJJ Graph"
-description: "Master the knee slice pass from deep half guard in BJJ. Complete guide covering setup requirements, execution steps, counters, and defensive strategies."
+description: "Knee Slice from Deep Half is a pass for the person on top. Flatten them with a crossface, post your free leg wide and cut the trapped knee across."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee slice pass from deep half guard in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Deep Half",
-  "description": "Master the knee slice pass from deep half guard in BJJ. Complete guide covering setup requirements, execution steps, counters, and defensive strategies.",
+  "description": "Knee Slice from Deep Half is a pass for the person on top. Flatten them with a crossface, post your free leg wide and cut the trapped knee across.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the knee slice pass from deep half guard in BJJ. Complete g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Deep Half", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Deep-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the knee slice pass from deep half guard in BJJ. Complete g
   "@type": "DefinedTerm",
   "name": "Knee Slice from Deep Half",
   "description": "The knee slice from deep half guard is a top-player pass that cuts the trapped knee diagonally across the bottom player's body while crossface pressure flattens them, converting deep half top into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine from Front Headlock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the arm-in guillotine from front headlock with expert grip mechanics, step-by-step finishing sequences, and counter-responses for every defense."
+description: "The Arm in Guillotine from Front Headlock starts when their arm slips inside as you go from head control to the choke. Close every gap, then lift and arch."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the arm-in guillotine from front headlock with ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine from Front Headlock Attacker",
-  "description": "Learn to execute the arm-in guillotine from front headlock with expert grip mechanics, step-by-step finishing sequences, and counter-responses for every defense.",
+  "description": "The Arm in Guillotine from Front Headlock starts when their arm slips inside as you go from head control to the choke. Close every gap, then lift and arch.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the arm-in guillotine from front headlock with ex
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm in Guillotine from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Front-Headlock/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Front-Headlock/Attacker"
     }
   ]
 }

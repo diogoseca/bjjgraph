@@ -4,7 +4,7 @@
 
 ---
 title: "Piranha Guard Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Piranha Guard Sweep in BJJ. Recognition cues, base maintenance, grip stripping strategies, and counter-passing techniques."
+description: "Your base is what the Piranha Guard Sweep attacks. Keep your knees wide and hips low, strip the lapel grip early and post a hand toward the sweep side."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and counter the Piranha Guard Sweep in BJJ. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Piranha Guard Sweep Defender",
-  "description": "Learn to defend and counter the Piranha Guard Sweep in BJJ. Recognition cues, base maintenance, grip stripping strategies, and counter-passing techniques.",
+  "description": "Your base is what the Piranha Guard Sweep attacks. Keep your knees wide and hips low, strip the lapel grip early and post a hand toward the sweep side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend and counter the Piranha Guard Sweep in BJJ. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

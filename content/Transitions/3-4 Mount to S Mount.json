@@ -1,6 +1,6 @@
 {
   "name": "3-4 Mount to S Mount",
-  "description": "Master the 3-4 Mount to S Mount transition in BJJ. Complete technical guide covering perpendicular positioning, arm isolation, and armbar setup mechanics.",
+  "description": "The 3-4 Mount to S Mount takes the near arm with both hands and pins the far one. Then you shift your weight, turn across them and swing a leg over the head.",
   "summary": "The 3-4 Mount to S Mount transition is a perpendicular repositioning from asymmetric mount where the top player swings the posted leg over the opponent's head and isolates the near arm, converting positional control into a high-percentage armbar platform.",
   "tags": [
     "bjj",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "3-4 Mount to S Mount Attacker",
-    "description": "Master the offensive transition from 3-4 Mount to S Mount. Step-by-step execution covering arm isolation, hip rotation mechanics, and maintaining control throughout the positional advancement.",
+    "description": "The 3-4 Mount to S Mount starts with your posted leg already outside. Swing it over, plant the foot and drive your near hip tight against their shoulder.",
     "overview": "From the attacker's perspective, the 3-4 Mount to S Mount transition is a calculated positional advancement that converts your asymmetric mount control into a high-percentage submission platform. The existing 3-4 configuration provides a significant mechanical advantage—your posted leg is already positioned outside the opponent's body, reducing the distance and exposure required to swing it over their head compared to entering S Mount from standard mount. Success depends on three sequential phases: securing arm control, executing the rotational movement while maintaining hip pressure, and establishing perpendicular alignment with your hip locked against the opponent's shoulder. Each phase must be completed before advancing to the next, as rushing creates the gaps that enable defensive responses.",
     "key_principles": [
       "Isolate the near-side arm before initiating any rotational movement—arm control is the prerequisite, not the leg swing",

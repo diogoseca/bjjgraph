@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Ushiro Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kneebar from Ushiro in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Kneebar from Ushiro punishes a leg straightened to hide the heel. From Ushiro Ashi-Garami, set their knee over your hip and pull the ankle in."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kneebar from Ushiro in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Ushiro Attacker",
-  "description": "How to execute Kneebar from Ushiro in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Kneebar from Ushiro punishes a leg straightened to hide the heel. From Ushiro Ashi-Garami, set their knee over your hip and pull the ankle in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Kneebar from Ushiro in BJJ. Attacking perspective w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -370,7 +370,7 @@ Apply technique in specific sparring from ushiro ashi-garami. Full resistance wi
 
 <p class="section-subtitle">What are the safety concerns for Kneebar from Ushiro?</p>
 
-The kneebar attacks the knee joint, which contains ligaments (ACL, PCL, MCL, LCL) and meniscus that can suffer serious injury from hyperextension. Unlike heel hooks where damage occurs rapidly, kneebars provide slightly more warning sensation, but training partners must still tap early and attackers must apply pressure progressively. Never crank kneebars explosively. In training, apply pressure slowly and release immediately upon tap. Partners should tap at the first sensation of joint stress rather than testing flexibility limits. Practitioners with previous knee injuries should inform training partners and consider limiting kneebar training. The technique should not be attempted on an unwilling or unaware partner. Ensure adequate warm-up before leg lock training to reduce injury risk.
+The kneebar attacks the knee joint, which contains ligaments (ACL, PCL, MCL, LCL) and meniscus that can suffer serious injury from hyperextension. Training partners must tap early and attackers must apply pressure progressively. Never crank kneebars explosively. In training, apply pressure slowly and release immediately upon tap. Partners should tap at the first sensation of joint stress rather than testing flexibility limits. Practitioners with previous knee injuries should inform training partners and consider limiting kneebar training. The technique should not be attempted on an unwilling or unaware partner. Ensure adequate warm-up before leg lock training to reduce injury risk.
 
 </section>
 

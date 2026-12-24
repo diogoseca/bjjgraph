@@ -79,7 +79,7 @@ description: "Grips are hand connections that control movement, posture, and dis
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Grips", "item": "https://bjjgraph.org/Principles/Grips"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Grips are hand connections that control movement, posture, and dis
   "@type": "DefinedTerm",
   "name": "Grips",
   "description": "Grips are hand connections to the body or gi that influence movement, posture, and distance and create access to attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

@@ -129,19 +129,19 @@ description: "Defend against the Americana from S Mount. Recognition cues, escap
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from S Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-S-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-S-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-S-Mount/Defender"
     }
   ]
 }

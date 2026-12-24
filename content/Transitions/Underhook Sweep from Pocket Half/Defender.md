@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep from Pocket Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Underhook Sweep from Pocket Half Guard. Covers recognition, prevention, counter techniques, and guard passing strategies from the top position."
+description: "On top against the Underhook Sweep from Pocket Half, never lean in hard while they hold the underhook. Whizzer it, sprawl your hips and keep one leg posted."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the Underhook Sweep from Pocket H
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep from Pocket Half Defender",
-  "description": "Complete defensive guide against the Underhook Sweep from Pocket Half Guard. Covers recognition, prevention, counter techniques, and guard passing strategies from the top position.",
+  "description": "On top against the Underhook Sweep from Pocket Half, never lean in hard while they hold the underhook. Whizzer it, sprawl your hips and keep one leg posted.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defensive guide against the Underhook Sweep from Pocket H
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

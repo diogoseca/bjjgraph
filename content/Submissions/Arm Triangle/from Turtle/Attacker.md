@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Turtle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the arm triangle choke from turtle top position. Step-by-step setup, grip mechanics, and finishing details for this high-percentage blood choke."
+description: "Arm Triangle from Turtle: your weight stays on their back while the arm goes under the chin. Then move them to side or back and walk your hips in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the arm triangle choke from turtle top position. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Turtle Attacker",
-  "description": "Learn to attack the arm triangle choke from turtle top position. Step-by-step setup, grip mechanics, and finishing details for this high-percentage blood choke.",
+  "description": "Arm Triangle from Turtle: your weight stays on their back while the arm goes under the chin. Then move them to side or back and walk your hips in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the arm triangle choke from turtle top position. S
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Turtle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Turtle/Attacker"
     }
   ]
 }

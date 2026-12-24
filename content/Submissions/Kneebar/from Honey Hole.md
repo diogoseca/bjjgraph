@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Honey Hole in BJJ. Complete guide to hip extension finishing mechanics, defensive counters, and critical safety protocols for knee locks."
+description: "The Kneebar from Honey Hole is for when they hide the heel. Let go of it, hug the leg tight to your chest, set your hips at the knee and drive them forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Honey Hole in BJJ. Complete guide to hip e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Honey Hole",
-  "description": "Master the kneebar from Honey Hole in BJJ. Complete guide to hip extension finishing mechanics, defensive counters, and critical safety protocols for knee locks.",
+  "description": "The Kneebar from Honey Hole is for when they hide the heel. Let go of it, hug the leg tight to your chest, set your hips at the knee and drive them forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from Honey Hole in BJJ. Complete guide to hip e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Honey Hole", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Honey Hole", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Honey-Hole" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the kneebar from Honey Hole in BJJ. Complete guide to hip e
   "@type": "DefinedTerm",
   "name": "Kneebar from Honey Hole",
   "description": "The kneebar from Honey Hole is a high-percentage secondary leg attack that hyperextends the opponent's knee through progressive hip extension, exploiting the inside leg triangle's hip control when the heel hook is defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

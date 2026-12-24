@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against the Cross Body to Side Control transition. Learn to recognize the flatten attempt, maintain turtle structure, and recover guard before side control is established."
+description: "Defending Cross Body to Side Control from Turtle means keeping your elbows tight and hips mobile. Drive away from the pressure before they flatten you."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending against the Cross Body to Side Control transition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body to Side Control Defender",
-  "description": "Master defending against the Cross Body to Side Control transition. Learn to recognize the flatten attempt, maintain turtle structure, and recover guard before side control is established.",
+  "description": "Defending Cross Body to Side Control from Turtle means keeping your elbows tight and hips mobile. Drive away from the pressure before they flatten you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Master defending against the Cross Body to Side Control transition
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

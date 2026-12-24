@@ -140,13 +140,13 @@ description: "Control opponent with cross-collar and sleeve grips. Learn sweep m
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Collar Sleeve Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Collar-Sleeve-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Collar-Sleeve-Guard/Bottom"
     }
   ]
 }

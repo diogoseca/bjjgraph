@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook to Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against Overhook to Closed Guard transition. Prevent guard closure, maintain posture, and create passing opportunities from top position."
+description: "As the top player against Overhook to Closed Guard, push your hips back and widen your base so their ankles cannot meet. Then circle your arm free."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending against Overhook to Closed Guard trans
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook to Closed Guard Defender",
-  "description": "Complete guide to defending against Overhook to Closed Guard transition. Prevent guard closure, maintain posture, and create passing opportunities from top position.",
+  "description": "As the top player against Overhook to Closed Guard, push your hips back and widen your base so their ankles cannot meet. Then circle your arm free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete guide to defending against Overhook to Closed Guard trans
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

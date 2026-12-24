@@ -115,7 +115,7 @@ description: "Defend against the lockdown break from Z-Lock Half Guard bottom. R
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

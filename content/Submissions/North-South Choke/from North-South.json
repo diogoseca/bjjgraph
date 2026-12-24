@@ -1,7 +1,7 @@
 {
   "name": "North-South Choke from North-South",
   "summary": "The North-South Choke from North-South is a bilateral blood choke applied from the top pin, threading one arm under the opponent's neck while driving the shoulder into the near carotid to compress both arteries and force a rapid tap.",
-  "description": "Master the North-South Choke from North-South in BJJ. Expert guide to grip mechanics, shoulder pressure, and finishing details for this powerful blood choke.",
+  "description": "The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips.",
   "tags": [
     "bjj",
     "submission",
@@ -149,7 +149,7 @@
   ],
   "attacker": {
     "name": "from North-South Attacker",
-    "description": "Learn to attack with the North-South Choke from North-South. Step-by-step guide to setup, grip placement, shoulder pressure, and finishing mechanics for this blood choke.",
+    "description": "The North-South Choke from North-South hides its setup under chest pressure. Walk toward the choking side, thread your arm deep and turn your hips down.",
     "overview": "Attacking with the North-South Choke from the standard North-South position leverages the crushing chest pressure already established in this pin to mask the choke setup. Your opponent is already dealing with restricted breathing and limited arm mobility before you begin threading the choking arm, making early detection and defense significantly harder than choke entries from less dominant positions. The key mechanical principle is using your entire body as the choking mechanism through coordinated shoulder drive, arm placement, and hip rotation rather than squeezing with arm strength alone. Success requires patience in establishing control first, precise arm threading under the neck, and a decisive hip drop with body rotation to complete the bilateral carotid compression.",
     "key_principles": [
       "Establish heavy North-South chest pressure and arm control before initiating the choke setup",
@@ -600,7 +600,7 @@
       },
       {
         "question": "North-South Choke defense: why must you react before it is set?",
-        "answer": "The North-South Choke has a defined point of no return once the grip is secured and hips begin dropping, after which escape probability drops below ten percent. Unlike joint locks where you may have time to work an escape under pressure, blood chokes compress both carotid arteries simultaneously and cause unconsciousness within seconds of full compression. Early recognition allows you to frame and create space during the setup phase when the opponent's control is weakest, rather than fighting a locked submission with vanishing time before unconsciousness.",
+        "answer": "The North-South Choke has a defined point of no return once the grip is secured and hips begin dropping, after which escape probability drops below ten percent. Blood chokes compress both carotid arteries simultaneously and cause unconsciousness within seconds of full compression. Early recognition allows you to frame and create space during the setup phase when the opponent's control is weakest, rather than fighting a locked submission with vanishing time before unconsciousness.",
         "safety_critical": true,
         "answer_line": "Unconscious in seconds once set",
         "distractors": {

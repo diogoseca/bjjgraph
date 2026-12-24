@@ -1,7 +1,7 @@
 {
   "name": "Standing Guard Pull",
   "summary": "The Standing Guard Pull is a foundational BJJ transition where a guard-oriented player establishes grips, breaks the opponent's posture, and deliberately sits to the mat to enter open guard rather than contesting a takedown.",
-  "description": "Master the standing guard pull in BJJ. Complete guide covering grip setup, pull timing, landing mechanics, and establishing open guard from standing engagement.",
+  "description": "The Standing Guard Pull grips first, breaks their posture forward and sits you to a hip with your lead foot between their legs, ending in open guard.",
   "tags": [
     "bjj",
     "transition",
@@ -125,7 +125,7 @@
   ],
   "attacker": {
     "name": "Standing Guard Pull Attacker",
-    "description": "Learn to execute the Standing Guard Pull as the attacker. Step-by-step mechanics for grip setup, committed descent, and establishing immediate guard control from standing.",
+    "description": "A Standing Guard Pull takes a collar grip, draws their posture forward, puts your lead foot between their legs and sits you to a hip with a hook.",
     "overview": "As the attacker executing the Standing Guard Pull, your objective is to transition from standing engagement to an established open guard position where you control distance, grips, and angles. Success depends on three critical phases: grip establishment that gives you pulling power and posture control, a committed descent that maintains connection throughout the transition, and immediate guard structure creation upon landing. The guard pull is not a retreat—it is a deliberate offensive transition that places you in your preferred attacking position. Elite guard pullers treat this as an aggressive action, immediately threatening sweeps and submissions within the first two seconds of landing. The difference between a successful pull and a failed one lies entirely in the preparation and commitment of the first phase—grips dictate everything that follows.",
     "key_principles": [
       "Establish dominant grips before committing to the descent—never pull guard without at least one strong controlling grip that provides both pulling force and posture control",

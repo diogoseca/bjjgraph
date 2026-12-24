@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown to Vaporizer | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Vaporizer from Lockdown in BJJ. Learn whip-up mechanics, underhook control, and hip drive to advance into this 10th Planet attacking platform."
+description: "Lockdown to Vaporizer adds a deep underhook to your Lockdown. Pull in close, drive your hips up to whip them onto their side and settle the Vaporizer."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Vaporizer from Lockdown in BJJ. Learn whi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown to Vaporizer",
-  "description": "Master the Transition to Vaporizer from Lockdown in BJJ. Learn whip-up mechanics, underhook control, and hip drive to advance into this 10th Planet attacking platform.",
+  "description": "Lockdown to Vaporizer adds a deep underhook to your Lockdown. Pull in close, drive your hips up to whip them onto their side and settle the Vaporizer.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Transition to Vaporizer from Lockdown in BJJ. Learn whi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown to Vaporizer", "item": "https://bjjgraph.org/Transitions/Lockdown-to-Vaporizer" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Transition to Vaporizer from Lockdown in BJJ. Learn whi
   "@type": "DefinedTerm",
   "name": "Lockdown to Vaporizer",
   "description": "Lockdown to Vaporizer is a 10th Planet half-guard transition where the bottom player layers a deep underhook and a hip-driven whip-up onto an established lockdown to break the top player's base and advance into the Vaporizer attacking platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

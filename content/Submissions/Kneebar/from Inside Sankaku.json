@@ -1,7 +1,7 @@
 {
   "name": "Kneebar from Inside Sankaku",
   "summary": "The kneebar from Inside Sankaku is a secondary leg attack that exploits the entanglement's leg isolation to hyperextend the opponent's knee via hip extension, capitalizing on the heel-hiding defense to the inside heel hook.",
-  "description": "Master the kneebar from Inside Sankaku in BJJ. Complete finishing guide covering setup mechanics, hip extension technique, defensive counters, and safety protocols.",
+  "description": "The Kneebar from Inside Sankaku is there when they hide their heel. Grip the ankle under your armpit, squeeze the thigh and extend your hips into the knee.",
   "tags": [
     "bjj",
     "submission",
@@ -152,7 +152,7 @@
   ],
   "attacker": {
     "name": "Kneebar from Inside Sankaku Attacker",
-    "description": "Learn to attack the kneebar from Inside Sankaku. Step-by-step execution guide with hip extension mechanics, grip transitions, and counter-responses for leg lock finishes.",
+    "description": "The Inside Sankaku Kneebar turns a hidden heel into a chance. Keep the leg tangle, move your grip to the ankle and set your hips tight against their knee.",
     "overview": "Attacking the kneebar from Inside Sankaku requires transitioning from heel hook hunting to knee hyperextension while maintaining the positional control that makes this entanglement dominant. The key mechanical shift involves redirecting hip extension force against the posterior knee rather than rotational force against the heel. This transition catches opponents who have committed their defensive resources to protecting the heel, leaving the knee joint exposed to attack from a different vector within the same entanglement structure. Proper execution demands maintaining the figure-four leg configuration throughout the grip transition, securing ankle control before initiating any extension pressure, and applying progressive force that allows your training partner to tap safely.",
     "key_principles": [
       "Maintain the Inside Sankaku entanglement throughout the entire kneebar transition to prevent escape during the grip change",
@@ -519,13 +519,13 @@
       },
       {
         "question": "When should you tap to a kneebar from Inside Sankaku rather than continuing to escape?",
-        "answer": "Tap immediately when you feel the attacker's hips driving forward against the back of your knee with your ankle secured and your knee beginning to extend beyond its comfortable range. The knee joint provides less proprioceptive warning than the elbow, meaning by the time you feel significant pain structural damage may already be occurring. If you cannot bend your knee against the attacker's extension pressure and your ankle is fully trapped, the kneebar is locked and tapping is the only safe response.",
+        "answer": "Tap immediately when your ankle is secured, the attacker's hips drive against your knee and you cannot bend it again at once. Do not wait until the knee is pushed beyond its comfortable range. The knee joint provides less proprioceptive warning than the elbow, meaning by the time you feel significant pain structural damage may already be occurring. If you cannot bend your knee against the attacker's extension pressure and your ankle is fully trapped, the kneebar is locked and tapping is the only safe response.",
         "safety_critical": true,
         "answer_line": "Ankle trapped, knee can't bend",
         "distractors": {
           "plausible": [
-            "As soon as your foot is caught",
-            "When you can't spin toward the leg"
+            "After one more spin to escape",
+            "When you hear the knee pop"
           ],
           "trap": [
             "When sharp knee pain hits"

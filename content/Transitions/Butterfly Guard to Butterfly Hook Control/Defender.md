@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Butterfly Hook Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against butterfly hook consolidation in BJJ. Recognition cues, timing windows, and techniques to prevent the bottom player from establishing deep hook control."
+description: "Interrupt Butterfly Guard to Butterfly Hook Control early. Flatten them with a crossface, pinch your knees to keep the hooks shallow or stand up and pass."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend against butterfly hook consolidation in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Butterfly Hook Control Defender",
-  "description": "Learn to defend against butterfly hook consolidation in BJJ. Recognition cues, timing windows, and techniques to prevent the bottom player from establishing deep hook control.",
+  "description": "Interrupt Butterfly Guard to Butterfly Hook Control early. Flatten them with a crossface, pinch your knees to keep the hooks shallow or stand up and pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to defend against butterfly hook consolidation in BJJ. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

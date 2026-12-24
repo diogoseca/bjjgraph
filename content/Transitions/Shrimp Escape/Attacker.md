@@ -4,7 +4,7 @@
 
 ---
 title: "Shrimp Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Shrimp Escape in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Shrimp Escape needs a small bridge before the hips move. Push with your far leg, draw the near one in and put a knee shield or guard into the gap."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Shrimp Escape in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shrimp Escape Attacker",
-  "description": "How to execute Shrimp Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Shrimp Escape needs a small bridge before the hips move. Push with your far leg, draw the near one in and put a knee shield or guard into the gap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Shrimp Escape in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

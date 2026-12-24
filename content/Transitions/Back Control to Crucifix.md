@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Crucifix | BJJ Technique | BJJ Graph"
-description: "Learn Back Control to Crucifix in BJJ. Step-by-step execution from back mount to crucifix control with arm trapping mechanics and submissions."
+description: "Back Control to Crucifix baits a defending hand with a choke threat. Your knee goes over that near arm and your armpit gathers the far one, tying up both."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Back Control to Crucifix in BJJ. Step-by-step execution from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Crucifix",
-  "description": "Learn Back Control to Crucifix in BJJ. Step-by-step execution from back mount to crucifix control with arm trapping mechanics and submissions.",
+  "description": "Back Control to Crucifix baits a defending hand with a choke threat. Your knee goes over that near arm and your armpit gathers the far one, tying up both.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Back Control to Crucifix in BJJ. Step-by-step execution from
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Control to Crucifix", "item": "https://bjjgraph.org/Transitions/Back-Control-to-Crucifix" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Back Control to Crucifix in BJJ. Step-by-step execution from
   "@type": "DefinedTerm",
   "name": "Back Control to Crucifix",
   "description": "Back Control to Crucifix is a back-attack transition where you trap the opponent's near arm with your shin and capture the far arm under your armpit, converting rear mount into the dual-arm-isolating crucifix for higher-percentage finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -100,7 +100,7 @@ The Back Control to Crucifix transition represents a critical advancement in bac
 
 The transition typically occurs when the bottom player attempts to defend the rear naked choke by gripping their own collar or creating defensive frames with their arms. The attacker removes the top-side hook, threads the knee over the near-side arm to pin it with the shin, and then secures the far-side arm under the armpit. This systematic arm isolation follows a strict sequence: bait the defensive reaction, control the near arm with the leg, then capture the far arm with the hands.
 
-Understanding this positional flow is essential for any serious back attack specialist. It represents the logical evolution from basic back control to a more sophisticated control position that dramatically increases submission percentages while minimizing escape opportunities. Competition data consistently shows that practitioners who actively hunt for crucifix from back control have significantly higher finishing rates than those who rely solely on rear naked choke variations.
+Understanding this positional flow is essential for any serious back attack specialist. It represents the logical evolution from basic back control to a more sophisticated control position that dramatically increases submission percentages while minimizing escape opportunities. Practitioners who actively hunt for crucifix from back control have more ways to finish than those who rely solely on rear naked choke variations.
 
 **From Position**: [[Positions/Back Control]] (Top)
 **Success Rate**: 44%
@@ -295,7 +295,7 @@ Understanding this positional flow is essential for any serious back attack spec
 
 ## Position Integration
 
-The back control to crucifix transition occupies a critical position in modern back attack systems, representing the logical evolution when standard back control submissions are being effectively defended. This transition integrates into the larger back attack hierarchy by providing an alternative path when rear naked chokes are defended through hand fighting or collar grips. The crucifix serves as both a destination position for submissions and a waypoint toward mounted crucifix or return to standard back control, creating a positional flow that prevents stagnation. The crucifix is considered one of the highest-value positions due to its dual-arm control mechanism, placing it alongside truck position and inside sankaku in terms of submission efficiency from the back attack tree. The transition also connects to gift wrap position, as many practitioners use gift wrap as a preliminary arm trap before completing full crucifix control. Understanding this transition elevates your back attack game from basic choke attempts to a sophisticated system of interconnected positions that systematically remove defensive options. Competition data shows that practitioners who actively hunt for crucifix from back control have significantly higher submission rates than those who rely solely on rear naked choke variations, making this transition essential knowledge for serious competitors.
+The back control to crucifix transition occupies a critical position in modern back attack systems, representing the logical evolution when standard back control submissions are being effectively defended. This transition integrates into the larger back attack hierarchy by providing an alternative path when rear naked chokes are defended through hand fighting or collar grips. The crucifix serves as both a destination position for submissions and a waypoint toward mounted crucifix or return to standard back control, creating a positional flow that prevents stagnation. The crucifix is considered one of the highest-value positions due to its dual-arm control mechanism, placing it alongside truck position and inside sankaku in terms of submission efficiency from the back attack tree. The transition also connects to gift wrap position, as many practitioners use gift wrap as a preliminary arm trap before completing full crucifix control. Understanding this transition elevates your back attack game from basic choke attempts to a sophisticated system of interconnected positions that systematically remove defensive options. Practitioners who actively hunt for crucifix from back control have more submissions to choose from than those who rely solely on rear naked choke variations, making this transition essential knowledge for serious competitors.
 
 </section>
 

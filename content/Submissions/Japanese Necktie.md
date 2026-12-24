@@ -4,7 +4,7 @@
 
 ---
 title: "Japanese Necktie | BJJ Submission Family | BJJ Graph"
-description: "Master Japanese Necktie in BJJ. Complete guide with safety protocols, setup from turtle, execution steps, and variations. Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Japanese Necktie is a blood choke from the front headlock or turtle. It traps the near arm, and your bodyweight does the work, not only your arms."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Japanese Necktie in BJJ. Complete guide with safety protoco
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Japanese Necktie",
-  "description": "Master Japanese Necktie in BJJ. Complete guide with safety protocols, setup from turtle, execution steps, and variations. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Japanese Necktie is a blood choke from the front headlock or turtle. It traps the near arm, and your bodyweight does the work, not only your arms.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Japanese Necktie in BJJ. Complete guide with safety protoco
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Japanese Necktie", "item": "https://bjjgraph.org/Submissions/Japanese-Necktie" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Japanese Necktie in BJJ. Complete guide with safety protoco
   "@type": "DefinedTerm",
   "name": "Japanese Necktie",
   "description": "The Japanese Necktie is a front-headlock blood choke that traps the opponent's near arm and drives your choking forearm across both carotid arteries, tightening as you rotate and drop your weight to force a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

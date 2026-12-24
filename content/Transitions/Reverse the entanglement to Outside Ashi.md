@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse the entanglement to Outside Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Leg Knot reversal to Outside Ashi in BJJ. Transform defensive entanglement into attacking position with systematic hip rotation mechanics."
+description: "Reverse the entanglement to Outside Ashi starts by gripping their far leg. Pump your knee toward your chest and switch your hips to free the trapped leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Knot reversal to Outside Ashi in BJJ. Transform def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse the entanglement to Outside Ashi",
-  "description": "Master the Leg Knot reversal to Outside Ashi in BJJ. Transform defensive entanglement into attacking position with systematic hip rotation mechanics.",
+  "description": "Reverse the entanglement to Outside Ashi starts by gripping their far leg. Pump your knee toward your chest and switch your hips to free the trapped leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Leg Knot reversal to Outside Ashi in BJJ. Transform def
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse the entanglement to Outside Ashi", "item": "https://bjjgraph.org/Transitions/Reverse-the-entanglement-to-Outside-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Leg Knot reversal to Outside Ashi in BJJ. Transform def
   "@type": "DefinedTerm",
   "name": "Reverse the entanglement to Outside Ashi",
   "description": "Reverse the entanglement to Outside Ashi is a leg-lock counter from Leg Knot Bottom that controls the opponent's far leg and uses a hip-switch rotation to clear the trapped leg, establishing a dominant Outside Ashi-Garami and turning defense into a heel-hook attack.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

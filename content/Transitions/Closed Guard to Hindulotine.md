@@ -28,7 +28,7 @@ description: "The bottom closed-guard player establishes the leg-in Hindu head e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Closed Guard to Hindulotine", "item": "https://bjjgraph.org/Transitions/Closed-Guard-to-Hindulotine" }
   ]
 }
@@ -45,7 +45,7 @@ description: "The bottom closed-guard player establishes the leg-in Hindu head e
   "@type": "DefinedTerm",
   "name": "Closed Guard to Hindulotine",
   "description": "The bottom closed-guard player establishes the leg-in Hindu head enclosure with controlled hip movement, stopping at Hindu Control before any separate finishing pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

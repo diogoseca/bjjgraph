@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Inside Sankaku Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the heel hook from Inside Sankaku with systematic grip establishment, rotational pressure mechanics, and competition-proven finishing sequences for advanced no-gi practitioners."
+description: "The Inside Heel Hook from Inside Sankaku comes after hip and knee control. Peel their hands off the foot, grip the heel, then add your hips if needed."
 ---
 
 
@@ -77,7 +77,7 @@ description: "Learn to finish the heel hook from Inside Sankaku with systematic 
       "name": "What does the inside heel hook from Inside Sankaku attack, and why is it so dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The inside heel hook primarily attacks the medial collateral ligament (MCL) and anterior cruciate ligament (ACL) of the knee through rotational force applied via the heel. It also threatens the meniscus through combined rotational compression. This submission is exceptionally dangerous because these ligaments provide virtually no pain feedback before catastrophic failure - unlike joint locks that produce progressive pain, the knee can transition from feeling minimal pressure to suffering a complete ligament tear in less than one second."
+        "text": "The inside heel hook primarily attacks the medial collateral ligament (MCL) and anterior cruciate ligament (ACL) of the knee through rotational force applied via the heel. It also threatens the meniscus through combined rotational compression. This submission is exceptionally dangerous because these ligaments provide virtually no pain feedback before catastrophic failure: the knee can transition from feeling minimal pressure to suffering a complete ligament tear in less than one second."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to finish the heel hook from Inside Sankaku with systematic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Inside Sankaku Attacker",
-  "description": "Learn to finish the heel hook from Inside Sankaku with systematic grip establishment, rotational pressure mechanics, and competition-proven finishing sequences for advanced no-gi practitioners.",
+  "description": "The Inside Heel Hook from Inside Sankaku comes after hip and knee control. Peel their hands off the foot, grip the heel, then add your hips if needed.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the heel hook from Inside Sankaku with systematic 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Heel Hook from Inside Sankaku",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Inside-Sankaku"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Inside-Sankaku/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Inside-Sankaku/Attacker"
     }
   ]
 }

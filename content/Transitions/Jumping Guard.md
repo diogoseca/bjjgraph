@@ -4,7 +4,7 @@
 
 ---
 title: "Jumping Guard | BJJ Technique | BJJ Graph"
-description: "Master Jumping Guard in BJJ. Dynamic guard pull from standing to Closed Guard with step-by-step execution, setup timing, and defensive counters."
+description: "Jumping Guard goes from standing to Closed Guard in one leap. Grip the collar, step in, jump while their weight is neutral or forward and lock your ankles."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Jumping Guard in BJJ. Dynamic guard pull from standing to C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jumping Guard",
-  "description": "Master Jumping Guard in BJJ. Dynamic guard pull from standing to Closed Guard with step-by-step execution, setup timing, and defensive counters.",
+  "description": "Jumping Guard goes from standing to Closed Guard in one leap. Grip the collar, step in, jump while their weight is neutral or forward and lock your ankles.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Jumping Guard in BJJ. Dynamic guard pull from standing to C
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Jumping Guard", "item": "https://bjjgraph.org/Transitions/Jumping-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Jumping Guard in BJJ. Dynamic guard pull from standing to C
   "@type": "DefinedTerm",
   "name": "Jumping Guard",
   "description": "Jumping Guard is an explosive standing guard pull in which the attacker jumps onto an upright opponent and wraps both legs around their torso, locking closed guard in a single committed motion to instantly close distance and force ground engagement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

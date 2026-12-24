@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook Defense Escape | BJJ Technique | BJJ Graph"
-description: "Master the heel hook defense escape from Honey Hole in BJJ. Complete guide covering grip fighting, rotational escape mechanics, and survival protocols."
+description: "The Heel Hook Defense Escape hides your heel first. Fight their grip, post your free foot on their hip and roll with the direction of the twist to get out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook defense escape from Honey Hole in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook Defense Escape",
-  "description": "Master the heel hook defense escape from Honey Hole in BJJ. Complete guide covering grip fighting, rotational escape mechanics, and survival protocols.",
+  "description": "The Heel Hook Defense Escape hides your heel first. Fight their grip, post your free foot on their hip and roll with the direction of the twist to get out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the heel hook defense escape from Honey Hole in BJJ. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Heel Hook Defense Escape", "item": "https://bjjgraph.org/Transitions/Heel-Hook-Defense-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the heel hook defense escape from Honey Hole in BJJ. Comple
   "@type": "DefinedTerm",
   "name": "Heel Hook Defense Escape",
   "description": "The Heel Hook Defense Escape is an emergency survival sequence from a bottom leg entanglement where you protect the exposed heel, strip grips, and rotate into the heel hook's direction to extract your trapped leg and recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

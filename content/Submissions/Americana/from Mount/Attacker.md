@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Americana from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Americana from Mount waits for a hand on your chest or hip. Take that wrist, pin the shoulder under your weight and slowly rotate the bent arm."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Americana from Mount in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Mount Attacker",
-  "description": "How to execute Americana from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Americana from Mount waits for a hand on your chest or hip. Take that wrist, pin the shoulder under your weight and slowly rotate the bent arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Americana from Mount in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Mount/Attacker"
     }
   ]
 }

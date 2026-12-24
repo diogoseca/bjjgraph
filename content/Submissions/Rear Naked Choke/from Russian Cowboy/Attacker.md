@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Russian Cowboy Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Rear Naked Choke from Russian Cowboy. Setup mechanics, chin clearing, and progressive finishing squeeze from single-hook back control."
+description: "The Rear Naked Choke from Russian Cowboy sets the seatbelt, then turns their head with your overhook hand. Seat your elbow before the hand goes deep and lock."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Rear Naked Choke from Russian Cowboy. Set
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Russian Cowboy Attacker",
-  "description": "Learn to attack with the Rear Naked Choke from Russian Cowboy. Setup mechanics, chin clearing, and progressive finishing squeeze from single-hook back control.",
+  "description": "The Rear Naked Choke from Russian Cowboy sets the seatbelt, then turns their head with your overhook hand. Seat your elbow before the hand goes deep and lock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Rear Naked Choke from Russian Cowboy. Set
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Russian-Cowboy/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Russian-Cowboy/Attacker"
     }
   ]
 }

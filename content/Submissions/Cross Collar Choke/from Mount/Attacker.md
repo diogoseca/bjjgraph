@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Cross Collar Choke from Mount with proper grip depth, weight distribution, and elbow mechanics for bilateral carotid compression."
+description: "With the Cross Collar Choke from Mount, gravity helps you. Your hips stay heavy against bridges as you take both grips, then your chest drops forward."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Mount Attacker",
-  "description": "Learn to finish the Cross Collar Choke from Mount with proper grip depth, weight distribution, and elbow mechanics for bilateral carotid compression.",
+  "description": "With the Cross Collar Choke from Mount, gravity helps you. Your hips stay heavy against bridges as you take both grips, then your chest drops forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Mount",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Mount/Attacker"
     }
   ]
 }

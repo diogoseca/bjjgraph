@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Extraction to Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping reversed ashi-garami."
+description: "Leg Extraction to Guard peels their legs off in turn. With your foot flexed, clear the outside leg by drawing your knee to your chest, then set a guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Extraction to Guard in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction to Guard Attacker",
-  "description": "How to execute Leg Extraction to Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping reversed ashi-garami.",
+  "description": "Leg Extraction to Guard peels their legs off in turn. With your foot flexed, clear the outside leg by drawing your knee to your chest, then set a guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Leg Extraction to Guard in BJJ. Attacking perspecti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
