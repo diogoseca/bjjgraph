@@ -29210,3 +29210,11 @@ A shared link to a page showed its category's picture (v1.420.0). Now it shows t
 **Measured.** A trial of 50 places: 0.8 s of processor time a picture, 66 to 137 KB, 106 KB on average, so about 160 MB for all. The full set is estimated at 6 to 10 minutes on the runner's four cores; most pushes draw nothing. The addresses are shorter than the ones they replace: the HTML of the whole site gets about 120 KB smaller, and no ceiling moves.
 
 **Not covered.** The faint map behind a place is in no key: a new place elsewhere shows there only after a redraw of everything (the workflow's `all` input). That a picture looks right is for an eye. A pull request's build carries the category pictures, so the step runs for the first time in a deploy; its code is tested on a small site with real layouts (`tests/share_pictures_test.py`, 38 tests and the list of 96 mutants they kill; `tests/share_pictures.test.mjs`; `tests/file_count.test.mjs`; `tests/build_chains.test.mjs`).
+
+## v1.426.0 — The browser tab wears the player's belt (ICONS part 3; the orchestrator's brief, 24 Dec 2026)
+
+An account's tab icon shows the belt its avatar wears, from the same painter (`_paintYou` → `ngTabBelt`, neural/src/tab-belt.src.js, in the deferred `belt-art.js`: 16 B gzip more at start, 1,668 B deferred). A guest, a white belt and a page without the app keep the served icon. No stripes: at 16 px one to four look alike.
+
+**Found in real tabs.** With the first icon link alone changed, Firefox put the page's 256 px picture on top of the belt when that landed later: it loads the largest icon for the same tab. The first and the largest are changed now. Chrome ignores a link that is added.
+
+**Not covered.** Safari: before 26 it is left alone; from 26 it can read the icon, and whether it repaints the tab is its own choice. Tests: `tests/tab_belt.test.mjs`, `e2e/journeys/tab-belt.spec.ts`, their mutants in their headers.

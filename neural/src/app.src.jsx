@@ -10382,6 +10382,8 @@ class Component extends DCLogic {
    * paint (`_paintBeltRow`, every reading), `_syncBelt` (every grade, load, merge and ruleset flip) and `updateAccountUI`.
    * THE BELT IS DRAWN A MOMENT LATER (v1.401.0, U264 a): the drawing is the deferred belt-art.js (`_ensureBeltArt`); once it is
    * here, the first paint puts it in each host (`ngBeltArtHTML`, ids unique per host), under the attributes written below.
+   * THE BROWSER TAB IS THE THIRD PLACE (v1.426.0): the same module's `ngTabBelt` (tab-belt.src.js) puts what the avatars wear on
+   * the tab's icon, for an account; a guest's tab keeps the served one.
    */
   _paintYou(v) {
     const root = this.wrapRef?.current; if (!root) return;   // nothing drawn yet: nothing to paint
@@ -10389,6 +10391,7 @@ class Component extends DCLogic {
     if (A) for (const host of root.querySelectorAll("[data-you-av]")) if (!host.querySelector(".ng-belt-art")) host.insertAdjacentHTML("beforeend", A.ngBeltArtHTML("ngyou-" + host.getAttribute("data-you-av")));
     if (!v) { const r = this._beltReading, frame = this._giMode === "nogi" ? "nogi" : "gi"; v = ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null); }
     const w = ngBeltAvatarState(v, NG_BELT_IDS, NG_BELT_ROW_COLORS);
+    A?.ngTabBelt(this, w);
     for (const el of root.querySelectorAll(".ng-you-av[data-belt]")) {
       if (el.getAttribute("data-belt") !== w.belt) el.setAttribute("data-belt", w.belt);
       if (el.getAttribute("data-stripes") !== String(w.stripes)) el.setAttribute("data-stripes", String(w.stripes));
