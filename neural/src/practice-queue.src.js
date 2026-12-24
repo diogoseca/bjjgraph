@@ -90,7 +90,9 @@
 //   · WHAT YOU HAVE MET COMES FIRST (`NG_PQ_NEAR`): among new things worth within a tenth of the best worth left, one you have met: a
 //     technique you played yourself in a roll (the roll ledger), a place you stood in (`explored`). Both are stored already; nothing
 //     new is kept. At a position and between positions; "More new cards" and the study comparison follow it (gameplan.src.js). Two new
-//     things are never exactly equal in worth on the real wire (0 of 264 in 60 days), hence the tenth.
+//     things are never exactly equal in worth on the real wire (0 of 264 in 60 days), hence the tenth. THE TENTH IS ASKED TWICE, inside
+//     a position (`newOf`) and again between positions, so a made-up thing worth 0.82 can come before one worth 1. What that costs on
+//     the real wire: in 120 random records a day's 20 new things together kept at least 94.8% of the worth the plain order gives them.
 // What is due, the guard, the ladder, the rating and the belts' lines read neither. Pinned by tests/plan_deeper.test.mjs.
 //
 // research: docs/Changelog-Archive.md (v1.278.0, v1.340.0, v1.423.0).
@@ -124,12 +126,11 @@ export const NG_PQ_SHARE = 0.5;
 const NG_PQ_NEAR = 0.9;
 // where the value is measured from: standing (his note, and U80 b, 30 Oct: Practice gains from a standardized standing start)
 export const NG_PQ_START = "standing-position";
-// HOW OFTEN THE PLAN PRICES AGAIN while it picks today's new things (the owner's U244, "then the next, then the next"): "item",
-// after every new thing (one solve each), or "position", after every position's (one solve per up to 4). Measured both ways
-// (reports/planner.md, "BLEND1, defence options"; six players and the chink, gi and no-gi): the same first 20 in all 14 runs,
-// the win gain within 1% after 500, at a quarter of the solves; so "position". The plan itself is built again after every
-// answer (the knowledge revision keys the order), so what is priced always starts from what the player has learned NOW
-export const NG_PQ_GREEDY = "position";
+// HOW OFTEN THE PLAN PRICES AGAIN while it picks today's new things (the owner's U244, "then the next, then the next"): after every
+// position's (one solve per up to 4). After every new thing (one solve each) was measured beside it (six players and the chink, gi
+// and no-gi): the same first 20 in all 14 runs, the win gain within 1% after 500, at four times the solves; its switch left in
+// v1.423.0. The plan itself is built again after every answer (the knowledge revision keys the order), so what is priced always
+// starts from what the player has learned NOW
 const NG_PQ_STEP = 0.03;      // one right answer's mastery step (`ngKnowledgeMastery`: min(0.15, 0.03 × count))
 
 // WHAT YOU HAVE MET, FIRST (v1.423.0): `list` is best first by `worth`. Of what is left, the best one met goes next when it is worth at
@@ -183,7 +184,7 @@ export function ngPracticeVisits(o) {
 // is a generator: it yields [1, ids] where it needs the value of the new things asked so far (and is handed it back), and 0 at
 // every place it may stop (every 256 things read, every position weighed). `ngPracticeVisits` drives it straight through,
 // asking `value`; the warm-up (`ngPqWarm`) drives it a few milliseconds a task, pricing what it needs in slices of its own
-function* ngPqLaw({ items = [], day, goal = 20, guard = NG_PQ_GUARD, cap = NG_PQ_CAP, value = false, perItem = false, met = null } = {}) {
+function* ngPqLaw({ items = [], day, goal = 20, guard = NG_PQ_GUARD, cap = NG_PQ_CAP, value = false, met = null } = {}) {
   const counts = { items: 0, owed: 0, fresh: 0, outside: 0, today: 0, later: 0, badRow: 0, twice: 0, short: 0 };
   const seatIx = new Map(), seatList = [], seatItems = [], worth = new Map(), owed = new Map(), isNew = new Set(), seen = new Set();
   const owedList = [];
@@ -295,8 +296,7 @@ function* ngPqLaw({ items = [], day, goal = 20, guard = NG_PQ_GUARD, cap = NG_PQ
       const k = best[0];
       left0.delete(k);
       // the position's new things: up to 2 moves, then cards to 4 new things in all, never past `cap` in the day; each the best
-      // remaining by value NOW. With a value function and `perItem`, priced again after every one (the owner's "then the next"),
-      // else after the position; at a fixed value both are the one order the law always took, moves first, then cards
+      // remaining by value NOW, moves first, then cards. With a value function, priced again after the position (the owner's "then the next")
       const room = Math.max(0, cap - (at.get(k) || 0)), ids = [];
       const newM = newOf(k).filter((it) => it.kind === "move").length, newC = newOf(k).length - newM;
       const nm = Math.min(NG_PQ_EACH, newM), nc = Math.min(2 * NG_PQ_EACH - nm, newC);
@@ -305,12 +305,11 @@ function* ngPqLaw({ items = [], day, goal = 20, guard = NG_PQ_GUARD, cap = NG_PQ
           const it = newOf(k).find((x) => (kind === "move" ? x.kind === "move" : x.kind !== "move") && !ids.includes(x.id));
           if (!it) break;
           ask(it, k); ids.push(it.id); askedNew.push(it.id);
-          if (typeof value === "function" && perItem && n < goal) { gmap = yield [1, askedNew.slice()]; sorted = new Map(); }
         }
       }
       if (ids.length) {
         visits.push({ seat: seatList[k] || null, ids });
-        if (typeof value === "function" && !perItem && n < goal) { gmap = yield [1, askedNew.slice()]; sorted = new Map(); }
+        if (typeof value === "function" && n < goal) { gmap = yield [1, askedNew.slice()]; sorted = new Map(); }
       }
     }
   }
@@ -465,7 +464,7 @@ export function ngPracticeItems({ day, srs, stage, decks, game, seats, live, mov
  * field is added anywhere: the page's shape is today's.
  */
 export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, live, moves, moveSeats, flow, mastery, lam = NG_PQ_LOSS,
-  start = NG_PQ_START, greedy = NG_PQ_GREEDY, lazy = false, ready, more = false, rolled, stood } = {}) {
+  start = NG_PQ_START, lazy = false, ready, more = false, rolled, stood } = {}) {
   const built = ngPracticeItems({ day, srs, stage, decks, game, seats, live, moves, moveSeats });
   if (built.status !== "ok") return { status: built.status, rows: [], visits: [], counts: { built: built.counts } };
   ngPqCounts.plans++;
@@ -493,7 +492,7 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
     canPrice = true;   // a kernel holding the start: a value can be priced here (gameplan.src.js: More new cards promises it only then)
     const m = ngPqMasteryOf(K, mastery), pi = flow.personal?.pi, mk = ngPqKey(m) + (pi ? "/" + ngPqKey(pi) : "");
     met = ngPqMet(K, rolled, stood);
-    const perItem = greedy === "item", job = { K, flow, game, lam, start, mk, m, day, goal: goal0, perItem, items: built.items, ready, byId, met };
+    const job = { K, flow, game, lam, start, mk, m, day, goal: goal0, items: built.items, ready, byId, met };
     const M0 = ngPqMemoFor(job, false);
     if (M0 && M0.moreFailed) canPrice = false;   // More's price failed for this mastery: no plan promises it again until it moves
     const memo = ngPqMemoFor(job, !lazy);
@@ -519,7 +518,7 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
     };
     if (!law && (memo || !lazy)) {
       try {
-        law = ngPracticeVisits({ items: built.items, day, goal: goal0, value: fromMemo, perItem, met });
+        law = ngPracticeVisits({ items: built.items, day, goal: goal0, value: fromMemo, met });
         if (asked) {
           const c = { valued: 0, zero: 0, negative: 0, unmatched: 0 }, p0 = memo.solves.get(""), seen = new Set();
           for (const it of built.items) if (it.row == null && !seen.has(it.id)) { seen.add(it.id); p0(it, c); }
@@ -652,7 +651,7 @@ function ngPqMoreFailed(job, later) {
   if (typeof job.ready === "function") { if (later) setTimeout(job.ready, 0); else job.ready(); }
 }
 function* ngPqWarmSteps(job) {
-  const memo = ngPqMemoFor(job, true), law = ngPqLaw({ items: job.items, day: job.day, goal: job.goal, perItem: job.perItem, value: ngPqAsk, met: job.met });
+  const memo = ngPqMemoFor(job, true), law = ngPqLaw({ items: job.items, day: job.day, goal: job.goal, value: ngPqAsk, met: job.met });
   let r = law.next();
   while (!r.done) {
     let reply;

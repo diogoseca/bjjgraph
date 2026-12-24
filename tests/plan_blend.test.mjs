@@ -27,7 +27,7 @@
 //   V6  the value also reorders what is due (owed worth × value)             → "what is due never moves"
 //   V7  the opponent's finish ignores your defence (ngFlowOppP returns p0)    → "your defence of a finish is priced in FLOW…" and
 //                                                                             "the chink in your armor…"
-//   V8  greedy off (the value function priced once, never again)            → "greedy: the value is asked again after every new thing…"
+//   V8  greedy off (the value function priced once, never again)            → "greedy: the value is asked again after every position's new things…"
 //   V9  the app's plan solved in the call (not lazy)                         → "lazy: no plan solves in the call that asked…"
 //   V10 the memo ignores mastery (an old value served after an answer)       → the same
 //   V11 the value priced up front, before the day is known to reach new material
@@ -128,21 +128,22 @@ test("what is due never moves", () => {
   assert.deepEqual(off.visits.slice(-2).map((x) => x.seat), ["S|Top", "Q|Top"]);
 });
 
-test("greedy: the value is asked again after every new thing, as if it were learned", () => {
-  // three positions, one new card each. Learning a1 makes b1 worth nothing more (say, the same deck reaches its cap) and c1
-  // worth more; a value read once asks b1 second, the greedy one c1
-  const items = [card("a1", "A|Top", 1), card("b1", "B|Top", 1), card("c1", "C|Top", 1)];
+test("greedy: the value is asked again after every position's new things, as if they were learned", () => {
+  // three positions, two new cards at the first. Learning them makes b1 worth nothing more (say, the same deck reaches its cap) and
+  // c1 worth more; a value read once asks b1 third, the greedy one c1. (Until v1.423.0 this ran the switch the app never set, priced
+  // again after every single thing.)
+  const items = [card("a1", "A|Top", 1), card("a2", "A|Top", 1), card("b1", "B|Top", 1), card("c1", "C|Top", 1)];
   const calls = [];
   const value = (asked) => {
     calls.push(asked.slice());
     const learnedA1 = asked.includes("a1");
-    return new Map([["a1", 0.9], ["b1", learnedA1 ? 0 : 0.5], ["c1", learnedA1 ? 0.8 : 0.3]]);
+    return new Map([["a1", 0.9], ["a2", 0.8], ["b1", learnedA1 ? 0 : 0.5], ["c1", learnedA1 ? 0.8 : 0.3]]);
   };
-  const greedy = ngPracticeVisits({ items, day: D, goal: 20, value, perItem: true });
-  assert.deepEqual(greedy.asked, ["a1", "c1", "b1"], "priced again after a1: c1 before b1");
-  assert.deepEqual(calls.map((c) => c.length).slice(0, 3), [0, 1, 2], "asked once before the first new thing, then after each");
+  const greedy = ngPracticeVisits({ items, day: D, goal: 20, value });
+  assert.deepEqual(greedy.asked, ["a1", "a2", "c1", "b1"], "priced again after the first position: c1 before b1");
+  assert.deepEqual(calls.map((c) => c.length).slice(0, 3), [0, 2, 3], "asked once before the first new thing, then after each position, never between a1 and a2");
   const once = ngPracticeVisits({ items: items.map((it) => ({ ...it, g: value([]).get(it.id) })), day: D, goal: 20, value: true });
-  assert.deepEqual(once.asked, ["a1", "b1", "c1"], "a value read once keeps its first order");
+  assert.deepEqual(once.asked, ["a1", "a2", "b1", "c1"], "a value read once keeps its first order");
 });
 
 // ── the real wire: an app built the way flow.test.mjs builds it, with the curriculum (the rating's weights) ──────────
