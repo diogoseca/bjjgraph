@@ -122,10 +122,10 @@
    "snippet": "this._idIndex.get(",
    "reason": "The 'Shared with you' block is someone else's class, authored in THEIR ruleset — the one surface where hiding rows would misrepresent what was sent. Rows stay; the ▶ is guarded at `rollFromPosition` and the drill queue at `openListSession`."
   },
-  "neural/src/app.src.jsx::_openSharedListFromUrl::this._idIndex.get(": {
-   "fn": "_openSharedListFromUrl",
+  "neural/src/app.src.jsx::_classOf::this._idIndex?.get(": {
+   "fn": "_classOf",
    "file": "neural/src/app.src.jsx",
-   "snippet": "this._idIndex.get(",
+   "snippet": "this._idIndex?.get(",
    "reason": "The DECODE must stay whole or a /l/<code> arrival silently drops members and the recipient's saved copy differs from the sender's. Filtering happens where the list is used, not where it is read."
   },
   "neural/src/app.src.jsx::_ensureAliases::this._idIndex.get(": {

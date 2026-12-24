@@ -46,8 +46,8 @@ import { whiteBeltHolder, CURRICULUM } from "./personas"
  * `tut`) never takes anyway.
  *
  * THE DRIP STRIP IS RETIRED, THE DRIP IS NOT. "[data-tut] re-arms at step one" read a cue card
- * that v1.133.0 (e6f655a6a, owner: "remove the learning card") retired — `renderTutorial` is a
- * REMOVER now (challenge-feedback.src.js), so no [data-tut] ever mounts. The strip only ever
+ * that v1.133.0 (e6f655a6a, owner: "remove the learning card") retired, and its code left the bundle
+ * in v1.424.2, so no [data-tut] ever mounts. The strip only ever
  * printed `tutCurrent().id` into `data-tut-step`; the spec reads that value from the app itself.
  *
  * RELOAD LEG boots {preserveStorage:true, keepTutorial:true}: the DSL's default tut-completion

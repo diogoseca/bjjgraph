@@ -38,3 +38,18 @@ export function ngGameplanDebt({ srs = {}, day, decks = {} }) {
   }
   return { rows, questions: [...all].sort(), count: all.size, blocked: [...all].filter((q) => !covered.has(q)) };
 }
+
+// WHAT HAS BEEN SHOWN STAYS (v1.424.4): the plan `next`, its price in, behind the place the page is already showing: `plan`'s
+// visits up to that one (`shown`, its index), their rows and moves as they stand. The other places come in `next`'s order until
+// the day asks as much as `next` did. A deck and a move have one place each (`ngPracticeItems`), so leaving out the places shown
+// asks nothing twice. Called by app.src.jsx `_practiceValueLanded`; pinned by tests/plan_first_price.test.mjs
+export function ngGameplanKeep(plan, next, shown) {
+  const all = (p) => p.due.concat(p.fresh), own = (x) => x.visit <= shown, size = (rows, moves) => rows.reduce((n, r) => n + r.count, moves.length);
+  const moves = next.moves || [], R = all(plan).filter(own), M = (plan.moves || []).filter(own), visits = plan.visits.slice(0, shown + 1), most = size(all(next), moves);
+  next.visits.forEach((v, i) => {
+    if (visits.some((o) => o.seat === v.seat) || size(R, M) >= most) return;
+    const at = (x) => x.visit === i, put = (x) => ({ ...x, visit: visits.length });
+    R.push(...all(next).filter(at).map(put)); M.push(...moves.filter(at).map(put)); visits.push(v);
+  });
+  return { ...next, visits, queue: R.map((r) => r.key), due: R.filter((r) => r.kind === "due"), fresh: R.filter((r) => r.kind !== "due"), ...(next.moves && { moves: M }) };
+}

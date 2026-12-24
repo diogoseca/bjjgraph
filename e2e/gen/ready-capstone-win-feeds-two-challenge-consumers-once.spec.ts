@@ -31,11 +31,6 @@ import { beltReady } from "./personas"
  * Persona: beltReady() — every white unit checkpointed + lesson evidence, belts.won empty,
  * challenges empty. keepTutorial:true keeps white.capstone genuinely INCOMPLETE (the default
  * boot path completes all 20 White objectives, which would hollow out the event-rule half).
- * GOTCHA (probe-verified): with keepTutorial the challenge cue aside (class
- * "ng-tut ng-challenge-cue", [data-challenge-cue]) is pointer-INTERACTIVE — unlike the plain
- * [data-tut] strip — and intercepts tray card clicks. Hidden via tutHidden=true +
- * renderTutorial() + renderChallengeCue(): cosmetic only (tut.done/challenges untouched, so
- * white.capstone stays incomplete).
  *
  * Determinism: land-mc-pick/land-mc-shuffle pre-sized at 60 (surface-scoped land-* tags —
  * beltReady has stage:{} so every landing asks; questions are left unanswered, which only
@@ -104,16 +99,6 @@ test("one belt_test_won completes white.capstone (event) AND purple.capstone-one
   await j.rig("land-mc-pick", Array(60).fill(0.01))
   await j.rig("land-mc-shuffle", Array(60).fill(0.01))
   await j.land("Mount Top")
-
-  // keepTutorial gotcha: the challenge cue aside is pointer-interactive and would intercept
-  // tray clicks — hide it COSMETICALLY (tut.done/challenges untouched → white.capstone
-  // remains incomplete, which the premise assert below pins)
-  await page.evaluate(() => {
-    const a = (window as any).__neural
-    a.tutHidden = true
-    a.renderTutorial()
-    if (a.renderChallengeCue) a.renderChallengeCue()
-  })
 
   const perIdCount = (id: string) =>
     page.evaluate(

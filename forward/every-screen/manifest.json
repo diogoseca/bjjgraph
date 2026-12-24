@@ -4,15 +4,15 @@
  "shotBundle": "c80b046c3391a0dd",
  "shotAt": "2026-12-14T05:37:39.258Z",
  "counts": {
-  "surfaces": 262,
+  "surfaces": 261,
   "captured": 255,
-  "notCaptured": 7,
-  "shots": 524,
+  "notCaptured": 6,
+  "shots": 522,
   "shotsCaptured": 502,
-  "shotsNotCaptured": 22,
+  "shotsNotCaptured": 20,
   "noJourney": 56,
   "notJudged": 28,
-  "noRoute": 74,
+  "noRoute": 73,
   "specsRead": 345
  },
  "budgetBytes": 12000000,
@@ -1887,37 +1887,6 @@
      "h": 600,
      "bytes": 24686,
      "via": "presses"
-    }
-   }
-  },
-  {
-   "id": "white-challenges-card",
-   "area": "The roll",
-   "name": "\"White Challenges n/20\" card bottom-left with its next objective",
-   "reach": "None.",
-   "needs": "",
-   "drawnBy": "neural/src/app.src.jsx:renderTutorial",
-   "route": "none",
-   "routeNote": "DEAD: challenge-feedback.src.js is concatenated after app.src.jsx and Object.assign(Component.prototype, …) replaces the class's renderTutorial with a remover, so this card is never built",
-   "viewport": "both",
-   "notes": "helmet.html still styles .ng-tut (z 7) and the ladder comment still lists 'tut/cue 7'",
-   "journey": {
-    "reached": true,
-    "by": [
-     "e2e/journeys/answer-mode.spec.ts",
-     "e2e/journeys/challenge-curriculum.spec.ts",
-     "e2e/journeys/challenges-ui.spec.ts",
-     "e2e/journeys/coldstart-funnel.spec.ts",
-     "e2e/journeys/coldstart-probe.spec.ts"
-    ],
-    "count": 13
-   },
-   "shots": {
-    "phone": {
-     "notCaptured": "unreachable: dead code: neural/build/build.mjs concatenates challenge-feedback.src.js after app.src.jsx, and its Object.assign(Component.prototype, ...) replaces renderTutorial with a remover; called here with White incomplete (step coach1) and tutHidden false, it built 0 .ng-tut"
-    },
-    "desktop": {
-     "notCaptured": "unreachable: dead code: neural/build/build.mjs concatenates challenge-feedback.src.js after app.src.jsx, and its Object.assign(Component.prototype, ...) replaces renderTutorial with a remover; called here with White incomplete (step coach1) and tutHidden false, it built 0 .ng-tut"
     }
    }
   },

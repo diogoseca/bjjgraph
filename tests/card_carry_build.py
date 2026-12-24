@@ -18,12 +18,12 @@ removed -> "a split in the source".
 import json
 from pathlib import Path
 import sys
-import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_card_carry as B  # noqa: E402
+from _scratch_folder import folder  # noqa: E402
 import regenerate_neural_data as N  # noqa: E402
 from _neural_content import fnv1a32 as H  # noqa: E402
 
@@ -49,7 +49,7 @@ NOW = {"A|Top": ["a1 new?", "a2?", "a3 again?"], "B|Top": ["S one?"], "C|Top": [
 
 class BuildCarry(unittest.TestCase):
     def setUp(self):
-        self.tmp = Path(tempfile.mkdtemp())
+        self.tmp = folder("card-carry-")
         self.dirs = [emit(self.tmp, n, d) for n, d in (("old", OLD), ("rw", RW), ("now", NOW))]
         self.r = B.build(*[B.load_decks(d) for d in self.dirs])
 
@@ -96,7 +96,7 @@ def wire(decks):
 
 class EmitCarry(unittest.TestCase):
     def source(self, decks):
-        p = Path(tempfile.mkdtemp()) / "card-carry.json"
+        p = folder("card-carry-") / "card-carry.json"
         p.write_text(json.dumps({"v": 1, "decks": decks}))
         return p
 
@@ -105,7 +105,7 @@ class EmitCarry(unittest.TestCase):
         src = self.source({"A|Top": H("a1?") + H("a1 new?") + H("a9?") + H("zz?") + H("a2?") + H("a1 new?"),
                            "Gone|Top": H("q?") + H("r?"),
                            "G|Top": H("g1?") + H("g1 new?"), "H|Top": good})
-        out = Path(tempfile.mkdtemp())
+        out = folder("card-carry-")
         decks = wire({"A|Top": ["a1 new?", "a2?"], "G|Top": [{"q": "g1 reworded later?", "k": H("g1 new?"), "a": "x"}],
                       "H|Top": [f"h{i} new?" for i in range(4)]})
         r = N.write_card_carry(decks, out, src)
@@ -118,7 +118,7 @@ class EmitCarry(unittest.TestCase):
                 kept[h] = s
         self.assertEqual(kept, {H("A|Top"): H("a1?") + H("a1 new?"), H("G|Top"): H("g1?") + H("g1 new?"), H("H|Top"): good},
                          "kept: the live target; dropped: a target not live (a9 -> zz), an old key live again (a2), a deck gone")
-        self.assertEqual(N.write_card_carry(decks, Path(tempfile.mkdtemp()), src), r, "the id and file count are deterministic")
+        self.assertEqual(N.write_card_carry(decks, folder("card-carry-"), src), r, "the id and file count are deterministic")
         cur = json.loads(N.curriculum_json({"belts": []}, "abcdef12", r))
         self.assertEqual(cur["cardCarry"], {"id": r["id"], "n": r["n"]})
         self.assertNotIn("cardCarry", json.loads(N.curriculum_json({"belts": []}, "abcdef12")))
@@ -126,19 +126,19 @@ class EmitCarry(unittest.TestCase):
     def test_refused_when_too_little_lands(self):
         src = self.source({"A|Top": H("a1?") + H("a1 new?") + H("b?") + H("nope?") + H("c?") + H("nope2?")})
         with self.assertRaises(SystemExit):
-            N.write_card_carry(wire({"A|Top": ["a1 new?"]}), Path(tempfile.mkdtemp()), src)   # 1 of 3 kept: below half
+            N.write_card_carry(wire({"A|Top": ["a1 new?"]}), folder("card-carry-"), src)   # 1 of 3 kept: below half
         with self.assertRaises(SystemExit):
-            N.write_card_carry(wire({"Other|Top": ["x?"]}), Path(tempfile.mkdtemp()), src)    # none kept
+            N.write_card_carry(wire({"Other|Top": ["x?"]}), folder("card-carry-"), src)    # none kept
         with self.assertRaises(SystemExit):
-            N.write_card_carry(wire({}), Path(tempfile.mkdtemp()), Path(tempfile.mkdtemp()) / "missing.json")
+            N.write_card_carry(wire({}), folder("card-carry-"), folder("card-carry-") / "missing.json")
 
     def test_a_split_in_the_source_is_refused_a_heir_per_deck_is_not(self):
         across = self.source({"A|Top": H("s?") + H("one?"), "B|Top": H("s?") + H("two?")})
-        r = N.write_card_carry(wire({"A|Top": ["one?"], "B|Top": ["two?"]}), Path(tempfile.mkdtemp()), across)
+        r = N.write_card_carry(wire({"A|Top": ["one?"], "B|Top": ["two?"]}), folder("card-carry-"), across)
         self.assertEqual(r["n"] >= 2, True, "one heir in each deck: kept")
         inside = self.source({"A|Top": H("s?") + H("one?") + H("s?") + H("two?")})
         with self.assertRaises(SystemExit):
-            N.write_card_carry(wire({"A|Top": ["one?", "two?"]}), Path(tempfile.mkdtemp()), inside)
+            N.write_card_carry(wire({"A|Top": ["one?", "two?"]}), folder("card-carry-"), inside)
 
     def test_files_stay_in_budget(self):
         cards = [f"q{i}?" for i in range(400)]
@@ -147,7 +147,7 @@ class EmitCarry(unittest.TestCase):
         was = N.CARRY_CHUNK_BUDGET
         N.CARRY_CHUNK_BUDGET = 60_000
         try:
-            out = Path(tempfile.mkdtemp())
+            out = folder("card-carry-")
             r = N.write_card_carry(wire(decks), out, src)
             sizes = [f.stat().st_size for f in (out / "carry").glob("*.json")]
             self.assertGreater(r["n"], 2, "more files when the pairs do not fit two")

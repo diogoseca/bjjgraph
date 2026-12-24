@@ -46,7 +46,7 @@ const fixture = (page: Page) => page.evaluate(() => (window as W).__authOwnerFix
 async function atMount(page: Page, j: ReturnType<typeof journey>) {
   await j.land("Mount Top")
   await j.advance(1500)
-  if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]", "dismiss the earned patch"); await j.advance(600) }
+  if (await j.dismissReward("dismiss the earned patch")) await j.advance(600)
   await expect(page.locator(SEAT)).toHaveCount(1)
 }
 /** The seat's star pressed, a list picked in its menu: Mount saved there. */

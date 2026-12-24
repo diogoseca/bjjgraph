@@ -84,7 +84,7 @@ const R = await page.evaluate(() => {
   let sctIdx = -1; a.nodes.forEach((n, i) => { if (n.ty === "positions" && n.posId === "side-control") sctIdx = i; });
   a.currentPos = sctIdx; a.playerRole = "top";
   const sctPool = pool(sctIdx, "top");
-  const sct = a.optionsFor(sctIdx).map((o) => ({ t: o.node.t, ty: o.node.ty, edge: a.edgeMark(o) ? a.edgeMark(o).txt : null, att: o.ev ? o.ev.att : null }));
+  const sct = a.optionsFor(sctIdx).map((o) => ({ t: o.node.t, ty: o.node.ty, edge: ((v) => (v == null ? null : Math.round(v) + 0))(a.moveEdge(o)), att: o.ev ? o.ev.att : null }));
 
   // submission odds
   const subs = a.nodes.filter((n) => n.ty === "submissions");

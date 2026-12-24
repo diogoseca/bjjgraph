@@ -188,7 +188,7 @@ for (const vp of VPS) {
   })
   await page.goto(BASE + "/?ngb=1", { waitUntil: "commit" })
   await page.waitForFunction(() => { const a = window.__neural; return a && a.nodes && a.nodes.length && a.flashcards && a.flashcards.decks }, null, { timeout: 120000 })
-  await page.evaluate(() => { const a = window.__neural; if (a.TUTORIAL) { a.tut = { done: {} }; for (const s of a.TUTORIAL) a.tut.done[s.id] = 1; a._syncWhiteChallengeCompatibility(Date.now()); a.tutHidden = true; a.renderTutorial() } a.rig("ai-skill", [0.5]); a.rig("role", [0]); a.rig("max-moves", [0.5]); a.rigStart(a.nodes.findIndex((n) => n.ty === "positions" && n.t === "Standing Position Top")) })
+  await page.evaluate(() => { const a = window.__neural; if (a.TUTORIAL) { a.tut = { done: {} }; for (const s of a.TUTORIAL) a.tut.done[s.id] = 1; a._syncWhiteChallengeCompatibility(Date.now()) } a.rig("ai-skill", [0.5]); a.rig("role", [0]); a.rig("max-moves", [0.5]); a.rigStart(a.nodes.findIndex((n) => n.ty === "positions" && n.t === "Standing Position Top")) })
   for (let i = 0; i < 16; i++) { await page.evaluate(() => window.__neural.advance(1000)); if (await page.evaluate(() => (window.__neural.optionIdxs || []).length > 0 && window.__neural._arriveGlideUntil == null)) break }
   await page.evaluate(() => window.__neural.advance(3000)); await new Promise((r) => setTimeout(r, 1600))
   await page.evaluate(() => { document.querySelectorAll("[data-reward]").forEach((e) => e.remove()); window.__neural._handTouched = true; window.__neural.advance(200) })

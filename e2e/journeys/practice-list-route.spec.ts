@@ -385,8 +385,8 @@ test.describe("a Guess the moves card at 390x631, its place a long one", () => {
   test("LAB PARITY (G8): \"from Standing Position Bottom?\" on one line, the line's whole width its own (U280 d)", async ({ page }) => {
     // moves due at Standing Position, bottom, itself (six of its dealt moves, no card answered): the day's first place on either
     // side of the price's race, so its cloze is the first ask whether the value is priced before the press (the page opens on the
-    // priced plan's first place, as the button does) or lands after the card opened (the late swap opens the same place since
-    // v1.400.0's landing fix); both sides forced, 3 of 3 each (14 Dec). Its line is 261 px at 18 px (measured 10 Dec, and 14 Dec)
+    // priced plan's first place, as the button does) or lands after the card opened (which stays, v1.424.4); both sides forced,
+    // 3 of 3 each (14 Dec). Its line is 261 px at 18 px (measured 10 Dec, and 14 Dec)
     const j = await moves(page, ["Standing Position|Bottom"])
     await open(page, j, true, true)
     const seat = await page.evaluate(() => (window as W).__neural._session.czOpen as string)

@@ -25,7 +25,6 @@ import importlib
 import re
 import subprocess
 import sys
-import tempfile
 import unittest
 from pathlib import Path
 
@@ -33,11 +32,12 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import _slug  # noqa: E402
+from _scratch_folder import folder  # noqa: E402
 import check_redirect_targets as crt  # noqa: E402
 
 
 def tree(files: dict[str, str]) -> Path:
-    d = Path(tempfile.mkdtemp(prefix="redirects-"))
+    d = folder("redirects-")
     for rel, text in files.items():
         p = d / rel
         p.parent.mkdir(parents=True, exist_ok=True)
@@ -98,7 +98,7 @@ class Emitter(unittest.TestCase):
     def test_emitter_writes_page_paths(self):
         content = tree({"Transitions/100% Sweep.md": "x", "Transitions/100% Sweep.json": "{}",
                         "Transitions/100% Sweep/Attacker.md": "x", "Positions/Side Control.md": "x"})
-        public = Path(tempfile.mkdtemp(prefix="redirects-public-"))
+        public = folder("redirects-public-")
         rr = importlib.import_module("regenerate_redirects")
         saved = (rr.CONTENT_DIR, rr.PUBLIC_DIR, rr.OUTPUT, rr.AUTHORED_REDIRECTS)
         try:
@@ -160,7 +160,7 @@ class Gate(unittest.TestCase):
         missing = dict(GOOD); del missing["_redirects"]
         self.assertIn("is missing", crt.check(tree(missing))[0][0])
         self.assertIn("no built pages", crt.check(tree({"_redirects": GOOD["_redirects"]}))[0][0])
-        self.assertIn("no built site", crt.check(Path(tempfile.mkdtemp()) / "absent")[0][0])
+        self.assertIn("no built site", crt.check(folder("redirects-") / "absent")[0][0])
 
     def test_the_cli_prints_a_positive_count_and_exits_by_verdict(self):
         good = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/check_redirect_targets.py"), "--public", str(tree(GOOD))],

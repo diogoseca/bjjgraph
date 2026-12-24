@@ -169,11 +169,6 @@ kbd{padding: 3px 5px;border: 1px solid rgba(150,170,210,0.17);border-radius: 4px
 .ng-coach h2{margin: 7px 0 5px;font: 700 20px/1.15 "Space Grotesk",sans-serif;}
 .ng-coach p{color: #92a0ba;font-size: 10px;line-height: 1.5;}
 .ng-coach button{width: 100%;padding: 9px;border-radius: 8px;}
-.ng-tut{position: absolute;top: 70px;left: 50%;z-index: 9;display: grid;grid-template-columns: auto 1fr;gap: 7px;min-width: 260px;padding: 8px 10px;transform: translateX(-50%);border: 1px solid rgba(120,159,255,0.2);border-radius: 10px;background: rgba(19,23,40,0.84);backdrop-filter: blur(8px);pointer-events: none;}
-.ng-tut > span{display: grid;place-items: center;width: 22px;height: 22px;border-radius: 50%;color: #11172d;background: #8ba7e9;font-size: 9px;font-weight: 800;}
-.ng-tut small,.ng-tut b{display: block;font-size: 7px;}
-.ng-tut small{color: #6d7a94;letter-spacing: 0.08em;}
-.ng-tut .progress{grid-column: 1 / -1;}
 .panic-card{position: absolute;bottom: 64px;left: 18px;z-index: 18;width: min(236px,calc(100% - 36px));padding: 11px 12px 12px;border: 1px solid rgba(255,110,110,0.4);border-radius: 11px;color: #f2dede;background: rgba(52,22,24,0.9);backdrop-filter: blur(6px);pointer-events: auto;}
 .panic-card small{color: #ff9c9c;font-size: 8px;font-weight: 800;letter-spacing: 0.12em;}
 .panic-card p{font-size: 10px;line-height: 1.45;}
@@ -315,7 +310,6 @@ kbd{padding: 3px 5px;border: 1px solid rgba(150,170,210,0.17);border-radius: 4px
 
 @container (max-width: 560px){.side-panel.left,.side-panel.right{width: 80%;}
 .ng-coach{right: 10px;bottom: 206px;width: calc(100% - 20px);}
-.ng-tut{display: none;}
 .option-sheet{right: 10px;bottom: 10px;width: calc(100% - 20px);max-height: 72%;}
 .dossier:not(.is-mobile){top: 10px;width: calc(100% - 20px);max-height: 70%;}
 .dossier.is-node-mode.dossier--position,.dossier.is-node-mode.dossier--transition,.dossier.is-node-mode.dossier--submission{top: 0;right: 0;left: 0;display: block;width: 100%;max-width: none;max-height: 70%;aspect-ratio: auto;padding: 14px;transform: none;border: 1px solid rgba(150,170,210,0.2);border-radius: 0 0 16px 16px;background: radial-gradient(circle at 50% 0,rgba(52,65,104,0.25),rgba(17,20,34,0.98) 55%);box-shadow: 0 16px 60px rgba(0,0,0,0.5);}

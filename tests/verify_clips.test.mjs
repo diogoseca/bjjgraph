@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const root = fileURLToPath(new URL("../", import.meta.url));
 test("clip reports are read-only, paced, complete-or-red, and durable on failure", () => {
   const result = spawnSync("python3", ["-B", "tests/verify_clips_test.py"], {
-    cwd: root, encoding: "utf8", timeout: 30000,
+    cwd: root, encoding: "utf8", timeout: 120000,   // (for a hang: the fixtures take 6 s, and took 14 at a load of 57)
   });
   assert.equal(result.status, 0, result.stdout + result.stderr);
   const coverage = result.stdout.match(/verify_clips fixture coverage: (\d+) tests, (\d+) skipped/);

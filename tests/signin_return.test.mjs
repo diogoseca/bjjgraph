@@ -40,6 +40,9 @@
 //   `live()` returns the bound instance unchecked / a held one counts as live → 21, 24 (each)
 //   an older tab moved (no `performance.timeOrigin` check)            → 5
 //   the page given to the taker when none is live (`live || this`)    → 24
+// v1.424.3: the wait of cases 18-25 is for the note's taking, not 30 ms. With the lock's timer 60 ms late nine cases of the old wait were red
+// on a correct app and none is now; six of the round-3 forms above were run again, each red at its cases (the first with its
+// `live &&` kept, so 24 is the last one's). Case 25 is red with the wait bounded at 30 ms again.
 //   ONLY THE BROWSER CAN KILL, in e2e/journeys/signin-return.spec.ts (a rebuilt bundle each): boot's own `_openReturn()`
 //   call removed → its tests 1 and 2; the note written without the page → 1, 2 and 3; the choices never offered → 1 and 2 (in
 //   round 1 and again in round 2); the guest's own stamps carried → 1 and 2.
@@ -296,19 +299,25 @@ test("17. one boot counts once (`ngBoots`): the page the tab owes opens as this 
 // The order the reader forced: tab B (born after the press) is a guest when it hears SIGNED_IN; the switch mounts the account's
 // instance, whose boot reaches its `_openReturn` before the Web Lock grants the old listener's take. A browser with Web Locks
 // is stood in by a lock granted 5 ms late (node has none, so every other case takes the note at once).
-const lateLock = async (run) => {
+const lateLock = async (run, late = 5) => {
   const was = Object.getOwnPropertyDescriptor(globalThis, "navigator");
-  Object.defineProperty(globalThis, "navigator", { configurable: true, writable: true, value: { locks: { request: (k, cb) => new Promise((r) => setTimeout(r, 5)).then(cb) } } });
+  Object.defineProperty(globalThis, "navigator", { configurable: true, writable: true, value: { locks: { request: (k, cb) => new Promise((r) => setTimeout(r, late)).then(cb) } } });
   try { return await run(); } finally { if (was) Object.defineProperty(globalThis, "navigator", was); else delete globalThis.navigator; }
 };
-const settle = () => new Promise((r) => setTimeout(r, 30));
+/** Until the tab has counted its sign-in: the take runs whole in the turn that counts it (`_signinCompleted`). It waited a fixed 30 ms until
+ *  v1.424.3, and a machine that stood still for 60 ms had not granted the lock by then: nine cases red on a correct app. Bounded: a note
+ *  that is never taken returns, and is red at the caller's own premise. Then a few turns, for whatever the take set off. */
+const noteTaken = async (t, bound = 5000) => {
+  for (const end = Date.now() + bound; t.completed() < 1 && Date.now() < end;) await new Promise((r) => setTimeout(r, 2));
+  for (let i = 0; i < 6; i++) await new Promise((r) => setImmediate(r));
+};
 /** a LATER boot of the same document at the front door: Back to "/" (Quartz remounts the app) or a sign-out (the guest's instance) */
 const LATER = {
   "Back to the front door": async (t) => { globalThis.history.pushState({}, "", "/Positions/Side-Control/Top"); globalThis.history.pushState({}, "", "/"); t.get().destroy(); await t.boot(); t.graph(); },
   "a sign-out at the front door": async (t) => { globalThis.history.pushState({}, "", "/"); t.setIdentity(null); t.get()._clearAuthUser(); for (let i = 0; i < 4; i++) await new Promise((r) => setImmediate(r)); t.graph(); },
 };
 /** tab B at `at`, the switch, then the account's boot BEFORE the locked take (`order` "boot first"), or after it ("take first") */
-async function switched(at, { order = "boot first", hold = false, graph = true } = {}) {
+async function switched(at, { order = "boot first", hold = false, graph = true, late } = {}) {
   const p = await pressed("/Positions/Mount/Top"), t = tab(at, { mem: p.mem }), seen = {};
   await lateLock(() => t.inTab(async () => {
     await t.boot(); const guest = t.graph(); await guest._initAuth();
@@ -317,11 +326,11 @@ async function switched(at, { order = "boot first", hold = false, graph = true }
     assert.ok(guest.__ngDestroyed && account !== guest, "premise: the guest's instance is gone, the account's is live");
     if (hold) account._progressHeld = true;   // as the host's own hold does (`invalidate`): no instance is live
     if (order === "boot first") t.graph();
-    await settle();                           // the lock is granted: the destroyed guest's listener takes the note
+    await noteTaken(t);                       // the lock is granted: the destroyed guest's listener takes the note
     assert.equal(t.completed(), 1, "premise: the note was taken, and counted");
     if (order === "take first" && graph) t.graph();
     seen.taken = [t.address(), t.opened.map((o) => o.path)]; seen.account = account;
-  }));
+  }), late);
   return { t, seen };
 }
 
@@ -385,4 +394,9 @@ test("24. the instance that takes the note is itself held (so none is live), its
     t.graph();
   });
   assert.deepEqual([t.address(), t.opened], ["/", []]);
+});
+
+test("25. the lock granted 80 ms late, as on a busy machine: the note is waited for, not a length of time", async () => {
+  const { seen } = await switched("/", { late: 80 });
+  assert.deepEqual(seen.taken, ["/Positions/Mount/Top", ["/Positions/Mount/Top"]], "taken and opened, however late the lock");
 });

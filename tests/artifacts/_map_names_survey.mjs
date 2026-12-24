@@ -286,7 +286,7 @@ async function boot(browser, vp) {
   })
   await page.goto(BASE + "/?ngb=1", { waitUntil: "commit" })
   await page.waitForFunction(() => { const a = window.__neural; return !!(a && a.nodes && a.nodes.length && typeof a.advance === "function" && a.flashcards && a.flashcards.decks) }, null, { timeout: 120000 })
-  await page.evaluate(() => { const a = window.__neural; if (a.TUTORIAL) { a.tut = { done: {} }; for (const s of a.TUTORIAL) a.tut.done[s.id] = 1; a._syncWhiteChallengeCompatibility(Date.now()); a.tutHidden = true; a.renderTutorial() } })
+  await page.evaluate(() => { const a = window.__neural; if (a.TUTORIAL) { a.tut = { done: {} }; for (const s of a.TUTORIAL) a.tut.done[s.id] = 1; a._syncWhiteChallengeCompatibility(Date.now()) } })
   return { ctx, page, errors }
 }
 

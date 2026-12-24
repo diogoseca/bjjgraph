@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { foldPractice, journey, masterListSeam } from "../dsl"
+import { heldReward, foldPractice, journey, masterListSeam } from "../dsl"
 
 /**
  * THE CORRIDOR'S REACH IN MASTER THE GAME (v1.287.0, SET1 slice B; PATH-R1, the independent read of #430, 17 Nov).
@@ -155,6 +155,7 @@ for (const touch of [false, true]) {
           }
         }
         await page.evaluate(() => (window as W).__neural.queueChallengeReward("coin", "frame-job"))
+        await heldReward(page)
         await press(page, "[data-reward-collection]", "View Collection", touch)
         const shelf = "[data-practice-page] [data-rewards-shelf]"
         await page.waitForTimeout(400)

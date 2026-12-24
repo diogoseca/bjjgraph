@@ -99,7 +99,7 @@ test.describe("White Challenges", () => {
     await j.land("Mount Top");
     // the owner's call: "let's also remove the learning card." The persistent cue is gone at
     // every point of the session; challenge evidence still accrues (journey 1) and the pane's
-    // Challenges tab is the surface. renderChallengeCue survives only as a remover.
+    // Challenges tab is the surface.
     await expect(page.locator("[data-challenge-cue]")).toHaveCount(0);
     await expect(page.locator(".ng-tut")).toHaveCount(0);
     await j.advance(5000);

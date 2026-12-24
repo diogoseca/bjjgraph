@@ -318,11 +318,12 @@ function ngGameplanRelate(rows, ranking, decks) {
 // `owed` lists those cards; any new card of the same deck rides along), a row of new cards only is a new row. "Keep practising
 // · more new cards" keeps the comparison's ranking when the player ran one, and otherwise, since PLAN2, the value order's own
 // price (`ngGameplanWorthPool`); until then the weak spots'.
+const ngByValue = (p) => /^(ok|first)$/.test(p.value?.status);   // new things by value, all of it in or the first price alone
 function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, reviewed, ranking, comparison, order, movesToday = 0 }) {
   const card = (n) => n + (n === 1 ? " card" : " cards");
   // THE VALUE ORDER (v1.340.0): when new things came by value, the words say so; when it could not be priced (FLOW cold), the
   // order was traffic and the words are the ones before
-  const byValue = order.value?.status === "ok";
+  const byValue = ngByValue(order);
   const rows = order.rows.map((r) => ({ ...r, kind: r.owed.length ? "due" : "new",
     reason: !r.owed.length ? (byValue ? NG_GAMEPLAN_NEW
       : "New cards, picked for how often this comes up in your rolls.") : r.count > r.owed.length
@@ -426,7 +427,7 @@ export function ngGameplanLines(plan, live, key) {
   const fresh = plan.newCards - extra - path;
   return { heading: !row ? "Master the game" : placed(row) ? name(row.seat) + " \u00b7 position " + (row.visit + 1) + " of " + n : lesson(row) ? "Belt lessons" : place(row) ? name(row.seat || row.key) + (row.owed?.length ? "" : " \u00b7 free review") : "More new cards",
     count: n + (n === 1 ? " position" : " positions") + ": " + (live.dueCards ? cards(live.dueCards) + " to review \u00b7 " : "") +
-      (fresh ? fresh + (plan.value?.status === "ok" ? " new, by how much and how often " + (fresh === 1 ? "it helps" : "they help") : " new, by how often they come up in your rolls")
+      (fresh ? fresh + (ngByValue(plan) ? " new, by how much and how often " + (fresh === 1 ? "it helps" : "they help") : " new, by how often they come up in your rolls")
         : "new cards come when nothing is due") +
       // (PLAN2: rows "More new cards" added by value say so, as its button does; "weakest first" there was false from v1.398.0)
       (extra ? "; " + extra + " more new, " + ((plan.moreFrom === "worth" && plan.moreText) || (plan.status === "weak-spots" ? "weakest first" : "ranked by your study comparison")) : "") +
@@ -513,7 +514,7 @@ export function ngGameplanSummary(plan) {
   // spots", the partial status keeping its second sentence. A plan with no kept deck reads as it always did.
   const from = plan.status === "weak-spots" ? "comparison" : plan.newFrom;
   const source = plan.order === "worth" ? "Positions come in order of what is worth most: " + NG_GAMEPLAN_MOST +
-    (plan.value?.status === "ok" ? "; new ones by how much they help you win and how often they come up." : ".") : {
+    (ngByValue(plan) ? "; new ones by how much they help you win and how often they come up." : ".") : {
     "weak-spots": "New techniques are your weakest spots first.",
     ready: NG_GAMEPLAN_RANKED + ".",
     partial: NG_GAMEPLAN_RANKED + "." + NG_GAMEPLAN_PART,

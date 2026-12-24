@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey, recordDiff, masterListSeam, foldPractice } from "../dsl"
+import { heldReward, journey, recordDiff, masterListSeam, foldPractice } from "../dsl"
 import { boxes, place, tapAt } from "../beside-x"
 
 /**
@@ -241,7 +241,7 @@ async function rolled(page: Page, touch: boolean, opts: { settings?: Record<stri
   return { j, keys }
 }
 async function dismissReward(page: Page, touch: boolean) {
-  for (let i = 0; i < 4 && (await page.locator("[data-reward-close]").isVisible()); i++) {
+  for (let i = 0; i < 4 && (await heldReward(page)); i++) {
     await expect.poll(() => page.locator("[data-reward-close]").evaluate((el) => { let a = 1; for (let n: HTMLElement | null = el as HTMLElement; n; n = n.parentElement) a *= Number(getComputedStyle(n).opacity); return a }).catch(() => 1), { message: "the reward card is fully shown" }).toBeGreaterThan(0.99)
     await press(page, "[data-reward-close]", "put the earned reward away", touch)
     await page.waitForTimeout(150)

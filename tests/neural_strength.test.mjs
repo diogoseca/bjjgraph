@@ -81,7 +81,7 @@ test("only the three technique pairs change colour/value; every dealt hand stays
         a.playerRole = p.ty === "positions" ? p.role
           : p.role === "attacker" ? p.fromRole : p.fromRole === "top" ? "bottom" : "top";
         return a.optionsFor(p.idx).map(({ node, ...option }) => ({
-          ...option, id: node.id, chance: a.moveChance(node), edge: a.edgeMark({ node, ...option }),
+          ...option, id: node.id, chance: a.moveChance(node), edge: a.moveEdge({ node, ...option }),
         }));
       });
       if (p.ty === "positions") assert.ok(hands[1].length > 0, `${frame}:${p.id} dealt no cards`);

@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 
 /**
  * U261 a (owner, 2026-12-07): "on a phone the current name is 22.5 px when it fits the screen, else 18 px". The fit is
@@ -31,7 +31,7 @@ const CASES: [number, string, number][] = [[390, MOUNT, 22.5], [390, RDLR, 22.5]
 const settle = async (page: Page, j: ReturnType<typeof journey>) => {
   await j.advance(6000)
   // the first visit's reward card stands over the band the place is framed in (its name is never written under a control)
-  const reward = await page.evaluate(() => { const b = document.querySelector("[data-reward-close]"), r = b?.getBoundingClientRect(); return r && r.width ? [r.left + r.width / 2, r.top + r.height / 2] as [number, number] : null })
+  const reward = await heldReward(page)
   if (reward) { await page.touchscreen.tap(...reward); await j.advance(600) }
   for (let i = 0; i < 4; i++) { await page.evaluate(() => document.body.getBoundingClientRect().top); await j.advance(400) }
 }

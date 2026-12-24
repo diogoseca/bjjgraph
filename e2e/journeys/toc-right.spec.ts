@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 
 /**
  * TOCR1 (owner, 2026-12-17: "move the toc right pls"). The article's contents list (`.ng-reader-toc`, the reader's index) stood in
@@ -145,6 +145,7 @@ for (const [w, h] of [[1440, 900], [1440, 560]] as [number, number][]) {
       // a reward notice (4.8 s, the top right corner): it stands left of the list, its right edge 12px short of it, both answering
       await page.evaluate(() => (window as any).__neural.queueChallengeReward("patch", "white-foundations"))
       await expect(page.locator(".ng-challenge-reward"), "premise: a notice is up").toBeVisible()
+      await heldReward(page)   // measured first, then pressed
       const n = await geo(page)
       expect(n.toc!.left - n.notice!.right, `the notice stands left of the list, 12px clear ${JSON.stringify(n)}`).toBeCloseTo(12, 0)
       await besideTheColumn(page, "with a reward notice up")

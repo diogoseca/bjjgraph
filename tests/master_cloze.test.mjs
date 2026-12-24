@@ -27,7 +27,7 @@
 // the last line of "a 'Did not' on a move you knew…", "Undo restores the number exactly") and mutants L2-10, L2-11, L2-15.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ngClozeLeads, ngClozeAsk, ngClozeLeadsOf, ngClozeWay } from "../neural/src/master-cloze.src.js";
+import { ngClozeLeads, ngClozeAsk, ngClozeLeadsOf, ngClozeLeft, ngClozeWay } from "../neural/src/master-cloze.src.js";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ngKnowledgeScheduleRow } from "../neural/src/knowledge-profile.src.js";
@@ -144,6 +144,47 @@ test("six answers are six of the day's 20, by the plan's own rule; never on Mult
   assert.equal(a._movesToday(), G.ngGameplanMovesToday(a.moves, D));
   const get = a.get; a.get = (k, d) => (k === "mcMode" ? "mc" : get(k, d));
   assert.equal(a.practiceToday().done, 1, "Multiple choice: the plan asks no moves, so the day counts none (ruling 6)");
+});
+
+// ── the ruleset changed in mid-session (v1.424.5): the plan was made in the other one ──
+// every move dealt at its seat in gi and not in no-gi, as the rating's game has them, with the place it is asked at
+function giOnly(a) {
+  const out = [], game = (f) => { a._giMode = f; if (a._rebuildRulesetMask) a._rebuildRulesetMask(); const g = a._ratingGame(f); a._practiceSeats(g); return { seats: g.seats, at: a._practiceSeatsAt.mseats }; };
+  const no = game("nogi"), gi = game("gi"), dealt = (g, st, mv) => typeof g.seats.get(st)?.get(mv) === "number";
+  for (const [st, hand] of gi.seats) for (const mv of hand.keys()) if (gi.at[st] && dealt(gi, st, mv) && !dealt(no, st, mv)) out.push({ id: "m:" + st + ":" + mv, key: st, move: mv, seat: gi.at[st] });
+  return { out, flip: (f) => game(f) };
+}
+test("a plan made in gi, played in no-gi: a place asks only the moves no-gi deals there, the day's own and the owed ones alike", () => {
+  const { a } = app(), { out, flip } = giOnly(a), seats = [...new Set(out.map((m) => m.seat))];
+  assert.ok(out.length >= 10 && seats.length >= 5, `premise: ${out.length} moves at ${seats.length} places are gi's alone`);
+  const seat = seats[0], only = out.filter((m) => m.seat === seat), st = only[0].key, gi = a._ratingGame("gi").seats.get(st);
+  const both = [...gi.keys()].map((mv) => ({ id: "m:" + st + ":" + mv, key: st, move: mv, seat })).filter((m) => typeof gi.get(m.move) === "number" && !out.some((o) => o.id === m.id))[0];
+  assert.ok(both, "premise: the place has a move both rulesets deal");
+  const ids = (s, k = seat) => ngClozeLeft(a, s, k).map((m) => m.id), day = (moves) => ({ plan: { order: "worth", moves }, owedMoves: new Map() });
+  assert.deepEqual(ids(day([only[0], both])), [only[0].id, both.id], "in gi: both, as planned");
+  flip("nogi");
+  assert.deepEqual(ids(day([only[0], both])), [both.id], "the day's own: the one no-gi deals");
+  for (const k of seats) assert.deepEqual(ids(day(out.filter((m) => m.seat === k)), k), [], `${k}: nothing left to ask, so no card, no lit ›`);
+  assert.deepEqual(ids({ plan: { order: "worth", moves: [only[0]] }, owedMoves: new Map([[seat, [only[0], both]]]) }), [both.id], "what the place owes beyond the day, the same");
+  flip("gi");
+  assert.deepEqual(ids(day([only[0], both])), [only[0].id, both.id], "back in gi: asked again");
+  a.moves = { [st]: { [both.move]: [a._epochDay() + 9, 9, a._epochDay(), 1, 9, 9] } };
+  assert.deepEqual(ids(day([only[0], both])), [only[0].id], "answered today, wherever: not asked again");
+});
+test("a plan made in gi, played in no-gi: a move no-gi does not deal does not hold the day's end back; one it deals does", () => {
+  const { a } = app(), { out, flip } = giOnly(a), m = out[0], end = (moves) => {
+    const cards = [], s = { plan: { moves }, completion: { appendChild: (c) => cards.push(c) } };
+    Object.assign(a, { _session: s, drillListRef: { current: { querySelector: () => null } }, _paintGameStudyPanel() {}, _sessionDoneCard: () => "the end card",
+      _gameplanProgress: () => ({ complete: true, total: 3, rows: [], newDebt: [], blocked: [] }) });
+    a._paintGameplanProgress(s); return cards.length;
+  };
+  assert.equal(end([m]), 0, "in gi the move is still to be asked: no end card");
+  assert.equal(end([]), 1, "the control: no move in the day, every card answered");
+  flip("nogi");
+  assert.equal(end([m]), 1, "in no-gi it can never be asked: the day has ended");
+  const g = a._ratingGame("nogi").seats, st = [...g.keys()].find((k) => a._practiceSeatsAt.mseats[k] && [...g.get(k).values()].some((w) => typeof w === "number"));
+  const mv = [...g.get(st)].find(([, w]) => typeof w === "number")[0];
+  assert.equal(end([m, { id: "m:" + st + ":" + mv, key: st, move: mv, seat: a._practiceSeatsAt.mseats[st] }]), 0, "a move no-gi deals, not answered today: not yet");
 });
 
 // ── L2-R1 (the reader of PR #438 and the orchestrator's rulings, 18 Nov 2026) ──

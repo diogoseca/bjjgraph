@@ -43,7 +43,7 @@ async function open(browser: Browser, viewport: { width: number; height: number 
   })
   await page.goto(path, { waitUntil: "commit" })
   await page.waitForFunction(() => { const a = (window as unknown as W).__neural; return !!(a && a._fr && a.nodes?.length > 1000 && a.introDone && a.focusIdx >= 0) }, null, { timeout: 120_000 })
-  await quiet(page)   // the hand settled
+  await quiet(page, true)   // the hand settled
   await page.keyboard.press("Shift")   // a touch of the page: the 45 s start here
   return page
 }
@@ -58,7 +58,8 @@ async function paintByWay(page: Page) {
   await quiet(page)
 }
 /** the map asleep, and no frame of it for 300 ms: what is painted after this the lights' own loop paints */
-const quiet = (page: Page) => expect.poll(() => page.evaluate(() => { const a = (window as unknown as W).__neural, d = a._fr.drawn; if (a._zz == null || a.__d !== d) { a.__d = d; a.__q = performance.now(); return 0 } return performance.now() - a.__q }), { message: "the map falls asleep, lights or not", timeout: 60_000, intervals: [100] }).toBeGreaterThan(300)
+// (`lit`: the last touch stays new, so the lights go on while the map is waited for. They rest 45 s after it, and a map they had kept awake slept then, inside this wait: v1.424.3)
+const quiet = (page: Page, lit = false) => expect.poll(() => page.evaluate((lit) => { const a = (window as unknown as W).__neural, d = a._fr.drawn; if (lit) a._touchT = a.now; if (a._zz == null || a.__d !== d) { a.__d = d; a.__q = performance.now(); return 0 } return performance.now() - a.__q }, lit), { message: "the map falls asleep, lights or not", timeout: 60_000, intervals: [100] }).toBeGreaterThan(300)
 
 /** the lights' own loop, called as the browser calls it, at each of `at` (seconds on the app's clock), and the layer's pixels
  *  read after each. For every way, where along its line its shapes stand (px from the place), read twice: `u`, where the app sets
@@ -170,7 +171,7 @@ async function marks(page: Page, why: string) {
 
 for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const) {
   test(`${name}: the lights run while the map sleeps, 30 pictures a second at most; at rest arrowheads at once, never an empty line; a key sets them off again`, async ({ browser }) => {
-    const page = await open(browser, viewport, SIDE); await quiet(page)
+    const page = await open(browser, viewport, SIDE); await quiet(page, true)
     // two seconds in which the lights ran and the map drew nothing: had the lights kept the map awake there would be none. (A
     // late change of the page draws a frame now and then, lights or not; so the first quiet stretch of five is taken)
     let run = await layer(page, 2000)

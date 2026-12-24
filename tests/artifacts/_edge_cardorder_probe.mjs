@@ -35,7 +35,7 @@ const out = await page.evaluate(() => {
         // of the CURRENT position, which is exactly the per-state handicap the baseline cancels
         try {
           hand = app.optionsFor(i) || []
-          ints = hand.map((o) => { const m = app.edgeMark(o); return m ? m.i : null }).filter((v) => v != null)
+          ints = hand.map((o) => { const v = app.moveEdge(o); return v == null ? null : Math.round(v) + 0 }).filter((v) => v != null)
         } catch (e) { hand = []; ints = [] }
         app.currentPos = savedPos; app.playerRole = savedRole
         if (hand.length < 2) continue

@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { barTakes, journey, masterListSeam } from "../dsl"
+import { heldReward, barTakes, journey, masterListSeam } from "../dsl"
 import { boxes, place, tapAt } from "../beside-x"
 
 /**
@@ -127,7 +127,7 @@ async function setup(page: Page, opts: { at?: string; live?: string; cards?: boo
   return j
 }
 async function dismissReward(page: Page, touch: boolean) {
-  for (let i = 0; i < 4 && (await page.locator("[data-reward-close]").isVisible()); i++) {
+  for (let i = 0; i < 4 && (await heldReward(page)); i++) {
     await press(page, "[data-reward-close]", "put the earned reward away", touch, false)
     await page.waitForTimeout(150)
   }

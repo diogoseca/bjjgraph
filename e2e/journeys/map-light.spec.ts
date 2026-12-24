@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 
 /**
  * THE LIGHT (L2b S1, v1.295.0): "the map shows where" (the owner's U202 a), first on Last rolls' "Show on the map".
@@ -110,7 +110,7 @@ async function press(page: Page, selector: string, what: string, touch: boolean)
   else await page.mouse.click(at.x, at.y)
 }
 async function dismissReward(page: Page, touch: boolean) {
-  for (let i = 0; i < 4 && (await page.locator("[data-reward-close]").isVisible()); i++) {
+  for (let i = 0; i < 4 && (await heldReward(page)); i++) {
     await press(page, "[data-reward-close]", "put the earned reward away", touch)
     await page.waitForTimeout(150)
   }

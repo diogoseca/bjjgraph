@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 
 // Capture belongs to the graph seat and survives dismissal of the question card.
 // The real mouse/touch paths below cover menu activation and saved-state changes;
@@ -26,7 +26,7 @@ for (const mobile of [false, true]) {
       // v1.280.0 (POSNAME): the position's own name, and the star beside its role, are never written under a control. The
       // reading arrival can mint White Foundations, whose phone card covers the node band (the name used to be drawn under
       // it, unreadable): dismissed here, as article-sections.spec.ts dismisses it
-      if (await page.locator("[data-reward-close]").isVisible()) await j.clickByMouse("[data-reward-close]")
+      await j.dismissReward()
       const nodes = await page.evaluate(() => {
         const a = (window as any).__neural
         return ["positions", "transitions", "submissions"].flatMap((ty) => {
@@ -75,7 +75,7 @@ for (const mobile of [false, true]) {
       await page.evaluate(() => document.body.getBoundingClientRect().top)
       await j.advance(2500) // finish the camera's continuous approach to the settled band
       // v1.280.0 (POSNAME): the White Foundations card covers the node band on a phone; dismissed as above
-      if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]"); await j.advance(600) }
+      if (await j.dismissReward()) await j.advance(600)
       await page.evaluate(() => (window as any).__neural.newList())
       await expect(page.locator("[data-seat-star]")).toHaveCount(1)
       // STALE SPEC (sections-claude, 2026-10-19): after the pane closes, the pointer rests
@@ -107,8 +107,7 @@ for (const mobile of [false, true]) {
       // camera has the state settled in that band by now (it used to be still on its way), so the
       // star sits under the toast (measured: elementFromPoint at its centre is the toast). Dismiss it
       // the way a player would; the claim here is the star's, not the toast's.
-      const rewardFirst = page.locator("[data-reward-close]")
-      if (await rewardFirst.isVisible()) await j.clickByMouse("[data-reward-close]", "dismiss the harness visitor's earned patch")
+      await j.dismissReward("dismiss the harness visitor's earned patch")
       await activate()
       await expect(page.locator("[data-list-picker]")).toBeVisible()
       await expect(star).toHaveAttribute("data-list-saved", "false")
@@ -116,8 +115,7 @@ for (const mobile of [false, true]) {
       await expect(star).toHaveAttribute("data-list-saved", "true")
       await expect(star.locator("svg")).toHaveAttribute("fill", "currentColor")
       await expect(star).toHaveCSS("color", "rgb(239, 198, 109)")
-      const rewardClose = page.locator("[data-reward-close]")
-      if (await rewardClose.isVisible()) await rewardClose.click()
+      if (await heldReward(page)) await page.locator("[data-reward-close]").click()
       await page.screenshot({ path: test.info().outputPath(`favorite-${mobile ? "phone" : "desktop"}.png`) })
 
       // D-338: Questions follows Videos and Moves, so its ✕ can start below the phone's fold.
@@ -188,7 +186,7 @@ for (const width of [1440, 1280, 1024]) {
       await j.boot("/Positions/Mount/Top")
       await expect(page.locator('[data-reader-ready="true"]')).toBeVisible({ timeout: 15000 })
       await j.advance(6500)
-      if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]"); await j.advance(600) }
+      if (await j.dismissReward()) await j.advance(600)
       await j.clickByMouse(".ng-logo", "open the learning panel")
       await j.advance(1500)
       await page.evaluate(() => document.body.getBoundingClientRect().top)
@@ -268,7 +266,7 @@ for (const v of [{ name: "1440x900 mouse", vp: { width: 1440, height: 900 }, tou
       await j.boot("/Positions/Mount/Top")
       await expect(page.locator('[data-reader-ready="true"]')).toBeVisible({ timeout: 15000 })
       await j.advance(6500); await j.readerLayoutSettled(); await j.advance(100)
-      if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]", "dismiss the earned patch"); await j.advance(600) }
+      if (await j.dismissReward("dismiss the earned patch")) await j.advance(600)
       expect(await page.evaluate(() => (window as any).__neural.paused), "a URL arrival holds the clock").toBe(true)
       const seat = await page.evaluate(() => (window as any).__neural.focusIdx)
       const sel = `[data-seat-star="${seat}"]`
@@ -359,7 +357,7 @@ test.describe("1440x900, a hovered pair's star and a resize", () => {
     await j.boot("/Positions/Mount/Top")
     await expect(page.locator('[data-reader-ready="true"]')).toBeVisible({ timeout: 15000 })
     await j.advance(6500); await j.readerLayoutSettled(); await j.advance(100)
-    if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]", "dismiss the earned patch"); await j.advance(600) }
+    if (await j.dismissReward("dismiss the earned patch")) await j.advance(600)
     return j
   }
   /** Non-seat pair orbs on the canvas, nearest the seat first, each where the app's own picker finds it. */

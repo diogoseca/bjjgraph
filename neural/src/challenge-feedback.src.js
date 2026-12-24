@@ -1,39 +1,4 @@
 const NG_CHALLENGE_FEEDBACK_METHODS = {
-  // ── THE CUE CARD IS RETIRED (v1.133.0, owner: "let's also remove the learning card. I don't
-  // think that's helping very much right now.") ── the persistent bottom-left "WHITE CHALLENGES ·
-  // Preview a move" card is gone: it congratulated arrival, occluded the phone's focus label (the
-  // repo's long-standing STILL OPEN collision), and trained newcomers to dismiss the one channel
-  // that talked to them. The challenge ENGINE is untouched — objectives still tick from beats and
-  // the pane's Challenges tab is the surface. This method survives as a REMOVER so every existing
-  // call site stays harmless and a live profile's mounted cue is cleaned up on the next call.
-  renderChallengeCue() {
-    if (!this._tutEl) return;
-    try {
-      this._tutEl.remove();
-    } catch (e) {}
-    this._tutEl = null;
-  },
-  renderTutorial() {
-    this.renderChallengeCue();
-  },
-
-  acknowledgeChallenge(id) {
-    const definition = NG_CHALLENGE_BY_ID[id];
-    if (
-      !definition ||
-      definition.hidden ||
-      definition.track !== this._frontierBeltId()
-    ) {
-      this.renderChallengeCue();
-      return;
-    }
-    clearTimeout(this._challengeCueTimer);
-    this.renderChallengeCue();
-    this._challengeCueTimer = setTimeout(() => {
-      this.renderChallengeCue();
-    }, 2800);
-  },
-
   queueChallengeReward(kind, id) {
     this._challengeRewardQueue = this._challengeRewardQueue || [];
     this._challengeRewardQueue.push({ kind, id });

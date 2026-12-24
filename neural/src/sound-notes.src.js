@@ -14,7 +14,6 @@ const NG_SOUND_NOTES = {
   impact_success: { label: "Synapse connected", group: "Decision", durationMs: 620, context: "A move or outcome resolves successfully.", character: "A crystalline connection opens upward across the field." },
   impact_fail: { label: "Synapse dropped", group: "Decision", durationMs: 480, context: "A move fails or is countered.", character: "A muted neural fold sinks into a low filtered tail." },
   expiry_warning: { label: "Window closing", group: "Decision", durationMs: 160, context: "The decision timer enters its final seconds.", character: "A dry radar pulse signals urgency without alarm." },
-  hesitated: { label: "Initiative lost", group: "Decision", durationMs: 260, context: "The decision window expires. You froze, so the opponent takes the exchange.", character: "A compact targeting chirp closes the hand — the turn is no longer yours." },
   stakes: { label: "Opponent acquired", group: "Defense", durationMs: 720, context: "A ranked opponent and match stakes are introduced.", character: "A distant dual-tone scan establishes tension." },
   opponent_attack: { label: "Threat inbound", group: "Defense", durationMs: 520, context: "The opponent commits to an attack.", character: "A low directional warning crosses toward the player." },
   defend_start: { label: "Shield charging", group: "Defense", durationMs: 680, context: "A submission defense sequence opens.", character: "A rising protective field gathers around a deep pulse." },
