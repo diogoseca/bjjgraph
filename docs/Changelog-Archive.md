@@ -29295,3 +29295,20 @@ Until the list is opened again the days never go up. The rating is read when the
 **Payload.** The rule added 1,102 B to `gameplan.js`, more than the 361 B left under the later downloads' ceiling. So the same module was made smaller where it held a thing twice: the mastery read, the id map (built up to five times a plan), the "related" loop, four long phrases, long null checks, and a research switch nothing used (`spread`). Nothing it does changes. Against v1.422.0: first download 401,350 → 401,399 B gzip (+49; the line is 404,000); the later downloads 597,309 → 597,172 B raw (-137: `gameplan.js` -385, `choice-values.js` +224 for the badge on a tie, `belt-art.js` +26, `settings-ui.js` -2), and their ceiling steps down to that, from 597,324. No other ceiling and no baseline moves.
 
 **What the day's plan costs to work out.** The whole warm-up of an empty record's plan, in processor time, against the module before it, 56 pairs in two runs: 2 to 3 in 100 less for a player who never rolls, 2 to 3 more for one who has rolled some, 5 more for one who has played 700 techniques and stood in 150 places. The number of solves is the same (5), and so is the longest task of the warm-up (18 ms at the middle on a phone slowed 4x, 38 at the most; the bound is 50).
+
+## v1.424.2 — Code nothing runs any more leaves the first download (24 Dec 2026)
+
+1,906 B gzip less in `neural.js` and `neural.css` (279,326 → 277,420). Nothing a player sees or can do changes. Each piece had a name that a search finds, which is why it stayed; each was shown to be unreachable by reading every place that writes the name.
+
+| piece | why nothing could reach it |
+|---|---|
+| 31 of the 36 functions on the `NGLists` global (614 B) | no shipped file reads the global; the browser specs read five of its names. The functions the bundle itself uses stay, without the global |
+| the "White Challenges" card at the bottom left: `renderTutorial`, `renderChallengeCue`, `acknowledgeChallenge`, `tutHidden`, `_tutEl`, `.ng-tut` | the class's `renderTutorial` was the only maker of the card, and a method of the same name in `challenge-feedback.src.js` replaced it as the script loaded (since v1.133.0) with one that only removed the card. The twenty objectives, their evidence and the reward notice are untouched |
+| `edgeMark`, `potColor`, `NG_EDGE_SAT`, `movePotential` | the printed corner number, its colours and the escape tray's old one; the cards print the win chance. `moveEdge`, which ranks the ties, stays |
+| `updateDrillCount` and three refs of the account menu | no element of the template carries the refs, so each write went to nothing |
+| the words beside the capture star (`data-list-label`) | nothing has written the attribute since v1.102.1 |
+| the sound of `hesitated` | the event stopped with the hand's clock (v1.133.0) |
+
+**What the specs read instead.** Four specs and one unit file asked `edgeMark` for the integer; they round `moveEdge` themselves now, the same rounding. One assertion went: that `edgeMark` is null where `moveEdge` is null, because there is no mark left to be null; the line above it (`moveEdge` is null, never 0) stays. The harness no longer hides a card that cannot appear.
+
+**So that it does not come back:** `tests/unused_code.test.mjs` fails on a class method that another file replaces at load, on a ref no element carries, and on a name of `NGLists` no spec reads. A mutant of each turns its own test red, and all three are red on v1.423.0.

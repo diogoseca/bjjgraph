@@ -430,11 +430,6 @@ const NG_START_FROM = [
   ["random", "Anywhere", "A random position each roll, top or bottom, so the whole graph gets trained \u2014 the default."],
   ["weak", "My weak spots", "Each roll opens on a spot your game leaks from \u2014 the position and the seat \u2014 weighted toward the biggest leak, so you drill what is actually costing you."],
 ];
-// EDGE saturates its palette at |15|, not `potColor`'s default 45. MEASURED over all 1246 emitted
-// (state,move) pairs: p5 −14 · median 0 · p95 +12, and 93.3% inside ±15 — so on the 45 scale the
-// whole hand renders one indistinguishable grey-blue and the colour channel says nothing. Same
-// palette, same deadband, different domain: `potColor`'s own callers are untouched (v1.118.0).
-const NG_EDGE_SAT = 15;
 // ── THE HAND IS NO LONGER CAPPED (v1.123.0, owner: "show all, fold the overflow") ────────────
 // `NG_HAND_CAP = 10` and `_capHand`'s category floor are GONE. The hand is the player's entire
 // action space for the turn, so a display cap was always a cap on the game, and the floor only
@@ -576,7 +571,6 @@ class Component extends DCLogic {
   drillHeadRef = React.createRef();
   drillListRef = React.createRef();
   drillFootRef = React.createRef();
-  drillCountRef = React.createRef();
   shareCueRef = React.createRef(); // the standalone share-cue control (v1.99.0 — the pill is gone)
   legendRef = React.createRef();
   accountRef = React.createRef();
@@ -584,13 +578,10 @@ class Component extends DCLogic {
   acctCtaRef = React.createRef();
   goalSlabRef = React.createRef();   // the drawer foot's goal slab (v1.401.0): `[data-goal-slab]`, the old Master the game row's handles
   mapYouRef = React.createRef();     // the map's bottom-left player and play (v1.401.0): `[data-map-you]`, the index's `[data-map-foot]`
-  acctCloseRef = React.createRef();
-  acctSpacerRef = React.createRef();
-  menuRef = React.createRef();
   modalRef = React.createRef();
   modalCardRef = React.createRef();
   // the merged learning pane IS the drill pane — explorerRef stays as an alias so every
-  // display-based open-check (incl. renderChallengeCue's) reads the one real element
+  // display-based open-check reads the one real element
   explorerRef = this.drillRef;
   // how long a focus flight OWNS the camera (see holdCamera). Long enough to read a lit class on
   // a phone, short enough that the roll's follow-cam is never held hostage.
@@ -648,7 +639,7 @@ class Component extends DCLogic {
       canvasRef: this.canvasRef, wrapRef: this.wrapRef, loaderRef: this.loaderRef,
       evRef: this.evRef, evKickerRef: this.evKickerRef, evTextRef: this.evTextRef,
       optionsRef: this.optionsRef, fxRef: this.fxRef,
-      drillRef: this.drillRef, drillHeadRef: this.drillHeadRef, drillListRef: this.drillListRef, drillFootRef: this.drillFootRef, drillCountRef: this.drillCountRef,
+      drillRef: this.drillRef, drillHeadRef: this.drillHeadRef, drillListRef: this.drillListRef, drillFootRef: this.drillFootRef,
       shareCueRef: this.shareCueRef,
       closeDeck: () => this.setDeckOpen(false), drawerHome: () => this.drawerHome(), openSignup: () => this._badgeCta(), openJoin: () => this._saveLineSave(),
       accountRef: this.accountRef, acctChipRef: this.acctChipRef, acctCtaRef: this.acctCtaRef, ghChipRef: this.ghChipRef,
@@ -724,10 +715,8 @@ class Component extends DCLogic {
     try { if (this.sound && this.sound.destroy) this.sound.destroy(); } catch (e) {} // close AudioContext, stop voices, drop listeners
     clearInterval(this._gameplanClock); clearTimeout(this._gameplanRefresh); clearTimeout(this._sessionAdvance);
     if (this._gameplanVisible) document.removeEventListener("visibilitychange", this._gameplanVisible);
-    clearTimeout(this._challengeCueTimer);
     clearTimeout(this._challengeRewardTimer);
     try { if (this._challengeRewardEl) this._challengeRewardEl.remove(); } catch (e) {}
-    try { if (this._tutEl) this._tutEl.remove(); } catch (e) {}
     if (this._mcAdvT) { clearTimeout(this._mcAdvT); this._mcAdvT = null; }
     if (this._onPageHide) window.removeEventListener("pagehide", this._onPageHide);
     if (this._onVisHide) document.removeEventListener("visibilitychange", this._onVisHide);
@@ -2508,8 +2497,8 @@ class Component extends DCLogic {
       // `siteDeg` is the degree the HUB had — the pair's two halves less their tie — and it is
       // 1467/1467 exact against production. `deg` is the member's own share and belongs to
       // geometry (it is what makes an attacker orb bigger than its defender); anything asking
-      // "how many follow-ups does this STATE open" — `movePotential`'s `onward` — must ask this
-      // instead, or the split would halve a number the escape tray prints.
+      // "how many follow-ups does this STATE open" must ask this
+      // instead, or the split would halve the answer.
       n.siteDeg = n.pi >= 0 ? Math.max(1, n.deg + nodes[n.pi].deg - 2) : n.deg;
       n.rSite = n.pi >= 0 ? 2.0 + Math.min(5.5, Math.sqrt(n.siteDeg) * 0.62) : n.r;
       // UNDERWORLD TONE, baked once (v1.113.2). LUMINANCE ONLY — each member already carries its
@@ -3462,7 +3451,7 @@ class Component extends DCLogic {
   // prep and the figure is v1.255.2's to the bit (tests/moves_account_safety.test.mjs, exact). IT CAN DROP AGAIN, unlike a
   // flashcard's credit: known means the LAST answer was a Yes, so "Still got it? No" takes the move's +0.15, its share
   // of the seat, and its gold back until the next Yes (e2e/journeys/moves-mastery.spec.ts). The copy that prints
-  // these figures prints totals (`updateDrillCount`, the drill header and its done line, the card's practice lines),
+  // these figures prints totals (the drill header and its done line, the card's practice lines),
   // never a nominal step, so it reads the true figure with the moves in it.
   mastery(key) { return key ? ngKnowledgeMastery(this._knowCount(key)) : 0; }
   _knowCount(key) {
@@ -4196,12 +4185,6 @@ class Component extends DCLogic {
     head.querySelector(".ngBack").addEventListener("click", () => this._paneBack()); // ‹ Back returns to the tab the study came from (`_paneBack`)
     { const b = head.querySelector(".ngBack"); if (b) { b.addEventListener("mouseenter", () => { b.style.background = "rgba(255,255,255,.09)"; b.style.color = "#eef1f6"; }); b.addEventListener("mouseleave", () => { b.style.background = "rgba(255,255,255,.05)"; b.style.color = "#aeb9d2"; }); } }
   }
-  updateDrillCount() {
-    const el = this.drillCountRef.current;
-    const e = this.drillEntries && this.drillEntries[this.activeDrill];
-    const bonus = e ? Math.round(this.stateBonus(e.info.key) * 100) : 0;
-    if (el) el.textContent = bonus > 0 ? "+" + bonus + "% odds" : "";
-  }
   drillBtn(label, primary) {
     const b = document.createElement("button");
     b.textContent = label;
@@ -4372,9 +4355,7 @@ class Component extends DCLogic {
       else this._systemMedia?.handle?.pause?.();
       if (keepList) { this._listFocusId = keepList; this.setFocusIdxSet(this.listIdxs(keepList), true); }
       this._learningViewsTracked = {};
-      const fallback = this._tutEl
-        ? this._tutEl.querySelector("[data-challenge-cue-open]")
-        : this.wrapRef.current && this.wrapRef.current.querySelector(".ng-logo");
+      const fallback = this.wrapRef.current && this.wrapRef.current.querySelector(".ng-logo");
       const restore =
         this._explorerReturnFocus && document.documentElement.contains(this._explorerReturnFocus)
           ? this._explorerReturnFocus
@@ -4405,7 +4386,6 @@ class Component extends DCLogic {
     // Landing surfaces share the wrap's stacking context with the pane. They remain readable
     // and interactive beside it; at narrow widths the pane covers the overlap naturally.
     if (open && !wasShown) this._declineLandQ("pane"); // studying instead of answering = declining (v1.134.0)
-    if (open !== wasShown && this.renderChallengeCue) this.renderChallengeCue(); // cue removal hook (the cue itself is retired)
     // today's numbers, fresh on every open: the dot, the guest's link and the slab's line (only the line: the slab's plan status
     // is `_paintTrain`'s, from the list's render and `_refreshGameplanUI`, so reopening on a study surface asks the planner nothing)
     // THE STAR COUNT IS ASKED FOR HERE, when the sidebar opens, and never before the person's first press on the page: boot opens
@@ -12715,26 +12695,19 @@ class Component extends DCLogic {
     const c = this._captureCopy(nodeId), on = c.on;
     // A GLYPH IS NOT A LABEL. The sheet's capture was described as "a 44px labelled target" while
     // its whole text was "+" and its only words were in a `title` — invisible on a phone, where
-    // there is no hover. Surfaces with room (data-list-label) say it in words; the cramped ones
-    // keep the glyph but carry a real accessible name, which a `title` is not.
-    // NB `data-list-label` has no writer anywhere in the tree — v1.102.1 moved the last labelled
-    // surface (the sheet) to the compact corner glyph — so this branch cannot render today. It is
-    // kept, and its words traded with the rest, so a revival cannot resurrect "Add to class": the
-    // "class" vocabulary was retired in v1.113.5 and share-mobile pins "a list".
-    const labelled = el.getAttribute("data-list-label") === "1";
+    // there is no hover. The glyph carries a real accessible name, which a `title` is not.
     // UNDER SVG, `font-size` IS INERT — the glyph is a box, not type. Three sites used to size
     // this control with `style.fontSize` (the base 13/17px plus the sheet's 16 and the land
     // corner's 15) and every one of them would have silently done nothing.
     const px = parseInt(el.getAttribute("data-list-glyph") || "12", 10) || 12;
     // REPARSE ONLY ON A REAL CHANGE. This painter runs for EVERY [data-list-add] on screen on
     // every list mutation, and Explore can hold a hundred rows — a textContent write was free,
-    // an innerHTML parse of an SVG is not. `on`, `px` and `labelled` are the glyph's only inputs
-    // and the last two are fixed at construction, so the key is complete.
-    const key = (on ? "1" : "0") + ":" + px + ":" + (labelled ? "1" : "0");
+    // an innerHTML parse of an SVG is not. `on` and `px` are the glyph's only inputs,
+    // and the second is fixed at construction, so the key is complete.
+    const key = (on ? "1" : "0") + ":" + px;
     if (el._ngGlyphKey !== key) {
       el._ngGlyphKey = key;
-      el.innerHTML = this._starHTML(on, px) +
-        (labelled ? '<span style="margin-left:6px;">' + (on ? "In a list" : "Add to a list") + "</span>" : "");
+      el.innerHTML = this._starHTML(on, px);
     }
     // TITLE IS THE *DESCRIPTION*, NOT A SECOND COPY OF THE NAME. With an aria-label present the
     // title computes as the accessible description, so `el.title = c.label` made NVDA/JAWS read
@@ -17091,7 +17064,6 @@ class Component extends DCLogic {
     // as a measurement (CLAUDE.md §6.6). `info.role` comes from the deck key itself (_entryForKey)
     // and is the only thing here that knows which half of the exchange these cards are about.
     this.setDrillHeader(info.fam, "Recall to sharpen your odds", bonus > 0 ? "+" + bonus + "%" : "", this.seatWord(info.cat, this.seatIsPrimary(info.role)), catCol);
-    this.updateDrillCount();
     list.innerHTML = "";
 
     const chipLabel = '<span style="font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#8094b4;">' + info.cat + '</span>';
@@ -19073,8 +19045,7 @@ class Component extends DCLogic {
     this._saveProgress();
     return { wrote: lines.map((l) => [l[1], l[2], l[5]]) };
   }
-  // repaint ONE dealt card's EDGE channel in place — corner number, glyph and clock bar, all three
-  // from the same `edgeMark`, so they cannot drift apart between a deal and a refresh.
+  // repaint ONE dealt threat card's odds in place
   _paintEdge(oc) {
     if (!oc || oc.esc || !oc.opt.threat) return;
     this._paintThreatValue(oc, this._choiceValues && this._choiceValues.snapshot());
@@ -21720,7 +21691,6 @@ class Component extends DCLogic {
           challenge_id: id,
           track_id: definition.track,
         });
-        if (this.acknowledgeChallenge) this.acknowledgeChallenge(id);
         if (definition.track === "white") {
           this.fx("tut_step", {
             id: definition.legacyId,
@@ -21758,15 +21728,6 @@ class Component extends DCLogic {
       this.track("neural_coin_earned", { coin_id: id });
       if (this.queueChallengeReward) this.queueChallengeReward("coin", id);
     }
-    if (
-      compatibilityChanged ||
-      advanced.completed.some(
-        (id) => NG_CHALLENGE_BY_ID[id] && NG_CHALLENGE_BY_ID[id].track === "white",
-      )
-    ) {
-      this.renderTutorial();
-    }
-    if (this.renderChallengeCue) this.renderChallengeCue();
     // THE CORRIDOR REPAINTS ON NEW EVIDENCE, where it lives (v1.287.0, SET1 slice B): the Path view did this here (a checkpoint
     // cleared, an objective's count, a crown); since the Path left the drawer the corridor is Master the game's, so it is that
     // view's corridor that repaints, after any press in flight (`_afterPress`, FGD13: a repaint between a press and its release
@@ -21779,34 +21740,8 @@ class Component extends DCLogic {
   restartTutorial() {
     this.tut = { done: {} };
     this.challenges = ngResetWhiteChallenges(this.challenges);
-    this.tutHidden = false;
     try { localStorage.removeItem(this._progressLocalKey("coached")); } catch (e) {} // the coach is gone; still clear its legacy marker
     this._saveProgress();
-    this.renderTutorial();
-  }
-  renderTutorial() {
-    const cur = this.tutCurrent();
-    const drop = () => { if (this._tutEl) { try { this._tutEl.remove(); } catch (e) {} this._tutEl = null; } };
-    if (!cur || this.tutHidden) { drop(); return; }
-    let el = this._tutEl;
-    if (!el) {
-      el = document.createElement("div");
-      el.className = "ng-tut";
-      el.setAttribute("data-tut", "1");
-      (this.__ngRoot || document.body).appendChild(el);
-      this._tutEl = el;
-    }
-    const n = this.tutDoneCount(), of = this.TUTORIAL.length;
-    el.setAttribute("data-tut-step", cur.id);
-    el.innerHTML =
-      '<div style="display:flex;align-items:center;gap:8px;margin-bottom:5px;">' +
-        '<span style="font-size:9px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:#7ee0a8;">White Challenges</span>' +
-        '<span data-tut-count style="font-size:9.5px;font-weight:800;color:#9ab0e0;font-family:\'Space Grotesk\',sans-serif;">' + n + '/' + of + '</span>' +
-        '<span style="flex:1;height:3px;border-radius:2px;background:rgba(150,170,210,.18);overflow:hidden;"><span style="display:block;height:100%;width:' + Math.round((n / of) * 100) + '%;background:#7ee0a8;"></span></span>' +
-        '<span data-tut-hide title="Hide (Settings can bring it back)" style="cursor:pointer;font-size:14px;line-height:1;color:#7e8aa3;">×</span>' +
-      '</div>' +
-      '<div data-tut-copy style="font-size:11.5px;line-height:1.4;color:#dbe2f0;">' + cur.copy + '</div>';
-    el.querySelector("[data-tut-hide]").addEventListener("click", () => { this.tutHidden = true; this.renderTutorial(); });
   }
 
   // ── THE FIRST-ROLL COACH IS DELETED (v1.104.0, owner) ──
@@ -23054,7 +22989,6 @@ class Component extends DCLogic {
     const stTech = this._stagedTech && this.nodes[this._stagedTech.idx];
     if (stTech && first) this.renderLandCard(stTech, "attempt", null);
     else this.renderLandCard(pos, "land", null); // identity → film → ONE question, above the hand
-    this.renderTutorial();
     this._sayArrivalIfPending(); // the shared-link sentence, now that there is a screen to read it on
   }
 
@@ -23460,7 +23394,7 @@ class Component extends DCLogic {
       if (el.hasAttribute("data-choice-value")) fixed.setAttribute("data-choice-value", "");
       fixed.append(...el.childNodes); el.replaceWith(fixed);
     });
-    face.querySelectorAll("a, .ngbar, .ngedge").forEach(el => el.remove());
+    face.querySelectorAll("a, .ngbar").forEach(el => el.remove());
     const status = face.querySelector("[data-choice-recommended]");
     if (status) { status.removeAttribute("data-choice-recommended"); status.setAttribute("data-cat", ""); status.textContent = ""; }
     // It has no action, but still owns its rectangle: a second click must not tap the graph
@@ -23673,18 +23607,6 @@ class Component extends DCLogic {
   successOverride(act) {
     return ngKnowledgeOverride(this.userMods, act);
   }
-  // colour a signed value on the -100..100 scale: vivid red when negative, blue when positive,
-  // neutral in the ±1 deadband. `sat` = the magnitude at which the palette tops out; EDGE passes
-  // NG_EDGE_SAT because its values live an order of magnitude closer to zero (see the constant).
-  // The default is the historical 45, so every pre-EDGE caller is byte-identical.
-  potColor(p, sat) {
-    const lerp = (a, b, t) => "#" + [0, 1, 2].map((i) => { const av = parseInt(a.substr(1 + i * 2, 2), 16), bv = parseInt(b.substr(1 + i * 2, 2), 16); return ("0" + Math.round(av + (bv - av) * t).toString(16)).slice(-2); }).join("");
-    const neutral = "#9aa6bd";
-    const s = sat > 0 ? sat : 45;
-    if (p > 1) return lerp("#8fa6d4", "#5b8cff", Math.min(1, p / s));         // → blue (winning)
-    if (p < -1) return lerp("#e09089", "#f23b4e", Math.min(1, -p / s));       // → red (losing), already red at small magnitude
-    return neutral;
-  }
 
   // ═══ EDGE — what a move is worth from where you are standing ═══════════════════════════════
   // EDGE = 100 × ( Q(s,a) − B(s) ),  B(s) = Σ attempt%(a′)·Q(s,a′)
@@ -23778,41 +23700,13 @@ class Component extends DCLogic {
     if (p0 == null) return r.e0;              // unanchorable: the value at rest is still true
     return r.e0 + (this.moveChance(opt.node) - p0) * r.c1 - this._evShift(r.key, r.k);
   }
-  // the EDGE mark as it is rendered: one integer, one colour, computed in ONE place so the card,
-  // the sheet and the odds refresh can never print different numbers for the same move.
-  edgeMark(opt) {
-    const v = this.moveEdge(opt);
-    if (v == null) return null;
-    const i = Math.round(v) + 0;              // +0 normalises -0, which would otherwise print "-0"
-    return { v: v, i: i, txt: (i > 0 ? "+" : "") + i, col: this.potColor(i, NG_EDGE_SAT) };
-  }
-
-  // POTENTIAL: signed proximity-to-win the move unlocks (-1..1). Strong resulting position = +, worse position = -.
-  // NB the `if (n.ty === "submissions") return 1` shortcut is GONE (v1.118.0). It made every
-  // submission score the maximum, so the sort key was a constant across all of them and the
-  // 10-card cap then dealt the first ten ALPHABETICALLY — at side-control/top that dealt the
-  // hand's worst card (Kneebar, EDGE −17) and truncated its most-attempted move (Side Control to
-  // Mount, 23%). The hand no longer ranks on this function at all; the constant is deleted anyway,
-  // so nothing can re-inherit a flat ordering from it.
-  movePotential(opt) {
-    const n = opt.node;
-    const resIdx = opt.res;
-    const resVal = resIdx >= 0 ? this.myVal(this.nodes[resIdx]) : this.myVal(n);   // -1..1 dominance where you land
-    // `siteDeg`, not `deg`: "follow-ups it opens" is a property of the STATE, and a pair member's
-    // own degree is only its half of one (v1.125.0). Identical on any unpaired node.
-    const rn = resIdx >= 0 ? this.nodes[resIdx] : n;
-    const onward = rn.siteDeg || rn.deg || 0;
-    const reach = Math.min(1, onward / 16);                      // follow-ups it opens (0..1)
-    const p = resVal * 0.88 + (resVal >= 0 ? reach * 0.12 : 0);   // follow-ups only sweeten an already-good spot
-    return Math.max(-1, Math.min(1, p));
-  }
   // ── THE HAND IS RANKED BY THE NUMBER IT PRINTS. THERE IS NO SECOND MODE (v1.122.0) ────────
   // `null` means "this move has no value on the wire" — NOT zero, which is a real EDGE.
   // _cmpDealt sorts those last, and never as a 0.
   //
   // RETIRED HERE, owner's decision: `orderScore` used to fork on the `cardOrder` setting —
   //   `this.get("cardOrder","potential") === "popularity" ? this.movePopularity(opt) : this.moveEdge(opt)`
-  // — while `edgeMark` did not fork at all. So `Popularity` ranked the tray by one quantity and
+  // — while the printed mark (`edgeMark`, retired with that print, v1.424.2) did not fork at all. So `Popularity` ranked the tray by one quantity and
   // printed another on every card. MEASURED over the 270 live role-hands
   // (`tests/artifacts/_edge_cardorder_probe.mjs`): under the default, 0 hands print an EDGE that
   // runs out of descending order; under Popularity, 211 do — worst `back-control/bottom`,
@@ -23824,8 +23718,8 @@ class Component extends DCLogic {
   //
   // `movePopularity` went with it (its only caller), and `_hash01` with that (its only caller —
   // a `Math.sin` hash whose whole job was jittering a placeholder pick rate), and the already
-  // dead `mapFreq` was swept in the same pass. `movePotential` STAYS: it is the escape tray's
-  // corner value, and an escape's options are POSITIONS, which the EDGE table cannot value.
+  // dead `mapFreq` was swept in the same pass. `movePotential`, the escape tray's corner value, stayed until
+  // v1.424.2: nothing printed it any more (an escape's options are POSITIONS, which the EDGE table cannot value).
   //
   // THE STORED KEY IS DORMANT, AND THAT IS THE ONLY AVAILABLE ANSWER. A profile that saved
   // `cardOrder:"popularity"` keeps it in its blob forever and nothing reads it — the same shape

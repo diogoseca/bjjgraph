@@ -85,7 +85,7 @@ test("at the authored odds the card IS the published value — the worked exampl
     const a = (window as any).__neural;
     return a.optionsFor(a.currentPos).map((o: any) => ({
       t: o.node.t,
-      edge: a.edgeMark(o) ? a.edgeMark(o).i : null,
+      edge: ((v: number | null) => (v == null ? null : Math.round(v) + 0))(a.moveEdge(o)),
       e0: o.ev ? o.ev.e0 : null,
       odds: Math.round(a.moveChance(o.node) * 100),
     }));
@@ -349,10 +349,10 @@ test("a move the table cannot value shows NO number — never a fabricated 0", a
         a.currentPos = pi;
         a.playerRole = role;
         for (const o of a.optionsFor(pi)) {
-          if (!o.ev) unvalued.push({ at: a.nodes[pi].t + " [" + role + "]", t: o.node.t, edge: a.moveEdge(o), mark: a.edgeMark(o) });
+          if (!o.ev) unvalued.push({ at: a.nodes[pi].t + " [" + role + "]", t: o.node.t, edge: a.moveEdge(o) });
           // a genuinely-zero card, found anywhere in the corpus, still renders its 0
-          const m = o.ev && a.edgeMark(o);
-          if (!zeroSomewhere && m && m.i === 0) zeroSomewhere = { t: o.node.t, txt: m.txt };
+          const v = o.ev && a.moveEdge(o);
+          if (!zeroSomewhere && v != null && Math.round(v) === 0) zeroSomewhere = { t: o.node.t, v };
         }
       }
     }
@@ -364,7 +364,6 @@ test("a move the table cannot value shows NO number — never a fabricated 0", a
   ).toBeGreaterThan(0);
   for (const u of probe.unvalued) {
     expect(u.edge, `${u.t} at ${u.at}: no value means null, not 0`).toBeNull();
-    expect(u.mark, `${u.t} at ${u.at}: and no mark is drawn`).toBeNull();
   }
   expect(
     probe.zeroSomewhere,
@@ -427,7 +426,7 @@ const RANKWALK = `(() => {
         order: dealt.map((o) => o.node.t),
         // bit-identical or bust — null included, since "no value on the wire" is not 0
         split: dealt.filter((o) => a.orderScore(o) !== a.moveEdge(o)).map((o) => o.node.t),
-        print: dealt.map((o) => (a.edgeMark(o) ? a.edgeMark(o).i : null)).filter((v) => v != null),
+        print: dealt.map((o) => a.moveEdge(o)).filter((v) => v != null).map((v) => Math.round(v) + 0),
       });
     }
   }

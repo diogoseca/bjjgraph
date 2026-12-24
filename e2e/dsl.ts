@@ -647,8 +647,6 @@ export class Journey {
           a.tut = { done: {} };
           for (const s of a.TUTORIAL) a.tut.done[s.id] = 1;
           a._syncWhiteChallengeCompatibility(Date.now());
-          a.tutHidden = true;
-          a.renderTutorial();
         })
         .catch(() => {});
     }
