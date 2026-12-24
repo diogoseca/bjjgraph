@@ -139,8 +139,9 @@ export class Intro {
     const a = this.app, t = this.teller;
     this.n = 4; this.show("hand"); this.stand(true); this.queue.length = 0;
     const cards = (a._optionCards || []).map((c) => [c.opt.idx, a.choiceLabel(c.opt)]), picked = this.beat("commit"); this.hold = true;
-    await this.rest(); for (let i = 0; i < 40 && !/\d/.test(this.works((a._optList || []).find((o) => !o.threat))); i++) await this.nap(200, true);   // the words speak of a number, and it can come late
-    this.free = PARTS.hand; await t.say(4); await picked;
+    await this.rest(); const none = () => !/\d/.test(this.works((a._optList || []).find((o) => !o.threat)));
+    for (let i = 0; i < 40 && none(); i++) await this.nap(200, true);   // the words speak of a number, and it can come late, or never (`line`)
+    this.dumb = none(); this.free = PARTS.hand; await t.say(4); this.dumb = false; await picked;
     this.taken = (cards.find((c) => c[0] === a._execution?.idx)?.[1] || "").replace(/^Attack /, "");
     this.free = ""; this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.show("news");
     let b = await this.beat("intro_needle", "land", "roll_end");
@@ -304,6 +305,7 @@ export class Intro {
   line([t, b = "", go = ""]) {
     const say = (s) => { s = s.replace(/\{(\w+)\}/g, (m, k) => this.facts[k] ?? ""); return matchMedia("(pointer:coarse)").matches ? s : s.replace(/\bTap\b/g, "Click").replace(/\btap\b/g, "click"); };
     if (this.n === 2 && this.calm) b = CALM2;
+    if (this.dumb) b = "";   // the app has given its numbers up (a slow device): nothing is said of a number that is not there
     // two short sentences break between them, never inside the second
     return { t: say(t), b: say(b).replace(/\. (\S.*\.)$/, (m, q) => ". " + q.replace(/ /g, "\u00a0")), go: say(go) };
   }
@@ -328,7 +330,7 @@ export class Intro {
     const vw = Math.max((x1 - x0) * a.W / (k.r - k.l), (y1 - y0) * a.H / (k.b - k.t) * a.W / a.H) * 1.1 * (this.phone ? 0.58 : 0.8), z = vw / a.W;
     // ...moved only as far as the place stood on needs to be seen, its name beside it
     const n = this.here(), keep = (c, at, lo, hi, mid) => { const s = (at - c) / z + mid; return c + (s - Math.min(hi, Math.max(lo, s))) * z; };
-    this.fly({ cx: keep((x0 + x1) / 2 - ((k.l + k.r) / 2 - a.W / 2) * z, n.x, k.l + 30, k.r - 160, a.W / 2), cy: keep((y0 + y1) / 2 - ((k.t + k.b) / 2 - a.H / 2) * z, a._LY ? a._LY(n) : n.y, k.t + 70, k.b - 50, a.H / 2), vw });
+    this.fly({ cx: keep((x0 + x1) / 2 - ((k.l + k.r) / 2 - a.W / 2) * z, n.x, k.l + 30, k.r - Math.min(a.W * 0.6, a._labelWidthPx(n) + 40), a.W / 2), cy: keep((y0 + y1) / 2 - ((k.t + k.b) / 2 - a.H / 2) * z, a._LY ? a._LY(n) : n.y, k.t + 70, k.b - 50, a.H / 2), vw });
   }
   /** Words that point at something wait until the camera is at rest. */
   async rest() {
