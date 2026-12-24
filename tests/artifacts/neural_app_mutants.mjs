@@ -838,7 +838,7 @@ export const controls = [
   ['class-kept-by-a-guest-tab', 'list-door.spec.ts', '14\\. a class open in two tabs',
     [['if(t&&this._progressOwner?.kind==="guest"&&this._auth()?.isAuthenticated?.()&&this._persistNow().status==="saved")', 'if(!1)']], "loaded again, once a guest's copy has joined the account: still one"],
   ['class-kept-on-its-page-alone', 'list-door.spec.ts', '15\\. a class received.*390x631 touch',
-    [['?this._keepClass(i.list):o&&i.list&&n&&', '?n&&this._keepClass(i.list):o&&i.list&&n&&']], 'signed in on another page'],
+    [['?this._keepClass(i.list):o&&i.list&&n&&', '?location.pathname.startsWith("/l/")&&this._keepClass(i.list):o&&i.list&&n&&']], 'signed in on another page'],
   ['form-link-area', 'list-door.spec.ts', '10\\. the sign-in form.*390x631',
     [['font-weight:600;padding:16px 8px;margin:-16px -8px;', 'font-weight:600;']], '44 px tall, 8 px past the words'],
   ['form-link-area-moves', 'list-door.spec.ts', '10\\. the sign-in form.*320x568',
