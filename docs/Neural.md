@@ -685,11 +685,10 @@ drawn inside a node at any zoom; zoom changes how many nodes you can see, never 
 ## 7. The pane
 
 One pane, anchored left, 360px: **the drawer**, opened by one
-drawer icon with no label (an amber dot while reviews are owed). It is ONE list, in the owner's
-order: Search, **Explore** (an expandable list: Positions, Transitions, Submissions, Systems,
+icon with no label (an amber dot while reviews are owed). ONE list: Search, **Explore** (an expandable list: Positions, Transitions, Submissions, Systems,
 Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (drawn at once, belt later): the goal
 slab (Master the game's door, with days to the next step) over the **badge**
-(not on a short phone, card up), a belted avatar (the map's, black's numbered), a cog (Settings); the badge opens
+(not on a short phone, card up), a belted avatar (the map's and an account's tab icon's, black's numbered), a cog (Settings); the badge opens
 Account; under: Feedback, Terms, Privacy, Contact, GitHub. A guest's: Create account. A card or a settled hover is the map's one look (`_lookAt`).
 Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game

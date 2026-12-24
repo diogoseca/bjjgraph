@@ -29295,3 +29295,11 @@ Until the list is opened again the days never go up. The rating is read when the
 **Payload.** The rule added 1,102 B to `gameplan.js`, more than the 361 B left under the later downloads' ceiling. So the same module was made smaller where it held a thing twice: the mastery read, the id map (built up to five times a plan), the "related" loop, four long phrases, long null checks, and a research switch nothing used (`spread`). Nothing it does changes. Against v1.422.0: first download 401,350 → 401,399 B gzip (+49; the line is 404,000); the later downloads 597,309 → 597,172 B raw (-137: `gameplan.js` -385, `choice-values.js` +224 for the badge on a tie, `belt-art.js` +26, `settings-ui.js` -2), and their ceiling steps down to that, from 597,324. No other ceiling and no baseline moves.
 
 **What the day's plan costs to work out.** The whole warm-up of an empty record's plan, in processor time, against the module before it, 56 pairs in two runs: 2 to 3 in 100 less for a player who never rolls, 2 to 3 more for one who has rolled some, 5 more for one who has played 700 techniques and stood in 150 places. The number of solves is the same (5), and so is the longest task of the warm-up (18 ms at the middle on a phone slowed 4x, 38 at the most; the bound is 50).
+
+## v1.424.0 — The browser tab wears the player's belt (24 Dec 2026)
+
+An account's tab icon shows the belt its avatar wears, from the same painter (`_paintYou` → `ngTabBelt`, neural/src/tab-belt.src.js, in the deferred `belt-art.js`: 16 B gzip more at start, 1,668 B deferred). A guest, a white belt and a page without the app keep the served icon. No stripes: at 16 px one to four look alike.
+
+**Found in real tabs.** With the first icon link alone changed, Firefox put the page's 256 px picture on top of the belt when that landed later: it loads the largest icon for the same tab. The first and the largest are changed now. Chrome ignores a link that is added.
+
+**Not covered.** Safari: before 26 it is left alone; from 26 it can read the icon, and whether it repaints the tab is its own choice. Tests: `tests/tab_belt.test.mjs`, `e2e/journeys/tab-belt.spec.ts`, their mutants in their headers.
