@@ -173,7 +173,7 @@
       {
         "counter": "Opponent posts their free hand on the mat to prevent being swept over",
         "effectiveness": "Medium",
-        "your_response": "Attack the posting arm immediately. Control their wrist with your free hand and threaten a kimura on the posted arm, or simply trap it against the mat. This creates a new dilemma that forces them to abandon the post. You can also adjust the sweep angle to go over the posted arm rather than into it.",
+        "your_response": "Attack the posting arm immediately. Control their wrist with your free hand and threaten a kimura on the posted arm, or pull the hand off the mat. This creates a new dilemma that forces them to abandon the post. Sweep on only when the hand is gone, never over an arm that is pinned or straight.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -271,7 +271,7 @@
       },
       {
         "question": "Omoplata Sweep, they post their free hand: how do you adjust?",
-        "answer": "When the opponent posts their free hand, immediately attack that posted arm rather than trying to power through the post. Control their posting wrist with your free hand and threaten a kimura by sliding your arm under their elbow. This creates a new submission dilemma that forces them to abandon the post to defend their arm. Alternatively, trap their wrist against the mat and change the sweep angle to go diagonally over the posted arm. The key principle is that a solid post cannot be overcome with force but can always be attacked or circumvented with technique.",
+        "answer": "When the opponent posts their free hand, immediately attack that posted arm rather than trying to power through the post. Control their posting wrist with your free hand and threaten a kimura by sliding your arm under their elbow. This creates a new submission dilemma that forces them to abandon the post to defend their arm. Alternatively, pull the wrist off the mat and sweep on only when the hand is gone, never over an arm that is pinned or straight. The key principle is that a solid post cannot be overcome with force but can always be attacked or circumvented with technique.",
         "answer_line": "Attack the post with a kimura",
         "distractors": {
           "plausible": [

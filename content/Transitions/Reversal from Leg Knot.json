@@ -176,7 +176,7 @@
       {
         "counter": "Opponent posts free hand on mat to resist rotational sweep force",
         "effectiveness": "High",
-        "your_response": "Redirect sweeping direction toward the posting arm side to load their arm with your body weight, or switch to secondary sweep angle that bypasses the post entirely.",
+        "your_response": "Do not load that arm with your body weight: a straight arm can break. Switch to a sweep angle toward the side without a hand, or take the wrist off the mat first.",
         "targets_outcome": "Leg Knot/Bottom"
       },
       {
@@ -302,11 +302,11 @@
       },
       {
         "question": "Your opponent posts their hand to prevent the sweep mid-attempt - how do you adjust?",
-        "answer": "Redirect your sweeping direction toward the posting arm side to load their arm with your body weight, or immediately switch to a secondary sweep angle that bypasses the post. Alternatively, use the momentum of your hip rotation to transition to guard recovery or counter-entanglement rather than fighting a stalled sweep that wastes energy and timing.",
-        "answer_line": "Redirect load into the posting arm",
+        "answer": "Do not roll on over the hand: a straight arm that takes your weight and theirs can break. Switch to a sweep angle toward the side without a hand, or take the wrist off the mat first. Alternatively, use the momentum of your hip rotation to transition to guard recovery or counter-entanglement rather than fighting a stalled sweep that wastes energy and timing.",
+        "answer_line": "Sweep to the side without a hand",
         "distractors": {
           "plausible": [
-            "Stop and reset the entanglement",
+            "Lean your weight onto that arm",
             "Power through the same direction"
           ],
           "trap": [

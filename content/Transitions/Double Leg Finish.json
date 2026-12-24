@@ -168,7 +168,7 @@
       {
         "counter": "Opponent posts hands on mat to prevent being taken down",
         "effectiveness": "Medium",
-        "your_response": "Continue driving forward while lifting their legs higher to break their posted base. Alternatively, use their posted arm position to transition to a sweep single leg or adjust angle to dump them to the side away from their posting hand.",
+        "your_response": "Do not drive on over the hand. Keep the legs, change the angle and set them down to the side away from their posting hand, or transition to a sweep single leg.",
         "targets_outcome": "Clinch/Top"
       },
       {
@@ -368,15 +368,15 @@
       },
       {
         "question": "They post both hands and start standing during your drive-through: what do you adjust?",
-        "answer": "When the opponent posts both hands on the mat, they have committed their arms to base recovery, which creates two immediate opportunities. First, continue your drive with increased angle, aiming to push them past their posting ability by driving their hips backward past the point where their arms can support them. Second, if they are firmly posted, quickly adjust your grip to elevate one of their legs higher while stepping to the opposite side, creating an asymmetric load they cannot support with both hands. The posted position also exposes them to a trip finish because their legs are now bearing less weight with arms supporting them. Under no circumstances should you pause or reduce pressure - the moment they feel your drive slacken they will complete their base recovery and sprawl effectively.",
-        "answer_line": "Increase angle, never slack",
+        "answer": "When the opponent posts both hands on the mat, they have committed their arms to base recovery, so do not push them backward over their hands: straight arms that take a fall break at the wrist or the elbow. Stop the straight drive but stay tight with your shoulder. Lift one of their legs higher and step to the opposite side, slowly, so that they sit down on a hip instead of falling onto their hands. If they are already getting up, keep that one leg and go on as a single leg. If you let go of both, they stand.",
+        "answer_line": "Lift one leg, step to the side",
         "distractors": {
           "plausible": [
-            "Pause to reset your grip",
+            "Let go of both legs and reset",
             "Switch to double leg again"
           ],
           "trap": [
-            "Ease pressure to reposition"
+            "Drive on until the arms give"
           ]
         }
       },
