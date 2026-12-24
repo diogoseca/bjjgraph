@@ -427,6 +427,7 @@ for (const height of [844, 631]) {
       const opt = await transition(page)
       await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
       await j.readerLayoutSettled()
+      await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
       await page.evaluate(name => (window as any).__neural._optionCards.find((c: any) => c.opt.node.t === name)
         .card.scrollIntoView({ block: "nearest", inline: "center", behavior: "instant" }), opt.name)
       await page.evaluate(y => { (window as any).__neural._reader.root.scrollTop = y }, y)

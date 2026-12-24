@@ -10,6 +10,7 @@ import { expect, test, type Page } from "@playwright/test"
  * requires its named failure and an unaffected passing browser control.
  */
 import { bootVideoCards as boot, NAME, CARD } from "../fixtures/video-cards"
+import { handTakes } from "../dsl"
 
 const state = (page: Page) => page.evaluate(() => {
   const a = (window as any).__neural
@@ -263,6 +264,7 @@ for (const region of ["poster", "statistics", "border"] as const) {
     await boot(page)
     // This is a card interaction check, not the integrated first-view fold check.
     // Expose the selected card at the rail's start, clear of the legacy dock.
+    await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     await page.locator(CARD).evaluate(card => card.scrollIntoView({ inline: "start", block: "nearest" }))
     const before = await state(page)
     const point = await page.locator(CARD).evaluate((card, region) => {

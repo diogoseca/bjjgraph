@@ -293,7 +293,7 @@ test("a study grade updates immediate chance without moving card or keyboard ide
   const j = journey(page);
   await j.boot("/"); await j.land("Mount Top"); await j.decksSettled(); await handSettled(page);
   const before = await cardEdges(page);
-  const candidate = before.slice(0, 8).find((c: any) => c.ty === "transitions" && parseInt(c.odds, 10) < 80);
+  const candidate = before.find((c: any) => c.ty === "transitions" && parseInt(c.odds, 10) < 80);
   expect(candidate, "an unclamped transition with a study deck").toBeTruthy();
   const first = page.locator(`[data-tech="${candidate!.tech}"]`);
   await first.scrollIntoViewIfNeeded();
