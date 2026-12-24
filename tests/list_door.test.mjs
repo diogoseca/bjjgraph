@@ -195,7 +195,7 @@ async function twoTabs(run) {
   const tab = (path) => {
     let app; const t = { path, said: [], reads: 0, get app() { return app; } }; open.push(t);
     const auth = { neuralSyncVersion: 2, isAuthenticated: () => !!shared.session, resolveNeuralUser: async () => { t.reads++; if (t.offline) throw new Error("no answer"); if (t.silent) await new Promise((r) => { (t.waits ||= []).push(r); }); return t.ended ? null : shared.session; },
-      pullNeural: async (id) => t.unread ? Promise.reject(new Error("not read")) : ({ userId: id, blob: cloud.has(id) ? clone(cloud.get(id)) : null }), pushNeural: async (b, id) => { cloud.set(id, clone(b)); return true; } };
+      pullNeural: async (id) => { if (t.slow) await new Promise((r) => setTimeout(r, t.slow)); if (t.unread) throw new Error("not read"); return { userId: id, blob: cloud.has(id) ? clone(cloud.get(id)) : null }; }, pushNeural: async (b, id) => { cloud.set(id, clone(b)); return true; } };
     const host = ngProgressCreateHost({ storage, resolveUser: () => auth.resolveNeuralUser(), hold() {}, mount(b) {
       const a = app = new Component({}); host.bind(a, b);
       for (const f of ["_publishKnowledge", "_applyLayers", "_refreshChallengeEvidence", "updateAccountUI", "track", "fx", "_paintBadge", "_setShareCue", "_refreshListSurfaces", "requestFrame", "_syncHideMoves", "_offerShare", "_revealLists", "setFocusIdxSet", "_openReturn"]) a[f] = () => {};
@@ -217,7 +217,7 @@ async function twoTabs(run) {
   try {
     const maker = tab("/"); await maker.boot(); const id = maker.app.newList(); for (const x of IDS.slice(0, 3)) maker.app.addToList(x, id);
     code.is = maker.app.listShareCode(id); assert.ok(code.is, "premise: the class has a link"); maker.app.deleteList(id); fresh();
-    await run({ tab, link: "/l/" + code.is, IDS, CLASS: IDS.slice(0, 3).join(), settled, rows, shared, fresh, pause: () => new Promise((r) => setTimeout(r, 450)) });
+    await run({ tab, link: "/l/" + code.is, IDS, CLASS: IDS.slice(0, 3).join(), settled, rows, cloud, shared, fresh, pause: () => new Promise((r) => setTimeout(r, 450)) });
   } finally { for (const id of left) clearTimeout(id); for (const k in world) { if (old[k]) Object.defineProperty(globalThis, k, old[k]); else delete globalThis[k]; } }   // (a tab's own timers would hold the process for minutes)
 }
 const offered = (t) => !!t.app._sharedIncoming;
@@ -288,6 +288,19 @@ test("8d. an answer that comes after those seconds: this tab becomes the account
     const n = other ? 2 : 1; assert.deepEqual([two.lists(), two.app.prep["Mount|Top"]], [Array(n).fill(CLASS), 3], what + ": nothing lost");
     // (on the class's own page the account's copy was opened before the guest's joined it, so the class can stand on offer once more)
     if (offered(two)) { two.app._saveClass(); await pause(); assert.deepEqual([two.lists().length, offered(two), two.said.at(-1)], [n, false, "Already saved"], what + ": Save again makes no other"); }
+  }
+}));
+
+test("8e. the account holds the class already, from another device, and its lists come late: Save in a guest's tab waits for them, and keeps no second copy", () => twoTabs(async ({ tab, link, CLASS, settled, pause, fresh, shared, cloud }) => {
+  const phone = tab(link); await phone.boot(); await phone.signIn(); phone.app._saveClass();
+  assert.ok(await settled(() => Object.keys(cloud.get("P")?.lists || {}).length), "premise: the other device's list is with the account"); const held = JSON.stringify(cloud.get("P"));
+  for (const moved of [false, true]) {
+    fresh(); cloud.set("P", JSON.parse(held)); const what = moved ? "gone on to another page" : "on the class's page";
+    const two = tab(link); await two.boot(); two.app.prep["Mount|Top"] = 3; two.slow = 700;   // (two looks and more, 250 ms apart)
+    shared.session = { id: "P", email: "p@example.com" }; if (moved) two.path = "/Positions/Mount/Top"; two.app._saveClass();
+    assert.ok(await settled(() => two.app._progressOwner.kind === "account"), what + ", premise: signed in"); assert.deepEqual([!!two.app._pulled, two.lists()], [false, []], what + ", premise: and its lists not here yet");
+    assert.ok(await settled(() => two.app._pulled && !offered(two)), what + ": answered once they are"); await pause();
+    assert.deepEqual([two.lists(), two.said.at(-1), two.app.prep["Mount|Top"]], [[CLASS], "Already saved", 3], what + ": one list of it, and it says so");
   }
 }));
 
