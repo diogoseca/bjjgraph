@@ -16,6 +16,13 @@ const at = (page: Page) => page.evaluate(() => {
     commits: (a.beats || []).filter((b: any) => b.beat === "commit").length, paused: a.paused }
 })
 
+/** The hand a player can press: the opening's board is in, and the hand has sorted itself by its win chances, which come from a worker in real
+ * time (a card scrolled to before that can move out of the row: landing-reveal.spec.ts). */
+const handStands = async (j: ReturnType<typeof journey>, page: Page) => {
+  await j.openingBoardIn()
+  await expect(page.locator("[data-choice-value-status]").first(), "premise: the hand has sorted itself").toHaveText("Sorted by win chance", { timeout: 30_000 })
+}
+
 for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as const) test.describe(`${width}x${height}`, () => {
   test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch })
 
@@ -23,8 +30,8 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     const j = journey(page)
     await j.boot("/")
     await j.land("Mount Top")
-    // the hand is laid out only when the opening's board is in, and the tray runs on past the screen's edge: both before the lights start
-    await j.openingBoardIn()
+    // (the tray runs on past the screen's edge: the card is brought in before the lights start)
+    await handStands(j, page)
     const name = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions").node.t)
     const card = `[data-tech="${name}"] .ng-choice-title-button`
     await page.locator(card).first().scrollIntoViewIfNeeded()
@@ -51,7 +58,7 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     const j = journey(page)
     await j.boot("/")
     await j.land("Mount Top")
-    await j.openingBoardIn()
+    await handStands(j, page)
     const name = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions").node.t)
     await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
     await j.pick(name)
@@ -86,6 +93,7 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     await j.boot("/")
     for (const [tag, v] of Object.entries({ "opp-finish": .99, "opp-pick": 0, "ai-skill": .5, "max-moves": .9 })) await j.rig(tag, Array(16).fill(v))
     await j.land("Mount Top")
+    await handStands(j, page)
     const name = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions" && o.node.cal.outcomes.find((r: any) => r.result !== "success")?.result === "failure").node.t)
     await j.rig("resolve", [0.999]); await j.rig("outcome", Array(16).fill(0))
     await j.pick(name)
