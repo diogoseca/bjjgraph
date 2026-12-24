@@ -439,22 +439,21 @@ export function ngGameplanLines(plan, live, key) {
 }
 
 // WHAT HAS BEEN SHOWN STAYS (v1.424.4): the plan `next`, its price in, behind the place the page is already showing (`plan`'s
-// first visit, its rows and moves as they stand). The other places come in `next`'s order: without a question or move the shown
-// place holds, without that place again unless something is owed there, until the day asks as much as `next` did. The price
-// usually puts the shown place first itself (practice-queue.src.js, "first"), and then only the places after it change
+// first visit, its rows and moves as they stand). The other places come in `next`'s order, without that place and without a
+// question or move it holds, until the day asks as much as `next` did. The price usually puts the shown place first itself
+// (practice-queue.src.js, "first"), and then only the places after it change. What is owed is the same in both and comes first
 export function ngGameplanKeep(plan, next) {
-  const own = (r) => r.visit === 0, R = plan.due.concat(plan.fresh).filter(own), M = (plan.moves || []).filter(own), visits = [plan.visits[0]];
+  const own = (x) => x.visit === 0, all = (p) => p.due.concat(p.fresh), size = (rows, moves) => rows.reduce((n, r) => n + r.count, moves.length);
+  const R = all(plan).filter(own), M = (plan.moves || []).filter(own), visits = [plan.visits[0]], most = size(all(next), next.moves || []);
   const held = new Set([...R.flatMap((r) => [r.key, ...r.questions]), ...M.map((m) => m.id)]);
-  const asked = (rows, moves) => rows.reduce((n, r) => n + r.count, 0) + moves.length, most = asked(next.due.concat(next.fresh), next.moves || []);
-  const rest = next.due.concat(next.fresh).filter((r) => !held.has(r.key)).map((r) => { const questions = r.questions.filter((q) => !held.has(q)); return { ...r, questions, count: questions.length + r.pending }; });
-  for (const [i, v] of next.visits.entries()) {
-    const at = (r) => r.visit === i, rows = rest.filter((r) => at(r) && r.count), moves = (next.moves || []).filter((m) => at(m) && !held.has(m.id));
-    const owes = rows.some((r) => r.owed.length) || moves.some((m) => m.owed);
-    if (!(rows.length + moves.length) || (!owes && (v.seat === visits[0].seat || asked(R, M) >= most))) continue;
-    const visit = visits.push({ ...v, keys: rows.map((r) => r.key), ...(v.moves ? { moves: moves.map((m) => m.id) } : {}) }) - 1;
-    R.push(...rows.map((r) => ({ ...r, visit }))); M.push(...moves.map((m) => ({ ...m, visit })));
-  }
-  return { ...next, visits, queue: R.map((r) => r.key), due: R.filter((r) => r.kind === "due"), fresh: R.filter((r) => r.kind !== "due"), ...(next.moves ? { moves: M } : {}) };
+  const rest = all(next).filter((r) => !held.has(r.key)).map((r) => { const questions = r.questions.filter((q) => !held.has(q)); return { ...r, questions, count: questions.length + r.pending }; });
+  next.visits.forEach((v, i) => {
+    const at = (x) => x.visit === i, rows = rest.filter((r) => at(r) && r.count), moves = (next.moves || []).filter((m) => at(m) && !held.has(m.id)), put = (x) => ({ ...x, visit: visits.length });
+    if (v.seat === visits[0].seat || !(rows.length + moves.length) || size(R, M) >= most) return;
+    R.push(...rows.map(put)); M.push(...moves.map(put));
+    visits.push({ ...v, keys: rows.map((r) => r.key), ...(v.moves && { moves: moves.map((m) => m.id) }) });
+  });
+  return { ...next, visits, queue: R.map((r) => r.key), due: R.filter((r) => r.kind === "due"), fresh: R.filter((r) => r.kind !== "due"), ...(next.moves && { moves: M }) };
 }
 
 // Hydration binds unknown question identities without reranking the plan. Known

@@ -29313,3 +29313,15 @@ The first card of "Master the game" waits in an empty frame, 3 seconds at most (
 What a player can do with practice still open was measured by pressing every control of the page at 1440x900 and 390x844: Feedback is the one field; Settings, the account and the legal pages hold the focus the same way; "/" leaves practice for the search, so no card comes there. A card the player opens takes the focus as before.
 
 **Tests.** `e2e/journeys/practice-card-frame.spec.ts` 5 to 9, and its header's list of what was not covered is one line shorter.
+
+## v1.424.4 — A practice card that has been shown stays (24 Dec 2026)
+
+New cards come by what they add to winning (v1.340.0), and that price is worked out in slices after the page has drawn. Until now the page opened on a card of the order it had without the price, and a moment later the priced order's first card took its place. A new player read a question and it went away, on every first visit.
+
+**The first card needs one price of about five.** The order asks for a price before any new card, and again after each place, as if the cards before it were learned. The first place hangs on the first of these alone. So the page waits for that one, under the empty frame it shows anyway, and opens the right card at once. The later places come by the same price until theirs are in (`value.status` "first", `neural/src/practice-queue.src.js`).
+
+**Nothing replaces a card that is on the screen.** When the rest of the price lands, the open place stays, with its cards and moves as they are, and the priced places follow it (`ngGameplanKeep`, `neural/src/gameplan.src.js`). The same holds when the first price is not in after the frame's 3 seconds, or the planner itself comes later: the card of the order without a price opens, and it stays. A day on which something is due waits for nothing, since what is due comes first at any price.
+
+**The price is not started again by every plan.** Each plan the page made while the price was being worked out threw away the solve in hand and began again, the press on practice among them. A walk under way for the same knowledge now goes on.
+
+**Tests.** `tests/plan_first_price.test.mjs` (new): players drawn at random, gi and no-gi; the first place by one price is the whole price's, and behind a shown place the day holds no card twice, everything owed, and as much as before. `practice-card-frame.spec.ts` logs every card shown since the press, and there is one; `plan-start-standing.spec.ts` has the planner that comes later than the frame. The claims that a landing replaces the open card are gone with the rule; what they held besides, the keys, the focus and the frame, is read on the card that stays.
