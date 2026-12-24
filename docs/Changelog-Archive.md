@@ -29303,3 +29303,7 @@ An account's tab icon shows the belt its avatar wears, from the same painter (`_
 **Found in real tabs.** With the first icon link alone changed, Firefox put the page's 256 px picture on top of the belt when that landed later: it loads the largest icon for the same tab. The first and the largest are changed now. Chrome ignores a link that is added.
 
 **Not covered.** Safari: before 26 it is left alone; from 26 it can read the icon, and whether it repaints the tab is its own choice. Tests: `tests/tab_belt.test.mjs`, `e2e/journeys/tab-belt.spec.ts`, their mutants in their headers.
+
+## v1.424.6 — The tests' `pick()` freezes the hand when it scrolls, as a wheel or a finger does (24 Dec 2026)
+
+An untouched hand sorts itself once, when its win chances land from a worker, 2.6 to 3.1 s after the hand on a GitHub runner. `pick()` (`e2e/dsl.ts`, 51 files of `e2e/journeys`) scrolls to a card and presses it; the browser's own scroll does not touch the hand, so a sort could fall between the two and carry the card out of the row. One shard of the PR before was red by it: the press was measured on the page's index beside the row. A player's scroll touches the hand, so `pick()` now does too, and that test's wait for the sorted hand, v1.424.0's first cure, is gone: on a machine so slow that the solver reached its own limit, the wait was itself red. The app is unchanged.
