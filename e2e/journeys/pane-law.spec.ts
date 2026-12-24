@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test"
-import { handTakes, journey, recordDiff } from "../dsl"
+import { handTakes, heldReward, journey, recordDiff } from "../dsl"
 
 /**
  * P0 — THE PANE LAW.
@@ -164,7 +164,7 @@ test("a click on the map closes the pane on desktop; a drag, the drawer, the art
   await j.land("Mount Top")
   await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
   await j.readerLayoutSettled()
-  const reward = await page.evaluate(() => { const b = document.querySelector("[data-reward-close]"), r = b?.getBoundingClientRect(); return r && r.width ? [r.left + r.width / 2, r.top + r.height / 2] as [number, number] : null })
+  const reward = await heldReward(page)
   if (reward) { await page.mouse.click(...reward); await j.advance(600); await j.readerLayoutSettled() }
   await j.clickByMouse(".ng-logo", "the drawer icon")
   expect(await shown(page), "premise: the drawer is open").toBe(true)

@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Where e2e-full.yml cuts the core suite: the figures of its PWTEST_SHARD_WEIGHTS, from measured times.
 
-    python3 tests/artifacts/_shard_weights.py [--parts 5] <run id> [<run id> ...]
+    python3 tests/artifacts/_shard_weights.py [--parts 10] <run id> [<run id> ...]
 
 Reads the shard jobs' logs of those e2e-full runs through `gh`. A file's time is its MEDIAN over the runs, because GitHub's
-machines differ: the same fifth took 30 minutes on one run and 40 on another, and cuts made from one run even out its machines,
+machines differ: the same part took 30 minutes on one run and 40 on another, and cuts made from one run even out its machines,
 not the suite. The FIRST run gives the tests and their order, so name one that has every spec; every run must have finished its
 tests. Prints the weights (about how many tests each part takes) and what each run would have taken with them.
 
 Playwright deals the files in one fixed order and the weights only move the cuts between the parts, so every test is in exactly
-one part whatever the figures are (`--list --shard=i/5` under the same variable shows it). New specs: run this again when a
+one part whatever the figures are (`--list --shard=i/10` under the same variable shows it). New specs: run this again when a
 part of e2e-full nears its limit.
 """
 import collections, concurrent.futures as cf, json, re, statistics, subprocess, sys
@@ -24,7 +24,8 @@ def gh(path):
 
 def files(run):
     """[file, tests, minutes] in the order the suite deals them: part 1's log, then part 2's, ..."""
-    jobs = sorted((j for j in json.loads(gh(f'runs/{run}/jobs?per_page=50'))['jobs'] if j['name'].startswith('E2E shard ')), key=lambda j: j['name'])
+    jobs = [j for j in json.loads(gh(f'runs/{run}/jobs?per_page=100'))['jobs'] if j['name'].startswith('E2E shard ')]
+    jobs.sort(key=lambda j: int(re.match(r'E2E shard (\d+)/', j['name'])[1]))   # by number: by name, 10 stands before 2
     if not jobs:
         sys.exit(f'run {run}: no shard jobs')
     out = []
@@ -79,7 +80,7 @@ def dealt(rows, weights):
 
 
 if __name__ == '__main__':
-    args, parts = sys.argv[1:], 5
+    args, parts = sys.argv[1:], 10
     if args[:1] == ['--parts']:
         parts, args = int(args[1]), args[2:]
     if not args:

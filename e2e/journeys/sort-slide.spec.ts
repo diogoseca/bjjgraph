@@ -2,9 +2,9 @@ import { test, expect, type Page } from "@playwright/test";
 import { journey } from "../dsl";
 
 /**
- * THE CARDS TRAVEL TO THEIR NEW PLACES WHEN THE HAND SORTS ITSELF (v1.424.8; `_slideCards`, app.src.jsx).
+ * THE CARDS TRAVEL TO THEIR NEW PLACES WHEN THE HAND SORTS ITSELF (v1.424.9; `_slideCards`, app.src.jsx).
  *
- * An untouched hand sorts itself once, when its win chances land. Until v1.424.8 the cards changed places between two frames: a player
+ * An untouched hand sorts itself once, when its win chances land. Until v1.424.9 the cards changed places between two frames: a player
  * saw that something had changed and not what. They travel for 0.25 s now, inside the half second in which no press plays a card
  * (press-after-sort.spec.ts). The movement is `translate` alone, so no frame lays the page out, and `transform` stays the hover's.
  *

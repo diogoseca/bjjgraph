@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { handTakes, journey } from "../dsl"
+import { handSettled, handTakes, journey } from "../dsl"
 import { bootVideoCards, CARD } from "../fixtures/video-cards"
 
 /** HIDDEN MOVES (v1.255.0, owner U115 b + U116, 10 Nov 2026).
@@ -170,7 +170,7 @@ const mapNames = async (page: Page) => {
 }
 
 test("off by default: the row is dealt as before, and the setting turns it face down in place", async ({ page }) => {
-  await seatMount(page, false)
+  await seatMount(page, false); await handSettled(page); await tag(page)   // the names are kept in order below
   expect(await page.locator("[data-hide], .ng-choice-back, [data-choice-grade]").count(), "no hidden-moves DOM on the cards while off").toBe(0)
   expect(await switchWord(page), "...and the word by Your moves reads Shown, named for the state (v1.258.0)").toEqual({ word: "Shown", name: "Moves shown" })
   const open = await face(page, hm(0))
@@ -395,7 +395,7 @@ test("reduced motion: a hovered card is lit but does not grow", async ({ page })
 })
 
 test("the word by Your moves switches hidden moves from the row, in place, and is not a peek (v1.258.0; U121's eye before it)", async ({ page }) => {
-  const j = await seatMount(page, false)
+  const j = await seatMount(page, false); await handSettled(page); await tag(page)   // the names are kept in order below
   const hand = () => page.evaluate(() => (window as W).__neural._optionCards.map((c: W) => c.opt.node.t).join("|"))
   const before = await hand()
   // its own pointerdown stop: the press never reaches the map's input (attachInput closes a studying deck on every press it sees)

@@ -42,7 +42,7 @@ const R = await page.evaluate(() => {
     const rows = opts.map((o) => ({
       t: o.node.t, ty: o.node.ty,
       odds: Math.round(a.moveChance(o.node) * 100),
-      edge: a.edgeMark(o) ? a.edgeMark(o).i : null,
+      edge: ((v) => (v == null ? null : Math.round(v) + 0))(a.moveEdge(o)),
       e0: o.ev ? o.ev.e0 : null, c1: o.ev ? o.ev.c1 : null, att: o.ev ? o.ev.att : null,
       raw: a.moveEdge(o),
     }));
@@ -57,7 +57,7 @@ const R = await page.evaluate(() => {
     return a.optionsFor(idx).map((o) => ({
       t: o.node.t, ty: o.node.ty,
       odds: Math.round(a.moveChance(o.node) * 100),
-      edge: a.edgeMark(o) ? a.edgeMark(o).i : null,
+      edge: ((v) => (v == null ? null : Math.round(v) + 0))(a.moveEdge(o)),
       e0: o.ev ? o.ev.e0 : null, c1: o.ev ? o.ev.c1 : null, att: o.ev ? o.ev.att : null,
     }));
   };

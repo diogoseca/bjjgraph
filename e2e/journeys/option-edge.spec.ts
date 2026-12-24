@@ -1,7 +1,7 @@
 // v1.230.0 reverses v1.218.1 Inspect and v1.220.0 sheet/category/score hierarchy.
 // Old sheet paint/inert cases are superseded by video-cards.spec.ts Watch modal tests.
 import { test, expect } from "@playwright/test";
-import { journey } from "../dsl";
+import { handSettled, journey } from "../dsl";
 
 /**
  * Legacy EDGE arithmetic remains an opponent/comparator regression boundary below.
@@ -85,7 +85,7 @@ test("at the authored odds the card IS the published value — the worked exampl
     const a = (window as any).__neural;
     return a.optionsFor(a.currentPos).map((o: any) => ({
       t: o.node.t,
-      edge: a.edgeMark(o) ? a.edgeMark(o).i : null,
+      edge: ((v: number | null) => (v == null ? null : Math.round(v) + 0))(a.moveEdge(o)),
       e0: o.ev ? o.ev.e0 : null,
       odds: Math.round(a.moveChance(o.node) * 100),
     }));
@@ -291,7 +291,7 @@ test("the submissions constant is gone: the hand is ranked, not alphabetical", a
 
 test("a study grade updates immediate chance without moving card or keyboard identity", async ({ page }) => {
   const j = journey(page);
-  await j.boot("/"); await j.land("Mount Top"); await j.decksSettled();
+  await j.boot("/"); await j.land("Mount Top"); await j.decksSettled(); await handSettled(page);
   const before = await cardEdges(page);
   const candidate = before.slice(0, 8).find((c: any) => c.ty === "transitions" && parseInt(c.odds, 10) < 80);
   expect(candidate, "an unclamped transition with a study deck").toBeTruthy();
@@ -349,10 +349,10 @@ test("a move the table cannot value shows NO number — never a fabricated 0", a
         a.currentPos = pi;
         a.playerRole = role;
         for (const o of a.optionsFor(pi)) {
-          if (!o.ev) unvalued.push({ at: a.nodes[pi].t + " [" + role + "]", t: o.node.t, edge: a.moveEdge(o), mark: a.edgeMark(o) });
-          // a genuinely-zero card, found anywhere in the corpus, still renders its 0
-          const m = o.ev && a.edgeMark(o);
-          if (!zeroSomewhere && m && m.i === 0) zeroSomewhere = { t: o.node.t, txt: m.txt };
+          if (!o.ev) unvalued.push({ at: a.nodes[pi].t + " [" + role + "]", t: o.node.t, edge: a.moveEdge(o) });
+          // a genuinely-zero card, found anywhere in the corpus, is a 0 and not a missing value
+          const v = o.ev && a.moveEdge(o);
+          if (!zeroSomewhere && v != null && Math.round(v) === 0) zeroSomewhere = { t: o.node.t, v };
         }
       }
     }
@@ -364,13 +364,11 @@ test("a move the table cannot value shows NO number — never a fabricated 0", a
   ).toBeGreaterThan(0);
   for (const u of probe.unvalued) {
     expect(u.edge, `${u.t} at ${u.at}: no value means null, not 0`).toBeNull();
-    expect(u.mark, `${u.t} at ${u.at}: and no mark is drawn`).toBeNull();
   }
   expect(
     probe.zeroSomewhere,
-    "a genuinely-zero EDGE exists and prints",
+    "a genuinely-zero EDGE exists, and is a number where no value is null",
   ).toBeTruthy();
-  expect(probe.zeroSomewhere!.txt).toBe("0");
 });
 
 test("Read leaves the dealt card and its displayed value intact", async ({ page }) => {
@@ -427,7 +425,7 @@ const RANKWALK = `(() => {
         order: dealt.map((o) => o.node.t),
         // bit-identical or bust — null included, since "no value on the wire" is not 0
         split: dealt.filter((o) => a.orderScore(o) !== a.moveEdge(o)).map((o) => o.node.t),
-        print: dealt.map((o) => (a.edgeMark(o) ? a.edgeMark(o).i : null)).filter((v) => v != null),
+        print: dealt.map((o) => a.moveEdge(o)).filter((v) => v != null).map((v) => Math.round(v) + 0),
       });
     }
   }

@@ -38,7 +38,7 @@ async function setup(page: Page, recall = false) {
   expect(total).toBeGreaterThan(5)
   await expect(page.locator('[data-reader-ready="true"]')).toBeVisible()
   await page.waitForTimeout(350) // initial entry motion, not the transition under test
-  if (await page.locator('[data-reward-close]').isVisible()) await j.clickByMouse('[data-reward-close]', 'dismiss the harness visitor’s earned patch')
+  await j.dismissReward('dismiss the harness visitor’s earned patch')
   // D-338 (owner), then U52 b: the article view reads Moves, the question, then Videos, so the deck
   // starts under the moves and can begin below the fold. Bring the face into the reader's view, as a
   // reader scrolls to it; a programmatic scroll is not a reading gesture and starts nothing.
@@ -541,7 +541,7 @@ for (const width of [1440, 390, 320]) {
     // CARDWIDTH (v1.263.1): the target abuts the face (WAS 8px clear of it, so this read toBeGreaterThan), never over it. WIDTH4
     // (p5): on a phone it stands over the face's own right padding, its outer 12px past the edge (card-section.spec.ts pins the rest).
     if (width < 600) expect(box!.x + box!.width - (face!.x + face!.width), "phone: Next reaches 12px past the face's right edge").toBeCloseTo(12, 0)
-    else expect(box!.x).toBeGreaterThanOrEqual(face!.x + face!.width - 0.5)
+    else expect(box!.x, "Next stands beside the face, never over it").toBeGreaterThanOrEqual(face!.x + face!.width - 0.5)
     expect(box!.x + box!.width).toBeLessThanOrEqual(width)
     expect(box!.y + box!.height / 2).toBeCloseTo(face!.y + face!.height / 2, 0)
     expect(box!.width).toBeGreaterThanOrEqual(44)
@@ -624,8 +624,7 @@ test("long recall answers grow the card and scroll with the whole column", async
   // taller (the 24px title carrying the win-chance status), so this face is 18px shorter and centres
   // its chevron at y=183 — one pixel inside that toast (dev: 192, clear of it). Dismiss it the way a
   // player would, so the mouse-reachability claim below is about THIS deck, not a passing toast.
-  if (await page.locator("[data-reward-close]").isVisible())
-    await j.clickByMouse("[data-reward-close]", "dismiss the harness visitor's earned patch")
+  await j.dismissReward("dismiss the harness visitor's earned patch")
   await expect(page.locator(".ng-challenge-reward")).toHaveCount(0)
   await j.clickByMouse("[data-land-next]")
   await j.readerLayoutSettled()

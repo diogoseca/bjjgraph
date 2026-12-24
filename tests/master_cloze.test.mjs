@@ -168,6 +168,8 @@ test("a plan made in gi, played in no-gi: a place asks only the moves no-gi deal
   assert.deepEqual(ids({ plan: { order: "worth", moves: [only[0]] }, owedMoves: new Map([[seat, [only[0], both]]]) }), [both.id], "what the place owes beyond the day, the same");
   flip("gi");
   assert.deepEqual(ids(day([only[0], both])), [only[0].id, both.id], "back in gi: asked again");
+  a.moves = { [st]: { [both.move]: [a._epochDay() + 9, 9, a._epochDay(), 1, 9, 9] } };
+  assert.deepEqual(ids(day([only[0], both])), [only[0].id], "answered today, wherever: not asked again");
 });
 test("a plan made in gi, played in no-gi: a move no-gi does not deal does not hold the day's end back; one it deals does", () => {
   const { a } = app(), { out, flip } = giOnly(a), m = out[0], end = (moves) => {

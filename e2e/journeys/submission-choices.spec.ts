@@ -45,7 +45,7 @@ test('submission choices distinguish switching attacks, finishing, and opponent 
   await page.keyboard.press('Enter')
   expect(await page.evaluate(()=>{const a=(window as any).__neural;return [a.currentPos,a.playerRole,a.moveCount]})).toEqual(before)
   const kimura=own.locator('[data-tech="Kimura from Triangle Control"]')
-  await kimura.scrollIntoViewIfNeeded();await kimura.click() // deterministic entry
+  await kimura.scrollIntoViewIfNeeded();await handTakes(page);await kimura.click() // deterministic entry; not in the half second after the sort
   await j.advance(3000)
   await expect.poll(()=>page.evaluate(()=>(window as any).__neural.nodes[(window as any).__neural.currentPos].t)).toBe('Kimura from Triangle Control')
   await expect(own.locator('[data-choice-action="finish"]')).toHaveCount(1)

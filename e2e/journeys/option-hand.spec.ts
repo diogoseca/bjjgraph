@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test"
-import { journey } from "../dsl"
+import { handSettled, journey } from "../dsl"
 
 /**
  * THE HAND — what gets dealt, in what order, printing what (v1.119.0; uncapped v1.123.0).
@@ -65,7 +65,7 @@ const HANDS = `(() => {
           e0: o.ev ? o.ev.e0 : null, c1: o.ev ? o.ev.c1 : null,
           // the factor the slope reaches the screen through: moveEdge = e0 + (moveChance - p0)·c1 - shift
           dp: (() => { const p0 = o.ev ? a._evP0(o.node) : null; return p0 == null ? null : a.moveChance(o.node) - p0 })(),
-          raw: a.moveEdge(o), print: a.edgeMark(o) ? a.edgeMark(o).i : null,
+          raw: a.moveEdge(o), print: ((v) => (v == null ? null : Math.round(v) + 0))(a.moveEdge(o)),
         })),
         // permute the input and re-sort with the app's own comparator: an order that depends on
         // insertion (i.e. on node index, which is what \`adj\` iterates in) cannot survive this
@@ -180,7 +180,7 @@ test("the printed number is the number the hand was ranked by", async ({ page })
     for (const c of h.cards) {
       if (c.print == null) { expect(c.raw, `${h.st}/${c.t}: no value means null, not 0`).toBeNull(); continue }
       // ONE quantity, two renderings: the corner integer is Math.round of the ranking value.
-      // `+ 0` because Math.round(-0.2) is -0 in JS and edgeMark normalises it — a card must never
+      // `+ 0` because Math.round(-0.2) is -0 in JS and the integer above normalises it — a card must never
       // print "-0", and Object.is(-0, 0) is false, so the expectation has to normalise too.
       expect(c.print, `${h.st}/${c.t}: the corner number is not the sort key`).toBe(Math.round(c.ord) + 0)
       printed++
@@ -256,6 +256,7 @@ test("a mid-decision JIT grade moves every number and no card", async ({ page })
       })),
     )
 
+  await handSettled(page)   // the hand's own one sort is over: a card that moves now moved for the grade
   const before = await dom()
   expect(before.length, "a hand is on the table").toBeGreaterThan(4)
   const order0 = before.map((c: any) => c.t).join("|")

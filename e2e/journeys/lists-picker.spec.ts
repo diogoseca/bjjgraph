@@ -1,7 +1,7 @@
 import { test, expect, type Page } from "@playwright/test";
 import { mkdirSync } from "node:fs";
 import { resolve } from "node:path";
-import { journey } from "../dsl";
+import { heldReward, journey } from "../dsl";
 
 /**
  * "HOW DOES IT KNOW WHAT LIST?" — the capture picker (v1.99.5).
@@ -576,8 +576,7 @@ test.describe("in the 390px drawer", () => {
     // its star are not written under it (`_hides`); the card's close draws the map at once, which is
     // what brings the star back before the look below (challenge-feedback.src.js). Mutant R1c (the
     // close without that draw) is red at this test: the star is not found.
-    const rewardClose = page.locator("[data-reward-close]");
-    if (await rewardClose.isVisible()) await rewardClose.click();
+    if (await heldReward(page)) await page.locator("[data-reward-close]").click();
     const optAdd = page.locator('[data-list-add="Positions/Mount"][data-list-surface="seat"]');
     await expect(optAdd).toBeVisible();
     const ab = await j.boxOf('[data-list-add="Positions/Mount"][data-list-surface="seat"]', "the land + control");

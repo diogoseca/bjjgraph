@@ -1,6 +1,6 @@
 // v1.230.0 feedback_owner_rules_reverse_shipped_contracts: v1.218.1 Inspect and v1.220.0 sheet entry retired; execution checks retained.
 import { expect, test, type Page } from "@playwright/test"
-import { handTakes, journey } from "../dsl"
+import { handTakes, heldReward, journey } from "../dsl"
 
 // D-331 B1 diagnostics: a failing journey here keeps its trace for the CI artifact.
 test.use({ trace: "retain-on-failure" })
@@ -491,11 +491,12 @@ test("390px a reward notice yields while a move executes and shows once it lands
   })
   // The harness's own patch runs a real 4.8s timer; dismiss it the way a player
   // would, so the held notice is the fresh one the three real escapes mint.
-  for (let i = 0; i < 4 && await reward.count(); i++) await j.clickByMouse("[data-reward-close]", "dismiss an earlier notice")
+  for (let i = 0; i < 4 && await j.dismissReward("dismiss an earlier notice"); i++);
   await page.evaluate(() => { const a = (window as any).__neural; for (let i = 0; i < 3; i++) a.fx("escape", { via: "Elbow Escape" }) })
   await expect(reward, "a reward notice shows before the move").toContainText("Houdini")
   const before = await held()
   expect(before).toEqual(["houdini"])
+  expect(await heldReward(page), "premise: it stands, and will not leave by itself before the move").not.toBeNull()
   await j.pick(opt.name)
   await j.advanceUntil("sweep_start", 20000, 40)
   await expect(page.locator("[data-executing-tech]")).toHaveCount(1)
@@ -508,9 +509,10 @@ test("390px a reward notice yields while a move executes and shows once it lands
   for (let spent = 0; spent < 20000 && await page.locator("[data-executing-tech]").count(); spent += 100) await j.advance(100)
   await expect(page.locator("[data-executing-tech]"), "the move landed").toHaveCount(0)
   await expect(reward, "the first held notice shows once the move lands").toHaveCount(1)
+  await heldReward(page)
   await expect(reward, "the notice that yielded shows again").toContainText("Houdini")
   // A landing may mint its own reward; it queues behind the held ones.
   expect((await held()).slice(0, 2), "the landed queue starts with the held queue").toEqual([...before, "frame-job"])
-  await j.clickByMouse("[data-reward-close]", "dismiss the first held notice")
+  expect(await j.dismissReward("dismiss the first held notice"), "premise: it is dismissed by its ✕").toBe(true)
   await expect(reward, "the coin minted mid-execution shows next").toContainText("Frame Job")
 })
