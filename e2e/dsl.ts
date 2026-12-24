@@ -236,6 +236,18 @@ export async function lateSettingsGlide(page: Page) {
   });
 }
 
+/** Where the ✕ of the reward notice on screen stands (its centre), or null with none up. THE LOOK HOLDS THE NOTICE: it leaves by itself
+ *  4.8 s of WALL clock after it came (challenge-feedback.src.js), whatever the pumped clock says, so on a busy machine it could go between a
+ *  test's look and its press, and the press then found nothing there (26 places in 19 specs until v1.424.3). The look stops that timer in the
+ *  same turn. Whoever asks presses the ✕: `Journey.dismissReward`, or the spec's own press. harness-reward.spec.ts holds this;
+ *  tests/reward_look.test.mjs refuses a look that does not come here. */
+export const heldReward = (page: Page) => page.evaluate((): [number, number] | null => {
+  const el = document.querySelector("[data-reward-close]"), r = el?.getBoundingClientRect();
+  if (!el || !r || !r.width || !r.height || getComputedStyle(el).visibility !== "visible") return null;
+  clearTimeout((window as W).__neural._challengeRewardTimer);
+  return [r.left + r.width / 2, r.top + r.height / 2];
+});
+
 export class Journey {
   /** `opts.answerMode`: the answer mode a FILE of journeys was written under (v1.282.0, see `answerMode` below), written
    *  after every boot that reaches a ready app, the way the Settings row writes it. */
@@ -647,8 +659,6 @@ export class Journey {
           a.tut = { done: {} };
           for (const s of a.TUTORIAL) a.tut.done[s.id] = 1;
           a._syncWhiteChallengeCompatibility(Date.now());
-          a.tutHidden = true;
-          a.renderTutorial();
         })
         .catch(() => {});
     }
@@ -904,6 +914,13 @@ export class Journey {
     });
   }
 
+  /** Put the reward notice on screen away by its ✕, as a player does; false with none up (`heldReward`: the look keeps it there). */
+  async dismissReward(what = "dismiss the earned reward"): Promise<boolean> {
+    if (!(await heldReward(this.page))) return false;
+    await this.clickByMouse("[data-reward-close]", what);
+    return true;
+  }
+
   /** D-318 U6a: change the read role through the actual other canvas half.
    * The map is always shown with the article (D-338 retired Focus, which hid it); do not
    * call the navigation or seating methods. Return after the native click so callers can
@@ -913,16 +930,8 @@ export class Journey {
     await this.readerLayoutSettled();
     await this.advance(6000); // drive the existing flight to the visible pair
     // A newly minted reward is a deliberate screen above the map. Dismiss it
-    // through its real control before asking the map to own the next click. It also goes by itself, 4.8 s of WALL clock after it
-    // came, which a pumped opening can use up between a look and the press: the look that finds it stops that timer, so the ✕ closes it.
-    const notice = await this.page.evaluate(() => {
-      const el = document.querySelector('[data-reward-close]');
-      if (el) clearTimeout((window as W).__neural._challengeRewardTimer);
-      return !!el;
-    });
-    if (notice) {
-      await this.clickByMouse('[data-reward-close]', 'dismiss the earned reward before changing role');
-    }
+    // through its real control before asking the map to own the next click.
+    await this.dismissReward('dismiss the earned reward before changing role');
     // The node being READ owns the other half (D-318 U6a). A paused arrival, such as a
     // shared-list read through openDossier, never lands, so focusIdx stays -1 while the read
     // node's pair is drawn. Resolve the read member from the reader's own path, and wherever a
@@ -1243,10 +1252,10 @@ export class Journey {
 
   /**
    * THE OPEN PLAN SETTLED (PLAN2 round 2, PR #523's reader, M1). A session opened while the value was still pricing (lazy, after
-   * the frame: a brand-new player's first 0.4 s, or any open right after a new answer or a known move) is the traffic order,
-   * said, and when the value lands a session the player has not touched (no card answered, shown or skipped) takes the priced
-   * plan, the card card first had opened drawn again at its first place (app.src.jsx `_practiceValueLanded`): the list's rows
-   * and the open card or moves change under a journey that acts in that window. More new cards' price lands the same way, once
+   * the frame: a brand-new player's first 0.4 s, or any open right after a new answer or a known move) waits under its empty frame
+   * for the first price (3 s at most), and when the rest lands a session the player has not touched (no card answered, shown or
+   * skipped) takes the whole priced plan behind the card it shows (app.src.jsx `_practiceValueLanded`, v1.424.4): the list's rows
+   * change, and the open card is drawn again, the same card, under a journey that acts in that window. More new cards' price lands the same way, once
    * its button is first in view (`_practiceMoreLanded`), and redraws the rows. `startMaster` and `masterList` ask this first,
    * and a journey that acts on the page some other way right after opening asks it itself. Settled: no warm-up in flight (the
    * value's or More's), and the plan needs no value, or its value is in, or the session keeps its plan (touched, or not on
@@ -1257,7 +1266,7 @@ export class Journey {
     await expect.poll(() => this.page.evaluate(() => {
       const a = (window as W).__neural, s = a && a._session, v = s && s.plan && s.plan.value, rt = a && a._gameplanRuntime
       const idle = !rt || !rt.ngPracticeCounts || !rt.ngPracticeCounts().pending   // no runtime yet: nothing can be warming
-      if (!v || v.status !== "pending") return idle && !(s && s.morePending)
+      if (!v || !a._priceDue(s.plan)) return idle && !(s && s.morePending)
       return idle && !!rt && (a._practiceTouched(s) || !a._sessionInline())
     }), { timeout: 90_000, message: "the open plan is settled (no warm-up in flight; its value in, none needed, or kept by a touched session)" }).toBe(true)
     await this.page.evaluate(() => new Promise((r) => setTimeout(() => requestAnimationFrame(() => setTimeout(r, 0)), 0)))

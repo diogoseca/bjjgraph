@@ -61,7 +61,7 @@ async function door(page: any, j: any, keyboard = false, touch = false, belts = 
   // is read once the frame is down (the hidden dock below has an offsetParent, so `shows` would take it for a card)
   await expect(page.locator("[data-practice-page] > [aria-busy]"), "the frame gives way").toHaveCount(0, { timeout: 10_000 });
   // PLAN2 round 2 (M1): the known moves above made the value price again, and an untouched session takes the priced plan when
-  // it lands, the page opening again on its first place; these journeys act on the page once that has happened (`planSettled`)
+  // it lands, the open card drawn again (v1.424.4: the same one); these journeys act on the page once that has happened (`planSettled`)
   if (!held) await j.planSettled();
   // L1-R0 (v1.290.0): the open card's buttons (Reveal, Review again, Got it, ‹ ›) are moved into the drawer's foot, one bar for
   // the open ask (`_masterDock`), so this file presses them there, `[data-master-bar]`, the same buttons with the same handlers.
@@ -682,7 +682,7 @@ test("P1-F: one owed card, one stripe and an unplanned visit read as plain count
     // to forgetting them")
     await expect(count).toHaveText(p.n + (p.n === 1 ? " position: " : " positions: ") + (p.due ? p.due + (p.due === 1 ? " card" : " cards") + " to review \u00b7 " : "") +
       // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
-      (p.fresh ? p.fresh + (p.byValue ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls") : "new cards come when nothing is due"));
+      (p.fresh ? p.fresh + (p.byValue ? " new, by how much and how often " + (p.fresh === 1 ? "it helps" : "they help") : " new, by how often they come up in your rolls") : "new cards come when nothing is due"));
   } finally { release(); }
 });
 

@@ -139,16 +139,16 @@ function ngClozeMap(app, c, calm) {
   ngLightFrame(app, [z.n.idx].concat(z.n.pi >= 0 ? [z.n.pi] : [], c.rows.map((r) => r.idx)), calm);
 }
 const ngCzEsc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-const ngCzToday = (app, m) => { const r = app.moves && app.moves[m.key] && app.moves[m.key][m.move]; return Array.isArray(r) && r[2] === app._epochDay(); };
 
-// the moves a place's cloze asks now: the plan's own there that are not yet answered today; with none of those left (a
+// the moves a place's cloze asks now: the plan's own there still to be asked (`_moveOwed`, app.src.jsx: not answered today, and dealt
+// in the ruleset played now, which can have changed since the plan was made); with none of those left (a
 // place outside today's plan, or one whose share the day's goal cut and the player has confirmed) what the place still
 // owes, the same builder's count (`s.owedMoves`, master-list.src.js); never one answered today; at most six.
 // A ROW'S COUNT IS REACHABLE BY ITS OWN PRESS (L1-R2's rule, for moves): at a goal of 20 the plan took two of a place's
 // six; with those confirmed the row said "4 due" and its press showed the confirmed cloze again (the plan's list was
 // read whole, then filtered to nothing; found by master-cloze.spec.ts's cut place, 2 of 2).
 function ngClozeAsks(app, s, seat) {
-  const left = (l) => l.filter((m) => !ngCzToday(app, m));
+  const left = (l) => l.filter((m) => app._moveOwed(m));
   const plan = s.plan && s.plan.order === "worth" && s.plan.moves ? left(s.plan.moves.filter((m) => m.seat === seat)) : [];
   return (plan.length ? plan : left((s.owedMoves && s.owedMoves.get(seat)) || [])).slice(0, NG_CLOZE_CAP);
 }
@@ -178,7 +178,7 @@ export function ngClozeLeadsOf(app, opt, s) {
 function ngClozeBuild(app, s, seat) {
   const asks = ngClozeAsks(app, s, seat);
   if (!asks.length) return null;
-  const game = app._ratingGame(app._giMode === "nogi" ? "nogi" : "gi"), ms = (app._practiceSeatsAt && app._practiceSeatsAt.mseats) || {};
+  const game = app._ratingGame(app._giMode === "nogi" ? "nogi" : "gi"), ms = app._practiceSeatsAt?.mseats || {};
   const day = app._epochDay(), hide = new Set(asks.map((m) => m.id)), rows = [];
   for (const [st, hand] of (game && game.seats) || []) {
     if (ms[st] !== seat) continue;
@@ -268,7 +268,7 @@ export function ngClozeGo(app, s, seat, chose) {
 // own before what a place owes beyond the day; `go`: opened. (v1.416.3; `_czOwed`, app.src.jsx)
 export function ngClozeOwed(app, s, go) {
   const at = app._asksMoves() ? ngClozeStops(app, s).filter((x) => x.cz != null && ngClozeAsks(app, s, x.cz).length) : [];
-  const x = at.find((x) => (s.plan?.moves || []).some((m) => m.seat === x.cz && !ngCzToday(app, m))) || at[0];
+  const x = at.find((x) => (s.plan?.moves || []).some((m) => m.seat === x.cz && app._moveOwed(m))) || at[0];
   return !!x && (!go || ngClozeGo(app, s, x.cz, true));
 }
 function ngClozeFor(app, s, seat) {
@@ -494,7 +494,7 @@ function ngClozeShow(app, s, seat, mine) {
   if (s.list) { s.list = false; app._masterMode(s); }
   ngClozeDraw(app, s, c);
   app._masterPlace(s);
-  if (mine) { app._masterShow(s); s.czHost.focus({ preventScroll: true }); }
+  if (mine) { app._masterShow(s); if (s.own) app._ownFocus(s); else s.czHost.focus({ preventScroll: true }); }
   app._czSync();
   app._paintPractice(s);
   if (fresh || mine) ngClozeMap(app, c);   // the map goes to the place and its moves (L2b S2)

@@ -429,7 +429,6 @@ for (const touch of [false, true]) {
     test(`a stored Multiple choice asks multiple choice from Last rolls too; the from-memory goals wait, and Auto gets them back (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const j = journey(page)
       await j.boot("/", { keepTutorial: true, initialState: { v: 2, settings: { mcMode: "mc" }, settingsAt: { mcMode: 5 } } })
-      await page.evaluate(() => { const a = (window as W).__neural; a.tutHidden = true; a.renderTutorial() })
       await j.land("Mount Top")
       const key = await page.evaluate(async () => {
         const a = (window as W).__neural, key = a.deckKeyFor(a.nodes[a.currentPos]).key

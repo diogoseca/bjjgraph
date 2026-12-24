@@ -169,7 +169,7 @@ const NG_ANSWER_MODES = [
 // Not "Rolls start": "Where the roll starts" (Rolling) is where YOUR rolls begin, live, and means another thing.
 // Pinned by e2e/journeys/plan-start-standing.spec.ts
 const NG_PLAN_STARTS = [
-  ["standing", "Rolls that start standing, as in a match", "Takedowns and guard pulls first, then side control, closed guard and the back."],
+  ["standing", "Rolls that start standing, as in a match", "Takedowns, guard pulls and side control first, then the guards and the back."],
   ["scramble", "Rolls that start in a scramble on the ground", "Side control, half guard and closed guard first; standing moves to the end.", "Coming soon",
     "Coming soon. Until then, every new technique is picked for rolls that start standing."],
 ];

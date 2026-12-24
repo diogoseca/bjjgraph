@@ -21,6 +21,7 @@ import sys
 import tempfile
 import threading
 import time
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
@@ -133,12 +134,17 @@ class Reports(unittest.TestCase):
         self.assertEqual(json.loads(self.path.read_text()), {'name': 'Keep', 'clips': [self.original['clips'][1]]})
 
     def test_deadline_keeps_first_result_and_reports_unchecked_ids(self):
+        # The verifier's own clock, moved by the check itself: on the machine's clock a limit of 0.1 s could pass before the first
+        # check began (a busy machine, 17 Nov 2026), and nothing was checked. The first check now always ends past the limit.
         holders = self.fixture({'clips': [clip('aaaaaaaaaaa'), clip('bbbbbbbbbbb')]})
+        clock = [0.0]
         def slow(_):
-            time.sleep(0.15)
+            clock[0] += 0.15
             return {'status': 'ok'}
-        result = self.run_check(holders, slow, '--workers', '1', '--max-seconds', '0.1')
+        with patch.object(v, 'time', SimpleNamespace(monotonic=lambda: clock[0])):
+            result = self.run_check(holders, slow, '--workers', '1', '--max-seconds', '0.1')
         self.assertEqual(result, 2)
+        self.assertEqual(self.summary['interrupted'], 'verification time limit reached')
         self.assertEqual(self.summary['coverage']['checked_unique_ids'], 1)
         self.assertEqual(self.summary['coverage']['unchecked'], 1)
         self.assertEqual(len(self.rows), 1)
@@ -212,19 +218,31 @@ sys.exit(m.main(['--workers', '1', '--sleep', '0', '--report-dir', {str(self.rep
 
     def test_request_start_pacing_is_global_and_concurrency_is_bounded(self):
         holders = self.fixture({'clips': [clip(str(i) * 11) for i in range(6)]})
+        # A start is the moment the pacer gives it, under its lock (read later, in the request, a busy machine moved it by more than
+        # the gap); and the first request is held until a second runs beside it, not for a time (a second that never comes is red).
         starts = []
+        class Seen(v.Pace):
+            def __setattr__(self, name, value):
+                super().__setattr__(name, value)
+                if name == 'next_start' and value:
+                    starts.append(value - self.gap)
         active = [0, 0]
         lock = threading.Lock()
+        together = threading.Event()
         def response(_):
             with lock:
-                starts.append(time.monotonic())
                 active[0] += 1
                 active[1] = max(active)
+                if active[0] > 1:
+                    together.set()
+            together.wait(5)
             time.sleep(0.04)
             with lock:
                 active[0] -= 1
             return {'status': 'ok'}
-        self.assertEqual(self.run_check(holders, response, '--workers', '2', '--sleep', '0.02'), 0)
+        with patch.object(v, 'Pace', Seen):
+            self.assertEqual(self.run_check(holders, response, '--workers', '2', '--sleep', '0.02'), 0)
+        self.assertEqual(len(starts), 6, 'every request asks the pacer')
         self.assertLessEqual(active[1], 2)
         self.assertGreater(active[1], 1)
         self.assertTrue(all(b - a >= 0.019 for a, b in zip(starts, starts[1:])))

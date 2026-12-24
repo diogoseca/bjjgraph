@@ -24,7 +24,9 @@ export async function installNeuralAuthSDK(page: Page) {
     let failSessions = sessionStorage.getItem(sessionFailureKey) === '1'
     // Like the real SDK, a reload restores the session this device stored (local-only play needs
     // the same account to verify again when the SDK comes back). A token with no user restores none.
-    try { const stored = JSON.parse(localStorage.getItem(tokenKey) || 'null'); if (stored?.user?.id) user = stored.user } catch {}
+    // It reads that session at every getSession, so a tab opened before another tab signed in finds it there too.
+    const restore = () => { try { const stored = JSON.parse(localStorage.getItem(tokenKey) || 'null'); if (stored?.user?.id) user = stored.user } catch {} }
+    restore()
     // LOCAL-ONLY PLAY: an UNREACHABLE SDK. While blocked, `window.supabase` is never defined, so the
     // real facade injects the CDN script, which the journey harness aborts (non-localhost).
     const sdkBlockedKey = '__authOwnerSdkBlocked'
@@ -42,6 +44,7 @@ export async function installNeuralAuthSDK(page: Page) {
       auth: {
         getSession: async () => {
           sessionReads.push({ failed: failSessions })
+          if (!user && !failSessions) restore()
           return failSessions
             ? { data: { session: null }, error: { message: 'Synthetic identity read failure' } }
             : { data: { session: session() }, error: null }

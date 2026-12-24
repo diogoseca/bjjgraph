@@ -2,7 +2,7 @@
 // writer or game probability lives here. Units are distinct question hashes, not
 // deck copies, prep credits, or predicted real-world wins.
 import { ngGameplanReviewed, ngGameplanDebt } from "./gameplan-debt.src.js";
-import { ngPracticeOrder, ngPracticeValueGen } from "./practice-queue.src.js";
+import { ngPracticeOrder, ngPracticeValueGen, ngPqMetFirst } from "./practice-queue.src.js";
 // the value order's counters (v1.340.0): plans built, solves made, warm-ups landed; read by the journeys through the runtime
 export { ngPracticeCounts } from "./practice-queue.src.js";
 // Master the game's list (L1, v1.290.0) rides this deferred bundle: the runtime the page already waits for
@@ -33,7 +33,9 @@ function ngGameplanEqual(a, b) { return JSON.stringify(ngGameplanCanonical(a)) =
 // A provider must explicitly certify learning opportunity, its profile/context,
 // exposure, headroom and assumptions. An action's max-Q is never study value.
 // The score is only an ordering key. It is never summed or displayed as win gain.
-export function ngGameplanRecommendations(provider, stamp, decks) {
+// `met` (v1.423.0): the order's own test of what the player has met (practice-queue.src.js); of decks within a tenth of the best
+// score left, one of those comes first, as among the day's new cards.
+export function ngGameplanRecommendations(provider, stamp, decks, met) {
   const fallback = { status: "unavailable", rows: [], assumptions: [], missing: [] };
   if (!provider || provider.status === "unavailable") return fallback;
   if (provider.status === "pending") return { ...fallback, status: "pending" };
@@ -57,7 +59,7 @@ export function ngGameplanRecommendations(provider, stamp, decks) {
   rows.sort((a, b) => b.score - a.score || ngGameplanCompare(a.key, b.key));
   return {
     status: missing.length ? "partial" : rows.length ? "ready" : "exhausted",
-    rows, missing, assumptions: provider.assumptions.slice(),
+    rows: ngPqMetFirst(rows, (r) => r.score, met && ((r) => met({ deck: r.key }))), missing, assumptions: provider.assumptions.slice(),
   };
 }
 
@@ -71,12 +73,12 @@ export function ngGameplanRecommendations(provider, stamp, decks) {
 // cannot be priced (a cold FLOW, no start, a failed solve), said ("weakest first"), and on today's order (no game yet).
 export function ngGameplanWeakSpots(fallback, decks) {
   const rows = [];
-  for (const r of (fallback && fallback.rows) || []) {
+  for (const r of fallback?.rows || []) {
     const d = decks[r.key];
     if (!d || d.allowed === false || !d.count || !(d.headroom > 0) || typeof r.reason !== "string" || !r.reason.trim()) continue;
     rows.push({ key: r.key, role: r.key.split("|")[1] || "", reason: r.reason, source: "weak-spots" });
   }
-  return { status: "weak-spots", rows, missing: [], assumptions: ((fallback && fallback.assumptions) || []).slice() };
+  return { status: "weak-spots", rows, missing: [], assumptions: (fallback?.assumptions || []).slice() };
 }
 
 // Consumer of ngMdpEvaluateStudyScenarios (mdp-learning.src.js). Root owns that
@@ -164,7 +166,16 @@ const ngGameplanMoveTerms = (p) => (p.movesToday || 0) + (p.moves ? p.moves.leng
 export function ngGameplanBuild({ day, ruleset, revision, stamp, target = 20, decks = {}, srs = {}, provider, fallback, worth }) {
   const debt = ngGameplanDebt({ srs, day, decks });
   const reviewed = ngGameplanReviewed(srs, day);
-  let ranking = ngGameplanRecommendations(provider, stamp, decks);
+  const movesAsked = !!(worth?.moveSeats && typeof worth.moveSeats === "object");   // the builder's own test
+  const movesToday = movesAsked ? ngGameplanMovesToday(worth.moves, day) : 0;
+  const budget = Math.max(0, Math.floor(Number.isFinite(target) ? target : 20)), left = budget - reviewed.length - movesToday;
+  // WHAT IS WORTH MOST (U171 a, v1.278.0): the day's rows come from practice-queue.src.js when the app hands it the game:
+  // what is due first, worth most first, and a new card only when nothing is due (the owner's Anki rule, ANKI1).
+  // Anything else (no game, no seat map) is today's order below, and the plan says why. A record with no answer is not one
+  // of them since PLAN2 (v1.398.0): practice-queue.src.js deals it as a session of new things.
+  // a goal, never a cap: with nothing left of today's goal, Practice deals another round of the goal's size, by worth
+  const order = worth ? ngGameplanOrder({ day, goal: left > 0 ? left : budget, srs, decks, revision, ...worth }) : null;
+  let ranking = ngGameplanRecommendations(provider, stamp, decks, order?.met);
   const comparison = ranking.status;
   if (fallback && ["unavailable", "pending", "stale"].includes(comparison)) ranking = ngGameplanWeakSpots(fallback, decks);
   // STAGE 2 (v1.256.0, review STAGE2E): a deck whose game odds the known moves already fill (`oddsFull`) has no in-game
@@ -175,16 +186,7 @@ export function ngGameplanBuild({ day, ruleset, revision, stamp, target = 20, de
     const kept = ngGameplanWeakSpots(fallback, decks).rows.filter((r) => decks[r.key].oddsFull && !ranked.has(r.key));
     if (kept.length) ranking = { ...ranking, rows: ranking.rows.concat(kept) };
   }
-  const movesAsked = !!(worth && worth.moveSeats != null && typeof worth.moveSeats === "object");   // the builder's own test
-  const movesToday = movesAsked ? ngGameplanMovesToday(worth.moves, day) : 0;
-  const budget = Math.max(0, Math.floor(Number.isFinite(target) ? target : 20)), left = budget - reviewed.length - movesToday;
-  // WHAT IS WORTH MOST (U171 a, v1.278.0): the day's rows come from practice-queue.src.js when the app hands it the game:
-  // what is due first, worth most first, and a new card only when nothing is due (the owner's Anki rule, ANKI1).
-  // Anything else (no game, no seat map) is today's order below, and the plan says why. A record with no answer is not one
-  // of them since PLAN2 (v1.398.0): practice-queue.src.js deals it as a session of new things.
-  // a goal, never a cap: with nothing left of today's goal, Practice deals another round of the goal's size, by worth
-  const order = worth ? ngGameplanOrder({ day, goal: left > 0 ? left : budget, srs, decks, revision, ...worth }) : null;
-  if (order && order.status === "ok") return ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, reviewed, ranking, comparison, order, movesToday });
+  if (order?.status === "ok") return ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, reviewed, ranking, comparison, order, movesToday });
   // the owner's Anki rule holds here too (ANKI1-R1, the reader's finding 3): when the worth order was asked for and the game
   // is not ready yet (no weights, no hands, no seat map), today's order serves, and a session mounted on it keeps it. Its
   // room for new cards is what the due cards leave of the goal, never ngPracticeRoom's fifth of it, and its new decks come
@@ -210,11 +212,7 @@ export function ngGameplanBuild({ day, ruleset, revision, stamp, target = 20, de
       if (spent >= room) full = true;
     } else { full = true; more.push({ ...row, kind: "optional" }); questions.forEach((q) => used.add(q)); }   // U248: below
   }
-  for (const r of debt.rows.concat(fresh)) {
-    r.related = ranking.rows.filter((other) => other.key !== r.key &&
-      (decks[other.key].questions || []).some((q) => r.questions.includes(q)))
-      .map((other) => ({ key: other.key, role: other.role, reason: other.reason }));
-  }
+  ngGameplanRelate(debt.rows.concat(fresh), ranking, decks);
   // THE ONE QUEUE: due rows by urgency (ngGameplanDebt's order), and the next new deck once the reviews
   // placed have paid for every new card so far plus one; whatever kind runs out first, the other follows.
   const queue = [];
@@ -234,8 +232,8 @@ export function ngGameplanBuild({ day, ruleset, revision, stamp, target = 20, de
   // study bundle's law hashes, so it is matched here, never edited). A deck the moves fill is withheld AND kept, so
   // when EVERY withheld deck is in today's new cards the line is untrue and dropped; it stays while any is not
   // (the orchestrator's call, STAGE2H B a).
-  const withheld = ((provider && provider.study && provider.study.groups) || []).filter((g) => g.status === "beneficial")
-    .flatMap((g) => (g.members || []).filter((m) => m.withheld).map((m) => m.deck && m.deck.deckKey));
+  const withheld = (provider?.study?.groups || []).filter((g) => g.status === "beneficial")
+    .flatMap((g) => (g.members || []).filter((m) => m.withheld).map((m) => m.deck?.deckKey));
   const today = new Set(fresh.map((r) => r.key));
   const assumptions = withheld.length && withheld.every((k) => today.has(k))
     ? ranking.assumptions.filter((a) => a !== NG_GAMEPLAN_LIMITED) : ranking.assumptions;
@@ -264,16 +262,18 @@ function ngGameplanOrder(input) {
   // is rebuilt on every roll exchange (its ledger), and a value rebuilt per exchange would cost a solve a move while nothing the
   // player answered changed; the personal policy it carries refreshes at the next answer (`revision`) or a new kernel
   const key = [input.srs, input.stage, input.game, input.seats, input.day, input.goal, input.revision, exact, input.live,
+    // what the player has met (v1.423.0): the ledger's counts are a new object after every exchange, the places a Set that only grows
+    input.rolled, input.stood?.size,
     input.moves, input.moveSeats, input.movesRev, input.flow ? input.flow.kernel : input.flow, input.lam, ngPracticeValueGen(), input.lazy, !!input.more];
   const c = ngGameplanOrderAt;
-  if (c && c.key.every((v, i) => v === key[i])) return c.order;
+  if (c?.key.every((v, i) => v === key[i])) return c.order;
   const order = ngPracticeOrder(input);
   ngGameplanOrderAt = { key, order };
   return order;
 }
 
 // "MORE NEW CARDS" BY VALUE (PLAN2): every deck the weak spots' own gate lets in (allowed, cards to ask, headroom left), worth
-// more than nothing from the plan's start, best first, a tie by name. EVERY ROW SAYS WHY IT IS HERE, THE VALUE'S OWN SENTENCE
+// more than nothing from the plan's start, best first (what the player has met first within a tenth, v1.423.0), a tie by name. EVERY ROW SAYS WHY IT IS HERE, THE VALUE'S OWN SENTENCE
 // (round 2, the reader's M3): a weak spots row's tier sentence ("Worth polishing once the bigger leaks are closed") under a
 // button that says best first from standing was false. tests/plan_blend.test.mjs pins it. THE RANKING IS THE ORDER'S: every deck priced and sorted once per order (`ngGameplanWorthRank`; the order is
 // memoised above, and its price never changes), and only the gate is read again per plan, since a deck's cards land later.
@@ -282,6 +282,11 @@ function ngGameplanOrder(input) {
 // 46 ms against 5 to 6 ms here, about 0.6 MB of rows; measured with the real wire, reports/planner.md, PLAN2) for rows past the
 // tenth press. The weak spots offered 60 to 97
 export const NG_GAMEPLAN_MORE_ROWS = 100;
+// a new card's reason, by value: today's and More new cards'; and three phrases the summaries share (one copy each, v1.423.0)
+const NG_GAMEPLAN_NEW = "New cards, picked for how much they help you win and how often they come up in rolls.";
+const NG_GAMEPLAN_MOST = "what comes up most in your rolls and what you are closest to forgetting";
+const NG_GAMEPLAN_RANKED = "New techniques are ranked by your study comparison", NG_GAMEPLAN_KEPT = NG_GAMEPLAN_RANKED + ", then your weakest spots.";
+const NG_GAMEPLAN_PART = " Some could not be compared, which does not mean you've mastered them.";
 const ngGameplanWorthRank = new WeakMap();
 function ngGameplanWorthPool(decks, order) {
   let rank = ngGameplanWorthRank.get(order);
@@ -289,28 +294,38 @@ function ngGameplanWorthPool(decks, order) {
     const priced = [];
     for (const key of Object.keys(decks)) { const v = order.deckValue(key); if (v > 0) priced.push([key, v]); }
     priced.sort((a, b) => b[1] - a[1] || ngGameplanCompare(a[0], b[0]));
-    ngGameplanWorthRank.set(order, (rank = priced.map((x) => x[0])));
+    // what the player has met first within a tenth, as today's new cards are (v1.423.0)
+    ngGameplanWorthRank.set(order, (rank = ngPqMetFirst(priced, (x) => x[1], order.met && ((x) => order.met({ deck: x[0] }))).map((x) => x[0])));
   }
   const out = [];
   for (const key of rank) {
     const d = decks[key];
     if (!d || d.allowed === false || !d.count || !(d.headroom > 0)) continue;
-    out.push({ key, role: key.split("|")[1] || "", source: "worth", reason: "New cards, picked for how much they raise your chance of winning a roll from standing." });
+    out.push({ key, role: key.split("|")[1] || "", source: "worth", reason: NG_GAMEPLAN_NEW });
   }
   return out;
+}
+
+// each row's `related`: the ranked decks that share a question with it
+function ngGameplanRelate(rows, ranking, decks) {
+  for (const r of rows) {
+    r.related = ranking.rows.filter((other) => other.key !== r.key && (decks[other.key].questions || []).some((q) => r.questions.includes(q)))
+      .map((other) => ({ key: other.key, role: other.role, reason: other.reason }));
+  }
 }
 
 // THE WORTH PLAN (U171 a): the law's rows in the shape the page plays. A row that holds an owed card is a review row (its
 // `owed` lists those cards; any new card of the same deck rides along), a row of new cards only is a new row. "Keep practising
 // · more new cards" keeps the comparison's ranking when the player ran one, and otherwise, since PLAN2, the value order's own
 // price (`ngGameplanWorthPool`); until then the weak spots'.
+const ngByValue = (p) => /^(ok|first)$/.test(p.value?.status);   // new things by value, all of it in or the first price alone
 function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, reviewed, ranking, comparison, order, movesToday = 0 }) {
   const card = (n) => n + (n === 1 ? " card" : " cards");
   // THE VALUE ORDER (v1.340.0): when new things came by value, the words say so; when it could not be priced (FLOW cold), the
   // order was traffic and the words are the ones before
-  const byValue = !!(order.value && order.value.status === "ok");
+  const byValue = ngByValue(order);
   const rows = order.rows.map((r) => ({ ...r, kind: r.owed.length ? "due" : "new",
-    reason: !r.owed.length ? (byValue ? "New cards, picked for how much they raise your chance of winning a roll from standing."
+    reason: !r.owed.length ? (byValue ? NG_GAMEPLAN_NEW
       : "New cards, picked for how often this comes up in your rolls.") : r.count > r.owed.length
       ? card(r.owed.length) + " due for review, so you keep what you've learned, and " + (r.count - r.owed.length) + " new." : undefined }));
   const due = rows.filter((r) => r.kind === "due"), fresh = rows.filter((r) => r.kind === "new"), keys = new Set(rows.map((r) => r.key));
@@ -342,10 +357,7 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     // hold only the shared ids). Without this the button offered both seats of those and the second added nothing (practice-order.spec.ts)
     if (questions.length + pending) { more.push({ ...r, rank: index + 1, questions, pending, count: questions.length + pending, kind: "optional" }); questions.forEach((q) => used.add(q)); }
   }
-  for (const r of rows) {
-    r.related = ranking.rows.filter((other) => other.key !== r.key && (decks[other.key].questions || []).some((q) => r.questions.includes(q)))
-      .map((other) => ({ key: other.key, role: other.role, reason: other.reason }));
-  }
+  ngGameplanRelate(rows, ranking, decks);
   const dueQuestions = [...new Set(due.flatMap((r) => r.owed))];
   const newCards = rows.reduce((n, r) => n + r.count - r.owed.length, 0), total = dueQuestions.length + newCards;
   // THE GUARD IS WHOLE only when every one of the three due longest was known to be answerable (R409, the reader's finding
@@ -381,17 +393,18 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     // v1.402.0 (LOSS4, a win +1 and a loss -1, `NG_PQ_LOSS`): the two clauses that said "the ones that MOST raise your chance of
     // winning" became false (a win-only order raises it more for some players: PR #532's reader, M1), so both say the rule as it
     // is: first what most improves a roll from standing, more wins and fewer losses (4 bytes shorter each: the deferred bundle sits
-    // at its ceiling). The four sentences that say new cards are "picked for how much they raise your chance of winning" stay,
-    // the shorter truth (the orchestrator's ruling, 14 Dec)
-    why: "Master the game asks the cards that are due first, position by position, starting where it is worth most: what comes up most in " +
-      "your rolls and what you are closest to forgetting. It asks about six at a position at a time, and a position comes round again " +
+    // at its ceiling).
+    // v1.423.0 (THE DEEPER PLAN, practice-queue.src.js): new cards come by what they add to winning AND how often they come up, and
+    // of near equals what the player has met: the six sentences that said winning alone say both, none longer than it was
+    why: "Master the game asks the cards that are due first, position by position, starting where it is worth most: " + NG_GAMEPLAN_MOST +
+      ". It asks about six at a position at a time, and a position comes round again " +
       "while its cards are due. " + (guarded ? "The three cards due longest come every day, " + (order.moves ? "moves among them, " : "") + "so none waits forever. " : "") + "New cards come only when nothing " +
-      "due in this game is left" + (byValue ? ", first what most improves a roll from standing, the way you play: more wins, " +
-      "fewer losses" : "") + "; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
+      "due in this game is left" + (byValue ? ", first what helps you win and comes up most, " +
+      "and of two close ones the one you have met" : "") + "; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
       "Correct answers make your moves more likely to work in the game; that is not a measure of real grappling. A question two decks " +
       "share counts once. \u201cKeep practising\u201d deals the next round; \u201cMore new cards\u201d adds whole new techniques" +
       // PLAN2: by value, the same rule as today's new things, and the weak spots' own caveat would describe another ranking
-      (moreFrom === "worth" || morePrice ? ", first what most improves a roll from standing: more wins, fewer losses." : ": " + ranking.assumptions.join(" ")),
+      (moreFrom === "worth" || morePrice ? ", first what helps you win and comes up most." : ": " + ranking.assumptions.join(" ")),
   });
 }
 
@@ -408,13 +421,13 @@ export function ngGameplanLines(plan, live, key) {
   // a belt lesson the player opened rides in the session apart from "More new cards" (STAGE3-R2 d): named and counted by how it came;
   // "From the Path" and "from the Path" until v1.287.0, when the Path left the drawer (O4): "Belt lessons", "from belt lessons" (5 B shorter, v1.287.0: the deferred ceiling dev v1.286.0 set)
   const apart = (keep) => rows.filter((r) => !placed(r) && keep(r)).reduce((k, r) => k + r.count - (r.owed ? r.owed.length : 0), 0);
-  const extra = apart((r) => !lesson(r) && !place(r)), path = apart(lesson), outside = (plan.counts && plan.counts.built && plan.counts.built.outsideDue) || 0;
+  const extra = apart((r) => !lesson(r) && !place(r)), path = apart(lesson), outside = plan.counts?.built?.outsideDue || 0;
   const cards = (k) => k + (k === 1 ? " card" : " cards"), name = (seat) => (seat ? seat.replace("|", " \u00b7 ") : "Other cards");
   // new cards only when nothing is due (ANKI1): a day of reviews says so instead of "0 new"
   const fresh = plan.newCards - extra - path;
-  return { heading: !row ? "Master the game" : placed(row) ? name(row.seat) + " \u00b7 position " + (row.visit + 1) + " of " + n : lesson(row) ? "Belt lessons" : place(row) ? name(row.seat || row.key) + (row.owed && row.owed.length ? "" : " \u00b7 free review") : "More new cards",
+  return { heading: !row ? "Master the game" : placed(row) ? name(row.seat) + " \u00b7 position " + (row.visit + 1) + " of " + n : lesson(row) ? "Belt lessons" : place(row) ? name(row.seat || row.key) + (row.owed?.length ? "" : " \u00b7 free review") : "More new cards",
     count: n + (n === 1 ? " position" : " positions") + ": " + (live.dueCards ? cards(live.dueCards) + " to review \u00b7 " : "") +
-      (fresh ? fresh + (plan.value && plan.value.status === "ok" ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls")
+      (fresh ? fresh + (ngByValue(plan) ? " new, by how much and how often " + (fresh === 1 ? "it helps" : "they help") : " new, by how often they come up in your rolls")
         : "new cards come when nothing is due") +
       // (PLAN2: rows "More new cards" added by value say so, as its button does; "weakest first" there was false from v1.398.0)
       (extra ? "; " + extra + " more new, " + ((plan.moreFrom === "worth" && plan.moreText) || (plan.status === "weak-spots" ? "weakest first" : "ranked by your study comparison")) : "") +
@@ -500,17 +513,17 @@ export function ngGameplanSummary(plan) {
   // v1.256.2 (STAGE2H A a): ranked decks THEN kept ones read "ranked by your study comparison, then your weakest
   // spots", the partial status keeping its second sentence. A plan with no kept deck reads as it always did.
   const from = plan.status === "weak-spots" ? "comparison" : plan.newFrom;
-  const source = plan.order === "worth" ? "Positions come in order of what is worth most: what comes up most in your rolls and what you are closest to forgetting" +
-    (plan.value && plan.value.status === "ok" ? "; new ones by how much they raise your chance of winning from standing." : ".") : {
+  const source = plan.order === "worth" ? "Positions come in order of what is worth most: " + NG_GAMEPLAN_MOST +
+    (ngByValue(plan) ? "; new ones by how much they help you win and how often they come up." : ".") : {
     "weak-spots": "New techniques are your weakest spots first.",
-    ready: "New techniques are ranked by your study comparison.",
-    partial: "New techniques are ranked by your study comparison. Some could not be compared, which does not mean you've mastered them.",
+    ready: NG_GAMEPLAN_RANKED + ".",
+    partial: NG_GAMEPLAN_RANKED + "." + NG_GAMEPLAN_PART,
     exhausted: "Your study comparison found nothing new worth adding. Reviews still count.",
     unavailable: "There is no ranking for new techniques yet. Reviews still count.",
     pending: "The ranking for new techniques is loading. Reviews still count.",
     stale: "The ranking for new techniques is out of date: refresh the plan. Reviews still count.",
-    "ready+kept": "New techniques are ranked by your study comparison, then your weakest spots.",
-    "partial+kept": "New techniques are ranked by your study comparison, then your weakest spots. Some could not be compared, which does not mean you've mastered them.",
+    "ready+kept": NG_GAMEPLAN_KEPT,
+    "partial+kept": NG_GAMEPLAN_KEPT + NG_GAMEPLAN_PART,
   }[from === "weak-spots" ? "weak-spots" : from === "mixed" ? plan.status + "+kept" : plan.status];
   // Frozen with the plan, so it speaks of the time BEFORE it opened: the session heading below counts
   // what happens after (a live "you've answered 0 today" read wrong once the session was done).

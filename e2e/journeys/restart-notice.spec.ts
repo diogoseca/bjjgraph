@@ -151,7 +151,7 @@ async function landed(page: Page, j: J) {
   await j.land("Mount Top")
   await expect(page.locator(READY)).toBeVisible({ timeout: 15000 })
   await j.advance(600); await j.readerLayoutSettled(); await j.advance(100)
-  if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]", "dismiss the earned patch"); await j.advance(300) }
+  if (await j.dismissReward("dismiss the earned patch")) await j.advance(300)
   await page.evaluate(() => document.body.getBoundingClientRect().top)
 }
 const sim = (page: Page) => page.evaluate(() => (window as W).__neural.now * 1000)
@@ -458,7 +458,7 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     await j.boot("/Positions/Mount/Top")
     await expect(page.locator(READY)).toBeVisible({ timeout: 15000 })
     await j.advance(6500); await j.readerLayoutSettled(); await j.advance(100)
-    if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]", "dismiss the earned patch"); await j.advance(300) }
+    if (await j.dismissReward("dismiss the earned patch")) await j.advance(300)
     expect(await page.evaluate(() => { const a = (window as W).__neural; return { paused: !!a.paused, played: !!a._played } }), "premise: the staged board holds its clock, no move yet").toEqual({ paused: true, played: false })
     const t0 = await endRound(page)
     await at(j, page, t0, 700)
@@ -545,7 +545,7 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     await j.boot("/Positions/Mount/Top")
     await expect(page.locator(READY)).toBeVisible({ timeout: 15000 })
     await j.advance(6500); await j.readerLayoutSettled(); await j.advance(100)
-    if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]", "dismiss the earned patch"); await j.advance(300) }
+    if (await j.dismissReward("dismiss the earned patch")) await j.advance(300)
     expect(await page.evaluate(() => (window as W).__neural.paused), "the staged board holds the clock").toBe(true)
     await page.evaluate(() => (window as W).__neural.endRound("win", "Armbar"))
     const artTop0 = await page.evaluate(() => Math.round((window as W).__neural._reader.articleEl.getBoundingClientRect().top))

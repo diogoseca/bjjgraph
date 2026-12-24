@@ -29249,6 +29249,170 @@ A shared link to a page showed its category's picture (v1.420.0). Now it shows t
 
 **Payload.** First download 400,839 → 401,350 B gzip (+511; the line is 404,000). Before the first hand one small file more is asked for, the film's; the reader, its styles and the article still come after it.
 
+## v1.423.0 — A plan that goes deeper, and what you have met comes first (DEEPER PLAN; the orchestrator's brief, 23 Dec 2026)
+
+**What a player sees.** The first stripe comes sooner, because new cards now go deeper into the places that come up most in rolls. Of two new cards worth nearly the same, the one from a move he has played in a roll, or from a position he has stood in, comes first. What is due still comes before anything new. The six sentences that said new cards come by win chance say both reasons now, none longer than it was. A brand-new player in the gi now starts at side control from below, with standing second; until now it was the other way round (no-gi still starts standing). So the line under "Rolls that start standing" in Settings names side control with the takedowns and guard pulls, then the guards (half guard comes before the back in both rulesets) and the back.
+
+**The price of a new thing** (`ngPqValueSteps`, `practice-queue.src.js`). Until now it was only the win chance it adds from standing. A deck adds nothing more after its fifth right answer, so the plan moved on to ever rarer positions, which the rating hardly counts. Half the thing's share of the game is added (`NG_PQ_SHARE`), the share the rating itself weighs it by.
+
+| 20 answers a day, a new player, gi | the old order | this one |
+|---|---|---|
+| first stripe, all right (nine in ten right) | day 191 (276) | day 45 (53) |
+| the same at 50 a day | day 37 (56) | day 11 (12) |
+| the same at 100 a day | day 12 (16) | day 5 (6) |
+| wins a roll from standing on day 30 | 77.9% | 77.1% |
+| on day 90 | 83.7% | 83.4% |
+| positions met by day 30 | 15 | 11 |
+
+Measured on the app's own planner, schedule and rating with every review done on time. What it costs is the last three lines: rarer positions wait longer, and on the same day of training he wins up to one roll in a hundred less often. The rating, the belts' lines and the schedule's ladder are untouched.
+
+**Met first** (`ngPqMetFirst`). Among new things worth at least nine tenths of the best one left (`NG_PQ_NEAR`), one he has met goes first: at a position, between positions, and in the two sorts of `gameplan.src.js` ("More new cards" and the study comparison), so they agree with the day's cards. Met is a technique he has played himself in a roll (the ledger behind the weak spots, `flowCounts`), or a position he has stood in (`_exploredKeys`). Both were stored already. Playing a move earns nothing else. A landing alone tells nobody the record changed, so the number of places met is part of the order's own key. A player who never rolls gets the order by price alone.
+
+**What stays.** Nothing stored is added or changed. A player in the middle of his day keeps the cards already dealt to him that day. Every stripe and belt stands: the row's level never goes down.
+
+**The days to the next stripe** (`NG_BELT_NEW_COST`, 3 → 2). The line counted a new thing at a third of a held one, which was true of the old order. Measured again with `tests/artifacts/_forecast_measure.mjs` on sixteen simulated roads. The figure is the forecast over the days truly left, at the middle morning, at the pace the player really kept:
+
+| answers a day | every answer right, gi / no-gi | nine in ten right, gi / no-gi |
+|---|---|---|
+| 20 | 1.20 / 1.31 | 0.75, 0.84, 1.00 / 0.78, 0.82, 0.83 |
+| 50 | 1.71 / 1.67 | 1.63 / 1.03 |
+| 100 | 1.50 / 1.00 | 1.00 / 1.25 |
+
+With 3 the first row read 1.81 / 2.03. The aim was within 15 in 100, and no single number reaches it: a player who misses one answer in ten needs more new things for the same points, and the line cannot know it, because a miss is not stored. 1.6 fits the player who never misses, 2.3 the one who misses one in ten.
+
+What the line SHOWS is at the pace it remembers, and that starts at the goal. At 20 a day the two are the same within 0.04. A new player at 50 or 100 a day has his stripe after 5 to 17 days, before the memory has caught up with him: the line reads 1.4 to 4 times too long at the middle morning, 2 to 11 days (with the pace of a seventh, before the opening's change, 1.6 to 4.8 times). So it errs towards good news, and the constant is not what would mend it.
+
+The opening's example is another one on this order. Three weeks of 20 a day, then one day of 100: 28 days that morning, 8 that evening, 8 the next morning, and after two more weeks of 20 the stripe is two points away (no-gi: 33, 13, 13).
+
+**The evening promises what the next morning keeps.** As first built, that evening read 1 day and the next morning 8: the independent reader's one real finding. Two causes. The forecast gave the evening a whole free day after its answers were in; today's answers come off its day now, and once the pace is met the days start tomorrow, with tomorrow's reviews in them. And it took the rating at face value when it stood above what the same things read on average; practised today, they read their best tonight and fade by the morning, so the average alone counts now, morning and evening. Taking today's answers off alone was tried first: on the sixteen roads it left 121 nights of 505 on which the morning took back more than a day. With both, 10 nights (292 before), five days at the most for a player right nine times in ten or better, and far more for one who misses often: 80 answers in a day, three in ten right, read 91 days that evening and 156 the next morning. The cause was the pace. A miss counts among today's answers and is not stored, so the evening read a pace the morning did not know. The evening now reads today as the morning will: its stored right cards, times the player's mix of cards and moves (`ngBeltPaceOf`). That player reads 156 and 156, one right half the time 50 and 50 (38 and 50 before), and of the 505 nights 2 are left, two days at the most: in one a day holds by half an answer in the evening and misses by one in the morning, in the other the step is three days away. The mornings' own figures, above, move by 0.03 at the most at 20 and 50 a day. Eleven mutants more (E1 to E11), and real records asked at four distances, one of them of a day with 56 misses in 80. The line names no days while the rating with everything recalled is at the floor; no player with points stands there, since a stored row reads highest on the day it was answered and a miss reads nothing on any day (U11).
+
+Until the list is opened again the days never go up. The rating is read when the drawer or the list opens, and only the day's count moves between two readings; taken off live, each answer would have cost a part of a day while its review still stood as owed (66 days, 67 after ten answers). So the count is held with the reading (`_goalHeld`), and so is whether the pace was met by then: without that, the first answer past a goal just met lifts the pace, today opens again, and the line goes up a day. Whether today's answers tell at all depends on the distance (on that test's big day, at 21 of the first sixty: a point away 8 days, and 1 with them left out), so `belt-avatar.spec.ts` reads the app's own line at sixty distances, not at the player's one step. Going back to the list takes a new reading, and that one can stand higher: by more than a day at 37 of 468 readings the independent reader took, twelve days at the most (63, then 75).
+
+**What the reader also found.** Within a tenth is asked twice, inside a position and between positions; the comment says so now, with its cost (a day's 20 new things together keep at least 94.8% of the plain order's worth, in 120 random records). The switch that priced again after every single thing is gone: only a test set it, and that test runs the app's own rule now.
+
+**Tests.** `tests/plan_deeper.test.mjs` (11): the rule worked out a second time the plain way must give the app's order for three records times three rolling habits, gi and no-gi; the price of over 4,000 things exactly; what counts as met; the opponent on and off; a place met since the last plan; the two sorts; nothing stored; the middle of the day. Seventeen mutants (`tests/artifacts/deeper_plan_mutants.mjs`, D1 to D16), each red at the test that names it. The sample players' frozen lists (`plan_value_first20.json`) are written again, equal to those of the plan as it was measured. One older claim is weaker now: the strong player who cannot escape mount or side control is asked those escapes first and among his first three places, no longer as his first two (no-gi: a question many places hold comes between). `plan-start-standing.spec.ts` said a new player's first place is standing; it now requires all his places, in order, to be the frozen list's, with standing among the first two. `belt-avatar.spec.ts`'s first record trains 15 cards a day, 10 before: with the new constant its days (66) came too near the old line's (54) to tell the two apart by the margin it asks for. `practice-card-frame.spec.ts` 4 has another player: a new card adds no win chance for one who holds every move, so on this order the priced plan opens the card the first plan opened and nothing is swapped, which that test needs. Its player has now answered every move and holds none; the claim and its mutant (S) are as they were, and the test says first that the swap opened another deck.
+
+**Payload.** The rule added 1,102 B to `gameplan.js`, more than the 361 B left under the later downloads' ceiling. So the same module was made smaller where it held a thing twice: the mastery read, the id map (built up to five times a plan), the "related" loop, four long phrases, long null checks, and a research switch nothing used (`spread`). Nothing it does changes. Against v1.422.0: first download 401,350 → 401,399 B gzip (+49; the line is 404,000); the later downloads 597,309 → 597,172 B raw (-137: `gameplan.js` -385, `choice-values.js` +224 for the badge on a tie, `belt-art.js` +26, `settings-ui.js` -2), and their ceiling steps down to that, from 597,324. No other ceiling and no baseline moves.
+
+**What the day's plan costs to work out.** The whole warm-up of an empty record's plan, in processor time, against the module before it, 56 pairs in two runs: 2 to 3 in 100 less for a player who never rolls, 2 to 3 more for one who has rolled some, 5 more for one who has played 700 techniques and stood in 150 places. The number of solves is the same (5), and so is the longest task of the warm-up (18 ms at the middle on a phone slowed 4x, 38 at the most; the bound is 50).
+
+## v1.424.0 — The browser tab wears the player's belt (24 Dec 2026)
+
+An account's tab icon shows the belt its avatar wears, from the same painter (`_paintYou` → `ngTabBelt`, neural/src/tab-belt.src.js, in the deferred `belt-art.js`: 16 B gzip more at start, 1,668 B deferred). A guest, a white belt and a page without the app keep the served icon. No stripes: at 16 px one to four look alike.
+
+**Found in real tabs.** With the first icon link alone changed, Firefox put the page's 256 px picture on top of the belt when that landed later: it loads the largest icon for the same tab. The first and the largest are changed now. Chrome ignores a link that is added.
+
+**Not covered.** Safari: before 26 it is left alone; from 26 it can read the icon, and whether it repaints the tab is its own choice. Tests: `tests/tab_belt.test.mjs`, `e2e/journeys/tab-belt.spec.ts`, their mutants in their headers.
+
+## v1.424.1 — A first practice card that comes late still takes the keys (24 Dec 2026)
+
+The first card of "Master the game" waits in an empty frame, 3 seconds at most (U266 a). A card that comes sooner takes the focus as the frame lifts, so Space shows its answer. After the 3 seconds the frame was already gone, and nothing gave the focus any more: it stayed on the button in the sidebar that had been pressed. The first Space then pressed that button again, which folds practice away.
+
+**One rule now, `_ownFocus`** (`neural/src/app.src.jsx`), for every card the page opens by itself: it takes the focus where the press left it (nowhere, the pressed control, or the card's own place), and leaves it anywhere else. Asked at the two lifts of the frame that show a card (the first card drawn whole, and the 3 seconds with a deck still on its way), when the planner lands on the list, and when the priced plan replaces an untouched first card. The last two took the focus whatever the player was doing: with a planner slower than 3 seconds, a player writing in Feedback lost the field in the middle of a sentence.
+
+What a player can do with practice still open was measured by pressing every control of the page at 1440x900 and 390x844: Feedback is the one field; Settings, the account and the legal pages hold the focus the same way; "/" leaves practice for the search, so no card comes there. A card the player opens takes the focus as before.
+
+**Tests.** `e2e/journeys/practice-card-frame.spec.ts` 5 to 9, and its header's list of what was not covered is one line shorter.
+
+## v1.424.2 — Code nothing runs any more leaves the first download (24 Dec 2026)
+
+1,906 B gzip less in `neural.js` and `neural.css` (279,326 → 277,420). Nothing a player sees or can do changes. Each piece had a name that a search finds, which is why it stayed; each was shown to be unreachable by reading every place that writes the name.
+
+| piece | why nothing could reach it |
+|---|---|
+| 31 of the 36 functions on the `NGLists` global (614 B) | no shipped file reads the global; the browser specs read five of its names. The functions the bundle itself uses stay, without the global |
+| the "White Challenges" card at the bottom left: `renderTutorial`, `renderChallengeCue`, `acknowledgeChallenge`, `tutHidden`, `_tutEl`, `.ng-tut` | the class's `renderTutorial` was the only maker of the card, and a method of the same name in `challenge-feedback.src.js` replaced it as the script loaded (since v1.133.0) with one that only removed the card. The twenty objectives, their evidence and the reward notice are untouched |
+| `edgeMark`, `potColor`, `NG_EDGE_SAT`, `movePotential` | the printed corner number, its colours and the escape tray's old one; the cards print the win chance. `moveEdge`, which ranks the ties, stays |
+| `updateDrillCount` and three refs of the account menu | no element of the template carries the refs, so each write went to nothing |
+| the words beside the capture star (`data-list-label`) | nothing has written the attribute since v1.102.1 |
+| the sound of `hesitated` | the event stopped with the hand's clock (v1.133.0) |
+
+**What the specs read instead.** Four specs and one unit file asked `edgeMark` for the integer; they round `moveEdge` themselves now, the same rounding. One assertion went: that `edgeMark` is null where `moveEdge` is null, because there is no mark left to be null; the line above it (`moveEdge` is null, never 0) stays. The harness no longer hides a card that cannot appear.
+
+**So that it does not come back:** `tests/unused_code.test.mjs` fails on a class method that another file replaces at load, on a ref no element carries, and on a name of `NGLists` no spec reads. A mutant of each turns its own test red, and all three are red on v1.423.0.
+
+## v1.424.3 — Tests that cannot lie and do not waver (TEST HEALTH, 24 Dec 2026)
+
+Tests, their helpers and one table of controls. No app file changes.
+
+**The browser controls of the app.** `tests/artifacts/neural_app_mutants.mjs` breaks the served bundle one way per row and asks that one journey goes red at one claim. Replayed against the bundle of v1.423.0, 87 of its 282 rows matched nothing: the minifier had given the locals in their targets other names, or the code had changed shape. No gate runs the table, so nothing said so. Three more things came out while mending it:
+
+- A row could still match and mean something else. `u47-reveal-scroll-writer` called a method of `e`; `e` had been the card and is the deck now, so the mutant could only throw. `concept-fit-reveal-lost` matched a listener of the opening, which came long after it.
+- A claim was looked for in the whole error message, and Playwright prints the source lines around the failing one there. A neighbour's message in those lines counted as the claim.
+- One claim was a line number. The line had become the phone's branch of the same assertion.
+
+Now a target's locals are variables (`tests/artifacts/_minified_edit.mjs`): a name of one or two characters that is no property stands for whatever the minifier calls it, the same one wherever the row repeats it. The replacement may name only what the target holds, or what it declares itself. A claim is looked for in what the failing assertion says (`ownWords`). `tests/neural_app_mutants.test.mjs` builds the bundle in a folder of its own (`tests/_app_bundle.mjs`; both files' hashes equal the committed census) and fails when a row does not match exactly one place, does not parse, or changes nothing.
+
+**Then every row was run in a browser, on GitHub, each after its journey on the clean app.** The rows were written over three months, and many had never been run again. What that showed, beside the rows that went red at their claim:
+
+| what | rows | done |
+|---|---|---|
+| the opening of v1.422.0 frames the place itself, lifts nothing, and a first opening's board does not ride | `noprelift-url-arrival`, `d355-flight-lift-lost`, `flight-lift-fixed-margin`, `flight-lift-tracking-lost`, `noride-roll-start` | removed; the claim (nothing of the board over the named place) is `open-lands-low-page`'s and `-roll`'s, the ride `noride-restart`'s |
+| recorded non-kills | `noahead-exchange-1440`, `-390`, `ask-fit-late` | removed, the record stays in the header |
+| the journey was gone (v1.253.0) | `slowclear` | removed; a step of the full run now asks Playwright's list for every row's journey (`--listed`) |
+| red, but at another claim than the row's: the old match had found it in the source lines | `form-link-area-greedy`, `fault-hold-too-long-keys` | the edit made to reach it |
+| the journey was green on a broken app, always or now and then | `lights-wake-the-map`, `list-room`, `open-moves-named-in-the-glide` | the journeys mended, below |
+
+- `map-lights.spec.ts` waited up to 60 s for the map to fall asleep with the lights on, and the lights rest 45 s after the last touch. A map they kept awake slept then. The touch stays new while it waits.
+- `lists-menu.spec.ts` asked for room above a row's menu with the last row in the list's middle, which has had room to spare since the list grew. A test of its own puts a row 16 and 40 px short of the menu's height.
+- `opening-once.spec.ts` had no claim that the map keeps silent until it names the place. With the dealt moves named during the zoom it was red in one run and green in the next, because it was red only when one of those moves had the place's own name. QUIET says it now: from the pick until the map names the place it writes nothing. It is read on the app's own moment, not on the name's first visible frame: the name fades in over 0.55 s and its neighbours are there at once, so that reading would be red on a correct app whenever a frame falls into the first 27 ms.
+
+282 rows before, 273 now: 13 removed, 4 new, 40 rewritten by hand; the others match again because their locals are variables.
+
+**The reward's notice.** It leaves by itself after 4.8 s of wall clock, and 26 places in 19 journeys asked whether its ✕ was there and then pressed it. On a busy machine it could go in between. `heldReward` (e2e/dsl.ts) stops the notice's timer in the turn that sees it, and `Journey.dismissReward` presses the ✕. Every such place comes through them now, and so do ten that read its place or its words first. `article-sections.spec.ts` keeps two looks of its own, which another change of that file mends. In two journeys the claim is stronger for it: "the showing notice yields to the executing move" and "an open theater holds the notice already showing" could both be true because 4.8 s had passed. `harness-reward.spec.ts` holds the helper in a browser; `tests/reward_look.test.mjs` refuses a journey that looks for itself.
+
+**The sign-in's note.** `tests/signin_return.test.mjs` waited 30 ms for a lock granted after 5. With the lock 60 ms late, nine of its cases were red on a correct app. It waits for the note to be counted now, at most 5 s, and a new case has the lock 80 ms late.
+
+**The map's pulse.** The pulses were already measured against the frames the browser drew (v1.421.0). Left was the jitter test, which took a pulse's start from the first frame drawn of it: a machine that stood still for 0.2 s there made the third pulse late. It reads the pulse's own start now, and its bound is 0.05 s instead of 0.15.
+
+**The clip verifier.** Its deadline test slept 0.15 s against a limit of 0.1 s of the machine's clock, which could pass before the first check began. The check moves the verifier's clock itself now. Its pace test read each start in the request; it reads what the pacer gave out, and holds the first request until a second runs beside it, so "never two at once" cannot pass as "at most two".
+
+**Folders left behind.** `card_carry_build.py`, `redirect_targets_test.py` and `ci_local.test.mjs` made 21, 13 and 7 temporary folders per run and cleared none. The Python files take theirs from `tests/_scratch_folder.py`, which clears them when the file ends; the third clears its own in an `after` hook. 12, 12 and 9 tests, as before.
+
+## v1.424.4 — A practice card that has been shown stays (24 Dec 2026)
+
+New cards come by what they add to winning (v1.340.0), and that price is worked out in slices after the page has drawn. Until now the page opened on a card of the order it had without the price, and a moment later the priced order's first card took its place. A new player read a question and it went away, on every first visit.
+
+**The first card needs one price of about five.** The order asks for a price before any new card, and again after each place, as if the cards before it were learned. The first place hangs on the first of these alone. So the page waits for that one, under the empty frame it shows anyway, and opens the right card at once. The later places come by the same price until theirs are in (`value.status` "first", `neural/src/practice-queue.src.js`).
+
+**Nothing replaces a card that is on the screen.** When the rest of the price lands, the open place stays, with its cards and moves as they are, and the priced places follow it (`ngGameplanKeep`, `neural/src/gameplan-debt.src.js`). The same holds for the place of cards without a position, and when the first price is not in after the frame's 3 seconds, or the planner itself comes later: the card of the order without a price opens, and it stays.
+
+**The page opens the plan's first place, and that is what is due.** The plan has always put what is due before anything new. The page's list did not: it put every place asked for its moves before the others, so a day with cards due could open on new moves, and the due cards came at the end of the day (a loop that added those places first; the comment above it said "where the plan puts it"). The list now keeps the plan's order (`ngMasterPlanOf`, `neural/src/master-list.src.js`). At a place its cards and moves, due and new, are mixed as before. What is due stands in an order no price changes, so its card opens at once and is always the right one; only a day of new things alone waits for the first price.
+
+**The price is not started again by every plan.** Each plan the page made while the price was being worked out threw away the solve in hand and began again, the press on practice among them. A walk under way for the same knowledge now goes on.
+
+**What the wait costs.** From the press on Practice to the first card, in seconds, median of five; the press comes half a second after the drawer opens, which is when the pricing starts, so this is close to the longest wait there is. Nothing due, a new player / one who holds 200 moves:
+
+| | first card, before | first card, now | the card that stays, before | the card that stays, now |
+|---|---|---|---|---|
+| computer | 0.12 / 0.12 | 0.11 / 0.13 | 0.12 / 0.12 | 0.11 / 0.13 |
+| phone, processor 4 times slower | 0.38 / 0.44 | 1.27 / 1.48 | 3.1 / 3.5 | 1.27 / 1.48 |
+| phone, 6 times slower | 0.58 / 0.62 | 2.16 / 2.63 | 4.9 / 5.2 | 2.16 / 2.63 |
+
+With something due nothing waits (0.44 and 0.61 s on the two phones, as before). The 3 seconds of the frame ran out in none of the 45 runs. A shorter limit would show a slow phone a card sooner, and it could be the wrong first one again.
+
+**What due first changes over time.** Simulated players in pairs, the old order against this one, with the same luck, forgetting included. For one who answers all 20 of the day nothing changes (30 pairs, 90 days, the same to the last card): the order only decides what is left out. For one who stops after 8 of 20 the day goes to what is due first. After 90 days (120 pairs, 95% ranges) he has started 1.2 fewer new things of 134 (0.3 to 2.2) and so remembers 1.1 fewer of 130 (0.1 to 2.0); the share he still remembers is the same 97%, and so is the chance of winning. His first stripe comes 8 days sooner, on day 181 instead of 189 (40 pairs, 2 to 13 days).
+
+**Tests.** `tests/plan_first_price.test.mjs` (new): players drawn at random, newcomers and players back with something due, gi and no-gi; the page opens the plan's first place, which owes something whenever anything is due and is the whole price's first place, and behind a shown place the day holds no card twice, everything owed, and as much as the whole price asks, less only the new moves it would have added at the shown place itself (1 to 4 of them, in 6 of 217 landings; "Keep practising" then deals the next round). `practice-card-frame.spec.ts` logs every card shown since the press, and there is one; `plan-start-standing.spec.ts` has the planner that comes later than the frame. The claims that a landing replaces the open card are gone with the rule; what they held besides, the keys, the focus and the frame, is read on the card that stays.
+
+## v1.424.5 — Four small faults: the ruleset changed in mid-session, a press with no time stamp, a class kept twice, a sign-in's note used up (24 Dec 2026)
+
+**1. Gi changed to no-gi in mid-session.** A session under way keeps the plan it was made with, so it could hold moves the other ruleset does not deal (39 moves at 26 seats are dealt in gi alone). A place that owed only such moves had no "Guess the moves" card to open and still counted as owing them: the › before it was lit and did nothing, and with every card answered the day never ended. Two places asked the question, each by itself; one function answers it now (`_moveOwed`, `neural/src/app.src.jsx`): not answered today, and dealt at its seat in the ruleset played now. The rows are not touched: back in gi the moves are asked again.
+
+**2. A press with no time stamp.** A list or a bar redrawn under a press takes no press for 400 ms, by the clock and by the press's own stamp against the stamp of the event that drew it. An event stamped 0 that drew it stood 0 ms from every later one stamped 0, so such presses were refused for good. Both stamps must be there to be compared (`_held`).
+
+**3. A class kept twice from two tabs, and a Save that loses none.** A shared class open in two tabs, saved in the first: the second still offered it, and Save there made a second list. Two ways led there. With both tabs signed in, the second had not read what the first wrote: Save writes what this tab holds first, which brings the other tab's lists in, and then asks the lists (`saveSharedList`): one of exactly these techniques is the class, whatever the record of answered links says. And a guest's tab hears of no sign-in made in another tab, because it loads no sign-in code: its Save went into the guest's copy, which joins the account later, as a second list. Now Save asks whether this browser holds a session (one key of its storage), and only then signs this tab in and keeps the class in the account after its first pull (`_saveClass`).
+
+That sign-in replaces the app's instance, so what was asked must outlive it. A class asked for is owed by the TAB until it is kept or refused (`_keepClass`; `owed`, on the progress host): by its code, which is the whole class, so it needs neither the page of its link nor an offer on screen, and every look asks the instance that is live now. A graph that comes late, a sign-out in another tab and a page that stopped and was tried again lose nothing; "Not for me" ends it at any moment; three quick presses are one Save. A sign-in that fails, was ended since or does not answer in 5 seconds: kept in this browser, once, as before; the account reached and its lists not: kept in the account's copy in this browser, after 5 seconds. A page closed in the middle of that wait keeps the class in the copy the tab has, as a Save did before it waited (`_csArmHide`). A storage that refuses a write is found out before anything changes over, and the class is kept in the tab as before.
+
+**4. A class asked for at the door and never kept.** A guest's Save asks for a free account, and the sign-in's note says what to keep. It was kept only where the page was still the class's link: with a link in an article followed first, or a sign-up's confirmation heard by a tab on another page, the note was spent, nothing was kept and nothing was said. The tab that hears the sign-in keeps the class now, wherever it stands, from the code in the note. With no lists from the account it keeps nothing, as before: the class stays on offer, on any page, and is kept if they come after all. A class kept by hand leaves the note, as a refused one did, so no later sign-in brings back a list deleted since.
+
+**5. The held hand.** The comment above `_handHeld` said "up to 800 ms": that is one hold. With the card, the article and the film all late, two in a row came to 1,487 ms, and to 1,549 on a computer slowed six times. A mutant that nothing had killed, a map left deaf after a press inside the hold, has a row and a test now.
+
+**Not mended here.** While the sign-in of 3 is under way (its code is loaded by the press), Save shows nothing for that moment. A page closed in the instant after the tab has changed over and before the app's graph is in keeps nothing, and leaves no empty list; the link offers the class again. A Save pressed by hand in an account, before that account's lists have come for the first time, can still make a second list of a class it holds from another device.
+
+**Tests.** `tests/master_cloze.test.mjs`, `tests/press_hold.test.mjs`, `tests/list_door.test.mjs` 6 to 14 (two tabs with one storage, each writing 0.4 s after a change, as for a player); `e2e/journeys/card-faults.spec.ts` ("gi changed to no-gi in mid-session"), `e2e/journeys/list-door.spec.ts` 14 and 15. Red on the app before, each at its own claim: the unit cases, the ruleset's journey (the same walk, card for card, and no end card) and 14.
+
 ## v1.425.0 — A page shows the outline of its map until the app can draw it (SHELL, 24 Dec 2026)
 
 **What a player sees.** From its first paint a page shows the map's own colour and, faint, the map's own outline: its 175 best-connected places as dots, each where the map will stand. When the app can draw, the real map comes up in the same places and the outline leaves with its fade. Nothing is replaced, and no frame is empty. Until now the page was near black, then a spinner over the words "Loading the graph…", then nothing, then the map. On a modelled slow connection (1.6 Mbit, 150 ms, the processor slowed four times; three visits each, middle value) the first picture stands after 0.7 to 0.8 s, on a phone and on a computer, on the front page and on a place's own page; before, the first thing to see came after 2.5 to 2.7 s, the spinner, and the map after 4.3 to 4.8 s. The map comes when it came (4.1 to 4.4 s now; on the phone's front page 0.08 s later, within the spread of three visits): what is gained is the first picture.

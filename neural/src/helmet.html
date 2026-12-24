@@ -522,7 +522,7 @@
      landing content stays below the pane. The wrap paints at level 0 and
      any root-level sibling with z ≥ 1 covers ALL of it — which is why graph chrome that must stay
      UNDER the cards (the seat stars, v1.221.0) lives in the wrap, not out here. Bands, bottom to top:
-        1-9    ambient state chrome beside gameplay   — momentum 6 · tut/cue 7 ·
+        1-9    ambient state chrome beside gameplay   — momentum 6 ·
                                                         replay bar 8
         10-49  ambient attention fx                   — reward toast 14 · vignette 44
         50-79  coaching                               — coach 70 · combo pop 72
@@ -729,10 +729,6 @@
   .ng-combo-pop[data-heat="3"],.ng-momentum[data-heat="3"]{--combo-col:#e9d75a;--combo-glow:rgba(233,215,90,.6);}
   .ng-combo-pop[data-heat="4"],.ng-momentum[data-heat="4"]{--combo-col:#ffb45a;--combo-glow:rgba(255,180,90,.62);}
   .ng-combo-pop[data-heat="5"],.ng-momentum[data-heat="5"]{--combo-col:#ff5f6d;--combo-glow:rgba(255,95,109,.68);}
-  /* P3: the tutorial drip — one step at a time, bottom-left above the legend */
-  /* pointer-events:none — the options tray can scroll under this corner and must stay clickable */
-  .ng-tut{position:fixed;left:16px;bottom:104px;z-index:7;width:238px;pointer-events:none;background:rgba(15,19,30,.96);border:1px solid rgba(126,224,168,.28);border-radius:12px;padding:10px 12px;box-shadow:0 10px 34px rgba(0,0,0,.5);}
-  .ng-tut [data-tut-hide]{pointer-events:auto;}
   /* ---------- the list picker (v1.99.5) ----------
      "how does it know what list?" (owner). An anchored chooser, portalled to the app root and
      placed at MEASURED coordinates by _placeListPicker — never a drop-down positioned by CSS,
