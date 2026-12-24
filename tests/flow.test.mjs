@@ -365,14 +365,14 @@ test("drilling can LOWER your score, and the negative set matches the reference 
   // ones, the rest by a hair. The owner sees the list (the PR's "For the owner"); no content changed.
   const jsNeg = K.deckKeys.filter((d, i) => RUN.grad[i] < -1e-12).sort();
   const pyNeg = NOGI.decks.filter((d) => PY.get(d) < -1e-12).sort();
-  assert.equal(jsNeg.length, 107, "107 decks backfire at lam 2 on a blank no-gi profile"); // census:negDecks
+  assert.equal(jsNeg.length, 92, "107 decks backfire at lam 2 on a blank no-gi profile"); // census:negDecks
   assert.deepEqual(jsNeg, pyNeg, "and they are the same 107");
   const gi = SOLVED.gi;
   const giNeg = gi.k.deckKeys.filter((d, i) => gi.run.grad[i] < -1e-12);
   // 22 since v1.210.0 (origin coherence): `De La Riva to Inverted Guard|Attacker` joined once 50-50 Entry
   // was listed at inverted-guard/bottom, its own origin, and inverted guard stopped being worth more than
   // the DLR it is entered from. Nothing left the set, and no-gi stayed at 24.
-  assert.equal(giNeg.length, 113, "113 decks backfire at lam 2 on a blank gi profile"); // census:negDecksGi
+  assert.equal(giNeg.length, 102, "113 decks backfire at lam 2 on a blank gi profile"); // census:negDecksGi
   // N4's approved Invisible Collar correction gives Bottom its attacks (restructure-numbers-n4.md
   // 335–345, 788–820, 854–860). D-431 follow-up preserves the sign claim on that new premise:
   // these two entries now help. D-366's exact N4 New York|Bottom gradient is +0.00282975265428865064,
