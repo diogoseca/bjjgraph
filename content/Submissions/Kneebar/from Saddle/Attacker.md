@@ -93,7 +93,7 @@ description: "For a Saddle Kneebar, you already have the square angle. Slide the
       "name": "How does the submission dilemma between heel hook and kneebar work from the Saddle position?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When you attack the heel hook from Saddle, the opponent's primary defense is to hide their heel by rotating their knee inward and curling their foot. This defensive rotation positions the knee joint directly above your hip crease, creating the exact geometry needed for a kneebar attack. Conversely, when you attack the kneebar, the opponent must straighten their leg and extend their knee to prevent hyperextension, which re-exposes the heel for heel hook attack. This creates a closed loop where defending one submission directly opens vulnerability to the other, making the combined system far more effective than either attack in isolation."
+        "text": "When you attack the heel hook from Saddle, the opponent's primary defense is to hide their heel by rotating their knee inward and curling their foot. This defensive rotation positions the knee joint directly above your hip crease, creating the exact geometry needed for a kneebar attack. Conversely, when you attack the kneebar, the opponent must keep the knee bent and turn toward you to get out, which re-exposes the heel for heel hook attack. This creates a closed loop where defending one submission directly opens vulnerability to the other, making the combined system far more effective than either attack in isolation."
       }
     },
     {

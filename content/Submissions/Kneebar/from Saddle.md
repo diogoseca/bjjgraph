@@ -228,7 +228,7 @@ Safety awareness is paramount when training this technique. The combination of t
 
 - Use your free leg to frame on the opponent's hips and create rotational angles that disrupt their perpendicular Saddle alignment
 
-- Tap immediately if the opponent achieves full kneebar control with prayer grip and begins hip extension - late escapes risk catastrophic knee injury
+- Tap immediately if the opponent achieves full kneebar control with prayer grip and pulls your leg straight - late escapes risk catastrophic knee injury
 
 
 ### Recognition Cues

@@ -187,7 +187,7 @@ Defending the kneebar from Saddle requires recognizing the specific moment when 
 
 The most dangerous phase occurs during the opponent's grip transition from heel hook to kneebar positioning. This brief window when their hands are moving between configurations creates your best escape opportunity, as their grip control is momentarily weakened while their Saddle legs alone hold you in place. Defensive priorities follow a strict hierarchy: first, prevent the opponent from centering your knee above their hip crease by bending your knee aggressively; second, if the kneebar angle is established, attack their ankle grip with two-on-one grip fighting to prevent the tight prayer grip needed for finishing; third, if the finish is being applied, tap immediately rather than attempting a late escape that could add dangerous rotational forces to an already hyperextended knee.
 
-Critical safety awareness is non-negotiable when defending kneebars from the Saddle. The position's structural control means your opponent can generate significant hyperextension force with minimal effort, and the margin between survivable pressure and catastrophic ligament damage is extremely small. If your opponent achieves the prayer grip on your ankle with your knee positioned above their hips and begins hip extension, tap immediately. No training session or competition is worth a PCL tear that requires surgery and 6-12 months of rehabilitation.
+Critical safety awareness is non-negotiable when defending kneebars from the Saddle. The position's structural control means your opponent can generate significant hyperextension force with minimal effort, and the margin between survivable pressure and catastrophic ligament damage is extremely small. If your opponent achieves the prayer grip on your ankle with your knee positioned above their hips and pulls your leg straight, tap immediately. No training session or competition is worth a PCL tear that requires surgery and 6-12 months of rehabilitation.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
@@ -248,7 +248,7 @@ Critical safety awareness is non-negotiable when defending kneebars from the Sad
 - Use two-on-one grip fighting to strip the opponent's ankle control before they can lock the prayer grip that secures the kneebar finish
 - Drive your body toward the opponent rather than pulling away - closing distance collapses the lever arm needed for hyperextension
 - Use your free leg to frame on the opponent's hips and create rotational angles that disrupt their perpendicular Saddle alignment
-- Tap immediately if the opponent achieves full kneebar control with prayer grip and begins hip extension - late escapes risk catastrophic knee injury
+- Tap immediately if the opponent achieves full kneebar control with prayer grip and pulls your leg straight - late escapes risk catastrophic knee injury
 
 
 </section>
