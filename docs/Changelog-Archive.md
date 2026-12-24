@@ -29329,3 +29329,7 @@ What a player can do with practice still open was measured by pressing every con
 **Not mended here.** While the sign-in of 3 is under way (its code is loaded by the press), Save shows nothing for that moment.
 
 **Tests.** `tests/master_cloze.test.mjs`, `tests/press_hold.test.mjs`, `tests/list_door.test.mjs` 8, 8b, 8c and 9 (two tabs with one storage, each writing 0.4 s after a change, as for a player); `e2e/journeys/card-faults.spec.ts` ("gi changed to no-gi in mid-session"), `e2e/journeys/list-door.spec.ts` 14. All red on the app before.
+
+## v1.424.6 — The tests' `pick()` freezes the hand when it scrolls, as a wheel or a finger does (24 Dec 2026)
+
+An untouched hand sorts itself once, when its win chances land from a worker, 2.6 to 3.1 s after the hand on a GitHub runner. `pick()` (`e2e/dsl.ts`, 51 files of `e2e/journeys`) scrolls to a card and presses it; the browser's own scroll does not touch the hand, so a sort could fall between the two and carry the card out of the row. One shard of the PR before was red by it: the press was measured on the page's index beside the row. A player's scroll touches the hand, so `pick()` now does too, and that test's wait for the sorted hand, v1.424.0's first cure, is gone: on a machine so slow that the solver reached its own limit, the wait was itself red. The app is unchanged.

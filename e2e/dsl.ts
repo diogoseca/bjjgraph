@@ -1613,10 +1613,15 @@ export class Journey {
     });
   }
 
-  /** Commit an own option through its title, clear of the separate play circle. */
+  /** Commit an own option through its title, clear of the separate play circle.
+   * THE SCROLL FREEZES THE HAND, AS A PLAYER'S DOES (v1.424.6). An untouched hand sorts itself once, when its win chances land from
+   * a worker in real time. A wheel, a finger or a key on the row stops that (`_handTouched`, where the hand is dealt); the scroll
+   * below is the browser's own and did not, so a hand that sorted itself between it and the press put the card somewhere else, now
+   * and then out of the row (landing-reveal.spec.ts, one red shard of #593). The press ends the hand, so nothing after it changes. */
   async pick(technique: string) {
     const card = this.page.locator(`[data-tech="${technique}"]`).first();
     await expect(card, `option card for "${technique}" visible`).toBeVisible();
+    await this.page.evaluate(() => { (window as W).__neural._handTouched = true; });
     await card.locator(".ng-choice-title-button").scrollIntoViewIfNeeded();
     await this.clickByMouse(`[data-tech="${technique}"] .ng-choice-title-button`, "Choose " + technique);
     return this;
