@@ -142,6 +142,21 @@ test("Markdown uses the exact article, strips HTML validators and cannot poison 
   );
 });
 
+test("the root pages answer Markdown as the articles do, and an unknown root page does not", async () => {
+  for (const name of ["contact", "privacy", "terms"]) {
+    const ctx = context(`/${name}`, "text/markdown");
+    const res = await onRequest(ctx);
+    assert.match(res.headers.get("content-type"), /^text\/markdown/, name);
+    assert.equal(
+      ctx.calls[0].url,
+      `https://bjjgraph.org/markdown/${name}.md`,
+    );
+  }
+  const other = context("/contacts", "text/markdown");
+  await onRequest(other);
+  assert.deepEqual(other.calls, ["next"]);
+});
+
 test("missing Markdown, aliases and asset HTML fallbacks preserve original responses", async () => {
   for (const asset of [
     () => new Response("missing", { status: 404 }),

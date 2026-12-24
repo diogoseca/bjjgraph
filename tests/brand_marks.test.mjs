@@ -1,4 +1,4 @@
-// THE SITE'S MARK AND ITS PICTURES AS COMMITTED (v1.417.0). scripts/render_brand_marks.py draws them by hand-run, so nothing
+// THE SITE'S MARK AND ITS PICTURES AS COMMITTED (v1.420.0). scripts/render_brand_marks.py draws them by hand-run, so nothing
 // rebuilds them and nothing else would notice one going stale. This reads branding/marks.json, which the renderer writes, against
 // the files, the belt's drawing and the head that names them. No picture is drawn here: that needs cairo, which CI has not.
 //

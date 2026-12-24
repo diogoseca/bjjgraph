@@ -3,7 +3,7 @@
 
 Run after the full build (both explicit deploy chains do too). --output is portable
 across site engines. --release additionally refuses the unsigned example identity.
-Pictures (v1.417.0): every icon, logo and share picture a checked page names must be in the build at
+Pictures (v1.420.0): every icon, logo and share picture a checked page names must be in the build at
 the pixel size the page declares, and each category folder's pages must carry their category's own.
 This does not claim offline support, browser install eligibility or live DAL success.
 """

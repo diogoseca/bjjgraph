@@ -27,9 +27,18 @@
       "sha256": "f87b504a1f38a155796df8643c4c8baa9391904ecd1f60fa51806ee54ec38492"
     },
     "source/quartz/components/CategoryNav.tsx": {
-      "bytes": 1700,
+      "accepted": [
+        {
+          "date": "2026-12-23",
+          "from": "810ca36954af71e831c16d3e4a0c8094f04ebb347b06383f49f3279e97c3730e",
+          "reason": "menu links carry the final address, approved by the owner on 23 December 2026",
+          "scope": "keeplist",
+          "to": "cd276476d2e45fecc984e90d8ea6319f34e36bfa0caf8807942b08a7e383b881"
+        }
+      ],
+      "bytes": 1893,
       "scope": "keeplist",
-      "sha256": "810ca36954af71e831c16d3e4a0c8094f04ebb347b06383f49f3279e97c3730e"
+      "sha256": "cd276476d2e45fecc984e90d8ea6319f34e36bfa0caf8807942b08a7e383b881"
     },
     "source/quartz/components/ContentMeta.tsx": {
       "bytes": 1161,

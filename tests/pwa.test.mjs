@@ -1,5 +1,5 @@
 // Executes the real emitter, checker and Head; malformed/missing assets must go red.
-// The site's icons and share pictures too (v1.417.0): what the checked pages name must be there, at its size.
+// The site's icons and share pictures too (v1.420.0): what the checked pages name must be there, at its size.
 // Workflow fixtures also prove that losing one deploy step or its configuration is red.
 // Not covered: live HTTPS headers/redirects, Play signing, device verification, offline
 // launch or a service worker. Phase 1 deliberately makes none of those claims.

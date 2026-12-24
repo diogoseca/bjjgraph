@@ -130,7 +130,7 @@ def render(node, canonical, pre=False):
 
 
 def public_path(path):
-    return path == "/" or path in {"/terms", "/privacy"} or path.strip("/").split("/")[0] in CATEGORIES
+    return path == "/" or path in {"/terms", "/privacy", "/contact"} or path.strip("/").split("/")[0] in CATEGORIES
 
 
 def generate(public):
@@ -197,7 +197,7 @@ def generate(public):
     (public / "site-index.json").write_text(json.dumps({"name": "BJJ Graph", "pages": records}, ensure_ascii=False, indent=2) + "\n")
     # Narrow Function invocation: assets, Markdown files and discovery files remain static.
     # Derive existing Function routes so adding an endpoint cannot silently disable it.
-    includes = {"/", "/terms", "/privacy"}
+    includes = {"/", "/terms", "/privacy", "/contact"}
     for category in CATEGORIES:
         includes.update({f"/{category}", f"/{category}/*"})
     for fn in (ROOT / "functions").rglob("*.js"):
