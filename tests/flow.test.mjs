@@ -182,12 +182,12 @@ test("both roles carry occupancy — the top-member collapse must never come bac
 // 2.1082% apart, and the wire reads them 0.06548 and 0.06586, the other way round. The Python kernel with
 // ONLY its attempt shares rounded to whole percents, as the emitter rounds them, reproduces the JS top 10
 // exactly, order and all, worst gap 0.000006 over the top 40 (gi: the same top 10, worst gap 0.000181).
-// v1.429.0 (the seat after a counter, 78 moves, and after 15 failures) moved no-gi's top-40 floor 39 -> 38 and the named flips
-// below. ROUNDING again, proved with one variable changed (the Python kernel with ONLY its attempt shares rounded to whole
-// percents and brought back to a sum of one, exact -> rounded): `Sit Out from Side Control|Attacker` 0.02078 -> 0.02203 (the
-// browser reads 0.02203) and `Underhook Pass|Attacker` 0.02015 -> 0.02136 (0.02136) come over the cut, `Side Control to
-// Mount|Attacker` 0.02108 -> 0.02069 (0.02069) and `Americana from Side Control|Defender` go under it, as ranks 36 to 44 lie
-// within 6%. The other three games keep their floors: gi 40/40, no-gi/standing 39/40, gi/standing 39/40.
+// THE CUT AT 40 (v1.429.0). A deck may stand on one side of the cut here and on the other in the reference only when rounding the
+// shares, and nothing else, carries it over: the reference holds the same Python sum with ONLY its shares rounded as the wire rounds
+// them (`whole`), and a deck whose distance to the cut that movement covers counts as equal and belongs to both lists. Every such deck is printed with its distance and that movement; the floor counts the others and stays 39.
+// Until then a swap was only counted, whatever its cause. Measured at v1.429.0: no-gi 4 decks, gi 0, no-gi/standing 2, gi/standing 2,
+// each the very deck the rounded sum names, so all four games share 40 of 40 (and no-gi/standing's floor of 38 is 39 like the rest).
+// MUTANTS (v1.429.0): two decks of no-gi's top 40 at x0.8 in the browser's sum, or no deck ever equal: red, 38 of 40.
 // v1.212.0 raised the no-gi worst-deck bounds 0.30 -> 0.35 and the top-10 near-tie 1% -> 1.5%, and
 // both are ROUNDING, proved rather than assumed: half-guard/bottom now deals Knee Shield Retention
 // (deal_here) and lost Lumberjack Sweep (re-homed), so its 1-point cards are 1.408% of the hand and
@@ -209,9 +209,9 @@ test("both roles carry occupancy — the top-member collapse must never come bac
 // — the aggregate L1 gap stays under 3% in every game, and the ORDER at the top is exact in all four,
 // up to one adjacent near-tie in no-gi (see the top-10 rule in the test).
 const GAMES = {
-  "nogi":          { frame: "nogi", start: null,     top40: 38, band: 0.85, worst: 0.35 },
+  "nogi":          { frame: "nogi", start: null,     top40: 39, band: 0.85, worst: 0.35 },
   "gi":            { frame: "gi",   start: null,     top40: 39, band: 0.85, worst: 0.35 },
-  "nogi/standing": { frame: "nogi", start: STANDING, top40: 38, band: 0.60, worst: 0.35 },
+  "nogi/standing": { frame: "nogi", start: STANDING, top40: 39, band: 0.60, worst: 0.35 },
   "gi/standing":   { frame: "gi",   start: STANDING, top40: 39, band: 0.70, worst: 0.35 },
 };
 // NAMED FLIPS OF THE SIGN ABOVE THE ZERO BAND, and named rather than the band widened: a band of 2e-6 would hold 102 decks of
@@ -288,8 +288,16 @@ for (const key of Object.keys(GAMES)) {
         || (r > 0 && jsOrder[r] === pyOrder[r - 1] && jsOrder[r - 1] === pyOrder[r] && near(pyOrder[r], pyOrder[r - 1]));
       assert.ok(swapped, `top-10 order differs at rank ${r + 1}: js ${jsOrder[r]} vs py ${pyOrder[r]}, not a near-tie swap`);
     }
-    const shared = jsOrder.slice(0, 40).filter((d) => pyOrder.slice(0, 40).includes(d)).length;
-    assert.ok(shared >= g.top40, `top-40 sets share ${shared} (floor ${g.top40})`);
+    // THE CUT AT 40: which decks cross it, how far they are from it, and what rounding the shares moves them against it
+    const js40 = jsOrder.slice(0, 40), py40 = pyOrder.slice(0, 40), cut40 = ref.py.get(py40[39]);
+    const at40 = (d) => { const far = ref.py.get(d) / cut40 - 1, w = ref.whole.decks[d]; return { far, moves: w == null ? 0 : w / ref.whole.cut - 1 - far }; };
+    // the movement covers the distance: with only the shares rounded the deck stands on the other side (the 40th itself is in the list)
+    const equal = (d) => ref.whole.decks[d] != null && (ref.whole.decks[d] >= ref.whole.cut) !== (ref.py.get(d) >= cut40);
+    const only = [js40.filter((d) => !py40.includes(d)), py40.filter((d) => !js40.includes(d))];
+    const say40 = only.flat().map((d) => `${d}: ${(at40(d).far * 100).toFixed(2)}% from the cut, rounding moves it ${(at40(d).moves * 100).toFixed(2)}%${equal(d) ? ", equal" : ", NOT equal"}`);
+    if (say40.length) console.log(`[${key}] across the cut at 40: ${say40.join("; ")}`);
+    const shared = 40 - Math.max(...only.map((list) => list.filter((d) => !equal(d)).length));
+    assert.ok(shared >= g.top40, `top-40 sets share ${shared} (floor ${g.top40}): ${say40.join("; ")}`);
     // and the top is positions, which is the finding gameScore cannot see (it weights them 0)
     assert.ok(jsOrder.slice(0, 10).every((d) => d.endsWith("|Top") || d.endsWith("|Bottom") || inBand(d)),
       "the ten highest-value decks are positions (a technique only from inside the near-tie band at the cut)");
