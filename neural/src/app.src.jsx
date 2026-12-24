@@ -14439,13 +14439,14 @@ class Component extends DCLogic {
    * refuses would stop the page at the change-over, so then nothing changes over and the class is kept here, in this tab, as before.
    * Copies made before this are left as they are. tests/list_door.test.mjs 8, 8b, 8c, 11
    * AN ACCOUNT WHOSE LISTS ARE NOT READ YET (a page that has just loaded, the offer after a log-in at the door) waits for them the same way: it
-   * may hold the class from another device. A read that failed is asked for again (one under way goes on). Played offline there is none to wait for. 15
+   * may hold the class from another device. A read that failed is asked for again, here and not in the wait: a class the note of
+   * a sign-in owes already waits, and a second wait never starts (one under way goes on). Played offline there is none to wait for. 15
    */
   _saveClass() {
     const inc = this._sharedIncoming, guest = this._progressOwner?.kind === "guest";
     if (inc && guest && this._auth()?.isAuthenticated?.() && this._persistNow().status === "saved")
       return this._keepClass(inc.code, () => Promise.race([this._initAuth(), new Promise((r) => setTimeout(r, 5000))]));
-    if (inc && !guest && !this._pulled && !this._progressLocalOnly) return this._keepClass(inc.code, () => { this._pullAndMerge(); });
+    if (inc && !guest && !this._pulled && !this._progressLocalOnly) { this._pullAndMerge(); return this._keepClass(inc.code, () => 0); }
     this.saveSharedList();
   }
   /**
