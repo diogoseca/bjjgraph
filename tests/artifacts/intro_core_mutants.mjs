@@ -1,13 +1,13 @@
 // MUTANTS OF THE INTRODUCTION'S CORE (v1.427.0), neural/src/intro.src.js: each is one change of one claim of tests/intro_core.test.mjs and
 // must turn that claim's test red. Every mutant runs in a folder of its own, so the tree is never touched. Run: node tests/artifacts/intro_core_mutants.mjs
 // What the browser shows is e2e/journeys/introduction.spec.ts, whose mutants stand in its own header.
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { execFile } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
-const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 5, src = readFileSync(ROOT + "neural/src/intro.src.js", "utf8");
+const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 6, src = readFileSync(ROOT + "neural/src/intro.src.js", "utf8");
 // [what breaks, the test that must see it, the text as it is, the text as broken]
 const M = [
   ["a try is counted after the file ran", 1, "|| !dev.begin()) return free();", ") return free(); await import(app._appAsset(\"intro-\" + got.g + \".js\")); if (!dev.begin()) return free();"],
@@ -66,12 +66,17 @@ const M = [
   ["the pressed line on every page", 5, '[0]?.type === "reload"', "[0]"],
   ["the front page's story on an article", 5, 'left.how === "asked" && ', ""],
   ["the line a second time", 5, "left?.begun && left.how", "left?.how"],
+  ["the move's origin is told too", 6, '.replace(/ from ((?! failed$| was countered$).)+/i, "")', ""],
+  ["the origin takes the verb with it", 6, "((?! failed$| was countered$).)+", ".+"],
+  ["two facts in one line", 6, '.replace(/: .*/, "")', ""],
+  ["where the opponent's move led is said twice", 6, '(/^It /.test(text) ? "" : text)', "text"],
+  ["whatever the app says is told", 6, '/^(You go|Opponent goes) for$/.test(kicker) ? kicker + " " + text : ""', 'kicker + " " + text'],
   ["a reload begins the asked story at its start", 5, "tell(app, dev, got); };", "tell(app, dev, { ...got, s: 0 }); };"],
 ];
 const only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-core-")); let bad = 0, ran = 0;
 function run(text) {
   const dir = mkdtempSync(join(work, "m-")); mkdirSync(join(dir, "neural/src"), { recursive: true }); mkdirSync(join(dir, "tests"));
-  writeFileSync(join(dir, "neural/src/intro.src.js"), text); for (const f of ["intro-draw", "intro-ask"]) cpSync(ROOT + `neural/src/${f}.src.js`, join(dir, `neural/src/${f}.src.js`)); cpSync(ROOT + "tests/intro_core.test.mjs", join(dir, "tests/intro_core.test.mjs")); cpSync(ROOT + "package.json", join(dir, "package.json"));
+  writeFileSync(join(dir, "neural/src/intro.src.js"), text); for (const f of ["intro-draw", "intro-ask"]) cpSync(ROOT + `neural/src/${f}.src.js`, join(dir, `neural/src/${f}.src.js`)); cpSync(ROOT + "tests/intro_core.test.mjs", join(dir, "tests/intro_core.test.mjs")); cpSync(ROOT + "package.json", join(dir, "package.json")); symlinkSync(ROOT + "graph.json", join(dir, "graph.json"));
   return new Promise((done) => execFile(process.execPath, ["--test", "--test-reporter=tap", "tests/intro_core.test.mjs"], { cwd: dir, timeout: 40000 }, (e, out = "") => done(read(out))));
 }
 function read(out) {

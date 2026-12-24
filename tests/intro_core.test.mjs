@@ -3,9 +3,11 @@
 // runs for real when it is fetched. What is seen and pressed is e2e/journeys/introduction.spec.ts.
 //   1. a try is counted before the file runs   2. a file that does not load   3. when the group is drawn, and over whom not   4. the story is
 //   the first thing that lands, or there is none   5. an article is not stopped: the line, for whom, what its press does, and a reload
+//   6. what a move does is said in one short line
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { Intro, ngIntro, ngIntroFirst } from "../neural/src/intro.src.js";
+import { readFileSync } from "node:fs";
+import { Intro, ngIntro, ngIntroFirst, ngIntroLine } from "../neural/src/intro.src.js";
 
 const KEY = "bjj_onboarding", tick = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const node = (tag) => ({ tag, dataset: {}, style: {}, kids: [], append(...k) { this.kids.push(...k); }, setAttribute(k, v) { this[k] = v; }, prepend(k) { this.kids.unshift(k); }, remove() { this.gone = true; } });
@@ -118,4 +120,14 @@ test("5. an article is not stopped: one quiet line for a newcomer whose group ha
   const auto = device(), fp = auto.page(); await tick(5); fp.frame(1); await tick(20); assert.equal(auto.key.b, 1); assert.deepEqual((await open(auto, { reload: true })).game.kids, [], "the front page's story is gone on with there, not on an article");
   const gone = device(), old = article(), q = gone.page({ slug: "Positions/Mount", app: { ...old.app, rng() { old.r.body = Object.assign(node("div"), { isConnected: true }); return 0.6; } } }); await q.done;
   assert.deepEqual(old.r.game.kids, [], "another page was opened meanwhile: it does not get it");
+});
+
+test("6. what a move does is said in one short line, ten words at most, for every move there is", () => {
+  const say = (t) => ngIntroLine("the line before it", t, true);
+  assert.equal(ngIntroLine("You go for", "Americana from Side Control", undefined), "You go for Americana"); assert.equal(ngIntroLine("Opponent goes for", "Side Control Escape"), "Opponent goes for Side Control Escape");
+  assert.equal(say("Your Americana from Side Control failed"), "Your Americana failed"); assert.equal(say("Your Kimura from Closed Guard was countered: you go to Mount"), "Your Kimura was countered");
+  assert.equal(say("Opponent goes for Rear Naked Choke from Back Control"), "Opponent goes for Rear Naked Choke"); assert.equal(say("Your Mount to Armbar failed"), "Your Mount to Armbar failed");
+  for (const [k, t, whole] of [["Opponent goes for Kimura", "It lands: you are in Mount, bottom", true], ["Answer", "3\u2026"], ["Caught", "Armbar locked in"], ["Transition lands", "Knee Slice Pass"], ["", ""]]) assert.equal(ngIntroLine(k, t, whole), "", "not the exchange, or told by the story itself: " + t);
+  const graph = JSON.parse(readFileSync(new URL("../graph.json", import.meta.url), "utf8")), names = [...new Set([graph.transitions, graph.submissions].flatMap((d) => Object.values(d)).map((n) => n.name))].filter(Boolean); assert.ok(names.length > 1000, names.length + " names");
+  const bad = names.flatMap((n) => [ngIntroLine("You go for", n), say("Your " + n + " failed"), say("Your " + n + " was countered: you go to Mount"), say("Opponent goes for " + n)]).filter((t) => t.split(/\s+/).length > 10 || / from |:/i.test(t) || !/^(You go for|Opponent goes for) \S|^Your \S.* (failed|was countered)$/.test(t)); assert.deepEqual(bad, []);
 });

@@ -1,6 +1,6 @@
-// "THE MAP IS THE WAY", one of the introduction's three tellings (v1.427.0): app/intro-map.js, fetched only for its group. The words are
-// written on the map and the camera flies from one to the next; the first moves are name tags at their own ends of the lines. Everything
-// the three share is intro.src.js, handed in as `T`.
+// "THE MAP IS THE WAY", one of the introduction's three tellings (v1.427.0): app/intro-map.js, fetched only for its group. The words stand
+// over the map and the camera flies from place to place; the first moves are name tags at their own ends of the lines. Everything the
+// three share is intro.src.js, handed in as `T`.
 const WORDS = {
   1: ["Jiu-jitsu on one map", "Dots are positions and moves. Lines connect them.", "Tap your place"],
   2: ["You are here", "Pulses out are your moves. Pulses in lead here.", "Tap it to go on"],
@@ -9,7 +9,7 @@ const WORDS = {
   5: ["The needle decides", "Stop in the green and the move works.", "Tap the needle"],
   6: ["This is yours now", "Your belt, and {done} of today\u2019s {goal} questions.", "Keep playing"],
 };
-const CSS = `.ngm-w{position:absolute;left:0;top:0;transform-origin:0 0;width:max-content}.ngm-w>div{padding:22px 26px}.ngm-w>div:before{inset:-6px!important}
+const CSS = `.ngm-w{position:absolute;width:max-content}.ngm-w>div{padding:22px 26px}.ngm-w>div:before{inset:-6px!important}
 .ngm-w h2{font-size:36px;line-height:41px;letter-spacing:-.02em;max-width:calc(100vw - 52px)}.ngm-w p{margin-top:9px!important;font-size:17px;line-height:25px;max-width:290px;color:#dfe3ee!important}.ngm-w .ngm-go{margin-top:12px!important;font-size:16px;line-height:22px;font-weight:600;color:#e2c877!important}
 .ngm-w button{height:46px;margin-top:14px;padding:0 22px;border:0;border-radius:23px;background:#e2c877;color:#1a1608;font-size:16px;font-weight:700}.ngm-w button+button{background:none;color:#e3e6f0;padding:0 16px}
 .ngm-tag{position:absolute;left:0;top:0;height:44px;padding:0;border:0;background:none;color:#f2f3f7;font-size:15px;font-weight:600;line-height:44px;white-space:nowrap;text-align:center}.ngm-tag span{position:relative;display:block;border-radius:22px;background:#171a2d;box-shadow:inset 0 0 0 1.5px var(--c)}
@@ -20,28 +20,24 @@ const CSS = `.ngm-w{position:absolute;left:0;top:0;transform-origin:0 0;width:ma
 export function tell(T) {
   const { root, app: a, phone } = T, style = T.style(CSS), items = new Set(), W = innerWidth, H = innerHeight, near = a.graphW * (phone ? 0.15 : 0.36);
   T.undo.push(() => style.remove());
-  // everything here is pinned to the map: `x`, `y` in its own measure, `dx`, `dy` in pixels from there, `s` the scale the words were written at
+  // the rings and the name tags are pinned to the map: `x`, `y` in its own measure, `dx`, `dy` in pixels from there
   const place = () => {
     const s = a.W / a.cam.vw, o = a.canvas.getBoundingClientRect();
-    for (const i of items) {
-      const k = i.s ? s / i.s : 1; i.e.style.transform = `translate(${((i.x - a.cam.cx) * s + a.W / 2 + o.left + i.dx * k).toFixed(1)}px,${((i.y - a.cam.cy) * s + a.H / 2 + o.top + i.dy * k).toFixed(1)}px) scale(${k.toFixed(4)})`;
-      if (i.gone) i.e.style.opacity = Math.max(0, 1 - Math.abs(Math.log2(k)) * 1.1);
-    }
+    for (const i of items) i.e.style.transform = `translate(${((i.x - a.cam.cx) * s + a.W / 2 + o.left + i.dx).toFixed(1)}px,${((i.y - a.cam.cy) * s + a.H / 2 + o.top + i.dy).toFixed(1)}px)`;
   };
   T.over("draw", (was) => (...x) => { const r = was.apply(a, x); place(); return r; });
   let word = null;   // (a name tag lies over the words' dark ground, which would grey it)
-  const ly = (n) => (a._LY ? a._LY(n) : n.y), pin = (e, n, dx, dy, more) => { const it = { e, x: n.x, y: ly(n), dx, dy, ...more }; if (more?.tag && word) word.e.after(e); else root.prepend(e); items.add(it); place(); return it; };
-  /** The words on the map, `dx`, `dy` from node `n`; `btns`: what stands under them instead of a line. */
-  const write = (w, n, dx, dy, btns = []) => {
-    const e = T.el("div", "ngm-w", `<div class="ngi-ground"><h2 class="ngi-in">${w.t}</h2>${w.b && `<p class="ngi-in ngi-in2">${w.b}</p>`}${btns.length ? `<div class="ngi-in ngi-in3">${btns.map((b) => `<button type="button">${b}</button>`).join("")}</div>` : w.go && `<p class="ngm-go ngi-in ngi-in3">${w.go}</p>`}</div>`);
-    e.setAttribute("data-words", ""); T.tellAloud(w); word = pin(e, n, dx, dy, { s: a.W / a.camTarget.vw });
-    const over = e.getBoundingClientRect().bottom + 10 - H; if (over > 0) { word.dy -= over; place(); }   // a short screen: whole, and higher
-    return word;
+  const ly = (n) => (a._LY ? a._LY(n) : n.y), pin = (e, n, dx, dy, more) => { const it = { e, x: n.x, y: ly(n), dx, dy, ...more }; if (more?.tag && word) word.after(e); else root.prepend(e); items.add(it); place(); return it; };
+  /** The words, at `x`, `y` of the screen, whole on it, and they stay there whatever the camera does; `btns`: what stands under them instead of a line. */
+  const write = (w, x, y, btns = []) => {
+    const e = word = T.el("div", "ngm-w", `<div class="ngi-ground"><h2 class="ngi-in">${w.t}</h2>${w.b && `<p class="ngi-in ngi-in2">${w.b}</p>`}${btns.length ? `<div class="ngi-in ngi-in3">${btns.map((b) => `<button type="button">${b}</button>`).join("")}</div>` : w.go && `<p class="ngm-go ngi-in ngi-in3">${w.go}</p>`}</div>`);
+    e.setAttribute("data-words", ""); T.tellAloud(w); root.prepend(e);
+    e.style.left = Math.max(0, Math.min(W - e.offsetWidth, x)) + "px"; e.style.top = Math.max(0, Math.min(H - 10 - e.offsetHeight, y)) + "px"; return e;
   };
-  const leave = () => { const it = word; word = null; if (!it) return; it.gone = true; it.e.removeAttribute("data-words"); it.e.firstElementChild.classList.add("ngi-out"); T.nap(1600).then(() => { items.delete(it); it.e.remove(); }); };
+  const leave = () => { const e = word; word = null; if (!e) return; e.removeAttribute("data-words"); e.firstElementChild.classList.add("ngi-out"); T.nap(240).then(() => e.remove()); };
   /** The thing the words speak of is the button: a ring round it. */
   const hit = async (n, r, w) => { const e = T.el("button", "ngm-hit", "<i></i>"); e.type = "button"; e.setAttribute("aria-label", w.go); e.style.width = e.style.height = 2 * r + "px"; const it = pin(e, n, -r, -r); await T.press(e); items.delete(it); e.remove(); leave(); };
-  const side = (up, low) => (phone ? [20 - W * 0.5, low] : [-W * 0.62 + 70, up]);   // the words' place when the camera has the dot at `spot`
+  const side = (at, up, low) => (phone ? [20, H * at + low] : [70, H * at + up]);   // the words' place when the camera has the dot at `at` of the height
   /** A move as a name tag at `n`, with the very number its card prints, and still the last one where the app gives its sums up on a slow
    *  device and the card goes back to a dash: the words speak of it. Pressing the tag plays the card. */
   const tag = (o, n, dx, dy, w0) => {
@@ -76,19 +72,19 @@ export function tell(T) {
     spot: () => ({ at: phone ? [W * 0.5, H * 0.36] : [W * 0.62, H * 0.45], vw: near }),
     async say(n) {
       const w = T.line(WORDS[n]), c = T.here();
-      if (n === 1) { const [x, y] = T.xy(c); write(w, c, (phone ? 8 : 60) - x, H * (phone ? 0.73 : 0.36) - y); await hit(c, 34, w); }
-      if (n === 2) { write(w, c, ...side(-110, 78)); await hit(c, phone ? 46 : 64, w); }
-      if (n === 3) { T.onto(c, phone ? [W * 0.5, H * 0.3] : [W * 0.62, H * 0.4], near); await T.nap(900); await T.press(write(w, c, ...side(-110, 70), [w.go]).e.querySelector("button")); leave(); T.home(); T.show("hand", "land"); await T.nap(500); }
+      if (n === 1) { write(w, phone ? 8 : 60, H * (phone ? 0.73 : 0.36)); await hit(c, 34, w); }
+      if (n === 2) { write(w, ...side(phone ? 0.36 : 0.45, -110, 78)); await hit(c, phone ? 46 : 64, w); }
+      if (n === 3) { T.onto(c, phone ? [W * 0.5, H * 0.3] : [W * 0.62, H * 0.4], near); await T.nap(900); await T.press(write(w, ...side(phone ? 0.3 : 0.4, -110, 70), [w.go]).querySelector("button")); leave(); T.home(); T.show("hand", "land"); await T.nap(500); }
       if (n === 4) {
         T.hush("hand"); T.bare = true; const at = phone ? [W * 0.5, H * 0.52] : [W * 0.62, H * 0.5];
-        const { best, vw } = choose(c, at); T.onto(c, at, vw); await T.nap(500); await T.rest(); write(w, c, (phone ? 0 : 50) - at[0], (phone ? 44 : 120) - at[1]); for (const q of best) tag(...q); root.querySelector(".ngm-tag")?.focus({ preventScroll: true });   // the cards are away, and their digits with them: Tab goes on from here
+        const { best, vw } = choose(c, at); T.onto(c, at, vw); await T.nap(500); await T.rest(); write(w, phone ? 0 : 50, phone ? 44 : 120); for (const q of best) tag(...q); root.querySelector(".ngm-tag")?.focus({ preventScroll: true });   // the cards are away, and their digits with them: Tab goes on from here
       }
-      if (n === 5) { const q = a.nodes[a._sweep.idx], R = phone ? 84 : 112; T.onto(q, phone ? [W / 2, H * 0.34] : [W * 0.66, H * 0.47], a.W * 22 / R); await T.nap(700); await T.rest(); write(w, q, phone ? 14 - W / 2 : -W * 0.66 + 60, phone ? R + 34 : -120); await hit(q, R + 22, w); }
-      if (n === 6) { T.hush("hand", "land"); T.bare = true; T.wide(); await T.nap(900); await T.rest(); const [x, y] = T.xy(c), [go, more] = write(w, c, (phone ? 8 : 60) - x, H * (phone ? 0.68 : 0.34) - y, join).e.querySelectorAll("button"); more.onclick = () => T.join(go); go.focus({ preventScroll: true }); await T.press(go); }
+      if (n === 5) { const q = a.nodes[a._sweep.idx], R = phone ? 84 : 112; T.onto(q, phone ? [W / 2, H * 0.34] : [W * 0.66, H * 0.47], a.W * 22 / R); await T.nap(700); await T.rest(); write(w, phone ? 14 : 60, phone ? H * 0.34 + R + 34 : H * 0.47 - 120); await hit(q, R + 22, w); }
+      if (n === 6) { T.hush("hand", "land"); T.bare = true; T.wide(); await T.nap(900); await T.rest(); const [go, more] = write(w, phone ? 8 : 60, H * (phone ? 0.68 : 0.34), join).querySelectorAll("button"); more.onclick = () => T.join(go); go.focus({ preventScroll: true }); await T.press(go); }
     },
     picked() { leave(); T.bare = false; for (const i of [...items]) if (i.tag) { items.delete(i); i.e.remove(); } },
     // inside a submission there is one way on: its own name tag stands under the place
-    async again() { const c = T.here(), o = a._optList.find((q) => !q.threat); T.hush("hand"); T.onto(c, phone ? [W * 0.5, H * 0.36] : [W * 0.62, H * 0.42], near); await T.rest(); write(T.line(["Now finish it", "One press, and the needle comes."]), c, ...side(-110, 128)); tag(o, c, -75, 52, 150); },
-    async after(w) { const c = T.here(); T.into(); await T.nap(700); await T.rest(); w.go = T.line(["", "", "Tap to go on"]).go; write(w, c, ...side(-20, 78)); await hit(c, 46, w); },
+    async again() { const c = T.here(), o = a._optList.find((q) => !q.threat); T.hush("hand"); T.onto(c, phone ? [W * 0.5, H * 0.36] : [W * 0.62, H * 0.42], near); await T.rest(); write(T.line(["Now finish it", "One press, and the needle comes."]), ...side(phone ? 0.36 : 0.42, -110, 128)); tag(o, c, -75, 52, 150); },
+    async after(w) { const c = T.here(); T.into(); await T.nap(700); await T.rest(); w.go = T.line(["", "", "Tap to go on"]).go; write(w, ...side(phone ? 0.36 : 0.45, -20, 78)); await hit(c, 46, w); },
   };
 }

@@ -40,6 +40,56 @@ const pump = () => {
       if (!first.seen.includes(s) && e.childElementCount && e.getBoundingClientRect().height > 1 && e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true } as any) && !cut(e)) first.seen.push(s)
   }, 50)
 }
+/** Every frame the page draws while a story stands: where each of its words is, what it says of the move while it happens, and what lies under that. */
+const watch = () => {
+  const w = window as W, place = new Map<Element, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "" })
+  const note = (list: string[], text: string) => { if (list.length < 8 && !list.includes(text)) list.push(text) }
+  const opacity = (e: Element | null): number => (e ? +getComputedStyle(e).opacity * opacity(e.parentElement) : 1), text = (e: Element) => (e.textContent || "").trim().replace(/\s+/g, " ")
+  const box = (e: Element) => { const r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect() }
+  const app = () => document.querySelector<HTMLElement>(".ng-evtoast"), news = () => { const e = app(); return e && text(e) && opacity(e) > 0.05 && getComputedStyle(e).clipPath === "none" ? e : null }
+  /** The line of what happens, whoever writes it. */
+  const line = () => [document.querySelector("#ng-intro .ngi-now"), news()].filter((e): e is HTMLElement => !!e && opacity(e) > 0.3)
+  const look = () => {
+    requestAnimationFrame(look); const root = document.querySelector("#ng-intro"), a = w.__neural; if (!root || !a?.nodes) return; log.frames++
+    for (const e of root.querySelectorAll("h2,p:not(.ngi-sr),dt,dd,button,.ngm-tag span")) {
+      if (!text(e) || opacity(e) < 0.05) continue; const r = box(e), q = e.getBoundingClientRect(), was = place.get(e) || (place.set(e, [q.left, q.width]), [q.left, q.width])
+      if (e.tagName === "H2" && log.titles.at(-1) !== text(e)) log.titles.push(text(e))
+      // (15: a word comes from 14 px below its place)
+      if (r.left < -1 || r.right > innerWidth + 1 || r.top < -15 || r.bottom > innerHeight + 15) note(log.off, `${text(e)}: ${[r.left, r.top, r.right, r.bottom].map(Math.round)}`)
+      if (Math.abs(q.left - was[0]) > 1.5 || Math.abs(q.width - was[1]) > 1.5) note(log.moved, text(e))
+    }
+    const mine = root.querySelector(".ngi-now"), up = news(); if (mine && text(mine) && log.lines.at(-1) !== text(mine)) log.lines.push(text(mine)); if (up) note(log.news, text(up))
+    const bar = root.querySelector(".ngf-shut .ngf-low"); if (mine && bar && !bar.getAnimations().length && box(mine).top < bar.getBoundingClientRect().top) note(log.ground, text(mine))
+    // the opponent's way, framed: every orb of it over the line and under what lies at the top
+    const c = a._chain; if (c?.opp != null && c.out == null && mine) {
+      const s = a.W / a.cam.vw, y0 = a.canvas.getBoundingClientRect().top, top = Math.max(0, root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0), low = box(mine).top
+      const at = a._chainIdxs().map((i: number) => [(a.nodes[i].x - a.cam.cx) * s + a.W / 2, (a._LY(a.nodes[i]) - a.cam.cy) * s + a.H / 2 + y0]); if (log.way !== "seen") log.way = at.every(([x, y]: number[]) => x > 0 && x < innerWidth && y > top && y < low) ? "seen" : JSON.stringify({ at: at.map((q: number[]) => q.map(Math.round)), top: Math.round(top), low: Math.round(low) })
+    }
+  }
+  requestAnimationFrame(look)
+  // the names the map writes, as it writes them
+  const P = CanvasRenderingContext2D.prototype, was = P.fillText
+  P.fillText = function (this: CanvasRenderingContext2D, t: string, x: number, y: number, ...more: any[]) {
+    const e = w.__neural?.canvas === this.canvas && this.globalAlpha > 0.3 && document.querySelector("#ng-intro") ? line() : []
+    if (e.length) {
+      log.names++; const m = this.measureText(t), k = this.getTransform(), c = this.canvas.getBoundingClientRect(), z = c.width / this.canvas.width
+      const l = (k.a * (x - m.actualBoundingBoxLeft) + k.e) * z + c.left, r = (k.a * (x + m.actualBoundingBoxRight) + k.e) * z + c.left, o = (k.d * (y - m.actualBoundingBoxAscent) + k.f) * z + c.top, u = (k.d * (y + m.actualBoundingBoxDescent) + k.f) * z + c.top
+      for (const q of e) { const b = box(q); if (l < b.right && r > b.left && o < b.bottom && u > b.top) note(log.over, `"${text(q)}" on "${t}"`) }
+    }
+    return (was as any).call(this, t, x, y, ...more)
+  }
+}
+/** What `watch` saw from the first words to the last. `hit`: where the needle came to rest. */
+async function watched(page: Page, g: string, hit: boolean, from = 1) {
+  const s = await page.evaluate(() => (window as W).__watch); expect(s.frames, "premise: the story was looked at").toBeGreaterThan(100); expect(s.titles.length, "premise: its titles were seen").toBeGreaterThanOrEqual(8 - from); expect(s.names, "premise: the map wrote names while a line of what happens stood").toBeGreaterThan(20)
+  expect(s.off, "every title and line is on the screen in every frame it takes").toEqual([]); expect(s.moved, "words stand still, whatever the camera does").toEqual([])
+  expect(s.over, "what happens is never written over a name on the map").toEqual([]); expect(s.news, "...nor twice: the app's own line of it is away").toEqual([]); expect(s.ground, "...and stands on the film's own bar").toEqual([])
+  const caught = s.titles.some((t: string) => /They have you/.test(t)), want = hit ? [/^You go for /, /^Your .+ works$/] : [/^You go for /, /^Your .+ (failed|was countered)$/, /^Opponent goes for /, ...(caught ? [] : [/^You are /])]
+  let i = 0; for (const t of s.lines) if (want[i]?.test(t)) i++
+  expect(i < want.length ? { said: s.lines, missing: String(want[i]) } : "all", "what the move does is told where the words stand, while it happens").toBe("all")
+  expect(s.lines.filter((t: string) => t.split(/\s+/).length > 10 || / from |:/.test(t)), "...one short line at a time").toEqual([])
+  if (!hit) expect(s.way, "the opponent's way is seen, over that line").toBe("seen")
+}
 /** What a newcomer saw land before the first words. */
 const landed = (page: Page) => page.evaluate(() => { const { places, seen } = (window as W).__first; return { places, seen } })
 const ALONE = { places: ["Positions/Side-Control"], seen: [] }
@@ -57,7 +107,7 @@ async function arrive(page: Page, path: string, group: Group | null, opts: Recor
     if (loaded) Object.assign(q, { __loaded: true, config: {}, set_config: (c: any) => Object.assign(q.config, c) })
   }, { loaded, u: group && U[group] })
   await j.boot(path, { keepTutorial: true, seedRolls: { resolve: [roll, roll] }, ...boot })
-  await page.evaluate(pump)
+  await page.evaluate(pump); await page.evaluate(watch)
   return j
 }
 const sent = (page: Page) => page.evaluate(() => ((window as W).posthog.__loaded ? JSON.parse(sessionStorage.getItem("__told") || "[]") : [...(window as W).posthog]).filter((c: any) => c[0] === "capture" && /^neural_onboarding_/.test(c[1]))
@@ -140,8 +190,7 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
   await title(page, roll < 0.5 ? /It worked|You won/ : /Not this time|They have you/); await onScreen(page, "after")
   expect(await page.evaluate(() => +getComputedStyle((window as W).__neural.evCenterRef.current).opacity), "the app's own word on the round's end does not lie over the move's name").toBeLessThan(0.05)
   await press(page, GO[g].after)
-  await title(page, T[5]); await onScreen(page, "6")
-  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-evtoast")!).clipPath), "the news of the move is away").not.toBe("none")
+  await title(page, T[5]); await onScreen(page, "6"); await watched(page, g, roll < 0.5, from)
   if (g === "map") await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], s = a.W / a.cam.vw, x = (n.x - a.cam.cx) * s + a.W / 2, y = (a._LY(n) - a.cam.cy) * s + a.H / 2, w = document.querySelector("#ng-intro [data-words]:not(.ngi-out) h2")!.getBoundingClientRect(); return x > 0 && x < a.W && y > 0 && y < a.H && !(y > w.top && x > w.left && x < w.right) }), { message: "the player's own place is on the last map" }).toBe(true)
   if (g === "map") expect(await page.evaluate(() => new Promise((ok) => { const a = (window as W).__neural, name = a.graphName(a.nodes[a.currentPos]), got = new Set<string>(); a._fitText = function (...q: any[]) { const r = a.constructor.prototype._fitText.apply(this, q); if (q[1] === name) got.add(r); return r }
     const t = setInterval(() => a.requestFrame("test"), 50); setTimeout(() => { clearInterval(t); delete a._fitText; ok([[...got], name]) }, 700) })).then(([got, name]: any) => got.length === 1 && got[0] === name ? "whole" : JSON.stringify([got, name])), "the place's name on the last map is not cut").toBe("whole")
@@ -150,7 +199,7 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
 async function givenBack(page: Page) {
   await expect(page.locator("#ng-intro")).toHaveCount(0)
   await expect.poll(() => page.evaluate(() => {
-    const a = (window as W).__neural, own = ["fx", "tensionSweep", "_tickDecision", "showCenter", "_nameBlocks", "_planNames", "_syncUrl", "draw"].filter((k) => Object.hasOwn(a, k))
+    const a = (window as W).__neural, own = ["fx", "tensionSweep", "_tickDecision", "showCenter", "_nameBlocks", "_planNames", "_syncUrl", "setEvent", "_viewRect", "draw"].filter((k) => Object.hasOwn(a, k))
     const cut = [...document.querySelectorAll("#reader-hand-body,.ng-landcard,.ng-reader-article,.ng-logo,.ng-search")].filter((e) => getComputedStyle(e).clipPath !== "none").length
     return { own, cut, paused: !!a.paused, held: a._camHoldTarget ? 1 : 0 }
   })).toEqual({ own: [], cut: 0, paused: false, held: 0 })
@@ -184,6 +233,8 @@ test.describe("on a phone", () => {
       expect(await sent(page)).toEqual(ALL); expect(await key(page)).toMatchObject({ g, how: "auto", s: 6, d: 1 }); expect(await files(page)).toEqual(["intro", "intro-" + g])
       expect(errors().errors.filter((e: any) => !e.at.endsWith("/__snapshot/ping")), "no error on the way").toEqual([])   // (the snapshot button's question, asked on localhost alone)
     })
+
+  for (const g of ["light", "map"] as const) test(`${g}: a missed needle is told while it happens`, async ({ page }) => { await arrive(page, "/", g, { roll: 0.995 }); await play(page, g, { roll: 0.995 }) })
 
   test("a wrong answer and a missed needle: the story says so and goes on", async ({ page }) => {
     await arrive(page, "/", "film", { roll: 0.995 }); await play(page, "film", { right: false, roll: 0.995, numbers: "never" })

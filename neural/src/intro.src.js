@@ -24,7 +24,7 @@ const PARTS = {
   film: ".ng-landfilm,.ng-reader-media-home",
   reader: ".ng-reader-article,.ng-reader-head,.ng-reader-closed-part",
   chrome: ".ng-logo,.ng-search,[data-map-you],.ng-seat-star",
-  news: ".ng-evtoast",   // the app's own line of what happens: from the first move to where it led
+  news: ".ng-evtoast",   // the app's own line of what happens: away as long as a story stands, which writes its own (`now`)
 };
 const CSS = `#ng-intro{position:fixed;inset:0;z-index:97;pointer-events:none;color:#f2f3f7;font-family:var(--bodyFont);-webkit-tap-highlight-color:transparent}
 #ng-intro *{box-sizing:border-box}#ng-intro button{font-family:inherit;cursor:pointer;pointer-events:auto}
@@ -35,11 +35,17 @@ const CSS = `#ng-intro{position:fixed;inset:0;z-index:97;pointer-events:none;col
 .ngi-ground{position:relative}.ngi-ground:before{content:"";position:absolute;inset:-14px -30px -26px;background:#1a1a2e;filter:blur(12px);border-radius:26px;z-index:-1;animation:ngiCame .5s ease-out both}
 .ngi-in{animation:ngiIn .52s cubic-bezier(.2,.75,.25,1) both}.ngi-in2{animation-delay:.09s}.ngi-in3{animation-delay:.42s}@keyframes ngiIn{from{opacity:0;transform:translateY(14px)}}
 .ngi-out{animation:ngiOut .24s ease-in both!important}@keyframes ngiOut{to{opacity:0;transform:translateY(-10px)}}@keyframes ngiCame{from{opacity:.01}}
+#ng-intro .ngi-now{position:absolute;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 48px);text-align:center;text-wrap:balance;color:#f2f3f7;font-size:18px;line-height:26px;font-weight:600}.ngi-now span{display:inline-block}
+@media (min-width:700px){#ng-intro .ngi-now{font-size:22px;line-height:32px}}
 .ngi-calm :is(.ngi-in,.ngi-out,.ngi-ground:before){animation-duration:.01s!important;animation-delay:0s!important}`;
 const AFTER = {
   hit: ["It worked", "You are in {to} now."], win: ["They tapped. You won", "That was your first roll."],
   miss: ["Not this time", "You are {now}. Play on."], caught: ["They have you", "Look for the way out."],
 };
+/** One of the app's own sentences as one short line, ten words at most: the move without where it is from, and one fact of two. "" for whatever
+ *  else the app says there. (Where a move of the opponent's led is the story's own line: `move`.) */
+export const ngIntroLine = (kicker, text, whole) => (whole ? (/^It /.test(text) ? "" : text) : /^(You go|Opponent goes) for$/.test(kicker) ? kicker + " " + text : "")
+  .replace(/: .*/, "").replace(/ from ((?! failed$| was countered$).)+/i, "");
 // line 2 with less motion: the app then shows still arrowheads on the lines, not running lights
 const CALM2 = "Arrows out are your moves. Arrows in lead here.";
 
@@ -153,7 +159,7 @@ export class Intro {
     }
     this.hush("land"); await this.unfit();
     if (first <= 5) await this.move();
-    this.n = 6; this.hush("news"); this.skip.remove(); Object.assign(this.facts, a.practiceToday()); await t.say(6);
+    this.n = 6; this.skip.remove(); Object.assign(this.facts, a.practiceToday()); await t.say(6);
     dev.pass(6); dev.done(); this.stop(); this.then?.();
   }
   /** Steps 4 and 5: one card pressed, the needle, and where it led. */
@@ -165,11 +171,11 @@ export class Intro {
     for (let i = 0; i < 40 && none(); i++) await this.nap(200, true);   // the words speak of a number, and it can come late, or never (`line`)
     this.dumb = none(); this.free = PARTS.hand; await t.say(4); this.dumb = false; await picked;
     this.taken = (cards.find((c) => c[0] === a._execution?.idx)?.[1] || "").replace(/^Attack /, "");
-    this.free = ""; this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.show("news");
+    this.free = ""; this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.run = true; this.now(this.last);
     let b = await this.beat("intro_needle", "land", "roll_end");
     // an attack is entered before it is finished: its own hand is dealt there, and the needle comes with that press
     if (b.beat === "land" && a.nodes[a.currentPos]?.ty === "submissions") {
-      const again = this.beat("intro_needle", "land", "roll_end"); this.show("hand"); await this.nap(700); this.stand(true); this.free = PARTS.hand; await t.again();
+      const again = this.beat("intro_needle", "land", "roll_end"); this.unsay(); this.show("hand"); await this.nap(700); this.stand(true); this.free = PARTS.hand; await t.again();
       b = await again; this.free = ""; t.picked(); this.hush("hand");
     }
     this.hold = false;
@@ -177,11 +183,13 @@ export class Intro {
       this.n = 5; const n = a.nodes[a._sweep.idx];
       if (!t.ownNeedle) this.onto(n, [innerWidth / 2, innerHeight * (this.phone ? 0.41 : 0.45)], a.W * 22 / (this.phone ? 92 : 118));   // its ring is 22 of the map's own units round the move
       await this.rest(); await t.say(5); this.queue.length = 0;
-      const swung = this.beat("sweep_land"); this.stand(false); this.hit = !!(await swung).inBand; b = await this.beat("land", "roll_end", "caught");
+      const name = a.splitName(n.t).main, swung = this.beat("sweep_land"); this.now("You go for " + name); this.stand(false); this.hit = !!(await swung).inBand; t.landed?.();
+      if (this.hit) this.now(`Your ${name} works`); b = await this.beat("land", "roll_end", "caught");
     }
-    this.dev.pass(5); await this.nap(500, true); this.stand(true);
     const to = a.nodes[a.currentPos] ? a.posFamily(a.nodes[a.currentPos].t) : "";
     Object.assign(this.facts, { to, now: this.currentIsSeat() ? "still in " + to : "in " + to + " now" });
+    if (b.beat === "land") this.now("You are " + this.facts.now);
+    this.dev.pass(5); await this.nap(500, true); this.stand(true); this.run = false;
     await this.rest(); await t.after(this.line(AFTER[b.beat === "roll_end" ? "win" : b.beat === "caught" ? "caught" : this.hit === false ? "miss" : "hit"]));
   }
   currentIsSeat() { const a = this.app, n = a.nodes[a.currentPos]; return !!n && n.posId === PLACE; }
@@ -205,6 +213,12 @@ export class Intro {
     // THE ADDRESS STAYS WHERE THE STORY BEGAN until it is over (`stop`): a page loaded again in the middle is then the front page, where the
     // story is the first thing to land, and not a place's own page, whose landing would be taken away for it.
     this.over("_syncUrl", () => (idx) => { this.url = idx; });
+    this.over("setEvent", (was) => (kicker, text, tone, owner, whole) => { was.call(a, kicker, text, tone, owner, whole); const s = ngIntroLine(kicker, text, whole); if (s) this.now(this.last = s); });
+    // ...and the app frames a move and the opponent's answer over that line, and between the film's bars
+    this.over("_viewRect", (was) => (o) => {
+      const r = was.call(a, o); if (!this.run) return r;
+      const y = a.canvas.getBoundingClientRect().top, top = Math.max(r.top, this.teller.frame.t - y), bottom = Math.max(top + 48, Math.min(r.bottom, this.low - 14 - y)); return { ...r, top, bottom, height: bottom - top };
+    });
     this.over("showCenter", () => () => {});   // the round's end is told by the story's own words, and the app's would lie over the move's name
     this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
     // THE MAP'S NAMES AND LIGHTS KEEP CLEAR OF WHAT LIES ON IT, and count every child of the app's frame as such (`_nameBlocks`): a layer the
@@ -345,7 +359,15 @@ export class Intro {
     // two short sentences break between them, never inside the second
     return { t: say(t), b: say(b).replace(/\. (\S.*\.)$/, (m, q) => ". " + q.replace(/ /g, "\u00a0")), go: say(go) };
   }
-  tellAloud(w) { this.live.textContent = [w.t, w.b, w.go].filter(Boolean).join(". ").replace(/\.\./g, "."); }
+  /** WHAT THE MOVE DOES, WHILE IT DOES IT: one short line where the words stand, from the pressed card to where it led, until the next words come.
+   *  The app's own line of it is at the top, where the film's bar cuts it, the dark swallows it, and the name of the place lies under it. */
+  now(s) {
+    if (!this.run || !s || s === this.said?.textContent) return; this.unsay();
+    const e = this.said = el("p", "ngi-now ngi-ground", `<span class="ngi-in">${this.app.escHTML(s)}</span>`); e.setAttribute("data-words", ""); e.style.top = this.low + "px"; this.root.append(e); this.live.textContent = s;
+  }
+  unsay() { this.said?.remove(); this.said = null; }
+  get low() { return this.teller.low || innerHeight * 0.76; }
+  tellAloud(w) { this.unsay(); this.live.textContent = [w.t, w.b, w.go].filter(Boolean).join(". ").replace(/\.\./g, "."); }
   /** The first move of the hand, by its card's own name. */
   firstMove() { const a = this.app, o = (a._optList || []).find((q) => !q.threat); return o ? a.choiceLabel(o) : "a card"; }
 

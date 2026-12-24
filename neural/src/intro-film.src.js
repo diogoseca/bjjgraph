@@ -39,8 +39,9 @@ export function tell(T) {
     const e = put(w, "ngf-turn ngi-ground"), h = e.offsetHeight, cards = T.parts("hand").flatMap((p) => [...p.querySelectorAll("[data-tech]")]).map((c) => c.getBoundingClientRect()).filter((r) => r.width && r.left < innerWidth);
     e.style.top = Math.min(innerHeight - h - 24, Math.max(innerHeight * 0.2, ...cards.map((r) => r.bottom)) + (phone ? 30 : 40)) + "px";
   };
+  const edge = innerHeight * (phone || innerHeight < 720 ? 0.69 : 0.76);   // where the lower bar begins
   return {
-    frame: { l: 0, r: innerWidth, t: innerHeight * 0.13, b: innerHeight * (phone ? 0.69 : 0.76) },
+    frame: { l: 0, r: innerWidth, t: innerHeight * 0.13, b: edge }, low: edge + 26,
     spot: () => ({ at: [innerWidth * 0.5, innerHeight * (phone ? 0.4 : 0.44)], vw: a.graphW * (phone ? 0.13 : 0.3) }),
     async say(n) {
       const w = T.line(WORDS[n]); far(n);
@@ -52,8 +53,9 @@ export function tell(T) {
       if (n === 5) { await bars(true); await caption(w); await T.press(cap.querySelector("button")); await clear(); }
       if (n === 6) await credits(w);
     },
-    picked: clear,
-    async again() { turn(T.line(["Finish it", "Tap " + T.firstMove() + ", and the needle comes."])); },
+    // between the player's turns the film runs on: the bars are shut, and what happens is told on the lower one
+    picked() { clear(); bars(true); },
+    async again() { await bars(false); turn(T.line(["Finish it", "Tap " + T.firstMove() + ", and the needle comes."])); },
     async after(w) { T.into(); await bars(true); await caption(w); await T.press(null, T.nap(3200, true)); },
   };
   async function credits(w) {
