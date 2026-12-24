@@ -271,57 +271,43 @@
       {
         "transition": "Ashi Garami Escape",
         "attempt_probability": {
-          "gi": 26,
-          "nogi": 18
+          "gi": 30,
+          "nogi": 22
         }
       },
       {
         "transition": "Back Step",
         "attempt_probability": {
-          "gi": 18,
-          "nogi": 12
+          "gi": 20,
+          "nogi": 14
         }
       },
       {
         "transition": "Saddle Entry from Top",
         "attempt_probability": {
           "gi": 3,
-          "nogi": 13
+          "nogi": 16
         }
       },
       {
         "transition": "Outside Ashi to Inside Ashi",
         "attempt_probability": {
-          "gi": 16,
-          "nogi": 16
-        }
-      },
-      {
-        "transition": "Outside to Ushiro Ashi",
-        "attempt_probability": {
-          "gi": 7,
-          "nogi": 8
+          "gi": 18,
+          "nogi": 19
         }
       },
       {
         "transition": "Saddle Entry from Outside Ashi",
         "attempt_probability": {
-          "gi": 5,
-          "nogi": 13
+          "gi": 6,
+          "nogi": 16
         }
       },
       {
         "transition": "Toe Hold from Outside Ashi",
         "attempt_probability": {
-          "gi": 20,
-          "nogi": 11
-        }
-      },
-      {
-        "transition": "Outside Ashi to Leg Knot",
-        "attempt_probability": {
-          "gi": 5,
-          "nogi": 9
+          "gi": 23,
+          "nogi": 13
         }
       }
     ],
@@ -667,14 +653,14 @@
         "transition": "Outside Heel Hook from Outside Ashi-Garami",
         "attempt_probability": {
           "gi": 0,
-          "nogi": 38
+          "nogi": 31
         }
       },
       {
         "transition": "Inside Ashi Entry",
         "attempt_probability": {
-          "gi": 18,
-          "nogi": 18
+          "gi": 16,
+          "nogi": 15
         },
         "deal_here": true,
         "success_rate": {
@@ -719,22 +705,36 @@
       {
         "transition": "Straight Ankle Lock Entry",
         "attempt_probability": {
-          "gi": 41,
-          "nogi": 20
+          "gi": 36,
+          "nogi": 17
         }
       },
       {
         "transition": "Kneebar Setup",
         "attempt_probability": {
-          "gi": 21,
-          "nogi": 12
+          "gi": 18,
+          "nogi": 10
         }
       },
       {
         "transition": "Counter Sweep from Outside Ashi",
         "attempt_probability": {
-          "gi": 20,
-          "nogi": 12
+          "gi": 18,
+          "nogi": 10
+        }
+      },
+      {
+        "transition": "Outside to Ushiro Ashi",
+        "attempt_probability": {
+          "gi": 7,
+          "nogi": 8
+        }
+      },
+      {
+        "transition": "Outside Ashi to Leg Knot",
+        "attempt_probability": {
+          "gi": 5,
+          "nogi": 9
         }
       }
     ],
