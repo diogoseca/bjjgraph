@@ -676,6 +676,12 @@ artifact it intends to publish.
 - [votes-refresh.yml](../.github/workflows/votes-refresh.yml) deliberately runs graph-base and
   graph-strength without layout/ordinal regeneration. Its dependency setup and staged artifacts
   support that narrower update, not the whole graph umbrella.
+- [share-pictures.yml](../.github/workflows/share-pictures.yml) draws the share picture of every
+  place whose picture is missing or out of date and uploads one archive to the `share-pictures`
+  release; [place_share_pictures.py](../scripts/place_share_pictures.py) copies them into the site in
+  both deploys, after the build. A place without one keeps its category's picture, and each deploy's
+  summary says how many places have their own. The keys and the archive are described in
+  [_share_pictures.py](../scripts/_share_pictures.py).
 - [build_share_shell.mjs](../scripts/build_share_shell.mjs) emits the `/l` shell and manifest;
   Cloudflare Pages Functions under `functions/` provide share previews.
 - [regenerate_agent_discovery.py](../scripts/regenerate_agent_discovery.py) runs after the build
