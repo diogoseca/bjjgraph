@@ -291,6 +291,9 @@ const NG_CAM_OPEN_LOST = 8;
 // needs ~1.2 s, more than the kicker, so a restart's board waits for it (`_openRestartPath`, `op.kick`)
 const NG_CAM_OPEN_OUT = 0.6;
 const NG_CAM_OPEN_OUT_SPEED = 3.2; // ln-width/s at the breath out's peak (sine: pi/2 x travel / duration)
+// s of the map standing there: how long the front page's opening waits for a newcomer's introduction (`_introHold`, intro.src.js), its
+// story's file included. Past it the opening goes on as ever, and that visit has no story: never a second beginning.
+const NG_INTRO_LATE = 3;
 const NG_INTRO_HANDOVER = 3.2;     // s: the intro of a boot with no opening (a reference page, a shared list) ends, as before OPEN1
 // THE SLEEP (SLEEP1, `startLoop`): calm frames in a row before the loop stops asking for frames. Three, not one: a change
 // measured on the frame after it (a docked card's rect, a band the camera then frames) gets its frame before the sleep.
@@ -1889,6 +1892,12 @@ class Component extends DCLogic {
     this.applyFont();
     // LEGAL3: on /privacy, /terms or /contact the box is the page. It opens here, from the article the server sent, before the graph is fetched.
     { const k = NG_LEGAL_PAGE.exec(location.pathname); if (k) { this._legalHold = true; this.openLegal(k[1], { arrival: true, hash: location.hash }); } }
+    // THE INTRODUCTION (v1.427.0): asked for beside the graph, so that a newcomer's first landing on the front page is the story's own
+    // place. `_introHold` is asked by updateCamera when it is ready to choose that place; `ngIntroFirst` lays its own over it and lets go.
+    if (location.pathname === "/" && ngIntroWanted(this)) {
+      this._introHold = (t) => t < NG_INTRO_LATE;
+      import(this._appAsset("intro.js")).then((m) => m.ngIntroFirst(this)).catch(() => delete this._introHold);
+    }
     let data = null, graphBytes = null;
     for (let attempt = 0; attempt < 5 && !data; attempt++) {
       try {
@@ -25263,7 +25272,7 @@ class Component extends DCLogic {
       // A boot that minted an opening hands over on ITS clock, whether or not a pause or a drag has since ended it: on the first frame
       // that holds the curriculum its draw leans on (the weak spots' start waits for all it ranks), at NG_CAM_OPEN_PICK without it.
       // Every other boot at NG_INTRO_HANDOVER, as before
-      if ((this._openBoot ? this.curriculum && this.startFrom() !== "weak" || el > NG_CAM_OPEN_PICK : el > NG_INTRO_HANDOVER) && !this._legalHold) {
+      if ((this._openBoot ? this.curriculum && this.startFrom() !== "weak" || el > NG_CAM_OPEN_PICK : el > NG_INTRO_HANDOVER) && !this._legalHold && !this._introHold?.(el)) {
         this.introDone = true;
         // HAND THE INTRO'S CAMERA TO A FLIGHT THAT WAS ASKED FOR DURING IT. A share link is
         // decoded at ingest — t=0, 3.2 seconds before this line — so its frameNodes() ran while

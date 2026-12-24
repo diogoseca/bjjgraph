@@ -11,7 +11,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url)), only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-journey-"));
-const FILM = "film: a newcomer", MAP = "map: a newcomer", KEYS = "the keyboard alone", SET = "Settings shows it once more", ART = "an article is not stopped", LINE = "the quiet line takes no room", WRONG = "a wrong answer and a missed needle", BACK = "left in the middle";
+const FILM = "film: a newcomer", MAP = "map: a newcomer", KEYS = "the keyboard alone", SET = "Settings shows it once more", ART = "an article is not stopped", LINE = "the quiet line takes no room", WRONG = "a wrong answer and a missed needle", BACK = "left in the middle", LATE = "a file that is late";
 // [name, the file, the test, the claim that must be red, the text as it is, the text as broken]
 const M = [
   ["clock", "intro", FILM, "nobody is hurried", 'this.over("_tickDecision", () => () => {});', ""],
@@ -46,6 +46,16 @@ const M = [
   ["tagwide", "intro-map", MAP, "every name tag has room", "w0 = broad(q.o);", "w0 = label(q.o).length * 8 + 64;"],
   ["dash", "intro-map", MAP, "a number that is not worked out yet", "if (/\\d/.test(p)) {", "{"],
   ["forget", "intro-map", MAP, "a number once written stays", "if (/\\d/.test(p)) {", 'if (!/\\d/.test(p)) b.querySelector("b").textContent = ""; else {'],
+  ["first", "intro", FILM, "nothing of a landing shows", 'if (this.first) { this.hush(...all.filter((k) => k !== "chrome")); this.fade("chrome"); }', "if (this.first) {}"],
+  ["row", "intro", FILM, "nothing of a landing shows", 'hand: "#reader-hand-body,.ng-optionrow,[data-hand-close]"', 'hand: "#reader-hand-body,[data-hand-close]"'],
+  ["twice", "intro", MAP, "the story's own place is the first thing that lands", "free(); app.introDone = true;", "free();"],
+  ["held", "intro", LATE, "the opening goes on without it", "return hold(t) || late();", "return hold(t) || (late(), true);"],
+  ["second", "intro", LATE, "", "await Promise.race([story.load(got.g), over])", "await story.load(got.g)"],
+  ["url", "intro", FILM, "the address stays the front page's", 'this.over("_syncUrl", () => (idx) => { this.url = idx; });', ""],
+  ["urlend", "intro", FILM, "the place's own when it is over", "if (this.url != null) a._syncUrl(this.url, this.first);", ""],
+  ["role", "intro", KEYS, "the role stands clear over the name", "a._camOpen = this.pair", "this.pair"],
+  ["under", "intro-map", KEYS, "every name tag stands clear", "if (more?.tag && word) word.e.after(e); else root.prepend(e);", "root.prepend(e);"],
+  ["title", "intro-map", KEYS, "every name tag stands clear", "...(phone ? [] : [{ l: 0, r: 630, t: 0, b: 215 }, { l: W - 90, r: W, t: 0, b: 60 }]), ", ""],
   ["tagkeys", "intro-map", KEYS, "the first name tag has the keys", 'root.querySelector(".ngm-tag")?.focus({ preventScroll: true });', ""],
 ];
 

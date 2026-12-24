@@ -29,8 +29,8 @@ export function tell(T) {
     }
   };
   T.over("draw", (was) => (...x) => { const r = was.apply(a, x); place(); return r; });
-  const ly = (n) => (a._LY ? a._LY(n) : n.y), pin = (e, n, dx, dy, more) => { const it = { e, x: n.x, y: ly(n), dx, dy, ...more }; root.prepend(e); items.add(it); place(); return it; };
-  let word = null;
+  let word = null;   // (a name tag lies over the words' dark ground, which would grey it)
+  const ly = (n) => (a._LY ? a._LY(n) : n.y), pin = (e, n, dx, dy, more) => { const it = { e, x: n.x, y: ly(n), dx, dy, ...more }; if (more?.tag && word) word.e.after(e); else root.prepend(e); items.add(it); place(); return it; };
   /** The words on the map, `dx`, `dy` from node `n`; `btns`: what stands under them instead of a line. */
   const write = (w, n, dx, dy, btns = []) => {
     const e = T.el("div", "ngm-w", `<div class="ngi-ground"><h2 class="ngi-in">${w.t}</h2>${w.b && `<p class="ngi-in ngi-in2">${w.b}</p>`}${btns.length ? `<div class="ngi-in ngi-in3">${btns.map((b) => `<button type="button">${b}</button>`).join("")}</div>` : w.go && `<p class="ngm-go ngi-in ngi-in3">${w.go}</p>`}</div>`);
@@ -59,7 +59,7 @@ export function tell(T) {
     const all = a._optList.filter((o) => !o.threat).slice(0, 40).map((o) => ({ o, n: a.nodes[o.idx] })).sort((p, q) => Math.hypot(p.n.x - c.x, ly(p.n) - ly(c)) - Math.hypot(q.n.x - c.x, ly(q.n) - ly(c))), want = phone ? 5 : 7;
     const on = (b, B) => B.some((k) => b.l < k.r + 8 && k.l < b.r + 8 && b.t < k.b + 7 && k.t < b.b + 7); let best = [], vw = near;
     for (let f = 1; f < 12 && best.length < want; f *= 1.2) {
-      const s = a.W / (near * f), P = [], B = [{ l: 0, r: phone ? W : 470, t: 0, b: phone ? 212 : 420 }, { l: at[0] - 30, r: at[0] + (phone ? 150 : 190), t: at[1] - 30, b: at[1] + 34 }];
+      const s = a.W / (near * f), P = [], B = [{ l: 0, r: phone ? W : 470, t: 0, b: phone ? 212 : 420 }, ...(phone ? [] : [{ l: 0, r: 630, t: 0, b: 215 }, { l: W - 90, r: W, t: 0, b: 60 }]), { l: at[0] - 30, r: at[0] + (phone ? 150 : 190), t: at[1] - 30, b: at[1] + 34 }];
       for (const q of all) {
         const x = at[0] + (q.n.x - c.x) * s, y = at[1] + (ly(q.n) - ly(c)) * s, w0 = broad(q.o); if (P.length >= want || y > H - 20 || y < (phone ? 190 : 20) || x < 8 || x > W - 8) continue;
         for (const [kx, ky] of [[0, 0], [0, 52], [0, -52], [0.6, 30], [-0.6, 30], [0.6, -30], [-0.6, -30], [0, 104], [0, -104]]) {

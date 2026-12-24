@@ -10,23 +10,39 @@ import { fileURLToPath } from "node:url";
 const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 5, src = readFileSync(ROOT + "neural/src/intro.src.js", "utf8");
 // [what breaks, the test that must see it, the text as it is, the text as broken]
 const M = [
-  ["a try is counted after the file came", 1, "  if (!dev.begin()) return;   // that", "  await import(app._appAsset(`intro-${got.g}.js`)); if (!dev.begin()) return;   // that"],
-  ["a file that fails is not told", 2, 'if (!make || this.seat < 0) { this.dev.leave("failed"); return; }', "if (!make || this.seat < 0) return;"],
-  ["it begins under the opening", 3, "return !op || op.boardDone && (op.landed || op.cancelled);", "return true;"],
-  ["it begins over a player's own move", 3, "app._rollActed || ", ""],
-  ["it begins over an open drawer", 3, "app.deckShown || ", ""],
-  ["it begins over a page being read", 3, "app._readerIntent || ", ""],
-  ["it goes on on any page", 4, "left?.begun && reload", "left?.begun"],
-  ["it does not go on where it was reloaded", 4, " || left?.begun && reload", ""],
-  ["a shared class is talked over", 4, "&& !app._sharedIncoming, dev", ", dev"],
-  ["a name that is no group is played", 4, "if (look != null && !NG_INTRO_GROUPS.includes(look)) return;", ""],
-  // (`begin` refuses it too, so in claim 3 this one is not seen)
-  ["`today` on request fetches a file", 4, 'if (!got || got.g === "today") return;\n  if (!dev', "if (!got) return;\n  if (!dev"],
-  ["Settings waits for a hand there is none of", 4, "if (!now && !await settled", "if (!await settled"],
+  ["a try is counted after the file ran", 1, "|| !dev.begin()) return free();", ") return free(); await import(app._appAsset(\"intro-\" + got.g + \".js\")); if (!dev.begin()) return free();"],
+  ["a file that fails is not told", 2, "dev.leave(make ? \"skip\" : \"failed\"); return free();", "return free();"],
+  ["a file that fails holds the opening to its limit", 2, "dev.leave(make ? \"skip\" : \"failed\"); return free();", "dev.leave(make ? \"skip\" : \"failed\"); return;"],
+  ["a device through with it holds the opening", 2, "  if (!g) return free();\n", ""],
+  ["drawn before the app is ready", 3, "  await new Promise((ready) => { app._introHold = (t) => { ready(); return hold(t) || late(); }; });", "  app._introHold = (t) => hold(t) || late();"],
+  ["the file is not fetched ahead", 3, " document.head.append(ahead);", ""],
+  ["the file runs ahead", 3, "ahead.rel = \"modulepreload\";", "ahead.rel = \"modulepreload\"; import(app._appAsset(\"intro-\" + g + \".js\"));"],
+  ["`today` fetches a file ahead", 3, "if (g !== \"today\") { const ahead", "{ const ahead"],
+  ["`today` holds the opening", 3, "if (!got || got.g === \"today\" || !dev.begin()) return free();", "if (got?.g === \"today\") return; if (!got || !dev.begin()) return free();"],
+  ["over a page that starts nothing", 3, "app._refPage || ", ""],
+  ["a shared class is talked over", 3, "!!(app._refPage || app._sharedIncoming ||", "!!(app._refPage ||"],
+  ["over a staged board", 3, "app._staged != null || ", ""],
+  ["over a place somebody stands in", 3, "app.currentPos != null || ", ""],
+  ["over an open drawer", 3, "app.deckShown || ", ""],
+  ["over a page being read", 3, "app._readerIntent || app.modalRef", "app.modalRef"],
+  ["over a window that is open", 3, " || app.modalRef.current?.style.display === \"flex\"", ""],
+  ["an app that is gone draws", 3, "app.introDone || app.__ngDestroyed ||", "app.introDone ||"],
+  ["a name that is no group is drawn for", 3, " || look != null && !NG_INTRO_GROUPS.includes(look)) return free();", ") return free();"],
+  ["the opening is held past its limit", 4, "return hold(t) || late();", "return hold(t) || (late(), true);"],
+  ["a file that never comes is never told", 4, "await Promise.race([story.load(got.g), over])", "await story.load(got.g)"],
+  ["it begins over what the player has opened meanwhile", 4, "if (!make || busy(app)) {", "if (!make) {"],
+  ["the app lands somewhere of its own too", 4, "free(); app.introDone = true;", "free();"],
+  ["it does not know that it is the first landing", 4, "got.s, true);", "got.s);"],
+  ["a reload begins at the start", 4, "story.play(make, got.s, true)", "story.play(make, 0, true)"],
+  ["a reload fetches nothing", 4, "dev.coming(left)", "dev.coming()"],
+  ["it draws under an opening that went on without it", 4, "if (!hold || app.introDone ||", "if (!hold ||"],
+  ["`today` on request fetches a file", 4, "if (g === \"today\" || !dev.begin()) return;", "if (!dev.begin()) return;"],
+  ["a name that is no group draws somebody", 5, "  if (look != null && !NG_INTRO_GROUPS.includes(look)) return;\n", ""],
+  ["the reader asks on the front page too", 4, "document.body.dataset.slug !== \"index\" && !app", "!app"],
   ["the line is drawn as the test's own", 5, 'dev.draw("asked")', 'dev.draw("auto")'],
   ["`today` gets the line", 5, 'if (!got || got.g === "today" || !here()) return;', "if (!got || !here()) return;"],
   // (that it comes on one page only is the draw's own rule, "never drawn again": tests/intro_draw.test.mjs)
-  ["the line under a shared class", 5, "return app._sharedIncoming ?", "return false ?"],
+  ["the line under a shared class", 5, '"index" && !app._sharedIncoming) await', '"index") await'],
   ["the line takes room in the article", 5, "r.game.prepend(line);", "r.body.prepend(line);"],
   ["the line is in the flow", 5, "position:absolute;top:8px", "top:8px"],
   ["the line stays over a roll", 5, "function () { off(); return leave.call(this); }", "function () { return leave.call(this); }"],
@@ -38,12 +54,17 @@ const M = [
   ["the line where nobody reads", 5, "&& app._readerIntent && r.body", "&& r.body"],
   ["the line on a page opened meanwhile", 5, "&& r.body === page && page?.isConnected", "&& page"],
   ["the line before the article stands", 5, 'r?.root.dataset.readerReady !== "true"', "!r"],
-  ["a press that nothing remembers", 5, "if (dev.begin()) new Intro", "new Intro"],
+  ["a press that nothing remembers", 5, 'if (g === "today" || !dev.begin()) return;', 'if (g === "today") return;'],
+  ["a reload forgets the line that was pressed", 5, "got = left ? again && left :", "got = left ? null :"],
+  ["the pressed line on every page", 5, '[0]?.type === "reload"', "[0]"],
+  ["the front page's story on an article", 5, 'left.how === "asked" && ', ""],
+  ["the line a second time", 5, "left?.begun && left.how", "left?.how"],
+  ["a reload begins the asked story at its start", 5, "tell(app, dev, got); };", "tell(app, dev, { ...got, s: 0 }); };"],
 ];
 const only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-core-")); let bad = 0, ran = 0;
 function run(text) {
   const dir = mkdtempSync(join(work, "m-")); mkdirSync(join(dir, "neural/src"), { recursive: true }); mkdirSync(join(dir, "tests"));
-  writeFileSync(join(dir, "neural/src/intro.src.js"), text); cpSync(ROOT + "neural/src/intro-draw.src.js", join(dir, "neural/src/intro-draw.src.js")); cpSync(ROOT + "tests/intro_core.test.mjs", join(dir, "tests/intro_core.test.mjs")); cpSync(ROOT + "package.json", join(dir, "package.json"));
+  writeFileSync(join(dir, "neural/src/intro.src.js"), text); for (const f of ["intro-draw", "intro-ask"]) cpSync(ROOT + `neural/src/${f}.src.js`, join(dir, `neural/src/${f}.src.js`)); cpSync(ROOT + "tests/intro_core.test.mjs", join(dir, "tests/intro_core.test.mjs")); cpSync(ROOT + "package.json", join(dir, "package.json"));
   return new Promise((done) => execFile(process.execPath, ["--test", "--test-reporter=tap", "tests/intro_core.test.mjs"], { cwd: dir, timeout: 40000 }, (e, out = "") => done(read(out))));
 }
 function read(out) {

@@ -9,12 +9,14 @@
 // files can be deleted and nothing else needs touching.
 //
 // DRAWN ONCE PER DEVICE, and only for a newcomer's (`ngIntroNewcomer`). Two ways in, told apart by `how`:
-//   auto   the front page, when the story would begin. These are the test.
+//   auto   the front page, when the app is ready to choose its first place (`ngIntroFirst`): the same moment in every group, before
+//          anything on the screen differs. These are the test. The group is known a little earlier, to this page alone (`coming`), so that
+//          its file can be fetched ahead; a page that goes before that moment has drawn nobody.
 //   asked  a page of its own (an article), when its one line "Show me how it works" would be shown. Drawn for all four groups as the
 //          others are (`today` gets no line), so the line is never a reason to leave one group and stay in another. The story begins
 //          (`begin`) when the line is pressed, or on the front page at a later visit if nothing has been saved here by then.
 // Both are asked at a page's start: "newcomer" is fixed there, and does not see what is played after it.
-// THE KEY, `bjj_onboarding`: a plain browser key beside `bjj_meter` and `bjj_gi_mode`, `{g, how, s, b, r, c, l, d}`: the group, the way
+// THE KEY, `bjj_onboarding`: a plain browser key as the reading allowance's is, `{g, how, s, b, r, c, l, d}`: the group, the way
 // in, the last step passed (0 to 6), `b` the story has begun, `r` how often it began since the last new step, `c` whether the draw was
 // counted (below), `l` "left" was sent, `d` the story is over. All of them stand there from the draw on, one digit each, so the key never
 // grows: a storage that has filled up since still takes a skip. Never in the saved progress, never a setting, never read for an account: no sync, pull or guest join can carry it, a
@@ -59,7 +61,8 @@
 // the new app starts with its own `IntroDevice`.
 // tests/intro_draw.test.mjs.
 
-export const NG_INTRO_KEY = "bjj_onboarding";
+export { NG_INTRO_KEY, ngIntroWanted } from "./intro-ask.src.js";
+import { NG_INTRO_KEY } from "./intro-ask.src.js";
 export const NG_INTRO_GROUPS = ["today", "light", "film", "map"];
 export const NG_INTRO_WINNER = "";
 export const NG_INTRO_STEPS = 6;
@@ -79,20 +82,6 @@ export function ngIntroAccount(app, store, search = "") {
 /** A device nobody has played on, as the page began (`_returningVisitor` is fixed at the app's start, so today's first roll does not
  *  spoil it). That asks the guest's own progress alone, hence the account beside it. */
 export const ngIntroNewcomer = (app, store, search) => !app._returningVisitor() && !ngIntroAccount(app, store, search);
-
-/** Is there anything for the introduction to do on this page, so that its file is worth fetching? Asked by the reader, which bundles this
- *  function alone: a group named in the address, a story not over yet, or a device never drawn that nobody has played on. A device
- *  drawn and through with it fetches nothing more. Never in a journey, nor in any browser under remote control (`webdriver`: the suites
- *  that run the app without its test mode, a monitor), unless it asks: nobody's device is drawn, and what those look at stays the same
- *  on every run. */
-export function ngIntroWanted(app, win = window) {
-  try {
-    if (/[?&]onboarding=/.test(win.location.search)) return true;
-    if ((app.isTest() || win.navigator?.webdriver) && !win.__NG_INTRO__) return false;
-    const raw = win.localStorage.getItem(NG_INTRO_KEY);
-    return raw == null ? !app._returningVisitor() : /"d":0/.test(raw);
-  } catch (e) { return false; }
-}
 
 /** The telling Settings can show once more: the one this device has met, or none (never met, or `today`, whose app stays as it is). */
 export function ngIntroMet(win = window) {
@@ -119,6 +108,12 @@ export class IntroDevice {
   write(v) { this.store.setItem(NG_INTRO_KEY, JSON.stringify(v)); }
 
   // ───── the draw ─────
+  guess() { return this.next ||= this.winner || NG_INTRO_GROUPS[Math.floor(this.app.rng("onboarding") * NG_INTRO_GROUPS.length)]; }
+  /** The group whose file this page will want, before anything is drawn, kept or told; `left` is what is owed. "": nobody's. */
+  coming(left) {
+    if (this.look || left) return this.look || left.g;
+    try { return this.page.over || this.read() || !ngIntroNewcomer(this.app, this.store, this.win.location?.search) ? "" : this.guess(); } catch (e) { return ""; }
+  }
   /** The group this device gets now, `{g, how, s}`, or null: it was drawn before, it is no newcomer's, or nothing can be stored. */
   async draw(how) {
     if (this.look) return { g: this.look, how: "look", s: 0 };
@@ -130,7 +125,7 @@ export class IntroDevice {
   }
   take(how) {
     if (this.page.over || this.read() || !ngIntroNewcomer(this.app, this.store, this.win.location?.search)) return null;
-    const g = this.winner || NG_INTRO_GROUPS[Math.floor(this.app.rng("onboarding") * NG_INTRO_GROUPS.length)];
+    const g = this.guess();
     const v = { g, how, s: 0, b: how === "auto" ? 1 : 0, r: 0, c: this.winner ? 0 : this.counting(), l: 0, d: g === "today" ? 1 : 0 };
     this.write(v);
     if (this.read()?.g !== g) return null;   // a store that takes a value and does not keep it

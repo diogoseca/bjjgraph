@@ -7,8 +7,9 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 const ROOT = resolve(import.meta.dirname, "../.."), FILE = "neural/src/intro-draw.src.js", TEST = "tests/intro_draw.test.mjs";
 const src = readFileSync(join(ROOT, FILE), "utf8");
-const TESTS = 26;
-// [name, the test that must be red, old, new]
+const TESTS = 27;
+// [name, the test that must be red, old, new, the file if it is not the draw itself]
+const ASK = "neural/src/intro-ask.src.js";
 const M = [
   ["shares: a quarter more for one group", 1, "* NG_INTRO_GROUPS.length)]", "* 5) % 4]"],
   ["shares: the last group is never drawn", 1, "* NG_INTRO_GROUPS.length)]", "* 3)]"],
@@ -91,11 +92,13 @@ const M = [
   ["somebody else's filter is wiped", 21, "if (now === h.all) h.ph", "if (true) h.ph"],
   ["ours stays beside theirs", 21, "else if (Array.isArray(now) && now.includes(h.mine)) h.ph.set_config({ before_send: now.filter((f) => f !== h.mine) });", ""],
   ["ours marks on inside theirs", 21, "if (this.standing && e?.properties", "if (e?.properties"],
-  ["a device drawn fetches the file on every page", 22, 'return raw == null ? !app._returningVisitor() : /"d":0/.test(raw);', 'return !app._returningVisitor() || /"d":0/.test(raw);'],
-  ["a player's device fetches the file", 22, "return raw == null ? !app._returningVisitor() :", "return raw == null ? true :"],
-  ["a journey meets it", 22, "(app.isTest() || win.navigator?.webdriver)", "(win.navigator?.webdriver)"],
-  ["a browser under remote control is drawn", 22, "(app.isTest() || win.navigator?.webdriver)", "app.isTest()"],
-  ["a journey that asks does not meet it", 22, " && !win.__NG_INTRO__) return false;", ") return false;"],
+  ["a device drawn fetches the file on every page", 22, "?? (app._returningVisitor() || '\"d\":0'))", "&& (app._returningVisitor() || '\"d\":0'))", ASK],
+  ["a player's device fetches the file", 22, "(app._returningVisitor() || '\"d\":0')", "'\"d\":0'", ASK],
+  ["a newcomer's device fetches nothing", 22, "?? (app._returningVisitor() || '\"d\":0')", "", ASK],
+  ["a journey meets it", 22, "app.isTest() || win.navigator.webdriver", "win.navigator.webdriver", ASK],
+  ["a browser under remote control is drawn", 22, "app.isTest() || win.navigator.webdriver", "app.isTest()", ASK],
+  ["a journey that asks does not meet it", 22, "win.__NG_INTRO__ || ", "", ASK],
+  ["a storage that is refused stops the app's start", 22, "catch (e) { return false; }", "catch (e) { throw e; }", ASK],
   ["Settings offers `today` something", 23, 'v.b && v.g !== "today" &&', "v.b &&"],
   ["Settings offers what was never met", 23, 'return v.b && v.g !== "today"', 'return v.g !== "today"'],
   ["Settings offers a telling there is none of", 23, '&& NG_INTRO_GROUPS.includes(v.g) ? NG_INTRO_WINNER || v.g : "";', '? NG_INTRO_WINNER || v.g : "";'],
@@ -104,14 +107,21 @@ const M = [
   ["six steps passed is begun again", 25, "if (v.s === NG_INTRO_STEPS) { this.done(); return null; }", ""],
   ["six steps passed is over without a word", 25, "if (v.s === NG_INTRO_STEPS) { this.done(); return null; }", "if (v.s === NG_INTRO_STEPS) { v.d = 1; this.write(v); return null; }"],
   ["the key grows when the story is left", 26, "this.counting(), l: 0, d:", "this.counting(), d:"],
-  ["a request fetches nothing", 22, "if (/[?&]onboarding=/.test(win.location.search)) return true;", ""],
+  ["a request fetches nothing", 22, "/[?&]onboarding=/.test(win.location.search)\n      || ", "", ASK],
+  ["what is drawn is not what was fetched", 27, "const g = this.guess();", "this.next = null; const g = this.guess();"],
+  ["knowing the group keeps it", 27, '? "" : this.guess(); }', '? "" : this.take("auto").g; }'],
+  ["a player's page fetches ahead", 27, "this.page.over || this.read() || !ngIntroNewcomer(this.app, this.store, this.win.location?.search) ?", "this.page.over || this.read() ?"],
+  ["a device drawn fetches another's ahead", 27, "this.page.over || this.read() || !ngIntroNewcomer(this.app, this.store, this.win.location?.search) ?", "this.page.over || !ngIntroNewcomer(this.app, this.store, this.win.location?.search) ?"],
+  ["a page where it has ended fetches ahead", 27, "try { return this.page.over || this.read()", "try { return this.read()"],
+  ["a story left in the middle fetches nothing", 27, "if (this.look || left) return this.look || left.g;", "if (this.look) return this.look;"],
+  ["a storage that is refused stops it", 27, 'this.guess(); } catch (e) { return ""; }', "this.guess(); } catch (e) { throw e; }"],
 ];
 const base = mkdtempSync(join(process.env.TMPDIR || tmpdir(), "intro-draw-"));
-const run = (name, text) => new Promise((ok) => {
+const run = (name, text, file = FILE) => new Promise((ok) => {
   const dir = join(base, name.replace(/\W+/g, "-")); mkdirSync(join(dir, "neural"), { recursive: true }); mkdirSync(join(dir, "tests"));
   cpSync(join(ROOT, "neural/src"), join(dir, "neural/src"), { recursive: true, filter: (f) => !/\.(json|html|png|dc\.html)$/.test(f) });
   for (const f of [TEST, "tests/_knowledge_profile_harness.mjs"]) cpSync(join(ROOT, f), join(dir, f));
-  symlinkSync(join(ROOT, "package.json"), join(dir, "package.json")); writeFileSync(join(dir, FILE), text);
+  symlinkSync(join(ROOT, "package.json"), join(dir, "package.json")); writeFileSync(join(dir, file), text);
   const p = spawn("node", ["--test", "--test-reporter=tap", TEST], { cwd: dir }); let out = "";
   p.stdout.on("data", (b) => { out += b; }); p.on("close", () => { rmSync(dir, { recursive: true, force: true }); ok({ red: [...out.matchAll(/^not ok \d+ - (\d+)\./gm)].map((m) => +m[1]), ran: [...out.matchAll(/^(not )?ok \d+ - \d+\./gm)].length }); });
 });
@@ -120,8 +130,8 @@ const clean = await run("clean", src); if (clean.ran !== TESTS || clean.red.leng
 const only = process.argv.slice(2).join(" "), todo = M.filter((m) => m[0].includes(only)), queue = [...todo];
 if (!todo.length) { console.log("no mutant of that name"); process.exit(2); }
 await Promise.all([0, 1].map(async () => { for (let m; (m = queue.shift());) {
-  const [name, want, old, now] = m; if (src.split(old).length !== 2) { bad++; console.log("NO SINGLE MATCH  " + name); continue; }
-  const r = await run(name, src.replace(old, () => now)), dead = r.red.includes(want); if (!dead || r.ran !== TESTS) bad++;
+  const [name, want, old, now, file = FILE] = m, src = readFileSync(join(ROOT, file), "utf8"); if (src.split(old).length !== 2) { bad++; console.log("NO SINGLE MATCH  " + name); continue; }
+  const r = await run(name, src.replace(old, () => now), file), dead = r.red.includes(want); if (!dead || r.ran !== TESTS) bad++;
   console.log((dead && r.ran === TESTS ? "killed " : "SURVIVED ") + "test " + want + "  " + name + "  (red: " + (r.red.join(", ") || "none") + (r.ran === TESTS ? "" : ", ran " + r.ran) + ")");
 } }));
 rmSync(base, { recursive: true, force: true });

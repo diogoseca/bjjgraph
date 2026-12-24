@@ -1,7 +1,7 @@
 // THE INTRODUCTION (v1.427.0): a newcomer sees the map, finds their place, answers one real question, plays one real move and sees the
-// needle decide. This file is app/intro.js, fetched by the reader (`installReader`) for a device nobody has played on, for one whose
-// story was left in the middle, or on request (`?onboarding=light|film|map`, Settings). It holds what the three tellings share: when it may
-// begin, the six steps, the camera, what is held back, Skip and giving everything back. Which telling a device gets, and what is
+// needle decide. This file is app/intro.js, fetched for a device nobody has played on, for one whose story was left in the middle, or on request
+// (`?onboarding=light|film|map`, Settings): on the front page by the app at its start (intro-ask.src.js, `ngIntroFirst`), on any other by
+// the reader (`installReader`, `ngIntro`). It holds what the three tellings share: when it may begin, the six steps, the camera, what is held back, Skip and giving everything back. Which telling a device gets, and what is
 // counted, is intro-draw.src.js, in the same file. HOW it is told, the look and the words, is one file of its own per telling
 // (`intro-<group>.src.js`, app/intro-<group>.js), fetched only for its group: `tell(T)` there returns the teller, a set of functions
 // this file calls at each step.
@@ -19,7 +19,7 @@ const PLACE = "side-control";   // on top: the same place for everybody, where m
 // What the app shows, by part. A part is held back by CLIPPING: the hand's numbers are worked out only while it counts as shown, so
 // neither `opacity` nor `visibility` will do.
 const PARTS = {
-  hand: "#reader-hand-body,[data-hand-close]",
+  hand: "#reader-hand-body,.ng-optionrow,[data-hand-close]",   // (the row itself too: it stands loose until the reader has taken it in)
   land: "#reader-card-body,.ng-landcard,.ng-landstack,[data-land-nav]",
   film: ".ng-landfilm,.ng-reader-media-home",
   reader: ".ng-reader-article,.ng-reader-head,.ng-reader-closed-part",
@@ -46,20 +46,45 @@ const CALM2 = "Arrows out are your moves. Arrows in lead here.";
 const real = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const el = (tag, cls, html = "") => { const e = document.createElement(tag); e.className = cls; e.innerHTML = html; return e; };
 
-/** Called once per app, by the reader when it stands. `look`: the group asked for in the address, or null. And by Settings (`now`), from
- *  wherever its player stands: an article, a System's page, the bare map. No landing is waited for there, for there may be none. */
+/** A player who has begun something of their own, or a page where no roll is about to begin: their game is not stopped. */
+const busy = (app) => !!(app._refPage || app._sharedIncoming || app._staged != null || app.currentPos != null || app.deckShown || app._readerIntent || app.modalRef.current?.style.display === "flex");
+
+/** THE FRONT PAGE, asked for by the app at its start, beside the graph (app.src.jsx, `_introHold`). THE STORY'S OWN PLACE IS THE FIRST THING
+ *  THAT LANDS, OR THERE IS NO STORY: the story used to wait for the landing, and a newcomer saw a place with its hand, question and film come
+ *  up and be taken away again. So its file is fetched as soon as this one is here, unread, and the app asks `_introHold` when it is ready to
+ *  choose its first place: that is when the group is drawn, in every group alike. The opening is held, the map standing, until the story's
+ *  file has run, and by its own limit (`NG_INTRO_LATE`) at the most; a file later than that is one that failed, and the opening goes on. */
+export async function ngIntroFirst(app) {
+  const hold = app._introHold, free = () => { app._introHold = null; }, look = new URLSearchParams(location.search).get("onboarding");
+  if (!hold || app.introDone || app.__ngDestroyed || look != null && !NG_INTRO_GROUPS.includes(look)) return free();
+  const dev = new IntroDevice(app, { look }), left = dev.owed(), g = dev.coming(left);
+  if (!g) return free();
+  if (g !== "today") { const ahead = el("link", ""); ahead.rel = "modulepreload"; ahead.href = app._appAsset("intro-" + g + ".js"); document.head.append(ahead); }
+  let late; const over = new Promise((ok) => { late = ok; });
+  await new Promise((ready) => { app._introHold = (t) => { ready(); return hold(t) || late(); }; });
+  if (busy(app)) return free();
+  const got = left || await dev.draw("auto");
+  if (!got || got.g === "today" || !dev.begin()) return free();   // (not begun: that it began could not be kept, and it would come back on every page)
+  const story = new Intro(app, dev), make = await Promise.race([story.load(got.g), over]);
+  if (app.__ngDestroyed) return;
+  if (!make || busy(app)) { dev.leave(make ? "skip" : "failed"); return free(); }
+  free(); app.introDone = true;
+  await story.play(make, got.s, true);
+}
+
+/** Any other page, asked for by the reader when it stands: the quiet line. `look`: the group asked for in the address, or null. And
+ *  Settings (`now`), from wherever its player stands, the bare map included: the story itself, at once. */
 export async function ngIntro(app, look, now) {
   if (look != null && !NG_INTRO_GROUPS.includes(look)) return;
-  // the page this app was opened on: `_syncUrl` has already given the address to the first landing
-  const front = document.body.dataset.slug === "index" && !app._sharedIncoming, dev = new IntroDevice(app, { look });
-  const left = dev.owed(), reload = performance.getEntriesByType("navigation")[0]?.type === "reload";
-  // a story left in the middle goes on on the front page, or where it was reloaded: never on another page somebody came to read
-  if (!(look || front || left?.begun && reload)) return app._sharedIncoming ? undefined : offer(app, dev);
-  if (!now && !await settled(app, !look && !left?.begun)) return;
-  const got = left || await dev.draw("auto");
-  if (!got || got.g === "today") return;
-  if (!dev.begin()) return;   // that it began could not be kept: it would come back on every page
-  await new Intro(app, dev).play(got.g, got.s);
+  const dev = new IntroDevice(app, { look });
+  if (now) return tell(app, dev, { g: look, s: 0 });
+  if (document.body.dataset.slug !== "index" && !app._sharedIncoming) await offer(app, dev, dev.owed());
+}
+/** The story, called for by a press. */
+async function tell(app, dev, { g, s }) {
+  if (g === "today" || !dev.begin()) return;
+  const story = new Intro(app, dev), make = await story.load(g);
+  if (!app.__ngDestroyed) if (make) await story.play(make, s); else dev.leave("failed");
 }
 
 /** The opening is over and its board stands. */
@@ -71,33 +96,23 @@ const opened = (app) => { const op = app._camOpen; return !op || op.boardDone &&
  *  article's first block, the reading allowance's own place: under the stage and across both columns, so on a computer the whole article
  *  went down with it, 294 px, off the screen.) The end of the reading (`leaveReading`, any roll) and another page end it. The press starts a roll, as any play from an
  *  article does: the browser's Back leads to the article again. */
-async function offer(app, dev) {
+async function offer(app, dev, left) {
   const r = app._reader;
   for (let i = 0; r?.root.dataset.readerReady !== "true" || !opened(app); i++) { if (!r || i > 99 || app.__ngDestroyed) return; await real(100); }
   // (every page the reader shows is a `body` of its own; its serial number has no name out here: READER_ONLY_PROPS, build.mjs)
   const page = r.body, here = () => !app.__ngDestroyed && app._readerIntent && r.body === page && page?.isConnected;
   if (!here()) return;
-  const got = await dev.draw("asked");
+  // asked for and left in the middle by a reload of this page: the line is there again, and goes on where it was. No other page of theirs has it
+  const again = left?.begun && left.how === "asked" && performance.getEntriesByType("navigation")[0]?.type === "reload", got = left ? again && left : await dev.draw("asked");
   if (!got || got.g === "today" || !here()) return;
   const line = el("p", ""), b = el("button", "", "Show me how it works"), leave = r.leaveReading, off = () => { line.remove(); other.disconnect(); r.leaveReading = leave; }, other = new MutationObserver(off);
   line.dataset.introOffer = ""; line.style.cssText = "position:absolute;top:8px;right:8px;z-index:8;margin:0;opacity:1";   // (`opacity`: the names read where a fade is GOING from the inline one, and the map may draw one frame only)
   b.type = "button";
   b.style.cssText = "height:44px;padding:0 14px;border:0;background:radial-gradient(closest-side,rgba(12,13,22,.86) 45%,rgba(12,13,22,0));color:#adc9ff;font:600 15px var(--bodyFont);cursor:pointer;pointer-events:auto";
-  b.onclick = () => { off(); if (dev.begin()) new Intro(app, dev).play(got.g, 0); };
+  b.onclick = () => { off(); tell(app, dev, got); };
   r.leaveReading = function () { off(); return leave.call(this); }; other.observe(r.root, { attributeFilter: ["data-reader-path"] });
   line.append(b); r.game.prepend(line); app.requestFrame("intro");   // in the board's own part of the page: the map's names keep clear of what stands there
   app._reducedMotion() || line.animate?.([{ opacity: 0 }, {}], 500);
-}
-
-/** The landing stands: the whole opening is over and its hand is dealt. False when the app is gone, after a minute, or (`fresh`: nobody
- *  has been drawn yet) when the player has begun something of their own meanwhile: their game is not stopped. */
-async function settled(app, fresh) {
-  for (let i = 0; i < 300; i++) {
-    if (app.__ngDestroyed || fresh && (app._rollActed || app._execution || app.deckShown || app._readerIntent || app._landQ?.seen && !app._landAsk || app.modalRef.current?.style.display === "flex")) return false;
-    if (app._optList?.length && opened(app) && !app.wrapRef.current.dataset.ngOpen && document.visibilityState === "visible") return true;
-    await real(200);
-  }
-  return false;
 }
 
 export class Intro {
@@ -106,14 +121,15 @@ export class Intro {
     this.facts = {}; this.calm = app._reducedMotion(); this.phone = innerWidth < 700;
   }
 
-  /** The story from the step after `passed`. A roll is not kept over a reload, so 4 and 5 both begin with a fresh hand. */
-  async play(group, passed) {
-    let make;
-    try { make = (await import(this.app._appAsset("intro-" + group + ".js"))).tell; } catch (e) { console.warn("[intro] the story could not load", e); }
+  /** The telling's own file: its maker, or nothing. */
+  async load(group) {
     this.seat = this.app.posNodeForId(PLACE);
-    if (this.app.__ngDestroyed) return;
-    if (!make || this.seat < 0) { this.dev.leave("failed"); return; }
-    this.mount(); this.teller = make(this);
+    try { const m = await import(this.app._appAsset("intro-" + group + ".js")); if (this.seat >= 0) return m.tell; } catch (e) { console.warn("[intro] the story could not load", e); }
+  }
+  /** The story from the step after `passed`. A roll is not kept over a reload, so 4 and 5 both begin with a fresh hand. `first`: nothing has
+   *  landed on this page yet, and the story's place is the first. */
+  async play(make, passed, first) {
+    this.first = !!first; this.mount(); this.teller = make(this);
     try { await this.steps(Math.min(passed + 1, NG_INTRO_STEPS)); }
     catch (e) { console.warn("[intro]", e); if (this.on) { this.dev.leave("failed"); this.stop(); } }
   }
@@ -181,6 +197,9 @@ export class Intro {
     // NO QUESTION'S CLOCK RUNS IN A STORY, and that clock runs through a pause: not over somebody's first question (one run out would be
     // no answer, and the story waits for one), nor over the next place's, which lies unseen under the last words.
     this.over("_tickDecision", () => () => {});
+    // THE ADDRESS STAYS WHERE THE STORY BEGAN until it is over (`stop`): a page loaded again in the middle is then the front page, where the
+    // story is the first thing to land, and not a place's own page, whose landing would be taken away for it.
+    this.over("_syncUrl", () => (idx) => { this.url = idx; });
     this.over("showCenter", () => () => {});   // the round's end is told by the story's own words, and the app's would lie over the move's name
     this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
     // THE MAP'S NAMES AND LIGHTS KEEP CLEAR OF WHAT LIES ON IT, and count every child of the app's frame as such (`_nameBlocks`): a layer the
@@ -211,16 +230,23 @@ export class Intro {
     // the page is left in the middle: sent before the library empties its queue for good (its own listener comes after a capturing one)
     listen("pagehide", () => this.dev.leave("closed"));
   }
-  /** From the landing to the story: what stands fades, a roll is dealt at the place, and the camera draws back from where it is, uncut. */
-  async open(first) {
-    const a = this.app;
-    if (!this.calm) { const f = this.parts(...Object.keys(PARTS)).map((e) => e.animate([{}, { opacity: 0.01 }], { duration: 300, fill: "forwards" })); await this.nap(300); this.hush(...Object.keys(PARTS)); f.forEach((x) => x.cancel()); }
-    else this.hush(...Object.keys(PARTS));
+  /** What stands fades and is held back. */
+  async fade(...names) {
+    const f = this.calm ? [] : this.parts(...names).map((e) => e.animate([{}, { opacity: 0.01 }], { duration: 300, fill: "forwards" }));
+    const off = () => f.forEach((x) => x.cancel()); this.undo.push(off);   // (a story left within these 0.3 s: nothing goes on after its wait)
+    if (f.length) await this.nap(300); this.hush(...names); off();
+  }
+  /** To the story: a roll is dealt at the place, and the camera draws back from where it is, uncut. As the page's first landing (`first`)
+   *  nothing of the hand, the question or the film is ever seen: they are held back before the roll that brings them. */
+  async open(step) {
+    const a = this.app, all = Object.keys(PARTS);
+    if (this.first) { this.hush(...all.filter((k) => k !== "chrome")); this.fade("chrome"); } else await this.fade(...all);
     if (a.deckShown) a.setDeckOpen(false);   // Settings stands at the drawer's foot: open, it holds the game and lies over the story
     a._reader?.beginPlay();   // from an article: the app starts no clock while somebody reads (`setPaused`)
     const { cx, cy, vw } = a.cam; a.releaseCamera(); this.queue.length = 0; const dealt = this.beat("options_dealt");
     a.rollFromPosition(this.seat, false, "top"); a.setPaused(false); if (!this.calm) Object.assign(a.cam, { cx, cy, vw });
-    if (first === 1) this.wide(); else this.into();
+    if (this.first) a._askAhead(this.here());   // the reader and the place's article, as the opening asks for them
+    if (step === 1) this.wide(); else this.into();
     await Promise.race([dealt, this.nap(4000, true)]); this.want = null; this.stand(true); await this.nap(500);
   }
   leave(why) { if (!this.on) return; this.dev.leave(why); this.stop(); }
@@ -231,6 +257,8 @@ export class Intro {
     const a = this.app;
     for (const f of this.undo.reverse()) try { f(); } catch (e) { console.warn("[intro]", e); }
     if (a.__ngDestroyed) return;
+    if (a._camOpen === this.pair) a._camOpen = null;
+    if (this.url != null) a._syncUrl(this.url, this.first);   // the first landing takes the front page's own entry; one from an article is a step of its own
     if (this.opened && a.deckShown) a.toggleExplorer();
     a.releaseCamera(); a.setPaused(false); a.requestFrame("intro");
   }
@@ -262,8 +290,9 @@ export class Intro {
       soon?.then(go);
     });
   }
-  /** What the step asks about is in: the place's question can come late. Without one after 8 s the story goes on to the hand. */
-  async question() { for (let i = 0; i < 40; i++) { if (this.app._landQ && this.app._landEl) return true; await this.nap(200, true); } return false; }
+  /** What the step asks about is in, and where it will stand: the place's question can come late, and so can the reader, which places it.
+   *  Without one after 8 s the story goes on to the hand. */
+  async question() { const a = this.app, there = () => !!(a._landQ && a._landEl); for (let i = 0; i < 40; i++) { if (there() && a._rowsPlaced()) return true; await this.nap(200, true); } return there(); }
 
   // ───── what is shown ─────
   /** The number a move's own card prints, "" while it is worked out. */
@@ -318,6 +347,9 @@ export class Intro {
   // ───── the camera, by the app's own means ─────
   fly(c) {
     const a = this.app; a.holdCamera(1e5); a.camTarget = { ...a.camTarget, ...c }; a._camHoldTarget = { ...a.camTarget };
+    // THE NAME KEEPS ONE LAYOUT, from the whole map to the place: where the two orbs draw as one, the app writes TOP so close over a large
+    // name that the name's shadow lies on it, except under a first opening, whose own flight it is (`holdPair`, draw()). This is one that is over.
+    a._camOpen = this.pair ||= { pick: null, cancelled: true, boardDone: true, landed: true };
     if (this.calm) Object.assign(a.cam, c); a.requestFrame("intro");
   }
   /** Node `n` at the point `at` of the screen, `vw` of the map's units across. */

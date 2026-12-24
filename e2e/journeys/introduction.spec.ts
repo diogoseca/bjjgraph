@@ -27,7 +27,21 @@ const TITLES: Record<string, RegExp[]> = {
   map: [/Jiu-jitsu on one map/, /You are here/, /What you know makes you better/, /Pick your first move/, /The needle decides/, /This is yours now/],
 }
 
-const pump = () => { (window as W).__pump = setInterval(() => { const a = (window as W).__neural; if (a?.nodes?.length && !a.__ngDestroyed) a.advance(50) }, 50) }
+/** The app's clock, and what stood on the screen before the story's first words: every place the game was at, and every part of a landing that could be seen. */
+const pump = () => {
+  const w = window as W, first = (w.__first = { places: [] as string[], seen: [] as string[], words: false })
+  const cut = (e: Element | null): boolean => !!e && (getComputedStyle(e).clipPath === "inset(0px 0px 100%)" || cut(e.parentElement))
+  w.__pump = setInterval(() => {
+    const a = w.__neural; if (!a?.nodes?.length || a.__ngDestroyed) return
+    a.advance(50); if (first.words ||= !!document.querySelector("#ng-intro [data-words]")) return
+    const at = a.currentPos != null && a.nodes[a.currentPos]?.id; if (at && at !== first.places.at(-1)) first.places.push(at)
+    for (const s of ["#reader-hand-body", ".ng-optionrow", ".ng-landcard", ".ng-landfilm", ".ng-reader-article"]) for (const e of document.querySelectorAll(s))
+      if (!first.seen.includes(s) && e.childElementCount && e.getBoundingClientRect().height > 1 && e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true } as any) && !cut(e)) first.seen.push(s)
+  }, 50)
+}
+/** What a newcomer saw land before the first words. */
+const landed = (page: Page) => page.evaluate(() => { const { places, seen } = (window as W).__first; return { places, seen } })
+const ALONE = { places: ["Positions/Side-Control"], seen: [] }
 
 /** A newcomer's page: nothing saved, the statistics' queue, the group rigged, and the clock running once the rig is in. */
 async function arrive(page: Page, path: string, group: Group | null, opts: Record<string, any> = {}) {
@@ -135,7 +149,7 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
 async function givenBack(page: Page) {
   await expect(page.locator("#ng-intro")).toHaveCount(0)
   await expect.poll(() => page.evaluate(() => {
-    const a = (window as W).__neural, own = ["fx", "tensionSweep", "_tickDecision", "showCenter", "_nameBlocks", "_planNames", "draw"].filter((k) => Object.hasOwn(a, k))
+    const a = (window as W).__neural, own = ["fx", "tensionSweep", "_tickDecision", "showCenter", "_nameBlocks", "_planNames", "_syncUrl", "draw"].filter((k) => Object.hasOwn(a, k))
     const cut = [...document.querySelectorAll("#reader-hand-body,.ng-landcard,.ng-reader-article,.ng-logo,.ng-search")].filter((e) => getComputedStyle(e).clipPath !== "none").length
     return { own, cut, paused: !!a.paused, held: a._camHoldTarget ? 1 : 0 }
   })).toEqual({ own: [], cut: 0, paused: false, held: 0 })
@@ -160,10 +174,12 @@ test.describe("on a phone", () => {
       const errors = collectConsoleErrors(page)
       await arrive(page, "/", g)
       const region = page.getByRole("region", { name: "Introduction" }); await expect(region).toBeAttached({ timeout: 60_000 })
+      await title(page, TITLES[g][0]); expect(await landed(page), "the story's own place is the first thing that lands, and nothing of a landing shows before the first words").toEqual(ALONE)
+      expect(new URL(page.url()).pathname, "the address stays the front page's while the story stands").toBe("/")
       await play(page, g, { think: 30_000, numbers: g === "map" ? "part" : "late" })
       await expect(region.locator("[aria-live=polite]")).toContainText(/\d+ of (today.s )?\d+/, { timeout: 10_000 })
       expect(await page.evaluate(() => { const a = (window as W).__neural, p = a.practiceToday(); return document.querySelector("#ng-intro")!.textContent!.replace(/\s+/g, " ").includes(`${p.done} of`) && p.done > 0 }), "the day's number is the app's own").toBe(true)
-      await press(page, GO[g][6]); await givenBack(page)
+      await press(page, GO[g][6]); await givenBack(page); await expect(page, "...and is the place's own when it is over").toHaveURL(/\/(Positions|Submissions)\//)
       expect(await sent(page)).toEqual(ALL); expect(await key(page)).toMatchObject({ g, how: "auto", s: 6, d: 1 }); expect(await files(page)).toEqual(["intro", "intro-" + g])
       expect(errors().errors.filter((e: any) => !e.at.endsWith("/__snapshot/ping")), "no error on the way").toEqual([])   // (the snapshot button's question, asked on localhost alone)
     })
@@ -182,7 +198,7 @@ test.describe("on a phone", () => {
     await title(page, TITLES.light[0]); await press(page, GO.light[1]); await title(page, TITLES.light[1]); await press(page, GO.light[2]); await title(page, TITLES.light[2])
     expect(await key(page)).toMatchObject({ g: "light", s: 2, d: 0 })
     const again = async () => { await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1")); await page.reload(); await page.waitForFunction(() => (window as W).__neural?.nodes?.length); await page.evaluate(pump) }
-    await again(); await title(page, TITLES.light[2]); expect(await files(page)).toEqual(["intro", "intro-light"])
+    await again(); await title(page, TITLES.light[2]); expect(await files(page)).toEqual(["intro", "intro-light"]); expect(await landed(page), "after a reload too the story's place is the first thing that lands").toEqual(ALONE)
     const told = ["drawn", "step 1", "step 2", "left 3 closed"]; expect(await sent(page), "the page closed in the middle was told").toEqual(told)
     await press(page, ".ngi-skip"); await givenBack(page); expect(await sent(page), "a story is left once").toEqual(told); expect(await key(page)).toMatchObject({ s: 2, d: 1 })
     await again(); await j.advance(6000); await page.waitForTimeout(1500); await expect(page.locator("#ng-intro")).toHaveCount(0); expect(await files(page), "nothing is fetched for it any more").toEqual([])
@@ -199,6 +215,19 @@ test.describe("on a phone", () => {
   test("a story whose file does not come leaves the app alone and is told", async ({ page }) => {
     await arrive(page, "/", "map", { beforeNavigate: (p: Page) => p.route("**/app/intro-map.js*", (r) => r.abort()) })
     await expect.poll(() => sent(page), { timeout: 60_000 }).toEqual(["drawn", "left 1 failed"]); await givenBack(page); expect(await key(page)).toMatchObject({ d: 1 })
+    await expect.poll(async () => (await landed(page)).places.length, { message: "the app has the landing it always had" }).toBe(1)
+  })
+
+  test("a file that is late is waited for to a limit, and then the visit has no story: no second beginning", async ({ page }) => {
+    for (const [file, told] of [["intro-map", ["drawn", "left 1 failed"]], ["intro", []]] as const) {
+      let come = () => {}; const gate = new Promise<void>((ok) => { come = ok })
+      await arrive(page, "/", "map", { beforeNavigate: (p: Page) => p.route(`**/app/${file}.js*`, async (r) => { await gate; await r.continue() }) })
+      await expect.poll(async () => (await landed(page)).places.length, { timeout: 60_000, message: file + ": the opening goes on without it" }).toBe(1)
+      await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a._camOpen?.boardDone && a._optList?.length > 0 }), { timeout: 60_000 }).toBe(true); const was = await landed(page)
+      expect(await sent(page), file).toEqual(told); come(); await expect.poll(() => files(page)).toContain(file); await page.waitForTimeout(1500)
+      await expect(page.locator("#ng-intro"), "nothing begins when it comes after all").toHaveCount(0); expect(await sent(page), file).toEqual(told); expect((await landed(page)).places, "and the game is where it was").toEqual(was.places)
+      expect(await key(page)).toEqual(file === "intro" ? null : expect.objectContaining({ d: 1 })); await page.unroute(`**/app/${file}.js*`); await page.evaluate(() => { localStorage.clear(); clearInterval((window as W).__pump) })
+    }
   })
 
   test("an article is not stopped: one quiet line above it, whose press begins the story, and Back is the article again", async ({ page }) => {
@@ -215,11 +244,17 @@ test.describe("at a desk", () => {
   test.use({ viewport: { width: 1280, height: 800 } })
 
   test("the keyboard alone: Enter goes on, the answers and the cards keep the app's keys, Esc leaves", async ({ page }) => {
-    await arrive(page, "/", "map")
+    await arrive(page, "/", "map"); await title(page, TITLES.map[0])
+    // over the whole map the two orbs draw as one, and the app's label for that writes the role so close over a large name that the name's shadow lies on it
+    expect(await page.evaluate(() => (window as W).__neural._lodK), "premise: the pair draws as one").toBeLessThan(0.5)
+    expect(await page.evaluate(() => { const l = (window as W).__neural._lastPairLabel; return l ? Math.round(l.nameY - 0.72 * l.namePx - l.subY) : "no such label" }), "the role stands clear over the name, in px").toBeGreaterThanOrEqual(4)
     for (const n of [0, 1, 2]) { await title(page, TITLES.map[n]); await page.keyboard.press("Enter") }
     await taken(page)
     await page.keyboard.press("abcd"[await page.evaluate(() => (window as W).__neural._mc.correct)])
-    await title(page, TITLES.map[3]); await expect(page.locator(".ngm-tag:focus"), "the first name tag has the keys: the cards and their digits are away").toHaveCount(1); await page.keyboard.press("Tab"); await expect(page.locator(".ngm-tag:focus")).toHaveCount(1); await page.keyboard.press("Enter"); await expect(page.locator(TITLE).last()).toHaveText(/The needle decides|finish it/, { timeout: 60_000 })
+    await title(page, TITLES.map[3]); await expect(page.locator(".ngm-tag").nth(2)).toBeAttached()
+    expect(await page.evaluate(() => { const w = document.querySelector("#ng-intro [data-words]:not(.ngi-out)")!, h = document.createRange(); h.selectNodeContents(w.querySelector("h2")!); const t = h.getBoundingClientRect()
+      return [...document.querySelectorAll(".ngm-tag")].map((e) => { const r = e.getBoundingClientRect(); return [e.textContent, !(w.compareDocumentPosition(e) & 4) && "under the words' dark ground", r.left < t.right && r.right > t.left && r.top < t.bottom && r.bottom > t.top && "on the title"].filter(Boolean) }).filter((q) => q.length > 1) }), "every name tag stands clear of the words").toEqual([])
+    await expect(page.locator(".ngm-tag:focus"), "the first name tag has the keys: the cards and their digits are away").toHaveCount(1); await page.keyboard.press("Tab"); await expect(page.locator(".ngm-tag:focus")).toHaveCount(1); await page.keyboard.press("Enter"); await expect(page.locator(TITLE).last()).toHaveText(/The needle decides|finish it/, { timeout: 60_000 })
     await page.keyboard.press("Escape"); await givenBack(page); expect((await sent(page)).at(-1)).toMatch(/^left [56] skip$/)
   })
 

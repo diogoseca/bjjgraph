@@ -1,11 +1,11 @@
 // The introduction's core (v1.427.0), neural/src/intro.src.js: when a story begins, and that a telling's file which fails or kills its
 // page is given up. No browser: the app is a stand-in with the few fields `ngIntro` asks, and a telling's file is a `data:` module, so it
 // runs for real when it is fetched. What is seen and pressed is e2e/journeys/introduction.spec.ts.
-//   1. a try is counted before the file is fetched   2. a file that does not load   3. not before the landing stands, never over a
-//   player who has begun something   4. on which pages   5. an article is not stopped: the line, for whom, and what its press does
+//   1. a try is counted before the file runs   2. a file that does not load   3. when the group is drawn, and over whom not   4. the story is
+//   the first thing that lands, or there is none   5. an article is not stopped: the line, for whom, what its press does, and a reload
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ngIntro } from "../neural/src/intro.src.js";
+import { Intro, ngIntro, ngIntroFirst } from "../neural/src/intro.src.js";
 
 const KEY = "bjj_onboarding", tick = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const node = (tag) => ({ tag, dataset: {}, style: {}, kids: [], append(...k) { this.kids.push(...k); }, prepend(k) { this.kids.unshift(k); }, remove() { this.gone = true; } });
@@ -14,57 +14,78 @@ const seen = []; globalThis.MutationObserver = class { constructor(cb) { Object.
 const HANGS = "await new Promise(() => {})";   // the file never comes to its end, as on a page that is gone: nothing after it runs
 function device() {
   const rows = new Map(), store = { get length() { return rows.size; }, key: (i) => [...rows.keys()][i], getItem: (k) => rows.get(k) ?? null, setItem: (k, v) => rows.set(k, String(v)), removeItem: (k) => rows.delete(k) };
-  const d = { store, sent: [], fetched: [], get key() { return JSON.parse(store.getItem(KEY)); },
-    /** One page: its app, and the story asked for. `file`: what the telling's file does when it runs. */
+  const d = { store, sent: [], fetched: [], ahead: [], played: [], get key() { return JSON.parse(store.getItem(KEY)); },
+    /** One page: its app, and the introduction asked for, by the app at its start on the front page and by the reader elsewhere. `file`: what the
+     *  telling's file does when it runs. `frame(t)`: the app's own question at the end of its opening's first part, t s after the map stood. */
     page({ file = HANGS, slug = "index", rng = 0.6, app = {}, look = null, now, reload = false } = {}) {
       const w = { localStorage: store, location: { search: "" }, posthog: { __loaded: true, capture: (e, p) => d.sent.push([e.replace("neural_onboarding_", ""), p.step, p.why].filter((x) => x != null).join(" ")), register() {}, set_config() {}, config: {} } };
-      globalThis.window = w; globalThis.localStorage = store; globalThis.document = { createElement: node, body: { dataset: { slug } }, visibilityState: "visible" };
+      globalThis.window = w; globalThis.localStorage = store; globalThis.location = { search: look == null ? "" : "?onboarding=" + look };
+      globalThis.document = { createElement: node, body: { dataset: { slug } }, head: { append: (l) => d.ahead.push([l.rel, l.href]) } };
       performance.getEntriesByType = () => [{ type: reload ? "reload" : "navigate" }];
       globalThis.__fetched = (name) => { d.fetched.push([name, d.key?.r]); };
-      const a = { _returningVisitor: () => false, _auth: () => null, rng: () => rng, _reducedMotion: () => false, posNodeForId: () => 0, nodes: [{}], _optList: [{}], wrapRef: { current: { dataset: {} } }, modalRef: { current: { style: {} } },
+      const a = { _returningVisitor: () => false, _auth: () => null, rng: () => rng, _reducedMotion: () => false, posNodeForId: () => 0, nodes: [{}], wrapRef: { current: { dataset: {} } }, modalRef: { current: { style: {} } }, _introHold: (t) => t < 3,
         track(e, p) { w.posthog.capture(e, p); }, _appAsset: (f) => "data:text/javascript," + encodeURIComponent(`globalThis.__fetched("${f}");${file};//${++files}`), ...app };
-      return { a, done: ngIntro(a, look, now) };
+      const p = { a, rolled: null, frame(t) { if (!a.introDone && !a._introHold?.(t)) { a.introDone = true; p.rolled = t; } return p.rolled; } };
+      Intro.prototype.play = async function (make, passed, first) { d.played.push([make, passed, first, a.introDone, a._introHold]); };   // what it shows is the journey's
+      p.done = slug === "index" && !now ? ngIntroFirst(a) : ngIntro(a, look, now);
+      return p;
     } };
   return d;
 }
 
-test("1. a try is counted before the telling's file is fetched: one that kills its page while it loads comes three times, then never", async () => {
+/** An article that stands, for the reader's side. */
+const article = (more) => { const r = { root: Object.assign(node("section"), { dataset: { readerReady: "true" } }), game: node("div"), body: Object.assign(node("div"), { isConnected: true }), left: 0, leaveReading() { this.left++; }, layouts: 0, layout() { this.layouts++; }, ...more }; return { r, app: { _readerIntent: true, _reader: r, requestFrame() {} } }; };
+
+test("1. a try is counted before the telling's file runs: one that kills its page while it loads comes three times, then never", async () => {
   const d = device();
-  for (let i = 0; i < 8; i++) { d.page(); await tick(30); }
+  for (let i = 0; i < 8; i++) { const p = d.page(); await tick(5); p.frame(1); await tick(30); }
   assert.deepEqual(d.fetched, [["intro-film.js", 1], ["intro-film.js", 2], ["intro-film.js", 3]]); assert.deepEqual(d.sent, ["drawn", "left 1 failed"]); assert.equal(d.key.d, 1);
 });
 
-test("2. a telling's file that does not load is told, and the app is not touched", async () => {
+test("2. a telling's file that does not load is told, the app is not touched, and its opening goes on at once", async () => {
   for (const file of ["throw new Error('gone')", "export const other = 1"]) {
-    const d = device(), p = d.page({ file, app: { rollFromPosition() { throw new Error("touched"); }, setPaused() { throw new Error("touched"); } } }); await p.done;
-    assert.deepEqual(d.sent, ["drawn", "left 1 failed"], file); assert.equal(d.key.d, 1); assert.ok(!Object.hasOwn(p.a, "fx"));
-    await d.page().done; assert.equal(d.fetched.length, 1, "and it is not asked for again");
+    const d = device(), p = d.page({ file, app: { rollFromPosition() { throw new Error("touched"); }, setPaused() { throw new Error("touched"); } } }); await tick(5); assert.equal(p.frame(1), null); await p.done;
+    assert.deepEqual(d.sent, ["drawn", "left 1 failed"], file); assert.equal(d.key.d, 1); assert.ok(!Object.hasOwn(p.a, "fx")); assert.equal(p.frame(1.1), 1.1, "long before the limit"); assert.deepEqual(d.played, []);
+    const q = d.page(); await q.done; assert.equal(q.frame(0.1), 0.1, "and the next page waits for nothing"); assert.equal(d.fetched.length, 1);
   }
 });
 
-test("3. nothing is drawn before the landing stands, nor over a player who has begun something of their own", async () => {
-  const d = device(), p = d.page({ app: { _camOpen: { boardDone: false } } }); await tick(450); assert.deepEqual(d.sent, [], "the opening still runs");
-  Object.assign(p.a._camOpen, { boardDone: true, landed: true }); await tick(250); assert.equal(d.sent[0], "drawn");
-  for (const app of [{ _rollActed: true }, { _execution: {} }, { deckShown: true }, { _readerIntent: true }, { _landQ: { seen: true }, _landAsk: false }, { modalRef: { current: { style: { display: "flex" } } } }, { __ngDestroyed: true }]) {
-    const e = device(); await e.page({ app }).done; assert.deepEqual([e.sent, e.store.getItem(KEY)], [[], null], JSON.stringify(app));
+test("3. drawn when the app is ready to choose its first place, in every group alike, and over nobody who has begun something of their own", async () => {
+  for (const [g, rng, file] of [["today", 0.1], ["light", 0.3, "intro-light.js"], ["film", 0.6, "intro-film.js"], ["map", 0.9, "intro-map.js"]]) {
+    const d = device(), p = d.page({ rng }); await tick(20);
+    assert.deepEqual([d.sent, d.store.getItem(KEY), d.fetched], [[], null, []], g + ": nothing is drawn, kept or run while the map is on its way");
+    assert.deepEqual(d.ahead.map(([rel, href]) => [rel, href.includes(file)]), file ? [["modulepreload", true]] : [], g + ": its file is fetched ahead, `today` has none");
+    assert.equal(p.frame(0.4), null, "the opening waits"); await tick(20); assert.deepEqual([d.sent, d.key.g], [["drawn"], g]); assert.deepEqual(d.fetched.map((f) => f[0]), file ? [file] : []);
+    if (!file) { await p.done; assert.equal(p.frame(0.5), 0.5, "`today`: the opening goes on by the next frame"); assert.equal(p.a._introHold, null); }
   }
-  const s = device(); s.page({ app: { _landQ: { seen: true }, _landAsk: true } }); await tick(30); assert.equal(s.sent[0], "drawn", "a question that only stands there is nobody's act");
-  const t = device(); await t.page({ rng: 0.1 }).done; assert.deepEqual([t.sent, t.fetched], [["drawn"], []], "`today`: drawn, and no file is fetched");
+  for (const app of [{ _refPage: true }, { _sharedIncoming: { items: [] } }, { _staged: 3 }, { currentPos: 3 }, { deckShown: true }, { _readerIntent: true }, { modalRef: { current: { style: { display: "flex" } } } }]) {
+    const e = device(), p = e.page({ app }); await tick(5); p.frame(1); await p.done; assert.deepEqual([e.sent, e.store.getItem(KEY), p.frame(1.1)], [[], null, 1.1], JSON.stringify(app));
+  }
+  const gone = device(), q = gone.page({ app: { __ngDestroyed: true } }); await q.done; assert.deepEqual([gone.sent, gone.ahead], [[], []]);
+  const l = device(), x = l.page({ look: "nonsense" }); await x.done; const y = l.page({ look: "today" }); await tick(5); y.frame(1); await y.done; assert.deepEqual([x.frame(0), y.frame(1.1), l.sent, l.ahead, l.store.getItem(KEY)], [0, 1.1, [], [], null]);
 });
 
-test("4. a story left in the middle goes on on the front page, or where it was reloaded, and on no other page", async () => {
-  const d = device(); d.page(); await tick(30); assert.equal(d.fetched.length, 1);
-  await d.page({ slug: "Positions/Mount" }).done; assert.equal(d.fetched.length, 1, "somebody came to read"); assert.equal(d.key.r, 1, "and that is no try");
-  d.page({ slug: "Positions/Mount", reload: true }); await tick(30); assert.equal(d.fetched.length, 2);
-  const e = device(); await e.page({ app: { _sharedIncoming: { items: [] } } }).done; assert.deepEqual(e.sent, [], "a shared class is met first");
-  const l = device(); await l.page({ look: "nonsense" }).done; await l.page({ look: "today" }).done; assert.deepEqual([l.sent, l.fetched, l.store.getItem(KEY)], [[], [], null]);
-  const m = device(); m.page({ look: "map", slug: "Positions/Mount" }); await tick(30); assert.deepEqual([m.sent, m.fetched.map((f) => f[0]), m.store.getItem(KEY)], [[], ["intro-map.js"], null], "on request: anywhere, and nothing is kept");
-  const n = device(), np = n.page({ look: "map", now: true, slug: "Systems/x", app: { _optList: [] } }); await tick(30); np.a.__ngDestroyed = true;   // (or a wait that should not be there runs its whole minute)
-  assert.deepEqual(n.fetched.map((f) => f[0]), ["intro-map.js"], "from Settings also where no hand is dealt");
+test("4. the story's place is the first thing that lands, or the visit has no story", async () => {
+  const MAKES = "export const tell = 7", SLOW = "await new Promise((ok) => setTimeout(ok, 80)); export const tell = 7";
+  const d = device(), p = d.page({ file: MAKES }); await tick(5); p.frame(1); await p.done;
+  assert.deepEqual(d.played, [[7, 0, true, true, null]], "it begins as the first landing, the app's own opening told that it is over"); assert.equal(p.frame(1.1), null, "and the app lands nowhere by itself");
+  // left in the middle, the page loaded again: the same, from the step after the last one passed
+  d.store.setItem(KEY, JSON.stringify({ ...d.key, s: 2 })); const again = d.page({ file: MAKES, rng: 0.1 }); await tick(5); assert.match(d.ahead.at(-1)[1], /intro-film/, "its own group's file, whatever a new draw would say"); again.frame(1); await again.done; assert.deepEqual(d.played.at(-1).slice(1, 3), [2, true]); assert.deepEqual(d.sent, ["drawn"]);
+  // its file is late: the opening is held to its limit and no longer, and what comes after that begins nothing
+  const e = device(), late = e.page({ file: SLOW }); await tick(5); for (const t of [1, 2, 2.9]) assert.equal(late.frame(t), null); await tick(20); assert.equal(late.frame(3), 3); await late.done; assert.deepEqual(e.sent, ["drawn", "left 1 failed"]);
+  await tick(120); assert.deepEqual([e.fetched.length, e.played, e.key.d], [1, [], 1], "no second beginning"); const next = e.page({ file: MAKES }); await next.done; assert.equal(next.frame(0), 0, "nor on a later visit");
+  const h = device(), hangs = h.page(); await tick(5); hangs.frame(1); await tick(20); assert.equal(hangs.frame(3), 3); await tick(5); assert.deepEqual(h.sent, ["drawn", "left 1 failed"], "one that never comes is told at the limit");
+  // the introduction's own file is late: nobody is drawn, whatever their group would have been
+  const n = device(), slow = n.page({ app: { introDone: true } }); await slow.done; assert.deepEqual([n.sent, n.store.getItem(KEY), n.ahead], [[], null, []]);
+  // somebody opens the drawer while the file is on its way: their game is not stopped
+  const o = device(), own = o.page({ file: SLOW }); await tick(5); own.frame(1); await tick(20); own.a.deckShown = true; await own.done; assert.deepEqual([o.sent, o.played, own.frame(1.2)], [["drawn", "left 1 skip"], [], 1.2]);
+  // on request: anywhere from Settings, at once, and nothing is kept
+  const m = device(), s = m.page({ look: "map", now: true, slug: "Systems/x", file: MAKES }); await s.done; assert.deepEqual([m.played.map((q) => q.slice(0, 3)), m.sent, m.store.getItem(KEY)], [[[7, 0, undefined]], [], null]);
+  const t = device(); await t.page({ look: "today", now: true, slug: "Systems/x" }).done; assert.deepEqual(t.fetched, []);
+  const f = device(), fa = f.page({ file: MAKES, app: article().app }).a; await ngIntro(fa, null); assert.deepEqual([f.sent, f.played], [[], []], "the reader's own question on the front page begins nothing");
 });
 
 test("5. an article is not stopped: one quiet line for a newcomer whose group has a story, once, and its press begins that story", async () => {
-  const article = (more) => { const r = { root: Object.assign(node("section"), { dataset: { readerReady: "true" } }), game: node("div"), body: Object.assign(node("div"), { isConnected: true }), left: 0, leaveReading() { this.left++; }, layouts: 0, layout() { this.layouts++; }, ...more }; return { r, app: { _readerIntent: true, _reader: r, requestFrame() {} } }; };
   const open = async (d, o = {}, more = {}) => { const { r, app } = article(more); await d.page({ slug: "Positions/Mount", ...o, app: { ...app, ...o.app } }).done; return r; };
   const d = device(), r = await open(d), leave = Object.getOwnPropertyDescriptor(article().r, "leaveReading").value, [line] = r.game.kids; assert.equal(line.kids[0].innerHTML, "Show me how it works");
   assert.match(line.style.cssText, /position:absolute/, "it takes no room"); assert.deepEqual([r.body.kids, r.layouts, r.meterEl], [[], 0, undefined], "and the article is not touched");
@@ -83,6 +104,14 @@ test("5. an article is not stopped: one quiet line for a newcomer whose group ha
     const p = late.page({ slug: "Positions/Mount", app: slow.app }); await tick(250); assert.deepEqual(late.sent, [], what);
     slow.r.root.dataset.readerReady = "true"; if (wait.op) Object.assign(wait.op, { boardDone: true, landed: true }); await p.done; assert.equal(slow.r.game.kids.length, 1);
   }
+  // asked for and left in the middle: loaded again, the page has its line once more, and it goes on where it was. No other page has it
+  const half = device(), h = await open(half); h.game.kids[0].kids[0].onclick(); await tick(20); half.store.setItem(KEY, JSON.stringify({ ...half.key, s: 3 }));
+  assert.deepEqual((await open(half)).game.kids, [], "another article"); const back = (await open(half, { reload: true, file: "export const tell = 7" })).game.kids; assert.equal(back.length, 1); back[0].kids[0].onclick(); await tick(30); assert.deepEqual(half.played, [[7, 3, undefined, undefined, half.played[0][4]]]); assert.deepEqual(half.sent, ["drawn"]);
+  // asked for in the address: the line of that telling, and nothing is kept; a name that is no group draws nobody
+  const look = device(), named = (await open(look, { look: "map", file: "export const tell = 7" })).game.kids; named[0].kids[0].onclick(); await tick(20); assert.deepEqual([look.fetched[0][0], look.played.length, look.sent, look.store.getItem(KEY)], ["intro-map.js", 1, [], null]);
+  const odd = device(); assert.deepEqual([(await open(odd, { look: "nonsense" })).game.kids, odd.sent], [[], []]);
+  const unasked = device(); await open(unasked); assert.deepEqual((await open(unasked, { reload: true })).game.kids, [], "never pressed: once is once");
+  const auto = device(), fp = auto.page(); await tick(5); fp.frame(1); await tick(20); assert.equal(auto.key.b, 1); assert.deepEqual((await open(auto, { reload: true })).game.kids, [], "the front page's story is gone on with there, not on an article");
   const gone = device(), old = article(), q = gone.page({ slug: "Positions/Mount", app: { ...old.app, rng() { old.r.body = Object.assign(node("div"), { isConnected: true }); return 0.6; } } }); await q.done;
   assert.deepEqual(old.r.game.kids, [], "another page was opened meanwhile: it does not get it");
 });

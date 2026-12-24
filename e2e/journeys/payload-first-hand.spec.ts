@@ -114,7 +114,7 @@ const BANNED_ON_BOOT = [
   /\/settings-ui\.js(\?|$)/,
   /\/mastery-gold\.js(\?|$)/,
   /\/belt-art\.js(\?|$)/,   // v1.401.0: the belt drawn and the slab's pace, after the first hand (`_ensureBeltArt`)
-  /\/intro(-\w+)?\.js(\?|$)/,   // v1.427.0: the introduction, a newcomer's, asked for by the reader once the hand stands
+  /\/intro(-\w+)?\.js(\?|$)/,   // v1.427.0: the introduction, for a newcomer alone: measured by itself, in the last test of this file
 ]
 
 test("@curated a first-time visitor reaches a playable hand inside the payload budget", async ({
@@ -128,9 +128,8 @@ test("@curated a first-time visitor reaches a playable hand inside the payload b
 
   // pin the first roll's draws (see the header): index 0 of the deck-bearing positions, top,
   // fixed clock and opponent skill. Nothing about the network is faked by this.
-  // A NEWCOMER, introduction and all (v1.427.0): a browser under remote control is given none, unless it asks (`ngIntroWanted`)
+  // (a browser under remote control is given no introduction unless it asks, `ngIntroWanted`: this one does not)
   await page.addInitScript(() => {
-    ;(window as any).__NG_INTRO__ = true
     ;(window as any).__NEURAL_RIG = {
       "start-pos": [0],
       role: [0],
@@ -218,7 +217,6 @@ test("@curated a first-time visitor reaches a playable hand inside the payload b
       .catch(() => null)
     if (side) for (const [n, t] of side.entries) starts.push([n, side.origin + t])
   }
-  expect(starts.filter(([n]) => /\/app\/intro\.js(\?|$)/.test(n)).map(([, t]) => t > handAbs), "premise: this visitor's introduction was asked for, and after the hand").toEqual([true])
   const startedAfterHand = [...requested].filter((u) => starts.some(([n, t]) => n === u && t > handAbs))
   for (const u of startedAfterHand) requested.delete(u)
   console.log("[first-hand] started after the page's own first hand, not counted:", JSON.stringify(startedAfterHand.map((u) => new URL(u).pathname)))
@@ -382,4 +380,32 @@ test("@curated a first-time visitor reaches a playable hand inside the payload b
   expect(verdict.delta, "the delta cap must have run against a real baseline, not been skipped").toEqual(
     expect.any(Number),
   )
+})
+
+/**
+ * A NEWCOMER'S INTRODUCTION IS ON TOP OF THAT BILL, and only on theirs (v1.427.0). Its place is the first thing that lands, so its two files
+ * come before the first hand: the core and the one telling this visitor is given, never another. The visit above has none (a browser under
+ * remote control is given none unless it asks), so its figure is everybody else's. What a newcomer fetches besides is counted here, by name.
+ */
+test("a newcomer is given the introduction's core and one telling, and nobody else fetches a byte of it", async ({ page, browser }) => {
+  const intro = (p: typeof page) => { const got: string[] = []; p.on("request", (r) => { const m = /\/app\/(intro(?:-\w+)?)\.js(\?|$)/.exec(r.url()); if (m) got.push(m[1]) }); return got }
+  const local = (p: typeof page) => p.route("**/*", (r) => /^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(r.request().url()) ? r.continue() : /fonts\.(googleapis|gstatic)\.com/.test(r.request().url()) ? r.fulfill({ status: 200, contentType: "text/css", body: "" }) : r.abort())
+  const visit = async (p: typeof page, seed: { u?: number; saved?: Record<string, string> }) => {
+    const got = intro(p); await local(p)
+    await p.addInitScript(({ u, saved }) => {
+      const w = window as any; w.__NG_INTRO__ = true; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5], onboarding: [u ?? 0.6] }
+      for (const [k, v] of Object.entries(saved || {})) localStorage.setItem(k, v)
+    }, seed)
+    await p.goto("/", { waitUntil: "commit" }); await p.locator("[data-tech]").first().waitFor({ state: "attached", timeout: 180_000 }); return [...new Set(got)].sort()
+  }
+  const sizes = await visit(page, { u: 0.6 }); expect(sizes, "the core and the telling of the group drawn").toEqual(["intro", "intro-film"])
+  let gz = 0; for (const f of sizes) { const r = await page.request.get(`/static/neural/app/${f}.js`); gz += gzipSync(await r.body(), { level: 9 }).length }
+  console.log(`[first-hand] a newcomer's introduction: ${sizes.join(" + ")} = ${gz} B gzip, besides the figure above`)
+  for (const [who, seed, want] of [
+    ["the group without a story", { u: 0.1 }, ["intro"]],
+    ["a player", { saved: { "bjj-neural-owner:guest:progress": JSON.stringify({ v: 2 }) } }, []],
+    ["a device through with it", { saved: { bjj_onboarding: JSON.stringify({ v: 1, g: "film", d: 1 }) } }, []],
+  ] as const) {
+    const c = await browser.newContext(); try { expect(await visit(await c.newPage(), seed as any), who).toEqual(want) } finally { await c.close() }
+  }
 })

@@ -76,7 +76,7 @@ function device(init) {
       const p = { a, w, intro, land: () => Library.land(w, kept), get out() { return w.posthog?.out || []; },
         send: own((e, props) => a.track(e, props)), press: own(() => w.posthog.capture("$autocapture", { $event_type: "click" })) };
       p.gone = own(() => a.componentWillUnmount());
-      for (const m of ["draw", "take", "owed", "begin", "pass", "leave", "done", "stand"]) p[m] = own((...args) => intro[m](...args));
+      for (const m of ["draw", "take", "coming", "owed", "begin", "pass", "leave", "done", "stand"]) p[m] = own((...args) => intro[m](...args));
       return p;
     } };
 }
@@ -308,7 +308,8 @@ test("13. drawn on a page of its own: the story waits to be asked for, and a pla
 test("14. the key is named in one module, and the list of an account's own keys does not know it", () => {
   const dir = new URL("../neural/src/", import.meta.url), files = readdirSync(dir).filter((f) => /\.(src\.jsx?|css)$/.test(f)), text = (f) => readFileSync(new URL(f, dir), "utf8");
   assert.equal(NG_INTRO_KEY, "bjj_onboarding"); assert.ok(files.length > 20);
-  assert.deepEqual(files.filter((f) => /bjj_onboarding|NG_INTRO_KEY/.test(text(f))), ["intro-draw.src.js"]);
+  assert.deepEqual(files.filter((f) => /bjj_onboarding|NG_INTRO_KEY/.test(text(f))), ["intro-ask.src.js", "intro-draw.src.js"], "said in the first, read and written by the second alone");
+  assert.ok(!/setItem/.test(text("intro-ask.src.js")), "asking keeps nothing");
   assert.ok(!/Math\.random\(/.test(text("intro-draw.src.js")), "it draws through the app's own `rng`");
 });
 
@@ -429,4 +430,16 @@ test("26. a storage that has filled up since the draw still takes every step and
   const full = size(), write = d.store.setItem; d.store.setItem = (k, v) => { if (size() - (d.store.getItem(k) || "").length + String(v).length > full) throw new Error("QuotaExceededError"); write(k, v); };
   assert.throws(() => d.store.setItem("x", "1"), /Quota/, "premise: full"); assert.equal(p.begin(), true); p.stand(true); p.pass(1); assert.equal(d.key.s, 1); p.leave("skip");
   assert.equal(d.key.d, 1); assert.equal(d.page().owed(), null, "and it does not come back"); assert.deepEqual(names(four(p.out)), ["drawn", "step", "left"]); assert.equal(size(), full);
+});
+
+test("27. the page knows the group a moment before it is drawn, and until then nobody has been told, kept or drawn", async () => {
+  for (const g of NG_INTRO_GROUPS) {
+    const d = device(), p = d.page({ u: [U[g], U.film] }); assert.equal(p.coming(null), g); assert.equal(p.coming(null), g, "asked twice, drawn from chance once");
+    assert.deepEqual([d.store.getItem(NG_INTRO_KEY), p.out], [null, []], g + ": a page that goes now has drawn nobody");
+    assert.equal((await p.draw("auto")).g, g, "what is drawn is what was fetched");
+  }
+  const met = device(), p = met.page({ u: [U.film] }); await p.draw("auto"); p.begin(); p.pass(1); assert.equal(p.coming(null), "", "drawn already"); const q = met.page({ u: [U.map] }); assert.equal(q.coming(q.owed()), "film", "left in the middle: its own");
+  const played = device({ "bjj-neural-owner:guest:progress": "{}" }); assert.equal(played.page({ u: [U.film] }).coming(null), "", "a player's device");
+  const over = device().page({ u: [U.film] }); over.leave("skip"); assert.equal(over.coming(null), "", "ended on this page"); assert.equal(device().page({ look: "map" }).coming(null), "map", "asked for by name");
+  const shut = device(); shut.store.getItem = () => { throw new Error("SecurityError"); }; assert.equal(shut.page({ u: [U.film], app: { _returning: false } }).coming(null), "", "a device that can keep nothing");
 });
