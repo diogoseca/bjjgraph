@@ -206,6 +206,7 @@ test("keyboard can leave cross-origin playback and close the modal without reach
   const watch = page.locator(`${CARD} [data-choice-watch]`)
   // Establish the source control as the starting point. Every transition into,
   // within and out of the viewer below is a real browser keyboard action.
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await watch.focus()
   const before = await state(page)
   await page.keyboard.press("Enter")

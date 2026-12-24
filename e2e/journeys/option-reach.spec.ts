@@ -422,7 +422,7 @@ test.describe("641x800, the drawer open beside the board", () => {
   })
 
   test("Enter on a focused card is a key: under the drawer it brings the card clear and plays nothing; held, its repeat does nothing; pressed again, it plays", async ({ page }) => {
-    const { j } = await firstCardHalfUnder(page)
+    const { j } = await firstCardHalfUnder(page); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const was = await game(page), c = (await cardAt(page, 1))!
     await rigged(j)
     const focused = await page.evaluate((tech) => { const b = document.querySelector(`[data-tech="${tech}"] [data-choice-execute]`) as HTMLElement; b.focus({ preventScroll: true }); return document.activeElement === b }, c.tech)

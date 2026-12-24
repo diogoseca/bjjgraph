@@ -530,7 +530,7 @@ test('unmount makes a late runtime and its old solve inert', async ({ page }) =>
 test.describe('touch choice controls', () => {
   test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } })
   test('touch the empty media region commits its move and preserves an inert status card', async ({ page }) => {
-    const j = await ready(page)
+    const j = await ready(page); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const card = page.locator('[data-choice-group="you"] [data-tech]').first()
     const name = await card.locator('.ngchoice-title').textContent()
     await card.scrollIntoViewIfNeeded()
@@ -549,7 +549,7 @@ test.describe('touch choice controls', () => {
 
 
 test('Enter on the focused card commits its move; choice groups remain separate', async ({ page }) => {
-  await ready(page)
+  await ready(page); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   const card = page.locator('[data-choice-group="you"] [data-tech]').first()
   const name = await card.locator('.ngchoice-title').textContent()
   const before = await page.evaluate(() => ((window as any).__neural.beats || []).filter((b: any) => b.beat === 'commit').length)

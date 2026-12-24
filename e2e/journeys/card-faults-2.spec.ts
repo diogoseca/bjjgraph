@@ -196,6 +196,7 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
     }
     await goesOn(page, j, s, letGo, "a drag while held")
     // the click refused after a held press is a pointer's: a key's plays the card
+    await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const beats = await page.evaluate(() => { const a = (window as W).__neural; a.optionsRef.current.querySelector("button.ng-choice-execute").focus({ preventScroll: true }); return document.activeElement?.matches("button.ng-choice-execute") ? a.beats.length as number : -1 })
     expect(beats, "premise: a card has the keyboard").toBeGreaterThan(-1)
     await page.keyboard.press("Enter"); await j.advance(300)
