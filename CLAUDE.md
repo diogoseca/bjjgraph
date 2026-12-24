@@ -126,8 +126,7 @@ bjjgraph/
 **The one structural rule:** `content/*.json` is source, `content/*.md` is generated output,
 `templates/` holds the schemas and the Jinja2 that turns one into the other.
 
-No corpus counts are given here on purpose — the ones this file used to carry were wrong by up to
-2.4x and disagreed with its own figures elsewhere. `find content/Positions -name '*.json' | wc -l`
+No corpus counts are given here on purpose: the ones it carried were wrong by up to 2.4x. `find content/Positions -name '*.json' | wc -l`
 is always right.
 
 ---
@@ -256,6 +255,7 @@ ruleset mask or is named in `tests/artifacts/ruleset_surfaces.json` with a reaso
 `validate:flow` the FLOW selfcheck (adjoint vs finite differences) plus the content ratchet on
 `tests/artifacts/flow_validation_baseline.json` ·
 `validate:video-items`(`:built`) upload dates ·
+`validate:page-sources` no page outlives its source ·
 **`validate:claudemd`** this file's own char ratchet and reference integrity.
 
 **The corpus census.** Corpus sizes are hard-coded across specs as tripwires, on purpose. `tests/corpus_census.test.mjs` computes every one of them from the wire (~0.5s, no browser) and fails naming EVERY stale literal at once with `file:line` and `old -> new`; `npm run census:update` rewrites them. Mark a new literal with a trailing `// census:<key>` comment — the line must carry exactly one number outside strings, or the scan refuses it rather than guessing. **This runs in `test:units`, so it fires on a push to dev** — which is the whole point: a push to dev runs no Playwright, so before the census a content change met its stale e2e literals one at a time, a deploy later. That happened twice (v1.155.2, v1.158.1).
@@ -505,7 +505,7 @@ in the spec's own header so nobody later mistakes it for coverage. See §6.9.
 
 ### Automation
 
-Sixteen workflows. **Five of them load this file into a Claude action** — so its size and its
+Seventeen workflows. **Five of them load this file into a Claude action** — so its size and its
 content are inputs to what the bots write, and a change here changes their output.
 
 | workflow | trigger | what it does |
@@ -513,12 +513,13 @@ content are inputs to what the bots write, and a change here changes their outpu
 | `ci-validate.yml` | PR, push to dev | schemas, units, ordinals, MC viability, graph ratchet, **this file's budget + refs** |
 | `e2e-full.yml` | PR, push to dev, weekly, manual | five core shards, `e2e:gen` vs its ledger, `@curated` keyed |
 | `e2e-gen.yml` | weekly, manual | `e2e:gen` on **dev**, judged by its ledger |
-| `deploy.yaml` / `deploy-dev.yaml` | push | build, stamp deploy-time values, all gates, Cloudflare Pages, the gate's time; production also runs Lighthouse and submits to IndexNow, the preview only checks its key |
+| `deploy.yaml` / `deploy-dev.yaml` | push | build, stamp deploy-time values, all gates, Cloudflare Pages, the gate's time; production adds Lighthouse and IndexNow |
+| `share-pictures.yml` | push to dev | draws both deploys' share pictures |
 | `content-improvement-bot.yml` † | Sat 18:00 UTC | improves 2 content files: select by git age → validate → Claude fills TODOs → revalidate (3 tries) → regenerate → PR |
 | `analytics-content-improvement.yml` † | Sun 06:00 UTC | PostHog-driven content work |
 | `proofread-bot.yml` | Sun 18:00 UTC | LLM audit of graph edges and probabilities |
 | `validation-fixer.yml` | Sat 12:00 UTC | fixes validation failures |
-| `votes-refresh.yml` | Sat 02:00 UTC | refreshes votes and regenerates the graph (see §6.7 — it runs a *partial* chain, deliberately) |
+| `votes-refresh.yml` | Sat 02:00 UTC | refreshes votes and the graph (§6.7: a *partial* chain, deliberately) |
 | `clips-verify.yml` | monthly | re-verifies YouTube clips against rot |
 | `seo-monitor.yml` † | Sat 06:00 UTC | SEO monitoring |
 | `claude.yml` † / `claude-code-review.yml` † | mention / PR | the assistant in issues and PR review |

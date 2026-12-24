@@ -72,7 +72,7 @@ const measure = (page: Page) => page.evaluate(() => {
     return { what, l: r.left - D.left, t: r.top, r: r.right - D.left, b: r.bottom, own }
   }
   const parts = [one("Create account", ".ng-join"), one("Log in", ".ngSignupCta"), one("the avatar", ".ngAcctChip"), one("the goal", ".ng-goal-go"), one("the cog", ".ng-you-cog"),
-    ...["feedback", "terms", "privacy"].map((x) => one(x, `[data-last="${x}"]`)), one("GitHub", "[data-gh-chip]")]
+    ...["feedback", "terms", "privacy", "contact"].map((x) => one(x, `[data-last="${x}"]`)), one("GitHub", "[data-gh-chip]")]
   const cut = [...F.querySelectorAll(".ng-join, .ngSignupCta, .ng-goal-line, small, .ng-last>*")].filter((e) => e.getBoundingClientRect().width > 0).map((e) => {
     const g = document.createRange(); g.selectNodeContents(e); const t = g.getBoundingClientRect(), r = e.getBoundingClientRect()
     return { says: e.textContent, over: t.right > r.right + 1 || t.left < r.left - 1 } })

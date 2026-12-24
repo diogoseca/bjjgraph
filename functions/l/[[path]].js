@@ -11,7 +11,7 @@
  * shared URL SERVER-SIDE and never run JavaScript. So "these are the techniques we learned in
  * today's class" can only reach the group-chat preview from the edge. Here we decode the code,
  * look the names up in the emitted ordinal manifest, and write them into og:title /
- * og:description.
+ * og:description, with the first technique's own share picture (v1.421.0) in og:image.
  *
  * Two placement facts this file depends on (both verified in this repo, the hard way):
  *   · A `functions/` directory at the REPO ROOT *is* picked up by
@@ -123,12 +123,13 @@ export async function onRequest(context) {
 
   // ordinal -> technique name (emitted by scripts/build_share_shell.mjs). Optional: without it
   // the preview stays generic, which is exactly the no-Function behaviour.
-  let names = null;
+  let names = null, pictures = null;
   try {
     const res = await env.ASSETS.fetch(new URL(MANIFEST_PATH, url));
     if (res && res.ok) {
       const json = await res.json();
       names = json && json.names ? json.names : null;
+      pictures = json && json.pictures ? json.pictures : null;
     }
   } catch (e) {
     names = null;
@@ -142,7 +143,11 @@ export async function onRequest(context) {
   }
   if (!resolved.length) return withHeaders(shell, "unresolved");
 
+  // The picture of the first technique the preview names, by the number the manifest gives it (scripts/place_share_pictures.py
+  // writes `pictures`, and only for files this deploy holds). None: the shell's own picture stays, the site's.
+  const picture = pictures && pictures[String(decoded.ordinals.find((o) => names[String(o)]))];
   const values = {
+    image: picture ? url.origin + "/static/og/" + picture + ".jpg" : null,
     title: ngShareOgTitle(resolved, decoded.ordinals.length),
     description: ngShareOgDescription(resolved, decoded.ordinals.length),
     url: url.origin + "/l/" + code,

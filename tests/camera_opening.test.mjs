@@ -2,11 +2,11 @@
 // zoom curve, the path (pick hand-over, hold, rise, landing, bounds), the integrator's pose branch, the
 // board, reduced motion and the gesture hand-over. The same claims are measured in a real browser
 // through draw()'s transform by e2e/journeys/opening-camera.spec.ts.
-// Since v1.421.0 two laws: a RESTART keeps the one above; the FIRST opening (the front page's, and a place's own page's) glides the
+// Since v1.422.0 two laws: a RESTART keeps the one above; the FIRST opening (the front page's, and a place's own page's) glides the
 // whole map once and then turns about its lit place, and its board comes once, whole, where it stands (NG_CAM_OPEN_GLIDE), read frame
 // by frame on the real pages by e2e/journeys/opening-once.spec.ts. Gone with the old first law, and not only from here: the anchor on
 // the node's drift, the node's rise, and the landing that slowed down for its rows (OPEN2; the board waits by itself now, below).
-// MUTANTS (v1.421.0, 23 Dec 2026), 24 of the source, each red here at the claim it breaks: a linear glide, the place 3% off its point,
+// MUTANTS (v1.422.0, 23 Dec 2026), 24 of the source, each red here at the claim it breaks: a linear glide, the place 3% off its point,
 // a flight a second longer; a stall skipped, one that ends on the pick's own frame, the light not moved on with it; the board let in as
 // soon as its rows are mounted, whole for one frame only, the count not started again, its article, its question's file, that file's
 // list or the hand's own hold not waited for, a file waited for only once it is asked for, a place with no questions waited for, no
@@ -24,7 +24,7 @@ const K = evalApp("return { ngOpenZoom, ngBezier, NG_CAM_OPEN_EASE, NG_CAM_OPEN_
 // the app's own kicker (an instance field, which Object.create skips): the reveal is this long after the pick (OPEN1: 0.8 s)
 const KICK = Number(/\n  NG_ARRIVE_KICKER = ([\d.]+);/.exec(source)[1]);
 const make = () => Object.assign(Object.create(Component.prototype), {
-  W: 1440, H: 900, graphW: 1600, gcx: 0, gcy: 0, now: 0, NG_ARRIVE_KICKER: KICK,
+  W: 1440, H: 900, graphW: 1600, gcx: 0, gcy: 0, now: 0, alpha: 1, NG_ARRIVE_KICKER: KICK,
   cam: { cx: 0, cy: 0, vw: 3680 }, camTarget: { cx: 0, cy: 0, vw: 1600 },
 });
 const dt = 1 / 60;
@@ -158,6 +158,23 @@ test("a frame the machine could not draw is not skipped: the first opening goes 
   assert.ok(live.at(-1).pose.last && Math.abs(live.at(-1).t - 2 - K.NG_CAM_OPEN_LAND) < 2 * dt, `it lands ${K.NG_CAM_OPEN_LAND} s after its pick (${live.at(-1).t - 2})`);
 });
 
+test("the frame after the first comes late: the map does not step away from the outline the page showed until then", () => {
+  // the graph is read in and the reader asked for between the two: 0.33 s of the app's clock, measured on both entrances and at both sizes
+  for (const url of [true, false]) {
+    const run = (gap) => {
+      const { a, q } = world(), op = a._camOpen = { url, pick: null, cancelled: false, ...(url && { idx: 0 }) };
+      if (url) { a.currentPos = null; a.focusIdx = -1; }
+      let was = 0; a.alpha = 0;   // (the map's fade, as `_tick` moves it before the camera: 1.3 s, no frame for more than 0.05 of it)
+      const fade = (t) => { a.alpha = Math.min(1, a.alpha + Math.min(0.05, t - was) / 1.3); was = t; if (!url && t > 0) op.pick ??= t; };
+      const live = fly(a, q, op, 1, 0, fade).concat(fly(a, q, op, 300, gap, fade)).filter(Boolean);
+      return { step: Math.log(live[0].pose.w / live[1].pose.w), lands: live.findIndex((f) => f.pose.last) };
+    };
+    const [onTime, late] = [run(dt), run(0.34)], who = url ? "a place's own page" : "the front page";
+    assert.ok(late.step > 0 && late.step < 0.02, `${who}: the late frame brings the map ${(100 * late.step).toFixed(1)} % closer (${(100 * onTime.step).toFixed(1)} on time)`);
+    assert.ok(onTime.lands > 100 && Math.abs(late.lands - onTime.lands) <= 3, `${who}: and it lands as many frames later as on time (${late.lands}, ${onTime.lands})`);
+  }
+});
+
 test("a place's own page follows the seat its reader takes: the place it lights is the one the board stands on", () => {
   const { a, q } = world(), op = a._camOpen = { url: true, idx: 1, pick: null, cancelled: false };
   a.currentPos = null; a.focusIdx = -1; const asked = []; const target = a.rollCamTarget;
@@ -269,7 +286,7 @@ test("the board's two values never inherit: they are stamped on the parts that r
   });
 });
 
-// THE FIRST OPENING'S BOARD COMES ONCE, WHOLE, WHERE IT STANDS (v1.421.0; in place of "rows that mount before the clock are faint at
+// THE FIRST OPENING'S BOARD COMES ONCE, WHOLE, WHERE IT STANDS (v1.422.0; in place of "rows that mount before the clock are faint at
 // once" and of the landing that waited for its rows): faint from the first frame, before there is anything to show, until the rows
 // are mounted, placed by the reader and published, and the article is in; then one fade, with no ride. Each wait has its bound
 const firstBoard = (op = {}) => {
@@ -354,7 +371,7 @@ test("a submission's page: the board waits for its choices, a file of their own,
     clearTimeout(a._openStall); clearTimeout(bad.a._openStall);
   });
 });
-test("no board stays out of sight without a limit: choices held, a seat refused, a reader that never answers (v1.421.0)", async () => {
+test("no board stays out of sight without a limit: choices held, a seat refused, a reader that never answers (v1.422.0)", async () => {
   await withDocument(async () => {
     const LAND = K.NG_CAM_OPEN_LAND, LOST = K.NG_CAM_OPEN_LOST, all = [];
     const at = (b, from, limit, why) => {
@@ -464,7 +481,7 @@ test("the Win chance is asked again when the board shows and when it ends: a ref
     op.rise = 0.4; a.now = 2.4; a._openingBoard(op); assert.equal(asked, 1, "once, on the transition");
     a._openBoardEnd(false);
     assert.equal(asked, 2, "and when the board is the player's");
-    assert.deepEqual(said, [1, 2], "each time its line is painted after the asking: painted while hidden, it says a file nobody asked for is unavailable (v1.421.0)");
+    assert.deepEqual(said, [1, 2], "each time its line is painted after the asking: painted while hidden, it says a file nobody asked for is unavailable (v1.422.0)");
     clearTimeout(a._openStall);
   });
 });

@@ -816,4 +816,5 @@ test("e2e-full: nothing narrows the push-run: no path filter, no job condition b
   assert.ok(pinned >= 20, `positive coverage: every step of test and gen was read (${pinned})`);
   assert.deepEqual(wf.jobs.test.strategy?.matrix?.shard, [1, 2, 3, 4, 5], "all five shards");
   assert.equal(wf.jobs.test.name, "E2E shard ${{ matrix.shard }}/5", "and each names itself by the same count");
+  assert.match(shard[0].env?.PWTEST_SHARD_WEIGHTS || "", /^[1-9]\d*(:[1-9]\d*){4}$/, "one weight a shard, none of them zero (tests/artifacts/_shard_weights.py)");
 });

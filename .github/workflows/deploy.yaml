@@ -171,6 +171,17 @@ jobs:
       - name: Build Forward development libraries
         run: npm run build:forward
 
+      # PICTURES (v1.421.0): each place's own share picture, from the `share-pictures` release that share-pictures.yml fills. It
+      # copies a picture in only under the key this build's map asks for, and writes its address into that place's pages and into
+      # l-manifest.json; every other page keeps its category's picture. Nothing about the pictures turns this run red, so "N of
+      # 1,564 places" stands in bold in its summary: read it before a release. The drawing run is the one that goes red. Here
+      # because the share shell writes l-manifest.json and the payload budget below must weigh these pages. Deploy-only, in both
+      # deploys (scripts/check_build_chains.py): a PR build carries the category pictures.
+      - name: Give each place its own share picture
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/place_share_pictures.py
+
       # Every _redirects target resolves to a built page or file (v1.212.7, OCREDIR1). It runs
       # here, after the share shell (`/l/* /l.html 200` targets a file that step writes) and after
       # Forward, so the tree it reads is final. It prints a positive count and fails on any miss.
@@ -241,6 +252,12 @@ jobs:
       # A shared build step (also the last of `npm run build`), beside the no-names check (scripts/check_build_chains.py).
       - name: No link code shown as text on a page or in the served payload
         run: npm run validate:raw-wikilinks
+
+      # FILES (v1.421.0): Cloudflare Pages takes 20,000 files a deploy. A warning from 19,000, red from 19,900, the count in this
+      # run's summary. After every step that writes files: the Markdown articles come long after the share pictures. Deploy-only,
+      # in both deploys (scripts/check_build_chains.py holds its place): only here are the share pictures in the site.
+      - name: The site stays under its host's number of files (gate)
+        run: python3 scripts/check_file_count.py
 
       # SITEMAP1 (v1.393.1): the sitemap prints each page's modified date (its own last commit, what dateModified
       # prints), never this checkout's clock. Until v1.393.1 all 4,547 were the second this job's checkout wrote the

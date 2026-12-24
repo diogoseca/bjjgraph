@@ -805,7 +805,7 @@ export class Journey {
     return this;
   }
 
-  /** A FIRST OPENING'S board stays out of sight and out of reach until it is whole (`_openingBoard`, v1.421.0), and only frames bring it
+  /** A FIRST OPENING'S board stays out of sight and out of reach until it is whole (`_openingBoard`, v1.422.0), and only frames bring it
    * in. A page draws them by itself; here the clock stands between two pumps, so once the reader is there, frames are pumped, one a real
    * frame, until that board has come: whole, or at its own limits (an article that is held: 0.8 s). No opening, or no reader: nothing to
    * do. Every press by mouse waits here (`clickByMouse`): during an opening it would reach the map, as a player's would. */
@@ -913,8 +913,14 @@ export class Journey {
     await this.readerLayoutSettled();
     await this.advance(6000); // drive the existing flight to the visible pair
     // A newly minted reward is a deliberate screen above the map. Dismiss it
-    // through its real control before asking the map to own the next click.
-    if (await this.page.locator('[data-reward-close]').isVisible()) {
+    // through its real control before asking the map to own the next click. It also goes by itself, 4.8 s of WALL clock after it
+    // came, which a pumped opening can use up between a look and the press: the look that finds it stops that timer, so the ✕ closes it.
+    const notice = await this.page.evaluate(() => {
+      const el = document.querySelector('[data-reward-close]');
+      if (el) clearTimeout((window as W).__neural._challengeRewardTimer);
+      return !!el;
+    });
+    if (notice) {
       await this.clickByMouse('[data-reward-close]', 'dismiss the earned reward before changing role');
     }
     // The node being READ owns the other half (D-318 U6a). A paused arrival, such as a
@@ -1215,8 +1221,8 @@ export class Journey {
     await this.openAccount();
     await this.clickByMouse('[data-settings-group="account"] [data-account="signout"]', what);
   }
-  /** an item of the last line under the card, by mouse: Feedback, Terms or Privacy */
-  async pressLast(item: "feedback" | "terms" | "privacy", what?: string) {
+  /** an item of the last line under the card, by mouse: Feedback, Terms, Privacy or Contact */
+  async pressLast(item: "feedback" | "terms" | "privacy" | "contact", what?: string) {
     await this.openFoot();
     await this.clickByMouse(`[data-last="${item}"]`, what || item);
   }
@@ -1431,6 +1437,30 @@ export class Journey {
     return this;
   }
 
+  /** The reader gives a landing's article (and its film) 0.8 s of WALL clock from the first layout, then shows the hand without it
+   * (`_readerHold`: published "pinned", another layout, no late film). That limit is for a slow connection. `land()` pumps whole seconds of
+   * the map, and each pump keeps the page's one thread for up to 0.8 s, in which no article can come in. Until v1.422.0 the reader arrived
+   * after the pumps; the opening asks for it with the first of them, so the limit ran out on the harness's own work, on a busy machine in
+   * half of the landings. So here the limit counts the time the page was FREE: of the time between two looks (every 10 ms), 20 ms at most.
+   * An article held back still runs out of it; one that a spec's payload rule makes late by a second or two would not, on a busy page, so
+   * `land()` leaves such a spec the page's own limit (hidden-sections D2, card-close-gap HIDESEC2). */
+  async holdCountsFreeTime() {
+    await this.page.evaluate(() => {
+      const a = (window as W).__neural, ask = a._readerHold;
+      if (a.__freeTime) return;
+      a.__freeTime = true;
+      let last = performance.now();
+      const look = () => {
+        const now = performance.now(), taken = Math.max(0, now - last - 20), q = a._readerQueued, F = a._filmHold;
+        last = now;
+        if (q?.at && !q.pub) q.at = Math.min(now, q.at + taken);
+        if (F && !F.done) F.at = Math.min(now, F.at + taken);
+      };
+      setInterval(look, 10);
+      a._readerHold = function (...x: any[]) { look(); return ask.apply(this, x); };   // a timer that fires first after a pump asks here
+    });
+  }
+
   /** Land the roll at a named position (rigged start), completing the intro.
    *  (v1.104.0: the first-roll coach is deleted, so there is nothing to dismiss here.) */
   async land(position: string, opts: { keepCoach?: boolean } = {}) {   // keepCoach: accepted-and-ignored since v1.104.0
@@ -1446,6 +1476,8 @@ export class Journey {
       if (idx < 0) throw new Error(`position not found: ${pos}`);
       a.rigStart(idx); // test rail: next startRoll begins here (deterministic role=top)
     }, position);
+    // a spec that declares its own delay for the article or the film rules that time itself: the page's own limit stands
+    if (!this.st.rules.some((r) => /Positions|Transitions|Submissions|neural\/content/.test(r.pattern))) await this.holdCountsFreeTime();
     // the opening (3.7 s to rest since OPEN1; was the intro's 3.2 s + the staged arrival's 6.2 s) + landing + options
     // dealt — pump until the hand exists. It returns on the GAME clock: the reader (a deferred module, wall clock) may still
     // be laying out what it adopted, so a press right after this waits for `readerLayoutSettled()` (CLAUDE.md 6.3)

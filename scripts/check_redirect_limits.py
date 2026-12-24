@@ -598,7 +598,7 @@ class Routes:
     @classmethod
     def from_source(cls) -> "Routes":
         # regenerate_agent_discovery.py's own derivation; the built mode reads its output instead.
-        include = {"/", "/terms", "/privacy"}
+        include = {"/", "/terms", "/privacy", "/contact"}
         for category in middleware_categories():
             include.update({f"/{category}", f"/{category}/*"})
         return cls(sorted(include), [], "regenerate_agent_discovery.CATEGORIES")

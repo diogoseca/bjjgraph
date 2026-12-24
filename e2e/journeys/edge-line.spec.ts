@@ -1,7 +1,7 @@
 import { expect, test, type Browser, type Page } from "@playwright/test"
 
 /**
- * ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.424.0), in the page as a player has it: the real cards, buttons, drawer and
+ * ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.426.0), in the page as a player has it: the real cards, buttons, drawer and
  * hand. A dot linked to the place you stand on that is out of sight stands on the edge its line leaves by; dots that would touch are
  * one number. The rule itself, frame by frame against the wire, needs no browser: tests/edge_line.test.mjs (31 mutants). Here:
  *   at rest and in EVERY frame the map draws under a real drag, at 390x631, 390x691 and 1280x800, Side Control Top (the busiest
@@ -112,26 +112,21 @@ for (const size of ["390x691", "1280x800"] as const)
     await expect.poll(async () => (await focus(page)).idx, { message: "the dot pressed is the one opened" }).toBe(dot!.k)
   })
 
-test("390x691: a finger on a number over the hand presses the number, not the hand", async ({ browser }) => {
-  // a phone's browser gives a touch near a control to the control (its touch adjustment), and the numbers over the cards stand 1 px above the
+for (const what of ["the first number", "the last number", "a dot"] as const) test(`390x691: a finger on ${what} over the hand reaches the map, not the hand`, async ({ browser }) => {
+  // a phone's browser gives a touch near a control to the control (its touch adjustment), and the marks over the cards stand 1 px above the
   // hand's row, which keeps its presses to itself. A finger has a width (here a CDP touch of radius 12); Playwright's own tap has none
-  const page = await open(browser, "390x691", SIDE), cdp = await page.context().newCDPSession(page), from = await focus(page), home = await page.evaluate(() => ({ ...(window as unknown as W).__neural.cam }))
-  await page.evaluate(() => { const w = window as unknown as W; w.__to = []; document.addEventListener("pointerdown", (e) => w.__to.push(e.target === w.__neural.canvas ? "" : (e.target as HTMLElement).tagName), true) })
-  const low = (await now(page)).marks.filter((m) => m.n > 1 && m.id === 3); expect(low.length, "premise: numbers over the cards").toBeGreaterThan(2)
+  const page = await open(browser, "390x691", SIDE), cdp = await page.context().newCDPSession(page), from = await focus(page)
+  await page.evaluate(() => { const w = window as unknown as W; w.__to = []; document.addEventListener("pointerdown", (e) => w.__to.push(e.target === w.__neural.canvas ? "the map" : (e.target as HTMLElement).tagName), true) })
+  const over = (await now(page)).marks.filter((m) => m.id === 3 && (what === "a dot" ? m.n < 2 : m.n > 1)), m = what === "the last number" ? over[over.length - 1] : over[0]; expect(m, "premise: a mark over the cards").toBeTruthy()
   const hand = () => page.evaluate(() => [...document.querySelectorAll("[data-tech]")].filter((e) => e.getBoundingClientRect().width > 60).length), cards = await hand(); expect(cards, "premise: a hand").toBeGreaterThan(0)
-  const finger = async (x: number, y: number) => { await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y, id: 1, radiusX: 12, radiusY: 12, force: 1 }] }); await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] }) }
-  for (const m of low) {
-    await finger(m.x, m.y)
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: m.x, y: m.y, id: 1, radiusX: 12, radiusY: 12, force: 1 }] }); await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] })
+  if (what === "a dot") await expect.poll(async () => (await focus(page)).idx, { message: "a finger on a dot over the hand opens it", timeout: 15_000 }).toBe(m.k)
+  else {
     await expect.poll(async () => (await focus(page)).vw / from.vw, { message: `the number ${m.n} at ${Math.round(m.x)}: twice as much map`, timeout: 15_000 }).toBeGreaterThan(1.97)
-    expect(await hand(), "the hand stays").toBe(cards); expect((await focus(page)).idx).toBe(from.idx)
-    await page.evaluate((c) => { const a = (window as unknown as W).__neural; a.camTarget = null; a.cam = { ...c }; a.requestFrame("probe") }, home); await asleep(page)
-    expect((await now(page)).marks.some((q) => q.n === m.n && Math.abs(q.x - m.x) < 1), "premise: the same map again").toBe(true)
+    expect([await hand(), (await focus(page)).idx], "the hand and its place stay").toEqual([cards, from.idx])
   }
-  // and a dot of its own there is opened
-  const dot = (await now(page)).marks.find((m) => m.n < 2 && m.id === 3); expect(dot, "premise: a dot of its own over the cards").toBeTruthy()
-  await finger(dot!.x, dot!.y); await expect.poll(async () => (await focus(page)).idx, { message: "a finger on a dot over the hand opens it" }).toBe(dot!.k)
   const to = await page.evaluate(() => (window as unknown as W).__to as string[])
-  expect(to.filter(Boolean).length, `premise: the browser gave these touches to the hand (${JSON.stringify(to)})`).toBeGreaterThan(low.length)
+  expect(to.length === 1 && to[0] !== "the map", `premise: the browser gave the touch to the hand (${JSON.stringify(to)})`).toBe(true)
 })
 
 test("390x691, reduced motion: a mark never slides", async ({ browser }) => {

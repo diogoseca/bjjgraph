@@ -51,6 +51,7 @@ function python(code, args = [], input = undefined) {
 
 const dir = mkdtempSync(join(tmpdir(), "redirect-fallback-"));
 let tableText;
+let edgeRules;
 let expected;
 let slashExpected;
 let prefixes;
@@ -63,6 +64,7 @@ try {
   );
   const tablePath = join(dir, "static/redirect-fallback.json");
   tableText = readFileSync(tablePath, "utf8");
+  edgeRules = readFileSync(join(dir, "_redirects"), "utf8").split("\n");
   // Every exact rule, and every wildcard's children, with and without a query string.
   for (const [source] of JSON.parse(tableText).rules) {
     const paths = isWild(source) ? CHILDREN.map((child) => source.replace("*", child)) : [source];
@@ -169,6 +171,24 @@ test("the middleware answers every category rule BEFORE any page lookup, and say
   }
   assert.equal(served, table.rules.length);
   console.log(`redirect fallback: ${served} category rules answered before any page lookup`);
+});
+
+// v1.420.0: three pages left behind by a rename were deleted, and their published addresses lead to the pages that
+// replaced them. A deleted page can write no rule, so these are authored by hand and nothing else would miss one.
+// Mutant: any of the three lines removed from source/quartz/static/_redirects.
+test("the three pages without a source land on their replacements in one hop, with and without the slash", async () => {
+  const from = "/Submissions/Cross-Collar-Choke/Finish";
+  const to = "/Submissions/Cross-Collar-Choke/from-Invisible-Collar";
+  for (const role of ["", "/Attacker", "/Defender"])
+    for (const slash of ["", "/"]) {
+      const ctx = context(from + role + slash);
+      const response = await middleware(ctx);
+      assert.deepEqual([response.status, response.headers.get("Location")], [301, to + role], from + role + slash);
+      assert.deepEqual(ctx.calls, [], `${from + role + slash}: answered before any page lookup`);
+      assert.equal(resolveRedirect(compileRules(table), ORIGIN + to + role), null, `${to + role} redirects again`);
+    }
+  // The lowercase address is outside the middleware's prefixes: _redirects itself answers it.
+  assert.ok(edgeRules.includes(`${from.toLowerCase()} ${to} 301`), "the lowercase address has no rule");
 });
 
 test("a live page, an unknown page and a non-category path all reach the page lookup unchanged", async () => {

@@ -12,7 +12,7 @@ import { journey } from "../dsl";
  * down; the board then appeared at full opacity on one frame and the heading jumped 251px. Four
  * variants were built and shown side by side; the owner picked S2 · Z2 (`_openingPose`, NG_CAM_OPEN_*).
  *
- * TWO LAWS SINCE v1.421.0 (the owner's pick of 23 Dec 2026): what follows is a RESTART's; the FIRST opening turns about its place and its
+ * TWO LAWS SINCE v1.422.0 (the owner's pick of 23 Dec 2026): what follows is a RESTART's; the FIRST opening turns about its place and its
  * board comes once, whole, where it stands. Its order and places are read on the real pages, in real time, by opening-once.spec.ts; here
  * its exact path is read on the pumped clock (TIME, ZOOM-*, SOFT, STILL, FADE, FAINT and the rest of its one test). The claims about the
  * rise, the ride and the travelling name (RIDE, FILM-RIDE, TRAVEL, HIT, EXIT mid-rise, RELEASE, SNAP) moved with their law: they are
@@ -212,7 +212,7 @@ const bootTo = async (page: Page, title: string, book: "on" | "off" = "on", fres
   await rigAmbient(j); await rigStart(page, title);
   return j;
 };
-/** Frames until `s` seconds after the pick, whenever the place was drawn (v1.421.0: at the first frame that holds the curriculum) */
+/** Frames until `s` seconds after the pick, whenever the place was drawn (v1.422.0: at the first frame that holds the curriculum) */
 const recordToPick = (page: Page, s: number) => recordUntil(page, (f) => f.pick != null && f.t >= f.pick + s, 400);
 /** A RESTART onto `title`, from a first opening come to rest on Side Control */
 const restartOn = async (page: Page, title: string, fresh = false) => {
@@ -364,7 +364,7 @@ test.describe(`the directed arrival, Book ${book}`, () => {
     expect(widening.at(-1)!.t, "BREATH: the board mounts only once the breath out is over (its last sliver, the frame at the reveal)").toBeLessThanOrEqual(E + 1 / 60);
     expect(S.at(-1)!.open, "premise: nothing of the board's state outlives the arrival").toBe("");
     expectOneName(S, pick!);
-    // the rise, asked of the first opening until v1.421.0
+    // the rise, asked of the first opening until v1.422.0
     const rise = S.filter((f) => f.t >= E && f.t <= E + 0.8 && f.hand != null && f.node && f.handO! > 0.02 && f.open !== "faint");   // NG_CAM_OPEN_RISE 0.8 s
     expect(rise.length, "premise: rise frames with the Moves row up").toBeGreaterThanOrEqual(30);
     expect(span(rise.map((f) => f.hand! - f.node!.y)), "RIDE: the node stays a fixed distance above the Moves row through the rise").toBeLessThan(1.5);
@@ -447,7 +447,7 @@ test.describe("the directed arrival: what it hands back", () => {
     expect(S.filter((f) => f.copies !== 1).map((f) => +f.el.toFixed(3)), "EXIT: ...and it is one name on every frame").toEqual([]);
   });
 
-  test("a pause while a restart's name travels ends its flight for good (v1.421.0: the case above is the first opening's, whose name never flies)", async ({ page }) => {
+  test("a pause while a restart's name travels ends its flight for good (v1.422.0: the case above is the first opening's, whose name never flies)", async ({ page }) => {
     await restartOn(page, "Mount Top", true);
     await again(page);
     const before = await recordUntil(page, (f) => (f.tv?.p ?? 0) > 0.3, 200);

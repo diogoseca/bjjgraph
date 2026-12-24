@@ -2,12 +2,12 @@ import { test, expect, Page } from "@playwright/test"
 import { journey } from "../dsl"
 
 /**
- * THE BOARD WAITS FOR ITS ROWS (v1.421.0; it was "the landing waits for its rows", OPEN2, v1.306.2).
+ * THE BOARD WAITS FOR ITS ROWS (v1.422.0; it was "the landing waits for its rows", OPEN2, v1.306.2).
  *
  * At x0.4 (v1.306.0) a slow phone, or a quick one on a slow link, showed its Moves row before the reader had placed it: the row
  * jumped 28-46 px up to 0.6 s after the rest, and the reader's adoption hid it and showed it again 6-29 px off up to 1.5 s after.
  * OPEN2 slowed the CAMERA's landing for up to 1.5 s and then showed the rows where they stood, refusing taps until they were placed
- * (`_rowsLate`): they still moved under the eye. Since v1.421.0 nothing that shows may move: the camera lands on its own clock, and
+ * (`_rowsLate`): they still moved under the eye. Since v1.422.0 nothing that shows may move: the camera lands on its own clock, and
  * the first opening's board stays out of sight, and out of reach, until the reader has placed it (`_boardWhole`).
  *
  * The reader module is held through `page.route`, so these are a slow device by construction, on the game clock:
@@ -17,8 +17,8 @@ import { journey } from "../dsl"
  *   W3  the reader NEVER ANSWERS: the hand shows 8 s after it was dealt (NG_CAM_OPEN_LOST), refuses a tap, and takes one once placed.
  * What went with the old law, each with what replaces it: the easing landing (its rate under 1, its bound at 1.5 s, no stop and start)
  * -> the camera's own clock here and in tests/camera_opening.test.mjs. "Late rows refuse a tap" is W3's: a hidden board refuses it (W1),
- * and so do rows that show unplaced (v1.421.0).
- * Mutants (v1.421.0): the board not waiting for placed rows -> W1; a failed reader waited for -> W2. v1.421.0: no limit, or late rows
+ * and so do rows that show unplaced (v1.422.0).
+ * Mutants (v1.422.0): the board not waiting for placed rows -> W1; a failed reader waited for -> W2. v1.422.0: no limit, or late rows
  * that take taps -> W3.
  */
 

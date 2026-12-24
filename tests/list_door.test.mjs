@@ -7,6 +7,8 @@
 //   4  (and 4b) it waits for the graph and the account's first pull, takes a star of that technique if one is drawn, else the middle, and
 //      gives up on a technique the graph does not know, a menu the player opened meanwhile, and an app taken down;
 //   4b a payload that lands leaves the menu up; everything else that shut it shuts it (list-door.spec.ts 6 has the landing itself);
+//   6  a received class: kept after the first pull, once, never a second copy of one the account holds, never another class;
+//   7  a class refused while a sign-up waits for its mail is taken out of the sign-in's note;
 //   5  the guest's foot: a definite guest with Master the game shut, and nobody else; an account still being verified is no guest.
 // MUTANTS: see the table at the end of this file.
 // Run: node --test tests/list_door.test.mjs
@@ -27,7 +29,7 @@ async function browser({ at = "/", born = Date.now() - 60 * MIN, url = "https://
   const rows = new Map(), u = new URL(at, "https://site.example"), timers = [];
   const world = { location: { origin: u.origin, pathname: u.pathname, search: u.search, hash: u.hash }, performance: { timeOrigin: born, now: () => 0 },
     localStorage: { getItem: (k) => rows.get(k) ?? null, setItem: (k, v) => rows.set(k, String(v)), removeItem: (k) => rows.delete(k) },
-    document: { querySelectorAll: () => stars }, setTimeout: (fn, ms) => { timers.push({ fn, ms }); return timers.length; } };
+    document: { querySelectorAll: (s) => stars.filter((b) => s.split(",").some((one) => b.getAttribute(one.slice(1, -1)) != null)) }, setTimeout: (fn, ms) => { timers.push({ fn, ms }); return timers.length; } };
   world.window = { __SUPABASE_URL: url, location: world.location };
   const old = {}; for (const k in world) { old[k] = Object.getOwnPropertyDescriptor(globalThis, k); Object.defineProperty(globalThis, k, { configurable: true, writable: true, value: world[k] }); }
   try { return await run({ ...world, rows, timers }); }
@@ -59,7 +61,9 @@ test("2. the note carries the door's technique, and a form opened from anywhere 
   a.openAuth("create");
   assert.deepEqual(Object.keys(note()).sort(), ["at", "method", "mode", "page"], "the next opening, from elsewhere: the note of v1.414.0");
   a.openAuth("create", "");
-  assert.equal("list" in note(), false, "the + and a received class's Save name no technique");
+  assert.equal("list" in note(), false, "the + names no technique");
+  a.openAuth("create", "AAECAw");
+  assert.equal(note().list, "AAECAw", "a received class's Save names the class, by its code (v1.418.2)");
 }));
 
 test("3. where the menu opens again: the page the door was opened on, or the front door of a later page load; no other tab", async () => {
@@ -132,16 +136,73 @@ test("4. it waits for the graph and the first pull, then for a star of the techn
   });
 });
 
+test("6. a received class whose Save asked for the account is kept after the first pull, once, by the ordinary Save; the one the account holds already gets no second copy", async () => {
+  const code = "AAECAwQFBgcICQ", other = "AAECAwQFBgcIDA", shareId = code.slice(0, 12), known = new Map();   // the same first 12 characters: a share id is not the class
+  const wait = async (timers, on = () => {}) => { let n = 0; while (timers.length && n < 200) { on(n++); timers.shift().fn(); } return n; };
+  const made = (more = {}) => { const did = [], a = app(HELD, { nodes: [], settings: {}, get(k, d) { return this.settings[k] ?? d; }, openListPicker: () => did.push("menu"), saveSharedList() { did.push("save " + this._sharedIncoming.code); this._sharedIncoming = null; },
+    _openSharedListFromUrl() { did.push("link"); this._sharedIncoming = null; }, _sharedIncoming: { code, shareId, ids: ["x"] }, ...more }); return { a, did }; };
+  await browser({}, async ({ timers }) => {
+    const { a, did } = made();
+    a._listBack(code); assert.deepEqual(did, [], "no pull yet: nothing is written");
+    await wait(timers, (n) => { if (n === 2) a._idIndex = known; if (n === 5) { assert.deepEqual(did, [], "the graph alone is not enough: the account's own lists are not in"); a._pulled = true; } });
+    assert.deepEqual(did, ["save " + code], "then kept, once, and no menu");
+  });
+  await browser({}, async ({ timers }) => {
+    const { a, did } = made({ _idIndex: known }); a._listBack(code); await wait(timers);
+    assert.deepEqual([did, a._sharedIncoming?.code], [[], code], "a pull that never lands keeps nothing: the class stays on offer");
+  });
+  await browser({}, async ({ timers }) => {
+    const { a, did } = made({ _idIndex: known, _pulled: true, _sharedIncoming: null }); a._listBack(code);
+    await wait(timers, (n) => { if (n === 2) a._sharedIncoming = { code, shareId, ids: ["x"] }; });
+    assert.deepEqual(did, ["save " + code], "the page is opened after the pull (Google's return): it waits for the class");
+  });
+  for (const [what, more] of [["another class on offer, its first 12 characters the same", { _sharedIncoming: { code: other, shareId, ids: ["y"] } }], ["none on offer: answered since", { _sharedIncoming: null }], ["an app taken down", { __ngDestroyed: true }]]) await browser({}, async ({ timers }) => {
+    const { a, did } = made({ _idIndex: known, _pulled: true, ...more }); a._listBack(code); await wait(timers); assert.deepEqual(did, [], what + ": nothing is kept, and no menu opens");
+  });
+  for (const [seen, lists, want, what] of [
+    [{ s: "saved", listId: "L" }, { L: { items: ["x"] } }, "link", "the account holds it: told as the link opened again tells it, no second copy"],
+    [{ s: "saved", listId: "L" }, { L: { items: [] } }, "save " + code, "its list was emptied since: kept again"],
+    [{ s: "saved", listId: "L" }, { L: { items: ["z"] } }, "save " + code, "its list has not this technique (edited since, or another class with the same first 12 characters): kept"],
+    [{ s: "saved", listId: "L" }, {}, "save " + code, "its list was deleted since: kept again"],
+    [{ s: "dismissed", listId: null }, {}, "save " + code, "dismissed once, asked for now: kept"],
+  ]) await browser({}, async () => {
+    const { a, did } = made({ _idIndex: known, _pulled: true, settings: { shareSeen: { [shareId]: seen } }, lists }); a._listBack(code); assert.deepEqual(did, [want], what);
+  });
+  await browser({}, async () => { const { a, did } = made({ _idIndex: known, _pulled: true, _pickEl: {} }); a._listBack(code); assert.deepEqual(did, ["save " + code], "a menu the player opened meanwhile does not cost them the class"); });
+});
+
+test("7. a class refused while a sign-up waits for its mail is not owed: the note forgets it, and nothing else; another class's note is left alone", async () => {
+  const code = "AAECAwQFBgcICQ", note = { method: "email", mode: "create", at: 5, page: "/l/" + code, list: code };
+  const refuse = (rows, more) => { const did = [], a = app(GUEST, { _sharedIncoming: { code, shareId: code.slice(0, 12), ids: ["x"] }, _markShareSeen: (...x) => did.push(x), _setShareCue() {}, clearFocus() {}, _flushSave() {}, _refreshListSurfaces() {}, ...more }); a.dismissSharedList(); return { a, did }; };
+  for (const [was, now, what] of [[note, { ...note, list: 0 }, "its own class"], [{ ...note, list: "Transitions/Knee-Slice-Pass" }, null, "a technique's star"], [{ ...note, list: code + "A" }, null, "another class"], [{ method: "google", mode: "login", at: 5 }, null, "a sign-in that owes no list"]]) await browser({}, async ({ rows }) => {
+    rows.set(KEY, JSON.stringify(was)); refuse(rows); assert.deepEqual(JSON.parse(rows.get(KEY)), now || was, what);
+  });
+  await browser({}, async ({ rows }) => { const { a, did } = refuse(rows); assert.deepEqual([rows.size, a._sharedIncoming, did], [0, null, [[code.slice(0, 12), "dismissed"]]], "no note: none is made, and the class is refused as before"); });
+  await browser({}, async ({ rows }) => { rows.set(KEY, "{"); assert.equal(refuse(rows).a._sharedIncoming, null, "a note that cannot be read stops nothing"); });
+});
+
 test("4b. the panel built again for the state on screen leaves a menu up; a landing, a drawer that opens or shuts, and a star that has gone shut it", () => browser({}, async () => {
   const left = (anchor, { refresh, ready = true, open = false, shown = false } = {}) => {
     let shut = 0; const a = app(GUEST, { _pickEl: {}, _pickAnchor: anchor, deckReady: ready, deckOpen: open, deckShown: shown, closeListPicker() { shut++; throw STOP; } });
     try { a.applyDeckVisibility(false, refresh); } catch (e) { /* only what it does to the menu is asked: the drawer it would draw is not here */ }
     return shut === 0;
-  }, STOP = new Error("shut"), on = { isConnected: true }, gone = { isConnected: false };
+  }, STOP = new Error("shut"), on = { isConnected: true }, gone = { isConnected: false, getAttribute: (k) => (k === "data-list-surface" ? "explore" : null) }, item = { isConnected: false, getAttribute: () => null };
   assert.equal(left(on, { refresh: true }), true, "the drawer shut, the star there");
   assert.equal(left(on, { refresh: true, open: true, shown: true }), true, "the drawer open, the star there");
   assert.equal(left(null, { refresh: true }), true, "a menu in the middle has no star to lose");
   assert.equal(left(gone, { refresh: true }), false, "its star has left the page");
+  // the list built again (v1.418.2): the same technique's star, a new element
+  const T = "Transitions/Knee-Slice-Pass", star = (id, drawn, on = "explore") => ({ isConnected: true, getAttribute: (k) => (k === "data-list-surface" ? on : id), getClientRects: () => (drawn ? [1] : []) });
+  const C = "AAECAwQFBgcICQ", saveAt = (drawn, code = C) => ({ isConnected: true, getAttribute: (k) => (k === "data-shared-save" ? code : null), getClientRects: () => (drawn ? [1] : []) }), saveWas = { ...saveAt(true), isConnected: false };
+  for (const [stars, stays, what, was = gone, of = T] of [[[star(T, true, "reader"), star(T, true)], true, "its star was built again: it hangs from the new one, not from the reader's, which comes first"], [[star(T, false)], false, "built again, but not drawn"],
+    [[star(T, true, "reader")], false, "the same technique's star on another surface"], [[star("Positions/Mount", true)], false, "another technique's star"], [[star(T, true)], false, "a menu that hung from no star (an item's Move to…)", item],
+    [[star(T, true), saveAt(true)], true, "the door of a received class's Save, built again", saveWas, C], [[star(T, true), saveAt(false)], false, "that Save built again, but not drawn", saveWas, C], [[star(T, true), saveAt(true, C + "A")], false, "another class's Save, and no star answers for it", saveWas, C]]) await browser({ stars }, async () => {
+    const did = []; let shut = 0; for (const b of stars) b.setAttribute = (k, v) => did.push([b, k, v]);
+    const el = {}, a = app(GUEST, { _pickEl: el, _pickNode: of, _pickAnchor: was, deckReady: true, deckOpen: true, deckShown: true, nodes: [{ id: T }], _idIndex: new Map([[T, 0]]), closeListPicker() { shut++; throw STOP; }, _placeListPicker: (...x) => did.push(x) });
+    try { a.applyDeckVisibility(false, true); } catch (e) { /* as above */ }
+    assert.equal(shut === 0, stays, what); if (stays) assert.equal(a._pickAnchor, stars[1], what);
+    assert.deepEqual(did, stays ? [[stars[1], "aria-expanded", "true"], [el, stars[1]]] : [], what + ": the new one says its menu is open, and the menu moves to it; else nothing is touched");
+  });
   assert.equal(left(on, { refresh: true, open: true }), false, "the drawer opens with it");
   assert.equal(left(on, { refresh: true, shown: true }), false, "the drawer shuts with it");
   for (const [at, what] of [[on, "its star still there"], [null, "no star"]]) assert.equal(left(at), false, "every other caller (a landing, a catch, a round's end): " + what);
@@ -168,12 +229,17 @@ test("5. the guest's foot is a definite guest's, Master the game shut; an accoun
   assert.deepEqual(foot(GUEST, { ...some, _progressLocalOnly: true }), [false, null, "", false, false], "an account played offline");
 }));
 
-// MUTANTS (app.src.jsx, in a scratch copy; 30 of 30 red, each at its own test and nowhere else; the clean file green before and after):
+// MUTANTS (app.src.jsx, in a scratch copy; 30 of 30 red, and the 16 marked v1.418.2, each at its own test and nowhere else; the clean file green before and after):
 //   1  _listDoor without: the lists · __SUPABASE_URL · _progressLocalOnly · ngAuthIsGuest · the user (five)
 //   2  openAuth keeps the last technique · the note leaves it out
 //   3  _signinCompleted reopens in any tab · a later load on any page · any tab at the front door · only at the front door
 //   4  _listBack does not wait for the pull · takes a star not drawn · opens over a menu · for an app taken down · for a technique
 //      the graph does not know · waits 10 s for a star · looks for the star by its own id
+//   6  (v1.418.2, 7 of 7) _listBack keeps a class before the pull · whatever class is on offer · by its first 12 characters · with the
+//      account holding it · never when it was once dismissed · not with a menu open · asks the record alone, not the list
+//   7  (v1.418.2, 2 of 2) a refused class stays in the note · any class's note is forgotten
 //   4b the refresh shuts it too · any caller leaves it · with the drawer moving · with its star gone · with no star · the hook not a refresh
+//      (v1.418.2, 7 of 7) a star built again is not looked for · on any surface · though not drawn · is not told its menu is open · the
+//      menu is not moved to it · a class's Save is not looked for · any class's Save is taken
 //   5  _paintBadgeCta: a guest under the practice card · an account being verified · an account · the error not said · "Kept…" to a
 //      new guest · the link "Save" beside the button

@@ -3,24 +3,24 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "41f1e1811c16e7223e49651bcccb4a17433223be",
+   "git_head": "02ca7611157f86b42f448fd21c9733eea89cc7a8",
    "inputs": {
-    "tree": "ddba3a53834fb7f0e44ffe258bb55da49e99024f"
+    "tree": "f2b9cf146e61ac3d17d3d2d9094ec0cc80a8767b"
    },
-   "package_version": "1.419.0",
+   "package_version": "1.425.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
-  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-video-6e6785ed1/pr-video-6e6785ed1",
+  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-sitewords-7de1b09ae/pr-sitewords-7de1b09ae",
   "content_provenance": {
-   "capture_git_head": "6e6785ed1a7e71bc69871b952bfeadee61ca7920",
-   "capture_id": "2cfd85f80f76432aadbb9b4318f494c5",
+   "capture_git_head": "7de1b09ae8936be19bb4f5669a6c6d1209c2cc79",
+   "capture_id": "1cb243d66f974cd7bc5858138a027ada",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
-   "content_files": 6323,
-   "content_md": 4541,
+   "content_files": 6321,
+   "content_md": 4539,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "0d2e50676b1d99ae37bec2c3a205157311f9ca0d",
+   "content_tree": "01f2a7cad84d69f277b1e0b37dc8e7904853ae4c",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -44,12 +44,12 @@
     }
    },
    "output_identity": {
-    "files": 16339,
-    "sha256": "167c6da4d4bf04656e935da8174860f32192c633f64acd7959bc26b78b03d770"
+    "files": 16344,
+    "sha256": "d51abce1d40097fe1c1c4c19f932cc8e933ea9cb4c0088f5cea201e091dd7e78"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-video/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-video-6e6785ed1/pr-video-6e6785ed1"
+    "/home/user/bjj-orchestrator/qz/cap-sitewords/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-sitewords-7de1b09ae/pr-sitewords-7de1b09ae"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -70,21 +70,21 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "c1abbc5a8a254619bd32afa95c42bfbdf3f9a02846c07cf4ddcbe239773bfd4e"
+    "sha256": "f70a1989d00983ccab7ad1711619d796269868983f61acc8d3963edd6835150c"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78851,
-    "sha256": "a02dc194a0b3dfb4b4081e1135b86367647044114c7f4e7ffc7fab8095b46482",
+    "sha256": "191d75b5733f20b3279994dc5eb5b17a05df4813a4d3c34eaffc01948c8ffafd",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "960507b1a201181577d8173f9b20deaa8a7ec9108d2db7ff07e7ac48a7f6013a",
+    "sha256": "4afa0c5dbc56ff0e34c743e674a6909cf1ab9c53ab52e432d80112149e693fae",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 27361,
-    "sha256": "c73bdff6abdfc25265da8cc83acac378a86dce01e6e1b7be88d9c98d14a0b0b9",
+    "sha256": "1f6d80502544dad2a241b625770765a60f4d586eeb3a2ab1f6b376522678e6c5",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
@@ -100,12 +100,12 @@
     "sha256": "ec8f567a6f736239dab612a393d9026a4a3770821fb42b572bf9523cadb58951"
    },
    "static/neural/app/neural.css": {
-    "bytes": 69712,
-    "sha256": "8dbb2824fb38c11e65cd73c0d10ca0391c847d4633057786b0c6f47b771b7122"
+    "bytes": 69645,
+    "sha256": "4a413a68a482785947ae6f86a539070b5b99c04073a5c5003b5244919b58a40e"
    },
    "static/neural/app/neural.js": {
-    "bytes": 831654,
-    "sha256": "b19deef863611db90c53807e1bd6704192d0f274e5105d64f69ae044d9e30af7",
+    "bytes": 832647,
+    "sha256": "ec2b592e788e14ca716343fa780c5d83702036ecccee0a2d01b410b7f9a4ab7d",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
@@ -148,109 +148,109 @@
   }
  },
  "by_class": {
-  "binary": 7,
+  "binary": 17,
   "css": 5,
   "gzip": 1,
-  "html": 6124,
+  "html": 6121,
   "js": 16,
   "json_opaque": 4990,
   "json_semantic": 5,
-  "text_opaque": 4606,
+  "text_opaque": 4604,
   "text_semantic": 7,
   "xml": 13
  },
  "by_dir": {
   ".well-known": 2,
-  "<root>": 42,
+  "<root>": 45,
   "Learning": 27,
   "Positions": 533,
   "Principles": 64,
-  "Submissions": 1284,
+  "Submissions": 1280,
   "Systems": 84,
   "Transitions": 4045,
-  "markdown": 4539,
-  "static": 5081,
+  "markdown": 4537,
+  "static": 5089,
   "tags": 73
  },
  "census": {
-  "article_headings": 89886,
-  "article_links": 199099,
-  "files": 15774,
+  "article_headings": 89822,
+  "article_links": 198970,
+  "files": 15779,
   "gzip_files": 1,
-  "head_links": 49068,
-  "html_pages": 6124,
-  "jsonld_blocks": 31056,
-  "meta_tags": 128432,
-  "outside_links": 144754,
-  "pages_with_article": 6123,
-  "pages_with_canonical": 6124,
-  "pages_with_description": 6123,
-  "pages_with_og_title": 6123,
-  "pages_with_outside_links": 6123,
-  "pages_with_title": 6124,
+  "head_links": 73524,
+  "html_pages": 6121,
+  "jsonld_blocks": 31046,
+  "meta_tags": 128442,
+  "outside_links": 150783,
+  "pages_with_article": 6120,
+  "pages_with_canonical": 6121,
+  "pages_with_description": 6120,
+  "pages_with_og_title": 6120,
+  "pages_with_outside_links": 6120,
+  "pages_with_title": 6121,
   "semantic_json": 5,
   "semantic_text": 7,
   "semantic_xml": 13,
-  "static_files": 5081
+  "static_files": 5089
  },
  "distinct_values": {
-  "name=description": 4478,
-  "property=og:title": 4623
+  "name=description": 4476,
+  "property=og:title": 4621
  },
  "jsonld_types": {
   "Article": 26,
-  "BreadcrumbList": 5951,
+  "BreadcrumbList": 5949,
   "CollectionPage": 124,
   "DefinedTerm": 3075,
-  "FAQPage": 3077,
-  "HowTo": 2927,
+  "FAQPage": 3075,
+  "HowTo": 2925,
   "ItemList": 3863,
-  "Organization": 6123,
+  "Organization": 6120,
   "WebApplication": 2,
-  "WebPage": 5886,
+  "WebPage": 5885,
   "WebSite": 2
  },
  "markers": {
-  "body:data-current-role": 6123,
-  "body:data-slug": 6123,
-  "class:category-nav": 6123,
-  "class:popover-hint": 6123,
-  "class:search": 6123,
+  "body:data-current-role": 6120,
+  "body:data-slug": 6120,
+  "class:category-nav": 6120,
+  "class:popover-hint": 6120,
+  "class:search": 6120,
   "id:page-graph-data": 4485,
-  "id:quartz-body": 6123,
-  "id:quartz-root": 6123,
-  "id:sidebar-overlay": 6123,
-  "js:__rollPositions": 6123,
-  "meta:robots": 11,
-  "tag:article": 6123,
-  "tag:footer": 6123,
-  "tag:main": 5998,
-  "tag:nav": 6123
+  "id:quartz-body": 6120,
+  "id:quartz-root": 6120,
+  "id:sidebar-overlay": 6120,
+  "js:__rollPositions": 6120,
+  "meta:robots": 84,
+  "tag:article": 6120,
+  "tag:footer": 6120,
+  "tag:main": 5994,
+  "tag:nav": 6120
  },
  "meta_keys": {
-  "charset=utf-8": 6124,
+  "charset=utf-8": 6121,
   "http-equiv=refresh": 1,
-  "name=description": 6123,
-  "name=generator": 6123,
-  "name=robots": 11,
-  "name=theme-color": 6123,
-  "name=twitter:card": 6123,
-  "name=twitter:description": 6123,
-  "name=twitter:image": 6123,
-  "name=twitter:image:alt": 6123,
-  "name=twitter:title": 6123,
-  "name=viewport": 6123,
-  "property=article:modified_time": 6041,
-  "property=article:published_time": 6041,
-  "property=og:description": 6123,
-  "property=og:height": 6123,
-  "property=og:image": 6123,
-  "property=og:locale": 6123,
-  "property=og:site_name": 6123,
-  "property=og:title": 6123,
-  "property=og:type": 6123,
-  "property=og:url": 6123,
-  "property=og:width": 6123
+  "name=description": 6120,
+  "name=generator": 6120,
+  "name=robots": 84,
+  "name=theme-color": 6120,
+  "name=twitter:card": 6120,
+  "name=twitter:description": 6120,
+  "name=twitter:image": 6120,
+  "name=twitter:image:alt": 6120,
+  "name=twitter:title": 6120,
+  "name=viewport": 6120,
+  "property=article:modified_time": 6038,
+  "property=article:published_time": 6038,
+  "property=og:description": 6120,
+  "property=og:image": 6120,
+  "property=og:image:height": 6120,
+  "property=og:image:width": 6120,
+  "property=og:locale": 6120,
+  "property=og:site_name": 6120,
+  "property=og:title": 6120,
+  "property=og:type": 6120,
+  "property=og:url": 6120
  },
  "zeros": {
   "gzip_decompress_errors": 0,

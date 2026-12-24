@@ -1,9 +1,9 @@
-// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.424.0): a dot linked to the place you stand on that is out of sight stands
+// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.426.0): a dot linked to the place you stand on that is out of sight stands
 // on the edge its line leaves by; dots that would touch are one number (`_edgeLine`, app.src.jsx). The real wire through the real
 // ingest and the real `draw()`, on a recording context: what is held to the rule is what the frame DREW, at rest and in every frame of
 // a drag and of a zoom. In the page itself, under a real hand: e2e/journeys/edge-line.spec.ts.
 //
-// MUTANTS of the source, each run through EDGE_LINE_APP after a neutral control that stayed green, 24 Dec 2026; all 31 RED:
+// MUTANTS of the source, each run through EDGE_LINE_APP after a neutral control that stayed green, 24 Dec 2026; all 32 RED:
 //   where: the first edge instead of the nearest · the cards' line 40 px too low · the drawer's edge taken as the screen's · an edge
 //     kept under a page scrolled over the map · a control or the place's name not kept clear, or the name on its usual side alone
 //   what: kinds in one number · every move called yours · your likeliest lost in a number · a number led by any of its dots · its
@@ -12,7 +12,7 @@
 //     no frames asked for on the way, or for ever
 //   names: a move's name over a mark · a mark reported as a name
 //   the graph: places not given back · nor after a frame that threw · the press picks at the true place
-//   the press: a number opens a dot · three times the map · away from its dots · not held
+//   the press: a number opens a dot · its edge given to a dot lying under it · three times the map · away from its dots · not held
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";

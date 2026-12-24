@@ -200,6 +200,14 @@ for (const width of [1366, 390]) {
   })
 }
 
+/** Is a reward's screen up? It goes by itself, 4.8 s of WALL clock after it came, which can fall between this look and the press on its ✕:
+ * the look that finds it stops that timer (as readingOtherHalf in the DSL does). */
+const rewardStays = (page: Page) => page.evaluate(() => {
+  const el = document.querySelector('[data-reward-close]')
+  if (el) clearTimeout((window as any).__neural._challengeRewardTimer)
+  return !!el
+})
+
 test('optional chrome frame preserves the node band and every flow gap', async ({ page }) => {
   await page.setViewportSize({ width: 1366, height: 1600 })
   const j = journey(page)
@@ -439,7 +447,7 @@ test('current node stays centred while the native article crosses it at every wi
     await j.advance(3000); await page.evaluate(() => document.body.offsetHeight); await j.advance(3000)
     // Repeated reading can mint White Foundations. Its deliberate phone overlay
     // covers the node band; dismiss it natively before testing article occlusion.
-    if (await page.locator('[data-reward-close]').isVisible()) await j.clickByMouse('[data-reward-close]')
+    if (await rewardStays(page)) await j.clickByMouse('[data-reward-close]')
     if (width >= 1350) await expect(page.locator('.ng-reader-toc')).toBeVisible() // U97 b
     else await expect(page.locator('.ng-reader-toc')).toBeHidden()
     const board = await tocCanvasGeometry(page)
@@ -599,7 +607,7 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
     // The fixture can earn White Foundations while toggling the sections. Its
     // temporary reward screen deliberately covers the phone map; close it by
     // mouse, then retain the unchanged orb reachability assertion below.
-    if (await page.locator('[data-reward-close]').isVisible()) await j.clickByMouse('[data-reward-close]')
+    if (await rewardStays(page)) await j.clickByMouse('[data-reward-close]')
     const other = await page.evaluate(() => {
       const a = (window as any).__neural, n = a.nodes[a.nodes[a.focusIdx].pi], scale = a.W / a.cam.vw
       const x = a.W / 2 + (n.x - a.cam.cx) * scale, y = a.H / 2 + (a._LY(n) - a.cam.cy) * scale
@@ -912,7 +920,7 @@ test('D-352: at arrival Home and PageUp never move the reader down, and Moves pr
 // retry it. When the hand published after the last of those, the Win chance never started. Publication
 // now starts it. (choice-value.spec.ts refuses a mutated bundle, so the gate lives here.) Mount Top's role page is held past the 800ms ceiling, so the activation meets the held
 // hand; the claim reads the publication frame itself, before any later refresh could rescue it.
-// FROM A PAGE WITHOUT AN OPENING (v1.421.0; it was the front page's first landing): an opening keeps its board out of sight past the
+// FROM A PAGE WITHOUT AN OPENING (v1.422.0; it was the front page's first landing): an opening keeps its board out of sight past the
 // publication and asks for the values itself the frame it shows, which would hide the very fault this holds.
 test('D-354: a hand the reader held starts its Win chance once it publishes', async ({ page }) => {
   const requested: string[] = []

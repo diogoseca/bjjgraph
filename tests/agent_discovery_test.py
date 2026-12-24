@@ -11,6 +11,7 @@ import xml.etree.ElementTree as ET
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from regenerate_agent_discovery import generate, ROOT
 from _indexnow import key_file
+from check_redirect_limits import Routes
 
 
 class DiscoveryTest(unittest.TestCase):
@@ -59,6 +60,23 @@ class DiscoveryTest(unittest.TestCase):
             (public / 'Positions/Mount.html').write_text('<meta name="robots" content="noindex"><article>Private now</article>')
             generate(public)
             self.assertFalse((public / 'markdown/Positions/Mount.md').exists())
+
+    def test_the_root_pages_are_exported_and_routed(self):
+        """v1.420.0: terms, privacy and contact are named by hand in three places (here two; the middleware's is in
+        agent_discovery.test.mjs). An unknown root page is neither exported nor routed."""
+        roots = ('contact', 'privacy', 'terms')
+        with tempfile.TemporaryDirectory() as directory:
+            public = Path(directory)
+            for name in ('index', 'other', *roots):
+                (public / f'{name}.html').write_text(f'<title>{name}</title><article><p>The {name} page.</p></article>')
+            (public / 'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://bjjgraph.org/{p}</loc></url>' for p in ('', 'other', *roots)) + '</urlset>')
+            generate(public)
+            self.assertEqual({p.stem for p in (public / 'markdown').glob('*.md')}, {'index', *roots})
+            routed = set(json.loads((public / '_routes.json').read_text())['include'])
+        gate = set(Routes.from_source().include)
+        for include in (routed, gate):
+            self.assertEqual({p for p in include if p.strip('/') in ('other', *roots)}, {f'/{r}' for r in roots})
+        self.assertLessEqual(gate, routed)
 
     def test_all_retrieval_bots_share_public_access_and_exclusions(self):
         robots = RobotFileParser()

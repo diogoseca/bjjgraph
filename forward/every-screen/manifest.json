@@ -2605,7 +2605,7 @@
    "route": "visible",
    "routeNote": "",
    "viewport": "both",
-   "notes": "Every page uses the one image /static/og-image.png (branding/og.png); title and description are the page's own.",
+   "notes": "A page under one of the six categories carries that category's picture, /static/og/<category>.jpg; every other page the site's, /static/og-image.png. Title and description are the page's own.",
    "journey": {
     "reached": null,
     "by": [],

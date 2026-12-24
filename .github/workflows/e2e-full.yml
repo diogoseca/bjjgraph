@@ -258,9 +258,10 @@ jobs:
     #
     # v1.416.4: FIVE SHARDS, the limit unchanged. Shard 3 of 4 took 44m30s and 44m12s on its last two green runs
     # (51210411389, 51219554043), 43 of them the suite, and run 51273919090 lost shards 1 and 3 to the limit, none failed,
-    # after 8m42s and 15m12s of font packages at 25 kB/s. The split is by COUNT of tests, not by time: dev's own times
-    # put the longest fifth at 32 minutes. The font packages now come from the browser's cache ("Cache Playwright
-    # browsers" below). A run that needs more than 45 is a fault to look at, not a limit to raise.
+    # after 8m42s and 15m12s of font packages at 25 kB/s. The font packages now come from the browser's cache ("Cache
+    # Playwright browsers" below). A run that needs more than 45 is a fault to look at, not a limit to raise. Cut by COUNT
+    # of tests, the third fifth still took 36m24s, 32m and 41m30s (runs 51292089361, 51300879866, 51301246705): since
+    # v1.420.0 the parts are cut by measured time, at the suite's own step below.
     timeout-minutes: 45
     strategy:
       fail-fast: false
@@ -357,7 +358,14 @@ jobs:
       - name: Keep the font packages for the cache
         run: mkdir -p ~/.cache/apt-debs && cp -u /var/cache/apt/archives/*.deb ~/.cache/apt-debs/ || echo "::warning::apt kept no packages"
 
+      # THE CUTS BETWEEN THE PARTS (v1.420.0): about how many tests each part takes, from the median time of every spec file over
+      # five runs. `python3 tests/artifacts/_shard_weights.py 51301246705 51303689174 51300879866 51292089361 51219554043`
+      # gives these figures and says when to measure again. They only move the cuts in Playwright's one fixed order of files,
+      # so every test is in exactly one part whatever they are; a Playwright that no longer read them would cut evenly by
+      # count again, and a number of them other than the parts' is refused (its filterForShard).
       - name: Run complete E2E shard
+        env:
+          PWTEST_SHARD_WEIGHTS: "596:575:358:477:803"
         run: npm test -- --shard=${{ matrix.shard }}/5
 
       - name: Upload failure artifacts

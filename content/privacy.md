@@ -15,7 +15,7 @@ description: How BJJGraph collects, uses, stores, and protects your data.
 }
 </script>
 
-**Effective date: 12 November 2026**
+**Effective date: 23 December 2026**
 
 This Privacy Policy explains how **BJJGraph** ("BJJGraph", "we", "us") collects, uses, stores, and shares information when you use the website at [bjjgraph.org](https://bjjgraph.org) (the "Service"). BJJGraph is an educational Brazilian Jiu-Jitsu knowledge graph and training tool. The Service is currently in **beta** and under active development.
 
@@ -39,7 +39,7 @@ The data controller is **Diogo Seca**, reachable at **[support@bjjgraph.org](mai
 
 Signing in is optional. We offer sign-in with **Google (SSO)** and with **email and password**, handled through our authentication provider, [Supabase](https://supabase.com).
 
-- **If you sign in with Google**, we receive from your Google account: your **email address**, your **name**, your **profile picture**, and your **Google account identifier**. We use these only to identify your account and display your name in the interface; your profile picture is received and stored with your account, but it is not shown.
+- **If you sign in with Google**, we receive from your Google account: your **email address**, your **name**, your **profile picture**, and your **Google account identifier**. We use these to identify your account and display your name in the interface; your profile picture is received and stored with your account, but it is not shown.
 - **If you sign in with email and password**, Supabase stores your **email address** and a securely hashed password, and sends the email that confirms your address when you create an account. We never see or store your password in plain text.
 - In all cases, Supabase assigns your account a **unique user identifier (UUID)**, which we use as the key to store and sync your data.
 
@@ -75,6 +75,8 @@ We use **PostHog** to understand how the Service is used. PostHog collects, on o
 - **Your IP address** and the **approximate location** derived from it (we do not store precise location)
 - **Interaction events**, such as picking a move, answering a flashcard, or clicking an affiliate link, and the text of any feedback you send
 - **Clicks on the page**, recorded automatically, with the text of what was clicked
+
+Sometimes we show visitors different versions of a screen, picked at random, to learn which one works better. Which version you got is kept in your browser and sent with the usage events above.
 
 These events describe behaviour and content interaction; apart from anything you type into a feedback message, they do not include sensitive personal information.
 
