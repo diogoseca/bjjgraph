@@ -28,7 +28,8 @@ import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-au
  *      moved to its star's new place, the star saying that its menu is open;
  *  12. a class refused while the mail of a sign-up is out is not kept by the confirmation;
  *  13. the door of 5 stays too when the drawer's list is built again under it (the concepts' index lands) and the next cards land;
- *  14. the class open in two tabs, kept from the first by a log-in: the second, still a guest's, keeps no second copy of it (v1.424.5).
+ *  14. the class open in two tabs, kept from the first by a log-in: the second, still a guest's, keeps no second copy of it (v1.424.5);
+ *  15. the class of 5 with a link in a technique's article followed first, so that the page is no longer its link: kept by the log-in all the same.
  * WHO MEETS IT (a build with no accounts, an account played offline, a sign-in being verified) and which tab the menu opens in are
  * rules, in tests/list_door.test.mjs.
  *
@@ -407,6 +408,31 @@ for (const v of VIEWS) test.describe(v.name, () => {
     await doorUp(page, "still"); await notNow(page, v.touch)
   })
 
+  test(`15. a class received, a link in one of its techniques' articles followed, then Save and a log-in at the door: kept, though the page is no longer its link (${v.name})`, async ({ page }) => {
+    const { want, blob } = await classArrives(page), path = () => new URL(page.url()).pathname, link = `/l/${blob.code}`
+    if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, "[data-share-open]", "the class's cue", v.touch)
+    await press(page, "[data-shared-item]", "a technique of the class", v.touch)
+    // the technique's page opens on the class's own address (`_pushUrl`); a link in its article is what leaves it
+    const marked = () => page.evaluate(() => {
+      const a = (window as W).__neural
+      if (a._reader?.root.dataset.readerReady !== "true") return null
+      for (const l of a._reader.root.querySelectorAll("article a[href]") as NodeListOf<HTMLAnchorElement>) {
+        const u = new URL(l.href, location.href)
+        if (u.origin !== location.origin || l.dataset.readerAnchor || l.dataset.sectionLink || !l.getClientRects().length || !/^\/(Positions|Transitions|Submissions)\//.test(u.pathname) || !a._pageTitle(u.pathname)) continue
+        l.setAttribute("data-spec-away", ""); return u.pathname
+      }
+      return null
+    })
+    let to: string | null = null
+    await expect.poll(async () => (to = await marked()), { message: "premise: the technique's article is open, and links another page" }).not.toBeNull()
+    expect(path(), "premise: and the address is still the class's link").toBe(link)
+    await press(page, "[data-spec-away]", "a link in the article", v.touch)
+    await expect.poll(path, { message: "premise: the article's link was followed, and the address is no longer the class's" }).toBe(to)
+    await explore(page, v.touch); expect((await onOffer(page)).class, "premise: the class is still on offer").toEqual([...want].sort())
+    await saveAtTheDoor(page, v.touch); await logInFromDoor(page, v.touch)
+    expect(path(), "premise: signed in away from the link").not.toBe(link)
+    await keptOnce(page, [want], "signed in on another page")
+  })
   test(`8. a class received, Save, then Google: kept beside the account's two lists, once, whatever is loaded again (${v.name})`, async ({ page }) => {
     journey(page).allowNavigation(/^http:\/\/localhost:\d+\/(\?code=synthetic-code|l\/[\w-]+)?$/, "Google's round trip, and a reload of the class's link")
     const { want } = await classArrives(page), mine = await techniques(page, [20, 40, 60, 80])
@@ -520,15 +546,17 @@ test.describe("two tabs, 390x631 touch", () => {
     expect([(await onOffer(two)).class, await two.evaluate(() => (window as W).__neural._progressOwner.kind)], "premise: the second tab heard of no sign-in, and offers the class").toEqual([[...want].sort(), "guest"])
     if (!(await two.evaluate(() => !!(window as W).__neural.deckShown))) await press(two, "[data-share-open]", "the class's cue", true)
     await press(two, "[data-shared-save]", "Save, in the second tab", true)
-    await waitNeuralAuthOwner(two, A)
     await expect.poll(async () => (await onOffer(two)).class, { message: "the class is off the second tab's offer", timeout: 20_000 }).toEqual([])
     await two.waitForTimeout(1200)
     const copies = async (p: Page) => (await lists(p)).map((l: W) => [...l.items].sort().join(" "))
-    expect(await copies(two), "one list of it in the second tab").toEqual([[...want].sort().join(" ")])
-    await two.evaluate(() => { sessionStorage.setItem("__ng_keep", "1"); (window as W).__old = 1; location.reload() })   // (a load without `__ng_keep` starts from an empty browser)
+    const then = [await two.evaluate(() => (window as W).__neural._progressOwner.kind), await copies(two)]   // (asked for last, so that the app before is red at its second copy)
+    // (a load without `__ng_keep` starts from an empty browser; one with the fixture's hash would write the guest's copy anew, and the list in it)
+    journey(two).allowNavigation(/\/l\/[\w-]+(\?ngb=1)?$/, "the class's link, loaded again in the second tab")
+    await two.evaluate(() => { sessionStorage.setItem("__ng_keep", "1"); (window as W).__old = 1; location.replace(location.pathname + location.search) })
     await two.waitForFunction(() => !(window as W).__old && !!(window as W).__neural, undefined, { timeout: 60_000 })
     await waitNeuralAuthOwner(two, A); await two.waitForTimeout(1200)
     expect(await copies(two), "loaded again, once a guest's copy has joined the account: still one").toEqual([[...want].sort().join(" ")])
+    expect(then, "and before that: the second tab had gone over to the account, with one list of it").toEqual(["account", [[...want].sort().join(" ")]])
   })
 })
 
@@ -586,6 +614,8 @@ for (const [w, h] of [[390, 631], [320, 568], [1280, 800]]) test(`10. the sign-i
  *   list-door-rebuilt-says · -moves   the new star says its menu is shut · the menu stays where it was   11 "… says that its menu is open" · "the door stands beside it …"
  *   class-kept-refused  Dismiss leaves the class in the sign-in's note                       12 "a class refused is not kept"
  *   list-door-save-rebuilt  a class's Save built again is not looked for                     13 "the same door is still there"
+ *   class-kept-by-a-guest-tab  Save in a guest's tab does not ask whether the browser holds a session   14 "loaded again …: still one"
+ *   class-kept-on-its-page-alone  the note's class kept only where its page is on screen    15 "signed in on another page"
  *   form-link-area      the link is its words again, 14 px tall                              10 "44 px tall, 8 px past the words …"
  *   form-link-area-moves   its room is not given back                                        10 "nothing drawn moves for it"
  *   form-link-area-greedy  its room lies over the button above                               10 "every other control keeps its own …"

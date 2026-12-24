@@ -29314,25 +29314,110 @@ What a player can do with practice still open was measured by pressing every con
 
 **Tests.** `e2e/journeys/practice-card-frame.spec.ts` 5 to 9, and its header's list of what was not covered is one line shorter.
 
+## v1.424.2 — Code nothing runs any more leaves the first download (24 Dec 2026)
+
+1,906 B gzip less in `neural.js` and `neural.css` (279,326 → 277,420). Nothing a player sees or can do changes. Each piece had a name that a search finds, which is why it stayed; each was shown to be unreachable by reading every place that writes the name.
+
+| piece | why nothing could reach it |
+|---|---|
+| 31 of the 36 functions on the `NGLists` global (614 B) | no shipped file reads the global; the browser specs read five of its names. The functions the bundle itself uses stay, without the global |
+| the "White Challenges" card at the bottom left: `renderTutorial`, `renderChallengeCue`, `acknowledgeChallenge`, `tutHidden`, `_tutEl`, `.ng-tut` | the class's `renderTutorial` was the only maker of the card, and a method of the same name in `challenge-feedback.src.js` replaced it as the script loaded (since v1.133.0) with one that only removed the card. The twenty objectives, their evidence and the reward notice are untouched |
+| `edgeMark`, `potColor`, `NG_EDGE_SAT`, `movePotential` | the printed corner number, its colours and the escape tray's old one; the cards print the win chance. `moveEdge`, which ranks the ties, stays |
+| `updateDrillCount` and three refs of the account menu | no element of the template carries the refs, so each write went to nothing |
+| the words beside the capture star (`data-list-label`) | nothing has written the attribute since v1.102.1 |
+| the sound of `hesitated` | the event stopped with the hand's clock (v1.133.0) |
+
+**What the specs read instead.** Four specs and one unit file asked `edgeMark` for the integer; they round `moveEdge` themselves now, the same rounding. One assertion went: that `edgeMark` is null where `moveEdge` is null, because there is no mark left to be null; the line above it (`moveEdge` is null, never 0) stays. The harness no longer hides a card that cannot appear.
+
+**So that it does not come back:** `tests/unused_code.test.mjs` fails on a class method that another file replaces at load, on a ref no element carries, and on a name of `NGLists` no spec reads. A mutant of each turns its own test red, and all three are red on v1.423.0.
+
+## v1.424.3 — Tests that cannot lie and do not waver (TEST HEALTH, 24 Dec 2026)
+
+Tests, their helpers and one table of controls. No app file changes.
+
+**The browser controls of the app.** `tests/artifacts/neural_app_mutants.mjs` breaks the served bundle one way per row and asks that one journey goes red at one claim. Replayed against the bundle of v1.423.0, 87 of its 282 rows matched nothing: the minifier had given the locals in their targets other names, or the code had changed shape. No gate runs the table, so nothing said so. Three more things came out while mending it:
+
+- A row could still match and mean something else. `u47-reveal-scroll-writer` called a method of `e`; `e` had been the card and is the deck now, so the mutant could only throw. `concept-fit-reveal-lost` matched a listener of the opening, which came long after it.
+- A claim was looked for in the whole error message, and Playwright prints the source lines around the failing one there. A neighbour's message in those lines counted as the claim.
+- One claim was a line number. The line had become the phone's branch of the same assertion.
+
+Now a target's locals are variables (`tests/artifacts/_minified_edit.mjs`): a name of one or two characters that is no property stands for whatever the minifier calls it, the same one wherever the row repeats it. The replacement may name only what the target holds, or what it declares itself. A claim is looked for in what the failing assertion says (`ownWords`). `tests/neural_app_mutants.test.mjs` builds the bundle in a folder of its own (`tests/_app_bundle.mjs`; both files' hashes equal the committed census) and fails when a row does not match exactly one place, does not parse, or changes nothing.
+
+**Then every row was run in a browser, on GitHub, each after its journey on the clean app.** The rows were written over three months, and many had never been run again. What that showed, beside the rows that went red at their claim:
+
+| what | rows | done |
+|---|---|---|
+| the opening of v1.422.0 frames the place itself, lifts nothing, and a first opening's board does not ride | `noprelift-url-arrival`, `d355-flight-lift-lost`, `flight-lift-fixed-margin`, `flight-lift-tracking-lost`, `noride-roll-start` | removed; the claim (nothing of the board over the named place) is `open-lands-low-page`'s and `-roll`'s, the ride `noride-restart`'s |
+| recorded non-kills | `noahead-exchange-1440`, `-390`, `ask-fit-late` | removed, the record stays in the header |
+| the journey was gone (v1.253.0) | `slowclear` | removed; a step of the full run now asks Playwright's list for every row's journey (`--listed`) |
+| red, but at another claim than the row's: the old match had found it in the source lines | `form-link-area-greedy`, `fault-hold-too-long-keys` | the edit made to reach it |
+| the journey was green on a broken app, always or now and then | `lights-wake-the-map`, `list-room`, `open-moves-named-in-the-glide` | the journeys mended, below |
+
+- `map-lights.spec.ts` waited up to 60 s for the map to fall asleep with the lights on, and the lights rest 45 s after the last touch. A map they kept awake slept then. The touch stays new while it waits.
+- `lists-menu.spec.ts` asked for room above a row's menu with the last row in the list's middle, which has had room to spare since the list grew. A test of its own puts a row 16 and 40 px short of the menu's height.
+- `opening-once.spec.ts` had no claim that the map keeps silent until it names the place. With the dealt moves named during the zoom it was red in one run and green in the next, because it was red only when one of those moves had the place's own name. QUIET says it now: from the pick until the map names the place it writes nothing. It is read on the app's own moment, not on the name's first visible frame: the name fades in over 0.55 s and its neighbours are there at once, so that reading would be red on a correct app whenever a frame falls into the first 27 ms.
+
+282 rows before, 273 now: 13 removed, 4 new, 40 rewritten by hand; the others match again because their locals are variables.
+
+**The reward's notice.** It leaves by itself after 4.8 s of wall clock, and 26 places in 19 journeys asked whether its ✕ was there and then pressed it. On a busy machine it could go in between. `heldReward` (e2e/dsl.ts) stops the notice's timer in the turn that sees it, and `Journey.dismissReward` presses the ✕. Every such place comes through them now, and so do ten that read its place or its words first. `article-sections.spec.ts` keeps two looks of its own, which another change of that file mends. In two journeys the claim is stronger for it: "the showing notice yields to the executing move" and "an open theater holds the notice already showing" could both be true because 4.8 s had passed. `harness-reward.spec.ts` holds the helper in a browser; `tests/reward_look.test.mjs` refuses a journey that looks for itself.
+
+**The sign-in's note.** `tests/signin_return.test.mjs` waited 30 ms for a lock granted after 5. With the lock 60 ms late, nine of its cases were red on a correct app. It waits for the note to be counted now, at most 5 s, and a new case has the lock 80 ms late.
+
+**The map's pulse.** The pulses were already measured against the frames the browser drew (v1.421.0). Left was the jitter test, which took a pulse's start from the first frame drawn of it: a machine that stood still for 0.2 s there made the third pulse late. It reads the pulse's own start now, and its bound is 0.05 s instead of 0.15.
+
+**The clip verifier.** Its deadline test slept 0.15 s against a limit of 0.1 s of the machine's clock, which could pass before the first check began. The check moves the verifier's clock itself now. Its pace test read each start in the request; it reads what the pacer gave out, and holds the first request until a second runs beside it, so "never two at once" cannot pass as "at most two".
+
+**Folders left behind.** `card_carry_build.py`, `redirect_targets_test.py` and `ci_local.test.mjs` made 21, 13 and 7 temporary folders per run and cleared none. The Python files take theirs from `tests/_scratch_folder.py`, which clears them when the file ends; the third clears its own in an `after` hook. 12, 12 and 9 tests, as before.
+
+## v1.424.4 — A practice card that has been shown stays (24 Dec 2026)
+
+New cards come by what they add to winning (v1.340.0), and that price is worked out in slices after the page has drawn. Until now the page opened on a card of the order it had without the price, and a moment later the priced order's first card took its place. A new player read a question and it went away, on every first visit.
+
+**The first card needs one price of about five.** The order asks for a price before any new card, and again after each place, as if the cards before it were learned. The first place hangs on the first of these alone. So the page waits for that one, under the empty frame it shows anyway, and opens the right card at once. The later places come by the same price until theirs are in (`value.status` "first", `neural/src/practice-queue.src.js`).
+
+**Nothing replaces a card that is on the screen.** When the rest of the price lands, the open place stays, with its cards and moves as they are, and the priced places follow it (`ngGameplanKeep`, `neural/src/gameplan-debt.src.js`). The same holds for the place of cards without a position, and when the first price is not in after the frame's 3 seconds, or the planner itself comes later: the card of the order without a price opens, and it stays.
+
+**The page opens the plan's first place, and that is what is due.** The plan has always put what is due before anything new. The page's list did not: it put every place asked for its moves before the others, so a day with cards due could open on new moves, and the due cards came at the end of the day (a loop that added those places first; the comment above it said "where the plan puts it"). The list now keeps the plan's order (`ngMasterPlanOf`, `neural/src/master-list.src.js`). At a place its cards and moves, due and new, are mixed as before. What is due stands in an order no price changes, so its card opens at once and is always the right one; only a day of new things alone waits for the first price.
+
+**The price is not started again by every plan.** Each plan the page made while the price was being worked out threw away the solve in hand and began again, the press on practice among them. A walk under way for the same knowledge now goes on.
+
+**What the wait costs.** From the press on Practice to the first card, in seconds, median of five; the press comes half a second after the drawer opens, which is when the pricing starts, so this is close to the longest wait there is. Nothing due, a new player / one who holds 200 moves:
+
+| | first card, before | first card, now | the card that stays, before | the card that stays, now |
+|---|---|---|---|---|
+| computer | 0.12 / 0.12 | 0.11 / 0.13 | 0.12 / 0.12 | 0.11 / 0.13 |
+| phone, processor 4 times slower | 0.38 / 0.44 | 1.27 / 1.48 | 3.1 / 3.5 | 1.27 / 1.48 |
+| phone, 6 times slower | 0.58 / 0.62 | 2.16 / 2.63 | 4.9 / 5.2 | 2.16 / 2.63 |
+
+With something due nothing waits (0.44 and 0.61 s on the two phones, as before). The 3 seconds of the frame ran out in none of the 45 runs. So no test met that moment either: with the card that opens then taken out, all of them stayed green, a gap until v1.424.6, whose test holds the price back past the 3 seconds (`practice-card-frame.spec.ts`, 10). A shorter limit would show a slow phone a card sooner, and it could be the wrong first one again.
+
+**What due first changes over time.** Simulated players in pairs, the old order against this one, with the same luck, forgetting included. For one who answers all 20 of the day nothing changes (30 pairs, 90 days, the same to the last card): the order only decides what is left out. For one who stops after 8 of 20 the day goes to what is due first. After 90 days (120 pairs, 95% ranges) he has started 1.2 fewer new things of 134 (0.3 to 2.2) and so remembers 1.1 fewer of 130 (0.1 to 2.0); the share he still remembers is the same 97%, and so is the chance of winning. His first stripe comes 8 days sooner, on day 181 instead of 189 (40 pairs, 2 to 13 days).
+
+**Tests.** `tests/plan_first_price.test.mjs` (new): players drawn at random, newcomers and players back with something due, gi and no-gi; the page opens the plan's first place, which owes something whenever anything is due and is the whole price's first place, and behind a shown place the day holds no card twice, everything owed, and as much as the whole price asks, less only the new moves it would have added at the shown place itself (1 to 4 of them, in 6 of 217 landings; "Keep practising" then deals the next round). `practice-card-frame.spec.ts` logs every card shown since the press, and there is one; `plan-start-standing.spec.ts` has the planner that comes later than the frame. The claims that a landing replaces the open card are gone with the rule; what they held besides, the keys, the focus and the frame, is read on the card that stays.
+
 ## v1.424.5 — Four small faults: the ruleset changed in mid-session, a press with no time stamp, a class kept twice, a sign-in's note used up (24 Dec 2026)
 
 **1. Gi changed to no-gi in mid-session.** A session under way keeps the plan it was made with, so it could hold moves the other ruleset does not deal (39 moves at 26 seats are dealt in gi alone). A place that owed only such moves had no "Guess the moves" card to open and still counted as owing them: the › before it was lit and did nothing, and with every card answered the day never ended. Two places asked the question, each by itself; one function answers it now (`_moveOwed`, `neural/src/app.src.jsx`): not answered today, and dealt at its seat in the ruleset played now. The rows are not touched: back in gi the moves are asked again.
 
 **2. A press with no time stamp.** A list or a bar redrawn under a press takes no press for 400 ms, by the clock and by the press's own stamp against the stamp of the event that drew it. An event stamped 0 that drew it stood 0 ms from every later one stamped 0, so such presses were refused for good. Both stamps must be there to be compared (`_held`).
 
-**3. A class kept twice from two tabs.** A shared class open in two tabs, saved in the first: the second still offered it, and Save there made a second list. Two ways led there. With both tabs signed in, the second had not read what the first wrote: Save writes what this tab holds first, which brings the other tab's lists in, and then asks the lists (`saveSharedList`). And a guest's tab hears of no sign-in made in another tab, because it loads no sign-in code: its Save went into the guest's copy, which joins the account later, as a second list. Now Save asks whether this browser holds a session (one key of its storage), and only then signs this tab in and keeps the class in the account after its first pull (`_saveClass`). A sign-in that fails, was ended since, or does not answer in 5 seconds: the class is kept in this browser, once, as before; and so it is when the account is reached but its lists cannot be read. Lists saved twice before this are left as they are.
+**3. A class kept twice from two tabs, and a Save that loses none.** A shared class open in two tabs, saved in the first: the second still offered it, and Save there made a second list. Two ways led there. With both tabs signed in, the second had not read what the first wrote: Save writes what this tab holds first, which brings the other tab's lists in, and then asks the lists (`saveSharedList`): one of exactly these techniques is the class, whatever the record of answered links says. And a guest's tab hears of no sign-in made in another tab, because it loads no sign-in code: its Save went into the guest's copy, which joins the account later, as a second list. Now Save asks whether this browser holds a session (one key of its storage), and only then signs this tab in and keeps the class in the account after its first pull (`_saveClass`).
 
-**4. A sign-in's note used up by the wrong tab.** Save on a class can send a guest to a sign-up whose confirmation comes by mail. The first tab that hears of it takes the note that says what to keep; if that was the asking tab, by then on another page, nobody kept the class and nobody said so. A tab that cannot keep the class leaves the note, uncounted, to the tab that can (`_signinCompleted`). Every other note is spent as before.
+That sign-in replaces the app's instance, so what was asked must outlive it. A class asked for is owed by the TAB until it is kept or refused (`_keepClass`; `owed`, on the progress host): by its code, which is the whole class, so it needs neither the page of its link nor an offer on screen, and every look asks the instance that is live now. A graph that comes late, a sign-out in another tab and a page that stopped and was tried again lose nothing; "Not for me" ends it at any moment; three quick presses are one Save. A sign-in that fails, was ended since or does not answer in 5 seconds: kept in this browser, once, as before; the account reached and its lists not: kept in the account's copy in this browser, after 5 seconds. A page closed in the middle of that wait keeps the class in the copy the tab has, as a Save did before it waited (`_csArmHide`). A storage that refuses a write is found out before anything changes over, and the class is kept in the tab as before.
+
+**4. A class asked for at the door and never kept.** A guest's Save asks for a free account, and the sign-in's note says what to keep. It was kept only where the page was still the class's link: with a link in an article followed first, or a sign-up's confirmation heard by a tab on another page, the note was spent, nothing was kept and nothing was said. The tab that hears the sign-in keeps the class now, wherever it stands, from the code in the note. With no lists from the account it keeps nothing, as before: the class stays on offer, on any page, and is kept if they come after all. A class kept by hand leaves the note, as a refused one did, so no later sign-in brings back a list deleted since.
 
 **5. The held hand.** The comment above `_handHeld` said "up to 800 ms": that is one hold. With the card, the article and the film all late, two in a row came to 1,487 ms, and to 1,549 on a computer slowed six times. A mutant that nothing had killed, a map left deaf after a press inside the hold, has a row and a test now.
 
-**Not mended here.** While the sign-in of 3 is under way (its code is loaded by the press), Save shows nothing for that moment.
+**Not mended here.** While the sign-in of 3 is under way (its code is loaded by the press), Save shows nothing for that moment. A page closed in the instant after the tab has changed over and before the app's graph is in keeps nothing, and leaves no empty list; the link offers the class again. A Save pressed by hand in an account, before that account's lists have come for the first time, can still make a second list of a class it holds from another device.
 
-**Tests.** `tests/master_cloze.test.mjs`, `tests/press_hold.test.mjs`, `tests/list_door.test.mjs` 8, 8b, 8c and 9 (two tabs with one storage, each writing 0.4 s after a change, as for a player); `e2e/journeys/card-faults.spec.ts` ("gi changed to no-gi in mid-session"), `e2e/journeys/list-door.spec.ts` 14. All red on the app before.
+**Tests.** `tests/master_cloze.test.mjs`, `tests/press_hold.test.mjs`, `tests/list_door.test.mjs` 6 to 14 (two tabs with one storage, each writing 0.4 s after a change, as for a player); `e2e/journeys/card-faults.spec.ts` ("gi changed to no-gi in mid-session"), `e2e/journeys/list-door.spec.ts` 14 and 15. Red on the app before, each at its own claim: the unit cases, the ruleset's journey (the same walk, card for card, and no end card) and 14.
 
 ## v1.424.6 — The tests' `pick()` freezes the hand when it scrolls, as a wheel or a finger does (24 Dec 2026)
 
 An untouched hand sorts itself once, when its win chances land from a worker, 2.6 to 3.1 s after the hand on a GitHub runner. `pick()` (`e2e/dsl.ts`, 51 files of `e2e/journeys`) scrolls to a card and presses it; the browser's own scroll does not touch the hand, so a sort could fall between the two and carry the card out of the row. One shard of the PR before was red by it: the press was measured on the page's index beside the row. A player's scroll touches the hand, so `pick()` now does too, and that test's wait for the sorted hand, v1.424.0's first cure, is gone: on a machine so slow that the solver reached its own limit, the wait was itself red. The app is unchanged.
+
+The same wait went into one test that kept the hand's cards too early. `e2e/journeys/article-sections.spec.ts` ("choices precede section cards") takes the cards when the article is ready and asks at the end for the same elements in the same order, so a hand that sorted itself in between read as a hand built again. It now takes them once the line says "Sorted by win chance", or "Win chance unavailable", after which a hand sorts itself no more; what it asks at the end is as strict as before.
 
 ## v1.424.7 — A press just after the hand sorted itself plays nothing (24 Dec 2026)
 

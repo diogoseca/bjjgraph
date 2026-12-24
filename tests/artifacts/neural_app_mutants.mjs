@@ -9,34 +9,37 @@
 // NON-KILLS, not coverage (H139 / ORCH-377): noahead-exchange-1440 and -390 both pass on green
 // unmutated baselines. Reading-view exchanges use frameExecution; these journeys do not exercise
 // the map-view `ahead` prediction. Keep their receipts and report both limits in the counts.
-// NON-KILL, not coverage (PR #320's review, CAM2540), A/B'd against dev ae3c8c347's own bundle served in place of
-// the branch's: d355-flight-lift-ungated survives on dev as well. It predates v1.237.0, and dual-pair:565 no longer
-// sees it (recorded in that spec; a follow-up). reading-band-lift-restored, the one the directed arrival caused, is
-// retired below with its source-level pin.
+// A ROW THAT MATCHES NOTHING, OR IS RED AT SOMEBODY ELSE'S WORDS, IS NO CONTROL (v1.424.3). 87 of 282 rows matched nothing in the bundle of
+// the day, most of them because the minifier had renamed a local. Now a row's locals stand for any name (_minified_edit.mjs), and
+// tests/neural_app_mutants.test.mjs builds the bundle and fails when a row does not match exactly one place. And a claim is looked for in
+// what the failing assertion says itself (`ownWords`): Playwright prints the source lines around it too, where its neighbours' messages stand.
+// Removed then, each because its claim is gone:
+//   d355-flight-lift-ungated: recorded as surviving since PR #320 (dual-pair.spec.ts says so where it no longer sees it); the lift itself is
+//     d355-flight-lift-lost's, flight-lift-fixed-margin's and flight-lift-tracking-lost's.
+//   concept-fit-reveal-lost: a Principle's clip plays over the drawer since v1.281.0, no portrait grows inside it; the theater's rules are
+//     video-viewer.spec.ts's. (Its target had come to match the opening's own transitionend, another thing altogether.)
+//   tap-unsuppress-lost-roll, tap-unsuppress-lost-index: their journeys went with v1.294.0 (one press on the bare map closes the page whole);
+//     what that press does is map-press-closes-page.spec.ts's.
+// Removed after every row was run on GitHub (24 Dec 2026), each because no journey sees it:
+//   noahead-exchange-1440, noahead-exchange-390: recorded non-kills since D-350b; a reading-view exchange frames through the reader's
+//     frameExecution, and no journey runs a map-view one.
+//   ask-fit-late: a recorded non-kill since v1.253.0: the tease spans the choices row, and no authored question is long enough to wrap there.
+//   noprelift-url-arrival, d355-flight-lift-lost, flight-lift-fixed-margin, flight-lift-tracking-lost: a page's arrival was the flight they
+//     broke, and v1.422.0's opening frames the place itself and lifts nothing. All 24 cases of camera-continuity stay green under each, and so do
+//     pane-camera, dual-pair and landing-reveal under the three of the lift. The claim they stood for is open-lands-low-page's now.
+//   noride-roll-start: the same; open-lands-low-roll has its claim, noride-restart its edit.
+//   slowclear: its journey went with the map view (v1.253.0); a band that shrinks under the node is camera_motion.test.mjs's, "THE LIFT".
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { createHash } from 'node:crypto'
 import { spawnSync } from 'node:child_process'
 import { Script } from 'node:vm'
+import { edit } from './_minified_edit.mjs'
 
 const root = resolve(import.meta.dirname, '../..')
-const app = process.env.NEURAL_MUTANT_APP, config = process.env.NEURAL_MUTANT_CONFIG, out = process.env.NEURAL_MUTANT_OUT
-if (!app || !config || !out) throw Error('Name the served app, private config and evidence directory')
-const original = readFileSync(app), source = original.toString()
-// D-370: optional NEURAL_MUTANT_CSS, the served neural.css, for controls whose claim is an eager stylesheet rule.
-const cssPath = process.env.NEURAL_MUTANT_CSS, cssOriginal = cssPath ? readFileSync(cssPath) : null
-// [name, spec, grep, [[minified target, replacement]...], claim: message text or the asserting line, css edits?]
-// #354's review (finding 2), v1.253.0: a static replay against the served bundle found rows whose targets were gone. Nine moved with
-// this PR's edits (rounds 5 to 7; the minifier renames locals as code shifts) and are retargeted or retired here: d352-book-rehold (retired with its journey), d370-late-film-unheld-390/-1440,
-// film-suggest-node-lost, film-suggest-kind-lost, film-none-close-back, ask-fit-late, d354-held-hand-no-value, u35-watch-in-question.
-// FIFTEEN WERE ALREADY STALE ON DEV (the minifier renamed their locals; replayed against dev's own bundle, built from origin/dev):
-// reward-hold-lost, d338-saved-focus-layer-read, d351-hand-hold-removed, d354-pane-follow-lag, d370-band-186-in-catch,
-// u16-band-restoration-lost, slowclear, d355-flight-lift-ungated, d355-flight-lift-lost, flight-lift-fixed-margin,
-// flight-lift-tracking-lost, concept-fit-reveal-lost, u47-question-tap-dead, u47-desktop-offer-lost, reading-intent-blocks-digit.
-// They are left as they were, recorded, not counted as coverage until someone retargets them.
-// v1.255.1 (the dossier retired): the minifier renamed locals in four rows' functions; noahead-exchange-1440/-390, ask-fit-late
-// and film-none-close-back are retargeted (f -> m), and replay against the served bundle as before.
-const controls = [
+// [name, spec, grep, [[minified target, replacement]...], claim: words of the failing assertion's own message, css edits?]
+// A target's locals are whatever the minifier calls them (_minified_edit.mjs); a stylesheet's targets are its bytes.
+export const controls = [
   // OPENC (v1.422.0): the opening comes once and turns about its place. (What needs no browser: those in the header of
   // tests/camera_opening.test.mjs. By hand, in reader.js: the first article's line without its opacity 0 → WORDS.)
   ['open-board-not-held', 'opening-once.spec.ts', 'the front page, phone a slow reader',
@@ -46,15 +49,15 @@ const controls = [
   ['open-question-not-waited', 'opening-once.spec.ts', 'place.s own page, phone a slow question',
     [['readerReady==="true"&&!r||', 'readerReady==="true"||']], 'ONCE'],
   ['open-glide-as-long-as-the-zoom', 'opening-once.spec.ts', 'the front page, phone the hand, the film and the article come once',
-    [['let T=r((i-t.pick)/qi)', 'let T=r((i-t.pick)/us)']], 'TURN'],
+    [['let T=r((i-t.pick)/qi),O=n+T*(g.l-n),N=Math.exp(o+(O-o)*Tr((i-t.pick)/us,', 'let T=r((i-t.pick)/us),O=n+T*(g.l-n),N=Math.exp(o+(O-o)*Tr((i-t.pick)/us,']], 'TURN'],
   ['open-named-at-the-end', 'opening-once.spec.ts', 'place.s own page, phone the hand, the film and the article come once',
-    [['t.url&&(t.pick=i,this._arriveLabelT=i+qi)', 't.url&&(t.pick=i,this._arriveLabelT=i+us)']], 'SOON'],
+    [['t.url&&(t.pick=i,this._arriveLabelT=i+qi)', 't.url&&(t.pick=i,this._arriveLabelT=i+2.4)']], 'SOON'],   // (2.4: the whole zoom)
   ['open-film-asked-late', 'opening-once.spec.ts', 'place.s own page, phone EARLY',
     [['this._refPage=!1,this.ngContentFor(this.nodes[s.idx]))', 'this._refPage=!1)']], 'did not wait for the reader'],
   ['open-reduced-motion-flies', 'opening-once.spec.ts', 'place.s own page, phone reduced motion',
     [['if(this._reducedMotion()){if(t.restart?', 'if(this._reducedMotion()&&t.restart){if(t.restart?']], 'CALM'],
   ['open-moves-named-in-the-glide', 'opening-once.spec.ts', 'a submission.s own page, computer Attacker',
-    [['r&&(G=[]),t.textBaseline', 't.textBaseline']], 'TURN'],
+    [['r&&(G=[]),t.textBaseline', 't.textBaseline']], 'QUIET: until the map names the place it writes no other name'],
   ['open-submission-landing-ends-it', 'opening-once.spec.ts', 'a submission.s own page, phone late choices',
     [['x&&(x.mine=!0),this.enterLand(t,e,s)', 'this.enterLand(t,e,s)']], 'the opening is still on'],
   // (v1.422.0, the reader's second look) an answer to a question nobody has seen; the section's focus, asked for while its heading was hidden
@@ -96,7 +99,7 @@ const controls = [
     'the newly backfilled question exists behind Watch'],
   // D-326: the notice keeps showing while the move executes.
   ['reward-hold-lost', 'roll-execution.spec.ts', 'reward notice yields',
-    [['this.holdChallengeReward&&this.holdChallengeReward(),', ''], ['if(this._execution||this.__ngDestroyed)return;', 'if(this.__ngDestroyed)return;']],
+    [['this.holdChallengeReward&&this.holdChallengeReward(),', ''], ['showNextChallengeReward(){if(this._execution||', 'showNextChallengeReward(){if(']],
     'the showing notice yields to the executing move'],
   // A calm reading catch's lease window: an escape picked inside it re-zooms again.
   ['calm-catch-window-lost', 'camera-continuity.spec.ts', '1440px camera continuity.*an escape: the catch keeps its own framing',
@@ -107,7 +110,7 @@ const controls = [
     'an escape picked inside the window keeps the catch framing to the landing'],
   // The intro's handover starts a fresh roll over a board staged during it (a shared-list read).
   ['intro-overrides-stage', 'defending-arrivals.spec.ts', 'a shared list link opens its defending item',
-    [['this._refPage||this._staged!=null||this.startRoll(t)', 'this._refPage||this.startRoll(t)']], 'the other read role must be a reachable drawn canvas half'],
+    [['this._refPage||this._staged!=null||this.startRoll(e,!0)', 'this._refPage||this.startRoll(e,!0)']], 'the other read role must be a reachable drawn canvas half'],
   // D-338: a saved Focus is read again by the layer seam (its reading* overrides hide the card).
   ['d338-saved-focus-layer-read', 'reading-mode.spec.ts', 'reading perspectives and Back retain canonical content without gameplay$',
     [['let t=vt[e];return!t||this.get(t,!0)!==!1', 'let t=vt[e];return!t||this.get(this.get("readingFocus",!1)?"reading"+t.slice(4):t,!0)!==!1']],
@@ -125,37 +128,31 @@ const controls = [
   // mid-load publishes it pinned instead of holding it; and N1, the hand's half of D-351's hold.
   // d352-book-rehold RETIRED in v1.253.0 (#354's review, finding 2): the article-away hold it removed and its journey went with U114 a.
   ['d351-hand-hold-removed', 'article-sections.spec.ts', 'D-351: an exchange whose article lands late',
-    [['p==null||p.toggleAttribute("data-reader-pending",a>0);return d&&a<=0', 'p==null||p.toggleAttribute("data-reader-pending",!1);return d&&a<=0']], 'the new hand is shown once, at its final place'],
+    [['h?.toggleAttribute("data-reader-pending",a>0);return l&&a<=0', 'h?.toggleAttribute("data-reader-pending",!1);return l&&a<=0']], 'the new hand is shown once, at its final place'],
   // D-354 (Delta 8, B1): parts the reader adopted follow the pane's slide in the same frame.
   ['d354-pane-follow-lag', 'pane-keyboard.spec.ts', 'D-354: the landing deck and its arrows follow the pane',
-    [[',this.uiShift!==s&&((r=this._reader)==null||r.layoutNow())', '']], 'the card and its arrows follow the pane in the same frame'],
+    [[',this.uiShift!==s&&this._reader?.layoutNow()', '']], 'the card and its arrows follow the pane in the same frame'],
   // D-354 (H95, H97): REAL BREAK from D-351. A hand the reader held starts its Win chance when it publishes.
   ['d354-held-hand-no-value', 'article-sections.spec.ts', 'D-354: a hand the reader held starts its Win chance',
-    [['return l&&o<=0&&this._ensureGameValues(),o}_readerGraded(){', 'return o}_readerGraded(){']], 'the Win chance starts in the frame the held hand publishes'],
+    [['return l&&a<=0&&this._ensureGameValues(),this._readerAway&&', 'return this._readerAway&&']], 'the Win chance starts in the frame the held hand publishes'],
   // RETIRED (D-368, layout C): d354-play-film-left-home; the game film never enters the Videos slot.
   // D-354 N3: the film's only remover ends the reader's media-home observation.
   ['d354-removed-film-observed', 'defending-landing.spec.ts', 'D-354 N3: a removed film',
-    [['._ngRO.disconnect(),(e=this._reader)==null||e.resize.unobserve(this._landFilmEl);try{', '._ngRO.disconnect();try{']], 'the removed film is no longer observed by the reader'],
-  // D-350b: the header's ZERO-overlap mutants (v1.219.0's noprelift / noahead), scripted so the frame filter is
-  // shown not to carry their kills. noprelift: the arrival and the URL intro make no room for the rows.
-  // RETIRED (v1.237.0): noprelift-roll-start. The roll start is the directed arrival now (`_openingPose`), which
-  // never asks `_liftForLanding`; its own mutants are in opening-camera.spec.ts's header. Its ZERO-overlap
-  // claim is scripted again by noride-roll-start (PR #320's review): the board does not ride, so the rows
-  // stand at their settled place under the node the arrival is still holding.
-  ['noride-roll-start', 'camera-continuity.spec.ts', '390px camera continuity.*roll start: the intro and the staged arrival',
-    [['this._openStamp(String(Math.round(r*1e4)/1e4),o.toFixed(2)+"px")', 'this._openStamp(String(Math.round(r*1e4)/1e4),"0px")']], 'ZERO overlap roll start @'],
-  ['noprelift-url-arrival', 'camera-continuity.spec.ts', 'camera continuity.*URL arrival: from the intro',
-    [['_liftForLanding(e,t){let s=this.nodes&&this.nodes[t];', '_liftForLanding(e,t){return e;let s=this.nodes&&this.nodes[t];']], 'ZERO overlap URL arrival @'],
-  // noahead: `_viewRect` ignores `ahead`, so a landing's band is not predicted before its rows mount.
-  ['noahead-exchange-1440', 'camera-continuity.spec.ts', '1440px camera continuity.*an exchange lands on a new current node',
-    [['e&&e.ahead!=null&&e.ahead!==!1&&(a=this._predictBottom(e.ahead),m=!0)', '!1&&(a=this._predictBottom(e.ahead),m=!0)']], 'ZERO overlap exchange @'],
-  ['noahead-exchange-390', 'camera-continuity.spec.ts', '390px camera continuity.*an exchange lands on a new current node',
-    [['e&&e.ahead!=null&&e.ahead!==!1&&(a=this._predictBottom(e.ahead),m=!0)', '!1&&(a=this._predictBottom(e.ahead),m=!0)']], 'ZERO overlap exchange @'],
+    [['._ngRO.disconnect(),this._reader?.resize.unobserve(this._landFilmEl);try{', '._ngRO.disconnect();try{']], 'the removed film is no longer observed by the reader'],
+  // THE BOARD NEVER LIES OVER THE NAMED PLACE (camera-continuity's ZERO overlap). Since v1.422.0 the opening itself puts the place where the
+  // band is, on a page's own address and on the front page alike: here it lands 90 px lower, on the rows.
+  ['open-lands-low-page', 'camera-continuity.spec.ts', '1440px camera continuity.*URL arrival: from the intro to the staged board at 720px',
+    [['let x={x:g.x,y:g.y,w:Math.exp(g.l)},', 'let x={x:g.x,y:g.y-90*Math.exp(g.l)/this.W,w:Math.exp(g.l)},']], 'ZERO overlap URL arrival @'],
+  ['open-lands-low-roll', 'camera-continuity.spec.ts', '390px camera continuity.*roll start: the intro and the staged arrival',
+    [['let x={x:g.x,y:g.y,w:Math.exp(g.l)},', 'let x={x:g.x,y:g.y-90*Math.exp(g.l)/this.W,w:Math.exp(g.l)},']], 'ZERO overlap roll start @'],
+  // The ride: the board comes up with its place. A first opening's board stands still since v1.422.0, so it is a restart's.
+  ['noride-restart', 'opening-camera.spec.ts', 'a restart \\(Book on\\) breathes out',
+    [['this._openStamp(String(Math.round(r*1e4)/1e4),o.toFixed(2)+"px")', 'this._openStamp(String(Math.round(r*1e4)/1e4),"0px")']], 'TRAVEL: the name never jumps'],
   // D-433 (2026-10-26): migrate only the phone ordering/short-band premises.
   // U16's account, card spacing, scrolled input, handoff and restoration controls remain.
   // Run at 1cf59ba38 (answerpts round 2): all six killed at the claims named here.
   ['d370-band-186-in-catch', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
-    [['this.W<=640?this._phoneCatch()?this.H<700?80:144:186:144', 'this.W<=640?186:144']], 'D-433 short live catch uses the smaller band'],
+    [['this.W<=640?this._phoneCatch()?this.H<700?80:144:186:Math.max(144,', 'this.W<=640?186:Math.max(144,']], 'D-433 short live catch uses the smaller band'],
   // RETIRED (v1.242.0): u16-account-hidden. Its claim, U16 b's account kept visible on the map during a
   // phone catch, went with the corner chip: owner U46 b put the account in the drawer as the badge, so no
   // account sits on the map to hide; D-433 now claims the same reserve against a raised share cue (SIDE-R2 M6).
@@ -166,7 +163,7 @@ const controls = [
   ['u16-scrolled-answer-inert', 'defending-landing.spec.ts', 'D-433: in a catch at 390x631',
     [["_mcAnswer(e,t,s,i,n,r,o){", "_mcAnswer(e,t,s,i,n,r,o){if(this._reader?.root.scrollTop>0&&this._mc?.surface===\"panic\")return;"]], 'the scrolled escape answer receives its real mouse click'],
   ['u16-band-restoration-lost', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
-    [['this.W<=640?this._phoneCatch()?this.H<700?80:144:186:144', 'this.W<=640?80:144']], 'the result transition restores the usual 186px band'],
+    [['this.W<=640?this._phoneCatch()?this.H<700?80:144:186:Math.max(144,', 'this.W<=640?80:Math.max(144,']], 'the result transition restores the usual 186px band'],
   ['u16-band-ends-at-pick', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
     [['this.isMobile()&&!!this._defensePressure&&this._layerOn("card")', 'this.isMobile()&&!!this._defensePressure&&this._landMode==="defense"&&this._layerOn("card")']],
     'at the pick the small band holds'],
@@ -179,33 +176,6 @@ const controls = [
     [['o&&!o.done&&a<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
   ['d370-late-film-unheld-1440', 'reading-media-placement.spec.ts', '1440px a film chunk landing after 2.6s',
     [['o&&!o.done&&a<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
-  // D-355: the band's soft hold engages only for a flight that reaches its lower edge (a URL arrival), never for one
-  // inside the band (a hover's re-aim), and it is what keeps the arrival clear of the Moves row.
-  // CLEAR_SEC (v1.219.0's hand mutant `slowclear`, scripted at APTS-CI2): the lift's edge takes 1 s and every flight
-  // at least 1.5 s, so a row turned back on stays over the node past CLEAR_SEC.
-  ['slowclear', 'camera-continuity.spec.ts', '1440px camera continuity.*CLEAR_SEC: a card the player turns back on',
-    [['x.t=Math.min(1,x.t+e/Cn)', 'x.t=Math.min(1,x.t+e/1)'],
-     ['A=Math.max(t.dur?t.dur(L):Math.max(.6,Math.min(1.4,.5+.25*L))', 'A=Math.max(1.5,t.dur?t.dur(L):Math.max(.6,Math.min(1.4,.5+.25*L))']], 'CLEAR_SEC a row turned on'],
-  ['d355-flight-lift-ungated', 'dual-pair.spec.ts', 'hovering any pair names it once',
-    [['active:!m.band||!!(b!=null&&b.band)', 'active:!0']], 'and the role moved below it'],
-  ['d355-flight-lift-lost', 'camera-continuity.spec.ts', '1440px camera continuity.*URL arrival: from the intro',
-    [['(!m.band||b)&&(c.lift=', '!m.band&&(c.lift=']], 'URL arrival @'],
-  // ORCH-382 / H140-H144: the old 30px gate engages after contact; activating the subject only
-  // when its gate opens starts the spring too late. Both fail the unchanged ZERO-overlap pin.
-  // Historical NON-KILL at 1440x900 on v1.242.0 (110bbb1f4). SIDE-R3 N7 restores the kill at
-  // 1440x720, with the drawer's actual 74px inset and band 74..218: the fixed gate puts the label's
-  // bottom at 235.82 against rows at 234 (required <232). The same ZERO-overlap assertion stays.
-  ['flight-lift-fixed-margin', 'camera-continuity.spec.ts', '1440px camera continuity.*URL arrival: from the intro',
-    [['b.band=(this.H||800)/2+(this.camFocus.y-this.cam.cy)*(this.W||1200)/this.cam.vw+y+Ct>m.bottom', 'b.band=(this.H||800)/2+(this.pairMid(_).y-this.cam.cy)*(this.W||1200)/this.cam.vw+30>m.bottom']], 'ZERO overlap URL arrival @'],
-  ['flight-lift-tracking-lost', 'camera-continuity.spec.ts', '1440px camera continuity.*URL arrival: from the intro',
-    [['(!m.band||b)&&(c.lift=', '(!m.band||b!=null&&b.band)&&(c.lift=']], 'ZERO overlap URL arrival @'],
-  // D-371 / H136-H138: the initial animation frame can precede the portrait's final height. Removing only
-  // its transition-end reveal reproduces the card extending below the Learning pane at 1440px.
-  // Historical NON-KILL at 1440x900 on v1.242.0 (110bbb1f4): its taller drawer let the first portrait
-  // frame fit. SIDE-R3 N7 restores the kill at 1440x700: without the transition-end reveal, the
-  // unchanged portrait-and-close-button fit assertion fails. Both controls have green baselines.
-  ['concept-fit-reveal-lost', 'concepts-surface.spec.ts', 'principle film study.*1440px',
-    [['e.addEventListener("transitionend",_)', 'void 0']], 'the expanded portrait and its close button fit inside the reading pane'],
   // U47 d (owner, 2026-10-27): a landing asks with its question alone; "Answer for Points", or a tap on the
   // question, shows today's card for the rest of the landing. Each control dies at one covered-card claim.
   ['u47-arrives-shown', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(390\\)',
@@ -232,7 +202,7 @@ const controls = [
   // U52 b: the take-up lays the reader out at once (the card leaves the quiet line's width); deferred, the first
   // queued layout moves the answers that already painted.
   ['u52b-take-up-layout-deferred', 'reading-navigation.spec.ts', 'the first queued reader layout cannot move a published answer',
-    [['this._updateLandDeck(),(r=this._reader)==null||r.layoutNow(),this._dockLandCard(e)', 'this._updateLandDeck(),this._dockLandCard(e)']], 'the first queued layout moves no published answer'],
+    [['this._armPagedLandClock()),this._updateLandDeck(),this._reader?.layoutNow(),this._dockLandCard(t)', 'this._armPagedLandClock()),this._updateLandDeck(),this._dockLandCard(t)']], 'the first queued layout moves no published answer'],
   // APTS-R4 (1): a short phone trims the asking line to ONE line, so the link is on screen at arrival at 390x631.
   ['u52b-short-phone-two-lines', 'covered-card.spec.ts', 'U52 b at 390x631 Answer for Points is on screen at arrival \\(short question\\)',
     [['let i=(this.isMobile()&&innerHeight>=700?2:1)*parseFloat(', 'let i=2*parseFloat(']], 'U52 b at 390x631 Answer for Points is on screen and hit-testable at arrival'],
@@ -252,7 +222,7 @@ const controls = [
   ['u47-asking-answers-laid-out', 'covered-card.spec.ts', 'U35 D-433.*1440x900', [],
     'U47 d the asking card collapses its answer block', [['[data-land-ask] [data-land-count],[data-land-ask] [data-land-q]>[inert]{display:none!important}', '[data-land-ask] [data-land-count]{display:none!important}']]],
   ['u47-reveal-scroll-writer', 'covered-card.spec.ts', 'U35 D-433.*390x844',
-    [['i.inert=!1,this.fx("land_q_taken_up"', 'i.inert=!1,e.scrollIntoView(),this.fx("land_q_taken_up"']], 'D-433 no automatic scroll writer through Answer for Points'],
+    [['let s=t.querySelector("[data-land-q]");s.firstElementChild.textContent=e.card.q;let i=s.lastElementChild;i.inert=!1,', 'let s=t.querySelector("[data-land-q]");s.firstElementChild.textContent=e.card.q;let i=s.lastElementChild;i.inert=!1,t.scrollIntoView(),']], 'D-433 no automatic scroll writer through Answer for Points'],
   // U47 d: a reading gesture (a phone scrolls the reader to reach it) must not decline an asking question.
   ['u47-reading-declines-asking', 'covered-card.spec.ts', 'U47 d tapping the question itself shows the card.*\\(390\\)',
     [['(t&&this._landAsk||(s.answered=!0', '((s.answered=!0']], 'U47 d: scrolling to an asking question does not decline it'],
@@ -262,14 +232,14 @@ const controls = [
     [['if(!n.paged&&!r){this._landPending=!0;let', 'if(!n.paged&&!r){this._landPending=!this._landAsk;let']], 'beat "land_q_ignored" emitted'],
   // U47 d review (2026-10-28): the fix list's controls, each killed at the claim its fix added.
   ['u47-double-tap-answers', 'covered-card.spec.ts', 'U47 d a double tap on Answer for Points grades nothing \\(touch, 180 ms\\)',
-    [['_landTapGuard(e){var t;return(e==="land"||e==="panic")&&', '_landTapGuard(e){var t;return!1&&(e==="land"||e==="panic")&&']], 'a double tap on Answer for Points grades nothing'],
+    [['_landTapGuard(t){return(t==="land"||t==="panic")&&', '_landTapGuard(t){return!1&&(t==="land"||t==="panic")&&']], 'a double tap on Answer for Points grades nothing'],
   ['u47-double-click-answers', 'covered-card.spec.ts', 'U47 d a double click on Answer for Points grades nothing \\(390 landing\\)',
-    [['_landTapGuard(e){var t;return(e==="land"||e==="panic")&&', '_landTapGuard(e){var t;return!1&&(e==="land"||e==="panic")&&']], 'a double click on Answer for Points grades nothing'],
+    [['_landTapGuard(t){return(t==="land"||t==="panic")&&', '_landTapGuard(t){return!1&&(t==="land"||t==="panic")&&']], 'a double click on Answer for Points grades nothing'],
   ['u47-catch-double-click-answers', 'covered-card.spec.ts', "U47 d a double click on the catch's Answer for Points",
-    [['_landTapGuard(e){var t;return(e==="land"||e==="panic")&&', '_landTapGuard(e){var t;return!1&&(e==="land"||e==="panic")&&']], "a double click on the catch's Answer for Points grades nothing"],
+    [['_landTapGuard(t){return(t==="land"||t==="panic")&&', '_landTapGuard(t){return!1&&(t==="land"||t==="panic")&&']], "a double click on the catch's Answer for Points grades nothing"],
   // The review's repro: every "reading" decline exempted while asking, so a link spared the question.
   ['u47-link-spares-asking', 'covered-card.spec.ts', 'U47 d following an article link declines an asking question',
-    [['(t&&this._landAsk||(s.answered=!0', '(e==="reading"&&this._landAsk||(s.answered=!0']], 'following an article link declines the asking question (reason reading), as on dev'],
+    [['_declineLandQ(t,e){let s=this._landQ;this._disarmLandClock(),!(!s||s.answered||!this._landPending)&&(e&&this._landAsk||(s.answered=!0', '_declineLandQ(t,e){let s=this._landQ;this._disarmLandClock(),!(!s||s.answered||!this._landPending)&&(t==="reading"&&this._landAsk||(s.answered=!0']], 'following an article link declines the asking question (reason reading), as on dev'],
   // The branch's reveal that played a reading arrival ("as it already works" says it must not).
   ['u47-arrival-plays-on-take-up', 'reading-contract.spec.ts', '1366px a real landing-card answer starts the dormant game once',
     [['this._readerIntent?this._reader&&(this._reader.interacting=!1):(', '!1?this._reader&&(this._reader.interacting=!1):(']], 'Answer for Points leaves a reading arrival dormant, with no clock'],
@@ -280,17 +250,17 @@ const controls = [
   ['u47-hover-latch-lost', 'landing-card.spec.ts', 'no clock before Answer for Points',
     [['["pointerdown","pointermove","keydown"]', '["pointerdown","keydown"]']], 'one hover engages'],
   ['u36-motion-listener-lost', 'defending-landing.spec.ts', 'reduced motion keeps a static cue',
-    [['(e=this._motionQuery)==null||e.addEventListener("change",this._motionChanged)', '(e=this._motionQuery)==null||0']], 'the media-change listener acted, with no frame pumped'],
+    [['this._motionQuery?.addEventListener("change",this._motionChanged)', 'void 0']], 'the media-change listener acted, with no frame pumped'],
   ['u35-watch-in-question', 'covered-card.spec.ts', 'U35 every question builder segregates technique media',
     [['if(c.appendChild(p),this._landQ=d', 'if(c.appendChild(p),c.insertAdjacentHTML("beforeend","<button data-choice-watch>Watch technique</button>"),this._landQ=d']], 'U35 question surfaces contain no media/watch controls'],
   // REAL BREAK inherited from bfdfad39d: a reading arrival has intent=true and a live hand. Restoring that
   // gate leaves plain digits dead although the same card plays by mouse (H138 video-cards cross).
   ['reading-intent-blocks-digit', 'submission-choices.spec.ts', 'triangle defender',
-    [['if(p&&!((u=this._reader)!=null&&u.interacting))', 'if(p&&!this._reader?.intent&&!((u=this._reader)!=null&&u.interacting))']],
+    [['if(d&&!this._reader?.interacting)', 'if(d&&!this._reader?.intent&&!this._reader?.interacting)']],
     '...and the chosen escape stays on the table'],
   // U109 b (owner, 2026-11-09): the no-video card's ask is the Feedback form about the shown move, reported as a video.
   ['film-suggest-unwired', 'film-suggest.spec.ts', 'about that move at 1440',
-    [['(u=o.querySelector("[data-film-suggest]"))==null||u.addEventListener', '(u=o.querySelector("[data-film-suggest-off]"))==null||u.addEventListener']],
+    [['a.querySelector("[data-film-suggest]")?.addEventListener', 'a.querySelector("[data-film-suggest-off]")?.addEventListener']],
     'Suggest a video opens Feedback'],
   ['film-suggest-node-lost', 'film-suggest.spec.ts', 'about that move at 1440',
     [['f.stopPropagation(),this.openFeedback(a,o._ngMediaRole)});let d=o.querySelector(".ng-cliprow")', 'f.stopPropagation(),this.openFeedback()});let d=o.querySelector(".ng-cliprow")']],
@@ -323,7 +293,7 @@ const controls = [
     'Previous abuts the face', [['.ng-landnav [data-land-prev]{right:100%}', '.ng-landnav [data-land-prev]{right:calc(100% + 8px)}']]],
   // The two strict inequalities landcard-deck.spec.ts relaxed to >= / <= (the targets abut the face now) still fail on a target over it.
   ['cardwidth-next-over-face', 'landcard-deck.spec.ts', '1440px chevrons are clickable', [],
-    543, [['.ng-landnav [data-land-next]{left:100%}', '.ng-landnav [data-land-next]{left:calc(100% - 8px)}']]],
+    "Next stands beside the face, never over it", [['.ng-landnav [data-land-next]{left:100%}', '.ng-landnav [data-land-next]{left:calc(100% - 8px)}']]],
   ['cardwidth-prev-over-face', 'landcard-deck.spec.ts', '1440px chevrons are clickable', [],
     "Previous in the face's left lane", [['.ng-landnav [data-land-prev]{right:100%}', '.ng-landnav [data-land-prev]{right:calc(100% - 8px)}']]],
   // WIDTH4 (p5, owner 2026-11-12 18:18): on a phone the arrows stand inside the face's own 36px side padding; an asking line keeps its own.
@@ -354,7 +324,7 @@ const controls = [
     [['...e&&{kind:"video",seat:t}}),this.closeModal(', '...e&&{kind:"video"}}),this.closeModal(']], 'a video suggestion about the shown move'],
   // v1.253.0 (owner, 2026-11-09): a deck boundary's arrow stays, disabled, so a press there never reaches the map.
   ['deck-end-arrow-hidden', 'deck-boundary.spec.ts', 'past either end',
-    [['a.hidden=l.hidden=!!this._landAsk,', 'a.hidden=!!this._landAsk||this._landPage===0,l.hidden=!!this._landAsk||this._landPage===i-1,']],
+    [['o.hidden=l.hidden=!!this._landAsk,o.setAttribute("aria-disabled",this._landPage===0),l.setAttribute("aria-disabled",this._landPage===i-1)', 'o.hidden=!!this._landAsk||this._landPage===0,l.hidden=!!this._landAsk||this._landPage===i-1,o.setAttribute("aria-disabled",this._landPage===0),l.setAttribute("aria-disabled",this._landPage===i-1)']],
     'a press where Previous stands on the first card keeps the question card and the film'],
   // v1.253.0: the film's seat row prints the win bar's own number. WINBAR3 (v1.415.0) retired the bar: the claim is now the
   // suggested card's Win % (the other print of the same V(s)); same mutation, its target unmoved.
@@ -367,17 +337,13 @@ const controls = [
     [['_readerReserve(e){let t=0', '_readerReserve(e){let t=12']], 'the reader runs to the fold'],
   // U104 (owner, 2026-11-06): a card with no video has nothing to dismiss.
   // U104 (v1.252.0): an asking card is fitted inside the pass that measures it, or a pane slide reads a wrapped line.
-  // NOT KILLED since v1.253.0: the tease spans the choices row, and no authored question (100 characters at most) needs fitting there,
-  // so a late fit wraps nothing. Kept as the record; the fit's column path has no live claim.
-  ['ask-fit-late', 'article-dashboard.spec.ts', 'other column \\(30% down\\)',
-    [['m.clientWidth!==m._fitW&&this._fitAskLine(m,m._fitW=m.clientWidth)}return', 'm.clientWidth}return']], 'the asking line stays one line on every pass'],
   ['film-none-close-back', 'film-suggest.spec.ts', 'about that move at 1440',
     [['if(e.length){let m=document.createElement("button");m.type="button",m.setAttribute("data-film-close","1")', 'if(1){let m=document.createElement("button");m.type="button",m.setAttribute("data-film-close","1")']],
     'nothing to dismiss: no ✕'],
   // v1.254.0 (owner, 2026-11-10): the legend's key shows on the map alone (`_mapAlone`, read from the screen every frame). PR #513's L2
   // re-ran every legend row on the fixed build (v1.395.0 had pointed them at titles and claims that no longer existed) and retargeted it.
   ['key-shows-over-article', 'legend-search.spec.ts', 'a Principle',
-    [['this._landEl,this._landFilmEl,(e=this._reader)==null?void 0:e.articleEl]', 'this._landEl,this._landFilmEl,(e=this._reader)==null?void 0:null]']],
+    [['this._landEl,this._landFilmEl,this._reader?.articleEl,s]', 'this._landEl,this._landFilmEl,null,s]']],
     'an article on screen is a node revealed: the key stays away on a page'],
   ['key-never-away', 'legend-search.spec.ts', 'on a node.s page the key is away',
     [['n.toggleAttribute("data-away",!this._mapAlone())', 'n.toggleAttribute("data-away",!1)']], 'a node revealed: the key is away'],
@@ -493,28 +459,31 @@ const controls = [
   ...[['hover', 'hoverpulse: a resting mouse sends a pulse'], ['roll', 'rollpulse: over a roll']].flatMap(([k, title]) => [
     ['map-sleeps-pulse-skips-' + k, 'map-sleeps.spec.ts', title, [['this._live("hoverpulse")', 'this._due(this.now+.05,"hoverpulse")']], 'its whole way, on every frame the browser drew'],
     ['map-sleeps-pulse-short-' + k, 'map-sleeps.spec.ts', title, [['%2.6<1.1?', '%2.6<.98?']], 'its whole way, on every frame the browser drew'],
-    ['map-sleeps-pulse-late-' + k, 'map-sleeps.spec.ts', title, [['H>=0&&H%2.6<1.1?H%2.6/1.1:-1', 'H%2.6>.3&&H%2.6<1.1?H%2.6/1.1:-1'], ['$>=0?this._live("hoverpulse")', 'H>=0&&H%2.6<1.1?this._live("hoverpulse")']], 'its whole way, on every frame the browser drew'],
+    ['map-sleeps-pulse-late-' + k, 'map-sleeps.spec.ts', title, [['$=Q?N<0?1:-1:H>=0&&H%2.6<1.1?H%2.6/1.1:-1;if(this._lastHoverPulse={path:D,k:Q?null:$},Q||($>=0?this._live("hoverpulse")', '$=Q?N<0?1:-1:H%2.6>.3&&H%2.6<1.1?H%2.6/1.1:-1;if(this._lastHoverPulse={path:D,k:Q?null:$},Q||(H>=0&&H%2.6<1.1?this._live("hoverpulse")']], 'its whole way, on every frame the browser drew'],
   ]),
+  // map-sleeps' J1: every 1 px move on the lit node a new rest, its pulses counted from there.
+  ['map-sleeps-jitter-new-rest', 'map-sleeps.spec.ts', 'a 1 px jitter on the node is no new rest', 
+    [['d.pt!=null&&(d.idx===h||d.star&&d.p===h)&&s(h)?d.pt:this.now', 'd.pt!=null&&this.now-d.pt<3&&(d.idx===h||d.star&&d.p===h)&&s(h)?d.pt:this.now']], 'a jitter is no new rest: no pulse starts after the third'],
   // the drawer's slide, there in one frame: opened, closed by its key, closed by a press on the map (`recordSlide`).
-  ['map-sleeps-drawer-opens-at-once', 'map-sleeps.spec.ts', 'the drawer opened at rest', [['*(1-Math.exp(-t/.4))', '*(e?1:1-Math.exp(-t/.4))']], 'no frame of the slide jumps ({"n"'],
+  ['map-sleeps-drawer-opens-at-once', 'map-sleeps.spec.ts', 'the drawer opened at rest', [['+(e-s)*(1-Math.exp(-t/.4))', '+(e-s)*(e?1:1-Math.exp(-t/.4))']], 'no frame of the slide jumps ({"n"'],
   ...[['key', 'the drawer opened at rest'], ['press', 'a press on the bare map beside the open drawer']].map(([k, title]) =>
-    ['map-sleeps-drawer-shuts-at-once-' + k, 'map-sleeps.spec.ts', title, [['*(1-Math.exp(-t/.4))', '*(e?1-Math.exp(-t/.4):1)']], 'no frame of the slide back jumps ({"n"']),
+    ['map-sleeps-drawer-shuts-at-once-' + k, 'map-sleeps.spec.ts', title, [['+(e-s)*(1-Math.exp(-t/.4))', '+(e-s)*(e?1-Math.exp(-t/.4):1)']], 'no frame of the slide back jumps ({"n"']),
   // map-sleeps' M11 (built alone from source on v1.388.0): a travel past its edge's tension no longer keeps the map awake.
   ['map-sleeps-m11-travel', 'map-sleeps.spec.ts', 'travel: a pulse sent from outside any frame', [['t>0&&this._live("travel");', '']], 'a pulse in flight on a sleeping map (frozen where it was drawn)'],
   // v1.254.0: the search icon beside the drawer button: its own press path (§6.1), hidden with the drawer open, one seam with "/".
   ['search-icon-capture', 'legend-search.spec.ts', 'search icon.*1440x900',
-    [['querySelectorAll(".ng-logo,.ng-search"))n.addEventListener', 'querySelectorAll(".ng-logo"))n.addEventListener']], 'a press opens the drawer'],
+    [['querySelectorAll(".ng-logo,.ng-search,[data-map-you] button"))o.addEventListener', 'querySelectorAll(".ng-logo,[data-map-you] button"))o.addEventListener']], 'a press opens the drawer'],
   ['search-icon-over-drawer', 'legend-search.spec.ts', 'search icon.*390x631',
-    [['n.querySelectorAll(".ng-logo,.ng-search"))||[])r.style.visibility', 'n.querySelectorAll(".ng-logo"))||[])r.style.visibility']], 'a press opens the drawer'],
+    [['querySelectorAll(".ng-logo,.ng-search,[data-map-you]")||[])r.style.visibility', 'querySelectorAll(".ng-logo,[data-map-you]")||[])r.style.visibility']], 'a press opens the drawer'],
   ['search-no-focus', 'legend-search.spec.ts', 'search icon.*390x631',
-    [['(e=this.explorerSearchRef.current)==null||e.focus(),this.fx("search_open"', 'this.fx("search_open"']], 'a press opens the drawer'],
+    [['this.explorerSearchRef.current?.focus(),this.fx("search_open"', 'this.fx("search_open"']], 'a press opens the drawer'],
   ['slash-own-path', 'legend-search.spec.ts', 'search icon.*1440x900',
     [['this.openSearchPane("key")', '(this.openPane("explore"),this.explorerSearchRef.current.focus())']], 'takes the same seam'],
-  ['search-phone-seat-lost', 'legend-search.spec.ts', 'search icon.*390x631', [], '6px right of the drawer button',
-    [['.ng-search{top:16px!important;left:60px!important}', '']]],
+  ['search-phone-seat-lost', 'legend-search.spec.ts', 'search icon.*390x631', [], "in the drawer button's column",
+    [['.ng-search{top:62px!important;left:10px!important}', '']]],
   // v1.254.1: the search modal is retired; its journeys' claims run on the drawer's search, by real input.
   ['drawer-search-doubles', 'seat-word-and-search.spec.ts', "drawer.s search names each site once",
-    [['this.nodes.filter(T=>T.rep&&this.rsAllows(T)&&this.nodeMatches(T,d)).slice(0,120)', 'this.nodes.filter(T=>this.rsAllows(T)&&this.nodeMatches(T,d)).slice(0,120)']], 'every row names a different site'],
+    [['if(!a.rep||!this.rsAllows(a))continue;let o=this._rankKey(a)', 'if(!this.rsAllows(a))continue;let o=this._rankKey(a)']], 'every row names a different site'],
   ['alias-readers-dropped', 'alias-search.spec.ts', "delayed aliases refresh the drawer",
     [['for(let s of t)this._afterPress(s)', 'for(let s of t);']], 'a family alias finds its site'],
   ['alias-retry-dead', 'alias-search.spec.ts', 'explicit Retry recovers',
@@ -522,10 +491,6 @@ const controls = [
   // v1.255.1: the dossier is retired; its close's one live line (the landing card's suppression lifted unless the tray holds it)
   // moved into _tapBackground. NOT KILLED, recorded (both rows): EQUIVALENT, as expected: only _suppressTray and the fresh-card
   // rule suppress the card, both while _traySup is true, when this line does not run. Kept as the record, not as coverage.
-  ['tap-unsuppress-lost-roll', 'roll-card.spec.ts', 'background taps',
-    [['_tapBackground(){var e;if(this._traySup||this._suppressLand(!1),this.closeDeckIfStudying(),', '_tapBackground(){var e;if(this.closeDeckIfStudying(),']], 'card'],
-  ['tap-unsuppress-lost-index', 'index-reveal.spec.ts', 'background tap',
-    [['_tapBackground(){var e;if(this._traySup||this._suppressLand(!1),this.closeDeckIfStudying(),', '_tapBackground(){var e;if(this.closeDeckIfStudying(),']], 'card'],
   // v1.255.2: the Google button writes the sign-in intent its SIGNED_IN counts (tests/save_echo.test.mjs pins the counting rule).
   ['google-intent-unwritten', 'signin-intent.spec.ts', 'Continue with Google writes the sign-in intent',
     [['this._signinIntent("google",t),this.track("neural_signin_started"', 'this.track("neural_signin_started"']], 'the Google button writes the intent'],
@@ -557,7 +522,7 @@ const controls = [
   // PR #532's re-check, L3 (16 Dec 2026): the wrong fix for the same fault, a session engaged and not drawn yet returning before
   // the append, still draws a page and its corridor; the pin must fail at the plan it lacks.
   ['practice-append-undrawn-bare', 'gameplan-learning-loop.spec.ts', 'a deck shown and left, then owed',
-    [["practiceToday().done!==t.started,a=(n?n.due", "practiceToday().done!==t.started;if(o&&!t.goal)return;let a=(n?n.due"]],
+    [["a=this._deckState?.[r]?.revealed||this.practiceToday().done!==t.started,o=(n?n.due", "a=this._deckState?.[r]?.revealed||this.practiceToday().done!==t.started;if(a&&!t.goal)return;let o=(n?n.due"]],
     'the session holds the plan'],
   // SIDE2 (v1.409.0, 17 Dec 2026; the owner: "settings make no sense, it should go straight to settings"): the badge's menu is gone,
   // the cog opens Settings on General, the badge on Account, the card says what you know, a last line holds Feedback · Terms ·
@@ -648,7 +613,7 @@ const controls = [
     [['...this._landSurfaces(),...this._landNavEl?.children||[],this._replayEl', '...this._landSurfaces(),this._replayEl']],
     "every point of Previous's target is Previous's"],
   // ...and the list not making room above a row whose menu fits neither above nor below clear of the hand (390x631)
-  ['list-room', 'lists-menu.spec.ts', "the menu ends whole on screen for a long list's LAST row",
+  ['list-room', 'lists-menu.spec.ts', 'a row too high for its menu above it',
     [['a.scrollTop>=p&&n.bottom+p<=b.bottom&&(a.scrollTop-=p,n=e.getBoundingClientRect())', '!1']],
     'the menu covers no card of the hand'],
   // crowd-reader (the reader's pass not asking the player) is applied BY HAND: reader.js is its own artifact, which this runner
@@ -711,17 +676,17 @@ const controls = [
     [['!this._session.list&&this._barTakes(this._session,a)&&this._masterStep(', '!this._session.list&&this._masterStep(']],
     '→ and ⏎ inside the hold wrote nothing'],
   ['fault-hold-reads-the-clock', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse Show, then a second pointer press 131 ms on',
-    [['||Math.abs(e?.timeStamp-t?._by)<400', '']], 'the second press, made in the hold, wrote nothing'],
+    [['||!!(s&&i)&&Math.abs(s-i)<400', '']], 'the second press, made in the hold, wrote nothing'],
   ['fault-key-hold-reads-the-clock', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse Show, then a second key press 131 ms on',
-    [['||Math.abs(e?.timeStamp-t?._by)<400', '']], 'the second press, made in the hold, wrote nothing'],
+    [['||!!(s&&i)&&Math.abs(s-i)<400', '']], 'the second press, made in the hold, wrote nothing'],
   ['fault-hold-clock-ahead', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse a bar drawn by an event whose clock',
-    [['Math.abs(e?.timeStamp-t?._by)<400', 'e?.timeStamp-t?._by<400']], 'a press after the hold acts, whatever clock drew the bar'],
+    [['Math.abs(s-i)<400', 's-i<400']], 'a press after the hold acts, whatever clock drew the bar'],
   ['fault-hold-too-long', 'card-faults.spec.ts', "F6, 1440x900, mouse two quick presses on a recall card's Show .its right",
     [['performance.now()-t?._at<400', 'performance.now()-t?._at<4e3']], 'a press after the hold acts, once'],
   ['fault-hold-too-long-keys', 'card-faults.spec.ts', 'F6, 1440x900, mouse the keys keep the same hold',
-    [['performance.now()-t?._at<400', 'performance.now()-t?._at<4e3']], '⏎ after the hold shows it'],
+    [['let s=e?.timeStamp,i=t?._by;return performance.now()-t?._at<400||', 'let s=e?.timeStamp,i=t?._by;return performance.now()-t?._at<(e?.key==="Enter"?4e3:400)||']], '⏎ after the hold shows it'],   // (⏎'s alone: Space's own hold stays, or "Try again" is what it drops)
   ['fault-late-press-dropped', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse Show, then a second pointer press 520 ms on',
-    [['Math.abs(e?.timeStamp-t?._by)<400', 'Math.abs(e?.timeStamp-t?._by)<4e3']], 'a press made after the hold acts, once'],
+    [['Math.abs(s-i)<400', 'Math.abs(s-i)<4e3']], 'a press made after the hold acts, once'],
   ['fault-key-measured-when-gone', 'card-faults.spec.ts', "F5: once the legend's key is gone",
     [['o||n.toggleAttribute("data-away",!this._mapAlone())', 'n.toggleAttribute("data-away",!this._mapAlone())']], 'the key gone: nothing is measured for it'],
   // FAULTS-2 (v1.416.3), one row at least per claim of card-faults-2.spec.ts, and G3's in card-faults.spec.ts
@@ -734,7 +699,7 @@ const controls = [
   ['fault2-map-deaf-while-a-hand-stands', 'map-press-keeps-lit.spec.ts', "a System: the place's hand held as long as it can be",
     [['t?.hasAttribute("data-reader-pending")&&t.querySelector("[data-tech]")', 't?.querySelector("[data-tech]")']], 'the hold over, the first press on the bare map closes the page'],
   ['fault2-hold-never-lifts', 'map-press-keeps-lit.spec.ts', "a System: the place's hand held as long as it can be",
-    [['d<800?(a=801-d,', 'd<1/0?(a=801,']], 'premise: the hold ended by itself: the hand is dealt and shown'],
+    [['let d=performance.now()-(i.at||(i.at=performance.now()));d<800?(a=801-d,', 'let d=performance.now()-(i.at||(i.at=performance.now()));d<1/0?(a=801,']], 'premise: the hold ended by itself: the hand is dealt and shown'],
   // (v1.424.5: a press made inside the hold leaves the map deaf for good. It lived in map-press-keeps-lit, whose case presses nothing
   // inside the hold; the test whose press begins there is the one that can see it)
   ['fault2-map-deaf-after-a-hold', 'card-faults-2.spec.ts', 'G0, 1440x900, mouse a press begun while the hand is held and ended after it',
@@ -754,7 +719,7 @@ const controls = [
   ['fault2-hand-waits-too', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse only the map waits',
     [['==="pointerdown"&&(b=this._handHeld())', '==="pointerdown"&&(b=this._mapWaits())']], 'the move is played'],
   ['fault2-back-by-the-old-rule', 'card-faults.spec.ts', "G3, 1440x900, mouse on the session's first card",
-    [['i.disabled=!this._masterBack(t)', 'i.disabled=t.idx<=0&&s[0]<=0']], '‹ is on where ← steps'],
+    [['s=this._focusedMini()?.at?.(),i=e&&e.querySelector(".mp");!s||!i||t.czOpen!=null||(i.disabled=!this._masterBack(t)', 's=this._focusedMini()?.at?.(),i=e&&e.querySelector(".mp");!s||!i||t.czOpen!=null||(i.disabled=t.idx<=0&&s[0]<=0']], '‹ is on where ← steps'],
   ['fault2-back-always-on', 'card-faults.spec.ts', 'G3, 1440x900, mouse at every ask of a walk',
     [['_masterBack(t){return ', '_masterBack(t){return!0||']], '‹ off, and ← does nothing'],
   ['fault2-back-forgets-the-moves', 'card-faults.spec.ts', "G3, 390x631, touch on the session's first card",
@@ -766,6 +731,8 @@ const controls = [
     [['else if(!this._czOwed(t,1))return!1;', 'else return!1;']], '› leads to the moves passed'],
   ['fault2-moves-owed-for-ever', 'card-faults.spec.ts', 'the moves passed, 1440x900, mouse every card answered, the last one wrong',
     [['return t.practice&&this._gameplanRuntime?.ngClozeOwed(this,t,e)}', 'return t.practice&&(!e||this._gameplanRuntime?.ngClozeOwed(this,t,e))}']], "nothing owed anywhere: › is off at the session's end"],
+  ['small-day-held-by-the-other-ruleset', 'card-faults.spec.ts', 'gi changed to no-gi in mid-session',
+    [['t.plan.moves.some(o=>this._moveOwed(o))', 't.plan.moves.some(o=>this.moves?.[o.key]?.[o.move]?.[2]!==this._epochDay())']], 'the end card comes, once'],
   ['fault2-last-answer-forgotten', 'card-faults.spec.ts', 'the moves passed, 1440x900, mouse every card answered, the last one right, in mid-session',
     [['(s===!1||t.live?.complete)&&', 's===!1&&']], '› leads to the moves passed'],
   ['fault2-list-takes-the-second-press', 'card-faults.spec.ts', 'a list drawn again under the finger, 390x631 a quick second press on the last › does not take "Go',
@@ -819,7 +786,7 @@ const controls = [
   ['save-line-shown', 'save-lines.spec.ts', 'belt \\(390x631 touch\\): his first number',
     [['(o.style.display=r?"flex":"none"),s&&this._placeBeltLine();', '(o.style.display=r?"flex":"none");']], 'data-save-line="belt"'],
   ['guest-foot-practice', 'guest-foot.spec.ts', '3\\. Master the game open.*390x631 touch',
-    [['=!a&&!e&&', '=!a&&']], 'no button, and the slab its full self'],
+    [['a=this.user||this._progressLocalOnly,o=!a&&!e&&', 'a=this.user||this._progressLocalOnly,o=!a&&']], 'no button, and the slab its full self'],
   ['guest-foot-signed-button', 'guest-foot.spec.ts', '4\\. signed in.*390x631 touch', [], 'every part of the signed-in foot',
     [['.ng-acctwrap:not([data-guest])>.ng-join{display:none}', '']]],
   ['guest-foot-signed-moved', 'guest-foot.spec.ts', '4\\. signed in.*1280x800 mouse', [], 'every part of the signed-in foot',
@@ -835,11 +802,11 @@ const controls = [
   ['list-door-forgets', 'list-door.spec.ts', '2\\. logged in from the door by email.*1280x800 mouse',
     [['this.closeListPicker(),this.openAuth("create",e)', 'this.closeListPicker(),this.openAuth("create")']], 'signed in'],
   ['list-door-google', 'list-door.spec.ts', '3\\. through Google.*390x631 touch',
-    [['===(i.page||"/")||a&&o==="/")&&', '===(i.page||"/"))&&']], 'back from Google'],
+    [['===(i.page||"/")||r&&h==="/",', '===(i.page||"/"),']], 'back from Google'],
   ['list-door-holder', 'list-door.spec.ts', '4\\. a device that holds a list.*390x631 touch',
     [['!!window.__SUPABASE_URL&&!this.listsArray().length&&', '!!window.__SUPABASE_URL&&']], "today's menu, its one list"],
   ['list-door-received', 'list-door.spec.ts', '5\\. a class received.*1280x800 mouse',
-    [['this._listDoor()?this.openListPicker(t.code,"shared-save",a):this.saveSharedList()', 'this.saveSharedList()']], 'Save on a received class: the door is up'],
+    [['this._listDoor()?this.openListPicker(t.code,"shared-save",a):this._saveClass()', 'this._saveClass()']], 'Save on a received class: the door is up'],
   ['list-door-decks', 'list-door.spec.ts', '6\\. the decks land.*from the map \\(390x631 touch',
     [['&&!(e&&!s==!i&&this._pickHeld())&&this.closeListPicker()', '&&this.closeListPicker()']], 'the same menu is still there'],
   ['list-door-decks-mid', 'list-door.spec.ts', '6\\. the decks land.*from the drawer \\(1280x800 mouse',
@@ -854,9 +821,9 @@ const controls = [
   ['class-kept-note-google', 'list-door.spec.ts', '8\\. a class received.*1280x800 mouse',
     [['this.openListPicker(t.code,"shared-save",a)', 'this.openListPicker("","shared-save",a)']], 'back from Google: kept'],
   ['class-kept-second-copy', 'list-door.spec.ts', '5\\. a class received.*1280x800 mouse',
-    [['.every(a=>r.items.includes(a))?this._openSharedListFromUrl():this.saveSharedList()', '.every(a=>r.items.includes(a))?this.saveSharedList():this.saveSharedList()']], 'no second copy'],
+    [['n=i(s)?s:Object.keys(e).find(a=>e[a].items.length===t.ids.length&&i(a))', 'n=null']], 'no second copy'],
   ['class-kept-no-pull', 'list-door.spec.ts', '9\\. a class received.*390x631 touch',
-    [['let s=this._idIndex&&this._pulled,i=this._sharedIncoming', 'let s=this._idIndex,i=this._sharedIncoming']], 'the pull failed: nothing is kept'],
+    [['if(a&&(r._pulled||e&&(o||n--<=0)))', 'if(a)']], 'the pull failed: nothing is kept'],
   ['list-door-rebuilt', 'list-door.spec.ts', '11\\. a door opened.*390x631 touch',
     [['this._pickAnchor=this._starOf(this._pickNode,t)', 'null']], 'the same door is still there'],
   ['list-door-rebuilt-says', 'list-door.spec.ts', '11\\. a door opened.*1280x800 mouse',
@@ -864,15 +831,20 @@ const controls = [
   ['list-door-rebuilt-moves', 'list-door.spec.ts', '11\\. a door opened.*390x631 touch',
     [['e.setAttribute("aria-expanded","true"),this._placeListPicker(this._pickEl,e)', 'e.setAttribute("aria-expanded","true")']], 'the door stands beside it'],
   ['class-kept-refused', 'list-door.spec.ts', '12\\. a class received.*390x631 touch',
-    [['localStorage.setItem(Ee,localStorage.getItem(Ee).replace(\'"\'+this._sharedIncoming.code+\'"\',"0"))', 'void 0']], 'a class refused is not kept'],
+    [['localStorage.setItem(Ee,localStorage.getItem(Ee).replace(\'"\'+t.code+\'"\',"0"))', 'void 0']], 'a class refused is not kept'],
   ['list-door-save-rebuilt', 'list-door.spec.ts', '13\\. a class received.*390x631 touch',
     [['"[data-list-add],[data-shared-save]"', '"[data-list-add]"']], 'the same door is still there'],
+  // v1.424.5: a guest's tab whose browser holds a session since, and a class asked for at the door by a tab that has gone on
+  ['class-kept-by-a-guest-tab', 'list-door.spec.ts', '14\\. a class open in two tabs',
+    [['if(t&&this._progressOwner?.kind==="guest"&&this._auth()?.isAuthenticated?.()&&this._persistNow().status==="saved")', 'if(!1)']], "loaded again, once a guest's copy has joined the account: still one"],
+  ['class-kept-on-its-page-alone', 'list-door.spec.ts', '15\\. a class received.*390x631 touch',
+    [['?this._keepClass(i.list):o&&i.list&&n&&', '?location.pathname.startsWith("/l/")&&this._keepClass(i.list):o&&i.list&&n&&']], 'signed in on another page'],
   ['form-link-area', 'list-door.spec.ts', '10\\. the sign-in form.*390x631',
     [['font-weight:600;padding:16px 8px;margin:-16px -8px;', 'font-weight:600;']], '44 px tall, 8 px past the words'],
   ['form-link-area-moves', 'list-door.spec.ts', '10\\. the sign-in form.*320x568',
     [['padding:16px 8px;margin:-16px -8px;', 'padding:16px 8px;margin:-16px 0;']], 'nothing drawn moves for it'],
   ['form-link-area-greedy', 'list-door.spec.ts', '10\\. the sign-in form.*1280x800',
-    [['padding:16px 8px;margin:-16px -8px;', 'padding:40px 8px;margin:-40px -8px;position:relative;']], 'every other control keeps its own'],
+    [['padding:16px 8px;margin:-16px -8px;', 'padding:40px 8px 16px;margin:-40px -8px -16px;position:relative;']], 'every other control keeps its own'],
   // THE HALF SECOND AFTER THE HAND SORTED ITSELF (v1.424.7, `_handTakes`)
   ['press-sort-no-hold', 'press-after-sort.spec.ts', 'a mouse 0.4 s after the sort a press plays nothing',
     [['_optionCards?.[0]?.card.parentElement,t,500)', '_optionCards?.[0]?.card.parentElement,t,0)']], 'lies now, plays neither'],
@@ -887,67 +859,110 @@ const controls = [
   ['press-sort-clock-not-started', 'press-after-sort.spec.ts', 'a finger 0.4 s after the sort a tap plays nothing',
     [['!this._handTakes(s))&&s.stopPropagation()},!0),this._drawn(t)}', '!this._handTakes(s))&&s.stopPropagation()},!0)}']], 'the sort began a hold'],
 ]
-const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
-const hash = bytes => createHash('sha256').update(bytes).digest('hex')
-mkdirSync(out, { recursive: true })
-const receipt = { original: hash(original), results: [] }
-// D5-B2: a kill counts only against a GREEN unmutated baseline of the same spec and grep (once per pair).
-const baselines = new Map()
-const journeyFilter = spec => 'journeys/' + spec.replace(/\./g, '\\.') + '$'
-const baseline = (spec, grep) => {
-  const key = spec + '\n' + grep
-  if (!baselines.has(key)) {
-    writeFileSync(app, original)
-    // H139: discarded baseline stdout left two URL-arrival reds without their assertion evidence.
-    // Preserve the same unmutated run's log and JSON; a red baseline still cannot count as a kill.
-    const report = resolve(out, 'baseline-' + baselines.size + '.json')
-    const log = resolve(out, 'baseline-' + baselines.size + '.log')
-    const run = spawnSync(resolve(root, 'node_modules/.bin/playwright'), ['test', '-c', config, journeyFilter(spec), '--grep', grep, '--output', resolve(out, 'baseline-' + baselines.size + '-results'), '--reporter=list,json'], { cwd: root, encoding: 'utf8', timeout: 240000, env: { ...process.env, PLAYWRIGHT_JSON_OUTPUT_FILE: report } })
-    writeFileSync(log, (run.stdout || '') + (run.stderr || ''))
-    baselines.set(key, { green: run.status === 0 && / passed /.test(run.stdout || ''), exit: run.status, report, log })
-  }
-  return baselines.get(key)
+
+/** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
+ *  Never the source lines printed under them: a claim standing there belongs to a neighbour that did not fail. */
+export const ownWords = message => {
+  const said = message.replace(/\u001b\[[0-9;]*m/g, '').split(/\n(?=[ >]*\d+ \|)/)[0]
+  return said.split(/\n\s*(?=expect\()/)[0]
 }
-try {
-  for (const [name, spec, grep, edits, claim, cssEdits] of controls.filter(([n]) => !only || only.test(n))) {
-    const base = baseline(spec, grep)
-    const once = (text, list) => list.reduce((out, [from, to]) => {
-      if (out.split(from).length !== 2) throw Error(name + ': the target moved: ' + from)
-      return out.replace(from, to)
-    }, text)
-    const mutant = once(source, edits)
-    if (cssEdits && !cssOriginal) throw Error(name + ': a stylesheet control needs NEURAL_MUTANT_CSS')
-    if (cssEdits) writeFileSync(cssPath, once(cssOriginal.toString(), cssEdits))
+/** the app with a row's edits made, and the stylesheet with its own; throws when one matches nothing, or more than one place */
+export const mutate = ([name, , , edits, , cssEdits], source, css) => {
+  const css1 = (text, [from, to]) => {
+    if (text.split(from).length !== 2) throw Error('the stylesheet target matches ' + (text.split(from).length - 1) + ' places: ' + from)
+    return text.replace(from, () => to)
+  }
+  try {
+    const mutant = edits.reduce(edit, source)
     // D-354: a mutant that does not parse never boots; its run waited out the 240s timeout, orphaned
     // the private server, and every later baseline read red on the busy port. Refuse it here instead.
-    try { new Script(mutant) } catch (e) { throw Error(name + ': the mutant does not parse: ' + e.message) }
-    writeFileSync(app, mutant)
-    const report = resolve(out, name + '.json')
-    const run = spawnSync(resolve(root, 'node_modules/.bin/playwright'), ['test', '-c', config, journeyFilter(spec), '--grep', grep, '--max-failures=1', '--output', resolve(out, name + '-results'), '--reporter=list,json'], {
-      cwd: root, encoding: 'utf8', timeout: 240000, env: { ...process.env, PLAYWRIGHT_JSON_OUTPUT_FILE: report },
-    })
+    if (edits.length) new Script(mutant)
+    return { app: mutant, css: cssEdits ? cssEdits.reduce(css1, css) : null }
+  } catch (e) { throw Error(name + ': ' + e.message) }
+}
+
+function run() {
+  const app = process.env.NEURAL_MUTANT_APP, config = process.env.NEURAL_MUTANT_CONFIG, out = process.env.NEURAL_MUTANT_OUT
+  if (!app || !config || !out) throw Error('Name the served app, private config and evidence directory')
+  const original = readFileSync(app), source = original.toString()
+  // D-370: optional NEURAL_MUTANT_CSS, the served neural.css, for controls whose claim is an eager stylesheet rule.
+  const cssPath = process.env.NEURAL_MUTANT_CSS, cssOriginal = cssPath ? readFileSync(cssPath) : null
+  const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
+  const hash = bytes => createHash('sha256').update(bytes).digest('hex')
+  mkdirSync(out, { recursive: true })
+  const receipt = { original: hash(original), results: [] }
+  // D5-B2: a kill counts only against a GREEN unmutated baseline of the same spec and grep (once per pair).
+  const baselines = new Map()
+  const journeyFilter = spec => 'journeys/' + spec.replace(/\./g, '\\.') + '$'
+  const baseline = (spec, grep) => {
+    const key = spec + '\n' + grep
+    if (!baselines.has(key)) {
+      writeFileSync(app, original)
+      // H139: discarded baseline stdout left two URL-arrival reds without their assertion evidence.
+      // Preserve the same unmutated run's log and JSON; a red baseline still cannot count as a kill.
+      const report = resolve(out, 'baseline-' + baselines.size + '.json')
+      const log = resolve(out, 'baseline-' + baselines.size + '.log')
+      const run = spawnSync(resolve(root, 'node_modules/.bin/playwright'), ['test', '-c', config, journeyFilter(spec), '--grep', grep, '--output', resolve(out, 'baseline-' + baselines.size + '-results'), '--reporter=list,json'], { cwd: root, encoding: 'utf8', timeout: 240000, env: { ...process.env, PLAYWRIGHT_JSON_OUTPUT_FILE: report } })
+      writeFileSync(log, (run.stdout || '') + (run.stderr || ''))
+      baselines.set(key, { green: run.status === 0 && / passed /.test(run.stdout || ''), exit: run.status, report, log })
+    }
+    return baselines.get(key)
+  }
+  try {
+    for (const [name, spec, grep, edits, claim, cssEdits] of controls.filter(([n]) => !only || only.test(n))) {
+      const base = baseline(spec, grep)
+      if (cssEdits && !cssOriginal) throw Error(name + ': a stylesheet control needs NEURAL_MUTANT_CSS')
+      const { app: mutant, css } = mutate([name, spec, grep, edits, claim, cssEdits], source, cssOriginal?.toString())
+      if (css) writeFileSync(cssPath, css)
+      writeFileSync(app, mutant)
+      const report = resolve(out, name + '.json')
+      const run = spawnSync(resolve(root, 'node_modules/.bin/playwright'), ['test', '-c', config, journeyFilter(spec), '--grep', grep, '--max-failures=1', '--output', resolve(out, name + '-results'), '--reporter=list,json'], {
+        cwd: root, encoding: 'utf8', timeout: 240000, env: { ...process.env, PLAYWRIGHT_JSON_OUTPUT_FILE: report },
+      })
+      writeFileSync(app, original)
+      if (cssOriginal) writeFileSync(cssPath, cssOriginal)
+      writeFileSync(resolve(out, name + '.log'), (run.stdout || '') + (run.stderr || ''))
+      const failures = []
+      const visit = suite => {
+        for (const s of suite.specs || []) for (const t of s.tests) for (const r of t.results) if (r.status !== 'passed') failures.push(r)
+        for (const child of suite.suites || []) visit(child)
+      }
+      try { visit(JSON.parse(readFileSync(report, 'utf8'))) } catch {}
+      const errors = failures.flatMap(r => r.errors || [])
+      const text = e => (e.message || '').replace(/\u001b\[[0-9;]*m/g, '')
+      // A wait timeout is infrastructure/fixture failure, never a mutation kill.
+      const killed = base.green && run.status === 1 && failures.length === 1 && failures[0].status === 'failed' && errors.length > 0 &&
+        errors.every(e => /expect\(/.test(text(e)) && !/Test timeout|TimeoutError|page\.waitFor\w+:|locator\.\w+: Timeout/.test(text(e))) &&
+        errors.some(e => ownWords(text(e)).includes(claim))
+      receipt.results.push({ name, spec, claim, baseline: base, mutant: hash(mutant), exit: run.status, killed, errors: errors.map(e => ownWords(text(e))) })
+      console.log(name + ': ' + (!base.green ? 'BASELINE RED, not counted' : killed ? 'killed at its claim' : 'NOT KILLED ' + (errors.length ? '(red, but at: ' + errors.map(e => ownWords(text(e)).slice(0, 200)).join(' | ') + ')' : run.status === 0 ? '(green)' : '(exit ' + run.status + ', no assertion)')))
+    }
+  } finally {
     writeFileSync(app, original)
     if (cssOriginal) writeFileSync(cssPath, cssOriginal)
-    writeFileSync(resolve(out, name + '.log'), (run.stdout || '') + (run.stderr || ''))
-    const failures = []
-    const visit = suite => {
-      for (const s of suite.specs || []) for (const t of s.tests) for (const r of t.results) if (r.status !== 'passed') failures.push(r)
-      for (const child of suite.suites || []) visit(child)
-    }
-    try { visit(JSON.parse(readFileSync(report, 'utf8'))) } catch {}
-    const errors = failures.flatMap(r => r.errors || [])
-    const text = e => (e.message || '').replace(/\u001b\[[0-9;]*m/g, '')
-    // A wait timeout is infrastructure/fixture failure, never a mutation kill.
-    const killed = base.green && run.status === 1 && failures.length === 1 && failures[0].status === 'failed' && errors.length > 0 &&
-      errors.every(e => /expect\(/.test(text(e)) && !/Test timeout|TimeoutError|page\.waitFor\w+:|locator\.\w+: Timeout/.test(text(e))) &&
-      errors.some(e => typeof claim === 'number' ? e.location?.line === claim : text(e).includes(claim))
-    receipt.results.push({ name, spec, baseline: base, mutant: hash(mutant), exit: run.status, killed, errors: errors.map(e => text(e).split('\n')[0]) })
-    console.log(name + ': ' + (!base.green ? 'BASELINE RED, not counted' : killed ? 'killed at its claim' : 'NOT KILLED'))
+    receipt.restored = hash(readFileSync(app)) === receipt.original && (!cssOriginal || hash(readFileSync(cssPath)) === hash(cssOriginal))
+    writeFileSync(resolve(out, 'receipt.json'), JSON.stringify(receipt, null, 2) + '\n')
   }
-} finally {
-  writeFileSync(app, original)
-  if (cssOriginal) writeFileSync(cssPath, cssOriginal)
-  receipt.restored = hash(readFileSync(app)) === receipt.original && (!cssOriginal || hash(readFileSync(cssPath)) === hash(cssOriginal))
-  writeFileSync(resolve(out, 'receipt.json'), JSON.stringify(receipt, null, 2) + '\n')
+  if (!receipt.restored || receipt.results.some(r => !r.killed)) process.exitCode = 1
 }
-if (!receipt.restored || receipt.results.some(r => !r.killed)) process.exitCode = 1
+/** the rows whose journey Playwright does not list: such a row runs nothing, and says so to nobody (`slowclear`, from v1.253.0 to v1.424.3) */
+export const unlisted = (rows, listing) => {
+  const titles = []
+  const visit = (suite, above) => {
+    const path = suite.title && suite.title !== suite.file ? [...above, suite.title] : above
+    for (const s of suite.specs || []) titles.push([s.file.split('/').pop(), [...path, s.title].join(' ')])
+    for (const child of suite.suites || []) visit(child, path)
+  }
+  for (const suite of listing.suites || []) visit(suite, [])
+  // (some journeys read the built site as they load: without source/public it lists none, and says why)
+  if (titles.length < 1000) throw Error('Playwright lists ' + titles.length + ' tests: that is not the suite. ' + (listing.errors || []).slice(0, 2).map(e => String(e.message).slice(0, 200)).join(' | '))
+  return rows.filter(([, spec, grep]) => !titles.some(([file, title]) => file === spec && new RegExp(grep, 'i').test(title)))
+}
+function listed() {
+  const r = spawnSync(resolve(root, 'node_modules/.bin/playwright'), ['test', '-c', 'e2e/playwright.config.ts', '--list', '--reporter=json'], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 28 })
+  const gone = unlisted(controls, JSON.parse(r.stdout))
+  for (const [name, spec, grep] of gone) console.error(name + ': no test of ' + spec + ' is called ' + grep)
+  console.log(`browser controls: ${controls.length} rows, ${controls.length - gone.length} with a journey Playwright lists`)
+  if (gone.length) process.exitCode = 1
+}
+if (process.argv[1] && resolve(process.argv[1]) === import.meta.filename) process.argv[2] === '--listed' ? listed() : run()

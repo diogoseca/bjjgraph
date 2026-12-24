@@ -111,7 +111,7 @@ async function arriveAndTakeUp(page: Page) {
   await j.land("Mount Top")
   await j.readerLayoutSettled()
   // RDR-R2b (covered-card.spec.ts): the harness visitor's first landing can raise a patch notice at the top; put it away as a player would
-  if (await page.locator("[data-reward-close]").isVisible()) await j.clickByMouse("[data-reward-close]", "dismiss the harness visitor's patch")
+  await j.dismissReward("dismiss the harness visitor's patch")
   const go = await page.evaluate(() => { const b = document.querySelector("[data-land-ask-go]")!.getBoundingClientRect(); return { x: b.left + b.width / 2, y: b.top + b.height / 2 } })
   await tap(page, j, go.x, go.y, "Answer for Points")
   await expect(page.locator("[data-land-ask-go]")).toHaveCount(0)

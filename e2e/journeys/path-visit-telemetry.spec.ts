@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 
 /**
  * SIDECX3, CARRIED TO MASTER THE GAME (v1.287.0, SET1 slice B). Until v1.287.0 this pinned the PATH's visit: only a visible
@@ -113,6 +113,7 @@ test("neural_practice_opened: a corridor door sends surface \"corridor\", Master
   await page.evaluate(() => { const a = (window as any).__neural; for (let i = 0; i < 3; i++) a.fx("escape", { via: "Elbow Escape" }) })
   const reward = page.locator(".ng-challenge-reward[data-reward='coin']")
   await expect(reward).toContainText("MAT COIN MINTED")
+  await heldReward(page)
   await j.clickByMouse(".ng-challenge-reward[data-reward='coin'] [data-reward-collection]", "View Collection")
   await expect(page.locator("[data-practice-page]"), "View Collection opens Master the game").toHaveCount(1)
   expect(await opened(), "View Collection from the map: one opening, its surface corridor").toEqual(["corridor"])
