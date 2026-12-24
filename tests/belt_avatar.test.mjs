@@ -49,8 +49,9 @@
 // at its claim (F9 now a quarter for a fifth, F10 → P1). F8's floor is the memory's: G1 takes its place. F11 is gone: from the
 // goal a day with nothing stored leaves the goal, so the days before his first have no line of their own any more.
 //   G1  the floor on the shown number only                               → P8      G2  a poor day entering as the goal         → P7
-// v1.423.0, THE EVENING: E1 to E8 of tests/artifacts/deeper_plan_mutants.mjs, each red at its claim (U9, U10, the two real evenings, the one
-// reading). That the count is held on the page too: belt-avatar.spec.ts, "THE DAYS NEVER GO UP".
+// v1.423.0, THE EVENING: E1 to E9 of tests/artifacts/deeper_plan_mutants.mjs, each red at its claim (U9, U10, U11, the two real evenings, the one
+// reading). On the page too, with a mutant of the served bundle each: today's answers in the days (belt-avatar.spec.ts, "AT SIXTY DISTANCES"),
+// and the count held between two readings ("THE DAYS NEVER GO UP").
 // NOT COVERED HERE: that the slab hands these functions the page's own state (belt-avatar.spec.ts, its J mutants), and how near
 // the days come to the plan they forecast (tests/artifacts/_forecast_measure.mjs, a probe, not a gate).
 //
@@ -65,7 +66,7 @@ import { ngBeltAvatarState } from "../neural/src/belt-avatar.src.js";
 import { NG_BELT_KNOT, ngBeltArtSVG, ngBeltArtHTML, ngBeltNextStep, ngBeltPace, ngBeltPaceOf, ngBeltDue, ngBeltForecast,
   NG_BELT_PACE_SHARE, NG_BELT_MIN_THINGS, NG_BELT_NEW_COST, NG_BELT_KEPT, NG_BELT_LADDER, NG_BELT_DAYS_MAX } from "../neural/src/belt-art.src.js";
 import { NG_KNOWLEDGE_LADDER, ngKnowledgeScheduleRow } from "../neural/src/knowledge-profile.src.js";
-import { ngRatingRow, ngRatingLevelFloor } from "../neural/src/rating.src.js";
+import { ngRatingRow, ngRatingLevelFloor, ngRatingRecall } from "../neural/src/rating.src.js";
 import { NG_BELT_IDS } from "../neural/src/belt.src.js";
 
 const COLORS = { white: "#e6e2d6", blue: "#2c5299", purple: "#673c98", brown: "#77492b", black: "#1d1d22" };
@@ -351,6 +352,20 @@ test("U10 a number fresh from today's answers is not taken at face value: the st
   const kept = 1000 + 100 / NG_BELT_KEPT, evening = forecast({ kept, points: kept, to: 1120 - kept, done: 20 });
   assert.equal(evening, forecast({ kept, points: 1100, to: 20 }), "all of it just answered, and half faded by the morning: one distance");
   assert.equal(evening, 4);
+});
+
+test("U11 a number over the floor always has its days: whatever he answered, and however long ago, `kept` is never under it", () => {
+  // the line names no days while `kept` is at the floor, so a row must read highest on the day it was answered: every kind of row, in a
+  // deck (its pair at 3) and at a seat (at 4), right and missed, up to three years on
+  let rows = 0;
+  for (const ivl of [1, 3, 7, 14, 30, 60, 120, 365]) for (const late of [0, 1, 40]) for (const at of [3, 4]) for (const right of [true, false]) {
+    const row = [DAY + ivl + late, ivl, DAY], best = ngRatingRecall(row, right, 0, at);
+    for (const on of [0, 1, 6, 30, 200, 1000]) { rows++; assert.ok(ngRatingRecall(row, right, DAY + on, at) <= best, `${[ivl, late, at, right]} read ${on} days on`); }
+    assert.equal(best > 0, right, "a miss is worth nothing on any day");
+  }
+  assert.equal(rows, 8 * 3 * 2 * 2 * 6);
+  assert.equal(forecast({ kept: 1000 }), null, "a record of misses alone, under a reading taken before it changed: no days, and no division by nothing");
+  assert.equal(forecast({ points: 1000.01, kept: 1000 + 0.01 / NG_BELT_KEPT, to: 0.002 }), 4, "a hair over the floor is named: U1 at a ten-thousandth");
 });
 
 for (const today of [70, 20]) test(`on a real record, the evening of a day of ${today} names the next morning's days, or one more or less`, () => {

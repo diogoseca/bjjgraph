@@ -178,7 +178,8 @@ export function ngBeltDue(srs, moves, day) {
 /**
  * THE DAYS: whole, at least 1, or null (the line then names none).
  *   to      points to the next step (`ngBeltNextStep`); points  the reading's number
- *   kept    his number with everything he holds read as just answered (the rating at day 0)
+ *   kept    his number with everything he holds read as just answered (the rating at day 0): never under `points` on one record, since
+ *           a row reads highest on the day it was answered; at the floor only when the record changed since the reading
  *   items   the things he holds (`counts.weighted`); pace  answers a day; due  `ngBeltDue`
  *   done    his answers today that `points` and `due` already hold, so today has only the rest of its pace left; Infinity once his
  *           pace was met (`_goalHeld`, app.src.jsx)

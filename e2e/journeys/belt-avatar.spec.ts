@@ -377,8 +377,9 @@ async function practising(page: Page, j: ReturnType<typeof journey>) {
   expect(m, "the row names its next step: " + row).not.toBeNull()
   return { to: Number(m![1]), step: m![2] }
 }
-/** the slab's line and tooltip as shown, and what the app's own module makes of the state the page holds for that step */
-const forecast = (page: Page, to: number) => page.evaluate((to) => {
+/** the slab's line and tooltip as shown, and what the app's own module makes of the state the page holds for that step; `far`: the same
+ *  at each of that many distances, the line painted by the app with its next step put there */
+const forecast = (page: Page, to: number, far = 0) => page.evaluate(({ to, far }) => {
   const a = (window as W).__neural, A = a._beltArt, r = a._beltReading, line = document.querySelector("[data-goal-line]") as HTMLElement, today = a.practiceToday()
   // everything he holds as just answered: the app's own rating, asked on a day before every answer (it is asked again after)
   a._epochDay = () => 0
@@ -388,9 +389,17 @@ const forecast = (page: Page, to: number) => page.evaluate((to) => {
   // the line until v1.413.0: the points over (cards a day over the last 14 completed days × what a held thing is worth)
   const now = new Date(), past = [...Array(14)].map((_, i) => a._days[a._dayKey(new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1 - i))] || 0)
   const before = Math.ceil(to / ((past.reduce((s, n) => s + n, 0) / 14) * (r.points - 1000) / r.counts.weighted))
-  return { line: line.textContent, tip: line.title, done: today.done, goal: today.goal, items: r.counts.weighted, points: r.points, kept, pace, days: days({}), before,
-    without: { reviews: days({ due: [] }), recalled: days({ kept: r.points }), today: days({ pace: A.ngBeltPaceOf(r, a._days, today.goal, (d: Date) => a._dayKey(d), 0).pace }), over: days({ done: 0 }), mid: days({ done: Math.min(today.goal - 1, today.done + 19) }) } }
-}, to)
+  const shown = { line: line.textContent, tip: line.title }, mid = Math.min(today.goal - 1, today.done + 19)
+  const at = [...Array(far)].map((_, i) => {
+    const step = { to: i + 1, label: "there" }
+    a._beltArt = { ...A, ngBeltNextStep: () => step }
+    try { a._paintGoal() } finally { a._beltArt = A }
+    return { to: step.to, line: line.textContent, days: days(step), over: days({ ...step, done: 0 }), mid: days({ ...step, done: mid }) }
+  })
+  if (far) a._paintGoal()
+  return { ...shown, at, done: today.done, goal: today.goal, items: r.counts.weighted, points: r.points, kept, pace, days: days({}), before,
+    without: { reviews: days({ due: [] }), recalled: days({ kept: r.points }), today: days({ pace: A.ngBeltPaceOf(r, a._days, today.goal, (d: Date) => a._dayKey(d), 0).pace }) } }
+}, { to, far })
 
 // TWO RECORDS AUTHORED BY RULE (tests/_rating_fixture.mjs `forecastFixture`: 110 things held and more, by the payload's own weights) on
 // which each thing the days are made of tells: after ten days away, the reviews owed and the faded points; on a big day after a
@@ -408,20 +417,24 @@ for (const v of [
   v.days.forEach((n, i) => { if (n) days[key(new Date(now.getFullYear(), now.getMonth(), now.getDate() - v.days.length + i))] = n })
   Object.assign(fx.blob, { days })
   const { j } = await bootRecord(page, null, undefined, fx)
-  const { to, step } = await practising(page, j), got = await forecast(page, to)
+  const { to, step } = await practising(page, j), got = await forecast(page, to, 60)
   expect([got.done, got.goal], "premise: today's count, against the goal").toEqual([v.today, 20])
   expect(got.pace.source, "premise: whose pace the days hold at").toBe(v.own ? "own" : "goal")
   expect(got.days, "premise: the days are named").toBeGreaterThan(1)
   expect(got.days, "premise: the record tells the new days from the old line's").toBeGreaterThan(1.5 * got.before)
   expect(got.without.reviews, "premise: the reviews owed tell").toBeLessThan(got.days)
   if (v.own) expect(got.without.today, "premise: today's answers tell").toBeGreaterThan(got.days)
-  if (v.own) expect(got.without.over, "premise: that today is over tells (v1.423.0)").not.toBe(got.days)
   else expect(got.without.recalled, "premise: reading the faded points as recalled tells").toBeGreaterThan(got.days)
-  if (!v.own) expect(got.without.mid, "premise: nineteen answers taken off a reading that does not hold them tell").toBeGreaterThan(got.days)
   // THE LINE: the count, the goal as a pace, and the days to the step the belt row beside it names
   expect(got.line).toBe(`${v.today} of 20 a day · ${got.days} days to ${step}`)
   expect(got.tip, "the points behind the days, the belt row's (#42), and whose pace they hold at")
     .toBe(`${to} points to ${step} · ${got.days} days at ${v.own ? "your week's pace, " + Math.round(got.pace.pace) : "today's goal, 20"} a day`)
+  // TODAY'S ANSWERS, AT SIXTY DISTANCES (v1.423.0). What they change is a day's reviews at one end of the days, so at one step they
+  // tell or not by luck: on the big day not at this step, 40 days off, but at 25 of the first sixty (a point away the days are 8, and 1
+  // with today left out). So the app's own line is read at each distance, against the module's days with today's answers in
+  const tells = got.at.filter((x) => (v.own ? x.over : x.mid) !== x.days).length
+  expect(tells, v.own ? "premise: that today is over tells" : "premise: nineteen answers taken off a reading that does not hold them tell").toBeGreaterThan(10)
+  expect(got.at.map((x) => x.line), "the line at every distance").toEqual(got.at.map((x) => `${v.today} of 20 a day · ${x.days} day${x.days === 1 ? "" : "s"} to there`))
   // THE DAYS NEVER GO UP IN THE MIDDLE OF A SESSION (v1.423.0): the count moves with every answer and the reading does not, so the days
   // hold today's answers as of the reading. Painted at one and at nineteen answers more, on the same reading
   for (const more of [1, 19]) {
