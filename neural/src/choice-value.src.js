@@ -357,7 +357,23 @@ export function ngChoiceValueImmediate(kind, chance, followUp) {
       : label + " chance now: " + immediate };
 }
 
-export function ngChoiceValueView(record, snapshot) {
+/**
+ * WHICH CARD THE BADGE IS ON (v1.423.0): the solver's pick. When he has not played that move in a roll and another card of the hand
+ * has exactly its figures (win, loss, no result and their bounds, bit for bit; two that only round to the same percent are not a tie),
+ * the badge goes to the one he has played. Display only: the solve, the cards' numbers and `ngChoiceValueOrder` never read it.
+ *   bindings  the hand's {opt, actionId}; rolled()  the roll ledger summed, {hand: {ordinal: [tries, lands]}} (`flowCounts`),
+ *   asked only when the pick has an equal
+ */
+function ngChoiceValueSuggested(snapshot, bindings, rolled) {
+  const rows = snapshot?.actions || [], id = snapshot?.root?.selectedActionId, top = rows.find(r => r.actionId === id);
+  const played = x => { const o = (bindings || []).find(b => b.actionId === x)?.opt.node.o; return o != null && Object.values(rolled()).some(hand => hand[o]); };
+  const figures = r => ngChoiceValueJSON([r.outcomes, r.outcomeBounds]);
+  if (!top?.primaryCertified || !rolled) return id;
+  const other = rows.find(r => r !== top && r.primaryCertified && r.outcomes.win === top.outcomes.win && figures(r) === figures(top) && played(r.actionId));
+  return other && !played(id) ? other.actionId : id;
+}
+
+export function ngChoiceValueView(record, snapshot, bindings, rolled) {
   const r = record || { status: "unavailable", reason: "not-wired" };
   const ready = ["ready", "bounded"].includes(r.status) && ngChoiceValueVector(r.outcomes);
   const kind = r.immediateExecutionKind || r.kind, entry = kind === "entry" || kind === "enter";
@@ -391,22 +407,21 @@ export function ngChoiceValueView(record, snapshot) {
   // [win if it lands] + P(misses) x [win if it misses], from the engine's own rows (ngMdpSplit).
   // An ENTRY lands with certainty (lands = 1), so its lines say that in words, then name the finish
   // that follows and the win chance from inside — never "(100%)", which read as a success rate.
-  const sp = r.split, label = view.immediateLabel;
+  const sp = r.split, label = view.immediateLabel, lines = [];
   if (sp && entry) {
-    const lines = ["You step into the submission: certain, no roll."];
+    lines.push("You step into the submission: certain, no roll.");
     if (followUp) lines.push("Then the finish works " + view.immediate + " when you go for it.");
     if (sp.lands > 0) lines.push("From there, your win chance with your best play is " + ngChoiceValuePercent(sp.winIfLands) + ".");
-    lines.push("You get submitted " + view.outcomes[1].value + " · nobody taps " + view.outcomes[2].value + ".");
-    view.split = lines;
-    view.tooltip = "Win chance " + view.value + "\n" + lines.join("\n");
   } else if (sp) {
-    const pct = ngChoiceValuePercent, lines = [];
+    const pct = ngChoiceValuePercent;
     const landWord = { Finish: "The finish lands", Escape: "The escape works", Move: "The move lands" }[label] || "The move lands";
     const missWord = { Finish: "The finish misses", Escape: "The escape fails", Move: "The move misses" }[label] || "The move misses";
     const then = w => w === 1 ? "you win" : w === 0 ? (label === "Escape" ? "you are submitted" : "you do not win") : "then you win " + pct(w);
     if (sp.lands > 0) lines.push(landWord + " (" + pct(sp.lands) + "): " + then(sp.winIfLands) + ".");
     if (sp.lands < 1) lines.push(missWord + " (" + pct(1 - sp.lands) + "): " + then(sp.winIfMisses) + ".");
     if (sp.lands > 0 && sp.lands < 1) lines.push(pct(sp.lands) + " × " + pct(sp.winIfLands) + " + " + pct(1 - sp.lands) + " × " + pct(sp.winIfMisses) + " ≈ " + view.value + " win chance.");
+  }
+  if (sp) {
     lines.push("You get submitted " + view.outcomes[1].value + " · nobody taps " + view.outcomes[2].value + ".");
     view.split = lines;
     view.tooltip = "Win chance " + view.value + "\n" + lines.join("\n");
@@ -426,9 +441,10 @@ export function ngChoiceValueView(record, snapshot) {
     view.notes.push("Some choices round to the same win chance. That does not make their exact values equal.");
   }
   if (exact && snapshot?.root?.selectedActionId === r.actionId) view.notes.push("The recommended future play starts with this move, favoring wins, then fewer losses and less play that never ends.");
-  if (certified && snapshot?.root?.selectedActionId === r.actionId) view.notes.push("The suggested play is within the stated accuracy of the highest win chance.");
+  const suggested = ngChoiceValueSuggested(snapshot, bindings, rolled) === r.actionId;
+  if (certified && suggested) view.notes.push("The suggested play is within the stated accuracy of the highest win chance.");
   if (certified) view.notes.push("Loss and no-result tie-breaks are not verified.");
-  view.recommended = (exact || certified) && snapshot?.root?.selectedActionId === r.actionId;
+  view.recommended = (exact || certified) && suggested;
   view.recommendationLabel = certified ? "Suggested" : "Recommended";
   return view;
 }

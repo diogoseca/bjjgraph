@@ -119,10 +119,10 @@ export function ratingFixture(dir) {
  * A PLAYER WEEKS IN (v1.413.0, the goal slab's days): 60 questions and 50 moves held, all answered right, the heaviest of this
  * payload's gi game by rule, on the 3, 7 and 14 day rungs and spread over their days (some due today, none answered today).
  *   away    days since he last answered: every row that much older, so what fell due meanwhile is owed and his number has faded
- *   today   more questions, answered right today for the first time
+ *   today   more questions, answered today for the first time: right, but for the last `missed` of them
  * The app counts neither the misses nor the moves by day; `days` (cards answered right a day) is the spec's to write, by date.
  */
-export function forecastFixture(dir, { away = 0, today = 0 } = {}) {
+export function forecastFixture(dir, { away = 0, today = 0, missed = 0 } = {}) {
   const D = RATING_DAY, a = ratingApp(dir, "gi"), game = a._ratingGame("gi"), srs = {}, stage = {}, moves = {};
   const weight = (k) => game.deckUnit.get(k) || 0;
   const read = (k) => { try { const d = JSON.parse(readFileSync(resolve(dir, "flashcards", a.qhash(k) + ".json"), "utf8")); return (d[k] || d).cards || []; } catch (e) { return []; } };
@@ -134,7 +134,7 @@ export function forecastFixture(dir, { away = 0, today = 0 } = {}) {
   const dealt = [...game.seats].flatMap(([st, hand]) => [...hand].map(([mv, v]) => [st, mv, v]))
     .sort((x, y) => y[2] - x[2] || (x[0] + x[1] < y[0] + y[1] ? -1 : 1)).slice(0, 50);
   const row = (i) => { const ivl = [3, 7, 14][i % 3], last = D - 1 - away - (i % ivl); return [last + ivl, ivl, last]; };
-  questions.forEach(([k, qh], i) => { (srs[k] = srs[k] || {})[qh] = i < 60 ? row(i) : [D + 1, 1, D]; (stage[k] = stage[k] || {})[qh] = i < 60 ? 3 : 1; });
+  questions.forEach(([k, qh], i) => { (srs[k] = srs[k] || {})[qh] = i < 60 ? row(i) : [D + 1, 1, D]; if (i < 60 + today - missed) (stage[k] = stage[k] || {})[qh] = i < 60 ? 3 : 1; });
   dealt.forEach(([st, mv], i) => { (moves[st] = moves[st] || {})[mv] = [...row(i), 1]; });
   if (questions.length !== 60 + today || dealt.length !== 50) throw new Error("this payload holds too little for the fixture: " + questions.length + " questions, " + dealt.length + " moves");
   return { day: D, blob: { v: 2, srs, stage, moves } };

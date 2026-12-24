@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { barTakes, journey, masterListSeam } from "../dsl";
 
@@ -11,12 +12,13 @@ import { barTakes, journey, masterListSeam } from "../dsl";
  * owns; the keyboard at 1074x796):
  *  1. DAY ONE: a player with no answer at all opens Practice on the value order from standing, a win +1 and a loss -1 (the
  *     plan's `value`: start standing-position, weight 1 since v1.402.0, LOSS4; 0, win chance only, until then), with no fallback
- *     named. Its first visit is a standing seat (takedowns and guard
- *     pulls first). Until v1.398.0 this player got the weak spots (`orderStatus` "empty", order "oldest"): VISION1's one gap.
+ *     named. Its places are, in order, the ones the units freeze for a new player (tests/artifacts/plan_value_first20.json, "gi
+ *     fresh"), standing among the first two: under v1.423.0's price (winning plus half the share of the game) side control from
+ *     below comes just before standing in the gi, and standing first in no-gi; until then standing was first in both. Until v1.398.0 this player got the weak spots (`orderStatus` "empty", order "oldest"): VISION1's one gap.
  *     A FAST TAPPER TOO (round 2, PR #523's reader, M1): the planner's chunk is held past the press (the warm-up lives in it, so
  *     the press lands before any price, by construction) and then let through. The plan the session opens with is the traffic
  *     order, said ("by how often they come up in your rolls"); when the value lands, the untouched session takes the priced
- *     plan, and its first place is standing. A session with one answer (its first place's moves confirmed; the CPU slowed 20x
+ *     plan, and its first place is that plan's. A session with one answer (its first place's moves confirmed; the CPU slowed 20x
  *     through CDP so the price is still out when the answer lands) keeps its rows and the plan it opened with.
  *     A DAY THAT OPENS ON MOVES (v1.400.0; CI run 49243864412 met the two sides of the price's race disagreeing): the landing
  *     opens the priced plan's first place, as the button does and as a session priced before the press opens. Moves due at the
@@ -71,7 +73,7 @@ const ROW = "[data-plan-start]";
 const pick = (v: string) => `[data-plan-start-pick="${v}"]`;
 const PANEL = '[role="tabpanel"]';
 const NOTE = "Coming soon. Until then, every new technique is picked for rolls that start standing.";
-const WORTH_WHY = "New cards, picked for how much they raise your chance of winning a roll from standing.";
+const WORTH_WHY = "New cards, picked for how much they help you win and how often they come up in rolls.";
 const MORE = "[data-plan-more]";
 
 /** Hold the planner's chunk (gameplan.js) until `release()`: the warm-up lives in it, so nothing is priced while it is held.
@@ -232,6 +234,9 @@ const spy = (page: Page) => page.evaluate(() => {
 });
 const spied = (page: Page) => page.evaluate(() => (window as W).__neural.__plan2Spy as string[]);
 
+/** The places a new player's first session visits, in order: the units' frozen list of what it asks (each ask "… @ place" or a card) */
+const DAY_ONE: string[] = [...new Set((JSON.parse(readFileSync(resolve(__dirname, "../../tests/artifacts/plan_value_first20.json"), "utf8"))
+  .players["gi fresh"].first20 as string[]).filter((x) => x.includes(" @ ")).map((x) => x.split(" @ ")[1]))];
 async function bootFresh(page: Page) {
   const j = journey(page);
   await j.boot("/");
@@ -295,7 +300,7 @@ for (const [w, h, touch] of [
   test.describe(`${w}x${h}`, () => {
     test.use({ viewport: { width: w, height: h }, hasTouch: touch, isMobile: touch });
 
-    test(`day one: a player with no answer is dealt by value from standing, standing first (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+    test(`day one: a player with no answer is dealt by value from standing, the frozen places in order (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const j = await bootFresh(page);
       expect(await page.evaluate(() => Object.keys((window as W).__neural.srs || {}).length), "premise: not one answer stored").toBe(0);
       await press(page, j, ".ng-logo", "open the drawer", touch);
@@ -306,7 +311,7 @@ for (const [w, h, touch] of [
       await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the plan lands" }).toBe("worth");
       const r = await page.evaluate(() => {
         const a = (window as W).__neural, p = a._session.plan;
-        return { orderStatus: p.orderStatus, value: p.value && [p.value.status, p.value.start, p.value.lam], first: p.visits[0] && p.visits[0].seat,
+        return { orderStatus: p.orderStatus, value: p.value && [p.value.status, p.value.start, p.value.lam], places: p.visits.map((v: W) => v.seat), gi: a._giMode,
           beats: a.beats.filter((b: W) => b.beat === "practice_order_fallback").map((b: W) => b.reason), due: p.dueCards,
           kinds: [...document.querySelectorAll("[data-session] [data-session-row]")].map((x) => x.getAttribute("data-practice-kind")) };
       });
@@ -316,13 +321,15 @@ for (const [w, h, touch] of [
       expect(r.due, "nothing is owed").toBe(0);
       expect(r.kinds.length, "a session is served").toBeGreaterThan(0);
       expect(r.kinds.every((k: string | null) => k === "new"), "of new things").toBe(true);
-      expect(r.first, "the first place is standing: takedowns and guard pulls first").toMatch(/^Standing Position\|(Top|Bottom)$/);
+      expect(r.gi, "premise: a new player rolls in the gi, the frozen list's ruleset").not.toBe("nogi");
+      expect(r.places, "the places the units freeze for a new player, in their order").toEqual(DAY_ONE);
+      expect(DAY_ONE.slice(0, 2), "standing is one of the first two").toContainEqual(expect.stringMatching(/^Standing Position\|/));
       // claim 2: the fold's button names the roll its decks prepare for
       await expect(page.locator("[data-plan-more]"), "More new cards, by the same rule").toHaveText("More new cards \u00b7 for rolls that start standing");
     });
 
     // claim 1, a FAST TAPPER (round 2, M1): pressed with the planner still held, so before anything is priced
-    test(`a press before the value is priced: the untouched session takes the priced plan, standing first (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+    test(`a press before the value is priced: the untouched session takes the priced plan and its first place (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const j = await bootFresh(page);
       const held = await holdPlanner(page);
       expect(await page.evaluate(() => !!(window as W).__neural._gameplanRuntime), "premise: no planner yet").toBe(false);
@@ -337,13 +344,13 @@ for (const [w, h, touch] of [
         { timeout: 90_000, message: "the priced plan is the session's" }).toBe("ok");
       const lines: string[] = await page.evaluate(() => (window as W).__countLines);
       expect(lines.some((t) => /new, by how often they come up in your rolls/.test(t)), `premise: it opened on the traffic order, said (${JSON.stringify(lines)})`).toBe(true);
-      await expect(page.locator('[data-practice-details] [data-session-section="Practice"]'), "and now says the value").toContainText("new, by how much they raise your win chance");
+      await expect(page.locator('[data-practice-details] [data-session-section="Practice"]'), "and now says the value").toContainText("new, by how much and how often they help");
       const r = await page.evaluate(() => { const a = (window as W).__neural, p = a._session.plan; return { first: p.visits[0] && p.visits[0].seat, start: p.value.start }; });
-      expect(r, "its first place is standing, from standing").toEqual({ first: expect.stringMatching(/^Standing Position\|(Top|Bottom)$/), start: "standing-position" });
-      await expect(page.locator("[data-master-start]"), "the page's button names it").toContainText("Standing Position");
-      // and the card card first had opened (PUX1, the traffic order's place) is drawn again at standing, its moves first (L2)
+      expect(r, "the priced plan's first place, priced from standing").toEqual({ first: DAY_ONE[0], start: "standing-position" });
+      await expect(page.locator("[data-master-start]"), "the page's button names it").toContainText(DAY_ONE[0].split("|")[0]);
+      // and the card card first had opened (PUX1, the traffic order's place) is drawn again at that place, its moves first (L2)
       await expect.poll(() => page.evaluate(() => { const s = (window as W).__neural._session; return s.list ? "the list" : s.czOpen != null ? "moves at " + s.czOpen : "a card at " + s.keys[s.idx]; }),
-        { timeout: 30_000, message: "the page opens on standing's moves" }).toMatch(/^moves at Standing Position\|/);
+        { timeout: 30_000, message: "the page opens on its first place's moves" }).toBe("moves at " + DAY_ONE[0]);
     });
 
     // claim 1, ONE ANSWER BEFORE THE PRICE (round 2, M1): the CPU slowed 20x before the planner is let through, so the answer lands
