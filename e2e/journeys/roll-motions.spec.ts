@@ -6,7 +6,8 @@ import { journey } from "../dsl"
  * left on the map when the board is taken away. What each frame draws, and under reduced motion, is tests/roll_motions.test.mjs.
  *
  * MUTANTS (by hand, on the served bundle): a hand that refuses a press while the lights travel → "one press, one move"; the player's
- * own finished travel taken for the failed arrow's → "drawn out, not there at once".
+ * own finished travel taken for the failed arrow's → "drawn out, not there at once"; a turn that is left counted as whole → "the arrow
+ * he never came to is not drawn".
  * BEFORE AND AFTER, the same test on both bundles: "a landing's moves are lit as one" is red on v1.424.2, at "lit within 0.7 s" and at
  * "no arrowhead on a line whose light travels".
  */
@@ -21,6 +22,20 @@ const at = (page: Page) => page.evaluate(() => {
 const handStands = async (j: ReturnType<typeof journey>, page: Page) => {
   await j.openingBoardIn()
   await expect(page.locator("[data-choice-value-status]").first(), "premise: the hand has sorted itself").toHaveText("Sorted by win chance", { timeout: 30_000 })
+}
+
+/** His arrows as the last frame drew them, each as a part of the way between its two orbs; `legs`: how many his turn has. */
+const his = (page: Page) => page.evaluate(() => {
+  const w = window as any, a = w.__neural
+  w.__his ||= () => { const s = a.W / a.cam.vw; return a._lastChain.legs.filter((L: any) => L.who === "opp").map((L: any) => Math.hypot(L.x2 - L.x1, L.y2 - L.y1) / (Math.hypot(a.nodes[L.b].x - a.nodes[L.a].x, a.nodes[L.b].y - a.nodes[L.a].y) * s)) }
+  return { legs: (a._chain?.legs || []).filter((L: any) => L.who === "opp").length, open: !!a._chain && !a._chain.ended, drawn: (a._chain && a._lastChain ? w.__his() : []) as number[] }
+})
+/** a press where the control lies, once it is there and shown (a mouse, or a finger where the page has touch) */
+const press = async (page: Page, selector: string, what: string) => {
+  const c = page.locator(selector).first()
+  await expect(c, `premise: ${what} is there`).toBeVisible()
+  await c.scrollIntoViewIfNeeded()
+  if (await page.evaluate(() => navigator.maxTouchPoints > 0)) await c.tap(); else await c.click()
 }
 
 for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as const) test.describe(`${width}x${height}`, () => {
@@ -116,5 +131,41 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     expect(his.length, "premise: the opponent's turn was read").toBeGreaterThan(5)
     for (const f of his) if (f.seg != null) expect(f.legs.filter((L) => L.who === "opp").length, "no arrow before its turn").toBeLessThanOrEqual(f.seg + 1)
     expect(his[0].legs.find((L) => L.who === "opp")!.part, "his first arrow grows from where you stood").toBeLessThan(0.6)
+  })
+
+  // THE WAYS OUT OF HIS TURN. What was drawn fades as it stood; the arrow he never came to is not shown at the moment you leave.
+  for (const [way, leave] of [
+    ["a restart", async (page: Page) => { await page.evaluate(() => (window as any).__neural.resetRoll()) }],
+    ["a place of Last rolls", async (page: Page) => {
+      await press(page, ".ng-logo", "the drawer"); await press(page, '[data-view="history"]', "Last rolls")
+      await press(page, '[data-hist="Mount|Top"] .hplay', "Roll from Mount, top")
+    }],
+    ["a link in the article", async (page: Page) => { await press(page, '[data-reader-body] a[href*="/Positions/"]', "the link") }],
+  ] as const) test(`left in the middle of his turn by ${way}, the opponent's second arrow does not appear`, async ({ page }) => {
+    const j = journey(page)
+    await j.boot("/")
+    for (const [tag, v] of Object.entries({ "opp-finish": .99, "opp-pick": 0, "ai-skill": .5, "max-moves": .9 })) await j.rig(tag, Array(16).fill(v))
+    await j.land("Mount Top")
+    await handStands(j, page)
+    const name = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions" && o.node.cal.outcomes.find((r: any) => r.result !== "success")?.result === "failure").node.t)
+    await j.rig("resolve", [0.999]); await j.rig("outcome", Array(16).fill(0))
+    await j.pick(name)
+    await j.advanceUntil("sweep_start", 20000, 40)
+    let s = await his(page)
+    for (let k = 0; k < 200 && !(s.drawn.length && s.drawn[0] > 0.25); k++) { await j.advance(40); s = await his(page) }
+    expect([s.legs, s.drawn.length, s.open], "premise: his first arrow is under way, the second has not begun").toEqual([2, 1, true])
+    expect(s.drawn[0], "premise: and it is not whole").toBeLessThan(0.8)
+    await leave(page)
+    // each frame of the 0.6 s the path takes to fade
+    const after = await page.evaluate(() => {
+      const w = window as any, a = w.__neural, out: { open: boolean; drawn: number[] }[] = []
+      for (let k = 0; k < 24; k++) { a.advance(1000 / 30); if (a._chain && a._lastChain) out.push({ open: !a._chain.ended, drawn: w.__his() }) }
+      return out
+    })
+    console.log(`${width}, ${way}: first arrow at ${s.drawn[0].toFixed(2)} as you leave; ${after.length} frames of the fade, at most ${Math.max(...after.map((f) => f.drawn.length))} of his arrows, the longest at ${Math.max(...after.flatMap((f) => f.drawn)).toFixed(2)}`)
+    expect(after.length, "premise: the fade was read").toBeGreaterThan(5)
+    expect(after.some((f) => f.open), "premise: his turn is over").toBe(false)
+    expect(Math.max(...after.map((f) => f.drawn.length)), "the arrow he never came to is not drawn").toBe(1)
+    expect(Math.max(...after.flatMap((f) => f.drawn)), "and the one under way grows no further").toBeLessThan(s.drawn[0] + 0.12)
   })
 })

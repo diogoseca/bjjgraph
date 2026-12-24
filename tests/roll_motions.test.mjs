@@ -77,15 +77,15 @@ function throwIt(opts, roll) {
 /** the needle's turn from 12 o'clock in degrees, nearest to `near` (a line's angle knows no whole turns) */
 const turn = (g, near) => { const d = deg(g.line.at - TOP); return d + 360 * Math.round((near - d) / 360); };
 
-test("the needle is drawn back 14 degrees while the move waits, slowing, then thrown: past the roll by 3 to 4 degrees, and exactly on it at the verdict", () => {
+test("the needle is drawn back 14 degrees while the move waits, slowing, then thrown: past the roll by a fiftieth of its way, 1 to 7 degrees, and exactly on it at the verdict", () => {
   const f = throwIt({}, 0.5), wait = [], swing = [];
   for (let t = 0; t <= 0.3801; t += 0.038) wait.push(turn(f.gauge(t), 0));
   assert.ok(Math.abs(wait[0]) < 1e-6 && Math.abs(turn(f.gauge(0.38), 0) + 14) < 1e-6, `from 0 to -14 (${wait[0]}, ${wait.at(-1)})`);
   for (let i = 1; i < wait.length; i++) assert.ok(wait[i] < wait[i - 1], "back all the way, never forward");
   assert.ok(wait[1] - wait[0] < 3 * (wait.at(-1) - wait.at(-2)), "slowing: the first step is the longest by far");
   for (let t = 0.38; t < 1.0801; t += 0.01) swing.push(turn(f.gauge(t), 90));
-  const past = Math.max(...swing) - 180;
-  assert.ok(past > 3 && past < 4.5, `past the roll by ${past.toFixed(2)} degrees`);
+  const over = (roll) => { const g = throwIt({}, roll), end = roll * 360; let far = -99, d = -14; for (let t = 0.38; t < 1.0801; t += 0.005) { d = turn(g.gauge(t), d); far = Math.max(far, d - end); } return far; };   // (each frame's angle next to the last one's)
+  for (const [roll, least, most] of [[0.1, 0.8, 1.2], [0.5, 3.6, 4.2], [0.99, 7, 7.6]]) { const past = over(roll); assert.ok(past > least && past < most, `at ${roll} past the roll by ${past.toFixed(2)} degrees`); }
   assert.ok(Math.abs(turn(f.gauge(1.08), 180) - 180) < 1e-6, "on the roll at the verdict");
   for (const roll of [0.004, 0.21, 0.599, 0.6, 0.601, 0.93, 0.999]) assert.ok(Math.abs(turn(throwIt({}, roll).gauge(1.08), roll * 360) - roll * 360) < 1e-6, `on ${roll}`);
 });
@@ -213,6 +213,26 @@ test("each of the opponent's arrows grows at the pulse that runs it: the tip is 
   Object.assign(a.pulse, { seg: 2, t: 0, done: true });
   const whole = chain(f, 15).legs; assert.equal(whole.length, 3); a.pulse = { path: [P, miss], seg: 0, t: 0.1, done: false };
   assert.deepEqual(chain(f, 15.1).legs, whole, "a later pulse over the same two places takes nothing back");
+});
+
+test("a turn that stands still lets the map sleep: an arrow asks for no picture of its own while a light runs on it; his own arrow and its cross ask until they stand", () => {
+  const f = turnOf(), { a, P, def } = f, asks = (t) => { const why = [], was = a._live; a._live = (w) => why.push(w); chain(f, t); a._live = was; return why.filter((w) => w === "chain").length; };
+  a.paused = true;   // (both run on the wall clock, paused or not: a picture less and they would stop half way)
+  for (const [t, what] of [[10.15, "his own arrow under way"], [10.35, "the cross landing"]]) assert.ok(asks(t) > 0, what);
+  assert.equal(asks(11.5), 0, "both stand");
+  a._chainOn([{ a: P, b: def, who: "opp" }, { a: def, b: P, who: "opp" }]); a._chain.opp = 12;
+  for (const [seg, t] of [[0, 0], [0, 0.4], [1, 0.4]]) { a.pulse = { path: [P, def, P], seg, t, done: false }; assert.equal(asks(14), 0, `the light stands at ${seg}/${t}: it is kept awake by the light alone (updateTravel)`); }
+});
+
+test("a turn that is left grows no further: what was drawn fades as it stood; one that lands stays whole", () => {
+  for (const [way, landed] of [["left", false], ["landed", true]]) {
+    const f = turnOf(), { a, P, def } = f, his = (t) => chain(f, t).legs.filter((L) => L.who === "opp");
+    a._chainOn([{ a: P, b: def, who: "opp" }, { a: def, b: P, who: "opp" }]); a._chain.opp = 12; a.pulse = { path: [P, def, P], seg: 0, t: 0.35, done: false };
+    const under = his(13); assert.equal(under.length, 1, "premise: his first arrow is under way, the second not begun");
+    if (landed) { Object.assign(a.pulse, { seg: 2, t: 0, done: true }); assert.equal(his(14).length, 2, "premise: the light is there, both are whole"); }
+    const last = landed ? his(14) : under; a.now = 14; a.pulse = null; a._chainEnd(landed);
+    for (const t of [14.02, 14.2, 14.5]) assert.deepEqual(his(t), last, `${way}, ${(t - 14).toFixed(2)} s later`);
+  }
 });
 
 test("reduced motion: the whole path is there at once, its cross at its own size", () => {
