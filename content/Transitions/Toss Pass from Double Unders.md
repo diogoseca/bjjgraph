@@ -117,7 +117,7 @@ Strategic deployment of the toss pass is most effective when paired with standar
 
 - Commit fully to the toss direction with no hesitation, as partial commitment allows the defender time to adjust their frames
 
-- Follow the toss immediately with chest-to-mat contact on the passing side to eliminate guard recovery space
+- Follow the toss immediately with chest-to-chest contact on the passing side to eliminate guard recovery space
 
 - Select toss direction based on opponent's weaker frame side and your preferred side control configuration
 
@@ -137,7 +137,7 @@ Strategic deployment of the toss pass is most effective when paired with standar
 
 - **Execute the toss**: Explosively rotate your hips toward the toss direction while sweeping your arms laterally, redirecti...
 
-- **Follow through to the mat**: Immediately after the legs clear, drop your chest to the mat on the passing side. Your near arm driv...
+- **Follow through to the mat**: Immediately after the legs clear, drop your chest onto theirs from the passing side. Your near arm d...
 
 - **Consolidate side control**: Establish crossface with your near arm driving forearm pressure across the opponent's jaw and neck. ...
 
@@ -153,9 +153,9 @@ Strategic deployment of the toss pass is most effective when paired with standar
   - Consequence: Opponent's defensive frames are not loaded in the vertical plane, allowing them to easily redirect their resistance laterally to match the toss direction
   - Correction: Drive sustained forward pressure for minimum 2-3 seconds before initiating the toss, forcing the opponent to commit their frames to vertical resistance
 
-- **Failing to follow through with immediate chest-to-mat contact after the toss**
+- **Failing to follow through with immediate chest-to-chest contact after the toss**
   - Consequence: Creates a gap between the toss completion and side control establishment that allows the opponent to insert a knee, create frames, or hip escape to recover guard
-  - Correction: Treat the toss and follow-through as one continuous motion - your chest should hit the mat on the passing side within one second of the legs clearing
+  - Correction: Treat the toss and follow-through as one continuous motion - your chest should land on theirs within one second of the legs clearing
 
 
 </section>

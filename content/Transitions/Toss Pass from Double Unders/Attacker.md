@@ -51,7 +51,7 @@ description: "The Toss Pass starts in Double Unders like a stack. Drive forward,
     {
       "@type": "HowToStep",
       "name": "Follow through to the mat",
-      "text": "Immediately after the legs clear, drop your chest to the mat on the passing side. Your near arm drives across for crossface control while your body fills the space where the opponent's legs were. This follow-through must happen within one second of the toss to prevent guard recovery. Speed of follow-through determines success more than the toss power itself.",
+      "text": "Immediately after the legs clear, drop your chest onto theirs from the passing side. Your near arm drives across for crossface control while your body fills the space where the opponent's legs were. This follow-through must happen within one second of the toss to prevent guard recovery. Speed of follow-through determines success more than the toss power itself.",
       "position": 6
     },
     {
@@ -109,7 +109,7 @@ description: "The Toss Pass starts in Double Unders like a stack. Drive forward,
       "name": "What should your immediate priority be in the first two seconds after completing the toss?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediate chest-to-mat contact on the passing side is the absolute priority. Your crossface arm must reach across and control the opponent's head before they can turn toward you, and your hips must drop heavy against their hips to prevent any guard recovery. The two-second window after the toss is critical because the opponent is momentarily disoriented by the directional change. Any delay allows them to establish defensive frames or insert a knee for half guard."
+        "text": "Immediate chest-to-chest contact on the passing side is the absolute priority. Your crossface arm must reach across and control the opponent's head before they can turn toward you, and your hips must drop heavy against their hips to prevent any guard recovery. The two-second window after the toss is critical because the opponent is momentarily disoriented by the directional change. Any delay allows them to establish defensive frames or insert a knee for half guard."
       }
     },
     {
@@ -201,7 +201,7 @@ The Toss Pass attacker operates from an already dominant double unders control p
 - Load vertical pressure before redirecting laterally to create misdirection that catches defensive frames in the wrong orientation
 - Generate toss power through hip rotation and core engagement rather than arm strength alone for sustainable and explosive redirection
 - Commit fully to the toss direction with no hesitation, as partial commitment allows the defender time to adjust their frames
-- Follow the toss immediately with chest-to-mat contact on the passing side to eliminate guard recovery space
+- Follow the toss immediately with chest-to-chest contact on the passing side to eliminate guard recovery space
 - Select toss direction based on opponent's weaker frame side and your preferred side control configuration
 - Maintain deep grip behind opponent's back throughout the entire toss motion to prevent legs from separating mid-redirection
 
@@ -234,7 +234,7 @@ The Toss Pass attacker operates from an already dominant double unders control p
 3. **Select toss direction**: Read the opponent's frame orientation and select the side where their defensive structure is weaker or absent. Note which hand is framing higher on your body versus lower - toss toward the side of the weaker or lower frame. Shift your head position to the opposite side of the intended toss.
 4. **Load the hip rotation**: While maintaining forward pressure on the surface, subtly shift your weight to the balls of your feet and pre-load your hips for rotation toward the toss direction. Your grip should shift minimally toward the toss side. This loading phase must be brief to avoid telegraphing the direction change.
 5. **Execute the toss**: Explosively rotate your hips toward the toss direction while sweeping your arms laterally, redirecting the opponent's legs to one side. The power comes from core rotation amplified through the arm sweep. The motion should be one continuous explosive action, not a two-part lift-and-redirect. Their legs should clear past your hip line completely.
-6. **Follow through to the mat**: Immediately after the legs clear, drop your chest to the mat on the passing side. Your near arm drives across for crossface control while your body fills the space where the opponent's legs were. This follow-through must happen within one second of the toss to prevent guard recovery. Speed of follow-through determines success more than the toss power itself.
+6. **Follow through to the mat**: Immediately after the legs clear, drop your chest onto theirs from the passing side. Your near arm drives across for crossface control while your body fills the space where the opponent's legs were. This follow-through must happen within one second of the toss to prevent guard recovery. Speed of follow-through determines success more than the toss power itself.
 7. **Consolidate side control**: Establish crossface with your near arm driving forearm pressure across the opponent's jaw and neck. Your far hand blocks their near hip to prevent knee insertion. Drop your hips heavy against their hips with perpendicular chest alignment. Settle your weight and transition from dynamic passing mode to static control mode, eliminating all remaining space.
 
 
@@ -284,10 +284,10 @@ The Toss Pass attacker operates from an already dominant double unders control p
 - **Consequence**: Opponent's defensive frames are not loaded in the vertical plane, allowing them to easily redirect their resistance laterally to match the toss direction
 - **Correction**: Drive sustained forward pressure for minimum 2-3 seconds before initiating the toss, forcing the opponent to commit their frames to vertical resistance
 
-### 3. Failing to follow through with immediate chest-to-mat contact after the toss
+### 3. Failing to follow through with immediate chest-to-chest contact after the toss
 
 - **Consequence**: Creates a gap between the toss completion and side control establishment that allows the opponent to insert a knee, create frames, or hip escape to recover guard
-- **Correction**: Treat the toss and follow-through as one continuous motion - your chest should hit the mat on the passing side within one second of the legs clearing
+- **Correction**: Treat the toss and follow-through as one continuous motion - your chest should land on theirs within one second of the legs clearing
 
 ### 4. Tossing with straight lateral motion rather than incorporating hip rotation
 
@@ -321,7 +321,7 @@ Practice establishing deep double unders control with proper grip behind opponen
 With a compliant partner, practice the toss motion at 30-50% speed. Focus on hip rotation as the primary force generator, arm sweep coordination, and the transition from forward pressure to lateral redirection. Isolate the mechanical sequence before adding speed or resistance.
 
 **Follow-Through Integration** - Toss-to-side-control as one motion
-Combine the toss with immediate follow-through to side control. Practice dropping chest to mat, establishing crossface, and settling hips as a continuous sequence after the toss. Partner provides light resistance during consolidation phase. Develop the habit of treating toss and follow-through as inseparable.
+Combine the toss with immediate follow-through to side control. Practice dropping your chest onto theirs, establishing crossface, and settling hips as a continuous sequence after the toss. Partner provides light resistance during consolidation phase. Develop the habit of treating toss and follow-through as inseparable.
 
 **Live Chain Passing** - Timing, direction selection, and passing chains
 Integrate the toss pass into live double unders passing sequences alongside stack pass and body lock options. Practice reading opponent's defensive frame orientation to select the optimal pass. Increase resistance progressively to competition-level intensity. Develop the ability to switch between toss and stack based on real-time defensive reads.
