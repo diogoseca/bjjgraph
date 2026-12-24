@@ -124,7 +124,9 @@ export class Intro {
     // the question first: it is about the place just named, and the numbers it raises are the ones the player then chooses by
     if (first <= 3 && await this.question()) {
       this.n = 3; await this.rest(); await t.say(3);
-      this.queue.length = 0; const answered = this.beat("land_q_answered"); this.show("land"); this.free = PARTS.land; if (a._landAsk) a._landReveal(); this.nap(350).then(() => this.fit());
+      this.queue.length = 0; const answered = this.beat("land_q_answered", "land_q_expired"); this.show("land"); this.free = PARTS.land; if (a._landAsk) a._landReveal();
+      a._disarmLandClock();   // no clock over somebody's first question: it runs through a pause, and one run out has no answer to wait for
+      this.nap(350).then(() => this.fit());
       this.right = !!(await answered).correct; this.free = ""; dev.pass(3); await this.nap(1100, true);
     }
     this.hush("land"); await this.unfit();
@@ -207,6 +209,7 @@ export class Intro {
     const a = this.app;
     if (!this.calm) { const f = this.parts("hand", "land", "film", "reader", "chrome").map((e) => e.animate([{}, { opacity: 0.01 }], { duration: 300, fill: "forwards" })); await this.nap(300); this.hush(...Object.keys(PARTS)); f.forEach((x) => x.cancel()); }
     else this.hush(...Object.keys(PARTS));
+    if (a.deckShown) a.setDeckOpen(false);   // Settings stands at the drawer's foot: open, it holds the game and lies over the story
     a._reader?.beginPlay();   // from an article: the app starts no clock while somebody reads (`setPaused`)
     const { cx, cy, vw } = a.cam; a.releaseCamera(); this.queue.length = 0; const dealt = this.beat("options_dealt");
     a.rollFromPosition(this.seat, false, "top"); a.setPaused(false); if (!this.calm) Object.assign(a.cam, { cx, cy, vw });

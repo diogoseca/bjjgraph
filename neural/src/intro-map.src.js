@@ -34,7 +34,9 @@ export function tell(T) {
   /** The words on the map, `dx`, `dy` from node `n`; `btns`: what stands under them instead of a line. */
   const write = (w, n, dx, dy, btns = []) => {
     const e = T.el("div", "ngm-w", `<div class="ngi-ground"><h2 class="ngi-in">${w.t}</h2>${w.b && `<p class="ngi-in ngi-in2">${w.b}</p>`}${btns.length ? `<div class="ngi-in ngi-in3">${btns.map((b) => `<button type="button">${b}</button>`).join("")}</div>` : w.go && `<p class="ngm-go ngi-in ngi-in3">${w.go}</p>`}</div>`);
-    e.setAttribute("data-words", ""); T.tellAloud(w); return word = pin(e, n, dx, dy, { s: a.W / a.camTarget.vw });
+    e.setAttribute("data-words", ""); T.tellAloud(w); word = pin(e, n, dx, dy, { s: a.W / a.camTarget.vw });
+    const over = e.getBoundingClientRect().bottom + 10 - H; if (over > 0) { word.dy -= over; place(); }   // a short screen: whole, and higher
+    return word;
   };
   const leave = () => { const it = word; word = null; if (!it) return; it.gone = true; it.e.removeAttribute("data-words"); it.e.firstElementChild.classList.add("ngi-out"); T.nap(1600).then(() => { items.delete(it); it.e.remove(); }); };
   /** The thing the words speak of is the button: a ring round it. */
@@ -77,7 +79,7 @@ export function tell(T) {
       if (n === 3) { T.onto(c, phone ? [W * 0.5, H * 0.3] : [W * 0.62, H * 0.4], near); await T.nap(900); await T.press(write(w, c, ...side(-110, 70), [w.go]).e.querySelector("button")); leave(); T.home(); T.show("hand", "land"); await T.nap(500); }
       if (n === 4) {
         T.hush("hand"); T.bare = true; const at = phone ? [W * 0.5, H * 0.52] : [W * 0.62, H * 0.5]; for (let i = 0; i < 40 && !/\d/.test(works(a._optList.find((o) => !o.threat))); i++) await T.nap(200, true);   // the numbers can come late
-        const { best, vw } = choose(c, at); T.onto(c, at, vw); await T.nap(500); await T.rest(); write(w, c, (phone ? 0 : 50) - at[0], (phone ? 44 : 120) - at[1]); for (const q of best) tag(...q);
+        const { best, vw } = choose(c, at); T.onto(c, at, vw); await T.nap(500); await T.rest(); write(w, c, (phone ? 0 : 50) - at[0], (phone ? 44 : 120) - at[1]); for (const q of best) tag(...q); root.querySelector(".ngm-tag")?.focus({ preventScroll: true });   // the cards are away, and their digits with them: Tab goes on from here
       }
       if (n === 5) { const q = a.nodes[a._sweep.idx], R = phone ? 84 : 112; T.onto(q, phone ? [W / 2, H * 0.34] : [W * 0.66, H * 0.47], a.W * 22 / R); await T.nap(700); await T.rest(); write(w, q, phone ? 14 - W / 2 : -W * 0.66 + 60, phone ? R + 34 : -120); await hit(q, R + 22, w); }
       if (n === 6) { T.hush("hand", "land"); T.bare = true; T.wide(); await T.nap(900); await T.rest(); const [x, y] = T.xy(c), [go, more] = write(w, c, (phone ? 8 : 60) - x, H * (phone ? 0.68 : 0.34) - y, join).e.querySelectorAll("button"); more.onclick = () => T.join(go); go.focus({ preventScroll: true }); await T.press(go); }

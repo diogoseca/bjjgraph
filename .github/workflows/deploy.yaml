@@ -556,8 +556,10 @@ jobs:
         env:
           LHCI_BUILD_CONTEXT__CURRENT_HASH: ${{ github.sha }}
         with:
+          # `today`: the page without an introduction (v1.427.0). This Chrome sets no `navigator.webdriver`, so it arrives as a newcomer and
+          # would meet one of four openings by chance, and its figures would follow the draw. By address nothing is drawn, kept or counted.
           urls: |
-            https://bjjgraph.org/
+            https://bjjgraph.org/?onboarding=today
           uploadArtifacts: true
           temporaryPublicStorage: true
 
