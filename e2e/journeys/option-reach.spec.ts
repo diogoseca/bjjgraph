@@ -395,6 +395,7 @@ test.describe("641x800, the drawer open beside the board", () => {
   test("beside the open drawer at 641: a press on the end of a card half under the drawer plays it, as ever", async ({ page }) => {
     const { j, edge } = await firstCardHalfUnder(page)
     await rigged(j)
+    await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const c = (await cardAt(page, 1))!
     const at = await page.evaluate(({ tech, from }) => { const b = document.querySelector(`[data-tech="${tech}"] .ng-choice-title-button`) as HTMLElement, r = b.getBoundingClientRect(); for (let x = Math.max(from + 6, r.left + 4); x < r.right - 4; x += 4) { const t = document.elementFromPoint(x, r.top + r.height / 2); if (t && b.contains(t)) return { x, y: r.top + r.height / 2 } } return null }, { tech: c.tech, from: edge })
     expect(at, "premise: the card's title shows beside the drawer").not.toBeNull()

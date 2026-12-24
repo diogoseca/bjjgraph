@@ -50,6 +50,7 @@ test('submission choices distinguish switching attacks, finishing, and opponent 
   await expect.poll(()=>page.evaluate(()=>(window as any).__neural.nodes[(window as any).__neural.currentPos].t)).toBe('Kimura from Triangle Control')
   await expect(own.locator('[data-choice-action="finish"]')).toHaveCount(1)
   await j.rig('resolve',[0]);await j.rig('outcome',[0])
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await own.locator('[data-choice-action="finish"]').click()
   await j.advance(8000)
   expect(await j.lastOutcome()).toBe('win')

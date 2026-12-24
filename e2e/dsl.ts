@@ -145,10 +145,11 @@ export const barTakes = (page: Page) =>
   page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._barTakes || (a._barTakes(a._session) && !(a._held && a._held(a.drillListRef.current))); });
 
 /** A PERSON'S PRESS ON A CARD OF THE HAND (v1.424.8): once the hand takes one. For half a second after it sorted itself no card plays,
- *  pointer or key (`_handTakes`, app.src.jsx). Returns at once with no such sort. What a press INSIDE it does is
- *  press-after-sort.spec.ts's, which presses without this. */
+ *  pointer or key (`_handTakes`, app.src.jsx). The hand is frozen first, as a finger going down on it freezes it: else it could still
+ *  sort between this and the press. A test that measures where a card lies asks this BEFORE it measures. Returns at once with no such
+ *  sort. What a press INSIDE the half second does is press-after-sort.spec.ts's, which presses without this. */
 export const handTakes = (page: Page) =>
-  page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._handTakes || a._handTakes(); });
+  page.waitForFunction(() => { const a = (window as any).__neural; if (!a || !a._handTakes) return true; a._handTouched = true; return a._handTakes(); });
 
 /** THE HAND STANDS (v1.424.8): no sort is still to come. An untouched hand sorts itself once, when its win chances land from a worker in
  *  real time, and `land`, `decksSettled` and `readerLayoutSettled` do not wait for that. A test that keeps the hand's cards or their
@@ -1413,7 +1414,9 @@ export class Journey {
   async clickByMouse(selector: string, what?: string) {
     const label = what || selector;
     if (/data-master-bar|data-mini-|data-cz-/.test(selector)) await barTakes(this.page);
-    if (/data-tech|ng-?choice|data-arrival-commit/.test(selector)) await handTakes(this.page);
+    // A card of the hand, however the selector names it: by its look alone `[data-choice-action="finish"]` and a mark a test sets went by.
+    const inHand = await this.page.evaluate((sel) => { const el = document.querySelector(sel); return !!el && ((window as W).__neural?._optionCards || []).some((c: any) => c.card.contains(el)); }, selector);
+    if (inHand) await handTakes(this.page);
     await this.openingBoardIn();
     const hit = await this.page.evaluate((sel) => {
       const out = { ok: false, x: 0, y: 0, why: "" };
