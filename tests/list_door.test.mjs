@@ -14,8 +14,9 @@
 //   9  the note of a class's Save is spent by the tab that hears the sign-in, wherever it stands, and that tab keeps the class;
 //   10 a class refused while it is being kept is not kept; 11 a Save is never lost without a word;
 //   12 (and 12b) the door with the class's page gone, and with an account whose lists do not come;
-//   13 the page closed while a Save waits; 14 a sign-in that throws in that wait;
+//   13 the page closed, or put in the background, while a Save waits; 14 a sign-in that throws in that wait;
 //   15 an account's own Save before its lists are read waits for them; 16 an answer in one tab leaves what another tab answered;
+//   18 the later answer wins, whatever the clock of the one it has read; 19 a corrected link of a class kept before is on offer;
 //   5  the guest's foot: a definite guest with Master the game shut, and nobody else; an account still being verified is no guest.
 // MUTANTS: see the table at the end of this file.
 // Run: node --test tests/list_door.test.mjs
@@ -601,6 +602,8 @@ test("5. the guest's foot is a definite guest's, Master the game shut; an accoun
 //   15 and 16 (twelve, the last two ways a class was kept twice): an account does not wait · a note's class not raised to a Save's · the wait by who
 //      asked first · a failed reading not asked for again · played offline waits too · waits with the lists in · storage not read before an answer ·
 //      a refusal does not read it · a refusal overwrites the list's record · a tie is no later; and at 13: a note takes a Save's debt back · every press waits by itself
+//   13, 15, 18 and 19 (six, the independent read of the twelve): the background keeps nothing · a reading asked for in the wait only, not after the
+//      door · a tie alone is later · one more than the clock, not than the stamp read · the record alone called saved · any technique in common enough
 //   4b the refresh shuts it too · any caller leaves it · with the drawer moving · with its star gone · with no star · the hook not a refresh
 //      (v1.418.2, 7 of 7) a star built again is not looked for · on any surface · though not drawn · is not told its menu is open · the
 //      menu is not moved to it · a class's Save is not looked for · any class's Save is taken
