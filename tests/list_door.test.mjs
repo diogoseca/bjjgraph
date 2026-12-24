@@ -437,13 +437,13 @@ test("15. an account's own Save before its lists are read waits for them: a clas
   { const t = await load(link, "own"); assert.ok(await settled(() => t.app._pulled)); t.app._saveClass(); assert.deepEqual([t.lists().sort(), t.said], [WANT.own[0].slice().sort(), ["Saved"]], "read already: no wait"); }
   // the offer that stands after a log-in at the door, on any page, its class owed by the sign-in's note: a Save there is a Save
   for (const holds of ["own", "more"]) { const t = await ask(GONE, "login", { slow: 700 }); cloud.set("P", JSON.parse(has[holds])); hear(t); assert.ok(await settled(() => offered(t) && t.app._progressOwner.kind === "account"), "premise: on offer in the account"); assert.equal(t.app._pulled, false, "premise: its lists not read");
-    t.app._saveClass(); assert.deepEqual([t.lists(), t.said], [[], []], holds + ", after the door: it waits too"); assert.ok(await settled(() => t.app._pulled && !offered(t))); await pause();
+    t.app._saveClass(); assert.deepEqual([t.lists(), t.said], [[], []], holds + ", after the door: it waits too"); assert.ok(await settled(() => t.app._pulled && !offered(t)), holds + ", after the door: answered once they are in"); await pause();
     assert.deepEqual([t.lists().sort(), t.said], [WANT[holds][0].slice().sort(), [WANT[holds][1]]], holds + ", after the door: once"); }
   // the lists do not come: a Save is kept all the same after its five seconds, once, and one pressed on the note's offer too
   for (const door of [false, true]) { let t; if (door) { t = await ask(GONE, "login", { unread: true }); cloud.set("P", JSON.parse(has.own)); hear(t); assert.ok(await settled(() => offered(t) && t.app._cloudSyncError)); await pause(); assert.deepEqual(t.lists(), [], "premise: the note alone keeps nothing"); } else t = await load(link, "own", { unread: true });
     shared.hurry = true; t.app._saveClass(); assert.ok(await settled(() => t.lists().length), `not read, ${door ? "after the door" : "on its page"}: kept`); shared.hurry = false; await pause(); assert.deepEqual([t.lists(), t.said, offered(t), t.host.owed.size], [[CLASS], ["Saved"], false, 0], "not read: once, in the account's copy, and said"); }
   // a read that failed is asked for again by the press, and not waited past
-  { const t = await load(link, "more", { unread: true }); assert.ok(await settled(() => t.app._cloudSyncError === "pull-failed"), "premise: the read failed"); t.unread = false; t.app._saveClass(); assert.ok(await settled(() => !offered(t))); await pause(); assert.deepEqual([t.lists().sort(), t.said], [WANT.more[0].slice().sort(), ["Already saved"]], "failed once, read at the press: found there"); }
+  { const t = await load(link, "more", { unread: true }); assert.ok(await settled(() => t.app._cloudSyncError === "pull-failed"), "premise: the read failed"); t.unread = false; t.app._saveClass(); assert.ok(await settled(() => !offered(t)), "failed once, read at the press: answered"); await pause(); assert.deepEqual([t.lists().sort(), t.said], [WANT.more[0].slice().sort(), ["Already saved"]], "failed once, read at the press: found there"); }
   // an account played offline: its lists are not coming in this page, so nothing is waited for
   { const t = await load(link, "own", { slow: 700 }); t.app._progressLocalOnly = true; t.app._saveClass(); assert.deepEqual([t.lists(), t.said], [[CLASS], ["Saved"]], "played offline: kept at once"); }
   // refused in the wait, and the page closed in the wait
@@ -459,8 +459,9 @@ test("16. what one tab answered is not forgotten by an answer in another: a clas
     fresh(); if (signed) { known(); shared.session = P; } const what = signed ? "an account" : "a guest";
     const one = tab(link, signed), two = tab(link2, signed); stand(one); await one.boot(); stand(two); await two.boot(); if (signed) assert.ok(await settled(() => one.app._pulled && two.app._pulled));
     assert.deepEqual([offered(one), offered(two), record(two)], [true, true, {}], what + ", premise: each tab offers its class, and neither is answered");
+    const clock = Date.now, t = clock(); Date.now = () => t;   // both answers in one millisecond, as a fast machine gave them (settings join by their stamps, and a tie keeps each tab's own)
     one.app._saveClass(); one.app.addToList(IDS[3], one.app.listsArray()[0]); one.app._flushSave();   // (a list added to since: the techniques alone no longer say that it is this class's)
-    two.app.dismissSharedList(); await pause();
+    two.app.dismissSharedList(); Date.now = clock; await pause();
     assert.deepEqual(record(two), { one: "saved", two: "dismissed" }, what + ": the tab that refused holds both answers"); one.app._flushSave(); assert.deepEqual(record(one), { one: "saved", two: "dismissed" }, what + ": and so does the other");
     const again = await open(link); assert.deepEqual([offered(again), again.sent.includes("neural_share_list_reopened"), again.lists()], [false, true, [IDS.join()]], what + ": the first link opened again shows the list it was kept in, and offers nothing");
     again.app._saveClass(); await pause(); assert.deepEqual(again.lists(), [IDS.join()], what + ": and no second copy can be made of it");
@@ -554,6 +555,9 @@ test("5. the guest's foot is a definite guest's, Master the game shut; an accoun
 //   12b kept without the pull · a guest given a list by the note · a dead code owed for ever · a guest still owes
 //   13 a page closed loses it · with no graph the class marked as saved · asked twice, the note ends what Save owes · a note's class kept at the close
 //   14 a sign-in that throws ends it
+//   15 and 16 (twelve, the last two ways a class was kept twice): an account does not wait · a note's class not raised to a Save's · the wait by who
+//      asked first · a failed reading not asked for again · played offline waits too · waits with the lists in · storage not read before an answer ·
+//      a refusal does not read it · a refusal overwrites the list's record · a tie is no later; and at 13: a note takes a Save's debt back · every press waits by itself
 //   4b the refresh shuts it too · any caller leaves it · with the drawer moving · with its star gone · with no star · the hook not a refresh
 //      (v1.418.2, 7 of 7) a star built again is not looked for · on any surface · though not drawn · is not told its menu is open · the
 //      menu is not moved to it · a class's Save is not looked for · any class's Save is taken

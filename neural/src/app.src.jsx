@@ -14426,7 +14426,9 @@ class Component extends DCLogic {
     const keys = Object.keys(seen).sort((a, b) => (seen[b].t || 0) - (seen[a].t || 0));
     const trimmed = {};
     for (const k of keys.slice(0, 24)) trimmed[k] = seen[k];
+    const at = this._settingsAt?.shareSeen;
     this.set("shareSeen", trimmed); // settings are LWW per key → follows the user across devices
+    if (this._settingsAt.shareSeen === at) this._settingsAt.shareSeen++;   // in the very millisecond of the answer it has just read (another tab's): the later one all the same, a tie keeps each tab its own
   }
   /**
    * SAVE, PRESSED (v1.424.5). A guest's tab loads no sign-in code, so it hears of no sign-in made in another tab: it plays the guest's copy
