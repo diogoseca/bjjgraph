@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 
 /** NAMES ON THE MAP NEVER SIT ON EACH OTHER, ARE NEVER CUT BY THE SCREEN, NEVER RUN UNDER A CONTROL (v1.275.0).
  *
@@ -643,7 +643,7 @@ test.describe("a card turned up by touch names its orb (390x631)", () => {
       return null
     })
     expect(t, "a face-down card whose orb is in the free map").not.toBeNull()
-    await journey(page).advance(300)
+    await journey(page).advance(300); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const at = await page.evaluate(() => { const r = document.querySelector('[data-mn="1"]')!.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + 40, inView: r.left >= 0 && r.right <= innerWidth } })
     expect(at.inView, "the card is on screen").toBe(true)
     await page.touchscreen.tap(at.x, at.y)

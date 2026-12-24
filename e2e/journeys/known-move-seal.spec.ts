@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 
 /** A MOVE YOU KNOW WEARS A GOLD SEAL, NOT A GOLD OUTLINE (v1.272.0, the owner, 13 Nov 2026).
  *
@@ -259,6 +259,7 @@ async function into(page: Page, sel: string) {
 }
 
 async function pointOn(page: Page, sel: string, y = 22) {
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   const at = await page.evaluate(([sel, y]) => {
     const c = document.querySelector(sel as string) as HTMLElement
     c.scrollIntoView({ inline: "nearest", block: "nearest" })

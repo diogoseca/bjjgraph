@@ -1673,7 +1673,8 @@ class Component extends DCLogic {
         // card plays through the reader's activateOption (beginPlay), so an intent gate left only the keyboard dead
         // there: the plain digit is the owner's play (v1.218.1; submission-choices' triangle defender).
         const opt = this._optList[this.optionKeyIndex(e)];
-        if (opt && !this._reader?.interacting) { e.preventDefault(); const oc = (this._optionCards || []).find((c) => c.opt === opt); this.activateOption(opt, this._optPick, oc && oc.card, undefined, true); }
+        // Nor within half a second after the hand sorted itself: the digits moved with the cards (`_handTakes`).
+        if (opt && !this._reader?.interacting && this._handTakes(e)) { e.preventDefault(); const oc = (this._optionCards || []).find((c) => c.opt === opt); this.activateOption(opt, this._optPick, oc && oc.card, undefined, true); }
       }
     };
     this._on(window, "keydown", this._onKey);
@@ -8720,7 +8721,7 @@ class Component extends DCLogic {
    * Pinned by e2e/journeys/card-faults.spec.ts (F6), tests/press_hold.test.mjs (the rule, and no stamp).
    */
   _barTakes(s, e) { return !this._held(s?.dock?.lastChild, e); }
-  _held(el, e) { const at = e?.timeStamp, by = el?._by; return performance.now() - el?._at < 400 || !!(at && by) && Math.abs(at - by) < 400; }
+  _held(el, e, ms = 400) { const at = e?.timeStamp, by = el?._by; return performance.now() - el?._at < ms || !!(at && by) && Math.abs(at - by) < ms; }
   _drawn(el) { el._at = performance.now(); el._by = window.event?.timeStamp; }
   /** A LIST DRAWN AGAIN UNDER THE PRESS THAT FINISHED IT (v1.416.3; the reader of PR #580): its new cards, or its end card, take the
    *  place of the card, and on a phone "Go through every card" came to stand where › was, so a quick second tap took it. Nothing of the
@@ -18287,6 +18288,24 @@ class Component extends DCLogic {
     if (act) press.setAttribute("data-act", act); else press.removeAttribute("data-act");
     if (act === "retry") press.setAttribute("aria-label", "Retry win chances"); else press.removeAttribute("aria-label");
   }
+  /**
+   * MAY A PRESS PLAY A CARD OF THE HAND (v1.424.8; found by pressing today's app)? Not one that begins within half a second after the
+   * hand sorted itself. The cards change places at once, 2.6 to 3.1 s after the deal on a GitHub runner, about when a player has read
+   * the hand and reaches for a card, and the press played whatever had come to lie under it: at Standing, top, the pointer on Deashi
+   * Harai, Ankle Pick was played. A wrong card costs the roll, a dropped press one more press. The hold is the practice bar's own
+   * (`_held`, `_drawn`), a tenth longer: a hand is read anew, a bar is not. ONE ANSWER for a mouse, a finger, a pen, Enter on a card
+   * and a digit. A POINTER IS ASKED WHERE IT GOES DOWN, not where it is let go: down in the hold and up after it plays nothing.
+   * Not held: a button already down when the win chances land (it touched the hand, so the hand stays as it is), a sort that moved
+   * no card, the player's own "Sort by win chance", the title's controls (they stay in place), a press on the map. The hold sits on
+   * the row, which is new with every hand. Pinned by e2e/journeys/press-after-sort.spec.ts and tests/press_hold.test.mjs.
+   */
+  _handTakes(e) { return !this._held(this._optionCards?.[0]?.card.parentElement, e, 500); }
+  _handSorted(row) {
+    let late;
+    row.addEventListener("pointerdown", (e) => { late = !this._handTakes(e); }, true);
+    row.addEventListener("click", (e) => { if (e.detail ? late : !this._handTakes(e)) e.stopPropagation(); }, true);
+    this._drawn(row);
+  }
   sortChoiceValues(auto = false) {
     // An explicit player action is a safe reorder boundary, and so is the ONE automatic sort when
     // values arrive on an untouched hand (paintChoiceValues). Keep the exact opt objects/pick
@@ -18298,6 +18317,7 @@ class Component extends DCLogic {
     const order = runtime.ngChoiceValueOrder([...byId.keys()], this._choiceValues?.snapshot());
     const sorted = order.map(id => byId.get(id));
     if (sorted.length !== this._optList.length || sorted.some(c => !c)) return;
+    if (auto && sorted.some((c, i) => c.opt !== this._optList[i])) this._handSorted(sorted[0].card.parentElement);
     this._optList = sorted.map(c => c.opt);
     sorted.forEach((c, i) => {
       c.num = i + 1;

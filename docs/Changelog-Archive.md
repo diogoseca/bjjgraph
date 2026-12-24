@@ -29437,6 +29437,22 @@ What stays slow stays for a reason: `map-sleeps` counts three pulses 2.6 s apart
 
 **Tests.** `tests/deploy_gate.test.mjs` (two PROMOTION tests, the workflow's number), `e2e/journeys/harness-contract.spec.ts` ("a boot does not wait for the file it forbids"). Browser rows: `wait-*`.
 
+## v1.424.8 — A press just after the hand sorted itself plays nothing (24 Dec 2026)
+
+An untouched hand sorts itself once, when its win chances land. The cards change places at once, and that is about when a player has read the hand and reaches for a card: 2.6 s after the deal at 390 px and 3.1 s at 1440 on a GitHub runner. The press played whatever had come to lie under it. Shown on v1.423.0 with a real mouse and a tap: Standing, top, aimed at Deashi Harai, Ankle Pick was played; Closed Guard, bottom, aimed at Arm Drag Sweep, Triangle Choke; Half Guard, top, aimed at Half Guard to Quarter Guard, Leg Weave Pass. Where the places in view keep their cards (Side Control, top, and Standing, top, both at 390 px) nothing went wrong.
+
+A press that begins within half a second after such a sort now plays nothing, by mouse, finger, pen, Enter or digit (`_handTakes`, `_handSorted`, `neural/src/app.src.jsx`). It is the practice bar's own hold (`_held`, `_drawn`), a tenth longer. A pointer is asked where it goes down, so a press begun inside the half second plays nothing however late it ends. A button already down when the win chances land keeps the hand as it is and plays the aimed card, as before. Not held: a sort that moved no card, the player's own "Sort by win chance", the title's controls, the map. The first download grows by about 0.1 KB.
+
+**Not mended here.** The cards still jump to their new places. A slide of 0.25 s, off under reduced motion, was measured at about 0.1 KB more and not built.
+
+**Tests.** `e2e/journeys/press-after-sort.spec.ts` (new: mouse, digit and tap at 0.4 and 0.6 s, and the button already down), `tests/press_hold.test.mjs` 3. The harness asks before it presses a card (`handTakes`, `e2e/dsl.ts`), as `barTakes` does for the practice bar: it freezes the hand, as a finger going down on it does, and waits the half second out. `clickByMouse` asks for whatever lies in a card by the app's own list; it went by the selector's words before, and missed a Finish.
+
+**Presses that go round the harness.** A build whose cards take no press until the harness has asked ran over 54 files, 823 tests: 42 were red. 30 of them, in ten files, press a hand that may sort itself, and ask now. Eleven press one that never can (no solver, or no opponent). One was red for its own premise: `option-edge` looked for a move among the first eight cards, and the sorted hand has none there.
+
+That build was blind in two ways, and the pull request's own run found it: a tap in `moves-mastery` fell into the half second. The build took a hand that was already marked touched for one that had been asked, and several tests set that mark themselves (`_handTouched = true`) or put the focus on a card before Enter; the mark stops a later sort, not the half second after one that has just happened. And it ran 54 files, not all. Every direct press in the browser tests was then read (tap, click, button down, Enter, digit): twelve more places in eleven files ask now. The others press no card of the hand, or a card that must not play.
+
+**Tests that keep the hand's order wait for its one sort.** `handSettled` (`e2e/dsl.ts`) waits until the line says "Sorted by win chance", or "Win chance unavailable" with its Retry; `land` and `decksSettled` do not. Seven tests kept the cards or their order before that and could be red for the sort alone: `article-sections`, `hidden-moves` (two), `legal-pages` (two), `option-hand`, `ask-line`, `option-edge`. `panic-card` had it the other way round: it compared the escapes' odds by index and asked for one that rose, so a sort alone could pass it; it now asks every escape, by name.
+
 ## v1.425.0 — A page shows the outline of its map until the app can draw it (SHELL, 24 Dec 2026)
 
 **What a player sees.** From its first paint a page shows the map's own colour and, faint, the map's own outline: its 175 best-connected places as dots, each where the map will stand. When the app can draw, the real map comes up in the same places and the outline leaves with its fade. Nothing is replaced, and no frame is empty. Until now the page was near black, then a spinner over the words "Loading the graph…", then nothing, then the map. On a modelled slow connection (1.6 Mbit, 150 ms, the processor slowed four times; three visits each, middle value) the first picture stands after 0.7 to 0.8 s, on a phone and on a computer, on the front page and on a place's own page; before, the first thing to see came after 2.5 to 2.7 s, the spinner, and the map after 4.3 to 4.8 s. The map comes when it came (4.1 to 4.4 s now; on the phone's front page 0.08 s later, within the spread of three visits): what is gained is the first picture.
@@ -29494,6 +29510,22 @@ A page's description is what a search engine and a shared link show. 261 of them
 **Eleven questions are asked anew, every card keeps its key.** Six sat in the decks of both players and spoke to one of them; two described a calf slicer as an extension; three named the wrong place for the shin or the thumb. Each carries the key it always had as its `id`. `check_card_keys.py` found the one place where a rewording would have cost progress: the first words of an option are an escape's label, and its key is their hash. That label stays (Ten Finger Guillotine, "Tap immediately if the choke locks in").
 
 **Not covered.** The gate reads the five description keys. A rate in another sentence is found only by reading.
+
+## v1.425.0 — Every page's modified date is checked against its own source's commit (DATES, 24 Dec 2026)
+
+Tests only; no page changes.
+
+**A floor went red for an honest release.** The policy for `modified` asked for at least 16 days, 85 days of span and at most 95 % of the pages on one day. This release gives almost every page a new description, so 5,949 of the 6,038 dated pages truly changed on 24 December: 6 days, 98.53 % on one (5 days and 98.57 % in JSON-LD). The floors stood for one fault, an emitter that loses Git and prints a clock, and had been lowered twice for honest bulk edits (D-308, v1.411.0). 5 days and 99 % would hardly have told this release from that fault.
+
+**The rule now.** Every page that has a source in `content/` prints exactly the date Git gives for that source at the built commit: its last commit's committer time, or a date its frontmatter carries. All pages, from one walk of the history, on `article:modified_time` and on `dateModified`. How many were compared is printed and has a floor of its own (6,000). The days, the span and the largest day are compared with what Git gives for the same pages. Red as well: a page with a source and no date, a date with no source, two sources for one address, a shallow checkout, a walk cut short. Pages with neither source nor date are counted by kind and named: 73 tag listings, 11 pages under `dev/`, 7 folder listings nobody wrote, 3 redirect or shell pages. `published` keeps its floors.
+
+**One implementation, two callers.** `scripts/check_publication_dates.py` holds it. The deploy gate runs it on the built site at HEAD, the golden census (`tests/quartz_dates_contract.test.mjs`) on the capture at the capture's own commit, and once more with a build clock put in, which must be red on every page. `emit_fingerprint.py` never read the policy.
+
+**Measured.** On the accepted captures of 7de1b09ae and 2563813b5: 6,038 and 6,035 pages compared, 0 mismatches on both. The shared walk names the same commit as `git log -1` asked file by file, for all 4,539 sources, at both commits. The check read whole pages and now gives the same parser each page's head: the same rows, byte for byte, for 10 s of processor time in place of 66 (16 to 33 s by the clock on a busy machine, where whole pages took 94).
+
+**Mutants.** On the real rows of 2563813b5: every page the build time and all pages one instant, red on 6,038; one page the build time, one page another page's date, red on that page by name; no page compared, red; the walk cut to 40 commits or to half its bytes, red before a page is read. The checker's own are listed in `tests/publication_date_health.test.mjs`, which makes its own repository.
+
+**Not covered.** `validate:sitemap-dates` still asks for 5 days, and the sitemap of this release has exactly 5.
 
 ## v1.427.0 — One line of marks along every edge of the map (EDGE1, 24 Dec 2026)
 
