@@ -29304,6 +29304,16 @@ An account's tab icon shows the belt its avatar wears, from the same painter (`_
 
 **Not covered.** Safari: before 26 it is left alone; from 26 it can read the icon, and whether it repaints the tab is its own choice. Tests: `tests/tab_belt.test.mjs`, `e2e/journeys/tab-belt.spec.ts`, their mutants in their headers.
 
+## v1.424.1 — A first practice card that comes late still takes the keys (24 Dec 2026)
+
+The first card of "Master the game" waits in an empty frame, 3 seconds at most (U266 a). A card that comes sooner takes the focus as the frame lifts, so Space shows its answer. After the 3 seconds the frame was already gone, and nothing gave the focus any more: it stayed on the button in the sidebar that had been pressed. The first Space then pressed that button again, which folds practice away.
+
+**One rule now, `_ownFocus`** (`neural/src/app.src.jsx`), for every card the page opens by itself: it takes the focus where the press left it (nowhere, the pressed control, or the card's own place), and leaves it anywhere else. Asked at the two lifts of the frame that show a card (the first card drawn whole, and the 3 seconds with a deck still on its way), when the planner lands on the list, and when the priced plan replaces an untouched first card. The last two took the focus whatever the player was doing: with a planner slower than 3 seconds, a player writing in Feedback lost the field in the middle of a sentence.
+
+What a player can do with practice still open was measured by pressing every control of the page at 1440x900 and 390x844: Feedback is the one field; Settings, the account and the legal pages hold the focus the same way; "/" leaves practice for the search, so no card comes there. A card the player opens takes the focus as before.
+
+**Tests.** `e2e/journeys/practice-card-frame.spec.ts` 5 to 9, and its header's list of what was not covered is one line shorter.
+
 ## v1.424.6 — The tests' `pick()` freezes the hand when it scrolls, as a wheel or a finger does (24 Dec 2026)
 
 An untouched hand sorts itself once, when its win chances land from a worker, 2.6 to 3.1 s after the hand on a GitHub runner. `pick()` (`e2e/dsl.ts`, 51 files of `e2e/journeys`) scrolls to a card and presses it; the browser's own scroll does not touch the hand, so a sort could fall between the two and carry the card out of the row. One shard of the PR before was red by it: the press was measured on the page's index beside the row. A player's scroll touches the hand, so `pick()` now does too, and that test's wait for the sorted hand, v1.424.0's first cure, is gone: on a machine so slow that the solver reached its own limit, the wait was itself red. The app is unchanged.

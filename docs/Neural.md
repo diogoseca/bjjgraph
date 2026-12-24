@@ -770,31 +770,30 @@ submission. A bare CATEGORY HUB — `/Positions`,
 `/Transitions`, `/Submissions`, `/Systems`, `/Principles`, `/Learning` — is the same law one level
 up (v1.169.0): the arrival opens the pane on Explore with that ONE section expanded, written
 through the same persisted `exploreOpenSections` map a header click uses (neighbours keep their
-folds), and starts nothing. The deferred sections render expanded when their payload lands,
-because the map is written before their first render asks.
+folds), and starts nothing. Deferred sections land expanded: the map is written before their first
+render.
 
-**Path and Practice belt sections** (v1.248.0, U76; U163 c, v1.270.0). Every section is open:
-the belt only shows. In Practice, earlier belts
+**Path and Practice belt sections** (v1.248.0, U76; U163 c, v1.270.0). Every section is open. In Practice, earlier belts
 sit behind “Show earlier belts” at the end. The worn belt drives default
 opening and Path arrival; lesson progress still drives the next-lesson highlight. All material
-remains available through reference, lists and gameplay, and all due reviews remain eligible.
+stays available through reference, lists and gameplay, and due reviews stay eligible.
 Path keeps its original corridor temporarily as the owner's UI reference (U86).
 
 **Inline deck keys.** Session queues and corridor lessons share `_miniReg`: `←/→`
 pages, `↑/↓` walks techniques (corridor lesson order, skipping folded belts), `Space` flips,
 and `⏎` grades *Got it* and advances. Opening a lesson focuses its deck box (`tabindex="-1"`),
-which owns neither activation key; Tab-then-Space on a lesson row still works. Evidence repaints
-rebuild the registry and reopen the same deck/card. `_miniDeck` advances before grading, so a
-grade-triggered repaint shows the next card.
+which owns neither activation key; Tab-then-Space on a lesson row still works. A practice card the page
+opens by itself takes the focus only from where the press left it (`_ownFocus`). Evidence repaints
+rebuild the registry and reopen the same deck/card. `_miniDeck` advances before grading: a
+grade's repaint shows the next card.
 
 **Every ▶ asks, and the seat is the player's** (v1.197.0). `confirmPlayFrom` — behind an Explore or list row's ▶, the option
 sheet's "Play from here" and a Last-rolls ▶ — offers both seats with the derived one preselected,
-so an untouched Start plays what it always did: Attacker / Defender for a technique (Defender is the
-other side of the same origin position, and the sheet says so), Top / Bottom for a position. The
+so an untouched Start plays what it always did: Attacker / Defender for a technique (Defender: the
+other side of the same origin position, as the sheet says), Top / Bottom for a position. The
 title names only the place ("Roll from Half Guard?"); the seat is the "Play as" control plus the
 body's side word. Start passes an explicit role and `_seatMember` seats you on the orb that plays
-it, so the URL (`…/Bottom`) re-seats you on reload. Esc closes the sheet alone, and keys pressed
-inside it stay there. A graph tap
+it, so the URL (`…/Bottom`) re-seats you on reload. Esc closes the sheet alone, and its keys stay in it. A graph tap
 needs no sheet: the pair's two orbs are the seat choice.
 
 **Last rolls** — a roll's places, in memory: per row ▶ (stage a roll there, side as played, clock
