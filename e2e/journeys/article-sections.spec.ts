@@ -116,8 +116,9 @@ for (const width of [1366, 390]) {
     await j.boot(LOOP)
     await expect(page.locator(READY)).toBeVisible()
     // An untouched hand sorts itself once, when its win chances land, and the article can be ready before that. So the cards are
-    // kept after the sort: any other order, or another element, at the end is then a hand that was built again.
-    await expect(page.locator('[data-choice-value-status]').first(), "premise: the hand's win chances landed and it sorted itself").toHaveText('Sorted by win chance', { timeout: 30_000 })
+    // kept once no sort is to come: any other order, or another element, at the end is then a hand that was built again. "Win chance
+    // unavailable" is the other end of it, on a machine so slow that the solver meets its own limit (landing-reveal.spec.ts).
+    await expect(page.locator('[data-choice-value-status]').first(), 'premise: the hand has sorted itself, or never will').toHaveText(/^(Sorted by win chance|Win chance unavailable)$/, { timeout: 30_000 })
     const snapshot = await page.evaluate(() => {
       const a = (window as any).__neural; (window as any).__sectionsHand = a.optionsRef.current;
       (window as any).__sectionsCards = [...a.optionsRef.current.querySelectorAll('.ngchoice-title')]
