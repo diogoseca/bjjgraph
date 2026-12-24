@@ -18,8 +18,11 @@ import { barTakes, journey } from "../dsl"
  *      path: F3 and F4 below.)
  *   3. 1440x900: a planner slower than the frame's 3 s gives way to the page it has (the owed cards' list, as before U266: a
  *      list has no bar, so its sheet, the card's size, stands on the foot), and the first card then lands in the frame's box.
- *   4. 1440x900, the keys (FRAME191, v1.401.3): 2's new player, the first card's deck held until the late swap has replaced the
- *      card, then let land: Space answers the card on the page.
+ *   4. 1440x900, the keys (FRAME191, v1.401.3): a player who has answered every move and holds none (the last answer a No, due
+ *      tomorrow), the first card's deck held until the late swap has replaced the card, then let land: Space answers the card
+ *      on the page. (2's player until v1.423.0. A new card's price takes in half its share of the game since then, and for a
+ *      player who holds every move a new card adds no win chance, so the priced plan opens the card the first plan opened:
+ *      nothing is swapped, and 4 waited for a card whose own deck it held back.)
  * Read at every change of the drawer from the press (a MutationObserver, after each batch of changes, before the next paint):
  * the sheet's and the bar's boxes (top, left, width, height) within 1 px of the frame's to the end of the read, and no text on
  * screen in them until the first ask is there.
@@ -51,7 +54,8 @@ import { barTakes, journey } from "../dsl"
  *   T  no 3 s lifter (`openPlanSession`'s `setTimeout`) → 3 at "lifted at 3 s"
  *   S  (v1.401.3) the replaced row's deck drawn again (app.src.jsx, the session row's deck callback without its `isConnected`
  *      test) → 4 at "Space: the answer of the card on the page", 3 of 3, its premise held (the swapped card in the replaced
- *      row's id; #535's reader M1: without it, content could leave S nothing to act on and 4 green)
+ *      row's id; #535's reader M1: without it, content could leave S nothing to act on and 4 green). Again on v1.423.0 with 4's
+ *      new player: 3 of 3 red at that claim, and 4 green 8 of 8 on this order and 8 of 8 on the one before it
  *   B  (v1.401.3; #535's reader L2) the bar's wait lifted once the planner is in, the sheet's kept (`_paintFrame`) → 1 and 2
  *      at "no text before the ask, and no wait lifted before it", 3 of 3 each; GREEN 6 of 6 under the read before v1.401.3,
  *      which read the sheet's wait only. (A first form, the bar lifted once the session has keys, was red at "the frame is up
@@ -59,7 +63,7 @@ import { barTakes, journey } from "../dsl"
  * NON-KILL (#535's reader, L4): with multiple choice as the answer mode, the replaced row's late `render()` also spent the
  * page's live choices block (app.src.jsx `_mcBlock`). The guard stops that too, but 4 answers in classic mode, so no test here
  * goes red on that half alone.
- * NOT COVERED: a corridor door (it asks for the list: no frame), the planner failing to load (the list, as before), a door that
+ * NOT COVERED: a card whose deck lands after the frame's 3 s (the timer lifts it, and no focus is given then); a corridor door (it asks for the list: no frame), the planner failing to load (the list, as before), a door that
  * names a place (`openMasterAt`: its card fills the frame by the same lifter as 1's).
  */
 
@@ -82,7 +86,7 @@ async function press(page: Page, sel: string, what: string, touch: boolean) {
   else await page.mouse.click(at.x, at.y)
 }
 
-async function boot(page: Page, returning: boolean, movesKnown = false) {
+async function boot(page: Page, returning: boolean, movesKnown = false, lastNo = false) {
   await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
   const j = journey(page, { answerMode: "classic" })
   await j.boot("/", { initialState: returning ? { v: 2, explored: PLACES } : undefined, payloads: HELD })
@@ -103,7 +107,8 @@ async function boot(page: Page, returning: boolean, movesKnown = false) {
   }, PLACES)
   // test 2's new player knows every move the game seats (answered yesterday, due in 30 days), as `knowsPlanMoves` marks them
   // (dsl.ts) but without the planner, which is held: read off the rating's own game, in the main bundle
-  if (movesKnown) expect(await page.evaluate(() => {
+  // test 4's has answered them all and holds none: the last answer a No, due tomorrow, so no move is asked today either
+  if (movesKnown) expect(await page.evaluate((no) => {
     const a = (window as W).__neural, d = a._epochDay(), game = a._ratingGame(a._giMode === "nogi" ? "nogi" : "gi")
     if (!game || game.status !== "ok") return -1
     a._practiceSeats(game)
@@ -112,12 +117,12 @@ async function boot(page: Page, returning: boolean, movesKnown = false) {
     a.moves = a.moves || {}
     for (const [st, hand] of game.seats) {
       if (!at[st]) continue
-      for (const [mv, w] of hand) { if (typeof w !== "number") continue; (a.moves[st] = a.moves[st] || {})[mv] = [d + 30, 30, d - 1, 1]; n++ }
+      for (const [mv, w] of hand) { if (typeof w !== "number") continue; (a.moves[st] = a.moves[st] || {})[mv] = no ? [d + 1, 2, d - 1, 0] : [d + 30, 30, d - 1, 1]; n++ }
     }
     a._movesRev = (a._movesRev || 0) + 1
     a._saveProgress(); a._flushSave()
     return n
-  }), "premise: the game's seated moves, marked known (a positive count)").toBeGreaterThan(0)
+  }, lastNo), "premise: the game's seated moves, answered (a positive count)").toBeGreaterThan(0)
   await page.evaluate(() => (window as W).__neural.setPaused(true))
   expect(await page.evaluate(() => !!(window as W).__neural._gameplanRuntime), "premise: the planner's chunk is held").toBe(false)
   return j
@@ -229,7 +234,7 @@ test.describe("1440x900, mouse", () => {
   })
 
   test("4: the first card's deck lands after the late swap: the keys act on the card on the page, not on the one it replaced", async ({ page }) => {
-    const j = await boot(page, false, true)
+    const j = await boot(page, false, true, true)
     // EVERY DECK CHUNK HELD FROM HERE (a page route added after the harness's own runs first, and falls back to it): once the
     // first card is known, every chunk but its own goes on; its own is kept back until the page has swapped it away
     const held = new Map<string, () => void>()
@@ -253,9 +258,10 @@ test.describe("1440x900, mouse", () => {
     // the value priced, the untouched page swaps (`_practiceValueLanded`): every row drawn again, ids from "s0" again
     await expect.poll(() => page.evaluate(() => { const s = (window as W).__neural._session; return !!(s && s.plan && s.plan.value && s.plan.value.status === "ok") }),
       { timeout: 30_000, message: "the late swap: the priced plan taken" }).toBe(true)
-    await expect.poll(async () => { const r = await now(page); return r.ask && r.busy === null && r.barBusy === null }, { timeout: 30_000, message: "the swapped card drawn" }).toBe(true)
+    // read before the wait for its card: with the same deck first in both plans its chunk is held here, and no card can come
     const next = await page.evaluate(() => { const s = (window as W).__neural._session; return s.keys[s.idx] })
     expect(next, "premise: the swap opened another deck than the first card's").not.toBe(first.key)
+    await expect.poll(async () => { const r = await now(page); return r.ask && r.busy === null && r.barBusy === null }, { timeout: 30_000, message: "the swapped card drawn" }).toBe(true)
     // the case S acts on (#535's reader, M1): the swapped card in the replaced row's id. Which row the priced plan opens is
     // content's (`_masterStart` may move it from "s0"), and with no shared id a stale registration takes no key: 4 green on S
     expect(await page.evaluate(() => (window as W).__neural._focusRow), "premise: the swapped card holds the replaced row's id").toBe(first.rid)
