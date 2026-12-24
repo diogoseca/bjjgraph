@@ -69,11 +69,13 @@ function stand(pick, [W, H] = SIZES[1], more = () => {}) {
   const at = (now) => { a.now = now; map.length = lights.length = 0; a.draw(); return { map: map.slice(), lights: lights.slice() }; };
   return { a, n, at };
 }
-/** what the wire says of a place and a side: the moves played from it, and the moves that land on it */
+/** what the wire says of a place and a side: the moves played from it, and the moves that land on it. A listed move that starts
+ *  elsewhere is dealt no card here, so it is no way out (v1.428.1, tests/lit_moves.test.mjs); where a miss of it lands here, it is a way in */
 function wire(a, slug, role) {
   const rs = a._rulesetMask(), src = WIRE.nodes, at = new Map(a.nodes.map((n) => [n.id, n])), out = new Set(), into = new Set();
   const hub = src.find((h) => h.ty === "positions" && String(h.posId || "").toLowerCase() === slug);
-  for (const [i] of hub.cal.ew) if ((src[i].fromRole === "bottom" ? "bottom" : "top") === role && rs[at.get(src[i].id).idx]) out.add(src[i].id);
+  const starts = (m) => (!m.fromPositionId || m.fromPositionId === hub.posId || (m.alsoFrom || []).includes(hub.posId)) && !(m.absentAt?.gi || []).includes(hub.posId);
+  for (const [i] of hub.cal.ew) if (starts(src[i]) && (src[i].fromRole === "bottom" ? "bottom" : "top") === role && rs[at.get(src[i].id).idx]) out.add(src[i].id);
   for (const h of src) for (const o of h.cal?.outcomes || []) if (o[1] > 0 && WIRE.toTab[o[0]] === slug + "/" + role && rs[at.get(h.id).idx] && !out.has(h.id)) into.add(h.id);
   return { out, into };
 }
@@ -141,8 +143,8 @@ function stands(f, now, why) {
   }
   return p;
 }
-/** every way with room for it (its line longer than 60 px; five at least) runs its own way */
-const runs = (f, now) => { const p = along(f, f.at(now)), q = along(f, f.at(now + 0.05)); const far = [...p].filter(([, s]) => s.L > 60); return far.length >= 5 && far.every(([id, s]) => ran(s, q.get(id)) === (s.out ? 1 : -1)); };
+/** every way with room for it (its line longer than 60 px; four at least: Rubber Guard on a phone) runs its own way */
+const runs = (f, now) => { const p = along(f, f.at(now)), q = along(f, f.at(now + 0.05)); const far = [...p].filter(([, s]) => s.L > 60); return far.length >= 4 && far.every(([id, s]) => ran(s, q.get(id)) === (s.out ? 1 : -1)); };
 
 for (const [name, pick] of [["Rubber Guard bottom", RUBBER], ["Side Control top", SIDE]]) for (const size of SIZES) {
   test(`${name}, ${size.join("x")}: 45 s after the last touch arrowheads stand on every way, at once, and a touch sets the lights off again`, () => {
