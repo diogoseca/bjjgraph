@@ -66,6 +66,9 @@
   /* REDUCED MOTION (F2, v1.416.2): what enters by ngCardIn fades, over the same time, and nothing travels; the right answer's
      emphasis, all travel, is its mark alone. After the two above: the last @keyframes of a name is the one that plays. */
   @media (prefers-reduced-motion: reduce){@keyframes ngCardIn{from{opacity:0;}}@keyframes ngRightIn{}}
+  /* ...and no outline of the map stands while the graph loads (source/quartz/opening.inline.ts), so the box that says so is seen
+     there (xdc-template.html), once, still, and only when it takes longer than a second. */
+  @media (prefers-reduced-motion: reduce){.ng-loading{animation:ngSaid 0s 1s forwards;}@keyframes ngSaid{to{opacity:1;}}}
   /* ngCardIn overrides `transform` outright, which silently drops the translateX(-50%) that
      horizontally centres a left:50% overlay: the card enters half its own width to the right and
      snaps into place when the animation ends. Anything centred that way needs this variant. */

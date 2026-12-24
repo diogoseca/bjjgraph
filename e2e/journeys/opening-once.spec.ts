@@ -9,6 +9,7 @@ import { test, expect, type Page } from "@playwright/test"
  *   ONCE    the hand, the film and the article, once seen, are seen on every later frame, stand where they first stood, and never
  *           grow fainter
  *   WHOLE   they are first seen together (a slow article comes later, alone, and moves nothing)
+ *   WITH IT the hand's own ✕ is seen on no frame without its hand (until v1.425.0 it stood there first, alone)
  *   WORDS   "Loading the complete article…" is on screen in no frame
  *   TURN    from the first frame that names the place to the last, its dot stands within 2% of the screen of where it ends (so the map's
  *           names of the dealt moves, the place's own among them on a submission's page, may not show during the glide either)
@@ -45,7 +46,7 @@ const SIZES = [{ name: "phone", width: 390, height: 691, touch: true }, { name: 
 const PLACE = "/Positions/Mount/Top"
 
 type Part = { o: number; x: number; y: number } | null
-type Frame = { t: number; opening: boolean; hand: Part; film: Part; article: Part; words: boolean; cam: { cx: number; cy: number; vw: number; a: number; now: number } | null; said: { a: number; text: string; x: number; y: number }[] }
+type Frame = { t: number; opening: boolean; hand: Part; close: Part; film: Part; article: Part; words: boolean; cam: { cx: number; cy: number; vw: number; a: number; now: number } | null; said: { a: number; text: string; x: number; y: number }[] }
 
 /** Runs before any script of the page: one entry a frame, what a person sees of each part and what the map's canvas wrote. */
 const LOG = () => {
@@ -63,7 +64,7 @@ const LOG = () => {
   const look = () => {
     const a = w.__neural, art = a?._reader?.articleEl as HTMLElement | undefined, ready = a?._reader?.root?.dataset.readerReady === "true"
     const line = art?.querySelector("[role=status]") as HTMLElement | null
-    L.push({ t: Math.round(performance.now() - t0), opening: !!a?._camOpen, hand: a?.optionsRef?.current?.querySelector("[data-tech]") ? part(a.optionsRef.current) : null, film: part(a?._landFilmEl),
+    L.push({ t: Math.round(performance.now() - t0), opening: !!a?._camOpen, hand: a?.optionsRef?.current?.querySelector("[data-tech]") ? part(a.optionsRef.current) : null, close: part(a?._handCloseEl), film: part(a?._landFilmEl),
       // the article's first part, wherever it is laid: on a phone it starts under the fold
       article: ready ? part([...art!.querySelectorAll("h2,h3,p")].find((e) => (e as HTMLElement).offsetHeight) as HTMLElement, true) : null, words: !!line && !!part(line, true),
       cam: a?.cam && a._fr?.drawn ? { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, a: a.alpha, now: a.now } : null, said: said.splice(0) })
@@ -111,6 +112,8 @@ function comesOnce(r: Run, later = false) {
   expect.soft(Math.abs(first.hand - first.film), "WHOLE: the hand and the film are first seen together").toBeLessThanOrEqual(1)
   if (later) expect.soft(first.article, "premise: the article is the late one").toBeGreaterThan(first.hand + 5)
   else expect.soft(Math.abs(first.hand - first.article), "WHOLE: ...and so is the article").toBeLessThanOrEqual(1)
+  expect.soft(z.close, "premise: the hand's own ✕ is there at the end").not.toBeNull()
+  expect.soft(F.filter((f) => f.close && f.close.o > (f.hand?.o ?? 0) + 0.01).map((f) => [f.t, f.close!.o, f.hand?.o ?? null]).slice(0, 4), "WITH IT: the hand's ✕ stands on no frame without its hand, or stronger than it").toEqual([])
   expect.soft(F.filter((f) => f.words).map((f) => f.t).slice(0, 4), "WORDS: the loading line is on screen in no frame").toEqual([])
   return first
 }
@@ -318,7 +321,8 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
  *             while the map takes over (its first 12 frames, the late second one among them)
  *   QUIET     no words and no spinner stand in it; a screen reader is told that the graph is loading
  *   LEAVES    whatever fails (the app's script, its data, its start, a frame of its map), no outline is left over the article or the app
- *   CALM      reduced motion: the page's colour alone, before the map and under it
+ *   CALM      reduced motion: the page's colour alone, and after a second the words; nothing under the map
+ *   BY THE CLOCK  on a slow machine the outline leaves in the same time, not in the same number of frames
  *   PLAIN     a reader without script gets the page as it was
  * RED BEFORE: all but PLAIN on v1.422.0's page, which has no outline; its late second frame brought the map 7 to 14 % closer in one step.
  * MUTANTS: rows `outline-*` of tests/artifacts/neural_app_mutants.mjs, and four by hand in the served prescript.js (named there).
@@ -346,7 +350,10 @@ async function lit(page: Page, d: Dots, cam: Cam) {
     const px = g.getImageData(0, 0, im.width, im.height).data, r = im.width / innerWidth, light = (x: number, y: number) => { const i = 4 * (y * im.width + x); return (px[i] + px[i + 1] + px[i + 2]) / 3 }
     const mid = (a: number[]) => a.sort((p, q) => p - q)[a.length >> 1], ground: number[] = []
     for (let i = 0; i < im.width * im.height; i += 97) ground.push(light(i % im.width, Math.floor(i / im.width)))
-    const wrap = (window as any).__neural?.wrapRef?.current, bare = (x: number, y: number) => { const e = document.elementFromPoint(x, y); return !e || e === wrap || e.tagName === "CANVAS" || e === document.body || e === document.documentElement }
+    const wrap = (window as any).__neural?.wrapRef?.current, ground0 = (e: Element) => e === wrap || e.tagName === "CANVAS" || e === document.body || e === document.documentElement
+    // (what lies over a dot hides it only if it can be seen itself: a board not up yet lies there at opacity 0)
+    const seen = (e: Element | null) => { let o = 1; for (; e; e = e.parentElement) o *= +getComputedStyle(e).opacity; return o > 0.02 }
+    const bare = (x: number, y: number) => document.elementsFromPoint(x, y).every((e) => ground0(e) || !seen(e))
     const on = at.map(([x, y]) => [(x - cam.cx) * innerWidth / cam.vw + innerWidth / 2, (y - cam.cy) * innerWidth / cam.vw + innerHeight / 2])
       .filter(([x, y]) => x > 3 && y > 3 && x < innerWidth - 3 && y < innerHeight - 3 && bare(x, y))
       .map(([x, y]) => { let most = 0; for (let i = -1; i < 2; i++) for (let j = -1; j < 2; j++) most = Math.max(most, light(Math.round(x * r) + i, Math.round(y * r) + j)); return most })
@@ -364,6 +371,11 @@ const STEPPED = () => {
     at = at ? at + ms : performance.now(); const run = [...kept.values()]; kept.clear(); run.forEach((cb) => cb(at))
     const a = w.__neural; return { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, alpha: a.alpha, drawn: a._frameN || 0 }
   }
+}
+/** What the app draws of the outline, one entry a frame: a dot's width on the screen and its strength. */
+const OUTLINED = () => {
+  const w = window as W, P = CanvasRenderingContext2D.prototype as W, real = P.stroke; w.__outlined = []
+  P.stroke = function (...a: W[]) { if (this === w.__neural?.ctx && this.lineCap === "round" && this.lineWidth === 18) w.__outlined.push({ px: 18 * this.getTransform().a / devicePixelRatio, a: +/([\d.]+)\)$/.exec(String(this.strokeStyle))![1] }); return real.apply(this, a) }
 }
 const GRAPH = "**/static/neural/graph-data*.json*", APP = "**/static/neural/app/neural.js*"
 const status = (page: Page) => page.getByRole("status").filter({ hasText: "Loading the graph" })
@@ -406,6 +418,27 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`the ou
     // (from 1.15 px a unit on a pair's two orbs part, and the place between them is dark: the map's own look, `kLOD`)
     const wide = looks.filter((l) => W / l.vw < 1.15); expect(wide.length, "premise: most frames show the pairs as one orb").toBeGreaterThan(15)
     expect.soft(wide.filter((l) => l.on < 0.75 * mounted.on).map((l) => [l.alpha, Math.round(l.on)]), "IN PLACE: no frame without them").toEqual([])
+  })
+})
+
+// A SLOW MACHINE. The outline leaves by the clock, as the map comes closer, not by the number of frames: at 5 a second it stood for 2.8 s, its
+// dots grown to pale discs of 46 px on a phone and 75 on a computer (tests/camera_opening.test.mjs has the same without a browser)
+for (const size of SIZES) for (const path of ["/", PLACE]) for (const fps of [10, 5]) test.describe(`${path === "/" ? "the front page" : "a place's own page"}, ${size.name}, ${fps} frames a second`, () => {
+  test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
+  test("BY THE CLOCK: the outline is gone in 1.5 s, and never wider and stronger than on the map's first frame", async ({ page }) => {
+    await page.addInitScript(STEPPED); await page.addInitScript(OUTLINED)
+    await page.goto(path, { waitUntil: "commit" })
+    await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
+    const seen: { t: number; px: number; a: number }[] = []; let alpha = 0
+    for (let i = 0; i < 4 * fps; i++) {
+      const f = await page.evaluate((ms) => { const w = window as W; w.__outlined.length = 0; const c = w.__step(ms); return { alpha: c.alpha, drew: w.__outlined[0] } }, i ? 1000 / fps : 0)
+      alpha = f.alpha; if (f.drew) seen.push({ t: i / fps, ...f.drew })
+    }
+    expect(alpha, "premise: the map has come up").toBe(1)
+    expect(seen.length, "premise: the outline was drawn on more than one frame").toBeGreaterThan(3)
+    console.log(`${fps}/s (s, px, strength): ` + seen.map((f) => `${f.t.toFixed(1)} ${f.px.toFixed(0)} ${f.a.toFixed(2)}`).join(" | "))
+    expect.soft(seen.at(-1)!.t, "BY THE CLOCK: its last frame (s)").toBeLessThan(1.5)
+    expect.soft(seen.filter((f) => f.px * f.a > 1.05 * seen[0].px * seen[0].a).map((f) => [f.t, Math.round(f.px), f.a]), "BY THE CLOCK: frames on which its dots weigh more than on the first (s, px, strength)").toEqual([])
   })
 })
 
@@ -460,16 +493,25 @@ test("the outline stands again when the app comes back on the next page", async 
   graph(); await page.waitForFunction(() => (window as W).__neural?._fr?.drawn > 0, undefined, { timeout: 30_000 })
 })
 
-test("CALM: reduced motion: the page's colour alone, before the map and under it", async ({ page }) => {
-  await page.emulateMedia({ reducedMotion: "reduce" }); await page.addInitScript(STEPPED)
+test("CALM: reduced motion: the page's colour alone, then, after a second, the words that the graph is loading; no picture under the map", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" }); await page.addInitScript(STEPPED); await page.addInitScript(OUTLINED)
   const graph = await gate(page, GRAPH)
   await page.goto("/", { waitUntil: "commit" })
   await expect(status(page)).toBeAttached({ timeout: 30_000 })
   expect(await page.evaluate(() => { const s = getComputedStyle(document.body); return [s.backgroundImage, s.backgroundColor] })).toEqual(["none", "rgb(26, 26, 46)"])
-  const drawn = await page.evaluate(() => { const w = window as W, P = CanvasRenderingContext2D.prototype as W, real = P.stroke; w.__round = 0; P.stroke = function (...a: W[]) { if (this === w.__neural?.ctx && this.lineCap === "round" && this.lineWidth === 18) w.__round++; return real.apply(this, a) }; return true })
+  // the words: nobody who asked for less motion is left before an empty page, and a fast one shows none (a spinner turned there until v1.425.0)
+  const words = await status(page).evaluate(async (e) => {
+    const A = e.getAnimations({ subtree: true }), at = (ms: number) => { A.forEach((x) => { x.pause(); x.currentTime = ms }); return +getComputedStyle(e).opacity }
+    const shown = [0, 900, 1100, 9000].map(at), r = document.createRange(); r.selectNodeContents(e); const b = r.getBoundingClientRect()
+    return { shown, parts: e.childElementCount, middle: [b.left + b.width / 2 - innerWidth / 2, b.top + b.height / 2 - innerHeight / 2].map((v) => Math.abs(Math.round(v))) }
+  })
+  expect(words.shown, "CALM: not at once; after a second they stand, at full strength").toEqual([0, 0, 1, 1])
+  expect(words.parts, "...nothing turns beside them").toBe(0)
+  expect(Math.max(...words.middle), "...in the middle of the screen (px off)").toBeLessThan(3)
   graph(); await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
   for (let i = 0; i < 12; i++) await page.evaluate(() => (window as W).__step(50))
-  expect(drawn && await page.evaluate(() => (window as W).__round), "the app draws no outline either").toBe(0)
+  expect(await page.evaluate(() => (window as W).__outlined.length), "the app draws no outline either").toBe(0)
+  await expect(status(page), "...and the words are gone").toHaveCount(0)
 })
 
 test.describe("without script", () => {
