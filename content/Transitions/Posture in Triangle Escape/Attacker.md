@@ -283,7 +283,7 @@ As the practitioner caught in the triangle, your primary objective is recovering
 - Chin tucked to chest to reduce immediate choking pressure and protect carotid arteries during escape initiation
 - Free arm available for posting on mat or controlling opponent's hip to establish base and prevent angle adjustment
 - At least one knee or foot posted on mat providing a platform for hip-driven upward force generation
-- Sufficient consciousness and blood flow to execute sustained multi-step posture recovery sequence
+- The choke is not fully on: posture still relieves the pressure on your neck; if it does not, tap
 
 
 </section>
@@ -406,7 +406,7 @@ Positional sparring starting in locked triangle with partner at full competition
 
 <p class="section-subtitle">What are the safety concerns for Posture in Triangle Escape?</p>
 
-Posture recovery during triangle escapes involves direct resistance against an active choking mechanism that compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Never attempt to fight through a fully locked triangle past the point where you feel tunnel vision, lightheadedness, or bilateral neck pressure distortion. Tap immediately when consciousness is threatened rather than risking loss of consciousness during the posture attempt. The stacking component places compressive force on the opponent's cervical spine, so stack gradually rather than explosively during training to protect your partner. Training partners should communicate openly about pressure levels and release immediately upon tap. Never explosively jerk your head upward against locked triangle pressure, as this risks cervical vertebrae compression injuries.
+Posture recovery during triangle escapes involves direct resistance against an active choking mechanism that compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Never fight through a fully locked triangle: once it presses on both sides of your neck and posture does not relieve it, tap. Tunnel vision or lightheadedness mean you are late. The stacking component places compressive force on the opponent's cervical spine, so stack gradually rather than explosively during training to protect your partner. Training partners should communicate openly about pressure levels and release immediately upon tap. Never explosively jerk your head upward against locked triangle pressure, as this risks cervical vertebrae compression injuries.
 
 </section>
 

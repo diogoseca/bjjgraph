@@ -326,7 +326,7 @@ Insert your knee across the attacker's hip during the walk-around transition whe
 ### 5. Panicking and using explosive energy bursts rather than methodical defensive technique once the choke begins tightening
 
 - **Consequence**: Explosive panic movements increase blood pressure and oxygen consumption, accelerating the onset of unconsciousness from the blood choke. Uncontrolled movement also opens additional space for the attacker to improve their angle
-- **Correction**: Remain calm and work methodically through defensive options in order: attempt to wedge your trapped hand toward your face, turn toward the attacker, walk your hips away. If no option is working within 2-3 seconds of full compression, tap immediately—this is a blood choke and unconsciousness arrives rapidly
+- **Correction**: Remain calm and work methodically through defensive options in order: attempt to wedge your trapped hand toward your face, turn toward the attacker, walk your hips away. If the choke is fully on and no option relieves it at once, tap immediately—this is a blood choke and unconsciousness arrives rapidly
 
 
 

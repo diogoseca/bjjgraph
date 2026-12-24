@@ -39,7 +39,7 @@ description: "Under a Mount Kimura, hold your belt, pants or other wrist so the 
     {
       "@type": "HowToStep",
       "name": "Roll toward the trapped arm to relieve rotational pressure and force a scramble",
-      "text": "As a last resort when the submission is deep and grip defense has failed - the roll relieves shoulder pressure If successful: Relieves immediate submission danger, though attacker may follow to back control or maintain Kimura grip from top",
+      "text": "As a last resort when grip defense has failed but the rotation has not begun; once it turns and you cannot stop it, tap If successful: Relieves immediate submission danger, though attacker may follow to back control or maintain Kimura grip from top",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Under a Mount Kimura, hold your belt, pants or other wrist so the 
       "name": "Kimura from mount, defending: at what point do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap when the attacker has established proper perpendicular angle, your grip defense has been broken, your elbow has been elevated to ribcage height, and the circular rotation driving your hand down toward your hip and lower back has begun with your hand past the midpoint of the arc. At this stage, the mechanical advantage is overwhelmingly in the attacker's favor and continued resistance risks rotator cuff tears, shoulder dislocation, or labrum damage. Tapping early preserves your training longevity. There is no shame in tapping to a properly executed Kimura - the mistake was allowing the position to reach this stage, not the decision to tap."
+        "text": "You should tap when your grip defense has been broken, your elbow is lifted and you cannot stop the rotation. Do not wait until your hand is past the midpoint of the arc: from there, the mechanical advantage is overwhelmingly in the attacker's favor and continued resistance risks rotator cuff tears, shoulder dislocation, or labrum damage. Tapping early preserves your training longevity. There is no shame in tapping to a properly executed Kimura - the mistake was allowing the position to reach this stage, not the decision to tap."
       }
     },
     {
@@ -257,7 +257,7 @@ From a positional standpoint, the defender must balance the urgency of Kimura de
 - Time defensive movements to coincide with the attacker's weight shifts during submission setup
 - Never straighten the trapped arm to escape - this creates an immediate armbar opportunity
 - Integrate Kimura defense with mount escape mechanics to address both threats simultaneously
-- Recognize the point of no return - if the arm is fully rotated with proper angle, tap immediately to prevent injury
+- Recognize the point of no return - once you cannot stop the rotation, tap immediately to prevent injury
 
 
 </section>
@@ -293,7 +293,7 @@ From a positional standpoint, the defender must balance the urgency of Kimura de
 
 ### 4. Roll toward the trapped arm to relieve rotational pressure and force a scramble
 
-- **When to use**: As a last resort when the submission is deep and grip defense has failed - the roll relieves shoulder pressure
+- **When to use**: As a last resort when grip defense has failed but the rotation has not begun; once it turns and you cannot stop it, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Relieves immediate submission danger, though attacker may follow to back control or maintain Kimura grip from top
 - **Risk**: Attacker follows the roll and takes back control with hooks, maintaining the Kimura grip for continued attack

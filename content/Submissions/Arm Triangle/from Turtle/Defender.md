@@ -67,7 +67,7 @@ description: "Turtled against the Arm Triangle, tuck your chin, swim the trapped
       "name": "When should you tap to an arm triangle, and what are the proper signals to use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel bilateral pressure on both sides of your neck combined with lightheadedness or vision changes, which indicate carotid compression. Do not wait for pain, as blood chokes can cause unconsciousness without significant pain. Use clear tap signals: multiple rapid hand taps on the opponent or mat, verbal tap statement, or foot taps. If you cannot tap with hands due to the arm being trapped, use verbal tap or foot taps immediately. Never try to tough out a locked arm triangle."
+        "text": "Tap as soon as you feel pressure on both sides of your neck that you cannot relieve, which indicates carotid compression. Do not wait for pain, lightheadedness or vision changes, as blood chokes can cause unconsciousness without significant pain. Use clear tap signals: multiple rapid hand taps on the opponent or mat, verbal tap statement, or foot taps. If you cannot tap with hands due to the arm being trapped, use verbal tap or foot taps immediately. Never try to tough out a locked arm triangle."
       }
     },
     {

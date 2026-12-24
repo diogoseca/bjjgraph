@@ -27,7 +27,7 @@ description: "Defend Vaporizer Sweep begins with reading which way they mean to 
     {
       "@type": "HowToStep",
       "name": "Widen base and lower center of gravity",
-      "text": "Immediately sprawl your free leg out to the side opposite the sweep direction, posting your foot wide on the mat. Lower your hips toward the mat to drop your center of gravity, making it significantly harder for the bottom player to generate the rotational momentum needed to complete the sweep attempt.",
+      "text": "Immediately sprawl your free leg out to the side you are being swept toward, posting your foot wide on the mat. Lower your hips toward the mat to drop your center of gravity, making it significantly harder for the bottom player to generate the rotational momentum needed to complete the sweep attempt.",
       "position": 2
     },
     {
@@ -77,7 +77,7 @@ description: "Defend Vaporizer Sweep begins with reading which way they mean to 
       "name": "They whip up hard and your weight shifts sideways in vaporizer top — what is your first response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately widen your base by sprawling your free leg out to the side opposite the sweep direction and lower your hips toward the mat. This creates a wider platform that resists the rotational force of the whip-up. Simultaneously drive your shoulder into their chest to limit their hip driving ability. The instinct to post your hand should be overridden by the base widening response, as a hand post near their hip creates a lever point they can exploit for the Old School sweep."
+        "text": "Immediately widen your base by sprawling your free leg out to the side you are being swept toward and lower your hips toward the mat. This creates a wider platform that resists the rotational force of the whip-up. Simultaneously drive your shoulder into their chest to limit their hip driving ability. The instinct to post your hand should be overridden by the base widening response, as a hand post near their hip creates a lever point they can exploit for the Old School sweep."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "Defend Vaporizer Sweep begins with reading which way they mean to 
       "name": "How does defending an old school sweep differ from defending a rolling back take from vaporizer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Old School sweep operates on a lateral rolling plane where the bottom player uses their posted foot and underhook to roll you sideways. Defense requires widening base in the opposite direction of the roll. The rolling back take operates on a rotational plane where they attempt to rotate your body to expose your back for Truck entry. Defense requires turning your hips toward them rather than allowing rotation away. Misidentifying the attack and applying the wrong defense can accelerate the technique rather than stopping it."
+        "text": "The Old School sweep operates on a lateral rolling plane where the bottom player uses their posted foot and underhook to roll you sideways. Defense requires widening base on the side they roll you toward. The rolling back take operates on a rotational plane where they attempt to rotate your body to expose your back for Truck entry. Defense requires turning your hips toward them rather than allowing rotation away. Misidentifying the attack and applying the wrong defense can accelerate the technique rather than stopping it."
       }
     },
     {
@@ -270,7 +270,7 @@ The Defend Vaporizer Sweep attacker is the top player caught in the Vaporizer po
 <p class="section-subtitle">How do you execute Defend Vaporizer Sweep step by step?</p>
 
 1. **Recognize sweep direction and type**: Identify whether the bottom player is attempting an Old School sweep using a lateral roll with posted foot and underhook, a rolling back take rotating toward Truck position, or an Electric Chair entry splitting your legs while driving upward. The specific defense depends entirely on reading the correct threat in time to apply the appropriate counter.
-2. **Widen base and lower center of gravity**: Immediately sprawl your free leg out to the side opposite the sweep direction, posting your foot wide on the mat. Lower your hips toward the mat to drop your center of gravity, making it significantly harder for the bottom player to generate the rotational momentum needed to complete the sweep attempt.
+2. **Widen base and lower center of gravity**: Immediately sprawl your free leg out to the side you are being swept toward, posting your foot wide on the mat. Lower your hips toward the mat to drop your center of gravity, making it significantly harder for the bottom player to generate the rotational momentum needed to complete the sweep attempt.
 3. **Drive shoulder pressure into opponent's chest**: Commit heavy shoulder pressure into the bottom player's upper chest and shoulder area, pinning them flat and limiting their ability to generate the hip drive necessary for the whip-up motion. This pressure also prevents them from turning to their side, which is essential for most sweep completions from the Vaporizer.
 4. **Neutralize upper body control with whizzer or crossface**: Counter the bottom player's underhook by establishing a deep whizzer on their underhook arm or driving a crossface to control their head position. Without their underhook functioning as a lever, the sweep loses its primary upper body driving mechanism and becomes significantly less threatening overall.
 5. **Begin controlled lockdown clearing sequence**: Point your trapped knee toward the mat to narrow the profile of your leg within the lockdown. Use controlled leg circulation movements, rotating your foot in small circles while shifting your weight side to side. Work your heel progressively toward your buttock, creating the angle needed to slip your foot free from the figure-four configuration.

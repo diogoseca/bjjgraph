@@ -325,7 +325,7 @@ Time an explosive bridge during the attacker's leg swing when their base is comp
 
 ### 4. Failing to tuck chin immediately when recognizing the triangle setup
 
-- **Consequence**: Allows the attacker's calf to slide directly across both carotid arteries with optimal angle, dramatically accelerating the choke and reducing your available defense time
+- **Consequence**: Allows the attacker's leg to settle deep behind your neck with optimal angle, dramatically accelerating the choke and reducing your available defense time
 - **Correction**: The instant you feel a leg crossing your neck, drive your chin down aggressively toward your chest and turn your head toward the trapped arm side. This reduces the choking angle and buys critical seconds.
 
 ### 5. Bridging straight up rather than angling the bridge toward the attacker's weakened base side

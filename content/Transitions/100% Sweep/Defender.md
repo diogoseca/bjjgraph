@@ -32,7 +32,7 @@ description: "Defending the 100% Sweep, keep your arm from crossing their body. 
     },
     {
       "@type": "HowToStep",
-      "name": "Post the free hand wide on the mat to the opposite side of the sweep direction and drive your weight over that posting arm",
+      "name": "Post the free hand wide on the mat on the side you are being swept toward and brace on that arm",
       "text": "When the sweep is already in motion and you feel yourself being rolled, use the free hand to create a structural post that arrests the rolling momentum If successful: The post stops the sweep mid-execution and you can work to recover posture and extract the trapped arm from a stabilized position",
       "position": 3
     },
@@ -75,7 +75,7 @@ description: "Defending the 100% Sweep, keep your arm from crossing their body. 
       "name": "100% Sweep, arm trapped, hip drive started: what is your last defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the sweep is already in deep execution, your last-resort defense is posting your free hand wide on the mat to the side opposite the sweep direction while simultaneously driving your weight over that posting arm. This creates a structural brace that can arrest the rolling momentum even mid-sweep. However, you must immediately recognize that this posting arm is now vulnerable to kimura attack, so as soon as the sweep momentum is stopped, you need to extract the trapped arm and retract the posting hand back to your body before the opponent can transition to the submission. This is a temporary emergency measure, not a sustainable defensive position."
+        "text": "When the sweep is already in deep execution, your last-resort defense is posting your free hand wide on the mat on the side you are being swept toward and bracing on that arm. This creates a structural brace that can arrest the rolling momentum even mid-sweep. However, you must immediately recognize that this posting arm is now vulnerable to kimura attack, so as soon as the sweep momentum is stopped, you need to extract the trapped arm and retract the posting hand back to your body before the opponent can transition to the submission. This is a temporary emergency measure, not a sustainable defensive position."
       }
     },
     {
@@ -257,7 +257,7 @@ Defending the 100% Sweep requires the top player in closed guard to recognize th
 - **If successful**: The widened base makes the rolling motion mechanically impossible even with the arm trapped, and their hip angle becomes ineffective against your lowered center of gravity
 - **Risk**: Driving forward with low hips while your arm is trapped can expose you to guillotine or triangle if the opponent abandons the sweep and chains to a submission
 
-### 3. Post the free hand wide on the mat to the opposite side of the sweep direction and drive your weight over that posting arm
+### 3. Post the free hand wide on the mat on the side you are being swept toward and brace on that arm
 
 - **When to use**: When the sweep is already in motion and you feel yourself being rolled, use the free hand to create a structural post that arrests the rolling momentum
 - **Targets**: [[Positions/Closed Guard]]
@@ -313,7 +313,7 @@ Maintain strong posture throughout, deny the arm trap by keeping elbows tight an
 ### 4. Panicking and pushing directly into the opponent when feeling the sweep initiate
 
 - **Consequence**: Pushing forward into an opponent who has the arm trapped and hip angle established actually assists the sweep by loading more weight onto the fulcrum point they've created
-- **Correction**: When feeling the sweep begin, resist the instinct to push forward. Instead, widen your base laterally and drive your hips down and back to lower your center of gravity. If the sweep is already in deep motion, post your free hand wide to the side opposite the sweep direction to arrest the rotation.
+- **Correction**: When feeling the sweep begin, resist the instinct to push forward. Instead, widen your base laterally and drive your hips down and back to lower your center of gravity. If the sweep is already in deep motion, post your free hand wide on the side you are being swept toward to arrest the rotation.
 
 ### 5. Ignoring the hip shift and only defending the arm trap without addressing the angle
 

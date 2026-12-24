@@ -160,7 +160,7 @@ The Mounted Triangle also serves as an excellent positional anchor—even if the
 
 - Cut the angle by walking your hips perpendicular to opponent's body for maximum choking pressure
 
-- Lock the triangle high on the neck with the blade of your calf across the carotid arteries
+- Lock the triangle high on the neck with your calf across the back of it and your thigh tight against the side
 
 - Use your free leg to post for base adjustments and to prevent rolling escapes
 

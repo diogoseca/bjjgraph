@@ -61,7 +61,7 @@ description: "Essential defensive guide against the omoplata finish from control
       "name": "Omoplata, defending: what signals tell you to tap before injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap when you feel sharp pain in the shoulder joint, when you sense the shoulder reaching the end of its natural range of external rotation, or when the pressure transitions from uncomfortable to painful. Warning signals include a stretching sensation deep in the shoulder capsule, inability to resist the rotation with muscular effort, and the feeling that the shoulder is about to pop or shift. Tap early and tap clearly. Shoulder injuries from omoplatas are among the most serious in BJJ and often require surgical intervention."
+        "text": "Tap when you feel pressure on the shoulder joint that you cannot relieve, or when you sense the shoulder nearing the end of its natural range of rotation. Do not wait until the pressure becomes painful. Warning signals include a stretching sensation deep in the shoulder capsule and inability to resist the rotation with muscular effort. Tap early and tap clearly. Shoulder injuries from omoplatas are among the most serious in BJJ and often require surgical intervention."
       }
     },
     {
@@ -312,7 +312,7 @@ Successfully extract the trapped arm through elbow rotation and pulling while cr
 ### 4. Neglecting to tap when the shoulder reaches maximum rotation, attempting to tough through the submission
 
 - **Consequence**: Serious shoulder injury including rotator cuff tears, labrum damage, or AC joint separation that can require surgery and months of recovery
-- **Correction**: Tap immediately when you feel the shoulder reaching its rotational limit. The omoplata generates enormous mechanical advantage and the difference between a tap and an injury is measured in fractions of a second. No training roll is worth a shoulder reconstruction.
+- **Correction**: Tap immediately when you can no longer resist the rotation, before the shoulder reaches its limit. The omoplata generates enormous mechanical advantage and the difference between a tap and an injury is measured in fractions of a second. No training roll is worth a shoulder reconstruction.
 
 
 

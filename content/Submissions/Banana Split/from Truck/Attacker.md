@@ -71,7 +71,7 @@ description: "The Banana Split from Truck works by opposing forces: the twister 
       "name": "What is the minimum time to take applying banana split pressure in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A minimum of 5-7 seconds with slow, progressive pressure application. The banana split targets muscle groups that can tear rapidly if pressure is applied too quickly. Unlike joint locks where you feel structural limits, compression submissions like the banana split create intense muscular pain that requires gradual application to allow safe tapping. Never spike or jerk the pressure."
+        "text": "A minimum of 5-7 seconds with slow, progressive pressure application. The banana split targets muscle groups that can tear rapidly if pressure is applied too quickly. Compression submissions like the banana split create intense muscular pain that requires gradual application to allow safe tapping. Never spike or jerk the pressure."
       }
     },
     {

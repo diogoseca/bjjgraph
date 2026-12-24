@@ -83,7 +83,7 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
       "name": "Mounted triangle, stuck: how do you manage breathing and energy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Breathe deliberately through your nose in controlled rhythm — nasal breathing triggers parasympathetic response and prevents panic. Between escape attempts, maintain your defensive structure (chin tuck, bent trapped arm, frame) using skeletal alignment rather than muscular effort. Do not continuously push or squeeze; hold frames statically and save explosive effort for genuine escape windows. Accept that survival may require enduring discomfort for 15-30 seconds while waiting for the attacker to shift weight or adjust. One well-timed escape attempt is worth more than five desperate ones."
+        "text": "Breathe deliberately through your nose in controlled rhythm — nasal breathing triggers parasympathetic response and prevents panic. Between escape attempts, maintain your defensive structure (chin tuck, bent trapped arm, frame) using skeletal alignment rather than muscular effort. Do not continuously push or squeeze; hold frames statically and save explosive effort for genuine escape windows. Endure the weight and the discomfort, never the choke: once it presses on both sides of your neck and you cannot relieve it, tap. One well-timed escape attempt is worth more than five desperate ones."
       }
     },
     {
@@ -392,7 +392,7 @@ Drill each escape technique separately against light resistance: bridge and roll
 Partner varies between finishing the triangle, transitioning to armbar, and adjusting angle. Defender practices reading these movements and selecting the appropriate defensive response in real time. Moderate resistance. Develops the decision-making skills needed for live defense.
 
 **Phase 4: Timed Survival and Escape** - Defense under pressure
-Start in fully locked mounted triangle with partner applying progressive finishing pressure. Goal is to survive 60 seconds and escape at least once. Gradually increase partner's resistance level across sessions from 70% to full competition intensity. Builds mental toughness and validates defensive technique against committed attackers.
+Start in fully locked mounted triangle with partner applying progressive finishing pressure. Goal is to escape at least once in 60 seconds; tap as soon as the choke presses on both sides of your neck and you cannot relieve it, and start again. Gradually increase partner's resistance level across sessions from 70% to full competition intensity. Validates defensive technique against committed attackers.
 
 
 

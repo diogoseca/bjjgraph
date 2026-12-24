@@ -91,7 +91,7 @@ description: "Defending Mount to Armbar means keeping your elbows tight under th
       "name": "Armbar, they pivot with your arm isolated: what sequence do you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First, bend your trapped elbow aggressively and rotate your forearm so your thumb points toward the ceiling, creating the strongest anatomical position against extension. Second, use your free hand to grip the attacker's leg that is about to cross your face and push it toward their body. Third, bridge your hips upward and toward the attacker's head while simultaneously turning your body toward the trapped arm side. This three-action combination addresses the arm extension, leg control, and positional angle simultaneously."
+        "text": "First, bend your trapped elbow aggressively, so that there is no straight arm to extend. Second, use your free hand to grip the attacker's leg that is about to cross your face and push it toward their body. Third, bridge your hips upward and toward the attacker's head while simultaneously turning your body toward the trapped arm side. This three-action combination addresses the arm extension, leg control, and positional angle simultaneously."
       }
     }
   ]
@@ -329,7 +329,7 @@ Execute the hitchhiker escape during the transition by controlling the attacker'
 ### 2. Trying to pull the isolated arm free with pure strength rather than technique
 
 - **Consequence**: Burns energy rapidly without improving position. The attacker has full-body leverage against your single-arm strength, making this a losing battle that accelerates exhaustion.
-- **Correction**: Use rotational escapes like the hitchhiker rather than straight pulls. Bend the arm, rotate thumb toward ceiling, and combine with hip movement to create an escape angle.
+- **Correction**: Use rotational escapes like the hitchhiker rather than straight pulls. Bend the arm, rotate your thumb toward your own head, and combine with hip movement to create an escape angle.
 
 ### 3. Ignoring the leg crossing the face and focusing only on the trapped arm
 

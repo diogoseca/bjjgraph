@@ -61,7 +61,7 @@ description: "Pinned in Kesa Gatame, expect the Kimura when they drop head contr
       "name": "What is the safest way to tap to the Kimura from Kesa Gatame?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap clearly and emphatically using multiple signals simultaneously—verbal tap by saying 'tap' loudly, physical hand tap with your free hand tapping rapidly on your opponent or the mat, and foot taps if hands are not available. Tap early when you feel the rotation approaching your shoulder's range of motion limit, not after you feel pain. The shoulder joint can sustain catastrophic damage within fractions of a second once the structural limit is reached, making early recognition and immediate tapping essential for training safety."
+        "text": "Tap clearly and emphatically using multiple signals simultaneously—verbal tap by saying 'tap' loudly, physical hand tap with your free hand tapping rapidly on your opponent or the mat, and foot taps if hands are not available. Tap as soon as you cannot stop the rotation, not when your shoulder reaches its limit and not after you feel pain. The shoulder joint can sustain catastrophic damage within fractions of a second once the structural limit is reached, making early recognition and immediate tapping essential for training safety."
       }
     },
     {
@@ -69,7 +69,7 @@ description: "Pinned in Kesa Gatame, expect the Kimura when they drop head contr
       "name": "Kesa Gatame, Kimura figure-four set: what do you do to stop rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the grip change: keep elbows tight to body to prevent arm isolation. During the grip transition: bridge into opponent to exploit the temporary loss of head control. After figure-four is established: immediately clasp hands together or grab your belt to prevent rotation. During early rotation: straighten arm forcefully or turn into opponent to reduce available rotational range. Once rotation is past midpoint: tap immediately, as defensive options are exhausted and injury risk becomes severe."
+        "text": "Before the grip change: keep elbows tight to body to prevent arm isolation. During the grip transition: bridge into opponent to exploit the temporary loss of head control. After figure-four is established: immediately clasp hands together or grab your belt to prevent rotation. During early rotation: straighten arm forcefully or turn into opponent to reduce available rotational range. Once you cannot stop the rotation: tap immediately, as defensive options are exhausted and injury risk becomes severe."
       }
     },
     {
@@ -218,7 +218,7 @@ Defending the Kimura from Kesa Gatame requires recognizing the grip transition e
 - Establish defensive grip immediately when you feel the figure-four being applied by clasping hands or grabbing belt
 - Turn into the opponent rather than away to reduce the rotational range available for the shoulder lock
 - Use bridges timed to the grip transition to exploit the momentary loss of head control
-- Tap early and without hesitation when rotation approaches your shoulder's structural limit—the injury risk is not worth resistance
+- Tap early and without hesitation when you cannot stop the rotation—do not wait until it nears your shoulder's limit
 
 
 </section>
@@ -302,7 +302,7 @@ Exploit the grip transition moment when opponent releases head control by bridgi
 ### 3. Trying to muscle out of a fully locked Kimura rotation rather than tapping
 
 - **Consequence**: Severe shoulder injury including rotator cuff tear, labral damage, or dislocation requiring months of recovery and potential surgery
-- **Correction**: Tap immediately when you feel the rotation approaching your structural limit—there is no benefit to resisting a fully locked Kimura and the injury risk is severe
+- **Correction**: Tap immediately when you cannot stop the rotation—there is no benefit to resisting a fully locked Kimura and the injury risk is severe
 
 ### 4. Bridging away from opponent rather than into them during escape attempts
 

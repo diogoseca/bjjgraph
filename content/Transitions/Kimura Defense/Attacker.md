@@ -314,7 +314,7 @@ The Kimura Defense attacker is the practitioner escaping from an opponent's kimu
 <p class="section-subtitle">How might your opponent counter Kimura Defense?</p>
 
 - **Opponent follows the roll maintaining grip** (Effectiveness: High) - Your Response: Continue rolling motion multiple times or transition to technical standup. Use momentum to create separation even if grip remains. Attack with triangle or omoplata as they follow. → Leads to [[Positions/Kimura Trap]]
-- **Opponent switches to armbar during escape attempt** (Effectiveness: Medium) - Your Response: Recognize the transition immediately and defend armbar by keeping elbow inside and turning thumb up. Use the momentum of your roll to extract arm before armbar is secured. → Leads to [[Positions/Side Control]]
+- **Opponent switches to armbar during escape attempt** (Effectiveness: Medium) - Your Response: Recognize the transition immediately and defend armbar by keeping the elbow bent and inside and clasping your hands. Use the momentum of your roll to extract arm before armbar is secured. → Leads to [[Positions/Side Control]]
 - **Opponent drives weight forward preventing roll** (Effectiveness: Medium) - Your Response: Switch to shrimping escape instead of forward roll. Create distance by moving hips away while continuing arm circle. Frame against opponent's head or chest to prevent follow. → Leads to [[Positions/Kimura Trap]]
 - **Opponent secures far side grip preventing arm circle** (Effectiveness: High) - Your Response: Focus on hip escape and creating space rather than arm movement. Use leg frames to push opponent away. Attempt hitchhiker escape or technical standup when space allows. → Leads to [[Positions/Kimura Trap]]
 

@@ -251,7 +251,7 @@ Defending the Americana from high mount requires early recognition and immediate
 - Defend early during the wrist pin phase, not after the figure-four is locked—once the grip is secured, defensive success rates drop dramatically
 - Bridge toward the attacked arm when the attacker shifts weight to establish the grip, using their commitment against them
 - Turn your body toward the attacked arm to reduce the rotational range of motion available for the paint stroke finish
-- Tap early and without hesitation when you feel the shoulder reaching end range—the Americana causes damage faster than you can react once the joint is compromised
+- Tap early and without hesitation when you cannot stop the rotation, before the shoulder reaches end range—the Americana causes damage faster than you can react once the joint is compromised
 - Straighten the arm as a last resort defense to prevent figure-four establishment, accepting the armbar risk as a better defensive position than a locked Americana
 
 
@@ -352,7 +352,7 @@ Prevent the wrist pin entirely by keeping elbows tight and hands clasped, forcin
 ### 4. Refusing to tap when the shoulder reaches end range of motion
 
 - **Consequence**: Shoulder injuries from the Americana are cumulative and can occur with very little additional force once end range is reached. Rotator cuff tears, labral tears, and dislocations cause months of recovery time
-- **Correction**: Tap early and without ego. If you feel sharp pain or feel the joint reaching its limit, tap immediately. You can always train again tomorrow if you tap—you cannot train with a torn rotator cuff
+- **Correction**: Tap early and without ego. Tap when the lock tightens and you cannot stop the rotation, before the joint reaches its limit and before it hurts. You can always train again tomorrow if you tap—you cannot train with a torn rotator cuff
 
 
 

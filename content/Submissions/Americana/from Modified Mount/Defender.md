@@ -77,7 +77,7 @@ description: "Against the Americana from Modified Mount, work on the grip and yo
       "name": "In Modified Mount, the figure-four is locked and your elbow pinned — what defenses remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Options are limited but not zero. First, attempt to straighten the arm by driving your hand toward the ceiling using your entire arm's strength - this fights the figure-four structure at its weakest point. Second, turn your entire body aggressively toward the attacker to close the rotation angle, preventing the wrist from traveling toward your hip. Third, attempt to get your elbow off the mat by bridging and shrimping simultaneously to disrupt the fulcrum. If none of these work within the first few seconds, tap immediately rather than allowing continued rotational pressure that risks shoulder injury."
+        "text": "Options are limited but not zero. First, attempt to straighten the arm by driving your hand toward the ceiling using your entire arm's strength - this fights the figure-four structure at its weakest point. Second, turn your entire body aggressively toward the attacker to close the rotation angle, preventing the wrist from traveling toward your hip. Third, attempt to get your elbow off the mat by bridging and shrimping simultaneously to disrupt the fulcrum. If the rotation goes on and none of these stops it at once, tap immediately rather than allowing continued rotational pressure that risks shoulder injury."
       }
     }
   ]

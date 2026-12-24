@@ -67,7 +67,7 @@ description: "Surviving the Inside Heel Hook from Ushiro: flex your foot, turn y
       "name": "They have your heel on their chest and start rotating. What is your immediate response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At this stage the submission is close to completion and you must act immediately. Use both hands to attack their grip—target the cupping hand that holds your heel first, pulling it away from their chest. Simultaneously rotate your trapped knee inward toward your opposite hip to remove rotational slack. If you cannot break the grip within 1-2 seconds, tap immediately. Do not attempt to outrun a locked-in heel hook through rotation, as this accelerates knee damage."
+        "text": "Tap immediately: the grip is closed and the rotation has started, and heel hooks damage knee ligaments before pain arrives. The time to fight was before the rotation: both hands on the cupping hand that holds your heel, your trapped knee turned inward toward your opposite hip. Do not attempt to outrun a locked-in heel hook through rotation, as this accelerates knee damage."
       }
     },
     {

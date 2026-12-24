@@ -91,7 +91,7 @@ description: "Defend against the Toe Hold to Ashi Garami transition. Recognition
       "name": "You cannot free your heel as they change grips: what is your secondary defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If heel extraction fails, immediately shift focus to preventing the inside leg from crossing your hip by framing with your forearm against their knee and hip escaping to create distance. Simultaneously rotate your trapped knee inward to limit heel exposure and begin counter-entangling with your free leg. If the transition completes fully, accept the new position and implement inside ashi-garami bottom defense rather than continuing to fight the transition after it has already succeeded. Energy conservation for the new defensive challenge is critical."
+        "text": "If heel extraction fails, immediately shift focus to preventing the inside leg from crossing your hip by framing with your forearm against their knee and hip escaping to create distance. Simultaneously rotate your trapped knee inward to limit heel exposure and begin counter-entangling with your free leg. If the transition completes fully, accept the new position and implement inside ashi-garami bottom defense rather than continuing to fight the transition after it has already succeeded. If they close a grip on your heel and you cannot free it at once, tap."
       }
     }
   ]

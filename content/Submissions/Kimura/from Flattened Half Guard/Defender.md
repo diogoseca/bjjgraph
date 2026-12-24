@@ -39,7 +39,7 @@ description: "Defend against the Kimura from flattened half guard. Recognition c
     {
       "@type": "HowToStep",
       "name": "Straighten the captured arm forcefully to remove the figure-four bending angle",
-      "text": "As a last resort when grip clasping has failed and rotation is beginning — straightening removes the lever arm the figure-four requires If successful: Eliminates the rotational leverage and may allow you to retract the arm to safety, though the attacker may redirect to an Americana",
+      "text": "As a last resort when grip clasping has failed and rotation is beginning — straightening removes the lever arm the figure-four requires; if the rotation does not stop at once, tap If successful: Eliminates the rotational leverage and may allow you to retract the arm to safety, though the attacker may redirect to an Americana",
       "position": 4
     }
   ],
@@ -306,7 +306,7 @@ Defending the Kimura from flattened half guard bottom is among the most difficul
 
 ### 4. Straighten the captured arm forcefully to remove the figure-four bending angle
 
-- **When to use**: As a last resort when grip clasping has failed and rotation is beginning — straightening removes the lever arm the figure-four requires
+- **When to use**: As a last resort when grip clasping has failed and rotation is beginning — straightening removes the lever arm the figure-four requires; if the rotation does not stop at once, tap
 - **Targets**: [[Positions/Half Guard/Flattened Half Guard]]
 - **If successful**: Eliminates the rotational leverage and may allow you to retract the arm to safety, though the attacker may redirect to an Americana
 - **Risk**: A straight arm under the figure-four is vulnerable to Americana-direction rotation and hyperextension — this defense trades one danger for another
@@ -361,7 +361,7 @@ Use grip defense to stall the Kimura, then bridge toward the attack side and hip
 ### 3. Continuing to fight the Kimura grip after the rotation has passed the point of no return
 
 - **Consequence**: Risks catastrophic shoulder injury including rotator cuff tears, dislocation, and labral damage — the flattened position means you cannot generate enough counter-force to reverse an established rotation
-- **Correction**: Tap immediately and clearly when you feel the rotation reach your shoulder's end range — the compressed position means there is very little buffer between discomfort and structural failure
+- **Correction**: Tap immediately and clearly when you cannot stop the rotation, before your shoulder reaches its end range — the compressed position means there is very little buffer between discomfort and structural failure
 
 ### 4. Using only hand clasping as a permanent defense without working to improve position
 

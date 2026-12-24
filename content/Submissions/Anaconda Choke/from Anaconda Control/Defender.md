@@ -91,7 +91,7 @@ description: "The Anaconda Choke against you takes several steps to set, and eac
       "name": "Anaconda Control, defending: how should you breathe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep panicked breaths expand your chest and neck, which can actually tighten the choke. Keep your breathing shallow and steady while you work defensive hand positions. Avoid spending energy on explosive movements that lack technical purpose - each failed explosive escape drains energy you need for sustained grip fighting. If you feel tunnel vision, lightheadedness, or the inability to effectively fight the grip, tap immediately. Training safely is more important than escaping every submission."
+        "text": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep panicked breaths expand your chest and neck, which can actually tighten the choke. Keep your breathing shallow and steady while you work defensive hand positions. Avoid spending energy on explosive movements that lack technical purpose - each failed explosive escape drains energy you need for sustained grip fighting. Once you cannot effectively fight the grip, tap immediately; tunnel vision or lightheadedness mean you are late. Training safely is more important than escaping every submission."
       }
     }
   ]

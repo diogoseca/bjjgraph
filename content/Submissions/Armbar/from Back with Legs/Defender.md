@@ -75,7 +75,7 @@ description: "Defending the Armbar from Back with Legs, read the warnings: a hoo
       "name": "At what point should you tap rather than continue defending this submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel your arm reaching full extension with the attacker's hips beginning to elevate against your elbow joint. If your defensive grip has been broken, your arm is straightened, and you feel increasing pressure on your elbow with no viable escape remaining, tap immediately. Joint locks can cause permanent damage in fractions of a second once the breaking point is reached. There is no benefit to enduring pain hoping for an escape that is mechanically impossible. In training, err on the side of tapping early - you can always reset and work the defense again without risking months of recovery from a hyperextended elbow."
+        "text": "You should tap immediately when your arm is pulled straight and you cannot bend it again at once, before the attacker's hips rise against your elbow joint. If your defensive grip has been broken, your arm is straightened, and you feel increasing pressure on your elbow with no viable escape remaining, tap immediately. Joint locks can cause permanent damage in fractions of a second once the breaking point is reached. There is no benefit to enduring pain hoping for an escape that is mechanically impossible. In training, err on the side of tapping early - you can always reset and work the defense again without risking months of recovery from a hyperextended elbow."
       }
     },
     {

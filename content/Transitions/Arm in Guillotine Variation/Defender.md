@@ -75,7 +75,7 @@ description: "Defending the Arm in Guillotine Variation, tuck your chin and turn
       "name": "They start driving the choking elbow up in the arm-in guillotine; what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The elbow elevation signals the beginning of the finishing sequence and represents your most urgent defensive moment. Immediately tuck your chin as tightly as possible while simultaneously circling your hips hard toward the choking-arm side to reduce the compression angle. Use your free hand to post on the mat and drive your shoulder into the attacker's chest to resist the scissoring action. If the attacker is on top, try to pull them into closed guard to establish Von Flue counter-pressure potential. If you cannot meaningfully reduce the choke pressure within two to three seconds, tap immediately—the elbow elevation with arm-in configuration can produce unconsciousness very rapidly."
+        "text": "The elbow elevation signals the beginning of the finishing sequence and represents your most urgent defensive moment. Immediately tuck your chin as tightly as possible while simultaneously circling your hips hard toward the choking-arm side to reduce the compression angle. Use your free hand to post on the mat and drive your shoulder into the attacker's chest to resist the scissoring action. If the attacker is on top, try to pull them into closed guard to establish Von Flue counter-pressure potential. If you cannot reduce the choke pressure at once, tap immediately—the elbow elevation with arm-in configuration can produce unconsciousness very rapidly."
       }
     },
     {

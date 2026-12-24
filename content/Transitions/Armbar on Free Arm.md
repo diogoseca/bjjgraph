@@ -259,7 +259,7 @@ From a strategic perspective, the Armbar on Free Arm creates a powerful dilemma 
 **Mounted armbar from Gift Wrap**: Transition to technical mount while maintaining Gift Wrap, then attack armbar from mounted position. Offers additional positional points and stability. (When to use: When opponent flattens or turns toward you during Gift Wrap control)
 
 
-**Armbar to triangle transition**: If armbar finish is defended, transition to triangle by bringing leg across throat and locking figure-four. Uses same arm isolation with different finishing mechanic. (When to use: When opponent pulls arm free but head position allows triangle entry)
+**Armbar to triangle transition**: If armbar finish is defended, transition to triangle by bringing the leg under their neck and locking the figure-four. Uses same arm isolation with different finishing mechanic. (When to use: When opponent pulls arm free but head position allows triangle entry)
 
 
 

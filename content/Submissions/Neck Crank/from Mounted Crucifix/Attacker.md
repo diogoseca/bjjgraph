@@ -103,7 +103,7 @@ description: "The Neck Crank from Mounted Crucifix starts by checking both arm t
       "name": "How fast should neck crank force be applied, and why is that speed critical for safety?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Force must be applied slowly and progressively over 3-5 seconds minimum, never with explosive or jerking movements. This is critical because the cervical spine provides minimal proprioceptive warning before catastrophic failure—unlike a joint lock where the defender feels increasing pain along a gradient, spinal compression can transition from uncomfortable to structurally damaging in a fraction of a second. Slow application gives the defender adequate time to recognize the submission and tap before the injury threshold is reached."
+        "text": "Force must be applied slowly and progressively over 3-5 seconds minimum, never with explosive or jerking movements. This is critical because the cervical spine provides minimal proprioceptive warning before catastrophic failure: spinal compression can transition from uncomfortable to structurally damaging in a fraction of a second. Slow application gives the defender adequate time to recognize the submission and tap before the injury threshold is reached."
       }
     },
     {

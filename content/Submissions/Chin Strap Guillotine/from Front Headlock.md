@@ -226,7 +226,7 @@ The submission works exceptionally well in no-gi situations where collar grips a
 
 - Never pull straight back against the choking arm as this tightens the choke - instead move perpendicular to the force by circling, turning, or rolling
 
-- Recognize the difference between early-stage defense (preventing the grip) and late-stage defense (surviving the locked choke) and adjust your response accordingly
+- Recognize the difference between early-stage defense (preventing the grip) and late-stage defense (loosening a grip that is closing) and adjust your response accordingly; once the choke is sealed, tap
 
 - Stay calm under pressure and work systematically rather than panicking, as explosive uncontrolled movements often accelerate the choke and waste energy
 

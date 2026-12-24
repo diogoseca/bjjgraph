@@ -39,7 +39,7 @@ description: "Defend the toe hold from ushiro ashi-garami with early recognition
     {
       "@type": "HowToStep",
       "name": "Roll toward the rotation direction to relieve ankle pressure while working to clear the entanglement",
-      "text": "When the figure-four is locked and rotation has begun, as a last resort to relieve pressure before tapping If successful: Temporarily relieves rotational pressure on the ankle and may create enough space to strip the grip or extract the foot",
+      "text": "At the first rotation, before the figure-four is fully locked; if the roll does not relieve the pressure at once, tap If successful: Temporarily relieves rotational pressure on the ankle and may create enough space to strip the grip or extract the foot",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend the toe hold from ushiro ashi-garami with early recognition
       "name": "What are your toe hold defenses at each stage of the attack from ushiro ashi-garami?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before grip establishment: control the attacker's wrists to prevent the figure-four and work systematic leg extraction. During grip establishment: forceful dorsiflexion combined with pulling your foot toward your body to deny rotation angle. After grip is locked: counter-entangle the attacker's free leg to create a positional reversal, or roll toward the rotation direction to relieve pressure while stripping the grip. If rotation has fully engaged the ligaments: tap immediately to prevent injury."
+        "text": "Before grip establishment: control the attacker's wrists to prevent the figure-four and work systematic leg extraction. During grip establishment: forceful dorsiflexion combined with pulling your foot toward your body to deny rotation angle. After grip is locked: counter-entangle the attacker's free leg to create a positional reversal, or roll toward the rotation direction to relieve pressure while stripping the grip. If the rotation starts and you cannot relieve it at once: tap immediately to prevent injury."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend the toe hold from ushiro ashi-garami with early recognition
       "name": "When should you prioritize tapping rather than continuing to fight the toe hold defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately whenever you feel rotational pressure engaging the lateral ankle ligaments beyond mild discomfort, when the figure-four is fully locked with elbows compressed and you cannot strip the grip within 2-3 seconds, when you hear or feel any popping sensation in the ankle or foot regardless of pain level, or when your defensive options are exhausted and continued resistance would only delay the inevitable while increasing injury risk. In training, always err on the side of tapping early."
+        "text": "Tap immediately whenever you feel rotational pressure on the outside of your ankle that you cannot relieve at once, when the figure-four is fully locked with elbows compressed and you cannot strip the grip, when you hear or feel any popping sensation in the ankle or foot regardless of pain level, or when your defensive options are exhausted and continued resistance would only delay the inevitable while increasing injury risk. In training, always err on the side of tapping early."
       }
     }
   ]
@@ -229,7 +229,7 @@ Defending the toe hold from ushiro ashi-garami presents unique challenges becaus
 
 ### 4. Roll toward the rotation direction to relieve ankle pressure while working to clear the entanglement
 
-- **When to use**: When the figure-four is locked and rotation has begun, as a last resort to relieve pressure before tapping
+- **When to use**: At the first rotation, before the figure-four is fully locked; if the roll does not relieve the pressure at once, tap
 - **Targets**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
 - **If successful**: Temporarily relieves rotational pressure on the ankle and may create enough space to strip the grip or extract the foot
 - **Risk**: Less effective from ushiro than standard positions because the entanglement restricts hip rotation range

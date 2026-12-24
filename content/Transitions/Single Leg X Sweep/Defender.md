@@ -83,7 +83,7 @@ description: "Facing a Single Leg X Sweep, keep low on a wide free leg. Clear th
       "name": "Single Leg X Sweep is beating your defense: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the sweep is gaining momentum, immediately widen your base by stepping your free leg as far as possible in the direction opposite the sweep, post your near hand firmly on the mat for structural support, and lower your hips as much as possible to reduce the leverage advantage. If these measures are insufficient, consider tactically sitting to guard rather than being swept completely, which allows you to recover guard position on your terms rather than conceding the full sweep and top position."
+        "text": "When the sweep is gaining momentum, immediately widen your base by stepping your free leg as far as possible in the direction of the sweep, post your near hand firmly on the mat for structural support, and lower your hips as much as possible to reduce the leverage advantage. If these measures are insufficient, consider tactically sitting to guard rather than being swept completely, which allows you to recover guard position on your terms rather than conceding the full sweep and top position."
       }
     },
     {

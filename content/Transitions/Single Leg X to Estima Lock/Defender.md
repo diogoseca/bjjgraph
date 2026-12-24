@@ -69,7 +69,7 @@ description: "Single Leg X to Estima Lock targets your foot. The moment your hee
       "name": "When should you stop trying to extract your foot and instead respect the lock by tapping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the figure-four is set, the calf is clamped, and rotational pressure is being applied to a heel that is firmly anchored, the inversion is consolidated and the ankle and Achilles are loaded. At that point further struggle risks injury with little chance of escape - tap to the rotational pressure before the joint is compromised."
+        "text": "Once the figure-four is set and the calf is clamped so that you cannot pull the heel out, tap. Do not wait until rotational pressure loads the ankle and Achilles: from there further struggle risks injury with little chance of escape."
       }
     }
   ]

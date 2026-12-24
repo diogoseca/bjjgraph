@@ -349,7 +349,7 @@ Flow between all mounted triangle escapes including bridge defense, frame-based 
 
 <p class="section-subtitle">What are the safety concerns for Bridge Defense from Mounted Triangle?</p>
 
-Bridge defense from mounted triangle requires careful awareness of neck positioning throughout the escape. Explosive bridging while trapped in a triangle can temporarily increase choking pressure if the chin tuck is not maintained. Never bridge directly into the triangle squeeze direction. Training partners should apply moderate triangle pressure during drilling rather than competition-level finishing force. Tap immediately if you feel lightheadedness, tingling, or loss of blood flow during practice. Partners should release immediately on any tap signal. Warm up the neck and spine thoroughly before drilling explosive bridging movements to prevent cervical strain.
+Bridge defense from mounted triangle requires careful awareness of neck positioning throughout the escape. Explosive bridging while trapped in a triangle can temporarily increase choking pressure if the chin tuck is not maintained. Never bridge directly into the triangle squeeze direction. Training partners should apply moderate triangle pressure during drilling rather than competition-level finishing force. Tap as soon as the choke tightens and you cannot relieve it. Lightheadedness or tingling mean you are already late. Partners should release immediately on any tap signal. Warm up the neck and spine thoroughly before drilling explosive bridging movements to prevent cervical strain.
 
 </section>
 

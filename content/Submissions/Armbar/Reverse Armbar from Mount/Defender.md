@@ -69,7 +69,7 @@ description: "The Reverse Armbar from Mount changes the direction of the force o
       "name": "When should you tap rather than continue defending the reverse armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if three conditions exist simultaneously: your arm is fully extended with no remaining bend at the elbow, the attacker's hips are elevated and tight against your shoulder creating the fulcrum, and their legs have reestablished control pinning your head and shoulder. At this point, continued resistance will result in elbow ligament damage within seconds. The reverse breaking angle adds rotational stress that standard elbow flexibility cannot accommodate. There is no shame in tapping to a fully locked reverse armbar—the position is mechanically finished and further resistance only risks serious injury."
+        "text": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. Do not wait until the attacker's hips rise against your shoulder or their legs pin your head again: from there, continued resistance will result in elbow ligament damage within seconds. The reverse breaking angle adds rotational stress that standard elbow flexibility cannot accommodate. There is no shame in tapping to a fully locked reverse armbar—the position is mechanically finished and further resistance only risks serious injury."
       }
     },
     {

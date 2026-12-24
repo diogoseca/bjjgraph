@@ -109,7 +109,7 @@ description: "The Escape from Truck opens with your chin tucked and a near hand 
       "name": "Truck bottom: they switch from twister to calf slicer mid-escape. How do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the opponent switches from twister to calf slicer, your trapped leg is being extended and compressed at the knee. Immediately bend your knee sharply to reduce joint pressure and buy time. Then use the opponent's changed weight distribution and commitment to the leg attack to initiate your forward roll escape. The transition between attacks creates a brief window where their positional control is less stable than during either settled attack."
+        "text": "When the opponent switches from twister to calf slicer, your trapped leg is being folded over their shin. Straighten it at once, steadily and not with a jerk. Keep your chin tucked and your far arm tight against the twister; if you cannot straighten it, tap. Once the leg is straight, use the opponent's changed weight distribution and commitment to the leg attack to initiate your forward roll escape. The transition between attacks creates a brief window where their positional control is less stable than during either settled attack."
       }
     },
     {
@@ -303,7 +303,7 @@ Your escape sequence follows a strict priority hierarchy: protect the neck first
 
 - **Opponent increases boot pressure and flattens you with chest weight during escape attempt** (Effectiveness: High) - Your Response: Pause escape sequence, re-establish neck protection, and work to re-address the boot before continuing. Use hip elevation and free leg posting to resist flattening while fighting the boot with your hand. → Leads to [[Positions/Twister Control/Truck]]
 - **Opponent abandons truck and transitions to back control by inserting hooks during your escape movement** (Effectiveness: Medium) - Your Response: Immediately shift to back defense protocol with chin tuck and hand fighting on choking arm. Your escape created movement that the opponent exploited, so address the new position rather than continuing the truck escape. → Leads to [[Positions/Back Control]]
-- **Opponent attacks calf slicer on your trapped leg when you begin extraction** (Effectiveness: Medium) - Your Response: Sharply bend your knee to reduce compression on the joint while using the opponent's leg extension commitment to initiate a forward roll escape. Their weight shift for the calf slicer creates a window for rolling through. → Leads to [[Positions/Twister Control/Truck]]
+- **Opponent attacks calf slicer on your trapped leg when you begin extraction** (Effectiveness: Medium) - Your Response: Straighten the trapped leg at once, chin tucked and far arm tight. Once the leg is straight, their weight shift for the calf slicer creates a window for the forward roll. If you cannot straighten it, do not roll: tap. → Leads to [[Positions/Twister Control/Truck]]
 - **Opponent follows your granby roll rotation and maintains back exposure throughout** (Effectiveness: Medium) - Your Response: Continue the roll without stopping and transition to a sit-out or scramble rather than settling in a compromised position. Use the momentum of the roll to create distance and face your opponent before they can re-consolidate control. → Leads to [[Positions/Back Control]]
 
 

@@ -333,7 +333,7 @@ The Guillotine Counter attacker is the practitioner caught in the guillotine who
 
 ### 4. Panicking and using explosive movements without technique
 
-- **Consequence**: Wastes energy, tightens the choke, and prevents systematic escape. Often leads to tapping unnecessarily
+- **Consequence**: Wastes energy, tightens the choke, and prevents systematic escape.
 - **Correction**: Remain calm, breathe through your nose if possible, and execute the defensive sequence methodically. Technique overcomes panic.
 
 ### 5. Stopping pressure once the choke feels less tight

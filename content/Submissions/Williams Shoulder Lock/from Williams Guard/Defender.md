@@ -67,7 +67,7 @@ description: "Defend the Williams Shoulder Lock from Williams Guard. Recognition
       "name": "When should you tap to the Williams Shoulder Lock to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel progressive rotational pressure on your shoulder that you cannot relieve through defensive movement. The shoulder joint has minimal structural reinforcement compared to the elbow, and damage occurs rapidly once the lock reaches its mechanical endpoint. If you feel pressure building and your defensive options are exhausted, tap before pain becomes sharp. Shoulder injuries from delayed tapping can require 6-12 months of recovery and may cause chronic joint instability."
+        "text": "Tap immediately when you feel progressive rotational pressure on your shoulder that you cannot relieve through defensive movement. The shoulder joint has minimal structural reinforcement compared to the elbow, and damage occurs rapidly once the lock reaches its mechanical endpoint. If you feel pressure building and your defensive options are exhausted, tap before it hurts. Shoulder injuries from delayed tapping can require 6-12 months of recovery and may cause chronic joint instability."
       }
     },
     {

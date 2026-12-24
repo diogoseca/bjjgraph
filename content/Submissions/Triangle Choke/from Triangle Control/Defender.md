@@ -61,7 +61,7 @@ description: "Essential guide to defending and escaping the triangle choke from 
       "name": "Triangle Choke: when should you tap instead of continuing to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately whenever you feel bilateral neck pressure that you cannot relieve through posture or positioning, when your vision begins to darken or narrow, when you feel lightheaded or disoriented, or when you recognize that the attacker has achieved full angle, arm control, and hip elevation with your posture completely broken. In training, tapping early preserves your safety and allows you to reset and practice the escape from an earlier defensive window. There is no tactical value in losing consciousness."
+        "text": "Tap immediately whenever you feel bilateral neck pressure that you cannot relieve through posture or positioning, or when you recognize that the attacker has achieved full angle, arm control, and hip elevation with your posture completely broken. Do not wait until your vision darkens or you feel lightheaded: then you are already late. In training, tapping early preserves your safety and allows you to reset and practice the escape from an earlier defensive window. There is no tactical value in losing consciousness."
       }
     },
     {
@@ -247,7 +247,7 @@ Systematic defense requires addressing multiple threats simultaneously rather th
 
 <p class="section-subtitle">How do you know when someone is attempting Triangle Choke from Triangle Control?</p>
 
-- Feeling both of the opponent's legs wrap around your head and one shoulder with ankles crossing behind your neck, creating triangular compression
+- Feeling both of the opponent's legs wrap around your head and one shoulder with one shin across the back of your neck, creating triangular compression
 - One arm trapped inside the leg configuration alongside your neck while your other arm remains free outside the triangle
 - Opponent's hips beginning to angle off to one side with their knees squeezing together, indicating they are cutting the finishing angle
 - Head being pulled downward and forward by grips on the back of your head or neck, compressing your neck into the choking zone

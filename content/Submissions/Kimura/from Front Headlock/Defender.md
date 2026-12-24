@@ -39,7 +39,7 @@ description: "Defend against the Kimura from front headlock in BJJ. Recognize gr
     {
       "@type": "HowToStep",
       "name": "Roll toward the Kimura side to relieve rotational pressure and extract arm",
-      "text": "When rotation has begun and other defensive options have failed but the shoulder has not yet reached breaking point If successful: Temporarily relieves shoulder pressure and may create enough slack to extract the trapped arm or recover turtle position",
+      "text": "At the first rotation, when other defensive options have failed; if the roll does not relieve the shoulder at once, tap If successful: Temporarily relieves shoulder pressure and may create enough slack to extract the trapped arm or recover turtle position",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defend against the Kimura from front headlock in BJJ. Recognize gr
       "name": "When should you tap to the Kimura from front headlock, and what signals should you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel sharp pain in the shoulder or when you recognize that your defensive grip is about to fail and the rotation will continue unchecked. Use any available signal: verbal tap by saying 'tap' clearly, physical hand tap on the opponent's body or the mat with your free hand, or foot taps if your hands are trapped. Never try to tough it out or test the flexibility limit of your shoulder. The Kimura can cause sudden catastrophic damage to the rotator cuff and labrum that may require surgery and months of recovery time."
+        "text": "Tap immediately when you recognize that your defensive grip is about to fail and the rotation will continue unchecked. Do not wait for pain: the damage often comes first. Use any available signal: verbal tap by saying 'tap' clearly, physical hand tap on the opponent's body or the mat with your free hand, or foot taps if your hands are trapped. Never try to tough it out or test the flexibility limit of your shoulder. The Kimura can cause sudden catastrophic damage to the rotator cuff and labrum that may require surgery and months of recovery time."
       }
     },
     {
@@ -269,7 +269,7 @@ Defending the Kimura from front headlock requires recognizing the moment your op
 
 ### 4. Roll toward the Kimura side to relieve rotational pressure and extract arm
 
-- **When to use**: When rotation has begun and other defensive options have failed but the shoulder has not yet reached breaking point
+- **When to use**: At the first rotation, when other defensive options have failed; if the roll does not relieve the shoulder at once, tap
 - **Targets**: [[Positions/Front Headlock]]
 - **If successful**: Temporarily relieves shoulder pressure and may create enough slack to extract the trapped arm or recover turtle position
 - **Risk**: Opponent may follow the roll and transition to mount or belly-down Kimura finish from the new position

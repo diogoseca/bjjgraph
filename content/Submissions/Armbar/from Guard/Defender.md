@@ -83,7 +83,7 @@ description: "Stop the Armbar from Guard at the earliest step: keep your back up
       "name": "Deep armbar from guard, both legs locked, hips tight: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Defense becomes significantly more difficult once the attacker achieves hip-to-shoulder tightness with both legs locked—one across your face and one across your chest—and your arm is fully extended between their legs. At this stage, your primary option is grip defense (clasping hands) to buy time while you assess stack or hitchhiker opportunities. You must act within 3-5 seconds because sustained hip pressure will eventually break any grip. If you cannot escape, tap early and decisively to protect your elbow—there is no shame in recognizing a completed submission."
+        "text": "Defense becomes significantly more difficult once the attacker achieves hip-to-shoulder tightness with both legs locked—one across your face and one across your chest—and your arm lies between their legs. At this stage, your primary option is grip defense (clasping hands) to buy time while you assess stack or hitchhiker opportunities. Act at once, because sustained hip pressure will eventually break any grip. If the grip breaks, or your arm is straight and you cannot bend it again, tap early and decisively to protect your elbow—there is no shame in recognizing a completed submission."
       }
     },
     {

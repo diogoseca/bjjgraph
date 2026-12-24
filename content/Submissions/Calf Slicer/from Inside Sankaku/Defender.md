@@ -67,7 +67,7 @@ description: "Defend the calf slicer from inside sankaku. Recognition cues, esca
       "name": "When should you tap to the calf slicer from inside sankaku rather than attempting further escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when three conditions are met: (1) the attacker's shin is fully seated behind your knee crease in the popliteal fossa, (2) they have secured a firm two-on-one grip on your ankle or foot, and (3) they begin extending their hips forward to apply compression. Once all three are established, the submission develops extremely quickly and can cause serious structural injury within one to two seconds. There is no safe escape window once fully locked."
+        "text": "Tap immediately when the attacker's shin is fully seated behind your knee crease in the popliteal fossa and they have secured a firm two-on-one grip on your ankle or foot. Do not wait until their hips extend: then the submission develops extremely quickly and can cause serious structural injury within one to two seconds. There is no safe escape window once fully locked."
       }
     },
     {
@@ -228,7 +228,7 @@ Defending the calf slicer from inside sankaku requires early recognition and imm
 <p class="section-subtitle">What are the key principles for defending Calf Slicer from Inside Sankaku?</p>
 
 - Recognize the calf slicer transition early — the attacker will shift from heel hook grips to ankle control and begin threading their shin behind your knee
-- Prevent shin placement behind the knee by keeping your leg bent tightly or retracting explosively before the fulcrum seats in the popliteal fossa
+- Prevent shin placement behind the knee by straightening or retracting the leg before the fulcrum seats in the popliteal fossa; a folded knee is what the slicer needs
 - Hand-fight the attacking shin to prevent it from settling into the knee crease while simultaneously working hip escapes for distance
 - Tap early and without hesitation when the compression is locked — this submission causes structural damage faster than most practitioners expect
 - Create space by driving your hips away from the attacker to reduce compression force and open extraction opportunities

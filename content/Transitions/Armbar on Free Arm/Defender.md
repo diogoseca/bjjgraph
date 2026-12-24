@@ -75,7 +75,7 @@ description: "Defending the Armbar on Free Arm, clamp your elbow to your ribs an
       "name": "Gift Wrap armbar, can't pull your free arm back: last-resort defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rotate your forearm so your thumb points toward the ceiling, which strengthens the elbow joint's resistance to hyperextension. Simultaneously grip your own wrist with whatever reach your trapped Gift Wrap arm allows, or clasp your hands together if possible. Bridge your hips toward the attacker to stack them and compromise their finishing angle. If extension continues, tap before feeling a pop - preserving your elbow is more important than the round."
+        "text": "Grip your own wrist with whatever reach your trapped Gift Wrap arm allows, or clasp your hands together if possible. Bridge your hips toward the attacker to stack them and compromise their finishing angle. If they pull the arm straight and you cannot bend it again at once, tap - preserving your elbow is more important than the round."
       }
     },
     {

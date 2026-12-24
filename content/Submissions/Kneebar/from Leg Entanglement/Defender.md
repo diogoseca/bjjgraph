@@ -53,7 +53,7 @@ description: "Caught in a Leg Entanglement, watch their hips swing off your foot
       "name": "Why tap as soon as kneebar finishing pressure starts rather than trying a late escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Unlike chokes where unconsciousness provides a gradual warning, knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk into potential multi-ligament damage. From leg entanglement, the attacker already has strong positional control, making late escapes even less viable."
+        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk into potential multi-ligament damage. From leg entanglement, the attacker already has strong positional control, making late escapes even less viable."
       }
     },
     {

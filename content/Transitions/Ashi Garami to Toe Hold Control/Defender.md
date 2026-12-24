@@ -75,7 +75,7 @@ description: "Defending the Ashi Garami to Toe Hold Control, act as the grip swi
       "name": "When should you stop trying to escape and tap instead?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately once the figure-four is locked, your foot is isolated, and rotational pressure is being applied with no escape available. Toe holds attack the ankle ligaments through rotation and damage them within fractions of a second with almost no warning. Distinguishing a still-escapable position from an already-locked finish - and tapping early on the latter - is what protects your ankle from a serious, slow-healing injury."
+        "text": "Tap immediately once the figure-four is locked on your isolated foot and you cannot free it at once; do not wait for the rotation. Toe holds attack the ankle ligaments through rotation and damage them within fractions of a second with almost no warning. Distinguishing a still-escapable position from an already-locked finish - and tapping early on the latter - is what protects your ankle from a serious, slow-healing injury."
       }
     }
   ]

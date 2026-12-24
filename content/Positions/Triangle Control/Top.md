@@ -88,7 +88,7 @@ description: "Triangle Control Top means you are caught. Keep calm, tuck your ch
       "name": "What happens if you holding breath or creating tension in neck and shoulders due to panic response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Accelerates fatigue, reduces problem-solving ability, and makes the choke feel tighter than it may actually be, leading to premature tapping The correct approach is: Practice controlled breathing even under pressure, relax shoulders while maintaining active defensive frames, and trust systematic escape progressions"
+        "text": "Accelerates fatigue, and reduces problem-solving ability The correct approach is: Practice controlled breathing even under pressure, relax shoulders while maintaining active defensive frames, and trust systematic escape progressions"
       }
     },
     {
@@ -331,7 +331,7 @@ The defensive hierarchy from Triangle Control Top follows a clear priority seque
 
 ### 4. Holding breath or creating tension in neck and shoulders due to panic response
 
-- ❌ **Consequence**: Accelerates fatigue, reduces problem-solving ability, and makes the choke feel tighter than it may actually be, leading to premature tapping
+- ❌ **Consequence**: Accelerates fatigue, and reduces problem-solving ability
 - ✅ **Correction**: Practice controlled breathing even under pressure, relax shoulders while maintaining active defensive frames, and trust systematic escape progressions
 
 ### 5. Allowing opponent to control the trapped arm and isolate it across their body

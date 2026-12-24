@@ -350,7 +350,7 @@ After being caught, turn into the kneebar and use the rotation to face the attac
 
 ### 4. Delaying the tap when the kneebar is fully locked with proper hip alignment and ankle control established
 
-- **Consequence**: The flying kneebar's momentum can create sudden pressure spikes that damage PCL, MCL, and LCL simultaneously. Unlike chokes, there is no gradual warning - ligament damage occurs rapidly and irreversibly once hyperextension begins
+- **Consequence**: The flying kneebar's momentum can create sudden pressure spikes that damage PCL, MCL, and LCL simultaneously. There is no gradual warning - ligament damage occurs rapidly and irreversibly once hyperextension begins
 - **Correction**: Tap immediately when you feel your knee approaching full extension and your escape attempts have failed. No competition result is worth a 6-12 month knee reconstruction. If you cannot bend the knee again at once, tap.
 
 

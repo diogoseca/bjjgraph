@@ -250,7 +250,7 @@ Strategically, this Americana integrates into a powerful submission chain from r
 
 - Grip fight to prevent wrist isolation, then turn into the attacker to close distance and work to recover closed guard or half guard
 
-- If figure-four is locked but rotation has not begun, straighten the arm explosively while bridging simultaneously to break the grip configuration
+- If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration
 
 
 </section>

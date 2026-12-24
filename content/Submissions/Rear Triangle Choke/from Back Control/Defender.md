@@ -75,7 +75,7 @@ description: "Defending the Rear Triangle Choke from Back Control is about actin
       "name": "The rear triangle is locked and the choke is biting: what is your emergency defensive sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the triangle is fully locked and the choke is biting, your emergency protocol is: (1) tuck your chin hard toward your trapped shoulder to reduce carotid compression on that side, (2) use your free hand to grab the attacker's locking ankle and attempt to peel it from their knee pit, (3) simultaneously drive your hips forward and try to stack your weight onto the attacker to disrupt their angle, (4) if you can create any space, immediately begin turning into the attacker to convert the position. If none of these work within 3-4 seconds and you feel blood pressure building in your head, tap immediately. Never risk unconsciousness in training to practice late-stage escapes."
+        "text": "When the triangle is fully locked and the choke is biting, your emergency protocol is: (1) tuck your chin hard toward your trapped shoulder to reduce carotid compression on that side, (2) use your free hand to grab the attacker's locking ankle and attempt to peel it from their knee pit, (3) simultaneously drive your hips forward and try to stack your weight onto the attacker to disrupt their angle, (4) if you can create any space, immediately begin turning into the attacker to convert the position. If the first of these does not relieve the choke at once, tap immediately: do not work through the list, and do not wait for pressure to build in your head. Never risk unconsciousness in training to practice late-stage escapes."
       }
     },
     {

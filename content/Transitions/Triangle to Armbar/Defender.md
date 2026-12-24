@@ -75,7 +75,7 @@ description: "Defending Triangle to Armbar means pulling the trapped arm back be
       "name": "Armbar, their pivot is done, both hands on your wrist: what first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At this late stage, your immediate priority is preventing full arm extension by bending the elbow aggressively, rotating your thumb toward the ceiling, and clasping your hands together if possible. Simultaneously, use your hips and legs to drive forward into a stacking position to compress their finishing space. This buys time to work a hitchhiker escape by rotating the elbow across your body while turning to turtle, or to strip one of their hands from your wrist to begin systematic arm extraction."
+        "text": "At this late stage, your immediate priority is preventing full arm extension by bending the elbow aggressively and clasping your hands together if possible. Simultaneously, use your hips and legs to drive forward into a stacking position to compress their finishing space. This buys time to work a hitchhiker escape by rotating the elbow across your body while turning to turtle, or to strip one of their hands from your wrist to begin systematic arm extraction."
       }
     },
     {
@@ -234,7 +234,7 @@ Successful defense depends on recognizing the transition in its earliest stages,
 - Maintain forward posture pressure to prevent the opponent from creating the perpendicular angle needed for the armbar
 - Use your free arm to control the opponent's hip or far leg, disrupting their ability to pivot smoothly
 - Stack your weight forward when the opponent begins pivoting to compress their hips and eliminate finishing space
-- Turn your thumb toward the ceiling if the arm becomes extended, strengthening the elbow joint's resistance to hyperextension
+- If the arm is being straightened, bend it again at once and clasp your hands; if you cannot bend it, tap
 - Stay calm and systematic rather than explosively pulling the arm, which often accelerates the opponent's control
 
 
@@ -315,7 +315,7 @@ When the opponent loosens their leg configuration during the pivot, explosively 
 ### 3. Panicking and explosively ripping the arm backward to escape
 
 - **Consequence**: The explosive movement often straightens the arm against the opponent's control, creating immediate hyperextension risk and potential elbow injury
-- **Correction**: Stay calm and methodical. Bend the arm, turn the thumb up, stack forward, and work a systematic escape rather than attempting to muscle out of the position.
+- **Correction**: Stay calm and methodical. Bend the arm, stack forward, and work a systematic escape rather than attempting to muscle out of the position.
 
 ### 4. Leaning backward away from the opponent during the transition
 

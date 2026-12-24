@@ -216,7 +216,7 @@ The heel hook attacks the knee's ligaments through rotational force transmitted 
 
 - Address the submission threat before the positional escape—a heel hook can finish in milliseconds while positional escapes take seconds
 
-- Tap immediately when the opponent has secured a full two-on-one grip with wrist blade positioned and begins applying rotational force
+- Tap immediately when the opponent has secured a full two-on-one grip with wrist blade positioned and you cannot free the heel; do not wait for the rotation
 
 - Create escape distance by moving hips away from the opponent rather than trying to push through their control
 

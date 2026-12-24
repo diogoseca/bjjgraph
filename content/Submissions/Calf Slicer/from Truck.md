@@ -222,7 +222,7 @@ Emerging from the 10th Planet system's leg-attack arsenal, the Calf Slicer from 
 
 - **Don't Panic Pull** - Yanking your leg explosively to escape can cause self-injury if the shin wedge is locked in; use controlled, progressive leg extension
 
-- **Protect Your Knee** - If you feel sharp knee pain rather than calf compression, tap immediately; knee ligament damage has far worse consequences than calf bruising
+- **Protect Your Knee** - Tap when the shin is wedged deep and you cannot start to straighten the leg. If your knee already hurts, you are late: knee ligament damage has far worse consequences than calf bruising
 
 - **Create Sequential Escapes** - Address the submission threat first (leg extension), then the position (boot clearing, hip realignment), then recover guard
 

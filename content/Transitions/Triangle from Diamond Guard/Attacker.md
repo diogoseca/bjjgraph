@@ -336,7 +336,7 @@ As the attacker executing the triangle from Diamond Guard, you are leveraging an
 ### 5. Locking the triangle too low on the opponent's back instead of high behind the neck
 
 - **Consequence**: A low lock lacks choking pressure and gives the opponent space to begin posture recovery and escape sequences even with the triangle technically locked
-- **Correction**: Pull the lock as high as possible by using your hands to push the opponent's head down while simultaneously walking your legs higher behind their neck before crossing ankles
+- **Correction**: Pull the lock as high as possible by using your hands to push the opponent's head down while simultaneously walking your legs higher behind their neck before tucking the ankle behind the knee
 
 ### 6. Attempting the triangle when the overhook is shallow with elbow only at bicep level
 

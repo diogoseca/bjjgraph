@@ -250,7 +250,7 @@ This sweep is essential for advanced practitioners developing a sophisticated cl
 
 - **Base widening and hip drop - immediately widen your knees to shoulder width or beyond while driving your hips low and forward to flatten the opponent against the mat** - When: When the arm is already partially trapped and extraction is difficult, but before the opponent has generated the hip drive with their planted foot
 
-- **Post the free hand wide on the mat to the opposite side of the sweep direction and drive your weight over that posting arm** - When: When the sweep is already in motion and you feel yourself being rolled, use the free hand to create a structural post that arrests the rolling momentum
+- **Post the free hand wide on the mat on the side you are being swept toward and brace on that arm** - When: When the sweep is already in motion and you feel yourself being rolled, use the free hand to create a structural post that arrests the rolling momentum
 
 
 </section>

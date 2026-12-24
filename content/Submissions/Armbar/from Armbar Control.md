@@ -239,7 +239,7 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 
 - Bend the trapped arm immediately and maintain flexion at all costs—a straight arm is a finished arm regardless of other defensive actions
 
-- Rotate your forearm so the thumb points toward the ceiling, strengthening the elbow joint's structural resistance to hyperextension
+- Clasp your hands or grip your own wrist to hold the bend; a thumb turned to the ceiling does not protect the elbow
 
 - Connect your trapped hand to your own body by clasping hands, gripping your lapel, or grabbing your own bicep to create a unified defensive structure
 

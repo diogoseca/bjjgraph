@@ -39,7 +39,7 @@ description: "Defending the Gogoplata starts before their foot locks behind your
     {
       "@type": "HowToStep",
       "name": "Emergency tuck and roll toward turtle position to break the shin angle and foot configuration simultaneously",
-      "text": "When the Gogoplata is fully locked with deep foot position and breathing is severely restricted - systematic escape time is not available If successful: The explosive rolling movement breaks both the shin angle and foot position, though you will likely concede a positional disadvantage",
+      "text": "When the Gogoplata is fully locked with deep foot position and breathing is severely restricted - there is no time for a systematic escape; if one roll does not relieve the pressure at once, tap If successful: The explosive rolling movement breaks both the shin angle and foot position, though you will likely concede a positional disadvantage",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Defending the Gogoplata starts before their foot locks behind your
       "name": "The gogoplata is locked and you cannot breathe: what is your emergency escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Execute an emergency tuck and roll, accepting the positional concession to mount or back exposure. Tuck your chin as much as possible, commit to rolling toward the choking leg side, and use your arms to post through the roll. This explosive movement breaks both the shin angle and foot position simultaneously. You will likely end up in mount bottom or give up back exposure, but both are survivable positions with established escape methodologies, unlike a locked Gogoplata where unconsciousness is imminent."
+        "text": "Execute an emergency tuck and roll at once, accepting the positional concession to mount or back exposure; if it does not relieve the pressure, tap. Tuck your chin as much as possible, commit to rolling toward the choking leg side, and use your arms to post through the roll. This explosive movement breaks both the shin angle and foot position simultaneously. You will likely end up in mount bottom or give up back exposure, but both are survivable positions with established escape methodologies, unlike a locked Gogoplata where unconsciousness is imminent."
       }
     },
     {
@@ -180,7 +180,7 @@ description: "Defending the Gogoplata starts before their foot locks behind your
 
 Defending the Gogoplata requires immediate recognition and decisive action because the submission attacks both the airway and blood supply simultaneously, leaving a very short window before unconsciousness. The defender's primary challenge is that conventional guard escape strategies - posturing up, stacking, pulling backward - are largely ineffective once the shin is across the throat and the foot is secured behind the head. This closed-loop configuration means the defender must employ specific extraction mechanics focused on removing the foot from behind the head or changing the angle to relieve tracheal compression before working toward a complete escape.
 
-The defense timeline is critically compressed compared to most submission escapes. Where an armbar or triangle defense might allow 10-15 seconds of methodical work, a fully locked Gogoplata may require action within 3-5 seconds. This means the defender must prioritize immediate breathing space creation through chin positioning and angle adjustment before committing to any full escape sequence. The first objective is always survival - turning the chin toward the choking leg's knee crook to reduce direct tracheal compression buys the seconds needed for technical escape work.
+The defense timeline is critically compressed compared to most submission escapes. A fully locked Gogoplata leaves no time for methodical work: if you cannot relieve it at once, tap. This means the defender must prioritize immediate breathing space creation through chin positioning and angle adjustment before committing to any full escape sequence. The first objective is always survival - turning the chin toward the choking leg's knee crook to reduce direct tracheal compression buys the seconds needed for technical escape work.
 
 Strategically, the best Gogoplata defense happens before the position is fully established. Recognizing the setup during the foot-threading phase from Mission Control and addressing it with posture recovery or arm extraction is far more effective than defending a locked Gogoplata. Defenders who understand the Rubber Guard attack chain can preemptively shut down Gogoplata entries by maintaining posture integrity and preventing the opponent from achieving the deep overhook control that precedes the shin-across-throat position. When caught, the defender must balance urgency with technical precision - panicked movements typically tighten the choke or expose alternative submissions.
 
@@ -269,7 +269,7 @@ Strategically, the best Gogoplata defense happens before the position is fully e
 
 ### 4. Emergency tuck and roll toward turtle position to break the shin angle and foot configuration simultaneously
 
-- **When to use**: When the Gogoplata is fully locked with deep foot position and breathing is severely restricted - systematic escape time is not available
+- **When to use**: When the Gogoplata is fully locked with deep foot position and breathing is severely restricted - there is no time for a systematic escape; if one roll does not relieve the pressure at once, tap
 - **Targets**: [[Positions/Mount]]
 - **If successful**: The explosive rolling movement breaks both the shin angle and foot position, though you will likely concede a positional disadvantage
 - **Risk**: The rolling motion exposes your back and may result in opponent following to mount or back control depending on their reaction speed

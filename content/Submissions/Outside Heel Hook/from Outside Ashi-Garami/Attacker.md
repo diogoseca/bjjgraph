@@ -103,7 +103,7 @@ description: "With the Outside Heel Hook from Outside Ashi-Garami, your near han
       "name": "Why must rotation be applied progressively over 5-7 seconds minimum during training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Heel hooks cause ligament damage at speeds faster than the human nervous system can register pain. Unlike joint locks where increasing pain provides a clear warning signal before structural damage, the heel hook can tear ligaments before the defender feels significant discomfort. Progressive 5-7 second rotation gives the defender time to recognize pressure buildup and tap before structural damage occurs. Explosive rotation in training creates unacceptable injury risk because the damage occurs before any tap signal is possible."
+        "text": "Heel hooks cause ligament damage at speeds faster than the human nervous system can register pain. The heel hook can tear ligaments before the defender feels significant discomfort. Progressive 5-7 second rotation gives the defender time to recognize pressure buildup and tap before structural damage occurs. Explosive rotation in training creates unacceptable injury risk because the damage occurs before any tap signal is possible."
       }
     },
     {

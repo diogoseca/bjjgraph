@@ -21,7 +21,7 @@ description: "The Estima Lock Counter Roll needs an early start: plant your free
     {
       "@type": "HowToStep",
       "name": "Assess Lock Depth and Timing Window",
-      "text": "Evaluate the opponent's grip consolidation and rotational pressure on your ankle before committing to the roll. The counter roll window exists during the transition from grip establishment to full pressure application. If the lock has already reached near-tap pressure with sharp ankle pain, tap immediately rather than risk injury. Check that counter-rotation of your ankle still reduces pressure—this confirms the window remains open.",
+      "text": "Evaluate the opponent's grip consolidation and rotational pressure on your ankle before committing to the roll. The counter roll window exists during the transition from grip establishment to full pressure application. Check that counter-rotation of your ankle still reduces pressure—this confirms the window remains open. If it no longer does, tap immediately rather than risk injury; do not wait for sharp pain.",
       "position": 1
     },
     {
@@ -77,7 +77,7 @@ description: "The Estima Lock Counter Roll needs an early start: plant your free
       "name": "What is the optimal timing window for initiating the Estima Lock Counter Roll?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The optimal window exists during the grip consolidation phase—after the opponent has established the inverted foot control but before they apply full rotational pressure through their hips. This window typically lasts two to four seconds. If you can still counter-rotate your ankle without sharp pain, the window remains open. Once hip pressure pins your calf and rotational force reaches near-tap levels, the window has closed and attempting the roll risks serious injury to the ankle joint."
+        "text": "The optimal window exists during the grip consolidation phase—after the opponent has established the inverted foot control but before they apply full rotational pressure through their hips. This window typically lasts two to four seconds. If counter-rotating your ankle still reduces the pressure, the window remains open; if it does not, tap. Once hip pressure pins your calf and rotational force reaches near-tap levels, the window has closed and attempting the roll risks serious injury to the ankle joint."
       }
     },
     {
@@ -219,7 +219,7 @@ The Estima Lock Counter Roll from the attacker's perspective is about converting
 - Free leg retains posting ability on the mat or opponent's body to generate the rolling momentum required for completion
 - Upper body maintains at least partial mobility with the ability to angle toward the trapped foot side for rotation initiation
 - Sufficient mat space exists in the rolling direction to complete the full body rotation without obstruction from walls or other practitioners
-- Counter-rotation on the trapped ankle is still possible without sharp pain, confirming the lock has not reached critical finishing depth
+- Counter-rotation of the trapped ankle still reduces the pressure, confirming the lock has not reached critical finishing depth
 
 
 </section>
@@ -230,7 +230,7 @@ The Estima Lock Counter Roll from the attacker's perspective is about converting
 
 <p class="section-subtitle">How do you execute Estima Lock Counter Roll step by step?</p>
 
-1. **Assess Lock Depth and Timing Window**: Evaluate the opponent's grip consolidation and rotational pressure on your ankle before committing to the roll. The counter roll window exists during the transition from grip establishment to full pressure application. If the lock has already reached near-tap pressure with sharp ankle pain, tap immediately rather than risk injury. Check that counter-rotation of your ankle still reduces pressure—this confirms the window remains open.
+1. **Assess Lock Depth and Timing Window**: Evaluate the opponent's grip consolidation and rotational pressure on your ankle before committing to the roll. The counter roll window exists during the transition from grip establishment to full pressure application. Check that counter-rotation of your ankle still reduces pressure—this confirms the window remains open. If it no longer does, tap immediately rather than risk injury; do not wait for sharp pain.
 2. **Establish Free Leg Post**: Plant your free foot firmly on the mat beside your hip or directly on the opponent's hip bone, creating a stable base from which to generate rotational momentum. Position the ball of the foot with toes dug in for traction. The posting leg must be angled to drive your hips upward and over in the rolling direction, not merely pushing laterally or vertically.
 3. **Create Upper Body Rotation Base**: Post your far hand on the mat behind your body and use your near hand to frame against the opponent's hip or shoulder. These contact points serve dual purposes: creating the initial space needed to begin rotation and guiding the directional arc of the roll. Angle your shoulders toward the trapped foot side to pre-load the rotation.
 4. **Initiate Rolling Rotation**: Drive off your posted free leg while simultaneously turning your shoulders toward the trapped foot side to begin the roll. The rolling direction must align with the Estima Lock's pressure vector—rolling toward the controlled foot relieves ankle torque during rotation. Generate momentum from the hips rather than pulling with the upper body to maintain structural integrity through the roll.
@@ -282,7 +282,7 @@ The Estima Lock Counter Roll from the attacker's perspective is about converting
 ### 2. Initiating the roll when the lock has already reached full submission depth
 
 - **Consequence**: Rolling under deep submission pressure compounds rotational forces on the ankle, risking severe ligament damage or fracture as the body's momentum adds to the existing lock tension
-- **Correction**: Assess lock depth honestly before committing. If counter-rotating the ankle produces sharp pain or the opponent's hip pressure has fully consolidated, tap immediately. The counter roll is only viable during the grip consolidation window, not after full pressure application.
+- **Correction**: Assess lock depth honestly before committing. If counter-rotating the ankle no longer reduces the pressure, or the opponent's hip pressure has fully consolidated, tap immediately. The counter roll is only viable during the grip consolidation window, not after full pressure application.
 
 ### 3. Failing to post with the free leg before initiating shoulder rotation
 

@@ -303,7 +303,7 @@ Partner establishes mounted triangle with varying levels of tightness. Bottom pl
 
 ### Timed Survival Drill
 
-Bottom player starts in fully locked mounted triangle. Goal is to survive 2 minutes without tapping while attempting escape sequences. Partner applies moderate pressure. Develops mental toughness and technical defense under sustained threat.
+Bottom player starts in fully locked mounted triangle. Work escape sequences for 2 minutes; whenever the choke presses on both sides of your neck and you cannot relieve it, tap, reset and go on. Partner applies moderate pressure. Develops calm and technical defense under sustained threat.
 
 **Duration**: 2 minutes
 

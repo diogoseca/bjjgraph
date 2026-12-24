@@ -91,7 +91,7 @@ description: "Against the Baseball Bat Choke, the first collar grip matters most
       "name": "Baseball Bat Choke, defending: when do you stop escaping and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately once both collar grips are deep (knuckles behind neck) and the attacker has completed the spin with their chest on the mat. At this stage, the torsional force through the collar is locked by the attacker's body position and gravity — no amount of grip fighting or bridging will release it. Continuing to fight past this point risks losing consciousness within 5-8 seconds. Training the discipline to tap at this recognition point is essential for long-term safety and allows you to reset and work on earlier defensive timing."
+        "text": "You should tap immediately once both collar grips are deep (knuckles behind neck) and the attacker begins the spin. Do not wait until their chest is on the mat: at that stage, the torsional force through the collar is locked by the attacker's body position and gravity — no amount of grip fighting or bridging will release it. Continuing to fight past this point risks losing consciousness within 5-8 seconds. Training the discipline to tap at this recognition point is essential for long-term safety and allows you to reset and work on earlier defensive timing."
       }
     }
   ]

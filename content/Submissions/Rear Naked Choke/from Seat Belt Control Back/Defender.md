@@ -83,7 +83,7 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
       "name": "Seat belt back, forearm slips under chin: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately two-on-one the choking wrist and pull it down and across your body toward your far hip with maximum urgency. Simultaneously re-tuck your chin as hard as possible, trying to slip the jawline back over the forearm to re-establish the chin barrier. Turn your head toward the bicep of the choking arm rather than away from it — this closes the remaining space. If these actions do not dislodge the forearm within 2-3 seconds and you feel the attacker establishing the figure-four behind your head, tap immediately. This is not a position where continued resistance is safe."
+        "text": "Immediately two-on-one the choking wrist and pull it down and across your body toward your far hip with maximum urgency. Simultaneously re-tuck your chin as hard as possible, trying to slip the jawline back over the forearm to re-establish the chin barrier. Turn your head toward the bicep of the choking arm rather than away from it — this closes the remaining space. If these actions do not dislodge the forearm and you feel the attacker establishing the figure-four behind your head, tap immediately. This is not a position where continued resistance is safe."
       }
     },
     {

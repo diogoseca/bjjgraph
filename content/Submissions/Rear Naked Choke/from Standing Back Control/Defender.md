@@ -67,7 +67,7 @@ description: "Defending the Rear Naked Choke from Standing Back Control means ho
       "name": "When should you tap to a rear naked choke rather than continuing to fight the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the figure-four locked behind your head and bilateral pressure on both carotid arteries, or when you notice any vision changes such as tunnel vision or darkening. In training, there is no benefit to fighting a fully locked blood choke — loss of consciousness occurs within 4-10 seconds and continuing to fight risks going unconscious without tapping. Tap early, learn from the positional failure, and drill the earlier defensive windows."
+        "text": "Tap immediately when you feel the figure-four locked behind your head and pressure on both sides of your neck. Tunnel vision or darkening mean you are already late. In training, there is no benefit to fighting a fully locked blood choke — loss of consciousness occurs within 4-10 seconds and continuing to fight risks going unconscious without tapping. Tap early, learn from the positional failure, and drill the earlier defensive windows."
       }
     },
     {

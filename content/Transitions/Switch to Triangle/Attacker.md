@@ -361,7 +361,7 @@ Success depends on maintaining continuous offensive pressure throughout the swit
 - **Consequence**: Minimal compression on opponent's carotid arteries, allowing them to breathe, think clearly, and methodically work their escape
 - **Correction**: Cut the angle sharply and get perpendicular to opponent's body. Post on your elbow to keep shoulders off the mat, which allows your hips to elevate and generate maximum downward pressure through the leg configuration
 
-### 6. Crossing ankles too far from opponent's neck leaving a large gap in the triangle lock
+### 6. Locking the legs too far from opponent's neck leaving a large gap in the triangle lock
 
 - **Consequence**: Loose triangle allows opponent space to relieve pressure, turn their chin, and work systematic escape sequences without urgency
 - **Correction**: Lock your figure-four as close to their neck as possible. You should barely be able to fit your ankle behind your knee. Pull their head deeper into the triangle before locking to minimize the gap

@@ -104,7 +104,7 @@ This position appears across all levels of competition and training, making prof
 
 From the top, the practitioner's body functions as a unified machine where the legs act as clamps controlling the opponent's torso and head, the hips serve as a fulcrum positioned against the shoulder, and the hands direct the finishing vector by pulling the wrist toward the chest. Every component must work in concert: if the legs lose control, the opponent sits up; if the hips drift from the shoulder, leverage disappears; if the hands lose the wrist, the arm retracts. This interconnected control system is what makes the armbar both powerful when executed correctly and vulnerable to systematic defense when any single element is compromised.
 
-From the bottom, survival depends on understanding the same five-point control system and methodically removing each element. The defender who bends the arm, rotates the thumb upward, controls the leg across the face, stacks the hips, and creates angles has addressed every finishing requirement simultaneously. This is not a position where a single defensive action suffices - the defender must layer multiple defensive principles to create genuine escape opportunities. The urgency of escape is real: armbar control is inherently time-limited for the bottom player because the top player can make incremental adjustments that progressively close escape windows.
+From the bottom, survival depends on understanding the same five-point control system and methodically removing each element. The defender who bends the arm, clasps the hands, controls the leg across the face, stacks the hips, and creates angles has addressed every finishing requirement simultaneously. This is not a position where a single defensive action suffices - the defender must layer multiple defensive principles to create genuine escape opportunities. The urgency of escape is real: armbar control is inherently time-limited for the bottom player because the top player can make incremental adjustments that progressively close escape windows.
 
 </section>
 
@@ -151,7 +151,7 @@ From the bottom, survival depends on understanding the same five-point control s
 
 - Submission chains from armbar (triangle, omoplata, kimura) create defensive dilemmas
 
-- Thumb-up arm orientation strengthens defensive structure and ensures safe offensive application
+- A thumb that points up puts the elbow in its weakest line: the attacker seeks it, the defender keeps the elbow bent instead
 
 - Position sustainability depends on leg control preventing opponent's postural recovery
 
@@ -190,7 +190,7 @@ From the bottom, survival depends on understanding the same five-point control s
 
 - Keep attacked arm bent at all costs - prevent full extension of the elbow joint through constant flexion pressure
 
-- Thumb position toward ceiling - rotate arm so thumb points upward to strengthen elbow joint structure against hyperextension
+- Hands connected - clasp your hands or grip your own wrist to hold the bend; a thumb turned to the ceiling does not protect the elbow
 
 - Create connection between arm and body - use free hand to grip attacked arm's wrist and pull toward torso
 
@@ -228,13 +228,13 @@ From the bottom, survival depends on understanding the same five-point control s
   - Consequence: Creates optimal finishing angle for opponent and dramatically increases submission success rate
   - ✅ Correction: Keep elbow bent at 90 degrees or more, pull wrist toward shoulder with free hand to maintain flexion
 
-- ❌ **Turning thumb downward toward the mat**
-  - Consequence: Weakens elbow joint structure making it more vulnerable to hyperextension and increasing injury risk
-  - ✅ Correction: Rotate forearm so thumb points toward ceiling, creating stronger anatomical position for the elbow joint
+- ❌ **Trusting a thumb turned to the ceiling to protect the elbow**
+  - Consequence: With the thumb up the elbow lies in the line of the attacker's hips, where it is most vulnerable to hyperextension
+  - ✅ Correction: Keep the elbow bent and the hands connected; turn the thumb toward your own head only when you turn your whole body in the hitchhiker escape
 
 - ❌ **Panicking and using explosive muscular effort without technique**
   - Consequence: Depletes energy rapidly, increases injury risk, and often results in tighter opponent control
-  - ✅ Correction: Stay calm, focus on systematic defensive steps: bend arm, thumb up, connect to body, then escape
+  - ✅ Correction: Stay calm, focus on systematic defensive steps: bend arm, connect to body, then escape
 
 - ❌ **Ignoring opponent's leg across the face**
   - Consequence: Allows opponent to secure tight control and drop back freely for the finish

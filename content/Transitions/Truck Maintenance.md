@@ -214,7 +214,7 @@ Successful truck maintenance creates the foundation for all high-percentage atta
 
 - Address boot pressure before leg entanglement because the boot enables all other control and its removal weakens the entire system
 
-- Keep the trapped leg actively bent to prevent calf slicer extension and maintain viable extraction options throughout the escape sequence
+- When they threaten the calf slicer, straighten the trapped leg at once and guard your neck: the slicer needs a bent knee
 
 - Use hip movement and bridging to create micro-spaces that accumulate into exploitable escape opportunities over multiple attempts
 

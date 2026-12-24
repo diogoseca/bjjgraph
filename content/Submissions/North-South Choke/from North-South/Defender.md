@@ -83,7 +83,7 @@ description: "Defend the North-South Choke from North-South position. Recognitio
       "name": "North-South Choke defense: why must you react before it is set?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The North-South Choke has a defined point of no return once the grip is secured and hips begin dropping, after which escape probability drops below ten percent. Unlike joint locks where you may have time to work an escape under pressure, blood chokes compress both carotid arteries simultaneously and cause unconsciousness within seconds of full compression. Early recognition allows you to frame and create space during the setup phase when the opponent's control is weakest, rather than fighting a locked submission with vanishing time before unconsciousness."
+        "text": "The North-South Choke has a defined point of no return once the grip is secured and hips begin dropping, after which escape probability drops below ten percent. Blood chokes compress both carotid arteries simultaneously and cause unconsciousness within seconds of full compression. Early recognition allows you to frame and create space during the setup phase when the opponent's control is weakest, rather than fighting a locked submission with vanishing time before unconsciousness."
       }
     },
     {

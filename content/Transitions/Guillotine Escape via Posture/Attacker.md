@@ -287,7 +287,7 @@ As the person caught in a bottom guillotine, your primary objective is systemati
 
 ### 2. Failing to tuck chin before beginning the escape sequence
 
-- **Consequence**: Exposes trachea to direct compression, causing gagging reflex that disrupts escape timing and may force a premature tap before the escape can develop
+- **Consequence**: Exposes trachea to direct compression, causing gagging reflex that disrupts escape timing and may end the escape before it can develop
 - **Correction**: Chin tuck is always step one—make it reflexive through drilling. Press chin firmly to chest before initiating any other escape movement to protect the airway
 
 ### 3. Attempting to pry apart the opponent's clasped hands instead of targeting the choking wrist
@@ -347,7 +347,7 @@ Begin in the guillotine position with partner applying full resistance using any
 
 <p class="section-subtitle">What are the safety concerns for Guillotine Escape via Posture?</p>
 
-Guillotine chokes compress the trachea and carotid arteries, posing risk of unconsciousness within seconds. During drilling, tap early and often when caught in tight guillotines rather than risking injury by fighting through deep chokes. Partners should apply controlled pressure during training progressions and release immediately upon tap. Never attempt to muscle through a fully locked guillotine with violent posture extension, as this can cause cervical spine strain or neck injury. If you feel lightheadedness, tingling, or vision changes, tap immediately regardless of escape progress. When practicing the posture escape at full resistance, communicate with your partner about pressure levels.
+Guillotine chokes compress the trachea and carotid arteries, posing risk of unconsciousness within seconds. During drilling, tap early and often when caught in tight guillotines rather than risking injury by fighting through deep chokes. Partners should apply controlled pressure during training progressions and release immediately upon tap. Never attempt to muscle through a fully locked guillotine with violent posture extension, as this can cause cervical spine strain or neck injury. Once the choke is sealed and you cannot open it, tap regardless of escape progress; lightheadedness, tingling or vision changes mean you are late. When practicing the posture escape at full resistance, communicate with your partner about pressure levels.
 
 </section>
 

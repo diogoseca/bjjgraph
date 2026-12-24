@@ -75,7 +75,7 @@ description: "Defend and escape the North-South Choke from Ushiro Kesa Gatame Ho
       "name": "Why is it essential to tap early when caught in a fully locked North-South Choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The North-South Choke is a bilateral blood choke that compresses both carotid arteries simultaneously, restricting blood flow to the brain. Once fully locked, unconsciousness can occur within 4-8 seconds. Unlike joint locks where you have some time to assess the pressure and escape, blood chokes give very little warning before causing blackout. Repeated episodes of training unconsciousness carry cumulative neurological risk. Tapping early preserves your health and allows you to train another day and improve your defensive timing."
+        "text": "The North-South Choke is a bilateral blood choke that compresses both carotid arteries simultaneously, restricting blood flow to the brain. Once fully locked, unconsciousness can occur within 4-8 seconds. Blood chokes give very little warning before causing blackout. Repeated episodes of training unconsciousness carry cumulative neurological risk. Tapping early preserves your health and allows you to train another day and improve your defensive timing."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend and escape the North-South Choke from Ushiro Kesa Gatame Ho
       "name": "Your bridge fails and the choke is partially locked—what is your next defensive priority?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the bridge fails and the arm is partially threaded, immediately shift to grip fighting. Target the attacker's choking hand or wrist with both hands and attempt to pull it free before they establish the locking grip. Simultaneously hip escape to create angle that reduces the depth of the arm beneath your neck. If you cannot strip the grip within 2-3 seconds and you feel bilateral pressure building on both sides of your neck, tap immediately rather than continuing to fight a deteriorating position."
+        "text": "If the bridge fails and the arm is partially threaded, immediately shift to grip fighting. Target the attacker's choking hand or wrist with both hands and attempt to pull it free before they establish the locking grip. Simultaneously hip escape to create angle that reduces the depth of the arm beneath your neck. If you cannot strip the grip and you feel bilateral pressure building on both sides of your neck, tap immediately rather than continuing to fight a deteriorating position."
       }
     },
     {
@@ -331,7 +331,7 @@ Frame against the attacker's chest and hip escape to create sufficient distance 
 ### 2. Attempting to bench press the attacker off using upper body strength once the choke is locked
 
 - **Consequence**: Wastes critical energy without creating meaningful space. The attacker's entire body weight is driving the choke through structural alignment, and arm pushing cannot overcome this. Meanwhile, the choke continues compressing your carotid arteries.
-- **Correction**: If the choke is locked, the priority is to address the choking arm grip specifically - try to strip the grip, pull the arm out, or create space by hip escaping. If none of these work within 2-3 seconds, tap immediately. Do not fight a locked choke with pushing strength.
+- **Correction**: If the choke is locked, the priority is to address the choking arm grip specifically - try to strip the grip, pull the arm out, or create space by hip escaping. If you cannot loosen it at once, tap immediately. Do not fight a locked choke with pushing strength.
 
 ### 3. Panicking and thrashing wildly when feeling the choking pressure on the neck
 

@@ -101,7 +101,7 @@ description: "Posture from Williams Guard deals with the shoulder lock before yo
       "name": "What are the most common failure points during posture recovery and how do you recognize them?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The three primary failure points are: rushing extraction and triggering increased shoulder lock pressure, which you recognize by sharp joint discomfort; making explosive weight shifts that create sweep-exploitable instability, recognized by feeling your base narrow or tilt; and pausing after achieving posture without transitioning to passing, recognized when you feel the opponent beginning to re-isolate your arm. Each failure point has a specific physical sensation that serves as an early warning signal—developing sensitivity to these signals through drilling is essential for reliable execution."
+        "text": "The three primary failure points are: rushing extraction and triggering increased shoulder lock pressure, which you recognize by the lock tightening on your shoulder; making explosive weight shifts that create sweep-exploitable instability, recognized by feeling your base narrow or tilt; and pausing after achieving posture without transitioning to passing, recognized when you feel the opponent beginning to re-isolate your arm. Each failure point has a specific physical sensation that serves as an early warning signal—developing sensitivity to these signals through drilling is essential for reliable execution."
       }
     },
     {
@@ -340,7 +340,7 @@ Start in Williams Guard Top with arm controlled. Partner works full offense whil
 
 <p class="section-subtitle">What are the safety concerns for Posture from Williams Guard?</p>
 
-Shoulder joint protection is paramount during posture recovery from Williams Guard. The figure-four shoulder lock creates genuine submission danger that can cause rotator cuff tears, labrum injuries, or shoulder dislocations if handled carelessly. Never yank your trapped arm aggressively—sudden jerking movements dramatically increase injury risk. If you feel sharp or escalating pain in your shoulder during extraction, immediately tap and reset rather than fighting through the lock. During training, communicate with your partner about pressure levels and establish clear tap protocols before beginning positional work. Avoid explosive movements that could compromise either practitioner's joint integrity. The shoulder lock in Williams Guard should be treated with the same respect as any other joint lock—controlled, patient escape is always safer than desperate resistance.
+Shoulder joint protection is paramount during posture recovery from Williams Guard. The figure-four shoulder lock creates genuine submission danger that can cause rotator cuff tears, labrum injuries, or shoulder dislocations if handled carelessly. Never yank your trapped arm aggressively—sudden jerking movements dramatically increase injury risk. If the lock tightens during extraction and you cannot stop the rotation at once, immediately tap and reset rather than fighting through it; do not wait for pain. During training, communicate with your partner about pressure levels and establish clear tap protocols before beginning positional work. Avoid explosive movements that could compromise either practitioner's joint integrity. The shoulder lock in Williams Guard should be treated with the same respect as any other joint lock—controlled, patient escape is always safer than desperate resistance.
 
 </section>
 

@@ -262,7 +262,7 @@ This submission serves as a critical secondary threat within the backside 50-50 
 
 - Fight the foot grip immediately - once the attacker controls your foot, straightening your leg becomes nearly impossible
 
-- Tap early and clearly when compression is applied, as calf slicers cause rapid tissue damage with little warning compared to joint locks
+- Tap early and clearly when compression is applied, as calf slicers cause rapid tissue damage with little warning
 
 - Prioritize leg extraction over counter-attacks when the compression is partially set
 

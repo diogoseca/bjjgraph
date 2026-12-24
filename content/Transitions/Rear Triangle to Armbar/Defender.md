@@ -91,7 +91,7 @@ description: "Defend against the Rear Triangle to Armbar transition in BJJ. Lear
       "name": "They have completed the armbar control on you: highest-priority defensive action?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately rotate your trapped arm so the thumb points toward the ceiling and bend the elbow as deeply as possible, pulling your wrist toward your shoulder using your free hand for assistance. Simultaneously begin turning your body toward the trapped arm side and look to control the attacker's leg across your face with your free hand. The arm bend prevents the finish, the thumb rotation strengthens the elbow structure, and the body turn begins creating the angle needed for escape sequences like the hitchhiker."
+        "text": "Immediately bend the elbow as deeply as possible, pulling your wrist toward your shoulder using your free hand for assistance. Simultaneously begin turning your body toward the trapped arm side and look to control the attacker's leg across your face with your free hand. The arm bend prevents the finish, and the body turn begins creating the angle needed for escape sequences like the hitchhiker."
       }
     }
   ]

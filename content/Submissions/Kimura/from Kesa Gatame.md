@@ -245,7 +245,7 @@ From a strategic standpoint, the Kimura from Kesa Gatame creates a powerful subm
 
 - Use bridges timed to the grip transition to exploit the momentary loss of head control
 
-- Tap early and without hesitation when rotation approaches your shoulder's structural limit—the injury risk is not worth resistance
+- Tap early and without hesitation when you cannot stop the rotation—do not wait until it nears your shoulder's limit
 
 
 ### Recognition Cues

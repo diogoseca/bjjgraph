@@ -103,7 +103,7 @@ description: "For the Explosive Bridge to Turtle, pull your heels in, tuck your 
       "name": "Mounted Crucifix bottom, choke grip already set: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Address the immediate choke threat before attempting the bridge escape. The explosive bridge can actually accelerate a blood choke by driving your neck against their grip. First work to strip their choking grip or create defensive space at your neck through posture adjustments and whatever arm mobility you have. Only commit to the positional escape once the immediate submission threat is neutralized."
+        "text": "Address the immediate choke threat before attempting the bridge escape. The explosive bridge can actually accelerate a blood choke by driving your neck against their grip. First work to strip their choking grip or create defensive space at your neck through posture adjustments and whatever arm mobility you have. Only commit to the positional escape once the immediate submission threat is neutralized. If the choke presses on both sides of your neck and you cannot relieve it at once, tap."
       }
     },
     {

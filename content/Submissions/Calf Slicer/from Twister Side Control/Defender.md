@@ -85,7 +85,7 @@ description: "The Calf Slicer from Twister Side Control comes fast once a shin i
       "name": "At what stage should you prioritize tapping over attempting further escape from the calf slicer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when three conditions are met simultaneously: the attacker's shin is behind your knee, they have secure two-handed foot control, and hip drive has begun generating compression. At this stage, the mechanical advantage is overwhelmingly in the attacker's favor, and continued resistance risks Achilles tendon damage that could require 6-12 months of recovery or surgery. There is no training scenario where the risk of a ruptured Achilles is worth the benefit of a successful escape."
+        "text": "Tap immediately when the attacker's shin is behind your knee, they have secure two-handed foot control and you cannot straighten the leg at once. Do not wait for the hip drive: from there, the mechanical advantage is overwhelmingly in the attacker's favor, and continued resistance risks Achilles tendon damage that could require 6-12 months of recovery or surgery. There is no training scenario where the risk of a ruptured Achilles is worth the benefit of a successful escape."
       }
     }
   ]

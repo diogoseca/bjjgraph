@@ -101,7 +101,7 @@ description: "With the Kneebar from Backside 50-50, your hips swing from facing 
       "name": "Why must you build kneebar finishing pressure over 5-7 seconds in training rather than explosively?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs far more rapidly than with most other submissions. Explosive application can cause immediate PCL tears, MCL ruptures, and meniscus damage before the training partner has any opportunity to recognize the danger and tap. Unlike chokes where unconsciousness provides a gradual warning, knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Progressive application over 5-7 seconds allows your partner to feel the increasing danger and tap safely."
+        "text": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs far more rapidly than with most other submissions. Explosive application can cause immediate PCL tears, MCL ruptures, and meniscus damage before the training partner has any opportunity to recognize the danger and tap. Knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Progressive application over 5-7 seconds allows your partner to feel the increasing danger and tap safely."
       }
     },
     {

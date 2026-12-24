@@ -39,7 +39,7 @@ description: "Defend against the toe hold from Ashi Garami with early recognitio
     {
       "@type": "HowToStep",
       "name": "Roll toward the attacker to neutralize the rotational angle and relieve pressure on the ankle ligaments",
-      "text": "As a last resort when the finish is in progress and the figure-four is fully locked with rotation beginning If successful: Rolling toward the attacker removes the medial rotational force from the ankle and may create enough slack to begin grip stripping",
+      "text": "At the first rotation, before the figure-four is fully locked; if the roll does not relieve the pressure at once, tap If successful: Rolling toward the attacker removes the medial rotational force from the ankle and may create enough slack to begin grip stripping",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend against the toe hold from Ashi Garami with early recognitio
       "name": "What defensive options are available against the toe hold at different stages of the attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before grip contact: retract foot and curl toes. After cup grip but before figure-four: strip the single hand grip. After figure-four establishment: use both hands to pry the wrist connection apart. After knee line is clamped: straighten your leg with a hip escape to deny bent-knee mechanics. During rotation: roll toward the attacker to neutralize the angle, or tap if pressure reaches the ankle."
+        "text": "Before grip contact: retract foot and curl toes. After cup grip but before figure-four: strip the single hand grip. After figure-four establishment: use both hands to pry the wrist connection apart. After knee line is clamped: straighten your leg with a hip escape to deny bent-knee mechanics. At the first rotation: roll toward the attacker to neutralize the angle; if that does not relieve the pressure at once, tap."
       }
     },
     {
@@ -268,7 +268,7 @@ Defending the toe hold from Ashi Garami requires immediate recognition of the fi
 
 ### 4. Roll toward the attacker to neutralize the rotational angle and relieve pressure on the ankle ligaments
 
-- **When to use**: As a last resort when the finish is in progress and the figure-four is fully locked with rotation beginning
+- **When to use**: At the first rotation, before the figure-four is fully locked; if the roll does not relieve the pressure at once, tap
 - **Targets**: [[Positions/Ashi Garami]]
 - **If successful**: Rolling toward the attacker removes the medial rotational force from the ankle and may create enough slack to begin grip stripping
 - **Risk**: The roll can expose your heel to a heel hook transition if the attacker reads the movement and releases the toe hold grip

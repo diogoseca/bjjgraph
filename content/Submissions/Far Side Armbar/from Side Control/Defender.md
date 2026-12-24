@@ -75,7 +75,7 @@ description: "Against the Far Side Armbar from Side Control, keep your elbows to
       "name": "Far Side Armbar: when should you tap instead of defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel hyperextension pressure on your elbow that you cannot relieve through positional adjustment. If your arm is fully extended, the attacker's hips are driving upward, and your grip fighting has failed, continuing to resist risks ligament tears or elbow dislocation. The elbow joint has very little tolerance for hyperextension beyond its natural range. In training, tap early and tap often; the cost of tapping is a reset, while the cost of a torn ligament is months of recovery. Never let ego override joint safety."
+        "text": "You should tap immediately when your arm is pulled straight and you cannot bend it again at once; do not wait for pressure on your elbow. If your arm is fully extended, the attacker's hips are driving upward, and your grip fighting has failed, continuing to resist risks ligament tears or elbow dislocation. The elbow joint has very little tolerance for hyperextension beyond its natural range. In training, tap early and tap often; the cost of tapping is a reset, while the cost of a torn ligament is months of recovery. Never let ego override joint safety."
       }
     },
     {

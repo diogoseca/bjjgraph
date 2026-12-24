@@ -245,7 +245,7 @@ What makes this combination particularly effective is the dilemma it creates for
 
 - Hip rotation toward the attacker relieves rotational pressure on the ankle and creates space to begin leg extraction
 
-- Tap early when caught - toe holds cause sudden ligament failure with minimal warning compared to chokes or straight joint locks
+- Tap early when caught - toe holds cause sudden ligament failure with minimal warning
 
 
 ### Recognition Cues

@@ -75,7 +75,7 @@ description: "Under knee on belly, you shut out the Far Side Armbar from KOB by 
       "name": "KOB, they capture your far wrist and sit back: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the attacker is sitting back with your wrist captured, immediately bend your elbow and rotate your thumb toward the ceiling to strengthen the joint structure. Simultaneously reach your free hand to grip your own wrist, creating a two-hand defensive connection. Then focus on controlling the leg across your face by pushing it toward the attacker's body. Finally, bridge your hips and begin turning toward the trapped arm to initiate a stack defense or hitchhiker escape sequence."
+        "text": "If the attacker is sitting back with your wrist captured, immediately bend your elbow. Simultaneously reach your free hand to grip your own wrist, creating a two-hand defensive connection. Then focus on controlling the leg across your face by pushing it toward the attacker's body. Finally, bridge your hips and begin turning toward the trapped arm to initiate a stack defense or hitchhiker escape sequence."
       }
     },
     {

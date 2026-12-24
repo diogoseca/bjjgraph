@@ -224,7 +224,7 @@ As the bottom player caught in a rear triangle, executing posture defense requir
 - Chin tucked to chest with face turned toward the non-choking leg side for initial survival
 - Free hand positioned to control the choking leg ankle or establish a frame against the shin
 - Awareness of opponent's hip angle and triangle tightness to assess escape viability
-- Sufficient composure and oxygen to execute a deliberate multi-step escape sequence
+- Sufficient composure to execute a deliberate multi-step escape sequence while your chin still keeps the choke off
 - Recognition that posture is broken and that the triangle structure requires disruption before other escapes can work
 
 
@@ -348,7 +348,7 @@ Partner specifically drills counters to your posture defense: re-tightening the 
 
 <p class="section-subtitle">What are the safety concerns for Posture Defense from Rear Triangle?</p>
 
-Rear triangle training carries inherent choking risks due to direct carotid compression. Always tap immediately when feeling blood flow restriction, lightheadedness, or visual changes during training. Begin posture defense drilling with partners applying minimal triangle pressure and gradually increase intensity across sessions. Never attempt to fight through a fully locked choke to practice the escape, as loss of consciousness can occur within seconds of full carotid occlusion. Establish clear tap signals before drilling and ensure training partners release immediately upon feeling any tap. Monitor training partners for signs of confusion or unresponsiveness that may indicate impaired blood flow even without a verbal or physical tap signal.
+Rear triangle training carries inherent choking risks due to direct carotid compression. Tap as soon as the choke presses on both sides of your neck and you cannot relieve it; lightheadedness or visual changes mean you are late. Begin posture defense drilling with partners applying minimal triangle pressure and gradually increase intensity across sessions. Never attempt to fight through a fully locked choke to practice the escape, as loss of consciousness can occur within seconds of full carotid occlusion. Establish clear tap signals before drilling and ensure training partners release immediately upon feeling any tap. Monitor training partners for signs of confusion or unresponsiveness that may indicate impaired blood flow even without a verbal or physical tap signal.
 
 </section>
 

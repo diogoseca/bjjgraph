@@ -346,7 +346,7 @@ Partner attacks armbar from S Mount position repeatedly while you practice defen
 
 ### Survival Sparring from S Mount
 
-Start in S Mount bottom with opponent actively attacking submissions. Your only goal is to survive without tapping for specified time period. Focus on defensive principles, maintaining calm under pressure, and recognizing escape opportunities. Partner uses 70-80% intensity.
+Start in S Mount bottom with opponent actively attacking submissions. Defend for the specified time; whenever a submission is locked and you cannot undo it at once, tap, reset and go on. Focus on defensive principles, maintaining calm under pressure, and recognizing escape opportunities. Partner uses 70-80% intensity.
 
 **Duration**: 2 minutes
 

@@ -44,8 +44,8 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
     },
     {
       "@type": "HowToStep",
-      "name": "Tap immediately and reset when rotational force is being applied and escape is not possible",
-      "text": "When the attacker has established a deep two-handed grip with body rotation initiated and your defensive options are exhausted If successful: Prevents catastrophic knee injury from a submission that provides minimal pain warning before ligament failure",
+      "name": "Tap immediately and reset as soon as rotational force is applied to a closed heel grip",
+      "text": "When the attacker has established a deep two-handed grip and the rotation begins; do not try one more defense first If successful: Prevents catastrophic knee injury from a submission that provides minimal pain warning before ligament failure",
       "position": 5
     }
   ],
@@ -81,7 +81,7 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
       "name": "Why is it critical to tap early rather than late when a heel hook from ushiro is fully locked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Heel hooks attack the knee ligaments through rotational force, and these ligaments provide minimal to no pain warning before catastrophic structural failure. Unlike arm locks where increasing pain signals approaching danger, the knee can transition from feeling manageable pressure to complete MCL, LCL, or meniscus tear in a fraction of a second. Once the attacker has a deep two-handed grip with body rotation initiated, the mechanical advantage favors the attacker overwhelmingly. Tapping early preserves your ability to train and compete long-term."
+        "text": "Heel hooks attack the knee ligaments through rotational force, and these ligaments provide minimal to no pain warning before catastrophic structural failure. The knee can transition from feeling manageable pressure to complete MCL, LCL, or meniscus tear in a fraction of a second. Once the attacker has a deep two-handed grip with body rotation initiated, the mechanical advantage favors the attacker overwhelmingly. Tapping early preserves your ability to train and compete long-term."
       }
     },
     {
@@ -89,7 +89,7 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
       "name": "When should you accept turtle instead of fighting to extract your leg from ushiro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Accept turtle when the attacker's control is too deep to safely extract your leg with dorsiflexion alone, when their heel hook grip is established and continuing rotation is the only way to prevent the finish, when you have been defending for more than five seconds without measurable escape progress, or when your energy is depleting rapidly from grip fighting. Turtle is a significantly safer transitional position than remaining in deep ushiro entanglement with an active submission threat."
+        "text": "Accept turtle when the attacker's control is too deep to safely extract your leg with dorsiflexion alone, when their heel hook grip is established and continuing rotation is the only way to prevent the finish, when you have been defending for more than five seconds without measurable escape progress, or when your energy is depleting rapidly from grip fighting. Turtle is a significantly safer transitional position than remaining in deep ushiro entanglement. Go only while nothing turns your knee: once you feel rotational force on a closed grip, tap."
       }
     },
     {
@@ -299,9 +299,9 @@ Defending the heel hook from ushiro ashi-garami requires immediate recognition o
 - **If successful**: Creates bilateral entanglement that forces attacker to defend their own leg, alleviating immediate submission pressure
 - **Risk**: High risk as counter-entanglement attempt delays escape and keeps you in leg lock exchange territory
 
-### 5. Tap immediately and reset when rotational force is being applied and escape is not possible
+### 5. Tap immediately and reset as soon as rotational force is applied to a closed heel grip
 
-- **When to use**: When the attacker has established a deep two-handed grip with body rotation initiated and your defensive options are exhausted
+- **When to use**: When the attacker has established a deep two-handed grip and the rotation begins; do not try one more defense first
 - **Targets**: [[game-over]]
 - **If successful**: Prevents catastrophic knee injury from a submission that provides minimal pain warning before ligament failure
 - **Risk**: No physical risk - this is the safest option when the submission is locked and represents intelligent defensive decision-making

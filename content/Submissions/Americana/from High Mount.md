@@ -243,7 +243,7 @@ Strategically, the Americana from high mount functions as both a primary finishe
 
 - Turn your body toward the attacked arm to reduce the rotational range of motion available for the paint stroke finish
 
-- Tap early and without hesitation when you feel the shoulder reaching end range—the Americana causes damage faster than you can react once the joint is compromised
+- Tap early and without hesitation when you cannot stop the rotation, before the shoulder reaches end range—the Americana causes damage faster than you can react once the joint is compromised
 
 - Straighten the arm as a last resort defense to prevent figure-four establishment, accepting the armbar risk as a better defensive position than a locked Americana
 

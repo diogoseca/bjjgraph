@@ -349,7 +349,7 @@ Start in Williams Guard Top against fully resisting partner. Work complete seque
 
 <p class="section-subtitle">What are the safety concerns for Guard Pass from Williams Guard?</p>
 
-Shoulder joint safety is paramount during this technique. The trapped arm is already in a compromised position within the shoulder lock configuration—aggressive extraction attempts or poor mechanics can cause rotator cuff strain, labral tears, or shoulder dislocation. Always maintain the trapped elbow in a bent position close to the body to prevent full extension into the submission. Never yank or jerk the trapped arm. If the shoulder lock reaches a pain threshold during extraction, tap and reset rather than fighting through joint stress. During training, partners should communicate clearly about shoulder lock pressure levels and release immediately on tap signals. Avoid this technique entirely if you have pre-existing shoulder injuries until cleared by a medical professional.
+Shoulder joint safety is paramount during this technique. The trapped arm is already in a compromised position within the shoulder lock configuration—aggressive extraction attempts or poor mechanics can cause rotator cuff strain, labral tears, or shoulder dislocation. Always maintain the trapped elbow in a bent position close to the body to prevent full extension into the submission. Never yank or jerk the trapped arm. If the shoulder lock tightens during the extraction and you cannot relieve it at once, tap and reset; do not wait for pain. During training, partners should communicate clearly about shoulder lock pressure levels and release immediately on tap signals. Avoid this technique entirely if you have pre-existing shoulder injuries until cleared by a medical professional.
 
 </section>
 

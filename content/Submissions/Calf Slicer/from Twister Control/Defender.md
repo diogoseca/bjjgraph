@@ -61,7 +61,7 @@ description: "Defend against the calf slicer from twister control. Recognition c
       "name": "When should you tap to the calf slicer from twister control rather than keep escaping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel sharp pain in the calf muscle, when the shin is fully seated behind your knee and your lower leg is being folded past ninety degrees, or when you cannot generate any movement to reduce compression despite effort. Because the entangled twister position may limit your ability to physically tap with your hands, use verbal taps or any clear vocalization. Never wait for pain to become severe, as calf compression injuries occur rapidly once the position is locked."
+        "text": "Tap immediately when the shin is fully seated behind your knee and your lower leg is being folded, or when no movement of yours reduces the compression. Because the entangled twister position may limit your ability to physically tap with your hands, use verbal taps or any clear vocalization. Never wait for pain, as calf compression injuries occur rapidly once the position is locked."
       }
     },
     {

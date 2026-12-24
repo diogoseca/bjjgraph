@@ -142,7 +142,7 @@ The Toe Hold is a powerful leg lock submission that attacks the ankle joint and 
 
 The Toe Hold is most commonly applied from leg entanglement positions such as Ashi Garami, 50-50 Guard, or the Saddle position. The submission works by securing the opponent's heel against your chest or shoulder while gripping the toes and ball of the foot, then rotating the foot inward (internally rotating) while extending the ankle. This combination of rotation and extension creates tremendous pressure on the ankle joint and can force a tap very quickly. The technique is legal in most advanced no-gi competitions but often restricted at lower belt levels due to its injury potential.
 
-What makes the Toe Hold particularly dangerous and effective is the speed at which it can be applied and the difficulty opponents have in recognizing the danger until it's too late. Unlike heel hooks which have clear warning signs, the Toe Hold can go from a controlling position to a fight-ending submission in a fraction of a second. This rapid application, combined with the fact that the ankle and foot contain numerous small, vulnerable structures, makes proper safety protocols absolutely essential when training this technique.
+What makes the Toe Hold particularly dangerous and effective is the speed at which it can be applied and the difficulty opponents have in recognizing the danger until it's too late. The Toe Hold can go from a controlling position to a fight-ending submission in a fraction of a second. This rapid application, combined with the fact that the ankle and foot contain numerous small, vulnerable structures, makes proper safety protocols absolutely essential when training this technique.
 
 </section>
 

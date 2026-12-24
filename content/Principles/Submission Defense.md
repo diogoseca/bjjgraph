@@ -259,7 +259,7 @@ Read the grip, angle, and limb isolation before the finish develops. Practice ea
 
 **Escape Sequencing**: Knowledge of established escape progressions for each major submission category—understanding the specific steps, timing, and mechanical requirements for escaping armbars, chokes, leg locks, and shoulder attacks. Proper sequencing ensures defensive movements build upon each other rather than creating contradictory motions that assist the submission.
 
-**Breath Control Under Duress**: The ability to maintain controlled breathing and oxygen management even when submissions threaten or partial pressure applies. Panic breathing accelerates fatigue and clouds decision-making. Trained breath control extends defensive capacity, maintains mental clarity, and prevents the psychological cascade that leads to premature tapping or unconsciousness.
+**Breath Control Under Duress**: The ability to maintain controlled breathing and oxygen management even when submissions threaten or partial pressure applies. Panic breathing accelerates fatigue and clouds decision-making. Trained breath control extends defensive capacity, maintains mental clarity, and prevents the psychological cascade that ends in frantic, wasted movement. It does not hold off a choke that is on: then tap.
 
 **Progressive Resistance Adaptation**: The training methodology of developing submission defense through carefully escalated resistance levels—from static drilling to dynamic response to full resistance scenarios. This progression builds muscle memory, tests defensive techniques under increasing pressure, and develops the confidence necessary to remain technical when caught in legitimate danger during competition or sparring.
 

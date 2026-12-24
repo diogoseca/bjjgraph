@@ -109,7 +109,7 @@ description: "The Toe Hold from Saddle is a second threat behind the Heel Hook. 
       "name": "What is the most common toe hold finishing error from saddle, and why is it dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common finishing error is applying rotational pressure too quickly or explosively. Unlike chokes where the opponent gradually loses consciousness and can tap throughout, the toe hold attacks small ligaments and bones that can fail suddenly without significant warning pain. Explosive application can cause ankle ligament tears, toe fractures, or Lisfranc joint injuries before the opponent registers the danger and taps. All rotational pressure must build gradually over at least 5-7 seconds."
+        "text": "The most common finishing error is applying rotational pressure too quickly or explosively. The toe hold attacks small ligaments and bones that can fail suddenly without significant warning pain. Explosive application can cause ankle ligament tears, toe fractures, or Lisfranc joint injuries before the opponent registers the danger and taps. All rotational pressure must build gradually over at least 5-7 seconds."
       }
     },
     {

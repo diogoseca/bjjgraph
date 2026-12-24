@@ -96,7 +96,7 @@ The heel hook from 50-50 Guard is one of the most technically demanding leg lock
 
 The key strategic element is the battle for inside position. The practitioner who establishes inside leg control gains priority access to the opponent's heel while simultaneously protecting their own. From top 50-50, the attacker uses downward hip pressure to flatten the defender and prevent them from matching inside control. Once inside position is secured and the heel is exposed, the attacker cups the heel with a two-handed grip and applies controlled rotational force through the ankle that transmits destructive torque into the knee ligaments, primarily targeting the ACL, MCL, and LCL.
 
-This submission carries extreme injury risk because knee ligaments can rupture before the defender feels significant pain. Unlike arm locks or chokes that produce progressive discomfort, the heel hook's damage mechanism bypasses normal pain signals. This characteristic makes strict adherence to safety protocols essential during training and demands that both partners understand proper tap signals and release procedures.
+This submission carries extreme injury risk because knee ligaments can rupture before the defender feels significant pain. The heel hook's damage mechanism bypasses normal pain signals. This characteristic makes strict adherence to safety protocols essential during training and demands that both partners understand proper tap signals and release procedures.
 
 **Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] · **From**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
@@ -224,7 +224,7 @@ This submission carries extreme injury risk because knee ligaments can rupture b
 
 - Assess inside position honestly within 3-5 seconds to determine whether reversal or extraction is the higher-percentage strategy
 
-- Tap early and without hesitation when rotational pressure exceeds your defensive capability, since knee ligament damage occurs without adequate pain warning
+- Tap early and without hesitation at the first rotational pressure on your knee, since knee ligament damage occurs without adequate pain warning
 
 - Maintain constant hip mobility to prevent the attacker from settling weight and establishing dominant finishing position
 

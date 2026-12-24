@@ -218,7 +218,7 @@ The key to success lies in recognizing the correct timing window: when the oppon
 
 - Exploit the structural instability of the transition - the attacker's leg swing and rotation momentarily weaken their back control, creating escape opportunities
 
-- If caught in the armbar position, prioritize bending your arm and turning your thumb toward the ceiling to create the strongest anatomical resistance to hyperextension
+- If caught in the armbar position, prioritize bending your arm and clasping your hands to hold the bend
 
 - Stay connected to the attacker's body during the descent rather than trying to separate, as connection gives you more control over the landing position and escape angles
 

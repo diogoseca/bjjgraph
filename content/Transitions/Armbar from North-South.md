@@ -240,7 +240,7 @@ The mechanical foundation relies on pivoting your body perpendicular to the oppo
 
 - **Bridge explosively toward the attacker's rotating side and insert your near-side knee between your bodies during their hip rotation** - When: During the attacker's hip rotation when their weight is shifting and base is momentarily compromised—timing is critical as this window lasts less than one second
 
-- **Bend the attacked arm forcefully, rotate thumb toward the ceiling, and use your free hand to grip the attacker's leg across your face and push it away** - When: When the attacker has completed their rotation and you are in the armbar position but the arm is not yet fully extended—this is your last-resort defense
+- **Bend the attacked arm forcefully and use your free hand to grip the attacker's leg across your face and push it away** - When: When the attacker has completed their rotation and you are in the armbar position but the arm is not yet fully extended—this is your last-resort defense
 
 
 </section>

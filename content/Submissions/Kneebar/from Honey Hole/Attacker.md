@@ -117,7 +117,7 @@ description: "The Honey Hole Kneebar keeps the inside leg triangle, which alread
       "name": "Why is it critical to apply kneebar pressure progressively rather than explosively in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The posterior cruciate ligament and knee joint capsule can sustain structural damage before the partner perceives sufficient pain to trigger a tap response. Unlike chokes where consciousness loss provides a natural stopping point, knee hyperextension can cause ligament tears in under one second of explosive force. Training partners may not tap fast enough to prevent injury from a spiked kneebar, resulting in 6-12 months of recovery from PCL reconstruction. Progressive pressure over 3-5 seconds gives adequate time for the tap signal."
+        "text": "The posterior cruciate ligament and knee joint capsule can sustain structural damage before the partner perceives sufficient pain to trigger a tap response. Knee hyperextension can cause ligament tears in under one second of explosive force. Training partners may not tap fast enough to prevent injury from a spiked kneebar, resulting in 6-12 months of recovery from PCL reconstruction. Progressive pressure over 3-5 seconds gives adequate time for the tap signal."
       }
     }
   ]

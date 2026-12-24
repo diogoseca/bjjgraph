@@ -75,7 +75,7 @@ description: "Defend the toe hold from Outside Ashi-Garami in BJJ. Recognition c
       "name": "Toe hold, defending: when should you tap rather than keep defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel sharp rotational pain in your ankle or knee that you cannot relieve through hip rotation or grip fighting within 2-3 seconds of continuous effort. The toe hold's primary danger is its ability to cause structural ligament damage before pain becomes unbearable—the ankle's structural failure threshold and pain threshold are dangerously close. If the figure-four is fully locked, your foot is pressed against their chest, and your hip rotation is blocked by their leg control, the structural risk is extreme and the submission is essentially complete. In training, always err heavily on the side of tapping early. No training roll justifies ligament surgery."
+        "text": "Tap immediately when you feel rotational pressure on your ankle or knee that you cannot relieve at once through hip rotation or grip fighting. Do not wait for sharp pain. The toe hold's primary danger is its ability to cause structural ligament damage before pain becomes unbearable—the ankle's structural failure threshold and pain threshold are dangerously close. If the figure-four is fully locked, your foot is pressed against their chest, and your hip rotation is blocked by their leg control, the structural risk is extreme and the submission is essentially complete. In training, always err heavily on the side of tapping early. No training roll justifies ligament surgery."
       }
     },
     {
@@ -341,7 +341,7 @@ Capitalize on the opponent's commitment to the toe hold by advancing your entang
 ### 4. Failing to tap early when the toe hold is fully locked with rotation past the point of no escape
 
 - **Consequence**: Ankle ligament tears, potential knee ligament damage from transmitted torque, and extended recovery time that could have been avoided with a timely tap
-- **Correction**: Tap immediately when you feel rotational pressure on your ankle that you cannot relieve through hip rotation or grip stripping within 2-3 seconds—the structural damage threshold is dangerously close to the pain threshold
+- **Correction**: Tap immediately when you feel rotational pressure on your ankle that you cannot relieve at once through hip rotation or grip stripping—the structural damage threshold is dangerously close to the pain threshold
 
 
 

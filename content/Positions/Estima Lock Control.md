@@ -173,7 +173,7 @@ From the top attacking perspective, the position offers significant control adva
 
 - ❌ **Waiting too long to tap when lock is fully secured and deepening**
   - Consequence: Risk of serious ankle, Achilles tendon, or foot ligament injury that can require months of recovery and impact training consistency
-  - ✅ Correction: Recognize point of no return based on pain level and mechanical completion—tap early and preserve joint health for long-term training
+  - ✅ Correction: Recognize the point of no return by the lock, not by pain: once it is closed and you cannot counter-rotate, tap early and preserve joint health for long-term training
 
 - ❌ **Focusing only on the trapped leg while neglecting upper body positioning**
   - Consequence: Allows opponent to flatten bottom player completely, eliminating hip mobility and making all escapes significantly more difficult or impossible

@@ -399,7 +399,7 @@ Positional sparring starting in triangle control top. Attempt posture-up and all
 
 <p class="section-subtitle">What are the safety concerns for Posture Up from Triangle?</p>
 
-The triangle choke compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Always tap early if you feel significant bilateral neck pressure, tunnel vision, or lightheadedness. When drilling, communicate with your partner about pressure levels and establish clear tap signals. Never attempt to fight through a fully locked triangle with maximum pressure—recognize when the choke has progressed past the escape window and accept the tap. Training safety requires honest assessment of position severity and willingness to reset rather than risk injury or loss of consciousness.
+The triangle choke compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Tap as soon as the triangle presses on both sides of your neck and posture does not relieve it; tunnel vision or lightheadedness mean you are late. When drilling, communicate with your partner about pressure levels and establish clear tap signals. Never attempt to fight through a fully locked triangle with maximum pressure—recognize when the choke has progressed past the escape window and accept the tap. Training safety requires honest assessment of position severity and willingness to reset rather than risk injury or loss of consciousness.
 
 </section>
 

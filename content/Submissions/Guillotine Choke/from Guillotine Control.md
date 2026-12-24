@@ -244,7 +244,7 @@ Strategically, the guillotine finish from control forces a binary defensive dile
 
 - Opponent's chest tightening against the back of your head, creating a sealed compression chamber
 
-- Difficulty breathing or sudden lightheadedness indicating blood flow restriction has begun
+- Difficulty breathing or sudden lightheadedness: you are already late and must tap immediately
 
 
 > Tap early and often. [Injury risks ↓](#safety-considerations)

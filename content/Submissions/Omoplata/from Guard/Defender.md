@@ -99,7 +99,7 @@ description: "Defending the Omoplata from Guard depends on how far it has gone. 
       "name": "Which signals mean you should tap to a locked omoplata instead of continuing to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when: you feel sharp pain at the shoulder joint line rather than just muscle stretch; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Never push through shoulder pain hoping it will resolve - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached."
+        "text": "Tap immediately when: you feel pressure on the shoulder joint that you cannot relieve through any movement; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Do not wait for sharp pain - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached."
       }
     }
   ]

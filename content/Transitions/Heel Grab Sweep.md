@@ -204,7 +204,7 @@ This sweep is applicable in both gi and no-gi contexts, though the grip variatio
 
 - **Sit your hips down and back quickly to nullify the sweeping mechanics, dropping your center of gravity below the point where their leg extension can generate sufficient elevation** - When: When you feel the opponent begin the explosive leg extension and realize the sweep is being initiated
 
-- **Step your free leg wide and back diagonally opposite the sweeping direction, establishing a wide triangular base that resists the off-balancing forces** - When: When you recognize the opponent creating a diagonal sweeping angle with their hip shift
+- **Step your free leg wide and back on the side you are being swept toward, establishing a wide triangular base that resists the off-balancing forces** - When: When you recognize the opponent creating a diagonal sweeping angle with their hip shift
 
 
 </section>

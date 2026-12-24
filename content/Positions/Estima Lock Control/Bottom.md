@@ -90,7 +90,7 @@ description: "Estima Lock Control Bottom has your foot turned and caught. Rotate
       "name": "What happens if you waiting too long to tap when lock is fully secured and deepening?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Risk of serious ankle, Achilles tendon, or foot ligament injury that can require months of recovery and impact training consistency The correct approach is: Recognize point of no return based on pain level and mechanical completion—tap early and preserve joint health for long-term training"
+        "text": "Risk of serious ankle, Achilles tendon, or foot ligament injury that can require months of recovery and impact training consistency The correct approach is: Recognize the point of no return by the lock, not by pain: once it is closed and you cannot counter-rotate, tap early and preserve joint health for long-term training"
       }
     }
   ]
@@ -265,7 +265,7 @@ From bottom, the primary concern is preventing the completion of the submission 
 ### 5. Waiting too long to tap when lock is fully secured and deepening
 
 - ❌ **Consequence**: Risk of serious ankle, Achilles tendon, or foot ligament injury that can require months of recovery and impact training consistency
-- ✅ **Correction**: Recognize point of no return based on pain level and mechanical completion—tap early and preserve joint health for long-term training
+- ✅ **Correction**: Recognize the point of no return by the lock, not by pain: once it is closed and you cannot counter-rotate, tap early and preserve joint health for long-term training
 
 ### 6. Focusing only on the trapped leg while neglecting upper body positioning
 

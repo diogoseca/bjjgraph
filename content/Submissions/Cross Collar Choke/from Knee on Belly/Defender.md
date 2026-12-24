@@ -67,7 +67,7 @@ description: "Defend against the cross collar choke from knee on belly. Complete
       "name": "Cross Collar Choke from Knee on Belly: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral carotid compression and cannot strip either grip or create space. Signs that the choke is locked include tunnel vision, a rushing sensation in your ears, or lightheadedness. Do not wait for unconsciousness—tap early and tap clearly using a physical hand tap on the attacker's body, a verbal signal, or a foot tap on the mat. Tapping early in training preserves your health and allows you to drill the defensive sequence again. There is no benefit to going unconscious in practice."
+        "text": "Tap immediately when you feel bilateral carotid compression and cannot strip either grip or create space. Tunnel vision, a rushing sensation in your ears or lightheadedness mean you are already late. Do not wait for them—tap early and tap clearly using a physical hand tap on the attacker's body, a verbal signal, or a foot tap on the mat. Tapping early in training preserves your health and allows you to drill the defensive sequence again. There is no benefit to going unconscious in practice."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend against the cross collar choke from knee on belly. Complete
       "name": "Knee on Belly, both collar grips set: what is your best escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If both grips are set, your best option is to sit up explosively into the attacker and close the distance before they can drop to finishing position. Wrap your arms around their torso and pull them into you while working to recover closed guard with your legs. At close range, the collar grips lose their finishing leverage because the attacker cannot pull their elbows back toward their hips. From closed guard, you can work two-on-one grip strips from a more stable defensive position. This is a last-resort option that requires significant core strength under pressure."
+        "text": "If both grips are set, your best option is to sit up explosively into the attacker and close the distance before they can drop to finishing position. Wrap your arms around their torso and pull them into you while working to recover closed guard with your legs. At close range, the collar grips lose their finishing leverage because the attacker cannot pull their elbows back toward their hips. From closed guard, you can work two-on-one grip strips from a more stable defensive position. This is a last-resort option: if the choke presses on both sides of your neck and sitting up does not relieve it at once, tap."
       }
     }
   ]

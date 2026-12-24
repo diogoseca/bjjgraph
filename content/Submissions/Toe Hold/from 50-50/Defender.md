@@ -341,7 +341,7 @@ Rotate with the toe hold pressure to alleviate torque, then use the rotational m
 
 ### 4. Tapping too late or trying to be tough through ankle pressure in training
 
-- **Consequence**: Ankle ligament tears and joint capsule damage that can sideline you for weeks to months. Unlike chokes where you may safely go unconscious, ankle locks cause permanent structural damage that accumulates over time.
+- **Consequence**: Ankle ligament tears and joint capsule damage that can sideline you for weeks to months. Ankle locks cause permanent structural damage that accumulates over time.
 - **Correction**: Tap immediately at the first sensation of uncomfortable pressure on your ankle in training. There is no honor in enduring ankle lock pressure. Tap early, reset, and work on preventing the position rather than surviving the finish.
 
 ### 5. Leaving your free leg passive and uninvolved in the defensive sequence

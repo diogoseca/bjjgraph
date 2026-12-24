@@ -251,7 +251,7 @@ Defending the heel hook from 50-50 Guard requires immediate recognition and prio
 - Fight grips early and aggressively before the attacker establishes a deep two-handed heel cup, since breaking established grips is exponentially harder
 - Rotate your knee inward toward your opposite hip to mechanically hide the heel and reduce rotational vulnerability
 - Assess inside position honestly within 3-5 seconds to determine whether reversal or extraction is the higher-percentage strategy
-- Tap early and without hesitation when rotational pressure exceeds your defensive capability, since knee ligament damage occurs without adequate pain warning
+- Tap early and without hesitation at the first rotational pressure on your knee, since knee ligament damage occurs without adequate pain warning
 - Maintain constant hip mobility to prevent the attacker from settling weight and establishing dominant finishing position
 
 
@@ -344,10 +344,10 @@ Extract your trapped leg from the entanglement after breaking the attacker's gri
 - **Consequence**: A straight leg exposes the heel and removes the mechanical protection that knee rotation provides. This makes the heel hook exponentially easier to finish.
 - **Correction**: Maintain a bent knee with inward rotation at all times. The knee rotation mechanically hides the heel and reduces the rotational torque that can reach the knee ligaments.
 
-### 3. Delaying the tap when rotational pressure is already applied and increasing
+### 3. Delaying the tap when rotational pressure is already applied
 
 - **Consequence**: Knee ligament damage can occur without adequate pain warning. By the time you feel significant pain, the ACL or MCL may already be partially or fully torn.
-- **Correction**: Tap early and without hesitation when you feel rotational pressure that exceeds your defensive capability. The cost of a late tap can be 6-12 months of recovery from ligament reconstruction surgery.
+- **Correction**: Tap early and without hesitation at the first rotational pressure on your knee. The cost of a late tap can be 6-12 months of recovery from ligament reconstruction surgery.
 
 ### 4. Remaining static on bottom without creating any hip movement or positional changes
 

@@ -250,7 +250,7 @@ Defensively, the armbar from S Mount presents an extremely challenging scenario.
 
 - Never expose both arms simultaneously—always maintain one defensive grip while the other frames
 
-- If the arm reaches full extension with the attacker's hips engaged, tap immediately to prevent injury
+- If your arm is pulled straight and you cannot bend it again at once, tap immediately to prevent injury
 
 
 ### Recognition Cues

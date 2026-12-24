@@ -83,7 +83,7 @@ description: "Defending the Outside Heel Hook Adjustment starts with flexing you
       "name": "They have the figure-four on your heel but haven't rotated yet: what are your options?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Attack the figure-four grip directly by wedging both hands between their wrists to break the lock. Simultaneously rotate your knee outward to reduce finishing angle. If you cannot break the grip within 2-3 seconds, strongly consider tapping—heel hooks damage knee ligaments before pain signals arrive, and the finishing rotation from an established figure-four is extremely difficult to survive."
+        "text": "Attack the figure-four grip directly by wedging both hands between their wrists to break the lock. Simultaneously rotate your knee outward to reduce finishing angle. If you cannot break the grip at once, tap—heel hooks damage knee ligaments before pain signals arrive, and the finishing rotation from an established figure-four is extremely difficult to survive."
       }
     },
     {

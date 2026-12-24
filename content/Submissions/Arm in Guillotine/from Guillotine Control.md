@@ -240,7 +240,7 @@ Strategically, this submission creates a particularly difficult defensive puzzle
 
 - Your opponent angles their body toward their choking arm side and begins driving their hips forward, signaling the final finishing sequence is beginning
 
-- You notice your vision darkening or hearing changing, indicating carotid compression has begun and immediate defensive action or tap is required
+- You notice your vision darkening or hearing changing: you are already past the safe defense window and must tap immediately
 
 
 > Tap early and often. [Injury risks ↓](#safety-considerations)

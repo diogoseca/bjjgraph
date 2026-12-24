@@ -53,7 +53,7 @@ description: "Under a Kneebar from Backside 50-50, act when their heel grip appe
       "name": "Why must you tap as kneebar finishing pressure begins instead of trying a late escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs in less than one second. Unlike chokes where unconsciousness provides gradual warning, knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk by loading the ACL in addition to the PCL. A controlled tap preserves all ligaments; a late escape attempt risks 6-12 months of surgical recovery and potential permanent instability."
+        "text": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs in less than one second. Knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk by loading the ACL in addition to the PCL. A controlled tap preserves all ligaments; a late escape attempt risks 6-12 months of surgical recovery and potential permanent instability."
       }
     },
     {

@@ -264,7 +264,7 @@ Executing the Stack Escape from Triangle requires the top player to transform a 
 - Establish grips on both of opponent's hips, pants, or belt with trapped and free hands
 - Tuck chin toward trapped arm shoulder to create neck space and reduce choking pressure
 - Post at least one foot on the mat near opponent's hip to generate upward and forward driving force
-- Confirm sufficient consciousness and motor control to execute a multi-step escape under blood flow restriction
+- The choke is not fully on: posture or stacking still relieves the pressure on your neck; if it does not, tap
 
 
 </section>
@@ -386,7 +386,7 @@ After breaking the triangle, immediately transition to half guard passing or sid
 
 <p class="section-subtitle">What are the safety concerns for Stack Escape from Triangle?</p>
 
-Stack escapes involve driving significant weight onto an opponent's neck and spine. Always control stacking pressure gradually and never slam or drop weight explosively onto a stacked opponent. Monitor your own neck throughout for signs of blood flow restriction including lightheadedness, tunnel vision, or tingling—tap immediately if you experience these symptoms before the escape is established. Communicate with training partners about neck discomfort during drilling. Partners being stacked should tap if they experience pain in the cervical spine, and the stacking player must release pressure immediately upon any tap signal.
+Stack escapes involve driving significant weight onto an opponent's neck and spine. Always control stacking pressure gradually and never slam or drop weight explosively onto a stacked opponent. Tap as soon as the choke tightens and stacking does not relieve it. Lightheadedness, tunnel vision, or tingling mean you are already late—tap immediately. Communicate with training partners about neck discomfort during drilling. Partners being stacked should tap if they experience pain in the cervical spine, and the stacking player must release pressure immediately upon any tap signal.
 
 </section>
 

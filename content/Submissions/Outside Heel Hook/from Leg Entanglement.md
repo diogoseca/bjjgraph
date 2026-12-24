@@ -107,7 +107,7 @@ Applied from general ashi garami configurations, this submission uses lateral ro
 
 What distinguishes this variant from more specialized positions like the saddle or cross ashi is the need to establish proper outside control from a general entanglement before committing to the finish. The attacker must first ensure their body is positioned to apply outward rotation on the heel while maintaining knee line control. This often involves transitioning from a neutral entanglement to a finishing angle where the opponent's toes point away from the attacker, creating the mechanical pathway for the outside rotation.
 
-This technique carries extreme injury risk because knee ligaments provide minimal pain feedback before structural failure. Unlike elbow joint locks where increasing pain signals danger, heel hooks can cause catastrophic ligament tears with little warning. This makes controlled application speed, early tap recognition, and strict training protocols absolutely non-negotiable for safe practice.
+This technique carries extreme injury risk because knee ligaments provide minimal pain feedback before structural failure. Heel hooks can cause catastrophic ligament tears with little warning. This makes controlled application speed, early tap recognition, and strict training protocols absolutely non-negotiable for safe practice.
 
 **Starting Position**: [[Positions/Leg Entanglement]] · **From**: [[Positions/Leg Entanglement]] (Top)
 
@@ -271,7 +271,7 @@ This technique carries extreme injury risk because knee ligaments provide minima
 
 - Strip the heel cup grip early before the figure-four reinforcement is locked by using both hands to fight the cupping hand off your heel, then immediately pummel your leg free from the entanglement
 
-- Roll with the rotation direction to momentarily relieve torsional stress, then use the scramble momentum to pummel your leg free and disengage completely from the leg entanglement
+- Roll in the rotation direction before the rotation reaches your knee, then use the scramble momentum to pummel your leg free and disengage completely from the leg entanglement
 
 
 </section>

@@ -218,7 +218,7 @@ Strategically, the gogoplata to armbar chain creates a powerful offensive dilemm
 
 - Use the brief reduction in control during the transition to attempt explosive posture recovery and escape from the entire submission chain
 
-- Bend the targeted arm immediately and rotate thumb toward ceiling if wrist control is established to create the strongest anatomical defense against extension
+- Bend the targeted arm immediately if wrist control is established, and clasp your hands to hold the bend
 
 
 ### Recognition Cues

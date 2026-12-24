@@ -338,7 +338,7 @@ Strip the guillotine grip before it locks using two-on-one wrist control, forcin
 ### 4. Waiting too long to tap when the high-elbow grip is fully locked and hips are angled
 
 - **Consequence**: The combination of rotational and choking pressure can cause unconsciousness within seconds once properly locked, risking cervical injury and blood flow compromise
-- **Correction**: Recognize when the grip is locked with correct angle and the elbows are tight. If you cannot break the grip or create posture within two to three seconds, tap immediately to protect your safety.
+- **Correction**: Recognize when the grip is locked with correct angle and the elbows are tight. If you cannot break the grip or create posture at once, tap immediately to protect your safety.
 
 
 

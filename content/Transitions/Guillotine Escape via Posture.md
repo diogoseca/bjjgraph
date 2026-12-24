@@ -193,7 +193,7 @@ Timing is critical. The escape becomes exponentially harder the longer you remai
   - Correction: Drive forward and up—walk knees past hips and extend spine upward. The escape direction is into and through the opponent, not away from them. Think of driving your shoulder into their sternum as you posture.
 
 - **Failing to tuck chin before beginning the escape sequence**
-  - Consequence: Exposes trachea to direct compression, causing gagging reflex that disrupts escape timing and may force a premature tap before the escape can develop
+  - Consequence: Exposes trachea to direct compression, causing gagging reflex that disrupts escape timing and may end the escape before it can develop
   - Correction: Chin tuck is always step one—make it reflexive through drilling. Press chin firmly to chest before initiating any other escape movement to protect the airway
 
 - **Attempting to pry apart the opponent's clasped hands instead of targeting the choking wrist**

@@ -91,7 +91,7 @@ description: "Defending the Anaconda from Turtle, tuck your elbow to your knee b
       "name": "What distinguishes a defensible anaconda attempt from one you should tap to?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A defensible attempt has at least one of these features: the grip is not fully locked with elbows together, there is space between the choking arm and your neck that your free hand can exploit, or the roll has not been completed so the finishing angle is not established. You should tap when all three elements are present simultaneously: tight locked grip with no gaps, completed roll with optimal finishing angle, and your free hand cannot create any space at the choking arm's elbow after five to eight seconds of effort. Do not attempt to tough out a fully locked bilateral blood choke."
+        "text": "A defensible attempt has at least one of these features: the grip is not fully locked with elbows together, there is space between the choking arm and your neck that your free hand can exploit, or the roll has not been completed so the finishing angle is not established. You should tap as soon as the grip is locked tight and your free hand cannot create any space at the choking arm's elbow, before or after the roll. Do not attempt to tough out a fully locked bilateral blood choke."
       }
     }
   ]

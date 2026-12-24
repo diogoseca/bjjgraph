@@ -75,7 +75,7 @@ description: "Defending the Ankle Lock Finish, strip their grip before the forea
       "name": "Ankle Lock defense: when do you commit to turtle over grip fighting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Commit to turtle when the attacker's grip is too deep to strip within 2-3 seconds, when their breaking pressure is beginning to generate pain or discomfort, or when their figure-four leg control loosens during their grip adjustment giving you an extraction window. The key indicator is when continuing to fight the grip in place has become higher risk than accepting brief back exposure in turtle."
+        "text": "Commit to turtle when the attacker's grip is too deep to strip at once but the breaking pressure has not started, or when their figure-four leg control loosens during their grip adjustment giving you an extraction window. The key indicator is when continuing to fight the grip in place has become higher risk than accepting brief back exposure in turtle. Once the pressure is on and you cannot relieve it, tap."
       }
     },
     {

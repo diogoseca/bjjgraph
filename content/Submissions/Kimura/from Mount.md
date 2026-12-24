@@ -243,7 +243,7 @@ The Kimura from Mount represents one of the highest-percentage shoulder lock att
 
 - Integrate Kimura defense with mount escape mechanics to address both threats simultaneously
 
-- Recognize the point of no return - if the arm is fully rotated with proper angle, tap immediately to prevent injury
+- Recognize the point of no return - once you cannot stop the rotation, tap immediately to prevent injury
 
 
 ### Recognition Cues

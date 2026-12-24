@@ -174,7 +174,7 @@ The finish timeline is surprisingly short once mechanics are correct. A properly
 ### Execution Steps
 
 
-- **Verify and tighten the lock**: Confirm that your ankles are crossed high behind the opponent's neck with your choking leg's hamstri...
+- **Verify and tighten the lock**: Confirm that your shin lies high across the back of the opponent's neck and its ankle is tucked behi...
 
 - **Cut the angle**: Walk on your shoulder blades to pivot your body 30-45 degrees off the opponent's centerline. Your ch...
 
@@ -232,7 +232,7 @@ The finish timeline is surprisingly short once mechanics are correct. A properly
 ### Recognition Cues
 
 
-- Feeling both of the opponent's legs wrap around your head and one shoulder with ankles crossing behind your neck, creating triangular compression
+- Feeling both of the opponent's legs wrap around your head and one shoulder with one shin across the back of your neck, creating triangular compression
 
 - One arm trapped inside the leg configuration alongside your neck while your other arm remains free outside the triangle
 

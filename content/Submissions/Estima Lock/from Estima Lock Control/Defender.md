@@ -67,7 +67,7 @@ description: "Caught in the Estima Lock from Estima Lock Control, turn your ankl
       "name": "Estima Lock, defending: when do you tap instead of defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you experience sharp pain in the ankle joint or Achilles tendon area, when you can no longer effectively counter-rotate against the lock angle, when your free leg has been controlled and you have no remaining escape tools, or when you feel the distinctive sensation of ligaments being loaded beyond their comfortable range. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury."
+        "text": "Tap immediately when you can no longer effectively counter-rotate against the lock angle, when your free leg has been controlled and you have no remaining escape tools, or when you feel the ankle being loaded toward the end of its range. Do not wait for sharp pain. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury."
       }
     },
     {
@@ -331,7 +331,7 @@ Neutralize the finishing mechanics through counter-rotation and free leg frames 
 ### 4. Waiting too long to tap when the lock reaches mechanical completion
 
 - **Consequence**: Risk of serious ankle ligament tear, Achilles tendon damage, or foot ligament injury requiring weeks or months of recovery that removes you from training entirely
-- **Correction**: Recognize the mechanical completion point based on pain level, inability to counter-rotate, and loss of escape angles. Tap immediately and decisively. One tap from a training position preserves months of productive training.
+- **Correction**: Recognize the closed lock by what you can no longer do, counter-rotate or find an escape angle, not by pain. Tap immediately and decisively. One tap from a training position preserves months of productive training.
 
 
 

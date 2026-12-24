@@ -103,7 +103,7 @@ description: "The Toe Hold from Cross Ashi-Garami has your top hand reach over t
       "name": "Why must the toe hold be applied slowly, and how do pain signals make it dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The toe hold generates structural damage to ankle ligaments before the defender experiences significant pain. Unlike chokes where the sensation of pressure provides clear warning, the ankle's ligaments can be stretched or torn while the defender still feels only moderate discomfort. This disconnect between damage and pain means training partners may not tap in time if pressure is applied quickly. Application must take 5-7 seconds minimum with frequent pauses, giving the partner time to assess their joint integrity and tap before injury occurs."
+        "text": "The toe hold generates structural damage to ankle ligaments before the defender experiences significant pain. The ankle's ligaments can be stretched or torn while the defender still feels only moderate discomfort. This disconnect between damage and pain means training partners may not tap in time if pressure is applied quickly. Application must take 5-7 seconds minimum with frequent pauses, giving the partner time to assess their joint integrity and tap before injury occurs."
       }
     },
     {

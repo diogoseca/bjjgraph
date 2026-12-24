@@ -69,7 +69,7 @@ description: "Defending the Tarikoplata from Closed Guard means keeping your wri
       "name": "When should you stop escaping and tap in a tarikoplata?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately once both pressure vectors are coordinated - meaning you feel simultaneous hip extension driving into your shoulder and wrist rotation turning your palm toward your head. Once the attacker achieves perpendicular hip angle with synchronized wrist torque, the compound lock can damage the rotator cuff and labrum faster than your nervous system can process pain signals. No late-stage defensive technique offers sufficient probability of escape to justify the catastrophic injury risk. Tapping early is not a sign of weakness but a recognition that the submission has been achieved and continued resistance risks permanent damage."
+        "text": "You should tap immediately once their leg pins your shoulder, your wrist is controlled and you cannot free the arm. Do not wait until the hip drive and the wrist rotation work together. Once the attacker achieves perpendicular hip angle with synchronized wrist torque, the compound lock can damage the rotator cuff and labrum faster than your nervous system can process pain signals. No late-stage defensive technique offers sufficient probability of escape to justify the catastrophic injury risk. Tapping early is not a sign of weakness but a recognition that the submission has been achieved and continued resistance risks permanent damage."
       }
     },
     {

@@ -69,7 +69,7 @@ description: "Against a Kimura from Kimura Trap, keep your elbow on your ribs an
       "name": "At what point should you tap to a Kimura rather than continue defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel sharp pain in the shoulder, when your hand has been driven past your hip line and you cannot arrest the rotational force, or when you have lost your defensive grip and the attacker has full rotational control of your arm. In training, tap early and tap often—shoulder injuries from Kimura submissions are among the most devastating in BJJ, potentially requiring surgical repair with recovery periods of six to twelve months. There is no tactical advantage worth risking a shoulder reconstruction."
+        "text": "Tap immediately when you cannot arrest the rotational force, at the latest when your hand is driven past your hip line, or when you have lost your defensive grip and the attacker has full rotational control of your arm. Do not wait for sharp pain. In training, tap early and tap often—shoulder injuries from Kimura submissions are among the most devastating in BJJ, potentially requiring surgical repair with recovery periods of six to twelve months. There is no tactical advantage worth risking a shoulder reconstruction."
       }
     },
     {
@@ -233,7 +233,7 @@ Defending the Kimura from Kimura Trap requires early recognition that the attack
 - Keep the trapped elbow pinned to your ribcage as your primary structural defense—the finish requires the elbow to be separated from the body
 - Use strong clasping grips (gable grip or S-grip) as your first defensive layer to prevent arm rotation behind your back
 - Create counter-movement through bridging toward the Kimura side to disrupt the attacker's angle and pressure
-- Tap immediately when you feel sharp shoulder pain or when your hand has been driven past your hip line and you cannot stop the rotation
+- Tap immediately when you cannot stop the rotation, at the latest when your hand is driven past your hip line; do not wait for shoulder pain
 - Never sacrifice neck exposure or back position while defending the Kimura—compound problems are worse than a single submission threat
 
 
@@ -323,7 +323,7 @@ Successfully extract the trapped arm by straightening through the figure-four gr
 ### 4. Fighting the submission with ego rather than tapping when the arm is past the point of muscular defense
 
 - **Consequence**: Shoulder dislocation, rotator cuff tear, or ligament damage requiring months of recovery and potentially surgery
-- **Correction**: Tap immediately when sharp pain occurs or when your hand has crossed behind your hip line and you cannot arrest the rotation—positions can be practiced again but shoulder reconstructions cannot be undone
+- **Correction**: Tap immediately when you cannot arrest the rotation, at the latest when your hand crosses behind your hip line, before it hurts—positions can be practiced again but shoulder reconstructions cannot be undone
 
 
 

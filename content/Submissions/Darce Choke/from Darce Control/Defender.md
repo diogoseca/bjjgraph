@@ -67,7 +67,7 @@ description: "Escaping the Darce Choke from Darce Control is urgent. Turn into t
       "name": "When should you tap to the Darce Choke to ensure safety in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral carotid compression with no active escape in progress. Specifically, if the attacker has completed the hip drop, locked the figure-four, and begun body extension while your arm remains trapped and you have no frame established, tap without hesitation. Blood chokes can cause unconsciousness in 4-6 seconds from full lock. In training, tap early and tap often—there is no training benefit to losing consciousness, and the positional learning comes from the escape attempts, not from enduring the finish."
+        "text": "Tap immediately when you feel pressure on both sides of your neck that you cannot relieve at once, even in the middle of an escape. Specifically, if the attacker has completed the hip drop, locked the figure-four, and begun body extension while your arm remains trapped and you have no frame established, tap without hesitation. Blood chokes can cause unconsciousness in 4-6 seconds from full lock. In training, tap early and tap often—there is no training benefit to losing consciousness, and the positional learning comes from the escape attempts, not from enduring the finish."
       }
     },
     {
@@ -362,7 +362,7 @@ Extract the trapped arm before the hip drop by gripping your own wrist with your
 ### 4. Waiting too long to tap when the choke is fully locked
 
 - **Consequence**: Blood chokes can cause unconsciousness in 4-6 seconds once fully applied. Waiting to see if you can still escape after the hip drop and extension risks involuntary loss of consciousness.
-- **Correction**: If the hip drop is complete, body extension has begun, and you have no frame or arm extraction in progress, tap immediately. A submitted round is recoverable; brain hypoxia is not.
+- **Correction**: If the hip drop is complete and you cannot relieve the pressure at once, tap immediately. A submitted round is recoverable; brain hypoxia is not.
 
 
 

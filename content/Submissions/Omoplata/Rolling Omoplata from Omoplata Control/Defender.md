@@ -75,7 +75,7 @@ description: "Defending the Rolling Omoplata from Omoplata Control starts when y
       "name": "At what stage of the rolling omoplata is tapping safer than continuing to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tapping becomes the safest option once the attacker has achieved all three finishing criteria: their hips are perpendicular to your spine with direct pressure on your shoulder joint, your arm is fully extended and you cannot retract it or grip your clothing, and their leg across your head prevents you from turning or posturing. At this point, continued resistance primarily risks shoulder injury rather than creating viable escape opportunities. The shoulder joint can fail catastrophically with minimal additional pressure once these conditions are met. In training, tapping at this stage preserves your training longevity - no technique is worth a torn rotator cuff or dislocated shoulder. In competition, the same calculation applies unless the match stakes justify the injury risk."
+        "text": "Tapping becomes the safest option as soon as you feel pressure on your shoulder joint that you cannot relieve. At the latest: your arm is extended, you cannot retract it or grip your clothing, and their leg across your head keeps you from turning. At this point, continued resistance primarily risks shoulder injury rather than creating viable escape opportunities. The shoulder joint can fail catastrophically with minimal additional pressure once these conditions are met. In training, tapping at this stage preserves your training longevity - no technique is worth a torn rotator cuff or dislocated shoulder. In competition, the same applies."
       }
     },
     {

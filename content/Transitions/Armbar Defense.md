@@ -172,7 +172,7 @@ Successful armbar defense demands an understanding of the submission's mechanics
 
 - Recognize armbar attacks early before full extension occurs - defense difficulty increases exponentially with each second of delay
 
-- Maintain defensive hand positioning with thumbs up and elbows tight to create skeletal resistance rather than relying on muscular effort
+- Maintain defensive hand positioning with hands clasped and elbows tight to create skeletal resistance rather than relying on muscular effort
 
 - Create rotational movement toward opponent's head to reduce the angle of attack on the elbow joint
 
@@ -252,7 +252,7 @@ Successful armbar defense demands an understanding of the submission's mechanics
 
 - Opponent drives hips forward and begins walking their feet toward your head, creating forward pressure - indicates aggressive stacking attempt to fold your hips over your head
 
-- Opponent rotates thumb upward into hitchhiker position while pulling elbow toward their chest - indicates they are using the last-resort rotational escape after grip has been broken
+- Opponent rotates thumb toward their own head (hitchhiker position) while pulling elbow toward their chest - indicates they are using the last-resort rotational escape after grip has been broken
 
 - Opponent's free hand reaches for the leg you have across their face, attempting to push it away - indicates they are addressing your head control to create space for sitting up
 

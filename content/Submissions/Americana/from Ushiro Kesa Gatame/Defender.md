@@ -277,7 +277,7 @@ Defending the Americana from Ushiro Kesa Gatame demands immediate recognition of
 
 - Bridge toward trapped arm side to create space, execute hip escape, insert knee for half guard recovery
 - Grip fight to prevent wrist isolation, then turn into the attacker to close distance and work to recover closed guard or half guard
-- If figure-four is locked but rotation has not begun, straighten the arm explosively while bridging simultaneously to break the grip configuration
+- If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration
 
 
 </section>

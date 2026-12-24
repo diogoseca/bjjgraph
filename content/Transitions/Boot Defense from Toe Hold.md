@@ -114,7 +114,7 @@ Strategic deployment requires reading the toe hold threat early in the grip esta
 
 - Internal foot rotation and plantarflexion work together to create maximum ankle rigidity against the rotational pressure vector
 
-- The boot is a temporary shield lasting three to five seconds, not a permanent defense—you must progress to grip fighting immediately
+- The boot is a short, temporary shield, not a permanent defense—you must progress to grip fighting immediately
 
 - Two-on-one wrist control on the opponent's top grip hand is the highest-priority target for breaking the figure-four chain
 

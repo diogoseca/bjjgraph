@@ -224,7 +224,7 @@ Strategically, the Kimura from Kimura Trap creates compounding dilemmas: defendi
 
 - Create counter-movement through bridging toward the Kimura side to disrupt the attacker's angle and pressure
 
-- Tap immediately when you feel sharp shoulder pain or when your hand has been driven past your hip line and you cannot stop the rotation
+- Tap immediately when you cannot stop the rotation, at the latest when your hand is driven past your hip line; do not wait for shoulder pain
 
 - Never sacrifice neck exposure or back position while defending the Kimura—compound problems are worse than a single submission threat
 

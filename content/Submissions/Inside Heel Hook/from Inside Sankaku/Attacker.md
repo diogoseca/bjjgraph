@@ -77,7 +77,7 @@ description: "The Inside Heel Hook from Inside Sankaku comes after hip and knee 
       "name": "What does the inside heel hook from Inside Sankaku attack, and why is it so dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The inside heel hook primarily attacks the medial collateral ligament (MCL) and anterior cruciate ligament (ACL) of the knee through rotational force applied via the heel. It also threatens the meniscus through combined rotational compression. This submission is exceptionally dangerous because these ligaments provide virtually no pain feedback before catastrophic failure - unlike joint locks that produce progressive pain, the knee can transition from feeling minimal pressure to suffering a complete ligament tear in less than one second."
+        "text": "The inside heel hook primarily attacks the medial collateral ligament (MCL) and anterior cruciate ligament (ACL) of the knee through rotational force applied via the heel. It also threatens the meniscus through combined rotational compression. This submission is exceptionally dangerous because these ligaments provide virtually no pain feedback before catastrophic failure: the knee can transition from feeling minimal pressure to suffering a complete ligament tear in less than one second."
       }
     },
     {

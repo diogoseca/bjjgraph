@@ -61,7 +61,7 @@ description: "Defend against the toe hold from saddle position with early recogn
       "name": "When is the safest time to tap to a toe hold from saddle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel the figure-four grip locked with any rotational pressure beginning on your ankle. The toe hold attacks small ligaments and bones that can fail suddenly without gradual warning pain, unlike chokes where consciousness fades progressively. Once the figure-four is secured and rotation starts, the escape window is extremely small. Tap verbally and physically at the first sign of rotational stress on the ankle rather than waiting to see if you can escape."
+        "text": "Tap as soon as you feel the figure-four grip locked with any rotational pressure beginning on your ankle. The toe hold attacks small ligaments and bones that can fail suddenly without gradual warning pain. Once the figure-four is secured and rotation starts, the escape window is extremely small. Tap verbally and physically at the first sign of rotational stress on the ankle rather than waiting to see if you can escape."
       }
     },
     {

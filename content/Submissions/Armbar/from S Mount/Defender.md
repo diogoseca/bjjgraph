@@ -67,7 +67,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
       "name": "S Mount armbar, defending: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when your arm reaches full extension with the attacker's hips engaged against your elbow and their knees squeezed together. At this point, the mechanical advantage is overwhelming and continued resistance will result in elbow ligament damage within 2-3 seconds. Other tap indicators include any popping sensation in the elbow, sudden sharp pain in the joint, or the feeling that the attacker's hip elevation is driving your elbow past its natural range. Training tomorrow is more important than defending a finished submission."
+        "text": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. Do not wait for the attacker's hips to press against your elbow: from there, the mechanical advantage is overwhelming and continued resistance will result in elbow ligament damage within 2-3 seconds. A popping sensation, sudden sharp pain or an elbow driven past its natural range means you are already late. Training tomorrow is more important than defending a finished submission."
       }
     },
     {
@@ -282,7 +282,7 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 - Time escape attempts during the attacker's grip transitions or weight shifts, not during settled control
 - Hip escape toward the attacker's legs to create distance and change the submission angle
 - Never expose both arms simultaneously—always maintain one defensive grip while the other frames
-- If the arm reaches full extension with the attacker's hips engaged, tap immediately to prevent injury
+- If your arm is pulled straight and you cannot bend it again at once, tap immediately to prevent injury
 
 
 </section>

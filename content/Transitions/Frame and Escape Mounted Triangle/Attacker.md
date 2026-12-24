@@ -353,7 +353,7 @@ Positional sparring from mounted triangle with full resistance. Bottom player wo
 
 <p class="section-subtitle">What are the safety concerns for Frame and Escape Mounted Triangle?</p>
 
-When drilling this escape, communicate clearly with your training partner about triangle pressure levels. Begin with light pressure and gradually increase intensity as the technique improves. If you feel lightheaded, experience tingling, or see visual changes from the triangle choke during drilling, tap immediately—never attempt to tough out a locked triangle to practice the escape. Partners applying the mounted triangle should release pressure immediately upon tap and should avoid cranking neck-torquing angles during training. The escape should be drilled with enough realism to develop timing but never at the risk of consciousness loss during the learning process.
+When drilling this escape, communicate clearly with your training partner about triangle pressure levels. Begin with light pressure and gradually increase intensity as the technique improves. Tap as soon as the choke tightens and you cannot relieve it; if you feel lightheaded, experience tingling, or see visual changes, you are already late—never attempt to tough out a locked triangle to practice the escape. Partners applying the mounted triangle should release pressure immediately upon tap and should avoid cranking neck-torquing angles during training. The escape should be drilled with enough realism to develop timing but never at the risk of consciousness loss during the learning process.
 
 </section>
 

@@ -239,7 +239,7 @@ The triangle-to-armbar system exemplifies the principle of submission chains, wh
 
 - Stack your weight forward when the opponent begins pivoting to compress their hips and eliminate finishing space
 
-- Turn your thumb toward the ceiling if the arm becomes extended, strengthening the elbow joint's resistance to hyperextension
+- If the arm is being straightened, bend it again at once and clasp your hands; if you cannot bend it, tap
 
 - Stay calm and systematic rather than explosively pulling the arm, which often accelerates the opponent's control
 

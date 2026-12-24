@@ -75,7 +75,7 @@ description: "Defending the Gift Wrap Armbar means keeping your free arm tight, 
       "name": "At what point should you tap to the Gift Wrap Armbar rather than continuing to resist?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the arm reaching full extension with the attacker's hips elevated beneath your elbow and your wrist secured at their chest. At this point, the mechanical advantage makes escape nearly impossible and continued resistance risks ligament damage. Also tap if you feel any sharp pain, popping, or instability in the elbow joint regardless of the submission stage. The gift wrap makes recovery after a failed armbar defense extremely difficult since you return to an already-compromised position with a potentially injured arm."
+        "text": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. Do not wait until the attacker's hips rise beneath your elbow: from there, the mechanical advantage makes escape nearly impossible and continued resistance risks ligament damage. Also tap if you feel any sharp pain, popping, or instability in the elbow joint regardless of the submission stage. The gift wrap makes recovery after a failed armbar defense extremely difficult since you return to an already-compromised position with a potentially injured arm."
       }
     },
     {

@@ -80,7 +80,7 @@ The triangle choke has evolved significantly since its popularization in competi
 ## Key Principles
 
 
-- Maintain tight triangle lock with ankles crossed behind opponent's neck, squeezing knees together to compress carotid arteries while using full leg engagement rather than just ankle pressure
+- Maintain tight triangle lock, one shin across the back of opponent's neck and its ankle behind the other knee, squeezing knees together to compress carotid arteries while using full leg engagement rather than just ankle pressure
 
 - Create and maintain perpendicular angle (30-45 degrees off centerline) with choking leg's knee directed toward trapped shoulder to optimize arterial compression geometry
 
@@ -119,7 +119,7 @@ The triangle choke has evolved significantly since its popularization in competi
 ### Key Principles
 
 
-- Maintain tight triangle lock with ankles crossed behind opponent's neck, squeezing knees together to compress carotid arteries using full leg engagement
+- Maintain tight triangle lock, one shin across the back of opponent's neck and its ankle behind the other knee, squeezing knees together to compress carotid arteries using full leg engagement
 
 - Keep hips angled 30-45 degrees off centerline with choking leg's knee directed toward trapped shoulder for optimal compression geometry
 
@@ -161,7 +161,7 @@ The triangle choke has evolved significantly since its popularization in competi
 
 - ❌ **Crossing legs too low on opponent's back instead of high behind the neck**
   - Consequence: Reduces choking pressure significantly and allows opponent to posture up and begin escape sequences
-  - ✅ Correction: Lock triangle as high as possible behind opponent's neck, pulling their head down while crossing ankles tightly
+  - ✅ Correction: Lock triangle as high as possible behind opponent's neck, pulling their head down while tucking the ankle tight behind the other knee
 
 - ❌ **Maintaining body position parallel to opponent instead of angling off to the side**
   - Consequence: Creates weak choking angle that opponent can defend indefinitely through posture maintenance
@@ -239,7 +239,7 @@ The triangle choke has evolved significantly since its popularization in competi
   - ✅ Correction: Maintain facing toward opponent's hips and work escape sequences systematically—any rotation should be part of a complete escape technique, not a panic reaction
 
 - ❌ **Holding breath or creating tension in neck and shoulders due to panic response**
-  - Consequence: Accelerates fatigue, reduces problem-solving ability, and makes the choke feel tighter than it may actually be, leading to premature tapping
+  - Consequence: Accelerates fatigue, and reduces problem-solving ability
   - ✅ Correction: Practice controlled breathing even under pressure, relax shoulders while maintaining active defensive frames, and trust systematic escape progressions
 
 - ❌ **Allowing opponent to control the trapped arm and isolate it across their body**

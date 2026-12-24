@@ -340,7 +340,7 @@ Complete the escape and immediately transition to offensive half guard technique
 
 <p class="section-subtitle">What are the safety concerns for Frame Escape from Darce?</p>
 
-The Frame Escape from Darce involves defending against an active blood choke that can cause unconsciousness within seconds if fully locked. Always tap immediately if you feel lightheaded, experience vision changes, or cannot maintain defensive composure. During training, communicate clearly with your partner about pressure levels and establish tap signals before drilling. Never attempt to power through a fully locked Darce choke to practice the escape—start from partially established positions and progressively increase resistance across training sessions. Partners applying the Darce must release immediately upon tap and monitor for signs of distress including facial color changes and loss of muscular tension.
+The Frame Escape from Darce involves defending against an active blood choke that can cause unconsciousness within seconds if fully locked. Always tap as soon as the choke is locked and your frames do not relieve it. Lightheadedness or vision changes mean you are already late. During training, communicate clearly with your partner about pressure levels and establish tap signals before drilling. Never attempt to power through a fully locked Darce choke to practice the escape—start from partially established positions and progressively increase resistance across training sessions. Partners applying the Darce must release immediately upon tap and monitor for signs of distress including facial color changes and loss of muscular tension.
 
 </section>
 

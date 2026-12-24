@@ -77,7 +77,7 @@ description: "A Gogoplata from Gogoplata Control needs flexible hips to bring yo
       "name": "Why is the gogoplata considered one of the most dangerous submissions to practice in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The gogoplata directly compresses the trachea (windpipe) with the hard shin bone, which can cause serious injury much more quickly than blood chokes that target the carotid arteries. The trachea is a delicate structure, and rapid or excessive pressure can cause tracheal collapse, crushing, or permanent damage. Unlike blood chokes that cause unconsciousness gradually, tracheal damage happens quickly and can be irreversible. This is why extremely slow application (5-7 seconds minimum) and immediate release upon tap are absolutely critical. Training partners must have complete trust and experience before practicing this technique."
+        "text": "The gogoplata directly compresses the trachea (windpipe) with the hard shin bone, which can cause serious injury much more quickly than blood chokes that target the carotid arteries. The trachea is a delicate structure, and rapid or excessive pressure can cause tracheal collapse, crushing, or permanent damage. Tracheal damage happens quickly and can be irreversible. This is why extremely slow application (5-7 seconds minimum) and immediate release upon tap are absolutely critical. Training partners must have complete trust and experience before practicing this technique."
       }
     },
     {

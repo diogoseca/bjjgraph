@@ -254,7 +254,7 @@ The technique carries particular strategic value in competition because opponent
 
 - Recognize the calf slicer transition early — the attacker will shift from heel hook grips to ankle control and begin threading their shin behind your knee
 
-- Prevent shin placement behind the knee by keeping your leg bent tightly or retracting explosively before the fulcrum seats in the popliteal fossa
+- Prevent shin placement behind the knee by straightening or retracting the leg before the fulcrum seats in the popliteal fossa; a folded knee is what the slicer needs
 
 - Hand-fight the attacking shin to prevent it from settling into the knee crease while simultaneously working hip escapes for distance
 

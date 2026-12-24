@@ -75,7 +75,7 @@ description: "Defending the Mir Lock from Side Control means keeping your elbows
       "name": "Mir Lock, defending: what tells you to stop escaping and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel the figure-four grip is fully locked, your elbow is elevated, and the attacker's chest weight is driving through your shoulder with the wrist being pulled toward your hip. At this stage, the submission is past the point of no return and continuing to resist risks catastrophic injury including shoulder dislocation, rotator cuff tears, or labral damage. The transition from discomfort to structural damage in the Mir Lock is extremely rapid due to the straight-arm mechanics, often occurring within 1-2 seconds of the breaking angle being achieved. Tap early, tap often, and live to train another day."
+        "text": "You should tap immediately when the figure-four grip is locked and you cannot keep your elbow down. Do not wait until their chest weight drives through your shoulder and your wrist is pulled toward your hip: at that stage, the submission is past the point of no return and continuing to resist risks catastrophic injury including shoulder dislocation, rotator cuff tears, or labral damage. The transition from discomfort to structural damage in the Mir Lock is extremely rapid due to the straight-arm mechanics, often occurring within 1-2 seconds of the breaking angle being achieved. Tap early, tap often, and live to train another day."
       }
     },
     {

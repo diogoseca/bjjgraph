@@ -67,7 +67,7 @@ description: "With someone on your back, strip the collar grip of the Bow and Ar
       "name": "Bow and Arrow Choke: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel effective blood restriction to the brain, indicated by dimming vision, lightheadedness, or a tightening sensation in your head. Do not wait to see if you can escape once the choke is fully locked and applied from the perpendicular position. Use clear signals: tap your hand on the attacker's body or the mat repeatedly, tap your foot on the mat, or verbally say tap. In training, err on the side of tapping early to prevent loss of consciousness."
+        "text": "Tap immediately when the choke is locked from the perpendicular position and you feel it tighten on both sides of your neck. Do not wait to see if you can escape, and do not wait for dimming vision or lightheadedness. Use clear signals: tap your hand on the attacker's body or the mat repeatedly, tap your foot on the mat, or verbally say tap. In training, err on the side of tapping early to prevent loss of consciousness."
       }
     },
     {
