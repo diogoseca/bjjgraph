@@ -514,7 +514,8 @@
         "risk": "Straightening the leg can improve opponent's toe hold mechanics if the triangle remains tight"
       },
       {
-        "action": "Curl toes and maximally plantar flex foot",
+        "id": "bb54b198",
+        "action": "Pull the foot up toward your shin, toes curled",
         "when_to_use": "As a delay tactic while planning primary escape when opponent is reaching for toes",
         "targets_outcome": "Honey Hole/Top",
         "if_successful": "Delays figure-four grip establishment by 5-10 seconds, buying time for positional escape",

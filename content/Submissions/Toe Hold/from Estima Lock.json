@@ -421,8 +421,8 @@
         }
       },
       {
-        "question": "They point their toes in a boot defence during your grip switch—how do you adjust?",
-        "answer": "The boot defense removes the toe hold's leverage point by eliminating the angle needed for rotational grip engagement. Maintain your hand position around the foot without forcing through the defense. Wait for any momentary relaxation in their foot tension, or transition back to the Estima Lock angle where the pointed-toe position actually improves your leverage for the original attack. The key is patience—holding position costs less energy than maintaining active boot defense.",
+        "question": "They pull their toes up in a boot defence during your grip switch—how do you adjust?",
+        "answer": "The boot defense removes the toe hold's leverage point by eliminating the angle needed for rotational grip engagement. Maintain your hand position around the foot without forcing through the defense. Wait for any momentary relaxation in their foot tension, or transition back to the Estima Lock and start again from there. The key is patience—holding position costs less energy than maintaining active boot defense.",
         "answer_line": "Wait, or revert to Estima Lock",
         "distractors": {
           "plausible": [
@@ -432,7 +432,8 @@
           "trap": [
             "Force the grip through by muscle"
           ]
-        }
+        },
+        "id": "8e8bac12"
       },
       {
         "question": "How do the Estima Lock and toe hold together create a dilemma for the defender?",
@@ -509,7 +510,7 @@
     "key_principles": [
       "Recognize the grip transition from Estima Lock to toe hold immediately—the moment between grips is your best and often only viable escape window",
       "Counter-rotate your foot against the direction of the toe hold pressure to reduce strain on ankle ligaments and buy time for escape",
-      "Keep your toes pointed together and foot actively flexed to present a compact surface that is difficult to cup with the figure-four grip",
+      "Keep your toes together and pulled up toward your shin to present a compact surface that is difficult to cup with the figure-four grip",
       "Use your free leg actively to push the attacker's hips and create the distance needed for leg extraction before the grip solidifies",
       "Address body position and hip framing before fighting individual grips—space creation makes grip maintenance structurally difficult",
       "Tap immediately when rotational pressure reaches the ankle joint—small foot joints have extremely low injury thresholds and damage occurs rapidly"
@@ -567,7 +568,7 @@
       {
         "error": "Relaxing or spreading toes during the toe hold grip establishment",
         "consequence": "Spread toes create gaps that allow the attacker to establish a deeper, more secure cupping grip with better mechanical advantage for rotation",
-        "correction": "Keep toes pointed together and foot actively flexed throughout the entire defense, presenting the most compact and difficult-to-grip surface possible"
+        "correction": "Keep your toes together and pulled up toward your shin throughout the entire defense, presenting the most compact and difficult-to-grip surface possible"
       },
       {
         "error": "Waiting too long to tap when rotational pressure reaches the ankle joint",
@@ -712,11 +713,11 @@
       },
       {
         "question": "They thread their wrist under your arch—what does it signal and how do you respond?",
-        "answer": "This signals the transition to a toe hold grip configuration where the attacker is establishing the wrap needed for inward rotational pressure. Your immediate response should be boot defense—actively point your toes and plantar flex your foot to eliminate the grip angle. Simultaneously pull your knee toward your chest and push their hips with your free leg. Acting before the figure-four grip is completed dramatically increases your escape success rate.",
-        "answer_line": "Point toes, pull knee to chest",
+        "answer": "This signals the transition to a toe hold grip configuration where the attacker is establishing the wrap needed for inward rotational pressure. Your immediate response should be boot defense—pull your toes up hard toward your shin, out of the grip. Simultaneously pull your knee toward your chest and push their hips with your free leg. Acting before the figure-four grip is completed dramatically increases your escape success rate.",
+        "answer_line": "Toes up, pull knee to chest",
         "distractors": {
           "plausible": [
-            "Curl toes back, push with arms",
+            "Point toes, push with arms",
             "Wait for figure-four to lock"
           ],
           "trap": [

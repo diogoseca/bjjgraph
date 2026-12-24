@@ -232,7 +232,7 @@
         "targets_outcome": "Leg Entanglement/Top"
       },
       {
-        "counter": "Curling toes inward and plantarflexing the foot to hide the grip surface",
+        "counter": "Curling the toes and pulling the foot up toward the shin to hide the grip surface",
         "effectiveness": "Medium",
         "your_response": "Switch your grip target to the heel now exposed by the toe-hiding motion. The heel hook becomes available when the opponent focuses on protecting their toes and forefoot.",
         "targets_outcome": "Leg Entanglement/Top"
@@ -436,7 +436,7 @@
         }
       },
       {
-        "question": "Toe hold: they curl their toes in and plantarflex to defend your grip. What is your next move?",
+        "question": "Toe hold: they curl their toes and pull the foot up to defend your grip. What is your next move?",
         "answer": "When the opponent hides their toes by curling inward, they necessarily expose their heel by dorsiflexing the ankle to retract the forefoot. Immediately abandon the toe hold grip and redirect to the now-exposed heel for a heel hook entry. Reach around their heel with your primary hand while maintaining your entanglement structure. This is one of the most reliable chain attacks in leg lock systems because defending the toe hold and defending the heel hook require opposite foot positions. The opponent cannot hide both surfaces simultaneously, creating the fundamental dilemma that makes systematic leg attacks so effective.",
         "safety_critical": false,
         "answer_line": "Abandon grip, attack exposed heel",
@@ -448,7 +448,8 @@
           "trap": [
             "Release the entanglement to reset"
           ]
-        }
+        },
+        "id": "ad598696"
       }
     ],
     "clips": [
