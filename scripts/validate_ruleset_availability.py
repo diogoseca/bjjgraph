@@ -194,12 +194,18 @@ def selftest_listing_walk():
 
 def _landing_walk_fixture(share):
     """Standing deals a setup that lands in a finish NO position lists; the finish's miss lands in a mat guard no
-    other edge reaches. `share` is the setup's per-frame cell for that landing."""
+    other edge reaches. The mat guard deals the setup with a table of its OWN, which lands in a second finish.
+    `share` is the per-frame cell of both landings."""
     g = _origin_walk_fixture("standing-position")
     g["positions"]["standing-position/top"]["transitions"].append(
         {"technique": "setup", "target": "setup", "isSubmission": False,
          "attemptProbabilityByRuleset": {"gi": 10, "nogi": 10}})
-    g["positions"]["mat-guard/top"] = {"hub": "mat-guard", "role": "top", "transitions": []}
+    g["positions"]["mat-guard/top"] = {"hub": "mat-guard", "role": "top", "transitions": [
+        {"technique": "setup", "target": "setup", "isSubmission": False, "dealHere": True, "ownTable": True,
+         "attemptProbabilityByRuleset": {"gi": 100, "nogi": 100}, "successRate": 50,
+         "successRateByRuleset": {"gi": 50, "nogi": 50}, "outcomes": [
+             {"to": "own-finish", "result": "success", "probability": 50, "probabilityByRuleset": share},
+             {"to": "mat-guard/top", "result": "failure", "probability": 50}]}]}
     def tech(slug, origin, cells):
         return {"hub": slug, "role": "attacker", "fromPositionId": origin, "fromRole": "top", "successRate": 50,
                 "successRateByRuleset": {"gi": 50, "nogi": 50}, "outcomes": cells}
@@ -209,49 +215,56 @@ def _landing_walk_fixture(share):
     g["submissions"]["the-finish/attacker"] = tech("the-finish", "mat-guard", [
         {"to": "game-over", "result": "success", "probability": 50},
         {"to": "mat-guard/top", "result": "failure", "probability": 50}])
+    g["submissions"]["own-finish/attacker"] = tech("own-finish", "mat-guard", [
+        {"to": "game-over", "result": "success", "probability": 100}])
     return g
 
 
 def selftest_landing_walk():
     """THE WALK FOLLOWS A MOVE INTO THE FINISH IT LANDS IN, and on from there, in the frame that gives the cell a
     share. MUTANTS: a walk that follows landings in positions alone reaches neither the finish nor the guard its miss
-    leads to; one that does not read the frame's share reaches both in no-gi. Returns a list of failures."""
+    leads to; one that skips them in a listing's own table never reaches the second finish; one that does not read
+    the frame's share reaches both in no-gi. Returns a list of failures."""
     fail = []
     g = _landing_walk_fixture({"gi": 50, "nogi": None})
     gi, nogi = frame_reachable(g, "gi"), frame_reachable(g, "nogi")
     if "the-finish" not in gi["techniques"] or "mat-guard/top" not in gi["positions"]:
         fail.append("landing walk fixture: a dealt move lands in a finish, and the walk reaches neither that finish "
                     "nor where its miss leads")
+    if "own-finish" not in gi["techniques"]:
+        fail.append("landing walk fixture: a listing's own table lands in a finish the walk does not reach")
     if "setup" not in nogi["techniques"]:
         fail.append("landing walk fixture: the setup itself is not reached; the fixture proves nothing")
     if "the-finish" in nogi["techniques"] or "mat-guard/top" in nogi["positions"]:
         fail.append("landing walk fixture: a landing without a share in no-gi was followed there")
-    print(f"  landing walk fixture            : {3 - len(fail)}/3 controls hold")
+    print(f"  landing walk fixture            : {4 - len(fail)}/4 controls hold")
     return fail
 
 
 def absent_landings(graph, walk, fr):
-    """(landings read, of them in a finish, the ones that lead to a place this frame does not reach, the unknown)."""
+    """(landings read, of them in a finish, the ones that lead to a place this frame does not reach, the unknown):
+    the table of every move this frame reaches, and every listing's own table where it is attempted."""
     positions, finishes = graph["positions"], {n["hub"] for n in graph["submissions"].values() if n.get("role") == "attacker"}
     read, ends, absent, unknown = 0, 0, [], []
-    for section in ("transitions", "submissions"):
-        for node in graph[section].values():
-            if node.get("role") != "attacker" or node["hub"] not in walk["techniques"]:
+    tables = [(n["name"], n) for s in ("transitions", "submissions") for n in graph[s].values()
+              if n.get("role") == "attacker" and n["hub"] in walk["techniques"]]
+    tables += [(f"{t['technique']} at {key}", t) for key in walk["positions"] for t in positions[key].get("transitions") or []
+               if t.get("ownTable") and (t.get("attemptProbabilityByRuleset") or {}).get(fr)]
+    for name, table in tables:
+        for o in table.get("outcomes") or []:
+            to, share = o.get("to") or "", (o.get("probabilityByRuleset") or {}).get(fr, o.get("probability"))
+            if to == "game-over" or not share:
                 continue
-            for o in node.get("outcomes") or []:
-                to, share = o.get("to") or "", (o.get("probabilityByRuleset") or {}).get(fr, o.get("probability"))
-                if to == "game-over" or not share:
-                    continue
-                read += 1
-                if to in finishes:
-                    ends += 1
-                    if to not in walk["techniques"]:
-                        absent.append(f"{node['name']} -> {to}")
-                elif positions.get(to, {}).get("role") in ("top", "bottom"):
-                    if to not in walk["positions"]:
-                        absent.append(f"{node['name']} -> {to}")
-                else:
-                    unknown.append(f"{node['name']} -> {to!r}")
+            read += 1
+            if to in finishes:
+                ends += 1
+                if to not in walk["techniques"]:
+                    absent.append(f"{name} -> {to}")
+            elif positions.get(to, {}).get("role") in ("top", "bottom"):
+                if to not in walk["positions"]:
+                    absent.append(f"{name} -> {to}")
+            else:
+                unknown.append(f"{name} -> {to!r}")
     return read, ends, absent, unknown
 
 
