@@ -26323,7 +26323,7 @@ class Component extends DCLogic {
           // where the browser would only have hidden the card. The gesture keeps its pointerdown's decision, and never takes that
           // step (below: `mtap < 0`): a place no longer pressable at the lift leaves the tap to the control the browser gave it,
           // whose click still comes while nothing has replaced it (measured: such a touch over a roll hid the card, as on dev)
-          if (num) mtap = 0;
+          if (num) spent = 1;
           else if (mtap >= 0) { const r = this.canvas.getBoundingClientRect(); this._hover = { idx: mtap, t: this.now, m: false, x: e.clientX - r.left, y: e.clientY - r.top, s: this._pressSelects(mtap), orb: 1, pt: this.now }; }
           if (this._hover?.idx >= 0 && !(this.deckShown && this._keepDrawer())) {
             // ── TAPPING A NODE IS COMING BACK (v1.129.5) ─────────────────────────────────────
@@ -26903,7 +26903,7 @@ class Component extends DCLogic {
         const cn = this.nodes[li]; if (!cn || !this.adj[li]) continue;
         const mw = (this._maxW && this._maxW[li]) || 0, cy = LY(cn);   // both ends at the frame's lift, as the orbs are (§6.2, its sixth instance)
         for (const k2 of this.adj[li]) {
-          const o = this.nodes[k2]; if (!o || !rsOk[k2] || o.pin > 2) continue;   // (a number has one line, its strongest dot's)
+          const p = this.nodes[k2], o = li !== drawFocus && p?.was || p; if (!o || !rsOk[k2] || o.pin > 2) continue;   // (a number has one line, its strongest dot's; `was`: where a held dot truly is, for the hovered place's own lines)
           const w = (this._edgeW && this._edgeW.get(li * NN + k2)) || 0;
           const rel = mw > 0 ? w / mw : 0, oy = LY(o);
           // THE WAYS OUT AND THE WAYS IN (MAPL1, v1.417.0): read off the edges' own direction in the graph's data for the member

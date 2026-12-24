@@ -47,6 +47,8 @@ function recorder(log) {
     set(t, key, v) { t[key] = v; return true; },
   });
 }
+/** a context that measures and keeps nothing: for the long runs, which read the marks and not the ink */
+const blank = () => { const no = () => {}, g = { addColorStop: no }, known = { createLinearGradient: () => g, createRadialGradient: () => g, measureText: (s) => ({ width: s.length * 6, actualBoundingBoxLeft: 0, actualBoundingBoxRight: s.length * 6, actualBoundingBoxAscent: 9, actualBoundingBoxDescent: 3, fontBoundingBoxAscent: 9, fontBoundingBoxDescent: 3 }) }; return new Proxy(known, { get: (t, k) => (k in t ? t[k] : no), set: (t, k, v) => { t[k] = v; return true; } }); };
 const B = (l, t, r, b) => ({ l, t, r, b });
 // the page over the map as measured at a place's page: the cards (one under the other, down past the foot), two corner buttons, the player
 const SCREENS = {
@@ -58,11 +60,13 @@ const PLACES = [["side-control", "top"], ["rubber-guard", "bottom"], ["mount", "
 
 let GRAPH = null;   // the wire ingested once: every stand below has its own app on the same nodes (a frame gives their places back: tested)
 function stand(slug, role, size, more = () => {}, install = installEdgeLine) {
-  const [W, H, cards] = SCREENS[size], a = new Component({}), map = [], first = !GRAPH;
+  const [W, H, cards] = typeof size === "string" ? SCREENS[size] : size, a = new Component({}), map = [], first = !GRAPH;
   Object.assign(a, GRAPH || {}, { W, H, props: {}, settings: {}, beats: [], track() {}, _saveProgress() {}, get: (_k, f) => f, set() {}, anim: (_k, f) => f, _syncSeatStars() {}, _reducedMotion: () => !!a.calm, requestFrame() {} });
   a._hides = () => true;
   a.small = [B(10, 10, 44, 44), B(W - 44, 10, W - 10, 44)]; a.cards = cards; a.pane = 0;
-  a._nameBlocks = () => ({ blocks: [...a.small, ...a.cards], l: a.pane, r: W, b: H, v: "" });
+  // (the boxes as the app gives them: each with its element, the cards' inside the reader's; `l` eased, as the names read it)
+  a._readerEl = { contains: (e) => e === "card" };
+  a._nameBlocks = () => ({ blocks: [...a.small, ...(a.over || []), ...a.cards.map((b) => ({ ...b, el: "card" }))], l: a._paneLayout().left, r: W, b: H, v: "" });
   if (first) { a.ingest(structuredClone(WIRE)); GRAPH = Object.fromEntries(["nodes", "links", "adj", "_edgeW", "_maxW", "graphW", "graphR", "gcx", "gcy", "_hasGround", "_giMode", "_rsOk", "_rsFrame"].filter((k) => k in a).map((k) => [k, a[k]])); }
   const n = a.nodes.find((q) => q.ty === "positions" && q.role === role && String(q.posId).toLowerCase() === slug); assert.ok(n, "premise: the place is in the wire");
   Object.assign(a, { ctx: recorder(map), dpr: 1, alpha: 1, now: 10, startTime: 0, focusIdx: n.idx, currentPos: n.idx, playerRole: "top", paused: true, pulse: null, activeMove: null, optionIdxs: [], trail: [], ripples: [], _mdt: 1 / 60 });
@@ -72,18 +76,23 @@ function stand(slug, role, size, more = () => {}, install = installEdgeLine) {
   const f = { a, n, W, H, map, frame(dt = 1 / 60) { a._mdt = dt; a.now += dt; map.length = 0; a.draw(); return read(f); }, rest() { let r; for (let i = 0; i < 90; i++) r = f.frame(); return r; } };
   return f;
 }
+/** the drawer open beside the map: 360 px of the screen at once, the app's own measure of it (`_paneLayout`) eased, `u` of the way there */
+const drawer = (a, u) => { a.pane = a._paneWidth = 360; a.deckShown = true; a.uiShift = u; };
 /** the marks of the last frame as drawn, and every linked dot by where it truly is */
 function read(f) {
   const { a, n, W, H } = f, sc = W / a.cam.vw, px = (q) => [(q.x - a.cam.cx) * sc + W / 2, (a._LY(q) - a.cam.cy) * sc + H / 2], rs = a._rulesetMask();
   const linked = [...new Set(a.adj[n.idx])].filter((k) => rs[k] && k !== n.pi).map((k) => a.nodes[k]);
   const marks = [...new Set((a._pins || new Map()).values())].map((m) => {
-    const s = String(m.of.length), q = a.nodes[m.k], d = q.r * a._nodeK * sc * (q.ty === "submissions" ? 1.242 : q.ty === "positions" ? 1 : 1.18);
+    const s = String(m.of.length), q = a.nodes[m.k], d = Math.min(q.r * a._nodeK * sc, 24 / 1.24) * (q.ty === "submissions" ? 1.242 : q.ty === "positions" ? 1 : 1.18);   // (never bigger than 24 px: tested below)
     const [w, h] = m.of.length < 2 ? [d, d] : [Math.max(24, 7 * s.length + 14) / 2, 10];
     return { ...m, m, v: !m.e.i, c: m.e.c, id: m.e.id, count: m.of.length, box: B(m.x - w, m.y - h, m.x + w, m.y + h) };
   });
   return { marks, linked, px, me: px(n) };
 }
 const hit = (p, q, m = 0) => p.l < q.r - m && q.l < p.r - m && p.t < q.b - m && q.t < p.b - m;
+/** two marks touch: a number is its box, a mark of one is round */
+const touch = (m, q) => { const R = (z) => (z.box.r - z.box.l) / 2, [one, two] = m.count < 2 ? [m, q] : [q, m]; if (one.count > 1) return hit(m.box, q.box); if (two.count < 2) return Math.hypot(m.x - q.x, m.y - q.y) < R(m) + R(q);
+  const b = two.box; return Math.hypot(one.x - Math.max(b.l, Math.min(b.r, one.x)), one.y - Math.max(b.t, Math.min(b.b, one.y))) < R(one); };
 /** what the player sees of the map: the screen without the pane and without the cards, which are ONE box down to the foot */
 function region(f) {
   const { a, W, H } = f, c = a.cards; let x = a.pane, y = W, t = H;
@@ -100,7 +109,7 @@ function faults(f, r) {
     if (!(m.v ? g.lines.v : g.lines.h).some((c) => Math.abs(m.c - c) < 0.01)) out.push(`a mark on no edge (${m.v ? "x" : "y"} ${m.c})`);
     const on = m.count > 1 ? (m.v ? Math.abs(m.x - m.c) - (m.box.r - m.box.l) / 2 : Math.abs(m.y - m.c) - (m.c === g.t && g.t < f.H ? 0 : 10)) : (m.v ? m.x : m.y) - m.c;
     if (Math.abs(on) > 0.01) out.push(`a mark off its line by ${on.toFixed(2)}`);
-    for (const q of r.marks.slice(i + 1)) if (m.count < 2 && q.count < 2 ? Math.hypot(m.x - q.x, m.y - q.y) < (m.box.r - m.box.l + q.box.r - q.box.l) / 2 : hit(m.box, q.box)) out.push(`two marks touch: ${[m, q].map((z) => Object.values(z.box).map(Math.round)).join(" / ")}`);
+    for (const q of r.marks.slice(i + 1)) if (touch(m, q)) out.push(`two marks touch: ${[m, q].map((z) => Object.values(z.box).map(Math.round)).join(" / ")}`);
     for (const b of a.small) if (hit(m.box, b)) out.push("a mark on a button");
     if (m.count > 1) for (const b of a.cards) if (hit(m.box, b, 0.6)) out.push("a number under a card");
     const c = a._lastPosCand; if (c?.at && hit(m.box, c[c.at])) out.push("a mark on the place's own name");
@@ -280,6 +289,122 @@ for (const [name, set] of [["a move travels", (a) => { a.pulse = { ...T, path: [
   test(`while ${name} no dot is held`, () => { const f = stand("side-control", "top", "390x691"); f.rest(); assert.ok(f.a._pins.size, "premise: dots are held before"); set(f.a); f.frame(); assert.equal(f.a._pins.size, 0); });
 test("the page scrolled over the whole map: no edge, no mark", () => { const f = stand("side-control", "top", "390x691", (a) => { a.cards = [B(12, -40, 378, 900)]; }); f.rest(); assert.equal(f.a._pins.size, 0); });
 test("beside an open drawer the map's left edge is the drawer's", () => {
-  const f = stand("side-control", "top", "1280x800", (a) => { a.pane = 360; a.cards = [B(560, 330, 1130, 560), B(560, 575, 1130, 1200)]; const was = a._nameBlocks; a._nameBlocks = () => { const nb = was(); nb.blocks.push(B(0, 0, 360, 800)); return nb; }; }), r = f.rest();
+  const f = stand("side-control", "top", "1280x800", (a) => { drawer(a, 1); a.cards = [B(560, 330, 1130, 560), B(560, 575, 1130, 1200)]; const was = a._nameBlocks; a._nameBlocks = () => { const nb = was(); nb.blocks.push(B(0, 0, 360, 800)); return nb; }; }), r = f.rest();
   assert.ok(r.marks.some((m) => m.v && m.c === 360), "marks along the drawer"); assert.deepEqual(tally(faults(f, r)), []);
+});
+
+// ── what the first form of the file got wrong (24 Dec 2026): each of these was red on it ──
+/** a computer's page as it stands from 1350 px of free width: the cards in their column, the article's index beside them, 24 px inside the edge */
+const wide = (W, H, top = Math.round(H * 0.4)) => { const l = (W - 570) / 2; return [W, H, [B(l, top, l + 570, top + 230), B(l, top + 245, l + 570, H * 2)]]; };
+const INDEX = (W) => ({ ...B(W - 224, 118, W - 24, 568), el: "index" });
+test("the article's index beside the cards is no card: every dot in plain sight stays where it is", () => {
+  for (const [W, H] of [[1366, 768], [1440, 900], [1536, 864], [1920, 950]]) for (const [slug, role] of PLACES) {
+    const f = stand(slug, role, wide(W, H), (a) => { a.ctx = blank(); a.small.push(INDEX(W)); }), r = f.rest(), g = region(f), shown = r.linked.filter((n) => g.seen(...r.px(n)));
+    assert.ok(shown.length > 2 && r.marks.length > 2, "premise: dots on the screen and marks on its edges");
+    assert.deepEqual(shown.filter((n) => f.a._pins.has(n.idx)).map((n) => n.t), [], `${W}x${H} ${slug}`); assert.deepEqual(tally(faults(f, r)), [], `${W}x${H} ${slug}`);
+  }
+});
+test("the drawer opens and shuts beside the map: the marks are right from the first frame", () => {
+  for (const [W, H] of [[1280, 800], [1920, 950]]) for (const [slug, role] of PLACES) for (const open of [true, false]) {
+    const f = stand(slug, role, wide(W, H), (a) => { a.ctx = blank(); }), { a } = f, bad = []; if (!open) drawer(a, 1); f.rest(); let seen = 0;
+    if (open) { drawer(a, 0); a.over = [{ ...B(0, 0, 360, H), el: "drawer" }]; } else { a.deckShown = false; a.pane = 0; }
+    for (let i = 0; i < 90; i++) { a.uiShift += ((open ? 1 : 0) - a.uiShift) * (1 - Math.exp(-1 / 24)); const r = f.frame(); seen += r.marks.length; bad.push(...faults(f, r)); }
+    assert.ok(seen > 200, `premise: ${seen} marks read`); assert.deepEqual(tally(bad), [], `${W}x${H} ${slug}, ${open ? "opened" : "shut"}`);
+  }
+});
+/** the app's own frame loop at 60 a second, on a clock of its own: `run(n)` draws up to n frames and says how many were drawn; none once it sleeps */
+function loop(f) {
+  const { a, W, H } = f; let t = 100, next = null;
+  Object.assign(a, { wrapRef: { current: { clientWidth: W, clientHeight: H, style: {}, dataset: {} } }, _on() {}, isTest: () => false, canvas: { getBoundingClientRect: () => ({ left: 0, top: 0, width: W, height: H }) }, camTarget: { ...a.cam }, _stagedCamFree: false, updateUiShift() {}, rollCamTarget: () => ({ ...a.camTarget }), alpha: 1, introDone: true, startTime: 0, lastT: t });
+  delete a.requestFrame; globalThis.window ??= globalThis; globalThis.document ??= { body: null }; const was = [globalThis.requestAnimationFrame, performance.now];
+  globalThis.requestAnimationFrame = (fn) => { next = fn; return 1; }; performance.now = () => t * 1000;
+  a.startLoop();
+  return { run(n) { let i = 0; for (; i < n && next; i++) { const fn = next; next = null; t += 1 / 60; fn(t * 1000); } return i; }, wake() { t += 1 / 60; a.requestFrame("input"); }, end() { [globalThis.requestAnimationFrame, performance.now] = was; clearTimeout(a._zzTo); a._fr = null; }, get asleep() { return !next; } };
+}
+test("after any drag every mark stands within a second, and the map sleeps", () => {
+  for (const size of ["390x691", "1280x800"]) {
+    const f = stand("side-control", "top", size), { a } = f, rnd = seeded(7), home = { ...a.cam }, late = [], error = console.error; let worst = 0, moved = 0; const said = []; console.error = (...p) => said.push(p.map((q) => q?.stack || q).join(" "));
+    a.ctx = blank(); const go = loop(f); go.run(300); assert.ok(go.asleep, "premise: at rest the map sleeps"); assert.ok(a._pins.size > 5, "premise: dots are held");
+    try { for (let d = 0; d < 30; d++) {
+      const k = f.W / home.vw, [dx, dy] = [rnd() - 0.5, rnd() - 0.5].map((v) => v * 240 / k), n = 10 + Math.floor(rnd() * 15), at = { ...a.cam }; if (Math.hypot(at.cx + dx - home.cx, at.cy + dy - home.cy) * k > 260) { at.cx = home.cx; at.cy = home.cy; }
+      for (let i = 1; i <= n; i++) { a.cam.cx = at.cx + dx * i / n; a.cam.cy = at.cy + dy * i / n; a.camTarget = { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw }; go.wake(); go.run(1); }
+      const left = go.run(100), marks = read(f).marks; moved += marks.length; worst = Math.max(worst, left); if (!go.asleep) late.push(`drag ${d}: still drawing after 1.7 s (${a._fr.why})`); else if (left > 60) late.push(`drag ${d}: ${left} frames`);
+    } } finally { go.end(); console.error = error; }
+    assert.deepEqual(said, [], "no frame failed"); assert.ok(moved > 200, "premise: marks were there"); assert.deepEqual(late, [], size);
+  }
+});
+/** the map's own input on a wrap that is no page: `press(type, x, y)`, a finger on the map (its target the canvas) */
+function hand(f, live = true) {
+  const { a, W, H } = f, on = { pointerdown: [], pointerup: [], pointermove: [] }, did = [], box = { left: 0, top: 0, width: W, height: H };
+  const el = { style: {}, dataset: {}, addEventListener: (n, fn, o) => { (on[n] ||= [])[o === true || o?.capture ? "unshift" : "push"](fn); }, setPointerCapture() {}, releasePointerCapture() {}, closest: () => null };
+  a.canvas = { getBoundingClientRect: () => box, closest: () => null }; a.wrapRef = { current: el }; globalThis.document = { addEventListener() {}, elementFromPoint: () => a.canvas };
+  Object.assign(a, { _on: (t, n, fn, o) => { if (t === el) el.addEventListener(n, fn, o); }, _engage() {}, holdCamera() {}, releaseCamera() {}, _cancelCamOpen() {}, _lookEnd() {}, _landTapGuard: () => false, _handHeld: () => false, _landSurfaces: () => [], _trackExplore() {},
+    closeDeckIfStudying() {}, _keepDrawer: () => false, camTarget: { ...a.cam }, _viewRect: () => ({ left: a._paneLayout().left, right: W, width: W - a._paneLayout().left, top: 16, bottom: 280, height: 264 }),
+    stageRollAt: (i) => did.push("a roll at " + a.nodes[i].t), openDossier: (i) => did.push("opened " + a.nodes[i].t), _tapBackground: () => did.push("the bare map's press"), setDeckOpen: (v) => did.push(v ? "drawer open" : "drawer shut") });
+  if (live) Object.assign(a, { paused: false, _played: true, _roam: false, optionIdxs: [] });
+  a.attachInput();
+  return { did, press: (type, x, y, more = {}) => { for (const fn of on[type]) fn({ type, clientX: x, clientY: y, pointerId: 1, pointerType: "touch", timeStamp: ++a.now, target: a.canvas, button: 0, preventDefault() {}, stopPropagation() {}, ...more }); } };
+}
+test("a double tap on a number in a live roll deals nothing and starts no roll, wherever the first tap has carried the map", () => {
+  let taps = 0, gone = 0; const bad = [];
+  for (const size of ["390x691", "1280x800"]) for (const [slug, role] of PLACES) for (const live of slug === "mount" ? [true, false] : [true]) {
+    let h; const f = stand(slug, role, size, (a) => { a.ctx = blank(); h = hand({ a, W: SCREENS[size][0], H: SCREENS[size][1] }, live); }), { a } = f, home = { ...a.cam };
+    for (const m of f.rest().marks.filter((q) => q.count > 1)) for (const ms of [30, 120]) {
+      a.cam = { ...home }; for (let i = 0; i < 6; i++) f.frame(0.3); h.did.length = 0; if (!a._pins.get(m.k)?.of[1]) continue;
+      const step = (n) => { for (let i = 0; i < n; i++) { const u = 1 - Math.exp(-6 / 60); for (const k of ["cx", "cy", "vw"]) a.cam[k] += (a.camTarget[k] - a.cam[k]) * u; f.frame(); } };
+      h.press("pointerdown", m.x, m.y); step(4); h.press("pointerup", m.x, m.y); assert.deepEqual(h.did, [], "one tap shows more map, and that is all"); step(Math.round(ms * 0.06));
+      const on = a._marks.some((q) => q.of[1] && m.x > q.l && m.x < q.r && m.y > q.t && m.y < q.b); if (!on) continue;   // (the second finger comes down on a number too: else it is a press on the map as it is by then)
+      h.press("pointerdown", m.x, m.y); step(6); taps++; if (!a._marks.some((q) => q.of[1] && m.x > q.l && m.x < q.r && m.y > q.t && m.y < q.b)) gone++;
+      h.press("pointerup", m.x, m.y); if (h.did.length) bad.push(`${size} ${slug}${live ? ", live" : ""}: ${h.did.join(", ")}`);
+    }
+  }
+  assert.ok(taps > 19 && gone > 3, `premise: ${taps} double taps, the number gone at ${gone} lifts`); assert.deepEqual(tally(bad), []);
+});
+test("a number pressed beside the open drawer leaves it open", () => {
+  let h; const f = stand("side-control", "top", "1280x800", (a) => { drawer(a, 1); a.cards = [B(560, 330, 1130, 560), B(560, 575, 1130, 1200)]; h = hand({ a, W: 1280, H: 800 }, false); }), { a } = f, m = f.rest().marks.find((q) => q.count > 1); assert.ok(m, "premise: a number");
+  const vw = a.cam.vw; h.press("pointerdown", m.x, m.y, { pointerType: "mouse" }); h.press("pointerup", m.x, m.y, { pointerType: "mouse" });
+  assert.equal(a.camTarget.vw, 2 * vw, "it shows more map"); assert.deepEqual(h.did, [], "and nothing else");
+  a.camTarget = { ...a.cam }; let bare = null; for (let x = 380; x < 1260 && !bare; x += 20) for (let y = 60; y < 300 && !bare; y += 20) if (a._pickAt(x, y)[0] < 0) bare = [x, y];
+  h.press("pointerdown", ...bare, { pointerType: "mouse" }); h.press("pointerup", ...bare, { pointerType: "mouse" }); assert.deepEqual(h.did, ["drawer shut"], "a press on the bare map shuts it, as ever");
+});
+test("numbers pressed one after the other never show more map than the wheel does", () => {
+  let most = 0, stop = 0;
+  for (const [slug, role] of [...PLACES, ["back-control", "bottom"]]) {
+    const f = stand(slug, role, "1280x800"), { a } = f; a._viewRect = () => ({ left: 0, right: f.W, width: f.W, top: 16, bottom: 318, height: 302 }); a.holdCamera = () => {};
+    for (let i = 0; i < 12; i++) { const m = f.rest().marks.find((q) => q.count > 1); if (!m) break; const vw = a.cam.vw; a._edgeShow(m.m); assert.ok(a.camTarget.vw >= vw - 1e-9, "never less map than before"); a.cam = { ...a.camTarget }; most = Math.max(most, a.cam.vw / a.graphW); if (a.cam.vw < 2 * vw - 1e-9) stop++; }
+  }
+  assert.ok(most <= 2.6 + 1e-9, `${most.toFixed(2)} graph widths`); assert.ok(stop, "premise: a press came where twice as much map is past the limit");
+});
+/** numbers that look random and are the same in every run */
+function seeded(n) { return () => { n = (n + 0x6d2b79f5) | 0; let t = Math.imul(n ^ (n >>> 15), 1 | n); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+test("any camera on any screen: no dot out of sight without a mark, no mark on the place's name or on another", () => {
+  const rnd = seeded(11), all = [], per = +process.env.EDGE_CAMERAS || 40, much = { "390x691": per, "1280x800": per, "1920x1080": per, "3440x1440": per }; let looked = 0, near = 0;
+  for (const [size, n] of Object.entries(much)) for (const [slug, role] of PLACES) {
+    const [W, H] = size.split("x").map(Number), f = stand(slug, role, SCREENS[size] || wide(W, H)), { a, n: me } = f, home = a.cam.vw; a.ctx = blank();
+    for (let i = 0; i < n; i++) {
+      // from the widest map the wheel shows to the closest, the place anywhere on the visible map and a little beyond
+      const vw = Math.exp(Math.log(a.graphW * 0.006) + rnd() * Math.log(2.6 / 0.006)), v = i % 2 ? home * (0.6 + rnd()) : vw, k = W / v, x = W * (rnd() * 1.1 - 0.05), y = H * (rnd() * 0.45 - 0.03); if (home / v > 4) near++;
+      a.cam = { vw: v, cx: me.x - (x - W / 2) / k, cy: a._LY ? a._LY(me) - (y - H / 2) / k : me.y }; for (let j = 0; j < 3; j++) f.frame(0.4); const r = f.frame(0.4); looked++; all.push(...faults(f, r).map((s) => `${size}: ${s}`));
+    }
+  }
+  assert.ok(looked >= 12 * per && near > per, `premise: ${looked} cameras, ${near} close`); assert.deepEqual(tally(all), []);
+});
+test("a mark of one is never bigger than 24 px in half, however close the map, and is drawn at that size", () => {
+  const f = stand("side-control", "top", wide(1920, 1080)), { a } = f; let most = 0, big = 0, ink = 0;
+  for (const z of [1, 2, 4, 8]) { a.cam.vw = a.graphW * a.ROLL_ZOOM / z; const r = f.rest(); for (const m of r.marks.filter((q) => q.count < 2)) { const n = a.nodes[m.k]; big = Math.max(big, n.r * a._nodeK * f.W / a.cam.vw); most = Math.max(most, (m.m.r - m.m.l) / 2);
+    const k = a.cam.vw / f.W, [x, y] = [m.m.wx, m.m.wy];   // (its orb as the frame filled it: a circle's radius, or half the width of its shape)
+    for (const d of f.map) if (d.op === "fill" && d.path.length) { const p = d.path, mid = [0, 1].map((i) => p.reduce((v, q) => v + q[i], 0) / p.length); if (Math.hypot(mid[0] - x, mid[1] - y) < 3 * k) ink = Math.max(ink, Math.max(...p.map((q) => (q.length > 2 ? q[2] : Math.abs(q[0] - x)))) / k); } } }
+  assert.ok(big > 40, `premise: a dot ${big.toFixed(0)} px in half`); assert.ok(most <= 24 + 1e-9, `${most.toFixed(1)} px`); assert.ok(ink > 12 && ink <= 24.1, `drawn ${ink.toFixed(1)} px`);
+});
+test("resting on another place loses none of its lit lines, and each runs to where its dot is", () => {
+  let places = 0, held = 0;
+  for (const size of ["390x691", "1280x800"]) for (const [slug, role] of PLACES) {
+    const [f, g] = [installEdgeLine, () => {}].map((install) => stand(slug, role, size, undefined, install)), r = f.rest(); g.rest(); const see = region(f);
+    for (const n of f.a.nodes.filter((q) => q.idx !== f.n.idx && f.a._rulesetMask()[q.idx] && (q.ty === "positions" || f.a.adj[f.n.idx].includes(q.idx)) && see.seen(...r.px(q)))) {
+      const lines = [f, g].map((z) => { const { a } = z, [x, y] = r.px(n); a._pressSelects = () => true; a._hover = { idx: n.idx, m: true, s: true, x, y, t: a.now, pt: a.now }; z.frame(); const o = [n.x, a._LY(n)];
+        return z.map.filter((d) => d.op === "stroke" && d.style?.ends && Math.hypot(d.style.ends[0] - o[0], d.style.ends[1] - o[1]) < 1e-6).map((d) => d.style.ends.slice(2).map((v) => v.toFixed(4)).join()).sort(); });
+      if (!lines[1].length) continue; places++; held += f.a.adj[n.idx].filter((k) => f.a._pins.has(k)).length; assert.deepEqual(lines[0], lines[1], `${size} ${slug}: resting on ${n.t}`);
+    }
+  }
+  assert.ok(places > 40 && held > 30, `premise: ${places} places rested on, ${held} of their lines to a dot held for the place stood on`);
 });

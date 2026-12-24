@@ -7,7 +7,9 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  *   at rest and in EVERY frame the map draws under a real drag, at 390x631, 390x691 and 1280x800, Side Control Top (the busiest
  *   place) and Rubber Guard Bottom: one line on each edge, no two marks touching, none under a card or a button (asked of the page
  *   itself, `elementFromPoint`), none on a name, and every dot out of sight counted once;
- *   what a press on a dot and on a number does; reduced motion; an open drawer; the map asleep again after all of it;
+ *   the same at 1440x900 and 1920x950, where the article's index stands beside the cards: no dot in plain sight is moved;
+ *   what a press on a dot and on a number does; reduced motion; the drawer open, and every frame of its opening and shutting; the map
+ *   asleep again after all of it;
  *   and the map without the marks' own file (edge-line.js, fetched after the first hand): as it was before there were any.
  *
  * MUTANTS of the served bundle (tests/artifacts/neural_app_mutants.mjs, `edge-*`), each RED at the claim named:
@@ -22,7 +24,9 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  */
 type W = Window & { __neural: any; [k: string]: any }
 const SIDE = "/Positions/Side-Control/Top", RUBBER = "/Positions/Rubber-Guard/Bottom"
-const SIZES = { "390x631": { width: 390, height: 631 }, "390x691": { width: 390, height: 691 }, "1280x800": { width: 1280, height: 800 } } as const
+const SIZES = { "390x631": { width: 390, height: 631 }, "390x691": { width: 390, height: 691 }, "1280x800": { width: 1280, height: 800 },
+  // (from 1350 px of free width on the article's index stands beside the cards: as tall as a card, and none)
+  "1440x900": { width: 1440, height: 900 }, "1920x950": { width: 1920, height: 950 } } as const
 
 let refused = 0   // the marks' file, asked for and not given (`file` false)
 async function open(browser: Browser, size: keyof typeof SIZES, path: string, reducedMotion: "reduce" | "no-preference" = "no-preference", file = true) {
@@ -49,7 +53,7 @@ function watch() {
   const w = window as unknown as W, a = w.__neural
   w.__edge = () => {
     const sc = a.W / a.cam.vw, cv = a.canvas, box = cv.getBoundingClientRect(), f = a.nodes[a.focusIdx], ok = a._rulesetMask(), bad: string[] = []
-    const marks = [...new Set<any>(a._pins.values())], left = a._paneLayout().left, top = (x: number, y: number) => { const e = document.elementFromPoint(x + box.left, y + box.top); return e === cv || !!e?.closest("[data-seat-star]") }
+    const marks = [...new Set<any>(a._pins.values())], left = a._paneLayout(true).left, top = (x: number, y: number) => { const e = document.elementFromPoint(x + box.left, y + box.top); return e === cv || !!e?.closest("[data-seat-star]") }
     const held = marks.flatMap((m) => m.of.map((q: any) => q.k)), at = (n: any) => [(n.x - a.cam.cx) * sc + a.W / 2, (a._LY(n) - a.cam.cy) * sc + a.H / 2]
     if (new Set(held).size !== held.length) bad.push("a dot counted twice")
     // every linked dot off the screen is held; one in plain sight never is (the cards are one box, so a gap between two of them is not the map)
@@ -72,7 +76,8 @@ function watch() {
     })
     return { bad, n: marks.length, held: held.length, marks: marks.map((m) => ({ x: m.x, y: m.y, l: m.l, r: m.r, t: m.t, b: m.b, k: m.k, n: m.of.length, out: !!m.out, id: m.e.id, c: m.e.c })) }
   }
-  a.__cards = () => { const q = a._nameBlocks().blocks.filter((b: any) => b.r > a._paneLayout().left + 1 && b.b - b.t > 60 && (b.b - b.t) * (b.r - b.l) > 12e3 && b.b > a.H * 0.6); return q.length ? { l: Math.min(...q.map((b: any) => b.l)), r: Math.max(...q.map((b: any) => b.r)), t: Math.min(...q.map((b: any) => b.t)) } : null }
+  // (the cards are what stands in the reader: the hand, the question, the film, the article)
+  a.__cards = () => { const q = a._nameBlocks().blocks.filter((b: any) => b.b - b.t > 60 && a._readerEl.contains(b.el)); return q.length ? { l: Math.min(...q.map((b: any) => b.l)), r: Math.max(...q.map((b: any) => b.r)), t: Math.min(...q.map((b: any) => b.t)) } : null }
   w.__log = []; const draw = a.draw; a.draw = function (...p: any[]) { const v = draw.apply(this, p); if (w.__rec) w.__log.push(w.__edge()); return v }
 }
 type Frame = { bad: string[]; n: number; held: number; marks: { x: number; y: number; l: number; r: number; t: number; b: number; k: number; n: number; out: boolean; id: number; c: number }[] }
@@ -86,9 +91,10 @@ const bare = (page: Page) => page.evaluate(() => {
 })
 const focus = (page: Page) => page.evaluate(() => { const a = (window as unknown as W).__neural; return { idx: a.focusIdx as number, vw: a.cam.vw as number } })
 
-for (const size of Object.keys(SIZES) as (keyof typeof SIZES)[]) for (const path of [SIDE, RUBBER])
+for (const size of Object.keys(SIZES) as (keyof typeof SIZES)[]) for (const path of SIZES[size].width > 1400 ? [RUBBER] : [SIDE, RUBBER])
   test(`${size} ${path}: one line on every edge, at rest and in every frame of a drag`, async ({ browser }) => {
     const page = await open(browser, size, path), rest = await now(page)
+    if (SIZES[size].width > 1400) expect(await page.evaluate(() => { const r = (window as unknown as W).__neural._readerTocEl?.getBoundingClientRect(); return r ? Math.round(r.height) : 0 }), "premise: the article's index stands beside the cards").toBeGreaterThan(200)
     expect(rest.held, "premise: dots are out of sight here").toBeGreaterThan(5); expect(tally(rest.bad), "at rest").toEqual([])
     const p = await bare(page); expect(p, "premise: some of the map is bare").toBeTruthy()
     await page.evaluate(() => { (window as unknown as W).__rec = true })
@@ -106,11 +112,11 @@ for (const size of ["390x691", "1280x800"] as const)
     const page = await open(browser, size, SIDE), from = await focus(page), num = (await now(page)).marks.filter((m) => m.n > 1).sort((p, q) => q.n - p.n)[0]
     expect(num, "premise: a number is on the edge").toBeTruthy()
     const press = (x: number, y: number) => (size === "1280x800" ? page.mouse.click(x, y) : page.touchscreen.tap(x, y))
-    const open = () => page.evaluate(() => [location.pathname, [...document.querySelectorAll("[data-tech]")].filter((e) => e.getBoundingClientRect().width > 60).length]), before = await open(); expect(before[1], "premise: a hand").toBeGreaterThan(0)
+    const board = () => page.evaluate(() => [location.pathname, [...document.querySelectorAll("[data-tech]")].filter((e) => e.getBoundingClientRect().width > 60).length]), before = await board(); expect(before[1], "premise: a hand").toBeGreaterThan(0)
     await press((num.l + num.r) / 2, num.y)
     await expect.poll(async () => (await focus(page)).vw / from.vw, { message: "twice as much map", timeout: 15_000 }).toBeGreaterThan(1.97); await asleep(page)
     const wide = await focus(page); expect(wide.vw / from.vw).toBeLessThan(2.03); expect(wide.idx, "you still stand on the place").toBe(from.idx)
-    expect(await open(), "the press did nothing else: the page and its hand stay").toEqual(before)
+    expect(await board(), "the press did nothing else: the page and its hand stay").toEqual(before)
     const me = await page.evaluate(() => { const a = (window as unknown as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, x = (n.x - a.cam.cx) * k + a.W / 2, y = (a._LY(n) - a.cam.cy) * k + a.H / 2, e = document.elementFromPoint(x, y); return e === a.canvas || !!e?.closest("[data-seat-star]") })
     expect(me, "the place is in plain sight").toBe(true); expect(tally((await now(page)).bad), "one line, in the wider view too").toEqual([])
     const dot = (await now(page)).marks.find((m) => m.n < 2 && m.out) || (await now(page)).marks.find((m) => m.n < 2)
@@ -152,6 +158,26 @@ test("1280x800, the drawer open: the map's left edge is the drawer's", async ({ 
   const page = await open(browser, "1280x800", SIDE); await page.evaluate(() => (window as unknown as W).__neural.setDeckOpen(true)); await page.waitForTimeout(1200); await asleep(page)
   const f = await now(page), left = await page.evaluate(() => (window as unknown as W).__neural._paneLayout().left); expect(left, "premise: a drawer beside the map").toBeGreaterThan(200)
   expect(tally(f.bad), "one line, beside the drawer").toEqual([]); expect(f.marks.filter((m) => m.id === 0).length, "marks on the drawer's edge").toBeGreaterThan(0); expect(f.marks.every((m) => m.r > left && (m.id !== 0 || m.c === left))).toBe(true)
+})
+
+for (const size of ["1280x800", "1920x950"] as const) test(`${size}, the drawer opens and shuts beside the map: the marks are right from the first frame`, async ({ browser }) => {
+  const page = await open(browser, size, RUBBER)
+  for (const to of [true, false]) {
+    await page.evaluate((v) => { const w = window as unknown as W; w.__log = []; w.__rec = true; w.__neural.setDeckOpen(v) }, to); await page.waitForTimeout(400); await asleep(page)
+    const log = await page.evaluate(() => { const w = window as unknown as W; w.__rec = false; return w.__log }) as Frame[]
+    expect(log.length, "premise: the map drew while the page moved over").toBeGreaterThan(10); expect(Math.min(...log.map((f) => f.n)), "marks on every frame").toBeGreaterThan(0)
+    expect(tally(log.flatMap((f) => f.bad)), `${to ? "opened" : "shut"}: in ${log.length} frames`).toEqual([])
+  }
+})
+
+test("1280x800: a number pressed beside the open drawer leaves it open; the bare map shuts it", async ({ browser }) => {
+  const page = await open(browser, "1280x800", SIDE); await page.evaluate(() => (window as unknown as W).__neural.setDeckOpen(true)); await page.waitForTimeout(400); await asleep(page)
+  const shown = () => page.evaluate(() => (window as unknown as W).__neural.deckShown as boolean), from = await focus(page), num = (await now(page)).marks.filter((m) => m.n > 1).sort((p, q) => q.n - p.n)[0]
+  expect(num, "premise: a number beside the drawer").toBeTruthy(); expect(await shown()).toBe(true)
+  await page.mouse.click((num.l + num.r) / 2, num.y)
+  await expect.poll(async () => (await focus(page)).vw / from.vw, { message: "more map", timeout: 15_000 }).toBeGreaterThan(1.9); expect(await shown(), "the drawer stays").toBe(true); await asleep(page)
+  const p = await bare(page); expect(p, "premise: some of the map is bare").toBeTruthy(); await page.mouse.click(p!.x, p!.y)
+  await expect.poll(shown, { message: "a press on the bare map shuts it" }).toBe(false)
 })
 
 test("390x691, the marks' file does not come: the map draws, sleeps and takes a press as before", async ({ browser }) => {
