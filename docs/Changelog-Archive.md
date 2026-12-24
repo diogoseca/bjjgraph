@@ -29314,6 +29314,49 @@ What a player can do with practice still open was measured by pressing every con
 
 **Tests.** `e2e/journeys/practice-card-frame.spec.ts` 5 to 9, and its header's list of what was not covered is one line shorter.
 
+## v1.424.2 — Code nothing runs any more leaves the first download (24 Dec 2026)
+
+1,906 B gzip less in `neural.js` and `neural.css` (279,326 → 277,420). Nothing a player sees or can do changes. Each piece had a name that a search finds, which is why it stayed; each was shown to be unreachable by reading every place that writes the name.
+
+| piece | why nothing could reach it |
+|---|---|
+| 31 of the 36 functions on the `NGLists` global (614 B) | no shipped file reads the global; the browser specs read five of its names. The functions the bundle itself uses stay, without the global |
+| the "White Challenges" card at the bottom left: `renderTutorial`, `renderChallengeCue`, `acknowledgeChallenge`, `tutHidden`, `_tutEl`, `.ng-tut` | the class's `renderTutorial` was the only maker of the card, and a method of the same name in `challenge-feedback.src.js` replaced it as the script loaded (since v1.133.0) with one that only removed the card. The twenty objectives, their evidence and the reward notice are untouched |
+| `edgeMark`, `potColor`, `NG_EDGE_SAT`, `movePotential` | the printed corner number, its colours and the escape tray's old one; the cards print the win chance. `moveEdge`, which ranks the ties, stays |
+| `updateDrillCount` and three refs of the account menu | no element of the template carries the refs, so each write went to nothing |
+| the words beside the capture star (`data-list-label`) | nothing has written the attribute since v1.102.1 |
+| the sound of `hesitated` | the event stopped with the hand's clock (v1.133.0) |
+
+**What the specs read instead.** Four specs and one unit file asked `edgeMark` for the integer; they round `moveEdge` themselves now, the same rounding. One assertion went: that `edgeMark` is null where `moveEdge` is null, because there is no mark left to be null; the line above it (`moveEdge` is null, never 0) stays. The harness no longer hides a card that cannot appear.
+
+**So that it does not come back:** `tests/unused_code.test.mjs` fails on a class method that another file replaces at load, on a ref no element carries, and on a name of `NGLists` no spec reads. A mutant of each turns its own test red, and all three are red on v1.423.0.
+
+## v1.424.4 — A practice card that has been shown stays (24 Dec 2026)
+
+New cards come by what they add to winning (v1.340.0), and that price is worked out in slices after the page has drawn. Until now the page opened on a card of the order it had without the price, and a moment later the priced order's first card took its place. A new player read a question and it went away, on every first visit.
+
+**The first card needs one price of about five.** The order asks for a price before any new card, and again after each place, as if the cards before it were learned. The first place hangs on the first of these alone. So the page waits for that one, under the empty frame it shows anyway, and opens the right card at once. The later places come by the same price until theirs are in (`value.status` "first", `neural/src/practice-queue.src.js`).
+
+**Nothing replaces a card that is on the screen.** When the rest of the price lands, the open place stays, with its cards and moves as they are, and the priced places follow it (`ngGameplanKeep`, `neural/src/gameplan-debt.src.js`). The same holds for the place of cards without a position, and when the first price is not in after the frame's 3 seconds, or the planner itself comes later: the card of the order without a price opens, and it stays.
+
+**The page opens the plan's first place, and that is what is due.** The plan has always put what is due before anything new. The page's list did not: it put every place asked for its moves before the others, so a day with cards due could open on new moves, and the due cards came at the end of the day (a loop that added those places first; the comment above it said "where the plan puts it"). The list now keeps the plan's order (`ngMasterPlanOf`, `neural/src/master-list.src.js`). At a place its cards and moves, due and new, are mixed as before. What is due stands in an order no price changes, so its card opens at once and is always the right one; only a day of new things alone waits for the first price.
+
+**The price is not started again by every plan.** Each plan the page made while the price was being worked out threw away the solve in hand and began again, the press on practice among them. A walk under way for the same knowledge now goes on.
+
+**What the wait costs.** From the press on Practice to the first card, in seconds, median of five; the press comes half a second after the drawer opens, which is when the pricing starts, so this is close to the longest wait there is. Nothing due, a new player / one who holds 200 moves:
+
+| | first card, before | first card, now | the card that stays, before | the card that stays, now |
+|---|---|---|---|---|
+| computer | 0.12 / 0.12 | 0.11 / 0.13 | 0.12 / 0.12 | 0.11 / 0.13 |
+| phone, processor 4 times slower | 0.38 / 0.44 | 1.27 / 1.48 | 3.1 / 3.5 | 1.27 / 1.48 |
+| phone, 6 times slower | 0.58 / 0.62 | 2.16 / 2.63 | 4.9 / 5.2 | 2.16 / 2.63 |
+
+With something due nothing waits (0.44 and 0.61 s on the two phones, as before). The 3 seconds of the frame ran out in none of the 45 runs. A shorter limit would show a slow phone a card sooner, and it could be the wrong first one again.
+
+**What due first changes over time.** Simulated players in pairs, the old order against this one, with the same luck, forgetting included. For one who answers all 20 of the day nothing changes (30 pairs, 90 days, the same to the last card): the order only decides what is left out. For one who stops after 8 of 20 the day goes to what is due first. After 90 days (120 pairs, 95% ranges) he has started 1.2 fewer new things of 134 (0.3 to 2.2) and so remembers 1.1 fewer of 130 (0.1 to 2.0); the share he still remembers is the same 97%, and so is the chance of winning. His first stripe comes 8 days sooner, on day 181 instead of 189 (40 pairs, 2 to 13 days).
+
+**Tests.** `tests/plan_first_price.test.mjs` (new): players drawn at random, newcomers and players back with something due, gi and no-gi; the page opens the plan's first place, which owes something whenever anything is due and is the whole price's first place, and behind a shown place the day holds no card twice, everything owed, and as much as the whole price asks, less only the new moves it would have added at the shown place itself (1 to 4 of them, in 6 of 217 landings; "Keep practising" then deals the next round). `practice-card-frame.spec.ts` logs every card shown since the press, and there is one; `plan-start-standing.spec.ts` has the planner that comes later than the frame. The claims that a landing replaces the open card are gone with the rule; what they held besides, the keys, the focus and the frame, is read on the card that stays.
+
 ## v1.424.5 — Four small faults: the ruleset changed in mid-session, a press with no time stamp, a class kept twice, a sign-in's note used up (24 Dec 2026)
 
 **1. Gi changed to no-gi in mid-session.** A session under way keeps the plan it was made with, so it could hold moves the other ruleset does not deal (39 moves at 26 seats are dealt in gi alone). A place that owed only such moves had no "Guess the moves" card to open and still counted as owing them: the › before it was lit and did nothing, and with every card answered the day never ended. Two places asked the question, each by itself; one function answers it now (`_moveOwed`, `neural/src/app.src.jsx`): not answered today, and dealt at its seat in the ruleset played now. The rows are not touched: back in gi the moves are asked again.
