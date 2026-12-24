@@ -95,8 +95,6 @@ const SOURCES = {
     symbols: [
       "renderChallenges",
       "renderCollection",
-      "renderChallengeCue",
-      "acknowledgeChallenge",
       "queueChallengeReward",
       "ngAdvanceChallenges",
       "ngRewardChanges",
@@ -107,7 +105,6 @@ const SOURCES = {
       "NG_MAT_COINS",
     ],
     handles: [
-      "[data-challenge-cue]",
       "[data-challenge-id]",
       ".ng-challenge-row",
       ".ng-challenge-reward",

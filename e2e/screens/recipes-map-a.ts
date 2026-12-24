@@ -12,7 +12,7 @@
  * are blank and a real player never loads (the theater's player is a stand-in page that says so, `PLAYER_STAND_IN`).
  */
 import { expect, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 import { beforeNeuralAuthNavigate, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk"
 import { bootVideoCards, CARD as VIDEO_CARD } from "../fixtures/video-cards"
 import { type Ctx, type Recipe, BASE, signedIn } from "./recipes"
@@ -55,7 +55,7 @@ async function inView(c: Ctx, sel: string, block: ScrollLogicalPosition = "cente
 }
 /** A reward notice minted by the harness's completed White objectives sits over everything: dismiss it, as a player would. */
 async function dismissReward(c: Ctx) {
-  if (await c.page.locator("[data-reward-close]").isVisible().catch(() => false)) {
+  if (await heldReward(c.page)) {
     await hit(c, "[data-reward-close]", "dismiss the earned reward")
     await c.j.advance(300)
   }

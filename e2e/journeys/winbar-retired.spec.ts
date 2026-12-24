@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 
 /**
  * THE WIN/LOSE BAR IS RETIRED (WINBAR3, v1.415.0). The owner, 2026-12-22, on "The win/lose bar during a roll": "Retire the bar
@@ -209,7 +209,7 @@ async function openMaster(page: Page, j: J, touch: boolean, cloze = false) {
   await expect(page.locator(ask), "its first ask opens with no further press").toBeVisible({ timeout: 30_000 })
   await j.planSettled()
   await expect(page.locator(ask)).toBeVisible({ timeout: 30_000 })
-  for (let i = 0; i < 4 && (await page.locator("[data-reward-close]").isVisible()); i++) { await press(page, "[data-reward-close]", "put the reward away", touch); await page.waitForTimeout(150) }
+  for (let i = 0; i < 4 && (await heldReward(page)); i++) { await press(page, "[data-reward-close]", "put the reward away", touch); await page.waitForTimeout(150) }
   await j.advance(200)
 }
 
