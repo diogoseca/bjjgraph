@@ -275,7 +275,7 @@
       "average_time": "15-45 seconds before transition to dominant position"
     },
     "name": "Turtle Top",
-    "description": "Master Turtle Top position in BJJ. Offensive position with multiple attacking options. Learn back takes, chokes, and submissions with 60-75% advancement rate at advanced level.",
+    "description": "Turtle Top attacks an opponent on hands and knees. Get your grips before they move, then take the back, a front headlock or flatten them out.",
     "tags": [
       "bjj",
       "position",
@@ -807,7 +807,7 @@
       "average_time": "10-30 seconds before transition to another position"
     },
     "name": "Turtle Bottom",
-    "description": "Master Turtle Bottom position in BJJ. Defensive position with guard recovery focus. Learn escapes, sweeps, and back defense with 45-60% recovery rate at advanced level.",
+    "description": "Turtle Bottom is on hands and knees with the elbows tight to the knees, so no underhook gets in. Leave by Granby Roll to Guard or stand up.",
     "tags": [
       "bjj",
       "position",

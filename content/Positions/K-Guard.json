@@ -65,7 +65,7 @@
   ],
   "top": {
     "name": "K-Guard Top",
-    "description": "Master K-Guard Top in BJJ. Navigate inverted hook systems while maintaining passing pressure. Systematic approach to overcoming dynamic retention mechanics. Success rates: Beginner 50%, Intermediate 65%, Advanced 80%.",
+    "description": "K-Guard Top faces legs set in a K with an inverted hook. Keep your hips pressing forward so no space opens, then pass with the Knee Slice Pass.",
     "tags": [
       "bjj",
       "position",
@@ -477,7 +477,7 @@
   },
   "bottom": {
     "name": "K-Guard Bottom",
-    "description": "Master K-Guard Bottom in BJJ. Dynamic half guard variation with inverted hook retention, sweep mechanics, and back-take opportunities. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.",
+    "description": "K-Guard Bottom pulls the trapped leg across the center with an inverted butterfly hook. The base breaks, and sweeps, deep half or the back follow.",
     "tags": [
       "bjj",
       "position",

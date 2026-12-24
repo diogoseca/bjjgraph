@@ -50,7 +50,7 @@
   ],
   "top": {
     "name": "Squid Guard Top",
-    "description": "Master Squid Guard Top in BJJ. Learn guard passing strategies, lapel defense, and counter techniques with 65% pass rate. Complete guide to neutralizing asymmetrical control.",
+    "description": "Squid Guard Top has a leg and a lapel tangled together. Stay upright, control the free hand so it adds no new grip, and clear the lapel before you pass.",
     "tags": [
       "bjj",
       "position",
@@ -446,7 +446,7 @@
   },
   "bottom": {
     "name": "Squid Guard Bottom",
-    "description": "Master Squid Guard Bottom in BJJ. Advanced asymmetrical guard with lapel control offering sweeps and back takes. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%.",
+    "description": "Squid Guard Bottom threads a leg through the opponent's legs and holds the lapel. The odd angle upsets the base for sweeps and the berimbolo.",
     "tags": [
       "bjj",
       "position",

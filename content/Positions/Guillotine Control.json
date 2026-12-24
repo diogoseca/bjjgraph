@@ -58,7 +58,7 @@
   ],
   "top": {
     "name": "Guillotine Control Top",
-    "description": "Master Guillotine Control Top position in BJJ. Dominant control with high-percentage finishing options and multiple advancement paths with 65% finish rate.",
+    "description": "Guillotine Control Top has the neck wrapped from above. Keep the head lower than the hips and leave no gap at the choking arm, then finish the choke.",
     "tags": [
       "bjj",
       "position",
@@ -510,7 +510,7 @@
   },
   "bottom": {
     "name": "Guillotine Control Bottom",
-    "description": "Master Guillotine Control Bottom in BJJ. Complete guide covering setup, finishing mechanics, and counters with 45-70% finish rate across skill levels.",
+    "description": "Guillotine Control Bottom holds the neck from the guard. Lift with the choking arm, pull the head to your chest and use the legs so they cannot back out.",
     "tags": [
       "bjj",
       "position",

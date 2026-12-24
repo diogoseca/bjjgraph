@@ -294,7 +294,7 @@
       "average_time": "30-90 seconds before passing attempt or guard pull"
     },
     "name": "Standing Guard Top",
-    "description": "Master Standing Guard Top position in BJJ. Complete guide covering passing strategies, pressure application, and transitions with 65% pass success rate for advanced players.",
+    "description": "Standing Guard Top passes an open guard from your feet. Keep the chin up and the shoulders back, and use the Toreando Pass or the Leg Drag Pass.",
     "tags": [
       "bjj",
       "position",
@@ -789,7 +789,7 @@
       "average_time": "15-45 seconds before guard pull or takedown"
     },
     "name": "Standing Guard Bottom",
-    "description": "Master Standing Guard Bottom in BJJ. Defensive position with distance control and attack threats. Beginner 45%, Intermediate 60%, Advanced 75% retention.",
+    "description": "Standing Guard Bottom is a standing defense built on distance and hand fighting. When the grips are yours, pull guard or use the Arm Drag to Back.",
     "tags": [
       "bjj",
       "position",

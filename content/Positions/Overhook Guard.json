@@ -58,7 +58,7 @@
   ],
   "top": {
     "name": "Overhook Guard Top",
-    "description": "Master Overhook Guard Top position in BJJ. Control opponent's arm while maintaining guard top position with 60% pass success rate at advanced levels.",
+    "description": "Overhook Guard Top traps an arm with an overhook while you deal with the guard. Lean the shoulder into it so it cannot slip out, then pass.",
     "tags": [
       "bjj",
       "position",
@@ -441,7 +441,7 @@
   },
   "bottom": {
     "name": "Overhook Guard Bottom",
-    "description": "Master Overhook Guard Bottom in BJJ. Complete guide covering control mechanics, sweeps, and submissions with 65% sweep success rate at advanced levels.",
+    "description": "Overhook Guard Bottom holds an arm with a deep overhook, elbow tight to your ribs. The posture stays broken for sweeps, triangles and the omoplata.",
     "tags": [
       "bjj",
       "position",

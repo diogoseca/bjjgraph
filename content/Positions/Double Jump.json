@@ -58,7 +58,7 @@
   ],
   "top": {
     "name": "Double Jump Top",
-    "description": "Master Double Jump Top position in BJJ. Advanced turtle attack with leg hooks creating back control opportunities. Success rates: Beginner 25%, Intermediate 45%, Advanced 65%.",
+    "description": "Double Jump Top puts both legs inside the thighs of a turtled opponent while you hold the upper body. It leads to the back, the truck or mount.",
     "tags": [
       "bjj",
       "position",
@@ -526,7 +526,7 @@
   },
   "bottom": {
     "name": "Double Jump Bottom",
-    "description": "Master Double Jump Bottom position in BJJ. Dynamic entry to deep half guard with explosive sweeps and back takes. Advanced guard recovery technique with 65% sweep success rate.",
+    "description": "Double Jump Bottom shoots both legs under the opponent's hips to get out from under pressure. Commit to the jump and you land in deep half guard.",
     "tags": [
       "bjj",
       "position",

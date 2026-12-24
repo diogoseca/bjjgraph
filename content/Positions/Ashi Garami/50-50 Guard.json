@@ -1,7 +1,7 @@
 {
   "name": "50-50 Guard",
   "slug": "50-50-guard",
-  "description": "Master 50-50 Guard in BJJ. Symmetrical leg entanglement with control and submissions. Success rates: Beginner 35%, Intermediate 55%, Advanced 75%.",
+  "description": "In 50-50 Guard both players hold each other's leg the same way. Whoever breaks the symmetry first gets to attack: heel hook, kneebar or a sweep.",
   "variant_uniqueness": "Equal entanglement with inside control advantage",
   "summary": "The 50-50 Guard is a symmetrical leg entanglement in which both grapplers trap one of each other's legs across the hips in a mirror image, giving each equal access to heel hooks and other leg attacks while neither scores points.",
   "overview": "Among the leg entanglements that define modern Brazilian Jiu-Jitsu, the 50-50 Guard is the most polarizing - a stalling trap in the eyes of traditionalists and a high-level attacking platform in the hands of leg lock specialists. Named for the theoretically equal positioning of both competitors, its strategic richness comes from a mirrored geometry in which the smallest grip, angle, or foot-control advantage decides who attacks first.\n\nIn the 50-50 Guard, both people occupy essentially the same position - each has one leg trapped across the opponent's hips while the other leg triangles around the opponent's trapped leg. This symmetry creates unique strategic dynamics where small positional advantages become magnified. The position gained prominence in the 2000s and 2010s through competition practitioners and later the modern leg lock pioneers, who demonstrated its effectiveness as both a control position and a submission platform.\n\nThe position's reputation is divided: traditionalists view it as a stalling position that can lead to referee standups, while modern leg lock specialists recognize it as a highly technical position with multiple submission entries and transition opportunities. Success in 50-50 requires understanding subtle grip fighting, hip positioning, and the ability to recognize and exploit momentary advantages. Under IBJJF rules, certain submissions from this position are restricted by belt level, making it crucial to understand both technical execution and competitive legality.",
@@ -49,7 +49,7 @@
   ],
   "top": {
     "name": "50-50 Guard Top",
-    "description": "Master 50-50 Guard Top position in BJJ. Complete guide covering leg entanglements, heel hooks, and transitions. Advanced position with 50% submission rate.",
+    "description": "50-50 Guard Top is the upper half of a mirrored leg entanglement. Keep the inside position, and heel hooks, the kneebar and back takes open up.",
     "tags": [
       "bjj",
       "position",

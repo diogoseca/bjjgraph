@@ -1,7 +1,7 @@
 {
   "name": "De La Riva Guard",
   "slug": "de-la-riva-guard",
-  "description": "Master De La Riva Guard in BJJ. Hook-based open guard with berimbolo entries, sweeps, back takes, and 65% advanced success rates. Complete technical guide.",
+  "description": "De La Riva Guard hooks the opponent's lead leg from outside with your foot while a hand holds the ankle. It opens sweeps, X-Guard entries and the berimbolo.",
   "aliases": [
     "De La Riva",
     "DLR Guard",
@@ -548,7 +548,7 @@
   },
   "bottom": {
     "name": "De La Riva Guard Bottom",
-    "description": "Master De La Riva Guard Bottom in BJJ. Hook-based offensive guard with berimbolo entries, sweeps, and back takes. Complete guide with 65% advanced success.",
+    "description": "De La Riva Guard Bottom lives on a tight hook: pull your knee to your chest and keep it there. Then the berimbolo, the sweeps and the back takes can start.",
     "tags": [
       "bjj position de-la-riva open-guard sweeps back-takes",
       "de la riva guard bottom technique fundamentals",

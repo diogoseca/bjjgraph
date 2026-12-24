@@ -66,7 +66,7 @@
   ],
   "top": {
     "name": "Half Butterfly Top",
-    "description": "Master Half Butterfly Top position in BJJ. Top player control against bottom's butterfly hook with passing options. Key position for guard passing with 60-70% pass success rate.",
+    "description": "Half Butterfly Top faces one butterfly hook. Keep your weight forward on the chest so it cannot lift, win the crossface and use the Knee Slice Pass.",
     "tags": [
       "bjj",
       "position",
@@ -514,7 +514,7 @@
   },
   "bottom": {
     "name": "Half Butterfly Bottom",
-    "description": "Master Half Butterfly Bottom position in BJJ. Hybrid guard combining half guard and butterfly hooks. Learn sweeps, transitions, and retention with 55% sweep success rate.",
+    "description": "Half Butterfly Bottom lifts with one butterfly hook while the other leg keeps half guard. Turn toward the free side to sweep, or go into deep half guard.",
     "tags": [
       "bjj",
       "position",
