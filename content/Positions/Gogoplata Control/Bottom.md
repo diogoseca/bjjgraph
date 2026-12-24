@@ -21,7 +21,7 @@ description: "Master bottom gogoplata control mechanics including shin positioni
     {
       "@type": "HowToStep",
       "name": "Execute Gogoplata from Gogoplata Control",
-      "text": "From this position, attempt Gogoplata from Gogoplata Control. This technique is attempted in 43% of exchanges from this position.",
+      "text": "From this position, attempt Gogoplata from Gogoplata Control. This technique is attempted in 41% of exchanges from this position.",
       "position": 1
     },
     {
@@ -33,14 +33,20 @@ description: "Master bottom gogoplata control mechanics including shin positioni
     {
       "@type": "HowToStep",
       "name": "Execute Mission Control Recovery",
-      "text": "From this position, attempt Mission Control Recovery. This technique is attempted in 19% of exchanges from this position.",
+      "text": "From this position, attempt Mission Control Recovery. This technique is attempted in 18% of exchanges from this position.",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Execute High Mount Transition",
-      "text": "From this position, attempt High Mount Transition. This technique is attempted in 21% of exchanges from this position.",
+      "text": "From this position, attempt High Mount Transition. This technique is attempted in 20% of exchanges from this position.",
       "position": 4
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Execute Gogoplata to Armbar",
+      "text": "From this position, attempt Gogoplata to Armbar. This technique is attempted in 4% of exchanges from this position.",
+      "position": 5
     }
   ],
   "totalTime": "PT2M"

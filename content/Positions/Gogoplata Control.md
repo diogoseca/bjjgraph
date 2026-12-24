@@ -151,13 +151,15 @@ The position also demonstrates important principles about submission-based contr
 ### Available Transitions
 
 
-- **[[Submissions/Gogoplata/from Gogoplata Control/Attacker|Gogoplata from Gogoplata Control]]** (43% of attempts)
+- **[[Submissions/Gogoplata/from Gogoplata Control/Attacker|Gogoplata from Gogoplata Control]]** (41% of attempts)
 
 - **[[Transitions/Closed Guard to Omoplata/Attacker|Closed Guard to Omoplata]]** (17% of attempts)
 
-- **[[Transitions/Mission Control Recovery/Attacker|Mission Control Recovery]]** (19% of attempts)
+- **[[Transitions/Mission Control Recovery/Attacker|Mission Control Recovery]]** (18% of attempts)
 
-- **[[Transitions/High Mount Transition/Attacker|High Mount Transition]]** (21% of attempts)
+- **[[Transitions/High Mount Transition/Attacker|High Mount Transition]]** (20% of attempts)
+
+- **[[Transitions/Gogoplata to Armbar/Attacker|Gogoplata to Armbar]]** (4% of attempts)
 
 
 ### Common Mistakes
@@ -218,19 +220,17 @@ The position also demonstrates important principles about submission-based contr
 ### Available Transitions
 
 
-- **[[Transitions/Head Extraction to Posture/Attacker|Head Extraction to Posture]]** (18% of attempts)
+- **[[Transitions/Head Extraction to Posture/Attacker|Head Extraction to Posture]]** (19% of attempts)
 
-- **[[Transitions/Shin Removal to Pass/Attacker|Shin Removal to Pass]]** (13% of attempts)
+- **[[Transitions/Shin Removal to Pass/Attacker|Shin Removal to Pass]]** (14% of attempts)
 
 - **[[Transitions/Leg Extraction Escape/Attacker|Leg Extraction Escape]]** (12% of attempts)
 
 - **[[Transitions/Angle Change Escape/Attacker|Angle Change Escape]]** (11% of attempts)
 
-- **[[Transitions/Hand Control to Extract/Attacker|Hand Control to Extract]]** (16% of attempts)
+- **[[Transitions/Hand Control to Extract/Attacker|Hand Control to Extract]]** (17% of attempts)
 
-- **[[Transitions/Posture Recovery/Attacker|Posture Recovery]]** (16% of attempts)
-
-- **[[Transitions/Gogoplata to Armbar/Attacker|Gogoplata to Armbar]]** (4% of attempts)
+- **[[Transitions/Posture Recovery/Attacker|Posture Recovery]]** (17% of attempts)
 
 - **[[Transitions/Posture Up from Gogoplata/Attacker|Posture Up from Gogoplata]]** (10% of attempts)
 

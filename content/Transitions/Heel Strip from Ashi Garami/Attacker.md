@@ -16,7 +16,7 @@ description: "Learn to execute the heel strip escape from Ashi Garami. Two-on-on
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "How to Execute Heel Strip from Ashi Garami in BJJ",
-  "description": "Step-by-step guide for executing Heel Strip from Ashi Garami from Ashi Garami/Bottom.",
+  "description": "Step-by-step guide for executing Heel Strip from Ashi Garami from Ashi Garami/Top.",
   "step": [
     {
       "@type": "HowToStep",
@@ -184,7 +184,7 @@ description: "Learn to execute the heel strip escape from Ashi Garami. Two-on-on
 
 As the person executing the heel strip, your primary objective is to systematically remove the opponent's controlling grip from your heel, neutralizing the immediate submission threat before extracting your leg and recovering to open guard. This requires precise hand fighting—identifying which of the attacker's hands controls your heel, establishing a two-on-one grip on their wrist, and peeling it past your ankle line. The technique demands controlled urgency: fast enough to prevent the opponent from finishing the heel hook, but measured enough to avoid the jerky movements that paradoxically expose your heel further. Success depends on understanding that the heel strip is not a standalone action but the first phase of a complete escape sequence that ends only when you have established a functional open guard with defensive frames.
 
-**From Position**: [[Positions/Ashi Garami]] (Bottom)
+**From Position**: [[Positions/Ashi Garami]] (Top)
 
 **Other side**: [[Transitions/Heel Strip from Ashi Garami/Defender|Heel Strip from Ashi Garami as the defender]] · **Both sides**: [[Transitions/Heel Strip from Ashi Garami|Heel Strip from Ashi Garami]]
 

@@ -98,7 +98,7 @@ The finishing sequence coordinates three simultaneous movement patterns: hip ext
 
 Strategically, the straight ankle lock from established control serves dual purposes within a complete leg attack system. The immediate tap threat forces defensive reactions that open transitions to inside ashi garami, outside ashi garami, or kneebar positions. Experienced practitioners treat the finish attempt as a forcing function—either the opponent taps, or their defensive movement creates a pathway to more dominant entanglements. This makes the ankle lock threat valuable both as a direct submission and as a positional advancement tool that maintains offensive initiative throughout the engagement.
 
-**Starting Position**: [[Positions/Straight Ankle Lock Control]] · **From**: [[Positions/Straight Ankle Lock Control]] (Top)
+**Starting Position**: [[Positions/Straight Ankle Lock Control]] · **From**: [[Positions/Straight Ankle Lock Control]] (Bottom)
 
 </section>
 

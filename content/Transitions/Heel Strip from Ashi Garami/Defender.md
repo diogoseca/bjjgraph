@@ -142,7 +142,7 @@ description: "Counter the heel strip defense when attacking from Ashi Garami. Gr
 
 As the person attacking from Ashi Garami, your opponent's heel strip attempt represents a critical defensive sequence that threatens to neutralize your submission control. Your primary objectives are maintaining heel control through grip retention, capitalizing on the strip attempt to advance position, and re-establishing control if the strip partially succeeds. The heel strip defense creates a window where the opponent commits both hands to grip fighting, temporarily abandoning other defensive options like boot defense or positional escape. Recognizing this window and exploiting it—through grip adjustments, positional advances to Saddle or Cross Ashi, or submission acceleration—separates elite leg lock attackers from one-dimensional finishers who lose exchanges the moment their grip is challenged.
 
-**Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
+**Opponent's Starting Position**: [[Positions/Ashi Garami]] (Top)
 
 **Other side**: [[Transitions/Heel Strip from Ashi Garami/Attacker|Heel Strip from Ashi Garami as the attacker]] · **Both sides**: [[Transitions/Heel Strip from Ashi Garami|Heel Strip from Ashi Garami]]
 

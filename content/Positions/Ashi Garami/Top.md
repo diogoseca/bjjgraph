@@ -27,7 +27,7 @@ description: "Master defensive strategies against Ashi Garami leg entanglements 
     {
       "@type": "HowToStep",
       "name": "Execute Counter Ashi Entry",
-      "text": "From this position, attempt Counter Ashi Entry. This technique is attempted in 17% of exchanges from this position.",
+      "text": "From this position, attempt Counter Ashi Entry. This technique is attempted in 16% of exchanges from this position.",
       "position": 2
     },
     {
@@ -51,7 +51,7 @@ description: "Master defensive strategies against Ashi Garami leg entanglements 
     {
       "@type": "HowToStep",
       "name": "Execute Toe Hold from Ashi Garami",
-      "text": "From this position, attempt Toe Hold from Ashi Garami. This technique is attempted in 14% of exchanges from this position.",
+      "text": "From this position, attempt Toe Hold from Ashi Garami. This technique is attempted in 13% of exchanges from this position.",
       "position": 6
     }
   ],

@@ -27,7 +27,7 @@ description: "Master defensive strategies from top of straight ankle lock contro
     {
       "@type": "HowToStep",
       "name": "Execute Counter Entry to Opponent's Leg",
-      "text": "From this position, attempt Counter Entry to Opponent's Leg. This technique is attempted in 13% of exchanges from this position.",
+      "text": "From this position, attempt Counter Entry to Opponent's Leg. This technique is attempted in 14% of exchanges from this position.",
       "position": 2
     },
     {

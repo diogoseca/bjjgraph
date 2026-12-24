@@ -69,7 +69,7 @@ The strategic importance of the heel strip cannot be overstated. In modern leg l
 
 Execution requires understanding the attacker's grip mechanics. The heel hook relies on controlling the heel and foot to create rotational force against the knee. The defender's goal is to two-on-one the attacker's wrist controlling the heel, strip it below the ankle line, and immediately straighten the leg to prevent re-gripping. The subsequent leg extraction and guard recovery must happen as a continuous sequence—pausing after the strip invites the attacker to re-establish control or advance position.
 
-**From Position**: [[Positions/Ashi Garami]] (Bottom)
+**From Position**: [[Positions/Ashi Garami]] (Top)
 **Success Rate**: 50%
 
 </section>
