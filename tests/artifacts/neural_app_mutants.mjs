@@ -176,9 +176,9 @@ const controls = [
   // D-370 (2), D-325: a published question never moves for its film; the hold waits for the node's content chunk.
   // v1.253.0: retargeted, and they name the assertion they turn red; the test checks the late film stays unmounted before it checks the answers.
   ['d370-late-film-unheld-390', 'reading-media-placement.spec.ts', '390px a film chunk landing after 2.6s',
-    [['a&&!a.done&&o<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
+    [['o&&!o.done&&a<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
   ['d370-late-film-unheld-1440', 'reading-media-placement.spec.ts', '1440px a film chunk landing after 2.6s',
-    [['a&&!a.done&&o<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
+    [['o&&!o.done&&a<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
   // D-355: the band's soft hold engages only for a flight that reaches its lower edge (a URL arrival), never for one
   // inside the band (a hover's re-aim), and it is what keeps the arrival clear of the Moves row.
   // CLEAR_SEC (v1.219.0's hand mutant `slowclear`, scripted at APTS-CI2): the lift's edge takes 1 s and every flight
@@ -421,6 +421,11 @@ const controls = [
   ['winbarf-bar-back-put-away', 'winbar-retired.spec.ts', 'its card and its moves put away.*\\(1440\\)',
     [['<div ref="{{ legendRef }}" class="ng-legendkey"', '<div class="ng-winbar" style="display:flex;gap:8px;"><span data-legend-win>Win</span><span>Lose</span></div><div ref="{{ legendRef }}" class="ng-legendkey"']],
     'a landing, its card and moves put away: there is no win bar'],
+  // the two older tests the opening made red now and then (v1.422.0): what each of them would still catch
+  ['film-close-unheard', 'land-layers.spec.ts', 'the article survives minimizing the question, videos and moves',
+    [['f.stopPropagation(),this.setLayer("film",!1,"x")', 'f.stopPropagation()']], 'all three parts minimized'],
+  ['defender-reel-from-the-attacker', 'defending-landing.spec.ts', 'each Knee Slice Pass half mounts its own clips',
+    [['return s==="defender"?i&&i.authored&&i.clips', 'return s==="nobody"?i&&i.authored&&i.clips']], 'RvIIpXaPyJM'],
   // WINBAR-F (the independent reader of PR #576, finding 1): the retired Feedback control's saved "off" read again, in its two shapes:
   // the toast hidden while it is off (as the reader's `ng-reader-no-feedback` did until v1.253.0), and nothing said at all.
   ['winbarf-feedback-hidden', 'land-layers.spec.ts', 'for the retired controls strands nobody',
@@ -740,6 +745,8 @@ const controls = [
     [['b&&k.detail&&[this._landEl', 'b&&[this._landEl']], 'Enter on a card then plays it'],
   ['fault2-take-up-not-asked', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a double click on Answer for Points',
     [['return this._handHeld()||this._landTapGuard("land")', 'return this._handHeld()']], 'the question is still open, the page and the address as they were'],
+  ['fault2-held-press-not-asked', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a press begun inside the guard',
+    [['return this._handHeld()||this._landTapGuard("land")', 'return this._handHeld()']], 'the question is still open, the page and the address as they were'],
   ['fault2-hand-waits-too', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse only the map waits',
     [['==="pointerdown"&&(b=this._handHeld())', '==="pointerdown"&&(b=this._mapWaits())']], 'the move is played'],
   ['fault2-back-by-the-old-rule', 'card-faults.spec.ts', "G3, 1440x900, mouse on the session's first card",
@@ -853,7 +860,7 @@ const controls = [
   ['list-door-rebuilt-moves', 'list-door.spec.ts', '11\\. a door opened.*390x631 touch',
     [['e.setAttribute("aria-expanded","true"),this._placeListPicker(this._pickEl,e)', 'e.setAttribute("aria-expanded","true")']], 'the door stands beside it'],
   ['class-kept-refused', 'list-door.spec.ts', '12\\. a class received.*390x631 touch',
-    [['localStorage.setItem(Te,localStorage.getItem(Te).replace(\'"\'+this._sharedIncoming.code+\'"\',"0"))', 'void 0']], 'a class refused is not kept'],
+    [['localStorage.setItem(Ee,localStorage.getItem(Ee).replace(\'"\'+this._sharedIncoming.code+\'"\',"0"))', 'void 0']], 'a class refused is not kept'],
   ['list-door-save-rebuilt', 'list-door.spec.ts', '13\\. a class received.*390x631 touch',
     [['"[data-list-add],[data-shared-save]"', '"[data-list-add]"']], 'the same door is still there'],
   ['form-link-area', 'list-door.spec.ts', '10\\. the sign-in form.*390x631',

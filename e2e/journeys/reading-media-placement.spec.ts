@@ -515,12 +515,19 @@ for (const [label, delay] of [['400ms', 400], ['2.6s, past the ceiling', 2600]] 
       requestAnimationFrame(tick)
     })
     const j = journey(page)
-    let held = 0
+    let held = 0, passed = 0
     await j.boot('/Positions/Mount/Top', { beforeNavigate: async () => {
-      await page.route('**/static/neural/content/*.json', async route => { held++; await new Promise(r => setTimeout(r, delay)); await route.continue() })
+      await page.route('**/static/neural/content/*.json', async route => {
+        held++
+        // The ceiling counts from the card's first layout (`_filmHold`). The opening asks for this file long before that (v1.422.0): counted
+        // from the request, 2.6 s were over inside the ceiling on a slow machine, and the film was rightly in place with the question.
+        if (delay > 800) await page.waitForFunction(() => (window as any).__neural?._filmHold, undefined, { timeout: 30_000 }).catch(() => {})
+        await new Promise(r => setTimeout(r, delay)); await route.continue(); passed++
+      })
     } })
     await expect(page.locator(READY)).toBeVisible()
-    await page.waitForTimeout(delay + 1500)
+    await expect.poll(() => held > 0 && passed === held, { message: 'premise: the content chunk was held and let through', timeout: 40_000 }).toBe(true)
+    await page.waitForTimeout(1500)
     const T = await page.evaluate(() => { const w = window as any, card = w.__neural._landEl
       return w.__lateFilm.filter((x: any) => x.card === card).map((x: any) => ({ answer: x.answer, film: x.film })) })
     expect(held, 'premise: the content chunk was held').toBeGreaterThan(0)
