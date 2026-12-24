@@ -73,6 +73,8 @@ export const controls = [
   // prescript.js: the rule kept without data-variant, the picture hung from the middle, no reduced motion, no spa-preserve; each red in "the outline".)
   ['open-late-choices-push', 'opening-once.spec.ts', "a submission's own page, phone READ: choices that come while the article is being read",
     [['this._reader&&(this._reader.late=1),', '']], 'READ: px down and across'],
+  ['open-late-choices-one-column', 'opening-once.spec.ts', "a submission's own page, computer READ: choices that come while the article is being read",
+    [['this.evened?-l:0', '0']], 'READ: px down and across', null, 'reader.js'],
   ['outline-not-handed-on', 'opening-once.spec.ts', 'the outline, the front page, phone',
     [[',m<1&&!this._reducedMotion()){t.lineCap', ',!1){t.lineCap']], 'as bright'],
   ['outline-covered-by-the-app', 'opening-once.spec.ts', 'the outline, the front page, phone',
