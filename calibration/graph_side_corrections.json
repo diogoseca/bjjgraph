@@ -1,0 +1,5250 @@
+{
+ "version": "1.429.0",
+ "status": "The corrected sides: ships only with the owner's approval of them.",
+ "reason": "An outcome's own sentence says who holds the position afterwards, and 17 outcomes of listings dealt with their own table named the other seat; 5 moves start from the other seat of their position, so the hands of both seats change. No probability of an outcome moves. This file is a LATER APPROVAL over the older ones: scripts/_restructure_supersession.py reads it last, so that a historical apply path skips these hands and moves instead of restoring the wrong seat, and refuses any drift from `after`.",
+ "listings": [
+  {
+   "seat": "Inside Ashi-Garami/Top",
+   "transition": "Outside Ashi Entry",
+   "result": "success",
+   "from": "Outside Ashi-Garami/Top",
+   "to": "Outside Ashi-Garami/Bottom"
+  },
+  {
+   "seat": "Back Control/Top",
+   "transition": "Body Triangle Lock",
+   "result": "counter",
+   "from": "Half Guard/Bottom",
+   "to": "Half Guard/Top"
+  },
+  {
+   "seat": "Seat Belt Control Back/Top",
+   "transition": "Gift Wrap",
+   "result": "counter",
+   "from": "Half Guard/Bottom",
+   "to": "Half Guard/Top"
+  },
+  {
+   "seat": "Body Lock/Top",
+   "transition": "Body Lock Pass",
+   "result": "counter",
+   "from": "Half Guard/Bottom",
+   "to": "Half Guard/Top"
+  },
+  {
+   "seat": "Butterfly Guard/Top",
+   "transition": "Body Lock Pass",
+   "result": "counter",
+   "from": "Half Guard/Bottom",
+   "to": "Half Guard/Top"
+  },
+  {
+   "seat": "Crab Ride/Top",
+   "transition": "Truck Entry",
+   "result": "counter",
+   "from": "Turtle/Bottom",
+   "to": "Turtle/Top"
+  },
+  {
+   "seat": "De La Riva Guard/Top",
+   "transition": "Body Lock Pass",
+   "result": "counter",
+   "from": "Half Guard/Bottom",
+   "to": "Half Guard/Top"
+  },
+  {
+   "seat": "De La Riva Guard/Top",
+   "transition": "Over-Under Pass",
+   "result": "counter",
+   "from": "Half Guard/Bottom",
+   "to": "Half Guard/Top"
+  },
+  {
+   "seat": "Reverse De La Riva Guard/Top",
+   "transition": "Body Lock Pass",
+   "result": "counter",
+   "from": "Half Guard/Bottom",
+   "to": "Half Guard/Top"
+  },
+  {
+   "seat": "Double Unders/Top",
+   "transition": "Body Lock Pass",
+   "result": "counter",
+   "from": "Half Guard/Bottom",
+   "to": "Half Guard/Top"
+  },
+  {
+   "seat": "Headquarters Position/Top",
+   "transition": "Body Lock Pass",
+   "result": "counter",
+   "from": "Half Guard/Bottom",
+   "to": "Half Guard/Top"
+  },
+  {
+   "seat": "Headquarters Position/Top",
+   "transition": "Over-Under Pass",
+   "result": "counter",
+   "from": "Half Guard/Bottom",
+   "to": "Half Guard/Top"
+  },
+  {
+   "seat": "Inside Sankaku/Top",
+   "transition": "Outside Ashi Entry",
+   "result": "success",
+   "from": "Outside Ashi-Garami/Top",
+   "to": "Outside Ashi-Garami/Bottom"
+  },
+  {
+   "seat": "Leg Entanglement/Top",
+   "transition": "Outside Ashi Entry",
+   "result": "success",
+   "from": "Outside Ashi-Garami/Top",
+   "to": "Outside Ashi-Garami/Bottom"
+  },
+  {
+   "seat": "High Mount/Top",
+   "transition": "Triangle from Mount",
+   "result": "counter",
+   "from": "Closed Guard/Bottom",
+   "to": "Closed Guard/Top"
+  },
+  {
+   "seat": "S Mount/Top",
+   "transition": "Triangle from Mount",
+   "result": "counter",
+   "from": "Closed Guard/Bottom",
+   "to": "Closed Guard/Top"
+  },
+  {
+   "seat": "Open Guard/Top",
+   "transition": "Body Lock Pass",
+   "result": "counter",
+   "from": "Half Guard/Bottom",
+   "to": "Half Guard/Top"
+  }
+ ],
+ "hands": {
+  "Ashi Garami/Bottom": {
+   "path": "content/Positions/Ashi Garami.json",
+   "before": [
+    {
+     "transition": "Inside Ashi Entry",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": 19
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 51,
+      "nogi": 57
+     },
+     "outcomes": [
+      {
+       "to": "Inside Ashi-Garami/Top",
+       "probability": {
+        "gi": 57,
+        "nogi": 57
+       },
+       "result": "success"
+      },
+      {
+       "to": "Ashi Garami/Bottom",
+       "probability": {
+        "gi": 25,
+        "nogi": 25
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Open Guard/Bottom",
+       "probability": {
+        "gi": 8,
+        "nogi": 8
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Ashi Garami/Top",
+       "probability": {
+        "gi": 10,
+        "nogi": 10
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Heel Hook from Ashi Garami",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 19
+     }
+    },
+    {
+     "transition": "Straight Ankle Lock Entry",
+     "attempt_probability": {
+      "gi": 23,
+      "nogi": 14
+     }
+    },
+    {
+     "transition": "50-50 Entry",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": 9
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 47,
+      "nogi": 44
+     },
+     "outcomes": [
+      {
+       "to": "50-50 Guard/Top",
+       "probability": {
+        "gi": 44,
+        "nogi": 44
+       },
+       "result": "success"
+      },
+      {
+       "to": "Ashi Garami/Bottom",
+       "probability": {
+        "gi": 30,
+        "nogi": 30
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Open Guard/Bottom",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Side Control/Bottom",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Kneebar Setup",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Single Leg X Transition",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Ashi Garami Maintenance",
+     "attempt_probability": {
+      "gi": 14,
+      "nogi": 13
+     }
+    },
+    {
+     "transition": "Heel Strip from Ashi Garami",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Standing Up from Ashi Garami",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Aoki Lock from Ashi Garami",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Ashi Garami to Toe Hold Control",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Aoki Lock",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 3
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Inside Ashi Entry",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 20
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 51,
+      "nogi": 57
+     },
+     "outcomes": [
+      {
+       "to": "Inside Ashi-Garami/Top",
+       "probability": {
+        "gi": 57,
+        "nogi": 57
+       },
+       "result": "success"
+      },
+      {
+       "to": "Ashi Garami/Bottom",
+       "probability": {
+        "gi": 25,
+        "nogi": 25
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Open Guard/Bottom",
+       "probability": {
+        "gi": 8,
+        "nogi": 8
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Ashi Garami/Top",
+       "probability": {
+        "gi": 10,
+        "nogi": 10
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Heel Hook from Ashi Garami",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 20
+     }
+    },
+    {
+     "transition": "Straight Ankle Lock Entry",
+     "attempt_probability": {
+      "gi": 24,
+      "nogi": 14
+     }
+    },
+    {
+     "transition": "50-50 Entry",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 9
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 47,
+      "nogi": 44
+     },
+     "outcomes": [
+      {
+       "to": "50-50 Guard/Top",
+       "probability": {
+        "gi": 44,
+        "nogi": 44
+       },
+       "result": "success"
+      },
+      {
+       "to": "Ashi Garami/Bottom",
+       "probability": {
+        "gi": 30,
+        "nogi": 30
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Open Guard/Bottom",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Side Control/Bottom",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Kneebar Setup",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Single Leg X Transition",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Ashi Garami Maintenance",
+     "attempt_probability": {
+      "gi": 14,
+      "nogi": 13
+     }
+    },
+    {
+     "transition": "Standing Up from Ashi Garami",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Aoki Lock from Ashi Garami",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Ashi Garami to Toe Hold Control",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Aoki Lock",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 3
+     }
+    }
+   ],
+   "source": "a move that starts from the other seat"
+  },
+  "Inside Ashi-Garami/Top": {
+   "path": "content/Positions/Ashi Garami/Inside Ashi-Garami.json",
+   "before": [
+    {
+     "transition": "Heel Hook from Inside Ashi-Garami",
+     "attempt_probability": {
+      "gi": 0,
+      "nogi": 23
+     }
+    },
+    {
+     "transition": "Toe Hold from Inside Ashi-Garami",
+     "attempt_probability": {
+      "gi": 18,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Inside Ashi-Garami to Honey Hole",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Back Take from Ashi",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Inside Ashi-Garami to Cross Ashi",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Outside Ashi Entry",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 7
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 53,
+      "nogi": 59
+     },
+     "outcomes": [
+      {
+       "to": "Outside Ashi-Garami/Top",
+       "probability": {
+        "gi": 59,
+        "nogi": 59
+       },
+       "result": "success"
+      },
+      {
+       "to": "Inside Ashi-Garami/Top",
+       "probability": {
+        "gi": 29,
+        "nogi": 29
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 12,
+        "nogi": 12
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Saddle Entry from Top",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Backside 50-50 Entry from Ashi",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Inside Ashi to Outside Ashi",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Inside Ashi-Garami to Ushiro Ashi",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Kneebar from Inside Ashi-Garami",
+     "attempt_probability": {
+      "gi": 14,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Achilles Lock from Inside Ashi-Garami",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 6
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Heel Hook from Inside Ashi-Garami",
+     "attempt_probability": {
+      "gi": 0,
+      "nogi": 23
+     }
+    },
+    {
+     "transition": "Toe Hold from Inside Ashi-Garami",
+     "attempt_probability": {
+      "gi": 18,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Inside Ashi-Garami to Honey Hole",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Back Take from Ashi",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Inside Ashi-Garami to Cross Ashi",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Outside Ashi Entry",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 7
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 53,
+      "nogi": 59
+     },
+     "outcomes": [
+      {
+       "to": "Outside Ashi-Garami/Bottom",
+       "probability": {
+        "gi": 59,
+        "nogi": 59
+       },
+       "result": "success"
+      },
+      {
+       "to": "Inside Ashi-Garami/Top",
+       "probability": {
+        "gi": 29,
+        "nogi": 29
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 12,
+        "nogi": 12
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Saddle Entry from Top",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Backside 50-50 Entry from Ashi",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Inside Ashi to Outside Ashi",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Inside Ashi-Garami to Ushiro Ashi",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Kneebar from Inside Ashi-Garami",
+     "attempt_probability": {
+      "gi": 14,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Achilles Lock from Inside Ashi-Garami",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 6
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Back Control/Top": {
+   "path": "content/Positions/Back Control.json",
+   "before": [
+    {
+     "transition": "Rear Naked Choke from Back Control",
+     "attempt_probability": {
+      "gi": 20,
+      "nogi": 26
+     }
+    },
+    {
+     "transition": "Back Control Maintenance",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Bow and Arrow Choke from Back Control",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": null
+     }
+    },
+    {
+     "transition": "Gift Wrap from Back",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Armbar from Back Transition",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Body Triangle Lock",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 7
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 54,
+      "nogi": 54
+     },
+     "outcomes": [
+      {
+       "to": "Body Triangle/Top",
+       "probability": {
+        "gi": 54,
+        "nogi": 54
+       },
+       "result": "success"
+      },
+      {
+       "to": "Back Control/Top",
+       "probability": {
+        "gi": 33,
+        "nogi": 33
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Back Control to Crucifix",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Short Choke Attack",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Armbar on Free Arm",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Rear Naked Choke Setup",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Kimura from Back",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 1
+     }
+    },
+    {
+     "transition": "Triangle from Back",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Standing Back Control Entry",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 1
+     }
+    },
+    {
+     "transition": "Mat Return to Back Mount",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Back Control to Seat Belt Control Back",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Gift Wrap Control",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Back Control to Cross Body Ride",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 1
+     }
+    },
+    {
+     "transition": "Back Control to Reverse Half Guard",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 1
+     }
+    },
+    {
+     "transition": "Restore Back Control",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Armbar from Back",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Armbar from Back with Legs",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 1
+     }
+    },
+    {
+     "transition": "Rear Triangle Choke from Back Control",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Short Choke from Back Control",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Suloev Stretch from Half Guard",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 3
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Rear Naked Choke from Back Control",
+     "attempt_probability": {
+      "gi": 20,
+      "nogi": 26
+     }
+    },
+    {
+     "transition": "Back Control Maintenance",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Bow and Arrow Choke from Back Control",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": null
+     }
+    },
+    {
+     "transition": "Gift Wrap from Back",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Armbar from Back Transition",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Body Triangle Lock",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 7
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 54,
+      "nogi": 54
+     },
+     "outcomes": [
+      {
+       "to": "Body Triangle/Top",
+       "probability": {
+        "gi": 54,
+        "nogi": 54
+       },
+       "result": "success"
+      },
+      {
+       "to": "Back Control/Top",
+       "probability": {
+        "gi": 33,
+        "nogi": 33
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Back Control to Crucifix",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Short Choke Attack",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Armbar on Free Arm",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Rear Naked Choke Setup",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Kimura from Back",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 1
+     }
+    },
+    {
+     "transition": "Triangle from Back",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Standing Back Control Entry",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 1
+     }
+    },
+    {
+     "transition": "Mat Return to Back Mount",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Back Control to Seat Belt Control Back",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Gift Wrap Control",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Back Control to Cross Body Ride",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 1
+     }
+    },
+    {
+     "transition": "Back Control to Reverse Half Guard",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 1
+     }
+    },
+    {
+     "transition": "Restore Back Control",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Armbar from Back",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Armbar from Back with Legs",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 1
+     }
+    },
+    {
+     "transition": "Rear Triangle Choke from Back Control",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Short Choke from Back Control",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Suloev Stretch from Half Guard",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 3
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Seat Belt Control Back/Top": {
+   "path": "content/Positions/Back Control/Seat Belt Control Back.json",
+   "before": [
+    {
+     "transition": "Rear Naked Choke from Seat Belt Control Back",
+     "attempt_probability": {
+      "gi": 22,
+      "nogi": 32
+     }
+    },
+    {
+     "transition": "Armbar from Back Transition",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Bow and Arrow Choke from Seat Belt Control Back",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": null
+     }
+    },
+    {
+     "transition": "Back Control to Crucifix",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Short Choke from Seat Belt Control Back",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Back Control Maintenance",
+     "attempt_probability": {
+      "gi": 18,
+      "nogi": 18
+     },
+     "deal_here": true
+    },
+    {
+     "transition": "Body Triangle Lock",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Kimura from Back",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Triangle from Back",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Gift Wrap",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 47,
+      "nogi": 42
+     },
+     "outcomes": [
+      {
+       "to": "Gift Wrap/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "success"
+      },
+      {
+       "to": "Seat Belt Control Back/Top",
+       "probability": {
+        "gi": 43,
+        "nogi": 43
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 15,
+        "nogi": 15
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Seat Belt to Body Triangle",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Seat Belt to Full Back Control",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 6
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Rear Naked Choke from Seat Belt Control Back",
+     "attempt_probability": {
+      "gi": 22,
+      "nogi": 32
+     }
+    },
+    {
+     "transition": "Armbar from Back Transition",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Bow and Arrow Choke from Seat Belt Control Back",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": null
+     }
+    },
+    {
+     "transition": "Back Control to Crucifix",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Short Choke from Seat Belt Control Back",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Back Control Maintenance",
+     "attempt_probability": {
+      "gi": 18,
+      "nogi": 18
+     },
+     "deal_here": true
+    },
+    {
+     "transition": "Body Triangle Lock",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Kimura from Back",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Triangle from Back",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Gift Wrap",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 47,
+      "nogi": 42
+     },
+     "outcomes": [
+      {
+       "to": "Gift Wrap/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "success"
+      },
+      {
+       "to": "Seat Belt Control Back/Top",
+       "probability": {
+        "gi": 43,
+        "nogi": 43
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 15,
+        "nogi": 15
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Seat Belt to Body Triangle",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Seat Belt to Full Back Control",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 6
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Body Lock/Top": {
+   "path": "content/Positions/Body Lock.json",
+   "before": [
+    {
+     "transition": "Snap Down to Front Headlock",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Tani Otoshi",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Kosoto Gake",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 13
+     }
+    },
+    {
+     "transition": "Mat Return to Back Mount",
+     "attempt_probability": {
+      "gi": 14,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Harai Goshi",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 21,
+      "nogi": 17
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 45,
+      "nogi": 47
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 47,
+        "nogi": 47
+       },
+       "result": "success"
+      },
+      {
+       "to": "Body Lock/Top",
+       "probability": {
+        "gi": 23,
+        "nogi": 23
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 14,
+        "nogi": 14
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 16,
+        "nogi": 16
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Double Leg Finish",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Body Lock Takedown",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 17
+     }
+    },
+    {
+     "transition": "Body Lock to Standing",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 7
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Snap Down to Front Headlock",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Tani Otoshi",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Kosoto Gake",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 13
+     }
+    },
+    {
+     "transition": "Mat Return to Back Mount",
+     "attempt_probability": {
+      "gi": 14,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Harai Goshi",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 21,
+      "nogi": 17
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 45,
+      "nogi": 47
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 47,
+        "nogi": 47
+       },
+       "result": "success"
+      },
+      {
+       "to": "Body Lock/Top",
+       "probability": {
+        "gi": 23,
+        "nogi": 23
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 14,
+        "nogi": 14
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 16,
+        "nogi": 16
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Double Leg Finish",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Body Lock Takedown",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 17
+     }
+    },
+    {
+     "transition": "Body Lock to Standing",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 7
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Butterfly Guard/Top": {
+   "path": "content/Positions/Butterfly Guard.json",
+   "before": [
+    {
+     "transition": "Knee Slice Pass",
+     "attempt_probability": {
+      "gi": 14,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Double Under Pass",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Butterfly Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Long Step Pass",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Over-Under Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Toreando Pass",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Butterfly Smash",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 16
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 38,
+      "nogi": 43
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 43,
+        "nogi": 43
+       },
+       "result": "success"
+      },
+      {
+       "to": "Butterfly Guard/Top",
+       "probability": {
+        "gi": 23,
+        "nogi": 23
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Leg Drag Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "X Pass",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 8
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 40,
+      "nogi": 40
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 40,
+        "nogi": 40
+       },
+       "result": "success"
+      },
+      {
+       "to": "Butterfly Guard/Top",
+       "probability": {
+        "gi": 33,
+        "nogi": 33
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 12,
+        "nogi": 12
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 15,
+        "nogi": 15
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Butterfly Guard to Butterfly Half Guard",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Butterfly Guard to Half Butterfly",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Knee Slice Pass",
+     "attempt_probability": {
+      "gi": 14,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Double Under Pass",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Butterfly Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Long Step Pass",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Over-Under Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Toreando Pass",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Butterfly Smash",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 16
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 38,
+      "nogi": 43
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 43,
+        "nogi": 43
+       },
+       "result": "success"
+      },
+      {
+       "to": "Butterfly Guard/Top",
+       "probability": {
+        "gi": 23,
+        "nogi": 23
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Leg Drag Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "X Pass",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 8
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 40,
+      "nogi": 40
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 40,
+        "nogi": 40
+       },
+       "result": "success"
+      },
+      {
+       "to": "Butterfly Guard/Top",
+       "probability": {
+        "gi": 33,
+        "nogi": 33
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 12,
+        "nogi": 12
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 15,
+        "nogi": 15
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Butterfly Guard to Butterfly Half Guard",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Butterfly Guard to Half Butterfly",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 4
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Crab Ride/Top": {
+   "path": "content/Positions/Crab Ride.json",
+   "before": [
+    {
+     "transition": "Crab Ride to Back",
+     "attempt_probability": {
+      "gi": 30,
+      "nogi": 27
+     }
+    },
+    {
+     "transition": "Darce from Turtle",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Anaconda from Turtle",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Guillotine from Turtle",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Truck Entry",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 16
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 49,
+      "nogi": 54
+     },
+     "outcomes": [
+      {
+       "to": "Truck/Top",
+       "probability": {
+        "gi": 54,
+        "nogi": 54
+       },
+       "result": "success"
+      },
+      {
+       "to": "Crab Ride/Top",
+       "probability": {
+        "gi": 39,
+        "nogi": 39
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Turtle/Bottom",
+       "probability": {
+        "gi": 7,
+        "nogi": 7
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Crucifix from Turtle",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 9
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 36,
+      "nogi": 33
+     },
+     "outcomes": [
+      {
+       "to": "Crucifix/Top",
+       "probability": {
+        "gi": 33,
+        "nogi": 33
+       },
+       "result": "success"
+      },
+      {
+       "to": "Crab Ride/Top",
+       "probability": {
+        "gi": 52,
+        "nogi": 52
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Crab Ride/Bottom",
+       "probability": {
+        "gi": 15,
+        "nogi": 15
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Back Control to Cross Body Ride",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Turtle to Rodeo Ride",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Rolling Back Take",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Kimura from Crab Ride",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Crab Ride to Back",
+     "attempt_probability": {
+      "gi": 30,
+      "nogi": 27
+     }
+    },
+    {
+     "transition": "Darce from Turtle",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Anaconda from Turtle",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Guillotine from Turtle",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Truck Entry",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 16
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 49,
+      "nogi": 54
+     },
+     "outcomes": [
+      {
+       "to": "Truck/Top",
+       "probability": {
+        "gi": 54,
+        "nogi": 54
+       },
+       "result": "success"
+      },
+      {
+       "to": "Crab Ride/Top",
+       "probability": {
+        "gi": 39,
+        "nogi": 39
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Turtle/Top",
+       "probability": {
+        "gi": 7,
+        "nogi": 7
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Crucifix from Turtle",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 9
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 36,
+      "nogi": 33
+     },
+     "outcomes": [
+      {
+       "to": "Crucifix/Top",
+       "probability": {
+        "gi": 33,
+        "nogi": 33
+       },
+       "result": "success"
+      },
+      {
+       "to": "Crab Ride/Top",
+       "probability": {
+        "gi": 52,
+        "nogi": 52
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Crab Ride/Bottom",
+       "probability": {
+        "gi": 15,
+        "nogi": 15
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Back Control to Cross Body Ride",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Turtle to Rodeo Ride",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Rolling Back Take",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Kimura from Crab Ride",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "De La Riva Guard/Top": {
+   "path": "content/Positions/De La Riva Guard.json",
+   "before": [
+    {
+     "transition": "Toreando Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Knee Slice Pass",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "X Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 41,
+      "nogi": 42
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "success"
+      },
+      {
+       "to": "De La Riva Guard/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 16,
+        "nogi": 16
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Leg Drag Pass",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Long Step Pass",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 6
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 42,
+      "nogi": 42
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "success"
+      },
+      {
+       "to": "De La Riva Guard/Top",
+       "probability": {
+        "gi": 36,
+        "nogi": 36
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 22,
+        "nogi": 22
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Smash Pass",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 4
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 49,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "De La Riva Guard/Top",
+       "probability": {
+        "gi": 21,
+        "nogi": 21
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 11,
+        "nogi": 11
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 19,
+        "nogi": 19
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Back Step Pass",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 12
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 34,
+      "nogi": 39
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 39,
+        "nogi": 39
+       },
+       "result": "success"
+      },
+      {
+       "to": "De La Riva Guard/Top",
+       "probability": {
+        "gi": 31,
+        "nogi": 31
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Stack Pass",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Toreando Pass from De La Riva",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Backstep from De La Riva",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Knee Slice from DLR",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Leg Drag from DLR",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Over-Under Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 6
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 44,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "De La Riva Guard/Top",
+       "probability": {
+        "gi": 21,
+        "nogi": 21
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 10,
+        "nogi": 10
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 20,
+        "nogi": 20
+       },
+       "result": "counter"
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "transition": "Toreando Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Knee Slice Pass",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "X Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 41,
+      "nogi": 42
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "success"
+      },
+      {
+       "to": "De La Riva Guard/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 16,
+        "nogi": 16
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Leg Drag Pass",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Long Step Pass",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 6
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 42,
+      "nogi": 42
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "success"
+      },
+      {
+       "to": "De La Riva Guard/Top",
+       "probability": {
+        "gi": 36,
+        "nogi": 36
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 22,
+        "nogi": 22
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Smash Pass",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 4
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 49,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "De La Riva Guard/Top",
+       "probability": {
+        "gi": 21,
+        "nogi": 21
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 11,
+        "nogi": 11
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 19,
+        "nogi": 19
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Back Step Pass",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 12
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 34,
+      "nogi": 39
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 39,
+        "nogi": 39
+       },
+       "result": "success"
+      },
+      {
+       "to": "De La Riva Guard/Top",
+       "probability": {
+        "gi": 31,
+        "nogi": 31
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Stack Pass",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Toreando Pass from De La Riva",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Backstep from De La Riva",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Knee Slice from DLR",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Leg Drag from DLR",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Over-Under Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 6
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 44,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "De La Riva Guard/Top",
+       "probability": {
+        "gi": 21,
+        "nogi": 21
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 10,
+        "nogi": 10
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 20,
+        "nogi": 20
+       },
+       "result": "counter"
+      }
+     ]
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Reverse De La Riva Guard/Top": {
+   "path": "content/Positions/De La Riva Guard/Reverse De La Riva Guard.json",
+   "before": [
+    {
+     "transition": "RDLR Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Leg Drag Pass",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Knee Slice Pass",
+     "attempt_probability": {
+      "gi": 19,
+      "nogi": 16
+     }
+    },
+    {
+     "transition": "Smash Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Toreando Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Long Step Pass",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 14
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 36,
+      "nogi": 40
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 40,
+        "nogi": 40
+       },
+       "result": "success"
+      },
+      {
+       "to": "Reverse De La Riva Guard/Top",
+       "probability": {
+        "gi": 31,
+        "nogi": 31
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 12,
+        "nogi": 12
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Headquarters Pass",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Back Step Pass",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "RDLR Backstep Counter",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 10
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "RDLR Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Leg Drag Pass",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Knee Slice Pass",
+     "attempt_probability": {
+      "gi": 19,
+      "nogi": 16
+     }
+    },
+    {
+     "transition": "Smash Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Toreando Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Long Step Pass",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 14
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 36,
+      "nogi": 40
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 40,
+        "nogi": 40
+       },
+       "result": "success"
+      },
+      {
+       "to": "Reverse De La Riva Guard/Top",
+       "probability": {
+        "gi": 31,
+        "nogi": 31
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 12,
+        "nogi": 12
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Headquarters Pass",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Back Step Pass",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "RDLR Backstep Counter",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 10
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Double Unders/Top": {
+   "path": "content/Positions/Double Unders.json",
+   "before": [
+    {
+     "transition": "Double Under Pass",
+     "attempt_probability": {
+      "gi": 28,
+      "nogi": 28
+     }
+    },
+    {
+     "transition": "Leg Weave Pass",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Over-Under Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 13
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 48,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "Double Unders/Top",
+       "probability": {
+        "gi": 23,
+        "nogi": 23
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 18,
+        "nogi": 18
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 10,
+        "nogi": 10
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Knee Slice Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Smash Pass",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Stack Pass from Double Unders",
+     "attempt_probability": {
+      "gi": 18,
+      "nogi": 17
+     }
+    },
+    {
+     "transition": "Toss Pass from Double Unders",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 4
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Double Under Pass",
+     "attempt_probability": {
+      "gi": 28,
+      "nogi": 28
+     }
+    },
+    {
+     "transition": "Leg Weave Pass",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Over-Under Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 13
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 48,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "Double Unders/Top",
+       "probability": {
+        "gi": 23,
+        "nogi": 23
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 18,
+        "nogi": 18
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 10,
+        "nogi": 10
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Knee Slice Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Smash Pass",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Stack Pass from Double Unders",
+     "attempt_probability": {
+      "gi": 18,
+      "nogi": 17
+     }
+    },
+    {
+     "transition": "Toss Pass from Double Unders",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 4
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Headquarters Position/Top": {
+   "path": "content/Positions/Headquarters Position.json",
+   "before": [
+    {
+     "transition": "Knee Cut from Headquarters",
+     "attempt_probability": {
+      "gi": 24,
+      "nogi": 18
+     }
+    },
+    {
+     "transition": "Toreando from Headquarters",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Leg Drag from Headquarters",
+     "attempt_probability": {
+      "gi": 14,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Back Step Pass",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 9
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 30,
+      "nogi": 30
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 30,
+        "nogi": 30
+       },
+       "result": "success"
+      },
+      {
+       "to": "Headquarters Position/Top",
+       "probability": {
+        "gi": 50,
+        "nogi": 50
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 20,
+        "nogi": 20
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 10
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 43,
+      "nogi": 46
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 46,
+        "nogi": 46
+       },
+       "result": "success"
+      },
+      {
+       "to": "Headquarters Position/Top",
+       "probability": {
+        "gi": 23,
+        "nogi": 23
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 14,
+        "nogi": 14
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Headquarters Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Saddle Entry from Top",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Long Step Pass",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 42,
+      "nogi": 42
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "success"
+      },
+      {
+       "to": "Headquarters Position/Top",
+       "probability": {
+        "gi": 36,
+        "nogi": 36
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 22,
+        "nogi": 22
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Over-Under Pass",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 44,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "Headquarters Position/Top",
+       "probability": {
+        "gi": 31,
+        "nogi": 31
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 20,
+        "nogi": 20
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "X Pass",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 41,
+      "nogi": 42
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "success"
+      },
+      {
+       "to": "Headquarters Position/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 16,
+        "nogi": 16
+       },
+       "result": "counter"
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "transition": "Knee Cut from Headquarters",
+     "attempt_probability": {
+      "gi": 24,
+      "nogi": 18
+     }
+    },
+    {
+     "transition": "Toreando from Headquarters",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Leg Drag from Headquarters",
+     "attempt_probability": {
+      "gi": 14,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Back Step Pass",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 9
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 30,
+      "nogi": 30
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 30,
+        "nogi": 30
+       },
+       "result": "success"
+      },
+      {
+       "to": "Headquarters Position/Top",
+       "probability": {
+        "gi": 50,
+        "nogi": 50
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 20,
+        "nogi": 20
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 10
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 43,
+      "nogi": 46
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 46,
+        "nogi": 46
+       },
+       "result": "success"
+      },
+      {
+       "to": "Headquarters Position/Top",
+       "probability": {
+        "gi": 23,
+        "nogi": 23
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 14,
+        "nogi": 14
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Headquarters Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Saddle Entry from Top",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Long Step Pass",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 42,
+      "nogi": 42
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "success"
+      },
+      {
+       "to": "Headquarters Position/Top",
+       "probability": {
+        "gi": 36,
+        "nogi": 36
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 22,
+        "nogi": 22
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Over-Under Pass",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 44,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "Headquarters Position/Top",
+       "probability": {
+        "gi": 31,
+        "nogi": 31
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 20,
+        "nogi": 20
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "X Pass",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 41,
+      "nogi": 42
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "success"
+      },
+      {
+       "to": "Headquarters Position/Top",
+       "probability": {
+        "gi": 42,
+        "nogi": 42
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 16,
+        "nogi": 16
+       },
+       "result": "counter"
+      }
+     ]
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Inside Sankaku/Top": {
+   "path": "content/Positions/Inside Sankaku.json",
+   "before": [
+    {
+     "transition": "Inside Sankaku Heel Hook",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 34
+     }
+    },
+    {
+     "transition": "Heel Hook from Inside Sankaku",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Inside Sankaku to Saddle",
+     "attempt_probability": {
+      "gi": 17,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Toe Hold from Inside Sankaku",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Outside Ashi Entry",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 52,
+      "nogi": 58
+     },
+     "outcomes": [
+      {
+       "to": "Outside Ashi-Garami/Top",
+       "probability": {
+        "gi": 58,
+        "nogi": 58
+       },
+       "result": "success"
+      },
+      {
+       "to": "Inside Sankaku/Top",
+       "probability": {
+        "gi": 29,
+        "nogi": 29
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Saddle Entry from Top",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Kneebar from Inside Sankaku",
+     "attempt_probability": {
+      "gi": 17,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Calf Slicer from Inside Sankaku",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Rolling Back Take",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 7
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 33,
+      "nogi": 32
+     },
+     "outcomes": [
+      {
+       "to": "Back Control/Top",
+       "probability": {
+        "gi": 32,
+        "nogi": 32
+       },
+       "result": "success"
+      },
+      {
+       "to": "Inside Sankaku/Top",
+       "probability": {
+        "gi": 51,
+        "nogi": 51
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Inside Ashi-Garami to Honey Hole",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 7
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Inside Sankaku Heel Hook",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 34
+     }
+    },
+    {
+     "transition": "Heel Hook from Inside Sankaku",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Inside Sankaku to Saddle",
+     "attempt_probability": {
+      "gi": 17,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Toe Hold from Inside Sankaku",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Outside Ashi Entry",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 5
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 52,
+      "nogi": 58
+     },
+     "outcomes": [
+      {
+       "to": "Outside Ashi-Garami/Bottom",
+       "probability": {
+        "gi": 58,
+        "nogi": 58
+       },
+       "result": "success"
+      },
+      {
+       "to": "Inside Sankaku/Top",
+       "probability": {
+        "gi": 29,
+        "nogi": 29
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Saddle Entry from Top",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Kneebar from Inside Sankaku",
+     "attempt_probability": {
+      "gi": 17,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Calf Slicer from Inside Sankaku",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Rolling Back Take",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 7
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 33,
+      "nogi": 32
+     },
+     "outcomes": [
+      {
+       "to": "Back Control/Top",
+       "probability": {
+        "gi": 32,
+        "nogi": 32
+       },
+       "result": "success"
+      },
+      {
+       "to": "Inside Sankaku/Top",
+       "probability": {
+        "gi": 51,
+        "nogi": 51
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Inside Ashi-Garami to Honey Hole",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 7
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Leg Entanglement/Top": {
+   "path": "content/Positions/Leg Entanglement.json",
+   "before": [
+    {
+     "transition": "Kneebar from Leg Entanglement",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Outside Heel Hook from Leg Entanglement",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 17
+     }
+    },
+    {
+     "transition": "Ankle Lock Finish",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Outside Ashi Entry",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 11
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 50,
+      "nogi": 58
+     },
+     "outcomes": [
+      {
+       "to": "Outside Ashi-Garami/Top",
+       "probability": {
+        "gi": 58,
+        "nogi": 58
+       },
+       "result": "success"
+      },
+      {
+       "to": "Leg Entanglement/Top",
+       "probability": {
+        "gi": 29,
+        "nogi": 29
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Toe Hold from Leg Entanglement",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Saddle Entry from Top",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Back Take from Ashi",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Ashi Entry from Leg Entanglement",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Leg Extraction Pass",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Guard Pass from Leg Entanglement",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Inside Heel Hook from Ushiro",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Kneebar from Ushiro",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 4
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Kneebar from Leg Entanglement",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Outside Heel Hook from Leg Entanglement",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 17
+     }
+    },
+    {
+     "transition": "Ankle Lock Finish",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Outside Ashi Entry",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 11
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 50,
+      "nogi": 58
+     },
+     "outcomes": [
+      {
+       "to": "Outside Ashi-Garami/Bottom",
+       "probability": {
+        "gi": 58,
+        "nogi": 58
+       },
+       "result": "success"
+      },
+      {
+       "to": "Leg Entanglement/Top",
+       "probability": {
+        "gi": 29,
+        "nogi": 29
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 13,
+        "nogi": 13
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Toe Hold from Leg Entanglement",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Saddle Entry from Top",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Back Take from Ashi",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Ashi Entry from Leg Entanglement",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Leg Extraction Pass",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Guard Pass from Leg Entanglement",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "Inside Heel Hook from Ushiro",
+     "attempt_probability": {
+      "gi": 1,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Kneebar from Ushiro",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 4
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "High Mount/Top": {
+   "path": "content/Positions/Mount/High Mount.json",
+   "before": [
+    {
+     "transition": "Mount to Armbar",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 13
+     }
+    },
+    {
+     "transition": "Cross Collar Choke from High Mount",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": null
+     }
+    },
+    {
+     "transition": "Americana from High Mount",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Triangle from Mount",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 6
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 54,
+      "nogi": 51
+     },
+     "outcomes": [
+      {
+       "to": "Mounted Triangle/Top",
+       "probability": {
+        "gi": 51,
+        "nogi": 51
+       },
+       "result": "success"
+      },
+      {
+       "to": "High Mount/Top",
+       "probability": {
+        "gi": 32,
+        "nogi": 32
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Closed Guard/Bottom",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Kimura from High Mount",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Arm Triangle from High Mount",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Gift Wrap Transition",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "S-Mount Transition",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Mounted Triangle",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Mounted Crucifix Entry",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "High Mount to S Mount",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Armbar from High Mount",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 13
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Mount to Armbar",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 13
+     }
+    },
+    {
+     "transition": "Cross Collar Choke from High Mount",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": null
+     }
+    },
+    {
+     "transition": "Americana from High Mount",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "Triangle from Mount",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 6
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 54,
+      "nogi": 51
+     },
+     "outcomes": [
+      {
+       "to": "Mounted Triangle/Top",
+       "probability": {
+        "gi": 51,
+        "nogi": 51
+       },
+       "result": "success"
+      },
+      {
+       "to": "High Mount/Top",
+       "probability": {
+        "gi": 32,
+        "nogi": 32
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Closed Guard/Top",
+       "probability": {
+        "gi": 17,
+        "nogi": 17
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Kimura from High Mount",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Arm Triangle from High Mount",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Gift Wrap Transition",
+     "attempt_probability": {
+      "gi": 9,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "S-Mount Transition",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Mounted Triangle",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Mounted Crucifix Entry",
+     "attempt_probability": {
+      "gi": 3,
+      "nogi": 4
+     }
+    },
+    {
+     "transition": "High Mount to S Mount",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 9
+     }
+    },
+    {
+     "transition": "Armbar from High Mount",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 13
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "S Mount/Top": {
+   "path": "content/Positions/Mount/S Mount.json",
+   "before": [
+    {
+     "transition": "Mount to Armbar",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Triangle from Mount",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 8
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 52,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Mounted Triangle/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "S Mount/Top",
+       "probability": {
+        "gi": 28,
+        "nogi": 28
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 12,
+        "nogi": 12
+       },
+       "result": "counter"
+      },
+      {
+       "to": "Closed Guard/Bottom",
+       "probability": {
+        "gi": 11,
+        "nogi": 11
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Americana from S Mount",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Kimura from S Mount",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Mounted Crucifix Entry",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Gift Wrap to Back",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "S Mount Armbar Setup",
+     "attempt_probability": {
+      "gi": 22,
+      "nogi": 21
+     }
+    },
+    {
+     "transition": "S Mount to Mounted Triangle",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Armbar from S Mount",
+     "attempt_probability": {
+      "gi": 20,
+      "nogi": 20
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Mount to Armbar",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 15
+     }
+    },
+    {
+     "transition": "Triangle from Mount",
+     "attempt_probability": {
+      "gi": 8,
+      "nogi": 8
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 52,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Mounted Triangle/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "S Mount/Top",
+       "probability": {
+        "gi": 28,
+        "nogi": 28
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 12,
+        "nogi": 12
+       },
+       "result": "counter"
+      },
+      {
+       "to": "Closed Guard/Top",
+       "probability": {
+        "gi": 11,
+        "nogi": 11
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Americana from S Mount",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Kimura from S Mount",
+     "attempt_probability": {
+      "gi": 5,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Mounted Crucifix Entry",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Gift Wrap to Back",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "S Mount Armbar Setup",
+     "attempt_probability": {
+      "gi": 22,
+      "nogi": 21
+     }
+    },
+    {
+     "transition": "S Mount to Mounted Triangle",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Armbar from S Mount",
+     "attempt_probability": {
+      "gi": 20,
+      "nogi": 20
+     }
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Open Guard/Top": {
+   "path": "content/Positions/Open Guard.json",
+   "before": [
+    {
+     "transition": "Toreando Pass",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Knee Slice Pass",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": 16
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 53,
+      "nogi": 50
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 50,
+        "nogi": 50
+       },
+       "result": "success"
+      },
+      {
+       "to": "Open Guard/Top",
+       "probability": {
+        "gi": 21,
+        "nogi": 21
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 10,
+        "nogi": 10
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 19,
+        "nogi": 19
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Counter Sweep",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Leg Drag Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Stack Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Long Step Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "X Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Smash Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Double Under Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Pressure Pass",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 7
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 41,
+      "nogi": 39
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 39,
+        "nogi": 39
+       },
+       "result": "success"
+      },
+      {
+       "to": "Open Guard/Top",
+       "probability": {
+        "gi": 32,
+        "nogi": 32
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 14,
+        "nogi": 14
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Open Guard/Bottom",
+       "probability": {
+        "gi": 15,
+        "nogi": 15
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Float Passing",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Open Guard to Double Unders",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 7
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 40,
+      "nogi": 44
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 44,
+        "nogi": 44
+       },
+       "result": "success"
+      },
+      {
+       "to": "Open Guard/Top",
+       "probability": {
+        "gi": 30,
+        "nogi": 30
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 26,
+        "nogi": 26
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Over-Under Pass",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 8
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 44,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "Open Guard/Top",
+       "probability": {
+        "gi": 21,
+        "nogi": 21
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Open Guard/Bottom",
+       "probability": {
+        "gi": 20,
+        "nogi": 20
+       },
+       "result": "counter"
+      },
+      {
+       "to": "Closed Guard/Top",
+       "probability": {
+        "gi": 10,
+        "nogi": 10
+       },
+       "result": "failure"
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "transition": "Toreando Pass",
+     "attempt_probability": {
+      "gi": 16,
+      "nogi": 12
+     }
+    },
+    {
+     "transition": "Knee Slice Pass",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": 16
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 53,
+      "nogi": 50
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 50,
+        "nogi": 50
+       },
+       "result": "success"
+      },
+      {
+       "to": "Open Guard/Top",
+       "probability": {
+        "gi": 21,
+        "nogi": 21
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 10,
+        "nogi": 10
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Bottom",
+       "probability": {
+        "gi": 19,
+        "nogi": 19
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Counter Sweep",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Leg Drag Pass",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Stack Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 5
+     }
+    },
+    {
+     "transition": "Long Step Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 8
+     }
+    },
+    {
+     "transition": "X Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Smash Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 6
+     }
+    },
+    {
+     "transition": "Double Under Pass",
+     "attempt_probability": {
+      "gi": 6,
+      "nogi": 3
+     }
+    },
+    {
+     "transition": "Pressure Pass",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 7
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 41,
+      "nogi": 39
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 39,
+        "nogi": 39
+       },
+       "result": "success"
+      },
+      {
+       "to": "Open Guard/Top",
+       "probability": {
+        "gi": 32,
+        "nogi": 32
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 14,
+        "nogi": 14
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Open Guard/Bottom",
+       "probability": {
+        "gi": 15,
+        "nogi": 15
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Float Passing",
+     "attempt_probability": {
+      "gi": 4,
+      "nogi": 7
+     }
+    },
+    {
+     "transition": "Open Guard to Double Unders",
+     "attempt_probability": {
+      "gi": 2,
+      "nogi": 2
+     }
+    },
+    {
+     "transition": "Body Lock Pass",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 7
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 40,
+      "nogi": 44
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 44,
+        "nogi": 44
+       },
+       "result": "success"
+      },
+      {
+       "to": "Open Guard/Top",
+       "probability": {
+        "gi": 30,
+        "nogi": 30
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Half Guard/Top",
+       "probability": {
+        "gi": 26,
+        "nogi": 26
+       },
+       "result": "counter"
+      }
+     ]
+    },
+    {
+     "transition": "Over-Under Pass",
+     "attempt_probability": {
+      "gi": 7,
+      "nogi": 8
+     },
+     "deal_here": true,
+     "success_rate": {
+      "gi": 44,
+      "nogi": 49
+     },
+     "outcomes": [
+      {
+       "to": "Side Control/Top",
+       "probability": {
+        "gi": 49,
+        "nogi": 49
+       },
+       "result": "success"
+      },
+      {
+       "to": "Open Guard/Top",
+       "probability": {
+        "gi": 21,
+        "nogi": 21
+       },
+       "result": "failure"
+      },
+      {
+       "to": "Open Guard/Bottom",
+       "probability": {
+        "gi": 20,
+        "nogi": 20
+       },
+       "result": "counter"
+      },
+      {
+       "to": "Closed Guard/Top",
+       "probability": {
+        "gi": 10,
+        "nogi": 10
+       },
+       "result": "failure"
+      }
+     ]
+    }
+   ],
+   "source": "the seat of an outcome"
+  },
+  "Straight Ankle Lock Control/Bottom": {
+   "path": "content/Positions/Straight Ankle Lock Control.json",
+   "before": [
+    {
+     "transition": "Inside Ashi Entry",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": 20
+     }
+    },
+    {
+     "transition": "X-Guard to Ashi Garami",
+     "attempt_probability": {
+      "gi": 14,
+      "nogi": 13
+     }
+    },
+    {
+     "transition": "Single Leg X Entry",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 14
+     }
+    },
+    {
+     "transition": "Ankle Pick Sweep",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Straight Footlock",
+     "attempt_probability": {
+      "gi": 23,
+      "nogi": 19
+     }
+    },
+    {
+     "transition": "Ankle Lock Escape to Standing",
+     "attempt_probability": {
+      "gi": 11,
+      "nogi": 10
+     }
+    },
+    {
+     "transition": "Kneebar from Straight Ankle Lock Control",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 13
+     }
+    }
+   ],
+   "after": [
+    {
+     "transition": "Inside Ashi Entry",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": 20
+     }
+    },
+    {
+     "transition": "X-Guard to Ashi Garami",
+     "attempt_probability": {
+      "gi": 15,
+      "nogi": 13
+     }
+    },
+    {
+     "transition": "Single Leg X Entry",
+     "attempt_probability": {
+      "gi": 13,
+      "nogi": 13
+     }
+    },
+    {
+     "transition": "Ankle Pick Sweep",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 11
+     }
+    },
+    {
+     "transition": "Straight Footlock",
+     "attempt_probability": {
+      "gi": 23,
+      "nogi": 19
+     }
+    },
+    {
+     "transition": "Kneebar from Straight Ankle Lock Control",
+     "attempt_probability": {
+      "gi": 12,
+      "nogi": 13
+     }
+    },
+    {
+     "transition": "Straight Ankle Lock from Straight Ankle Lock Control",
+     "attempt_probability": {
+      "gi": 10,
+      "nogi": 11
+     }
+    }
+   ],
+   "source": "a move that starts from the other seat"
+  }
+ },
+ "techniques": {
+  "content/Transitions/Back Take from Bottom.json": {
+   "name": "Back Take from Bottom",
+   "before": {
+    "from_position": "Hindulotine/Bottom",
+    "success_rate": {
+     "gi": 35,
+     "nogi": 35
+    },
+    "outcomes": [
+     {
+      "result": "success",
+      "to": "Back Control/Top",
+      "probability": {
+       "gi": 35,
+       "nogi": 35
+      }
+     },
+     {
+      "result": "failure",
+      "to": "Hindulotine/Bottom",
+      "probability": {
+       "gi": 45,
+       "nogi": 45
+      }
+     },
+     {
+      "result": "counter",
+      "to": "Closed Guard/Bottom",
+      "probability": {
+       "gi": 20,
+       "nogi": 20
+      }
+     }
+    ]
+   },
+   "after": {
+    "from_position": "Hindulotine/Bottom",
+    "success_rate": {
+     "gi": 35,
+     "nogi": 35
+    },
+    "outcomes": [
+     {
+      "result": "success",
+      "to": "Back Control/Top",
+      "probability": {
+       "gi": 35,
+       "nogi": 35
+      }
+     },
+     {
+      "result": "failure",
+      "to": "Hindulotine/Bottom",
+      "probability": {
+       "gi": 45,
+       "nogi": 45
+      }
+     },
+     {
+      "result": "counter",
+      "to": "Closed Guard/Top",
+      "probability": {
+       "gi": 20,
+       "nogi": 20
+      }
+     }
+    ]
+   }
+  }
+ }
+}

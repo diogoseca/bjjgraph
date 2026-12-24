@@ -95,6 +95,19 @@ def expectations(root=ROOT):
         assert key not in current and len(matches) == 1 and matches[0].get("deal_here"), key
         current[key] = table(key, move, listing, matches[0])
     assert len(later["rows"]) == 52 and len(current) == 142, "only batch 2's approved rows"
+    # The corrected sides (v1.429.0): the same tables, with the other seat in the outcome each row names, and nothing else.
+    sides = json.loads((root / "calibration/graph_side_corrections.json").read_text())
+    for hand, row in sides["hands"].items():
+        assert approval.hand(row["path"], hand.rsplit("/", 1)[1].lower()), f"no approved replacement: {hand}"
+    seat = lambda to: "/".join(slugify(s) for s in to.split("/"))
+    for row in sides["listings"]:
+        key = f"{row['transition']}@{seat(row['seat'])}"
+        was = current[key]
+        hit = [o for o in was["result"]["outcomes"] if (o["to"], o["result"]) == (seat(row["from"]), row["result"])]
+        assert len(hit) == 1 and row["from"].rsplit("/", 1)[0] == row["to"].rsplit("/", 1)[0], key
+        current[key] = {**was, "result": {**was["result"], "outcomes": [
+            {**o, "to": seat(row["to"])} if o is hit[0] else o for o in was["result"]["outcomes"]]}}
+    assert len(sides["listings"]) == 17 and len(current) == 142, "only the corrected seats"
     return {"tables": list(current.values()), "retired": retired,
             "surviving": surviving, "added": len(ADDED) + len(later["rows"])}
 
