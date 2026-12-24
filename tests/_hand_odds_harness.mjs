@@ -240,7 +240,7 @@ function compare(a, own, threats, caught, s, r, t, say) {
     if (x.followUp || y.works != null) { t.entries++; w.works = Math.max(w.works, x.followUp && y.works != null ? far(x.followUp.chance, y.works) : 1); }
     const loss = y.loss - x.outcomes.loss;
     w.lossAbove = Math.max(w.lossAbove, loss); w.lossBelow = Math.max(w.lossBelow, -loss); if (a._beltTest) w.lossBelowBelt = Math.max(w.lossBelowBelt, -loss);
-    if (percent(x.outcomes.loss, x.outcomeBounds?.loss) !== percent(y.loss)) t.differ.lossPrinted++;
+    if (percent(x.outcomes.loss, x.outcomeBounds?.loss) !== percent(y.loss)) { t.differ.lossPrinted++; example("loss", ...say, x.outcomes.loss, y.loss, x.outcomeBounds?.loss); }
     const print = (win, bounds, p, landed, missed, works) => [percent(win, bounds), percent(p), landed == null ? "" : landed === 1 ? "you win" : landed === 0 ? "nothing" : percent(landed),
       missed == null ? "" : missed === 0 ? "nothing" : percent(missed), works == null ? "" : percent(works)].join(" ");
     const theirs = print(x.outcomes.win, x.outcomeBounds?.win ?? x.winBounds, x.split.lands, x.split.winIfLands, x.split.winIfMisses, x.followUp?.chance);

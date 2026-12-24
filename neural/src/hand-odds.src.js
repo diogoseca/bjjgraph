@@ -352,7 +352,7 @@ const NG_ODDS_BREATH = 6, NG_ODDS_HURRY = 14;
  *   want(later)         see to it that a sum for that landing is on its way · finish(later): the same in one go, then `ready` (tests)
  *   busy()              a sum is on its way (the plan's own sums wait for it, `ngGameplanStudyLiveBusy`)
  *   lost()              there will be no numbers: "broken", or "graph" when the graph file is not the build's; else ""
- *   hand(own, threats)  { cards: Map of the options to what their cards show, best, order, danger }, or null
+ *   hand(own, threats, table)  `table`: your cards as they lie, once the hand is on the table. { cards: Map of the options to what their cards show, best, order, danger }, or null
  */
 export function ngHandOdds(app, K, ways, graph, done) {
   let nodes, frame, board, stamp, sharp, age, steps, read, timer, dirty, broken;
@@ -397,10 +397,12 @@ export function ngHandOdds(app, K, ways, graph, done) {
       if (steps) breathe(); else done();
     });
   };
-  const holds = later => !steps && fits() && read.covers(age, later);
+  // A look that finds the sum still true answers the question a change had raised: what is read off it now is not on its way to change.
+  const holds = later => { if (steps || !fits()) return false; dirty = false; return read.covers(age, later); };
   const want = later => { if (!(steps ? fits() : holds(later))) begin(later); };
   const pct = v => app.choicePercent(ngOddsWhole(v));
-  // Endpoints have places of their own: <1% stands above 0%, >99% below 100%. Cards that print the same keep their dealt order.
+  // Endpoints have places of their own: <1% stands above 0%, >99% below 100%. Cards that print the same keep the
+  // places they have on the table, or their dealt order while the hand is not laid down yet: a sort that only swaps equals is none.
   const bin = v => v > 0 && v < .005 ? .5 : v < 1 && v >= .995 ? 99.5 : Math.round(v * 100);
   const ranked = (list, of, up) => list.map((o, i) => [up * bin(of[i].win), i, o]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(r => r[2]);
   const end = c => ["you get submitted " + pct(c.loss), "nobody taps " + pct(1 - c.win - c.loss)];
@@ -433,13 +435,14 @@ export function ngHandOdds(app, K, ways, graph, done) {
     finish(later) { safely(() => { for (let i = 0; i < 2 && !holds(later); i++) { want(later); while (steps) work(1e9); } }); return ready(later); },
     busy: () => !!(steps || dirty),
     lost,
-    hand: (own, threats) => safely(() => {
+    hand: (own, threats, table) => safely(() => {
       if (!own.length || !file() || !holds(0)) return null;
       const r = read(own, threats, age), best = pick(own, r.own), cards = new Map();
       own.forEach((o, i) => { const c = r.own[i]; cards.set(o, { win: c.win, value: pct(c.win), works: c.works, tooltip: words(o, c), suggested: o === best }); });
       r.threats.forEach((c, i) => cards.set(threats[i], { win: c.win, value: pct(c.win),
         tooltip: "If they try this, you win " + pct(c.win) + " (" + end(c).join(", ") + "), with your best play from there." }));
-      return { cards, best: cards.get(best), order: ranked(own, r.own, -1), danger: r.threats.length ? ranked(threats, r.threats, 1) : threats };
+      const lie = table?.length === own.length && table.every(o => cards.has(o)) ? table : own;
+      return { cards, best: cards.get(best), order: ranked(lie, lie.map(o => cards.get(o)), -1), danger: r.threats.length ? ranked(threats, r.threats, 1) : threats };
     }),
   };
 }

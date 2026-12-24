@@ -2,10 +2,11 @@
 // laid down in, and when the sum behind them is still true. The sum itself is judged by the solver in tests/hand_odds.test.mjs; what
 // the player sees is e2e/journeys/hand-sorted.spec.ts.
 //
-// MUTANTS (each one turns the test in brackets red): `ranked` that leaves the dealt order [what a card says] · `bin` that takes 99.6%
-// for 100% [ends] · the graph's hash not looked at [another graph file] · `fits` that ignores the record [an answer] · `fits` that
+// MUTANTS (each one turns the test in brackets red): `ranked` that leaves the dealt order [what a card says] · the table's places not looked at [cards that print the same] · the graph's hash not
+// looked at [another graph file] · `fits` that ignores the record [an answer] · `fits` that
 // restarts at every arrival [arrivals] · `covers` that always says yes [another place] · decks counted for somebody who knows
-// nothing [decks] · a throw let through [broken].
+// nothing [decks] · `holds` that leaves the question open [a deck lands just before] · a throw let through [broken].
+// NOT KILLED HERE: `bin` that takes 99.6% for 100% (no hand of these tests holds both); the solver's order in tests/hand_odds.test.mjs has it.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { appFor, dealt, draws, K, Odds, seatsOf, sit, standAt, step, ways } from "./_hand_odds_harness.mjs";
@@ -44,6 +45,15 @@ test("a move you have played before takes the badge from one with exactly its fi
   const { own, threats } = dealt(a), first = own.indexOf(own.find(o => odds.hand(own, threats).cards.get(o).suggested));
   const twin = { ...own[first], node: { ...own[first].node, o: 987654 } }, hand = [...own, twin], badge = () => { const h = odds.hand(hand, threats); return hand.findIndex(o => h.cards.get(o).suggested); };
   assert.equal(badge(), first); a.flowCounts = () => ({ here: { 987654: [1, 1] } }); assert.equal(badge(), hand.length - 1); a.flowCounts = () => ({});
+});
+
+test("cards that print the same keep the places they have on the table", () => {
+  fresh(place("mount", "top")); const odds = make(); odds.finish(0);
+  const { own, threats } = dealt(a), h = odds.hand(own, threats), bin = o => h.cards.get(o).value, i = h.order.findIndex((o, k) => k && bin(o) === bin(h.order[k - 1]));
+  assert.ok(i > 0, "premise: two cards of this hand print the same"); assert.deepEqual(odds.hand(own, threats, null).order, h.order, "a hand not laid down yet");
+  const lies = [...h.order]; [lies[i - 1], lies[i]] = [lies[i], lies[i - 1]];
+  assert.deepEqual(odds.hand(own, threats, lies).order, lies, "nothing to sort"); assert.deepEqual(odds.hand(own, threats, [...lies].reverse()).order.map(bin), h.order.map(bin), "the figures still decide");
+  assert.deepEqual(odds.hand(own, threats, lies.slice(1)).order, h.order, "another hand's table is not asked");
 });
 
 test("another graph file: no numbers, and nothing to wait for", () => {
@@ -85,6 +95,14 @@ test("decks that come in change nothing for somebody who has not practised", () 
   fresh(place("mount", "top"), { flashcards: { decks } }); const odds = make(); odds.finish(0);
   for (const k in decks) a._ready[k] = true; assert.equal(odds.ready(0), true);
   a.prep = { [a._posKey]: 2 }; odds.finish(0); assert.equal(odds.ready(0), true); a._ready = {}; assert.equal(odds.ready(0), false, "who has practised may be caught without the finish's own deck");
+});
+
+test("a deck lands just before the deal: the hand that is read is current, and is not called out of date", () => {
+  fresh(place("mount", "top")); const odds = make(); odds.finish(0); assert.equal(odds.busy(), false);
+  odds.changed(); assert.equal(odds.busy(), true, "a change asks a question");
+  const { own, threats } = dealt(a); assert.ok(odds.hand(own, threats)); assert.equal(odds.busy(), false, "the read has answered it");
+  a.prep = { [a._posKey]: 12 }; odds.changed(); assert.equal(odds.hand(own, threats), null); assert.equal(odds.busy(), true, "a change that counts stays one");
+  a.prep = {};
 });
 
 test("a study and a bare map have no sum; a broken one says so and lets the game go on", () => {

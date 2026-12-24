@@ -90,16 +90,26 @@ function sorted(f: Frame, what: string) {
   expect(rises(f.risks), `SORTED, ${what}: the opponent's, most dangerous first: ${f.risks}`).toBe(true)
   expect(f.line, `${what}: the line says so`).toBe("Sorted by win chance")
 }
-/** The first card played with a real press, up to the next hand the player can play. */
+/** The first card played with a real press, up to the next hand the player can play. The card lies still first: on a slowed machine the
+ *  article above it can still be laying itself out. */
 async function play(page: Page, touch: boolean) {
   const n = await page.evaluate(() => (window as W).__neural._choiceHandId as string)
-  const at = await page.evaluate(() => {
-    const c = (window as W).__neural.optionsRef.current.querySelector('[data-choice-group="you"] [data-choice-execute]') as HTMLElement
-    c.scrollIntoView({ block: "nearest", inline: "nearest" }); const r = c.getBoundingClientRect()
-    return { x: r.left + r.width / 2, y: r.top + Math.min(20, r.height / 2) }
+  const at = await page.evaluate(async () => {
+    const card = () => (window as W).__neural.optionsRef.current.querySelector('[data-choice-group="you"] [data-choice-execute]') as HTMLElement
+    card().scrollIntoView({ block: "nearest", inline: "nearest" })
+    let was = "", same = 0, x = 0, y = 0
+    for (let i = 0; i < 600 && same < 10; i++) {
+      await new Promise(requestAnimationFrame)
+      const c = card(), b = c.getBoundingClientRect(), now = [b.left, b.top, b.width, b.height].map(Math.round).join()
+      x = b.left + b.width / 2; y = b.top + Math.min(20, b.height / 2)
+      same = now === was && c.contains(document.elementFromPoint(x, y)) ? same + 1 : 0; was = now
+    }
+    return { x, y, same }
   })
+  expect(at.same, "premise: the first card lies still and takes the press").toBe(10)
   if (touch) await page.touchscreen.tap(at.x, at.y); else await page.mouse.click(at.x, at.y)
-  await page.waitForFunction((was) => { const a = (window as W).__neural; return a._choiceHandId !== was && !a._waitingSubmission && a._optList?.length > 0 && !a._execution }, n, { timeout: 90_000 })
+  await expect.poll(() => page.evaluate((was) => { const a = (window as W).__neural; return !!a._execution || a._choiceHandId !== was }, n), { message: "the press plays the card", timeout: 20_000, intervals: [50] }).toBe(true)
+  await expect.poll(() => page.evaluate((was) => { const a = (window as W).__neural; return a._choiceHandId !== was && !a._waitingSubmission && a._optList?.length > 0 && !a._execution }, n), { message: "the next hand comes", timeout: 90_000 }).toBe(true)
 }
 
 for (const s of SIZES) {
@@ -111,10 +121,14 @@ for (const s of SIZES) {
       const asked: string[] = []; page.on("request", (q) => asked.push(new URL(q.url()).pathname))
       await open(page)
       for (let i = 0; i < 3; i++) { await page.waitForTimeout(1500); if (i < 2) await play(page, s.touch) }
-      expect(await beats(page, "hand_odds_late"), "premise: no landing ran out of its wait").toBe(0)
-      const log = await hands(page), seen = still(log, "a roll")
+      const seen = still(await hands(page), "a roll"), late = await beats(page, "hand_odds_late")
       expect(seen.size, "premise: three hands were watched").toBeGreaterThan(2)
-      for (const [hand, frames] of seen) if (frames[0].wins.length > 1) sorted(frames[0], hand)
+      // a crowded machine may run out of the landing's wait: such a hand is announced, and has a dash on every card (LATE). None other has
+      const dashes = [...seen].filter(([, frames]) => frames[0].wins.every((w) => w === "—"))
+      expect(dashes.length, "a hand without numbers is one whose landing ran out of its wait").toBe(late)
+      const full = [...seen].filter(([, frames]) => frames[0].wins.length > 1 && !dashes.some(([, f]) => f === frames))
+      expect(full.length, "premise: two hands and more came with their numbers").toBeGreaterThan(1)
+      for (const [hand, frames] of full) sorted(frames[0], hand)
       expect(asked.filter((p) => p.endsWith("/app/hand-odds.js")).length, "the file is asked for once").toBe(1)
       expect(asked.filter((p) => /\/game-(values|model|worker|study)|\/choice-values|\/neural\/mdp\//.test(p)), "ALONE").toEqual([])
     })

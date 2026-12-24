@@ -18058,7 +18058,7 @@ class Component extends DCLogic {
   }
   /** Reads the dealt hand's numbers, in its dealt order. With none to be had the last ones stay only while new ones are on their way. */
   _readHand() {
-    const odds = this._studyRoll ? null : this._odds, now = odds?.hand([...this._choiceDealt.keys()], this._threatsDealt);
+    const odds = this._studyRoll ? null : this._odds, now = odds?.hand([...this._choiceDealt.keys()], this._threatsDealt, this._optList);
     if (now) this._handOdds = { id: this._choiceHandId, ...now };
     else { odds?.want(0); if (!odds?.busy()) this._handOdds = null; }
     return now;
