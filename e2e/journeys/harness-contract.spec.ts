@@ -121,6 +121,29 @@ test("harness: clickByMouse refuses an unrelated cover and an off-screen centre"
   expect(await hits(page), "neither click was delivered").toEqual([]);
 });
 
+test("harness: a boot does not wait for the file it forbids, and still waits for one that is only late", async ({
+  context,
+}) => {
+  // v1.424.7. boot() gives curriculum.json up to 15 s to land, so that a journey starts with the evidence pass done. Under a `never`
+  // rule it cannot land, and every boot that forbade it stood there for all of them. Counted, not timed: what boot() asks the page to
+  // wait for. MUTANT (dsl.ts, boot() without the look at the rule) → "the file it forbids is not waited for".
+  const waits = async (rule?: { never: true } | { afterMs: number }) => {
+    const page = await context.newPage(), asked: string[] = [];
+    const real = page.waitForFunction.bind(page);
+    page.waitForFunction = ((fn: any, ...rest: any[]) => {
+      asked.push(String(fn));
+      return (real as any)(fn, ...rest);
+    }) as typeof page.waitForFunction;
+    await journey(page).boot("/", rule ? { payloads: { "curriculum.json": rule } } : {});
+    const there = await page.evaluate(() => !!(window as any).__neural.curriculum);
+    await page.close();
+    return { waited: asked.filter((f) => /\.curriculum\b/.test(f)).length, there };
+  };
+  expect(await waits(), "a plain boot waits for it, and has it").toEqual({ waited: 1, there: true });
+  expect(await waits({ afterMs: 1500 }), "a file that is only late is waited for, and is there").toEqual({ waited: 1, there: true });
+  expect(await waits({ never: true }), "the file it forbids is not waited for").toEqual({ waited: 0, there: false });
+});
+
 test("harness: releasePayload lands ONLY the payload it names", async ({
   page,
 }) => {

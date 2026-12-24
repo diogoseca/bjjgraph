@@ -858,6 +858,24 @@ export const controls = [
     [['(s.detail?e:!this._handTakes(s))&&s.stopPropagation()', 's.detail&&e&&s.stopPropagation()']], 'nor does Enter on the card that stands there'],
   ['press-sort-clock-not-started', 'press-after-sort.spec.ts', 'a finger 0.4 s after the sort a tap plays nothing',
     [['!this._handTakes(s))&&s.stopPropagation()},!0),this._drawn(t)}', '!this._handTakes(s))&&s.stopPropagation()},!0)}']], 'the sort began a hold'],
+  // THE WAITS OF v1.424.7: the journeys that no longer stand still for a file they forbid (dsl.ts, boot()), and restart-notice's polls, which
+  // move the game's clock without a pause between two looks. One row for each claim such a wait stands before.
+  ['wait-intro-goes-on-after-esc', 'esc-leaves-roll.spec.ts', '1440x900 Esc at the intro, before the start is picked',
+    [['_bareMap(){this.introDone=!0,', '_bareMap(){']], 'no centre text'],
+  ['wait-intro-goes-on-after-a-press', 'esc-leaves-roll.spec.ts', '390x631 a press on the bare map at the intro, before the start is picked',
+    [['_bareMap(){this.introDone=!0,', '_bareMap(){']], 'no centre text'],
+  ['wait-first-deal-ends-the-session', 'early-presses.spec.ts', 'mouse 1440x900 Master the game opened before the first roll is dealt',
+    [['this._staged!=null||this.startRoll(e,!0)', 'this._staged!=null||this.startRoll(e)']], 'Master the game is still open after the first roll is dealt'],
+  ['wait-unweighted-draw-spends-the-opening', 'coldstart-late-payload.spec.ts', 'a slow link does not latch the newcomer',
+    [['S?"1":"owed"', '"1"']], 'a draw that could not be weighted must not spend the first impression'],
+  ['wait-owed-opening-forgotten', 'coldstart-late-payload.spec.ts', 'the first progress save does not spend',
+    [['this._firstImpressionOwed()||!this._returningVisitor()', '!this._returningVisitor()']], 'the opening they were owed is finally given'],
+  ['wait-restart-never-comes', 'restart-notice.spec.ts', "1440x900 mouse the round's notice is its own",
+    [['this.after(.8,()=>{this.endZoom=!1,this.startRoll()})', 'this.after(.8,()=>{this.endZoom=!1})']], 'the new roll starts'],
+  ['wait-clock-never-given-back', 'restart-notice.spec.ts', "1440x900 mouse, the clock held during the round's end with the drawer open while the verdict is up",
+    [['t?this.pauseTimers():this.resumeTimers(),this.endZoom', 't&&this.pauseTimers(),this.endZoom']], "the round's own restart lands"],
+  ['wait-held-board-stays-away', 'restart-notice.spec.ts', "390x631 touch, the clock held during the round's end the drawer opened while the verdict is up",
+    [['this.endZoom&&this._endBoard(!t))}resetRoll(', '0)}resetRoll(']], 'the article is back'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
