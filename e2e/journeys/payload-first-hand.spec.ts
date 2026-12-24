@@ -396,14 +396,14 @@ test("a newcomer is given the introduction's core and one telling, and nobody el
       const w = window as any; w.__NG_INTRO__ = true; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5], onboarding: [u ?? 0.6] }
       for (const [k, v] of Object.entries(saved || {})) localStorage.setItem(k, v)
     }, seed)
-    await p.goto("/", { waitUntil: "commit" }); await p.locator("[data-tech]").first().waitFor({ state: "attached", timeout: 180_000 }); return [...new Set(got)].sort()
+    await p.goto("/", { waitUntil: "commit" }); await p.locator("[data-tech]").first().waitFor({ state: "attached", timeout: 60_000 }); return [...new Set(got)].sort()
   }
   const sizes = await visit(page, { u: 0.6 }); expect(sizes, "the core and the telling of the group drawn").toEqual(["intro", "intro-film"])
   let gz = 0; for (const f of sizes) { const r = await page.request.get(`/static/neural/app/${f}.js`); gz += gzipSync(await r.body(), { level: 9 }).length }
   console.log(`[first-hand] a newcomer's introduction: ${sizes.join(" + ")} = ${gz} B gzip, besides the figure above`)
   for (const [who, seed, want] of [
     ["the group without a story", { u: 0.1 }, ["intro"]],
-    ["a player", { saved: { "bjj-neural-owner:guest:progress": JSON.stringify({ v: 2 }) } }, []],
+    ["a player", { saved: { "bjj-neural-owner:guest:progress": JSON.stringify({ format: "bjj-progress-owner-v1", owner: { kind: "guest" }, blob: { v: 2, seen: {}, knowledge: { "Mount|Top": { right: 3, seen: 3 } } }, savedAt: 0 }) } }, []],
     ["a device through with it", { saved: { bjj_onboarding: JSON.stringify({ v: 1, g: "film", d: 1 }) } }, []],
   ] as const) {
     const c = await browser.newContext(); try { expect(await visit(await c.newPage(), seed as any), who).toEqual(want) } finally { await c.close() }

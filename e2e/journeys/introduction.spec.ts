@@ -250,7 +250,7 @@ test.describe("on a phone", () => {
     await title(page, TITLES.light[0]); await press(page, GO.light[1]); await title(page, TITLES.light[1]); await press(page, GO.light[2]); await title(page, TITLES.light[2])
     expect(await key(page)).toMatchObject({ g: "light", s: 2, d: 0 })
     const again = async () => { await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1")); await page.reload(); await page.waitForFunction(() => (window as W).__neural?.nodes?.length); await page.evaluate(pump) }
-    await again(); await title(page, TITLES.light[2]); expect(await files(page)).toEqual(["intro", "intro-light"]); expect(await landed(page), "after a reload too the story's place is the first thing that lands").toEqual(ALONE)
+    await again(); await title(page, TITLES.light[2]); expect(await files(page)).toEqual(["intro", "intro-light"]); expect(await landed(page), "after a reload too the story's place is the first thing that lands (the light goes to the question before the words come: the card is the story's own)").toEqual({ ...ALONE, seen: [".ng-landcard"] })
     const told = ["drawn", "step 1", "step 2", "left 3 closed"]; expect(await sent(page), "the page closed in the middle was told").toEqual(told)
     await press(page, ".ngi-skip"); await givenBack(page); expect(await sent(page), "a story is left once").toEqual(told); expect(await key(page)).toMatchObject({ s: 2, d: 1 })
     await again(); await j.advance(6000); await page.waitForTimeout(1500); await expect(page.locator("#ng-intro")).toHaveCount(0); expect(await files(page), "nothing is fetched for it any more").toEqual([])
@@ -327,8 +327,11 @@ test.describe("at a desk", () => {
         const w = window as W, q: any = (w.posthog = []); q.capture = (...a: any[]) => q.push(["capture", ...a]); q.register = () => {}; w.__NG_INTRO__ = true; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5], onboarding: [u] } }, U[g])
       await page.goto(path); await expect.poll(() => sent(page), { timeout: 60_000 }).toEqual(["drawn"]); expect(await key(page)).toMatchObject({ g }); await expect(page.locator("[data-intro-offer]")).toHaveCount(g === "today" ? 0 : 1)
       expect(await page.evaluate(() => (window as W).__neural.isTest()), "premise: not in test mode").toBe(false)
-      await page.waitForFunction(() => { const a = (window as W).__neural; return a._zz != null && a._dueT - performance.now() / 1000 > 3.25 && !(a._choiceMediaQueue || []).length }, null, { timeout: 60_000 })
-      const drawn = () => page.evaluate(() => (window as W).__neural._fr.drawn), was = await drawn(); await page.waitForTimeout(3000); expect(await drawn(), path + ": no frame is drawn in three seconds").toBe(was)
+      // the window opens as map-sleeps' does (`restsFor`): asleep, no wake of its own ahead, and the hand settled: its win chances and films each wake the map as they come
+      await page.waitForFunction(() => { const a = (window as W).__neural; return a._zz != null && a._dueT - performance.now() / 1000 > 3.25 && !/\u2026$/.test(document.querySelector("[data-choice-value-status]")?.textContent || "")
+        && !(a._choiceMediaQueue || []).length && !a._choiceMediaActive && [...document.querySelectorAll<HTMLImageElement>(".ng-choice-media img")].every((i) => i.complete) }, null, { timeout: 60_000 })
+      const fr = () => page.evaluate(() => { const f = (window as W).__neural._fr; return { drawn: f.drawn, woke: { ...f.woke } } }), was = await fr(); await page.waitForTimeout(3000); const is = await fr()
+      expect(is.drawn, `${path}: no frame is drawn in three seconds (woke before: ${JSON.stringify(was.woke)}, after: ${JSON.stringify(is.woke)})`).toBe(was.drawn)
     }
   })
 
