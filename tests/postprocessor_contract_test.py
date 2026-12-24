@@ -692,7 +692,7 @@ class PostprocessorContractTest(unittest.TestCase):
             shell = (public / 'l.html').read_text()
             self.assertIn('<title data-share-title="1">', shell)
             self.assertIn('<svg><title>Search</title></svg>', shell)
-            # title and description twice, the address, and since v1.423.0 the two pictures, which keep the site's own until the Function has one
+            # title and description twice, the address, and since v1.421.0 the two pictures, which keep the site's own until the Function has one
             self.assertEqual(shell.count('data-share-og='), 7)
             for tag in ('property="og:image"', 'name="twitter:image"'):
                 self.assertIn(f'<meta {tag} content="https://bjjgraph.org/static/og-image.png" data-share-og="image"/>', shell)

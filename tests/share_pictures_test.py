@@ -6,7 +6,7 @@ The map is the small fixed one of branding/share-sample.json, through the app's 
 up to 24 moves in heaps, because the sample has too few orbs for one name to take another's.
 
 NOT COVERED: that a picture LOOKS right; that Head.tsx writes the addresses `named` looks for (no build here: a deploy whose
-pages name none places nothing, and goes red by the rule below); the share shell's two marked image tags (build_share_shell.mjs
+pages name none places nothing, and its summary says 0); the share shell's two marked image tags (build_share_shell.mjs
 counts them itself, in every build); every one of the map's own places, which the drawing run lays out and measures each time.
 
 MUTANTS: the list at the foot of this file.
@@ -14,6 +14,7 @@ MUTANTS: the list at the foot of this file.
 import contextlib
 import copy
 import datetime
+import http.client
 import importlib
 import io
 import json
@@ -25,6 +26,7 @@ import shutil
 import struct
 import subprocess
 import sys
+import tarfile
 import tempfile
 import types
 import unittest
@@ -51,6 +53,13 @@ def scene_of(wire):
         Path(tmp, "wire.json").write_text(json.dumps(wire))
         store.record(Path(tmp, "wire.json"), tmp)
         return json.loads(Path(tmp, "scene.json").read_text(encoding="utf-8"))
+
+
+def refused_map():
+    """A map the drawing refuses: the gi-only guard's one move has lost its success rate."""
+    wire = copy.deepcopy(WIRE)
+    next(n for n in wire["nodes"] if n["id"] == "Transitions/Lapel-Clear-from-Demi-Guard")["cal"]["successRateByRuleset"]["gi"] = 0
+    return wire
 
 
 SCENE = scene_of(WIRE)
@@ -296,7 +305,7 @@ class Fetch(unittest.TestCase):
             answer = answers(request.full_url)
             if isinstance(answer, Exception):
                 raise answer
-            return io.BytesIO(answer)
+            return io.BytesIO(answer) if isinstance(answer, bytes) else answer
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(store.urllib.request, "urlopen", opened), mock.patch.object(store.time, "sleep"):
             path = store.fetch(tmp, "o/r", "secret")
             return path and (path.name, path.read_bytes()), asked
@@ -315,6 +324,47 @@ class Fetch(unittest.TestCase):
         self.assertEqual(self.run_with(wrong(404))[0], None)
         for answers in (wrong(500), wrong(403), lambda url: TimeoutError("late"), lambda url: self.release(url, b"ta")):
             self.assertRaises(OSError, self.run_with, answers)
+
+    class Line(io.BytesIO):
+        """A connection: `cut` ends it in the middle, by an exception or by silence with bytes still owed, as http.client does."""
+
+        def __init__(self, data, cut=None):
+            super().__init__(data)
+            self.cut, self.length = cut, 0 if cut is None else 7
+
+        def read1(self, n):
+            part = super().read1(n)
+            if not part and isinstance(self.cut, Exception):
+                raise self.cut
+            return part
+
+    def test_a_connection_cut_in_the_middle_is_tried_again(self):
+        for cut in (http.client.IncompleteRead(b"t", 2), "silence"):
+            lines = [self.Line(b"t", cut), self.Line(b"tar")]
+            got, asked = self.run_with(lambda url: self.release(url) if "api.github.com" in url else lines.pop(0))
+            self.assertEqual((got, len(asked)), (("share-pictures-20261224T020000Z.tar", b"tar"), 3), cut)
+            # cut every time: an OSError with the reason, after three tries
+            with self.assertRaisesRegex(OSError, "IncompleteRead|7 bytes short"):
+                self.run_with(lambda url: self.release(url) if "api.github.com" in url else self.Line(b"tar", cut))
+
+    def test_a_line_that_is_slow_but_never_silent_ends_after_eight_minutes(self):
+        now, opened = [0], []
+
+        class Slow:
+            __enter__ = lambda self: self
+            __exit__ = lambda self, *a: None
+
+            def read1(self, n):
+                now[0] += 50
+                return b"x"
+
+        def answers(url):
+            opened.append(url); now[0] += 20
+            return self.release(url) if "api.github.com" in url else Slow()
+        with mock.patch.object(store.time, "monotonic", lambda: now[0]), self.assertRaisesRegex(OSError, "not whole after 480 s"):
+            self.run_with(answers)
+        self.assertEqual(len(opened), 2, "and no second try")
+        self.assertTrue(480 < now[0] <= 480 + 50, f"given up at {now[0]} s, the question to the API counted in")
 
 
 HEAD = ('<html><head><meta property="og:image" content="{0}"/><meta name="twitter:image" content="{0}"/>'
@@ -379,22 +429,28 @@ class Deploy(unittest.TestCase):
         self.assertIn(self.category("Positions/x"), (self.site / "Positions/Mount.html").read_text())
         self.assertIn("/static/og/transitions.jpg", (self.site / "Transitions/Shrimp-Escape.html").read_text())
 
-    def test_a_picture_of_another_size_is_never_shown(self):
-        placed, refused = deploy.place(self.site, store.Archive(self.archive(self.wanted, picture=jpeg(600, 315))), self.wanted, self.address)
-        self.assertEqual((placed, len(refused), list((self.site / "static/og").iterdir())), ({}, len(self.wanted), []))
+    def test_a_bad_picture_is_refused_for_its_own_place_only(self):
+        one, whole = "Transitions/Shrimp-Escape", {key: jpeg() for key in self.wanted.values()}
+        for k, (bad, why) in enumerate(((jpeg(600, 315), "not 1200x630"), (b"", "no picture"), (b"<html>no</html>", "no picture"), (jpeg()[:6], "no picture"))):
+            self.doCleanups(); self.setUp()
+            path = Path(self.tmp.name, "bad.tar")
+            store.pack(path, "v", self.wanted, {**whole, self.wanted[one]: bad}, None, TODAY)
+            placed, refused = deploy.place(self.site, store.Archive(path), self.wanted, self.address)
+            self.assertEqual(set(self.wanted) - set(placed), {one}, k)
+            self.assertEqual(len(refused), 1); self.assertRegex(refused[0], f"^{one}: .*{why}")
+            self.assertEqual(self.named_on(one), {self.category(one)})
+            self.assertFalse((self.site / f"static/og/{self.address[one]}.jpg").exists())
 
     def test_shared_links_learn_the_top_of_a_position_and_a_technique_by_number(self):
         deploy.share_links(self.site, {"Positions/A": "12-top", "Positions/A/Bottom": "12-bottom", "Transitions/B": "7", "Positions/C/Bottom": "9-bottom"})
         self.assertEqual(json.loads((self.site / "l-manifest.json").read_text(encoding="utf-8")), dict(v=1, names={"1": "é"}, pictures={"12": "12-top", "7": "7"}))
 
-    def test_red_only_when_this_very_version_matches_nothing(self):
-        level = lambda *a: store.outcome(*a)[0]
-        self.assertEqual(level("v", "v", 0, 1564), "red")
-        self.assertEqual(level("old", "v", 0, 1564), "warning")
-        self.assertEqual(store.outcome(None, "v", 0, 1564), ("warning", "no archive in reach"))
-        self.assertEqual(level("v", "v", 1, 1564), "warning")
-        self.assertEqual(level("old", "v", 1563, 1564), "warning")
-        self.assertEqual([level("v", "v", 1564, 1564), level("old", "v", 1564, 1564)], ["ok", "ok"])
+    def test_every_short_count_is_a_warning_that_says_why(self):
+        for found, why in ((("v", "v", 0, 1564), "nothing in it matches: a new layout"), (("old", "v", 0, 1564), "another version (old, this tree is v)"),
+                           ((None, "v", 0, 1564), "no archive in reach"), (("v", "v", 1, 1564), "not caught up"), (("old", "v", 1563, 1564), "another version")):
+            level, reason = store.outcome(*found)
+            self.assertEqual(level, "warning", found); self.assertIn(why, reason)
+        self.assertEqual([store.outcome(*a)[0] for a in (("v", "v", 1564, 1564), ("old", "v", 1564, 1564))], ["ok", "ok"])
 
     def step(self, archive):
         """The step as the deploys run it, on the small site: (exit code, its output, the deploy's summary)."""
@@ -403,32 +459,46 @@ class Deploy(unittest.TestCase):
                            capture_output=True, text=True, env={**os.environ, "GITHUB_STEP_SUMMARY": str(summary)})
         return r.returncode, r.stdout + r.stderr, summary.read_text()
 
-    def test_the_step_itself_counts_warns_and_goes_red(self):
+    def test_the_step_itself_warns_and_never_stops_a_deploy(self):
         with tempfile.TemporaryDirectory() as tmp:
             now = store.version(Path(tmp))
         wanted, total = store.keys(SCENE, now), len(SCENE["places"])
-        # the same version, and nothing under the keys this map asks for
-        code, said, summary = self.step(self.archive({p: k[::-1] for p, k in wanted.items()}, now))
-        self.assertEqual(code, 1, said)
-        self.assertIn("::error", said); self.assertIn(f"**0 of {total} places have their own share picture.**", summary)
-        # an older version, and an archive that is no archive: a warning, and every page as it was
         broken = Path(self.tmp.name, "broken.tar"); broken.write_bytes(b"not a tar")
-        for archive, why in ((self.archive(store.keys(SCENE, "older"), "older"), "another version (older"), (broken, "could not be read")):
+
+        def odd(name, index):
+            path = Path(self.tmp.name, name + ".tar")
+            with tarfile.open(path, "w") as tar:
+                data = json.dumps(index).encode(); info = tarfile.TarInfo("index.json"); info.size = len(data); tar.addfile(info, io.BytesIO(data))
+            return path
+        good = self.archive(wanted, now)
+        for archive, wire, why in (
+                (self.archive({p: k[::-1] for p, k in wanted.items()}, now), WIRE, "a new layout of the map"),
+                (self.archive(store.keys(SCENE, "older"), "older"), WIRE, "another version (older"),
+                (broken, WIRE, "the archive could not be read: "), (odd("list", [1]), WIRE, "the archive could not be read: TypeError"),
+                (odd("null", dict(version=now, pictures=None)), WIRE, "the archive could not be read: TypeError"), (odd("bare", {}), WIRE, "the archive could not be read: KeyError"),
+                (good, refused_map(), "could not be laid out for the pictures: Error: Positions/Demi-Guard: its gi move Transitions/Lapel-Clear-from-Demi-Guard has no success rate")):
+            self.write("static/neural/graph-data.json", json.dumps(wire))
             code, said, summary = self.step(archive)
             self.assertEqual(code, 0, said)
-            self.assertIn("::warning", said); self.assertIn(why, said); self.assertIn(f"**0 of {total} places", summary)
+            self.assertIn("::warning", said); self.assertNotIn("::error", said); self.assertIn(why, said)
+            self.assertTrue(summary.startswith(f"**0 of {total} places have their own share picture**: "), summary); self.assertIn(why, summary)
             self.assertEqual(self.named_on("Positions/Mount"), {self.category("Positions/Mount")})
+            self.assertEqual(json.loads((self.site / "l-manifest.json").read_text())["pictures"], {})
+        # a site without its map is a broken build, not a missing picture
+        self.write("static/neural/graph-data.json", json.dumps(dict(nodes=[], links=[])))
+        self.assertEqual(self.step(good)[0], 1)
         # and what a deploy normally does
-        code, said, summary = self.step(self.archive(wanted, now))
+        self.write("static/neural/graph-data.json", json.dumps(WIRE))
+        code, said, summary = self.step(good)
         self.assertEqual(code, 0, said)
-        self.assertIn(f"**{len(wanted)} of {total} places have their own share picture.**", summary)
+        self.assertTrue(summary.startswith(f"**{len(wanted)} of {total} places have their own share picture**: "), summary)
         self.assertEqual(self.named_on("Positions/Mount"), {f"https://bjjgraph.org/static/og/{self.address['Positions/Mount']}.jpg"})
 
 
 class Drawing(unittest.TestCase):
     """What the drawing run decides (pack_share_pictures.py), with a stand-in for the painter, which needs cairo."""
 
-    def run_it(self, *args, old=None, problems=(), lose=0, fetch=None):
+    def run_it(self, *args, old=None, problems=(), lose=0, fetch=None, empty=False):
         """(what it said or raised, the archives it wrote, the step's outputs, how many places it painted)"""
         painted = []
 
@@ -447,11 +517,11 @@ class Drawing(unittest.TestCase):
             run = importlib.import_module("pack_share_pictures")
         out, outputs, said = self.dir / "out", self.dir / "outputs", io.StringIO()
         shutil.rmtree(out, ignore_errors=True); outputs.write_text("")
-        with mock.patch.multiple(run, Pool=Pool, version=lambda folder: "v", fetch=fetch or (lambda folder: old)), contextlib.redirect_stdout(said), \
+        with mock.patch.multiple(run, Pool=Pool, version=lambda folder: "v", fetch=fetch or (lambda folder: old), keys=(lambda *a: {}) if empty else store.keys), contextlib.redirect_stdout(said), \
                 mock.patch.object(sys, "argv", ["pack", "--out", str(out), *args]), mock.patch.dict(os.environ, GITHUB_OUTPUT=str(outputs)):
             try:
                 run.main()
-            except (SystemExit, OSError) as e:
+            except (SystemExit, OSError, RuntimeError) as e:
                 print(f"raised {e}")
         return said.getvalue(), sorted(out.iterdir()) if out.is_dir() else [], outputs.read_text(), len(painted)
 
@@ -489,6 +559,12 @@ class Drawing(unittest.TestCase):
         self.assertEqual((archives, outputs), ([], "")); self.assertIn(f"pictures of {len(self.wanted)}", said)
         said, archives, outputs, painted = self.run_it(fetch=down)
         self.assertEqual((archives, outputs, painted), ([], "", 0)); self.assertIn("no network", said)
+
+    def test_a_map_it_cannot_read_or_that_holds_no_place_turns_this_run_red(self):
+        for wire, why in ((refused_map(), "Transitions/Lapel-Clear-from-Demi-Guard has no success rate"), (None, "the map holds no place")):
+            (self.dir / "wire.json").write_text(json.dumps(wire or WIRE))
+            said, archives, outputs, painted = self.run_it(empty=wire is None)
+            self.assertEqual((archives, outputs, painted), ([], "", 0)); self.assertIn("raised", said); self.assertIn(why, said)
 
 
 class Workflows(unittest.TestCase):
@@ -540,12 +616,16 @@ class Workflows(unittest.TestCase):
 #     lights nothing. Version: frames or files left out; last digits; no frames accepted.
 #   Archives: the day renewed at every run; 20 days; asked for again keeps its mark; an asked-for one goes for room; the newest unused
 #     go first; the old picture wins over the one just drawn; a list that names what the tar lacks.
-#   Fetch: half an upload; the oldest; the token sent with the file; a short file; any answer, or a dead network, read as an empty store.
-#   Deploy: only the first address; an address in the body; "%" kept; the folder page forgotten; the seats swapped; red for an older
-#     archive, for one match or for none in reach (a wrong reason); never red; any size; a missing page skipped; a place without a number;
-#     a Bottom for a shared link; red that does not stop the deploy; a broken archive that does; no summary.
+#   Fetch: half an upload; the oldest; the token sent with the file; a short file; any answer, or a dead network, read as an empty store;
+#     a cut connection that ends it, or passes for whole; no second try; no limit on the whole; a slow line tried again; the API's own
+#     time not counted in.
+#   Deploy: only the first address; an address in the body; "%" kept; the folder page forgotten; the seats swapped; red again when
+#     nothing matches; an older or no archive without its own reason; any size; a picture of 0 bytes, an odd index or a refused map that
+#     stops the deploy; a bad picture left in the site; a missing page skipped; a place without a number; a Bottom for a shared link;
+#     the shared links not told; no summary, one without the count first or without the reason; no map let through.
 #   Drawing, pack_share_pictures.py: everything drawn each time; nothing missing and still an archive; `--all` ignored; drawn in spite of a
-#     fault; a lost picture let through; the step's output written before the archive is whole.
+#     fault; a lost picture let through; the step's output written before the archive is whole; a map without places let through; a
+#     refused map skipped.
 #   Workflows: the drawing may write; the upload checks us out; one archive kept; runs cancel each other; neural/src starts no run; a
 #     real release; the preview without the step.
 

@@ -2,7 +2,7 @@
 """NOT check_build_fingerprint.py (V's emitted-tree gate): compare the three step lists.
 
 Expand npm aliases/hooks and shell cwd changes, preserving order and duplicates. Compare
-root build with BOTH inline deploy chains; nine explicitly named deploy-only steps are
+root build with BOTH inline deploy chains; ten explicitly named deploy-only steps are
 required, not silently discarded. Unknown shell grammar fails closed. This is a static
 chain contract, not a shell interpreter, an Actions simulator, or proof of emitted bytes.
 
@@ -49,9 +49,12 @@ UniqueLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, uni
 # from either deployment. Adding another exception requires a reason here and a spec.
 DEPLOY_ONLY = {
     ('python3', 'scripts/check_seo_parity.py', '--artifact-only'): 'SEO ratchet against the deployed tree',
-    # PICTURES (v1.423.0): not a check. It copies each place's share picture out of a GitHub release and writes its address into
+    # PICTURES (v1.421.0): not a check. It copies each place's share picture out of a GitHub release and writes its address into
     # the pages; a local or PR build keeps the category pictures and needs no network. Spec: tests/share_pictures_test.py.
     ('python3', 'scripts/place_share_pictures.py'): 'share pictures from the release store',
+    # FILES (v1.421.0): the host's 20,000 files, counted after every step that writes one. Only a deploy holds the share pictures.
+    # Spec: tests/file_count.test.mjs.
+    ('python3', 'scripts/check_file_count.py'): 'number of files the host takes',
     # SITEMAP1 (v1.393.1): the sitemap's <lastmod> dates against the deploy's OWN checkout, whose
     # fresh files are what made every date the deploy time. Spec: tests/sitemap_dates.test.mjs.
     ('python3', 'scripts/check_sitemap_dates.py'): 'sitemap dates against the deploy checkout',
@@ -278,7 +281,7 @@ PYTHON_DISTRIBUTIONS = {
     'networkx': 'networkx', 'node2vec': 'node2vec', 'umap': 'umap-learn',
     'PIL': 'Pillow', 'sklearn': 'scikit-learn', 'pytest': 'pytest', 'cairo': 'pycairo',
 }
-# The same distributions as Ubuntu packages (v1.423.0): pycairo has no Linux wheel, so the drawing run takes all three from apt.
+# The same distributions as Ubuntu packages (v1.421.0): pycairo has no Linux wheel, so the drawing run takes all three from apt.
 # They reach the SYSTEM Python only, so a job that sets up another one gets no credit for them.
 APT_DISTRIBUTIONS = {'python3-cairo': 'pycairo', 'python3-pil': 'Pillow', 'python3-numpy': 'numpy'}
 

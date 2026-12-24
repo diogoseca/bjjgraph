@@ -49,6 +49,8 @@ def main():
         drawn_by = version(folder / "version")
         record(args.wire, folder)
         wanted = keys(json.loads((folder / "scene.json").read_text(encoding="utf-8")), drawn_by)
+        if not wanted:
+            sys.exit("[share-pictures] FAIL: the map holds no place that lights anything, so nothing was looked at")
         if unknown := [p for p in args.places if p not in wanted]:
             parser.error(f"not a place that lights anything: {', '.join(unknown)}")
         path = None if args.places else fetch(folder)

@@ -11,7 +11,7 @@
  * shared URL SERVER-SIDE and never run JavaScript. So "these are the techniques we learned in
  * today's class" can only reach the group-chat preview from the edge. Here we decode the code,
  * look the names up in the emitted ordinal manifest, and write them into og:title /
- * og:description, with the first technique's own share picture (v1.423.0) in og:image.
+ * og:description, with the first technique's own share picture (v1.421.0) in og:image.
  *
  * Two placement facts this file depends on (both verified in this repo, the hard way):
  *   · A `functions/` directory at the REPO ROOT *is* picked up by

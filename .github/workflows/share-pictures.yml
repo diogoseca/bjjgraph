@@ -1,6 +1,6 @@
 name: Share pictures
 
-# DRAWS THE SHARE PICTURE OF EVERY PLACE THAT NEEDS ONE, AND KEEPS THEM IN ONE RELEASE (v1.423.0). A push to dev that touches the
+# DRAWS THE SHARE PICTURE OF EVERY PLACE THAT NEEDS ONE, AND KEEPS THEM IN ONE RELEASE (v1.421.0). A push to dev that touches the
 # map or the drawing runs it. It works out a key for each of the map's places, draws the ones the newest archive does not hold,
 # and uploads a new archive to the release `share-pictures` (a pre-release, so it is never "latest"). Both deploys copy the
 # pictures in from there (scripts/place_share_pictures.py). Most pushes draw nothing and upload nothing.

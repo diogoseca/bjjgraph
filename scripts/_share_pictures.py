@@ -18,6 +18,7 @@ A PICTURE NO LONGER ASKED FOR stays 21 days from the run that first missed it, b
 """
 import datetime
 import hashlib
+import http.client
 import io
 import json
 import os
@@ -39,6 +40,8 @@ DRAWING = ("scripts/_map_recorder.mjs", "scripts/render_share_pictures.mjs", "sc
            "scripts/render_brand_marks.py", "branding/fonts/PlusJakartaSans.woff2", "source/quartz/static/icon-96.png", SAMPLE)
 KEEP_DAYS = 21
 ROOM = 900 * 2 ** 20                                              # a release file may hold 2 GiB; the longest unused go first above this
+# KNOWN: a full set is about 160 MB, so the sixth full redraw within KEEP_DAYS pushes out pictures production may still ask for.
+MOST = 480                                                        # seconds for a whole download; a deploy waits no longer than this
 
 
 def record(wire, out, shots=()):
@@ -74,7 +77,8 @@ def version(folder, root=ROOT):
 
 
 def keys(scene, drawn_by):
-    """{place: key} for every place that lights something; a place that lights nothing has no picture."""
+    """{place: key} for every place that lights something; a place that lights nothing has no picture.
+    KNOWN: a small change of content can move most orbs by a hair and change about 1,000 keys whose pictures look the same (cost: a redraw)."""
     nodes, out = scene["nodes"], {}
     for place, what in scene["places"].items():
         if not what["lit"]:
@@ -89,19 +93,30 @@ def keys(scene, drawn_by):
 
 
 # ── the archive ──────────────────────────────────────────────────────────────────────────
-def ask(url, token=None, tries=3):
-    """The bytes at an address. A 404 is an answer (None); anything else is tried again and then raised."""
+def ask(url, token=None, until=None, tries=3):
+    """The bytes at an address, whole. A 404 is an answer (None); anything else, a connection cut in the middle too, is tried again and
+    then raised as an OSError. Read in parts, so that `until` (on time.monotonic) also ends a line that is slow but never silent."""
+    until = until or time.monotonic() + MOST
     headers = {"User-Agent": "share-pictures", **({"Authorization": f"Bearer {token}"} if token else {})}
     for k in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60) as r:
-                return r.read()
+                parts = []
+                while part := r.read1(1 << 20):
+                    parts.append(part)
+                    if time.monotonic() > until:
+                        raise TimeoutError(f"not whole after {MOST} s")
+                if getattr(r, "length", None):                    # read1 ends quietly where read() would complain
+                    raise OSError(f"cut off, {r.length:,} bytes short")
+                return b"".join(parts)
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
             wrong = e
-        except OSError as e:
+        except (OSError, http.client.HTTPException) as e:         # IncompleteRead is no OSError
             wrong = e
+        if time.monotonic() > until:
+            break
         time.sleep(2 * k)
     raise OSError(f"{url}: {wrong}")
 
@@ -115,12 +130,12 @@ def newest(assets):
 def fetch(folder, repo=None, token=None):
     """The newest archive as a file in `folder`, or None when the release or its archive does not exist yet. A network that
     fails RAISES: the drawing run must not take that for an empty store."""
-    repo = repo or os.environ.get("GITHUB_REPOSITORY") or "diogoseca/bjjgraph"
-    said = ask(f"https://api.github.com/repos/{repo}/releases/tags/{RELEASE}", token or os.environ.get("GH_TOKEN"))
+    repo, until = repo or os.environ.get("GITHUB_REPOSITORY") or "diogoseca/bjjgraph", time.monotonic() + MOST
+    said = ask(f"https://api.github.com/repos/{repo}/releases/tags/{RELEASE}", token or os.environ.get("GH_TOKEN"), until)
     asset = newest(json.loads(said)["assets"]) if said else None
     if not asset:
         return None
-    data = ask(asset["browser_download_url"])                     # a public file: no token goes with it
+    data = ask(asset["browser_download_url"], until=until)        # a public file: no token goes with it
     if data is None or len(data) != asset["size"]:
         raise OSError(f"{asset['name']}: {len(data or b'')} bytes of {asset['size']}")
     path = Path(folder) / asset["name"]
@@ -205,12 +220,13 @@ def named(html, picture):
 
 
 def outcome(archive_version, drawn_by, matched, total):
-    """("ok" | "warning" | "red", why). RED only when the archive was made by this same version of the drawing and still nothing matches:
-    then the join itself is broken. An older or a missing archive is a warning: the pages keep their category's picture."""
+    """("ok" | "warning", why). NEVER RED (v1.421.0): a page with its category's picture is a whole page. An archive of this very version
+    in which nothing matches is what a new layout of the map leaves until the drawing run is done; a broken join looks the same, so the
+    count has to be read before a release."""
     if matched == total:
         return "ok", "every place has its own"
     if archive_version is None:
         return "warning", "no archive in reach"
     if archive_version != drawn_by:
         return "warning", f"the archive was drawn by another version ({archive_version}, this tree is {drawn_by})"
-    return ("warning", "the drawing run has not caught up with this map") if matched else ("red", "the archive is of this very version and nothing in it matches")
+    return "warning", "the drawing run has not caught up with this map" if matched else "the archive is of this very version and nothing in it matches: a new layout of the map, or a broken join"

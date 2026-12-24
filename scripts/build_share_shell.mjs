@@ -129,7 +129,7 @@ const ogRewrites = [
     /<meta name="twitter:description" content="[^"]*"\/>/,
     `<meta name="twitter:description" content="${OG_DESC}" data-share-og="description"/>`,
   ],
-  // the picture (v1.423.0): the Function puts the first technique's own here when this deploy has one; what stands is the site's
+  // the picture (v1.421.0): the Function puts the first technique's own here when this deploy has one; what stands is the site's
   [
     /<meta property="og:image" content="([^"]*)"\/>/,
     `<meta property="og:image" content="$1" data-share-og="image"/>`,

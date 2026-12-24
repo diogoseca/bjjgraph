@@ -8,15 +8,17 @@ and for every key the archive holds it writes the picture to /static/og/<number>
 pages (og:image, twitter:image and the structured data, which Head.tsx wrote with the category's picture). l-manifest.json gets
 the same names, for the preview of a shared link (functions/l). How the store works: scripts/_share_pictures.py.
 
-A PLACE WITHOUT A PICTURE KEEPS ITS CATEGORY'S. The count, "N of 1,564 places have their own picture", goes to the log and to the
-deploy's summary, and is read before a release. Exit 1 only when the archive was made by this very version of the drawing and
-nothing in it matches (`outcome`); everything else is a warning, because a page with its category's picture is a whole page.
+A PLACE WITHOUT A PICTURE KEEPS ITS CATEGORY'S, and that is a whole page. So NOTHING ABOUT THE PICTURES TURNS A DEPLOY RED
+(v1.421.0): no archive, a broken or a slow one, a bad picture in it, a new layout of the map, a map the drawing refuses, each is
+a warning. The drawing run (scripts/pack_share_pictures.py) is the one that goes red. That makes the count the only thing that
+tells, so the deploy's summary starts with it in bold, "N of 1,564 places have their own share picture": read it before a release.
+Exit 1 is left for a build that is broken itself: a site without its map or its l-manifest.json.
 """
 import argparse
 import json
 import os
+import re
 import sys
-import tarfile
 import tempfile
 from pathlib import Path
 
@@ -25,8 +27,15 @@ from _pwa import picture_sizes  # noqa: E402
 from _share_pictures import ROOT, Archive, addresses, fetch, keys, named, outcome, pages, record, version  # noqa: E402
 
 
+def said(e):
+    """What went wrong, in one line: Node's own error line when there is one."""
+    line = re.search(r"^\w*Error: .*", str(e), re.M)
+    return line[0] if line else f"{type(e).__name__}: {' '.join(str(e).split())[:300]}"
+
+
 def place(site, archive, wanted, address):
-    """Write what the archive holds into the site. Returns ({place: name}, [why a place it holds a picture for got none])."""
+    """Write what the archive holds into the site. Returns ({place: name}, [why a place it holds a picture for got none]).
+    KNOWN: once per build. A second run finds no category picture left to replace and counts 0, though every picture is in place."""
     placed, refused = {}, []
     (site / "static/og").mkdir(parents=True, exist_ok=True)
     for one, key in wanted.items():
@@ -42,10 +51,14 @@ def place(site, archive, wanted, address):
             refused.append(f"{one}: {bad[0]} is missing or names no category picture")
             continue
         picture = site / f"static/og/{name}.jpg"
-        picture.write_bytes(archive.read(key))
-        if picture_sizes(picture) != [(1200, 630)]:
-            picture.unlink()
-            refused.append(f"{one}: its picture is not 1200x630")
+        try:
+            picture.write_bytes(archive.read(key))
+            wrong = "" if picture_sizes(picture) == [(1200, 630)] else "not 1200x630"
+        except Exception as e:                                    # any fault of ONE picture is that place's alone, and is named below
+            wrong = f"no picture ({said(e)})"
+        if wrong:
+            picture.unlink(missing_ok=True)
+            refused.append(f"{one}: what the archive holds for it is {wrong}")
             continue
         for f, text in zip(files, texts):
             f.write_text(text, encoding="utf-8")
@@ -67,36 +80,41 @@ def main():
     parser.add_argument("--archive", type=Path, help="a local archive instead of the release's")
     args = parser.parse_args()
     wire = args.site / "static/neural/graph-data.json"
+    address = addresses(json.loads(wire.read_text(encoding="utf-8")))
+    if not address:
+        sys.exit("[share-pictures] the site's map holds no place: nothing was looked at")
+    total, placed, refused = len(address), {}, []
     with tempfile.TemporaryDirectory() as tmp:
-        folder = Path(tmp)
-        record(wire, folder)
-        scene = json.loads((folder / "scene.json").read_text(encoding="utf-8"))
-        if not scene["places"]:
-            sys.exit("[share-pictures] the map holds no place: nothing was looked at")
-        (folder / "version").mkdir()
-        drawn_by, archive, why = version(folder / "version"), None, []
+        folder, archive, failed = Path(tmp), None, "the map could not be laid out for the pictures"
         try:
+            record(wire, folder)
+            scene = json.loads((folder / "scene.json").read_text(encoding="utf-8"))
+            total = len(scene["places"])
+            (folder / "version").mkdir()
+            drawn_by = version(folder / "version")
+            wanted = keys(scene, drawn_by)
+            failed = "the archive could not be read"
             path = args.archive or fetch(folder)
             archive = Archive(path) if path else None
-        except (OSError, ValueError, KeyError, tarfile.TarError) as e:
-            why.append(f"the archive could not be read: {e}")
-        wanted, address = keys(scene, drawn_by), addresses(json.loads(wire.read_text(encoding="utf-8")))
-        placed, refused = place(args.site, archive, wanted, address) if archive else ({}, [])
+        except Exception as e:                                    # whatever it is, it is said below and the pages stay whole
+            level, why = "warning", [f"{failed}: {said(e)}"]
+        else:
+            if archive:
+                placed, refused = place(args.site, archive, wanted, address)
+            level, reason = outcome(archive.version if archive else None, drawn_by, len(placed), total)
+            why = [reason]
         share_links(args.site, placed)
-    total = len(scene["places"])
-    level, reason = outcome(archive.version if archive else None, drawn_by, len(placed), total)
     line = f"{len(placed):,} of {total:,} places have their own share picture"
-    why += [reason, *(f"{len(refused)} were in the archive and could not be used" for _ in refused[:1])]
+    if refused:
+        why.append(f"{len(refused)} were in the archive and could not be used")
     print(f"[share-pictures] {line}: {'; '.join(why)}")
     for r in refused[:10]:
         print(f"  {r}")
     if level != "ok":
-        print(f"::{'error' if level == 'red' else 'warning'} title=Share pictures::{line}: {'; '.join(why)}")
+        print(f"::warning title=Share pictures::{line}: {'; '.join(why)}")
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(summary, "a", encoding="utf-8") as f:
-            f.write(f"**{line}.** {'; '.join(why).capitalize()}. {'' if level == 'ok' else 'The others keep the picture of their category.'}\n\n")
-    if level == "red":
-        sys.exit(1)
+            f.write(f"**{line}**: {'; '.join(why)}. {'' if level == 'ok' else 'The others keep the picture of their category.'}\n\n")
 
 
 if __name__ == "__main__":

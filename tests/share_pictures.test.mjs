@@ -16,7 +16,7 @@ test("share pictures: the layout, the keys, the archive, the deploy step and the
   assert.equal(result.status, 0, output);
   const ran = output.match(/^Ran (\d+) tests? in /m);
   assert.ok(ran, "the Python suite reports how many tests ran");
-  assert.ok(Number(ran[1]) >= 35, `${ran[1]} tests ran, fewer than the 35 it holds: a suite that read nothing is not a pass`);
+  assert.ok(Number(ran[1]) >= 38, `${ran[1]} tests ran, fewer than the 38 it holds: a suite that read nothing is not a pass`);
   assert.doesNotMatch(output, /skipped=/, "no silently skipped fixtures");
   console.log(ran[0]);
 });

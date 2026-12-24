@@ -680,13 +680,17 @@ artifact it intends to publish.
   place whose picture is missing or out of date and uploads one archive to the `share-pictures`
   release; [place_share_pictures.py](../scripts/place_share_pictures.py) copies them into the site in
   both deploys, after the build. A place without one keeps its category's picture, and each deploy's
-  summary says how many places have their own. The keys and the archive are described in
+  summary starts with how many places have their own: nothing about the pictures turns a deploy red,
+  the drawing run is the one that does. The keys and the archive are described in
   [_share_pictures.py](../scripts/_share_pictures.py).
 - [build_share_shell.mjs](../scripts/build_share_shell.mjs) emits the `/l` shell and manifest;
   Cloudflare Pages Functions under `functions/` provide share previews.
 - [regenerate_agent_discovery.py](../scripts/regenerate_agent_discovery.py) runs after the build
   and affiliate stamping. It exports discovery files and Markdown from sitemap-listed,
   indexable built articles, not private account data or the raw source corpus.
+- [check_file_count.py](../scripts/check_file_count.py) counts the site's files in both deploys, after
+  the last step that writes one: the host takes 20,000, and the gate warns from 19,000 and is red
+  from 19,900.
 - [split_sitemap.py](../scripts/split_sitemap.py) runs right after that export and publishes the
   finished `sitemap.xml` a second time, as `sitemap-index.xml` and one file per family.
 
