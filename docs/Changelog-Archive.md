@@ -29314,6 +29314,23 @@ What a player can do with practice still open was measured by pressing every con
 
 **Tests.** `e2e/journeys/practice-card-frame.spec.ts` 5 to 9, and its header's list of what was not covered is one line shorter.
 
+## v1.424.2 — Code nothing runs any more leaves the first download (24 Dec 2026)
+
+1,906 B gzip less in `neural.js` and `neural.css` (279,326 → 277,420). Nothing a player sees or can do changes. Each piece had a name that a search finds, which is why it stayed; each was shown to be unreachable by reading every place that writes the name.
+
+| piece | why nothing could reach it |
+|---|---|
+| 31 of the 36 functions on the `NGLists` global (614 B) | no shipped file reads the global; the browser specs read five of its names. The functions the bundle itself uses stay, without the global |
+| the "White Challenges" card at the bottom left: `renderTutorial`, `renderChallengeCue`, `acknowledgeChallenge`, `tutHidden`, `_tutEl`, `.ng-tut` | the class's `renderTutorial` was the only maker of the card, and a method of the same name in `challenge-feedback.src.js` replaced it as the script loaded (since v1.133.0) with one that only removed the card. The twenty objectives, their evidence and the reward notice are untouched |
+| `edgeMark`, `potColor`, `NG_EDGE_SAT`, `movePotential` | the printed corner number, its colours and the escape tray's old one; the cards print the win chance. `moveEdge`, which ranks the ties, stays |
+| `updateDrillCount` and three refs of the account menu | no element of the template carries the refs, so each write went to nothing |
+| the words beside the capture star (`data-list-label`) | nothing has written the attribute since v1.102.1 |
+| the sound of `hesitated` | the event stopped with the hand's clock (v1.133.0) |
+
+**What the specs read instead.** Four specs and one unit file asked `edgeMark` for the integer; they round `moveEdge` themselves now, the same rounding. One assertion went: that `edgeMark` is null where `moveEdge` is null, because there is no mark left to be null; the line above it (`moveEdge` is null, never 0) stays. The harness no longer hides a card that cannot appear.
+
+**So that it does not come back:** `tests/unused_code.test.mjs` fails on a class method that another file replaces at load, on a ref no element carries, and on a name of `NGLists` no spec reads. A mutant of each turns its own test red, and all three are red on v1.423.0.
+
 ## v1.424.4 — A practice card that has been shown stays (24 Dec 2026)
 
 New cards come by what they add to winning (v1.340.0), and that price is worked out in slices after the page has drawn. Until now the page opened on a card of the order it had without the price, and a moment later the priced order's first card took its place. A new player read a question and it went away, on every first visit.
