@@ -163,8 +163,10 @@ test("a practice open in the drawer: the new roll leaves it on its card, and it 
   const j = journey(page); await j.boot("/"); await j.answerMode("classic"); await seated(page, j, "gi", "Lasso Guard Top"); await openDrawer(page, j)
   await j.clickByMouse('[data-explore-stats] [data-b="due"]', "Master the game")
   const card = page.locator("[data-master-ask] :is([data-mini-deck],[data-cloze])").locator("visible=true").first(); await expect(card, "premise: a practice card is up").toBeVisible({ timeout: 45_000 }); await j.planSettled()
-  const was = await card.innerText(); await leave(page, j); await j.advance(300)
-  await expect(card, "the practice is still open").toBeVisible(); expect(await card.innerText(), "on the same card").toBe(was)
+  const was = await card.innerText(); await page.evaluate(() => { const w = window as any; w.__practice = w.__neural._session }); await leave(page, j); await j.advance(300)
+  // the practice itself, first: the card of one that has ended stays drawn for a moment, and a look at the card alone met it there
+  expect(await page.evaluate(() => { const w = window as any; return !!w.__practice && w.__neural._session === w.__practice }), "the practice is still open").toBe(true)
+  await expect(card, "on the same card").toHaveText(was, { useInnerText: true })
   await page.locator("[data-master-bar] :is([data-mini-reveal],[data-cz-show])").locator("visible=true").first().click()
   await expect(page.locator("[data-master-bar] :is([data-mini-got],[data-cz-hide])").locator("visible=true").first(), "Show shows its answer").toBeVisible()
 })
