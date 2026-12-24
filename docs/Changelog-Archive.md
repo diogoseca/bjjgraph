@@ -29412,3 +29412,15 @@ That sign-in replaces the app's instance, so what was asked must outlive it. A c
 **Not mended here.** While the sign-in of 3 is under way (its code is loaded by the press), Save shows nothing for that moment. A page closed in the instant after the tab has changed over and before the app's graph is in keeps nothing, and leaves no empty list; the link offers the class again. A Save pressed by hand in an account, before that account's lists have come for the first time, can still make a second list of a class it holds from another device.
 
 **Tests.** `tests/master_cloze.test.mjs`, `tests/press_hold.test.mjs`, `tests/list_door.test.mjs` 6 to 14 (two tabs with one storage, each writing 0.4 s after a change, as for a player); `e2e/journeys/card-faults.spec.ts` ("gi changed to no-gi in mid-session"), `e2e/journeys/list-door.spec.ts` 14 and 15. Red on the app before, each at its own claim: the unit cases, the ruleset's journey (the same walk, card for card, and no end card) and 14.
+
+## In no-gi a move lands in the finish it names (24 Dec 2026)
+
+**What came.** In no-gi, whoever landed "Inside Sankaku Heel Hook" stood in the finish "Inside Heel Hook from Inside Sankaku" with no card, and a second later the roll began again somewhere else.
+
+**Why.** What a ruleset has is walked from standing (`frame_reachable`), and the walk followed a move into positions only. Sixteen authored outcomes land in a finish, fifteen finishes in all. Fourteen of them a position lists in no-gi as well, so the walk found them there; this one no position lists, and it was called absent although a move that is dealt ends in it.
+
+**What changed.** The walk follows a landing in a finish that the ruleset gives a share, in the shared table and in a listing's own. The finish is there; it is no card at Inside Sankaku itself, because no table gives it a share there (`absentAt`, named by `listing_absences`): the entry is the way to it. Nothing authored changed, and nothing in gi.
+
+**The gate.** `validate:availability` reads every landing of every move a ruleset reaches, counts them, those in a finish apart, and fails when one leads to a place that ruleset does not have or to a name nothing knows. A synthetic graph holds the walk to it (`selftest_landing_walk`).
+
+**Tests.** `tests/ruleset_availability.test.mjs` (every landing of a move the game deals, on the real app), `tests/listing_absence.test.mjs`, `tests/listing_tables_test.py`, `e2e/journeys/nogi-landing.spec.ts`.
