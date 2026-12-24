@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test"
-import { journey, collectConsoleErrors } from "../dsl"
+import { journey, collectConsoleErrors, handTakes } from "../dsl"
 
 /**
  * THE INTRODUCTION IN THE BROWSER (v1.427.0): neural/src/intro.src.js and its three tellings. What is drawn, kept and counted is
@@ -129,6 +129,7 @@ const files = (page: Page) => page.evaluate(() => performance.getEntriesByType("
 
 /** A finger or a mouse at the middle of what `sel` shows, once it stands still and nothing lies over it. "" is the middle of the screen. */
 async function press(page: Page, sel: string) {
+  if (sel.includes("data-tech")) await handTakes(page)   // a card: not in the half second after the sort (press-after-sort.spec.ts)
   const at = async () => page.evaluate((s) => {
     if (!s) return { x: innerWidth / 2, y: innerHeight / 2, ok: true }
     const e = [...document.querySelectorAll(s)].find((q) => q.getClientRects().length), r = e?.getBoundingClientRect(); if (!e || !r) return null
@@ -202,6 +203,8 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
   await title(page, roll < 0.5 ? /It worked|You won/ : /Not this time|They have you/); await onScreen(page, "after")
   expect(await page.evaluate((sel) => { const a = (window as W).__neural, s = a.submissionNode(a.nodes[a.currentPos]), t = [...document.querySelectorAll(sel)].at(-1)!.textContent; return (!!s && a.playerRole !== s.fromRole) === (t === "They have you") }, TITLE), "that they are caught is said to who is caught, and to nobody else").toBe(true)
   expect(await page.evaluate(() => +getComputedStyle((window as W).__neural.evCenterRef.current).opacity), "the app's own word on the round's end does not lie over the move's name").toBeLessThan(0.05)
+  await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural, l = a._lastPairLabel?.focused ? a._lastPairLabel : a._lastRichLabel?.big ? a._lastRichLabel : null, n = a.nodes[a.currentPos]; return !!l && (l.idx === n.idx || l.idx === n.pi) }), { message: "the place one is in now has its name on the map, whoever has whom" }).toBe(true)
+  if (g === "light") expect(await page.evaluate(() => { const a = (window as W).__neural, l = a._lastPairLabel?.focused ? a._lastPairLabel : a._lastRichLabel, c = document.createElement("canvas").getContext("2d")!; c.font = `700 ${l.namePx}px ${a._displayFam}, sans-serif`; return Math.round(document.querySelector(".ngl-hit")!.getBoundingClientRect().right - a.canvas.getBoundingClientRect().left - l.ox - c.measureText(l.main || l.name).width) }), "the whole name of where you are is in the light").toBeGreaterThanOrEqual(8)
   await press(page, GO[g].after)
   await title(page, T[5]); await onScreen(page, "6"); await watched(page, g, roll < 0.5, from)
   if (g === "map") await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], s = a.W / a.cam.vw, x = (n.x - a.cam.cx) * s + a.W / 2, y = (a._LY(n) - a.cam.cy) * s + a.H / 2, w = document.querySelector("#ng-intro [data-words]:not(.ngi-out) h2")!.getBoundingClientRect(); return x > 0 && x < a.W && y > 0 && y < a.H && !(y > w.top && x > w.left && x < w.right) }), { message: "the player's own place is on the last map" }).toBe(true)
@@ -248,7 +251,7 @@ test.describe("on a phone", () => {
     })
 
   for (const [g, opp] of [["light", "finish"], ["map", "escape"]] as const) test(`${g}: a missed needle is told while it happens`, async ({ page }) => {
-    await arrive(page, "/", g, { roll: 0.995, opp: OPP[opp] }); await play(page, g, { roll: 0.995 })
+    await arrive(page, "/", g, { roll: 0.995, opp: OPP[opp] }); if (g === "light") await page.evaluate(() => { const a = (window as W).__neural, was = a.graphName; a.graphName = function (n: any) { return was.call(a, n) + (n.idx === a.currentPos ? " by its longest name" : "") } }); await play(page, g, { roll: 0.995 })
     expect(await page.evaluate(() => (window as W).__watch.titles.includes("They have you")), "premise: the opponent did what the rig says").toBe(opp === "finish")
   })
 

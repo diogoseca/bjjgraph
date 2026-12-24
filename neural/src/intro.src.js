@@ -192,6 +192,7 @@ export class Intro {
     Object.assign(this.facts, { to, now: this.currentIsSeat() ? "still in " + to : "in " + to + " now" });
     // (caught: the app lands the player in the opponent's attack first, and says so a moment later)
     const sub = a.submissionNode(a.nodes[a.currentPos]), caught = b.beat === "caught" || b.beat === "land" && !!sub && a.playerRole !== sub.fromRole;
+    this.caught = caught;
     if (caught) this.now("You are caught in " + a.splitName(sub.t).main); else if (b.beat === "land") this.now("You are " + this.facts.now);
     this.dev.pass(5); await this.nap(500, true); this.stand(true); this.run = false;
     await this.rest(); await t.after(this.line(AFTER[b.beat === "roll_end" ? "win" : caught ? "caught" : this.hit === false ? "miss" : "hit"]));
@@ -223,13 +224,16 @@ export class Intro {
       const r = was.call(a, o); if (!this.run) return r;
       const y = a.canvas.getBoundingClientRect().top, top = Math.max(r.top, this.teller.frame.t - y), bottom = Math.max(top + 48, Math.min(r.bottom, this.low - 14 - y)); return { ...r, top, bottom, height: bottom - top };
     });
+    // whoever is caught has the move that did it still under way in the app's books, and the map then writes the small name of a move, or none
+    this.over("draw", (was) => (...x) => { const p = a.pulse, at = this.caught && p?.done; if (at) a.pulse = null; const r = was.apply(a, x); if (at) a.pulse = p; return r; });
     this.over("showCenter", () => () => {});   // the round's end is told by the story's own words, and the app's would lie over the move's name
     this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
     // THE MAP'S NAMES AND LIGHTS KEEP CLEAR OF WHAT LIES ON IT, and count every child of the app's frame as such (`_nameBlocks`): a layer the
-    // size of the screen, or a part held back, would put out all of them. Both are left out, and the words' own boxes put in.
+    // size of the screen (the story's own, and the red veil over whoever is caught), or a part held back, would put out all of them. Both are
+    // left out, and the words' own boxes put in.
     this.over("_nameBlocks", (was) => () => {
       const r = was.call(a), cv = a.canvas.getBoundingClientRect(), back = [...this.hid].map((k) => PARTS[k]).join(), all = r.blocks;
-      r.blocks = all.filter((b) => b.el !== root && !(back && b.el.closest(back)));
+      r.blocks = all.filter((b) => b.el !== root && !(b.r - b.l >= cv.width && b.b - b.t >= cv.height) && !(back && b.el.closest(back)));
       for (const e of root.querySelectorAll("[data-words]")) { const q = e.getBoundingClientRect(); if (q.width) r.blocks.push({ l: q.left - cv.left - 6, r: q.right - cv.left + 6, t: q.top - cv.top - 4, b: q.bottom - cv.top + 4, el: e, o: 1, cv, pick: false }); }
       r.v = r.blocks.map((b) => [b.l, b.t, b.r, b.b].map(Math.round)).join(";"); return r;
     });
@@ -404,4 +408,10 @@ export class Intro {
   }
   /** Where a node stands on the screen: [x, y, its radius, px per unit of the map]. */
   xy(n) { const a = this.app, s = a.W / a.cam.vw, o = a.canvas.getBoundingClientRect(), y = a._LY ? a._LY(n) : n.y; return [(n.x - a.cam.cx) * s + a.W / 2 + o.left, (y - a.cam.cy) * s + a.H / 2 + o.top, n.r * (a._nodeK || 1) * s, s]; }
+  /** Where the name the map writes at the player's place ends on the screen; 0 where it writes none. */
+  nameEnd() {
+    const a = this.app, l = a._lastPairLabel?.focused ? a._lastPairLabel : a._lastRichLabel?.big ? a._lastRichLabel : null; if (!l) return 0;
+    const g = document.createElement("canvas").getContext("2d"); g.font = `700 ${l.namePx}px ${a._displayFam || "'Space Grotesk'"}, sans-serif`;
+    return a.canvas.getBoundingClientRect().left + l.ox + g.measureText(l.main || l.name).width;
+  }
 }

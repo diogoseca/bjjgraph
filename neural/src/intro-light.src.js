@@ -89,6 +89,8 @@ export function tell(T) {
     picked() { busy = gone().then(() => dark(0)); },
     landed() { busy = dark(0); },   // where the move leads is seen on the map
     async again() { await busy; await T.nap(300); await dark(1); await to(hand(), 8, 18); beside(T.line(["Now finish it", "Tap " + T.firstMove() + ", and the needle comes."])); },
-    async after(w) { await busy; T.into(); await T.rest(); await dark(1); await to(round(T.here(), phone ? 72 : 110, phone ? 80 : 100), 0, 999); w.go = T.line(["", "", "Tap to go on"]).go; beside(w); await lit(w); await dark(0); },
+    async after(w) { await busy; T.into(); await T.rest(); await dark(1); const b = round(T.here(), phone ? 72 : 110, phone ? 80 : 100);
+      b.r = Math.max(b.r, Math.min(innerWidth - 4, T.nameEnd() + 22)); await to(b, 0, 999);   // (to the end of the place's name, whatever it is called; its edge is soft)
+      w.go = T.line(["", "", "Tap to go on"]).go; beside(w); await lit(w); await dark(0); },
   };
 }
