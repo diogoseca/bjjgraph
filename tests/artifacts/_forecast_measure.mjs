@@ -15,6 +15,7 @@
 //
 // Usage: node tests/artifacts/_forecast_measure.mjs [--paces 20,50,100] [--right 1] [--frame gi] [--json FILE]
 //        ... --big 100   one day of 100 answers after three weeks of 20: the slab's line that morning, that evening, the next morning
+//                        (--right 0.3: the share he answers right)
 //        and two weeks of 20 later (the example in belt-art.src.js, at NG_BELT_PACE_SHARE)
 //        PAYLOAD=<dir> reads another emit than source/quartz/static/neural (`npm run regenerate:neural` makes that one)
 // One process a pace, side by side; the 20-a-day road is the long one (under a minute in all).
@@ -104,7 +105,7 @@ const MEDIAN = (xs) => { const s = [...xs].sort((x, y) => x - y), n = s.length; 
 /** what the slab reads now, as `_paintGoal` does: the step, his answers today, the pace, and the days */
 function slabNow(a) {
   const r = a.rating(), step = ngBeltNextStep(ngRatingRow(0, r), NG_BELT_IDS), done = a.practiceToday().done;
-  const p = ngBeltPaceOf(r, a._days, GOAL, (x) => a._dayKey(x), done, dateOf(a.today));
+  const p = ngBeltPaceOf(r, a._days, GOAL, (x) => a._dayKey(x), dateOf(a.today));
   const kept = ngRatingShare(a._ratingGame(r.frame), { srs: a.srs, stage: a.stage, moves: a.moves, gone: a.stageGone }, 0, a._ratingLiveNow()).points;
   const held = step && { to: step.to, points: r.points, items: r.counts.weighted, kept, due: ngBeltDue(a.srs, a.moves, r.day) };
   return { step, done, p, held, d: step && ngBeltForecast({ ...held, pace: p.pace, done }) };
@@ -115,7 +116,7 @@ function lineNow(a) {
   return `${done} of ${GOAL} a day · ${d} days to ${step && step.label}   (hover: ${step && step.to} points to ${step && step.label} · ${d} days at ${p.source === "own" ? "your week's pace" : "today's goal"}, ${Math.round(p.pace)} a day)`;
 }
 function bigDay(n) {
-  const a = newPlayer(), right = () => true, next = () => { a.today++; a.cardDone = new Set(); };
+  const a = newPlayer(), roll = seeded(11), right = () => RIGHT >= 1 || roll() < RIGHT, next = () => { a.today++; a.cardDone = new Set(); };
   for (let i = 0; i < 21; i++) { practise(a, 20, right); next(); }
   console.log(`\nthree weeks of 20 a day, then one day of ${n}\n   that morning     ${lineNow(a)}`);
   practise(a, n, right); console.log("   that evening     " + lineNow(a));
@@ -135,7 +136,7 @@ function road(N) {
       const rec = { srs: a.srs, stage: a.stage, moves: a.moves, gone: a.stageGone };
       const held = { to: step.to, points: r.points, items: r.counts.weighted, due: ngBeltDue(a.srs, a.moves, r.day),
         kept: ngRatingShare(a._ratingGame(r.frame), rec, 0, a._ratingLiveNow()).points };
-      const p = ngBeltPaceOf(r, a._days, GOAL, (x) => a._dayKey(x), 0, dateOf(a.today));
+      const p = ngBeltPaceOf(r, a._days, GOAL, (x) => a._dayKey(x), dateOf(a.today));
       mornings.push({ day, points: r.points, items: held.items, line: ngBeltForecast({ ...held, pace: p.pace }), at: p.pace, real: ngBeltForecast({ ...held, pace: N }),
         learned, average: step.to * held.items / (r.points - 1000) });
     }

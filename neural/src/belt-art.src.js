@@ -89,7 +89,7 @@ export function ngBeltNextStep(row, ids) {
 /** HOW FAST THE PACE FOLLOWS HIM: a day moves the average this share of the way to that day's answers. A fifth (v1.419.0; a seventh
  *  until then): half of a change is taken in 3.1 days, the last seven days carry 79% of it, and the days the store no longer keeps
  *  (31 and older) 0.1%. One day of 100 after three weeks of 20 reads 36 a day that evening, and after two more weeks of 20 the pace
- *  is the goal's again. On v1.423.0's order the line reads 28 days that morning, 8 that evening and 8 the next morning (no-gi 33, 14
+ *  is the goal's again. On v1.423.0's order the line reads 28 days that morning, 8 that evening and 8 the next morning (no-gi 33, 13
  *  and 13; the evening's own rule is `ngBeltForecast`'s). `_forecast_measure.mjs --big 100` prints these. */
 export const NG_BELT_PACE_SHARE = 0.2;
 /** THE COMPLETED DAYS IT IS READ OVER: as many as the progress blob's `days` keeps. */
@@ -121,7 +121,7 @@ export const NG_BELT_DAYS_MAX = 3650;
  * THE PACE, IN ANSWERS A DAY: an exponential average of his completed days, started at the goal.
  *   days   the stored per-day count of cards answered right (the progress blob's `days`), keyed by local date ("2026-12-04")
  *   past   the keys of the completed days before today, oldest first
- *   goal   today's goal; `today` his answers so far today (the goal's own count: cards, moves and misses)
+ *   goal   today's goal; `today` his answers so far today, counted as a completed day's are (`ngBeltPaceOf`)
  *   mix    answers a stored card stands for (the store counts right cards only; half of a default day's answers are moves)
  * A day with nothing stored enters as 0 and eats up what was above the goal. THE FLOOR IS IN THE MEMORY, not only in the number
  * shown (v1.419.0): the average never sinks under the goal, so a break builds no debt (with the floor on the shown number alone,
@@ -140,14 +140,18 @@ export function ngBeltPace({ days, past, goal, today, mix }) {
 
 /**
  * THIS PLAYER'S PACE FROM THE APP'S OWN STATE: the drawer's reading `r` (`rating()`, final and "ok", else null), the stored day
- * counts (`_days`), today's goal, the app's own local-date key (`_dayKey`) and today's count (`practiceToday().done`), over the
- * NG_BELT_PACE_WINDOW completed days before `now`. His mix is what he holds: cards and moves, for each card (1 with no card held).
+ * counts (`_days`), today's goal and the app's own local-date key (`_dayKey`), over the NG_BELT_PACE_WINDOW completed days before
+ * `now`. His mix is what he holds: cards and moves, for each card (1 with no card held). TODAY IS READ AS THE NEXT MORNING WILL READ
+ * IT (v1.423.0): its stored cards times his mix, never the goal's own count, which holds the misses too. With those in, an evening of
+ * 80 answers, three in ten right, lifted the pace and named 91 days, and the next morning 156 (`_forecast_measure.mjs --big 80
+ * --right 0.3`; 156 and 156 now).
  */
-export function ngBeltPaceOf(r, days, goal, dayKey, today, now = new Date()) {
+export function ngBeltPaceOf(r, days, goal, dayKey, now = new Date()) {
   if (!r || r.status !== "ok" || !r.final) return null;
-  const past = [], { questions, moves } = r.counts;
+  const past = [], { questions, moves } = r.counts, mix = questions > 0 ? (questions + moves) / questions : 1;
   for (let i = NG_BELT_PACE_WINDOW; i >= 1; i--) past.push(dayKey(new Date(now.getFullYear(), now.getMonth(), now.getDate() - i)));
-  return ngBeltPace({ days: days || {}, past, goal, today, mix: questions > 0 ? (questions + moves) / questions : 1 });
+  days = days || {};
+  return ngBeltPace({ days, past, goal, today: (days[dayKey(now)] || 0) * mix, mix });
 }
 
 /**

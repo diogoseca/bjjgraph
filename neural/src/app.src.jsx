@@ -10323,7 +10323,7 @@ class Component extends DCLogic {
       const r = this._beltReading, frame = this._giMode === "nogi" ? "nogi" : "gi";
       const step = A.ngBeltNextStep(ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null), NG_BELT_IDS);
       if (step) {
-        const p = A.ngBeltPaceOf(r, this._days, t.goal, (x) => this._dayKey(x), t.done);
+        const p = A.ngBeltPaceOf(r, this._days, t.goal, (x) => this._dayKey(x));
         const d = A.ngBeltForecast({ to: step.to, points: r.points, items: r.counts.weighted, pace: p.pace, ...this._goalHeld(A, r, t.done < p.pace ? t.done : Infinity) });
         // the points behind the days, and whose pace they hold at, on the line itself (the button's own tooltip says what a press does)
         tip = step.to + " points to " + step.label;
