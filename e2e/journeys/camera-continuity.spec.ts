@@ -252,7 +252,7 @@ const expectContinuous = (S: Sample[], width: number, what: string, fromRest = t
  *  D-350b: a pair ENTIRELY off screen covers nothing, so a frame whose whole silhouette (the 1.6r
  *  `lo` uses) lies outside [0, W] is excluded; a partly visible pair stays asserted. Both counts
  *  are reported, and fewer than 31 asserted frames fail, so an all-off-screen run cannot pass.
- *  v1.419.0: a first opening's glide shows the whole map, its place not yet named or lit, and its board may be in by then (the files
+ *  v1.421.0: a first opening's glide shows the whole map, its place not yet named or lit, and its board may be in by then (the files
  *  are there on frame one here): those frames have no focus to cover. From the frame that lights the place, all of them count. */
 const expectClearOfRows = (S: Sample[], width: number, what: string) => {
   const up = S.filter((x) => x.fi >= 0 && !x.unlit && x.rows != null && x.lo != null);
@@ -345,7 +345,7 @@ for (const viewport of VIEWPORTS) {
       // v1.237.0: the opening is a directed pose per frame (`_openingPose`), not a flight. Either way a
       // run that drove neither measures only the spring.
       const directed = await page.evaluate(() => (window as any).__neural._camPoses || 0);
-      // 145 directed frames since v1.419.0 (2.4 s from the pick, which comes with the curriculum: on the first frame here; was ~222)
+      // 145 directed frames since v1.421.0 (2.4 s from the pick, which comes with the curriculum: on the first frame here; was ~222)
       expect(directed, "the arrival was directed (a run with no directed frame measures only the spring)").toBeGreaterThan(130);
       test.info().annotations.push({ type: "motion", description: JSON.stringify(m) });
     });

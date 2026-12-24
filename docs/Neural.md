@@ -657,7 +657,7 @@ Horizontally it parks the node at ~44% of the width on desktop, because a name r
 on the drawn silhouette.
 
 **The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one log-width zoom, 2.4 s
-from the pick, touching down at rest. **The first opening turns about its place** (v1.419.0; "/" and a place's own
+from the pick, touching down at rest. **The first opening turns about its place** (v1.421.0; "/" and a place's own
 page): the whole map glides once, unlit, until the place stands where it will end (0.9 s); then it lights with its name and
 only the distance changes. **Its board comes once**: hand, film and article fade in together where they stand, when the
 reader has placed them; an article later than 0.8 s leaves its room empty, wordless; under reduced motion nothing flies.

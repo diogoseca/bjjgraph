@@ -2,11 +2,11 @@
 // zoom curve, the path (pick hand-over, hold, rise, landing, bounds), the integrator's pose branch, the
 // board, reduced motion and the gesture hand-over. The same claims are measured in a real browser
 // through draw()'s transform by e2e/journeys/opening-camera.spec.ts.
-// Since v1.419.0 two laws: a RESTART keeps the one above; the FIRST opening (the front page's, and a place's own page's) glides the
+// Since v1.421.0 two laws: a RESTART keeps the one above; the FIRST opening (the front page's, and a place's own page's) glides the
 // whole map once and then turns about its lit place, and its board comes once, whole, where it stands (NG_CAM_OPEN_GLIDE), read frame
 // by frame on the real pages by e2e/journeys/opening-once.spec.ts. Gone with the old first law, and not only from here: the anchor on
 // the node's drift, the node's rise, and the landing that slowed down for its rows (OPEN2; the board waits by itself now, below).
-// MUTANTS (v1.419.0, 23 Dec 2026), 24 of the source, each red here at the claim it breaks: a linear glide, the place 3% off its point,
+// MUTANTS (v1.421.0, 23 Dec 2026), 24 of the source, each red here at the claim it breaks: a linear glide, the place 3% off its point,
 // a flight a second longer; a stall skipped, one that ends on the pick's own frame, the light not moved on with it; the board let in as
 // soon as its rows are mounted, whole for one frame only, the count not started again, its article, its question's file, that file's
 // list or the hand's own hold not waited for, a file waited for only once it is asked for, a place with no questions waited for, no
@@ -269,7 +269,7 @@ test("the board's two values never inherit: they are stamped on the parts that r
   });
 });
 
-// THE FIRST OPENING'S BOARD COMES ONCE, WHOLE, WHERE IT STANDS (v1.419.0; in place of "rows that mount before the clock are faint at
+// THE FIRST OPENING'S BOARD COMES ONCE, WHOLE, WHERE IT STANDS (v1.421.0; in place of "rows that mount before the clock are faint at
 // once" and of the landing that waited for its rows): faint from the first frame, before there is anything to show, until the rows
 // are mounted, placed by the reader and published, and the article is in; then one fade, with no ride. Each wait has its bound
 const firstBoard = (op = {}) => {
@@ -354,7 +354,7 @@ test("a submission's page: the board waits for its choices, a file of their own,
     clearTimeout(a._openStall); clearTimeout(bad.a._openStall);
   });
 });
-test("no board stays out of sight without a limit: choices held, a seat refused, a reader that never answers (v1.419.0)", async () => {
+test("no board stays out of sight without a limit: choices held, a seat refused, a reader that never answers (v1.421.0)", async () => {
   await withDocument(async () => {
     const LAND = K.NG_CAM_OPEN_LAND, LOST = K.NG_CAM_OPEN_LOST, all = [];
     const at = (b, from, limit, why) => {
@@ -464,7 +464,7 @@ test("the Win chance is asked again when the board shows and when it ends: a ref
     op.rise = 0.4; a.now = 2.4; a._openingBoard(op); assert.equal(asked, 1, "once, on the transition");
     a._openBoardEnd(false);
     assert.equal(asked, 2, "and when the board is the player's");
-    assert.deepEqual(said, [1, 2], "each time its line is painted after the asking: painted while hidden, it says a file nobody asked for is unavailable (v1.419.0)");
+    assert.deepEqual(said, [1, 2], "each time its line is painted after the asking: painted while hidden, it says a file nobody asked for is unavailable (v1.421.0)");
     clearTimeout(a._openStall);
   });
 });

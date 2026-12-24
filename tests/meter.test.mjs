@@ -213,7 +213,7 @@ test("8. which roll starts are chosen: rollFromPosition's (the player's) mark, s
   const [i, j] = span("enterLand");
   assert.match(app.slice(i, j), /this\._meterPick = first && !arriving \? \(this\._stagedTech \? this\._stagedTech\.idx : this\.currentPos\) : null;/, "enterLand marks a player's start, and nothing else");
   const callers = (name) => (app.match(new RegExp("[.]" + name + "\\(", "g")) || []).length;
-  // (seven until v1.419.0: the intro's hand-over to an address, which no address reached any more, is gone)
+  // (seven until v1.421.0: the intro's hand-over to an address, which no address reached any more, is gone)
   assert.equal(callers("rollFromPosition"), 6, "rollFromPosition's callers in the app (the reader's arrival is the seventh)");
   assert.equal(callers("startRoll"), 4, "startRoll's callers");
   assert.equal((rd("neural/src/reader.src.js").match(/[.]rollFromPosition\(/g) || []).length, 1, "the reader's one arrival");

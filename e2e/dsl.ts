@@ -805,7 +805,7 @@ export class Journey {
     return this;
   }
 
-  /** A FIRST OPENING'S board stays out of sight and out of reach until it is whole (`_openingBoard`, v1.419.0), and only frames bring it
+  /** A FIRST OPENING'S board stays out of sight and out of reach until it is whole (`_openingBoard`, v1.421.0), and only frames bring it
    * in. A page draws them by itself; here the clock stands between two pumps, so once the reader is there, frames are pumped, one a real
    * frame, until that board has come: whole, or at its own limits (an article that is held: 0.8 s). No opening, or no reader: nothing to
    * do. Every press by mouse waits here (`clickByMouse`): during an opening it would reach the map, as a player's would. */
