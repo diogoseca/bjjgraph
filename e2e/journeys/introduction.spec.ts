@@ -66,6 +66,13 @@ const onScreen = (page: Page, step: string) => expect.poll(() => page.evaluate((
   return bad.length ? JSON.stringify(bad[0]) : ""
 }), { message: "the words of step " + step + " are on the screen" }).toBe("")
 
+/** The place's own dot (the lift the frame draws it with) is on the screen and over the hand's upper edge, where a hand is shown. */
+const clear = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, n = a.nodes[a.currentPos], y = a.canvas.getBoundingClientRect().top + a.H / 2 + (a._LY(n) - a.cam.cy) * (a.W / a.cam.vw)
+  const tops = [...document.querySelectorAll("#reader-hand-body")].filter((e) => e.getClientRects().length && getComputedStyle(e).clipPath === "none").map((e) => e.getBoundingClientRect().top)
+  return y > 0 && y < Math.min(innerHeight, ...tops) - 8 ? "" : JSON.stringify({ y: Math.round(y), hand: tops.map(Math.round) })
+})
+
 /** The story from step `from` to its end by finger or mouse. */
 async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01 } = {}) {
   const T = TITLES[g]
@@ -73,10 +80,12 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
   if (from <= 3) {
     await expect.poll(() => page.evaluate(() => { const m = (window as W).__neural._mc; return m?.surface === "land" ? m.n : 0 }), { timeout: 30_000 }).toBeGreaterThan(1)
     await expect.poll(() => page.evaluate(() => Math.max(...[...document.querySelectorAll("[data-land-mc-opt]")].map((b) => b.getBoundingClientRect().bottom)) <= innerHeight), { message: "every answer is on the screen" }).toBe(true)
+    await expect.poll(() => clear(page), { message: "the place stands clear above the hand while its question is asked" }).toBe("")
     const m = await page.evaluate(() => { const q = (window as W).__neural._mc; return { correct: q.correct, n: q.n } })
     await press(page, `[data-land-mc-opt="${right ? m.correct : (m.correct + 1) % m.n}"]`)
   }
   await title(page, T[3]); await onScreen(page, "4")
+  await expect.poll(() => page.evaluate(() => { const e = [...document.querySelectorAll(".ng-landcard,.ng-landstack,[data-land-nav]")].filter((x) => x.getClientRects().length); return [e.length > 0, e.filter((x) => getComputedStyle(x).clipPath === "none").map((x) => x.className)] }), { message: "nothing of the answered card is left under the words" }).toEqual([true, []])
   await press(page, g === "map" ? ".ngm-tag span" : ".ng-opttray [data-tech], [data-tech]")
   await expect(page.locator(TITLE).last()).toHaveText(new RegExp(T[4].source + "|[Ff]inish it"), { timeout: 60_000 })
   if (/inish it/.test((await page.locator(TITLE).last().textContent()) || "")) { await press(page, g === "map" ? ".ngm-tag span" : ".ng-opttray [data-tech], [data-tech]"); await title(page, T[4]) }
