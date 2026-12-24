@@ -70,11 +70,11 @@ async function read(page: Page, at: number[], still = false) {
   return page.evaluate(({ at, still }) => {
     const a = (window as unknown as W).__neural, cv = a._wayG.canvas, d = a.dpr, sc = a.W / a.cam.vw, zz = a._zz, touch = a._touchT
     const pt = (n: any) => [(n.x - a.cam.cx) * sc + a.W / 2, (a._LY(n) - a.cam.cy) * sc + a.H / 2], grey = (r: number, g: number, b: number) => 0.2126 * r + 0.7152 * g + 0.0722 * b
-    const [x, y] = pt(a.nodes[a.focusIdx]), names = a._lastNameBoxes, bare = new Map<number, boolean>()
+    const [x, y] = pt(a.nodes[a.focusIdx]), names = [...a._lastNameBoxes, ...new Set(a._pins.values())], bare = new Map<number, boolean>()
     // a player sees the map there: the page's topmost thing is the map (asked once a 2 px cell; a star's press area is
-    // wider than its star and shows the map), and no name is written on it
+    // wider than its star and shows the map), and no name is written on it, nor a mark of a dot out of sight (EDGE1, `_pins`)
     const map = (px: number, py: number) => { const k = Math.floor(px / 2) * 1000 + Math.floor(py / 2); if (!bare.has(k)) { const e = document.elementFromPoint(px, py); bare.set(k, e === a.canvas || !!e?.closest("[data-seat-star]")) }; return bare.get(k) && !names.some((b: any) => px > b.l && px < b.r && py > b.t && py < b.b) }
-    const ways = a._ways.map((w: any) => { const [u, v] = pt(w.n), L = Math.hypot(u - x, v - y), c = a.__col.call(a, w.n); return { id: w.n.id as string, out: w.k > 0, r: w.r as number, L, ux: (u - x) / L, uy: (v - y) / L, seen: 0, lift: 0, lum: 0.55 * grey(c.r, c.g, c.b) + 0.45 * 255, seq: [] as { t: number; u: number[]; own: number[] }[] } })
+    const ways = a._ways.map((w: any) => { const [u, v] = [(w.x - a.cam.cx) * sc + a.W / 2, (w.y - a.cam.cy) * sc + a.H / 2], L = Math.hypot(u - x, v - y), c = a.__col.call(a, w.n); return { id: w.n.id as string, out: w.k > 0, r: w.r as number, L, ux: (u - x) / L, uy: (v - y) / L, seen: 0, lift: 0, lum: 0.55 * grey(c.r, c.g, c.b) + 0.45 * 255, seq: [] as { t: number; u: number[]; own: number[] }[] } })
     for (const w of ways) for (let u = a.nodes[a.focusIdx].r * a._nodeK * sc; u < w.L - 4; u += 2) { const px = x + w.ux * u, py = y + w.uy * u; if (px < 0 || py < 0 || px >= a.W || py >= a.H) break; if (map(px, py)) w.seen += 2 }
     const low = Math.ceil(Math.min(a.H, ...[...document.querySelectorAll(".ng-optionrow")].map((e) => e.getBoundingClientRect().top).filter((t) => t > y)) * d)   // (the layer down to the hand)
     const under = a.ctx.getImageData(0, 0, cv.width, low).data

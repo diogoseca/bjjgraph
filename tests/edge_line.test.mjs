@@ -213,6 +213,18 @@ test("a press on a mark picks its dot; on a number, all it stands for", () => {
     for (const m of r.marks) { const got = a._updateHover({ type: "pointerup", pointerType: "touch", clientX: m.x, clientY: m.y }); if (m.count > 1) { assert.equal(got, m.m); assert.equal(a._hover, null); } else { assert.equal(got ?? null, null); assert.equal(a._hover.idx, m.k); } }
   }
 });
+test("all of a number takes a press, whatever dot lies under it", () => {
+  let looked = 0, under = 0; const bad = [];
+  for (const size of Object.keys(SCREENS)) for (const [slug, role] of PLACES) {
+    const f = stand(slug, role, size), r = f.rest(), { a } = f, box = { left: 0, top: 0, width: f.W, height: f.H }; a.canvas = { getBoundingClientRect: () => box };
+    const free = a.nodes.filter((n) => a._rulesetMask()[n.idx] && !a._pins.has(n.idx)).map((n) => r.px(n));
+    for (const m of r.marks.filter((q) => q.count > 1)) for (const [x, y] of [[m.x, m.y], [m.box.l + 1, m.box.t + 1], [m.box.r - 1, m.box.t + 1], [m.box.l + 1, m.box.b - 1], [m.box.r - 1, m.box.b - 1], [m.x, m.box.b - 1], [m.x, m.box.t + 1]]) {
+      looked++; if (free.some((p) => Math.hypot(p[0] - x, p[1] - y) < Math.hypot(m.x - x, m.y - y))) under++;
+      if (a._pins.get(a._pickAt(x, y)[0]) !== m.m) bad.push(`${size} ${slug}: ${m.count}`);
+    }
+  }
+  assert.ok(looked > 300 && under > 5, `premise: ${looked} presses, ${under} with another dot nearer than the number's middle`); assert.deepEqual(tally(bad), []);
+});
 test("a pointer on the bare map, on a dot of its own and on a number: nothing, the dot, the number", () => {
   const f = stand("side-control", "top", "1280x800"), r = f.rest(), { a } = f; a.canvas = { getBoundingClientRect: () => ({ left: 0, top: 0, width: f.W, height: f.H }) }; a._starAt = () => null;
   for (const type of ["pointermove", "pointerup"]) {

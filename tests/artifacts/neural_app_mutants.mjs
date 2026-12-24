@@ -79,6 +79,20 @@ const controls = [
     [['&&!Q.some(Be=>Ce>Be.l&&Ce<Be.r&&Ae>Be.t&&Ae<Be.b)&&', '&&']], 'pixels of a light on a name'],
   ['lights-while-travelling', 'map-lights.spec.ts', '390x691: while a move travels',
     [['B===this.focusIdx&&!this.activeMove&&', 'B===this.focusIdx&&']], 'a light or an arrowhead while the move travels'],
+  // EDGE1 (v1.424.0): the dots out of sight, one line of marks along every edge of the map. (What needs no browser: the 31 in the
+  // header of tests/edge_line.test.mjs.)
+  ['edge-press-unheard', 'edge-line.spec.ts', '1280x800: a number pressed',
+    [['if(k)this._edgeShow(k);else if(f>=0)', 'if(k);else if(f>=0)']], 'twice as much map'],
+  ['edge-touch-unheard', 'edge-line.spec.ts', '390x691: a finger on a number',
+    [['(this._pressSelects(e)||this._pins?.get(e)?.of[1])?e:-1', 'this._pressSelects(e)?e:-1']], 'twice as much map'],
+  ['edge-under-a-button', 'edge-line.spec.ts', '390x691 /Positions/Side-Control/Top: one line',
+    [[':F>12&&S(I)', ':0']], 'a number under'],
+  ['edge-not-packed-on-the-way', 'edge-line.spec.ts', '1280x800 /Positions/Side-Control/Top: one line',
+    [['B(J,I);for(let Z of J){let{', 'for(let Z of J)Z.u=Z.s;for(let Z of J){let{']], 'two marks touch'],
+  ['edge-under-the-drawer', 'edge-line.spec.ts', "1280x800, the drawer open: the map's left edge",
+    [['b=s.l,x=[]', 'b=0,x=[]']], 'one line, beside the drawer'],
+  ['edge-slides-under-reduced-motion', 'edge-line.spec.ts', '390x691, reduced motion: a mark never slides',
+    [['(this._reducedMotion()?1:1-Math.exp(-14*', '(0?1:1-Math.exp(-14*']], 'px between two frames of one camera'],
   // D10-N1: a genuinely held deck manifest lands while Watch is open. Suppress only that backfill;
   // the new question-presence claim must fail, rather than passing on an already-mounted card.
   // VID1 (v1.283.0): Watch is the theater, so the suppression keys on `_filmTheater` (WAS `_choiceWatch`, a field VID1
@@ -884,4 +898,6 @@ try {
   receipt.restored = hash(readFileSync(app)) === receipt.original && (!cssOriginal || hash(readFileSync(cssPath)) === hash(cssOriginal))
   writeFileSync(resolve(out, 'receipt.json'), JSON.stringify(receipt, null, 2) + '\n')
 }
-if (!receipt.restored || receipt.results.some(r => !r.killed)) process.exitCode = 1
+// none ran is no pass (24 Dec 2026: NEURAL_MUTANT_ONLY is a pattern, and a list with commas matched no control and ended green)
+if (!receipt.results.length) console.error('No control matched NEURAL_MUTANT_ONLY=' + process.env.NEURAL_MUTANT_ONLY)
+if (!receipt.restored || !receipt.results.length || receipt.results.some(r => !r.killed)) process.exitCode = 1

@@ -25917,8 +25917,8 @@ class Component extends DCLogic {
   // and a touch the browser moved onto a control (`_mapTouch`) all ask this one function, never a copy (CLAUDE.md 6.5).
   _pickAt(cx, cy) {
     const rect = this.canvas.getBoundingClientRect(), scale = this.W / this.cam.vw;
-    const wx = this.cam.cx + (cx - rect.left - this.W / 2) / scale;
-    const wy = this.cam.cy + (cy - rect.top - this.H / 2) / scale;
+    const x = cx - rect.left, y = cy - rect.top, wx = this.cam.cx + (x - this.W / 2) / scale;
+    const wy = this.cam.cy + (y - this.H / 2) / scale;
     // HIT-TEST WHERE THE ORB IS DRAWN, NOT WHERE IT IS STORED (v1.114.3). `LY` lifts each member
     // of a dual pair off its shared ground point, so `n.y` is ~37px from the circle you can see at
     // roll zoom — further than this 28px pick radius. The consequence was not just a dead hover:
@@ -25932,7 +25932,8 @@ class Component extends DCLogic {
       // an orb the ruleset removed is not drawn, so it must not be pickable either — otherwise it
       // is an invisible 28px hit target that opens a dossier for a state you cannot reach.
       if (!rsOk[n.idx]) continue;
-      const m = this._pins?.get(n.idx), dx = (m ? m.wx : n.x) - wx, dy = (m ? m.wy : ly(n)) - wy, d2 = dx * dx + dy * dy;
+      const m = this._pins?.get(n.idx); if (m?.of[1] && x > m.l && x < m.r && y > m.t && y < m.b) return [n.idx, 0];   // (all of a number takes a press, whatever dot lies under it)
+      const dx = (m ? m.wx : n.x) - wx, dy = (m ? m.wy : ly(n)) - wy, d2 = dx * dx + dy * dy;
       if (d2 < bd) { bd = d2; best = n.idx; }
     }
     return [best, bd];
@@ -26072,7 +26073,7 @@ class Component extends DCLogic {
     };
     const dist = () => { const a = [...ptrs.values()]; return Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y); };
     const mid = () => { const a = [...ptrs.values()]; return { x: (a[0].x + a[1].x) / 2, y: (a[0].y + a[1].y) / 2 }; };
-    el.addEventListener("pointerdown", (e) => {
+    const down = (e) => {
       if (!this._graphInputOn()) { this._cancelGraphInput(); return; }
       // A control inside an overlay must not hand its press to the capture below (§6.1): setPointerCapture retargets pointerup,
       // the click resolves on the wrap, and the control is dead to the mouse while keys and scripts still work. v1.255.1: the
@@ -26144,7 +26145,12 @@ class Component extends DCLogic {
         dragging = true; lx = e.clientX; ly = e.clientY; dsx = e.clientX; dsy = e.clientY; moved = 0; el.style.cursor = "grabbing";
       }
       this.lastInteract = this.now;
-    });
+    };
+    el.addEventListener("pointerdown", down);
+    // ...AND IT IS HEARD BEFORE THE CONTROL (EDGE1, v1.424.0): the hand's row keeps its presses to itself, so a touch moved THERE never
+    // came to `down`. A finger is 20 to 30 px wide, and every number over a phone's hand was dead to one, pressed in its middle too
+    // (measured at 390x691; Playwright's own tap has no width, and was not). On the way down, then: the row never sees it.
+    el.addEventListener("pointerdown", (e) => { if (e.target !== el && e.target !== this.canvas && this._mapTouch(e) >= 0) { e.stopPropagation(); down(e); } }, { capture: true });
     // ...AND ITS TOUCH EVENTS ARE NOT THE CONTROL'S (XTAP-R1, the reader of PR #542, M2). The capture retargets the pointer events
     // only: the touch's touchstart, touchmove and touchend stay on the control the browser moved it to, so a drag begun beside the
     // ✕ over a place panned the map AND paged the card (its swipe) or scrolled its column (`_readTouch`). Measured at 390x631: an
