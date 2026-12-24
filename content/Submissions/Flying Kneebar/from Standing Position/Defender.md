@@ -75,7 +75,7 @@ description: "Facing a Flying Kneebar from Standing Position, pull the lead leg 
       "name": "At what point should you abandon escape attempts and tap to a flying kneebar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when these conditions are present: the attacker's hip is fully wedged behind your knee with no gap, your ankle is pinned to their chest with plantarflexion control, their legs are squeezed together preventing rotation, and you cannot create meaningful knee bend despite active effort. If you cannot establish knee bend or begin rotation within 2-3 seconds of the attacker consolidating full position, tap without hesitation. The flying kneebar attacks PCL, MCL, and LCL simultaneously, and damage occurs rapidly once hyperextension begins. No competitive outcome justifies a 6-12 month surgical reconstruction and rehabilitation period."
+        "text": "You should tap immediately when these conditions are present: the attacker's hip is fully wedged behind your knee with no gap, your ankle is pinned to their chest with plantarflexion control, their legs are squeezed together preventing rotation, and you cannot create meaningful knee bend despite active effort. If you cannot bend the knee again at once, tap without hesitation. The flying kneebar attacks PCL, MCL, and LCL simultaneously, and damage occurs rapidly once hyperextension begins. No competitive outcome justifies a 6-12 month surgical reconstruction and rehabilitation period."
       }
     },
     {
@@ -351,7 +351,7 @@ After being caught, turn into the kneebar and use the rotation to face the attac
 ### 4. Delaying the tap when the kneebar is fully locked with proper hip alignment and ankle control established
 
 - **Consequence**: The flying kneebar's momentum can create sudden pressure spikes that damage PCL, MCL, and LCL simultaneously. Unlike chokes, there is no gradual warning - ligament damage occurs rapidly and irreversibly once hyperextension begins
-- **Correction**: Tap immediately when you feel your knee approaching full extension and your escape attempts have failed. No competition result is worth a 6-12 month knee reconstruction. If you cannot create knee bend or rotation within 2-3 seconds of the attacker locking position, tap.
+- **Correction**: Tap immediately when you feel your knee approaching full extension and your escape attempts have failed. No competition result is worth a 6-12 month knee reconstruction. If you cannot bend the knee again at once, tap.
 
 
 
