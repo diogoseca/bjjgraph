@@ -509,8 +509,10 @@ for (const vp of VPS) {
       holdCheck(rec, `ease at ${Math.round(1000 / step)} Hz`)
       expect(rec[rec.length - 1].on.length, "names are dealt again once the camera rests").toBeGreaterThan(2)
       if (step === 1000 / 60) {
-        // held: the same camera, frame after frame, reuses the last plan (the same object)
-        const held = await page.evaluate(() => { const a = (window as W).__neural; a.advance(17); const p = a._nm && a._nm.move && a._nm.move.plan; let same = 0; for (let k = 0; k < 60; k++) { a.advance(17); if (a._nm.move.plan === p) same++ } return { same, cam: a.cam.vw } })
+        // held: the same camera, frame after frame, reuses the last plan (the same object). Put at the end of its ease first: the last
+        // tenths of a percent still carry a mark on the map's edge over a pixel now and then (v1.426.0), and a plan answers to every box
+        const held = await page.evaluate(() => { const a = (window as W).__neural, at = () => [a.cam.cx, a.cam.cy, a.cam.vw].join(), t = a.camTarget; Object.assign(a.cam, { cx: t.cx, cy: t.cy, vw: t.vw, lvw: Math.log(t.vw) }); for (let k = 0; k < 40; k++) a.advance(17); const c = at(), p = a._nm && a._nm.move && a._nm.move.plan; let same = 0; for (let k = 0; k < 60; k++) { a.advance(17); if (a._nm.move.plan === p) same++ } return { same, moved: c !== at() } })
+        expect(held.moved, "premise: the camera is held").toBe(false)
         expect(held.same, "60 held frames reuse one plan").toBe(60)
       }
     })
