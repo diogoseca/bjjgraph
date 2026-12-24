@@ -400,6 +400,24 @@ test("a mark of one is never bigger than 24 px in half, however close the map, a
     for (const d of f.map) if (d.op === "fill" && d.path.length) { const p = d.path, mid = [0, 1].map((i) => p.reduce((v, q) => v + q[i], 0) / p.length); if (Math.hypot(mid[0] - x, mid[1] - y) < 3 * k) ink = Math.max(ink, Math.max(...p.map((q) => (q.length > 2 ? q[2] : Math.abs(q[0] - x)))) / k); } } }
   assert.ok(big > 40, `premise: a dot ${big.toFixed(0)} px in half`); assert.ok(most <= 24 + 1e-9, `${most.toFixed(1)} px`); assert.ok(ink > 12 && ink <= 24.1, `drawn ${ink.toFixed(1)} px`);
 });
+test("a frame drawn again at the same instant is the same picture: a mark slides by the clock, not by the frame", () => {
+  for (const size of ["390x691", "1280x800"]) {
+    const f = stand("side-control", "top", size), { a } = f; f.rest(); a.cam.cy += 60 * a.cam.vw / f.W; f.frame();
+    const at = () => a._marks.map((m) => [m.x, m.y]), one = at(), sliding = a._marks.filter((m) => Math.abs(m.s - m.u) > 0.4).length; a.draw(); a.draw();
+    assert.ok(one.length > 3, "premise: marks"); assert.deepEqual(at(), one, size);
+    const end = f.rest().marks; assert.ok(end.some((m, i) => !one[i] || Math.hypot(m.x - one[i][0], m.y - one[i][1]) > 3), `premise: they were on their way (${sliding})`);
+  }
+});
+test("the light lies over the numbers, and stands clear where the dots truly are, not at their marks", () => {
+  for (const size of ["390x691", "1280x800"]) {
+    let f, seen; f = stand("side-control", "top", size, (a) => { a._drawLight = (_ctx, F) => { seen = { at: f?.map.length, held: [...a._pins].map(([k, m]) => [k, a.nodes[k].x, F.LY(a.nodes[k]), m.wx, m.wy, a.nodes[k].pin || 0]) }; }; a._drawChain = (_ctx, F) => { seen.after = [...a._pins].filter(([k, m]) => Math.hypot(a.nodes[k].x - m.wx, F.LY(a.nodes[k]) - m.wy) > 1e-6).length; }; });
+    f.rest(); f.frame(); const { a } = f, texts = f.map.map((d, i) => [d, i]).filter(([d]) => d.op === "text" && a._marks.some((m) => m.of[1] && String(m.of.length) === d.s && Math.abs(m.x - d.x) < 1e-6));
+    assert.ok(texts.length > 1 && seen.held.length > 20, `premise: ${texts.length} numbers, ${seen.held.length} dots held`);
+    assert.deepEqual(texts.filter(([, i]) => i >= seen.at).map(([d]) => d.s), [], `${size}: numbers written over the light`);
+    assert.deepEqual(seen.held.filter(([k, x, y, , , pin]) => { const n = a.nodes[k]; return pin || Math.hypot(n.x - x, a._LY(n) - y) > 1e-9; }).length, 0, `${size}: dots the light would look for at their marks`);
+    assert.equal(seen.after, 0, `${size}: dots that what is written after the light no longer finds at their marks`);
+  }
+});
 test("resting on another place loses none of its lit lines, and each runs to where its dot is", () => {
   let places = 0, held = 0;
   for (const size of ["390x691", "1280x800"]) for (const [slug, role] of PLACES) {

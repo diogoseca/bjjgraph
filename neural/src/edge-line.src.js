@@ -35,8 +35,8 @@
 //    map never slept.) Reduced motion: it is there at once.
 export function installEdgeLine(app) {
   if (app._edge || app.__ngDestroyed) return;
-  const { draw, _nameBlocks: blocks, _nodeHalfW: half, _pickAt: pick, _pressSelects: selects, _updateHover: hover } = app;
-  let lent = [], place, nb, at, down; const BIG = 24;
+  const { draw, _drawLight: light, _nameBlocks: blocks, _nodeHalfW: half, _pickAt: pick, _pressSelects: selects, _updateHover: hover } = app;
+  let lent = [], place, nb, at, down, when = 0; const BIG = 24;
   app._pins = new Map(); app._marks = [];
   const number = (k) => { const m = app._pins.get(k); return m?.of[1] ? m : null; };
   // A held dot IS on its edge for the rest of the frame (the place's lines, its orb, its name, the light on it): its place is LENT, and
@@ -107,7 +107,7 @@ export function installEdgeLine(app) {
         for (const m of M) { const { of } = m, n = of.length; m.a = n > 1 ? Math.max(12, 3.5 * String(n).length + 7) : of[0].d; m.b = n > 1 ? 10 : m.a; m.r0 = BIG / 1.24 / kp; m.z = Math.max(11, (e.i ? m.a : m.b) + 2.5); m.s = of.reduce((a, r) => a + r.s, 0) / n; }
         M.sort((a, b) => a.s - b.s); if (pack(M, e) + tired > 1) break;
       }
-      for (const m of M) { const o = was.get(m.of[0].k), u = o?.e.id === e.id ? o.u : m.u; m.s = u + (m.u - u) * (app._reducedMotion() ? 1 : 1 - Math.exp(-14 * (app._mdt ?? 1))); if (Math.abs(m.s - m.u) > 0.4) app._live("edge"); else m.s = m.u; }
+      for (const m of M) { const o = was.get(m.of[0].k), u = o?.e.id === e.id ? o.u : m.u; m.s = u + (m.u - u) * (app._reducedMotion() ? 1 : 1 - Math.exp(-14 * Math.max(0, app.now - when))); if (Math.abs(m.s - m.u) > 0.4) app._live("edge"); else m.s = m.u; }
       pack(M, e);
       for (const m of M) {
         const { a, b, of } = m, c = e.c + (of[1] ? e.i ? e.c === t && t < H ? 0 : 10 * e.n : a * e.n : 0), [x, y] = e.i ? [m.u, c] : [c, m.u];
@@ -127,18 +127,24 @@ export function installEdgeLine(app) {
   app._nodeHalfW = (n, sc, k, lod, bare) => half.call(app, n, sc, k, lod, bare || n.pin);   // (a mark wears no rings)
   app.draw = function () {
     app._marks = [];
-    try { draw.apply(app, arguments); } finally { back(); }
-    // the numbers, flush with their edge (the end beyond it is off the screen, or under the card): filled in your side's colour for
-    // moves you can make, an outline for the rest
-    const { ctx, dpr, _marks: marks } = app; if (!marks.length) return;
-    app._lastNameBoxes = app._lastNameBoxes.filter((q) => q.w !== "mark");
-    ctx.save(); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.lineCap = "round"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "700 11px 'Plus Jakarta Sans', sans-serif"; ctx.globalAlpha = app.alpha * app._fogLow;
-    for (const m of marks) if (m.of[1]) {
-      const h = (m.r - m.l) / 2 - 10, { i, c, n } = m.e;
-      for (const [w, col] of m.out ? [[20, app.rgba(app._mapColor(app.nodes[app.focusIdx]), 1)]] : [[20, "#4f587c"], [18, "#1c1e34"]]) { ctx.lineWidth = w; ctx.strokeStyle = col; ctx.beginPath(); ctx.moveTo(i ? m.x - h : c, m.y); ctx.lineTo(i ? m.x + h : m.x + n * h, m.y); ctx.stroke(); }
-      ctx.fillStyle = m.out ? "#12162a" : "#dbe2f0"; ctx.fillText(m.of.length, m.x, m.y + 1);
+    try { draw.apply(app, arguments); } finally { back(); when = app.now; }
+    app._lastNameBoxes = app._lastNameBoxes?.filter((q) => q.w !== "mark");
+  };
+  // the numbers, flush with their edge (the end beyond it is off the screen, or under the card): filled in your side's colour for moves you
+  // can make, an outline for the rest. They are the map's, so they are drawn before the light, whose layer lies over all of it and under
+  // every name; and the light asks where the dots truly are: it stands clear for the place it shows, which need not be the one stood on
+  app._drawLight = (ctx, F) => {
+    const { dpr, _marks: marks } = app;
+    if (marks.length) {
+      ctx.save(); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.lineCap = "round"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "700 11px 'Plus Jakarta Sans', sans-serif"; ctx.globalAlpha = app.alpha * app._fogLow;
+      for (const m of marks) if (m.of[1]) {
+        const h = (m.r - m.l) / 2 - 10, { i, c, n } = m.e;
+        for (const [w, col] of m.out ? [[20, app.rgba(app._mapColor(app.nodes[app.focusIdx]), 1)]] : [[20, "#4f587c"], [18, "#1c1e34"]]) { ctx.lineWidth = w; ctx.strokeStyle = col; ctx.beginPath(); ctx.moveTo(i ? m.x - h : c, m.y); ctx.lineTo(i ? m.x + h : m.x + n * h, m.y); ctx.stroke(); }
+        ctx.fillStyle = m.out ? "#12162a" : "#dbe2f0"; ctx.fillText(m.of.length, m.x, m.y + 1);
+      }
+      ctx.restore();
     }
-    ctx.restore();
+    back(); light.call(app, ctx, F); lend(F.LY);
   };
 
   // A PRESS picks a mark where it is drawn, and all of a number takes it, whatever dot lies under it.
