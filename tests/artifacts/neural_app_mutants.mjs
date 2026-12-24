@@ -885,7 +885,7 @@ const controls = [
   ['press-sort-enter-not-asked', 'press-after-sort.spec.ts', 'a mouse a digit or Enter 0.4 s after the sort plays nothing',
     [['(s.detail?e:!this._handTakes(s))&&s.stopPropagation()', 's.detail&&e&&s.stopPropagation()']], 'nor does Enter on the card that stands there'],
   ['press-sort-clock-not-started', 'press-after-sort.spec.ts', 'a finger 0.4 s after the sort a tap plays nothing',
-    [['&&s.stopPropagation()},!0),this._drawn(t)}', '&&s.stopPropagation()},!0)}']], 'the sort began a hold'],
+    [['!this._handTakes(s))&&s.stopPropagation()},!0),this._drawn(t)}', '!this._handTakes(s))&&s.stopPropagation()},!0)}']], 'the sort began a hold'],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
