@@ -179,7 +179,7 @@ async function walk(page: Page, j: ReturnType<typeof journey>, kind: "system" | 
 
 async function studyTools(page: Page, j: ReturnType<typeof journey>) {
   await expect(page.locator('[data-reader-ready="true"]')).toBeVisible({ timeout: 20_000 })
-  if (await page.locator("[data-reward-close]").isVisible()) await j.clickByMouse("[data-reward-close]", "dismiss the fixture's grandfathered reward")
+  await j.dismissReward("dismiss the fixture's grandfathered reward")
   await j.readerLayoutSettled()
   await j.clickByMouse("[data-reader-study]", "Study tools")
 }

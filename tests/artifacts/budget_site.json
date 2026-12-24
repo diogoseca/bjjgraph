@@ -23,7 +23,7 @@
  "html_total_bytes": 453015270,
  "neural": {
   "chunk_max_bytes": 40000,
-  "deferred_raw_bytes": 597172,
+  "deferred_raw_bytes": 598933,
   "eager_raw_bytes": 1600000
  },
  "observed": {

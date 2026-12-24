@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 
 /**
  * U123 (owner, 2026-11-10, on the map's key): "also, in free roam there wouldn't be any article to show, nor ToC. there's no
@@ -172,7 +172,7 @@ for (const [width, height, touch] of [[390, 844, false], [390, 844, true], [1440
       await expect(page.locator(READY)).toBeVisible()
       await settle(j)
       // A patch earned at this landing shows its notice at the top; put it away first, so no tap below lands on it.
-      if (await page.evaluate(() => { const r = document.querySelector("[data-reward-close]")?.getBoundingClientRect(); return !!r && r.width > 0 })) {
+      if (await heldReward(page)) {
         await press(page, j, touch, "[data-reward-close]", "the reward notice's close"); await j.advance(600); await settle(j)
       }
       // The reading place, deep in the article, and a mark on the rendered article: a second render would not carry it.

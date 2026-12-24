@@ -50,7 +50,7 @@ async function setup(page: Page) {
   await expect(page.locator("[data-land-film] .ng-clip")).toHaveCount(2)
   await expect(page.locator('[data-reader-ready="true"]')).toBeVisible()
   await settle(page, j)
-  if (await page.locator("[data-reward-close]").isVisible()) await j.clickByMouse("[data-reward-close]")
+  await j.dismissReward()
   return j
 }
 

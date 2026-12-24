@@ -11,8 +11,9 @@ import { test, expect, type Page } from "@playwright/test"
  *   WHOLE   they are first seen together (a slow article comes later, alone, and moves nothing)
  *   WITH IT the hand's own ✕ is seen on no frame without its hand (until v1.425.0 it stood there first, alone)
  *   WORDS   "Loading the complete article…" is on screen in no frame
- *   TURN    from the first frame that names the place to the last, its dot stands within 2% of the screen of where it ends (so the map's
- *           names of the dealt moves, the place's own among them on a submission's page, may not show during the glide either)
+ *   TURN    from the first frame that names the place to the last, its dot stands within 2% of the screen of where it ends
+ *   QUIET   from the pick until the map names the place it writes no other name (v1.424.3: the dealt moves' names in the glide were red only when one of
+ *           them had the place's own name)
  *   NAMED   ...every one of those frames names it, and the camera only ever comes closer
  *   STEADY  ...and the name stands beside its dot in one layout: it never jumps (it moves only as its orbs grow)
  *   LIMIT   no wait is without an end (v1.422.0): choices that do not come leave the article and the line that says so on the screen
@@ -32,7 +33,7 @@ import { test, expect, type Page } from "@playwright/test"
  * RED BEFORE: all 16 of the first four tests on v1.417.0's app, the slow question on both place pages, the attacker's page and the
  * hand dealt before the first frame on this change's own drafts. MUTANTS of the served bundle, each red at the claim named here (rows
  * `open-*` of tests/artifacts/neural_app_mutants.mjs): the board let in unplaced (ONCE), its question's file not waited for (ONCE), the
- * glide as long as the zoom (TURN), the moves named in the glide (TURN), the place named at its end (SOON), the film's file asked late
+ * glide as long as the zoom (TURN), the moves named in the glide (QUIET), the place named at its end (SOON), the film's file asked late
  * (EARLY), reduced motion ignored (CALM), a submission's second step ending the opening; by hand in
  * reader.js, the loading line drawn (WORDS); by hand in neural.js, a focus taken whoever holds it (FOCUS), and rows too: an answer taken unseen
  * (UNSEEN), the focus not asked for again (FOCUS). LIMIT, FOCUS, SAID, LINE and UNSEEN were red on this change's first heads.
@@ -46,7 +47,7 @@ const SIZES = [{ name: "phone", width: 390, height: 691, touch: true }, { name: 
 const PLACE = "/Positions/Mount/Top"
 
 type Part = { o: number; x: number; y: number } | null
-type Frame = { t: number; opening: boolean; hand: Part; close: Part; film: Part; article: Part; words: boolean; cam: { cx: number; cy: number; vw: number; a: number; now: number } | null; said: { a: number; text: string; x: number; y: number }[] }
+type Frame = { t: number; opening: boolean; hush: boolean; hand: Part; close: Part; film: Part; article: Part; words: boolean; cam: { cx: number; cy: number; vw: number; a: number; now: number } | null; said: { a: number; text: string; x: number; y: number }[] }
 
 /** Runs before any script of the page: one entry a frame, what a person sees of each part and what the map's canvas wrote. */
 const LOG = () => {
@@ -64,7 +65,7 @@ const LOG = () => {
   const look = () => {
     const a = w.__neural, art = a?._reader?.articleEl as HTMLElement | undefined, ready = a?._reader?.root?.dataset.readerReady === "true"
     const line = art?.querySelector("[role=status]") as HTMLElement | null
-    L.push({ t: Math.round(performance.now() - t0), opening: !!a?._camOpen, hand: a?.optionsRef?.current?.querySelector("[data-tech]") ? part(a.optionsRef.current) : null, close: part(a?._handCloseEl), film: part(a?._landFilmEl),
+    L.push({ t: Math.round(performance.now() - t0), opening: !!a?._camOpen, hush: a?._arriveLabelT != null && a.now < a._arriveLabelT, hand: a?.optionsRef?.current?.querySelector("[data-tech]") ? part(a.optionsRef.current) : null, close: part(a?._handCloseEl), film: part(a?._landFilmEl),
       // the article's first part, wherever it is laid: on a phone it starts under the fold
       article: ready ? part([...art!.querySelectorAll("h2,h3,p")].find((e) => (e as HTMLElement).offsetHeight) as HTMLElement, true) : null, words: !!line && !!part(line, true),
       cam: a?.cam && a._fr?.drawn ? { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, a: a.alpha, now: a.now } : null, said: said.splice(0) })
@@ -124,6 +125,10 @@ function turns(r: Run) {
   const names = (f: Frame) => f.said.some((s) => s.text === r.name && s.a > 0.05)
   const i = F.findIndex(names)
   expect(i, "premise: the map names the place, and not on its first frame").toBeGreaterThan(0)
+  // (read on the app's own moment, not on the name's first visible frame: the name fades in, its neighbours are there at once)
+  const hush = F.filter((f) => f.hush)
+  expect(hush.length, "premise: the map was drawn between the pick and the moment it names the place").toBeGreaterThan(0)
+  expect.soft(hush.flatMap((f) => f.said.map((s) => `${f.t} ${s.text}`)).slice(0, 4), "QUIET: until the map names the place it writes no other name").toEqual([])
   const lit = F.slice(i).filter((f) => f.said.length)   // (a frame the sleeping map did not draw wrote nothing)
   const off = lit.map((f) => ({ t: f.t, x: Math.round(at(f).x - end.x), y: Math.round(at(f).y - end.y) })).filter((d) => Math.abs(d.x) > 0.02 * r.W || Math.abs(d.y) > 0.02 * r.H)
   expect.soft(off.slice(0, 4), `TURN: from its first named frame the dot stands within 2% of where it ends (${Math.round(end.x)}, ${Math.round(end.y)})`).toEqual([])
@@ -419,9 +424,9 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`the ou
     const styled = await lit(page, d, own)
     expect(Math.abs(styled.on - first.on) + Math.abs(styled.ground - first.ground), "the app's styles move nothing").toBeLessThan(3)
     app(); await expect(status(page), "premise: the app is there, its graph is not").toBeAttached({ timeout: 30_000 })
+    expect(await status(page).evaluate((e) => [+getComputedStyle(e).opacity, e.getAnimations().length]), "QUIET: no words on the screen, and none on their way").toEqual([0, 0])
     const mounted = await lit(page, d, own)
     expect(Math.abs(mounted.on - first.on) + Math.abs(mounted.ground - first.ground), "the app comes without covering them").toBeLessThan(3)
-    expect(await status(page).evaluate((e) => [+getComputedStyle(e).opacity, e.getAnimations().length]), "QUIET: no words on the screen, and none on their way").toEqual([0, 0])
     graph(); await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
     // the frame after the first comes late: the graph is read in, the reader asked for (0.33 s measured, here and on a phone's page)
     const looks: (Cam & { alpha: number; on: number; n: number; ground: number })[] = [], close = 12
@@ -458,6 +463,7 @@ for (const size of SIZES) for (const path of ["/", PLACE]) for (const fps of [10
       const f = await page.evaluate((ms) => { const w = window as W, a = w.__neural; w.__outlined.length = 0; const c = w.__step(ms); return { alpha: c.alpha, landed: a.focusIdx >= 0 && (!a._camOpen || !!a._camOpen.landed), drew: w.__outlined[0] } }, i ? 1000 / fps : 0)
       alpha = f.alpha; if (f.landed) landed++
       if (f.drew) { seen.push({ t: i / fps, ...f.drew }); if (f.landed) late.push(seen.at(-1)!) }
+      await page.waitForTimeout(1000 / fps)   // each frame lasts as long on the wall too: a landing waits for files, and 12 s of frames can be stepped through in one
     }
     expect(landed, "premise: the camera has landed").toBeGreaterThan(2)
     expect.soft(late, "BY THE CLOCK: nothing of it is left when the camera has landed").toEqual([])

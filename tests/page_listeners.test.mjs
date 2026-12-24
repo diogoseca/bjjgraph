@@ -41,6 +41,7 @@ const ONCE_A_PAGE = [
   { file: "master-list.src.js", has: 'window.addEventListener("pointermove", (e) => { ngPtr.x', why: "module level, once a page (PUX1, the settled hover): the pointer's point, whether a mouse, whether over the map; numbers and booleans only, never an element" },
   { file: "master-list.src.js", has: 'window.addEventListener("pointerout", (e) => { if (!e.relatedTarget) ngPtr.map = false', why: "module level, once a page (PUX1): the pointer leaving the window is off the map; a boolean only" },
   { file: "reader.src.js", has: 'document.addEventListener("pointerdown", down, true);', why: "one module-level function, so the browser keeps one however many buttons add it; its element (`downOn`) is cleared in `destroy()`" },
+  { file: "tab-belt.src.js", has: 'document.addEventListener("nav", wear);', why: "one module-level function, so the browser keeps one however many paints add it; it must outlive the app, which is torn down inside this very event, or the tab shows the served icon until the next app knows its player. It holds a string and two links of the page's head, never an app" },
 ];
 const BY_NAME = [
   { file: "app.src.jsx", has: 'this._motionQuery?.addEventListener("change", this._motionChanged);', removal: 'this._motionQuery?.removeEventListener("change", this._motionChanged);',
