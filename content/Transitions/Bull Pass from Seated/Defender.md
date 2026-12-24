@@ -129,7 +129,7 @@ description: "Defend the Bull Pass from Seated Guard effectively. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

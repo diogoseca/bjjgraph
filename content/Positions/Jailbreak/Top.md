@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak Top | BJJ Position Guide | BJJ Graph"
-description: "Master Jailbreak Top Position in BJJ. Advanced half guard passing position with 65-75% success rate covering pressure maintenance, leg navigation, and multiple passing strategies."
+description: "Jailbreak Top is a pass in progress while the bottom player tries to get the guard back. Drive your hips to their center and finish the Smash Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Jailbreak Top Position in BJJ. Advanced half guard passing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak Top",
-  "description": "Master Jailbreak Top Position in BJJ. Advanced half guard passing position with 65-75% success rate covering pressure maintenance, leg navigation, and multiple passing strategies.",
+  "description": "Jailbreak Top is a pass in progress while the bottom player tries to get the guard back. Drive your hips to their center and finish the Smash Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Jailbreak Top Position in BJJ. Advanced half guard passing 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Jailbreak Top",
-      "item": "https://bjjgraph.org/Positions/Jailbreak-Top"
+      "item": "https://bjjgraph.org/Positions/Jailbreak/Top"
     }
   ]
 }

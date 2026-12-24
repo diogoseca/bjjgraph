@@ -121,7 +121,7 @@ description: "Prevent the hip escape from mounted crucifix in BJJ. Guide to main
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

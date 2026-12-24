@@ -27,7 +27,7 @@ description: "Rotating to Carni seeks a leg-assisted shoulder clamp after cleari
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rotate to Carni", "item": "https://bjjgraph.org/Transitions/Rotate-to-Carni" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Rotating to Carni seeks a leg-assisted shoulder clamp after cleari
   "@type": "DefinedTerm",
   "name": "Rotate to Carni",
   "description": "Rotating to Carni seeks a leg-assisted shoulder clamp after clearing the high leg around the head and turning partly belly down with triceps and wrist control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

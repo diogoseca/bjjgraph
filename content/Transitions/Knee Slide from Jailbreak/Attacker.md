@@ -161,7 +161,7 @@ description: "Execute the Knee Slide from Jailbreak pass in BJJ. Step-by-step gu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

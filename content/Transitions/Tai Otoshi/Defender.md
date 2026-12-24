@@ -4,7 +4,7 @@
 
 ---
 title: "Tai Otoshi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Tai Otoshi in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping Tai Otoshi means keeping your hips back and fighting both grips. If they turn in, step over the blocking leg or circle hard toward their back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Tai Otoshi in BJJ. Recognition cues, defensi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tai Otoshi Defender",
-  "description": "How to defend against Tai Otoshi in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping Tai Otoshi means keeping your hips back and fighting both grips. If they turn in, step over the blocking leg or circle hard toward their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Tai Otoshi in BJJ. Recognition cues, defensi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,19 +155,19 @@ description: "Execute the Guillotine Choke from Clinch in BJJ. Step-by-step guid
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Clinch",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Clinch"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Clinch/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Clinch/Attacker"
     }
   ]
 }

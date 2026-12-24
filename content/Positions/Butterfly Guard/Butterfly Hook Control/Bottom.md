@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Hook Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Butterfly Hook Control Bottom in BJJ. Complete guide covering butterfly hooks, sweeps, back takes, and guard transitions for offensive guard play."
+description: "Butterfly Hook Control Bottom wedges your feet inside their thighs. Keep your chest up, break their posture with grips and lift with the hooks before you sweep."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Butterfly Hook Control Bottom in BJJ. Complete guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Hook Control Bottom",
-  "description": "Master Butterfly Hook Control Bottom in BJJ. Complete guide covering butterfly hooks, sweeps, back takes, and guard transitions for offensive guard play.",
+  "description": "Butterfly Hook Control Bottom wedges your feet inside their thighs. Keep your chest up, break their posture with grips and lift with the hooks before you sweep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Butterfly Hook Control Bottom in BJJ. Complete guide coveri
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Butterfly Hook Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Butterfly-Hook-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Butterfly-Guard/Butterfly-Hook-Control/Bottom"
     }
   ]
 }

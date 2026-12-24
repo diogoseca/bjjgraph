@@ -1,7 +1,7 @@
 {
   "name": "Heel Hook from Inside Sankaku",
   "summary": "The heel hook from Inside Sankaku is a high-percentage rotational knee submission that traps the leg in a figure-four entanglement, clamps the exposed inside heel, and rotates the tibia to attack the ACL and collateral ligaments.",
-  "description": "Master the heel hook from Inside Sankaku position. Complete guide to grip mechanics, rotational finishing, defensive responses, and safe training protocols.",
+  "description": "The Heel Hook from Inside Sankaku begins with your hips tight to theirs and their knee held. Expose the heel, tuck the foot into your armpit and rotate.",
   "tags": [
     "bjj",
     "submission",
@@ -167,7 +167,7 @@
   ],
   "attacker": {
     "name": "from Inside Sankaku Attacker",
-    "description": "Learn to attack with the heel hook from Inside Sankaku. Step-by-step grip mechanics, rotational finishing details, and responses to common defensive reactions.",
+    "description": "The Inside Sankaku Heel Hook is built in layers: lock the legs, close the hips, own the knee, then free the heel. Grip your own wrist to finish.",
     "overview": "Attacking the heel hook from Inside Sankaku demands systematic positional development before committing to the finish. The attacker must establish the figure-four leg entanglement, secure hip-to-hip connection, dominate the knee line to prevent defensive rotation, and isolate heel exposure before applying the finishing grip. This layered approach creates a near-inescapable submission when properly executed because each control layer removes one of the defender's escape options. The mechanical advantage of the Inside Sankaku configuration means that patient positional establishment followed by decisive finishing produces the highest percentage outcomes, while premature attacks before all layers are secured create windows for skilled opponents to escape or initiate counter leg attacks that neutralize the position.",
     "key_principles": [
       "Establish all four control layers sequentially before attacking: entanglement structure, hip connection, knee line dominance, and heel exposure",
@@ -492,7 +492,7 @@
   },
   "defender": {
     "name": "from Inside Sankaku Defender",
-    "description": "Learn to defend the heel hook from Inside Sankaku. Recognition cues, escape protocols, counter-attack options, and injury prevention for this dangerous position.",
+    "description": "When a Heel Hook from Inside Sankaku comes, save the heel before you try to escape. Press it to your own hip, then hip out while they change grips.",
     "overview": "Defending the heel hook from Inside Sankaku is among the most urgent defensive situations in modern grappling. The defender's trapped leg faces immediate danger from one of the highest-percentage submissions in the sport, requiring instant recognition and measured response. The fundamental defensive priority is addressing the submission threat before attempting positional escape, as forcing leg extraction while the heel hook grip is established risks catastrophic knee ligament damage that can end careers. Effective defense combines immediate heel protection by pressing the heel against your own hip, systematic distance creation through controlled hip movement, and precisely timed extraction attempts during the attacker's grip transitions. Understanding when escape is still possible versus when tapping is the only safe option distinguishes experienced practitioners from those who suffer preventable injuries.",
     "key_principles": [
       "Protect the heel immediately by pressing it tightly against your own hip and turning toes inward to deny the attacker blade grip access",
@@ -574,7 +574,7 @@
       {
         "error": "Delaying the tap when the submission is locked hoping to find a last-second escape",
         "consequence": "Catastrophic knee ligament damage including ACL tear requiring surgery and 6-12 months of rehabilitation, potentially career-ending",
-        "correction": "Tap the instant you feel the blade grip locked against your Achilles with rotational pressure beginning. Inside heel hooks offer zero warning before ligament failure."
+        "correction": "Tap the instant you feel the blade grip locked against your Achilles and you cannot free the heel; do not wait for the rotation. Inside heel hooks offer zero warning before ligament failure."
       }
     ],
     "flashcards": [
@@ -595,13 +595,13 @@
       },
       {
         "question": "When is it too late to escape and you must tap immediately to the heel hook from Inside Sankaku?",
-        "answer": "Tap immediately when the attacker has established three conditions simultaneously: their wrist blade is positioned against your Achilles tendon, your foot is clamped in their armpit with their elbows tight, and you feel any rotational pressure beginning on your heel. At this point the mechanical advantage is entirely with the attacker and the knee ligaments can rupture in milliseconds with no proprioceptive warning. No escape technique is safe once the full finishing grip is locked.",
+        "answer": "Tap immediately when the attacker's wrist blade is against your Achilles tendon and your foot is clamped in their armpit with their elbows tight. Do not wait for the rotation to begin: at this point the mechanical advantage is entirely with the attacker and the knee ligaments can rupture in milliseconds with no proprioceptive warning. No escape technique is safe once the full finishing grip is locked.",
         "safety_critical": true,
-        "answer_line": "Blade grip, armpit, rotation start",
+        "answer_line": "Blade grip on, foot clamped",
         "distractors": {
           "plausible": [
-            "Figure-four locked, no rotation",
-            "Heel grip alone, no clamp"
+            "Only once the knee really hurts",
+            "After two failed escapes"
           ],
           "trap": [
             "Wait to see if escape works"

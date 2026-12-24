@@ -4,7 +4,7 @@
 
 ---
 title: "Break Overhook Guard | BJJ Technique | BJJ Graph"
-description: "Master the Break Overhook Guard technique in BJJ. Complete guide to stripping overhook control from guard top with systematic grip breaking mechanics."
+description: "Break Overhook Guard frees your overhooked arm when you are on top: control their wrist, raise your posture and circle your elbow out, back to Closed Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Break Overhook Guard technique in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Break Overhook Guard",
-  "description": "Master the Break Overhook Guard technique in BJJ. Complete guide to stripping overhook control from guard top with systematic grip breaking mechanics.",
+  "description": "Break Overhook Guard frees your overhooked arm when you are on top: control their wrist, raise your posture and circle your elbow out, back to Closed Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Break Overhook Guard technique in BJJ. Complete guide t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Break Overhook Guard", "item": "https://bjjgraph.org/Transitions/Break-Overhook-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Break Overhook Guard technique in BJJ. Complete guide t
   "@type": "DefinedTerm",
   "name": "Break Overhook Guard",
   "description": "Break Overhook Guard is the top player's grip-stripping sequence that peels an opponent's overhook (whizzer) control off the shoulder—using posture, wrist control, and circular elbow mechanics—to recover neutral closed guard top and unlock the passing game.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

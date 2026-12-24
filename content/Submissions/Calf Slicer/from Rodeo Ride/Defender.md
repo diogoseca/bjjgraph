@@ -75,7 +75,7 @@ description: "Defend the Calf Slicer from Rodeo Ride in BJJ. Recognition cues, e
       "name": "What calf slicer injury risks make early tapping essential in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The calf slicer threatens MCL and LCL knee ligament tears from hyperextension (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). Unlike chokes where you feel the submission approaching and have several seconds to escape, the calf slicer can cause structural knee damage before the full pain signal registers. Tapping early in training is not weakness—it is necessary self-preservation for long-term training ability."
+        "text": "The calf slicer threatens MCL and LCL knee ligament tears from forced folding of the knee (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). The calf slicer can cause structural knee damage before the full pain signal registers. Tapping early in training is not weakness—it is necessary self-preservation for long-term training ability."
       }
     },
     {
@@ -121,19 +121,19 @@ description: "Defend the Calf Slicer from Rodeo Ride in BJJ. Recognition cues, e
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Rodeo Ride",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Rodeo-Ride"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Rodeo-Ride/Defender"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Rodeo-Ride/Defender"
     }
   ]
 }
@@ -331,7 +331,7 @@ Roll toward the attacker to disrupt the figure-four and compression angle, then 
 ### 5. Tapping too late due to ego or misunderstanding the injury risk of calf slicers
 
 - **Consequence**: Knee ligament damage, meniscus tears, or calf muscle contusions that require weeks or months of recovery
-- **Correction**: Tap early when the compression begins to build. Unlike chokes where you have seconds to escape, the calf slicer can cause structural damage before the pain fully registers. Protect your training longevity.
+- **Correction**: Tap early when the compression begins to build. The calf slicer can cause structural damage before the pain fully registers. Protect your training longevity.
 
 
 

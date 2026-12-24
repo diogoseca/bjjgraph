@@ -149,7 +149,7 @@ description: "The bottom Hindu Control holder uses the taught kick-through respo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

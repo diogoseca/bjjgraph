@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke Attack Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Short Choke Attack in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Short Choke Attack you have one free arm. Tuck your chin and grip their choking arm, turn toward that side or work the trapped arm loose."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Short Choke Attack in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke Attack Defender",
-  "description": "How to defend against Short Choke Attack in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Short Choke Attack you have one free arm. Tuck your chin and grip their choking arm, turn toward that side or work the trapped arm loose.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against Short Choke Attack in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

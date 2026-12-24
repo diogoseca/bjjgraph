@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Armbar from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard and scrambles with technical precision. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%."
+description: "The Rolling Armbar from Closed Guard breaks the posture, then rolls with the arm. Never let the arm go on the way around, and extend under control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard an
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Armbar from Closed Guard",
-  "description": "Master the Rolling Armbar in BJJ. Dynamic submission from guard and scrambles with technical precision. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%.",
+  "description": "The Rolling Armbar from Closed Guard breaks the posture, then rolls with the arm. Never let the arm go on the way around, and extend under control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rolling Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Rolling-Armbar-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rolling Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Armbar/Rolling-Armbar-from-Closed-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard an
   "@type": "DefinedTerm",
   "name": "Rolling Armbar from Closed Guard",
   "description": "The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, and somersaults backward over a shoulder to finish a hyperextending armbar mid-rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

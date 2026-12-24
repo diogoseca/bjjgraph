@@ -27,7 +27,7 @@ description: "Grip Strip from Buggy Choke opens the bottom player's arm-and-leg 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Grip Strip from Buggy Choke", "item": "https://bjjgraph.org/Transitions/Grip-Strip-from-Buggy-Choke" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Grip Strip from Buggy Choke opens the bottom player's arm-and-leg 
   "@type": "DefinedTerm",
   "name": "Grip Strip from Buggy Choke",
   "description": "Moving to Side Control after a Buggy Choke requires the top player to clear the bottom player's head-and-arm loop before establishing the next control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

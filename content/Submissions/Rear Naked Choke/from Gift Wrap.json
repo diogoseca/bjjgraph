@@ -1,6 +1,6 @@
 {
   "name": "Rear Naked Choke from Gift Wrap",
-  "description": "Master the Rear Naked Choke from Gift Wrap in BJJ. Learn how the arm trap eliminates neck defense, creating a high-percentage blood choke finish.",
+  "description": "The Rear Naked Choke from Gift Wrap leaves them with a single hand to guard the neck. Clear the chin with your free arm before you let go of the trapped one.",
   "tags": [
     "bjj",
     "submission",
@@ -135,7 +135,7 @@
   ],
   "attacker": {
     "name": "from Gift Wrap Attacker",
-    "description": "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step guide to transitioning from arm trap to choke, timing the release, and securing the finish.",
+    "description": "The Rear Naked Choke from Gift Wrap is a timing problem: let go too soon and both hands return. Get to the chin, seat your forearm, then release the trap.",
     "overview": "Attacking the Rear Naked Choke from Gift Wrap requires understanding a critical timing problem: you must release the arm trap to thread your choking arm, but releasing too early restores the defender's two-handed neck defense. The solution is a staged release where you establish chin access before fully committing the choking arm, using your body positioning and hook pressure to prevent escape during the transition window. The Gift Wrap has already done the hard work of eliminating half the defense—your job is to convert that advantage into a locked choke without giving it back.",
     "key_principles": [
       "The Gift Wrap eliminates one defensive hand—exploit this window before the arm recovers",
@@ -448,7 +448,7 @@
   },
   "defender": {
     "name": "from Gift Wrap Defender",
-    "description": "How to survive and escape the Rear Naked Choke from Gift Wrap. Learn to protect the neck with one hand, recover the trapped arm, and escape to guard.",
+    "description": "Held in Gift Wrap, protect your neck from the Rear Naked Choke first and free the trapped arm second. Keep your chin tucked, stay on your side and hip escape.",
     "overview": "Defending the Rear Naked Choke from Gift Wrap is among the most difficult defensive situations in grappling because you face a choking threat with only one hand available for neck defense. The trapped arm eliminates your primary defensive tool, and the attacker knows this. Your survival depends on prioritizing neck protection with your free hand while using hip movement and shoulder mechanics to create the space needed for arm recovery. Attempting to recover the trapped arm before addressing the choking threat is the most common fatal mistake—the attacker is waiting for you to remove your free hand from your neck to begin the choke entry.",
     "key_principles": [
       "Protect the neck with your free hand as absolute first priority—arm recovery is secondary",

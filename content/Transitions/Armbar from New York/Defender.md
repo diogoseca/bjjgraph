@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from New York Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the armbar from New York rubber guard. Recognize setup cues, apply stacking defense, and recover to safer positions against rubber guard attacks."
+description: "Defending the Armbar from New York, watch for them letting go of the shin. Stack forward, pull your bent arm out, or block the leg from crossing your face."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Learn to defend and escape the armbar from New York rubber guard. 
       "name": "Defending New York armbar: they are pivoting but the leg has not crossed — what sequence do you run?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is the critical defensive window. Execute three actions in rapid sequence: first, bend your trapped arm aggressively and turn your thumb toward your body to strengthen the elbow structure. Second, use your free hand to push against the leg that is beginning to swing over, blocking or redirecting it downward. Third, simultaneously drive your weight forward into a stacking position to flatten the opponent's hips and halt the pivot. If you can prevent the leg from crossing while stacking, the armbar attempt fails and you return to New York top position."
+        "text": "This is the critical defensive window. Execute three actions in rapid sequence: first, bend your trapped arm aggressively and keep the elbow tight to your body. Second, use your free hand to push against the leg that is beginning to swing over, blocking or redirecting it downward. Third, simultaneously drive your weight forward into a stacking position to flatten the opponent's hips and halt the pivot. If you can prevent the leg from crossing while stacking, the armbar attempt fails and you return to New York top position."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Learn to defend and escape the armbar from New York rubber guard. 
       "name": "New York armbar already locked with knees pinched — what are your defensive priorities?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the armbar is fully established, switch to standard armbar defense principles: keep your arm bent at all costs with thumb pointing toward the ceiling, grip your own wrist with your free hand to reinforce the bend, and begin stacking by driving your hips forward and walking your feet toward the opponent's head. Control the leg across your face by pushing it toward the opponent with your free hand when available. The goal shifts from preventing the armbar to surviving it long enough to execute a hitchhiker escape or stack pass. Accept that escape from this stage is significantly harder and requires patience and technical precision."
+        "text": "Once the armbar is fully established, switch to standard armbar defense principles: keep your arm bent at all costs, grip your own wrist with your free hand to reinforce the bend, and begin stacking by driving your hips forward and walking your feet toward the opponent's head. Control the leg across your face by pushing it toward the opponent with your free hand when available. The goal shifts from preventing the armbar to surviving it long enough to execute a hitchhiker escape or stack pass. Accept that escape from this stage is significantly harder and requires patience and technical precision."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Learn to defend and escape the armbar from New York rubber guard. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from New York Defender",
-  "description": "Learn to defend and escape the armbar from New York rubber guard. Recognize setup cues, apply stacking defense, and recover to safer positions against rubber guard attacks.",
+  "description": "Defending the Armbar from New York, watch for them letting go of the shin. Stack forward, pull your bent arm out, or block the leg from crossing your face.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend and escape the armbar from New York rubber guard. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -302,7 +302,7 @@ Stack the opponent aggressively before the hip pivot completes, driving your wei
 ### 1. Pulling the trapped arm straight backward to extract from the overhook during the armbar transition
 
 - **Consequence**: Creates the exact arm extension the opponent needs for the armbar finish, accelerating the submission rather than defending it. The straight-arm pull plays directly into the attacker's mechanics.
-- **Correction**: Keep your elbow bent and turn your arm inward (thumb toward your body) while stacking forward. The combination of a bent arm and forward pressure makes it biomechanically difficult for the opponent to achieve extension.
+- **Correction**: Keep your elbow bent and tight to your body while stacking forward. The combination of a bent arm and forward pressure makes it biomechanically difficult for the opponent to achieve extension.
 
 ### 2. Ignoring the leg swinging over your head and focusing only on arm defense
 

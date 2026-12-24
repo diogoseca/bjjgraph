@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from High Mount | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from High Mount. Complete finishing guide with figure-four grip mechanics, rotational force application, and defensive counters."
+description: "The Kimura from High Mount traps one arm while your weight on their chest limits the bridge. Grip the wrist, pin the elbow to the mat and rotate the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from High Mount. Complete finishin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from High Mount",
-  "description": "Master the Kimura shoulder lock from High Mount. Complete finishing guide with figure-four grip mechanics, rotational force application, and defensive counters.",
+  "description": "The Kimura from High Mount traps one arm while your weight on their chest limits the bridge. Grip the wrist, pin the elbow to the mat and rotate the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura shoulder lock from High Mount. Complete finishin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from High Mount", "item": "https://bjjgraph.org/Submissions/Kimura-from-High-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from High Mount", "item": "https://bjjgraph.org/Submissions/Kimura/from-High-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Kimura shoulder lock from High Mount. Complete finishin
   "@type": "DefinedTerm",
   "name": "Kimura from High Mount",
   "description": "The Kimura from High Mount is a figure-four shoulder lock applied from the elevated mount: the attacker isolates one arm and rotates it behind the defender's back while chest weight on the upper torso removes their bridging escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

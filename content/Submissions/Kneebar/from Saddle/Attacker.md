@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Saddle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the kneebar from Saddle position in BJJ. Attacking perspective with setup from leg entanglement, finishing mechanics, and submission dilemma integration."
+description: "For a Saddle Kneebar, you already have the square angle. Slide their knee above your hip crease, squeeze the thigh and control with the free leg."
 ---
 
 
@@ -85,7 +85,7 @@ description: "How to execute the kneebar from Saddle position in BJJ. Attacking 
       "name": "Why must kneebar pressure from Saddle build over 5-7 seconds in training rather than explosively?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The knee joint has minimal tolerance for hyperextension, and the transition from safe pressure to catastrophic ligament damage occurs extremely rapidly compared to other submissions. Explosive application can cause immediate PCL tears, MCL ruptures, and meniscus damage before the training partner has time to recognize the danger and tap. Unlike chokes where consciousness provides a gradual warning, knee hyperextension offers almost no warning zone between controlled pressure and structural failure. The Saddle's superior control makes this especially dangerous because the opponent cannot easily relieve pressure through positional movement. Progressive application over 5-7 seconds gives your partner adequate time to feel the increasing danger and tap safely."
+        "text": "The knee joint has minimal tolerance for hyperextension, and the transition from safe pressure to catastrophic ligament damage occurs extremely rapidly compared to other submissions. Explosive application can cause immediate PCL tears, MCL ruptures, and meniscus damage before the training partner has time to recognize the danger and tap. Knee hyperextension offers almost no warning zone between controlled pressure and structural failure. The Saddle's superior control makes this especially dangerous because the opponent cannot easily relieve pressure through positional movement. Progressive application over 5-7 seconds gives your partner adequate time to feel the increasing danger and tap safely."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "How to execute the kneebar from Saddle position in BJJ. Attacking 
       "name": "How does the submission dilemma between heel hook and kneebar work from the Saddle position?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When you attack the heel hook from Saddle, the opponent's primary defense is to hide their heel by rotating their knee inward and curling their foot. This defensive rotation positions the knee joint directly above your hip crease, creating the exact geometry needed for a kneebar attack. Conversely, when you attack the kneebar, the opponent must straighten their leg and extend their knee to prevent hyperextension, which re-exposes the heel for heel hook attack. This creates a closed loop where defending one submission directly opens vulnerability to the other, making the combined system far more effective than either attack in isolation."
+        "text": "When you attack the heel hook from Saddle, the opponent's primary defense is to hide their heel by rotating their knee inward and curling their foot. This defensive rotation positions the knee joint directly above your hip crease, creating the exact geometry needed for a kneebar attack. Conversely, when you attack the kneebar, the opponent must keep the knee bent and turn toward you to get out, which re-exposes the heel for heel hook attack. This creates a closed loop where defending one submission directly opens vulnerability to the other, making the combined system far more effective than either attack in isolation."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute the kneebar from Saddle position in BJJ. Attacking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Saddle Attacker",
-  "description": "How to execute the kneebar from Saddle position in BJJ. Attacking perspective with setup from leg entanglement, finishing mechanics, and submission dilemma integration.",
+  "description": "For a Saddle Kneebar, you already have the square angle. Slide their knee above your hip crease, squeeze the thigh and control with the free leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute the kneebar from Saddle position in BJJ. Attacking 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Saddle/Attacker"
     }
   ]
 }

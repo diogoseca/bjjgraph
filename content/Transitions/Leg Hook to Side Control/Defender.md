@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Hook to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Leg Hook to Side Control pass from bottom. Master recognition cues, frame timing, counter-sweeps, and guard recovery to prevent side control establishment."
+description: "When they try Leg Hook to Side Control, clamp the hooked leg and fight for the underhook. A knee shield can slip in just as their leg comes clear."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Leg Hook to Side Control pass from bottom. Mas
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Hook to Side Control Defender",
-  "description": "Learn to defend the Leg Hook to Side Control pass from bottom. Master recognition cues, frame timing, counter-sweeps, and guard recovery to prevent side control establishment.",
+  "description": "When they try Leg Hook to Side Control, clamp the hooked leg and fight for the underhook. A knee shield can slip in just as their leg comes clear.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend the Leg Hook to Side Control pass from bottom. Mas
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

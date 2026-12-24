@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Kneebar Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the kneebar finish from established kneebar control. Complete attacking guide with grip mechanics, hip extension sequences, and counter strategies."
+description: "With the Kneebar already held in Kneebar Control, you first beat their bent knee. Lock a tight grip low on the leg, get your hips in, then straighten it."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to execute the kneebar finish from established kneebar contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Kneebar Control Attacker",
-  "description": "Learn to execute the kneebar finish from established kneebar control. Complete attacking guide with grip mechanics, hip extension sequences, and counter strategies.",
+  "description": "With the Kneebar already held in Kneebar Control, you first beat their bent knee. Lock a tight grip low on the leg, get your hips in, then straighten it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to execute the kneebar finish from established kneebar contr
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Kneebar Control",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Kneebar-Control"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Kneebar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Kneebar-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Kneebar-Control/Attacker"
     }
   ]
 }

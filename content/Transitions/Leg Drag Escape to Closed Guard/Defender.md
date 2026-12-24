@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Escape to Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag Escape to Closed Guard in BJJ. Recognition cues, defensive options, and strategies to maintain leg drag control."
+description: "Shutting down the Leg Drag Escape to Closed Guard means shoulder pressure through their frame, following their hips to the back, or trapping the leg again."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Drag Escape to Closed Guard in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Escape to Closed Guard Defender",
-  "description": "How to defend against Leg Drag Escape to Closed Guard in BJJ. Recognition cues, defensive options, and strategies to maintain leg drag control.",
+  "description": "Shutting down the Leg Drag Escape to Closed Guard means shoulder pressure through their frame, following their hips to the back, or trapping the leg again.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Leg Drag Escape to Closed Guard in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

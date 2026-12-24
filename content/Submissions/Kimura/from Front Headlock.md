@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from front headlock in BJJ. Learn grip transitions, figure-four mechanics, and finishing details from this dominant control position."
+description: "The Kimura from Front Headlock punishes someone busy guarding their neck. Take the near wrist, slide your head arm under theirs and turn the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from front headlock in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Front Headlock",
-  "description": "Master the Kimura shoulder lock from front headlock in BJJ. Learn grip transitions, figure-four mechanics, and finishing details from this dominant control position.",
+  "description": "The Kimura from Front Headlock punishes someone busy guarding their neck. Take the near wrist, slide your head arm under theirs and turn the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura shoulder lock from front headlock in BJJ. Learn 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Front Headlock", "item": "https://bjjgraph.org/Submissions/Kimura-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Front Headlock", "item": "https://bjjgraph.org/Submissions/Kimura/from-Front-Headlock" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Kimura shoulder lock from front headlock in BJJ. Learn 
   "@type": "DefinedTerm",
   "name": "Kimura from Front Headlock",
   "description": "The Kimura from front headlock is a figure-four shoulder lock applied to a bent-forward opponent's near arm, isolating the wrist and rotating the shoulder past its limit while chest pressure pins them and punishes committed neck defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

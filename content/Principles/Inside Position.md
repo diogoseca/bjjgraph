@@ -79,7 +79,7 @@ description: "Use underhooks, inside ties, knees, and feet to occupy useful spac
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Inside Position", "item": "https://bjjgraph.org/Principles/Inside-Position"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Use underhooks, inside ties, knees, and feet to occupy useful spac
   "@type": "DefinedTerm",
   "name": "Inside Position",
   "description": "Inside position means placing your hands, arms, knees, or feet between an opponent’s limbs to create useful controls and protect space near your body.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

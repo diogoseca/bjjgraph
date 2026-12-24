@@ -1,6 +1,6 @@
 {
   "name": "Reverse X-Guard Sweep",
-  "description": "Master the Reverse X-Guard Sweep in BJJ. Complete guide to elevation sweep mechanics from Reverse X-Guard to Mount with hook placement and timing.",
+  "description": "The Reverse X-Guard Sweep stacks both hooks on one of their legs. Pull the near sleeve, drive your hips up and turn to topple them, then come up into Mount.",
   "tags": [
     "bjj",
     "transition",
@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Reverse X-Guard Sweep Attacker",
-    "description": "How to execute Reverse X-Guard Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Reverse X-Guard Sweep topples a standing or based opponent. Angle your body away from the held leg, extend both legs, pull the near arm and follow them.",
     "overview": "The Reverse X-Guard Sweep is a high-percentage elevation sweep executed from the inverted X-Guard configuration where both hooks control the same side of the opponent's body. This technique exploits the mechanical advantage created by positioning the primary hook behind the opponent's near knee while the secondary hook controls their hip, generating powerful upward and rotational force that destabilizes their base entirely. The sweep succeeds by coordinating leg extension with upper body grip manipulation to off-balance the opponent backward or laterally.\n\nThis sweep represents one of the primary offensive weapons from Reverse X-Guard, making it essential for practitioners developing modern leg entanglement games. The technique is particularly effective against standing opponents who maintain upright posture, as their elevated center of gravity becomes a liability when subjected to the elevation and rotation mechanics. The sweep transitions naturally into Mount or Side Control, providing immediate positional advancement worth significant points in competition.\n\nSuccess with the Reverse X-Guard Sweep requires understanding the relationship between hook placement, hip elevation, and grip control. The bottom practitioner must maintain constant elevating pressure while timing the sweep to coincide with the opponent's weight shift or base adjustment. Advanced practitioners chain this sweep with transitions to Single Leg X-Guard or Ashi Garami when the primary sweep is defended, creating a systematic attacking approach from the position.",
     "key_principles": [
       "Maintain constant hip elevation through your hooks to keep the opponent's weight loaded on your leg structure",
@@ -372,7 +372,7 @@
   },
   "defender": {
     "name": "Reverse X-Guard Sweep Defender",
-    "description": "How to defend against Reverse X-Guard Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "On top in Reverse X, keep your weight off their hooks to kill the Reverse X-Guard Sweep. Widen your stance, strip the near grip or backstep around.",
     "overview": "Defending the Reverse X-Guard Sweep requires understanding that the sweep's power comes from the coordination of hook elevation and grip-driven rotation. As the top player caught in Reverse X-Guard, your primary objective is to prevent the bottom player from ever loading their hooks with your weight by maintaining proper base width, hip elevation, and upper body control. The sweep becomes exponentially harder to defend once the bottom player has established full hook depth, grip control, and begun their elevation cycle.\n\nEffective defense operates on a timeline: early prevention is far more energy-efficient than late-stage recovery. The earliest defensive window occurs during guard entry, where preventing the second hook from settling on your hip stops the position entirely. The middle window involves disrupting their grip control and loading angle before they initiate the sweep. The final and most difficult window requires countering the sweep mid-execution through base widening, backstep, or smash pressure. Each window demands different defensive mechanics and carries different risk profiles.\n\nThe defender must recognize that static defense against Reverse X-Guard is a losing strategy. The bottom player's hook structure allows them to constantly adjust angles and create off-balancing pressure with minimal energy expenditure, while the top player burns energy resisting. Successful defense therefore emphasizes active disengagement or pressure-based neutralization rather than simply holding position. Dropping weight to smash, backstepping to clear hooks, or driving forward to flatten the guard player's hips are all proactive defensive strategies that force the bottom player to abandon their sweep setup and react to your initiative instead.",
     "key_principles": [
       "Maintain elevated hips and wide base to prevent the bottom player from loading your weight onto their hook structure",

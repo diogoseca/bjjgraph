@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Frame and Shrimp to Guard in BJJ. Attacking perspective with setup, execution steps, and counters for recovering guard from leg drag."
+description: "Frame and Shrimp to Guard starts with your forearm on their shoulder or bicep and a frame at the hip. Push off your free foot and pull your leg clear."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Frame and Shrimp to Guard in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp to Guard Attacker",
-  "description": "How to execute Frame and Shrimp to Guard in BJJ. Attacking perspective with setup, execution steps, and counters for recovering guard from leg drag.",
+  "description": "Frame and Shrimp to Guard starts with your forearm on their shoulder or bicep and a frame at the hip. Push off your free foot and pull your leg clear.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Frame and Shrimp to Guard in BJJ. Attacking perspec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

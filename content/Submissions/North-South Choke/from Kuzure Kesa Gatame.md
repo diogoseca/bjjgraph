@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the North-South Choke from Kuzure Kesa Gatame with step-by-step entry mechanics, shoulder pressure finishing details, and proven defensive strategies."
+description: "The North-South Choke from Kuzure Kesa Gatame keeps your chest on theirs as you slide round to their head. The arm goes under the neck before you move."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Choke from Kuzure Kesa Gatame with step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Kuzure Kesa Gatame",
-  "description": "Master the North-South Choke from Kuzure Kesa Gatame with step-by-step entry mechanics, shoulder pressure finishing details, and proven defensive strategies.",
+  "description": "The North-South Choke from Kuzure Kesa Gatame keeps your chest on theirs as you slide round to their head. The arm goes under the neck before you move.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the North-South Choke from Kuzure Kesa Gatame with step-by-
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Kuzure-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Kuzure-Kesa-Gatame" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the North-South Choke from Kuzure Kesa Gatame with step-by-
   "@type": "DefinedTerm",
   "name": "North-South Choke from Kuzure Kesa Gatame",
   "description": "The North-South Choke from Kuzure Kesa Gatame is a high-percentage blood choke entered directly from the scarf-hold pin, using the already-trapped near arm and pre-loaded shoulder to compress both carotid arteries as you slide to north-south.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -96,7 +96,7 @@ The North-South Choke from Kuzure Kesa Gatame exploits the pre-existing chest pr
 
 The transition involves threading the choking arm under the opponent's neck while sliding the body toward their head in a smooth rotational movement. The key mechanical advantage of the Kuzure Kesa Gatame starting point is that the scarf hold arm positioning pre-loads the choking arm at the correct angle, requiring only a short rotational slide to establish shoulder compression against the carotid arteries. The bottom player experiences a seamless escalation from uncomfortable chest compression to arterial restriction without the positional breaks that typically allow defensive reactions during other North-South Choke setups.
 
-Finishing the choke requires precise shoulder placement deep into the pocket between the opponent's neck and far shoulder, combined with a decisive hip sprawl away from their body. This creates a fulcrum effect where the shoulder drives into the near-side carotid while the bicep and forearm compress the far-side carotid from below. The free arm controls the opponent's far-side arm or posts on the mat to prevent the roll escape, which remains the primary defensive response. Competition data shows this entry has a higher finishing rate than standard side control entries due to the reduced defensive window and the opponent's already-depleted energy from Kuzure Kesa Gatame pressure.
+Finishing the choke requires precise shoulder placement deep into the pocket between the opponent's neck and near shoulder, combined with a decisive hip sprawl away from their body. This creates a fulcrum effect where the shoulder drives into the near-side carotid while the bicep and forearm compress the far-side carotid from below. The free arm controls the opponent's far-side arm or posts on the mat to prevent the roll escape, which remains the primary defensive response. Compared with standard side control entries, this one leaves a reduced defensive window, and the opponent's energy is already depleted from Kuzure Kesa Gatame pressure.
 
 **Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] · **From**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
@@ -162,7 +162,7 @@ Finishing the choke requires precise shoulder placement deep into the pocket bet
 
 - Use smooth rotational movement rather than lifting and repositioning to preserve pressure continuity
 
-- The shoulder is the primary choking mechanism, not arm squeeze - drive it deep into the carotid pocket between neck and far shoulder
+- The shoulder is the primary choking mechanism, not arm squeeze - drive it deep into the carotid pocket between neck and near shoulder
 
 - Hip sprawl creates the finishing compression - squeeze by driving hips away from the opponent, not by arm strength alone
 

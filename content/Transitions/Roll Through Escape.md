@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Through Escape | BJJ Technique | BJJ Graph"
-description: "Master the Roll Through Escape from Twister Control. Learn spinal alignment recovery, rolling mechanics, and guard recovery. Success rates: Beginner 30%, Advanced 65%."
+description: "The Roll Through Escape uses the pressure of Twister Control against itself: make slack at the leg, frame, then roll with the twist to Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll Through Escape from Twister Control. Learn spinal 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Through Escape",
-  "description": "Master the Roll Through Escape from Twister Control. Learn spinal alignment recovery, rolling mechanics, and guard recovery. Success rates: Beginner 30%, Advanced 65%.",
+  "description": "The Roll Through Escape uses the pressure of Twister Control against itself: make slack at the leg, frame, then roll with the twist to Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Roll Through Escape from Twister Control. Learn spinal 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll Through Escape", "item": "https://bjjgraph.org/Transitions/Roll-Through-Escape" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Roll Through Escape from Twister Control. Learn spinal 
   "@type": "DefinedTerm",
   "name": "Roll Through Escape",
   "description": "The Roll Through Escape is a no-gi defense against Twister Control where the bottom player rolls with the opponent's spinal rotation rather than against it, using that momentum to realign the spine, free the trapped leg, and recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

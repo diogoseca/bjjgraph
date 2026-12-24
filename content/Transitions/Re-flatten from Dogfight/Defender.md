@@ -4,7 +4,7 @@
 
 ---
 title: "Re-flatten from Dogfight Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Re-flatten from Dogfight as the bottom player. Recognition cues, defensive frames, and counter-sweep strategies to maintain offensive dogfight position."
+description: "Meet the Re-flatten from Dogfight with a deeper underhook and your head up. Keep your outside leg posted wide, or drop into deep half before you fold."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend the Re-flatten from Dogfight as the bottom player.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Re-flatten from Dogfight Defender",
-  "description": "Learn to defend the Re-flatten from Dogfight as the bottom player. Recognition cues, defensive frames, and counter-sweep strategies to maintain offensive dogfight position.",
+  "description": "Meet the Re-flatten from Dogfight with a deeper underhook and your head up. Keep your outside leg posted wide, or drop into deep half before you fold.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to defend the Re-flatten from Dogfight as the bottom player.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

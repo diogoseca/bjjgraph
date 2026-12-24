@@ -1,7 +1,7 @@
 {
   "name": "Standing Up from Inside Ashi",
   "summary": "Standing Up from Inside Ashi is a positional reset where the bottom leg-entanglement player posts a hand, rebuilds base, and rises to their feet to escape a stalled ashi garami or convert into a standing ankle lock.",
-  "description": "Master standing up from Inside Ashi-Garami in BJJ. Complete guide to standup mechanics, base recovery, and strategic position resets from leg entanglements.",
+  "description": "Standing Up from Inside Ashi posts a free hand, lifts your hips and tucks a knee under you to rise, either to leave or keep hold of the heel standing.",
   "tags": [
     "bjj",
     "transition",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Standing Up from Inside Ashi Attacker",
-    "description": "Master executing the standup from Inside Ashi-Garami bottom. Detailed mechanics for base recovery, balance management, and strategic transitions to standing position from leg entanglements.",
+    "description": "Standing Up from Inside Ashi is a reset from the bottom. Time it while they are busy defending submissions, and keep your hips connected to their leg.",
     "overview": "Executing the standup from Inside Ashi-Garami requires methodical base recovery while managing the transition from a supine attacking position to standing. The key challenge is maintaining balance during the intermediate phase where you are neither fully grounded nor fully standing. Success depends on proper hand posting, hip positioning, and timing the standup when your opponent is preoccupied with defending submissions rather than attacking your base. This transition works best when combined with submission threats that force the opponent to focus on their trapped leg rather than preventing your rise. The standup connects seamlessly with standing ankle lock finishes or full positional resets depending on your strategic objective.",
     "key_principles": [
       "Post with the free hand on the mat before initiating any upward movement to establish a stable structural base",

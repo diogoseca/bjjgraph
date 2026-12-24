@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Butterfly Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the knee slice pass from butterfly half guard top. Learn the sequential approach to neutralizing the butterfly hook, establishing upper body control, and completing the slice to side control with detailed mechanics and troubleshooting."
+description: "In the Knee Slice from Butterfly Half, your chest stays on theirs all the way. Once the hook is dead, drive your hip forward and down as the knee cuts."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the knee slice pass from butterfly hal
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Butterfly Half Attacker",
-  "description": "Complete guide to executing the knee slice pass from butterfly half guard top. Learn the sequential approach to neutralizing the butterfly hook, establishing upper body control, and completing the slice to side control with detailed mechanics and troubleshooting.",
+  "description": "In the Knee Slice from Butterfly Half, your chest stays on theirs all the way. Once the hook is dead, drive your hip forward and down as the knee cuts.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the knee slice pass from butterfly hal
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

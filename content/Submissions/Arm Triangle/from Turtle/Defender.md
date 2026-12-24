@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the arm triangle choke from turtle. Recognition cues, escape timing, and defensive techniques to prevent the finish."
+description: "Turtled against the Arm Triangle, tuck your chin, swim the trapped arm free before the grip locks, or sit through to guard as they move to finish."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Learn to defend and escape the arm triangle choke from turtle. Rec
       "name": "When should you tap to an arm triangle, and what are the proper signals to use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel bilateral pressure on both sides of your neck combined with lightheadedness or vision changes, which indicate carotid compression. Do not wait for pain, as blood chokes can cause unconsciousness without significant pain. Use clear tap signals: multiple rapid hand taps on the opponent or mat, verbal tap statement, or foot taps. If you cannot tap with hands due to the arm being trapped, use verbal tap or foot taps immediately. Never try to tough out a locked arm triangle."
+        "text": "Tap as soon as you feel pressure on both sides of your neck that you cannot relieve, which indicates carotid compression. Do not wait for pain, lightheadedness or vision changes, as blood chokes can cause unconsciousness without significant pain. Use clear tap signals: multiple rapid hand taps on the opponent or mat, verbal tap statement, or foot taps. If you cannot tap with hands due to the arm being trapped, use verbal tap or foot taps immediately. Never try to tough out a locked arm triangle."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "Learn to defend and escape the arm triangle choke from turtle. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Turtle Defender",
-  "description": "Learn to defend and escape the arm triangle choke from turtle. Recognition cues, escape timing, and defensive techniques to prevent the finish.",
+  "description": "Turtled against the Arm Triangle, tuck your chin, swim the trapped arm free before the grip locks, or sit through to guard as they move to finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "Learn to defend and escape the arm triangle choke from turtle. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Turtle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Turtle/Defender"
     }
   ]
 }

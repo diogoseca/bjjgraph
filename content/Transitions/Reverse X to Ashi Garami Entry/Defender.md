@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X to Ashi Garami Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Reverse X to Ashi Garami Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Atop Reverse X, stop the Reverse X to Ashi Garami Entry while their second leg is moving. Backstep your leg free, smash forward or post and pull out."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Reverse X to Ashi Garami Entry in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X to Ashi Garami Entry Defender",
-  "description": "How to defend against Reverse X to Ashi Garami Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Atop Reverse X, stop the Reverse X to Ashi Garami Entry while their second leg is moving. Backstep your leg free, smash forward or post and pull out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Reverse X to Ashi Garami Entry in BJJ. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

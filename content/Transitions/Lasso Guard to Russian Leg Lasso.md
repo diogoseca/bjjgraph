@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard to Russian Leg Lasso | BJJ Technique | BJJ Graph"
-description: "Master the transition to Russian Leg Lasso in BJJ. Learn double-leg threading mechanics, grip reconfiguration, timing cues, and sweep setups from lasso guard."
+description: "Lasso Guard to Russian Leg Lasso adds a second lasso. With the first still tight, you grip their free sleeve and thread your other leg through that arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to Russian Leg Lasso in BJJ. Learn double-le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard to Russian Leg Lasso",
-  "description": "Master the transition to Russian Leg Lasso in BJJ. Learn double-leg threading mechanics, grip reconfiguration, timing cues, and sweep setups from lasso guard.",
+  "description": "Lasso Guard to Russian Leg Lasso adds a second lasso. With the first still tight, you grip their free sleeve and thread your other leg through that arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the transition to Russian Leg Lasso in BJJ. Learn double-le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lasso Guard to Russian Leg Lasso", "item": "https://bjjgraph.org/Transitions/Lasso-Guard-to-Russian-Leg-Lasso" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the transition to Russian Leg Lasso in BJJ. Learn double-le
   "@type": "DefinedTerm",
   "name": "Lasso Guard to Russian Leg Lasso",
   "description": "Lasso Guard to Russian Leg Lasso is a gi guard transition in which the bottom player threads a second leg behind the opponent's free arm, upgrading single-leg lasso control into a bilateral double-lasso bind that powers rotational sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

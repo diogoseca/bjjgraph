@@ -4,7 +4,7 @@
 
 ---
 title: "Truck to Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Truck to Back Control transition in BJJ. Learn hook insertion timing, seatbelt transfer, and systematic progression to the dominant back position."
+description: "Truck to Back Control slides you from across their body to behind it. Keep the chest connection, set the bottom hook first, then free your top leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Truck to Back Control transition in BJJ. Learn hook ins
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck to Back Control",
-  "description": "Master the Truck to Back Control transition in BJJ. Learn hook insertion timing, seatbelt transfer, and systematic progression to the dominant back position.",
+  "description": "Truck to Back Control slides you from across their body to behind it. Keep the chest connection, set the bottom hook first, then free your top leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Truck to Back Control transition in BJJ. Learn hook ins
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Truck to Back Control", "item": "https://bjjgraph.org/Transitions/Truck-to-Back-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Truck to Back Control transition in BJJ. Learn hook ins
   "@type": "DefinedTerm",
   "name": "Truck to Back Control",
   "description": "Truck to Back Control is a 10th Planet transition where the top player trades the truck's figure-four leg entanglement and boot pressure for standard back control, threading both hooks behind the opponent to reach the sport's highest-scoring position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

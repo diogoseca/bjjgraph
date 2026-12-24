@@ -1,6 +1,6 @@
 {
   "name": "Cross Body to Side Control",
-  "description": "Master Cross Body to Side Control in BJJ. Complete guide to flattening turtled opponents into side control using perpendicular pressure and weight transfer.",
+  "description": "Cross Body to Side Control gives up the back take. Shoulder pressure from a perpendicular ride folds their turtle, and you pin them on their back.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Cross Body to Side Control Attacker",
-    "description": "Master the attacker's approach to Cross Body to Side Control. Step-by-step guide to flattening turtled opponents using perpendicular pressure, weight transfer, and systematic position advancement.",
+    "description": "Cross Body to Side Control has you hold their far hip, collapse the posting arm with your shoulder and walk your hips in as they flatten onto their back.",
     "overview": "As the attacker executing Cross Body to Side Control, your primary objective is to convert your cross body ride control into a dominant side control position by systematically collapsing the opponent's turtle structure. This requires maintaining unbroken chest-to-back pressure while progressively shifting your weight and angle to flatten the opponent and establish perpendicular chest-to-chest contact in side control. The transition demands patience, precise weight distribution, and the ability to read defensive reactions that signal when the opponent's structure is ready to collapse. Success depends on understanding that this is a progressive breakdown rather than an explosive positional change—each micro-adjustment of pressure and angle degrades the opponent's ability to maintain turtle until the position collapses organically into side control.",
     "key_principles": [
       "Maintain continuous chest-to-back pressure throughout the entire transition without creating space",
@@ -417,7 +417,7 @@
   },
   "defender": {
     "name": "Cross Body to Side Control Defender",
-    "description": "Master defending against the Cross Body to Side Control transition. Learn to recognize the flatten attempt, maintain turtle structure, and recover guard before side control is established.",
+    "description": "Defending Cross Body to Side Control from Turtle means keeping your elbows tight and hips mobile. Drive away from the pressure before they flatten you.",
     "overview": "As the defender against Cross Body to Side Control, your primary objective is to prevent the opponent from collapsing your turtle structure and establishing side control. This requires maintaining active defensive posture, recognizing the specific pressure patterns that signal a flattening attempt versus a back take attempt, and timing your defensive responses to exploit the moments when the attacker's weight shifts during the transition. The defender must balance two competing priorities: preventing the flatten while not exposing the back for alternative attacks. Success requires continuous movement, intelligent framing, and the discipline to chain defensive responses rather than relying on single explosive escape attempts that waste energy when they fail.",
     "key_principles": [
       "Maintain strong turtle structure by keeping elbows tight, chin tucked, and posting with maximum skeletal support",

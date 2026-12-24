@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve to De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the Double Sleeve to De La Riva Guard transition in BJJ. Learn grip conversion, DLR hook insertion, and guard flow for effective open guard chaining."
+description: "Double Sleeve to De La Riva starts when their leg steps forward. You hook it with your near foot and trade that side's sleeve grip for their ankle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Sleeve to De La Riva Guard transition in BJJ. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve to De La Riva",
-  "description": "Master the Double Sleeve to De La Riva Guard transition in BJJ. Learn grip conversion, DLR hook insertion, and guard flow for effective open guard chaining.",
+  "description": "Double Sleeve to De La Riva starts when their leg steps forward. You hook it with your near foot and trade that side\u0027s sleeve grip for their ankle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Double Sleeve to De La Riva Guard transition in BJJ. Le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Sleeve to De La Riva", "item": "https://bjjgraph.org/Transitions/Double-Sleeve-to-De-La-Riva" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Double Sleeve to De La Riva Guard transition in BJJ. Le
   "@type": "DefinedTerm",
   "name": "Double Sleeve to De La Riva",
   "description": "Double Sleeve to De La Riva is a gi guard transition that converts one sleeve grip into an ankle grip and threads a De La Riva hook around the opponent's lead leg, flowing from bilateral sleeve control into the dynamic DLR attack system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

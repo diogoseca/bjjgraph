@@ -1,6 +1,6 @@
 {
   "name": "Hand Fight from Seat Belt Control",
-  "description": "Master hand fighting defense from seat belt back control in BJJ. Systematic grip-breaking techniques to neutralize choke threats and create escape paths.",
+  "description": "Hand Fight from Seat Belt Control works on their over-shoulder arm first. Peel it with both hands, trap it, then attack the arm underneath and separate.",
   "summary": "Hand Fight from Seat Belt Control is the bottom player's foundational back-escape action: disciplined two-on-one grip fighting that strips the opponent's diagonal over-under seat belt grip, downgrading their control and opening pathways to escape toward turtle or back control.",
   "tags": [
     "hand-fighting",
@@ -119,7 +119,7 @@
   ],
   "attacker": {
     "name": "Hand Fight from Seat Belt Control Attacker",
-    "description": "Master the hand fight from seat belt back control bottom position. Step-by-step grip-breaking methodology, two-on-one technique, and escape integration for BJJ defensive mastery.",
+    "description": "Hand Fight from Seat Belt Control starts underneath with your chin tucked. Find which arm crosses your shoulder and grab that wrist with both of your hands.",
     "overview": "The hand fight from seat belt back control is the bottom player's most essential defensive tool for initiating any escape from one of BJJ's most dangerous positions. As the attacker executing this hand fight, your objective is to systematically dismantle the opponent's diagonal over-under grip configuration that provides their primary control structure and choking platform. This requires disciplined two-on-one grip fighting methodology where you address one arm at a time while maintaining constant neck protection, coordinating grip breaks with hip movement to mechanically weaken the seat belt structure, and capitalizing on each successful strip to transition toward escape positions. The hand fight is not a strength contest - it is a technical sequence of wrist manipulation, leverage application, and positional adjustment that converts the opponent's controlling advantage into manageable defensive situations from which full escape becomes possible.",
     "key_principles": [
       "Two-on-one methodology: always fight one grip at a time with both hands to create mechanical advantage over opponent's single-arm grip strength",
@@ -408,7 +408,7 @@
   },
   "defender": {
     "name": "Hand Fight from Seat Belt Control Defender",
-    "description": "Master defending against hand fights from seat belt back control. Learn grip reinforcement, counter-attack timing, and submission setups when opponent fights your seat belt grip in BJJ.",
+    "description": "Against Hand Fight from Seat Belt Control, you have the back. Tighten your grip, keep your chest on them and attack the neck when their hands leave it.",
     "overview": "Defending against hand fighting from seat belt back control requires the top player to maintain their grip structure while exploiting the defensive dilemma that hand fighting creates for the bottom player. When the bottom player commits hands to grip breaking, they necessarily reduce their neck defense, creating windows for choke entries and positional improvements. The defender's role is to reinforce grip connections faster than they can be stripped, punish grip fighting with submission advances, and maintain the overall back control structure through adjustments to hooks, chest pressure, and grip configuration. Understanding the bottom player's hand fight methodology allows the defender to anticipate which arm will be targeted and pre-position defenses accordingly, turning their escape attempts into submission opportunities.",
     "key_principles": [
       "Reinforce grip connection continuously - tighten and readjust seat belt whenever bottom player begins attacking your hands to stay ahead of their stripping efforts",

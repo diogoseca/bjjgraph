@@ -1,6 +1,6 @@
 {
   "name": "Armbar from Technical Mount",
-  "description": "Master the Armbar from Technical Mount in BJJ. Complete guide to setup mechanics, finishing details, and defensive counters for this high-percentage arm lock.",
+  "description": "The Armbar from Technical Mount swings your leg over a flattened opponent's head. Sit back with the near arm trapped and raise your hips against the elbow.",
   "tags": [
     "bjj",
     "submission",
@@ -218,7 +218,7 @@
       {
         "counter": "Opponent clasps hands together in gable grip or grips own collar to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Use a figure-four grip break by rotating their wrist toward the thumb side to peel hands apart. Alternatively, drive hips forward while stacking their gripped hands toward their face to create separation angle. If the grip remains unbreakable, consider switching to mounted triangle by threading your leg under their chin.",
+        "your_response": "Use a figure-four grip break by rotating their wrist toward the thumb side to peel hands apart. Alternatively, drive hips forward while stacking their gripped hands toward their face to create separation angle. If the grip remains unbreakable, consider switching to mounted triangle by threading your leg under their neck.",
         "targets_outcome": "Technical Mount/Top"
       },
       {
@@ -394,7 +394,7 @@
       },
       {
         "question": "Your opponent forms a gable grip against your technical mount armbar — what is your response?",
-        "answer": "Against a gable grip, use a figure-four grip break by securing their wrist with both hands and rotating toward the thumb side, which attacks the weakest point of the grip. Alternatively, drive your hips forward while stacking their gripped hands toward their face to create an angle that makes grip maintenance impossible. You can also peel individual fingers starting with the pinky side for grip separation. If the grip remains unbreakable after 10-15 seconds, consider switching to a mounted triangle by threading your leg under their chin while they commit both hands to grip defense, or return to Technical Mount control and reattempt when a better opening presents itself.",
+        "answer": "Against a gable grip, use a figure-four grip break by securing their wrist with both hands and rotating toward the thumb side, which attacks the weakest point of the grip. Alternatively, drive your hips forward while stacking their gripped hands toward their face to create an angle that makes grip maintenance impossible. You can also peel individual fingers starting with the pinky side for grip separation. If the grip remains unbreakable after 10-15 seconds, consider switching to a mounted triangle by threading your leg under their neck while they commit both hands to grip defense, or return to Technical Mount control and reattempt when a better opening presents itself.",
         "answer_line": "Figure-four wrist, rotate to thumb",
         "distractors": {
           "plausible": [
@@ -587,13 +587,13 @@
       },
       {
         "question": "Technical Mount armbar: when do you tap rather than keep defending?",
-        "answer": "Tap immediately when your arm reaches full extension with the attacker's hips engaged against your elbow and their knees squeezed together. At this point, the mechanical advantage is overwhelming and continued resistance will result in elbow ligament damage within seconds. Other mandatory tap indicators include any popping sensation in the elbow joint, sudden sharp pain, or the feeling that the attacker's hip elevation is driving your elbow past its natural range. Training tomorrow is always more important than defending a mechanically finished submission.",
+        "answer": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. Do not wait for the attacker's hips to press against your elbow: from there, the mechanical advantage is overwhelming and continued resistance will result in elbow ligament damage within seconds. A popping sensation, sudden sharp pain or an elbow driven past its natural range means you are already late. Training tomorrow is always more important than defending a mechanically finished submission.",
         "safety_critical": true,
-        "answer_line": "Tap the moment arm fully extends",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
-            "Only when your grips are broken",
-            "When you cannot bridge them off"
+            "Only when the elbow hurts",
+            "After one more bridge attempt"
           ],
           "trap": [
             "Fight until you hear a pop"

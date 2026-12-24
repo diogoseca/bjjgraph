@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Back Take from Half Butterfly | BJJ Technique | BJJ Graph"
-description: "Master the Rolling Back Take from Half Butterfly guard in BJJ. Complete guide to setup, rolling mechanics, and back control entry from this hybrid position."
+description: "The Rolling Back Take from Half Butterfly skips the sweep. Take a deep underhook, lift with your butterfly hook, duck under their arm and roll to their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Back Take from Half Butterfly guard in BJJ. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Back Take from Half Butterfly",
-  "description": "Master the Rolling Back Take from Half Butterfly guard in BJJ. Complete guide to setup, rolling mechanics, and back control entry from this hybrid position.",
+  "description": "The Rolling Back Take from Half Butterfly skips the sweep. Take a deep underhook, lift with your butterfly hook, duck under their arm and roll to their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Rolling Back Take from Half Butterfly guard in BJJ. Com
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling Back Take from Half Butterfly", "item": "https://bjjgraph.org/Transitions/Rolling-Back-Take-from-Half-Butterfly" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Rolling Back Take from Half Butterfly guard in BJJ. Com
   "@type": "DefinedTerm",
   "name": "Rolling Back Take from Half Butterfly",
   "description": "The Rolling Back Take from Half Butterfly is a bottom-guard attack where the player uses a deep underhook and butterfly-hook elevation to duck beneath the opponent's arm and roll directly into back control, bypassing the sweep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

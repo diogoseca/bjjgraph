@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Guard | BJJ Submission | BJJ Graph"
-description: "Master Omoplata from Guard in BJJ. Complete shoulder lock guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%."
+description: "The Omoplata from Guard starts in Overhook Guard. Break the posture, make an angle, swing a leg over the shoulder, sit up and move the hips forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Omoplata from Guard in BJJ. Complete shoulder lock guide wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Guard",
-  "description": "Master Omoplata from Guard in BJJ. Complete shoulder lock guide with safety protocols, setup, execution. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The Omoplata from Guard starts in Overhook Guard. Break the posture, make an angle, swing a leg over the shoulder, sit up and move the hips forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Omoplata from Guard in BJJ. Complete shoulder lock guide wi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Guard", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Guard", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master Omoplata from Guard in BJJ. Complete shoulder lock guide wi
   "@type": "DefinedTerm",
   "name": "Omoplata from Guard",
   "description": "The Omoplata from Guard is a bottom-guard shoulder lock that traps the opponent's arm with your legs and rotates their shoulder through forward hip extension, doubling as a high-percentage sweep and back-take launchpad.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

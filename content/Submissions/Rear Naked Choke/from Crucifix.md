@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Crucifix position in BJJ. High-percentage blood choke finish with bilateral arm control, setup mechanics, and defense."
+description: "The Rear Naked Choke from Crucifix holds the near arm with your legs and the far arm by hand. Releasing that hand to reach the neck is the key moment."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Crucifix position in BJJ. High-pe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Crucifix",
-  "description": "Master the Rear Naked Choke from Crucifix position in BJJ. High-percentage blood choke finish with bilateral arm control, setup mechanics, and defense.",
+  "description": "The Rear Naked Choke from Crucifix holds the near arm with your legs and the far arm by hand. Releasing that hand to reach the neck is the key moment.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rear Naked Choke from Crucifix position in BJJ. High-pe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Crucifix", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Crucifix", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Crucifix" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Rear Naked Choke from Crucifix position in BJJ. High-pe
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Crucifix",
   "description": "The Rear Naked Choke from Crucifix is a high-percentage blood choke finished from crucifix control, where both of the opponent's arms are isolated—one by a leg triangle, the other by hand—leaving the neck undefended for a carotid strangle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

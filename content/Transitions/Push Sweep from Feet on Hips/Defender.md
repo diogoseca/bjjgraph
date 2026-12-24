@@ -121,7 +121,7 @@ description: "Defend against the push sweep from feet on hips guard in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

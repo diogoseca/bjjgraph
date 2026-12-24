@@ -27,7 +27,7 @@ description: "Carni is a leg-assisted shoulder lock in which the bottom player r
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Carni Shoulder Lock", "item": "https://bjjgraph.org/Submissions/Carni-Shoulder-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Carni is a leg-assisted shoulder lock in which the bottom player r
   "@type": "DefinedTerm",
   "name": "Carni Shoulder Lock",
   "description": "Carni is a leg-assisted shoulder lock in which the bottom player retains the upper arm, controls the wrist, and adjusts the hip angle without forcing the knee or shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

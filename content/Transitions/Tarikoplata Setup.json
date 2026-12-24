@@ -1,6 +1,6 @@
 {
   "name": "Tarikoplata Setup",
-  "description": "Master the Tarikoplata Setup from Meathook in BJJ. Shoulder lock entry combining omoplata with wrist control for compound submission pressure.",
+  "description": "The Tarikoplata Setup leaves Meathook by swinging your hooking leg over their shoulder. Hold the wrist, turn it and drive your hips into the shoulder.",
   "tags": [
     "bjj",
     "transition",
@@ -84,7 +84,7 @@
   ],
   "attacker": {
     "name": "Tarikoplata Setup Attacker",
-    "description": "How to execute Tarikoplata Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Tarikoplata Setup adds wrist rotation to an omoplata. Keep your shin pressing on their tricep and catch the wrist before you give up any control.",
     "overview": "The Tarikoplata Setup is an advanced shoulder lock entry executed from Meathook that transforms the position's arm isolation into a compound submission attack combining omoplata mechanics with wrist control. Named after Tarik Hopstock, this technique exploits the trapped arm configuration of Meathook by threading the bottom player's leg over the opponent's shoulder into a modified omoplata position while simultaneously securing a wrist grip that adds rotational torque to the shoulder attack.\n\nStrategically, the Tarikoplata Setup occupies a unique position in the Meathook attack hierarchy. While the Gogoplata punishes forward pressure and the Baratoplata punishes backward arm extraction, the Tarikoplata is most effective when the opponent attempts a controlled, static defense—neither driving forward nor pulling back, but simply trying to wait out the position. The wrist control component distinguishes this from a standard omoplata transition by preventing the rolling escape that experienced grapplers use to defeat traditional omoplata attacks. Once the wrist is secured and rotated, every defensive option accelerates the shoulder lock.\n\nThe technique requires precise sequencing: the shin must clear the shoulder line, the hip pivot must create omoplata angle, and the wrist grip must be established before releasing any Meathook control. Rushing any phase collapses the attack. For purple and brown belt practitioners, the Tarikoplata represents the deeper submission layer of Rubber Guard—where basic position chains evolve into compound locks that attack multiple joint structures simultaneously.",
     "key_principles": [
       "Maintain shin hook pressure on the tricep throughout the entire transition until omoplata angle is fully established",
@@ -366,7 +366,7 @@
   },
   "defender": {
     "name": "Tarikoplata Setup Defender",
-    "description": "How to defend against Tarikoplata Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Staying still in Meathook invites the Tarikoplata Setup. Posture up hard, pull your arm out or stack forward before their leg clears your shoulder.",
     "overview": "Defending the Tarikoplata Setup requires understanding that this attack emerges specifically when you adopt a static defense in Meathook—the very response that feels safest is what opens this compound shoulder lock entry. The defender's primary challenge is that the Tarikoplata combines omoplata mechanics with wrist rotation, creating a dual-lever submission that is significantly harder to escape than a standard omoplata once control is fully established. Defense must therefore be proactive and early, focused on disrupting the setup sequence before the wrist grip is secured.\n\nThe critical defensive window occurs during the attacker's leg transition from shin hook to over-shoulder omoplata configuration. This transition requires the attacker to temporarily adjust their control, creating a brief vulnerability where explosive posture recovery or arm extraction has the highest success probability. Once the leg clears your shoulder and the wrist grip locks in, defensive options narrow dramatically because every escape direction accelerates the compound shoulder torque.\n\nSuccessful defense demands choosing a direction of movement rather than remaining static. Since static defense is precisely what triggers the Tarikoplata, the defender must commit to either explosive posture recovery (accepting potential Triangle exposure), backward arm extraction (accepting potential Baratoplata exposure), or forward stacking (accepting Gogoplata risk). Each direction carries its own secondary threat, but all three are preferable to allowing the Tarikoplata to reach full establishment where the compound lock makes escape nearly impossible without risking shoulder injury.",
     "key_principles": [
       "Never remain static in Meathook—static defense is the specific trigger that opens the Tarikoplata entry window",

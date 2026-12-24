@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Cross Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master Leg Extraction from Cross Ashi-Garami. Step-by-step guide to clearing the crossed leg structure, stripping heel grips, and recovering open guard safely."
+description: "Leg Extraction from Cross Ashi undoes their crossed legs from outside in. Push the outside leg below your knee, keep it there, shift your hips and kick free."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master Leg Extraction from Cross Ashi-Garami. Step-by-step guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Cross Ashi Attacker",
-  "description": "Master Leg Extraction from Cross Ashi-Garami. Step-by-step guide to clearing the crossed leg structure, stripping heel grips, and recovering open guard safely.",
+  "description": "Leg Extraction from Cross Ashi undoes their crossed legs from outside in. Push the outside leg below your knee, keep it there, shift your hips and kick free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master Leg Extraction from Cross Ashi-Garami. Step-by-step guide t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

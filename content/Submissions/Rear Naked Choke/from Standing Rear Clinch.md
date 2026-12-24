@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Standing Rear Clinch | BJJ Submission | BJJ Graph"
-description: "Master the Standing RNC from Rear Clinch in BJJ. Expert guide to finishing mechanics, carotid compression, escape defense, and safety for standing chokes."
+description: "The Rear Naked Choke from Standing Rear Clinch pulls their upper body back to break posture, then slides your seatbelt arm under the chin while you both stand."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing RNC from Rear Clinch in BJJ. Expert guide to f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Standing Rear Clinch",
-  "description": "Master the Standing RNC from Rear Clinch in BJJ. Expert guide to finishing mechanics, carotid compression, escape defense, and safety for standing chokes.",
+  "description": "The Rear Naked Choke from Standing Rear Clinch pulls their upper body back to break posture, then slides your seatbelt arm under the chin while you both stand.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Standing RNC from Rear Clinch in BJJ. Expert guide to f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Standing Rear Clinch", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Standing-Rear-Clinch" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Standing Rear Clinch", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Standing-Rear-Clinch" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Standing RNC from Rear Clinch in BJJ. Expert guide to f
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Standing Rear Clinch",
   "description": "The Rear Naked Choke from Standing Rear Clinch is a bilateral carotid blood choke finished on the feet, sliding the seatbelt arm under the opponent's chin while chest-to-back pressure denies the space needed to escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -1,7 +1,7 @@
 {
   "name": "Reverse X-Guard",
   "slug": "reverse-x-guard",
-  "description": "Master Reverse X-Guard in BJJ. Strategic guide covering when to use inverted leg control, sweeps, and back takes with complete perspective analysis for bottom and top players.",
+  "description": "Reverse X-Guard turns X-Guard around so the guard player faces away, both hooks stacked on one side of a leg, lifting it for sweeps and back takes.",
   "variant_uniqueness": "Inverted orientation for explosive lifting",
   "summary": "Reverse X-Guard is an inverted open guard where the bottom player traps one of the opponent's legs with both hooks stacked on the same side and faces away to generate explosive elevation sweeps, back takes, and leg-entanglement entries.",
   "overview": "Emerging from the modern leg-entanglement era, Reverse X-Guard reorients the classic X-Guard so the bottom player faces away from the opponent while controlling a single leg with both hooks stacked on one side. This position creates powerful sweeping mechanics by combining hip elevation, leg control, and rotational pressure. The guard player's outside leg hooks behind the opponent's near knee while the inside leg extends across their far hip, creating a scissoring action that destabilizes their base.\n\nDeveloped as an evolution of traditional X-Guard, Reverse X-Guard offers unique advantages in both gi and no-gi contexts. The inverted orientation allows the guard player to generate explosive lifting power while simultaneously controlling distance and preventing passes. This position is particularly effective against standing opponents and creates natural pathways to back takes, leg attacks, and traditional sweeps.\n\nThe position requires significant core strength, flexibility, and timing to execute effectively. While beginners may struggle with the inverted mechanics and spatial awareness required, intermediate and advanced practitioners can use Reverse X-Guard as a high-percentage sweeping position that flows naturally into dominant positions or submission attacks. From the top perspective, this position requires understanding of leg entanglement defense, base management, and systematic passing approaches to navigate safely while avoiding sweep and submission threats.\n\nReverse X-Guard has gained prominence in modern competition BJJ as competitors demonstrated the effectiveness of X-Guard variations at the highest levels. The position serves as a critical node in the modern guard system, connecting De La Riva entries to leg entanglement attacks and high-amplitude sweeps. Understanding both perspectives is essential for any serious competitor or hobbyist who trains against modern guard systems.",
@@ -54,7 +54,7 @@
   ],
   "top": {
     "name": "Reverse X-Guard Top",
-    "description": "Master Reverse X-Guard Top in BJJ. Control leg attacks with 60% pass rate. Complete guide covering pressure passing, leg defense, and transitions.",
+    "description": "Reverse X-Guard Top has a leg held from below. Keep your hips above theirs, post the free leg wide and press forward, then use the Smash Pass.",
     "tags": [
       "bjj",
       "position",
@@ -63,7 +63,7 @@
       "passing",
       "reverse-x-guard"
     ],
-    "overview": "Reverse X-Guard Top is a controlling position where the top player defends against the bottom player's Reverse X-Guard attack while working to pass or advance position. The top player faces significant threats from sweeps and leg attacks but maintains several strategic advantages through proper posture, weight distribution, and hand fighting. This position requires the top player to balance defensive awareness with offensive pressure, as the bottom player has both their feet actively controlling the top player's legs.\n\nThe top player's primary objectives are to maintain upright posture, prevent the bottom player from off-balancing them backward or to the side, and systematically remove the hooks while advancing to more dominant positions. Success in this position depends on understanding leg entanglement mechanics, proper base management, and recognizing when to disengage versus when to pressure through the guard. The position is common in modern no-gi grappling and requires specific technical knowledge to navigate safely while avoiding leg lock entries.\n\nStrategically, Reverse X-Guard Top represents a transitional state where the top player must make critical decisions about passing methodology. Pressure-based approaches involve driving weight forward to flatten the opponent, while mobility-based methods focus on creating angles and disengaging hooks. Understanding these options and reading the opponent's reactions determines success rates, with advanced practitioners achieving 60-70% pass rates through systematic application of passing principles.",
+    "overview": "Reverse X-Guard Top is a controlling position where the top player defends against the bottom player's Reverse X-Guard attack while working to pass or advance position. The top player faces significant threats from sweeps and leg attacks but maintains several strategic advantages through proper posture, weight distribution, and hand fighting. This position requires the top player to balance defensive awareness with offensive pressure, as the bottom player has both their feet actively controlling the top player's legs.\n\nThe top player's primary objectives are to maintain upright posture, prevent the bottom player from off-balancing them backward or to the side, and systematically remove the hooks while advancing to more dominant positions. Success in this position depends on understanding leg entanglement mechanics, proper base management, and recognizing when to disengage versus when to pressure through the guard. The position is common in modern no-gi grappling and requires specific technical knowledge to navigate safely while avoiding leg lock entries.\n\nStrategically, Reverse X-Guard Top represents a transitional state where the top player must make critical decisions about passing methodology. Pressure-based approaches involve driving weight forward to flatten the opponent, while mobility-based methods focus on creating angles and disengaging hooks. Understanding these options and reading the opponent's reactions determines whether the pass succeeds.",
     "state_properties": {
       "point_value": 0,
       "position_type": "Defensive with offensive options",
@@ -444,7 +444,7 @@
   },
   "bottom": {
     "name": "Reverse X-Guard Bottom",
-    "description": "Master Reverse X-Guard Bottom in BJJ. Advanced guard position with 60% sweep success. Control opponent's posture while attacking legs and creating off-balancing opportunities.",
+    "description": "Reverse X-Guard Bottom lifts a leg with both of yours on the same side. The hook behind the knee never rests, and sweeps to mount or the back follow.",
     "tags": [
       "bjj",
       "position",

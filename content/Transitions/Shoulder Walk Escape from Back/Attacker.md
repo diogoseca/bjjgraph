@@ -161,7 +161,7 @@ description: "Execute the shoulder walk escape from back control in BJJ. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Short Choke in BJJ. Devastating lapel strangle from top positions with minimal space. Complete guide with finishing mechanics, defense, and safety."
+description: "The Short Choke is a hidden gi lapel choke with a short grip behind the neck. It fits tight spots on top and at the back where deeper collar grips have no room."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Short Choke in BJJ. Devastating lapel strangle from top
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Short Choke",
-  "description": "Master the Short Choke in BJJ. Devastating lapel strangle from top positions with minimal space. Complete guide with finishing mechanics, defense, and safety.",
+  "description": "The Short Choke is a hidden gi lapel choke with a short grip behind the neck. It fits tight spots on top and at the back where deeper collar grips have no room.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Short Choke in BJJ. Devastating lapel strangle from top
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Short Choke", "item": "https://bjjgraph.org/Submissions/Short-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Short Choke in BJJ. Devastating lapel strangle from top
   "@type": "DefinedTerm",
   "name": "Short Choke",
   "description": "The Short Choke is a concealed gi lapel blood choke that compresses the carotid arteries with a short grip threaded behind the opponent's neck, finishing from dominant top and back control where space is too tight for deeper collar attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

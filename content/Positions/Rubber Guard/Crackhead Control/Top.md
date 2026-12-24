@@ -116,13 +116,13 @@ description: "Crackhead Control top perspective: Avoid extending an arm between 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crackhead Control Top",
-      "item": "https://bjjgraph.org/Positions/Crackhead-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Crackhead-Control/Top"
     }
   ]
 }

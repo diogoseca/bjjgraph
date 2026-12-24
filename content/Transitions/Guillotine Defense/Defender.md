@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Defense Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to maintain your guillotine choke against defensive escape attempts. Counter the defender's frames, distance creation, and head extraction."
+description: "Facing Guillotine Defense, pull closed guard as their hips back off, raise your elbow into a high elbow grip, or trap the arm they defend with."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to maintain your guillotine choke against defensive escape att
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Defense Defender",
-  "description": "How to maintain your guillotine choke against defensive escape attempts. Counter the defender's frames, distance creation, and head extraction.",
+  "description": "Facing Guillotine Defense, pull closed guard as their hips back off, raise your elbow into a high elbow grip, or trap the arm they defend with.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to maintain your guillotine choke against defensive escape att
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

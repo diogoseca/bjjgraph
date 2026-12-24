@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Squid Guard | BJJ Technique | BJJ Graph"
-description: "Master passing Squid Guard in BJJ. Complete guide to clearing lapel entanglements, maintaining posture, and systematically completing the pass to side control."
+description: "Pass Squid Guard deals with the lapel before any passing. Stay upright, hold their free hand, strip the wrap, remove the threading hook and then drive past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing Squid Guard in BJJ. Complete guide to clearing lape
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Squid Guard",
-  "description": "Master passing Squid Guard in BJJ. Complete guide to clearing lapel entanglements, maintaining posture, and systematically completing the pass to side control.",
+  "description": "Pass Squid Guard deals with the lapel before any passing. Stay upright, hold their free hand, strip the wrap, remove the threading hook and then drive past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master passing Squid Guard in BJJ. Complete guide to clearing lape
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Squid Guard", "item": "https://bjjgraph.org/Transitions/Pass-Squid-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master passing Squid Guard in BJJ. Complete guide to clearing lape
   "@type": "DefinedTerm",
   "name": "Pass Squid Guard",
   "description": "Pass Squid Guard is a systematic guard pass where the top player strips the bottom player's lapel entanglement and clears the threading hook while keeping posture, then drives to side control without exposing the back to inversion-based counters.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

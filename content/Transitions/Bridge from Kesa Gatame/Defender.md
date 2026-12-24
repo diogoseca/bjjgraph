@@ -121,7 +121,7 @@ description: "Defend against the bridge-and-roll reversal from scarf hold top in
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

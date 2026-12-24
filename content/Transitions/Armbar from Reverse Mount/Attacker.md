@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Reverse Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the offensive armbar attack from reverse mount. Learn arm identification, two-point grip control, pivot mechanics, and chain attacks for high-percentage finishes from this unconventional position."
+description: "The Armbar from Reverse Mount reads their arm by touch. After the leg goes over, you fall back with the arm tight to your chest and pinch your knees around it."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the offensive armbar attack from reverse mount. Learn arm i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Reverse Mount Attacker",
-  "description": "Master the offensive armbar attack from reverse mount. Learn arm identification, two-point grip control, pivot mechanics, and chain attacks for high-percentage finishes from this unconventional position.",
+  "description": "The Armbar from Reverse Mount reads their arm by touch. After the leg goes over, you fall back with the arm tight to your chest and pinch your knees around it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the offensive armbar attack from reverse mount. Learn arm i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

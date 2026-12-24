@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Hook to Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Leg Hook to Half Guard consolidation from bottom. Master recognition cues, timing disruptions, and counter-attacks to prevent top player from establishing stable passing position."
+description: "When they reset with Leg Hook to Half Guard, their base is weak. Fight for the underhook, slip in a knee shield or dive into Deep Half Guard."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and counter the Leg Hook to Half Guard consolidati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Hook to Half Guard Defender",
-  "description": "Learn to defend and counter the Leg Hook to Half Guard consolidation from bottom. Master recognition cues, timing disruptions, and counter-attacks to prevent top player from establishing stable passing position.",
+  "description": "When they reset with Leg Hook to Half Guard, their base is weak. Fight for the underhook, slip in a knee shield or dive into Deep Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to defend and counter the Leg Hook to Half Guard consolidati
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

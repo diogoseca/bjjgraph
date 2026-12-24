@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over from X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Step Over pass from X-Guard as the attacker. Detailed execution guide covering grip breaks, weight transfer, timing, and side control consolidation."
+description: "For the Step Over from X-Guard, hold their far hip and load your weight on the trapped leg. Commit to the step with the free one, then land with a crossface."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Step Over pass from X-Guard as the attacker. Detailed e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over from X-Guard Attacker",
-  "description": "Master the Step Over pass from X-Guard as the attacker. Detailed execution guide covering grip breaks, weight transfer, timing, and side control consolidation.",
+  "description": "For the Step Over from X-Guard, hold their far hip and load your weight on the trapped leg. Commit to the step with the free one, then land with a crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the Step Over pass from X-Guard as the attacker. Detailed e
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

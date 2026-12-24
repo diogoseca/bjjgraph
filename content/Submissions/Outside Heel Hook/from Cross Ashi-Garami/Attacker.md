@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Cross Ashi-Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the outside heel hook from cross ashi-garami. Step-by-step grip mechanics, rotational finishing, and counter-responses for attackers."
+description: "The Outside Heel Hook from Cross Ashi-Garami limits their hip escape. Sink your inside hook behind the hip and squeeze your knees before you turn the heel."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to finish the outside heel hook from cross ashi-garami. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Cross Ashi-Garami Attacker",
-  "description": "Learn to finish the outside heel hook from cross ashi-garami. Step-by-step grip mechanics, rotational finishing, and counter-responses for attackers.",
+  "description": "The Outside Heel Hook from Cross Ashi-Garami limits their hip escape. Sink your inside hook behind the hip and squeeze your knees before you turn the heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to finish the outside heel hook from cross ashi-garami. Step
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Cross Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Cross-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Cross-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Cross-Ashi-Garami/Attacker"
     }
   ]
 }

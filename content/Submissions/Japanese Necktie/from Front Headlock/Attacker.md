@@ -4,7 +4,7 @@
 
 ---
 title: "Japanese Necktie from Front Headlock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Japanese Necktie in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "Your Japanese Necktie from Front Headlock traps the near arm, then you angle off, grip around the neck, set your shoulder against it and arch your back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Japanese Necktie in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Japanese Necktie from Front Headlock Attacker",
-  "description": "How to execute Japanese Necktie in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "Your Japanese Necktie from Front Headlock traps the near arm, then you angle off, grip around the neck, set your shoulder against it and arch your back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Japanese Necktie in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Japanese Necktie from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Japanese-Necktie-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Japanese-Necktie/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Japanese-Necktie-from-Front-Headlock/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Japanese-Necktie/from-Front-Headlock/Attacker"
     }
   ]
 }

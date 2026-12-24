@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from High Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Frame Escape from High Mount in BJJ. Step-by-step guide to frame creation, hip movement timing, and converting high mount to standard mount for escape."
+description: "The Frame Escape from High Mount starts with your chin tucked. Wait for their weight to shift, frame their hips, bump, then shrimp until a knee gets in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Frame Escape from High Mount in BJJ. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from High Mount Attacker",
-  "description": "Learn to execute the Frame Escape from High Mount in BJJ. Step-by-step guide to frame creation, hip movement timing, and converting high mount to standard mount for escape.",
+  "description": "The Frame Escape from High Mount starts with your chin tucked. Wait for their weight to shift, frame their hips, bump, then shrimp until a knee gets in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Frame Escape from High Mount in BJJ. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

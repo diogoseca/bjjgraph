@@ -1,7 +1,7 @@
 {
   "name": "Guillotine from Turtle",
   "summary": "The Guillotine from Turtle is a front-headlock submission setup where the top player threads an arm under the turtled opponent's exposed neck, clasps the hands, and breaks their base to secure guillotine control before finishing the choke.",
-  "description": "Learn Guillotine from Turtle in BJJ. Step-by-step execution from Turtle Top to Guillotine Control. Success: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The Guillotine from Turtle starts with a front headlock on top of Turtle. Set the grip, break their base, then finish standing or pull guard.",
   "tags": [
     "bjj",
     "transition",
@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Guillotine from Turtle Attacker",
-    "description": "How to execute Guillotine from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Guillotine from Turtle drives your chest into their upper back, threads the arm under their neck and breaks their base before you stand or jump guard.",
     "overview": "The Guillotine from Turtle is a high-percentage submission setup that capitalizes on the opponent's defensive turtle position. When an opponent turtles to avoid back exposure, they inadvertently expose their neck to front headlock attacks. This transition exploits the fundamental weakness of turtle position: the head and neck are accessible while the opponent focuses on protecting their back. The technique requires precise timing, proper grip mechanics, and understanding of when to finish from standing versus when to pull guard. The guillotine from turtle represents a critical junction in modern grappling where the top player must decide between back attacks and front headlock submissions. Understanding this transition is essential for anyone developing a complete top game, as it creates a dilemma for the bottom player: defend the back or defend the neck. The technique's success rate increases dramatically with proper setup and grip configuration, making it one of the most reliable submissions from turtle position.",
     "key_principles": [
       "Establish front headlock control before attempting the choke",
@@ -420,7 +420,7 @@
   },
   "defender": {
     "name": "Guillotine from Turtle Defender",
-    "description": "How to defend against Guillotine from Turtle in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Turtle leaves your neck open to the Guillotine from Turtle. Tuck your chin, pull their choking wrist with both hands, or sit through or roll to guard.",
     "overview": "Defending the guillotine from turtle is one of the most critical survival skills for any grappler who uses turtle as a recovery position. The danger of this attack stems from the fact that turtle defense naturally focuses on preventing back takes and hook insertion, which leaves the front of the neck exposed to front headlock entries. The defender must develop the ability to recognize the early stages of guillotine setup before the grip is fully locked, because defensive options decrease dramatically once a deep grip is secured. Prevention is far more effective than escape with this technique.\n\nThe defensive framework operates on a timeline: early recognition allows posture-based prevention, mid-stage recognition requires active grip fighting and rotation, and late-stage defense demands explosive movement to create space or reverse position. The defender's primary weapons are chin protection, shoulder rotation toward the choking arm, active hand fighting to prevent grip consolidation, and explosive movement to change the positional dynamic before the attacker can settle into a finishing configuration. Understanding this timeline and drilling responses at each stage transforms the guillotine from a high-percentage threat into a manageable position with clear escape pathways.",
     "key_principles": [
       "Tuck chin aggressively to chest the moment you feel any pressure near your neck, eliminating the primary choking angle before grip is established",

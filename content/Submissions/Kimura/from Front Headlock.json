@@ -1,6 +1,6 @@
 {
   "name": "Kimura from Front Headlock",
-  "description": "Master the Kimura shoulder lock from front headlock in BJJ. Learn grip transitions, figure-four mechanics, and finishing details from this dominant control position.",
+  "description": "The Kimura from Front Headlock punishes someone busy guarding their neck. Take the near wrist, slide your head arm under theirs and turn the shoulder.",
   "tags": [
     "bjj",
     "submission",
@@ -148,7 +148,7 @@
   ],
   "attacker": {
     "name": "from Front Headlock Attacker",
-    "description": "Learn to attack the Kimura from front headlock position. Step-by-step grip transitions, rotation mechanics, and counters to common defenses for BJJ practitioners.",
+    "description": "The Kimura from Front Headlock takes the near arm when they defend the neck. Grip the wrist, lock the figure four, pin the elbow and turn the shoulder.",
     "overview": "The Kimura from front headlock attacks the near arm when the opponent successfully defends their neck against choke attempts. This grip transition catches opponents who commit fully to neck defense, leaving their posted arm exposed. The figure-four lock from this angle benefits from the opponent's already-compromised posture, as the bent-forward position limits their shoulder mobility and reduces the rotational range needed to generate a tap. Maintaining chest pressure throughout the grip change is essential to prevent the opponent from standing up or pulling away during the transition window.",
     "key_principles": [
       "Maintain chest pressure on the opponent's upper back throughout the entire grip transition from head control to Kimura grip",
@@ -509,7 +509,7 @@
       },
       {
         "action": "Roll toward the Kimura side to relieve rotational pressure and extract arm",
-        "when_to_use": "When rotation has begun and other defensive options have failed but the shoulder has not yet reached breaking point",
+        "when_to_use": "At the first rotation, when other defensive options have failed; if the roll does not relieve the shoulder at once, tap",
         "targets_outcome": "Front Headlock/Top",
         "if_successful": "Temporarily relieves shoulder pressure and may create enough slack to extract the trapped arm or recover turtle position",
         "risk": "Opponent may follow the roll and transition to mount or belly-down Kimura finish from the new position"
@@ -566,9 +566,9 @@
       },
       {
         "question": "When should you tap to the Kimura from front headlock, and what signals should you use?",
-        "answer": "Tap immediately when you feel sharp pain in the shoulder or when you recognize that your defensive grip is about to fail and the rotation will continue unchecked. Use any available signal: verbal tap by saying 'tap' clearly, physical hand tap on the opponent's body or the mat with your free hand, or foot taps if your hands are trapped. Never try to tough it out or test the flexibility limit of your shoulder. The Kimura can cause sudden catastrophic damage to the rotator cuff and labrum that may require surgery and months of recovery time.",
+        "answer": "Tap immediately when you recognize that your defensive grip is about to fail and the rotation will continue unchecked. Do not wait for pain: the damage often comes first. Use any available signal: verbal tap by saying 'tap' clearly, physical hand tap on the opponent's body or the mat with your free hand, or foot taps if your hands are trapped. Never try to tough it out or test the flexibility limit of your shoulder. The Kimura can cause sudden catastrophic damage to the rotator cuff and labrum that may require surgery and months of recovery time.",
         "safety_critical": true,
-        "answer_line": "Tap at sharp pain or failing grip",
+        "answer_line": "Tap once your grip starts to fail",
         "distractors": {
           "plausible": [
             "Tap once your shoulder goes numb",

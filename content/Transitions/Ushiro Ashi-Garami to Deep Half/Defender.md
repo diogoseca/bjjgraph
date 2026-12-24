@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Ashi-Garami to Deep Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Ushiro Ashi-Garami to Deep Half in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "On top facing Ushiro Ashi-Garami to Deep Half, keep your weight over the tangled leg. Sprawl and post wide to close the path under you, or go to saddle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Ushiro Ashi-Garami to Deep Half in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Ashi-Garami to Deep Half Defender",
-  "description": "How to defend against Ushiro Ashi-Garami to Deep Half in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "On top facing Ushiro Ashi-Garami to Deep Half, keep your weight over the tangled leg. Sprawl and post wide to close the path under you, or go to saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Ushiro Ashi-Garami to Deep Half in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

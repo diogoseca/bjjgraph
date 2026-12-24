@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Butterfly Hook Control | BJJ Technique | BJJ Graph"
-description: "Master the transition to Butterfly Hook Control in BJJ. Learn to consolidate double hooks from butterfly guard for powerful sweeps and back takes."
+description: "Butterfly Guard to Butterfly Hook Control tightens a loose guard. Sit up, drive both hooks deep toward the hip crease and lock down your upper body grips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to Butterfly Hook Control in BJJ. Learn to c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Butterfly Hook Control",
-  "description": "Master the transition to Butterfly Hook Control in BJJ. Learn to consolidate double hooks from butterfly guard for powerful sweeps and back takes.",
+  "description": "Butterfly Guard to Butterfly Hook Control tightens a loose guard. Sit up, drive both hooks deep toward the hip crease and lock down your upper body grips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the transition to Butterfly Hook Control in BJJ. Learn to c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Guard to Butterfly Hook Control", "item": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-Butterfly-Hook-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the transition to Butterfly Hook Control in BJJ. Learn to c
   "@type": "DefinedTerm",
   "name": "Butterfly Guard to Butterfly Hook Control",
   "description": "Butterfly Guard to Butterfly Hook Control is the bottom player's consolidation transition that converts a loose butterfly guard into locked hook control by deepening both hooks to the hip crease, recovering upright seated posture, and securing upper-body grips for sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

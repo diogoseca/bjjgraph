@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle to Armbar | BJJ Technique | BJJ Graph"
-description: "Master the Rear Triangle to Armbar transition in BJJ. Convert back triangle control into high-percentage armbar setups using hip rotation and arm isolation mechanics."
+description: "When the choke from Rear Triangle is defended, keep the trapped arm, turn your hips side on and swing a leg over their face to reach Armbar Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Triangle to Armbar transition in BJJ. Convert back
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle to Armbar",
-  "description": "Master the Rear Triangle to Armbar transition in BJJ. Convert back triangle control into high-percentage armbar setups using hip rotation and arm isolation mechanics.",
+  "description": "When the choke from Rear Triangle is defended, keep the trapped arm, turn your hips side on and swing a leg over their face to reach Armbar Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Rear Triangle to Armbar transition in BJJ. Convert back
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rear Triangle to Armbar", "item": "https://bjjgraph.org/Transitions/Rear-Triangle-to-Armbar" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Rear Triangle to Armbar transition in BJJ. Convert back
   "@type": "DefinedTerm",
   "name": "Rear Triangle to Armbar",
   "description": "Rear Triangle to Armbar is a back-control submission transition that abandons the rear triangle choke to attack the trapped arm, pivoting the hips perpendicular and swinging a leg over the opponent's face to lock in armbar control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

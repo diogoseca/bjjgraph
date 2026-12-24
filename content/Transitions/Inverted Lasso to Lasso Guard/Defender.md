@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Lasso to Lasso Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to counter the inverted lasso to lasso guard recovery. Guide to exploiting transition windows, arm extraction timing, and preventing guard re-establishment."
+description: "Meeting Inverted Lasso to Lasso Guard from on top, you act mid turn: yank your arm free, drive in to stack them or step around the side and pass."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Learn to counter the inverted lasso to lasso guard recovery. Guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Lasso to Lasso Guard Defender",
-  "description": "Learn to counter the inverted lasso to lasso guard recovery. Guide to exploiting transition windows, arm extraction timing, and preventing guard re-establishment.",
+  "description": "Meeting Inverted Lasso to Lasso Guard from on top, you act mid turn: yank your arm free, drive in to stack them or step around the side and pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -113,7 +113,7 @@ description: "Learn to counter the inverted lasso to lasso guard recovery. Guide
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

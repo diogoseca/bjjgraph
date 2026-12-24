@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass from X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Smash Pass from X-Guard in BJJ. Step-by-step guide covering pressure passing mechanics, counters, and defensive strategies for all levels."
+description: "The Smash Pass from X-Guard sinks your hips below their hooks and drives forward to flatten their legs, so you can extract yours and settle in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Smash Pass from X-Guard in BJJ. Step-by-step guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass from X-Guard",
-  "description": "Master the Smash Pass from X-Guard in BJJ. Step-by-step guide covering pressure passing mechanics, counters, and defensive strategies for all levels.",
+  "description": "The Smash Pass from X-Guard sinks your hips below their hooks and drives forward to flatten their legs, so you can extract yours and settle in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Smash Pass from X-Guard in BJJ. Step-by-step guide cove
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash Pass from X-Guard", "item": "https://bjjgraph.org/Transitions/Smash-Pass-from-X-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Smash Pass from X-Guard in BJJ. Step-by-step guide cove
   "@type": "DefinedTerm",
   "name": "Smash Pass from X-Guard",
   "description": "The Smash Pass from X-Guard is a pressure-based guard pass where the top player drops their hips below the hook line and drives forward to flatten the bottom player's legs, collapsing the X-Guard structure to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

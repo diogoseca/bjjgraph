@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Rodeo Ride | BJJ Submission | BJJ Graph"
-description: "Master the Calf Slicer from Rodeo Ride in BJJ. Complete guide to compression lock mechanics, defensive escapes, and training progressions from turtle control."
+description: "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled opponent. Slide your shin behind the knee, control the foot and figure four your legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Calf Slicer from Rodeo Ride in BJJ. Complete guide to c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Rodeo Ride",
-  "description": "Master the Calf Slicer from Rodeo Ride in BJJ. Complete guide to compression lock mechanics, defensive escapes, and training progressions from turtle control.",
+  "description": "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled opponent. Slide your shin behind the knee, control the foot and figure four your legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Calf Slicer from Rodeo Ride in BJJ. Complete guide to c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Rodeo Ride", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Rodeo-Ride" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Rodeo Ride", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Rodeo-Ride" }
   ]
 }
 </script>
@@ -76,8 +76,8 @@ description: "Master the Calf Slicer from Rodeo Ride in BJJ. Complete guide to c
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Rodeo Ride",
-  "description": "The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone while hyperextending the knee until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone and forcing the folded knee until the opponent taps.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -86,7 +86,7 @@ description: "Master the Calf Slicer from Rodeo Ride in BJJ. Complete guide to c
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone while hyperextending the knee until the opponent taps.**
+**The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone and forcing the folded knee until the opponent taps.**
 <div class="principle-meta">
 <span class="meta-chip">Compression</span>
 <span class="meta-chip">Calf Crush</span>
@@ -103,7 +103,7 @@ description: "Master the Calf Slicer from Rodeo Ride in BJJ. Complete guide to c
 
 <section id="overview" class="content-section">
 
-Built for the modern turtle-attack game, the Calf Slicer from Rodeo Ride converts a control-oriented riding position into a leg-attack threat, forcing the defender to divide their attention between defending the back take and protecting their own legs. From the rodeo ride—an advanced turtle control position where the attacker maintains asymmetric pressure on the turtled opponent—the attacker threads their shin behind the defender's knee and folds the leg to create devastating compression between the shin bone and the calf muscle, while simultaneously threatening knee hyperextension.
+Built for the modern turtle-attack game, the Calf Slicer from Rodeo Ride converts a control-oriented riding position into a leg-attack threat, forcing the defender to divide their attention between defending the back take and protecting their own legs. From the rodeo ride—an advanced turtle control position where the attacker maintains asymmetric pressure on the turtled opponent—the attacker threads their shin behind the defender's knee and folds the leg to create devastating compression between the shin bone and the calf muscle, while also forcing the knee past the limit of its fold (hyperflexion).
 
 This submission is particularly effective because the rodeo ride's natural positioning places the attacker's legs in close proximity to the defender's knee line, making the entry relatively short compared to other calf slicer setups. The transitional nature of rodeo ride means the defender is already under pressure and dealing with multiple threats, often leaving their legs vulnerable as they focus on defending the back take and collar chokes. The compression submission adds another layer to the dilemma-based attack system that makes rodeo ride so effective.
 
@@ -204,7 +204,7 @@ The calf slicer from this position requires precise leg threading mechanics and 
 
 - **Establish Figure-Four Leg Configuration**: Lock your legs in a figure-four or triangle configuration around the opponent's trapped leg. Your fr...
 
-- **Initiate Hip Extension for Compression**: Begin the finishing pressure by driving your hips forward and away from the opponent while simultane...
+- **Initiate Hip Extension for Compression**: Begin the finishing pressure by driving your hips forward while simultaneously pulling the opponent'...
 
 - **Apply Progressive Finishing Pressure**: Increase the compression gradually by continuing to extend your hips and pulling the trapped foot cl...
 
@@ -330,10 +330,10 @@ The calf slicer from this position requires precise leg threading mechanics and 
 
 | Injury | Severity | Recovery Time |
 |--------|----------|---------------|
-| Knee ligament damage (MCL/LCL tears) from hyperextension force applied through the compression lock | High | 4-12 weeks depending on severity; partial tears may require 6-8 weeks, complete tears may require surgery and 4-6 months |
+| Knee ligament damage (MCL/LCL tears) from forced folding of the knee (hyperflexion) in the compression lock | High | 4-12 weeks depending on severity; partial tears may require 6-8 weeks, complete tears may require surgery and 4-6 months |
 | Calf muscle tear or deep tissue contusion from compression of soft tissue against the shin bone fulcrum | Medium | 2-6 weeks for minor strains; severe tears may require 6-10 weeks with physical therapy |
 | Meniscus damage from rotational force combined with compression when opponent attempts to twist free | High | 6-16 weeks; may require arthroscopic surgery with 3-6 month full recovery |
-| Posterior knee capsule strain from sustained hyperextension pressure during the finishing sequence | Medium | 2-4 weeks with rest and ice; chronic cases may require 6-8 weeks rehabilitation |
+| Posterior knee capsule strain from sustained pressure on the folded knee during the finishing sequence | Medium | 2-4 weeks with rest and ice; chronic cases may require 6-8 weeks rehabilitation |
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Mount Escape to Half Guard Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Mount Escape to Half Guard Back Take in BJJ. Complete chain technique from mount bottom through half guard to back control."
+description: "Mount Escape to Half Guard Back Take starts by trapping their foot and bridging. Underhook early, let them pull their leg out, then circle to the back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Mount Escape to Half Guard Back Take in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount Escape to Half Guard Back Take Attacker",
-  "description": "How to execute Mount Escape to Half Guard Back Take in BJJ. Complete chain technique from mount bottom through half guard to back control.",
+  "description": "Mount Escape to Half Guard Back Take starts by trapping their foot and bridging. Underhook early, let them pull their leg out, then circle to the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Mount Escape to Half Guard Back Take in BJJ. Comple
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

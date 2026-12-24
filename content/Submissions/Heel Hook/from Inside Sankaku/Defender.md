@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inside Sankaku Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the heel hook from Inside Sankaku. Recognition cues, escape protocols, counter-attack options, and injury prevention for this dangerous position."
+description: "When a Heel Hook from Inside Sankaku comes, save the heel before you try to escape. Press it to your own hip, then hip out while they change grips."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Learn to defend the heel hook from Inside Sankaku. Recognition cue
       "name": "When is it too late to escape and you must tap immediately to the heel hook from Inside Sankaku?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when the attacker has established three conditions simultaneously: their wrist blade is positioned against your Achilles tendon, your foot is clamped in their armpit with their elbows tight, and you feel any rotational pressure beginning on your heel. At this point the mechanical advantage is entirely with the attacker and the knee ligaments can rupture in milliseconds with no proprioceptive warning. No escape technique is safe once the full finishing grip is locked."
+        "text": "Tap immediately when the attacker's wrist blade is against your Achilles tendon and your foot is clamped in their armpit with their elbows tight. Do not wait for the rotation to begin: at this point the mechanical advantage is entirely with the attacker and the knee ligaments can rupture in milliseconds with no proprioceptive warning. No escape technique is safe once the full finishing grip is locked."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Learn to defend the heel hook from Inside Sankaku. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inside Sankaku Defender",
-  "description": "Learn to defend the heel hook from Inside Sankaku. Recognition cues, escape protocols, counter-attack options, and injury prevention for this dangerous position.",
+  "description": "When a Heel Hook from Inside Sankaku comes, save the heel before you try to escape. Press it to your own hip, then hip out while they change grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -113,7 +113,7 @@ description: "Learn to defend the heel hook from Inside Sankaku. Recognition cue
   "mainEntityOfPage": {
     "@type": "CollectionPage",
     "name": "Heel Hook",
-    "url": "https://bjjgraph.org/Families/heel-hook"
+    "url": "https://bjjgraph.org/Submissions/Heel-Hook"
   }
 }
 </script>
@@ -134,19 +134,19 @@ description: "Learn to defend the heel hook from Inside Sankaku. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Inside Sankaku",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Sankaku"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Sankaku/Defender"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Sankaku/Defender"
     }
   ]
 }
@@ -342,7 +342,7 @@ Successfully extract trapped leg through persistent hip escaping and counter-ent
 ### 5. Delaying the tap when the submission is locked hoping to find a last-second escape
 
 - **Consequence**: Catastrophic knee ligament damage including ACL tear requiring surgery and 6-12 months of rehabilitation, potentially career-ending
-- **Correction**: Tap the instant you feel the blade grip locked against your Achilles with rotational pressure beginning. Inside heel hooks offer zero warning before ligament failure.
+- **Correction**: Tap the instant you feel the blade grip locked against your Achilles and you cannot free the heel; do not wait for the rotation. Inside heel hooks offer zero warning before ligament failure.
 
 
 

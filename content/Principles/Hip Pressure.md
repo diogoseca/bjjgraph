@@ -79,7 +79,7 @@ description: "Control the opponent’s hips with weight, contact, and angle chan
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Hip Pressure", "item": "https://bjjgraph.org/Principles/Hip-Pressure"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Control the opponent’s hips with weight, contact, and angle chan
   "@type": "DefinedTerm",
   "name": "Hip Pressure",
   "description": "Hip pressure uses body weight and hip contact to restrict an opponent’s lower-body movement while preserving your own balance and ability to move.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

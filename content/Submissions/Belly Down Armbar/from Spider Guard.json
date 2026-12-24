@@ -1,6 +1,6 @@
 {
   "name": "Belly Down Armbar from Spider Guard",
-  "description": "Master the belly down armbar finish from Spider Guard. Learn grip transitions, prone finishing mechanics, and defensive counters for this powerful arm lock.",
+  "description": "The Belly Down Armbar from Spider Guard starts with both sleeves and your feet on their biceps. Free one foot, angle your hips and swing over the head.",
   "tags": [
     "bjj",
     "submission",
@@ -130,7 +130,7 @@
   ],
   "attacker": {
     "name": "from Spider Guard Attacker",
-    "description": "Learn to execute the belly down armbar finish from Spider Guard. Step-by-step setup from bicep hooks, grip transitions, rotation technique, and prone finishing details.",
+    "description": "Your feet in Spider Guard already hold their arms apart. For the Belly Down Armbar, keep one sleeve tight, push the other arm off and roll face down.",
     "overview": "Executing the belly down armbar finish from Spider Guard requires converting your existing sleeve control and bicep pressure into a rotational armbar entry. The spider guard provides natural arm isolation because your feet are already controlling the opponent's biceps, making the transition to armbar control more direct than from most other positions. The key challenge is maintaining arm control during the hip rotation while transitioning from the supine spider guard position to the prone belly-down finish, where your mechanical advantage becomes overwhelming. Success depends on precise timing of when to release the non-target bicep hook, maintaining constant tension on the target sleeve, and committing fully to the belly-down rotation once the leg clears over the opponent's head.",
     "key_principles": [
       "Isolate the target arm by pushing the opposite arm away with your foot before initiating the armbar rotation",
@@ -440,9 +440,9 @@
       },
       {
         "action": "Bend the elbow and grip your own wrist or lapel to create a defensive frame preventing extension",
-        "when_to_use": "When the arm is already trapped between the attacker's legs and the belly-down rotation is beginning or complete",
+        "when_to_use": "When the arm is already trapped between the attacker's legs and the belly-down rotation is beginning; once it is complete, tap",
         "targets_outcome": "Spider Guard/Bottom",
-        "if_successful": "Buy time and prevent the immediate finish, creating an opportunity to work the arm free or wait for the attacker to transition",
+        "if_successful": "Buy time and prevent the immediate finish, creating an opportunity to work the arm free",
         "risk": "This is a temporary delay, not an escape. The attacker can systematically break this grip from belly-down position, so you must combine it with other escape efforts"
       }
     ],

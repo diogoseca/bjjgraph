@@ -1,7 +1,7 @@
 {
   "name": "Toe Hold from Outside Ashi",
   "summary": "The Toe Hold from Outside Ashi-Garami is a rotational foot lock applied as a counter from the top of an outside leg entanglement, where the attacker figure-fours the opponent's trapped foot and twists it inward to attack the ankle, foot, and knee.",
-  "description": "Master the toe hold from Outside Ashi-Garami in BJJ. Complete guide to rotational foot lock mechanics, safe finishing technique, and defensive strategies.",
+  "description": "With your own leg caught, the Toe Hold from Outside Ashi attacks from the top. Reach for their near hooking foot and draw it tight against your chest.",
   "tags": [
     "bjj",
     "submission",
@@ -160,7 +160,7 @@
   ],
   "attacker": {
     "name": "Toe Hold from Outside Ashi Attacker",
-    "description": "Master attacking with the toe hold from Outside Ashi-Garami. Figure-four grip mechanics, rotational finishing sequence, counter-attack timing, and progressive training methodology for this powerful foot lock.",
+    "description": "The Toe Hold from Outside Ashi turns a trap on your leg into an attack. Lock a figure four below their ankle, stop their hips turning and twist the foot inward.",
     "overview": "Attacking with the toe hold from Outside Ashi-Garami transforms a defensive leg entanglement position into an immediate submission threat. As the top player whose leg is trapped in the opponent's entanglement, you exploit the accessibility of their hooking foot—the foot that forms part of their ashi garami configuration near your body. By securing a figure-four grip and applying controlled rotational pressure, you create a powerful dilemma: your opponent must abandon their offensive leg attack to defend their foot, or risk a forced tap from the rotational stress on their ankle and knee structures. The toe hold is particularly effective when timed against the opponent's offensive commitment, catching them with both hands occupied on a heel hook attempt while their own feet remain unprotected. Success requires precise grip placement, patient pressure application, and the discipline to maintain your leg entanglement control throughout the finishing sequence.",
     "key_principles": [
       "Figure-four grip must lock tightly below the opponent's ankle joint, creating a rigid lever arm that translates your upper body rotation into foot and ankle torque with maximum mechanical efficiency",
@@ -552,7 +552,7 @@
       {
         "error": "Failing to tap early when the toe hold is fully locked with rotation past the point of no escape",
         "consequence": "Ankle ligament tears, potential knee ligament damage from transmitted torque, and extended recovery time that could have been avoided with a timely tap",
-        "correction": "Tap immediately when you feel rotational pressure on your ankle that you cannot relieve through hip rotation or grip stripping within 2-3 seconds—the structural damage threshold is dangerously close to the pain threshold"
+        "correction": "Tap immediately when you feel rotational pressure on your ankle that you cannot relieve at once through hip rotation or grip stripping—the structural damage threshold is dangerously close to the pain threshold"
       }
     ],
     "flashcards": [
@@ -590,13 +590,13 @@
       },
       {
         "question": "Toe hold, defending: when should you tap rather than keep defending?",
-        "answer": "Tap immediately when you feel sharp rotational pain in your ankle or knee that you cannot relieve through hip rotation or grip fighting within 2-3 seconds of continuous effort. The toe hold's primary danger is its ability to cause structural ligament damage before pain becomes unbearable—the ankle's structural failure threshold and pain threshold are dangerously close. If the figure-four is fully locked, your foot is pressed against their chest, and your hip rotation is blocked by their leg control, the structural risk is extreme and the submission is essentially complete. In training, always err heavily on the side of tapping early. No training roll justifies ligament surgery.",
+        "answer": "Tap immediately when you feel rotational pressure on your ankle or knee that you cannot relieve at once through hip rotation or grip fighting. Do not wait for sharp pain. The toe hold's primary danger is its ability to cause structural ligament damage before pain becomes unbearable—the ankle's structural failure threshold and pain threshold are dangerously close. If the figure-four is fully locked, your foot is pressed against their chest, and your hip rotation is blocked by their leg control, the structural risk is extreme and the submission is essentially complete. In training, always err heavily on the side of tapping early. No training roll justifies ligament surgery.",
         "safety_critical": true,
-        "answer_line": "Sharp pain unrelieved in seconds",
+        "answer_line": "Rotation you can't relieve at once",
         "distractors": {
           "plausible": [
             "Once you hear a loud pop",
-            "When you feel mild discomfort"
+            "When the pain becomes sharp"
           ],
           "trap": [
             "Grit through it to avoid tapping"
@@ -654,7 +654,7 @@
       },
       {
         "question": "Toe hold defense: how does the effort change from grip to rotation?",
-        "answer": "At the initial grip stage when the opponent cups your foot, defense is straightforward: retract your foot or strip their single-hand grip with minimal effort and no positional sacrifice. At the figure-four lock stage when both arms are connected but no rotation has begun, defense requires more committed two-on-one grip fighting targeting the cupping hand, combined with hip movement to prevent the opponent from settling into position. Once active rotation begins, defense becomes urgent and requires simultaneous hip rotation in the direction of the twist plus aggressive grip stripping. If you cannot relieve pressure within 2-3 seconds of active rotation, tap immediately. Each successive stage demands progressively more energy and urgency, making early recognition and prevention vastly superior to late-stage escape attempts.",
+        "answer": "At the initial grip stage when the opponent cups your foot, defense is straightforward: retract your foot or strip their single-hand grip with minimal effort and no positional sacrifice. At the figure-four lock stage when both arms are connected but no rotation has begun, defense requires more committed two-on-one grip fighting targeting the cupping hand, combined with hip movement to prevent the opponent from settling into position. Once active rotation begins, defense becomes urgent and requires simultaneous hip rotation in the direction of the twist plus aggressive grip stripping. If the rotation has begun and you cannot relieve it at once, tap immediately. Each successive stage demands progressively more energy and urgency, making early recognition and prevention vastly superior to late-stage escape attempts.",
         "safety_critical": true,
         "answer_line": "Easier early, urgent once rotating",
         "distractors": {

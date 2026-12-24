@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fight to Turtle from Back | BJJ Technique | BJJ Graph"
-description: "Master hand fighting to escape back control and reach turtle position in BJJ. Systematic guide to grip stripping, hip movement, and defensive transitions."
+description: "Hand Fight to Turtle from Back starts with your chin down. Strip and pin the choking arm, clear the bottom hook and rotate until you are on your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master hand fighting to escape back control and reach turtle posit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fight to Turtle from Back",
-  "description": "Master hand fighting to escape back control and reach turtle position in BJJ. Systematic guide to grip stripping, hip movement, and defensive transitions.",
+  "description": "Hand Fight to Turtle from Back starts with your chin down. Strip and pin the choking arm, clear the bottom hook and rotate until you are on your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master hand fighting to escape back control and reach turtle posit
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hand Fight to Turtle from Back", "item": "https://bjjgraph.org/Transitions/Hand-Fight-to-Turtle-from-Back" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master hand fighting to escape back control and reach turtle posit
   "@type": "DefinedTerm",
   "name": "Hand Fight to Turtle from Back",
   "description": "Hand Fight to Turtle from Back is a back-control escape where the bottom player strips the opponent's harness grip through two-on-one hand fighting, then rotates out to the turtle position to regain vision and recovery options.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

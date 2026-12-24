@@ -4,7 +4,7 @@
 
 ---
 title: "Fireman's Carry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Fireman's Carry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Fireman's Carry means reading the level change early. Sprawl your weight onto their shoulders, widen your base or whizzer and circle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Fireman's Carry in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fireman's Carry Defender",
-  "description": "How to defend against Fireman's Carry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Fireman's Carry means reading the level change early. Sprawl your weight onto their shoulders, widen your base or whizzer and circle.",
   "alternateName": ["Kata Guruma", "Shoulder Wheel"],
   "isPartOf": {
     "@type": "WebSite",
@@ -130,7 +130,7 @@ description: "How to defend against Fireman's Carry in BJJ. Recognition cues, de
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

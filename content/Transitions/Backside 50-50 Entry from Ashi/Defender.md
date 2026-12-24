@@ -121,7 +121,7 @@ description: "Defend against the Backside 50-50 Entry from Inside Ashi Garami. R
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

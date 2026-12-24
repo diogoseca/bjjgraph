@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Shoulder Lock from Williams Guard | BJJ Submission | BJJ Graph"
-description: "Master the Williams Shoulder Lock from Williams Guard. Learn finishing mechanics, grip details, defensive counters, and safety protocols for this shoulder lock."
+description: "The Williams Shoulder Lock from Williams Guard traps their arm in a figure four overhook. Angle your hips, pin the elbow and rotate the shoulder slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Williams Shoulder Lock from Williams Guard. Learn finis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Williams Shoulder Lock from Williams Guard",
-  "description": "Master the Williams Shoulder Lock from Williams Guard. Learn finishing mechanics, grip details, defensive counters, and safety protocols for this shoulder lock.",
+  "description": "The Williams Shoulder Lock from Williams Guard traps their arm in a figure four overhook. Angle your hips, pin the elbow and rotate the shoulder slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Williams Shoulder Lock from Williams Guard. Learn finis
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Williams Shoulder Lock from Williams Guard", "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock-from-Williams-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Williams Shoulder Lock from Williams Guard", "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock/from-Williams-Guard" }
   ]
 }
 </script>
@@ -65,8 +65,8 @@ description: "Master the Williams Shoulder Lock from Williams Guard. Learn finis
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Williams Shoulder Lock from Williams Guard",
-  "description": "The Williams Shoulder Lock from Williams Guard is a bottom-position shoulder lock that traps the opponent's arm in a figure-four overhook behind the tricep and torques the glenohumeral joint into external (posterior) rotation, forcing a tap or feeding omoplata, triangle, and armbar chains.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Williams Shoulder Lock from Williams Guard is a bottom-position shoulder lock that traps the opponent's arm in a figure-four overhook behind the tricep and torques the glenohumeral joint into internal rotation, forcing a tap or feeding omoplata, triangle, and armbar chains.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -75,7 +75,7 @@ description: "Master the Williams Shoulder Lock from Williams Guard. Learn finis
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Williams Shoulder Lock from Williams Guard is a bottom-position shoulder lock that traps the opponent's arm in a figure-four overhook behind the tricep and torques the glenohumeral joint into external (posterior) rotation, forcing a tap or feeding omoplata, triangle, and armbar chains.**
+**The Williams Shoulder Lock from Williams Guard is a bottom-position shoulder lock that traps the opponent's arm in a figure-four overhook behind the tricep and torques the glenohumeral joint into internal rotation, forcing a tap or feeding omoplata, triangle, and armbar chains.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -92,7 +92,7 @@ description: "Master the Williams Shoulder Lock from Williams Guard. Learn finis
 
 <section id="overview" class="content-section">
 
-The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint through controlled external (posterior) rotation using the unique overhook figure-four grip inherent to the Williams Guard position. Mechanically it shares the kimura/omoplata family direction, driving the forearm upward and rotating the humerus rearward rather than the medial direction an Americana exploits. The guard player secures the opponent's arm in a figure-four configuration behind the tricep, pins the elbow against their own chest to create a rotational fulcrum, then uses hip angle and full body mechanics to generate progressive shoulder torque. This submission integrates seamlessly with the Williams Guard control system, functioning as both the primary finishing threat and the central mechanism that forces defensive reactions exploitable through sweep chains.
+The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint through controlled internal rotation using the unique overhook figure-four grip inherent to the Williams Guard position. Mechanically it shares the kimura/omoplata family direction, driving the forearm upward and rotating the humerus rearward rather than the outward direction an Americana exploits. The guard player secures the opponent's arm in a figure-four configuration behind the tricep, pins the elbow against their own chest to create a rotational fulcrum, then uses hip angle and full body mechanics to generate progressive shoulder torque. This submission integrates seamlessly with the Williams Guard control system, functioning as both the primary finishing threat and the central mechanism that forces defensive reactions exploitable through sweep chains.
 
 What distinguishes this variant from standing or top-position shoulder locks is the mechanical integration with guard retention. The same leg frames that maintain guard structure also prevent the opponent from changing angle to relieve shoulder pressure. The opponent faces a compounding dilemma: defending the shoulder lock requires movements that feed omoplata and triangle transitions, while maintaining posture to prevent those transitions increases shoulder lock vulnerability. This creates a systematic attacking environment where each defensive choice opens specific offensive opportunities.
 
@@ -182,11 +182,11 @@ At the competition level, the Williams Shoulder Lock from Williams Guard functio
 
 - **Pin Elbow to Chest**: Pull the opponent's elbow tight against your sternum using the figure-four grip. This creates the fu...
 
-- **Engage Core and Begin Rotation**: Engage your entire posterior chain—core, hips, and legs—to begin rotating the opponent's shoulder ex...
+- **Engage Core and Begin Rotation**: Engage your entire posterior chain—core, hips, and legs—to begin rotating the opponent's shoulder in...
 
 - **Close Escape Angles with Leg Pressure**: As you apply rotational pressure use your legs to prevent the opponent from circling away or driving...
 
-- **Finish with Progressive Pressure**: Complete the submission by continuing gradual external (posterior) rotation while maintaining all co...
+- **Finish with Progressive Pressure**: Complete the submission by continuing gradual internal rotation while maintaining all control points...
 
 - **Monitor and Release Safely**: Throughout the finish maintain verbal awareness and watch for all tap signals including verbal and p...
 
@@ -218,7 +218,7 @@ At the competition level, the Williams Shoulder Lock from Williams Guard functio
 ### Key Principles
 
 
-- Protect shoulder alignment first—keep elbow close to body and prevent full external rotation before addressing anything else
+- Protect shoulder alignment first—keep elbow close to body and prevent full internal rotation before addressing anything else
 
 - Address the grip structure through circular extraction rather than fighting the rotational force directly
 

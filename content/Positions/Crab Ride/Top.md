@@ -4,7 +4,7 @@
 
 ---
 title: "Crab Ride Top | BJJ Position Guide | BJJ Graph"
-description: "Master Crab Ride Top attacks in BJJ. Complete guide covering back control entries, submission setups, and crucifix transitions. Dominant attacking position with 70% advancement rate."
+description: "Crab Ride Top rides a turtled opponent from the side with one hook under the near hip. The hook holds the hips while you go to the back or the crucifix."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Crab Ride Top attacks in BJJ. Complete guide covering back 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crab Ride Top",
-  "description": "Master Crab Ride Top attacks in BJJ. Complete guide covering back control entries, submission setups, and crucifix transitions. Dominant attacking position with 70% advancement rate.",
+  "description": "Crab Ride Top rides a turtled opponent from the side with one hook under the near hip. The hook holds the hips while you go to the back or the crucifix.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Crab Ride Top attacks in BJJ. Complete guide covering back 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crab Ride Top",
-      "item": "https://bjjgraph.org/Positions/Crab-Ride-Top"
+      "item": "https://bjjgraph.org/Positions/Crab-Ride/Top"
     }
   ]
 }

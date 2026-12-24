@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Leg Entanglement Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the kneebar from leg entanglement in BJJ. Complete attacking guide with setup from ashi garami, execution steps, and finishing mechanics."
+description: "From Leg Entanglement, switch to the Kneebar by releasing the foot attack and pivoting square. Lock your legs on the thigh and pull with a prayer grip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the kneebar from leg entanglement in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Leg Entanglement Attacker",
-  "description": "How to execute the kneebar from leg entanglement in BJJ. Complete attacking guide with setup from ashi garami, execution steps, and finishing mechanics.",
+  "description": "From Leg Entanglement, switch to the Kneebar by releasing the foot attack and pivoting square. Lock your legs on the thigh and pull with a prayer grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute the kneebar from leg entanglement in BJJ. Complete 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Leg Entanglement",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Leg-Entanglement"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Leg-Entanglement/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Leg-Entanglement/Attacker"
     }
   ]
 }

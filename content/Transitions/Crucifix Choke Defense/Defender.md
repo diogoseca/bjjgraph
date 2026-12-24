@@ -121,7 +121,7 @@ description: "Counter your opponent's choke defense from crucifix top. Maintain 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar to Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Master the Kneebar to Ashi Garami transition in BJJ. Learn systematic leg reconfiguration from a defended kneebar into inside ashi-garami control position."
+description: "Kneebar to Ashi Garami leaves a defended kneebar for Inside Ashi-Garami. Your arms keep their lower leg while you thread one leg across their near hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar to Ashi Garami transition in BJJ. Learn systema
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar to Ashi Garami",
-  "description": "Master the Kneebar to Ashi Garami transition in BJJ. Learn systematic leg reconfiguration from a defended kneebar into inside ashi-garami control position.",
+  "description": "Kneebar to Ashi Garami leaves a defended kneebar for Inside Ashi-Garami. Your arms keep their lower leg while you thread one leg across their near hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kneebar to Ashi Garami transition in BJJ. Learn systema
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar to Ashi Garami", "item": "https://bjjgraph.org/Transitions/Kneebar-to-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Kneebar to Ashi Garami transition in BJJ. Learn systema
   "@type": "DefinedTerm",
   "name": "Kneebar to Ashi Garami",
   "description": "Kneebar to Ashi Garami is a leg-lock reconfiguration that flows from a defended kneebar into inside ashi-garami, threading the legs into ashi hooks while the arms keep continuous control of the trapped limb to preserve offense without surrendering leg control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

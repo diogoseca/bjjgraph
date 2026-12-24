@@ -121,7 +121,7 @@ description: "Defend against the hip escape from Ushiro Kesa Gatame. Learn to re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

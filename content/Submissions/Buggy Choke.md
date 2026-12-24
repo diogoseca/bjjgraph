@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke | BJJ Submission | BJJ Graph"
-description: "Master the Buggy Choke in BJJ. Powerful half guard compression choke targeting the carotid arteries from bottom position with detailed attack and defense."
+description: "With the Buggy Choke, a flattened Half Guard player attacks the passer. Hold their arm and head, bring your knee over and pull your shin to choke them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Buggy Choke in BJJ. Powerful half guard compression cho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke",
-  "description": "Master the Buggy Choke in BJJ. Powerful half guard compression choke targeting the carotid arteries from bottom position with detailed attack and defense.",
+  "description": "With the Buggy Choke, a flattened Half Guard player attacks the passer. Hold their arm and head, bring your knee over and pull your shin to choke them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Buggy Choke in BJJ. Powerful half guard compression cho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Buggy Choke", "item": "https://bjjgraph.org/Submissions/Buggy-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Buggy Choke in BJJ. Powerful half guard compression cho
   "@type": "DefinedTerm",
   "name": "Buggy Choke",
   "description": "The Buggy Choke is a deceptive bottom-position blood choke from half guard where the attacker traps the opponent's near arm and head, then closes a loop with their own same-side leg to compress the carotid arteries while seemingly being passed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

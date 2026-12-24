@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips to De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the feet on hips to De La Riva guard transition in BJJ. Complete guide covering DLR hook threading, grip transfers, and optimal timing for guard changes."
+description: "Feet on Hips to De La Riva takes one foot off their hip and circles it behind their lead knee, then grips the ankle or pants to hold the new angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the feet on hips to De La Riva guard transition in BJJ. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips to De La Riva",
-  "description": "Master the feet on hips to De La Riva guard transition in BJJ. Complete guide covering DLR hook threading, grip transfers, and optimal timing for guard changes.",
+  "description": "Feet on Hips to De La Riva takes one foot off their hip and circles it behind their lead knee, then grips the ankle or pants to hold the new angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the feet on hips to De La Riva guard transition in BJJ. Com
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Feet on Hips to De La Riva", "item": "https://bjjgraph.org/Transitions/Feet-on-Hips-to-De-La-Riva" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the feet on hips to De La Riva guard transition in BJJ. Com
   "@type": "DefinedTerm",
   "name": "Feet on Hips to De La Riva",
   "description": "Feet on Hips to De La Riva is an open-guard transition where the bottom player threads one foot off the opponent's hip into a De La Riva hook behind their lead leg, converting distance management into an angular, sweep-ready control system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

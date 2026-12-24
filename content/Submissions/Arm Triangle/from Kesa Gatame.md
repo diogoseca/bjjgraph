@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Arm Triangle from Kesa Gatame with step-by-step grip transitions, finishing angles, and chest compression mechanics. Complete attacker and defender guide."
+description: "Kesa Gatame already controls head and arm, so the Arm Triangle drives that trapped arm into their neck. Switch your grip behind the head and walk around."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Triangle from Kesa Gatame with step-by-step grip tr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Kesa Gatame",
-  "description": "Master the Arm Triangle from Kesa Gatame with step-by-step grip transitions, finishing angles, and chest compression mechanics. Complete attacker and defender guide.",
+  "description": "Kesa Gatame already controls head and arm, so the Arm Triangle drives that trapped arm into their neck. Switch your grip behind the head and walk around.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Arm Triangle from Kesa Gatame with step-by-step grip tr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Kesa-Gatame" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Arm Triangle from Kesa Gatame with step-by-step grip tr
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Kesa Gatame",
   "description": "The Arm Triangle from Kesa Gatame is a head-and-arm blood choke that turns the scarf hold's existing head-and-arm control into bilateral carotid compression, the opponent's own trapped shoulder sealing one artery while your forearm crushes the other.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Overhook Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against the Overhook Guard pass from bottom position. Recognition cues, defensive options, and counter-attacks to maintain guard or reverse position."
+description: "Against Pass Overhook Guard, you hold the overhook from the bottom. Pull your elbow to your ribs to break their posture, hip bump them or close your guard."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending against the Overhook Guard pass from b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Overhook Guard Defender",
-  "description": "Complete guide to defending against the Overhook Guard pass from bottom position. Recognition cues, defensive options, and counter-attacks to maintain guard or reverse position.",
+  "description": "Against Pass Overhook Guard, you hold the overhook from the bottom. Pull your elbow to your ribs to break their posture, hip bump them or close your guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to defending against the Overhook Guard pass from b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

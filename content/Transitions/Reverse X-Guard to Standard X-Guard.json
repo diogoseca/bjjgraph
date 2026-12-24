@@ -1,6 +1,6 @@
 {
   "name": "Reverse X-Guard to Standard X-Guard",
-  "description": "Master the Reverse X-Guard to Standard X-Guard transition in BJJ. Step-by-step hook reconfiguration for improved sweep angles and continuous threat cycling.",
+  "description": "Reverse X-Guard to Standard X-Guard moves your hooks from same side to opposite side when attacks stall. Hold the sleeve, lift your hips and rotate them.",
   "tags": [
     "bjj",
     "transition",
@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Reverse X-Guard to Standard X-Guard Attacker",
-    "description": "How to execute Reverse X-Guard to Standard X-Guard in BJJ. Attacking perspective with setup, execution steps, and counters for hook reconfiguration.",
+    "description": "Reverse X-Guard to Standard X-Guard keeps a hook on them while you switch. Load their weight, turn your hips and move the main hook, then add the other.",
     "overview": "The Reverse X-Guard to Standard X-Guard transition is a fundamental guard reconfiguration that repositions your hooks from an inverted same-side configuration to the traditional opposite-side X-Guard structure. This transition allows you to access different sweep angles and attack vectors while maintaining continuous leg entanglement control over your opponent.\n\nStrategically, this transition becomes essential when your Reverse X-Guard sweeps are being defended through base widening or when you need to attack in the opposite direction. Standard X-Guard provides superior technical lift for sweeps targeting the opponent's far side, while Reverse X-Guard excels at same-side attacks. Understanding when to flow between these positions dramatically increases your overall sweep success rate and makes your guard significantly harder to pass.\n\nThe transition requires precise timing and coordinated hook movement to prevent the opponent from capitalizing on the brief moment of reduced control. Advanced practitioners use this transition fluidly as part of a continuous threat cycle, forcing opponents to defend multiple angles simultaneously. The key is maintaining constant connection with at least one hook throughout the reconfiguration while your grips keep the opponent's posture compromised.",
     "key_principles": [
       "Maintain at least one hook in contact with opponent throughout the entire transition to prevent disengagement",
@@ -378,7 +378,7 @@
   },
   "defender": {
     "name": "Reverse X-Guard to Standard X-Guard Defender",
-    "description": "How to defend against Reverse X-Guard to Standard X-Guard in BJJ. Recognition cues, defensive options, and escape strategies for the top player.",
+    "description": "As they switch from Reverse X-Guard to Standard X-Guard, their hooks go light. Backstep your leg out, smash their hips flat or strip the sleeve grip.",
     "overview": "Defending the Reverse X-Guard to Standard X-Guard transition requires the top player to recognize the brief window of vulnerability when the bottom player reconfigures their hooks. This is one of the most important moments to capitalize on from the top position in X-Guard exchanges, because the bottom player must temporarily reduce their leg control to reposition hooks. The defender's goal is to either prevent the transition from completing (forcing the bottom player to remain in Reverse X-Guard where you have already adapted your defense) or to exploit the transition window to disengage entirely and establish a passing position.\n\nThe key defensive concept is that any guard transition creates a moment of reduced structural integrity. During the Reverse X to Standard X switch, the bottom player's scissoring action is temporarily disrupted as hooks change sides. A prepared top player who recognizes this moment can backstep to disengage the entangled leg, drive forward pressure to smash the transitioning guard, or strip critical grips that the bottom player needs to complete the reconfiguration. Success depends on reading the bottom player's hip rotation and grip adjustments that telegraph the transition before it begins.\n\nAdvanced defenders integrate this awareness into their overall X-Guard passing strategy, deliberately baiting the transition by defending Reverse X sweeps in ways that encourage the switch, then capitalizing on the predictable hook exchange. This transforms a defensive scenario into an offensive trap.",
     "key_principles": [
       "Recognize the hip rotation and hook movement that signals the transition is beginning before hooks fully disengage",

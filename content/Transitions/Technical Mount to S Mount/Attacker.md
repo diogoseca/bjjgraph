@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount to S Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Technical Mount to S Mount transition. Complete guide covering hip rotation mechanics, arm isolation maintenance, weight transfer principles, and perpendicular angle establishment for armbar setups."
+description: "In Technical Mount to S Mount, your hips stay tight to their shoulder as you rotate until you sit square across them, ready to attack their arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Technical Mount to S Mount transition. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount to S Mount Attacker",
-  "description": "Master executing the Technical Mount to S Mount transition. Complete guide covering hip rotation mechanics, arm isolation maintenance, weight transfer principles, and perpendicular angle establishment for armbar setups.",
+  "description": "In Technical Mount to S Mount, your hips stay tight to their shoulder as you rotate until you sit square across them, ready to attack their arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master executing the Technical Mount to S Mount transition. Comple
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

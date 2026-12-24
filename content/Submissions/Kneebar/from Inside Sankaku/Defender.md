@@ -61,7 +61,7 @@ description: "Defend against the kneebar from Inside Sankaku. Recognition cues, 
       "name": "When should you tap to a kneebar from Inside Sankaku rather than continuing to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the attacker's hips driving forward against the back of your knee with your ankle secured and your knee beginning to extend beyond its comfortable range. The knee joint provides less proprioceptive warning than the elbow, meaning by the time you feel significant pain structural damage may already be occurring. If you cannot bend your knee against the attacker's extension pressure and your ankle is fully trapped, the kneebar is locked and tapping is the only safe response."
+        "text": "Tap immediately when your ankle is secured, the attacker's hips drive against your knee and you cannot bend it again at once. Do not wait until the knee is pushed beyond its comfortable range. The knee joint provides less proprioceptive warning than the elbow, meaning by the time you feel significant pain structural damage may already be occurring. If you cannot bend your knee against the attacker's extension pressure and your ankle is fully trapped, the kneebar is locked and tapping is the only safe response."
       }
     },
     {
@@ -123,19 +123,19 @@ description: "Defend against the kneebar from Inside Sankaku. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Inside Sankaku",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Sankaku"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Sankaku/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Sankaku/Defender"
     }
   ]
 }

@@ -149,7 +149,7 @@ description: "Posture Recovery from Carni (attacker): A leg clearing the head wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

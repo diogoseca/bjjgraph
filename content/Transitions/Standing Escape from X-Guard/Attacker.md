@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape from X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Standing Escape from X-Guard as the top player. Step-by-step hook removal, base recovery, and systematic extraction techniques."
+description: "Standing Escape from X-Guard strips the ankle grip first, then the leg across your hip. Drive down, turn your knee out, step free and regain posture."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Standing Escape from X-Guard as th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape from X-Guard Attacker",
-  "description": "Complete guide to executing the Standing Escape from X-Guard as the top player. Step-by-step hook removal, base recovery, and systematic extraction techniques.",
+  "description": "Standing Escape from X-Guard strips the ankle grip first, then the leg across your hip. Drive down, turn your knee out, step free and regain posture.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete guide to executing the Standing Escape from X-Guard as th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

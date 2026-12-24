@@ -140,13 +140,13 @@ description: "Execute the Matrix back take from bottom position. Technical guide
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Matrix Bottom",
-      "item": "https://bjjgraph.org/Positions/Matrix-Bottom"
+      "item": "https://bjjgraph.org/Positions/Matrix/Bottom"
     }
   ]
 }

@@ -116,13 +116,13 @@ description: "Invisible Collar top perspective: The free leg moving behind your 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Invisible Collar Top",
-      "item": "https://bjjgraph.org/Positions/Invisible-Collar-Top"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Invisible-Collar/Top"
     }
   ]
 }

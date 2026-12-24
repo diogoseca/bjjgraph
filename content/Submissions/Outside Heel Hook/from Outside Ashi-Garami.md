@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Outside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from outside ashi-garami with complete finishing mechanics, defensive strategies, and safety protocols for leg lock practitioners."
+description: "The Outside Heel Hook from Outside Ashi-Garami is worked from underneath. Cup the heel, lock a figure four, clamp your elbows and lift your hips as you twist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from outside ashi-garami with complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Outside Ashi-Garami",
-  "description": "Master the outside heel hook from outside ashi-garami with complete finishing mechanics, defensive strategies, and safety protocols for leg lock practitioners.",
+  "description": "The Outside Heel Hook from Outside Ashi-Garami is worked from underneath. Cup the heel, lock a figure four, clamp your elbows and lift your hips as you twist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the outside heel hook from outside ashi-garami with complet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Outside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Outside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Outside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Outside-Ashi-Garami" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the outside heel hook from outside ashi-garami with complet
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook from Outside Ashi-Garami",
   "description": "The outside heel hook from outside ashi-garami is a rotational knee submission that twists the trapped heel laterally from a figure-four entanglement, attacking the ACL and LCL to produce one of no-gi grappling's highest-percentage leg-lock finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

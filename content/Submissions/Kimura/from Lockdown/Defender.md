@@ -121,19 +121,19 @@ description: "Defend against the Kimura from Lockdown half guard in BJJ. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Lockdown",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lockdown"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lockdown"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lockdown/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lockdown/Defender"
     }
   ]
 }

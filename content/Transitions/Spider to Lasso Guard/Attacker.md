@@ -4,7 +4,7 @@
 
 ---
 title: "Spider to Lasso Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Spider to Lasso Guard transition from the attacker perspective. Step-by-step guide to grip mechanics, threading technique, timing, and common counters for upgrading guard control."
+description: "Spider to Lasso Guard is timed to their fight against your other hook. Circle your foot under the arm, lay the shin on the tricep and pull the sleeve."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Spider to Lasso Guard transition from the attacker pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider to Lasso Guard Attacker",
-  "description": "Master the Spider to Lasso Guard transition from the attacker perspective. Step-by-step guide to grip mechanics, threading technique, timing, and common counters for upgrading guard control.",
+  "description": "Spider to Lasso Guard is timed to their fight against your other hook. Circle your foot under the arm, lay the shin on the tricep and pull the sleeve.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the Spider to Lasso Guard transition from the attacker pers
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

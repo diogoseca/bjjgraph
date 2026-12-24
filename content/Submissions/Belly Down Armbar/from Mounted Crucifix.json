@@ -1,6 +1,6 @@
 {
   "name": "Belly Down Armbar from Mounted Crucifix",
-  "description": "Master the belly down armbar finish from mounted crucifix. Learn prone armbar mechanics, elbow hyperextension control, and safe finishing techniques from this dominant position.",
+  "description": "From Mounted Crucifix, the Belly Down Armbar picks one of the arms your legs have trapped. Slide your hips past that shoulder and rotate face down.",
   "tags": [
     "bjj",
     "submission",
@@ -140,7 +140,7 @@
   ],
   "attacker": {
     "name": "from Mounted Crucifix Attacker",
-    "description": "Learn to execute the belly down armbar finish from mounted crucifix. Step-by-step prone armbar mechanics, rotation timing, and finishing details for this high-percentage submission.",
+    "description": "From Mounted Crucifix there is no grip fight for the Belly Down Armbar. Choose a trapped arm, turn face down over it and pinch your knees on the upper arm.",
     "overview": "Attacking with the belly down armbar from mounted crucifix combines the already dominant arm isolation of the crucifix with the devastating finishing mechanics of the prone armbar. The attacker's primary advantage is that the opponent's arm is pre-trapped by leg entanglement, removing the initial grip-fighting and arm isolation phase that makes standard armbars difficult to secure. The rotation to belly down adds a gravity-assisted extension vector that most defenders cannot resist once the position is established. The key attacking challenge is executing the rotation smoothly without losing arm control during the transition, since even a brief gap allows the defender to retract the elbow and negate the submission threat.",
     "key_principles": [
       "Maintain continuous arm control throughout the entire rotation from crucifix to prone position—any gap allows escape",
@@ -500,9 +500,9 @@
       },
       {
         "action": "Hand clasping to delay extension",
-        "when_to_use": "As a last resort when belly down is already established—clasp your hands together or grab your own lapel to prevent arm straightening",
+        "when_to_use": "As a last resort while the belly down is closing and your arm is still bent—clasp your hands together or grab your own lapel to prevent arm straightening; once it is established and you cannot free the arm, tap",
         "targets_outcome": "Mounted Crucifix/Top",
-        "if_successful": "Buys time for a training partner or referee to intervene, or for the attacker to make a positional error you can exploit",
+        "if_successful": "Buys time for the attacker to make a positional error you can exploit",
         "risk": "The attacker's hip drive will eventually overcome your grip strength—this only delays, it does not escape"
       }
     ],
@@ -576,7 +576,7 @@
       },
       {
         "question": "What defensive options are available against the belly down armbar from mounted crucifix?",
-        "answer": "The highest-percentage defense is elbow retraction during the rotation transition, when the attacker's leg control momentarily loosens. Turning into the attacker during mid-rotation can disrupt the prone angle and create a scramble. Explosive bridging during the hip slide phase can topple the off-balance attacker. As a last resort, clasping hands together once belly down delays the extension but will not escape it. The critical principle is that all effective defenses happen during the transition—once the belly down position is established with full extension control, options are nearly exhausted.",
+        "answer": "The highest-percentage defense is elbow retraction during the rotation transition, when the attacker's leg control momentarily loosens. Turning into the attacker during mid-rotation can disrupt the prone angle and create a scramble. Explosive bridging during the hip slide phase can topple the off-balance attacker. Clasping your hands together once belly down only delays the extension: if you cannot free the arm at once, tap. The critical principle is that all effective defenses happen during the transition—once the belly down position is established with full extension control, options are nearly exhausted.",
         "safety_critical": false,
         "answer_line": "Retract elbow during transition",
         "distractors": {

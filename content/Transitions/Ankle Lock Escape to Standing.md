@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock Escape to Standing | BJJ Technique | BJJ Graph"
-description: "Master the ankle lock escape to standing in BJJ. Step-by-step guide to grip breaks, foot extraction, and safely returning to neutral standing position."
+description: "The Ankle Lock Escape to Standing fights their grip and legs together. Turn your hip, draw the trapped knee in, plant your free foot and rise out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the ankle lock escape to standing in BJJ. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock Escape to Standing",
-  "description": "Master the ankle lock escape to standing in BJJ. Step-by-step guide to grip breaks, foot extraction, and safely returning to neutral standing position.",
+  "description": "The Ankle Lock Escape to Standing fights their grip and legs together. Turn your hip, draw the trapped knee in, plant your free foot and rise out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the ankle lock escape to standing in BJJ. Step-by-step guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ankle Lock Escape to Standing", "item": "https://bjjgraph.org/Transitions/Ankle-Lock-Escape-to-Standing" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the ankle lock escape to standing in BJJ. Step-by-step guid
   "@type": "DefinedTerm",
   "name": "Ankle Lock Escape to Standing",
   "description": "The ankle lock escape to standing is a defensive leg-lock counter in which the trapped player breaks the ankle grip, clears the leg entanglement, and drives upward to fully disengage into a neutral standing position rather than trading into another entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

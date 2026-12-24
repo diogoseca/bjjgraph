@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Hook to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for the Leg Hook to Side Control pass. Learn systematic leg extraction, pressure maintenance, and pass completion mechanics from the leg hook position."
+description: "Leg Hook to Side Control finishes your pass from Half Guard. Lock the crossface, pin their far hip, flatten them and drive your hip to free the leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the Leg Hook to Side Control pass. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Hook to Side Control Attacker",
-  "description": "Complete attacking guide for the Leg Hook to Side Control pass. Learn systematic leg extraction, pressure maintenance, and pass completion mechanics from the leg hook position.",
+  "description": "Leg Hook to Side Control finishes your pass from Half Guard. Lock the crossface, pin their far hip, flatten them and drive your hip to free the leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacking guide for the Leg Hook to Side Control pass. Le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

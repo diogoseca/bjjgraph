@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle Escape in BJJ. Recognition cues, defensive options, and strategies to maintain triangle control when opponent attempts to escape."
+description: "Holding your choke against the Triangle Escape, pull their head down and shift your hips as they circle to keep the angle. If they posture up, go to an armbar."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Triangle Escape in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Escape Defender",
-  "description": "How to defend against Triangle Escape in BJJ. Recognition cues, defensive options, and strategies to maintain triangle control when opponent attempts to escape.",
+  "description": "Holding your choke against the Triangle Escape, pull their head down and shift your hips as they circle to keep the angle. If they posture up, go to an armbar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Triangle Escape in BJJ. Recognition cues, de
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

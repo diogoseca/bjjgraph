@@ -1,7 +1,7 @@
 {
   "name": "Inverted Triangle",
   "summary": "The Inverted Triangle is a reverse-angle triangle choke launched from triangle control when the opponent turns their trapped shoulder inward, requiring a 180-degree hip rotation to compress the carotids from behind their neck.",
-  "description": "Master the Inverted Triangle in BJJ. Reverse-angle triangle choke when opponent defends standard triangle by turning shoulder inward. Complete execution guide.",
+  "description": "When they turn the trapped shoulder inward in your triangle, the Inverted Triangle pivots on your shoulder, swings your hips around and locks in reverse.",
   "tags": [
     "bjj",
     "transition",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Inverted Triangle Attacker",
-    "description": "How to execute the Inverted Triangle in BJJ. Attacking perspective with setup requirements, step-by-step execution, counter management, and finishing mechanics.",
+    "description": "The Inverted Triangle answers a turned shoulder in your triangle. Squeeze your knees, reach for their far hip and rotate to choke from behind the neck.",
     "overview": "The Inverted Triangle is an advanced submission variation that attacks the opponent from a reverse angle when they defend the standard front triangle by turning their shoulder inward. Rather than maintaining the traditional triangle configuration with legs wrapped around the neck and one arm, the inverted variation requires rotating your body 180 degrees to attack from the opposite side, placing your legs in a reverse configuration that catches many opponents off guard. This technique transforms a defensive reaction into a submission opportunity by capitalizing on the opponent's movement away from the standard choking angle.\n\nStrategically, the inverted triangle serves as a critical tool in the triangle attack system because it punishes one of the most common defenses—turning the shoulder inward to relieve pressure. When an opponent successfully defends the standard triangle by rotating their trapped shoulder toward your hip, they inadvertently create the opening for the inverted attack. The technique requires excellent hip mobility, spatial awareness, and the ability to maintain leg control while inverting your body position. Advanced practitioners use this as a catch-all solution that makes their entire triangle game more dangerous.\n\nThe biomechanics of the inverted triangle differ significantly from the standard variation. The choking pressure comes from the opposite angle, with your legs positioned to compress the carotid arteries from behind rather than in front. This requires adjusting your hip angle, leg positioning, and grip placement to accommodate the reversed geometry. The inverted triangle also opens up different transition options, including back takes and armbar variations that aren't available from the standard triangle position.",
     "key_principles": [
       "Recognize the inverted triangle opportunity when opponent turns their shoulder inward to defend the standard triangle choke",
@@ -451,7 +451,7 @@
   },
   "defender": {
     "name": "Inverted Triangle Defender",
-    "description": "How to defend against the Inverted Triangle in BJJ. Recognition cues, defensive options, escape strategies, and recovery techniques.",
+    "description": "Defending the Inverted Triangle, you act as their hips start to swing round. Straighten up, pull your trapped arm free or drive forward and stack them.",
     "overview": "Defending the Inverted Triangle requires understanding that this attack exploits the most common defense against the standard triangle—turning your shoulder inward. When you feel your opponent begin to rotate their body 180 degrees while maintaining their triangle lock, you are entering the inverted triangle danger zone. The defense is time-sensitive because the rotation itself is the setup, and once the attacker completes the inversion and establishes head control from the reverse angle, escape difficulty increases dramatically. Your best defensive windows occur during the rotation phase when the attacker's control is transitional and their grip must change.\n\nThe defensive hierarchy mirrors standard triangle defense principles but with critical adjustments for the reversed angle. First priority is preventing the rotation from completing by recovering posture and creating distance during the transition. Second priority is extracting your trapped arm before the new configuration locks in. Third priority, if caught in the completed inverted triangle, is addressing the choking angle by squaring your hips and working systematic escape sequences. The inverted angle creates unique challenges because many practitioners have never drilled specific defenses against it, making recognition and early intervention even more important than technical escape ability.",
     "key_principles": [
       "Recognize the rotation early—the moment you feel your opponent's hips begin swinging underneath you, the inverted triangle attempt has started and you must react immediately",

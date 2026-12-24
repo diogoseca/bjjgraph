@@ -1,7 +1,7 @@
 {
   "name": "Anaconda from Turtle",
   "summary": "Anaconda from Turtle is a front-headlock attack from turtle top where you thread an arm under the opponent's neck, trap their near arm, lock a figure-four grip, and roll to secure anaconda control.",
-  "description": "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Turtle Top to Anaconda Control with rolling mechanics, grip details, and defensive strategies.",
+  "description": "The Anaconda from Turtle starts on top with your arm under their neck and their near arm trapped. Grab your own bicep and roll to your side or back.",
   "tags": [
     "bjj",
     "transition",
@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Anaconda from Turtle Attacker",
-    "description": "How to execute Anaconda from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Anaconda from Turtle is a setup from on top that ends in Anaconda Control. Lock a figure four before rolling, then squeeze and adjust your angle.",
     "overview": "The Anaconda from Turtle is a dynamic submission setup that transitions from turtle top position to anaconda control through a committed rolling motion. This technique exploits the opponent's defensive turtle posture by threading your arm under their neck while trapping their near arm, then using a figure-four grip and rolling motion to secure the optimal choking angle. Your bicep compresses one carotid artery while their own trapped arm and shoulder compress the other, creating bilateral vascular pressure. The execution demands precise sequencing: deep palm-down arm threading, near arm verification, maximum grip tightness, and decisive roll commitment before the opponent can establish a defensive base. The rolling momentum is the essential mechanism for creating proper choking angle, not merely a finishing flourish. This technique has become fundamental in modern no-gi grappling because the dynamic roll is unexpected and frequently secures the finish before opponents can mount proper defense. It represents sophisticated front headlock mechanics combined with dynamic movement principles, integrating naturally with other turtle top attacks to create a branching threat tree.",
     "key_principles": [
       "Thread near arm deep under neck with palm-down orientation toward far shoulder for optimal bone alignment",
@@ -432,7 +432,7 @@
   },
   "defender": {
     "name": "Anaconda from Turtle Defender",
-    "description": "How to defend against Anaconda from Turtle in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the Anaconda from Turtle, tuck your elbow to your knee before the arm is caught. Stand up before the roll, or roll with it and fight the grip.",
     "overview": "Defending the Anaconda from Turtle requires understanding that this technique operates on a tight timeline - once the grip is locked and the roll initiated, escape becomes exponentially more difficult with each passing second. The defender's primary advantage is the setup window before the grip is fully secured, where recognition and immediate action can prevent the technique from developing. The defensive hierarchy prioritizes prevention over escape: first deny the arm threading, then fight the grip lock, then prevent the roll, and only as a last resort escape after the roll has completed.\n\nThe critical defensive insight is that the anaconda requires three sequential elements - arm trap, deep threading, and grip lock - before the roll can succeed. Disrupting any single element in this chain prevents the finish. Your near arm is the primary target, so protecting it by keeping your elbow tight to your knee eliminates the trap opportunity. If the arm is already trapped, fighting the grip before it locks is far more energy-efficient than escaping after. If caught in a locked anaconda mid-roll, your survival depends on creating space at the choking arm's elbow joint while moving your hips away from the attacker's chest pressure to reduce bilateral compression. Time awareness is critical - tap early rather than risking unconsciousness from a fully locked bilateral blood choke.",
     "key_principles": [
       "Prevention is vastly easier than escape - deny the arm trap before it develops by keeping elbows locked to knees",
@@ -576,12 +576,12 @@
       },
       {
         "question": "What distinguishes a defensible anaconda attempt from one you should tap to?",
-        "answer": "A defensible attempt has at least one of these features: the grip is not fully locked with elbows together, there is space between the choking arm and your neck that your free hand can exploit, or the roll has not been completed so the finishing angle is not established. You should tap when all three elements are present simultaneously: tight locked grip with no gaps, completed roll with optimal finishing angle, and your free hand cannot create any space at the choking arm's elbow after five to eight seconds of effort. Do not attempt to tough out a fully locked bilateral blood choke.",
-        "answer_line": "Tap if locked, rolled, no space",
+        "answer": "A defensible attempt has at least one of these features: the grip is not fully locked with elbows together, there is space between the choking arm and your neck that your free hand can exploit, or the roll has not been completed so the finishing angle is not established. You should tap as soon as the grip is locked tight and your free hand cannot create any space at the choking arm's elbow, before or after the roll. Do not attempt to tough out a fully locked bilateral blood choke.",
+        "answer_line": "Tap if locked and no space left",
         "distractors": {
           "plausible": [
-            "Tap as soon as grip is locked",
-            "Tap once the roll begins"
+            "Tap only once you feel dizzy",
+            "Tap after one more escape attempt"
           ],
           "trap": [
             "Wait until you black out to tap"

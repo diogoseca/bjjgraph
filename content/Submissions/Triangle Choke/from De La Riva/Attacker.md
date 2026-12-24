@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from De La Riva Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Triangle from De La Riva in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Triangle Choke from De La Riva starts with a collar grip pulling their head down. Once you lock, grip behind the head and extend your locking leg."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Triangle from De La Riva in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from De La Riva Attacker",
-  "description": "How to execute Triangle from De La Riva in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Triangle Choke from De La Riva starts with a collar grip pulling their head down. Once you lock, grip behind the head and extend your locking leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Triangle from De La Riva in BJJ. Attacking perspect
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from De La Riva",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-De-La-Riva"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-De-La-Riva/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-De-La-Riva/Attacker"
     }
   ]
 }

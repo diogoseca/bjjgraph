@@ -149,19 +149,19 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Crackhead Control",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Crackhead-Control"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Crackhead-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Crackhead-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Crackhead-Control/Attacker"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Arm Triangle from Turtle",
-  "description": "Master the arm triangle choke from turtle position in BJJ. Learn setup mechanics, grip transitions, and finishing details for this blood choke attack.",
+  "description": "The Arm Triangle from Turtle reaches under their chin and drives the near arm into the neck. Lock the figure four, then take them off their turtle base.",
   "tags": [
     "bjj",
     "submission",
@@ -142,7 +142,7 @@
   ],
   "attacker": {
     "name": "from Turtle Attacker",
-    "description": "Learn to attack the arm triangle choke from turtle top position. Step-by-step setup, grip mechanics, and finishing details for this high-percentage blood choke.",
+    "description": "Arm Triangle from Turtle: your weight stays on their back while the arm goes under the chin. Then move them to side or back and walk your hips in.",
     "overview": "Attacking the arm triangle from turtle requires a methodical approach that combines upper body control with systematic transitions to a finishing position. The key challenge is converting the initial grip setup into a completed choke, since the opponent's four-point base provides structural resistance to the squeeze. The attacker must first establish dominant chest-to-back contact, thread the choking arm while maintaining pressure, lock the figure-four configuration, and then transition the opponent off their base before applying finishing pressure. Success depends on reading the opponent's defensive reactions and choosing the correct flattening method—walking over, driving to the near side, or rolling them—based on their weight distribution and defensive posture.",
     "key_principles": [
       "Maintain heavy chest-to-back pressure throughout the setup to limit opponent's defensive options and mobility",
@@ -610,7 +610,7 @@
   },
   "defender": {
     "name": "from Turtle Defender",
-    "description": "Learn to defend and escape the arm triangle choke from turtle. Recognition cues, escape timing, and defensive techniques to prevent the finish.",
+    "description": "Turtled against the Arm Triangle, tuck your chin, swim the trapped arm free before the grip locks, or sit through to guard as they move to finish.",
     "overview": "Defending the arm triangle from turtle requires early recognition and immediate action before the attacker can lock the figure-four grip and transition to a finishing position. The defender's priorities shift through three phases: preventing the arm thread, disrupting the grip lock, and escaping if the choke is established. The turtle position offers unique defensive advantages because the four-point base provides structural resistance to the finishing squeeze, buying time that other positions do not. However, the defender must use this time actively rather than passively absorbing pressure. Successful defense combines chin protection, arm extraction techniques, and explosive positional escapes timed to the attacker's transition attempts.",
     "key_principles": [
       "Recognize the arm triangle setup early by monitoring for the choking arm threading under your chin and defend before the grip locks",
@@ -713,7 +713,7 @@
       },
       {
         "question": "When should you tap to an arm triangle, and what are the proper signals to use?",
-        "answer": "Tap as soon as you feel bilateral pressure on both sides of your neck combined with lightheadedness or vision changes, which indicate carotid compression. Do not wait for pain, as blood chokes can cause unconsciousness without significant pain. Use clear tap signals: multiple rapid hand taps on the opponent or mat, verbal tap statement, or foot taps. If you cannot tap with hands due to the arm being trapped, use verbal tap or foot taps immediately. Never try to tough out a locked arm triangle.",
+        "answer": "Tap as soon as you feel pressure on both sides of your neck that you cannot relieve, which indicates carotid compression. Do not wait for pain, lightheadedness or vision changes, as blood chokes can cause unconsciousness without significant pain. Use clear tap signals: multiple rapid hand taps on the opponent or mat, verbal tap statement, or foot taps. If you cannot tap with hands due to the arm being trapped, use verbal tap or foot taps immediately. Never try to tough out a locked arm triangle.",
         "safety_critical": true,
         "answer_line": "Tap early, hand or verbal signal",
         "distractors": {

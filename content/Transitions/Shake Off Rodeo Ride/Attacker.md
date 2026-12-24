@@ -155,7 +155,7 @@ description: "Execute the Shake Off Rodeo Ride escape in BJJ. Step-by-step explo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

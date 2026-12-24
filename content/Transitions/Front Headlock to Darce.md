@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Darce | BJJ Technique | BJJ Graph"
-description: "Learn Front Headlock to Darce transition in BJJ. Step-by-step execution from Front Headlock to Darce Control with chain attacks and defense."
+description: "Front Headlock to Darce threads your arm under their near arm and locks a figure four around head and arm, then you circle and drop to your hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Front Headlock to Darce transition in BJJ. Step-by-step exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Darce",
-  "description": "Learn Front Headlock to Darce transition in BJJ. Step-by-step execution from Front Headlock to Darce Control with chain attacks and defense.",
+  "description": "Front Headlock to Darce threads your arm under their near arm and locks a figure four around head and arm, then you circle and drop to your hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Front Headlock to Darce transition in BJJ. Step-by-step exec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Front Headlock to Darce", "item": "https://bjjgraph.org/Transitions/Front-Headlock-to-Darce" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Front Headlock to Darce transition in BJJ. Step-by-step exec
   "@type": "DefinedTerm",
   "name": "Front Headlock to Darce",
   "description": "Front Headlock to Darce is a no-gi submission setup from front headlock top where you insert a deep underhook under the opponent's near arm and lock a figure-four around their head and trapped arm to establish Darce Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

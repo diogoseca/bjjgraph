@@ -83,7 +83,7 @@ description: "Defend against the Electric Chair in BJJ. Recognition cues, escape
       "name": "Electric Chair pressure keeps rising and you can't escape — what should you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately. The Electric Chair attacks the hip joint and groin where injury can occur rapidly and without adequate warning sensation. Unlike chokes which allow a brief period of defense before unconsciousness, the Electric Chair can cause a sudden groin tear or hip labral injury with just slightly more pressure than you can currently endure. There is no safe way to test your flexibility limits under live submission pressure. If the splitting pressure is significant and you cannot escape, tapping and resetting is always the correct decision."
+        "text": "Tap immediately. The Electric Chair attacks the hip joint and groin where injury can occur rapidly and without adequate warning sensation. The Electric Chair can cause a sudden groin tear or hip labral injury with just slightly more pressure than you can currently endure. There is no safe way to test your flexibility limits under live submission pressure. If the splitting pressure is significant and you cannot escape, tapping and resetting is always the correct decision."
       }
     },
     {
@@ -137,19 +137,19 @@ description: "Defend against the Electric Chair in BJJ. Recognition cues, escape
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Electric Chair from Electric Chair",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Electric-Chair"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Electric-Chair"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Electric-Chair/Defender"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Electric-Chair/Defender"
     }
   ]
 }

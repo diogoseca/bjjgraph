@@ -4,7 +4,7 @@
 
 ---
 title: "Flying Armbar from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Flying Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "A Flying Armbar from Closed Guard is timed to their base. Secure the arm before you jump, land on your shoulders and lift your hips to finish it."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Flying Armbar in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flying Armbar from Closed Guard Attacker",
-  "description": "How to execute Flying Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "A Flying Armbar from Closed Guard is timed to their base. Secure the arm before you jump, land on your shoulders and lift your hips to finish it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Flying Armbar in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Flying Armbar from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard/Attacker"
     }
   ]
 }

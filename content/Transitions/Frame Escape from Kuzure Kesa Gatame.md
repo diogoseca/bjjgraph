@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from Kuzure Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn systematic framing mechanics, hip escape timing, and guard recovery from modified scarf hold."
+description: "The Frame Escape from Kuzure Kesa Gatame braces your free forearm on their hip, bridges, shrimps twice and slips in a knee to reach Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn syst
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from Kuzure Kesa Gatame",
-  "description": "Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn systematic framing mechanics, hip escape timing, and guard recovery from modified scarf hold.",
+  "description": "The Frame Escape from Kuzure Kesa Gatame braces your free forearm on their hip, bridges, shrimps twice and slips in a knee to reach Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn syst
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame Escape from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Frame-Escape-from-Kuzure-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn syst
   "@type": "DefinedTerm",
   "name": "Frame Escape from Kuzure Kesa Gatame",
   "description": "The Frame Escape from Kuzure Kesa Gatame-Gatame is an energy-efficient bottom escape that uses forearm frames against the top player's hip and chained hip escapes to manufacture space, insert a knee shield, and recover half guard from modified scarf hold.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Armbar from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Rolling Armbar in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Facing a Rolling Armbar from Closed Guard, spot the two hands on one arm and the new angle. Circle your elbow out, stack them or follow the roll."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Rolling Armbar in BJJ. Recognition, escape p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Armbar from Closed Guard Defender",
-  "description": "How to defend against Rolling Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Facing a Rolling Armbar from Closed Guard, spot the two hands on one arm and the new angle. Circle your elbow out, stack them or follow the roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Rolling Armbar in BJJ. Recognition, escape p
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rolling Armbar from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Rolling-Armbar-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Rolling-Armbar-from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rolling-Armbar-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Rolling-Armbar-from-Closed-Guard/Defender"
     }
   ]
 }

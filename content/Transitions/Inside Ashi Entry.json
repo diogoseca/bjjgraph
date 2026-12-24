@@ -1,7 +1,7 @@
 {
   "name": "Inside Ashi Entry",
   "summary": "Inside Ashi Entry is a leg-entanglement entry from open guard where you thread your inside leg across the opponent's near hip to establish Inside Ashi-Garami, opening direct access to straight ankle locks and inside heel hooks.",
-  "description": "Master Inside Ashi Entry in BJJ. Systematic leg entanglement entry from open guard with setup, timing, and control mechanics for heel hook systems.",
+  "description": "Inside Ashi Entry threads your inside leg across their near hip from Open Guard, hooks around with the outside leg and then moves your grip to the heel.",
   "tags": [
     "bjj",
     "transition",
@@ -96,7 +96,7 @@
   ],
   "attacker": {
     "name": "Inside Ashi Entry Attacker",
-    "description": "How to execute Inside Ashi Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "For Inside Ashi Entry, you take their near leg with both hands from Open Guard and pull it in as you thread your leg, then pull their heel to your chest.",
     "overview": "Inside Ashi Entry is a fundamental transition in modern leg lock systems that establishes the inside position on your opponent's leg. This entry creates immediate offensive opportunities for inside heel hooks, straight ankle locks, and transitions to more dominant leg entanglements. The inside position refers to having your outside leg positioned between your opponent's legs, creating a wedge that controls their hip and prevents escape. This entry is particularly effective from seated guard, single leg X-guard, or when your opponent is standing in your open guard. The key to successful execution lies in proper angle creation, hip control, and timing the entry when your opponent's weight is committed forward. Inside Ashi is considered one of the safest leg entanglements to enter because it offers strong control while maintaining defensive integrity against counter leg attacks.",
     "key_principles": [
       "Establish inside leg position between opponent's legs as primary control point",
@@ -400,7 +400,7 @@
   },
   "defender": {
     "name": "Inside Ashi Entry Defender",
-    "description": "How to defend against Inside Ashi Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending Inside Ashi Entry, you act on the first grip at your ankle or knee. Sprawl forward, or step that leg back hard and strip their hands off it.",
     "overview": "Defending the Inside Ashi Entry requires early recognition and immediate action before your opponent can consolidate leg control. The entry is most vulnerable during the threading phase when their inside leg has not yet crossed your hip, making this the critical window for prevention. Once the entanglement is established with both legs controlling yours and a heel grip secured, escape becomes exponentially more difficult and dangerous due to heel hook threats. Your defensive strategy should prioritize denying the inside leg position entirely through hip management and distance control, with secondary options focused on extracting your heel and clearing your leg before submissions can be applied. Understanding the attacker's sequence allows you to disrupt each phase systematically rather than panicking once caught.",
     "key_principles": [
       "React to the initial grip on your ankle or knee immediately - early defense prevents the entanglement from forming",

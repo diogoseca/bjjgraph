@@ -149,7 +149,7 @@ description: "Standing Escape (attacker): The escaping top player faces a bottom
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

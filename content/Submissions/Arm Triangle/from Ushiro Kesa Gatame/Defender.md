@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Arm Triangle from Ushiro Kesa Gatame. Recognize the arm drive setup, prevent the head-and-arm lock, and escape to safe positions."
+description: "Ushiro Kesa Gatame already holds your far arm under their armpit, and the Arm Triangle drives it across your neck. Pin it to your body or pull it out."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Arm Triangle from Ushiro Kesa Gatame. Recogniz
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Ushiro Kesa Gatame Defender",
-  "description": "Learn to defend the Arm Triangle from Ushiro Kesa Gatame. Recognize the arm drive setup, prevent the head-and-arm lock, and escape to safe positions.",
+  "description": "Ushiro Kesa Gatame already holds your far arm under their armpit, and the Arm Triangle drives it across your neck. Pin it to your body or pull it out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Learn to defend the Arm Triangle from Ushiro Kesa Gatame. Recogniz
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Ushiro Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Ushiro-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Ushiro-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Ushiro-Kesa-Gatame/Defender"
     }
   ]
 }

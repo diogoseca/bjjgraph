@@ -155,7 +155,7 @@ description: "Execute the guard pull from standing in BJJ. Step-by-step grip set
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

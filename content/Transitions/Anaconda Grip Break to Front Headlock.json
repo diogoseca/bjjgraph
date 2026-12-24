@@ -1,7 +1,7 @@
 {
   "name": "Anaconda Grip Break to Front Headlock",
   "summary": "The Anaconda Grip Break to Front Headlock is a bottom-position escape that dismantles the opponent's clasped anaconda grip through coordinated hand-fighting and hip movement, downgrading the immediate choke threat to the more survivable front headlock position.",
-  "description": "Master the anaconda grip break to front headlock in BJJ. Complete defensive guide for breaking anaconda control and transitioning to safer front headlock position.",
+  "description": "The Anaconda Grip Break to Front Headlock goes after their clasped hands first. Peel them as your hips move away, then pull your head and arm out of the loop.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Anaconda Grip Break to Front Headlock Attacker",
-    "description": "Learn to execute the anaconda grip break from bottom position. Systematic approach to dismantling anaconda control and transitioning to front headlock defense.",
+    "description": "The Anaconda Grip Break to Front Headlock starts with your free hand where their hands clasp. You escape the choke but stay underneath in the headlock.",
     "overview": "Executing the anaconda grip break requires calm, systematic hand fighting under extreme pressure. As the bottom player in anaconda control, your immediate priority is preventing the choke from reaching submission depth while simultaneously attacking the opponent's grip configuration. The technique demands precise coordination between your free hand's grip-fighting actions and your lower body's hip movement to create the angular displacement necessary for breaking the constricting loop around your neck and trapped arm. Success depends on targeting the weakest point of the opponent's grip rather than attempting to power through the strongest structural elements of their control. The grip break is a staged process—create slack, attack the junction, extract—not a single explosive movement.",
     "key_principles": [
       "Address the grip before attempting to move your body—the choke tightens with movement if the grip remains intact",
@@ -323,7 +323,7 @@
       },
       {
         "question": "What is the correct breathing strategy during the anaconda grip break?",
-        "answer": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep breaths expand your chest and can paradoxically tighten the choking loop against you. Stay calm and breathe shallowly while working the escape systematically. Exhale slightly during the explosive phase of the grip break to reduce your cross-section at the moment of extraction. If you feel tunnel vision or dizziness beginning, you must tap immediately—the grip break window has passed and continuing risks unconsciousness.",
+        "answer": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep breaths expand your chest and can paradoxically tighten the choking loop against you. Stay calm and breathe shallowly while working the escape systematically. Exhale slightly during the explosive phase of the grip break to reduce your cross-section at the moment of extraction. Once the choke is sealed and the grip break does not open it, tap immediately; tunnel vision or dizziness mean you are late.",
         "answer_line": "Short nasal breaths, stay calm",
         "distractors": {
           "plausible": [

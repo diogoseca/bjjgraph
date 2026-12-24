@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Top | BJJ Position Guide | BJJ Graph"
-description: "Master saddle position mechanics with systematic entries, control optimization, and finishing sequences for inside heel hooks, outside heel hooks, and auxiliary submissions."
+description: "Saddle Top controls with the structure of your legs more than your weight. Hold the inside position, pin the hip and settle control before you attempt a finish."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master saddle position mechanics with systematic entries, control 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Top",
-  "description": "Master saddle position mechanics with systematic entries, control optimization, and finishing sequences for inside heel hooks, outside heel hooks, and auxiliary submissions.",
+  "description": "Saddle Top controls with the structure of your legs more than your weight. Hold the inside position, pin the hip and settle control before you attempt a finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master saddle position mechanics with systematic entries, control 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Saddle Top",
-      "item": "https://bjjgraph.org/Positions/Saddle-Top"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Saddle/Top"
     }
   ]
 }

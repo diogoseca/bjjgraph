@@ -27,7 +27,7 @@ description: "Defending Chill Dog opens the high-leg enclosure before advancing 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack from Chill Dog", "item": "https://bjjgraph.org/Transitions/Stack-from-Chill-Dog" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Defending Chill Dog opens the high-leg enclosure before advancing 
   "@type": "DefinedTerm",
   "name": "Stack from Chill Dog",
   "description": "Defending Chill Dog requires a safe base and release of the high-leg enclosure before advancing through the remaining guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

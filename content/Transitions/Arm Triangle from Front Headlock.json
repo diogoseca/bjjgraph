@@ -1,6 +1,6 @@
 {
   "name": "Arm Triangle from Front Headlock",
-  "description": "Learn Arm Triangle from Front Headlock in BJJ. Transition head-arm choke from front headlock control with systematic setup and finishing mechanics.",
+  "description": "The Arm Triangle from Front Headlock traps the near arm while they are bent over. Wrap behind the neck, clasp your hands and circle to the trapped side.",
   "tags": [
     "bjj",
     "transition",
@@ -99,7 +99,7 @@
   ],
   "attacker": {
     "name": "Arm Triangle from Front Headlock Attacker",
-    "description": "How to execute Arm Triangle from Front Headlock in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Arm Triangle from Front Headlock is a no-gi choke. Push their near arm to their neck, thread your arm deeper and finish from Side Control.",
     "overview": "The arm triangle from front headlock is a high-percentage transition that converts a dominant controlling position into one of the most reliable choke finishes in grappling. When you have front headlock control with your opponent bent forward, their near arm is naturally positioned close to their neck, creating the ideal head-and-arm configuration that the arm triangle demands. Rather than fighting to isolate the arm separately, the front headlock already does much of this work for you.\n\nStrategically, this transition exploits a common defensive reaction. When your opponent tries to prevent guillotine or darce attacks by keeping their elbows tight and hands clasped near their chin, they inadvertently push their own arm against their neck. By recognizing this alignment, you can thread your arm from the head-control position into the classic arm triangle configuration, trapping their shoulder against one side of their neck while your bicep compresses the other. The key mechanical shift involves changing from a downward-controlling pressure into a lateral squeezing force.\n\nThe transition works best when chained with other front headlock threats. If your opponent defends the guillotine by turning their head and tucking their chin, the arm triangle becomes available because their defensive rotation exposes the head-and-arm alignment. This makes it a natural second attack in the front headlock submission chain, punishing the very defenses your opponent uses against your primary threats.",
     "key_principles": [
       "The opponent's near arm must be trapped between your chest and their own neck before transitioning to the arm triangle grip",
@@ -375,7 +375,7 @@
   },
   "defender": {
     "name": "Arm Triangle from Front Headlock Defender",
-    "description": "How to defend against Arm Triangle from Front Headlock in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the Arm Triangle from Front Headlock, reach your near arm to the mat and circle away. You can also shrimp a knee inside or roll through.",
     "overview": "Defending the arm triangle from front headlock requires early recognition and immediate action, because once the grip is locked and the attacker walks to side control, escape becomes exponentially more difficult. The defender is already in a compromised bent-forward position under front headlock control, and the arm triangle transition compounds the danger by adding a choking threat to an already dominant pin. Your defensive window is narrow - it exists primarily during the grip transition phase when the attacker is reconfiguring from front headlock control to the head-and-arm configuration.\n\nThe critical defensive principle is preventing your own arm from being trapped against your neck. The attacker needs your bicep pressing into your carotid to complete the bilateral compression, so any action that separates your arm from your neck disrupts the choke mechanics entirely. This means your hand-fighting priorities shift the moment you sense the attacker changing from a downward head-control grip to a lateral arm-trapping grip. Rather than defending the guillotine line (chin tuck, hand on wrist), you must now focus on extending your near arm away from your neck and creating space to circle or stand.\n\nTiming determines which defensive option is available. Before the grip locks, you can extract your arm or circle away with relatively high success. Once the grip is locked but before the attacker achieves side control, your options narrow to rolling through or inserting a knee to recover half guard. After the attacker consolidates side control with the arm triangle locked, your survival depends on relieving the squeeze through bridging toward the trapped arm and working to create enough space to extract your shoulder from the compression. Understanding this timeline and matching your defensive response to the correct phase is essential for surviving this attack.",
     "key_principles": [
       "Prevent your near arm from being trapped against your neck - extend it away from your face and fight to keep your bicep separated from your carotid at all times",
@@ -545,7 +545,7 @@
       {
         "phase": "Week 5-6",
         "focus": "Escape from consolidated position",
-        "description": "Partner establishes arm triangle from side control with full grip locked and moderate squeeze. Practice bridging toward the attacker, working to extract the trapped shoulder, and recovering guard from the worst-case scenario. Combine with earlier defenses by having partner vary their speed - sometimes you catch it early, sometimes you must survive the locked choke. Build comfort under the squeeze and develop systematic escape from the consolidated finishing position."
+        "description": "Partner establishes arm triangle from side control with full grip locked and moderate squeeze. Practice bridging toward the attacker, working to extract the trapped shoulder, and recovering guard from the worst-case scenario. Combine with earlier defenses by having partner vary their speed - sometimes you catch it early, sometimes you catch it late. Develop a systematic escape from the consolidated position, and tap as soon as the choke is sealed."
       },
       {
         "phase": "Week 7+",

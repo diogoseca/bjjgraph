@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Recovery from Jailbreak | BJJ Technique | BJJ Graph"
-description: "Master the North-South Recovery from Jailbreak in BJJ. Learn weight redistribution, hip clearing, and pressure consolidation to secure dominant north-south control."
+description: "North-South Recovery from Jailbreak stops pushing into their legs. From a crossface or collar tie, you walk in a circle around their head to North-South."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Recovery from Jailbreak in BJJ. Learn weigh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Recovery from Jailbreak",
-  "description": "Master the North-South Recovery from Jailbreak in BJJ. Learn weight redistribution, hip clearing, and pressure consolidation to secure dominant north-south control.",
+  "description": "North-South Recovery from Jailbreak stops pushing into their legs. From a crossface or collar tie, you walk in a circle around their head to North-South.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the North-South Recovery from Jailbreak in BJJ. Learn weigh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "North-South Recovery from Jailbreak", "item": "https://bjjgraph.org/Transitions/North-South-Recovery-from-Jailbreak" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the North-South Recovery from Jailbreak in BJJ. Learn weigh
   "@type": "DefinedTerm",
   "name": "North-South Recovery from Jailbreak",
   "description": "The North-South Recovery from Jailbreak is a top-game consolidation where a passer stalled against extended leg defense abandons forward pressure and walks circularly around the opponent's head to establish the crushing perpendicular pin of North-South control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

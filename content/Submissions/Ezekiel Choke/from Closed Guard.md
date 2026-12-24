@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve grip setup, surprise attack timing, finishing mechanics, and complete defensive counter guide."
+description: "From Closed Guard top, the Ezekiel Choke attacks from inside their legs. Thread one hand into the other sleeve and slide your free forearm on the throat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Closed Guard",
-  "description": "Master the Ezekiel Choke from inside closed guard top. Gi sleeve grip setup, surprise attack timing, finishing mechanics, and complete defensive counter guide.",
+  "description": "From Closed Guard top, the Ezekiel Choke attacks from inside their legs. Thread one hand into the other sleeve and slide your free forearm on the throat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Closed Guard", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Closed Guard", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Closed-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve g
   "@type": "DefinedTerm",
   "name": "Ezekiel Choke from Closed Guard",
   "description": "The Ezekiel Choke from Closed Guard is a surprise gi choke the top player applies from inside the opponent's closed guard, threading one hand into the opposite sleeve and dragging the forearm blade across the throat to compress the carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

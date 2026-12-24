@@ -161,7 +161,7 @@ description: "Execute the Roll Escape from Cross Body Ride in BJJ. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

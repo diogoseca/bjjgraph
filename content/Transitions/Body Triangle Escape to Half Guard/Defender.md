@@ -129,7 +129,7 @@ description: "Defend against the body triangle escape in BJJ. Learn to maintain 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield Half Guard to Z-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent and counter the Transition to Z-Guard from top position. Recognition cues, pressure timing, and counter-techniques to maintain passing advantage."
+description: "On top, deny Knee Shield Half Guard to Z-Guard by pressing in as they bridge, catching the shield leg at knee or ankle, or flattening them first."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to prevent and counter the Transition to Z-Guard from top posi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield Half Guard to Z-Guard Defender",
-  "description": "How to prevent and counter the Transition to Z-Guard from top position. Recognition cues, pressure timing, and counter-techniques to maintain passing advantage.",
+  "description": "On top, deny Knee Shield Half Guard to Z-Guard by pressing in as they bridge, catching the shield leg at knee or ankle, or flattening them first.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to prevent and counter the Transition to Z-Guard from top posi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

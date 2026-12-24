@@ -4,7 +4,7 @@
 
 ---
 title: "Kosoto Gari Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kosoto Gari in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Facing Kosoto Gari, do not let your weight settle on one heel. Step that leg back, drive into their chest or circle away while peeling the collar grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kosoto Gari in BJJ. Recognition cues, defens
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kosoto Gari Defender",
-  "description": "How to defend against Kosoto Gari in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Facing Kosoto Gari, do not let your weight settle on one heel. Step that leg back, drive into their chest or circle away while peeling the collar grip.",
   "alternateName": ["Minor Outer Reap", "Ko Soto Gari"],
   "isPartOf": {
     "@type": "WebSite",
@@ -130,7 +130,7 @@ description: "How to defend against Kosoto Gari in BJJ. Recognition cues, defens
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

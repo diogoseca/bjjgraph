@@ -4,7 +4,7 @@
 
 ---
 title: "Breadcutter Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Breadcutter Choke in BJJ. Devastating collar choke from turtle and back control using the gi. Complete guide with setup, finishing mechanics, and defense."
+description: "The Breadcutter Choke is a gi choke that draws their own collar tight across the neck. From Turtle, Back Control or a side pin, body weight finishes it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Breadcutter Choke in BJJ. Devastating collar choke from
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Breadcutter Choke",
-  "description": "Master the Breadcutter Choke in BJJ. Devastating collar choke from turtle and back control using the gi. Complete guide with setup, finishing mechanics, and defense.",
+  "description": "The Breadcutter Choke is a gi choke that draws their own collar tight across the neck. From Turtle, Back Control or a side pin, body weight finishes it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Breadcutter Choke in BJJ. Devastating collar choke from
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Breadcutter Choke", "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master the Breadcutter Choke in BJJ. Devastating collar choke from
   "@type": "DefinedTerm",
   "name": "Breadcutter Choke",
   "description": "A gi-only blood choke, the Breadcutter draws a blade of the opponent's own collar tight across both carotid arteries from turtle, back control, and side-control-family pins, finishing with bodyweight rather than arm strength.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

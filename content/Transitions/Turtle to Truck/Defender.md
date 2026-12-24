@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Turtle to Truck in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Turtle to Truck, squeeze your knees and keep your elbows tight to your thighs. A reach under you for the far leg is the sign to react at once."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Turtle to Truck in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Truck Defender",
-  "description": "How to defend against Turtle to Truck in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Turtle to Truck, squeeze your knees and keep your elbows tight to your thighs. A reach under you for the far leg is the sign to react at once.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Turtle to Truck in BJJ. Recognition cues, de
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

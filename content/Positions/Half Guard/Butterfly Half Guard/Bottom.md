@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Half Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master bottom butterfly half guard - hybrid position combining butterfly hook elevation with half guard control. Learn sweeps, transitions, and counters with success rates by skill level."
+description: "In Butterfly Half Guard you trap one leg and slide a butterfly hook under the free one, staying seated to sweep or switch to Deep Half, X-Guard or the back."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master bottom butterfly half guard - hybrid position combining but
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Half Guard Bottom",
-  "description": "Master bottom butterfly half guard - hybrid position combining butterfly hook elevation with half guard control. Learn sweeps, transitions, and counters with success rates by skill level.",
+  "description": "In Butterfly Half Guard you trap one leg and slide a butterfly hook under the free one, staying seated to sweep or switch to Deep Half, X-Guard or the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master bottom butterfly half guard - hybrid position combining but
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Butterfly Half Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Butterfly-Half-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Butterfly-Half-Guard/Bottom"
     }
   ]
 }

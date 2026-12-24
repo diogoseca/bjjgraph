@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Technical Stand Up Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the X-Guard Technical Stand Up. Recognition cues, timing windows, and counter-strategies to prevent the opponent from reaching dominant standing position."
+description: "To stop the X-Guard Technical Stand Up, drive forward and take away their posting hand. If they are already rising, backstep and sit to open guard."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend the X-Guard Technical Stand Up. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Technical Stand Up Defender",
-  "description": "Learn to defend the X-Guard Technical Stand Up. Recognition cues, timing windows, and counter-strategies to prevent the opponent from reaching dominant standing position.",
+  "description": "To stop the X-Guard Technical Stand Up, drive forward and take away their posting hand. If they are already rising, backstep and sit to open guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to defend the X-Guard Technical Stand Up. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

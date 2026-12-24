@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Reverse Mount | BJJ Technique | BJJ Graph"
-description: "Master the armbar from reverse mount in BJJ. Complete guide covering arm isolation, execution mechanics, counters, and defensive strategies from this unique position."
+description: "The Armbar from Reverse Mount is set while you face their feet, so you feel for the arm. Grip wrist and forearm, swing your far leg over and lean back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the armbar from reverse mount in BJJ. Complete guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Reverse Mount",
-  "description": "Master the armbar from reverse mount in BJJ. Complete guide covering arm isolation, execution mechanics, counters, and defensive strategies from this unique position.",
+  "description": "The Armbar from Reverse Mount is set while you face their feet, so you feel for the arm. Grip wrist and forearm, swing your far leg over and lean back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the armbar from reverse mount in BJJ. Complete guide coveri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar from Reverse Mount", "item": "https://bjjgraph.org/Transitions/Armbar-from-Reverse-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the armbar from reverse mount in BJJ. Complete guide coveri
   "@type": "DefinedTerm",
   "name": "Armbar from Reverse Mount",
   "description": "Armbar from Reverse Mount is a submission setup where the top player, seated on the opponent's torso facing their feet, isolates an extended arm and pivots into armbar control to threaten elbow hyperextension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

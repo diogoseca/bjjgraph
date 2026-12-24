@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Lapel Wrap Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Extraction from Lapel Wrap in BJJ. Maintain Ringworm Guard control through re-gripping, angle creation, and back take threats."
+description: "As the Ringworm Guard player facing Leg Extraction from Lapel Wrap, tighten the wrap when it slackens, sweep while both their hands are busy or take the back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Extraction from Lapel Wrap in BJJ. Maint
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Lapel Wrap Defender",
-  "description": "How to defend against Leg Extraction from Lapel Wrap in BJJ. Maintain Ringworm Guard control through re-gripping, angle creation, and back take threats.",
+  "description": "As the Ringworm Guard player facing Leg Extraction from Lapel Wrap, tighten the wrap when it slackens, sweep while both their hands are busy or take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Leg Extraction from Lapel Wrap in BJJ. Maint
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

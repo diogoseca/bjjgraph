@@ -1,7 +1,7 @@
 {
   "name": "Kesa Gatame to Ushiro Kesa Gatame",
   "summary": "Kesa Gatame to Ushiro Kesa Gatame is a 180-degree top-side rotation that swings the hips from beside the opponent's head toward their legs, trapping the far arm under the armpit and erasing the frames the bottom player built against standard scarf hold.",
-  "description": "Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Complete guide covering rotation mechanics, arm isolation, pressure maintenance, and defensive counters.",
+  "description": "Kesa Gatame to Ushiro Kesa Gatame turns you around to face their legs. Keep your chest down as the pivot and trap their far arm under your own armpit.",
   "tags": [
     "bjj",
     "transition",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Kesa Gatame to Ushiro Kesa Gatame Attacker",
-    "description": "How to execute the transition from Kesa Gatame to Ushiro Kesa Gatame. Step-by-step rotation mechanics, arm isolation, and pressure maintenance guide.",
+    "description": "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. Pivot around your chest toward their legs, then settle and attack the far arm.",
     "overview": "Executing the Transition to Ushiro Kesa Gatame requires the top player to rotate 180 degrees while maintaining continuous chest pressure on the pinned opponent. The rotation pivots around the chest contact point, with the hips swinging from the head-side to the leg-side of the opponent's body. The critical skill is maintaining heavy downward pressure throughout the pivot so the bottom player cannot exploit the transitional movement to create space or initiate escapes. Properly executed, the opponent feels increased pressure during the transition rather than relief, because the rotation compresses their torso from a new angle before they can establish defensive frames for the new orientation.\n\nThe transition creates an immediate tactical advantage by trapping the opponent's far arm, which was their primary defensive tool in standard Kesa Gatame. Once in Ushiro Kesa Gatame, the top player faces the opponent's legs with the far arm isolated under their armpit, opening direct pathways to Kimura, Americana, and arm triangle submissions without additional positional work.",
     "key_principles": [
       "Maintain continuous chest-to-chest pressure throughout the entire rotation, never lifting your weight off the opponent",
@@ -396,7 +396,7 @@
   },
   "defender": {
     "name": "Kesa Gatame to Ushiro Kesa Gatame Defender",
-    "description": "How to defend and counter the transition from Kesa Gatame to Ushiro Kesa Gatame. Recognition cues, defensive timing, and guard recovery strategies.",
+    "description": "Defending Kesa Gatame to Ushiro Kesa Gatame starts as they let go of your head. Bridge or shrimp mid turn, and clamp your far elbow to your ribs.",
     "overview": "Defending the Transition to Ushiro Kesa Gatame requires recognizing the early cues of the rotation and acting during the transitional window when the top player's control is least stable. The moment the top player releases head control and begins swinging their hips, the bottom player has a brief but exploitable opportunity to frame, shrimp, or bridge before the new pin consolidates. The defender's primary goal is to prevent the rotation from completing or to use the transitional movement to improve their own position, either by recovering guard, achieving turtle, or exploiting the gap to escape entirely.\n\nThe defender must understand that once Ushiro Kesa Gatame is fully established with the far arm isolated, escape becomes significantly more difficult than from standard Kesa Gatame. This makes early intervention during the transition far more valuable than attempting to escape after the rotation is complete. Reading the setup cues and acting immediately is the difference between preventing the position change and being trapped in an increasingly unfavorable pin.",
     "key_principles": [
       "Recognize the rotation early by feeling the release of head control and the shift in hip direction",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and counter the transition from Kesa Gatame to Ushiro Kesa Gatame. Recognition cues, defensive timing, and guard recovery strategies."
+description: "Defending Kesa Gatame to Ushiro Kesa Gatame starts as they let go of your head. Bridge or shrimp mid turn, and clamp your far elbow to your ribs."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and counter the transition from Kesa Gatame to Ushir
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Ushiro Kesa Gatame Defender",
-  "description": "How to defend and counter the transition from Kesa Gatame to Ushiro Kesa Gatame. Recognition cues, defensive timing, and guard recovery strategies.",
+  "description": "Defending Kesa Gatame to Ushiro Kesa Gatame starts as they let go of your head. Bridge or shrimp mid turn, and clamp your far elbow to your ribs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend and counter the transition from Kesa Gatame to Ushir
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

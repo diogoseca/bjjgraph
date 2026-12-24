@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X-Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Single Leg X-Guard in BJJ. Strategic guide covering setup, control, sweeps, and leg lock entries with complete perspective analysis."
+description: "Single Leg X-Guard wraps your inside leg around one of the opponent's legs while your other foot hooks the hip. It links guard sweeps with leg lock entries."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Single Leg X-Guard in BJJ. Strategic guide covering setup, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X-Guard",
-  "description": "Master Single Leg X-Guard in BJJ. Strategic guide covering setup, control, sweeps, and leg lock entries with complete perspective analysis.",
+  "description": "Single Leg X-Guard wraps your inside leg around one of the opponent\u0027s legs while your other foot hooks the hip. It links guard sweeps with leg lock entries.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Single Leg X-Guard in BJJ. Strategic guide covering setup, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Single Leg X-Guard", "item": "https://bjjgraph.org/Positions/Single-Leg-X-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Single Leg X-Guard", "item": "https://bjjgraph.org/Positions/X-Guard/Single-Leg-X-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master Single Leg X-Guard in BJJ. Strategic guide covering setup, 
   "@type": "DefinedTerm",
   "name": "Single Leg X-Guard",
   "description": "Single Leg X-Guard is a leg-entanglement open guard where the bottom player traps one of the opponent's legs with an inside-leg wrap and an active hip hook, creating a dual platform for sweeps and modern leg-lock entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Knee on Belly Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Mount to Knee on Belly transition. Master weight shifting mechanics, grip control, and establishing dynamic KOB pressure from the mount position."
+description: "The Mount to Knee on Belly switch waits until their hands are busy or their energy is low. Keep loaded grips, post wide and drive a knee into the belly."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Mount to Knee on Belly transition. Master wei
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Knee on Belly Attacker",
-  "description": "Learn to execute the Mount to Knee on Belly transition. Master weight shifting mechanics, grip control, and establishing dynamic KOB pressure from the mount position.",
+  "description": "The Mount to Knee on Belly switch waits until their hands are busy or their energy is low. Keep loaded grips, post wide and drive a knee into the belly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Mount to Knee on Belly transition. Master wei
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

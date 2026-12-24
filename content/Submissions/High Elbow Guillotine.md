@@ -4,7 +4,7 @@
 
 ---
 title: "High Elbow Guillotine | BJJ Submission Family | BJJ Graph"
-description: "Master High Elbow Guillotine in BJJ. Complete guide with safety protocols, setup, execution, and expert analysis. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The High Elbow Guillotine lifts the choking elbow above the opponent's shoulder. The forearm then closes the neck even against a tucked chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master High Elbow Guillotine in BJJ. Complete guide with safety pr
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "High Elbow Guillotine",
-  "description": "Master High Elbow Guillotine in BJJ. Complete guide with safety protocols, setup, execution, and expert analysis. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The High Elbow Guillotine lifts the choking elbow above the opponent\u0027s shoulder. The forearm then closes the neck even against a tucked chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master High Elbow Guillotine in BJJ. Complete guide with safety pr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "High Elbow Guillotine", "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master High Elbow Guillotine in BJJ. Complete guide with safety pr
   "@type": "DefinedTerm",
   "name": "High Elbow Guillotine",
   "description": "A guillotine variation where the attacker drives the choking elbow high above the opponent's shoulder so the forearm bone cuts off blood flow through both carotids, producing a rapid choke even against a tucked chin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

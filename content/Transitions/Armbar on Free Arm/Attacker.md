@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar on Free Arm Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Armbar on Free Arm in BJJ. Attacking perspective with setup, execution steps, and counters from Gift Wrap."
+description: "The Armbar on Free Arm plays neck against arm. Put your calf over their face, turn your hips to a right angle, clamp the upper arm and bridge upward."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Armbar on Free Arm in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar on Free Arm Attacker",
-  "description": "How to execute Armbar on Free Arm in BJJ. Attacking perspective with setup, execution steps, and counters from Gift Wrap.",
+  "description": "The Armbar on Free Arm plays neck against arm. Put your calf over their face, turn your hips to a right angle, clamp the upper arm and bridge upward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Armbar on Free Arm in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

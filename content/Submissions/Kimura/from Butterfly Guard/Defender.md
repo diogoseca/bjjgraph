@@ -105,7 +105,7 @@ description: "Defend the Kimura from Butterfly Guard with early recognition, gri
   "mainEntityOfPage": {
     "@type": "CollectionPage",
     "name": "Kimura",
-    "url": "https://bjjgraph.org/Families/kimura"
+    "url": "https://bjjgraph.org/Submissions/Kimura"
   }
 }
 </script>
@@ -126,19 +126,19 @@ description: "Defend the Kimura from Butterfly Guard with early recognition, gri
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Butterfly Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Butterfly-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Butterfly-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Butterfly-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Butterfly-Guard/Defender"
     }
   ]
 }

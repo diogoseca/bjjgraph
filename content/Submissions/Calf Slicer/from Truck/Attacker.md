@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Truck Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Calf Slicer from Truck in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Calf Slicer from Truck crushes the calf and strains the knee. Draw their heel toward their own hamstring, building the force over several seconds."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Calf Slicer from Truck in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Truck Attacker",
-  "description": "How to execute Calf Slicer from Truck in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Calf Slicer from Truck crushes the calf and strains the knee. Draw their heel toward their own hamstring, building the force over several seconds.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Calf Slicer from Truck in BJJ. Attacking perspectiv
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Truck",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Truck/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Truck/Attacker"
     }
   ]
 }

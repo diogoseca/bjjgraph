@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inside Sankaku Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the heel hook from Inside Sankaku. Step-by-step grip mechanics, rotational finishing details, and responses to common defensive reactions."
+description: "The Inside Sankaku Heel Hook is built in layers: lock the legs, close the hips, own the knee, then free the heel. Grip your own wrist to finish."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to attack with the heel hook from Inside Sankaku. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inside Sankaku Attacker",
-  "description": "Learn to attack with the heel hook from Inside Sankaku. Step-by-step grip mechanics, rotational finishing details, and responses to common defensive reactions.",
+  "description": "The Inside Sankaku Heel Hook is built in layers: lock the legs, close the hips, own the knee, then free the heel. Grip your own wrist to finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -145,7 +145,7 @@ description: "Learn to attack with the heel hook from Inside Sankaku. Step-by-st
   "mainEntityOfPage": {
     "@type": "CollectionPage",
     "name": "Heel Hook",
-    "url": "https://bjjgraph.org/Families/heel-hook"
+    "url": "https://bjjgraph.org/Submissions/Heel-Hook"
   }
 }
 </script>
@@ -166,19 +166,19 @@ description: "Learn to attack with the heel hook from Inside Sankaku. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Inside Sankaku",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Sankaku"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Sankaku/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Sankaku/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Grab Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Heel Grab Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top player perspective."
+description: "Facing the Heel Grab Sweep, you stand with one leg caught. Push their hands off your heel, sit your hips down and step your free leg wide and back."
 ---
 
 
@@ -32,7 +32,7 @@ description: "How to defend against Heel Grab Sweep in BJJ. Recognition cues, de
     },
     {
       "@type": "HowToStep",
-      "name": "Step your free leg wide and back diagonally opposite the sweeping direction, establishing a wide triangular base that resists the off-balancing forces",
+      "name": "Step your free leg wide and back on the side you are being swept toward, establishing a wide triangular base that resists the off-balancing forces",
       "text": "When you recognize the opponent creating a diagonal sweeping angle with their hip shift If successful: Wide base absorbs the sweeping forces and prevents you from toppling, allowing you to work on grip stripping and guard passing",
       "position": 3
     },
@@ -104,7 +104,7 @@ description: "How to defend against Heel Grab Sweep in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Grab Sweep Defender",
-  "description": "How to defend against Heel Grab Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top player perspective.",
+  "description": "Facing the Heel Grab Sweep, you stand with one leg caught. Push their hands off your heel, sit your hips down and step your free leg wide and back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Heel Grab Sweep in BJJ. Recognition cues, de
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -217,7 +217,7 @@ Defending the Heel Grab Sweep requires the top player to recognize the threat ea
 - **If successful**: Sweep is neutralized because your weight is too low for the elevation mechanics to work, and you can begin working to pass from a low base
 - **Risk**: Sitting exposes you to leg entanglement transitions as the opponent may pivot to Ashi Garami or heel hook entries
 
-### 3. Step your free leg wide and back diagonally opposite the sweeping direction, establishing a wide triangular base that resists the off-balancing forces
+### 3. Step your free leg wide and back on the side you are being swept toward, establishing a wide triangular base that resists the off-balancing forces
 
 - **When to use**: When you recognize the opponent creating a diagonal sweeping angle with their hip shift
 - **Targets**: [[Positions/X-Guard/Single Leg X-Guard]]

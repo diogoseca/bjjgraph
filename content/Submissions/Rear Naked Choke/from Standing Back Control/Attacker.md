@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Standing Back Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the rear naked choke from standing back control. Step-by-step guide covering arm threading, grip sequences, squeeze mechanics, and standing-to-ground transitions."
+description: "Your Rear Naked Choke from Standing Back Control needs chest on back at all times. Clear their hands, slide under the chin and lock behind the head."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to finish the rear naked choke from standing back control. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Standing Back Control Attacker",
-  "description": "Learn to finish the rear naked choke from standing back control. Step-by-step guide covering arm threading, grip sequences, squeeze mechanics, and standing-to-ground transitions.",
+  "description": "Your Rear Naked Choke from Standing Back Control needs chest on back at all times. Clear their hands, slide under the chin and lock behind the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to finish the rear naked choke from standing back control. S
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Standing Back Control",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Standing-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Standing-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Standing-Back-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Standing-Back-Control/Attacker"
     }
   ]
 }

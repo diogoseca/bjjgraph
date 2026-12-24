@@ -657,18 +657,20 @@ Horizontally it parks the node at ~44% of the width on desktop, because a name r
 *from* its node; on a phone it centres the **orb + label block**, with `NG_LABEL_LEFT_MIN` as a floor
 on the drawn silhouette.
 
-**The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one log-width zoom, 2.4 s
-from the pick, touching down at rest. **The first opening turns about its place** (v1.422.0; "/" and a place's own
-page): the whole map glides once, unlit, until the place stands where it will end (0.9 s); then it lights with its name and
-only the distance changes. **Its board comes once**: hand, film and article fade in together where they stand, when the
+**Until the app can draw, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots where its first frame
+draws them; words: only reduced motion, high contrast.
+**The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one zoom, 2.4 s from the
+pick, landing at rest. **The first opening turns about its place** ("/" and a place's own page): the whole
+map glides once, unlit, until the place stands where it will end (0.9 s); then it lights with its name and only the
+distance changes. **Its board comes once**: hand, film and article fade in together where they stand, when the
 reader has placed them; an article later than 0.8 s leaves its room empty, wordless; under reduced motion nothing flies.
-**A restart** (S2 · Z2) breathes out while the old board fades, its article held; the named node holds until the reader section
-mounts, then rises into the band over 0.8 s, the board riding a fixed distance below; **the name is one text**
+**A restart** breathes out while the old board fades, its article held; the named node holds until the reader section
+mounts, then rises into the band over 0.8 s with its board; **the name is one text**
 (`_arriveName`) carried from the heading's place to the orbs; under reduced motion it snaps twice. The board's state is on the
-app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`), its two values stamped (not inherited) on the parts that read them, so adoption
-restyles a row at once; below 10% opacity the rows are hidden, so take no tap, and the Win chance is asked again the frame
-they show. A pan, pinch or drag takes the camera at once, until the next move, navigation or roll; a pause or a lease ends the
-flight without taking it. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and `tests/camera_opening.test.mjs`.
+app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`); below 10% opacity the rows are hidden, so take no tap; the Win chance is
+asked again as they show. A pan, pinch or drag takes the camera at once, until the next move, navigation or roll; a pause
+or a lease ends the flight without taking it. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and
+`tests/camera_opening.test.mjs`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The

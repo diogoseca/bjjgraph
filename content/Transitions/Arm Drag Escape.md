@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag Escape | BJJ Technique | BJJ Graph"
-description: "Learn Arm Drag Escape from front headlock in BJJ. Use arm drag mechanics to clear head control and recover open guard. Complete attacker and defender guide."
+description: "The Arm Drag Escape from Front Headlock grips their choking arm with both hands. Drag it across as your head circles free, then frame with your legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Arm Drag Escape from front headlock in BJJ. Use arm drag mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag Escape",
-  "description": "Learn Arm Drag Escape from front headlock in BJJ. Use arm drag mechanics to clear head control and recover open guard. Complete attacker and defender guide.",
+  "description": "The Arm Drag Escape from Front Headlock grips their choking arm with both hands. Drag it across as your head circles free, then frame with your legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Arm Drag Escape from front headlock in BJJ. Use arm drag mec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Drag Escape", "item": "https://bjjgraph.org/Transitions/Arm-Drag-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Arm Drag Escape from front headlock in BJJ. Use arm drag mec
   "@type": "DefinedTerm",
   "name": "Arm Drag Escape",
   "description": "The Arm Drag Escape is a front-headlock counter in which you grip the opponent's choking arm two-on-one, drag it across your centerline, and simultaneously circle your head free to recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

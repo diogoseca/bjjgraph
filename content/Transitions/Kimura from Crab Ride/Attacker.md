@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Crab Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to attack the Kimura from Crab Ride in BJJ. Step-by-step execution for isolating the far arm, securing the figure-four, and transitioning to Kimura Trap control position."
+description: "On a turtled opponent, the Kimura from Crab Ride keeps your hook and chest pressure on while you let go of one upper body grip to catch the far wrist."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the Kimura from Crab Ride in BJJ. Step-by-step exe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Crab Ride Attacker",
-  "description": "Learn to attack the Kimura from Crab Ride in BJJ. Step-by-step execution for isolating the far arm, securing the figure-four, and transitioning to Kimura Trap control position.",
+  "description": "On a turtled opponent, the Kimura from Crab Ride keeps your hook and chest pressure on while you let go of one upper body grip to catch the far wrist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to attack the Kimura from Crab Ride in BJJ. Step-by-step exe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

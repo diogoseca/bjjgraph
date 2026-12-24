@@ -121,7 +121,7 @@ description: "Counter the hip escape from front headlock in BJJ. Maintain front 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

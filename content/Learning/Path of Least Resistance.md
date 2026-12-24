@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "efficiency", "passing", "route-selection", "redirecti
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Work around the defense", "item": "https://bjjgraph.org/Learning/Path-of-Least-Resistance"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "strategy", "efficiency", "passing", "route-selection", "redirecti
   "@type": "DefinedTerm",
   "name": "Work around the defense",
   "description": "When a defense blocks one route, look for a better angle or target while keeping the control that makes a new attack possible.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine from Guillotine Control | BJJ Submission | BJJ Graph"
-description: "Master the Ten Finger Guillotine from Guillotine Control in BJJ. Setup, grip mechanics, finishing details, and defensive counters for this high-percentage choke."
+description: "In the Ten Finger Guillotine from Guillotine Control, the head is already held. Check arm depth, pull their head to your chest and weave your fingers together."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ten Finger Guillotine from Guillotine Control in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine from Guillotine Control",
-  "description": "Master the Ten Finger Guillotine from Guillotine Control in BJJ. Setup, grip mechanics, finishing details, and defensive counters for this high-percentage choke.",
+  "description": "In the Ten Finger Guillotine from Guillotine Control, the head is already held. Check arm depth, pull their head to your chest and weave your fingers together.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Ten Finger Guillotine from Guillotine Control in BJJ. S
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine-from-Guillotine-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine/from-Guillotine-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Ten Finger Guillotine from Guillotine Control in BJJ. S
   "@type": "DefinedTerm",
   "name": "Ten Finger Guillotine from Guillotine Control",
   "description": "The Ten Finger Guillotine from Guillotine Control is a blood choke finished by interlacing all ten fingers around an opponent's already-controlled neck, exploiting the pre-established head control to set choking depth before locking the strongest possible grip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

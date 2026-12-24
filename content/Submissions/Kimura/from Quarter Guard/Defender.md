@@ -75,7 +75,7 @@ description: "Defend against the Kimura from Quarter Guard. Learn recognition cu
       "name": "At what point should you tap to the Kimura from Quarter Guard to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the shoulder rotation passing the point where you can actively resist or reverse the submission. Specific indicators include sharp or increasing pain in the shoulder joint, inability to prevent further rotation despite maximum effort, and feeling your shoulder forced past its comfortable range of motion. In training, tap early—the shoulder is vulnerable to injuries requiring months of recovery and potentially surgery. Never wait to test your limits once significant rotation has begun."
+        "text": "Tap immediately when you feel the shoulder rotation passing the point where you can actively resist or reverse the submission. The signs are that you cannot prevent further rotation, or that your shoulder is being forced toward the end of its range. Do not wait for pain: the damage often comes first. In training, tap early—the shoulder is vulnerable to injuries requiring months of recovery and potentially surgery. Never wait to test your limits once significant rotation has begun."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend against the Kimura from Quarter Guard. Learn recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Quarter Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Quarter-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Quarter-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Quarter-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Quarter-Guard/Defender"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar from Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "On top of their guard, stop the Kneebar by keeping posture as their hips pivot. Grab your knee or shin, or drive in and strip the grip on your heel."
 ---
 
 
@@ -53,7 +53,7 @@ description: "How to defend against Kneebar from Guard in BJJ. Recognition, esca
       "name": "Kneebar finish starting: why tap right away instead of escaping late?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Unlike chokes where unconsciousness provides a gradual warning, knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk. The cost of tapping is restarting the roll; the cost of a late escape attempt is potentially 6-12 months of surgical recovery."
+        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk. The cost of tapping is restarting the roll; the cost of a late escape attempt is potentially 6-12 months of surgical recovery."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "How to defend against Kneebar from Guard in BJJ. Recognition, esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Guard Defender",
-  "description": "How to defend against Kneebar from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "On top of their guard, stop the Kneebar by keeping posture as their hips pivot. Grab your knee or shin, or drive in and strip the grip on your heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend against Kneebar from Guard in BJJ. Recognition, esca
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Guard",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Guard/Defender"
     }
   ]
 }

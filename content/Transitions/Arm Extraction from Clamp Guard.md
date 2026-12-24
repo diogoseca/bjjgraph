@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction from Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Master arm extraction from clamp guard in BJJ. Complete guide to freeing your trapped arm safely while avoiding submissions and maintaining top position."
+description: "Arm Extraction from Clamp Guard starts by sitting tall and stripping their wrist grip. Turn your thumb down, wedge your knee forward and pull the arm out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master arm extraction from clamp guard in BJJ. Complete guide to f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction from Clamp Guard",
-  "description": "Master arm extraction from clamp guard in BJJ. Complete guide to freeing your trapped arm safely while avoiding submissions and maintaining top position.",
+  "description": "Arm Extraction from Clamp Guard starts by sitting tall and stripping their wrist grip. Turn your thumb down, wedge your knee forward and pull the arm out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master arm extraction from clamp guard in BJJ. Complete guide to f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Extraction from Clamp Guard", "item": "https://bjjgraph.org/Transitions/Arm-Extraction-from-Clamp-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master arm extraction from clamp guard in BJJ. Complete guide to f
   "@type": "DefinedTerm",
   "name": "Arm Extraction from Clamp Guard",
   "description": "Arm Extraction from Clamp Guard is the top player's escape from clamp guard, freeing the trapped arm with internal rotation and a knee wedge while avoiding the armbar, triangle, and sweep that every linear escape path feeds.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

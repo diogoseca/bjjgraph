@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Lasso Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Russian Lasso Sweep from lasso guard in BJJ. Step-by-step execution guide covering grips, hip mechanics, and sweep timing for side control."
+description: "The Russian Lasso Sweep turns your lasso leg into a fulcrum. Collar and sleeve grips pull while your other leg pushes their hip, tipping them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Russian Lasso Sweep from lasso guard in BJJ. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Lasso Sweep",
-  "description": "Master the Russian Lasso Sweep from lasso guard in BJJ. Step-by-step execution guide covering grips, hip mechanics, and sweep timing for side control.",
+  "description": "The Russian Lasso Sweep turns your lasso leg into a fulcrum. Collar and sleeve grips pull while your other leg pushes their hip, tipping them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Russian Lasso Sweep from lasso guard in BJJ. Step-by-st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Russian Lasso Sweep", "item": "https://bjjgraph.org/Transitions/Russian-Lasso-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Russian Lasso Sweep from lasso guard in BJJ. Step-by-st
   "@type": "DefinedTerm",
   "name": "Russian Lasso Sweep",
   "description": "The Russian Lasso Sweep is a rotational gi sweep from Russian Leg Lasso guard that turns the deep lasso into a fulcrum and, with coordinated collar and sleeve grips, topples the passer into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

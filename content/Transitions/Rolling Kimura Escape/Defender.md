@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kimura Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to counter the Rolling Kimura Escape in BJJ. Recognition cues, grip retention strategies, and positional advancement when opponent attempts to roll."
+description: "A Rolling Kimura Escape needs your weight forward. Sit back and widen your base, follow the roll onto their back, or drop the grip for Mount or the back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to counter the Rolling Kimura Escape in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kimura Escape Defender",
-  "description": "How to counter the Rolling Kimura Escape in BJJ. Recognition cues, grip retention strategies, and positional advancement when opponent attempts to roll.",
+  "description": "A Rolling Kimura Escape needs your weight forward. Sit back and widen your base, follow the roll onto their back, or drop the grip for Mount or the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to counter the Rolling Kimura Escape in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

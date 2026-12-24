@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura on Trapped Arm | BJJ Technique | BJJ Graph"
-description: "Master Kimura on Trapped Arm from Gift Wrap in BJJ. Step-by-step shoulder lock execution on isolated arm with complete attacker and defender guides."
+description: "Kimura on Trapped Arm uses the arm Gift Wrap already holds across their chest. Add a figure four, clamp your elbows and lift the wrist as your hips drive."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kimura on Trapped Arm from Gift Wrap in BJJ. Step-by-step s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura on Trapped Arm",
-  "description": "Master Kimura on Trapped Arm from Gift Wrap in BJJ. Step-by-step shoulder lock execution on isolated arm with complete attacker and defender guides.",
+  "description": "Kimura on Trapped Arm uses the arm Gift Wrap already holds across their chest. Add a figure four, clamp your elbows and lift the wrist as your hips drive.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Kimura on Trapped Arm from Gift Wrap in BJJ. Step-by-step s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura on Trapped Arm", "item": "https://bjjgraph.org/Transitions/Kimura-on-Trapped-Arm" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Kimura on Trapped Arm from Gift Wrap in BJJ. Step-by-step s
   "@type": "DefinedTerm",
   "name": "Kimura on Trapped Arm",
   "description": "Kimura on Trapped Arm is a shoulder lock attacked from Gift Wrap back control, where the opponent's already-isolated arm sits pre-rotated into the figure-four, stripping away their primary defenses before the submission even begins.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

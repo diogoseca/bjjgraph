@@ -121,7 +121,7 @@ description: "Prevent the Frame from Shoulder of Justice by maintaining pressure
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

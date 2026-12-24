@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Matrix Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Transition to Matrix entry from turtle bottom in BJJ. Recognition cues, prevention strategies, and escape options for stopping the Matrix setup."
+description: "Under Turtle to Matrix, watch for them moving to your side. Clamp your elbows to your knees, turn to face their path or granby roll away before the thread."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Transition to Matrix entry from turtle b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Matrix Defender",
-  "description": "How to defend against the Transition to Matrix entry from turtle bottom in BJJ. Recognition cues, prevention strategies, and escape options for stopping the Matrix setup.",
+  "description": "Under Turtle to Matrix, watch for them moving to your side. Clamp your elbows to your knees, turn to face their path or granby roll away before the thread.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Transition to Matrix entry from turtle b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

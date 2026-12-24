@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold Control | BJJ Position Guide | BJJ Graph"
-description: "Master Toe Hold Control position in BJJ. Strategic guide covering ankle isolation mechanics, submission setup principles, and defensive protocols with complete perspective analysis."
+description: "Toe Hold Control isolates the opponent's foot in a figure four grip and turns it at the ankle. It threatens the toe hold and links to other leg locks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Toe Hold Control position in BJJ. Strategic guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold Control",
-  "description": "Master Toe Hold Control position in BJJ. Strategic guide covering ankle isolation mechanics, submission setup principles, and defensive protocols with complete perspective analysis.",
+  "description": "Toe Hold Control isolates the opponent\u0027s foot in a figure four grip and turns it at the ankle. It threatens the toe hold and links to other leg locks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Toe Hold Control position in BJJ. Strategic guide covering 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Toe Hold Control", "item": "https://bjjgraph.org/Positions/Toe-Hold-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Toe Hold Control position in BJJ. Strategic guide covering 
   "@type": "DefinedTerm",
   "name": "Toe Hold Control",
   "description": "Toe Hold Control is a leg entanglement position where the attacker figure-fours and isolates the opponent's foot to apply rotational pressure on the ankle, threatening a toe hold finish while chaining to other leg locks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -1,7 +1,7 @@
 {
   "name": "Anaconda Choke",
   "summary": "The Anaconda Choke is a no-gi blood strangle finished from the front headlock by threading your choking arm under the opponent's near armpit and around their neck, then gator-rolling to compress the carotids against their own trapped shoulder.",
-  "description": "Master the Anaconda Choke in BJJ. Step-by-step execution from Front Headlock to submission finish with gator roll mechanics and arm-in choke details.",
+  "description": "The Anaconda Choke locks their neck and near arm in one loop of your arms from Front Headlock. Clasp your hands on the far side and roll to tighten it.",
   "tags": [
     "bjj",
     "transition",
@@ -94,7 +94,7 @@
   ],
   "attacker": {
     "name": "Anaconda Choke Attacker",
-    "description": "How to execute Anaconda Choke in BJJ. Attacking perspective with setup, execution steps, and counters from front headlock.",
+    "description": "The Anaconda Choke is a no-gi strangle that squeezes their neck against their own trapped arm. Clasp your hands, step over their back and gator roll to finish.",
     "overview": "The Anaconda Choke is a powerful arm-in head-and-arm choke that creates devastating compression against the carotid arteries. Unlike the Darce which threads from under the armpit, the anaconda grip enters from the front by threading under the opponent's near arm and around their neck, with hands clasped on the far side. This creates a constricting loop that tightens as you pull your choking elbow toward your hip while driving chest pressure into their trapped shoulder.\n\nThe technique typically emerges from front headlock positions, turtle attacks, or scrambles where the defender exposes their neck while attempting to improve position. The finishing mechanics often involve a gator roll where you step over the opponent's back and roll them perpendicular to your body, using momentum and body weight to maximize the squeeze. The roll serves dual purposes: it prevents the defender from posturing up to relieve pressure, and it creates the optimal angle for blood choke completion.\n\nStrategically, the anaconda excels when opponents shoot takedowns or turn into you from turtle. The arm-in configuration makes the choke extremely difficult to defend once locked because the trapped arm actually reinforces the choking mechanism rather than creating space for escape. Understanding when to commit to the finish versus maintaining control position is crucial for high-percentage success.",
     "key_principles": [
       "Thread your choking arm under their near arm and around their neck before connecting hands - the arm-in configuration is essential for proper anaconda mechanics",
@@ -376,7 +376,7 @@
   },
   "defender": {
     "name": "Anaconda Choke Defender",
-    "description": "How to defend against Anaconda Choke in BJJ. Recognition cues, defensive options, and escape strategies from bottom position.",
+    "description": "Defending the Anaconda Choke, pull the threading wrist away before their hands connect. Circle away from your trapped arm and keep that elbow close.",
     "overview": "Defending the anaconda choke requires immediate recognition and decisive action because the arm-in configuration creates a self-tightening mechanism that becomes exponentially harder to escape as it progresses. The defender's trapped arm actually reinforces the choking loop, meaning traditional neck defense strategies like chin tucking alone are insufficient. The defensive hierarchy must prioritize preventing the grip from closing, then creating space at the choking elbow, and finally escaping to a safer position before the attacker can complete the gator roll.\n\nThe critical window for successful defense occurs before the attacker connects their hands on the far side. Once the loop is closed and the attacker begins walking their hips for the roll, escape probability drops dramatically. Defenders must develop sensitivity to the initial arm threading attempt and respond with immediate counter-movement rather than waiting until the choke is locked to begin defending. Understanding that the anaconda attacks from the front differentiates defensive timing from Darce defense, where the arm threads from behind.",
     "key_principles": [
       "Address the choking arm immediately with your free hand - every second of delay allows the attacker to tighten the loop and reduces escape probability",
@@ -519,7 +519,7 @@
       },
       {
         "question": "When defending the anaconda, what breathing strategy helps you survive longer under pressure?",
-        "answer": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep panicked breaths expand your chest and can actually tighten the choking loop. Stay calm and breathe shallowly while working your defense systematically. Muscle tension from panic increases oxygen consumption, so consciously relax muscles not actively needed for escape. If you feel tunnel vision or lightheadedness starting, tap immediately rather than gambling on a last-second escape.",
+        "answer": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep panicked breaths expand your chest and can actually tighten the choking loop. Stay calm and breathe shallowly while working your defense systematically. Muscle tension from panic increases oxygen consumption, so consciously relax muscles not actively needed for escape. Once the choke is sealed, tap immediately rather than gambling on a last-second escape; tunnel vision or lightheadedness mean you are late.",
         "answer_line": "Short controlled nasal breaths",
         "distractors": {
           "plausible": [

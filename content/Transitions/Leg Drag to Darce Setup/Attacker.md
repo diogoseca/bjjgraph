@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Darce Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag to Darce Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Leg Drag to Darce Setup runs your arm under their near armpit and across the neck, to your own bicep. Stay on their near hip and walk toward the head."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag to Darce Setup in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Darce Setup Attacker",
-  "description": "How to execute Leg Drag to Darce Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Leg Drag to Darce Setup runs your arm under their near armpit and across the neck, to your own bicep. Stay on their near hip and walk toward the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Leg Drag to Darce Setup in BJJ. Attacking perspecti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

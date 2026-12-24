@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from New York Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the guard pass from New York Control. Systematic approach covering overhook extraction, posture recovery, and pass completion against rubber guard."
+description: "The Guard Pass from New York Control drops your hips, works the trapped arm free by turning the shoulder, then clears their leg and drives to the side."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the guard pass from New York Control. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from New York Control Attacker",
-  "description": "Complete guide to executing the guard pass from New York Control. Systematic approach covering overhook extraction, posture recovery, and pass completion against rubber guard.",
+  "description": "The Guard Pass from New York Control drops your hips, works the trapped arm free by turning the shoulder, then clears their leg and drives to the side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the guard pass from New York Control. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

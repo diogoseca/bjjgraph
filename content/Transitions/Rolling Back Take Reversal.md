@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Back Take Reversal | BJJ Technique | BJJ Graph"
-description: "Master Rolling Back Take Reversal from body triangle defense. Counter back control with rolling escape to top position achieving back take reversal."
+description: "The Rolling Back Take Reversal answers a body triangle. Hold the choking arm two on one, turn your hips to the triangle side and roll over your shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Rolling Back Take Reversal from body triangle defense. Coun
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Back Take Reversal",
-  "description": "Master Rolling Back Take Reversal from body triangle defense. Counter back control with rolling escape to top position achieving back take reversal.",
+  "description": "The Rolling Back Take Reversal answers a body triangle. Hold the choking arm two on one, turn your hips to the triangle side and roll over your shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Rolling Back Take Reversal from body triangle defense. Coun
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling Back Take Reversal", "item": "https://bjjgraph.org/Transitions/Rolling-Back-Take-Reversal" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Rolling Back Take Reversal from body triangle defense. Coun
   "@type": "DefinedTerm",
   "name": "Rolling Back Take Reversal",
   "description": "The Rolling Back Take Reversal is an escape from a body triangle in which the trapped defender controls the choking arm, creates a hip angle, and rolls over their own shoulder to reverse the position and take their opponent's back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

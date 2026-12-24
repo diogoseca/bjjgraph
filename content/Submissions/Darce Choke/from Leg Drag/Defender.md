@@ -75,7 +75,7 @@ description: "Defend and escape the Darce choke from leg drag position. Recognit
       "name": "At what point should you prioritize tapping rather than continuing to defend the Darce?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel bilateral carotid compression that you cannot relieve through any available technical escape. Signs that the choke is fully locked include tunnel vision, face pressure building, and the inability to move your trapped arm. Blood chokes produce unconsciousness within 4-8 seconds of full compression—there is no safe window to tough it out. Tapping early preserves your consciousness and prevents potential injury. In training, tap when you recognize the choke is locked rather than testing your tolerance, as unconsciousness can occur suddenly without warning."
+        "text": "You should tap immediately when you feel bilateral carotid compression that you cannot relieve through any available technical escape. Signs that the choke is locked are pressure building in your face and a trapped arm you cannot move; tunnel vision means you are already late. Blood chokes produce unconsciousness within 4-8 seconds of full compression—there is no safe window to tough it out. Tapping early preserves your consciousness and prevents potential injury. In training, tap when you recognize the choke is locked rather than testing your tolerance, as unconsciousness can occur suddenly without warning."
       }
     },
     {
@@ -121,19 +121,19 @@ description: "Defend and escape the Darce choke from leg drag position. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Leg Drag",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Leg-Drag"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Leg-Drag"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Leg-Drag/Defender"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Leg-Drag/Defender"
     }
   ]
 }

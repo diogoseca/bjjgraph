@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Cowboy to Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Russian Cowboy to Back Control transition. Learn to convert single-hook back position into full back control with both hooks for maximum dominance."
+description: "Russian Cowboy to Back Control keeps your seatbelt and deep hook, draws a reaction with a choke threat, then threads your free leg in as the second hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Russian Cowboy to Back Control transition. Learn to con
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Cowboy to Back Control",
-  "description": "Master the Russian Cowboy to Back Control transition. Learn to convert single-hook back position into full back control with both hooks for maximum dominance.",
+  "description": "Russian Cowboy to Back Control keeps your seatbelt and deep hook, draws a reaction with a choke threat, then threads your free leg in as the second hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Russian Cowboy to Back Control transition. Learn to con
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Russian Cowboy to Back Control", "item": "https://bjjgraph.org/Transitions/Russian-Cowboy-to-Back-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Russian Cowboy to Back Control transition. Learn to con
   "@type": "DefinedTerm",
   "name": "Russian Cowboy to Back Control",
   "description": "Russian Cowboy to Back Control is a positional transition where the top player threads their free leg across the opponent's body to insert a second hook, upgrading asymmetric single-hook control into full four-point back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

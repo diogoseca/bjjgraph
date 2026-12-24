@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from High Mount | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from High Mount. Finishing guide with figure-four grip mechanics, rotational pressure techniques, and escape defense."
+description: "From High Mount, the Americana pins their wrist to the mat before the figure four. Squeeze your elbows together and drag the wrist in an arc to their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from High Mount. Finishing guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from High Mount",
-  "description": "Master the Americana shoulder lock from High Mount. Finishing guide with figure-four grip mechanics, rotational pressure techniques, and escape defense.",
+  "description": "From High Mount, the Americana pins their wrist to the mat before the figure four. Squeeze your elbows together and drag the wrist in an arc to their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Americana shoulder lock from High Mount. Finishing guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from High Mount", "item": "https://bjjgraph.org/Submissions/Americana-from-High-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from High Mount", "item": "https://bjjgraph.org/Submissions/Americana/from-High-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Americana shoulder lock from High Mount. Finishing guid
   "@type": "DefinedTerm",
   "name": "Americana from High Mount",
   "description": "The Americana from High Mount is a figure-four shoulder lock where the top player pins the opponent's wrist to the mat and rotates the arm toward the hip, torquing the shoulder joint until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -243,7 +243,7 @@ Strategically, the Americana from high mount functions as both a primary finishe
 
 - Turn your body toward the attacked arm to reduce the rotational range of motion available for the paint stroke finish
 
-- Tap early and without hesitation when you feel the shoulder reaching end range—the Americana causes damage faster than you can react once the joint is compromised
+- Tap early and without hesitation when you cannot stop the rotation, before the shoulder reaches end range—the Americana causes damage faster than you can react once the joint is compromised
 
 - Straighten the arm as a last resort defense to prevent figure-four establishment, accepting the armbar risk as a better defensive position than a locked Americana
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount to S Mount | BJJ Technique | BJJ Graph"
-description: "Master the Technical Mount to S Mount transition in BJJ. Learn perpendicular hip rotation, arm isolation mechanics, and body angle adjustments for armbar setups."
+description: "Technical Mount to S Mount turns your hips around their isolated arm. Secure the arm, shift weight to the posted leg and swing the other across the torso."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Technical Mount to S Mount transition in BJJ. Learn per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount to S Mount",
-  "description": "Master the Technical Mount to S Mount transition in BJJ. Learn perpendicular hip rotation, arm isolation mechanics, and body angle adjustments for armbar setups.",
+  "description": "Technical Mount to S Mount turns your hips around their isolated arm. Secure the arm, shift weight to the posted leg and swing the other across the torso.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Technical Mount to S Mount transition in BJJ. Learn per
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Technical Mount to S Mount", "item": "https://bjjgraph.org/Transitions/Technical-Mount-to-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Technical Mount to S Mount transition in BJJ. Learn per
   "@type": "DefinedTerm",
   "name": "Technical Mount to S Mount",
   "description": "Technical Mount to S Mount is a mount-offense transition that pivots the hips around the opponent's isolated arm, converting Technical Mount's diagonal stepped-leg angle into S Mount's fully perpendicular alignment to maximize armbar finishing leverage.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

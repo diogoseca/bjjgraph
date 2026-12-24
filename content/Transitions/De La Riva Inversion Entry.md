@@ -28,7 +28,7 @@ description: "Invert from De La Riva Guard into the inverted Inverted Guard to c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "De La Riva Inversion Entry", "item": "https://bjjgraph.org/Transitions/De-La-Riva-Inversion-Entry" }
   ]
 }
@@ -78,7 +78,7 @@ description: "Invert from De La Riva Guard into the inverted Inverted Guard to c
   "@type": "DefinedTerm",
   "name": "De La Riva Inversion Entry",
   "description": "De La Riva Inversion Entry is an inverting transition in which the bottom player keeps their De La Riva hook, drops their head under the passer, and rolls onto their shoulders to elevate the hips into the inverted Inverted Guard for leg attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

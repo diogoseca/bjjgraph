@@ -1,6 +1,6 @@
 {
   "name": "RDLR to Crab Ride",
-  "description": "Master RDLR to Crab Ride in BJJ. Complete guide covering inversion mechanics, hook insertion, and systematic back exposure from reverse De La Riva guard.",
+  "description": "RDLR to Crab Ride inverts under them but stops short of the full back take. You lift your hips, roll beneath and come out sideways to their spine with one hook.",
   "tags": [
     "bjj",
     "transition",
@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "RDLR to Crab Ride Attacker",
-    "description": "Master the attacker perspective for RDLR to Crab Ride in BJJ. Step-by-step inversion mechanics, hook insertion timing, and consolidation techniques for converting reverse De La Riva into dominant crab ride control.",
+    "description": "RDLR to Crab Ride uses your inside hook as a fulcrum. Hold the far ankle, tuck your chin, spin under them and slip in a new hook as you come out.",
     "overview": "Executing RDLR to Crab Ride requires precise coordination of hip elevation, rotational mechanics, and immediate hook insertion upon arrival at the target position. The attacker uses the Reverse De La Riva hook as a fulcrum to generate rotational momentum needed to thread underneath the opponent, arriving perpendicular to their spine in the crab ride position. Unlike direct berimbolo entries that commit to full back rotation, this transition provides a controlled stopping point at crab ride where the attacker can consolidate control before advancing to back takes or submissions. Success depends on reading the opponent's weight distribution to identify the optimal inversion window, timing the entry precisely when their base is compromised, and transitioning smoothly from guard player to dominant crab ride controller without losing connection during the inversion.",
     "key_principles": [
       "Hip elevation creates the vertical space needed to thread underneath the opponent—flat hips make inversion impossible",
@@ -369,7 +369,7 @@
   },
   "defender": {
     "name": "RDLR to Crab Ride Defender",
-    "description": "Master the defensive perspective against RDLR to Crab Ride in BJJ. Recognition cues, sprawl timing, grip strip techniques, and counter-passing strategies to prevent crab ride establishment from reverse De La Riva.",
+    "description": "Raised hips below you warn of RDLR to Crab Ride. Sprawl to flatten them, break the ankle grip before they spin, or backstep out of the hook and circle.",
     "overview": "Defending against RDLR to Crab Ride requires recognizing inversion attempts early and implementing preemptive positioning to prevent the bottom player from threading underneath you. The primary challenge is maintaining base integrity while the RDLR player generates rotational pressure through their inverted hook and ankle control. Successful defense demands keen awareness of weight distribution—keeping your center of gravity low and hips back prevents the elevation the attacker needs to initiate inversion. Once the inversion begins, defensive options narrow rapidly, making early recognition and immediate reaction essential for preventing crab ride establishment. The defender must balance between addressing the RDLR hook structure and preparing for the inversion, as over-committing to hook removal can create the exact angle the attacker exploits for the transition.",
     "key_principles": [
       "Maintain low hip positioning with weight distributed back to prevent the attacker from loading your base onto the hook side",

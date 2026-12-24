@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Reverse X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for the Knee Slice from Reverse X-Guard. Step-by-step execution, grip strategy, timing windows, and troubleshooting for passing to side control."
+description: "The Knee Slice from Reverse X-Guard never cuts over a live hook. Grip the collar or sleeve, step your free leg wide, strip the hook and slide the knee through."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the Knee Slice from Reverse X-Guard. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Reverse X-Guard Attacker",
-  "description": "Complete attacking guide for the Knee Slice from Reverse X-Guard. Step-by-step execution, grip strategy, timing windows, and troubleshooting for passing to side control.",
+  "description": "The Knee Slice from Reverse X-Guard never cuts over a live hook. Grip the collar or sleeve, step your free leg wide, strip the hook and slide the knee through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacking guide for the Knee Slice from Reverse X-Guard. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

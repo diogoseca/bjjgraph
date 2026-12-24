@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Cross Ashi-Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Sweep from Cross Ashi-Garami. Step-by-step guide to reversing leg entanglements, controlling opponent's base, and finishing in Side Control Top."
+description: "From the bottom of Cross Ashi-Garami, this sweep hits as they change grips or adjust. Your trapped leg stays as the pivot until you reach Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Sweep from Cross Ashi-Garami. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Cross Ashi-Garami Attacker",
-  "description": "Master executing the Sweep from Cross Ashi-Garami. Step-by-step guide to reversing leg entanglements, controlling opponent's base, and finishing in Side Control Top.",
+  "description": "From the bottom of Cross Ashi-Garami, this sweep hits as they change grips or adjust. Your trapped leg stays as the pivot until you reach Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master executing the Sweep from Cross Ashi-Garami. Step-by-step gu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

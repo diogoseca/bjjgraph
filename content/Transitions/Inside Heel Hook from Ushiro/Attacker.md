@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Ushiro Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Inside Heel Hook from Ushiro in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Inside Heel Hook from Ushiro attacks their knee by rotation. Hold the leg with your inside leg, push their free leg away and take the heel in both hands."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Inside Heel Hook from Ushiro in BJJ. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Ushiro Attacker",
-  "description": "How to execute Inside Heel Hook from Ushiro in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Inside Heel Hook from Ushiro attacks their knee by rotation. Hold the leg with your inside leg, push their free leg away and take the heel in both hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Inside Heel Hook from Ushiro in BJJ. Attacking pers
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

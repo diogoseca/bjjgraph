@@ -4,7 +4,7 @@
 
 ---
 title: "Can Opener from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Can Opener in BJJ. Recognition, escape paths, and defensive strategies for cervical safety."
+description: "Your neck is at stake in the Can Opener, so do not wait it out. Deny the hands with grips, pull them down or open your guard and frame on their hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Can Opener in BJJ. Recognition, escape paths
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Can Opener from Closed Guard Defender",
-  "description": "How to defend against Can Opener in BJJ. Recognition, escape paths, and defensive strategies for cervical safety.",
+  "description": "Your neck is at stake in the Can Opener, so do not wait it out. Deny the hands with grips, pull them down or open your guard and frame on their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Can Opener in BJJ. Recognition, escape paths
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Can Opener from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Can-Opener-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Can-Opener/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Can-Opener-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Can-Opener/from-Closed-Guard/Defender"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Single Leg X Transition",
-  "description": "Master Single Leg X Transition from Inverted Guard in BJJ. Complete guide to entry mechanics, leg threading, and X configuration with sweep and leg lock pathways.",
+  "description": "The Single Leg X Transition leaves Inverted Guard. You grip their near ankle, hook your outside leg behind the knee and set your other foot on their hip.",
   "tags": [
     "bjj",
     "transition",
@@ -87,7 +87,7 @@
   ],
   "attacker": {
     "name": "Single Leg X Transition Attacker",
-    "description": "How to execute Single Leg X Transition in BJJ. Attacking perspective with setup, execution steps, and counters from Inverted Guard.",
+    "description": "In the Single Leg X Transition your hips stay glued to their leg. Grip the ankle, thread your outer leg behind the knee, then plant the inside foot on the hip.",
     "overview": "The Single Leg X Transition represents a fundamental pathway from inverted guard positions into one of the most versatile leg entanglement platforms in modern grappling. When executed from Inverted Guard, this transition capitalizes on the elevated hip positioning and leg control inherent to the inverted posture, converting it into the stable Single Leg X-Guard configuration that offers both sweeping and submission opportunities.\n\nThe mechanical essence of this transition involves threading your outside leg around the opponent's trapped leg while simultaneously positioning your inside foot on their hip. This creates the characteristic X-shape that gives the position its name - your legs cross behind their thigh while your hip remains tight against their leg. The transition preserves the offensive momentum from Inverted Guard while establishing a more sustainable control position.\n\nStrategically, the Single Leg X Transition serves as a crucial link in the leg entanglement game. From Inverted Guard, you have elevation but limited sustainability. Single Leg X-Guard provides that missing sustainability while maintaining sweep threats and offering clear pathways to heel hooks, ankle locks, and back takes. The transition is particularly effective when the opponent attempts to pressure forward or narrow their base, as their commitment creates the angle needed for successful entry.\n\nThe timing window for this transition typically opens when the opponent shifts their weight toward your trapped leg or attempts to step over your guard. Their forward pressure actually assists the entry by loading weight onto the leg you're attacking. Advanced practitioners learn to bait this pressure through feinting other attacks, then capitalizing on the reaction to secure the transition.",
     "key_principles": [
       "Use opponent's forward pressure to assist the entry rather than fighting against it",
@@ -362,7 +362,7 @@
   },
   "defender": {
     "name": "Single Leg X Transition Defender",
-    "description": "How to defend against Single Leg X Transition in BJJ. Recognition cues, defensive options, and escape strategies from the top position against Inverted Guard entries.",
+    "description": "When an inverted player tries the Single Leg X Transition, sprawl your hips back, post on their hips with straight arms or step away and strip the grip.",
     "overview": "Defending the Single Leg X Transition requires the top player to recognize the entry early and respond decisively before the bottom player completes the leg threading and X configuration. Once the guard player secures full Single Leg X-Guard, your defensive options narrow significantly and sweep/submission danger escalates. The defensive game plan centers on three phases: early recognition and prevention, mid-entry disruption, and worst-case extraction if the position is established.\n\nThe most dangerous moment occurs when the bottom player has ankle control and begins threading their outside leg. At this point, your response window is approximately one to two seconds before the X locks in. Your defensive toolkit includes sprawling to remove the leg from range, posting on their hips to create distance, stepping your targeted leg backward to deny the thread, and driving forward with a committed smash pass to collapse their inversion. Each defensive option creates different outcomes and carries different risks, so reading the exact stage of their entry determines which response is optimal.",
     "key_principles": [
       "Recognize the entry attempt before the leg threading begins - ankle grip establishment is the earliest warning sign",

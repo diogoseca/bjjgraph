@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Ezekiel Choke from Side Control with this complete BJJ guide covering sleeve grip setup, finishing mechanics, defense, and training drills."
+description: "From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, lay the free forearm on the throat and squeeze."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ezekiel Choke from Side Control with this complete BJJ 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Side Control",
-  "description": "Master the Ezekiel Choke from Side Control with this complete BJJ guide covering sleeve grip setup, finishing mechanics, defense, and training drills.",
+  "description": "From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, lay the free forearm on the throat and squeeze.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Ezekiel Choke from Side Control with this complete BJJ 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Ezekiel Choke from Side Control with this complete BJJ 
   "@type": "DefinedTerm",
   "name": "Ezekiel Choke from Side Control",
   "description": "The Ezekiel Choke from Side Control is a gi-dependent blood choke in which the top player threads a sleeve grip behind the opponent's neck and scissors both forearms across the carotid arteries to force a tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Counter Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against your opponent's guillotine counter in BJJ. Maintain your guillotine choke through recognition cues, grip retention, and re-attack strategies."
+description: "When they start the Guillotine Counter, raise your choking elbow and close your guard higher, or let go and take a deeper Front Headlock as they circle."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against your opponent's guillotine counter in BJJ. M
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Counter Defender",
-  "description": "How to defend against your opponent's guillotine counter in BJJ. Maintain your guillotine choke through recognition cues, grip retention, and re-attack strategies.",
+  "description": "When they start the Guillotine Counter, raise your choking elbow and close your guard higher, or let go and take a deeper Front Headlock as they circle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against your opponent's guillotine counter in BJJ. M
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Advancing to Chill Dog clears the head-side arm around the neck fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Advance to Chill Dog", "item": "https://bjjgraph.org/Transitions/Advance-to-Chill-Dog" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Advancing to Chill Dog clears the head-side arm around the neck fr
   "@type": "DefinedTerm",
   "name": "Advance to Chill Dog",
   "description": "Advancing to Chill Dog clears the head-side arm around the neck from New York while the bottom player keeps the trapped arm isolated and the controlling knee hugged.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

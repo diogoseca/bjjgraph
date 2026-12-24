@@ -83,7 +83,7 @@ description: "Execute the Outside Heel Hook from Backside 50-50 with systematic 
       "name": "Which structures does the outside heel hook attack, and why does that matter for safety?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The outside heel hook primarily attacks the lateral collateral ligament (LCL), the posterolateral corner structures, and can also damage the anterior cruciate ligament (ACL) and meniscus through rotational shearing forces. This is critically significant for safety because these knee ligaments provide minimal proprioceptive feedback before structural failure—unlike chokes where you feel pressure building, heel hooks can cause serious ligament tears before the defender feels significant pain. This is why controlled application and early tapping are non-negotiable."
+        "text": "The outside heel hook primarily attacks the lateral collateral ligament (LCL), the posterolateral corner structures, and can also damage the anterior cruciate ligament (ACL) and meniscus through rotational shearing forces. This is critically significant for safety because these knee ligaments provide minimal proprioceptive feedback before structural failure: heel hooks can cause serious ligament tears before the defender feels significant pain. This is why controlled application and early tapping are non-negotiable."
       }
     },
     {
@@ -161,19 +161,19 @@ description: "Execute the Outside Heel Hook from Backside 50-50 with systematic 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Backside-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Backside-50-50/Attacker"
     }
   ]
 }

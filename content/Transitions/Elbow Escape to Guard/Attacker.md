@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Elbow Escape to Guard in BJJ. Step-by-step attacking perspective with elbow wedge setup, hip escape execution, and guard recovery mechanics."
+description: "Elbow Escape to Guard frees you from a choke: tuck your chin, wedge your near elbow between neck and forearm, shrimp diagonally away and slide a knee in."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Elbow Escape to Guard in BJJ. Step-by-step attackin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape to Guard Attacker",
-  "description": "How to execute Elbow Escape to Guard in BJJ. Step-by-step attacking perspective with elbow wedge setup, hip escape execution, and guard recovery mechanics.",
+  "description": "Elbow Escape to Guard frees you from a choke: tuck your chin, wedge your near elbow between neck and forearm, shrimp diagonally away and slide a knee in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Elbow Escape to Guard in BJJ. Step-by-step attackin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

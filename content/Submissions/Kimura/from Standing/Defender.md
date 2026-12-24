@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Standing Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura from Standing in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Stopping a Standing Kimura, pinch your elbow to your ribs and pull the arm out early. If caught, turn toward that arm or pull closed guard to avoid a fall."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kimura from Standing in BJJ. Recognition, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Standing Defender",
-  "description": "How to defend against Kimura from Standing in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Stopping a Standing Kimura, pinch your elbow to your ribs and pull the arm out early. If caught, turn toward that arm or pull closed guard to avoid a fall.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Kimura from Standing in BJJ. Recognition, es
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Standing",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Standing"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Standing"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Standing/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Standing/Defender"
     }
   ]
 }

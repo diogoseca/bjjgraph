@@ -1,7 +1,7 @@
 {
   "name": "Butterfly Sweep",
   "summary": "The Butterfly Sweep is a foundational reversal from Butterfly Guard bottom where active hooks under the opponent's thighs combine with an upper-body grip and a base-hand post to elevate and roll a forward-weighted opponent over into Mount.",
-  "description": "Master the Butterfly Sweep in BJJ. Complete guide covering setup, execution from Butterfly Guard to Mount, defensive strategies, and counters.",
+  "description": "The Butterfly Sweep from Butterfly Guard pulls their weight forward, posts a hand and lifts with a hook on their thigh, rolling them over into Mount.",
   "tags": [
     "bjj",
     "sweep",
@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "Butterfly Sweep Attacker",
-    "description": "How to execute Butterfly Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Butterfly Sweep is yours from the bottom: sit up, take underhooks or a collar grip, post the free hand and fall to that side as your hook lifts.",
     "overview": "The Butterfly Sweep is a fundamental attacking technique from butterfly guard that exploits opponent's weight distribution and base. By using butterfly hooks (feet positioned on opponent's inner thighs) combined with precise hip movement and off-balancing mechanics, the practitioner elevates and destabilizes the opponent, reversing position from bottom to top. This sweep is particularly effective when the opponent commits their weight forward or attempts to pass, creating the perfect opportunity for the guard player to capitalize on compromised balance. The technique exemplifies efficient use of leverage over strength, making it accessible to practitioners of all sizes and suitable against larger opponents. The butterfly sweep serves as a cornerstone technique in modern Brazilian Jiu-Jitsu, forming the foundation for numerous guard systems and serving as a gateway to more advanced butterfly guard attacks.",
     "key_principles": [
       "Control opponent's upper body with underhooks or collar grips before initiating sweep",
@@ -427,7 +427,7 @@
   },
   "defender": {
     "name": "Butterfly Sweep Defender",
-    "description": "How to defend against Butterfly Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against the Butterfly Sweep, you on top post a hand on the sweep side, or sprawl your hips back and off the hooks while you drive a crossface.",
     "overview": "Defending the butterfly sweep from the top position requires understanding the mechanical principles that make the sweep work and systematically denying those conditions. The top player facing butterfly guard must manage three simultaneous threats: the elevation power of the hooks under their thighs, the pulling force of the bottom player's upper body grips, and the rotational momentum created when both forces combine. Effective defense begins long before the sweep is initiated, focusing on posture maintenance, grip denial, and base management that prevent the bottom player from ever assembling the necessary components for a high-percentage sweep attempt.\n\nThe defender's strategic framework centers on disrupting the sweep's prerequisites rather than reacting to a fully committed sweep attempt. Once the bottom player has broken your posture, established dominant grips, and loaded your weight onto their hooks, defending becomes exponentially more difficult. Instead, the defender should fight for inside position in the grip exchange, maintain proper hip positioning that distributes weight away from the hooks, and use active passing pressure that keeps the bottom player reactive rather than offensive. When sweep attempts do occur, the defender must recognize the initiation phase early and apply the correct counter based on the specific sweep variation being attempted, whether that means posting to stop the rotation, sprawling to remove weight from hooks, or driving forward to flatten the guard player's posture.",
     "key_principles": [
       "Maintain wide base with hips back to distribute weight away from opponent's hooks and prevent easy elevation",

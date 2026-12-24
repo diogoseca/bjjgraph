@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock to Standing | BJJ Technique | BJJ Graph"
-description: "Master the Body Lock to Standing transition in BJJ. Complete guide to disengaging body lock control and resetting to neutral standing with proper timing."
+description: "Body Lock to Standing is a deliberate reset. You swap the locked grip for frames on their hips, then push off in one burst back to neutral standing."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Body Lock to Standing transition in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock to Standing",
-  "description": "Master the Body Lock to Standing transition in BJJ. Complete guide to disengaging body lock control and resetting to neutral standing with proper timing.",
+  "description": "Body Lock to Standing is a deliberate reset. You swap the locked grip for frames on their hips, then push off in one burst back to neutral standing.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Body Lock to Standing transition in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Body Lock to Standing", "item": "https://bjjgraph.org/Transitions/Body-Lock-to-Standing" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Body Lock to Standing transition in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Body Lock to Standing",
   "description": "Body Lock to Standing is a tactical reset in which the top player in a body lock clinch deliberately swaps their locked grip for hip frames and pushes off to disengage cleanly back to neutral standing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

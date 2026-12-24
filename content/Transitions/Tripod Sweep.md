@@ -4,7 +4,7 @@
 
 ---
 title: "Tripod Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Tripod Sweep from Spider Guard in BJJ. Technical breakdown of setup, execution, and follow-ups. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Tripod Sweep starts in Spider Guard. One foot and a hand on the mat make the base, the collar pulls them off balance and you take the ankle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Tripod Sweep from Spider Guard in BJJ. Technical breakd
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tripod Sweep",
-  "description": "Master the Tripod Sweep from Spider Guard in BJJ. Technical breakdown of setup, execution, and follow-ups. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Tripod Sweep starts in Spider Guard. One foot and a hand on the mat make the base, the collar pulls them off balance and you take the ankle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Tripod Sweep from Spider Guard in BJJ. Technical breakd
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Tripod Sweep", "item": "https://bjjgraph.org/Transitions/Tripod-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Tripod Sweep from Spider Guard in BJJ. Technical breakd
   "@type": "DefinedTerm",
   "name": "Tripod Sweep",
   "description": "The Tripod Sweep is a Spider Guard sweep where the bottom player uses sleeve and bicep control plus a far-ankle grip to off-balance a standing opponent backward, removing their base and coming up on top as they fall.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

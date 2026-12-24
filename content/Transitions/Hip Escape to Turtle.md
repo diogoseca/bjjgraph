@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape to Turtle | BJJ Technique | BJJ Graph"
-description: "Learn Hip Escape to Turtle from Body Triangle. Systematic escape using hip movement to clear the figure-four lock and reach turtle position safely."
+description: "Hip Escape to Turtle gets you out of a Body Triangle. Turn toward the locked leg, shrimp, push the figure-four open and get to your knees before it resets."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Hip Escape to Turtle from Body Triangle. Systematic escape u
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape to Turtle",
-  "description": "Learn Hip Escape to Turtle from Body Triangle. Systematic escape using hip movement to clear the figure-four lock and reach turtle position safely.",
+  "description": "Hip Escape to Turtle gets you out of a Body Triangle. Turn toward the locked leg, shrimp, push the figure-four open and get to your knees before it resets.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Hip Escape to Turtle from Body Triangle. Systematic escape u
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape to Turtle", "item": "https://bjjgraph.org/Transitions/Hip-Escape-to-Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Hip Escape to Turtle from Body Triangle. Systematic escape u
   "@type": "DefinedTerm",
   "name": "Hip Escape to Turtle",
   "description": "Hip Escape to Turtle is a body-triangle escape in which the trapped player turns toward the locked leg, shrimps to make space, pops the figure-four foot free, and frames into turtle before the lock can reset.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kimura Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Rolling Kimura in BJJ. Recognition cues, grip defense, and counters for the top player facing a Kimura Trap bottom roll."
+description: "Caught in a figure-four as the Rolling Kimura starts, keep your elbow on your ribs. Strip the grip, post your far hand and leg, or ride the roll to land on top."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Rolling Kimura in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kimura Defender",
-  "description": "How to defend against the Rolling Kimura in BJJ. Recognition cues, grip defense, and counters for the top player facing a Kimura Trap bottom roll.",
+  "description": "Caught in a figure-four as the Rolling Kimura starts, keep your elbow on your ribs. Strip the grip, post your far hand and leg, or ride the roll to land on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Rolling Kimura in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

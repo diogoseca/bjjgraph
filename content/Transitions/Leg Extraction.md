@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction | BJJ Technique | BJJ Graph"
-description: "Master Leg Extraction escape from Estima Lock in BJJ. Step-by-step technique guide to free your trapped foot and recover guard position safely."
+description: "Leg Extraction frees your foot from the Estima Lock. You turn your ankle against the pressure, frame on their hips and use your free leg to make room."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Extraction escape from Estima Lock in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction",
-  "description": "Master Leg Extraction escape from Estima Lock in BJJ. Step-by-step technique guide to free your trapped foot and recover guard position safely.",
+  "description": "Leg Extraction frees your foot from the Estima Lock. You turn your ankle against the pressure, frame on their hips and use your free leg to make room.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Leg Extraction escape from Estima Lock in BJJ. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction", "item": "https://bjjgraph.org/Transitions/Leg-Extraction" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Leg Extraction escape from Estima Lock in BJJ. Step-by-step
   "@type": "DefinedTerm",
   "name": "Leg Extraction",
   "description": "Leg Extraction is the bottom-player escape from Estima Lock Control that frees the trapped foot by counter-rotating the ankle, framing on the opponent's hips, and using the free leg as a lever to recover guard before the inverted footlock finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

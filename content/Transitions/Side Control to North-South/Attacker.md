@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to North-South Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Side Control to North-South in BJJ. Attacking perspective with setup, execution steps, and counters for this positional advancement."
+description: "To take Side Control to North-South, you first control their near arm, then circle your feet past their head and drop your weight on their chest."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to North-South Attacker",
-  "description": "How to execute Side Control to North-South in BJJ. Attacking perspective with setup, execution steps, and counters for this positional advancement.",
+  "description": "To take Side Control to North-South, you first control their near arm, then circle your feet past their head and drop your weight on their chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

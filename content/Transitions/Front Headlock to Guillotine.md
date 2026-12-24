@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Guillotine | BJJ Technique | BJJ Graph"
-description: "Master the Front Headlock to Guillotine transition in BJJ. Complete technical breakdown with step-by-step execution, timing cues, and finishing mechanics."
+description: "Front Headlock to Guillotine waits for them to move, then slides your choking arm under the chin and clasps it with your other hand from below."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Front Headlock to Guillotine transition in BJJ. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Guillotine",
-  "description": "Master the Front Headlock to Guillotine transition in BJJ. Complete technical breakdown with step-by-step execution, timing cues, and finishing mechanics.",
+  "description": "Front Headlock to Guillotine waits for them to move, then slides your choking arm under the chin and clasps it with your other hand from below.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Front Headlock to Guillotine transition in BJJ. Complet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Front Headlock to Guillotine", "item": "https://bjjgraph.org/Transitions/Front-Headlock-to-Guillotine" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Front Headlock to Guillotine transition in BJJ. Complet
   "@type": "DefinedTerm",
   "name": "Front Headlock to Guillotine",
   "description": "Front Headlock to Guillotine is a no-gi submission entry where the attacker, controlling a bent-forward opponent from front headlock, slides the choking arm under the chin and locks a guillotine grip to convert head control into an immediate choke threat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

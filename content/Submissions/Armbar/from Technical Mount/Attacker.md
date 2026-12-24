@@ -155,19 +155,19 @@ description: "Execute the Armbar from Technical Mount with precision. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Technical Mount",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Technical-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Technical-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Technical-Mount/Attacker"
     }
   ]
 }
@@ -341,7 +341,7 @@ Attacking the Armbar from Technical Mount is among the most mechanically efficie
 
 <p class="section-subtitle">How might your opponent defend against Armbar from Technical Mount?</p>
 
-- **Opponent clasps hands together in gable grip or grips own collar to prevent arm extension** (Effectiveness: High) - Your Response: Use a figure-four grip break by rotating their wrist toward the thumb side to peel hands apart. Alternatively, drive hips forward while stacking their gripped hands toward their face to create separation angle. If the grip remains unbreakable, consider switching to mounted triangle by threading your leg under their chin. → Leads to [[Positions/Mount/Technical Mount]]
+- **Opponent clasps hands together in gable grip or grips own collar to prevent arm extension** (Effectiveness: High) - Your Response: Use a figure-four grip break by rotating their wrist toward the thumb side to peel hands apart. Alternatively, drive hips forward while stacking their gripped hands toward their face to create separation angle. If the grip remains unbreakable, consider switching to mounted triangle by threading your leg under their neck. → Leads to [[Positions/Mount/Technical Mount]]
 - **Opponent bridges explosively and follows your swing-over momentum to stack you** (Effectiveness: Medium) - Your Response: Ride the bridge by staying heavy on your legs and maintaining hip proximity to their shoulder. Use their upward momentum to accelerate your sit-back. If stacking continues, angle your body away and hook your near leg behind their head to prevent posturing. In worst case, abandon the armbar and recover mount position. → Leads to [[Positions/Closed Guard]]
 - **Opponent turns away to expose their back instead of defending the arm extension** (Effectiveness: Medium) - Your Response: Immediately abandon the armbar and transition to back control. Maintain wrist control as they turn, establish seat belt grip by threading your arm under their armpit, and convert your posted leg into your first hook. The back take is a higher-value outcome than forcing a stalled armbar. → Leads to [[Positions/Mount/Technical Mount]]
 - **Opponent posts free hand against your hip to block the swing-over transition** (Effectiveness: Medium) - Your Response: Attack the posting arm with a gift wrap by swimming your hand under their framing arm and grabbing their far shoulder or collar. The gift wrap simultaneously neutralizes their defense and creates an even better armbar entry. Alternatively, pin their posting hand to their chest with your knee pressure before continuing the swing-over. → Leads to [[Positions/Mount/Technical Mount]]

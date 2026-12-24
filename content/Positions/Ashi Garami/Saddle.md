@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle | BJJ Position Guide | BJJ Graph"
-description: "Master saddle position mechanics with systematic entries, control optimization, and finishing sequences for heel hooks and leg attacks in modern BJJ."
+description: "The Saddle, also called Honey Hole, has you sit at a right angle to the opponent with their leg in a figure-four. Hip, knee and ankle are held for heel hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master saddle position mechanics with systematic entries, control 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle",
-  "description": "Master saddle position mechanics with systematic entries, control optimization, and finishing sequences for heel hooks and leg attacks in modern BJJ.",
+  "description": "The Saddle, also called Honey Hole, has you sit at a right angle to the opponent with their leg in a figure-four. Hip, knee and ankle are held for heel hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master saddle position mechanics with systematic entries, control 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Saddle", "item": "https://bjjgraph.org/Positions/Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Saddle", "item": "https://bjjgraph.org/Positions/Ashi-Garami/Saddle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master saddle position mechanics with systematic entries, control 
   "@type": "DefinedTerm",
   "name": "Saddle",
   "description": "The Saddle (Honey Hole) is a dominant leg entanglement in which you sit perpendicular to your opponent with their leg trapped in a figure-four, isolating the hip, knee, and ankle to attack inside heel hooks and auxiliary leg locks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

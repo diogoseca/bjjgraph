@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Crucifix Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete guide to finishing the Rear Naked Choke from Crucifix. Step-by-step execution, grip transitions, and counter-responses for this dominant blood choke."
+description: "The Rear Naked Choke from Crucifix asks you to check the leg triangle on the near arm, then swap the far wrist for the neck fast, using the chin as a guide."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Complete guide to finishing the Rear Naked Choke from Crucifix. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Crucifix Attacker",
-  "description": "Complete guide to finishing the Rear Naked Choke from Crucifix. Step-by-step execution, grip transitions, and counter-responses for this dominant blood choke.",
+  "description": "The Rear Naked Choke from Crucifix asks you to check the leg triangle on the near arm, then swap the far wrist for the neck fast, using the chin as a guide.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Complete guide to finishing the Rear Naked Choke from Crucifix. St
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Crucifix/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Triangle Setup | BJJ Technique | BJJ Graph"
-description: "Master the Lapel Triangle Setup from Lapel Guard. Use lapel control to isolate the arm and create triangle entry. Complete guide with execution steps and defenses."
+description: "The Lapel Triangle Setup uses the wrapped lapel to leave one of their arms in and one out. You break posture, angle your hips and swing a leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel Triangle Setup from Lapel Guard. Use lapel contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Triangle Setup",
-  "description": "Master the Lapel Triangle Setup from Lapel Guard. Use lapel control to isolate the arm and create triangle entry. Complete guide with execution steps and defenses.",
+  "description": "The Lapel Triangle Setup uses the wrapped lapel to leave one of their arms in and one out. You break posture, angle your hips and swing a leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lapel Triangle Setup from Lapel Guard. Use lapel contro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Triangle Setup", "item": "https://bjjgraph.org/Transitions/Lapel-Triangle-Setup" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Lapel Triangle Setup from Lapel Guard. Use lapel contro
   "@type": "DefinedTerm",
   "name": "Lapel Triangle Setup",
   "description": "The Lapel Triangle Setup is a gi-specific submission entry from lapel guard that uses the wrapped lapel to isolate one of the opponent's arms, creating the one-arm-in, one-arm-out configuration needed to swing a leg over into triangle control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

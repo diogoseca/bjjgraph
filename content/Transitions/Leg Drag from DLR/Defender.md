@@ -121,7 +121,7 @@ description: "Defend the leg drag from De La Riva Guard. Recognition cues, timin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

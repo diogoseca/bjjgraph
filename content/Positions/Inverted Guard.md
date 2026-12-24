@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Guard | BJJ Position Guide | BJJ Graph"
-description: "Master inverted guard in BJJ. Complete guide covering berimbolo entries, back takes, defensive mobility, and transitional pathways with modern competition applications."
+description: "Inverted Guard is an open guard played upside down on the shoulders with legs raised, giving odd angles for the berimbolo, back takes and leg attacks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master inverted guard in BJJ. Complete guide covering berimbolo en
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Guard",
-  "description": "Master inverted guard in BJJ. Complete guide covering berimbolo entries, back takes, defensive mobility, and transitional pathways with modern competition applications.",
+  "description": "Inverted Guard is an open guard played upside down on the shoulders with legs raised, giving odd angles for the berimbolo, back takes and leg attacks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master inverted guard in BJJ. Complete guide covering berimbolo en
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Inverted Guard", "item": "https://bjjgraph.org/Positions/Inverted-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master inverted guard in BJJ. Complete guide covering berimbolo en
   "@type": "DefinedTerm",
   "name": "Inverted Guard",
   "description": "Inverted Guard is a dynamic, upside-down open guard in which the practitioner rotates onto their shoulders with legs elevated toward the opponent, creating unconventional angles for berimbolos, back takes, and leg-entanglement entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

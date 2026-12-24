@@ -1,6 +1,6 @@
 {
   "name": "Leg Drag to Mount",
-  "description": "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide from Leg Drag Control to full Mount with execution details and defense strategies.",
+  "description": "Leg Drag to Mount is for when they stay flat. You secure the upper body, drive your hips in, let go of the crossed leg and swing your far leg over.",
   "summary": "Leg Drag to Mount is a guard-passing transition where the top player, having established leg drag control, releases the trapped leg and steps over a flattened opponent to secure the dominant mount position.",
   "tags": [
     "bjj",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Leg Drag to Mount Attacker",
-    "description": "How to execute Leg Drag to Mount in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Leg Drag to Mount steps over a flat opponent. Press your shoulder down as the far leg swings wide, keep your near knee tight to them and sink your weight.",
     "overview": "The Leg Drag to Mount transition represents one of the most direct pathways from leg drag control to a dominant scoring position. When an opponent stays relatively flat on their back rather than turning away to protect their guard, the mount becomes the highest-percentage consolidation option. This transition capitalizes on the hip control already established in leg drag position, using the crossed leg as a pivot point to swing into full mount.\n\nThe strategic value of this transition lies in its simplicity and directional efficiency. Unlike the back take which requires following the opponent's rotation, the mount transition works when the opponent resists turning—creating a decision tree where any defensive choice opens a high-percentage advancement. The key mechanical principle involves maintaining continuous hip pressure while stepping over the opponent's body, ensuring no space exists for knee shield insertion or hip escape during the transition.\n\nFrom a competitive standpoint, the leg drag to mount sequence scores points immediately upon achieving the mount position (typically 4 points) while simultaneously opening a wide array of submission opportunities. Advanced practitioners use this transition as part of a systematic approach where the threat of the mount forces defensive reactions that expose the back, creating the dilemma-based passing system that characterizes elite-level guard passing.",
     "key_principles": [
       "Maintain constant hip pressure throughout the transition to prevent space creation",
@@ -372,7 +372,7 @@
   },
   "defender": {
     "name": "Leg Drag to Mount Defender",
-    "description": "How to defend against Leg Drag to Mount in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Stopping Leg Drag to Mount happens during the step over. Put your near knee in as a shield, frame and hip away, or turn in and fight for the underhook.",
     "overview": "Defending the leg drag to mount transition requires early recognition and immediate action during the narrow window between your opponent releasing leg control and completing the step-over. Once leg drag control is established, the top player will either follow you to the back if you turn away or step over to mount if you stay flat—your defensive strategy must address both threats simultaneously. The critical defensive principle is denying the step-over by creating obstacles with your near-side knee and hip, forcing the passer to either abandon the mount attempt or settle for a less dominant position.\n\nYour primary defensive tools are hip movement, frame creation, and knee shield insertion timed to the moment the passer initiates their step-over. The step-over phase is the most vulnerable moment for the attacker because they must temporarily release leg control and shift their weight—this is your best window to act. Effective defense does not require explosive athleticism; it requires reading the transition cues and executing precise movements at the correct timing. A well-timed knee insertion or hip escape during the step-over can recover half guard and completely nullify the passing sequence.\n\nFrom a strategic perspective, your best defense against the leg drag to mount actually begins before the mount transition starts. If you can prevent the passer from flattening you during leg drag control, you maintain the option to turn toward turtle (defending the mount path) while the passer must commit to following you for the back take instead. This forces them into a more complex transition rather than the straightforward step-over to mount, buying you time and creating scramble opportunities.",
     "key_principles": [
       "Act during the step-over window—the moment they release leg control to step over is your best opportunity to insert frames or recover guard",

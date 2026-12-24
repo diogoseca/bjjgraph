@@ -1356,6 +1356,29 @@ def validate_name_matches_filename(data, json_file_path, category):
 
     return errors
 
+@lru_cache(maxsize=None)
+def _names_with_percent():
+    return tuple(sorted({p.stem for p in (ROOT / "content").rglob("*%*.json")}, key=len, reverse=True))
+
+
+def validate_description_has_no_rate(data):
+    """No description carries a percent sign, except inside a page's own name (100% Sweep).
+
+    Until v1.425.0, 261 descriptions promised rates ("Beginner 30%, Advanced 70%") while the page showed one other
+    number, taken from success_rate. That number moves with each calibration and a sentence does not, so no rate
+    stands in a description at all. Reads the root and both roles; a role without a description is skipped.
+    """
+    errors = []
+    for where, side in [("", data), *((f"{r}.", data.get(r)) for r in ("top", "bottom", "attacker", "defender"))]:
+        text = side.get("description") if isinstance(side, dict) else None
+        if isinstance(text, str):
+            for name in _names_with_percent():
+                text = text.replace(name, "")
+            if "%" in text:
+                errors.append(f"{where}description carries a rate; the page shows the one from success_rate: {text}")
+    return errors
+
+
 def validate_family_variants(data, json_file_path):
     """Validate FAMILY variations array matches actual variant files in folder
 
@@ -1439,6 +1462,12 @@ def validate_json_file(json_path, schema, category, strict=False):
         errors.extend(guide_errors)
         categories["blocking"].extend(guide_errors)
         warnings.extend(guide_warnings)
+
+    # A rate in a description → blocking
+    if isinstance(data, dict):
+        rate_errors = validate_description_has_no_rate(data)
+        errors.extend(rate_errors)
+        categories["blocking"].extend(rate_errors)
 
     # Name mismatch → non_blocking
     name_errors = validate_name_matches_filename(data, json_path, category)

@@ -4,7 +4,7 @@
 
 ---
 title: "Back Door Escape from Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the Back Door Escape from Half Guard as the top player. Recognize escape cues early, maintain crushing pressure, and capitalize with back takes when the opponent turns."
+description: "Shut down the Back Door Escape from Half Guard with a heavy crossface and low hips. If they still turn, stay on their back and put in a seat belt and hooks."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Learn to defend against the Back Door Escape from Half Guard as th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Door Escape from Half Guard Defender",
-  "description": "Learn to defend against the Back Door Escape from Half Guard as the top player. Recognize escape cues early, maintain crushing pressure, and capitalize with back takes when the opponent turns.",
+  "description": "Shut down the Back Door Escape from Half Guard with a heavy crossface and low hips. If they still turn, stay on their back and put in a seat belt and hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "Learn to defend against the Back Door Escape from Half Guard as th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

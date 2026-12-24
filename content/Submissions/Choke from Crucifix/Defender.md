@@ -4,7 +4,7 @@
 
 ---
 title: "Choke from Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Choke from Crucifix in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Without your arms, the Choke from Crucifix is fought with chin and shoulders. Tuck hard, then hip out or roll to win one arm back from their legs."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Choke from Crucifix in BJJ. Recognition, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Choke from Crucifix Defender",
-  "description": "How to defend against Choke from Crucifix in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Without your arms, the Choke from Crucifix is fought with chin and shoulders. Tuck hard, then hip out or roll to win one arm back from their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "How to defend against Choke from Crucifix in BJJ. Recognition, esc
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

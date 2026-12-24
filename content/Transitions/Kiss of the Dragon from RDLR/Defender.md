@@ -4,7 +4,7 @@
 
 ---
 title: "Kiss of the Dragon from RDLR Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Kiss of the Dragon from Reverse De La Riva Guard. Recognition cues, sprawl timing, and passing counters against this inversion-based back take."
+description: "On top against Kiss of the Dragon from RDLR, drop your hips and weight as they invert, step the far leg back or crossface them flat before they start."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and counter the Kiss of the Dragon from Reverse De
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kiss of the Dragon from RDLR Defender",
-  "description": "Learn to defend and counter the Kiss of the Dragon from Reverse De La Riva Guard. Recognition cues, sprawl timing, and passing counters against this inversion-based back take.",
+  "description": "On top against Kiss of the Dragon from RDLR, drop your hips and weight as they invert, step the far leg back or crossface them flat before they start.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend and counter the Kiss of the Dragon from Reverse De
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
