@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master the Estima Lock Bottom Position in BJJ. Defensive leg entanglement requiring counter-rotation, framing, and systematic escape sequences from this dangerous submission threat."
+description: "Estima Lock Control Bottom has your foot turned and caught. Rotate your ankle against the strain, frame on their hips or shoulders and free the leg calmly."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Master the Estima Lock Bottom Position in BJJ. Defensive leg entan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock Control Bottom",
-  "description": "Master the Estima Lock Bottom Position in BJJ. Defensive leg entanglement requiring counter-rotation, framing, and systematic escape sequences from this dangerous submission threat.",
+  "description": "Estima Lock Control Bottom has your foot turned and caught. Rotate your ankle against the strain, frame on their hips or shoulders and free the leg calmly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

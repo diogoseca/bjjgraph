@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle Top | BJJ Position Guide | BJJ Graph"
-description: "Master mounted triangle attacks from top position. High-percentage submission combinations, control techniques, and strategic transition sequences."
+description: "From Mounted Triangle you keep the mount while one leg goes over the opponent's shoulder and under their neck. A triangle choke and an armbar are both live."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master mounted triangle attacks from top position. High-percentage
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle Top",
-  "description": "Master mounted triangle attacks from top position. High-percentage submission combinations, control techniques, and strategic transition sequences.",
+  "description": "From Mounted Triangle you keep the mount while one leg goes over the opponent's shoulder and under their neck. A triangle choke and an armbar are both live.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

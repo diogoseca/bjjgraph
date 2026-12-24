@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master escaping back control in BJJ. Learn defensive frames, hand fighting, hip escapes, survival tactics, and systematic escape sequences from this position."
+description: "Back Control Bottom means an opponent is behind you with hooks and a harness. Guard your neck first, fight the hands, then move your hips to make an escape."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master escaping back control in BJJ. Learn defensive frames, hand 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control Bottom",
-  "description": "Master escaping back control in BJJ. Learn defensive frames, hand fighting, hip escapes, survival tactics, and systematic escape sequences from this position.",
+  "description": "Back Control Bottom means an opponent is behind you with hooks and a harness. Guard your neck first, fight the hands, then move your hips to make an escape.",
   "alternateName": ["Back Mount", "Rear Mount"],
   "isPartOf": {
     "@type": "WebSite",

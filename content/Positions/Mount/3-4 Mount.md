@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount | BJJ Position Guide | BJJ Graph"
-description: "Master 3-4 Mount position in BJJ. Complete guide covering asymmetric mount control, submission attacks, and defensive strategies from both top and bottom perspectives."
+description: "The 3-4 Mount crosses one leg over the opponent's torso and posts the other outside. It gives up even balance for quicker moves to S Mount or Technical Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master 3-4 Mount position in BJJ. Complete guide covering asymmetr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount",
-  "description": "Master 3-4 Mount position in BJJ. Complete guide covering asymmetric mount control, submission attacks, and defensive strategies from both top and bottom perspectives.",
+  "description": "The 3-4 Mount crosses one leg over the opponent\u0027s torso and posts the other outside. It gives up even balance for quicker moves to S Mount or Technical Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

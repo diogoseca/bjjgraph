@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Double Sleeve Guard in BJJ. Strategic guide covering grip control, sweeps, and passing strategies with complete perspective analysis."
+description: "Double Sleeve Guard is a gi open guard where the bottom player holds both sleeve cuffs and frames with the feet, shutting down grips to set up sweeps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Double Sleeve Guard in BJJ. Strategic guide covering grip c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve Guard",
-  "description": "Master Double Sleeve Guard in BJJ. Strategic guide covering grip control, sweeps, and passing strategies with complete perspective analysis.",
+  "description": "Double Sleeve Guard is a gi open guard where the bottom player holds both sleeve cuffs and frames with the feet, shutting down grips to set up sweeps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

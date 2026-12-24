@@ -4,7 +4,7 @@
 
 ---
 title: "Knee on Belly | BJJ Position Guide | BJJ Graph"
-description: "Master Knee on Belly in BJJ. Strategic control position balancing mobility with pressure. Complete guide covering both top control and bottom escapes."
+description: "Knee on Belly is a top control with one knee across the torso and the other leg posted wide. It trades stability for quick transitions and heavy pressure."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Knee on Belly in BJJ. Strategic control position balancing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee on Belly",
-  "description": "Master Knee on Belly in BJJ. Strategic control position balancing mobility with pressure. Complete guide covering both top control and bottom escapes.",
+  "description": "Knee on Belly is a top control with one knee across the torso and the other leg posted wide. It trades stability for quick transitions and heavy pressure.",
   "alternateName": ["Knee Mount", "Knee on Stomach", "Knee on Chest", "KOB", "Uki Gatame", "Joelho na Barriga"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

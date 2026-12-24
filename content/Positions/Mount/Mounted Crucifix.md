@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix | BJJ Position Guide | BJJ Graph"
-description: "Master the mounted crucifix in BJJ. Complete guide covering arm isolation, back exposure attacks, submission chains, and defensive escapes from this dominant control position."
+description: "The Mounted Crucifix joins mount with crucifix arm traps. Your legs tie up one or both of the opponent's arms, so they lose the frames that protect them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the mounted crucifix in BJJ. Complete guide covering arm is
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix",
-  "description": "Master the mounted crucifix in BJJ. Complete guide covering arm isolation, back exposure attacks, submission chains, and defensive escapes from this dominant control position.",
+  "description": "The Mounted Crucifix joins mount with crucifix arm traps. Your legs tie up one or both of the opponent\u0027s arms, so they lose the frames that protect them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

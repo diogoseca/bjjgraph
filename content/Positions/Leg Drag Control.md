@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Control | BJJ Position Guide | BJJ Graph"
-description: "Master leg drag control in BJJ. Complete analysis of this dominant passing position covering control mechanics, submission attacks, and strategic transitions from both perspectives."
+description: "Leg Drag Control sits between passing and a finished pin: the guard is cleared and one leg is dragged across the body. Keep moving and threaten the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master leg drag control in BJJ. Complete analysis of this dominant
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Control",
-  "description": "Master leg drag control in BJJ. Complete analysis of this dominant passing position covering control mechanics, submission attacks, and strategic transitions from both perspectives.",
+  "description": "Leg Drag Control sits between passing and a finished pin: the guard is cleared and one leg is dragged across the body. Keep moving and threaten the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

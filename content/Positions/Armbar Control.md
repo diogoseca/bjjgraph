@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Control | BJJ Position Guide | BJJ Graph"
-description: "Master armbar control in BJJ from both offensive and defensive perspectives. Complete strategic guide covering submission mechanics, defense strategies, and position-specific tactics."
+description: "Armbar Control pins one extended arm with the legs, hips and grips, threatening the elbow. The top player attacks it, the bottom player survives and escapes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master armbar control in BJJ from both offensive and defensive per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Control",
-  "description": "Master armbar control in BJJ from both offensive and defensive perspectives. Complete strategic guide covering submission mechanics, defense strategies, and position-specific tactics.",
+  "description": "Armbar Control pins one extended arm with the legs, hips and grips, threatening the elbow. The top player attacks it, the bottom player survives and escapes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

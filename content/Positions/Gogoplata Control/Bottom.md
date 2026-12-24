@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master bottom gogoplata control mechanics including shin positioning, foot-behind-head configuration, hip elevation, and submission finishing from guard and rubber guard positions."
+description: "Gogoplata Control Bottom presses your shin across the windpipe. Pull your own foot deeper with both hands and lift your hips; it asks for real flexibility."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Master bottom gogoplata control mechanics including shin positioni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata Control Bottom",
-  "description": "Master bottom gogoplata control mechanics including shin positioning, foot-behind-head configuration, hip elevation, and submission finishing from guard and rubber guard positions.",
+  "description": "Gogoplata Control Bottom presses your shin across the windpipe. Pull your own foot deeper with both hands and lift your hips; it asks for real flexibility.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

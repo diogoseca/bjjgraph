@@ -4,7 +4,7 @@
 
 ---
 title: "Squid Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Squid Guard in BJJ. Strategic guide covering asymmetrical control, sweeps, back takes, and passing strategies with complete perspective analysis."
+description: "Squid Guard is a lapel guard that hooks a leg behind the opponent's knee, like De La Riva, and adds a lapel wrap to upset balance and break posture."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Squid Guard in BJJ. Strategic guide covering asymmetrical c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid Guard",
-  "description": "Master Squid Guard in BJJ. Strategic guide covering asymmetrical control, sweeps, back takes, and passing strategies with complete perspective analysis.",
+  "description": "Squid Guard is a lapel guard that hooks a leg behind the opponent\u0027s knee, like De La Riva, and adds a lapel wrap to upset balance and break posture.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

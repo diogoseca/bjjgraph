@@ -4,7 +4,7 @@
 
 ---
 title: "Diamond Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Diamond Guard in BJJ. Closed guard variation using overhook and head control to create a diamond frame for posture breaking, triangle setups, and omoplata chains."
+description: "Diamond Guard is a closed guard that joins an overhook on one arm with control of the head. It breaks posture and links triangle, omoplata and kimura."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Diamond Guard in BJJ. Closed guard variation using overhook
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Diamond Guard",
-  "description": "Master Diamond Guard in BJJ. Closed guard variation using overhook and head control to create a diamond frame for posture breaking, triangle setups, and omoplata chains.",
+  "description": "Diamond Guard is a closed guard that joins an overhook on one arm with control of the head. It breaks posture and links triangle, omoplata and kimura.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

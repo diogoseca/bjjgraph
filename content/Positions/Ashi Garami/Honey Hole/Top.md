@@ -4,7 +4,7 @@
 
 ---
 title: "Honey Hole Top | BJJ Position Guide | BJJ Graph"
-description: "Master Honey Hole Top in BJJ. Advanced leg entanglement control with direct heel hook access, kneebar chains, and systematic submission progressions."
+description: "Honey Hole Top means you face the opponent with their leg held between yours. Press your hips down to stop rotation, control the upper body and attack."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Honey Hole Top in BJJ. Advanced leg entanglement control wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Honey Hole Top",
-  "description": "Master Honey Hole Top in BJJ. Advanced leg entanglement control with direct heel hook access, kneebar chains, and systematic submission progressions.",
+  "description": "Honey Hole Top means you face the opponent with their leg held between yours. Press your hips down to stop rotation, control the upper body and attack.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

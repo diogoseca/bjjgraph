@@ -4,7 +4,7 @@
 
 ---
 title: "Knee on Belly Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master escaping Knee on Belly Bottom in BJJ. Defensive position requiring immediate frame creation and hip escape mechanics. Complete guide covering pressure management and re-guard strategies."
+description: "Knee on Belly Bottom has you flat on your back under their knee. Frame with forearms and elbows, turn to your side, tuck your chin and hip away to re-guard."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master escaping Knee on Belly Bottom in BJJ. Defensive position re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee on Belly Bottom",
-  "description": "Master escaping Knee on Belly Bottom in BJJ. Defensive position requiring immediate frame creation and hip escape mechanics. Complete guide covering pressure management and re-guard strategies.",
+  "description": "Knee on Belly Bottom has you flat on your back under their knee. Frame with forearms and elbows, turn to your side, tuck your chin and hip away to re-guard.",
   "alternateName": ["Knee Mount", "Knee on Stomach", "Knee on Chest", "KOB", "Uki Gatame", "Joelho na Barriga"],
   "isPartOf": {
     "@type": "WebSite",

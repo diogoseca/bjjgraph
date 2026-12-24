@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Deep Half Guard in BJJ. Strategic guide covering sweeps, back takes, and defensive counters with complete bottom and top perspective analysis."
+description: "Deep Half Guard puts the bottom player's head and shoulder under the hips with an underhook on the far leg, so the top player's own weight feeds the sweeps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Deep Half Guard in BJJ. Strategic guide covering sweeps, ba
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Guard",
-  "description": "Master Deep Half Guard in BJJ. Strategic guide covering sweeps, back takes, and defensive counters with complete bottom and top perspective analysis.",
+  "description": "Deep Half Guard puts the bottom player\u0027s head and shoulder under the hips with an underhook on the far leg, so the top player\u0027s own weight feeds the sweeps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

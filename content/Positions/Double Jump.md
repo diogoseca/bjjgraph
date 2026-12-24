@@ -4,7 +4,7 @@
 
 ---
 title: "Double Jump | BJJ Position Guide | BJJ Graph"
-description: "Master Double Jump position in BJJ. Dynamic half guard control technique with explosive entry mechanics and systematic passing options. Complete guide covering both perspectives."
+description: "Double Jump means two things: from bottom, shooting both legs under into deep half guard; from top, hooking a turtle with both legs to threaten the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Double Jump position in BJJ. Dynamic half guard control tec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Jump",
-  "description": "Master Double Jump position in BJJ. Dynamic half guard control technique with explosive entry mechanics and systematic passing options. Complete guide covering both perspectives.",
+  "description": "Double Jump means two things: from bottom, shooting both legs under into deep half guard; from top, hooking a turtle with both legs to threaten the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

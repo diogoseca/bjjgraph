@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master passing Shin-to-Shin Guard from top perspective. Learn clearing mechanics, pressure passing strategies, and countering sweep attempts with high-percentage passing sequences."
+description: "Shin-to-Shin Guard Top means winning upper body grips first, then clearing their shin by circling, stepping back or pressure, without giving up your base."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master passing Shin-to-Shin Guard from top perspective. Learn clea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin Guard Top",
-  "description": "Master passing Shin-to-Shin Guard from top perspective. Learn clearing mechanics, pressure passing strategies, and countering sweep attempts with high-percentage passing sequences.",
+  "description": "Shin-to-Shin Guard Top means winning upper body grips first, then clearing their shin by circling, stepping back or pressure, without giving up your base.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

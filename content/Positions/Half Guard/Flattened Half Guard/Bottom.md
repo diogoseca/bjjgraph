@@ -4,7 +4,7 @@
 
 ---
 title: "Flattened Half Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Learn defensive tactics for surviving and escaping flattened half guard. Step-by-step frame recovery techniques and pressure management strategies."
+description: "Flattened Half Guard Bottom starts with survival. Protect the underhook side, shift away toward the trapped leg and gain space in small hip escapes."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Learn defensive tactics for surviving and escaping flattened half 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flattened Half Guard Bottom",
-  "description": "Learn defensive tactics for surviving and escaping flattened half guard. Step-by-step frame recovery techniques and pressure management strategies.",
+  "description": "Flattened Half Guard Bottom starts with survival. Protect the underhook side, shift away toward the trapped leg and gain space in small hip escapes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

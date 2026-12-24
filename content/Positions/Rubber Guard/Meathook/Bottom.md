@@ -4,7 +4,7 @@
 
 ---
 title: "Meathook Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Meathook from bottom. Complete control guide covering arm isolation mechanics, submission chains, and systematic attack progression with expert analysis."
+description: "Meathook Bottom presses your shin hook against their tricep to isolate the arm. Turn your hips to choose triangle, gogoplata or omoplata, and do not rest."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Meathook from bottom. Complete control guide covering arm i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Meathook Bottom",
-  "description": "Master Meathook from bottom. Complete control guide covering arm isolation mechanics, submission chains, and systematic attack progression with expert analysis.",
+  "description": "Meathook Bottom presses your shin hook against their tricep to isolate the arm. Turn your hips to choose triangle, gogoplata or omoplata, and do not rest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

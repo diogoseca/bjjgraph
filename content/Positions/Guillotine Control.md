@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Control | BJJ Position Guide | BJJ Graph"
-description: "Master Guillotine Control position in BJJ. Complete strategic guide covering setup mechanics, grip variations, and finishing paths from both bottom and top perspectives."
+description: "Guillotine Control is a front headlock attack that wraps the neck and clasps the hands. The choke threat is instant, so the trapped player must defend the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Guillotine Control position in BJJ. Complete strategic guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Control",
-  "description": "Master Guillotine Control position in BJJ. Complete strategic guide covering setup mechanics, grip variations, and finishing paths from both bottom and top perspectives.",
+  "description": "Guillotine Control is a front headlock attack that wraps the neck and clasps the hands. The choke threat is instant, so the trapped player must defend the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

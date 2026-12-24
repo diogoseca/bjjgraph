@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Standing Guard in BJJ. Strategic guide covering defensive structure, distance management, and transitions from upright posture with perspective analysis."
+description: "Standing Guard is the upright contest of grips and distance. Both players decide whether to pull guard, shoot a takedown or keep trading on the feet."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Standing Guard in BJJ. Strategic guide covering defensive s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Guard",
-  "description": "Master Standing Guard in BJJ. Strategic guide covering defensive structure, distance management, and transitions from upright posture with perspective analysis.",
+  "description": "Standing Guard is the upright contest of grips and distance. Both players decide whether to pull guard, shoot a takedown or keep trading on the feet.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

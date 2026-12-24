@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Top | BJJ Position Guide | BJJ Graph"
-description: "Master Old School Top in BJJ half guard. Control opponent's lockdown with whizzer and crossface pressure while working systematic passes to side control or mount."
+description: "Old School Top is the answer when a lockdown traps your leg. Set a whizzer at once, turn their head away with a heavy crossface and post your free leg wide."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Old School Top in BJJ half guard. Control opponent's lockdo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Top",
-  "description": "Master Old School Top in BJJ half guard. Control opponent's lockdown with whizzer and crossface pressure while working systematic passes to side control or mount.",
+  "description": "Old School Top is the answer when a lockdown traps your leg. Set a whizzer at once, turn their head away with a heavy crossface and post your free leg wide.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap | BJJ Position Guide | BJJ Graph"
-description: "Master Gift Wrap position in BJJ - a dominant back control variation where one arm is trapped. Complete guide covering control mechanics, submission attacks, and defensive escapes."
+description: "Gift Wrap is a form of back control where one arm goes under the defender's armpit and pins their arm high across the chest, halving their defense."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap position in BJJ - a dominant back control variati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap",
-  "description": "Master Gift Wrap position in BJJ - a dominant back control variation where one arm is trapped. Complete guide covering control mechanics, submission attacks, and defensive escapes.",
+  "description": "Gift Wrap is a form of back control where one arm goes under the defender\u0027s armpit and pins their arm high across the chest, halving their defense.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

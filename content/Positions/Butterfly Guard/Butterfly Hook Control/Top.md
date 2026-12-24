@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Hook Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master Butterfly Hook Control Top in BJJ. Complete guide covering base maintenance, hook removal, and passing strategies against active butterfly hooks."
+description: "Butterfly Hook Control Top faces two feet inside your thighs. Spread your knees wide, stop their strong grips and deal with the hooks before you try to pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Butterfly Hook Control Top in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Hook Control Top",
-  "description": "Master Butterfly Hook Control Top in BJJ. Complete guide covering base maintenance, hook removal, and passing strategies against active butterfly hooks.",
+  "description": "Butterfly Hook Control Top faces two feet inside your thighs. Spread your knees wide, stop their strong grips and deal with the hooks before you try to pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

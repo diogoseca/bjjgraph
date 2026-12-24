@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Entanglement | BJJ Position Guide | BJJ Graph"
-description: "Master Leg Entanglement positions in BJJ. Complete guide to ashi garami variants, saddle, 50-50, control mechanics, and systematic leg lock attacks with expert progressions."
+description: "Leg Entanglement is the family of positions where your legs wrap, hook or triangle an opponent's leg, isolating the ankle, knee or hip for leg lock attacks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Entanglement positions in BJJ. Complete guide to ashi g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Entanglement",
-  "description": "Master Leg Entanglement positions in BJJ. Complete guide to ashi garami variants, saddle, 50-50, control mechanics, and systematic leg lock attacks with expert progressions.",
+  "description": "Leg Entanglement is the family of positions where your legs wrap, hook or triangle an opponent\u0027s leg, isolating the ankle, knee or hip for leg lock attacks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

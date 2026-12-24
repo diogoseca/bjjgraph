@@ -4,7 +4,7 @@
 
 ---
 title: "Vaporizer | BJJ Position Guide | BJJ Graph"
-description: "Master Vaporizer position in BJJ. 10th Planet innovation for lockdown control with transitions to sweeps and submissions. Strategic guide covering both attacking and defending perspectives."
+description: "The Vaporizer adds an underhook and a whipping hip motion to the lockdown. It tips the top player for sweeps and can lead to the Electric Chair."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Vaporizer position in BJJ. 10th Planet innovation for lockd
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Vaporizer",
-  "description": "Master Vaporizer position in BJJ. 10th Planet innovation for lockdown control with transitions to sweeps and submissions. Strategic guide covering both attacking and defending perspectives.",
+  "description": "The Vaporizer adds an underhook and a whipping hip motion to the lockdown. It tips the top player for sweeps and can lead to the Electric Chair.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

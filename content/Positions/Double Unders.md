@@ -4,7 +4,7 @@
 
 ---
 title: "Double Unders | BJJ Position Guide | BJJ Graph"
-description: "Master Double Unders position in BJJ. Strategic guide covering when to use double underhook control, pressure passing mechanics, and defensive survival with complete perspective analysis."
+description: "Double Unders is a passing control: the top player threads both arms under the legs and clasps behind the back, folding the hips to remove the frames."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Double Unders position in BJJ. Strategic guide covering whe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Unders",
-  "description": "Master Double Unders position in BJJ. Strategic guide covering when to use double underhook control, pressure passing mechanics, and defensive survival with complete perspective analysis.",
+  "description": "Double Unders is a passing control: the top player threads both arms under the legs and clasps behind the back, folding the hips to remove the frames.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

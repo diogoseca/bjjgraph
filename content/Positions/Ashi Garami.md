@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami | BJJ Position Guide | BJJ Graph"
-description: "Master Ashi Garami leg entanglements in BJJ. Complete guide to systematic control, hierarchical advancement, heel hooks, and leg lock defense strategies."
+description: "Ashi Garami is the family of positions that trap a leg between yours. Both players compete for leg control, working toward heel hooks, kneebars and ankle locks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ashi Garami leg entanglements in BJJ. Complete guide to sys
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami",
-  "description": "Master Ashi Garami leg entanglements in BJJ. Complete guide to systematic control, hierarchical advancement, heel hooks, and leg lock defense strategies.",
+  "description": "Ashi Garami is the family of positions that trap a leg between yours. Both players compete for leg control, working toward heel hooks, kneebars and ankle locks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

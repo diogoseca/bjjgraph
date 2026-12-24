@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku Top | BJJ Position Guide | BJJ Graph"
-description: "Master Inside Sankaku top perspective. Complete control mechanics, submission paths, and systematic breakdown of defensive barriers."
+description: "Inside Sankaku Top holds their leg in your figure-four with the hips close. Control the knee line so they cannot rotate, and angle the heel for the hook."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Inside Sankaku top perspective. Complete control mechanics,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku Top",
-  "description": "Master Inside Sankaku top perspective. Complete control mechanics, submission paths, and systematic breakdown of defensive barriers.",
+  "description": "Inside Sankaku Top holds their leg in your figure-four with the hips close. Control the knee line so they cannot rotate, and angle the heel for the hook.",
   "alternateName": ["411", "Inside Senkaku"],
   "isPartOf": {
     "@type": "WebSite",

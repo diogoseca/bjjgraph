@@ -4,7 +4,7 @@
 
 ---
 title: "Kuzure Kesa Gatame | BJJ Position Guide | BJJ Graph"
-description: "Master modified scarf hold in BJJ. Strategic guide covering control mechanics, submission setups, and escape prevention with complete perspective analysis."
+description: "Kuzure Kesa Gatame, the Modified Scarf Hold, swaps head control for one arm held across your torso. Pin shoulder and wrist, then turn the pin into armlocks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master modified scarf hold in BJJ. Strategic guide covering contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kuzure Kesa Gatame",
-  "description": "Master modified scarf hold in BJJ. Strategic guide covering control mechanics, submission setups, and escape prevention with complete perspective analysis.",
+  "description": "Kuzure Kesa Gatame, the Modified Scarf Hold, swaps head control for one arm held across your torso. Pin shoulder and wrist, then turn the pin into armlocks.",
   "alternateName": ["Modified Scarf Hold", "Broken Scarf Hold"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

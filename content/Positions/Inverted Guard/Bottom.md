@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master inverted guard from bottom perspective. Dynamic defensive position with berimbolo entries, back takes, and leg entanglement pathways for modern competition."
+description: "Inverted Guard Bottom rolls onto your shoulders and upper back, never the neck. Turn your hips to frame and use grips to support the inversion."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master inverted guard from bottom perspective. Dynamic defensive p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Guard Bottom",
-  "description": "Master inverted guard from bottom perspective. Dynamic defensive position with berimbolo entries, back takes, and leg entanglement pathways for modern competition.",
+  "description": "Inverted Guard Bottom rolls onto your shoulders and upper back, never the neck. Turn your hips to frame and use grips to support the inversion.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

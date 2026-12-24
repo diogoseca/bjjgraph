@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Leg Lasso Top | BJJ Position Guide | BJJ Graph"
-description: "Master Russian Leg Lasso Top position. Complete guide for passing this complex guard variation with systematic pressure and leg control techniques."
+description: "Russian Leg Lasso Top is a passing problem with their leg threaded through your arm. Stay upright, hips back, control their other leg and break the grips."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Russian Leg Lasso Top position. Complete guide for passing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Leg Lasso Top",
-  "description": "Master Russian Leg Lasso Top position. Complete guide for passing this complex guard variation with systematic pressure and leg control techniques.",
+  "description": "Russian Leg Lasso Top is a passing problem with their leg threaded through your arm. Stay upright, hips back, control their other leg and break the grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

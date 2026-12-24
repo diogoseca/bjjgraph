@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount | BJJ Position Guide | BJJ Graph"
-description: "Master Technical Mount in BJJ. Advanced mount variation with stepped leg creating optimal armbar and triangle angles. Complete guide covering top control, bottom escapes, and submission chains."
+description: "Technical Mount steps one leg up near the opponent's head and keeps mount with the other. Control the arm before posting, then attack the armbar or the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Technical Mount in BJJ. Advanced mount variation with stepp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount",
-  "description": "Master Technical Mount in BJJ. Advanced mount variation with stepped leg creating optimal armbar and triangle angles. Complete guide covering top control, bottom escapes, and submission chains.",
+  "description": "Technical Mount steps one leg up near the opponent\u0027s head and keeps mount with the other. Control the arm before posting, then attack the armbar or the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

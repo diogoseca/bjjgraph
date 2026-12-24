@@ -4,7 +4,7 @@
 
 ---
 title: "Mission Control | BJJ Position Guide | BJJ Graph"
-description: "Master Mission Control in BJJ: the dominant rubber guard control position. Learn high guard mechanics, shoulder isolation, setup requirements, and direct paths to triangle chokes and omoplatas with expert analysis."
+description: "Mission Control traps the head and one shoulder under a high guard leg from the bottom. The broken posture opens the triangle, the omoplata and more."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mission Control in BJJ: the dominant rubber guard control p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mission Control",
-  "description": "Master Mission Control in BJJ: the dominant rubber guard control position. Learn high guard mechanics, shoulder isolation, setup requirements, and direct paths to triangle chokes and omoplatas with expert analysis.",
+  "description": "Mission Control traps the head and one shoulder under a high guard leg from the bottom. The broken posture opens the triangle, the omoplata and more.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

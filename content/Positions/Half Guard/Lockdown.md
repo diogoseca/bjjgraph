@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown | BJJ Position Guide | BJJ Graph"
-description: "Master Lockdown position in BJJ. 10th Planet's revolutionary half guard control system with leg entanglement. Complete guide covering bottom sweeps and top defense strategies."
+description: "Lockdown is a Half Guard where the bottom player triangles a leg around the trapped leg. It holds that leg still for sweeps, back takes and Electric Chair."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lockdown position in BJJ. 10th Planet's revolutionary half 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown",
-  "description": "Master Lockdown position in BJJ. 10th Planet\u0027s revolutionary half guard control system with leg entanglement. Complete guide covering bottom sweeps and top defense strategies.",
+  "description": "Lockdown is a Half Guard where the bottom player triangles a leg around the trapped leg. It holds that leg still for sweeps, back takes and Electric Chair.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

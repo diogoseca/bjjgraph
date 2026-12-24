@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard | BJJ Position Guide | BJJ Graph"
-description: "Master the closed guard in BJJ. Complete strategic guide to bottom player offensive control and top player defensive posture, guard opening, and passing."
+description: "Closed Guard wraps the bottom player's legs around the torso with ankles crossed behind the back. It gives sweeps and submissions from underneath."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the closed guard in BJJ. Complete strategic guide to bottom
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard",
-  "description": "Master the closed guard in BJJ. Complete strategic guide to bottom player offensive control and top player defensive posture, guard opening, and passing.",
+  "description": "Closed Guard wraps the bottom player\u0027s legs around the torso with ankles crossed behind the back. It gives sweeps and submissions from underneath.",
   "alternateName": ["Full Guard", "Guarda Fechada"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

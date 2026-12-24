@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Lasso Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master top inverted lasso guard defense. Complete guide to preventing berimbolo, countering inversions, extracting lassoed arm, and establishing dominant passing positions."
+description: "Inverted Lasso Guard Top asks for quick recognition. Keep forward pressure, hold their hips with your free hand and draw your lassoed arm out step by step."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master top inverted lasso guard defense. Complete guide to prevent
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Lasso Guard Top",
-  "description": "Master top inverted lasso guard defense. Complete guide to preventing berimbolo, countering inversions, extracting lassoed arm, and establishing dominant passing positions.",
+  "description": "Inverted Lasso Guard Top asks for quick recognition. Keep forward pressure, hold their hips with your free hand and draw your lassoed arm out step by step.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

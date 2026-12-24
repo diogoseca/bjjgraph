@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle | BJJ Position Guide | BJJ Graph"
-description: "Master body triangle position in BJJ. Powerful leg control from back control creating breathing restriction and submission setups with comprehensive perspective analysis."
+description: "The Body Triangle replaces the back hooks with legs locked in a figure-four around the torso. The lock makes breathing harder and resists hip escapes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master body triangle position in BJJ. Powerful leg control from ba
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle",
-  "description": "Master body triangle position in BJJ. Powerful leg control from back control creating breathing restriction and submission setups with comprehensive perspective analysis.",
+  "description": "The Body Triangle replaces the back hooks with legs locked in a figure-four around the torso. The lock makes breathing harder and resists hip escapes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

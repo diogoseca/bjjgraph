@@ -4,7 +4,7 @@
 
 ---
 title: "Modified Mount Top | BJJ Position Guide | BJJ Graph"
-description: "Master offensive strategies from Modified Mount. Learn stability mechanics, armbar setups, and when to use asymmetric positioning for submissions and control."
+description: "Modified Mount Top holds them with the knee across the body while the outside leg anchors you. Use it briefly to set up an armbar, a triangle or an advance."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master offensive strategies from Modified Mount. Learn stability m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Modified Mount Top",
-  "description": "Master offensive strategies from Modified Mount. Learn stability mechanics, armbar setups, and when to use asymmetric positioning for submissions and control.",
+  "description": "Modified Mount Top holds them with the knee across the body while the outside leg anchors you. Use it briefly to set up an armbar, a triangle or an advance.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

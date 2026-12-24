@@ -4,7 +4,7 @@
 
 ---
 title: "Crab Ride Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Crab Ride Bottom defense in BJJ. Complete guide covering hook stripping, explosive escapes, and counter-attacks. High-pressure defensive position requiring immediate action."
+description: "Crab Ride Bottom has you on hands and knees with a hook coming in from one side. Clear it or block the second one, tuck your chin and change direction."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Crab Ride Bottom defense in BJJ. Complete guide covering ho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crab Ride Bottom",
-  "description": "Master Crab Ride Bottom defense in BJJ. Complete guide covering hook stripping, explosive escapes, and counter-attacks. High-pressure defensive position requiring immediate action.",
+  "description": "Crab Ride Bottom has you on hands and knees with a hook coming in from one side. Clear it or block the second one, tuck your chin and change direction.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

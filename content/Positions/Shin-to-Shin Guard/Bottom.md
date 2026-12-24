@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Shin-to-Shin Guard from bottom perspective. Learn shin connection mechanics, sweep entries, guard retention, and transitions to X-Guard and leg locks with expert instruction."
+description: "Shin-to-Shin Guard Bottom puts your shin across theirs on the same side. Keep it pressing, adjust your hips and move on before they clear the contact."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Shin-to-Shin Guard from bottom perspective. Learn shin conn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin Guard Bottom",
-  "description": "Master Shin-to-Shin Guard from bottom perspective. Learn shin connection mechanics, sweep entries, guard retention, and transitions to X-Guard and leg locks with expert instruction.",
+  "description": "Shin-to-Shin Guard Bottom puts your shin across theirs on the same side. Keep it pressing, adjust your hips and move on before they clear the contact.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

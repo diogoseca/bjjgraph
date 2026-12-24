@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Lasso Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master bottom inverted lasso guard mechanics. Complete guide to inversion entries, berimbolo systems, overhead sweeps, and back take sequences with technical precision."
+description: "Inverted Lasso Guard Bottom means rolling on your shoulders, never your neck. Keep the lasso tight and use your free leg to post, attack and control their hip."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master bottom inverted lasso guard mechanics. Complete guide to in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Lasso Guard Bottom",
-  "description": "Master bottom inverted lasso guard mechanics. Complete guide to inversion entries, berimbolo systems, overhead sweeps, and back take sequences with technical precision.",
+  "description": "Inverted Lasso Guard Bottom means rolling on your shoulders, never your neck. Keep the lasso tight and use your free leg to post, attack and control their hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

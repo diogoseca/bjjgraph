@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame | BJJ Position Guide | BJJ Graph"
-description: "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering control mechanics, submissions, escapes, and transitions with complete perspective analysis for both bottom and top players."
+description: "Kesa Gatame, the Scarf Hold from judo, sits sideways to an opponent on their back, trapping head and near arm. It leaves your own back somewhat open."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame",
-  "description": "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering control mechanics, submissions, escapes, and transitions with complete perspective analysis for both bottom and top players.",
+  "description": "Kesa Gatame, the Scarf Hold from judo, sits sideways to an opponent on their back, trapping head and near arm. It leaves your own back somewhat open.",
   "alternateName": ["Scarf Hold", "Scarf Hold Position", "Hon Kesa Gatame"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

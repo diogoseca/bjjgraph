@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master 50-50 Guard Bottom defensive strategies. Learn heel protection, position reversal, and escape techniques. High-risk leg entanglement requiring expert defensive skill."
+description: "50-50 Guard Bottom puts you under their hips with legs mirrored. Hide your heel first, keep your hips moving and choose between a reversal and standing up."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master 50-50 Guard Bottom defensive strategies. Learn heel protect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard Bottom",
-  "description": "Master 50-50 Guard Bottom defensive strategies. Learn heel protection, position reversal, and escape techniques. High-risk leg entanglement requiring expert defensive skill.",
+  "description": "50-50 Guard Bottom puts you under their hips with legs mirrored. Hide your heel first, keep your hips moving and choose between a reversal and standing up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

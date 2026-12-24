@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix | BJJ Position Guide | BJJ Graph"
-description: "Master Crucifix position in BJJ. Dominant arm-trapping control with high submission rate. Complete guide covering both perspectives, entries, submissions, and escapes."
+description: "The Crucifix traps both of the opponent's arms, one with your legs and the other with your hands. With their defences stripped, the chokes open up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Crucifix position in BJJ. Dominant arm-trapping control wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix",
-  "description": "Master Crucifix position in BJJ. Dominant arm-trapping control with high submission rate. Complete guide covering both perspectives, entries, submissions, and escapes.",
+  "description": "The Crucifix traps both of the opponent\u0027s arms, one with your legs and the other with your hands. With their defences stripped, the chokes open up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

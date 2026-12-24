@@ -4,7 +4,7 @@
 
 ---
 title: "Meathook | BJJ Position Guide | BJJ Graph"
-description: "Master the Meathook position in BJJ. Strategic Rubber Guard control that isolates the opponent's arm while breaking posture for high-percentage attacks."
+description: "Meathook is a Rubber Guard control where a shin hooks over one trapped arm. For the person caught, freeing that arm is the only path out, so act early."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Meathook position in BJJ. Strategic Rubber Guard contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Meathook",
-  "description": "Master the Meathook position in BJJ. Strategic Rubber Guard control that isolates the opponent\u0027s arm while breaking posture for high-percentage attacks.",
+  "description": "Meathook is a Rubber Guard control where a shin hooks over one trapped arm. For the person caught, freeing that arm is the only path out, so act early.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

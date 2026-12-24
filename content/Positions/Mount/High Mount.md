@@ -4,7 +4,7 @@
 
 ---
 title: "High Mount | BJJ Position Guide | BJJ Graph"
-description: "Master High Mount in BJJ. Strategic guide covering advanced mount control, submission chains, and escape strategies from both top and bottom perspectives."
+description: "High Mount brings both of your knees up by the opponent's armpits. With the upper chest pinned, their bridge loses its power and submissions come close."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master High Mount in BJJ. Strategic guide covering advanced mount 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Mount",
-  "description": "Master High Mount in BJJ. Strategic guide covering advanced mount control, submission chains, and escape strategies from both top and bottom perspectives.",
+  "description": "High Mount brings both of your knees up by the opponent\u0027s armpits. With the upper chest pinned, their bridge loses its power and submissions come close.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

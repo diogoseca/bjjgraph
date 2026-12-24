@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair | BJJ Position Guide | BJJ Graph"
-description: "Master Electric Chair position in BJJ. 10th Planet's lockdown sweep combining submission threat with positional control. Complete top and bottom guide with decision trees."
+description: "Electric Chair is a lockdown attack from half guard that threatens a splitting submission and a sweep together, so the top player has to pick a defense."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Electric Chair position in BJJ. 10th Planet's lockdown swee
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair",
-  "description": "Master Electric Chair position in BJJ. 10th Planet\u0027s lockdown sweep combining submission threat with positional control. Complete top and bottom guide with decision trees.",
+  "description": "Electric Chair is a lockdown attack from half guard that threatens a splitting submission and a sweep together, so the top player has to pick a defense.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

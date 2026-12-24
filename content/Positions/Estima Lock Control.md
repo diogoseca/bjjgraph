@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock Control | BJJ Position Guide | BJJ Graph"
-description: "Master Estima Lock position in BJJ. Strategic guide covering inverted footlock mechanics, control from top and bottom perspectives, and submission chains with complete technical analysis."
+description: "Estima Lock Control is an inverted footlock hold that twists the foot with the heel high, attacking the ankle and Achilles tendon through rotation."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Estima Lock position in BJJ. Strategic guide covering inver
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock Control",
-  "description": "Master Estima Lock position in BJJ. Strategic guide covering inverted footlock mechanics, control from top and bottom perspectives, and submission chains with complete technical analysis.",
+  "description": "Estima Lock Control is an inverted footlock hold that twists the foot with the heel high, attacking the ankle and Achilles tendon through rotation.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

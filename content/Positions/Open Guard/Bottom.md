@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Open Guard Bottom in BJJ. Complete guide covering setup, control, sweeps, and submissions. Dynamic position with diverse attack systems."
+description: "Open Guard Bottom covers Butterfly, Spider, Lasso, De La Riva and more. Keep hands and feet engaged, and let grips and hooks work together as one system."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Open Guard Bottom in BJJ. Complete guide covering setup, co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard Bottom",
-  "description": "Master Open Guard Bottom in BJJ. Complete guide covering setup, control, sweeps, and submissions. Dynamic position with diverse attack systems.",
+  "description": "Open Guard Bottom covers Butterfly, Spider, Lasso, De La Riva and more. Keep hands and feet engaged, and let grips and hooks work together as one system.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

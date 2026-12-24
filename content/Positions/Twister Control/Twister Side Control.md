@@ -4,7 +4,7 @@
 
 ---
 title: "Twister Side Control | BJJ Position Guide | BJJ Graph"
-description: "Master twister side control in BJJ. Complete strategic guide covering control maintenance, submission threats, and perspective-specific tactics with success rates."
+description: "Twister Side Control is a side pin where the top player tangles the legs and drives in shoulder pressure to turn the spine, trading stability for the Twister."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master twister side control in BJJ. Complete strategic guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister Side Control",
-  "description": "Master twister side control in BJJ. Complete strategic guide covering control maintenance, submission threats, and perspective-specific tactics with success rates.",
+  "description": "Twister Side Control is a side pin where the top player tangles the legs and drives in shoulder pressure to turn the spine, trading stability for the Twister.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

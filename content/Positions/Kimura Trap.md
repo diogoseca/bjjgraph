@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Trap | BJJ Position Guide | BJJ Graph"
-description: "Master Kimura Trap position in BJJ. Complete guide covering bottom defensive control and top offensive pressure, with systematic sweeps, submissions, and transitions."
+description: "The Kimura Trap is a figure-four grip on one arm that controls the shoulder. It works from top or bottom for sweeps, back takes and submissions."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kimura Trap position in BJJ. Complete guide covering bottom
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Trap",
-  "description": "Master Kimura Trap position in BJJ. Complete guide covering bottom defensive control and top offensive pressure, with systematic sweeps, submissions, and transitions.",
+  "description": "The Kimura Trap is a figure-four grip on one arm that controls the shoulder. It works from top or bottom for sweeps, back takes and submissions.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

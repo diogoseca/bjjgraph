@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount | BJJ Position Guide | BJJ Graph"
-description: "Master Reverse Mount position in BJJ. Strategic guide covering transitional control mechanics, conversion to mount and back control, with complete perspective analysis."
+description: "Reverse Mount seats you on the opponent's torso, facing their feet. It gives up head control and sight, so move on soon or take a brief submission chance."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse Mount position in BJJ. Strategic guide covering tra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount",
-  "description": "Master Reverse Mount position in BJJ. Strategic guide covering transitional control mechanics, conversion to mount and back control, with complete perspective analysis.",
+  "description": "Reverse Mount seats you on the opponent\u0027s torso, facing their feet. It gives up head control and sight, so move on soon or take a brief submission chance.",
   "disambiguatingDescription": "Often confused with Mount \u2014 Mount faces toward your opponent, not away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

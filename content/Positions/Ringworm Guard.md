@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Ringworm Guard in BJJ. Advanced lapel guard variation with powerful sweeps and back takes. Complete guide covering entries, techniques, and transitions with interactive visualization."
+description: "Ringworm Guard is a lapel guard from the Worm Guard system. The top player's lapel is threaded around their leg, tying it down for sweeps and back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ringworm Guard in BJJ. Advanced lapel guard variation with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Guard",
-  "description": "Master Ringworm Guard in BJJ. Advanced lapel guard variation with powerful sweeps and back takes. Complete guide covering entries, techniques, and transitions with interactive visualization.",
+  "description": "Ringworm Guard is a lapel guard from the Worm Guard system. The top player\u0027s lapel is threaded around their leg, tying it down for sweeps and back takes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

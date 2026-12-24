@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Omoplata Control Bottom in BJJ. Complete guide covering shoulder control mechanics, sweep options, and submission paths from the bottom position."
+description: "Omoplata Control Bottom drives your hips toward the trapped shoulder. Stop them sitting back or standing, and use your free leg to block a forward roll."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Omoplata Control Bottom in BJJ. Complete guide covering sho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata Control Bottom",
-  "description": "Master Omoplata Control Bottom in BJJ. Complete guide covering shoulder control mechanics, sweep options, and submission paths from the bottom position.",
+  "description": "Omoplata Control Bottom drives your hips toward the trapped shoulder. Stop them sitting back or standing, and use your free leg to block a forward roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

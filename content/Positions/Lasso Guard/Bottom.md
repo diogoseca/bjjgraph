@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Lasso Guard from bottom position. Learn sweep mechanics, submission entries, grip control, distance management, and transitions to dominant positions."
+description: "Lasso Guard Bottom wraps your shin around the outside of their arm while you hold the sleeve. Extend that leg to manage distance and set up sweeps."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Lasso Guard from bottom position. Learn sweep mechanics, su
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Bottom",
-  "description": "Master Lasso Guard from bottom position. Learn sweep mechanics, submission entries, grip control, distance management, and transitions to dominant positions.",
+  "description": "Lasso Guard Bottom wraps your shin around the outside of their arm while you hold the sleeve. Extend that leg to manage distance and set up sweeps.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

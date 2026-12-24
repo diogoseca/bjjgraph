@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku | BJJ Position Guide | BJJ Graph"
-description: "Master Inside Sankaku (Honey Hole) in BJJ. Complete guide covering setup, control mechanics, escapes, and finishing sequences with systematic breakdown."
+description: "Inside Sankaku traps the opponent's leg in a figure-four between your legs. It controls their hip and knee line and exposes the heel for an inside heel hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inside Sankaku (Honey Hole) in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku",
-  "description": "Master Inside Sankaku (Honey Hole) in BJJ. Complete guide covering setup, control mechanics, escapes, and finishing sequences with systematic breakdown.",
+  "description": "Inside Sankaku traps the opponent\u0027s leg in a figure-four between your legs. It controls their hip and knee line and exposes the heel for an inside heel hook.",
   "alternateName": ["411", "Inside Senkaku"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard | BJJ Position Guide | BJJ Graph"
-description: "Master X-Guard in BJJ with comprehensive analysis covering sweeps, entries, and guard retention from both perspectives. Advanced position for all levels."
+description: "X-Guard places both of your legs in an X around one leg of a standing opponent. Without that post their balance goes, opening sweeps and leg locks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master X-Guard in BJJ with comprehensive analysis covering sweeps,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard",
-  "description": "Master X-Guard in BJJ with comprehensive analysis covering sweeps, entries, and guard retention from both perspectives. Advanced position for all levels.",
+  "description": "X-Guard places both of your legs in an X around one leg of a standing opponent. Without that post their balance goes, opening sweeps and leg locks.",
   "alternateName": ["X Guard"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

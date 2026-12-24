@@ -4,7 +4,7 @@
 
 ---
 title: "Flattened Half Guard | BJJ Position Guide | BJJ Graph"
-description: "Master the flattened half guard position in BJJ. Complete guide covering defensive escapes, frame recovery, and survival tactics when pinned flat."
+description: "Flattened Half Guard is half guard after the frames collapse: chest meets chest with one leg still trapped, and the bottom player fights to rebuild."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the flattened half guard position in BJJ. Complete guide co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flattened Half Guard",
-  "description": "Master the flattened half guard position in BJJ. Complete guide covering defensive escapes, frame recovery, and survival tactics when pinned flat.",
+  "description": "Flattened Half Guard is half guard after the frames collapse: chest meets chest with one leg still trapped, and the bottom player fights to rebuild.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

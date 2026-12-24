@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X-Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Single Leg X-Guard in BJJ. Strategic guide covering setup, control, sweeps, and leg lock entries with complete perspective analysis."
+description: "Single Leg X-Guard wraps your inside leg around one of the opponent's legs while your other foot hooks the hip. It links guard sweeps with leg lock entries."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Single Leg X-Guard in BJJ. Strategic guide covering setup, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X-Guard",
-  "description": "Master Single Leg X-Guard in BJJ. Strategic guide covering setup, control, sweeps, and leg lock entries with complete perspective analysis.",
+  "description": "Single Leg X-Guard wraps your inside leg around one of the opponent\u0027s legs while your other foot hooks the hip. It links guard sweeps with leg lock entries.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

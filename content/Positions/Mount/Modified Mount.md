@@ -4,7 +4,7 @@
 
 ---
 title: "Modified Mount | BJJ Position Guide | BJJ Graph"
-description: "Master Modified Mount in BJJ. Strategic position trading some control for enhanced stability and submission setups with one leg posted for base."
+description: "Modified Mount posts one leg out wide and keeps the other knee across the torso. The wider base resists bridges, and the armbar swing is already close."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Modified Mount in BJJ. Strategic position trading some cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Modified Mount",
-  "description": "Master Modified Mount in BJJ. Strategic position trading some control for enhanced stability and submission setups with one leg posted for base.",
+  "description": "Modified Mount posts one leg out wide and keeps the other knee across the torso. The wider base resists bridges, and the armbar swing is already close.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

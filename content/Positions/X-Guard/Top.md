@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master X-Guard Top in BJJ. Comprehensive guide for passing X-Guard with pressure-based techniques, leg entanglement counters, and systematic hook removal."
+description: "X-Guard Top is a passing job with one of your legs held by two. Stay low, manage their sleeve grips and remove the hooks before you try to get past."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master X-Guard Top in BJJ. Comprehensive guide for passing X-Guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Top",
-  "description": "Master X-Guard Top in BJJ. Comprehensive guide for passing X-Guard with pressure-based techniques, leg entanglement counters, and systematic hook removal.",
+  "description": "X-Guard Top is a passing job with one of your legs held by two. Stay low, manage their sleeve grips and remove the hooks before you try to get past.",
   "alternateName": ["X Guard"],
   "isPartOf": {
     "@type": "WebSite",

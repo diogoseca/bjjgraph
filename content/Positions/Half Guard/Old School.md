@@ -4,7 +4,7 @@
 
 ---
 title: "Old School | BJJ Position Guide | BJJ Graph"
-description: "Master Old School position in BJJ half guard. Strategic guide covering lockdown control, sweep mechanics, and defensive counters with complete perspective analysis."
+description: "Old School is a half guard that joins the lockdown with a deep underhook and head control. It threatens the Old School Sweep to mount and the Electric Chair."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Old School position in BJJ half guard. Strategic guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School",
-  "description": "Master Old School position in BJJ half guard. Strategic guide covering lockdown control, sweep mechanics, and defensive counters with complete perspective analysis.",
+  "description": "Old School is a half guard that joins the lockdown with a deep underhook and head control. It threatens the Old School Sweep to mount and the Electric Chair.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

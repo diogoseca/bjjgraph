@@ -285,7 +285,7 @@ Connect BJJ submissions to the controls they need, recognize when an entry gives
 
 ### [[Learning/Predictable Responses|Read the response]]
 
-Learn to recognize a partner’s actual response to your attack instead of assuming a reflex. Practice clear cues, two useful follow-ups, and a reset when control is lost.
+Predictable Responses is about building follow-ups on what you can see. You practice two likely reactions and the body position that opens each next move.
 
 ### [[Learning/Prevention Over Cure|Notice trouble earlier]]
 
@@ -297,7 +297,7 @@ Compare BJJ options by the control you have, the responses you expect, and where
 
 ### [[Learning/Static vs Dynamic Control|Hold when you can, move when you need to]]
 
-Learn when to settle a pin and when to change position as frames appear. Practice staying connected through transitions without turning every escape into a scramble.
+Static vs Dynamic Control is about holding top position. You practice settling a useful pin, adjusting it, and moving when an escape makes it hard to keep.
 
 ### [[Learning/Technique Chaining|Connect your attacks]]
 

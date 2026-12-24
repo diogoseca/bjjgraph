@@ -4,7 +4,7 @@
 
 ---
 title: "Twister Control | BJJ Position Guide | BJJ Graph"
-description: "Master Twister Control in BJJ. Complete guide covering entries, spinal rotation mechanics, submission paths, and strategic analysis for advanced practitioners."
+description: "Twister Control is a no-gi position that traps one leg and twists the spine. The back is exposed, so the twister, leg locks and neck attacks open."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Twister Control in BJJ. Complete guide covering entries, sp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister Control",
-  "description": "Master Twister Control in BJJ. Complete guide covering entries, spinal rotation mechanics, submission paths, and strategic analysis for advanced practitioners.",
+  "description": "Twister Control is a no-gi position that traps one leg and twists the spine. The back is exposed, so the twister, leg locks and neck attacks open.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

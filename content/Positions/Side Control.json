@@ -1,7 +1,7 @@
 {
   "name": "Side Control",
   "slug": "side-control",
-  "description": "Master Side Control in BJJ with complete guides for top pressure, submissions, escapes, and transitions. Techniques for dominant control and defensive recovery.",
+  "description": "Side Control has you lying chest to chest across a grounded opponent, past their legs. Crossface them, keep your hips low and look for Mount or a submission.",
   "disambiguations": [
     {
       "name": "Shoulder of Justice",
@@ -63,7 +63,7 @@
   ],
   "top": {
     "name": "Side Control Top",
-    "description": "Master Side Control Top in BJJ. Complete guide to submissions, transitions, pressure control, and positional advancement from the dominant side position.",
+    "description": "Side Control Top pins across their torso with a crossface. Your near hand blocks the far hip so a knee cannot slip back in, and your weight stays low.",
     "tags": [
       "side control top techniques and strategy",
       "bjj top game control position",
@@ -478,7 +478,7 @@
   },
   "bottom": {
     "name": "Side Control Bottom",
-    "description": "Master escaping Side Control Bottom in BJJ. Systematic defensive frameworks covering frames, guard recovery, and escape techniques for all skill levels.",
+    "description": "Under Side Control you are on your back with their chest across you. Make frames before their weight settles, shrimp for space and work back to your guard.",
     "tags": [
       "side control bottom escape techniques",
       "side control escape and defense",

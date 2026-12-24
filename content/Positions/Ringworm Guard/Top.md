@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master defending against Ringworm Guard in BJJ. Systematic approach to grip breaking, posture recovery, and safe passing. Complete guide for neutralizing lapel-based attacks."
+description: "Ringworm Guard Top has your own lapel tying your leg. Break that lapel grip before attempting an aggressive pass, and keep your back protected."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defending against Ringworm Guard in BJJ. Systematic approac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Guard Top",
-  "description": "Master defending against Ringworm Guard in BJJ. Systematic approach to grip breaking, posture recovery, and safe passing. Complete guide for neutralizing lapel-based attacks.",
+  "description": "Ringworm Guard Top has your own lapel tying your leg. Break that lapel grip before attempting an aggressive pass, and keep your back protected.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

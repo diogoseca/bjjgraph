@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard | BJJ Position Guide | BJJ Graph"
-description: "Master K-Guard position in BJJ. Dynamic half guard variation with inverted hook mechanics, sweep chains, and back-take opportunities. Complete perspective analysis."
+description: "K-Guard is a half guard form with an inverted hook across the trapped leg and a butterfly hook lifting, a K shape that powers sweeps and back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master K-Guard position in BJJ. Dynamic half guard variation with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard",
-  "description": "Master K-Guard position in BJJ. Dynamic half guard variation with inverted hook mechanics, sweep chains, and back-take opportunities. Complete perspective analysis.",
+  "description": "K-Guard is a half guard form with an inverted hook across the trapped leg and a butterfly hook lifting, a K shape that powers sweeps and back takes.",
   "alternateName": ["K Guard"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

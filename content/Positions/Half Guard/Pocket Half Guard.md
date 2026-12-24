@@ -4,7 +4,7 @@
 
 ---
 title: "Pocket Half Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Pocket Half Guard in BJJ. Deep underhook half guard position with excellent offensive options from bottom and dominant control from top. Complete strategic guide."
+description: "Pocket Half Guard is built on a deep underhook into the space between hip and ribs. From the bottom it feeds sweeps; from the top it holds them flat to pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Pocket Half Guard in BJJ. Deep underhook half guard positio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pocket Half Guard",
-  "description": "Master Pocket Half Guard in BJJ. Deep underhook half guard position with excellent offensive options from bottom and dominant control from top. Complete strategic guide.",
+  "description": "Pocket Half Guard is built on a deep underhook into the space between hip and ribs. From the bottom it feeds sweeps; from the top it holds them flat to pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

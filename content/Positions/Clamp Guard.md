@@ -4,7 +4,7 @@
 
 ---
 title: "Clamp Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Clamp Guard in BJJ. Complete guide to trapping opponent's arm with shin-on-bicep control for armbars, triangles, omoplatas, and sweeps. Effective in no-gi."
+description: "Clamp Guard is an open guard that traps one arm between the legs with a shin on the bicep. It links armbars, triangles and omoplatas with sweep threats."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Clamp Guard in BJJ. Complete guide to trapping opponent's a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clamp Guard",
-  "description": "Master Clamp Guard in BJJ. Complete guide to trapping opponent\u0027s arm with shin-on-bicep control for armbars, triangles, omoplatas, and sweeps. Effective in no-gi.",
+  "description": "Clamp Guard is an open guard that traps one arm between the legs with a shin on the bicep. It links armbars, triangles and omoplatas with sweep threats.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

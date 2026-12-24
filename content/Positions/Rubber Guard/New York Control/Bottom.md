@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master offensive New York Control from bottom position. Complete guide covering rubber guard entries, submission chains, and flexibility requirements with expert systematic analysis."
+description: "New York Control Bottom needs an active leg and a deep overhook to hold their posture. Treat it as a junction: each defense opens another submission path."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master offensive New York Control from bottom position. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control Bottom",
-  "description": "Master offensive New York Control from bottom position. Complete guide covering rubber guard entries, submission chains, and flexibility requirements with expert systematic analysis.",
+  "description": "New York Control Bottom needs an active leg and a deep overhook to hold their posture. Treat it as a junction: each defense opens another submission path.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -1,7 +1,7 @@
 {
   "name": "Closed Guard",
   "slug": "closed-guard",
-  "description": "Master the closed guard in BJJ. Complete strategic guide to bottom player offensive control and top player defensive posture, guard opening, and passing.",
+  "description": "Closed Guard wraps the bottom player's legs around the torso with ankles crossed behind the back. It gives sweeps and submissions from underneath.",
   "aliases": [
     "Full Guard",
     "Guarda Fechada"
@@ -69,7 +69,7 @@
   ],
   "top": {
     "name": "Closed Guard Top",
-    "description": "Master closed guard top with defensive posture strategies, systematic guard opening techniques, and high-percentage passing. Complete BJJ positional guide.",
+    "description": "Closed Guard Top has you held inside their crossed legs. Keep your spine straight and knees spread, control their grips and open the guard with patience.",
     "tags": [
       "bjj closed guard top position",
       "guard passing fundamentals",
@@ -396,7 +396,7 @@
   },
   "bottom": {
     "name": "Closed Guard Bottom",
-    "description": "Master closed guard bottom with offensive sweeps, submissions, and guard retention. Complete BJJ guide with combination attacks and systematic strategy.",
+    "description": "Closed Guard Bottom lets you attack from underneath. Keep your hips against theirs, pull their posture down, shift to an angle and threaten two things at once.",
     "tags": [
       "bjj closed guard bottom",
       "closed guard fundamentals",

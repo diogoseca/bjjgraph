@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock Top | BJJ Position Guide | BJJ Graph"
-description: "Master front headlock control in BJJ. Complete offensive system for guillotines, anacondas, darces, and back takes with systematic attack sequences."
+description: "In the Front Headlock you wrap a bent-over opponent's head and drive your chest into the upper back, threatening the Guillotine, Anaconda and Darce."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master front headlock control in BJJ. Complete offensive system fo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock Top",
-  "description": "Master front headlock control in BJJ. Complete offensive system for guillotines, anacondas, darces, and back takes with systematic attack sequences.",
+  "description": "In the Front Headlock you wrap a bent-over opponent's head and drive your chest into the upper back, threatening the Guillotine, Anaconda and Darce.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

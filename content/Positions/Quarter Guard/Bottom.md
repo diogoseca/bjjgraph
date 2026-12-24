@@ -4,7 +4,7 @@
 
 ---
 title: "Quarter Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Quarter Guard Bottom in BJJ. Learn sweeps, back takes, and defensive retention from compromised half guard with urgency-driven offensive strategies."
+description: "Quarter Guard Bottom lives off your underhook. Angle your hips away from the pass, frame with the free leg and sweep when they commit their weight forward."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Quarter Guard Bottom in BJJ. Learn sweeps, back takes, and 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Quarter Guard Bottom",
-  "description": "Master Quarter Guard Bottom in BJJ. Learn sweeps, back takes, and defensive retention from compromised half guard with urgency-driven offensive strategies.",
+  "description": "Quarter Guard Bottom lives off your underhook. Angle your hips away from the pass, frame with the free leg and sweep when they commit their weight forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

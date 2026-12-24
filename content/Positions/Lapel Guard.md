@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Guard | BJJ Position Guide | BJJ Graph"
-description: "Master lapel guard in BJJ with comprehensive strategies for control, sweeps, and submissions using gi grips. Includes bottom and top perspectives with transition paths."
+description: "Lapel Guard is a gi open guard that feeds the opponent's own lapel around a leg, arm or torso, making lasting grips for sweeps, back takes and submissions."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master lapel guard in BJJ with comprehensive strategies for contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Guard",
-  "description": "Master lapel guard in BJJ with comprehensive strategies for control, sweeps, and submissions using gi grips. Includes bottom and top perspectives with transition paths.",
+  "description": "Lapel Guard is a gi open guard that feeds the opponent\u0027s own lapel around a leg, arm or torso, making lasting grips for sweeps, back takes and submissions.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount Top | BJJ Position Guide | BJJ Graph"
-description: "Master offensive control from 3-4 Mount Top. Complete guide with transitions to full mount, submission attacks, and base maintenance for dominant positioning."
+description: "3-4 Mount Top keeps one knee tight to their ribs while the posted leg answers their bridges. Sink your chest low so they carry your weight, and isolate an arm."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master offensive control from 3-4 Mount Top. Complete guide with t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount Top",
-  "description": "Master offensive control from 3-4 Mount Top. Complete guide with transitions to full mount, submission attacks, and base maintenance for dominant positioning.",
+  "description": "3-4 Mount Top keeps one knee tight to their ribs while the posted leg answers their bridges. Sink your chest low so they carry your weight, and isolate an arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

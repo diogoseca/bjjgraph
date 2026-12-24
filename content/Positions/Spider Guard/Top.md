@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Spider Guard Top in BJJ. Learn grip breaking, passing strategies, and transitions. Systematic approach to neutralizing spider guard control and passing."
+description: "Spider Guard Top starts with breaking the grips before any pass. Stay upright with a wide base, then step back or circle to take the life out of their hooks."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Spider Guard Top in BJJ. Learn grip breaking, passing strat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard Top",
-  "description": "Master Spider Guard Top in BJJ. Learn grip breaking, passing strategies, and transitions. Systematic approach to neutralizing spider guard control and passing.",
+  "description": "Spider Guard Top starts with breaking the grips before any pass. Stay upright with a wide base, then step back or circle to take the life out of their hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

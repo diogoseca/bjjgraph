@@ -4,7 +4,7 @@
 
 ---
 title: "Truck | BJJ Position Guide | BJJ Graph"
-description: "Master Truck Position in BJJ with comprehensive bottom and top perspective analysis. Defensive survival guide and offensive submission system covering twister, calf slicer, and back attacks."
+description: "The Truck traps one of the opponent's legs in a figure four with a boot on the hip. From there come the twister, the calf slicer and the banana split."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Truck Position in BJJ with comprehensive bottom and top per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck",
-  "description": "Master Truck Position in BJJ with comprehensive bottom and top perspective analysis. Defensive survival guide and offensive submission system covering twister, calf slicer, and back attacks.",
+  "description": "The Truck traps one of the opponent\u0027s legs in a figure four with a boot on the hip. From there come the twister, the calf slicer and the banana split.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

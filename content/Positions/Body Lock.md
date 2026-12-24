@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock | BJJ Position Guide | BJJ Graph"
-description: "Master Body Lock position in BJJ. Complete guide covering standing control, mat returns, back takes, and throws with detailed mechanics for both perspectives."
+description: "The Body Lock is a standing clinch with both arms clasped around the torso. It takes away distance and leads to mat returns, throws and takedowns."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Body Lock position in BJJ. Complete guide covering standing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock",
-  "description": "Master Body Lock position in BJJ. Complete guide covering standing control, mat returns, back takes, and throws with detailed mechanics for both perspectives.",
+  "description": "The Body Lock is a standing clinch with both arms clasped around the torso. It takes away distance and leads to mat returns, throws and takedowns.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

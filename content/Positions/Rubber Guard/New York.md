@@ -4,7 +4,7 @@
 
 ---
 title: "New York | BJJ Position Guide | BJJ Graph"
-description: "Master New York position control in 10th Planet's Rubber Guard system. Complete guide covering rubber guard fundamentals, flexible control mechanics, and offensive attacks."
+description: "New York is a Rubber Guard step past Mission Control, pairing an overhook with a shin across the back. It leads on to Invisible Collar and Zombie."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master New York position control in 10th Planet's Rubber Guard sys
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York",
-  "description": "Master New York position control in 10th Planet\u0027s Rubber Guard system. Complete guide covering rubber guard fundamentals, flexible control mechanics, and offensive attacks.",
+  "description": "New York is a Rubber Guard step past Mission Control, pairing an overhook with a shin across the back. It leads on to Invisible Collar and Zombie.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

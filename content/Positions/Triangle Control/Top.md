@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master Triangle Control defense from top in BJJ. Learn escape techniques, posture recovery, and submission defense when caught in opponent's triangle choke."
+description: "Triangle Control Top means you are caught. Keep calm, tuck your chin, hold the trapped elbow tight, work your posture upright and steer their hips."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Master Triangle Control defense from top in BJJ. Learn escape tech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Control Top",
-  "description": "Master Triangle Control defense from top in BJJ. Learn escape techniques, posture recovery, and submission defense when caught in opponent's triangle choke.",
+  "description": "Triangle Control Top means you are caught. Keep calm, tuck your chin, hold the trapped elbow tight, work your posture upright and steer their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

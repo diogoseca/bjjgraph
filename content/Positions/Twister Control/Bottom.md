@@ -4,7 +4,7 @@
 
 ---
 title: "Twister Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies from Twister Control Bottom. Learn escape sequences, rotation reduction, and critical safety protocols for this dangerous position."
+description: "Twister Control Bottom leaves one leg trapped and your spine twisted. Guard your neck first, free that leg so you can straighten out, and tap when you must."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive strategies from Twister Control Bottom. Learn esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister Control Bottom",
-  "description": "Master defensive strategies from Twister Control Bottom. Learn escape sequences, rotation reduction, and critical safety protocols for this dangerous position.",
+  "description": "Twister Control Bottom leaves one leg trapped and your spine twisted. Guard your neck first, free that leg so you can straighten out, and tap when you must.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Half Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Reverse Half Guard in BJJ. Strategic guide covering inverted half guard control, sweeps, back takes, and passing strategies with complete perspective analysis."
+description: "Reverse Half Guard is an inverted half guard: one player faces away while a leg stays trapped, which opens odd sweep angles and rolling back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse Half Guard in BJJ. Strategic guide covering inverte
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Half Guard",
-  "description": "Master Reverse Half Guard in BJJ. Strategic guide covering inverted half guard control, sweeps, back takes, and passing strategies with complete perspective analysis.",
+  "description": "Reverse Half Guard is an inverted half guard: one player faces away while a leg stays trapped, which opens odd sweep angles and rolling back takes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

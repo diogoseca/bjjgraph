@@ -4,7 +4,7 @@
 
 ---
 title: "Mount Top | BJJ Position Guide | BJJ Graph"
-description: "Master offensive strategies from top Mount in BJJ. Learn control mechanics, submission chains, and systematic positional progression to finish from mount."
+description: "Mount Top puts your knees on either side of their torso. Stay mobile above the hips, keep pressure forward and climb in steps toward Technical Mount."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master offensive strategies from top Mount in BJJ. Learn control m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount Top",
-  "description": "Master offensive strategies from top Mount in BJJ. Learn control mechanics, submission chains, and systematic positional progression to finish from mount.",
+  "description": "Mount Top puts your knees on either side of their torso. Stay mobile above the hips, keep pressure forward and climb in steps toward Technical Mount.",
   "alternateName": ["Full Mount", "Tate Shiho Gatame"],
   "disambiguatingDescription": "Often confused with Reverse Mount \u2014 Reverse Mount faces away from your opponent, not toward them.",
   "isPartOf": {

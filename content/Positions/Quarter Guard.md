@@ -4,7 +4,7 @@
 
 ---
 title: "Quarter Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Quarter Guard in BJJ. Strategic guide covering bottom defense, sweeps, back takes, top passing pressure, and control transitions with complete perspective analysis."
+description: "Quarter Guard is what remains of half guard when only a little leg control is left. The top player is close to passing, and the bottom player must act now."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Quarter Guard in BJJ. Strategic guide covering bottom defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Quarter Guard",
-  "description": "Master Quarter Guard in BJJ. Strategic guide covering bottom defense, sweeps, back takes, top passing pressure, and control transitions with complete perspective analysis.",
+  "description": "Quarter Guard is what remains of half guard when only a little leg control is left. The top player is close to passing, and the bottom player must act now.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

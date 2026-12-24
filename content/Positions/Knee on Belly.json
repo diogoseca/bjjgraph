@@ -1,7 +1,7 @@
 {
   "name": "Knee on Belly",
   "slug": "knee-on-belly",
-  "description": "Master Knee on Belly in BJJ. Strategic control position balancing mobility with pressure. Complete guide covering both top control and bottom escapes.",
+  "description": "Knee on Belly is a top control with one knee across the torso and the other leg posted wide. It trades stability for quick transitions and heavy pressure.",
   "aliases": [
     "Knee Mount",
     "Knee on Stomach",
@@ -57,7 +57,7 @@
   ],
   "top": {
     "name": "Knee on Belly Top",
-    "description": "Master Knee on Belly Top control in BJJ. Dynamic offensive position balancing mobility with pressure. Complete guide covering setup, transitions, and submission attacks.",
+    "description": "Knee on Belly Top drives the knee into the ribs or solar plexus. Grip the near collar and far pants so they cannot turn, and stay ready to move.",
     "tags": [
       "bjj",
       "position",
@@ -457,7 +457,7 @@
   },
   "bottom": {
     "name": "Knee on Belly Bottom",
-    "description": "Master escaping Knee on Belly Bottom in BJJ. Defensive position requiring immediate frame creation and hip escape mechanics. Complete guide covering pressure management and re-guard strategies.",
+    "description": "Knee on Belly Bottom has you flat on your back under their knee. Frame with forearms and elbows, turn to your side, tuck your chin and hip away to re-guard.",
     "tags": [
       "bjj",
       "position",

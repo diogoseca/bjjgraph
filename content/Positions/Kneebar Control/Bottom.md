@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master bottom kneebar control in BJJ. Complete technical guide covering ashi garami entries, leg isolation mechanics, finishing sequences, and transitional options with expert analysis."
+description: "Kneebar Control Bottom attacks from your back, with the leg caught in an ashi garami. Pull their knee into your hips and tighten your arms as you commit."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master bottom kneebar control in BJJ. Complete technical guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Control Bottom",
-  "description": "Master bottom kneebar control in BJJ. Complete technical guide covering ashi garami entries, leg isolation mechanics, finishing sequences, and transitional options with expert analysis.",
+  "description": "Kneebar Control Bottom attacks from your back, with the leg caught in an ashi garami. Pull their knee into your hips and tighten your arms as you commit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

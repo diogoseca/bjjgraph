@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Top | BJJ Position Guide | BJJ Graph"
-description: "Master Gift Wrap control from top in BJJ. Complete guide covering arm trapping mechanics, submission chains, and positional advancement strategies."
+description: "Gift Wrap Top adds an arm trap to back control. Keep hooks and chest contact, hold the trapped arm high on the chest, then choose a choke or an armbar."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Gift Wrap control from top in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Top",
-  "description": "Master Gift Wrap control from top in BJJ. Complete guide covering arm trapping mechanics, submission chains, and positional advancement strategies.",
+  "description": "Gift Wrap Top adds an arm trap to back control. Keep hooks and chest contact, hold the trapped arm high on the chest, then choose a choke or an armbar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

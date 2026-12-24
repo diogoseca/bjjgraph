@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata Control | BJJ Position Guide | BJJ Graph"
-description: "Master Omoplata Control in BJJ. Strategic guide covering shoulder lock mechanics, sweep chains, and back take transitions with complete perspective analysis."
+description: "Omoplata Control threads one leg over a trapped shoulder and across the back. It isolates the arm for the omoplata and opens sweeps and routes to the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Omoplata Control in BJJ. Strategic guide covering shoulder 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata Control",
-  "description": "Master Omoplata Control in BJJ. Strategic guide covering shoulder lock mechanics, sweep chains, and back take transitions with complete perspective analysis.",
+  "description": "Omoplata Control threads one leg over a trapped shoulder and across the back. It isolates the arm for the omoplata and opens sweeps and routes to the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

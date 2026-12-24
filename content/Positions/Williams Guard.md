@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Williams Guard in BJJ. Innovative shoulder lock guard with unique control mechanics creating powerful sweeps, submissions, and transitions from both bottom and top perspectives."
+description: "Williams Guard holds one arm in a shoulder lock from an open bottom guard. The threat breaks posture and denies posts, setting up sweeps and omoplatas."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Williams Guard in BJJ. Innovative shoulder lock guard with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Williams Guard",
-  "description": "Master Williams Guard in BJJ. Innovative shoulder lock guard with unique control mechanics creating powerful sweeps, submissions, and transitions from both bottom and top perspectives.",
+  "description": "Williams Guard holds one arm in a shoulder lock from an open bottom guard. The threat breaks posture and denies posts, setting up sweeps and omoplatas.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control | BJJ Position Guide | BJJ Graph"
-description: "Master New York Control in BJJ. Strategic rubber guard position combining high guard retention with omoplata, triangle, and gogoplata attacks. Complete analysis of bottom/top perspectives."
+description: "New York Control wraps a leg over the opponent's shoulder and locks a deep overhook. Passing stalls while the triangle and the omoplata stay in play."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master New York Control in BJJ. Strategic rubber guard position co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control",
-  "description": "Master New York Control in BJJ. Strategic rubber guard position combining high guard retention with omoplata, triangle, and gogoplata attacks. Complete analysis of bottom/top perspectives.",
+  "description": "New York Control wraps a leg over the opponent\u0027s shoulder and locks a deep overhook. Passing stalls while the triangle and the omoplata stay in play.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

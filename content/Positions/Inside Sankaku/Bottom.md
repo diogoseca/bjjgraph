@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Inside Sankaku bottom perspective. Defensive strategies, escape mechanics, and counter-attack options from the defending position."
+description: "Inside Sankaku Bottom is a danger spot with your leg caught. Hide your heel against your own hip, make space before pulling out and never turn toward them."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Inside Sankaku bottom perspective. Defensive strategies, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku Bottom",
-  "description": "Master Inside Sankaku bottom perspective. Defensive strategies, escape mechanics, and counter-attack options from the defending position.",
+  "description": "Inside Sankaku Bottom is a danger spot with your leg caught. Hide your heel against your own hip, make space before pulling out and never turn toward them.",
   "alternateName": ["411", "Inside Senkaku"],
   "isPartOf": {
     "@type": "WebSite",

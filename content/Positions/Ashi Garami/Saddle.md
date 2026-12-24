@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle | BJJ Position Guide | BJJ Graph"
-description: "Master saddle position mechanics with systematic entries, control optimization, and finishing sequences for heel hooks and leg attacks in modern BJJ."
+description: "The Saddle, also called Honey Hole, has you sit at a right angle to the opponent with their leg in a figure-four. Hip, knee and ankle are held for heel hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master saddle position mechanics with systematic entries, control 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle",
-  "description": "Master saddle position mechanics with systematic entries, control optimization, and finishing sequences for heel hooks and leg attacks in modern BJJ.",
+  "description": "The Saddle, also called Honey Hole, has you sit at a right angle to the opponent with their leg in a figure-four. Hip, knee and ankle are held for heel hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips Guard | BJJ Position Guide | BJJ Graph"
-description: "Master feet on hips guard in BJJ. Strategic guide covering distance management, sweep mechanics, and guard retention with complete bottom and top perspective analysis."
+description: "Feet on Hips Guard is an open guard with both feet planted on the hip bones. The extended legs set the distance, stop the pass and load sweeps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master feet on hips guard in BJJ. Strategic guide covering distanc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips Guard",
-  "description": "Master feet on hips guard in BJJ. Strategic guide covering distance management, sweep mechanics, and guard retention with complete bottom and top perspective analysis.",
+  "description": "Feet on Hips Guard is an open guard with both feet planted on the hip bones. The extended legs set the distance, stop the pass and load sweeps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Control | BJJ Position Guide | BJJ Graph"
-description: "Master overhook control (whizzer) in BJJ. Complete guide covering offensive attacks, defensive applications, and submission chains from this versatile wrestling control position."
+description: "Overhook Control wraps your arm over the opponent's reaching arm and seals your armpit over the shoulder. Drive that arm up and back to break its strength."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master overhook control (whizzer) in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Control",
-  "description": "Master overhook control (whizzer) in BJJ. Complete guide covering offensive attacks, defensive applications, and submission chains from this versatile wrestling control position.",
+  "description": "Overhook Control wraps your arm over the opponent\u0027s reaching arm and seals your armpit over the shoulder. Drive that arm up and back to break its strength.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

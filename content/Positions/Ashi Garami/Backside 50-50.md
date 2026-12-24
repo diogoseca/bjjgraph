@@ -4,7 +4,7 @@
 
 ---
 title: "Backside 50-50 | BJJ Position Guide | BJJ Graph"
-description: "Master Backside 50-50 in BJJ. Strategic guide covering leg entanglement mechanics, dual-perspective control, and transitions to dominance with complete analysis."
+description: "Backside 50-50 is a turned-away leg entanglement. The attacker lies on a hip behind the trapped leg with an inside foot across the stomach, exposing the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Backside 50-50 in BJJ. Strategic guide covering leg entangl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backside 50-50",
-  "description": "Master Backside 50-50 in BJJ. Strategic guide covering leg entanglement mechanics, dual-perspective control, and transitions to dominance with complete analysis.",
+  "description": "Backside 50-50 is a turned-away leg entanglement. The attacker lies on a hip behind the trapped leg with an inside foot across the stomach, exposing the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock | BJJ Position Guide | BJJ Graph"
-description: "Master front headlock position in BJJ. Strategic control position for setting up guillotines, anacondas, darces, and back takes with complete offensive analysis."
+description: "The Front Headlock holds a bent opponent's head and neck against your chest. It threatens guillotine, anaconda and darce chokes, and taking the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master front headlock position in BJJ. Strategic control position 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock",
-  "description": "Master front headlock position in BJJ. Strategic control position for setting up guillotines, anacondas, darces, and back takes with complete offensive analysis.",
+  "description": "The Front Headlock holds a bent opponent\u0027s head and neck against your chest. It threatens guillotine, anaconda and darce chokes, and taking the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

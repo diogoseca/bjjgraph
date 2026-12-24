@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount Top | BJJ Position Guide | BJJ Graph"
-description: "Master Technical Mount Top in BJJ. Complete offensive guide covering armbar setups, submission chains, and back takes from this asymmetric mount variation with stepped leg positioning."
+description: "Technical Mount Top posts one leg out, shin square to their body, and hooks the other underneath them. Keep your hips raised and pick your finish on entry."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Technical Mount Top in BJJ. Complete offensive guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount Top",
-  "description": "Master Technical Mount Top in BJJ. Complete offensive guide covering armbar setups, submission chains, and back takes from this asymmetric mount variation with stepped leg positioning.",
+  "description": "Technical Mount Top posts one leg out, shin square to their body, and hooks the other underneath them. Keep your hips raised and pick your finish on entry.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

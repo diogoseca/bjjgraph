@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control | BJJ Position Guide | BJJ Graph"
-description: "Master Side Control in BJJ with complete guides for top pressure, submissions, escapes, and transitions. Techniques for dominant control and defensive recovery."
+description: "Side Control has you lying chest to chest across a grounded opponent, past their legs. Crossface them, keep your hips low and look for Mount or a submission."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Side Control in BJJ with complete guides for top pressure, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control",
-  "description": "Master Side Control in BJJ with complete guides for top pressure, submissions, escapes, and transitions. Techniques for dominant control and defensive recovery.",
+  "description": "Side Control has you lying chest to chest across a grounded opponent, past their legs. Crossface them, keep your hips low and look for Mount or a submission.",
   "alternateName": ["Side Mount", "Yoko Shiho Gatame", "100 Kilos", "Cem Quilos"],
   "disambiguatingDescription": "Often confused with Shoulder of Justice \u2014 Shoulder of Justice is a high-pressure cross-face/jaw variant, not the general side-control position.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }

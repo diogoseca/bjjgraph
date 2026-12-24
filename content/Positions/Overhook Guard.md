@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Overhook Guard in BJJ. Strategic guide covering control mechanics, sweeps, and back takes with complete bottom/top perspective analysis."
+description: "Overhook Guard is a guard built around one deep overhook. Holding a single arm this way breaks posture and leads to sweeps, the back and submissions."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Overhook Guard in BJJ. Strategic guide covering control mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Guard",
-  "description": "Master Overhook Guard in BJJ. Strategic guide covering control mechanics, sweeps, and back takes with complete bottom/top perspective analysis.",
+  "description": "Overhook Guard is a guard built around one deep overhook. Holding a single arm this way breaks posture and leads to sweeps, the back and submissions.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Toe Hold Control Bottom defense in BJJ. Systematic guide covering grip breaking, ankle protection, escape mechanics, and safe recovery protocols."
+description: "Toe Hold Control Bottom puts the ankle first: control their wrists, point the knee of the caught leg toward them and use your free leg to make room."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Toe Hold Control Bottom defense in BJJ. Systematic guide co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold Control Bottom",
-  "description": "Master Toe Hold Control Bottom defense in BJJ. Systematic guide covering grip breaking, ankle protection, escape mechanics, and safe recovery protocols.",
+  "description": "Toe Hold Control Bottom puts the ankle first: control their wrists, point the knee of the caught leg toward them and use your free leg to make room.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Open Guard in BJJ. Strategic guide covering distance management, sweep systems, and submission attacks from both bottom and top perspectives."
+description: "Open Guard is a bottom guard with the legs unlocked. Feet, shins and knees act as frames to manage distance, stop the pass and set up sweeps or submissions."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Open Guard in BJJ. Strategic guide covering distance manage
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard",
-  "description": "Master Open Guard in BJJ. Strategic guide covering distance management, sweep systems, and submission attacks from both bottom and top perspectives.",
+  "description": "Open Guard is a bottom guard with the legs unlocked. Feet, shins and knees act as frames to manage distance, stop the pass and set up sweeps or submissions.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

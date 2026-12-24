@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount Top | BJJ Position Guide | BJJ Graph"
-description: "Master Reverse Mount position in BJJ. Learn transitional control mechanics, conversions to mount and back control with strategic positioning."
+description: "Reverse Mount Top asks you to balance through your core while facing away from their head. Sit your weight on the chest to stop the bridge, then move on."
 ---
 
 
@@ -97,7 +97,7 @@ description: "Master Reverse Mount position in BJJ. Learn transitional control m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount Top",
-  "description": "Master Reverse Mount position in BJJ. Learn transitional control mechanics, conversions to mount and back control with strategic positioning.",
+  "description": "Reverse Mount Top asks you to balance through your core while facing away from their head. Sit your weight on the chest to stop the bridge, then move on.",
   "disambiguatingDescription": "Often confused with Mount \u2014 Mount faces toward your opponent, not away.",
   "isPartOf": {
     "@type": "WebSite",

@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount | BJJ Position Guide | BJJ Graph"
-description: "Master S Mount in BJJ - the ultimate armbar setup position. Complete technical guide covering control mechanics, submission chains, and transition strategies from both perspectives."
+description: "S Mount sits you sideways across a flattened opponent, one leg over the head and one across the torso. The near arm is isolated for an immediate armbar."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master S Mount in BJJ - the ultimate armbar setup position. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount",
-  "description": "Master S Mount in BJJ - the ultimate armbar setup position. Complete technical guide covering control mechanics, submission chains, and transition strategies from both perspectives.",
+  "description": "S Mount sits you sideways across a flattened opponent, one leg over the head and one across the torso. The near arm is isolated for an immediate armbar.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

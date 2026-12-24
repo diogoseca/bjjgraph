@@ -4,7 +4,7 @@
 
 ---
 title: "Crab Ride | BJJ Position Guide | BJJ Graph"
-description: "Master Crab Ride position in BJJ. Strategic guide covering turtle attack entries, back control pathways, and submission setups with complete perspective analysis."
+description: "Crab Ride is a way to attack a turtle: the top player rides across the spine with one hook under the near hip and uses it as a gateway to the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Crab Ride position in BJJ. Strategic guide covering turtle 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crab Ride",
-  "description": "Master Crab Ride position in BJJ. Strategic guide covering turtle attack entries, back control pathways, and submission setups with complete perspective analysis.",
+  "description": "Crab Ride is a way to attack a turtle: the top player rides across the spine with one hook under the near hip and uses it as a gateway to the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

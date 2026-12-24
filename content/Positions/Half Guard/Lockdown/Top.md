@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Top | BJJ Position Guide | BJJ Graph"
-description: "Master Lockdown Top defense in BJJ. Strategic guide to countering 10th Planet's lockdown system. Learn leg extraction, posture maintenance, and passing strategies against lockdown."
+description: "Lockdown Top is the job of pulling your leg out of a figure-four lock. Spread your free leg wide, flatten them with a crossface and deny the underhook."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Lockdown Top defense in BJJ. Strategic guide to countering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Top",
-  "description": "Master Lockdown Top defense in BJJ. Strategic guide to countering 10th Planet's lockdown system. Learn leg extraction, posture maintenance, and passing strategies against lockdown.",
+  "description": "Lockdown Top is the job of pulling your leg out of a figure-four lock. Spread your free leg wide, flatten them with a crossface and deny the underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

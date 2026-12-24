@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Lasso Guard | BJJ Position Guide | BJJ Graph"
-description: "Master inverted lasso guard in BJJ. Strategic guide covering setup mechanics, sweeping systems, submission entries, and defensive counters with expert analysis."
+description: "Inverted Lasso Guard keeps one leg laced through the opponent's arm as the guard player rolls back onto their shoulders, opening berimbolo back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master inverted lasso guard in BJJ. Strategic guide covering setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Lasso Guard",
-  "description": "Master inverted lasso guard in BJJ. Strategic guide covering setup mechanics, sweeping systems, submission entries, and defensive counters with expert analysis.",
+  "description": "Inverted Lasso Guard keeps one leg laced through the opponent\u0027s arm as the guard player rolls back onto their shoulders, opening berimbolo back takes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

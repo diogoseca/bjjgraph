@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami | BJJ Position Guide | BJJ Graph"
-description: "Master Inside Ashi-Garami in BJJ. Foundational leg entanglement for ankle locks and heel hooks with comprehensive control mechanics and submission pathways."
+description: "Inside Ashi-Garami is a basic leg entanglement: one leg held between yours, your inside leg across the near hip. It opens ankle locks, kneebars and heel hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inside Ashi-Garami in BJJ. Foundational leg entanglement fo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami",
-  "description": "Master Inside Ashi-Garami in BJJ. Foundational leg entanglement for ankle locks and heel hooks with comprehensive control mechanics and submission pathways.",
+  "description": "Inside Ashi-Garami is a basic leg entanglement: one leg held between yours, your inside leg across the near hip. It opens ankle locks, kneebars and heel hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

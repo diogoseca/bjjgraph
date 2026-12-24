@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield Half Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Knee Shield Half Guard in BJJ. Strategic guide covering setup, defensive retention, passing strategies, and transitions with complete bottom and top perspective analysis."
+description: "Knee Shield Half Guard wedges the top shin of the bottom player across the torso. That gap blocks pressure passing and leaves room for sweeps and back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Knee Shield Half Guard in BJJ. Strategic guide covering set
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield Half Guard",
-  "description": "Master Knee Shield Half Guard in BJJ. Strategic guide covering setup, defensive retention, passing strategies, and transitions with complete bottom and top perspective analysis.",
+  "description": "Knee Shield Half Guard wedges the top shin of the bottom player across the torso. That gap blocks pressure passing and leaves room for sweeps and back takes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

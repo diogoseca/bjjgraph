@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Position Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master standing position in BJJ. Complete guide covering grips, takedowns, guard pulls, and maintaining balance with offensive and defensive strategies."
+description: "In Standing Position Bottom, deny their grips while you take yours. Watch for common takedowns, and choose a guard pull or your own entry to the ground."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master standing position in BJJ. Complete guide covering grips, ta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Position Bottom",
-  "description": "Master standing position in BJJ. Complete guide covering grips, takedowns, guard pulls, and maintaining balance with offensive and defensive strategies.",
+  "description": "In Standing Position Bottom, deny their grips while you take yours. Watch for common takedowns, and choose a guard pull or your own entry to the ground.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

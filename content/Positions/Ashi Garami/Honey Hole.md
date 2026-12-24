@@ -4,7 +4,7 @@
 
 ---
 title: "Honey Hole | BJJ Position Guide | BJJ Graph"
-description: "Master Honey Hole position in BJJ. Advanced leg entanglement with inside control, heel hook access, and systematic defense protocols. Complete perspective analysis."
+description: "Honey Hole, also called Inside Sankaku or the Saddle, traps a leg in an inside triangle. The hip is pinned, which opens heel hooks, kneebars and toe holds."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Honey Hole position in BJJ. Advanced leg entanglement with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Honey Hole",
-  "description": "Master Honey Hole position in BJJ. Advanced leg entanglement with inside control, heel hook access, and systematic defense protocols. Complete perspective analysis.",
+  "description": "Honey Hole, also called Inside Sankaku or the Saddle, traps a leg in an inside triangle. The hip is pinned, which opens heel hooks, kneebars and toe holds.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock Control | BJJ Position Guide | BJJ Graph"
-description: "Master straight ankle lock control in BJJ. Complete strategic guide covering control mechanics, finishing details, defensive counters, and path to submission with expert analysis."
+description: "Straight ankle lock control traps an opponent's ankle across your hip. It threatens the Achilles tendon and serves as a hub for stronger leg entanglements."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master straight ankle lock control in BJJ. Complete strategic guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock Control",
-  "description": "Master straight ankle lock control in BJJ. Complete strategic guide covering control mechanics, finishing details, defensive counters, and path to submission with expert analysis.",
+  "description": "Straight ankle lock control traps an opponent\u0027s ankle across your hip. It threatens the Achilles tendon and serves as a hub for stronger leg entanglements.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

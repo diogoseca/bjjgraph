@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master escaping Side Control Bottom in BJJ. Systematic defensive frameworks covering frames, guard recovery, and escape techniques for all skill levels."
+description: "Under Side Control you are on your back with their chest across you. Make frames before their weight settles, shrimp for space and work back to your guard."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master escaping Side Control Bottom in BJJ. Systematic defensive f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control Bottom",
-  "description": "Master escaping Side Control Bottom in BJJ. Systematic defensive frameworks covering frames, guard recovery, and escape techniques for all skill levels.",
+  "description": "Under Side Control you are on your back with their chest across you. Make frames before their weight settles, shrimp for space and work back to your guard.",
   "alternateName": ["Side Mount", "Yoko Shiho Gatame", "100 Kilos", "Cem Quilos"],
   "disambiguatingDescription": "Often confused with Shoulder of Justice \u2014 Shoulder of Justice is a high-pressure cross-face/jaw variant, not the general side-control position.",
   "isPartOf": {

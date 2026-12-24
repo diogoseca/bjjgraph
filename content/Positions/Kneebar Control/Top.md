@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master top kneebar control in BJJ. Complete technical guide covering top position entries, pressure mechanics, finishing sequences, and defensive safety with systematic analysis."
+description: "Kneebar Control Top is a leg attack from above. Isolate the leg first, keep your weight down so they cannot recover guard, then finish with your hips."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master top kneebar control in BJJ. Complete technical guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Control Top",
-  "description": "Master top kneebar control in BJJ. Complete technical guide covering top position entries, pressure mechanics, finishing sequences, and defensive safety with systematic analysis.",
+  "description": "Kneebar Control Top is a leg attack from above. Isolate the leg first, keep your weight down so they cannot recover guard, then finish with your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

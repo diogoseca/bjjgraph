@@ -4,7 +4,7 @@
 
 ---
 title: "Mount | BJJ Position Guide | BJJ Graph"
-description: "Master the Mount position in BJJ. Complete guide to control, submission chains, escape systems, and mount variations for top and bottom practitioners."
+description: "Mount means sitting astride an opponent who lies on their back. Keep the hips heavy and hands light, settle control first, then give each defense a new attack."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mount position in BJJ. Complete guide to control, submi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount",
-  "description": "Master the Mount position in BJJ. Complete guide to control, submission chains, escape systems, and mount variations for top and bottom practitioners.",
+  "description": "Mount means sitting astride an opponent who lies on their back. Keep the hips heavy and hands light, settle control first, then give each defense a new attack.",
   "alternateName": ["Full Mount", "Tate Shiho Gatame"],
   "disambiguatingDescription": "Often confused with Reverse Mount \u2014 Reverse Mount faces away from your opponent, not toward them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }

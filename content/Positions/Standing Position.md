@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Position | BJJ Position Guide | BJJ Graph"
-description: "Master standing position in BJJ. Complete guide covering grips, takedowns, guard pulls, and maintaining balance with offensive and defensive strategies."
+description: "The Standing Position is the neutral start of a match, both players on their feet. Grips and balance decide how the fight gets to the ground."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master standing position in BJJ. Complete guide covering grips, ta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Position",
-  "description": "Master standing position in BJJ. Complete guide covering grips, takedowns, guard pulls, and maintaining balance with offensive and defensive strategies.",
+  "description": "The Standing Position is the neutral start of a match, both players on their feet. Grips and balance decide how the fight gets to the ground.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

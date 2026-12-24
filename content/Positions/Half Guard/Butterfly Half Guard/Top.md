@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Half Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master top butterfly half guard defense and passing. Learn to counter butterfly hooks, prevent sweeps, and advance position with technical precision and strategic pressure."
+description: "Butterfly Half Guard Top fights two threats: a trapped leg and a hook under the other. Win the crossface, keep hips low and post a hand as you free the leg."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master top butterfly half guard defense and passing. Learn to coun
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Half Guard Top",
-  "description": "Master top butterfly half guard defense and passing. Learn to counter butterfly hooks, prevent sweeps, and advance position with technical precision and strategic pressure.",
+  "description": "Butterfly Half Guard Top fights two threats: a trapped leg and a hook under the other. Win the crossface, keep hips low and post a hand as you free the leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

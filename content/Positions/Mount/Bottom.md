@@ -4,7 +4,7 @@
 
 ---
 title: "Mount Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies from bottom Mount in BJJ. Learn systematic escape sequences, frame creation, and guard recovery techniques from this position."
+description: "Under Mount, guard your neck first, then link elbows to knees as frames. Small hip escapes add up, and the hips need to move before the shoulders can."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive strategies from bottom Mount in BJJ. Learn system
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount Bottom",
-  "description": "Master defensive strategies from bottom Mount in BJJ. Learn systematic escape sequences, frame creation, and guard recovery techniques from this position.",
+  "description": "Under Mount, guard your neck first, then link elbows to knees as frames. Small hip escapes add up, and the hips need to move before the shoulders can.",
   "alternateName": ["Full Mount", "Tate Shiho Gatame"],
   "disambiguatingDescription": "Often confused with Reverse Mount \u2014 Reverse Mount faces away from your opponent, not toward them.",
   "isPartOf": {

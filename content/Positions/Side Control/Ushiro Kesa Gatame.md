@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame | BJJ Position Guide | BJJ Graph"
-description: "Master Ushiro Kesa Gatame in BJJ. Strategic guide covering pin mechanics, escape techniques, and submission attacks from both bottom and top perspectives."
+description: "Ushiro Kesa Gatame turns the scarf hold around: you face the opponent's legs. Their frames cannot reach your face or neck, and the far arm is isolated."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ushiro Kesa Gatame in BJJ. Strategic guide covering pin mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame",
-  "description": "Master Ushiro Kesa Gatame in BJJ. Strategic guide covering pin mechanics, escape techniques, and submission attacks from both bottom and top perspectives.",
+  "description": "Ushiro Kesa Gatame turns the scarf hold around: you face the opponent\u0027s legs. Their frames cannot reach your face or neck, and the far arm is isolated.",
   "alternateName": ["Reverse Scarf Hold", "Reverse Kesa Gatame"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

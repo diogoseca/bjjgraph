@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi-Garami | BJJ Position Guide | BJJ Graph"
-description: "Master Outside Ashi-Garami position in BJJ. Strategic guide covering leg entanglement control, heel hooks, transitions, and systematic escapes with complete perspective analysis."
+description: "Outside Ashi-Garami traps a leg in a figure-four from the outside angle. It isolates the limb for heel hooks and ankle locks, or a move to deeper control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Outside Ashi-Garami position in BJJ. Strategic guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi-Garami",
-  "description": "Master Outside Ashi-Garami position in BJJ. Strategic guide covering leg entanglement control, heel hooks, transitions, and systematic escapes with complete perspective analysis.",
+  "description": "Outside Ashi-Garami traps a leg in a figure-four from the outside angle. It isolates the limb for heel hooks and ankle locks, or a move to deeper control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

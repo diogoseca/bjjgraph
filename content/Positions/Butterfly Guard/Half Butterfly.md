@@ -4,7 +4,7 @@
 
 ---
 title: "Half Butterfly | BJJ Position Guide | BJJ Graph"
-description: "Master Half Butterfly guard in BJJ. Hybrid position combining butterfly hooks with half guard control. Learn sweeps, transitions, and retention strategies with expert analysis."
+description: "Half Butterfly mixes two guards: one hook lifts the free thigh of the top player while your other leg holds the trapped leg. Sweeps start from that lift."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Half Butterfly guard in BJJ. Hybrid position combining butt
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Butterfly",
-  "description": "Master Half Butterfly guard in BJJ. Hybrid position combining butterfly hooks with half guard control. Learn sweeps, transitions, and retention strategies with expert analysis.",
+  "description": "Half Butterfly mixes two guards: one hook lifts the free thigh of the top player while your other leg holds the trapped leg. Sweeps start from that lift.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

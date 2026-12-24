@@ -1,7 +1,7 @@
 {
   "name": "Inside Sankaku",
   "slug": "inside-sankaku",
-  "description": "Master Inside Sankaku (Honey Hole) in BJJ. Complete guide covering setup, control mechanics, escapes, and finishing sequences with systematic breakdown.",
+  "description": "Inside Sankaku traps the opponent's leg in a figure-four between your legs. It controls their hip and knee line and exposes the heel for an inside heel hook.",
   "aliases": [
     "411",
     "Inside Senkaku"
@@ -54,7 +54,7 @@
   ],
   "top": {
     "name": "Inside Sankaku Top",
-    "description": "Master Inside Sankaku top perspective. Complete control mechanics, submission paths, and systematic breakdown of defensive barriers.",
+    "description": "Inside Sankaku Top holds their leg in your figure-four with the hips close. Control the knee line so they cannot rotate, and angle the heel for the hook.",
     "tags": [
       "bjj",
       "position",
@@ -592,7 +592,7 @@
   },
   "bottom": {
     "name": "Inside Sankaku Bottom",
-    "description": "Master Inside Sankaku bottom perspective. Defensive strategies, escape mechanics, and counter-attack options from the defending position.",
+    "description": "Inside Sankaku Bottom is a danger spot with your leg caught. Hide your heel against your own hip, make space before pulling out and never turn toward them.",
     "tags": [
       "bjj",
       "position",

@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle | BJJ Position Guide | BJJ Graph"
-description: "Master turtle position in BJJ. Strategic guide covering defensive escapes, guard recovery, and back defense with complete bottom and top perspective analysis."
+description: "The turtle is a kneeling shape on hands and knees with a rounded back. One player guards against submissions and seeks guard; the other hunts the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master turtle position in BJJ. Strategic guide covering defensive 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle",
-  "description": "Master turtle position in BJJ. Strategic guide covering defensive escapes, guard recovery, and back defense with complete bottom and top perspective analysis.",
+  "description": "The turtle is a kneeling shape on hands and knees with a rounded back. One player guards against submissions and seeks guard; the other hunts the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

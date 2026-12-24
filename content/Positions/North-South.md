@@ -4,7 +4,7 @@
 
 ---
 title: "North-South | BJJ Position Guide | BJJ Graph"
-description: "Master North-South position in BJJ. Complete guide covering top control dominance, bottom escape strategies, submission attacks, and positional transitions with expert analysis."
+description: "North-South lays your chest over the opponent's head and upper chest, bodies pointing opposite ways. The weight goes on chest and shoulders, not the hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master North-South position in BJJ. Complete guide covering top co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South",
-  "description": "Master North-South position in BJJ. Complete guide covering top control dominance, bottom escape strategies, submission attacks, and positional transitions with expert analysis.",
+  "description": "North-South lays your chest over the opponent\u0027s head and upper chest, bodies pointing opposite ways. The weight goes on chest and shoulders, not the hips.",
   "alternateName": ["Kami Shiho Gatame", "North South Position", "69 Position"],
   "disambiguatingDescription": "Often confused with North-South Choke \u2014 the North-South Choke is a submission finished from this position, not the position itself.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }

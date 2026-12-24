@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Entanglement Top | BJJ Position Guide | BJJ Graph"
-description: "Master Leg Entanglement positions in BJJ. Complete guide to ashi garami variants, saddle, 50-50, control mechanics, and systematic leg lock attacks with expert progressions."
+description: "Leg Entanglement Top keeps your hips close to the foot, ankle or knee you attack. Hold that leg tight and control the free leg so they cannot turn in."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Leg Entanglement positions in BJJ. Complete guide to ashi g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Entanglement Top",
-  "description": "Master Leg Entanglement positions in BJJ. Complete guide to ashi garami variants, saddle, 50-50, control mechanics, and systematic leg lock attacks with expert progressions.",
+  "description": "Leg Entanglement Top keeps your hips close to the foot, ankle or knee you attack. Hold that leg tight and control the free leg so they cannot turn in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

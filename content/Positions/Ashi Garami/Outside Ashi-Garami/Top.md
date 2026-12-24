@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi-Garami Top | BJJ Position Guide | BJJ Graph"
-description: "Master Outside Ashi-Garami Top defense in BJJ. Complete guide covering leg extraction, counter leg locks, and escape strategies with systematic defensive frameworks."
+description: "Outside Ashi-Garami Top has one of your legs caught while you stay higher. Hide your heel, keep your knee pointing forward and frame on their hips to get out."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Outside Ashi-Garami Top defense in BJJ. Complete guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi-Garami Top",
-  "description": "Master Outside Ashi-Garami Top defense in BJJ. Complete guide covering leg extraction, counter leg locks, and escape strategies with systematic defensive frameworks.",
+  "description": "Outside Ashi-Garami Top has one of your legs caught while you stay higher. Hide your heel, keep your knee pointing forward and frame on their hips to get out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

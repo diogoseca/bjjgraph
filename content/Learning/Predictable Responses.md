@@ -1,6 +1,6 @@
 ---
 title: "Read the response | BJJ Learning | BJJ Graph"
-description: "Learn to recognize a partner’s actual response to your attack instead of assuming a reflex. Practice clear cues, two useful follow-ups, and a reset when control is lost."
+description: "Predictable Responses is about building follow-ups on what you can see. You practice two likely reactions and the body position that opens each next move."
 tags: ["bjj", "strategy", "reactions", "action-reaction", "setups", "offensive-strategy"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "reactions", "action-reaction", "setups", "offensive-s
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Read the response",
-  "description": "Learn to recognize a partner’s actual response to your attack instead of assuming a reflex. Practice clear cues, two useful follow-ups, and a reset when control is lost.",
+  "description": "Predictable Responses is about building follow-ups on what you can see. You practice two likely reactions and the body position that opens each next move.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Predictable-Responses",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}

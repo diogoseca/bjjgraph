@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Control | BJJ Position Guide | BJJ Graph"
-description: "Master Anaconda Control in BJJ. Complete guide covering offensive control from top, defensive survival from bottom, and transitions with expert analysis from all perspectives."
+description: "Anaconda Control is a front headlock hold: the top player's arms circle the neck and near arm, and the clasped hands tighten the loop for the anaconda choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Anaconda Control in BJJ. Complete guide covering offensive 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Control",
-  "description": "Master Anaconda Control in BJJ. Complete guide covering offensive control from top, defensive survival from bottom, and transitions with expert analysis from all perspectives.",
+  "description": "Anaconda Control is a front headlock hold: the top player\u0027s arms circle the neck and near arm, and the clasped hands tighten the loop for the anaconda choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

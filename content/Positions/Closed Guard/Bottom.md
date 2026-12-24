@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master closed guard bottom with offensive sweeps, submissions, and guard retention. Complete BJJ guide with combination attacks and systematic strategy."
+description: "Closed Guard Bottom lets you attack from underneath. Keep your hips against theirs, pull their posture down, shift to an angle and threaten two things at once."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master closed guard bottom with offensive sweeps, submissions, and
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard Bottom",
-  "description": "Master closed guard bottom with offensive sweeps, submissions, and guard retention. Complete BJJ guide with combination attacks and systematic strategy.",
+  "description": "Closed Guard Bottom lets you attack from underneath. Keep your hips against theirs, pull their posture down, shift to an angle and threaten two things at once.",
   "alternateName": ["Full Guard", "Guarda Fechada"],
   "isPartOf": {
     "@type": "WebSite",

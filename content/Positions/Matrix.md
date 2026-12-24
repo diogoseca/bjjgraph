@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix | BJJ Position Guide | BJJ Graph"
-description: "Master the Matrix back take in BJJ. Complete guide to the dynamic rolling technique for taking the back from turtle or scrambles with expert analysis and drill progressions."
+description: "The Matrix is a rolling back take that goes inverted, under or around a turtled or scrambling opponent. Rotation carries you through to back control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Matrix back take in BJJ. Complete guide to the dynamic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix",
-  "description": "Master the Matrix back take in BJJ. Complete guide to the dynamic rolling technique for taking the back from turtle or scrambles with expert analysis and drill progressions.",
+  "description": "The Matrix is a rolling back take that goes inverted, under or around a turtled or scrambling opponent. Rotation carries you through to back control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

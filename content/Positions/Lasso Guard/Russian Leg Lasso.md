@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Leg Lasso | BJJ Position Guide | BJJ Graph"
-description: "Master Russian Leg Lasso position in BJJ. Strategic guide covering both bottom guard retention and top passing strategies with systematic technical analysis."
+description: "Russian Leg Lasso is a gi guard with a deep lasso behind the opponent's arm, backed by collar and sleeve grips that work together like a pulley for sweeps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Russian Leg Lasso position in BJJ. Strategic guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Leg Lasso",
-  "description": "Master Russian Leg Lasso position in BJJ. Strategic guide covering both bottom guard retention and top passing strategies with systematic technical analysis.",
+  "description": "Russian Leg Lasso is a gi guard with a deep lasso behind the opponent\u0027s arm, backed by collar and sleeve grips that work together like a pulley for sweeps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

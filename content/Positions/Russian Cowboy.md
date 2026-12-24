@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Cowboy | BJJ Position Guide | BJJ Graph"
-description: "Master Russian Cowboy position in BJJ. Complete guide covering back control variations, truck entries, and twister attacks with strategic analysis."
+description: "Russian Cowboy rides the back with one leg hook under the opponent's near leg. It sits between Back Control and the Truck, with the twister in reach."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Russian Cowboy position in BJJ. Complete guide covering bac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Cowboy",
-  "description": "Master Russian Cowboy position in BJJ. Complete guide covering back control variations, truck entries, and twister attacks with strategic analysis.",
+  "description": "Russian Cowboy rides the back with one leg hook under the opponent\u0027s near leg. It sits between Back Control and the Truck, with the twister in reach.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

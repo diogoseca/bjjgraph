@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Old School Bottom position in BJJ half guard. Classic 10th Planet sweep with lockdown control. Secure underhook and head control for powerful sweep to mount or back."
+description: "Old School Bottom pulls their head toward your underhook side while your lockdown stretches the leg. Sweep them as their weight comes forward."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Old School Bottom position in BJJ half guard. Classic 10th 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Bottom",
-  "description": "Master Old School Bottom position in BJJ half guard. Classic 10th Planet sweep with lockdown control. Secure underhook and head control for powerful sweep to mount or back.",
+  "description": "Old School Bottom pulls their head toward your underhook side while your lockdown stretches the leg. Sweep them as their weight comes forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

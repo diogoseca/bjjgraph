@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Rubber Guard in BJJ. Complete guide to 10th Planet system covering Mission Control, New York, Invisible Collar progressions and submission chains."
+description: "Rubber Guard is a system that builds on closed guard. A high leg across the back traps an arm and breaks posture for triangles and gogoplatas."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Rubber Guard in BJJ. Complete guide to 10th Planet system c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard",
-  "description": "Master Rubber Guard in BJJ. Complete guide to 10th Planet system covering Mission Control, New York, Invisible Collar progressions and submission chains.",
+  "description": "Rubber Guard is a system that builds on closed guard. A high leg across the back traps an arm and breaks posture for triangles and gogoplatas.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Lasso Guard in BJJ. Complete guide covering setup mechanics, sweeps, submissions, and transitions. Learn advanced control systems and techniques."
+description: "Lasso Guard is a sleeve-based gi open guard. A shin wraps outside one arm and loads the shoulder, controlling one side for sweeps and submissions."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lasso Guard in BJJ. Complete guide covering setup mechanics
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard",
-  "description": "Master Lasso Guard in BJJ. Complete guide covering setup mechanics, sweeps, submissions, and transitions. Learn advanced control systems and techniques.",
+  "description": "Lasso Guard is a sleeve-based gi open guard. A shin wraps outside one arm and loads the shoulder, controlling one side for sweeps and submissions.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

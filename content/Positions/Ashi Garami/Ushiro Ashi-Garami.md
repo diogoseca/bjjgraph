@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Ashi-Garami | BJJ Position Guide | BJJ Graph"
-description: "Master Ushiro Ashi-Garami (reverse leg entanglement). Complete technical guide covering defensive counters, attack sequences, and transition paths."
+description: "Ushiro Ashi-Garami is a reversed leg entanglement. It appears when an opponent turns upside down to leave ashi-garami, which changes heel hooks and escapes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ushiro Ashi-Garami (reverse leg entanglement). Complete tec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Ashi-Garami",
-  "description": "Master Ushiro Ashi-Garami (reverse leg entanglement). Complete technical guide covering defensive counters, attack sequences, and transition paths.",
+  "description": "Ushiro Ashi-Garami is a reversed leg entanglement. It appears when an opponent turns upside down to leave ashi-garami, which changes heel hooks and escapes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

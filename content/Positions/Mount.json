@@ -1,7 +1,7 @@
 {
   "name": "Mount",
   "slug": "mount",
-  "description": "Master the Mount position in BJJ. Complete guide to control, submission chains, escape systems, and mount variations for top and bottom practitioners.",
+  "description": "Mount means sitting astride an opponent who lies on their back. Keep the hips heavy and hands light, settle control first, then give each defense a new attack.",
   "disambiguations": [
     {
       "name": "Reverse Mount",
@@ -89,7 +89,7 @@
   ],
   "top": {
     "name": "Mount Top",
-    "description": "Master offensive strategies from top Mount in BJJ. Learn control mechanics, submission chains, and systematic positional progression to finish from mount.",
+    "description": "Mount Top puts your knees on either side of their torso. Stay mobile above the hips, keep pressure forward and climb in steps toward Technical Mount.",
     "tags": [
       "mount top control system and weight distribution",
       "submission chains from mount position in BJJ",
@@ -541,7 +541,7 @@
   },
   "bottom": {
     "name": "Mount Bottom",
-    "description": "Master defensive strategies from bottom Mount in BJJ. Learn systematic escape sequences, frame creation, and guard recovery techniques from this position.",
+    "description": "Under Mount, guard your neck first, then link elbows to knees as frames. Small hip escapes add up, and the hips need to move before the shoulders can.",
     "tags": [
       "mount escape hierarchy and systematic defense",
       "defensive positioning from bottom mount",

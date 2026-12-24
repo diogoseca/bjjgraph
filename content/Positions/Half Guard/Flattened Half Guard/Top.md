@@ -4,7 +4,7 @@
 
 ---
 title: "Flattened Half Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Learn pressure passing from flattened half guard top. Complete your passes with crossface control, weight distribution, and strategic positioning."
+description: "Flattened Half Guard Top is the point to hold or pass. Keep the crossface, use hip and chest pressure together and find an angle to pull your leg out."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Learn pressure passing from flattened half guard top. Complete you
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flattened Half Guard Top",
-  "description": "Learn pressure passing from flattened half guard top. Complete your passes with crossface control, weight distribution, and strategic positioning.",
+  "description": "Flattened Half Guard Top is the point to hold or pass. Keep the crossface, use hip and chest pressure together and find an angle to pull your leg out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

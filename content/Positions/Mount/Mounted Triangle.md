@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle | BJJ Position Guide | BJJ Graph"
-description: "Master mounted triangle position in BJJ. High-risk, high-reward position combining mount control with triangle mechanics for devastating submissions."
+description: "Mounted Triangle keeps you on top with a leg over their shoulder and under their neck. Control the head and keep adjusting the angle to tighten the choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master mounted triangle position in BJJ. High-risk, high-reward po
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle",
-  "description": "Master mounted triangle position in BJJ. High-risk, high-reward position combining mount control with triangle mechanics for devastating submissions.",
+  "description": "Mounted Triangle keeps you on top with a leg over their shoulder and under their neck. Control the head and keep adjusting the angle to tighten the choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

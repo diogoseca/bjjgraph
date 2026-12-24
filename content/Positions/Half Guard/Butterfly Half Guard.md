@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Half Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Butterfly Half Guard in BJJ - a powerful hybrid position combining butterfly and half guard mechanics. Learn setup, sweeps, transitions, and counters with detailed success rates by skill level."
+description: "Butterfly Half Guard traps one leg in half guard and puts a butterfly hook under the free one, giving sweep leverage and paths to deep half and X-Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Butterfly Half Guard in BJJ - a powerful hybrid position co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Half Guard",
-  "description": "Master Butterfly Half Guard in BJJ - a powerful hybrid position combining butterfly and half guard mechanics. Learn setup, sweeps, transitions, and counters with detailed success rates by skill level.",
+  "description": "Butterfly Half Guard traps one leg in half guard and puts a butterfly hook under the free one, giving sweep leverage and paths to deep half and X-Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

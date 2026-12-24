@@ -4,7 +4,7 @@
 
 ---
 title: "Harness | BJJ Position Guide | BJJ Graph"
-description: "Master Harness Position in BJJ - back control with seat belt grip. Complete strategic guide covering defensive escape strategies and dominant submission paths."
+description: "The Harness, or seat belt, puts one arm over the shoulder and one under the far armpit with hands clasped at the chest. Back attacks are built on it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Harness Position in BJJ - back control with seat belt grip.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness",
-  "description": "Master Harness Position in BJJ - back control with seat belt grip. Complete strategic guide covering defensive escape strategies and dominant submission paths.",
+  "description": "The Harness, or seat belt, puts one arm over the shoulder and one under the far armpit with hands clasped at the chest. Back attacks are built on it.",
   "alternateName": ["Seatbelt", "Seat Belt", "Seatbelt Control", "Seat Belt Control"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

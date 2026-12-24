@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive armbar control from bottom position in BJJ. Learn escape mechanics, defense strategies, and survival tactics from submission control."
+description: "Armbar Control Bottom means your arm is under attack. Keep it bent, pull your own wrist to your chest with the free hand, stay calm and stack their hips."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive armbar control from bottom position in BJJ. Learn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Control Bottom",
-  "description": "Master defensive armbar control from bottom position in BJJ. Learn escape mechanics, defense strategies, and survival tactics from submission control.",
+  "description": "Armbar Control Bottom means your arm is under attack. Keep it bent, pull your own wrist to your chest with the free hand, stay calm and stack their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Clinch | BJJ Position Guide | BJJ Graph"
-description: "Master the clinch position in BJJ with comprehensive grip fighting, takedown setups, and standing control strategies for gi and no-gi grappling."
+description: "The Clinch is a close standing position where both grapplers fight with underhooks, overhooks and collar ties to set up takedowns and throws."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the clinch position in BJJ with comprehensive grip fighting
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clinch",
-  "description": "Master the clinch position in BJJ with comprehensive grip fighting, takedown setups, and standing control strategies for gi and no-gi grappling.",
+  "description": "The Clinch is a close standing position where both grapplers fight with underhooks, overhooks and collar ties to set up takedowns and throws.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

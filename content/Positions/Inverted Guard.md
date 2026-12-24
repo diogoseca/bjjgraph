@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Guard | BJJ Position Guide | BJJ Graph"
-description: "Master inverted guard in BJJ. Complete guide covering berimbolo entries, back takes, defensive mobility, and transitional pathways with modern competition applications."
+description: "Inverted Guard is an open guard played upside down on the shoulders with legs raised, giving odd angles for the berimbolo, back takes and leg attacks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master inverted guard in BJJ. Complete guide covering berimbolo en
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Guard",
-  "description": "Master inverted guard in BJJ. Complete guide covering berimbolo entries, back takes, defensive mobility, and transitional pathways with modern competition applications.",
+  "description": "Inverted Guard is an open guard played upside down on the shoulders with legs raised, giving odd angles for the berimbolo, back takes and leg attacks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

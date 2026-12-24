@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies from Crucifix Bottom in BJJ. Complete escape guide covering survival tactics, arm extraction, and position recovery from one of grappling's most dangerous pins."
+description: "Crucifix Bottom leaves you with both arms tied up. Spot the entry early, protect your neck with chin and shoulder, and free the trapped arm with your hips."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive strategies from Crucifix Bottom in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Bottom",
-  "description": "Master defensive strategies from Crucifix Bottom in BJJ. Complete escape guide covering survival tactics, arm extraction, and position recovery from one of grappling's most dangerous pins.",
+  "description": "Crucifix Bottom leaves you with both arms tied up. Spot the entry early, protect your neck with chin and shoulder, and free the trapped arm with your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

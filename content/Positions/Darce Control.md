@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Control | BJJ Position Guide | BJJ Graph"
-description: "Master Darce Control position in BJJ. Dominant front headlock variant with high submission rate. Learn entries, arm triangle mechanics, transition chains, and defensive strategies."
+description: "Darce Control threads an arm under the near armpit and across the neck into a figure-four grip. It comes from the front headlock and threatens a blood choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Darce Control position in BJJ. Dominant front headlock vari
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Control",
-  "description": "Master Darce Control position in BJJ. Dominant front headlock variant with high submission rate. Learn entries, arm triangle mechanics, transition chains, and defensive strategies.",
+  "description": "Darce Control threads an arm under the near armpit and across the neck into a figure-four grip. It comes from the front headlock and threatens a blood choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -1,7 +1,7 @@
 {
   "name": "Kesa Gatame",
   "slug": "kesa-gatame",
-  "description": "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering control mechanics, submissions, escapes, and transitions with complete perspective analysis for both bottom and top players.",
+  "description": "Kesa Gatame, the Scarf Hold from judo, sits sideways to an opponent on their back, trapping head and near arm. It leaves your own back somewhat open.",
   "aliases": [
     "Scarf Hold",
     "Scarf Hold Position",
@@ -707,7 +707,7 @@
       "average_time": "45-90 seconds before escape or submission"
     },
     "name": "Kesa Gatame Bottom",
-    "description": "Master Kesa Gatame Bottom escapes in BJJ. Complete guide covering defensive frames, bridge-and-turn mechanics, and guard recovery from scarf hold.",
+    "description": "Under Kesa Gatame, guard your neck at once and frame with your free arm. Bridge and turn rather than shrimp, and attack their posted arm or far leg.",
     "tags": [
       "bjj",
       "position",

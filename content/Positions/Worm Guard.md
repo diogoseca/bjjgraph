@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps and back takes. Complete guide to this advanced gi position with techniques from both perspectives."
+description: "Worm Guard is a gi lapel guard: your partner's own lapel goes under their leg and around your shin, holding that leg in place for sweeps and back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard",
-  "description": "Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps and back takes. Complete guide to this advanced gi position with techniques from both perspectives.",
+  "description": "Worm Guard is a gi lapel guard: your partner\u0027s own lapel goes under their leg and around your shin, holding that leg in place for sweeps and back takes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

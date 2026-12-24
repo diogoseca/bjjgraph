@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Spider Guard Bottom in BJJ. Complete guide covering sleeve control, bicep hooks, sweeps, and submissions. Fundamental open guard for distance management and attack."
+description: "Spider Guard Bottom keeps tension through your legs and sleeve or collar grips. Feet on the biceps hold them far; feet on the hips keep them closer."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Spider Guard Bottom in BJJ. Complete guide covering sleeve 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard Bottom",
-  "description": "Master Spider Guard Bottom in BJJ. Complete guide covering sleeve control, bicep hooks, sweeps, and submissions. Fundamental open guard for distance management and attack.",
+  "description": "Spider Guard Bottom keeps tension through your legs and sleeve or collar grips. Feet on the biceps hold them far; feet on the hips keep them closer.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

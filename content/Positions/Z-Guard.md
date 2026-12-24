@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Z-Guard in BJJ. Advanced knee shield variation with high shoulder framing. Complete guide covering setup, control, sweeps, and transitions."
+description: "Z-Guard is a half guard with a high knee shield on the opponent's shoulder or upper chest. The Z shape stops pressure and sets up sweeps and back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Z-Guard in BJJ. Advanced knee shield variation with high sh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Guard",
-  "description": "Master Z-Guard in BJJ. Advanced knee shield variation with high shoulder framing. Complete guide covering setup, control, sweeps, and transitions.",
+  "description": "Z-Guard is a half guard with a high knee shield on the opponent\u0027s shoulder or upper chest. The Z shape stops pressure and sets up sweeps and back takes.",
   "alternateName": ["Z Guard"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

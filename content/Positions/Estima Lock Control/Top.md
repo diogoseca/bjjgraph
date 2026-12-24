@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master Estima Lock Top Position in BJJ. Control opponent's foot and ankle from top position. Advanced leg lock setup with inverted grip mechanics and chain attack options."
+description: "Estima Lock Control Top twists the opponent's foot with the heel high, loading the ankle and Achilles. Hold the foot with both hands and keep the leg long."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Master Estima Lock Top Position in BJJ. Control opponent's foot an
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock Control Top",
-  "description": "Master Estima Lock Top Position in BJJ. Control opponent's foot and ankle from top position. Advanced leg lock setup with inverted grip mechanics and chain attack options.",
+  "description": "Estima Lock Control Top twists the opponent's foot with the heel high, loading the ankle and Achilles. Hold the foot with both hands and keep the leg long.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle | BJJ Position Guide | BJJ Graph"
-description: "Master Rear Triangle position in BJJ. Advanced back control variation with triangle leg configuration. Learn entry mechanics, submission chains, and control strategies from both perspectives."
+description: "The Rear Triangle joins back control with a triangle choke: a leg threads under the armpit and locks around the neck and arm. Angle toward the arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Rear Triangle position in BJJ. Advanced back control variat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle",
-  "description": "Master Rear Triangle position in BJJ. Advanced back control variation with triangle leg configuration. Learn entry mechanics, submission chains, and control strategies from both perspectives.",
+  "description": "The Rear Triangle joins back control with a triangle choke: a leg threads under the armpit and locks around the neck and arm. Angle toward the arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

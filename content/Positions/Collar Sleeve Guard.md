@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Sleeve Guard | BJJ Position Guide | BJJ Graph"
-description: "Master collar sleeve guard in BJJ. Comprehensive guide covering grip control, off-balancing mechanics, sweeps, and triangle setups with strategic analysis for competition."
+description: "Collar Sleeve Guard is a gi open guard pairing a cross-collar grip with a sleeve grip on the same side. The uneven pull breaks posture and feeds sweeps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master collar sleeve guard in BJJ. Comprehensive guide covering gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Sleeve Guard",
-  "description": "Master collar sleeve guard in BJJ. Comprehensive guide covering grip control, off-balancing mechanics, sweeps, and triangle setups with strategic analysis for competition.",
+  "description": "Collar Sleeve Guard is a gi open guard pairing a cross-collar grip with a sleeve grip on the same side. The uneven pull breaks posture and feeds sweeps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

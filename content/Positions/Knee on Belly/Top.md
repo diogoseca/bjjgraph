@@ -4,7 +4,7 @@
 
 ---
 title: "Knee on Belly Top | BJJ Position Guide | BJJ Graph"
-description: "Master Knee on Belly Top control in BJJ. Dynamic offensive position balancing mobility with pressure. Complete guide covering setup, transitions, and submission attacks."
+description: "Knee on Belly Top drives the knee into the ribs or solar plexus. Grip the near collar and far pants so they cannot turn, and stay ready to move."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Knee on Belly Top control in BJJ. Dynamic offensive positio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee on Belly Top",
-  "description": "Master Knee on Belly Top control in BJJ. Dynamic offensive position balancing mobility with pressure. Complete guide covering setup, transitions, and submission attacks.",
+  "description": "Knee on Belly Top drives the knee into the ribs or solar plexus. Grip the near collar and far pants so they cannot turn, and stay ready to move.",
   "alternateName": ["Knee Mount", "Knee on Stomach", "Knee on Chest", "KOB", "Uki Gatame", "Joelho na Barriga"],
   "isPartOf": {
     "@type": "WebSite",

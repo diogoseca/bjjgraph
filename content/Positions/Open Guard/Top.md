@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Open Guard Top in BJJ. Complete guide covering passing strategies, pressure control, and transitions against dynamic open guard systems."
+description: "Open Guard Top faces legs that are free to frame and hook. Keep your hips back, control their legs and circle to open an angle around the frames."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Open Guard Top in BJJ. Complete guide covering passing stra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard Top",
-  "description": "Master Open Guard Top in BJJ. Complete guide covering passing strategies, pressure control, and transitions against dynamic open guard systems.",
+  "description": "Open Guard Top faces legs that are free to frame and hook. Keep your hips back, control their legs and circle to open an angle around the frames.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master the attacking perspective of straight ankle lock control. Complete guide to securing ankle control, finishing mechanics, transition options, and systematically advancing through defensive reactions."
+description: "Straight ankle lock control Bottom means securing ankle and leg before you finish. Set your hips square to the leg, then arch and pull the heel together."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master the attacking perspective of straight ankle lock control. C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock Control Bottom",
-  "description": "Master the attacking perspective of straight ankle lock control. Complete guide to securing ankle control, finishing mechanics, transition options, and systematically advancing through defensive reactions.",
+  "description": "Straight ankle lock control Bottom means securing ankle and leg before you finish. Set your hips square to the leg, then arch and pull the heel together.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

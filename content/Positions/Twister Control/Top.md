@@ -4,7 +4,7 @@
 
 ---
 title: "Twister Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master offensive strategies from Twister Control Top. Complete guide covering spinal rotation mechanics, submission chains, and advanced transition systems."
+description: "Twister Control Top begins with the leg trap; hold that above all. Work your upper and lower body together to twist them, and take whichever finish opens."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Master offensive strategies from Twister Control Top. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister Control Top",
-  "description": "Master offensive strategies from Twister Control Top. Complete guide covering spinal rotation mechanics, submission chains, and advanced transition systems.",
+  "description": "Twister Control Top begins with the leg trap; hold that above all. Work your upper and lower body together to twist them, and take whichever finish opens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
