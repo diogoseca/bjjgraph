@@ -61,7 +61,6 @@ export function dealt(a) {
 /** the short sum, all of it in one go */
 export const boardFor = a => ({ roll: Odds.ngOdds(a, Odds.ngOddsWays(ways.text, a.nodes), K), seen: Window.ngOdds(a, Window.ngOddsWays(ways.text, a.nodes), K) });
 export const finish = steps => { let r; do r = steps.next(); while (!r.done); return r.value; };
-export const short = (board, own, threats) => finish(board.roll())(own, threats);
 
 const sha = x => createHash("sha256").update(x).digest("hex"), graphHash = sha(raw);
 const BUDGET = { maxStates: 400000, maxBranches: 4000000, maxMilliseconds: 1800000, maxPolicyIterations: 4096 };
@@ -122,7 +121,7 @@ export function solvedAll(a, graph, hands, budget = BUDGET) {
     out.push({ hand, own, threats, caught, order: match(a, own, actions), count: actions.length, cards, danger: ids.length ? new Map(adapter.threats(snapshot, request, ids).map(t => [t.techniqueId, probe(t.branches)])) : new Map() });
   }
   const res = run({ ...adapter, threats: () => probes }, requestOf(a, profile, root, ["all"]), budget), value = i => i < 0 ? null : res.threats[i];
-  return out.map(h => ({ ...h, solver: { order: h.order, count: h.count, quality: res.quality.numericalStatus, suggested: -1, root: null,
+  return out.map(h => ({ ...h, solver: { order: h.order, count: h.count, quality: res.quality.numericalStatus, 
     own: h.order.map(i => { if (i < 0) return null; const c = h.cards[i], f = c.followUp;
       return { ...value(c.all), split: { lands: c.lands.p, winIfLands: value(c.lands.at)?.outcomes.win ?? null, winIfMisses: value(c.misses.at)?.outcomes.win ?? null },
         ...(f ? { followUp: { chance: M.ngMdpNumber(M.ngMdpRat(f.chance)) } } : {}) }; }),
@@ -196,16 +195,10 @@ export function step(a, rnd) {
   return lands ? go(lands.idx, o.threat ? flip(lands.role) : lands.role, 1) : null;
 }
 
-export const tally = () => ({ hands: 0, cards: 0, threats: 0, entries: 0, belts: 0, caught: 0, finishing: 0, practised: 0, recent: 0, lastMove: 0, exact: 0, badges: 0, tiedRanks: 0,
-  played: 0, worst: { honest: 0, win: 0, lands: 0, misses: 0, works: 0, threat: 0, lossAbove: 0, lossBelow: 0, lossBelowBelt: 0, threatLossAbove: 0, root: 0 },
-  differ: { printed: 0, order: 0, threatOrder: 0, dealt: 0, lossPrinted: 0, badge: 0 }, badgeGap: 0, examples: [], margins: [] });
+export const tally = () => ({ hands: 0, cards: 0, threats: 0, entries: 0, belts: 0, caught: 0, finishing: 0, practised: 0, recent: 0, lastMove: 0, exact: 0, tiedRanks: 0,
+  played: 0, worst: { honest: 0, win: 0, lands: 0, misses: 0, works: 0, threat: 0, lossAbove: 0, lossBelow: 0, lossBelowBelt: 0, threatLossAbove: 0 },
+  differ: { printed: 0, order: 0, threatOrder: 0, dealt: 0, lossPrinted: 0 }, ranges: { win: 0, loss: 0, threat: 0, hands: 0 }, examples: [] });
 
-/** the hand the app stands at, asked one by one, into the tally `t` */
-export function judge(a, graph, board, t, say = "") {
-  const { own, threats, caught } = dealt(a);
-  if (own.length) circle(board, t);
-  return own.length ? compare(a, own, threats, caught, short(board, own, threats), solved(a, graph, own, threats), t, say) : t;
-}
 /** many hands of one player at one moment: one run of the solver, and one of the sum, or one per hand when the player has just
  *  answered something: then the sum follows the roll from the place it stands at */
 export const recent = a => Object.keys(a._sharp).length > 0;
@@ -224,7 +217,6 @@ const circle = (board, t) => { const c = honest(board); t.played += c.played; t.
 function compare(a, own, threats, caught, s, r, t, say) {
   const far = (x, y) => Math.abs((x ?? 0) - (y ?? 0));
   const example = (what, ...more) => { if (t.examples.length < 12) t.examples.push([what, a._giMode, a.nodes[a.currentPos].id, a.playerRole, say, ...more]); };
-  const here = [a._giMode, a.nodes[a.currentPos].id, a.playerRole, say];
   t.hands++; t.cards += own.length; t.threats += threats.length; t.caught += caught; t.finishing += !caught && a.nodes[a.currentPos].ty === "submissions"; t.belts += !!a._beltTest;
   t.practised += Object.keys(a.prep).length > 0; t.lastMove += a.moveCount >= a.maxMoves - 1;
   // The same cards in the same dealt order: the solver ranks the hand itself, from the same record. Two cards whose rank is equal
@@ -234,6 +226,11 @@ function compare(a, own, threats, caught, s, r, t, say) {
   if (r.count !== own.length || new Set(r.order).size !== own.length || r.order.some((at, i) => at !== i && !(Math.abs(own[at]?.ord - own[i].ord) < 1e-9))) { t.differ.dealt++; example("dealt", r.order.join(), r.count); }
   t.tiedRanks += swapped;
   if (r.own.some(x => !x) || r.threats.some(x => !x || !x.outcomes)) { example("missing"); t.differ.dealt++; return t; }
+  // WHERE THE SOLVER HAS NO ONE FIGURE. It carries a margin around every figure, and prints a range where the margin's two ends print
+  // differently: a win chance of exactly 0 with a margin of a rounding is "0–1%" there, and such a hand it does not rank. Only there the
+  // question is another one: does the sum's number lie inside the margin. These are counted apart (`ranges`) and the test names how
+  // many. Everywhere else: equal to the digit.
+  const ranged = m => !!m && percent(m[0]) !== percent(m[1]), inside = (y, m) => y >= m[0] && y <= m[1], winMargin = x => x.outcomeBounds?.win ?? x.winBounds;
   own.forEach((o, i) => {
     const x = r.own[i], y = s.own[i], w = t.worst, say = [o.node.id, a.nodes[o.res]?.id];
     w.win = Math.max(w.win, far(x.outcomes.win, y.win));
@@ -241,28 +238,31 @@ function compare(a, own, threats, caught, s, r, t, say) {
     if (x.followUp || y.works != null) { t.entries++; w.works = Math.max(w.works, x.followUp && y.works != null ? far(x.followUp.chance, y.works) : 1); }
     const loss = y.loss - x.outcomes.loss;
     w.lossAbove = Math.max(w.lossAbove, loss); w.lossBelow = Math.max(w.lossBelow, -loss); if (a._beltTest) w.lossBelowBelt = Math.max(w.lossBelowBelt, -loss);
-    if (percent(x.outcomes.loss, x.outcomeBounds?.loss) !== percent(y.loss)) { t.differ.lossPrinted++; t.margins.push(["loss", ...here, ...say, x.outcomes.loss, y.loss, x.outcomeBounds?.loss ?? null]); }
-    const print = (win, bounds, p, landed, missed, works) => [percent(win, bounds), percent(p), landed == null ? "" : landed === 1 ? "you win" : landed === 0 ? "nothing" : percent(landed),
+    const wins = winMargin(x), losses = x.outcomeBounds?.loss, open = ranged(wins); t.ranges.win += open; t.ranges.loss += ranged(losses);
+    if (ranged(losses) ? !inside(y.loss, losses) : percent(x.outcomes.loss, losses) !== percent(y.loss)) { t.differ.lossPrinted++; example("loss", ...say, x.outcomes.loss, y.loss, losses); }
+    const print = (p, landed, missed, works) => [percent(p), landed == null ? "" : landed === 1 ? "you win" : landed === 0 ? "nothing" : percent(landed),
       missed == null ? "" : missed === 0 ? "nothing" : percent(missed), works == null ? "" : percent(works)].join(" ");
-    const theirs = print(x.outcomes.win, x.outcomeBounds?.win ?? x.winBounds, x.split.lands, x.split.winIfLands, x.split.winIfMisses, x.followUp?.chance);
-    const mine = print(y.win, undefined, y.lands, y.winIfLands, y.winIfMisses, y.works);
-    if (theirs !== mine) { t.differ.printed++; example("printed", ...say, theirs, mine); t.margins.push(["win", ...here, ...say, x.outcomes.win, y.win, x.outcomeBounds?.win ?? x.winBounds ?? null]); }
+    const theirs = print(x.split.lands, x.split.winIfLands, x.split.winIfMisses, x.followUp?.chance);
+    const mine = print(y.lands, y.winIfLands, y.winIfMisses, y.works);
+    if (theirs !== mine || (open ? !inside(y.win, wins) : percent(x.outcomes.win, wins) !== percent(y.win))) { t.differ.printed++; example("printed", ...say, theirs, mine, x.outcomes.win, y.win, wins); }
   });
   threats.forEach((o, i) => {
     const x = r.threats[i], y = s.threats[i];
     t.worst.threat = Math.max(t.worst.threat, far(x.outcomes.win, y.win)); t.worst.threatLossAbove = Math.max(t.worst.threatLossAbove, y.loss - x.outcomes.loss);
-    if (percent(x.outcomes.win, x.outcomeBounds?.win ?? x.winBounds) !== percent(y.win)) { t.differ.printed++; example("threat", o.node.id, x.outcomes.win, y.win); }
+    const wins = winMargin(x), open = ranged(wins); t.ranges.threat += open;
+    if (open ? !inside(y.win, wins) : percent(x.outcomes.win, wins) !== percent(y.win)) { t.differ.printed++; example("threat", o.node.id, x.outcomes.win, y.win, wins); }
   });
-  // THE ORDER, by the app's own sort, on both sets of numbers. The badge: the most wins, then the fewest losses, then the first dealt.
+  // THE ORDER of the numbers: the app's old sort on both sets, with one card called Suggested for both, so what differs is a number.
+  // The order the hand is really laid in, and that card, are compared where cards tie (tests/hand_odds.test.mjs).
   const best = s.own.map((y, i) => i).sort((i, j) => { const d = s.own[j].win - s.own[i].win; return Math.abs(d) > 1e-12 ? d : (Math.abs(s.own[i].loss - s.own[j].loss) > 1e-12 ? s.own[i].loss - s.own[j].loss : i - j); })[0];
-  if (r.root) t.worst.root = Math.max(t.worst.root, far(r.root.outcomes.win, s.own[best].win));
-  if (r.root) t.badges++;
-  if (r.root && best !== r.suggested) { t.differ.badge++; t.badgeGap = Math.max(t.badgeGap, far(s.own[best].win, s.own[r.suggested]?.win)); }
   if (r.quality === "exact-rational") t.exact++;
   const vector = (win, loss) => ({ win, loss, explicitNoResult: Math.max(0, 1 - win - loss), nontermination: 0 }), ids = own.map((_, i) => String(i));
   const shot = (quality, rows, picked) => ({ quality: { numericalStatus: quality }, root: { selectedActionId: String(picked) }, actions: rows });
-  const theirs = Choice.ngChoiceValueOrder(ids, shot(r.quality, r.own.map((x, i) => ({ ...x, actionId: ids[i] })), r.root ? r.suggested : best), true);
-  const mine = Choice.ngChoiceValueOrder(ids, shot(r.quality, s.own.map((y, i) => ({ actionId: ids[i], status: "ready", outcomes: vector(y.win, y.loss) })), r.root ? r.suggested : best), true);
+  // a hand with such a card is ranked on the solver's figures and, for that card alone, on the sum's number, which lies in its margin
+  const firm = r.own.map((x, i) => ({ ...x, actionId: ids[i], ...(ranged(winMargin(x)) ? { outcomes: vector(s.own[i].win, s.own[i].loss), outcomeBounds: undefined, winBounds: undefined } : {}) }));
+  t.ranges.hands += r.own.some(x => ranged(winMargin(x)));
+  const theirs = Choice.ngChoiceValueOrder(ids, shot(r.quality, firm, best), true);
+  const mine = Choice.ngChoiceValueOrder(ids, shot(r.quality, s.own.map((y, i) => ({ actionId: ids[i], status: "ready", outcomes: vector(y.win, y.loss) })), best), true);
   if (!theirs || !mine || theirs.join() !== mine.join()) { t.differ.order++; example("order", theirs?.join(), mine?.join()); }
   const names = [...new Set(threats.map(o => a.threatIdOf(o)))], row = list => list.map((x, i) => ({ techniqueId: a.threatIdOf(threats[i]), status: "ready", outcomes: x }));
   const danger = [r.threats.map(x => x.outcomes), s.threats.map(y => vector(y.win, y.loss))].map(list => Choice.ngChoiceValueThreatOrder(names, { threats: row(list) }).join());

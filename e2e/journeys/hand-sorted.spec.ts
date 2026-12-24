@@ -199,7 +199,7 @@ test("an answer changes the numbers of the hand on the table and moves no card; 
   expect([after.line, after.press], "the line says what is so").toEqual(falls(after.wins) ? ["Sorted by win chance", ""] : ["", "Sort by win chance"])
   // GRAPH: the hash the app took of its graph file is the served file's
   const served = createHash("sha256").update(await (await request.get("/static/neural/graph-data.json")).body()).digest("hex")
-  expect(await page.evaluate(() => (window as W).__neural._gameValueGraph)).toEqual({ status: "verified", hash: served })
+  expect(await page.evaluate(() => (window as W).__neural._gameValueGraph)).toMatchObject({ status: "verified", hash: served })
   await page.evaluate(() => { const a = (window as W).__neural; a._gameValueGraph = Object.freeze({ status: "verified", hash: "0".repeat(64) }); a._gameValueChanged("another-graph") })
   await expect.poll(async () => (await read()).line, { message: "GRAPH: on another graph file there are none" }).toBe("Win chance unavailable")
   const none = await read()

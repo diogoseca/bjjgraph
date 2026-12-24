@@ -2,10 +2,16 @@
 //
 // The cards are printed and sorted from the short sum; the solver (mdp-*.src.js) stays the judge. Both read the same app, on the
 // same files, and for every card they must print the same: win chance, how often it lands, the win chance if it lands and if it
-// misses, the finish's own odds of an entry, the opponent's cards, and the order of both rows. The losing chance too.
+// misses, the finish's own odds of an entry, the opponent's cards, and the order of both rows. The losing chance too, and the card
+// called Suggested.
 //
 // THIS FILE takes a sample on every change: a first hand and later moments of a roll, in both rulesets. HAND_ODDS_HANDS=all
 // deals every place at each of those moments (weekly; about three minutes). A hand that differs is named with its place and seed.
+//
+// WHERE THE SOLVER GIVES A RANGE. A chance of exactly 0 carries the solver's margin of a rounding (at most 2e-15), which it prints as
+// "0–1%", and a hand with such a win chance it does not rank. There, and only there, the sum's number must lie inside the margin; the
+// sum prints "0%" and the hand is sorted. RANGES says how many such figures the hands of this file hold, exactly: one more is a new
+// case to look at, one fewer means the comparison has lost a hand.
 //
 // ONE PLACE BY NAME. In no-gi the ruleset leaves out the finish Inside Heel Hook from Inside Sankaku, and still one move leads
 // into it. The solver counts that place as nobody's win while the game deals its escapes. The sum follows the solver (the line
@@ -20,7 +26,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { appFor, boardFor, data, dealt, draws, finish, finishSeats, finishesOf, honest, judgeAll, Odds, seatsOf, sit, solverTables, standAt, step, tally, ways } from "./_hand_odds_harness.mjs";
+import { appFor, boardFor, Choice, data, dealt, draws, finish, finishSeats, finishesOf, honest, judgeAll, K, Odds, seatsOf, sit, solved, solverTables, standAt, step, tally, ways } from "./_hand_odds_harness.mjs";
 
 const belts = JSON.parse(readFileSync(resolve(data, "curriculum.json"), "utf8")).belts;
 const FRAMES = ["nogi", "gi"], apps = Object.fromEntries(FRAMES.map(f => [f, appFor(f)])), boards = Object.fromEntries(FRAMES.map(f => [f, boardFor(apps[f])]));
@@ -44,20 +50,55 @@ test("the ways out of every finish are the ones the game deals", () => {
 
 // The moments: seed 0 is a first hand of somebody who knows nothing. The others are chosen for what they hold (see the floors).
 const MOMENTS = [0, 3, 9];
+// Hands by name, asked in the sample too: each holds a chance of exactly 0 (RANGES). The gi player of seed 1 is asked for these two alone.
+const NAMED = { nogi: { 3: ["Positions/Kimura-Trap/Bottom bottom"] }, gi: { 1: ["Positions/Collar-Sleeve-Guard/Bottom bottom", "Positions/Mount/Mounted-Triangle top"] } };
+const RANGES = ALL ? { nogi: { win: 0, loss: 22, threat: 0, hands: 0 }, gi: { win: 2, loss: 2, threat: 0, hands: 2 } }
+  : { nogi: { win: 0, loss: 1, threat: 0, hands: 0 }, gi: { win: 2, loss: 2, threat: 0, hands: 2 } };
 
 for (const frame of FRAMES) test(`every number and every order is the solver's, ${frame}`, () => {
   const a = apps[frame], t = tally(), places = [seatsOf(a), finishSeats(a, true), finishSeats(a, false)];
-  for (const seed of MOMENTS) {
+  const seats = places.flat(), called = seats.map(x => a.nodes[x.idx].id + " " + x.role);
+  for (const seed of new Set([...MOMENTS, ...Object.keys(NAMED[frame]).map(Number)])) {
     const rnd = draws(seed * 7919 + (frame === "gi" ? 1 : 0)), some = (list, n) => ALL ? list : Array.from({ length: n }, () => list[rnd() * list.length | 0]);
     standAt(a, rnd, seed > 0, places[0][0], belts);
-    const hands = [...some(places[0], 14), ...(seed ? [...some(places[1], 5), ...some(places[2], 3)] : [])];
-    judgeAll(a, solver(frame), boards[frame], hands.map((seat, i) => ({ stand: () => sit(a, seat, draws(seed * 100003 + i)) })), t, `seed ${seed}`);
+    const hands = !MOMENTS.includes(seed) ? [] : [...some(places[0], 14), ...(seed ? [...some(places[1], 5), ...some(places[2], 3)] : [])], at = (seat, i) => ({ stand: () => sit(a, seat, draws(seed * 100003 + i)) });
+    const named = (ALL && hands.length ? [] : NAMED[frame][seed] || []).map(name => called.indexOf(name)); assert.ok(!named.includes(-1), `the hands by name are there, seed ${seed}`);
+    judgeAll(a, solver(frame), boards[frame], [...hands.map(at), ...named.map(i => at(seats[i], i))], t, `seed ${seed}`);
   }
   const say = JSON.stringify({ ...t, examples: t.examples.slice(0, 4) });
-  assert.deepEqual(t.differ, { printed: 0, order: 0, threatOrder: 0, dealt: 0, lossPrinted: 0, badge: 0 }, say);
+  assert.deepEqual(t.differ, { printed: 0, order: 0, threatOrder: 0, dealt: 0, lossPrinted: 0 }, say);
+  assert.deepEqual(t.ranges, RANGES[frame], "figures for which the solver gives a range: your win chances, losing chances, the opponent's cards, and hands it does not rank for one");
   for (const [what, off] of Object.entries(t.worst)) assert.ok(off < 1e-9, `${what}: ${off}`);
   // what was compared, so that an empty comparison cannot pass
   for (const [what, least] of Object.entries({ hands: 40, cards: 200, threats: 150, entries: 20, caught: 8, finishing: 5, practised: 20, recent: 5, played: 1000 })) assert.ok(t[what] >= least, `${what}: ${t[what]} of ${least}`);
+});
+
+// The numbers above say which card wins most. This asks about hands where two or more share the best win chance: the solver chose the
+// one that loses least, then the first by name. The hand must do the same, and lie as the app laid it: by the numbers, equals as dealt.
+// (Only where a roll had 128 places left or fewer, its last moments, did the app lift that card to the front of its equals: `lifted`.) Two
+// ways out of a finish into one place are told apart by nothing but a checksum there; those are counted (`sameWay`), not compared.
+test("where cards tie, the card called Suggested is the solver's own choice, and the hand is laid as the app laid it", () => {
+  const asked = { loss: 0, equal: 0 }, other = []; let sameWay = 0, lifted = 0;
+  for (const frame of FRAMES) {
+    const a = apps[frame], seats = [seatsOf(a), finishSeats(a, true), finishSeats(a, false)].flat(), near = (x, y) => Math.abs(x - y) < 1e-12, most = ALL ? 60 : 6;
+    standAt(a, draws(3 * 7919 + (frame === "gi" ? 1 : 0)), true, seats[0], belts); a.moveCount = a.maxMoves - 1; a._sharp = {};
+    // as the app asks (`ngHandOdds`), for somebody who has played none of the moves (that one breaks ties, tests/hand_odds_app.test.mjs)
+    const lent = { _gameValueGraph: { status: "verified", hash: "g" }, flowCounts: () => ({}), flashcards: a.flashcards || { decks: {} } }, had = Object.fromEntries(Object.keys(lent).filter(k => Object.hasOwn(a, k)).map(k => [k, a[k]]));
+    Object.assign(a, lent); const read = finish(boards[frame].roll()), odds = Odds.ngHandOdds(a, K, ways.text, "g", () => {}), rnd = draws(77); odds.finish(0);
+    for (let n = 0, tries = 0; n < most && tries < 2000; tries++) {
+      sit(a, seats[rnd() * seats.length | 0], draws(300003 + tries)); const { own, threats } = dealt(a); if (own.length < 2) continue;
+      const of = read(own, threats).own, win = Math.max(...of.map(x => x.win)), top = of.filter(x => near(x.win, win)), loss = Math.min(...top.map(x => x.loss)); if (top.length < 2) continue;
+      n++; asked[top.filter(x => near(x.loss, loss)).length > 1 ? "equal" : "loss"]++;
+      const theirs = solved(a, solver(frame), own, threats), h = odds.hand(own, threats), mine = own.findIndex(o => h.cards.get(o).suggested), it = theirs.suggested, where = `${frame} ${a.nodes[a.currentPos].id}`;
+      const same = own[mine].node === own[it].node && own[mine].res === own[it].res; if (same && mine !== it) sameWay++;
+      if (!same) other.push(`${where}: Suggested is ${own[mine].node.id}, the solver's ${own[it].node.id}`);
+      const ids = own.map((_, i) => String(i)), shot = quality => ({ quality: { numericalStatus: quality }, root: { selectedActionId: ids[it] }, actions: theirs.own.map((x, i) => ({ actionId: ids[i], status: x.status, outcomes: x.outcomes })) });
+      const laid = h.order.map(o => own.indexOf(o)).join(), was = Choice.ngChoiceValueOrder(ids, shot("certified"), true).join(); lifted += Choice.ngChoiceValueOrder(ids, shot(theirs.quality), true).join() !== was; if (laid !== was) other.push(`${where}: laid ${laid}, the app laid ${was}`);
+    }
+    for (const k in lent) if (k in had) a[k] = had[k]; else delete a[k];
+  }
+  console.log(`# where cards tie: ${JSON.stringify(asked)}, two ways into one place ${sameWay}, lifted by the app ${lifted}`);
+  assert.deepEqual(other, []); assert.ok(asked.loss + asked.equal >= (ALL ? 100 : 12) && asked.equal >= 8, `${JSON.stringify(asked)} hands were asked, ${sameWay} of them two ways into one place, ${lifted} lifted`);
 });
 
 test("the last move: every play taken collects what it promises, also in a belt test and in the middle of a roll", () => {

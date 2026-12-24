@@ -402,7 +402,8 @@ export function ngHandOdds(app, K, ways, graph, done) {
   const want = later => { if (!(steps ? fits() : holds(later))) begin(later); };
   const pct = v => app.choicePercent(ngOddsWhole(v));
   // Endpoints have places of their own: <1% stands above 0%, >99% below 100%. Cards that print the same keep the
-  // places they have on the table, or their dealt order while the hand is not laid down yet: a sort that only swaps equals is none.
+  // places they have on the table, or their dealt order while the hand is not laid down yet, the suggested one too: a sort that only
+  // swaps equals is none.
   const bin = v => v > 0 && v < .005 ? .5 : v < 1 && v >= .995 ? 99.5 : Math.round(v * 100);
   const ranked = (list, of, up) => list.map((o, i) => [up * bin(of[i].win), i, o]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(r => r[2]);
   const end = c => ["you get submitted " + pct(c.loss), "nobody taps " + pct(1 - c.win - c.loss)];
@@ -420,12 +421,15 @@ export function ngHandOdds(app, K, ways, graph, done) {
     }
     return "Win chance " + pct(c.win) + "\n" + lines.join("\n") + "\nY" + end(c).join(" · ").slice(1) + ".";
   };
-  // THE SUGGESTED CARD: the most wins, then the fewest losses, then the first dealt. Of several with exactly its figures, one you have
-  // played before (v1.423.0).
+  // THE SUGGESTED CARD: the most wins, then the fewest losses. Of several with exactly its figures the first by name, which is how the
+  // solver chose (mdp-model.src.js sorts its actions by id: the move, its kind, where it leads); two ways out of a finish into one
+  // place have the same name, and the first dealt of them is taken. If you have not played that one but another of them, that other (v1.423.0).
   const pick = (own, of) => {
     const near = (a, b) => Math.abs(a - b) < NG_ODDS_SAME, best = of.reduce((x, c) => near(c.win, x.win) ? c.loss < x.loss - NG_ODDS_SAME ? c : x : c.win > x.win ? c : x);
-    const equal = own.filter((_, i) => near(of[i].win, best.win) && near(of[i].loss, best.loss)), hands = equal.length > 1 ? Object.values(app.flowCounts()) : [];
-    return equal.find(o => o.node.o != null && hands.some(h => h[o.node.o])) || own[of.indexOf(best)];
+    const equal = own.filter((_, i) => near(of[i].win, best.win) && near(of[i].loss, best.loss)); if (equal.length < 2) return equal[0];
+    const name = o => JSON.stringify([o.node.id, app.choiceKind(o), o.action !== "finish" && app.nodes[o.res]?.id || null]), first = equal.reduce((a, b) => name(b) < name(a) ? b : a);
+    const hands = Object.values(app.flowCounts()), played = o => o.node.o != null && hands.some(h => h[o.node.o]);
+    return played(first) ? first : equal.find(played) || first;
   };
   const ready = later => !!lost() || !!file() && !!safely(() => holds(later));
   return {

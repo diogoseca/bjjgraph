@@ -6,6 +6,7 @@
 // looked at [another graph file] · `fits` that ignores the record [an answer] · `fits` that
 // restarts at every arrival [arrivals] · `covers` that always says yes [another place] · decks counted for somebody who knows
 // nothing [decks] · `holds` that leaves the question open [a deck lands just before] · a throw let through [broken].
+// The badge on the first dealt of equals, the suggested card lifted to the front of them [of cards with exactly the same figures].
 // NOT KILLED HERE: `bin` that takes 99.6% for 100% (no hand of these tests holds both); the solver's order in tests/hand_odds.test.mjs has it.
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -45,6 +46,20 @@ test("a move you have played before takes the badge from one with exactly its fi
   const { own, threats } = dealt(a), first = own.indexOf(own.find(o => odds.hand(own, threats).cards.get(o).suggested));
   const twin = { ...own[first], node: { ...own[first].node, o: 987654 } }, hand = [...own, twin], badge = () => { const h = odds.hand(hand, threats); return hand.findIndex(o => h.cards.get(o).suggested); };
   assert.equal(badge(), first); a.flowCounts = () => ({ here: { 987654: [1, 1] } }); assert.equal(badge(), hand.length - 1); a.flowCounts = () => ({});
+});
+
+test("of cards with exactly the same figures the first by name is Suggested, and the cards stay as dealt", () => {
+  let asked = 0, notDealtFirst = 0, odds;
+  for (const seat of seatsOf(a)) {
+    fresh(seat); a.moveCount = a.maxMoves - 1; const { own, threats } = dealt(a); if (own.length < 3) continue;
+    odds ||= make(); odds.finish(0); const h = odds.hand(own, threats), of = o => h.cards.get(o), best = own.find(o => of(o).suggested);
+    const equal = own.filter(o => of(o).win === of(best).win && of(o).tooltip.split("\n").at(-1) === of(best).tooltip.split("\n").at(-1)); if (equal.length < 2 || new Set(equal.map(o => o.node.id)).size < equal.length) continue;
+    assert.equal(best.node.id, equal.map(o => o.node.id).sort()[0], a.nodes[a.currentPos].id);
+    const back = odds.hand([...own].reverse(), threats); assert.equal([...back.cards].find(([, c]) => c.suggested)[0], best, "however the hand was dealt");
+    assert.deepEqual(h.order, own.map((o, i) => [o, i]).sort((x, y) => parseFloat(of(y[0]).value.replace(/[<>]/, "")) - parseFloat(of(x[0]).value.replace(/[<>]/, "")) || x[1] - y[1]).map(x => x[0]), "laid by the numbers, equals as dealt");
+    asked++; notDealtFirst += own.indexOf(best) > own.indexOf(equal.find(o => o !== best)); if (asked > 11 && notDealtFirst > 3) break;
+  }
+  assert.ok(asked > 5 && notDealtFirst > 1, `${asked} hands with equals, in ${notDealtFirst} the first by name was not the first dealt`);
 });
 
 test("cards that print the same keep the places they have on the table", () => {
