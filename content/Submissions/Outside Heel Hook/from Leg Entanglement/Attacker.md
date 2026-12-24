@@ -51,13 +51,13 @@ description: "The Outside Heel Hook from Leg Entanglement places your wrist blad
     {
       "@type": "HowToStep",
       "name": "Apply controlled outward rotation",
-      "text": "Extend your hips forward while simultaneously rotating the heel outward, away from the opponent's centerline. The force comes from your entire body rotating as a unit - hips driving forward, torso turning, shoulders pulling the heel laterally. Apply pressure progressively over 5-7 seconds minimum until you feel the tap signal.",
+      "text": "Extend your hips forward while simultaneously rotating the heel outward, away from the opponent's centerline. The force comes from your entire body rotating as a unit - hips driving forward, torso turning, shoulders pulling the heel laterally. Apply pressure progressively over 5-7 seconds minimum, stop when the slack is gone, and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish and release protocol",
-      "text": "Maintain constant rotational pressure and hip extension until you feel or hear a definitive tap signal. Do not release and reapply pressure in pulses. Upon receiving any tap signal, immediately release all rotational force first, then release the grip, then allow the opponent to straighten their leg naturally. Check on your partner before continuing.",
+      "text": "Hold the rotation and the hip extension where they are, without adding to them, until you feel or hear any tap signal. Do not release and reapply pressure in pulses. Upon receiving any tap signal, immediately release all rotational force first, then release the grip, then allow the opponent to straighten their leg naturally. Check on your partner before continuing.",
       "position": 7
     }
   ],
@@ -296,8 +296,8 @@ Attacking with the outside heel hook from leg entanglement requires establishing
 3. **Cup the heel with proper grip**: Slide your cupping hand under the heel with the blade of your wrist pressing firmly against the Achilles tendon. Your fingers wrap around the heel bone itself, not the toes or midfoot. The heel cup must be deep and secure before any rotation begins. A shallow or misplaced grip will slip under rotational force. (Timing: 5-7 seconds)
 4. **Reinforce with figure-four lock**: Lock a figure-four or S-grip behind the heel cup by bringing your second hand over or under the wrist of your cupping hand. This reinforcement prevents the grip from slipping during the rotation phase and distributes the force across both arms. The figure-four structure creates a mechanical amplifier for your rotational torque. (Timing: 7-8 seconds)
 5. **Clamp the knee and align the rotation axis**: Squeeze your knees together to clamp the opponent's leg and stabilize the knee joint as the fixed point against which rotation will occur. Align your forearms with the rotational axis so the force travels cleanly through the heel into the knee ligaments. Your elbows should be tucked tight to your torso for structural integrity. (Timing: 8-9 seconds)
-6. **Apply controlled outward rotation**: Extend your hips forward while simultaneously rotating the heel outward, away from the opponent's centerline. The force comes from your entire body rotating as a unit - hips driving forward, torso turning, shoulders pulling the heel laterally. Apply pressure progressively over 5-7 seconds minimum until you feel the tap signal. (Timing: 9-14 seconds minimum)
-7. **Complete the finish and release protocol**: Maintain constant rotational pressure and hip extension until you feel or hear a definitive tap signal. Do not release and reapply pressure in pulses. Upon receiving any tap signal, immediately release all rotational force first, then release the grip, then allow the opponent to straighten their leg naturally. Check on your partner before continuing. (Timing: Until tap, then immediate release)
+6. **Apply controlled outward rotation**: Extend your hips forward while simultaneously rotating the heel outward, away from the opponent's centerline. The force comes from your entire body rotating as a unit - hips driving forward, torso turning, shoulders pulling the heel laterally. Apply pressure progressively over 5-7 seconds minimum, stop when the slack is gone, and wait for the tap. (Timing: 9-14 seconds minimum)
+7. **Complete the finish and release protocol**: Hold the rotation and the hip extension where they are, without adding to them, until you feel or hear any tap signal. Do not release and reapply pressure in pulses. Upon receiving any tap signal, immediately release all rotational force first, then release the grip, then allow the opponent to straighten their leg naturally. Check on your partner before continuing. (Timing: Until tap, then immediate release)
 
 
 </section>

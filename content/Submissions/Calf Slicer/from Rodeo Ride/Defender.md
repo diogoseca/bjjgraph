@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Rodeo Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Calf Slicer from Rodeo Ride in BJJ. Recognition cues, escape techniques, and defensive strategies to survive this compression lock from turtle position."
+description: "If a shin slides behind your knee in turtle, the Calf Slicer from Rodeo Ride is coming. Drive that foot back and straighten the leg, and tap early if caught."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend the Calf Slicer from Rodeo Ride in BJJ. Recognition cues, e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Rodeo Ride Defender",
-  "description": "Defend the Calf Slicer from Rodeo Ride in BJJ. Recognition cues, escape techniques, and defensive strategies to survive this compression lock from turtle position.",
+  "description": "If a shin slides behind your knee in turtle, the Calf Slicer from Rodeo Ride is coming. Drive that foot back and straighten the leg, and tap early if caught.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

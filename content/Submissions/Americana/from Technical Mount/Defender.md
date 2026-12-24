@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Technical Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Americana from Technical Mount in BJJ. Recognition cues, early prevention, escape techniques, and guard recovery strategies for surviving this shoulder lock."
+description: "Caught in Technical Mount, stop the Americana at the wrist grip. Pull your elbow tight to the ribs, or work your free hand in and pull their grip apart."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Americana from Technical Mount in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Technical Mount Defender",
-  "description": "Defend against the Americana from Technical Mount in BJJ. Recognition cues, early prevention, escape techniques, and guard recovery strategies for surviving this shoulder lock.",
+  "description": "Caught in Technical Mount, stop the Americana at the wrist grip. Pull your elbow tight to the ribs, or work your free hand in and pull their grip apart.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

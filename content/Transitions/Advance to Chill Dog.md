@@ -4,7 +4,7 @@
 
 ---
 title: "Advance to Chill Dog | BJJ Technique | BJJ Graph"
-description: "Advancing to Chill Dog clears the head-side arm around the neck from New York while the bottom player keeps the trapped arm isolated and the controlling knee hugged."
+description: "The Advance to Chill Dog is the next step after New York. The bottom player hugs the knee, turns onto the hip and moves the controlling arm around the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Advancing to Chill Dog clears the head-side arm around the neck fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Advance to Chill Dog",
-  "description": "Advancing to Chill Dog clears the head-side arm around the neck from New York while the bottom player keeps the trapped arm isolated and the controlling knee hugged.",
+  "description": "The Advance to Chill Dog is the next step after New York. The bottom player hugs the knee, turns onto the hip and moves the controlling arm around the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

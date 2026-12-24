@@ -183,7 +183,7 @@ Strategically, this submission chains naturally with other mounted crucifix atta
 
 - Keep the wrist secured at your chest with both hands as you rotate to prevent grip breaks
 
-- Apply extension by lifting your hips rather than pulling the arm—hip drive generates far more force with less effort
+- Apply extension by pressing your hips down rather than pulling the arm—hip drive generates far more force with less effort
 
 - Control the opponent's shoulder rotation by pressing your belly weight onto the back of their trapped arm
 
@@ -203,9 +203,9 @@ Strategically, this submission chains naturally with other mounted crucifix atta
 
 - **Secure the finishing grip**: With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb p...
 
-- **Apply progressive extension**: Lift your hips slowly upward while keeping the wrist pinned to your body. The rising hip motion driv...
+- **Apply progressive extension**: Press your hips slowly down into the back of the elbow while keeping the wrist pinned to your body. ...
 
-- **Finish or transition**: If the opponent taps, release immediately by lowering your hips and releasing the wrist. If they beg...
+- **Finish or transition**: If the opponent taps, release immediately by lowering the wrist and taking your hips off the arm. If...
 
 
 ### Common Mistakes

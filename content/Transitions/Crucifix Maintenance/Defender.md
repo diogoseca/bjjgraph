@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Maintenance Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against crucifix maintenance in BJJ. Recognition cues, systematic escape timing, and counter-strategies to dismantle arm-trapping control and recover position."
+description: "Under Crucifix Maintenance both your arms are caught. Guard the neck first, then attack the far arm grip, and move when they shift weight or reach for a choke."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against crucifix maintenance in BJJ. Recognition cues, syst
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Maintenance Defender",
-  "description": "Defend against crucifix maintenance in BJJ. Recognition cues, systematic escape timing, and counter-strategies to dismantle arm-trapping control and recover position.",
+  "description": "Under Crucifix Maintenance both your arms are caught. Guard the neck first, then attack the far arm grip, and move when they shift weight or reach for a choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

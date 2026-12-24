@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half to X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Deep Half to X-Guard transition with early recognition, hook prevention, and systematic counter-techniques. Complete defender guide with defensive options and training methods."
+description: "Deep Half to X-Guard gives itself away when their underhook loosens. Crossface, sprawl and pull your leg out fast, or step your free leg over their body."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Deep Half to X-Guard transition with early reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half to X-Guard Defender",
-  "description": "Defend against the Deep Half to X-Guard transition with early recognition, hook prevention, and systematic counter-techniques. Complete defender guide with defensive options and training methods.",
+  "description": "Deep Half to X-Guard gives itself away when their underhook loosens. Crossface, sprawl and pull your leg out fast, or step your free leg over their body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

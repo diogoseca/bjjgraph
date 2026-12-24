@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the complete bridge-and-roll reversal from scarf hold bottom in BJJ. Arm trapping, leg hooking, explosive bridging mechanics, and follow-through for full kesa gatame reversal to top position."
+description: "The Bridge from Kesa Gatame begins with a frame for breathing space and feet close to your hips. Once their arm and leg are trapped, bridge toward their back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the complete bridge-and-roll reversal from scarf hold bott
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Kesa Gatame Attacker",
-  "description": "Execute the complete bridge-and-roll reversal from scarf hold bottom in BJJ. Arm trapping, leg hooking, explosive bridging mechanics, and follow-through for full kesa gatame reversal to top position.",
+  "description": "The Bridge from Kesa Gatame begins with a frame for breathing space and feet close to your hips. Once their arm and leg are trapped, bridge toward their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

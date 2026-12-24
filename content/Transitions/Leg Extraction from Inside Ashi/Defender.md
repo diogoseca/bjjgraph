@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Inside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against leg extraction from Inside Ashi-Garami. Techniques for maintaining entanglement control, preventing heel escape, and transitioning to advanced positions."
+description: "When they try Leg Extraction from Inside Ashi, keep the heel grip above all. Tighten your hooks at the first move, or use it to reach the Saddle."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against leg extraction from Inside Ashi-Garami. Techniques 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Inside Ashi Defender",
-  "description": "Defend against leg extraction from Inside Ashi-Garami. Techniques for maintaining entanglement control, preventing heel escape, and transitioning to advanced positions.",
+  "description": "When they try Leg Extraction from Inside Ashi, keep the heel grip above all. Tighten your hooks at the first move, or use it to reach the Saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

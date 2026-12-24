@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleeve grip setups, prevent forearm placement, and counter with sweeps exploiting compromised posture."
+description: "The Ezekiel Choke from Closed Guard comes from inside your own legs. Tuck your chin, strip the forearm with both hands or hip bump as they lean forward."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Closed Guard Defender",
-  "description": "Defend the Ezekiel Choke from closed guard bottom. Recognize sleeve grip setups, prevent forearm placement, and counter with sweeps exploiting compromised posture.",
+  "description": "The Ezekiel Choke from Closed Guard comes from inside your own legs. Tuck your chin, strip the forearm with both hands or hip bump as they lean forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

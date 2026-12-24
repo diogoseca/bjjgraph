@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Worm Guard Sweep Attacker",
-    "description": "Execute the Worm Guard Sweep in BJJ. Complete offensive guide covering lapel mechanics, hip elevation timing, grip coordination, and follow-up mount consolidation from this advanced gi sweep.",
+    "description": "The Worm Guard Sweep turns a lapel wrap into a lever. Keep it taut all the way, add a collar or sleeve grip against the post, and release the lapel in Mount.",
     "overview": "Executing the Worm Guard Sweep requires precise coordination of lapel tension, hip angle, and leg elevation to generate the rotational off-balancing force that topples the opponent into mount. The attacker must maintain constant tension on the lapel wrap while establishing a secondary grip that prevents the opponent from posting during the sweep. Success depends on reading the opponent's weight distribution and timing the elevation when their base is most compromised. The technique rewards patient setup over explosive athleticism because the mechanical advantage created by the lapel configuration does most of the work when properly positioned. The key insight is that you are not muscling the sweep through strength, but creating a structural trap where the opponent's own weight becomes the primary sweeping force once the fulcrum is properly loaded.",
     "key_principles": [
       "Maintain constant lapel tension throughout the entire sweep sequence to preserve the mechanical connection that makes the sweep possible",
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Worm Guard Sweep Defender",
-    "description": "Defend the Worm Guard Sweep in BJJ. Recognition cues, base management, lapel stripping strategies, and recovery options when facing this advanced lapel-based sweep.",
+    "description": "Your leg is already wrapped when the Worm Guard Sweep starts, so deal with the lapel. Strip the second grip, sit your hips back and low, and peel the wrap off.",
     "overview": "Defending the Worm Guard Sweep demands early recognition of the sweep setup and immediate action to neutralize the lapel mechanics before the off-balancing force becomes irresistible. As the defender, your leg is already trapped by the worm guard lapel wrap, which creates a structural disadvantage that eliminates your normal base recovery options on the trapped side. Your defensive priority is to prevent the attacker from establishing the secondary grip and proper hip angle that transforms their lapel control into a sweep. If the sweep begins to load, your options narrow rapidly because the mechanical advantage of the lapel fulcrum amplifies even small movements into powerful rotational force. Understanding the attacker's timing requirements allows you to disrupt the setup at the earliest possible stage, where your defensive investment is minimal and the probability of success is highest.",
     "key_principles": [
       "Address the lapel entanglement as the root cause rather than treating individual sweep symptoms",

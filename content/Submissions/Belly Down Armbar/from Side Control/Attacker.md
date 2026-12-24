@@ -57,7 +57,7 @@ description: "Your crossface and underhook set up the Belly Down Armbar from Sid
     {
       "@type": "HowToStep",
       "name": "Apply controlled extension for the finish",
-      "text": "Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure gradually and progressively, giving your training partner time to tap. Never jerk or spike the extension.",
+      "text": "Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Never jerk or spike the extension.",
       "position": 7
     }
   ],
@@ -316,7 +316,7 @@ Attacking the belly down armbar from side control requires methodical arm isolat
 4. **Step over the head**: With the wrist secured tightly against your chest, post your far foot over the opponent's face and head, placing it on the far side of their head. Drive your shin and foot into the mat, using the weight of your leg across their face to prevent them from sitting up or following your movement. Keep your grip tight throughout this transition. (Timing: 1-2 seconds)
 5. **Rotate to belly down position**: Pivot on your knees to face the mat, rotating your body so that your chest faces downward with the opponent's arm trapped between your thighs. The elbow joint must be positioned directly against your hip line. Squeeze your knees together firmly around the opponent's upper arm to create a vice grip that prevents extraction. (Timing: 1-2 seconds)
 6. **Secure the prone control**: Settle your weight onto the trapped arm with your hips heavy and your chest flat toward the mat. The opponent's thumb should point toward the ceiling with the elbow crease facing your hips. Adjust your knee squeeze and hip position until the arm is completely immobilized with no slack in any direction. (Timing: 1-2 seconds)
-7. **Apply controlled extension for the finish**: Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure gradually and progressively, giving your training partner time to tap. Never jerk or spike the extension. (Timing: 2-5 seconds, slow and controlled)
+7. **Apply controlled extension for the finish**: Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Never jerk or spike the extension. (Timing: 2-5 seconds, slow and controlled)
 
 
 </section>

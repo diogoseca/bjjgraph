@@ -534,7 +534,7 @@ def apply_actions(actions, positions, transitions, dry_run=False):
 
             stub = {
                 "name": name,
-                "description": f"TODO: Add description for {name} - must be 140-180 characters for SEO meta description validation requirements here.",
+                "description": f"TODO: Add description for {name} - must be 140-160 characters for SEO meta description validation requirements here.",
                 "tags": ["bjj", "technique", "TODO"],
                 "from_position": from_pos,
                 # {gi,nogi} maps, not bare scalars. Every forked probability in the corpus
@@ -561,7 +561,7 @@ def apply_actions(actions, positions, transitions, dry_run=False):
                 ],
                 "attacker": {
                     "name": f"{name} Attacker",
-                    "description": f"How to execute {name} in BJJ.",
+                    "description": f"TODO: Add attacker description for {name}, 140-160 characters: what you do and how it works, from this page's own steps",
                     "overview": "TODO" * 50,
                     "key_principles": ["TODO"] * 5,
                     "setup_requirements": ["TODO"] * 4,
@@ -589,7 +589,7 @@ def apply_actions(actions, positions, transitions, dry_run=False):
                 },
                 "defender": {
                     "name": f"{name} Defender",
-                    "description": f"How to defend against {name} in BJJ.",
+                    "description": f"TODO: Add defender description for {name}, 140-160 characters: how you see it coming and what stops it",
                     "overview": "TODO" * 50,
                     "key_principles": ["TODO"] * 5,
                     "recognition_cues": ["TODO"] * 3,

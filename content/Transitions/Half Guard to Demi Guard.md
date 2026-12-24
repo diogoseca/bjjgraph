@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Demi Guard | BJJ Technique | BJJ Graph"
-description: "Half Guard to Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange."
+description: "Half Guard to Demi Guard trades a leg trap for a gi lapel guard. The collar comes first, then the lapel behind the passer's knee and a foot on its tail."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Half Guard to Demi Guard in gi BJJ: learn the starting controls, m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Demi Guard",
-  "description": "Half Guard to Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.",
+  "description": "Half Guard to Demi Guard trades a leg trap for a gi lapel guard. The collar comes first, then the lapel behind the passer\u0027s knee and a foot on its tail.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

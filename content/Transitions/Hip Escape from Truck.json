@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Hip Escape from Truck Attacker",
-    "description": "Execute the hip escape from truck position to recover half guard. Systematic guide covering boot clearing, framing sequences, and leg extraction mechanics for escaping the truck.",
+    "description": "The Hip Escape from Truck works under threat of the twister and calf slicer. Tuck your chin, push off the free foot and circle the leg out into Half Guard.",
     "overview": "As the person executing the hip escape from truck, your objective is to systematically dismantle the opponent's control structure and extract your trapped leg to recover half guard. This requires a sequential approach: first protect against immediate submission threats, then address the opponent's primary control mechanism (boot pressure), create distance through hip escape movement, and finally extract the trapped leg to establish half guard. The technique rewards patience and systematic execution over explosive movements, as the truck position's strength lies in its ability to punish panicked escape attempts with back control transitions or submission entries.",
     "key_principles": [
       "Protect the neck first before any escape attempt—the twister threatens serious spinal injury and must be defended as the absolute priority",
@@ -417,7 +417,7 @@
   },
   "defender": {
     "name": "Hip Escape from Truck Defender",
-    "description": "Counter the hip escape from truck as the top player. Maintain truck control through boot pressure management, leg entanglement adjustments, and strategic transitions to back control.",
+    "description": "Against the Hip Escape from Truck, add boot pressure and drive your hips forward. As they circle the leg out, fold it for a calf slicer or take the back.",
     "overview": "As the truck top player defending against the hip escape, your objective is to maintain the dominant truck position by neutralizing the bottom player's shrimping mechanics and preserving the leg entanglement that enables your submission attacks. The hip escape represents the bottom player's most methodical escape attempt, and countering it requires understanding the sequential nature of their escape mechanics. By maintaining strong boot pressure, following their hip movement with matching pressure, and recognizing when to transition to back control rather than fighting to maintain truck, you can keep the positional advantage regardless of their escape attempts.",
     "key_principles": [
       "Maintain constant boot pressure as the foundation of all truck control—boot pressure directly counteracts shrimping mechanics and must be your first priority",
@@ -451,7 +451,7 @@
       },
       {
         "action": "Attack calf slicer on trapped leg during extraction attempt",
-        "when_to_use": "When bottom player begins circular leg extraction motion. Their movement creates angles that can be exploited for calf slicer by extending their trapped leg while they are focused on escape mechanics.",
+        "when_to_use": "When bottom player begins circular leg extraction motion. Their movement creates angles that can be exploited for calf slicer by folding their trapped leg while they are focused on escape mechanics.",
         "targets_outcome": "Truck/Bottom",
         "if_successful": "Bottom player must abandon escape and defend the calf slicer, resetting you to full truck control with submission pressure",
         "risk": "Committing to the calf slicer attack may loosen your overall control if the submission fails and the bottom player continues extraction"

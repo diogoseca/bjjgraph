@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Leg Entanglement Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Guard Pass from Leg Entanglement as the top player. Step-by-step extraction mechanics, hook clearing sequences, and passing techniques to advance from leg entanglements to side control."
+description: "In the Guard Pass from Leg Entanglement, check for a submission before you pull. Take a collar tie, wrist or underhook and stay low while you clear the hooks."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Guard Pass from Leg Entanglement as the top player. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Leg Entanglement Attacker",
-  "description": "Execute the Guard Pass from Leg Entanglement as the top player. Step-by-step extraction mechanics, hook clearing sequences, and passing techniques to advance from leg entanglements to side control.",
+  "description": "In the Guard Pass from Leg Entanglement, check for a submission before you pull. Take a collar tie, wrist or underhook and stay low while you clear the hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

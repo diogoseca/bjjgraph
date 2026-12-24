@@ -51,7 +51,7 @@ description: "The Spine Lock from Truck squeezes the lower back with your hips s
     {
       "@type": "HowToStep",
       "name": "Maintain compression until tap",
-      "text": "Hold steady, sustained pressure without sudden increases. The discomfort should build gradually until opponent taps. Never increase pressure rapidly or explosively. Be prepared to release immediately upon any tap signal. In training, maintain communication and use minimal pressure to achieve the position rather than force the tap.",
+      "text": "Hold steady, sustained pressure without sudden increases. Do not wait for discomfort: as soon as their back resists, hold there and wait for the tap. If none comes, let go. Never increase pressure rapidly or explosively. Be prepared to release immediately upon any tap signal. In training, maintain communication and use minimal pressure to achieve the position rather than force the tap.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "The Spine Lock from Truck squeezes the lower back with your hips s
       "name": "What makes spine locks more dangerous than most joint locks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The spinal column contains the spinal cord and affects multiple vertebrae simultaneously rather than a single joint. Injury to the spine can result in permanent neurological damage, paralysis, or chronic pain conditions that are far more severe than joint injuries. Additionally, spinal injuries often don't provide the same immediate pain feedback as joint locks, meaning opponents may not recognize the danger until damage occurs."
+        "text": "The spinal column contains the spinal cord and affects multiple vertebrae simultaneously rather than a single joint. Injury to the spine can result in permanent neurological damage, paralysis, or chronic pain conditions that are far more severe than joint injuries. Additionally, spinal injuries often give no pain signal in time, meaning opponents may not recognize the danger until damage occurs."
       }
     },
     {
@@ -87,7 +87,7 @@ description: "The Spine Lock from Truck squeezes the lower back with your hips s
       "name": "Why apply spine lock pressure over at least 5-7 seconds, and what happens if you don't?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gradual application over 5-7 seconds allows the training partner to recognize the submission and tap safely before injury occurs. The spine doesn't provide immediate pain signals like joints, so slow application is essential for safety awareness. Rapid application can cause disc herniation, vertebral compression fractures, or nerve damage before the opponent can respond. This minimum timeframe also allows both practitioners to maintain control and communication."
+        "text": "Gradual application over 5-7 seconds allows the training partner to recognize the submission and tap safely before injury occurs. The spine gives no reliable pain signal before it is injured, so slow application is essential for safety awareness. Rapid application can cause disc herniation, vertebral compression fractures, or nerve damage before the opponent can respond. This minimum timeframe also allows both practitioners to maintain control and communication."
       }
     },
     {
@@ -234,7 +234,7 @@ The Spine Lock is an advanced spinal compression submission that targets the opp
 3. **Secure rotational control**: Maintain leg control on opponent's near leg while using your free hand to control their far hip or far leg. This prevents them from rotating out of the compression. Your other hand can post on the mat for base or control their upper body to increase rotational strain. (Timing: 1-2 seconds)
 4. **Drive hips forward into spine**: Begin applying compression by driving your hips forward and down into opponent's lower back. The pressure should be slow and progressive, creating hyperextension of the lumbar spine. Imagine pushing their chest toward their knees while keeping their hips elevated. Monitor opponent's reaction continuously. (Timing: 3-4 seconds gradual increase)
 5. **Increase spinal curvature**: As you maintain hip pressure, use your upper body positioning to increase the spinal curvature. You may need to adjust your angle slightly to find the most effective compression angle. The goal is to create a bow-like curve in opponent's spine that becomes progressively more uncomfortable. (Timing: 2-3 seconds)
-6. **Maintain compression until tap**: Hold steady, sustained pressure without sudden increases. The discomfort should build gradually until opponent taps. Never increase pressure rapidly or explosively. Be prepared to release immediately upon any tap signal. In training, maintain communication and use minimal pressure to achieve the position rather than force the tap. (Timing: Hold until tap (2-5 seconds typical))
+6. **Maintain compression until tap**: Hold steady, sustained pressure without sudden increases. Do not wait for discomfort: as soon as their back resists, hold there and wait for the tap. If none comes, let go. Never increase pressure rapidly or explosively. Be prepared to release immediately upon any tap signal. In training, maintain communication and use minimal pressure to achieve the position rather than force the tap. (Timing: Hold until tap (2-5 seconds typical))
 
 
 </section>

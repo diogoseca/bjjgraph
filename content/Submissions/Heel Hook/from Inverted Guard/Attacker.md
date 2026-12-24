@@ -39,7 +39,7 @@ description: "The Heel Hook from Inverted Guard depends on holding the heel befo
     {
       "@type": "HowToStep",
       "name": "Hip switch to ashi garami",
-      "text": "Rotate your hips from the inverted inverted position into an inside ashi garami configuration, clamping the opponent's trapped leg between your thighs. This transition must flow as one continuous motion that maintains heel control throughout. Your outside leg crosses over their hip to prevent them from posturing away or creating distance.",
+      "text": "Rotate your hips from the inverted position into an inside ashi garami configuration, clamping the opponent's trapped leg between your thighs. This transition must flow as one continuous motion that maintains heel control throughout. Your outside leg crosses over their hip to prevent them from posturing away or creating distance.",
       "position": 4
     },
     {
@@ -57,7 +57,7 @@ description: "The Heel Hook from Inverted Guard depends on holding the heel befo
     {
       "@type": "HowToStep",
       "name": "Complete the finish or transition",
-      "text": "If the opponent does not tap, maintain steady pressure and micro-adjust your knee pinch and heel grip. If they begin escaping, be prepared to transition to alternative leg attacks such as a straight ankle lock or kneebar rather than forcing a deteriorating heel hook. Never increase application speed to compensate for positional deterioration. Stop immediately upon any tap signal.",
+      "text": "If the opponent does not tap, hold without adding rotation, and check that your knee pinch and heel grip still hold. If they begin escaping, be prepared to transition to alternative leg attacks such as a straight ankle lock or kneebar rather than forcing a deteriorating heel hook. Never increase application speed to compensate for positional deterioration. Stop immediately upon any tap signal.",
       "position": 7
     }
   ],
@@ -294,10 +294,10 @@ Attacking with the heel hook from inverted guard requires precise timing of the 
 1. **Establish inverted guard base**: From open guard, invert your torso onto your shoulder blades while elevating your hips above your chest. Engage your core to maintain hip height and position at least one leg hook behind the opponent's lead knee to prevent them from stepping away. Your arms remain free to transition to heel control in the next phase. (Timing: 1-2 seconds)
 2. **Thread inside leg for entanglement**: Shoot your inside leg between the opponent's legs, threading it across their lead thigh and positioning your foot behind their far knee. This creates the initial leg entanglement that prevents extraction and establishes the lever arm needed for the heel hook finish. Maintain hip elevation throughout this threading motion. (Timing: 1-2 seconds)
 3. **Capture the heel with two-on-one grip**: Reach both hands to secure the opponent's heel, cupping it with your primary hand while your secondary hand reinforces the grip on the foot and ankle. The heel must be captured before any rotation begins, as attempting to rotate without secure grip control results in a lost position and wasted energy. Pull the heel tight to your chest. (Timing: 1-2 seconds)
-4. **Hip switch to ashi garami**: Rotate your hips from the inverted inverted position into an inside ashi garami configuration, clamping the opponent's trapped leg between your thighs. This transition must flow as one continuous motion that maintains heel control throughout. Your outside leg crosses over their hip to prevent them from posturing away or creating distance. (Timing: 1-2 seconds)
+4. **Hip switch to ashi garami**: Rotate your hips from the inverted position into an inside ashi garami configuration, clamping the opponent's trapped leg between your thighs. This transition must flow as one continuous motion that maintains heel control throughout. Your outside leg crosses over their hip to prevent them from posturing away or creating distance. (Timing: 1-2 seconds)
 5. **Lock leg triangle and align the knee**: Close your legs in a figure-four or triangle configuration around the opponent's trapped leg and squeeze your knees together to eliminate all space. Ensure the opponent's knee is aligned with your chest centerline. This alignment is critical because the rotational force must travel directly through the knee ligaments for the submission to function properly. (Timing: 1-2 seconds)
 6. **Apply controlled rotational pressure**: Bridge your hips upward while simultaneously rotating the heel laterally using your entire body, not just your arms. The rotation should come from your hip bridge and torso twist working together as a unified system. Apply pressure progressively over several seconds, never jerking or snapping. Monitor your partner's reactions continuously throughout. (Timing: 3-5 seconds progressive application)
-7. **Complete the finish or transition**: If the opponent does not tap, maintain steady pressure and micro-adjust your knee pinch and heel grip. If they begin escaping, be prepared to transition to alternative leg attacks such as a straight ankle lock or kneebar rather than forcing a deteriorating heel hook. Never increase application speed to compensate for positional deterioration. Stop immediately upon any tap signal. (Timing: Ongoing until tap or transition)
+7. **Complete the finish or transition**: If the opponent does not tap, hold without adding rotation, and check that your knee pinch and heel grip still hold. If they begin escaping, be prepared to transition to alternative leg attacks such as a straight ankle lock or kneebar rather than forcing a deteriorating heel hook. Never increase application speed to compensate for positional deterioration. Stop immediately upon any tap signal. (Timing: Ongoing until tap or transition)
 
 
 </section>

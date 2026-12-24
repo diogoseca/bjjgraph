@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Hindulotine | BJJ Technique | BJJ Graph"
-description: "The bottom closed-guard player establishes the leg-in Hindu head enclosure with controlled hip movement, stopping at Hindu Control before any separate finishing pressure."
+description: "Closed Guard to Hindulotine traps the opponent's head from the bottom, with a leg inside the hold. It stops at Hindu Control, before any finishing pressure."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The bottom closed-guard player establishes the leg-in Hindu head e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Hindulotine",
-  "description": "The bottom closed-guard player establishes the leg-in Hindu head enclosure with controlled hip movement, stopping at Hindu Control before any separate finishing pressure.",
+  "description": "Closed Guard to Hindulotine traps the opponent\u0027s head from the bottom, with a leg inside the hold. It stops at Hindu Control, before any finishing pressure.",
   "alternateName": ["High Elbow Guillotine to Hindulotine", "Closed Guard Guillotine to Hindulotine"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

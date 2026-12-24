@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Bottom | BJJ Position Guide | BJJ Graph"
-description: "Escape North-South bottom position in BJJ. Comprehensive guide to hip movement, frame creation, and escape timing from this crushing pin with technical breakdowns and drilling protocols."
+description: "North-South Bottom pins you flat with their chest over your head and chest. Frame with your forearms, keep elbows tight and shrimp in small movements."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Escape North-South bottom position in BJJ. Comprehensive guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Bottom",
-  "description": "Escape North-South bottom position in BJJ. Comprehensive guide to hip movement, frame creation, and escape timing from this crushing pin with technical breakdowns and drilling protocols.",
+  "description": "North-South Bottom pins you flat with their chest over your head and chest. Frame with your forearms, keep elbows tight and shrimp in small movements.",
   "alternateName": ["Kami Shiho Gatame", "North South Position", "69 Position"],
   "disambiguatingDescription": "Often confused with North-South Choke \u2014 the North-South Choke is a submission finished from this position, not the position itself.",
   "isPartOf": {
@@ -191,7 +191,7 @@ description: "Escape North-South bottom position in BJJ. Comprehensive guide to 
 
 North-South bottom represents one of the most challenging defensive positions in Brazilian Jiu-Jitsu, where you face your opponent while trapped beneath their chest-to-chest pressure with heads pointing in opposite directions. The crushing weight across your upper body, combined with limited arm mobility and restricted breathing, makes this position particularly difficult to escape without proper technique and timing.
 
-The fundamental challenge of North-South bottom stems from the opponent's ability to distribute their entire body weight across your chest and shoulders while controlling your arms. This pressure not only restricts movement but also creates a psychological burden as breathing becomes labored under sustained pressure. Unlike side control where you can face your opponent and use frames more easily, the perpendicular alignment of North-South limits your visual awareness and framing options.
+The fundamental challenge of North-South bottom stems from the opponent's ability to distribute their entire body weight across your chest and shoulders while controlling your arms. This pressure not only restricts movement but also creates a psychological burden as breathing becomes labored under sustained pressure. Unlike side control where you can face your opponent and use frames more easily, the in-line alignment of North-South limits your visual awareness and framing options.
 
 Successful escape from North-South bottom requires a combination of hip mobility, strategic frame creation, and explosive timing. You must generate space through precise hip movement while preventing your opponent from securing arm control or transitioning to mount. The key is understanding that small movements compound over time - each minor hip escape or frame adjustment brings you closer to a full escape sequence.
 
@@ -227,7 +227,7 @@ The position demands mental toughness and technical precision. Panic and explosi
 
 <p class="section-subtitle">What is North-South (Bottom)?</p>
 
-- Bottom player's back remains flat on the mat with chest facing upward, head aligned roughly perpendicular to opponent's body with skulls near each other, creating the characteristic head-to-head alignment that defines North-South positioning
+- Bottom player's back remains flat on the mat with chest facing upward, body in line with the top player's and the head under their chest or hips, creating the characteristic alignment that defines North-South positioning
 - Top player's chest creates continuous downward pressure across bottom player's chest and shoulder area, with their body weight distributed to restrict rib expansion and limit breathing capacity while maintaining heavy control
 - Bottom player's arms are either controlled by top player's grips, trapped beneath top player's body weight, or actively fighting to establish defensive frames against the chest and shoulder pressure to create escape space
 
@@ -240,7 +240,7 @@ The position demands mental toughness and technical precision. Panic and explosi
 
 <p class="section-subtitle">What do you need before playing North-South (Bottom)?</p>
 
-- Top player has established chest-to-chest pressure from perpendicular alignment
+- Top player has established chest-to-chest pressure from in-line alignment
 - Bottom player's back is flat on mat with limited hip mobility
 - Top player controls or restricts bottom player's arm positioning
 - Bottom player's guard has been passed or position entered from side control transition

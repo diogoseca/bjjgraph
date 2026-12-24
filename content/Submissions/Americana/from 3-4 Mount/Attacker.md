@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from 3-4 Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the Americana shoulder lock from 3-4 Mount. Setup grips, figure-four mechanics, finishing angles, and responses to common defensive reactions in this complete attacking guide."
+description: "From 3-4 Mount, hold the near wrist with your same-side hand and slide your far-side arm under the elbow. Lock the figure four and finish the Americana slowly."
 ---
 
 
@@ -62,8 +62,8 @@ description: "Execute the Americana shoulder lock from 3-4 Mount. Setup grips, f
     },
     {
       "@type": "HowToStep",
-      "name": "Apply finishing rotation until tap",
-      "text": "Continue the arc motion, externally rotating the shoulder joint by driving the wrist further toward the hip and the elbow toward the ceiling. Apply steady, progressive pressure—never spike or jerk. Monitor for tap signals throughout the rotation. The breaking point is reached when the wrist approaches hip level and the elbow is elevated significantly above the mat surface.",
+      "name": "Apply finishing rotation, then hold",
+      "text": "Continue the arc motion, externally rotating the shoulder joint by driving the wrist further toward the hip and the elbow toward the ceiling. Apply steady, progressive pressure—never spike or jerk. At firm resistance in the joint, hold there and wait for the tap. The breaking point is reached when the wrist approaches hip level and the elbow is elevated significantly above the mat surface.",
       "position": 8
     }
   ],
@@ -136,7 +136,7 @@ description: "Execute the Americana shoulder lock from 3-4 Mount. Setup grips, f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from 3-4 Mount Attacker",
-  "description": "Execute the Americana shoulder lock from 3-4 Mount. Setup grips, figure-four mechanics, finishing angles, and responses to common defensive reactions in this complete attacking guide.",
+  "description": "From 3-4 Mount, hold the near wrist with your same-side hand and slide your far-side arm under the elbow. Lock the figure four and finish the Americana slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -285,7 +285,7 @@ The Americana from 3-4 Mount attacks the shoulder through forced external rotati
 5. **Pin opponent's elbow to the mat at 90 degrees**: Using downward pressure from the figure-four configuration, lower the opponent's elbow toward the mat. Their arm should be positioned at approximately 90 degrees of elbow flexion with forearm pointing upward. This angle creates the optimal lever for shoulder rotation. If the elbow floats off the mat, the opponent can create defensive space. (Timing: 1-2 seconds to establish the pinned elbow position)
 6. **Shift weight onto opponent's shoulder**: Transfer additional chest weight onto the opponent's near shoulder to pin it flat against the mat. This weight transfer is critical—a shoulder that can lift or rotate absorbs the rotational force and prevents the submission from reaching the breaking point. Your chest should feel heavy directly over their deltoid. (Timing: Simultaneous with elbow pin—continuous pressure throughout)
 7. **Paint the wrist toward the hip in a controlled arc**: Maintaining the wrist pinned to the mat surface, slowly slide the opponent's hand in an arc toward their hip while simultaneously lifting their elbow away from the mat with steady upward pressure. This creates external rotation of the shoulder joint through the lever system of the figure-four grip. The motion should trace a smooth arc on the mat surface. (Timing: 3-5 seconds minimum—slow progressive pressure)
-8. **Apply finishing rotation until tap**: Continue the arc motion, externally rotating the shoulder joint by driving the wrist further toward the hip and the elbow toward the ceiling. Apply steady, progressive pressure—never spike or jerk. Monitor for tap signals throughout the rotation. The breaking point is reached when the wrist approaches hip level and the elbow is elevated significantly above the mat surface. (Timing: Progressive—stop immediately upon tap signal)
+8. **Apply finishing rotation, then hold**: Continue the arc motion, externally rotating the shoulder joint by driving the wrist further toward the hip and the elbow toward the ceiling. Apply steady, progressive pressure—never spike or jerk. At firm resistance in the joint, hold there and wait for the tap. The breaking point is reached when the wrist approaches hip level and the elbow is elevated significantly above the mat surface. (Timing: Progressive—stop immediately upon tap signal)
 
 
 </section>

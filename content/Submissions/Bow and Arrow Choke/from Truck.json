@@ -151,7 +151,7 @@
   ],
   "attacker": {
     "name": "Bow and Arrow Choke from Truck Attacker",
-    "description": "Attack the Bow and Arrow Choke from Truck. Collar grip setup from perpendicular control, leg leverage through entanglement, and finishing details for this devastating gi choke.",
+    "description": "The Bow and Arrow Choke from Truck cannot be finished in the figure four. Lock the collar grip first, release the legs and climb to a seatbelt with hooks.",
     "overview": "Attacking with the Bow and Arrow Choke from the Truck requires understanding that the truck is the entry, not the finishing position. The perpendicular figure-four traps only one leg in the wrong plane, so you cannot complete the bow from inside it; you must release the figure-four and climb up to genuine back control with a seatbelt and both hooks to reach the angle the choke actually needs. Your primary challenge is establishing the deep collar grip while maintaining control through that conversion. The key insight is that the bow's far-leg anchor comes from a HAND grip on the opponent's far pant leg or hip, taken once you are on the back, not from the truck entanglement. Patient collar establishment combined with a disciplined climb to the back makes this one of the more reliable collar entries from the truck when properly executed.",
     "key_principles": [
       "Maintain boot pressure on the opponent's hip throughout the collar grip setup to preserve rotational control before you convert to back control",
@@ -216,7 +216,7 @@
       {
         "counter": "Opponent strips collar grip with both hands before it is fully established",
         "effectiveness": "High",
-        "your_response": "With both hands occupied stripping the collar, the opponent cannot defend the twister or calf slicer. Immediately redirect to the twister by controlling their far arm, or attack the calf slicer by extending the trapped leg while their hands are high.",
+        "your_response": "With both hands occupied stripping the collar, the opponent cannot defend the twister or calf slicer. Immediately redirect to the twister by controlling their far arm, or attack the calf slicer by folding the trapped leg over your shin while their hands are high.",
         "targets_outcome": "Truck/Top"
       },
       {
@@ -325,7 +325,7 @@
       },
       {
         "question": "In the Truck, they strip your collar grip with both hands — what does that open up?",
-        "answer": "When the opponent commits both hands to stripping the collar, they cannot simultaneously defend the twister or calf slicer. Immediately redirect to the twister by controlling their now-undefended far arm and initiating spinal rotation, or attack the calf slicer by extending the trapped leg while their hands are occupied high on the collar. This is the core dilemma principle of the truck position.",
+        "answer": "When the opponent commits both hands to stripping the collar, they cannot simultaneously defend the twister or calf slicer. Immediately redirect to the twister by controlling their now-undefended far arm and initiating spinal rotation, or attack the calf slicer by folding the trapped leg over your shin while their hands are occupied high on the collar. This is the core dilemma principle of the truck position.",
         "safety_critical": false,
         "answer_line": "Attack twister or calf slicer",
         "distractors": {
@@ -427,7 +427,7 @@
   },
   "defender": {
     "name": "Bow and Arrow Choke from Truck Defender",
-    "description": "Defend the Bow and Arrow Choke from Truck. Recognition cues, collar grip prevention, escape sequences, and survival tactics against this perpendicular gi choke attack.",
+    "description": "Defending the Bow and Arrow Choke from Truck is a double task. Fight the hand that feeds the collar, tuck your chin and push the boot off your hip.",
     "overview": "Defending the Bow and Arrow Choke from the Truck position requires addressing two simultaneous problems: the collar grip threatening your neck and the leg entanglement pinning your lower body. The truck's perpendicular angle gives the attacker unusually direct collar access, meaning traditional back defense hand fighting may be insufficient. Your defensive priority hierarchy is: first protect the neck by preventing deep collar access, then address boot pressure and leg entanglement to escape the truck entirely. Recognizing the attack early is critical because once the collar grip is locked past the chin and the extension begins, defensive options narrow dramatically. The best defense is preventing the grip from being established rather than trying to escape a fully locked choke.",
     "key_principles": [
       "Protect the collar first: keep your near hand fighting the opponent's collar-feeding hand to prevent deep grip establishment past the chin",

@@ -51,7 +51,7 @@ description: "The Toe Hold from Inside Sankaku attacks when they hide the heel. 
     {
       "@type": "HowToStep",
       "name": "Apply rotational pressure",
-      "text": "Slowly twist the foot toward the opponent's same-side hip using your entire body rotation rather than arm strength alone, while maintaining the Inside Sankaku leg entanglement to prevent any escape attempt.",
+      "text": "Slowly twist the foot toward the opponent's opposite hip using your entire body rotation rather than arm strength alone, while maintaining the Inside Sankaku leg entanglement to prevent any escape attempt.",
       "position": 6
     },
     {
@@ -296,7 +296,7 @@ Attacking the toe hold from Inside Sankaku requires maintaining your leg entangl
 3. **Establish figure-four lock**: Thread your far hand under the opponent's foot and grip your own wrist, creating the figure-four configuration that locks the foot in place and prevents the opponent from pulling their toes free of your control. (Timing: 1-2 seconds)
 4. **Position the wrist blade**: Adjust your near-side wrist so the blade of your forearm sits firmly against the ball of the foot, creating the fulcrum point where rotational force will concentrate during the finishing sequence. (Timing: 1 second)
 5. **Tighten core connection**: Pull the captured foot tight against your chest and abdomen, eliminating all slack in the grip chain and bringing the attack close to your centerline for maximum leverage and rotational control. (Timing: 1 second)
-6. **Apply rotational pressure**: Slowly twist the foot toward the opponent's same-side hip using your entire body rotation rather than arm strength alone, while maintaining the Inside Sankaku leg entanglement to prevent any escape attempt. (Timing: 3-5 seconds gradual increase)
+6. **Apply rotational pressure**: Slowly twist the foot toward the opponent's opposite hip using your entire body rotation rather than arm strength alone, while maintaining the Inside Sankaku leg entanglement to prevent any escape attempt. (Timing: 3-5 seconds gradual increase)
 7. **Increase pressure incrementally**: Gradually increase rotational pressure over five to seven seconds minimum, allowing the opponent clear opportunity to recognize the submission threat and tap before any structural damage occurs to the ankle or foot. (Timing: 5-7 seconds minimum)
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Inside Sankaku Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the kneebar from Inside Sankaku. Recognition cues, escape techniques, and defensive protocols to protect your knee joint in leg entanglement situations."
+description: "The Kneebar from Inside Sankaku starts when their hands go from heel to ankle. Keep that foot moving, bend your knee hard and slip out as the grip changes."
 ---
 
 
@@ -53,7 +53,7 @@ description: "Defend against the kneebar from Inside Sankaku. Recognition cues, 
       "name": "How do you recognise the attacker switching from heel hook to kneebar in Inside Sankaku?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary recognition cues are: the attacker releases their heel hook grip configuration and reaches toward your ankle or lower shin, you feel your foot being directed toward their armpit rather than their hands working your heel, their hip orientation shifts to face the back of your knee, and you feel increased squeeze pressure from their knees closing around your thigh above the knee joint. Recognizing these cues during the transition window is critical for successful defense."
+        "text": "The primary recognition cues are: the attacker releases their heel hook grip configuration and reaches toward your ankle or lower shin, you feel your foot being directed toward their armpit rather than their hands working your heel, their hips shift onto the front of your knee, and you feel increased squeeze pressure from their knees closing around your thigh above the knee joint. Recognizing these cues during the transition window is critical for successful defense."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "Defend against the kneebar from Inside Sankaku. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Inside Sankaku Defender",
-  "description": "Defend against the kneebar from Inside Sankaku. Recognition cues, escape techniques, and defensive protocols to protect your knee joint in leg entanglement situations.",
+  "description": "The Kneebar from Inside Sankaku starts when their hands go from heel to ankle. Keep that foot moving, bend your knee hard and slip out as the grip changes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -209,7 +209,7 @@ Defending the kneebar from Inside Sankaku requires recognizing the grip transiti
 
 - Attacker releases heel hook grip configuration and reaches toward your ankle or lower shin instead
 - Feeling of your foot being pulled toward or trapped under the attacker's armpit rather than their hands working your heel
-- Attacker's hips shifting to face the back of your knee rather than staying oriented toward your heel
+- Attacker's hips shifting onto the front of your knee rather than staying oriented toward your heel
 - Increasing squeeze pressure around your thigh above the knee joint from the attacker's knees closing together
 
 

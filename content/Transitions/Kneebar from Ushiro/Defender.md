@@ -75,7 +75,7 @@ description: "Caught by the Kneebar from Ushiro, bend your leg as their hips piv
       "name": "Your opponent has your ankle locked tight and is bridging - what is your emergency response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the attacker has a locked grip and is bridging, rotate your knee inward as hard as possible to convert hyperextension into rotational force the joint can withstand. Simultaneously push their top hip with your free leg to reduce bridging leverage. If pressure becomes dangerous, tap immediately rather than risking ligament damage. There is no shame in tapping to a well-executed kneebar."
+        "text": "When the attacker has a locked grip and is bridging, tap at once. Twisting a knee that is already stretched adds a second force to the joint and makes the injury worse. Bending the knee, turning it inward and pushing their top hip with your free leg belong to the moment before the bridge. There is no shame in tapping to a well-executed kneebar."
       }
     },
     {
@@ -276,7 +276,7 @@ Drive hips forward while simultaneously grip fighting the attacker's ankle contr
 ### 3. Pointing the knee toward the ceiling during defense
 
 - **Consequence**: Ceiling-facing kneecap provides the optimal angle for hyperextension, maximizing the attacker's leverage against your joint
-- **Correction**: Rotate your knee inward toward the attacker so the kneecap faces sideways, converting hyperextension force into rotational force that the joint can better withstand
+- **Correction**: Turn your knee inward toward the attacker early, while it is still bent, so the kneecap faces sideways. Once the leg is stretched, do not twist it: tap
 
 ### 4. Panicking and explosively straightening the leg to try to kick free
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Counter via Roll Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura Counter via Roll. Recognition cues, defensive positioning, and strategies to capitalize when the bottom player attempts to roll from Kimura Trap."
+description: "To stop the Kimura Counter via Roll, post your free hand wide and sprawl your hips back. Strip the grip as their hands change, or flatten them by crossface."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Kimura Counter via Roll. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Counter via Roll Defender",
-  "description": "Defend against the Kimura Counter via Roll. Recognition cues, defensive positioning, and strategies to capitalize when the bottom player attempts to roll from Kimura Trap.",
+  "description": "To stop the Kimura Counter via Roll, post your free hand wide and sprawl your hips back. Strip the grip as their hands change, or flatten them by crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

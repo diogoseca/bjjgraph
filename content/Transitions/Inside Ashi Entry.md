@@ -140,9 +140,9 @@ Inside Ashi Entry is a fundamental transition in modern leg lock systems that es
 ### Common Mistakes
 
 
-- **Threading inside leg too shallow, failing to wedge across opponent's far hip**
+- **Threading inside leg too shallow, failing to wedge across opponent's near hip**
   - Consequence: Opponent easily rotates their hip away and extracts their leg, or drives forward to pass your guard. You lose all control and end up in a scramble or defensive position.
-  - Correction: Drive your inside knee and shin all the way through until your shin is firmly across their far hip. Feel for the wedge pressure that prevents hip rotation. Your knee should be visible past their far thigh.
+  - Correction: Drive your inside knee and shin all the way through until your shin is firmly across their near hip. Feel for the wedge pressure that prevents hip rotation. Your knee should be visible past their far thigh.
 
 - **Staying square to opponent instead of creating proper off-angle position**
   - Consequence: Opponent can easily drive forward with pressure, stack you, or jump over your guard to pass. You have no leverage for control or attacks and remain flat on your back in a defensive position.
@@ -166,7 +166,7 @@ Inside Ashi Entry is a fundamental transition in modern leg lock systems that es
 
 - React to the initial grip on your ankle or knee immediately - early defense prevents the entanglement from forming
 
-- Control your own hip rotation to deny the inside leg wedge across your far hip
+- Control your own hip rotation to deny the inside leg wedge across your near hip
 
 - Never allow your heel to be controlled while your leg remains trapped between their legs
 
@@ -182,7 +182,7 @@ Inside Ashi Entry is a fundamental transition in modern leg lock systems that es
 
 - Opponent grips your ankle or calf with both hands and begins pulling your leg toward them while seated or lying in open guard
 
-- You feel their inside leg threading between your thighs with shin pressure moving across your near hip toward your far hip
+- You feel their inside leg threading between your thighs with shin pressure moving across your near hip
 
 - Opponent's outside leg swings upward and hooks behind your knee or thigh while their body angles away from you at 45-90 degrees
 

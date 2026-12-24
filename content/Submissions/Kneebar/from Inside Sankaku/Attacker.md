@@ -33,7 +33,7 @@ description: "The Inside Sankaku Kneebar turns a hidden heel into a chance. Keep
     {
       "@type": "HowToStep",
       "name": "Adjust hip alignment",
-      "text": "Shift your hips to align directly behind the opponent's knee joint so your hip bones face the posterior knee. This creates the proper fulcrum point for hyperextension. Maintain the Inside Sankaku figure-four leg configuration throughout this positional adjustment to prevent escape.",
+      "text": "Shift your hips to sit just above the opponent's kneecap so your hip bones press on the front of the leg. This creates the proper fulcrum point for hyperextension. Maintain the Inside Sankaku figure-four leg configuration throughout this positional adjustment to prevent escape.",
       "position": 3
     },
     {
@@ -45,13 +45,13 @@ description: "The Inside Sankaku Kneebar turns a hidden heel into a chance. Keep
     {
       "@type": "HowToStep",
       "name": "Begin controlled hip extension",
-      "text": "Drive your hips forward progressively against the posterior side of the knee while pulling the trapped ankle toward your chest with your armpit grip. Apply pressure slowly and steadily in training, using hip extension as the primary finishing force rather than arm pulling which is weaker and less controlled.",
+      "text": "Drive your hips forward progressively into the front of the leg, just above the kneecap, while pulling the trapped ankle toward your chest with your armpit grip. Apply pressure slowly and steadily in training, using hip extension as the primary finishing force rather than arm pulling which is weaker and less controlled.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish with full extension",
-      "text": "Continue extending hips while maintaining tight thigh squeeze and deep ankle control until the opponent taps. Keep the foot positioned so toes point toward the ceiling to maximize pressure on the PCL and MCL. Release all hip pressure immediately upon receiving any tap signal and allow controlled extraction.",
+      "text": "Extend the hips slowly until the leg is straight, then hold with a tight thigh squeeze and deep ankle control and wait for the tap. Keep the foot positioned so toes point toward the ceiling to maximize pressure on the PCL and MCL. Release all hip pressure immediately upon receiving any tap signal and allow controlled extraction.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "The Inside Sankaku Kneebar turns a hidden heel into a chance. Keep
       "name": "Your opponent hides their heel in Inside Sankaku: what is your next attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Transition to the kneebar by releasing heel hook grips and securing their ankle under your armpit. Shift your hips to align behind their knee joint, squeeze your knees around their thigh, and apply progressive hip extension. The kneebar becomes available precisely because their heel-hiding defense commits their leg to a position that exposes the knee to hyperextension from a different attack angle."
+        "text": "Transition to the kneebar by releasing heel hook grips and securing their ankle under your armpit. Shift your hips to sit just above their kneecap, squeeze your knees around their thigh, and apply progressive hip extension. The kneebar becomes available precisely because their heel-hiding defense commits their leg to a position that exposes the knee to hyperextension from a different attack angle."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "The Inside Sankaku Kneebar turns a hidden heel into a chance. Keep
       "name": "What is the correct hip alignment for maximum kneebar finishing pressure from Inside Sankaku?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your hip bones should be positioned directly behind the opponent's knee joint, creating a fulcrum at the posterior knee. Your hips face toward the back of their knee, not offset to either side. The opponent's toes should point toward the ceiling to ensure the hyperextension force targets the PCL and MCL rather than being absorbed by knee flexion or lateral rotation. Misaligned hips reduce finishing pressure significantly."
+        "text": "Your hip bones should sit just above the opponent's kneecap, creating a fulcrum on the front of the leg. Your hips press on it squarely, not offset to either side. The opponent's toes should point toward the ceiling to ensure the hyperextension force targets the PCL and MCL rather than being absorbed by knee flexion or lateral rotation. Misaligned hips reduce finishing pressure significantly."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "The Inside Sankaku Kneebar turns a hidden heel into a chance. Keep
       "name": "Your opponent turns belly-down during your kneebar from Inside Sankaku: how do you keep the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow their rotation by adjusting your hip angle to stay positioned behind the knee joint. As they turn, the knee orientation changes but the hyperextension principle remains identical. A full belly-down commitment often strengthens your kneebar because their body weight now works against their own knee joint. Maintain ankle control throughout and continue the extension with hips adjusted to match the new angle created by their rotation."
+        "text": "Follow their rotation by adjusting your hip angle to stay just above the kneecap. As they turn, the knee orientation changes but the hyperextension principle remains identical. A full belly-down commitment often strengthens your kneebar because their body weight now works against their own knee joint. Maintain ankle control throughout and continue the extension with hips adjusted to match the new angle created by their rotation."
       }
     },
     {
@@ -209,7 +209,7 @@ description: "The Inside Sankaku Kneebar turns a hidden heel into a chance. Keep
 
 <section id="overview" class="content-section">
 
-Attacking the kneebar from Inside Sankaku requires transitioning from heel hook hunting to knee hyperextension while maintaining the positional control that makes this entanglement dominant. The key mechanical shift involves redirecting hip extension force against the posterior knee rather than rotational force against the heel. This transition catches opponents who have committed their defensive resources to protecting the heel, leaving the knee joint exposed to attack from a different vector within the same entanglement structure. Proper execution demands maintaining the figure-four leg configuration throughout the grip transition, securing ankle control before initiating any extension pressure, and applying progressive force that allows your training partner to tap safely.
+Attacking the kneebar from Inside Sankaku requires transitioning from heel hook hunting to knee hyperextension while maintaining the positional control that makes this entanglement dominant. The key mechanical shift involves redirecting hip extension force into the leg just above the kneecap rather than rotational force against the heel. This transition catches opponents who have committed their defensive resources to protecting the heel, leaving the knee joint exposed to attack from a different vector within the same entanglement structure. Proper execution demands maintaining the figure-four leg configuration throughout the grip transition, securing ankle control before initiating any extension pressure, and applying progressive force that allows your training partner to tap safely.
 
 **From Position**: [[Positions/Inside Sankaku]] (Top)
 
@@ -254,7 +254,7 @@ Attacking the kneebar from Inside Sankaku requires transitioning from heel hook 
 
 - Maintain the Inside Sankaku entanglement throughout the entire kneebar transition to prevent escape during the grip change
 - Secure the opponent's ankle deeply under your armpit before initiating any hip extension pressure against the knee
-- Align your hips directly behind the opponent's knee joint to create the optimal fulcrum for hyperextension force
+- Align your hips just above the opponent's kneecap to create the optimal fulcrum for hyperextension force
 - Squeeze knees together around the opponent's thigh above the knee to prevent bending and leg extraction
 - Apply progressive hip extension rather than explosive jerking to allow safe tapping in training
 - Use the kneebar threat to force heel exposure, creating a submission dilemma that increases overall finishing rate
@@ -271,7 +271,7 @@ Attacking the kneebar from Inside Sankaku requires transitioning from heel hook 
 - Established Inside Sankaku entanglement with tight hip-to-hip connection and figure-four leg configuration maintained
 - Opponent has committed to heel defense by hiding their heel or the knee is otherwise exposed to hyperextension
 - Ankle or lower shin control secured near your armpit with your arm clamping against the Achilles tendon
-- Hip positioning allows forward extension directly against the posterior aspect of the knee joint
+- Hip positioning allows forward extension directly against the front of the leg, just above the kneecap
 - Knee line control maintained through your leg configuration preventing opponent rotation during transition
 
 
@@ -287,10 +287,10 @@ Attacking the kneebar from Inside Sankaku requires transitioning from heel hook 
 
 1. **Recognize the kneebar opportunity**: When your opponent successfully hides their heel against their own hip and prevents your inside heel hook grip, recognize this as the trigger to transition to the kneebar attack. Stop fighting for heel exposure and redirect your offensive chain to the knee joint instead. (Timing: Immediate recognition upon failed heel hook attempt)
 2. **Transition grip to ankle control**: Release your heel hook grips and immediately secure control of the opponent's ankle and lower shin. Trap their foot under your armpit on the attacking side, clamping your arm tight against their Achilles tendon to prevent them from pulling the foot free during the transition. (Timing: 1-2 seconds for smooth grip transition)
-3. **Adjust hip alignment**: Shift your hips to align directly behind the opponent's knee joint so your hip bones face the posterior knee. This creates the proper fulcrum point for hyperextension. Maintain the Inside Sankaku figure-four leg configuration throughout this positional adjustment to prevent escape. (Timing: 1-2 seconds concurrent with grip transition)
+3. **Adjust hip alignment**: Shift your hips to sit just above the opponent's kneecap so your hip bones press on the front of the leg. This creates the proper fulcrum point for hyperextension. Maintain the Inside Sankaku figure-four leg configuration throughout this positional adjustment to prevent escape. (Timing: 1-2 seconds concurrent with grip transition)
 4. **Secure thigh control with knee squeeze**: Squeeze your knees together tightly around the opponent's thigh just above the knee joint. This upper anchor prevents them from bending their knee to escape the hyperextension and creates the structural opposition needed for the kneebar leverage to function against defensive resistance. (Timing: Simultaneous with hip alignment)
-5. **Begin controlled hip extension**: Drive your hips forward progressively against the posterior side of the knee while pulling the trapped ankle toward your chest with your armpit grip. Apply pressure slowly and steadily in training, using hip extension as the primary finishing force rather than arm pulling which is weaker and less controlled. (Timing: 3-5 seconds minimum progressive pressure in training)
-6. **Complete the finish with full extension**: Continue extending hips while maintaining tight thigh squeeze and deep ankle control until the opponent taps. Keep the foot positioned so toes point toward the ceiling to maximize pressure on the PCL and MCL. Release all hip pressure immediately upon receiving any tap signal and allow controlled extraction. (Timing: Immediate release upon tap)
+5. **Begin controlled hip extension**: Drive your hips forward progressively into the front of the leg, just above the kneecap, while pulling the trapped ankle toward your chest with your armpit grip. Apply pressure slowly and steadily in training, using hip extension as the primary finishing force rather than arm pulling which is weaker and less controlled. (Timing: 3-5 seconds minimum progressive pressure in training)
+6. **Complete the finish with full extension**: Extend the hips slowly until the leg is straight, then hold with a tight thigh squeeze and deep ankle control and wait for the tap. Keep the foot positioned so toes point toward the ceiling to maximize pressure on the PCL and MCL. Release all hip pressure immediately upon receiving any tap signal and allow controlled extraction. (Timing: Immediate release upon tap)
 
 
 </section>
@@ -315,7 +315,7 @@ Attacking the kneebar from Inside Sankaku requires transitioning from heel hook 
 <p class="section-subtitle">How might your opponent defend against Kneebar from Inside Sankaku?</p>
 
 - **Boot escape - opponent straightens leg explosively and pulls foot from armpit control before the kneebar is fully locked** (Effectiveness: High) - Your Response: Maintain tight armpit clamp on the ankle with your elbow pinched to your ribs. Squeeze knees harder around the thigh and follow their leg extension with forward hip drive to prevent extraction. If the foot begins slipping, immediately transition back to heel hook grips on the now-exposed heel. → Leads to [[Positions/Inside Sankaku]]
-- **Belly-down rotation - opponent turns face-down to align their knee with the pressure direction, reducing the hyperextension angle** (Effectiveness: Medium) - Your Response: Follow their rotation by adjusting your hip angle to stay behind the knee joint. A full belly-down turn often strengthens your kneebar because their body weight now works against their own knee. Maintain ankle control and adjust extension direction to match the new knee orientation. → Leads to [[Positions/Inside Sankaku]]
+- **Belly-down rotation - opponent turns face-down to align their knee with the pressure direction, reducing the hyperextension angle** (Effectiveness: Medium) - Your Response: Follow their rotation by adjusting your hip angle to stay just above the kneecap. A full belly-down turn often strengthens your kneebar because their body weight now works against their own knee. Maintain ankle control and adjust extension direction to match the new knee orientation. → Leads to [[Positions/Inside Sankaku]]
 - **Counter leg entanglement - opponent reaches for your legs to establish their own leg attack, creating mutual vulnerability** (Effectiveness: Low) - Your Response: Maintain offensive kneebar pressure while tucking your vulnerable leg away from their reach. Accelerate the finish if their counter-grip is not yet established. If they do secure your leg, you maintain positional advantage since your kneebar is further along than their counter-attack. → Leads to [[Positions/Closed Guard]]
 
 
@@ -337,10 +337,10 @@ Attacking the kneebar from Inside Sankaku requires transitioning from heel hook 
 - **Consequence**: Opponent pulls foot free before hip extension can generate meaningful pressure, wasting the kneebar attempt and potentially exposing your own legs
 - **Correction**: Trap the ankle deeply under your armpit with your arm clamping against the Achilles tendon. Keep your elbow pinched tight to your ribs and your forearm wrapped around the shin throughout the finish.
 
-### 3. Initiating hip extension pressure before establishing proper alignment behind the knee
+### 3. Initiating hip extension pressure before the hips sit just above the kneecap
 
 - **Consequence**: Force is directed at the wrong angle causing discomfort but not threatening the joint structures, wasting energy and giving the opponent time to organize their defense
-- **Correction**: Position your hips directly behind the knee joint before initiating any extension. Verify the fulcrum point is correct by feeling hip bone contact against the posterior knee before committing to the finish.
+- **Correction**: Position your hips just above the kneecap before initiating any extension. Verify the fulcrum point is correct by feeling hip bone contact on the front of the leg before committing to the finish.
 
 ### 4. Neglecting the thigh squeeze while focusing entirely on hip extension
 
@@ -355,7 +355,7 @@ Attacking the kneebar from Inside Sankaku requires transitioning from heel hook 
 ### 6. Rushing to the kneebar without verifying all three control points are established
 
 - **Consequence**: Opponent escapes because ankle control, hip alignment, or thigh squeeze is missing, and the failed attempt may expose your own legs to counter-attacks
-- **Correction**: Systematically verify ankle control, hip alignment behind the knee, and thigh squeeze are all established before committing to the finishing extension.
+- **Correction**: Systematically verify ankle control, hip alignment just above the kneecap, and thigh squeeze are all established before committing to the finishing extension.
 
 
 
@@ -368,7 +368,7 @@ Attacking the kneebar from Inside Sankaku requires transitioning from heel hook 
 <p class="section-subtitle">How do you train Kneebar from Inside Sankaku (Attacker)?</p>
 
 **Phase 1: Mechanics Isolation** - Hip extension and ankle control fundamentals
-Practice the kneebar finish in isolation without the Inside Sankaku entry. Partner positions their leg while you drill proper ankle trapping under the armpit, hip alignment behind the knee, thigh squeeze, and progressive extension mechanics. Focus on body mechanics without positional complexity.
+Practice the kneebar finish in isolation without the Inside Sankaku entry. Partner positions their leg while you drill proper ankle trapping under the armpit, hip alignment just above the kneecap, thigh squeeze, and progressive extension mechanics. Focus on body mechanics without positional complexity.
 
 **Phase 2: Transition Drilling** - Heel hook to kneebar grip transition flow
 Starting from established Inside Sankaku with heel hook grips, practice the smooth transition to kneebar position against a cooperative partner. Drill the grip switch from heel to ankle, hip adjustment, and thigh squeeze in sequence until the entire chain becomes fluid and automatic.

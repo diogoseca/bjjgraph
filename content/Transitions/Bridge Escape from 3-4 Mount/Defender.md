@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from 3-4 Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against bridge escapes from 3-4 mount top. Recognition cues, base recovery techniques, and counter-strategies to maintain dominant mount control against explosive reversals."
+description: "On top, the Bridge Escape from 3-4 Mount comes toward your posted leg. Lean forward, keep a hand free to post and wedge your mounted knee into their armpit."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against bridge escapes from 3-4 mount top. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from 3-4 Mount Defender",
-  "description": "Defend against bridge escapes from 3-4 mount top. Recognition cues, base recovery techniques, and counter-strategies to maintain dominant mount control against explosive reversals.",
+  "description": "On top, the Bridge Escape from 3-4 Mount comes toward your posted leg. Lean forward, keep a hand free to post and wedge your mounted knee into their armpit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Snap Down from Standing Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the snap down from standing in BJJ. Recognition cues, posture maintenance, escape strategies, and counter-attacks against the snap down to front headlock."
+description: "The Snap Down from Standing needs your head below your hips. Stand tall, peel off the collar tie and circle away from the pull, or drive your hips forward."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the snap down from standing in BJJ. Recognition cues, postu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Snap Down from Standing Defender",
-  "description": "Defend the snap down from standing in BJJ. Recognition cues, posture maintenance, escape strategies, and counter-attacks against the snap down to front headlock.",
+  "description": "The Snap Down from Standing needs your head below your hips. Stand tall, peel off the collar tie and circle away from the pull, or drive your hips forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

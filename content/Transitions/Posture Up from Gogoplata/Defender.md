@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Up from Gogoplata Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against posture recovery attempts from Gogoplata Control. Maintain submission pressure, counter escape patterns, and transition to alternative attacks when opponent postures."
+description: "To hold on through Posture Up from Gogoplata, keep your hips high and your shin across the throat. Pull your foot deeper behind the head when there is slack."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against posture recovery attempts from Gogoplata Control. M
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Up from Gogoplata Defender",
-  "description": "Defend against posture recovery attempts from Gogoplata Control. Maintain submission pressure, counter escape patterns, and transition to alternative attacks when opponent postures.",
+  "description": "To hold on through Posture Up from Gogoplata, keep your hips high and your shin across the throat. Pull your foot deeper behind the head when there is slack.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

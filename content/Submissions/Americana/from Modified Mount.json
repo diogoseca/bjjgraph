@@ -212,8 +212,8 @@
       {
         "step_number": 7,
         "action": "Apply controlled rotational finish",
-        "description": "Continue the arc of the wrist toward the opponent's hip while keeping their elbow stationary on the mat, creating external rotation of the glenohumeral joint that attacks the rotator cuff and shoulder capsule. The pressure should build progressively over several seconds minimum. Lean slightly toward your posted leg to add body weight to the rotation. Stop immediately when you feel or hear the tap signal from your training partner.",
-        "timing": "3-5 seconds of progressive pressure until tap"
+        "description": "Continue the arc of the wrist toward the opponent's hip while keeping their elbow stationary on the mat, creating external rotation of the glenohumeral joint that attacks the rotator cuff and shoulder capsule. Let the pressure build slowly over several seconds, and at firm resistance hold there and wait for the tap. Lean slightly toward your posted leg to add body weight to the rotation. Stop immediately when you feel or hear the tap signal from your training partner.",
+        "timing": "3-5 seconds of slow pressure, then hold"
       }
     ],
     "common_counters": [
@@ -479,7 +479,7 @@
       }
     ],
     "escape_paths": [
-      "Straighten the trapped arm forcefully to break the figure-four structure, then immediately recover the elbow tight to your hip before the opponent can transition to armbar",
+      "Straighten the trapped arm forcefully before the figure-four closes, then immediately recover the elbow tight to your hip before the opponent can transition to armbar",
       "Bridge toward the posted leg side during grip establishment and hip escape aggressively to recover closed guard or half guard before the figure-four locks",
       "Turn into the opponent by rotating your body toward the attacking side to close the rotation angle, preventing the wrist from traveling toward the hip"
     ],

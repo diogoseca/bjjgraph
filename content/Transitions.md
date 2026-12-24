@@ -6163,7 +6163,7 @@ The 50-50 Pass takes you out of the leg entanglement to Side Control. Protect yo
 
 ### [[Transitions/Advance to Chill Dog|Advance to Chill Dog]]
 
-Advancing to Chill Dog clears the head-side arm around the neck from New York while the bottom player keeps the trapped arm isolated and the controlling knee hugged.
+The Advance to Chill Dog is the next step after New York. The bottom player hugs the knee, turns onto the hip and moves the controlling arm around the head.
 
 ### [[Transitions/Anaconda Choke|Anaconda Choke]]
 
@@ -6207,15 +6207,15 @@ The Ankle Pick Sweep works from Seated Guard on a standing passer. Pull their up
 
 ### [[Transitions/Aoki Control Release to Ashi|Aoki Control Release to Ashi]]
 
-The Aoki holder removes finishing pressure and opens the foot grip while retaining the Ashi Garami leg connection, returning to control before choosing a new attack.
+The Aoki Control Release to Ashi lets go of a foot lock but not of the legs. The bottom player eases off, opens the grip and is back in Ashi Garami.
 
 ### [[Transitions/Aoki Grip and Hip Release|Aoki Grip and Hip Release]]
 
-The caught player releases the Aoki foot grip early, frees the hip connection, and confirms top Ashi Garami or facing open guard before attempting another action.
+The Aoki Grip and Hip Release is an early way out for a caught foot. The top player opens the grip, frees the hip and ends in Ashi Garami or Open Guard.
 
 ### [[Transitions/Aoki Lock|Aoki Lock]]
 
-Entering Aoki Lock Control from Ashi Garami captures an available outward-turned foot while retaining the hip connection. Rehearse the transition without finishing rotation.
+The Aoki Lock is a rotational foot lock that can also stress the knee. From Ashi Garami, the turned-out foot is trapped against the upper body.
 
 ### [[Transitions/Arm Drag|Arm Drag]]
 
@@ -6327,7 +6327,7 @@ Ashi Garami to Leg Entanglement is for a top player who cannot pull the trapped 
 
 ### [[Transitions/Ashi Garami to Toe Hold Control|Ashi Garami to Toe Hold Control]]
 
-Enter Toe Hold Control from Ashi Garami in BJJ. Switch from the straight ankle lock grip to a figure-four toe hold, isolating the foot for a rotational ankle finish.
+Ashi Garami to Toe Hold Control answers a defended straight ankle lock. The attacker keeps the legs in place and wraps the foot in a figure four to turn it.
 
 ### [[Transitions/Back Control Maintenance|Back Control Maintenance]]
 
@@ -6427,7 +6427,7 @@ The Backstep from Leg Knot gives up the leg lock battle for side control. Grip t
 
 ### [[Transitions/Backstep from Leg Weave|Backstep from Leg Weave]]
 
-Backstep from Leg Weave uses the passer's woven arm and upper-body control to change the passing angle, clear the legs, and consolidate side control from above.
+The Backstep from Leg Weave passes with an arm woven through the legs. The passer steps the free leg behind, clears the last hook and settles in Side Control.
 
 ### [[Transitions/Backstep from Reverse Half|Backstep from Reverse Half]]
 
@@ -6503,7 +6503,7 @@ The Bolo Sweep corkscrews from De La Riva Guard underneath their hooked leg. Dep
 
 ### [[Transitions/Boot Defense from Toe Hold|Boot Defense from Toe Hold]]
 
-Boot Defense from Toe Hold points your toes and turns the foot inward, making it rigid. That buys time to strip their grips and recover Open Guard.
+Boot Defense from Toe Hold makes your caught foot rigid for a short moment. That buys time to strip their grips, pull your leg free and recover Open Guard.
 
 ### [[Transitions/Boot Scoot Escape from Saddle|Boot Scoot Escape from Saddle]]
 
@@ -6591,7 +6591,7 @@ Bridge to Mount from High Mount drives their high knees back with your hips. You
 
 ### [[Transitions/Buggy Choke from Bottom Side Control|Buggy Choke from Bottom Side Control]]
 
-Set the Buggy Choke from under side control. Frame the near arm, trap it across the neck, throw your leg over the shoulder, and lock the figure for the self-arm strangle.
+The Buggy Choke from Bottom Side Control is a strangle from under a pin. The near arm goes across the top player's neck, then a leg over the shoulder locks it.
 
 ### [[Transitions/Buggy Choke to Front Headlock|Buggy Choke to Front Headlock]]
 
@@ -6603,11 +6603,11 @@ Moving to North-South after a Buggy Choke requires the top player to clear the b
 
 ### [[Transitions/Buggy Choke to Triangle Control|Buggy Choke to Triangle Control]]
 
-The bottom Buggy holder exchanges the arm-and-leg loop for a leg triangle around the neck and one arm, preserving the bottom actor through a continuous control transition.
+Buggy Choke to Triangle Control swaps one hold for another from the bottom: the arm and leg loop becomes a leg triangle around the neck and one arm.
 
 ### [[Transitions/Buggy Release to Guard|Buggy Release to Guard]]
 
-The Buggy loop holder releases the choke, restores inside frames, and inserts a knee to recover bottom half guard while keeping the neck and raised knee unloaded.
+Buggy Release to Guard lets go of the choke on purpose. The bottom player opens the loop, sets inside frames and slips a knee in to recover Half Guard.
 
 ### [[Transitions/Bull Pass from Collar Sleeve|Bull Pass from Collar Sleeve]]
 
@@ -6635,7 +6635,7 @@ Going from Butterfly Guard to Half Butterfly, you drive your knee to the mat ins
 
 ### [[Transitions/Butterfly Guard to Williams Guard|Butterfly Guard to Williams Guard]]
 
-Enter Williams Guard from Butterfly Guard in no-gi BJJ. Trap the opponent's arm with a deep overhook and figure-four shoulder lock to open sweeps and submissions.
+Butterfly Guard to Williams Guard is a no-gi entry from a seated guard. A deep overhook on one arm becomes a figure four that locks the opponent's shoulder.
 
 ### [[Transitions/Butterfly Guard to X-Guard|Butterfly Guard to X-Guard]]
 
@@ -6667,11 +6667,11 @@ The Butterfly Sweep from Butterfly Guard pulls their weight forward, posts a han
 
 ### [[Transitions/Carni Release to Guard|Carni Release to Guard]]
 
-The Carni holder releases wrist and shoulder pressure, opens the leg-assisted arm clamp, and restores a facing guard with inside frames and comfortable knee alignment.
+Carni Release to Guard gives up the shoulder lock in a controlled way. The bottom player opens the leg clamp, keeps a frame inside and returns to Closed Guard.
 
 ### [[Transitions/Carni to Gogoplata Setup|Carni to Gogoplata Setup]]
 
-A Carni-to-Gogoplata setup changes a shoulder-lock configuration into a shin-under-chin choke setup, requiring a new leg angle and safe release of the captured arm.
+Carni to Gogoplata Setup turns a shoulder lock into a choke position. The captured arm is let go, the leg finds a new angle and the shin goes under the chin.
 
 ### [[Transitions/Cartwheel Escape from Omoplata|Cartwheel Escape from Omoplata]]
 
@@ -6687,11 +6687,11 @@ Chair Sit to Back wedges your shin across their near thigh. Sit beside the turtl
 
 ### [[Transitions/Chill Dog to Gogoplata Control|Chill Dog to Gogoplata Control]]
 
-The bottom Chill Dog holder uses the cleared-neck angle to establish a shin-under-chin Gogoplata enclosure, stopping at controlled setup before any separate finish.
+Chill Dog to Gogoplata Control moves the bottom player's shin under the opponent's chin. The neck is already cleared, and it ends in control, not a finish.
 
 ### [[Transitions/Chill Dog to Invisible Collar|Chill Dog to Invisible Collar]]
 
-The bottom Chill Dog holder closes the second high leg after neck clearance and arm isolation, establishing Invisible Collar while keeping both raised knees supported.
+Chill Dog to Invisible Collar adds a second high leg from the bottom. With the neck cleared and an arm isolated, both legs join in one high clinch.
 
 ### [[Transitions/Clear leg and transition to X-Guard|Clear leg and transition to X-Guard]]
 
@@ -6703,7 +6703,7 @@ The Clock Choke takes a deep collar grip on a turtled opponent. Control their fa
 
 ### [[Transitions/Closed Guard to Hindulotine|Closed Guard to Hindulotine]]
 
-The bottom closed-guard player establishes the leg-in Hindu head enclosure with controlled hip movement, stopping at Hindu Control before any separate finishing pressure.
+Closed Guard to Hindulotine traps the opponent's head from the bottom, with a leg inside the hold. It stops at Hindu Control, before any finishing pressure.
 
 ### [[Transitions/Closed Guard to Omoplata|Closed Guard to Omoplata]]
 
@@ -6847,19 +6847,19 @@ Crab Ride to Back builds on a single hook. Get a seat belt, keep their near arm 
 
 ### [[Transitions/Crackhead Control Entry|Crackhead Control Entry]]
 
-Crackhead Control Entry reinforces the Mission Control clinch by raising the second leg behind the opponent's head while the bottom player keeps the high-leg connection.
+Crackhead Control Entry adds a second leg to Mission Control. The bottom player lifts it behind the opponent's head while the first high leg stays in place.
 
 ### [[Transitions/Crackhead Control to Dead Orchard|Crackhead Control to Dead Orchard]]
 
-From Crackhead Control, the bottom player uses the double-bagger sequence to bring both opposing arms inside a high leg triangle and establish Dead Orchard.
+Crackhead Control to Dead Orchard brings both of the opponent's arms inside a high leg triangle. The bottom player gets there with the double bagger sequence.
 
 ### [[Transitions/Crackhead Control to Mission Control|Crackhead Control to Mission Control]]
 
-Returning to Mission Control lowers the reinforcing leg from Crackhead Control while retaining the first high shin and hand connection to manage the opponent's posture.
+Crackhead Control to Mission Control steps back from two high legs to one. The second leg comes down while the first shin and the hand control posture.
 
 ### [[Transitions/Crackhead Control to New York|Crackhead Control to New York]]
 
-Reaching New York from Crackhead Control requires preserving Mission Control, clearing an opposing hand to the mat with a Zombie pummel and closing the knee hug.
+Crackhead Control to New York isolates one arm. From the bottom, a Zombie pummel clears the opponent's hand to the mat and a knee hug keeps it there.
 
 ### [[Transitions/Cross Ashi Transition|Cross Ashi Transition]]
 
@@ -6939,7 +6939,7 @@ When a Darce is defended, the Darce to Anaconda Switch releases the lock, re-thr
 
 ### [[Transitions/De La Riva Inversion Entry|De La Riva Inversion Entry]]
 
-Invert from De La Riva Guard into the inverted Inverted Guard to chase a backstepping or circling passer's legs. Setup, execution, and counters for BJJ.
+Invert from De La Riva Guard into the Inverted Guard to chase a backstepping or circling passer's legs. Setup, execution, and counters for BJJ.
 
 ### [[Transitions/De La Riva Sweep|De La Riva Sweep]]
 
@@ -6995,15 +6995,15 @@ The Defensive Roll gets you out of Twister Control. Guard the neck, post the fre
 
 ### [[Transitions/Demi Guard Elevation Sweep|Demi Guard Elevation Sweep]]
 
-Demi Guard Elevation Sweep in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.
+The Demi Guard Elevation Sweep uses a foot on the gi lapel to lift a passer who presses forward. The bottom player follows the reversal and comes on top.
 
 ### [[Transitions/Demi Guard to Half Guard|Demi Guard to Half Guard]]
 
-Demi Guard to Half Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.
+Demi Guard to Half Guard is the recovery when the foot on lapel barrier fails. The bottom player keeps the frames and traps the nearby leg with both legs.
 
 ### [[Transitions/Demi Guard to Lapel Guard|Demi Guard to Lapel Guard]]
 
-Demi Guard to Lapel Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.
+Demi Guard to Lapel Guard suits the moment the passer backs off. The foot leaves the lapel, a leg frame takes its place and the grip on the gi stays.
 
 ### [[Transitions/Distance Creation to Reset|Distance Creation to Reset]]
 
@@ -7011,7 +7011,7 @@ Distance Creation to Reset is for a Lapel Guard too tangled to solve. Free the m
 
 ### [[Transitions/Dogfight Position|Dogfight Position]]
 
-The bottom player counters a leg-weave pass by establishing an underhook and far-leg connection, then rising into dogfight without assuming a completed sweep.
+Dogfight Position is the bottom player's answer to a leg weave pass. An underhook and a hold on the far leg let them rise, but it is not yet a sweep.
 
 ### [[Transitions/Dogfight Sweep|Dogfight Sweep]]
 
@@ -7083,7 +7083,7 @@ The Elbow Escape from Mount frames on their hip and shrimps away in small steps 
 
 ### [[Transitions/Elbow Escape to Guard|Elbow Escape to Guard]]
 
-The Elbow Escape to Guard wedges your near elbow between your neck and their choking forearm, then shrimps diagonally away until a knee gets in for guard.
+The Elbow Escape to Guard frees you from under a pin: the elbow makes a gap at their hip, your hips slide away, and the knee follows it in until you have guard.
 
 ### [[Transitions/Electric Chair Entry from Deep Half|Electric Chair Entry from Deep Half]]
 
@@ -7111,7 +7111,7 @@ Leaving Chill Dog from bottom opens the neck-cleared rubber-guard connection and
 
 ### [[Transitions/Escape Dead Orchard Control|Escape Dead Orchard Control]]
 
-The top player escapes Dead Orchard by protecting both captured arms, opening the high leg triangle, and freeing the shoulder line before recovering posture.
+Escape Dead Orchard Control frees the top player's arms from a high leg triangle. The legs open first, the shoulders come out next and posture returns last.
 
 ### [[Transitions/Escape Double Jump|Escape Double Jump]]
 
@@ -7139,7 +7139,7 @@ Escape Reverse Half Guard turns you back toward your opponent. Frame on their hi
 
 ### [[Transitions/Escape Reverse Mount|Escape Reverse Mount]]
 
-Escape Reverse Mount starts by guarding your collar. You shrimp to build an angle, then bridge, turn your shoulders to face them and trap a leg.
+Escape Reverse Mount starts with your elbows tight. You shrimp to build an angle, then bridge, turn your shoulders to face them and trap a leg.
 
 ### [[Transitions/Escape Seat Belt Control|Escape Seat Belt Control]]
 
@@ -7315,7 +7315,7 @@ Frame and Extract to Half Guard pins your heel to your own hip, frames on their 
 
 ### [[Transitions/Frame and Posture Escape from Buggy Choke|Frame and Posture Escape from Buggy Choke]]
 
-The caught top player uses inside frames to open the Buggy loop, clears the head and arm, and disengages into facing open guard after restoring safe head and torso alignment.
+Frame and Posture Escape from Buggy Choke frees the top player from the arm and leg loop. Inside frames open it before the head and arm slip out to Open Guard.
 
 ### [[Transitions/Frame and Posture from Anaconda|Frame and Posture from Anaconda]]
 
@@ -7419,7 +7419,7 @@ Gogoplata to Armbar is for when they posture and reach out. You catch the wrist,
 
 ### [[Transitions/Granby Roll to Guard|Granby Roll to Guard]]
 
-The turtled player rolls across the shoulder and upper back, keeps weight off the neck, and reinserts the legs to recover facing closed or open guard under controlled contact.
+Granby Roll to Guard brings a turtled player back to Closed Guard or Open Guard. The roll runs diagonally over the shoulder and upper back, not the neck.
 
 ### [[Transitions/Grip Break|Grip Break]]
 
@@ -7575,7 +7575,7 @@ Half Guard to Back Take starts under your partner. Use a deep far underhook to a
 
 ### [[Transitions/Half Guard to Demi Guard|Half Guard to Demi Guard]]
 
-Half Guard to Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.
+Half Guard to Demi Guard trades a leg trap for a gi lapel guard. The collar comes first, then the lapel behind the passer's knee and a foot on its tail.
 
 ### [[Transitions/Half Guard to Double Jump|Half Guard to Double Jump]]
 
@@ -7587,7 +7587,7 @@ With Half Guard to Flattened Half Guard you crossface, deny their underhook and 
 
 ### [[Transitions/Half Guard to Jailbreak|Half Guard to Jailbreak]]
 
-Enter the 10th Planet Jailbreak from bottom half guard. Secure the underhook, turn into the inversion, and convert crushing top pressure into an explosive escape junction.
+Half Guard to Jailbreak suits a flattened bottom player. Instead of a knee shield, they keep an underhook, round their shoulders and load an inversion.
 
 ### [[Transitions/Half Guard to K-Guard|Half Guard to K-Guard]]
 
@@ -7695,15 +7695,15 @@ High Mount to S Mount isolates one arm, loads your weight forward and swings you
 
 ### [[Transitions/Hindu Control Head and Leg Release|Hindu Control Head and Leg Release]]
 
-The top player releases the head-and-leg enclosure of Hindu Control early, then restores posture in closed or open guard without forcing a neck twist or assuming a pass.
+Hindu Control Head and Leg Release frees a top player from a leg hold around the head. Done early, with no twist of the neck, it ends in Closed or Open Guard.
 
 ### [[Transitions/Hindu Control to Triangle|Hindu Control to Triangle]]
 
-The bottom Hindu Control holder uses the taught kick-through response to establish a leg triangle around the neck and one arm, stopping at control before a separate finish.
+Hindu Control to Triangle swaps a leg hold on the head for a triangle. The bottom player kicks a leg through, closes it on neck and arm and stops at control.
 
 ### [[Transitions/Hindulotine to Anaconda Choke|Hindulotine to Anaconda Choke]]
 
-This exploratory Hindu Control continuation retains New York while seeking deeper foot-and-armpit alignment; the controller-seat label does not establish a physical sweep.
+Hindulotine to Anaconda Choke is exploratory, reported by a single practitioner. It keeps New York and seeks a deeper foot and armpit line; no sweep is shown.
 
 ### [[Transitions/Hip Bump Sweep|Hip Bump Sweep]]
 
@@ -7847,15 +7847,15 @@ When they turn the trapped shoulder inward in your triangle, the Inverted Triang
 
 ### [[Transitions/Invisible Collar Guard Reset|Invisible Collar Guard Reset]]
 
-The Invisible Collar holder unloads the neck, opens the high-leg clinch, and restores a facing bottom guard with inside frames before selecting another attack.
+The Invisible Collar Guard Reset gives up the high-leg clinch for a plain guard. Neck pressure goes first, then the legs open and lower to Closed Guard.
 
 ### [[Transitions/Invisible Collar Posture Recovery|Invisible Collar Posture Recovery]]
 
-The top player opens the high Invisible Collar enclosure before recovering posture, then identifies closed or open guard with the head and shoulders safely released.
+Invisible Collar Posture Recovery takes the top player out of a high leg hold. The legs open first, the shoulders come clear, and only then posture returns.
 
 ### [[Transitions/Invisible Collar to Chill Dog|Invisible Collar to Chill Dog]]
 
-The bottom holder opens the second Invisible Collar leg while retaining the neck-cleared knee hug, returning to Chill Dog with the first high-leg connection supported.
+Invisible Collar to Chill Dog is a return to the earlier hold. The bottom player opens the reinforcing leg while the neck-cleared knee hug stays in place.
 
 ### [[Transitions/Ippon Seoi Nage|Ippon Seoi Nage]]
 
@@ -7879,7 +7879,7 @@ Japanese Necktie Setup threads an arm deep under the neck from Front Headlock, t
 
 ### [[Transitions/John Wayne Sweep|John Wayne Sweep]]
 
-The John Wayne Sweep is a half-guard knee-lever reversal that anchors the opponent's lower leg and tips the hips while the bottom player controls the upper-body posts.
+The John Wayne Sweep is a knee lever from half guard. A foot anchors the lower leg, a knee tips the hips, and the bottom player comes up on top in Half Guard.
 
 ### [[Transitions/Jumping Guard|Jumping Guard]]
 
@@ -8127,7 +8127,7 @@ Kuzure Kesa Gatame to Mount swings your far leg over their torso. Before that, d
 
 ### [[Transitions/Lapel Clear from Demi Guard|Lapel Clear from Demi Guard]]
 
-Lapel Clear from Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.
+Lapel Clear from Demi Guard takes the foot off the lapel and frees the top player's knee. It leads back to a plain Open Guard, not to a finished pass.
 
 ### [[Transitions/Lapel Clear to Toreando Pass|Lapel Clear to Toreando Pass]]
 
@@ -8319,7 +8319,7 @@ Leg Recovery to De La Riva gets you out of leg drag control. Frame on their shou
 
 ### [[Transitions/Leg Weave Escape to Half Guard|Leg Weave Escape to Half Guard]]
 
-Leg Weave Escape to Half Guard uses inside frames and hip movement to release the passer's woven-arm pressure and recover a knee shield while staying underneath.
+Leg Weave Escape to Half Guard gets the knee shield back after a passer has threaded an arm between the legs. The bottom player frames and parts the knees.
 
 ### [[Transitions/Leg Weave Pass|Leg Weave Pass]]
 
@@ -8551,7 +8551,7 @@ Open Guard to Deep Half is a dive under a passing opponent. You hip escape for a
 
 ### [[Transitions/Open Guard to Demi Guard|Open Guard to Demi Guard]]
 
-Open Guard to Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.
+Open Guard to Demi Guard builds a gi lapel guard. The bottom player takes the collar, guides the lapel behind the passer's knee and sets a foot on its tail.
 
 ### [[Transitions/Open Guard to Double Sleeve Guard|Open Guard to Double Sleeve Guard]]
 
@@ -8819,7 +8819,7 @@ Pressure from Shin-to-Shin loads weight onto their shin until its angle gives wa
 
 ### [[Transitions/Progression to Zombie|Progression to Zombie]]
 
-Progression to Zombie starts the contested hand-clearing pummel from Mission Control. Retain posture control and support the high knee while seeking inside space.
+Progression to Zombie is the contest for the top player's inside hand in Mission Control. Once the hand is cleared and the knee hugged, it becomes New York.
 
 ### [[Transitions/Pull Guard from Combat Base|Pull Guard from Combat Base]]
 
@@ -8959,7 +8959,7 @@ The Reverse Heel Hook Counter waits for their legs to loosen as they regrip. Tur
 
 ### [[Transitions/Reverse Mount Transition|Reverse Mount Transition]]
 
-The Reverse Mount Transition spins you from North-South to sit on their torso facing their legs. Slide your weight to their hips and turn without stepping over.
+The Reverse Mount Transition slides you from North-South to sit on their torso facing their legs. Shift your weight to their hips and sit up without turning.
 
 ### [[Transitions/Reverse Mount to Mount|Reverse Mount to Mount]]
 
@@ -9315,7 +9315,7 @@ The Single Leg X Transition leaves Inverted Guard. You grip their near ankle, ho
 
 ### [[Transitions/Single Leg X to Estima Lock|Single Leg X to Estima Lock]]
 
-Enter the Estima Lock from Single Leg X-Guard in BJJ. Trap the foot, invert your figure-four grip, and isolate the ankle for the inverted footlock with full technical breakdown.
+Single Leg X to Estima Lock enters the inverted footlock. The bottom player grips heel and forefoot in a figure four and turns the heel above the toes.
 
 ### [[Transitions/Single Leg X-Guard to Inside Sankaku|Single Leg X-Guard to Inside Sankaku]]
 
@@ -9487,7 +9487,7 @@ The Stack Pass with Lapel Control Negation folds Ringworm Guard forward, so the 
 
 ### [[Transitions/Stack from Chill Dog|Stack from Chill Dog]]
 
-Defending Chill Dog opens the high-leg enclosure before advancing through guard. Forward pressure must not fold the partner onto the neck or wrench the shoulder.
+Stack from Chill Dog frees the top player from a high guard. The leg enclosure opens first, then head and arm come out, with no weight folded onto the neck.
 
 ### [[Transitions/Stack from Inverted|Stack from Inverted]]
 
@@ -9679,7 +9679,7 @@ From Leg Hook, the sweep hooks their near leg, underhooks them and blocks their 
 
 ### [[Transitions/Sweep from Leg Weave|Sweep from Leg Weave]]
 
-This gi-only leg-weave counter uses sleeve and far-trouser grips to reverse the passer, then settles top half guard instead of assuming an additional guard pass.
+The Sweep from Leg Weave is a gi counter from the bottom. Grips on a sleeve and the far trouser leg turn the passer over, and it settles in top Half Guard.
 
 ### [[Transitions/Sweep from Matrix|Sweep from Matrix]]
 
@@ -10111,11 +10111,11 @@ The Worm Guard Sweep grips their far collar, angles your hips, pulls the wrapped
 
 ### [[Transitions/Worm Guard to Demi Guard|Worm Guard to Demi Guard]]
 
-Worm Guard to Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.
+Worm Guard to Demi Guard answers a passer who drives forward. With the collar held, the lapel runs behind their knee and a foot presses on its tail.
 
 ### [[Transitions/Worm Wrestling Pressure Counter|Worm Wrestling Pressure Counter]]
 
-Counter a worm-wrestling attempt with controlled forward engagement in gi BJJ. Recognize the resulting Demi Guard, its lapel barrier and the remaining sweep threat.
+The Worm Wrestling Pressure Counter keeps the passer on top. As the bottom player takes a foot off the wrap to come up, the passer steps in on a steady base.
 
 ### [[Transitions/Worm to Squid Guard|Worm to Squid Guard]]
 
@@ -10147,7 +10147,7 @@ X-Guard to Single Leg X swaps a double hook for a wrap round one ankle and a hip
 
 ### [[Transitions/Z Guard to Carni|Z Guard to Carni]]
 
-From bottom Z-Guard, the Carni entry passes through the Jersey shoulder connection, clears the high leg around the head, and establishes the upper-arm clamp before finishing.
+Z Guard to Carni enters in stages from the bottom. The Jersey shoulder connection comes first, then the high leg clears the head and the upper arm is clamped.
 
 ### [[Transitions/Z-Guard Pass|Z-Guard Pass]]
 
@@ -10163,6 +10163,6 @@ Z-Guard to Half Guard secures an underhook, hip escapes and pulls the knee shiel
 
 ### [[Transitions/Zombie to New York|Zombie to New York]]
 
-The bottom Zombie player completes the contested hand-clearing action, places the hand on the mat, and establishes the knee hug that defines completed New York control.
+Zombie to New York finishes a hand fight from the bottom. It counts as done only when the opposing hand is on the mat and the knee hug is in place.
 
 

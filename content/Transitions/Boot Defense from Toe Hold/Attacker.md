@@ -26,14 +26,14 @@ description: "Boot Defense from Toe Hold buys only a short window. Stiffen your 
     },
     {
       "@type": "HowToStep",
-      "name": "Establish internal foot rotation",
-      "text": "Rotate your trapped foot inward by engaging hip internal rotation, turning your toes toward your opposite leg to hide the vulnerable lateral ankle structures from the opponent's rotational leverage point. This rotation reduces the mechanical advantage of the toe hold grip.",
+      "name": "Turn the knee and hip inward",
+      "text": "Turn your knee and hip inward, toward the opponent, so that the whole leg follows the twist and it does not collect in the ankle. Do not turn the foot inward on its own: that is what the toe hold does to it.",
       "position": 2
     },
     {
       "@type": "HowToStep",
-      "name": "Plantarflex to maximum rigidity",
-      "text": "Point your toes firmly downward in maximum plantarflexion while engaging the calf muscles and peroneal muscles to create a rigid boot-like structure that actively resists the twisting motion of the toe hold submission mechanics.",
+      "name": "Pull the toes up to make the boot",
+      "text": "Pull your toes up hard toward your shin and tense the whole lower leg to create a rigid boot-like structure that resists the twisting motion of the toe hold. Do not point the toes: the lock bends the foot down and inward, and a pointed foot goes with it.",
       "position": 3
     },
     {
@@ -77,7 +77,7 @@ description: "Boot Defense from Toe Hold buys only a short window. Stiffen your 
       "name": "What foot position creates maximum rigidity against toe hold rotational pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maximum plantarflexion with firm toe pointing combined with internal rotation of the shin and foot. This engages the posterior chain muscles of the lower leg while hiding the lateral ankle structures that the toe hold exploits for rotational leverage. The key is engaging both plantarflexion and internal rotation simultaneously rather than either in isolation, creating a rigid boot-like structure."
+        "text": "Toes pulled up hard toward the shin, with the knee turned inward. The toe hold bends the foot down and twists it inward, so the flexed foot works against the lock, and the turned knee lets the whole leg follow the twist instead of the ankle alone. Do not point the toes: a pointed foot goes where the lock wants it."
       }
     },
     {
@@ -199,7 +199,7 @@ The Boot Defense from Toe Hold requires the defending practitioner to combine me
 <p class="section-subtitle">What are the key principles for executing Boot Defense from Toe Hold?</p>
 
 - Deploy the boot immediately upon recognizing toe hold grip establishment—every second of delay reduces defensive effectiveness as rotational pressure increases
-- Internal foot rotation and plantarflexion work together to create maximum ankle rigidity against the rotational pressure vector
+- Toes pulled up toward the shin make the ankle rigid, and a knee turned inward lets the whole leg follow the twist instead of the ankle alone
 - The boot is a short, temporary shield, not a permanent defense—you must progress to grip fighting immediately
 - Two-on-one wrist control on the opponent's top grip hand is the highest-priority target for breaking the figure-four chain
 - Extract the leg through circular motion rather than linear pulling, which creates additional stress on compromised ankle structures
@@ -231,8 +231,8 @@ The Boot Defense from Toe Hold requires the defending practitioner to combine me
 <p class="section-subtitle">How do you execute Boot Defense from Toe Hold step by step?</p>
 
 1. **Recognize toe hold threat**: Immediately upon feeling opponent's hands configure around your foot in the figure-four or gable grip pattern, recognize the toe hold threat and initiate defensive response before rotational pressure begins. Early recognition is the single most important factor in boot defense success.
-2. **Establish internal foot rotation**: Rotate your trapped foot inward by engaging hip internal rotation, turning your toes toward your opposite leg to hide the vulnerable lateral ankle structures from the opponent's rotational leverage point. This rotation reduces the mechanical advantage of the toe hold grip.
-3. **Plantarflex to maximum rigidity**: Point your toes firmly downward in maximum plantarflexion while engaging the calf muscles and peroneal muscles to create a rigid boot-like structure that actively resists the twisting motion of the toe hold submission mechanics.
+2. **Turn the knee and hip inward**: Turn your knee and hip inward, toward the opponent, so that the whole leg follows the twist and it does not collect in the ankle. Do not turn the foot inward on its own: that is what the toe hold does to it.
+3. **Pull the toes up to make the boot**: Pull your toes up hard toward your shin and tense the whole lower leg to create a rigid boot-like structure that resists the twisting motion of the toe hold. Do not point the toes: the lock bends the foot down and inward, and a pointed foot goes with it.
 4. **Secure two-on-one wrist control**: Using both hands, establish a two-on-one grip on the opponent's top hand in the figure-four configuration, controlling their wrist to prevent them from completing or tightening the toe hold grip that generates rotational submission pressure.
 5. **Break figure-four grip**: Push the opponent's top hand toward their bottom hand to collapse the figure-four structure, stripping the grip that creates the closed chain necessary for toe hold rotational pressure application. Focus on peeling the top hand away from your ankle.
 6. **Extract leg through circular motion**: Once grips are compromised, extract your endangered leg through a circular motion toward your chest rather than pulling straight back, using hip rotation to guide the knee in a spiral path that clears the entanglement and avoids joint stress.
@@ -261,7 +261,7 @@ The Boot Defense from Toe Hold requires the defending practitioner to combine me
 <p class="section-subtitle">How might your opponent counter Boot Defense from Toe Hold?</p>
 
 - **Opponent repositions hips perpendicular to your leg to circumvent boot rigidity and expose your knee for kneebar transition** (Effectiveness: High) - Your Response: Immediately bend your knee and pull it toward your chest when you feel the angle change, preventing the leg extension required for kneebar application → Leads to [[Positions/Kneebar Control]]
-- **Opponent applies explosive rotational burst before boot structure fully solidifies during grip establishment** (Effectiveness: High) - Your Response: Prioritize speed of boot deployment—the moment you feel hands on your foot, begin internal rotation and plantarflexion simultaneously without waiting for full grip → Leads to [[Positions/Toe Hold Control]]
+- **Opponent applies explosive rotational burst before boot structure fully solidifies during grip establishment** (Effectiveness: High) - Your Response: Prioritize speed of boot deployment—the moment you feel hands on your foot, pull your toes up and turn the knee inward at the same time, without waiting for full grip → Leads to [[Positions/Toe Hold Control]]
 - **Opponent uses knee wedge pressure against your rigid boot structure to progressively break through the foot rigidity** (Effectiveness: Medium) - Your Response: Combine boot maintenance with active grip fighting rather than relying on rigidity alone—attack their grip configuration while the boot provides protection → Leads to [[Positions/Toe Hold Control]]
 - **Opponent transitions from toe hold to straight ankle lock by shifting hand position during grip adjustment** (Effectiveness: Medium) - Your Response: Use the grip transition window to accelerate leg extraction through circular hip movement before the new ankle lock grip fully establishes → Leads to [[Positions/Toe Hold Control]]
 
@@ -279,10 +279,10 @@ The Boot Defense from Toe Hold requires the defending practitioner to combine me
 - **Consequence**: Boot rigidity is insufficient to overcome established torque, resulting in continued injury risk despite the defensive effort
 - **Correction**: React immediately to grip establishment rather than rotation—the boot must precede rotational pressure to be effective as a defensive tool
 
-### 2. Externally rotating the foot instead of internally rotating during boot deployment
+### 2. Pointing the toes or letting the knee turn outward during the boot
 
-- **Consequence**: External rotation actually assists the toe hold mechanics by exposing the lateral ankle to increased rotational leverage from the opponent
-- **Correction**: Always rotate the foot inward with toes pointing toward your opposite leg, hiding the lateral ankle structures from the rotational attack vector
+- **Consequence**: Pointed toes go where the lock bends the foot, and a knee turned outward leaves the whole twist in the ankle
+- **Correction**: Keep the toes pulled up toward your shin and the knee turned inward, toward the opponent
 
 ### 3. Relying solely on the boot without progressing to grip fighting and leg extraction within seconds
 
@@ -315,7 +315,7 @@ The Boot Defense from Toe Hold requires the defending practitioner to combine me
 <p class="section-subtitle">How do you train Boot Defense from Toe Hold (Attacker)?</p>
 
 **Foundation** - Boot mechanics and foot positioning
-Practice plantarflexion and internal rotation against static toe hold grips at zero pressure. Develop muscle memory for immediate boot deployment upon grip recognition. Partner holds foot without rotation while you drill the rigid foot structure repeatedly until the response becomes automatic.
+Practice pulling the toes up and turning the knee inward against static toe hold grips at zero pressure. Develop muscle memory for immediate boot deployment upon grip recognition. Partner holds foot without rotation while you drill the rigid foot structure repeatedly until the response becomes automatic.
 
 **Integration** - Combining boot with grip fighting
 Partner establishes toe hold grip and applies 30% pressure. Practice booting immediately followed by two-on-one wrist control and grip stripping. Focus on the sequential chain of boot, control, break—building the complete defensive response into a single fluid sequence.

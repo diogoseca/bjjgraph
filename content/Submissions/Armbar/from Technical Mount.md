@@ -180,7 +180,7 @@ Strategic deployment of this armbar centers on reading the defender's reactions 
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute and finish | Escape and survive |
-| **Key Principles** | Secure complete arm isolation with dual grip control on wris... | Keep the trapped arm bent at 90 degrees or greater at all ti... |
+| **Key Principles** | Secure complete arm isolation with dual grip control on wris... | Keep the trapped arm bent at a right angle or tighter at all... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -256,7 +256,7 @@ Strategic deployment of this armbar centers on reading the defender's reactions 
 ### Key Principles
 
 
-- Keep the trapped arm bent at 90 degrees or greater at all times — a straightened arm is a finished armbar
+- Keep the trapped arm bent at a right angle or tighter at all times — a straightened arm is a finished armbar
 
 - Grip your own collar, clasp hands, or grab your opposite shoulder the instant you feel arm isolation beginning
 

@@ -316,14 +316,6 @@
   },
   {
    "page": "content/Positions/Dead Orchard Control.json",
-   "field": ".description",
-   "names": [
-    "Nathan Orchard"
-   ],
-   "sentence": "Dead Orchard Control is Nathan Orchard's high rubber-guard trap in which the bottom player triangles the legs around the opponent's shoulders with both arms inside, creating short arm-lock opportunities."
-  },
-  {
-   "page": "content/Positions/Dead Orchard Control.json",
    "field": ".summary",
    "names": [
     "Nathan Orchard"

@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Turtle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the belly down armbar from turtle top. Master arm isolation from turtle, step-over transition mechanics, prone weight distribution, and controlled finishing technique."
+description: "Chest pressure on the back comes first in the Belly Down Armbar from Turtle. Secure the exposed arm, step your far leg over, lie flat and arch slowly."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Execute the belly down armbar from turtle top. Master arm isolatio
     {
       "@type": "HowToStep",
       "name": "Execute controlled extension finish",
-      "text": "Arch your back slowly while simultaneously pulling the wrist toward your chest, generating progressive hyperextension pressure across the opponent's elbow joint. Your body weight pressing down through the arm combines with the arch to create overwhelming force with minimal muscular effort. Apply gradually over several seconds, giving your partner time to recognize the submission and tap before reaching end range.",
+      "text": "Arch your back slowly while simultaneously pulling the wrist toward your chest, generating progressive hyperextension pressure across the opponent's elbow joint. Your body weight pressing down through the arm combines with the arch to create overwhelming force with minimal muscular effort. Apply it gradually over several seconds, and when the arm is straight, hold there and wait for the tap.",
       "position": 7
     }
   ],
@@ -130,7 +130,7 @@ description: "Execute the belly down armbar from turtle top. Master arm isolatio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Turtle Attacker",
-  "description": "Execute the belly down armbar from turtle top. Master arm isolation from turtle, step-over transition mechanics, prone weight distribution, and controlled finishing technique.",
+  "description": "Chest pressure on the back comes first in the Belly Down Armbar from Turtle. Secure the exposed arm, step your far leg over, lie flat and arch slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -278,7 +278,7 @@ Attacking with the belly down armbar from turtle requires a fundamentally differ
 4. **Execute the step-over transition**: Step your far leg (the one farthest from the trapped arm) up and over the opponent's back to the opposite side of their body. Drive the step decisively, posting your foot on the far side mat as your body begins rotating toward prone position. Maintain the wrist grip pulled tight to your chest throughout the step-over. Your near leg follows, threading to the near side of the trapped arm. (Timing: 1-2 seconds)
 5. **Settle into belly-down position**: As both legs clear the opponent's body, flatten your chest toward the mat and settle your entire body weight directly onto the trapped arm. Position your hips so the back of the opponent's elbow rests against your hip crease or lower abdomen. Pinch your knees together tightly around the arm, creating a vice that prevents extraction. Walk your toes inward toward your hips to stabilize your base. (Timing: 1-2 seconds)
 6. **Confirm finishing alignment**: Pull the opponent's wrist tight to your chest centerline with both hands, elbows tucked close to your body. Verify the opponent's thumb is oriented upward relative to the extension plane, maximizing elbow joint vulnerability. Close any remaining gap between your hips and their elbow. If daylight exists between your body and their arm, scoot your hips tighter before finishing. (Timing: 1-2 seconds)
-7. **Execute controlled extension finish**: Arch your back slowly while simultaneously pulling the wrist toward your chest, generating progressive hyperextension pressure across the opponent's elbow joint. Your body weight pressing down through the arm combines with the arch to create overwhelming force with minimal muscular effort. Apply gradually over several seconds, giving your partner time to recognize the submission and tap before reaching end range. (Timing: 2-4 seconds (progressive application))
+7. **Execute controlled extension finish**: Arch your back slowly while simultaneously pulling the wrist toward your chest, generating progressive hyperextension pressure across the opponent's elbow joint. Your body weight pressing down through the arm combines with the arch to create overwhelming force with minimal muscular effort. Apply it gradually over several seconds, and when the arm is straight, hold there and wait for the tap. (Timing: 2-4 seconds (progressive application))
 
 
 </section>

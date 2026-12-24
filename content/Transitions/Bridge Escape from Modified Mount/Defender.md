@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Modified Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the bridge escape from Modified Mount. Learn recognition cues, base adjustments, and counter-transitions to maintain dominant top position or advance."
+description: "The Bridge Escape from Modified Mount targets your posted leg. Drive that foot into the mat, keep weight on the knee across their body or settle into Mount."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the bridge escape from Modified Mount. Learn recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Modified Mount Defender",
-  "description": "Defend against the bridge escape from Modified Mount. Learn recognition cues, base adjustments, and counter-transitions to maintain dominant top position or advance.",
+  "description": "The Bridge Escape from Modified Mount targets your posted leg. Drive that foot into the mat, keep weight on the knee across their body or settle into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

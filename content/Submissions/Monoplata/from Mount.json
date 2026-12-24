@@ -213,7 +213,7 @@
       {
         "step_number": 6,
         "action": "Apply submission pressure gradually",
-        "description": "Begin applying pressure by extending your hips away from opponent's body while simultaneously squeezing your legs together. This creates rotational pressure on the shoulder joint in two directions: internal rotation from the leg squeeze and external leverage from your hip extension. Apply pressure SLOWLY and progressively over 5-7 seconds minimum. Watch for the tap constantly. The pressure should feel like a gradual tightening, never a sudden jerk. Stop immediately upon any tap signal or sign of distress.",
+        "description": "Begin applying pressure by extending your hips away from opponent's body while simultaneously squeezing your legs together. This creates rotational pressure on the shoulder joint in two directions: internal rotation from the leg squeeze and external leverage from your hip extension. Apply pressure SLOWLY and progressively over 5-7 seconds minimum. At firm resistance, hold there and wait for the tap; if none comes, let go. The pressure should feel like a gradual tightening, never a sudden jerk. Stop immediately upon any tap signal or sign of distress.",
         "timing": "5-7 seconds minimum application"
       }
     ],
@@ -361,8 +361,8 @@
         "answer_line": "Stop immediately and release",
         "distractors": {
           "plausible": [
-            "Hold steady and wait longer",
-            "Ask them to tap verbally first"
+            "Wait ten seconds, then go on",
+            "Change the angle and add a little"
           ],
           "trap": [
             "Increase pressure to force tap"

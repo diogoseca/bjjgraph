@@ -85,7 +85,7 @@ description: "The Straight Footlock finishes from Straight Ankle Lock Control. A
 
 **The Straight Footlock is the committed finishing sequence from Straight Ankle Lock Control that breaks the ankle by driving hip extension and a back arch through a forearm blade seated behind the Achilles while the trapped heel is pinned to the chest.**
 
-The Straight Footlock is the terminal finishing sequence applied from Straight Ankle Lock Control, converting positional dominance into a tap through forced dorsiflexion and Achilles tendon compression. Unlike the entry transitions that establish control, this technique represents the committed finishing mechanics where the attacker uses coordinated hip extension, back arch, and forearm pressure to generate breaking force on the ankle joint. The finish demands precise biomechanical alignment: the blade of the forearm must be seated directly behind the Achilles tendon, the heel must be trapped against the chest or armpit, and the legs must prevent all hip rotation before any extension begins.
+The Straight Footlock is the terminal finishing sequence applied from Straight Ankle Lock Control, converting positional dominance into a tap by hyperextending the ankle and compressing the Achilles tendon. Unlike the entry transitions that establish control, this technique represents the committed finishing mechanics where the attacker uses coordinated hip extension, back arch, and forearm pressure to generate breaking force on the ankle joint. The finish demands precise biomechanical alignment: the blade of the forearm must be seated directly behind the Achilles tendon, the heel must be trapped against the chest or armpit, and the legs must prevent all hip rotation before any extension begins.
 
 Strategically, committing to the Straight Footlock finish carries inherent risk. The attacker must fully extend their hips and arch backward, temporarily sacrificing the ability to transition to alternative attacks. If the finish fails, the attacker has expended significant energy and may have loosened their leg control during the extension attempt, opening escape windows for the defender. This creates a critical decision point: the attacker must accurately assess whether their control is sufficient to warrant committing to the finish, or whether maintaining positional control and threatening transitions to Inside Ashi-Garami or kneebar attacks offers higher expected value.
 
@@ -176,7 +176,7 @@ The technique is legal at all belt levels under IBJJF rules and represents the f
 
 - **Initiate hip extension**: Drive your hips forward and away from the defender while simultaneously arching your upper back. The...
 
-- **Apply dorsiflexion torque**: As your hips extend, the forearm blade pushes the Achilles tendon downward while your grip pulls the...
+- **Apply extension pressure to the ankle**: As your hips extend, the forearm blade pushes the Achilles tendon downward while your grip pulls the...
 
 - **Arch back for maximum leverage**: Complete the finishing motion by arching your entire upper back while maintaining rigid arm compress...
 
@@ -191,12 +191,12 @@ The technique is legal at all belt levels under IBJJF rules and represents the f
   - Correction: Focus on hip extension as the primary power source with your entire posterior chain driving the break. Arms maintain rigid compression while hips and back arch generate the actual finishing force through full-body mechanics
 
 - **Initiating the extension before confirming leg control prevents hip rotation**
-  - Consequence: Defender rotates their hip during the extension, instantly relieving all dorsiflexion pressure and potentially extracting their foot completely while the attacker is committed to the finish position
+  - Consequence: Defender rotates their hip during the extension, instantly relieving all extension pressure and potentially extracting their foot completely while the attacker is committed to the finish position
   - Correction: Always verify that knees are pinched and legs are clamped securely before beginning any hip extension. The leg control check is the final gate before committing to the finish
 
 - **Positioning the forearm across the top of the foot or shin instead of behind the Achilles tendon**
-  - Consequence: No submission leverage exists because the fulcrum is not positioned to create dorsiflexion. The defender can easily retract their foot since the grip does not trap the heel against an opposing surface
-  - Correction: Thread the forearm specifically behind the Achilles tendon with the wrist bone blade pressing into the tendon. The forearm must be posterior to the ankle joint to create the lever needed for dorsiflexion pressure
+  - Consequence: No submission leverage exists because the fulcrum is not positioned to extend the ankle. The defender can easily retract their foot since the grip does not trap the heel against an opposing surface
+  - Correction: Thread the forearm specifically behind the Achilles tendon with the wrist bone blade pressing into the tendon. The forearm must be posterior to the ankle joint to create the lever needed for extension pressure
 
 
 </section>
@@ -210,11 +210,11 @@ The technique is legal at all belt levels under IBJJF rules and represents the f
 ### Key Principles
 
 
-- Address the most time-critical threat first: if extension has begun, hip rotation to relieve dorsiflexion pressure takes absolute priority over grip fighting
+- Address the most time-critical threat first: if extension has begun, hip rotation to relieve the extension pressure takes absolute priority over grip fighting
 
-- The boot defense (curling toes and rotating knee inward) is the earliest preventive measure and should be established before the attacker initiates extension
+- The boot defense (curling toes toward the shin and rotating knee inward) is the earliest preventive measure and should be established before the attacker initiates extension
 
-- Hip rotation is the single most effective escape mechanism because it changes the angle of force application and can completely neutralize dorsiflexion pressure regardless of grip quality
+- Hip rotation is the single most effective escape mechanism because it changes the angle of force application and can completely neutralize extension pressure regardless of grip quality
 
 - Never allow full leg extension - keep the knee bent and pulled toward your chest to maintain structural integrity and preserve rotational escape options
 
@@ -232,15 +232,15 @@ The technique is legal at all belt levels under IBJJF rules and represents the f
 
 - Attacker's hips begin driving forward and their upper back starts arching away from you, initiating the hip extension that generates primary finishing force
 
-- You feel increasing dorsiflexion pressure on your ankle as the attacker's forearm blade presses into the back of your Achilles tendon while your heel is pulled toward their chest
+- You feel increasing extension pressure on your ankle as the attacker's forearm blade presses into the back of your Achilles tendon while your heel is pulled toward their chest
 
 
 ### Defensive Options
 
 
-- **External hip rotation escape - turn your hip outward aggressively to change the angle of dorsiflexion force, relieving Achilles pressure and creating space to begin extracting your foot from the compression pocket** - When: As soon as you feel the attacker begin hip extension or ideally before they commit to the finish. Most effective when their leg control has any gap that permits rotational movement
+- **External hip rotation escape - turn your hip outward aggressively to change the angle of the extension force, relieving Achilles pressure and creating space to begin extracting your foot from the compression pocket** - When: As soon as you feel the attacker begin hip extension or ideally before they commit to the finish. Most effective when their leg control has any gap that permits rotational movement
 
-- **Explosive sit-up and forward drive - sit up forcefully while driving your upper body into the attacker, collapsing the extension angle and preventing their hips from generating finishing pressure** - When: When the attacker begins extension but has not yet generated significant dorsiflexion pressure. Most effective in the first 1-2 seconds of the extension attempt before the arch deepens
+- **Explosive sit-up and forward drive - sit up forcefully while driving your upper body into the attacker, collapsing the extension angle and preventing their hips from generating finishing pressure** - When: When the attacker begins extension but has not yet generated significant pressure on the ankle. Most effective in the first 1-2 seconds of the extension attempt before the arch deepens
 
 - **Boot defense - curl your toes aggressively toward your shin and rotate your knee inward to create a structural barrier that prevents the attacker's forearm from maintaining position behind the Achilles tendon** - When: Preventively before the attacker initiates extension, ideally immediately upon recognizing ankle lock control is established. Less effective once extension has already begun generating pressure
 
@@ -259,7 +259,7 @@ The technique is legal at all belt levels under IBJJF rules and represents the f
 **Guillotine Grip Ankle Lock Finish**: Instead of the traditional gable grip or figure-four configuration, use a guillotine-style palm-to-palm grip around the ankle with the forearm seated deep behind the Achilles. This grip creates more compact pressure distribution and is significantly harder for the defender to strip, making it the preferred finish in no-gi where sweat makes traditional grips slippery. (When to use: No-gi competition when opponent has strong grip fighting, when traditional grip is being stripped during the finish attempt, or when you need maximum grip security for the final extension)
 
 
-**Gi Lapel Feed Ankle Lock Finish**: In gi competition, feed the opponent's lapel around their trapped ankle before establishing the forearm behind the Achilles. The lapel creates additional friction and a secondary control point that makes grip stripping nearly impossible. The lapel also pre-loads dorsiflexion pressure before you begin finishing mechanics, reducing the hip extension needed to achieve the tap. (When to use: Gi-only competition when opponent has strong grip-stripping defense, when you have time to set up the lapel feed without losing control, or when you want to reduce the physical effort needed for the finish)
+**Gi Lapel Feed Ankle Lock Finish**: In gi competition, feed the opponent's lapel around their trapped ankle before establishing the forearm behind the Achilles. The lapel creates additional friction and a secondary control point that makes grip stripping nearly impossible. The lapel also pre-loads extension pressure before you begin finishing mechanics, reducing the hip extension needed to achieve the tap. (When to use: Gi-only competition when opponent has strong grip-stripping defense, when you have time to set up the lapel feed without losing control, or when you want to reduce the physical effort needed for the finish)
 
 
 

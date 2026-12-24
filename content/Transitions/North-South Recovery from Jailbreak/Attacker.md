@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Recovery from Jailbreak Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the North-South Recovery from Jailbreak in BJJ. Step-by-step guide to transitioning from jailbreak top to north-south through weight redistribution and circular movement."
+description: "When your pass stalls on extended legs, use North-South Recovery from Jailbreak. Keep chest on chest, circle toward the head and take the arms as you line up."
 ---
 
 
@@ -44,8 +44,8 @@ description: "Execute the North-South Recovery from Jailbreak in BJJ. Step-by-st
     },
     {
       "@type": "HowToStep",
-      "name": "Establish perpendicular alignment",
-      "text": "Complete the circular walk until your body achieves full perpendicular alignment with the bottom player's torso. Your chest should sit directly over their chest with your head positioned near their hip and maximum pressure distributed across their rib cage.",
+      "name": "Establish in-line alignment",
+      "text": "Complete the circular walk until your body achieves full in-line alignment with the bottom player's torso. Your chest should sit directly over their chest with your head positioned near their hip and maximum pressure distributed across their rib cage.",
       "position": 5
     },
     {
@@ -117,7 +117,7 @@ description: "Execute the North-South Recovery from Jailbreak in BJJ. Step-by-st
       "name": "In North-South Recovery from Jailbreak, how does force direction differ from pressure passing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During standard pressure passing from Jailbreak, force is applied forward through the bottom player's center line to drive past leg barriers. During the North-South Recovery, the force vector rotates from forward to downward as you transition from parallel to perpendicular alignment. The chest pressure shifts from driving into their chest horizontally to compressing their rib cage vertically. The bottom player's leg frames were configured to resist forward pressure and become irrelevant against the perpendicular downward force."
+        "text": "During standard pressure passing from Jailbreak, force is applied forward through the bottom player's center line to drive past leg barriers. During the North-South Recovery, the force vector rotates from forward to downward as you transition to in-line alignment. The chest pressure shifts from driving into their chest horizontally to compressing their rib cage vertically. The bottom player's leg frames were configured to resist forward pressure and become irrelevant against the perpendicular downward force."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Execute the North-South Recovery from Jailbreak in BJJ. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Recovery from Jailbreak Attacker",
-  "description": "Execute the North-South Recovery from Jailbreak in BJJ. Step-by-step guide to transitioning from jailbreak top to north-south through weight redistribution and circular movement.",
+  "description": "When your pass stalls on extended legs, use North-South Recovery from Jailbreak. Keep chest on chest, circle toward the head and take the arms as you line up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -182,7 +182,7 @@ description: "Execute the North-South Recovery from Jailbreak in BJJ. Step-by-st
 
 <section id="overview" class="content-section">
 
-Executing the North-South Recovery from Jailbreak requires the top player to recognize when forward passing has stalled and redirect their energy into a circular walk-around that establishes perpendicular alignment. The technique demands constant chest pressure throughout the transition to prevent the bottom player from retracting their legs or recovering guard. Success depends on secure upper body control, patient footwork, and the ability to consolidate the North-South pin immediately upon arrival. This transition transforms a passing stalemate into one of the most dominant control positions in BJJ, rewarding the methodical passer who reads defensive commitment and adapts their angle of attack accordingly.
+Executing the North-South Recovery from Jailbreak requires the top player to recognize when forward passing has stalled and redirect their energy into a circular walk-around that establishes in-line alignment. The technique demands constant chest pressure throughout the transition to prevent the bottom player from retracting their legs or recovering guard. Success depends on secure upper body control, patient footwork, and the ability to consolidate the North-South pin immediately upon arrival. This transition transforms a passing stalemate into one of the most dominant control positions in BJJ, rewarding the methodical passer who reads defensive commitment and adapts their angle of attack accordingly.
 
 **From Position**: [[Positions/Jailbreak]] (Top)
 
@@ -202,7 +202,7 @@ Executing the North-South Recovery from Jailbreak requires the top player to rec
 - Walk circularly around the opponent's head rather than fighting through leg barriers that are configured for forward defense
 - Establish dominant crossface or head control before initiating the walk-around to prevent the bottom player from following
 - Use small controlled steps during the walk-around rather than large jumps that create momentary pressure gaps
-- Consolidate arm control immediately upon achieving perpendicular alignment to prevent frame creation in the new position
+- Consolidate arm control immediately upon achieving in-line alignment to prevent frame creation in the new position
 - Read the bottom player's leg configuration to determine whether to commit to the recovery or redirect to a standard pass
 
 
@@ -233,7 +233,7 @@ Executing the North-South Recovery from Jailbreak requires the top player to rec
 2. **Shift weight forward over chest**: Transfer your body weight from your hips forward onto your chest, driving heavy pressure across the bottom player's upper body. This forward weight shift loads your torso onto their shoulders and begins reducing the relevance of their extended leg barriers.
 3. **Begin circular walk toward head**: Begin walking your feet in a controlled circular arc toward the bottom player's head while maintaining constant chest-to-chest pressure. Use small deliberate steps rather than large jumps to ensure continuous pressure without creating exploitable gaps.
 4. **Clear leg barriers through angle change**: As your angle changes from parallel to diagonal, use your hip and thigh to push through or past any remaining leg frames. The bottom player's extended legs become progressively less effective as your alignment shifts away from their forward-facing defensive configuration.
-5. **Establish perpendicular alignment**: Complete the circular walk until your body achieves full perpendicular alignment with the bottom player's torso. Your chest should sit directly over their chest with your head positioned near their hip and maximum pressure distributed across their rib cage.
+5. **Establish in-line alignment**: Complete the circular walk until your body achieves full in-line alignment with the bottom player's torso. Your chest should sit directly over their chest with your head positioned near their hip and maximum pressure distributed across their rib cage.
 6. **Secure arm control in new position**: Immediately control the bottom player's arms through underhooks, overhooks, or direct wrist control to prevent them from establishing defensive frames in the new North-South alignment. Prioritize controlling at least one arm before they can adjust to the new angle.
 7. **Consolidate North-South pressure**: Lower your hips, widen your base, and settle your full body weight across the bottom player's upper body to consolidate the North-South position. Ensure your chest creates constant downward compression while arm control eliminates remaining frame options.
 
@@ -287,10 +287,10 @@ Executing the North-South Recovery from Jailbreak requires the top player to rec
 - **Consequence**: Bottom player follows your movement by turning their body, maintaining frontal alignment and negating the angle change entirely
 - **Correction**: Establish a deep crossface that pins their head to the mat before moving your feet, ensuring they cannot rotate to follow your circular path.
 
-### 4. Failing to immediately control arms upon reaching perpendicular alignment
+### 4. Failing to immediately control arms upon reaching in-line alignment
 
 - **Consequence**: Bottom player quickly establishes forearm frames against your chest, creating space for hip escapes and eventual guard recovery from North-South
-- **Correction**: Make arm control your first priority the instant you achieve perpendicular alignment, securing underhooks or wrist control before the bottom player can adjust.
+- **Correction**: Make arm control your first priority the instant you achieve in-line alignment, securing underhooks or wrist control before the bottom player can adjust.
 
 ### 5. Attempting the recovery when the bottom player has active hip movement and strong frames
 

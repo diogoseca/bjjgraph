@@ -57,7 +57,7 @@ description: "For an Inside Heel Hook from Honey Hole, check the inside leg tria
     {
       "@type": "HowToStep",
       "name": "Apply controlled finishing pressure",
-      "text": "Continue the rotational arc smoothly until the opponent taps or the referee stops the match. The rotation should feel like a steady, irresistible turning force rather than a sudden explosion. Maintain constant awareness for tap signals—verbal, hand tap, or foot tap. Release immediately and completely upon any signal. Hold leg control briefly after release to prevent position scramble.",
+      "text": "Turn the heel slowly until the slack is gone, then hold there and wait for the tap or the referee. The rotation should feel like a slow, steady turn, never a sudden explosion. Maintain constant awareness for tap signals—verbal, hand tap, or foot tap. Release immediately and completely upon any signal. Hold leg control briefly after release to prevent position scramble.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "For an Inside Heel Hook from Honey Hole, check the inside leg tria
       "name": "What does the inside heel hook attack, and why is it uniquely dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The inside heel hook targets the medial collateral ligament (MCL), anterior cruciate ligament (ACL), and meniscus of the knee joint through rotational force transmitted via the heel. The submission is uniquely dangerous because these knee structures have extremely poor proprioceptive feedback for rotational stress—the defender literally cannot feel the submission tightening progressively the way they can with an armbar or choke. Multiple ligaments can fail simultaneously in under one second once the breaking threshold is reached, often requiring surgical reconstruction and 9-12 months of recovery."
+        "text": "The inside heel hook targets the medial collateral ligament (MCL), anterior cruciate ligament (ACL), and meniscus of the knee joint through rotational force transmitted via the heel. The submission is uniquely dangerous because these knee structures have extremely poor proprioceptive feedback for rotational stress—the defender often cannot feel the submission tightening until the damage is done. Multiple ligaments can fail simultaneously in under one second once the breaking threshold is reached, often requiring surgical reconstruction and 9-12 months of recovery."
       }
     },
     {
@@ -297,7 +297,7 @@ Executing the Inside Heel Hook from Honey Hole requires systematic establishment
 4. **Secure the heel with cupping grip**: Reach for the heel with your primary attacking hand, placing the blade of your wrist directly against the Achilles tendon. Your four fingers wrap over the top of the heel while your thumb hooks underneath. The heel should nest in the pocket created between your wrist and forearm. Maintain leg control pressure throughout—do not sacrifice positional control for the grip. (Timing: 1-2 seconds for grip establishment)
 5. **Establish figure-four finishing configuration**: Bring your secondary hand to grip your own wrist or forearm, creating a Kimura-style reinforced lock around the captured heel and ankle. Tuck the opponent's foot tightly into your armpit with both elbows pinched against your ribcage. This compact configuration maximizes rotational power while making it extremely difficult for the opponent to strip the grip. (Timing: 1-2 seconds for grip reinforcement)
 6. **Create initial rotational tension**: Begin rotating the heel toward the outside of opponent's hip by driving your elbows toward your own chest while your torso rotates slightly away from the opponent. Build tension gradually and progressively—never jerk or spike the rotation. Maintain hip pressure and leg triangle control throughout to prevent any escape attempt during this critical phase. (Timing: 2-3 seconds of gradual pressure increase)
-7. **Apply controlled finishing pressure**: Continue the rotational arc smoothly until the opponent taps or the referee stops the match. The rotation should feel like a steady, irresistible turning force rather than a sudden explosion. Maintain constant awareness for tap signals—verbal, hand tap, or foot tap. Release immediately and completely upon any signal. Hold leg control briefly after release to prevent position scramble. (Timing: 1-3 seconds to completion, release instantly on tap)
+7. **Apply controlled finishing pressure**: Turn the heel slowly until the slack is gone, then hold there and wait for the tap or the referee. The rotation should feel like a slow, steady turn, never a sudden explosion. Maintain constant awareness for tap signals—verbal, hand tap, or foot tap. Release immediately and completely upon any signal. Hold leg control briefly after release to prevent position scramble. (Timing: 1-3 seconds to completion, release instantly on tap)
 
 
 </section>

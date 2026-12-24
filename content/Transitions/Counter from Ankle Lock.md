@@ -89,7 +89,7 @@ The counter from ankle lock is a critical defensive transition that transforms a
 
 The strategic foundation rests on recognizing that the ankle lock attacker has traded superior positioning for submission opportunity. Their hands are committed to the ankle grip, their legs are occupied controlling your trapped leg, and their posture is compromised by the need to arch back for finishing leverage. These structural commitments create predictable vulnerabilities: limited mobility against forward pressure, poor base for re-guarding, and exposed upper body once you neutralize the breaking mechanics. The counter exploits every one of these sacrifices.
 
-Execution demands a disciplined two-phase approach. Phase one is pure defense: establish boot position by plantarflexing the foot and hiding the toes, then initiate two-on-one grip fighting to strip the heel control. Phase two transitions immediately to offense: drive forward pressure to stack the attacker's hips, strip remaining grips, step over their legs, and consolidate side control. The tempo between phases is decisive. Lingering in defense allows the attacker to recompose or transition to inside ashi-garami, while rushing the pass without completing boot defense invites the submission finish.
+Execution demands a disciplined two-phase approach. Phase one is pure defense: establish boot position by flexing the foot and pulling the toes up toward the shin, then initiate two-on-one grip fighting to strip the heel control. Phase two transitions immediately to offense: drive forward pressure to stack the attacker's hips, strip remaining grips, step over their legs, and consolidate side control. The tempo between phases is decisive. Lingering in defense allows the attacker to recompose or transition to inside ashi-garami, while rushing the pass without completing boot defense invites the submission finish.
 
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 **Success Rate**: 40%
@@ -137,7 +137,7 @@ Execution demands a disciplined two-phase approach. Phase one is pure defense: e
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute technique | Prevent or counter |
-| **Key Principles** | Boot defense is the non-negotiable first action: plantarflex... | Recognize counter attempts early through boot position chang... |
+| **Key Principles** | Boot defense is the non-negotiable first action: flex your f... | Recognize counter attempts early through boot position chang... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -151,7 +151,7 @@ Execution demands a disciplined two-phase approach. Phase one is pure defense: e
 ### Key Principles
 
 
-- Boot defense is the non-negotiable first action: plantarflex your foot and hide toes before anything else to prevent the dorsiflexion break
+- Boot defense is the non-negotiable first action: flex your foot and pull your toes up toward your shin before anything else, so that the lock cannot stretch the ankle
 
 - Two-on-one grip fighting strips the attacker's heel control systematically, always targeting the thumb line of their finishing grip first
 
@@ -167,7 +167,7 @@ Execution demands a disciplined two-phase approach. Phase one is pure defense: e
 ### Execution Steps
 
 
-- **Establish boot defense immediately**: The instant you recognize ankle lock control, plantarflex your trapped foot by pointing your toes an...
+- **Establish boot defense immediately**: The instant you recognize ankle lock control, flex your trapped foot and pull your toes up toward yo...
 
 - **Initiate two-on-one grip fighting**: With boot defense established, bring both hands to the attacker's primary finishing grip, which is t...
 
@@ -186,8 +186,8 @@ Execution demands a disciplined two-phase approach. Phase one is pure defense: e
 
 
 - **Attempting to pull the trapped foot free by yanking backward without establishing boot defense**
-  - Consequence: Pulling backward extends the ankle into the exact position the attacker needs to finish. The extension tightens their grip, increases dorsiflexion pressure, and often triggers the tap before any counter work begins.
-  - Correction: Always establish boot defense as the first action by plantarflexing the foot and tucking toes. Fight the grip with your hands while keeping your foot structurally defended rather than trying to extract it through pulling force.
+  - Consequence: Pulling backward extends the ankle into the exact position the attacker needs to finish. The extension tightens their grip, increases the pressure on the ankle, and often triggers the tap before any counter work begins.
+  - Correction: Always establish boot defense as the first action by flexing the foot and pulling your toes up toward your shin. Fight the grip with your hands while keeping your foot structurally defended rather than trying to extract it through pulling force.
 
 - **Leaning backward away from the attacker instead of driving forward pressure**
   - Consequence: Leaning back opens space for the attacker to arch and extend, which is exactly the movement pattern they need for the submission finish. Distance from the attacker increases their leverage rather than reducing it.
@@ -225,7 +225,7 @@ Execution demands a disciplined two-phase approach. Phase one is pure defense: e
 ### Recognition Cues
 
 
-- Opponent plantarflexes their foot and tucks toes behind your armpit or under your forearm, establishing boot defense that removes the dorsiflexion finishing angle
+- Opponent flexes their foot and pulls their toes up toward their shin, establishing boot defense that keeps you from stretching the foot straight
 
 - Opponent's hands move to your wrist or forearm in a two-on-one configuration targeting your heel grip for systematic stripping
 
@@ -239,7 +239,7 @@ Execution demands a disciplined two-phase approach. Phase one is pure defense: e
 ### Defensive Options
 
 
-- **Deepen grip and commit to immediate finish before boot defense completes** - When: In the first 2-3 seconds of recognizing counter initiation, before boot defense is fully established and toes are securely tucked
+- **Deepen grip and commit to immediate finish before boot defense completes** - When: In the first 2-3 seconds of recognizing counter initiation, before boot defense is fully established and their toes are pulled up
 
 - **Thread inside leg behind opponent's knee to enter inside ashi-garami as they drive forward** - When: When the opponent begins forward stacking pressure and their hip is driving toward you, creating the angle needed for inside leg entry
 

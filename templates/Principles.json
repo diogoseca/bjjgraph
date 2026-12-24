@@ -39,7 +39,7 @@
       "type": "string",
       "description": "Plain one-sentence description for search previews. Describe the principle without promotional copy.",
       "minLength": 70,
-      "maxLength": 180,
+      "maxLength": 160,
       "examples": [
         "Base is the support that keeps you balanced while you move, apply pressure, or resist a sweep."
       ]

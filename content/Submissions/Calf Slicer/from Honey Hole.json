@@ -143,19 +143,19 @@
     },
     {
       "variation_name": "Hip Drive Power Finish",
-      "description": "After securing the foot fold, drive your hips explosively forward and slightly upward to maximize compression across the shin fulcrum. This variation uses hip extension as the primary force generator rather than relying on arm strength to fold the foot.",
+      "description": "After securing the foot fold, drive your hips slowly forward and slightly upward to build compression across the shin fulcrum. This variation uses hip extension as the primary force generator rather than relying on arm strength to fold the foot.",
       "when_to_use": "When opponent has strong leg straightening defense and arm-based folding alone is insufficient to complete the compression"
     },
     {
       "variation_name": "Triangle Squeeze Assist",
-      "description": "Tighten the inside leg triangle aggressively while simultaneously folding the foot. The combined triangle compression and foot fold creates dual pressure points on the calf and behind the knee, overwhelming the opponent's ability to resist on a single axis.",
+      "description": "Tighten the inside leg triangle gradually while folding the foot. The combined triangle compression and foot fold creates dual pressure points on the calf and behind the knee, overwhelming the opponent's ability to resist on a single axis.",
       "when_to_use": "Against larger or stronger opponents where single-axis compression is insufficient for the finish"
     }
   ],
   "attacker": {
     "name": "from Honey Hole Attacker",
     "description": "The Calf Slicer from Honey Hole opens up when they defend the heel hook. Fold their foot toward the buttock and drive your hips so your shin crushes the calf.",
-    "overview": "Attacking with the calf slicer from Honey Hole requires recognizing when heel hook defense creates an opening for compression attacks. The transition from heel hook hunting to calf slicer involves shifting grip from the heel to the top of the foot while maintaining your inside leg triangle as the compression fulcrum. This attack capitalizes on the opponent's defensive foot positioning, particularly when they hide their heel deep in their armpit or behind their body. The key to finishing lies in controlled, progressive hip drive that maximizes compression across the shin fulcrum, combined with steady foot folding that bends the knee against your triangled leg. Unlike rotational attacks that target ligaments, the calf slicer attacks muscle and tendon tissue, producing a distinct deep compression pain that opponents must respect immediately.",
+    "overview": "Attacking with the calf slicer from Honey Hole requires recognizing when heel hook defense creates an opening for compression attacks. The transition from heel hook hunting to calf slicer involves shifting grip from the heel to the top of the foot while maintaining your inside leg triangle as the compression fulcrum. This attack capitalizes on the opponent's defensive foot positioning, particularly when they hide their heel deep in their armpit or behind their body. The key to finishing lies in controlled, progressive hip drive that maximizes compression across the shin fulcrum, combined with steady foot folding that bends the knee against your triangled leg. Unlike rotational attacks that target ligaments, the calf slicer attacks muscle and tendon tissue, and the calf can tear before the pain peaks, so apply it slowly, hold, and wait for the tap.",
     "key_principles": [
       "Use the existing Honey Hole inside leg triangle as the compression fulcrum rather than creating new leverage points",
       "Control the opponent's foot completely before initiating the fold to prevent leg straightening defense",
@@ -352,7 +352,7 @@
       },
       {
         "question": "Your opponent starts straightening their leg during the fold - what adjustment prevents escape?",
-        "answer": "Pull their foot harder toward their buttock while simultaneously squeezing your inside leg triangle tighter to resist the straightening force. Shift your near-side arm to hook deeper under their ankle, using your entire forearm as a lever against their foot. If the straightening is powerful, drive your hips forward aggressively to increase the fulcrum pressure, making straightening painful. If they successfully straighten past the fold point, abandon the calf slicer and return to heel hook attacks since their straightened leg may now expose the heel.",
+        "answer": "Pull their foot harder toward their buttock while simultaneously squeezing your inside leg triangle tighter to resist the straightening force. Shift your near-side arm to hook deeper under their ankle, using your entire forearm as a lever against their foot. If the straightening is powerful, drive your hips forward steadily to keep the shin seated behind the knee. If they successfully straighten past the fold point, abandon the calf slicer and return to heel hook attacks since their straightened leg may now expose the heel.",
         "safety_critical": false,
         "answer_line": "Pull foot in, tighten triangle",
         "distractors": {
@@ -441,7 +441,7 @@
   },
   "defender": {
     "name": "from Honey Hole Defender",
-    "description": "Defend against the calf slicer from Honey Hole. Recognition cues, escape techniques, leg straightening defense, and safety protocols for calf and knee protection.",
+    "description": "Defending the Calf Slicer from Honey Hole starts when their hands leave your heel for your foot. Straighten the trapped leg at once, before the fold is set.",
     "overview": "Defending the calf slicer from Honey Hole requires immediate recognition of the grip transition from heel hook to foot control. When the attacker shifts from hunting your heel to folding your foot, you have a brief window to straighten your leg and resist the compression before full mechanical advantage is established. The primary danger lies in the rapid onset of tissue damage once the fold reaches critical depth, making early recognition and explosive response essential. If the fold progresses past the midpoint with the attacker's hips engaged, tapping immediately is the safest response to prevent serious calf muscle tears or Achilles tendon damage. Your defensive strategy must prioritize prevention over late-stage escape, because once the compression is locked, escape attempts risk accelerating the injury.",
     "key_principles": [
       "Recognize the grip transition from heel hook to foot control as the earliest warning of the calf slicer setup",
@@ -565,12 +565,12 @@
       },
       {
         "question": "They fold your foot toward your buttock and calf pressure builds — what is your response?",
-        "answer": "Fire your quadriceps to straighten your leg with maximum explosive force. Simultaneously push against the attacker's hip with your free leg to create separation. If straightening fails to break the fold within the first second, assess whether the compression is progressing. If the attacker has hip drive engaged and the fold is deepening, tap immediately rather than continuing to fight. The window between manageable compression and tissue damage is extremely narrow with this submission.",
+        "answer": "Straighten your leg with steady force from your quadriceps, not with a jerk: the shin is already behind your knee. Simultaneously push against the attacker's hip with your free leg to create separation. If straightening fails to break the fold within the first second, assess whether the compression is progressing. If the attacker has hip drive engaged and the fold is deepening, tap immediately rather than continuing to fight. The window between manageable compression and tissue damage is extremely narrow with this submission.",
         "safety_critical": true,
-        "answer_line": "Explode straighten, push hip",
+        "answer_line": "Straighten steadily, push hip",
         "distractors": {
           "plausible": [
-            "Slowly work to create space",
+            "Wait and see how tight it gets",
             "Grab your own foot to block"
           ],
           "trap": [

@@ -275,7 +275,7 @@ Jiu-Jitsu Breakdowns describes an armbar grip-break phase in which the attacker'
 - Control opponent's head and upper body with legs, using one leg across the chest/throat area and managing the other leg position to prevent sitting up or turning into the submission
 - Keep knees pinched together when finishing, creating a unified leg structure that applies downward pressure on opponent's face while supporting hip elevation for maximum extension force
 - Maintain proper arm orientation with opponent's thumb pointing upward (when possible), creating the most vulnerable position for the elbow joint and reducing defensive gripping options
-- Elevate hips explosively during the finish while simultaneously pulling hands toward your chest, combining these vectors to generate the hyperextension force across the elbow joint
+- Elevate hips slowly during the finish while pulling hands toward your chest, combining these vectors to generate the hyperextension force across the elbow joint
 - Stay perpendicular to the opponent's body throughout the sequence, avoiding the common error of turning parallel which reduces leverage and opens escape opportunities
 
 

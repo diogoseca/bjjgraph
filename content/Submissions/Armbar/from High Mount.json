@@ -219,7 +219,7 @@
       {
         "step_number": 7,
         "action": "Elevate hips for controlled finish",
-        "description": "With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure progressively and steadily, giving your training partner time to recognize the submission and tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure.",
+        "description": "With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure.",
         "timing": "2-4 seconds for controlled application"
       }
     ],
@@ -480,7 +480,7 @@
   },
   "defender": {
     "name": "from High Mount Defender",
-    "description": "Defend and escape the Armbar from High Mount in BJJ. Recognition cues, early prevention, hand-fighting defense, and escape sequences when caught in the submission.",
+    "description": "Against the Armbar from High Mount, clasp your hands or grip your collar once an arm is being isolated. Hip escape toward their legs while they rotate.",
     "overview": "Defending the Armbar from High Mount requires a layered approach that begins with prevention and ends with emergency escape. The ideal defense prevents the attacker from ever isolating your arm in the first place—keeping elbows tight, hands protecting your neck, and maintaining defensive frames that prevent the attacker from establishing the two-on-one grip needed to begin the submission sequence. Once arm isolation begins, defense shifts to grip fighting, arm retraction, and exploiting the attacker's weight shifts during their transition from mount to armbar position. The defender must recognize that every phase of the armbar setup creates a momentary positional weakness in the attacker's base, and these windows are the escape opportunities. Understanding which defensive action matches each phase of the attack is the foundation of high-level armbar defense from high mount.",
     "key_principles": [
       "Keep elbows connected to your torso at all times—extended arms become immediate armbar targets",

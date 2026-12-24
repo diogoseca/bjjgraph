@@ -87,7 +87,7 @@ description: "Your triangle guides the arm while you turn prone in the Belly Dow
       "name": "They clasp their hands once you are belly down from mounted triangle — how do you break it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wedge your forearm between their interlocked hands while maintaining constant hip pressure on the elbow. Push your forearm through the gap and peel their hands apart. Alternatively, apply slow progressive pressure through the locked grip by lifting your hips while controlling the wrist. The sustained pressure on the elbow typically forces grip separation within several seconds as the defender must release to tap before the joint is compromised."
+        "text": "Wedge your forearm between their interlocked hands while maintaining constant hip pressure on the elbow. Push your forearm through the gap and peel their hands apart. Alternatively, apply slow progressive pressure through the locked grip by pressing your hips down while controlling the wrist. The sustained pressure on the elbow typically forces grip separation within several seconds as the defender must release to tap before the joint is compromised."
       }
     },
     {

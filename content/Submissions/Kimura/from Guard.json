@@ -215,7 +215,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure progressively over 3-5 seconds, constantly monitoring for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back.",
+        "description": "Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure slowly over 3-5 seconds, and at firm resistance hold there and wait for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back.",
         "timing": "10-15 seconds - Submission application"
       }
     ],
@@ -324,7 +324,7 @@
         "distractors": {
           "plausible": [
             "1-2 seconds is quick enough",
-            "Lock fast, then hold it static"
+            "No minimum, if they are flexible"
           ],
           "trap": [
             "Snap it on fast for the tap"

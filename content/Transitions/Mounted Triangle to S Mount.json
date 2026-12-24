@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Mounted Triangle to S Mount Attacker",
-    "description": "Execute the mounted triangle to S mount transition with systematic leg repositioning, continuous arm control, and precise weight distribution to convert triangle pressure into dominant armbar position.",
+    "description": "When the choke is blocked, Mounted Triangle to S Mount keeps the arm you already trapped. Lean on the shoulder, put one leg over their head and turn side on.",
     "overview": "As the attacker executing this transition, you are making a strategic decision to abandon the mounted triangle squeeze in favor of the mechanically superior armbar position of S mount. Your mounted triangle has already achieved the critical prerequisite of arm isolation, and now you are converting that positional advantage into a different submission angle. The key insight is that this transition preserves your offensive momentum rather than allowing the exchange to stall in a defended triangle. Your success depends entirely on maintaining unbroken arm control throughout the leg repositioning phase, as any gap in wrist control allows the defender to extract the trapped arm and begin their escape sequence.",
     "key_principles": [
       "Never release wrist control on the trapped arm at any point during the transition - this is the non-negotiable anchor",
@@ -404,7 +404,7 @@
   },
   "defender": {
     "name": "Mounted Triangle to S Mount Defender",
-    "description": "Defend against the mounted triangle to S mount transition. Learn to recognize the transition window, exploit leg repositioning gaps, and escape to half guard or prevent the position change.",
+    "description": "Your chance in Mounted Triangle to S Mount comes when they unlock their legs. Bridge at that moment, pull the trapped arm free, or frame on their hip.",
     "overview": "As the defender, you are in an already precarious mounted triangle position and your opponent is attempting to make your situation worse by converting to S mount for a cleaner armbar. The critical insight is that the transition window - the moment when the attacker unlocks the triangle and repositions their legs - is your best opportunity to escape or at minimum prevent the position change. The attacker must temporarily sacrifice the triangle lock to achieve S mount, and this brief period of reduced control is where your defensive actions have the highest probability of success. Your defensive priorities are: first, prevent the transition from completing; second, extract the trapped arm during the repositioning gap; third, escape to half guard or a neutral position if possible.",
     "key_principles": [
       "Recognize that the transition window when the triangle unlocks is your highest-percentage escape moment",

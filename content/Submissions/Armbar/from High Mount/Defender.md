@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from High Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the Armbar from High Mount in BJJ. Recognition cues, early prevention, hand-fighting defense, and escape sequences when caught in the submission."
+description: "Against the Armbar from High Mount, clasp your hands or grip your collar once an arm is being isolated. Hip escape toward their legs while they rotate."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from High Mount Defender",
-  "description": "Defend and escape the Armbar from High Mount in BJJ. Recognition cues, early prevention, hand-fighting defense, and escape sequences when caught in the submission.",
+  "description": "Against the Armbar from High Mount, clasp your hands or grip your collar once an arm is being isolated. Hip escape toward their legs while they rotate.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

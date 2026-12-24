@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Reverse Mount | BJJ Technique | BJJ Graph"
-description: "Escape Reverse Mount starts by guarding your collar. You shrimp to build an angle, then bridge, turn your shoulders to face them and trap a leg."
+description: "Escape Reverse Mount starts with your elbows tight. You shrimp to build an angle, then bridge, turn your shoulders to face them and trap a leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Escape Reverse Mount starts by guarding your collar. You shrimp to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Reverse Mount",
-  "description": "Escape Reverse Mount starts by guarding your collar. You shrimp to build an angle, then bridge, turn your shoulders to face them and trap a leg.",
+  "description": "Escape Reverse Mount starts with your elbows tight. You shrimp to build an angle, then bridge, turn your shoulders to face them and trap a leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -65,7 +65,7 @@ description: "Escape Reverse Mount starts by guarding your collar. You shrimp to
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Escape Reverse Mount",
-  "description": "Escape Reverse Mount is a bottom-position guard recovery where you protect your neck, hip-escape to build an angle, then turn to face the opponent and trap a leg—recovering half guard out of the reverse-facing mount.",
+  "description": "Escape Reverse Mount is a bottom-position guard recovery where you keep your elbows tight, hip-escape to build an angle, then turn to face the opponent and trap a leg—recovering half guard out of the reverse-facing mount.",
   "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
@@ -83,13 +83,13 @@ description: "Escape Reverse Mount starts by guarding your collar. You shrimp to
 
 <section id="overview" class="content-section">
 
-**Escape Reverse Mount is a bottom-position guard recovery where you protect your neck, hip-escape to build an angle, then turn to face the opponent and trap a leg—recovering half guard out of the reverse-facing mount.**
+**Escape Reverse Mount is a bottom-position guard recovery where you keep your elbows tight, hip-escape to build an angle, then turn to face the opponent and trap a leg—recovering half guard out of the reverse-facing mount.**
 
 Recovering guard from reverse mount bottom is fundamentally a problem of timing and angle creation rather than strength, since the top player's backward orientation denies them the head control and visual feedback that make standard mount so oppressive. Unlike standard mount escapes that rely on bridging into the opponent's chest, this escape requires the bottom player to create angles through hip escapes and turn to face the opponent, leveraging the inherent instability of reverse mount's backward orientation. The primary target is half guard, where the bottom player can immediately begin working offensive sequences.
 
 The escape exploits a fundamental weakness of reverse mount: the top player cannot see the bottom player's upper body movements and lacks the head control available in standard mount. This reduced sensory feedback creates windows for the bottom player to initiate turns and hip escapes that would be more easily detected and countered from standard mount. The technique demands precise timing — escaping too early before creating proper angles wastes energy, while waiting too long allows the top player to transition to more stable positions like standard mount or back control.
 
-Strategically, this escape fits within the broader reverse mount survival framework. When combined with neck protection and continuous defensive movement, the hip escape to half guard provides a reliable pathway out of this dangerous transitional position. The technique is particularly effective against opponents who hesitate in reverse mount rather than immediately transitioning, punishing positional indecision with systematic guard recovery.
+Strategically, this escape fits within the broader reverse mount survival framework. When combined with tight elbows and continuous defensive movement, the hip escape to half guard provides a reliable pathway out of this dangerous transitional position. The technique is particularly effective against opponents who hesitate in reverse mount rather than immediately transitioning, punishing positional indecision with systematic guard recovery.
 
 **From Position**: [[Positions/Reverse Mount]] (Bottom)
 **Success Rate**: 50%
@@ -137,7 +137,7 @@ Strategically, this escape fits within the broader reverse mount survival framew
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute technique | Prevent or counter |
-| **Key Principles** | Protect the neck first and always — chin tucked, hands guard... | Recognize that reverse mount is transitional — use escape at... |
+| **Key Principles** | Protect the arms first and the neck as you turn: elbows tigh... | Recognize that reverse mount is transitional — use escape at... |
 | **Options** | 8 execution steps | 4 defensive options |
 
 </section>
@@ -151,7 +151,7 @@ Strategically, this escape fits within the broader reverse mount survival framew
 ### Key Principles
 
 
-- Protect the neck first and always — chin tucked, hands guarding collar before any escape movement
+- Protect the arms first and the neck as you turn: elbows tight, hands close to the chest, chin tucked
 
 - Create angles through incremental hip escapes before committing to the full turn
 
@@ -169,7 +169,7 @@ Strategically, this escape fits within the broader reverse mount survival framew
 ### Execution Steps
 
 
-- **Establish Defensive Posture**: Immediately tuck chin and bring both hands to defend the collar and throat area. Keep elbows tight t...
+- **Establish Defensive Posture**: Immediately pull your elbows tight to your ribs to prevent arm isolation, bring both hands close to ...
 
 - **Assess Opponent Center of Gravity**: Using proprioception and feel, determine where the opponent's weight is concentrated. Identify wheth...
 
@@ -235,7 +235,7 @@ Strategically, this escape fits within the broader reverse mount survival framew
 
 - Upward pressure through bridge lifting your weight momentarily, especially at an angle rather than straight up
 
-- Bottom player's hands move from neck defense to hip framing or mat posting, indicating escape commitment
+- Bottom player's hands move from their chest to hip framing or mat posting, indicating escape commitment
 
 - Increased core tension and breathing changes from bottom player signaling imminent explosive movement
 

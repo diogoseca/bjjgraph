@@ -4,7 +4,7 @@
 
 ---
 title: "Re-pull Half Guard from Dogfight Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Re-pull Half Guard from Dogfight to safely retreat from a losing dogfight exchange. Frame-first technique preserving guard structure and offensive options."
+description: "Choose the Re-pull Half Guard from Dogfight when the scramble turns bad. Put your knee shield in before you move, and lower your hips rather than fall flat."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Re-pull Half Guard from Dogfight to safely retreat fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Re-pull Half Guard from Dogfight Attacker",
-  "description": "Execute the Re-pull Half Guard from Dogfight to safely retreat from a losing dogfight exchange. Frame-first technique preserving guard structure and offensive options.",
+  "description": "Choose the Re-pull Half Guard from Dogfight when the scramble turns bad. Put your knee shield in before you move, and lower your hips rather than fall flat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

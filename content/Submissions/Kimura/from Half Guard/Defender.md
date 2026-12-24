@@ -313,7 +313,7 @@ Defending the **Kimura from Half Guard** requires early recognition, disciplined
 
 - Strip figure-four grip by peeling their hand off your wrist with your free hand, then immediately retract your arm to your centerline and drive forward with crossface pressure to re-establish top control
 - Circle your trapped arm in a large arc (up and over their grip) to break the figure-four configuration while driving your shoulder into their chest to prevent them from following your arm movement
-- If rotation has begun, turn your body in the same direction as the rotation (rolling with it) while explosively pulling your elbow to your hip - this can create enough slack to extract your arm before damage occurs
+- If rotation has begun, turn your body in the same direction as the rotation (rolling with it) while pulling your elbow to your hip - this can create enough slack to extract your arm; if you cannot stop the rotation at once, tap
 - Accept the position change by deliberately posturing up and extracting your leg from half guard, standing to break the angle and using your standing base to peel their grips systematically
 
 

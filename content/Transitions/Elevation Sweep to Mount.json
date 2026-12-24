@@ -336,12 +336,12 @@
       },
       {
         "question": "They post a hand behind them as you start the elevation — how do you adjust mid-technique?",
-        "answer": "When the opponent posts behind them, immediately increase the forward pull on your sleeve grip to collapse the posting arm. If you cannot break the post, redirect your sweep angle laterally toward the posting side, as the posted arm cannot provide lateral base. Alternatively, the posting hand removes it from controlling your grips, opening an immediate transition to a different sweep angle or arm drag opportunity.",
-        "answer_line": "Pull harder, collapse the post",
+        "answer": "When the opponent posts behind them, stop the lift and pull that arm forward by the sleeve, so that the hand comes off the mat. If it stays there, do not sweep over it: a straight arm behind the back can break. Turn the sweep slowly to the side without a hand. A hand on the mat also no longer fights your grips, which opens an arm drag.",
+        "answer_line": "Pull that sleeve, hand off the mat",
         "distractors": {
           "plausible": [
-            "Switch angle away from post",
-            "Abandon sweep, reset position"
+            "Lift higher, over the hand",
+            "Let go of the sleeve and lift"
           ],
           "trap": [
             "Push opponent toward their post"

@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke from Buggy Choke | BJJ Submission | BJJ Graph"
-description: "The bottom player finishes from the established Buggy arm-and-leg loop beneath side control, using controlled choke pressure and releasing immediately at any signal."
+description: "The Buggy Choke is finished from underneath side control. The bottom player loops an arm and a leg around the head and one arm, then adds pressure slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke from Buggy Choke",
-  "description": "The bottom player finishes from the established Buggy arm-and-leg loop beneath side control, using controlled choke pressure and releasing immediately at any signal.",
+  "description": "The Buggy Choke is finished from underneath side control. The bottom player loops an arm and a leg around the head and one arm, then adds pressure slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

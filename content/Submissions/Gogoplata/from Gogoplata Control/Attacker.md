@@ -57,7 +57,7 @@ description: "A Gogoplata from Gogoplata Control needs flexible hips to bring yo
     {
       "@type": "HowToStep",
       "name": "Maintain position and adjust pressure",
-      "text": "As opponent feels the pressure, they will attempt to escape. Maintain your shin position, keep their posture broken, and adjust your pulling angle to maximize the choke. Your non-choking leg should hook over their back or shoulder to prevent them from posturing up. Continue gradual pressure increase until tap is achieved.",
+      "text": "As opponent feels the pressure, they will attempt to escape. Maintain your shin position, keep their posture broken, and adjust your pulling angle to maximize the choke. Your non-choking leg should hook over their back or shoulder to prevent them from posturing up. Hold steady pressure and wait for the tap; if they go limp, let go at once.",
       "position": 7
     }
   ],
@@ -305,7 +305,7 @@ While the Gogoplata has a reputation as a low-percentage submission due to its t
 4. **Secure the shin position across the throat**: Position the blade of your shin bone directly across opponent's trachea and throat area. Your foot should be positioned behind their head or over their opposite shoulder. The shin placement is critical - it must be centered on the throat with the hard bone creating the compression point, not the soft calf muscle. (Timing: 7-10 seconds)
 5. **Control the head with both hands**: With your shin in position, secure a strong grip on the back of opponent's head with both hands. Your grip might be palm-to-palm, fingers interlaced, or gripping their hair or gi collar (in gi). This grip will allow you to pull their head forward into your shin, creating the choking pressure. (Timing: 10-12 seconds)
 6. **Create choking pressure by pulling head forward**: While maintaining your shin position across their throat, pull opponent's head forward with your hands. Simultaneously extend your hips slightly upward to increase pressure. The combination of pulling their head into your shin while the shin remains stationary creates the choke. Apply pressure SLOWLY over 3-5 seconds. (Timing: 12-17 seconds)
-7. **Maintain position and adjust pressure**: As opponent feels the pressure, they will attempt to escape. Maintain your shin position, keep their posture broken, and adjust your pulling angle to maximize the choke. Your non-choking leg should hook over their back or shoulder to prevent them from posturing up. Continue gradual pressure increase until tap is achieved. (Timing: 17-22 seconds to completion)
+7. **Maintain position and adjust pressure**: As opponent feels the pressure, they will attempt to escape. Maintain your shin position, keep their posture broken, and adjust your pulling angle to maximize the choke. Your non-choking leg should hook over their back or shoulder to prevent them from posturing up. Hold steady pressure and wait for the tap; if they go limp, let go at once. (Timing: 17-22 seconds to completion)
 
 
 </section>

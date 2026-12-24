@@ -85,7 +85,7 @@ description: "The Rolling Kneebar starts in Inverted Guard. You hook behind thei
 
 **The Rolling Kneebar is a dynamic leg attack from Inverted Guard where the bottom player uses rotational momentum to roll through the opponent's base, capturing and hyperextending the knee in a belly-down finishing position.**
 
-Within the modern leg-lock game, the Rolling Kneebar is the most aggressive committed entry available from the inverted inverted platform, trading positional safety for a high-momentum attack that becomes difficult to defend once launched. This technique leverages the inverted positioning inherent to inverted guard, converting the guard player's elevated hips and leg entanglement into an aggressive rolling submission entry.
+Within the modern leg-lock game, the Rolling Kneebar is the most aggressive committed entry available from the inverted platform, trading positional safety for a high-momentum attack that becomes difficult to defend once launched. This technique leverages the inverted positioning inherent to inverted guard, converting the guard player's elevated hips and leg entanglement into an aggressive rolling submission entry.
 
 The attack works by using the bottom player's existing leg contact as an anchor point while rolling underneath and through the opponent's base. As you roll, your legs trap the opponent's leg while your hips rotate to create the breaking angle across their knee joint. The momentum of the roll makes this attack difficult to defend once initiated properly, as the opponent must deal with both the rotational force and the sudden positional change.
 

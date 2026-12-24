@@ -313,7 +313,7 @@
       },
       {
         "question": "During the gift wrap armbar extension, what visible signs show the elbow is near breaking?",
-        "answer": "The elbow nears breaking when the arm is fully straight, the bicep and forearm visibly tense in resistance, and the opponent shows sudden distress. The arm may also tremble under the extension pressure, and audible distress vocalizations or sudden body tension are further signals. At this stage, slow your hip elevation immediately and allow time for the tap—continuing aggressive extension past these signs risks injury.",
+        "answer": "The elbow nears breaking when the arm is fully straight, the bicep and forearm visibly tense in resistance, and the opponent shows sudden distress. The arm may also tremble under the extension pressure, and audible distress vocalizations or sudden body tension are further signals. At this stage, stop lifting your hips, hold, and wait for the tap: going on past these signs risks injury.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -394,7 +394,7 @@
         "distractors": {
           "plausible": [
             "Hold pressure and wait it out",
-            "Release and reset the grip"
+            "Fast, if you hold the wrist well"
           ],
           "trap": [
             "Keep extending after a pop"

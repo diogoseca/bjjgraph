@@ -193,7 +193,7 @@ From a systematic perspective, the leg drag to north-south fills an essential ga
 
 - **Circle toward head**: Walk your feet in an arc toward opponent's head while keeping your chest glued to their upper body. ...
 
-- **Clear the shoulder line**: Continue circling until your body crosses perpendicular to their spine. Your chest transitions from ...
+- **Clear the shoulder line**: Continue circling until your body lies in line with their spine, facing the other way. Your chest tr...
 
 - **Establish north-south control**: Complete the transition by settling chest-to-chest with your hips low and spread wide for base. Cont...
 
@@ -229,7 +229,7 @@ From a systematic perspective, the leg drag to north-south fills an essential ga
 
 - Exploit the moment when the passer releases leg control—your lower body is briefly free for knee insertion or hip escape
 
-- Turn into the passer rather than away from them to prevent the perpendicular alignment that defines north-south
+- Turn into the passer rather than away from them to prevent the in-line alignment that defines north-south
 
 - Maintain active frames against their chest and shoulders throughout the transition to prevent them from settling weight
 
@@ -243,7 +243,7 @@ From a systematic perspective, the leg drag to north-south fills an essential ga
 
 - Their grip on your dragged leg loosens or releases entirely while their chest pressure shifts from your shoulder toward your sternum
 
-- The angle of their shoulder pressure rotates from parallel to your spine toward perpendicular—you feel their chest sliding across your upper body rather than driving into your side
+- The angle of their shoulder pressure rotates from across your spine toward in line with it—you feel their chest sliding across your upper body rather than driving into your side
 
 
 ### Defensive Options

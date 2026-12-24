@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from New York Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from New York Control position. Recognition cues, escape techniques, grip defense strategies, and recovery protocols for all skill levels."
+description: "When their overhook turns into a figure four, it is the Kimura from New York Control. Keep your elbow on your ribs and posture up before they hip out."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend against the Kimura from New York Control position. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from New York Control Defender",
-  "description": "Defend against the Kimura from New York Control position. Recognition cues, escape techniques, grip defense strategies, and recovery protocols for all skill levels.",
+  "description": "When their overhook turns into a figure four, it is the Kimura from New York Control. Keep your elbow on your ribs and posture up before they hip out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

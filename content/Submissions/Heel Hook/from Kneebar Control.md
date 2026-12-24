@@ -118,7 +118,7 @@ The heel hook from kneebar control exploits a fundamental defensive dilemma in t
 
 This transition represents a core concept in systematic leg lock play: submissions exist in chains rather than isolation. The attacker reads defensive reactions and redirects to whichever attack the defense creates. From kneebar control, the grip change is mechanically straightforward — shifting from arms hugging the leg across the torso to hands cupping the heel with rotational control — but the attacking vector changes dramatically from linear extension to rotational torsion against the knee's ligamentous structures.
 
-The danger level escalates significantly with this transition. Kneebars provide relatively clear proprioceptive feedback, giving defenders time to recognize pressure and tap. Heel hooks attack the ACL, MCL, and LCL with far less warning, as rotational damage to these structures often occurs before the defender perceives pain. This makes the heel hook from kneebar control one of the most dangerous transitions in grappling, demanding strict adherence to safety protocols during training.
+The danger level escalates significantly with this transition. A kneebar can already injure the knee before pain comes. A heel hook adds rotation, which loads the ACL, MCL, and LCL at once, and the damage often occurs before the defender perceives pain. This makes the heel hook from kneebar control one of the most dangerous transitions in grappling, demanding strict adherence to safety protocols during training.
 
 **Starting Position**: [[Positions/Kneebar Control]] · **From**: [[Positions/Kneebar Control]] (Bottom)
 

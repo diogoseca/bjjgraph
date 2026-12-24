@@ -4,7 +4,7 @@
 
 ---
 title: "Hindulotine | BJJ Position Guide | BJJ Graph"
-description: "Hindulotine control is the rubber-guard Hindu configuration in which the bottom player loops an arm over the raised foot and around the opponent's shoulder to set a leg-in guillotine."
+description: "Hindulotine is a Rubber Guard control that sets up a leg-in guillotine. The bottom player loops an arm over the raised foot and around the opponent's shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Hindulotine control is the rubber-guard Hindu configuration in whi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindulotine",
-  "description": "Hindulotine control is the rubber-guard Hindu configuration in which the bottom player loops an arm over the raised foot and around the opponent\u0027s shoulder to set a leg-in guillotine.",
+  "description": "Hindulotine is a Rubber Guard control that sets up a leg-in guillotine. The bottom player loops an arm over the raised foot and around the opponent\u0027s shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

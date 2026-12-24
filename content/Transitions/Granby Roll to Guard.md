@@ -4,7 +4,7 @@
 
 ---
 title: "Granby Roll to Guard | BJJ Technique | BJJ Graph"
-description: "The turtled player rolls across the shoulder and upper back, keeps weight off the neck, and reinserts the legs to recover facing closed or open guard under controlled contact."
+description: "Granby Roll to Guard brings a turtled player back to Closed Guard or Open Guard. The roll runs diagonally over the shoulder and upper back, not the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Granby Roll to Guard",
-  "description": "The turtled player rolls across the shoulder and upper back, keeps weight off the neck, and reinserts the legs to recover facing closed or open guard under controlled contact.",
+  "description": "Granby Roll to Guard brings a turtled player back to Closed Guard or Open Guard. The roll runs diagonally over the shoulder and upper back, not the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

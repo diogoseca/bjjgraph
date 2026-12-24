@@ -51,7 +51,7 @@ description: "For the Calf Slicer from Russian Cowboy, your hook leg is already 
     {
       "@type": "HowToStep",
       "name": "Finish with Controlled Hip Extension",
-      "text": "Drive your hips forward while simultaneously pulling their captured foot toward your chest, creating intense compression of the calf muscle against your shin bone. Apply pressure gradually and steadily over several seconds to allow adequate time for the tap. Never jerk or spike the finish. Continue extending until you feel the tap or verbal submission, then release immediately following the protocol.",
+      "text": "Drive your hips forward while simultaneously pulling their captured foot toward your chest, creating intense compression of the calf muscle against your shin bone. Apply pressure gradually and steadily over several seconds to allow adequate time for the tap. Never jerk or spike the finish. When the calf is fully compressed, hold there and wait for the tap or verbal submission, then release immediately following the protocol.",
       "position": 6
     }
   ],
@@ -290,7 +290,7 @@ Attacking with the calf slicer from Russian Cowboy requires precise timing of th
 3. **Establish the Fulcrum**: Position your shin bone directly behind their knee crease, creating a solid wedge between their upper and lower leg. Your ankle should extend past one side of their leg and your knee past the other, forming a cross that prevents their leg from sliding off. This shin placement is the mechanical core of the entire submission and must be precise. (Timing: 1-2 seconds to lock position)
 4. **Capture the Foot**: Release your underhook or transition your grip to capture the opponent's foot or ankle with both hands. Use a gable grip or clasp around their heel and the ball of their foot. Pull their foot toward your chest to begin folding their lower leg over your shin. This is the commitment point where the opponent will recognize the attack, so grip security is critical. (Timing: 1-2 seconds for grip transition)
 5. **Secure the Leg Fold**: Lock the opponent's lower leg tight over your shin by hugging their foot against your chest with both arms. If available, thread your free leg over their shin to create a figure-four lock that prevents leg extension. The opponent's calf should be pressed firmly against your shin bone with their knee fully bent. Eliminate any slack in the position before applying finishing pressure. (Timing: 1-2 seconds to finalize control)
-6. **Finish with Controlled Hip Extension**: Drive your hips forward while simultaneously pulling their captured foot toward your chest, creating intense compression of the calf muscle against your shin bone. Apply pressure gradually and steadily over several seconds to allow adequate time for the tap. Never jerk or spike the finish. Continue extending until you feel the tap or verbal submission, then release immediately following the protocol. (Timing: 3-5 seconds of gradual pressure increase, stop immediately on tap)
+6. **Finish with Controlled Hip Extension**: Drive your hips forward while simultaneously pulling their captured foot toward your chest, creating intense compression of the calf muscle against your shin bone. Apply pressure gradually and steadily over several seconds to allow adequate time for the tap. Never jerk or spike the finish. When the calf is fully compressed, hold there and wait for the tap or verbal submission, then release immediately following the protocol. (Timing: 3-5 seconds of gradual pressure increase, stop immediately on tap)
 
 
 </section>

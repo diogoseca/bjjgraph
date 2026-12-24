@@ -63,7 +63,7 @@ description: "The Ankle Lock from X-Guard starts as their weight shifts. Wrap th
     {
       "@type": "HowToStep",
       "name": "Adjust for Defense and Secure the Finish",
-      "text": "If the opponent rotates their knee inward or points their toes to relieve pressure, adjust by angling your body slightly to follow their knee line and sliding your wrist higher on the Achilles. If they begin extracting their foot, tighten your legs and follow their movement with your hips. Release immediately upon any tap signal, verify your partner's condition, and only continue if both parties are ready.",
+      "text": "If the opponent rotates their knee inward or pulls their toes up to relieve pressure, adjust by angling your body slightly to follow their knee line and sliding your wrist higher on the Achilles. If they begin extracting their foot, tighten your legs and follow their movement with your hips. Release immediately upon any tap signal, verify your partner's condition, and only continue if both parties are ready.",
       "position": 8
     }
   ],
@@ -83,7 +83,7 @@ description: "The Ankle Lock from X-Guard starts as their weight shifts. Wrap th
       "name": "What anatomical structures does the ankle lock from X-Guard primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The straight ankle lock primarily attacks the Achilles tendon and the ankle joint (talocrural joint). The blade of the forearm presses against the Achilles tendon while the figure-four grip creates a fulcrum behind the heel. Hip extension then hyperextends the ankle joint beyond its natural range of dorsiflexion, creating intense pressure on the tendon and the anterior ankle ligaments, particularly the anterior talofibular ligament. Secondary stress affects the midfoot joints if the grip drifts toward the foot."
+        "text": "The straight ankle lock primarily attacks the Achilles tendon and the ankle joint (talocrural joint). The blade of the forearm presses against the Achilles tendon while the figure-four grip creates a fulcrum behind the heel. Hip extension then hyperextends the ankle joint beyond its natural range, creating intense pressure on the tendon and the anterior ankle ligaments, particularly the anterior talofibular ligament. Secondary stress affects the midfoot joints if the grip drifts toward the foot."
       }
     },
     {
@@ -120,10 +120,10 @@ description: "The Ankle Lock from X-Guard starts as their weight shifts. Wrap th
     },
     {
       "@type": "Question",
-      "name": "They point their toes to relieve Achilles pressure — how do you adjust your ankle lock grip?",
+      "name": "They pull their toes up to relieve Achilles pressure — how do you adjust your ankle lock grip?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Slide your wrist deeper behind the ankle so the blade contacts the Achilles higher, near the calf-tendon junction where toe pointing protects less. Simultaneously, angle your body slightly toward their toes to apply a combined dorsiflexion and compression force that toe-pointing defense cannot fully address. If these grip adjustments remain insufficient, transition to a toe hold by redirecting your grip to their rigid foot, using their pointed-toe position as leverage for the rotational toe hold attack."
+        "text": "Slide your wrist deeper behind the ankle so the blade contacts the Achilles higher, near the calf-tendon junction where the flexed foot protects less. Simultaneously, angle your body slightly toward their toes to apply a combined extension and compression force that the flexed foot cannot fully resist. If these grip adjustments remain insufficient, transition to a toe hold by redirecting your grip to their rigid foot, using that rigid position as leverage for the rotational toe hold attack."
       }
     }
   ]
@@ -305,7 +305,7 @@ Executing the ankle lock from X-Guard requires transitioning from sweep-based gu
 5. **Transition Legs to Ashi Garami**: As you secure the ankle grip, transition your X-Guard hooks into an Ashi Garami configuration. Place your inside leg across the opponent's near hip with your foot planted on their far side to control rotation. Hook your outside leg behind their knee with your instep engaged against the back of the joint. This maintains hip control while providing the base needed for submission mechanics. (Timing: 1-2 seconds — simultaneous with grip establishment)
 6. **Achieve Perpendicular Alignment**: Rotate your body to achieve approximately ninety degrees relative to the opponent's trapped leg. This perpendicular alignment maximizes the mechanical advantage of your hip extension for the finish. Keep your chest connected to their ankle and your hips elevated off the mat to generate downward control pressure on their trapped leg. (Timing: 1 second — angle adjustment while maintaining grip)
 7. **Apply Progressive Breaking Pressure**: Extend your hips away from the opponent while keeping the ankle pinned tightly against your chest with the figure-four grip. The breaking force comes from hip extension, not arm strength. Apply pressure slowly and progressively, allowing your training partner adequate time to recognize the submission and tap. Maintain control of their hip with your legs throughout the entire finishing sequence. (Timing: 2-4 seconds — slow progressive extension)
-8. **Adjust for Defense and Secure the Finish**: If the opponent rotates their knee inward or points their toes to relieve pressure, adjust by angling your body slightly to follow their knee line and sliding your wrist higher on the Achilles. If they begin extracting their foot, tighten your legs and follow their movement with your hips. Release immediately upon any tap signal, verify your partner's condition, and only continue if both parties are ready. (Timing: Continuous adjustment until tap or transition)
+8. **Adjust for Defense and Secure the Finish**: If the opponent rotates their knee inward or pulls their toes up to relieve pressure, adjust by angling your body slightly to follow their knee line and sliding your wrist higher on the Achilles. If they begin extracting their foot, tighten your legs and follow their movement with your hips. Release immediately upon any tap signal, verify your partner's condition, and only continue if both parties are ready. (Timing: Continuous adjustment until tap or transition)
 
 
 </section>
@@ -332,7 +332,7 @@ Executing the ankle lock from X-Guard requires transitioning from sweep-based gu
 
 - **Opponent retracts foot before ankle grip is secured by pulling knee to chest and posting with free leg for base** (Effectiveness: High) - Your Response: Immediately follow the retracting leg with your hips and transition to Ashi Garami, maintaining at least hook contact on the leg throughout the withdrawal to prevent complete disengagement → Leads to [[Positions/X-Guard]]
 - **Opponent steps free leg over your body and begins passing while you hold the ankle in figure-four grip** (Effectiveness: Medium) - Your Response: Use your inside leg to frame against their stepping hip to slow the pass, then decide whether to abandon the ankle lock and recover guard or accelerate the finishing pressure before they complete the pass → Leads to [[Positions/Open Guard]]
-- **Opponent rotates knee inward and points toes aggressively to relieve Achilles pressure and prevent the finish** (Effectiveness: Medium) - Your Response: Adjust your angle to follow their knee rotation and slide your wrist higher on the Achilles where toe pointing provides less protection, or transition to a toe hold using their rigid foot position as leverage → Leads to [[Positions/X-Guard]]
+- **Opponent rotates knee inward and pulls toes up aggressively to relieve Achilles pressure and prevent the finish** (Effectiveness: Medium) - Your Response: Adjust your angle to follow their knee rotation and slide your wrist higher on the Achilles where the flexed foot gives less protection, or transition to a toe hold using their rigid foot position as leverage → Leads to [[Positions/X-Guard]]
 - **Opponent sits down and engages counter leg entanglement, threatening their own leg attacks to force you to release the ankle** (Effectiveness: Low) - Your Response: Maintain the ankle grip while reconfiguring your legs into a dominant Ashi Garami position — their sitting movement often improves your finishing angle by bringing their hip closer to your control → Leads to [[Positions/Ashi Garami]]
 
 
@@ -391,7 +391,7 @@ Solo and partner drilling focused on securing the C-grip to figure-four transiti
 Partner maintains standing position while you practice the complete transition from X-Guard hooks to ankle lock grip to Ashi Garami leg configuration. Partner provides 25% resistance, focusing on maintaining hook contact throughout the transition. Build smooth, unbroken sequences from guard to submission grip.
 
 **Phase 3: Finishing Mechanics** - Hip extension pressure and body angle management
-From established ankle lock grip with Ashi Garami legs, drill the finishing sequence against 50% resistance. Partner provides specific defenses (knee rotation, toe pointing, foot extraction attempts) while you practice hip extension finishing and angle adjustments. Emphasize slow progressive pressure and safety protocol compliance.
+From established ankle lock grip with Ashi Garami legs, drill the finishing sequence against 50% resistance. Partner provides specific defenses (knee rotation, pulling the toes up, foot extraction attempts) while you practice hip extension finishing and angle adjustments. Emphasize slow progressive pressure and safety protocol compliance.
 
 **Phase 4: Positional Sparring** - Live application from X-Guard with full chain attacks
 Positional sparring starting from X-Guard with the attacker pursuing ankle locks and chain attacks. Both players at 75-100% intensity with full defensive and offensive options. Track success rates across rounds to identify areas for improvement. Include transitions to Ashi Garami, toe holds, and kneebars when the ankle lock is defended.

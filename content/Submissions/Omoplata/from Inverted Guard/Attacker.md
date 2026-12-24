@@ -51,13 +51,13 @@ description: "The Omoplata from Inverted Guard catches the arm they reach in wit
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "Lean your torso forward over the trapped arm while maintaining hip control. This drives the opponent's shoulder into internal rotation and extension beyond its natural range. Apply pressure slowly and progressively over four to six seconds, allowing time for the tap. The breaking mechanics come from your upper body weight driving the arm toward the mat.",
+      "text": "Lean your torso forward over the trapped arm while maintaining hip control. This drives the opponent's shoulder into internal rotation. Apply pressure slowly over four to six seconds, and at firm resistance hold there and wait for the tap. The breaking mechanics come from your upper body weight driving the arm toward the mat.",
       "position": 6
     },
     {
       "@type": "HowToStep",
-      "name": "Adjust angle if opponent resists",
-      "text": "If the initial pressure angle does not produce a tap, walk your hips further toward the opponent's head to increase the rotation angle on the shoulder. You can also pinch your knees tighter together and lift the trapped elbow with your thigh to amplify the shoulder torque. Maintain hip control throughout any adjustment.",
+      "name": "Adjust the angle if the arm still turns freely",
+      "text": "If the shoulder gives no resistance yet, the angle is wrong: walk your hips slowly further toward the opponent's head until you feel it, then hold there. Pinch your knees tighter together so that the arm stays trapped. If there is resistance and no tap, add nothing. Maintain hip control throughout any adjustment.",
       "position": 7
     }
   ],
@@ -296,8 +296,8 @@ Attacking the omoplata from inverted guard requires threading your leg over the 
 3. **Initiate rotation to perpendicular**: Using the momentum from your inverted position, rotate your body away from the opponent to achieve a perpendicular angle. Your hips drive the rotation while your leg clamp on their shoulder maintains arm isolation. Release your supporting hand from the mat as you rotate to seated. (Timing: 1-2 seconds)
 4. **Establish hip control**: As you arrive perpendicular, immediately reach your near arm across the opponent's lower back and grip their far hip or belt. This hip control is critical because it prevents the primary escape of rolling forward over the trapped shoulder. Without this grip, the finish rate drops dramatically. (Timing: Immediate upon reaching perpendicular)
 5. **Consolidate seated position**: Sit up fully with your weight heavy on the trapped arm. Your legs should pinch together with the trapped arm locked between your thigh and calf. Scoot your hips close to the opponent's shoulder so there is no space between your body and theirs. Walk your hips slightly toward their head to increase the angle. (Timing: 2-3 seconds)
-6. **Apply finishing pressure**: Lean your torso forward over the trapped arm while maintaining hip control. This drives the opponent's shoulder into internal rotation and extension beyond its natural range. Apply pressure slowly and progressively over four to six seconds, allowing time for the tap. The breaking mechanics come from your upper body weight driving the arm toward the mat. (Timing: 3-5 seconds, slow and controlled)
-7. **Adjust angle if opponent resists**: If the initial pressure angle does not produce a tap, walk your hips further toward the opponent's head to increase the rotation angle on the shoulder. You can also pinch your knees tighter together and lift the trapped elbow with your thigh to amplify the shoulder torque. Maintain hip control throughout any adjustment. (Timing: 2-4 seconds per adjustment)
+6. **Apply finishing pressure**: Lean your torso forward over the trapped arm while maintaining hip control. This drives the opponent's shoulder into internal rotation. Apply pressure slowly over four to six seconds, and at firm resistance hold there and wait for the tap. The breaking mechanics come from your upper body weight driving the arm toward the mat. (Timing: 3-5 seconds, slow and controlled)
+7. **Adjust the angle if the arm still turns freely**: If the shoulder gives no resistance yet, the angle is wrong: walk your hips slowly further toward the opponent's head until you feel it, then hold there. Pinch your knees tighter together so that the arm stays trapped. If there is resistance and no tap, add nothing. Maintain hip control throughout any adjustment. (Timing: 2-4 seconds per adjustment)
 
 
 </section>

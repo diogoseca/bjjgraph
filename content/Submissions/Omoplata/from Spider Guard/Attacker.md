@@ -85,7 +85,7 @@ description: "The Omoplata from Spider Guard takes one foot off their bicep so t
       "name": "What indicates you are approaching the breaking point of the shoulder during the omoplata finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As you approach the breaking point, the opponent's trapped arm will begin to rotate involuntarily, their shoulder will visibly elevate off the mat, and they will typically exhibit signs of increasing discomfort such as rapid breathing, vocalization, or frantic escape attempts. The opponent's wrist may also begin to rotate externally as the shoulder reaches its rotational limit. At this point, apply pressure extremely slowly as the joint can fail suddenly without further warning."
+        "text": "As you approach the breaking point, the opponent's trapped arm will begin to rotate involuntarily, their shoulder will visibly elevate off the mat, and they will typically exhibit signs of increasing discomfort such as rapid breathing, vocalization, or frantic escape attempts. The opponent's wrist may also begin to rotate externally as the shoulder reaches its rotational limit. At this point, stop adding pressure, hold, and wait for the tap: the joint can fail suddenly without further warning."
       }
     },
     {

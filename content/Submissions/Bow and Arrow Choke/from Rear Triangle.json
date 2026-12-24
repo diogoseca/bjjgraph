@@ -183,7 +183,7 @@
       {
         "step_number": 6,
         "action": "Arch and complete the bow and arrow finish",
-        "description": "Arch your back to maximize the distance between the collar pull and the leg extension, creating the characteristic bow and arrow shape. Your choking forearm blade drives deeper into the carotid as the extension increases. Maintain the triangle squeeze throughout the extension to prevent the opponent from creating rotation or extracting their trapped arm. Hold steady progressive pressure until you receive a tap signal.",
+        "description": "Arch your back to maximize the distance between the collar pull and the leg extension, creating the characteristic bow and arrow shape. Your choking forearm blade drives deeper into the carotid as the extension increases. Maintain the triangle squeeze throughout the extension to prevent the opponent from creating rotation or extracting their trapped arm. Hold steady pressure until you receive a tap signal; if they go limp, let go at once.",
         "timing": "2-4 seconds"
       },
       {
@@ -372,7 +372,7 @@
         "distractors": {
           "plausible": [
             "Check consciousness before applying",
-            "Ease pressure at five seconds"
+            "One second is enough if it is deep"
           ],
           "trap": [
             "Spike the choke for a quick finish"
@@ -381,9 +381,9 @@
       },
       {
         "question": "In competition, how does scoring affect finishing the bow and arrow from rear triangle?",
-        "answer": "In competition, the rear triangle position already scores 4 points for back control. With points secured, you can methodically work the bow and arrow setup without rushing. Take time to establish the deepest possible collar grip before committing to the extension. If the opponent defends the collar grip effectively, you maintain a dominant scoring position and can cycle to alternative submissions. Never sacrifice the position in a desperate attempt to finish the choke when the points advantage is already secured.",
+        "answer": "The rear triangle scores nothing by itself: under IBJJF rules back control earns its 4 points only with both hooks inside the thighs, held for three seconds. If you held the back that way first, those points are already yours. Either way the finish is what counts from here, so work the bow and arrow setup without rushing. Take time to establish the deepest possible collar grip before committing to the extension. If the opponent defends the collar grip effectively, you still hold a dominant position and can cycle to alternative submissions. Never sacrifice the position in a desperate attempt to finish the choke.",
         "safety_critical": false,
-        "answer_line": "Points secured, work methodically",
+        "answer_line": "Scores nothing, so finish patiently",
         "distractors": {
           "plausible": [
             "Rush finish before a reset",

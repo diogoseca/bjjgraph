@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the toe hold from leg entanglement in BJJ. Recognition cues, grip stripping techniques, escape paths, and counter-entanglement strategies explained."
+description: "In Leg Entanglement, hands moving to your toes mean a Toe Hold. Flex the foot toward your shin and pry the figure four apart with both hands before it locks."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend against the toe hold from leg entanglement in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Leg Entanglement Defender",
-  "description": "Defend against the toe hold from leg entanglement in BJJ. Recognition cues, grip stripping techniques, escape paths, and counter-entanglement strategies explained.",
+  "description": "In Leg Entanglement, hands moving to your toes mean a Toe Hold. Flex the foot toward your shin and pry the figure four apart with both hands before it locks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

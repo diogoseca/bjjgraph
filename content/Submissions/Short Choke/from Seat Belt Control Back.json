@@ -193,12 +193,12 @@
         "step_number": 6,
         "action": "Apply finishing pressure through body mechanics",
         "description": "Expand your chest while pulling your elbows back toward your own ribs, creating a scissoring action with your forearms against the carotid arteries. Drive your hips forward into the opponent's lower back to prevent them from creating space. Maintain deep hook pressure throughout to prevent hip escape or turning.",
-        "timing": "2-4 seconds of progressive squeeze until tap"
+        "timing": "2-4 seconds of steady squeeze until the tap; if limp, let go"
       },
       {
         "step_number": 7,
         "action": "Maintain alignment through the finish",
-        "description": "Keep your body perpendicular to the opponent's spine throughout the finishing sequence. Resist the temptation to roll or shift position as this compromises choking angle. If the opponent bridges or twists, follow their movement with your hips and hooks while maintaining the collar pressure. The choke should tighten as they move.",
+        "description": "Keep your chest tight against the opponent's back throughout the finishing sequence. Resist the temptation to roll or shift position as this compromises choking angle. If the opponent bridges or twists, follow their movement with your hips and hooks while maintaining the collar pressure. The choke should tighten as they move.",
         "timing": "Continuous until submission is achieved or position resets"
       }
     ],
@@ -450,7 +450,7 @@
   },
   "defender": {
     "name": "from Seat Belt Control Back Defender",
-    "description": "Defend against the Short Choke from Seat Belt Control Back. Recognition cues, grip breaking protocols, escape sequences, and survival strategies from bottom position.",
+    "description": "A tucked chin alone does not stop the Short Choke from Seat Belt Control Back. Watch their over arm and strip its hand before the lapel crosses your throat.",
     "overview": "Defending the Short Choke from Seat Belt Control Back requires recognizing the collar grip attempt early and responding with proactive grip fighting before the lapel crosses the throat. Unlike defending the Rear Naked Choke where chin tucking is the primary defense, the Short Choke bypasses chin defense entirely by using the collar as the choking mechanism. Defenders must shift their defensive priority from throat protection to collar control the moment they detect the attacker reaching for the far-side lapel. The critical defensive window is narrow, lasting only 1-2 seconds between the attacker's initial collar grip and the completed lapel feed. Once the lapel is secured across the throat with a secondary grip, escape becomes extremely difficult. Successful defense requires maintaining awareness of both the RNC and Short Choke threats simultaneously, understanding that over-committing to one defense exposes the other.",
     "key_principles": [
       "Monitor the attacker's over-arm hand position constantly, as its movement toward the collar signals the Short Choke threat rather than an RNC attempt",

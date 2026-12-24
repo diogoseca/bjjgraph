@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Twister Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the Arm Triangle from Twister Side Control. Learn grip transitions, finishing angles, and how to capitalize on defensive reactions."
+description: "In Twister Side Control a near-side frame against your shoulder opens the Arm Triangle. Hold the head as you switch grips, then free your legs and walk around."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Twister Side
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Twister Side Control Attacker",
-  "description": "Step-by-step guide to finishing the Arm Triangle from Twister Side Control. Learn grip transitions, finishing angles, and how to capitalize on defensive reactions.",
+  "description": "In Twister Side Control a near-side frame against your shoulder opens the Arm Triangle. Hold the head as you switch grips, then free your legs and walk around.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

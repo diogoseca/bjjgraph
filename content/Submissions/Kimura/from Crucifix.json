@@ -361,7 +361,7 @@
         "answer_line": "Slowly reverse rotation, release",
         "distractors": {
           "plausible": [
-            "Immediately let go of the arm",
+            "Let the arm spring back by itself",
             "Hold position until they nod"
           ],
           "trap": [
@@ -416,12 +416,12 @@
       },
       {
         "question": "How do you accelerate the Kimura finish in competition while maintaining control?",
-        "answer": "In competition, accelerate the finish by establishing a deeper initial grip, using explosive hip movement to drive the rotation rather than gradual arm-only pressure, and immediately transitioning to the Kimura when the choke defense creates the opening rather than hesitating. Keep the elbow pinned and commit your full body weight behind the rotation. The acceleration comes from committed body mechanics, not from jerking the arm. Even in competition, maintain enough control that you could stop if the opponent taps—reckless speed creates unnecessary injury risk.",
+        "answer": "In competition, accelerate the finish by establishing a deeper initial grip, driving the rotation with steady hip movement rather than arm-only pressure, and immediately transitioning to the Kimura when the choke defense creates the opening rather than hesitating. Keep the elbow pinned and commit your full body weight behind the rotation. The acceleration comes from committed body mechanics, not from jerking the arm. Even in competition, maintain enough control that you could stop if the opponent taps—reckless speed creates unnecessary injury risk.",
         "safety_critical": false,
-        "answer_line": "Deeper grip + explosive hip drive",
+        "answer_line": "Deeper grip, steady hip drive",
         "distractors": {
           "plausible": [
-            "Slow, steady arm-only pressure",
+            "Pressure from the arms alone",
             "Wait for a cleaner opening"
           ],
           "trap": [

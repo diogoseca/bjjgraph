@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount Top | BJJ Position Guide | BJJ Graph"
-description: "Dominate with S Mount attacks in BJJ. Master arm isolation, armbar mechanics, submission chains, and control principles from this high-percentage finishing position."
+description: "S Mount Top keeps your hip tight to their shoulder and the isolated arm under control throughout. Attack the armbar at once or go back to standard mount."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Dominate with S Mount attacks in BJJ. Master arm isolation, armbar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount Top",
-  "description": "Dominate with S Mount attacks in BJJ. Master arm isolation, armbar mechanics, submission chains, and control principles from this high-percentage finishing position.",
+  "description": "S Mount Top keeps your hip tight to their shoulder and the isolated arm under control throughout. Attack the armbar at once or go back to standard mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -268,7 +268,7 @@
       {
         "error": "Jerking or spiking the armbar during final extension",
         "consequence": "Serious elbow injury including ligament tears, potential for career-ending damage",
-        "correction": "Extension must be slow and progressive over 3-5 seconds minimum. In training, apply only enough pressure to feel the position lock, not to force tap. Save explosive finishes for competition only."
+        "correction": "Extension must be slow and progressive over 3-5 seconds minimum. In training, apply only enough pressure to feel the position lock, not to force tap. In competition too, extend steadily and never with a jerk."
       }
     ],
     "training_progressions": [
@@ -446,12 +446,12 @@
       },
       {
         "question": "In competition, what reverse armbar finishing approach maximizes taps while limiting injury risk?",
-        "answer": "In competition, once you've completed the rotation and established the reversed position, apply steady progressive pressure through hip elevation while maintaining tight arm control. The pressure should be constant but controlled—giving your opponent the opportunity to tap before the elbow reaches its breaking threshold. Avoid explosive jerking or spiking even in competition, as this creates unnecessary injury risk and can result in referee stoppage or penalty. The submission should feel inevitable to your opponent, creating psychological pressure that forces the tap before physical damage occurs. Patient, mechanical finishing produces higher completion rates than explosive attempts.",
+        "answer": "In competition, once you've completed the rotation and established the reversed position, apply steady progressive pressure through hip elevation while maintaining tight arm control. When the arm is straight, hold there without adding more, and wait for the tap or the referee. Avoid explosive jerking or spiking even in competition, as this creates unnecessary injury risk and can result in referee stoppage or penalty. The submission should feel inevitable to your opponent, creating psychological pressure that forces the tap before physical damage occurs. Patient, mechanical finishing produces higher completion rates than explosive attempts.",
         "safety_critical": true,
         "answer_line": "Steady progressive hip pressure",
         "distractors": {
           "plausible": [
-            "Hold static pressure, no increase",
+            "Speed up over the last inches",
             "Release and reset for a new grip"
           ],
           "trap": [

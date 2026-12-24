@@ -132,15 +132,15 @@ This transition is particularly effective because it punishes one of the most co
 
 - **Release heel grip**: Release your heel hook grip and transition your hands to control the ankle and lower leg, securing t...
 
-- **Rotate body perpendicular**: Rotate your body to position yourself perpendicular to their trapped leg, bringing your hips directl...
+- **Rotate body perpendicular**: Rotate your body to position yourself perpendicular to their trapped leg, bringing your hips just ab...
 
 - **Secure leg position**: Triangle your legs tightly around their upper leg above the knee, squeezing your knees together to p...
 
 - **Control ankle alignment**: Pull their foot tight against your chest with both hands controlling the ankle area, ensuring their ...
 
-- **Apply hip pressure**: Drive your hips forward and upward into the back of their knee while pulling down on the ankle, crea...
+- **Apply hip pressure**: Drive your hips forward and upward into the front of their leg, just above the kneecap, while pullin...
 
-- **Adjust and finish**: If opponent resists, micro-adjust hip position to find the optimal angle where knee cannot rotate, i...
+- **Adjust and finish**: If opponent resists, micro-adjust hip position to find the optimal angle where knee cannot rotate, l...
 
 
 ### Common Mistakes
@@ -188,13 +188,13 @@ This transition is particularly effective because it punishes one of the most co
 
 - Attacker releases their heel hook grip and begins shifting both hands toward your ankle and lower leg area
 
-- Attacker's body begins rotating from parallel to perpendicular relative to your trapped leg, with their hips moving under your knee
+- Attacker's body begins rotating from parallel to perpendicular relative to your trapped leg, with their hips moving onto the front of your knee
 
 - Attacker's legs tighten and re-triangle higher on your thigh above the knee, shifting from standard ashi control to kneebar isolation
 
 - You feel pulling force on your foot directing it toward the attacker's chest rather than rotational force on the heel
 
-- Attacker's upper body rises slightly as they reposition to drive hips into the back of your knee joint
+- Attacker's upper body rises slightly as they reposition to drive hips in just above your kneecap
 
 
 ### Defensive Options

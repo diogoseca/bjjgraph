@@ -1,7 +1,7 @@
 {
   "name": "Leg Weave",
   "slug": "leg-weave",
-  "description": "Leg Weave is a passing control in which the top player threads an arm between the guard player's legs and controls the lower thigh or knee, bringing the knees together to clear the guard.",
+  "description": "The Leg Weave is a passing control against a knee shield. The top player threads an arm between the legs to the thigh or knee and brings both knees together.",
   "variant_uniqueness": "Arm weave joins the knees for a guard pass",
   "summary": "Leg Weave is a passing control in which the top player threads an arm between the guard player's legs and controls the lower thigh or knee, bringing the knees together to clear the guard.",
   "overview": "The bottom player has a knee shield or comparable leg frame between the bodies. The top player's arm travels between the legs and controls the lower thigh or knee. Shoulder pressure and the arm connection bring the knees closer together. The passer retains a base while working to clear the remaining foot or half-guard hook.\n\nThe weaving limb is the passer's arm. The passer still moves the feet and hips to clear the guard, but threading a shin through the legs is not the defining weave in this instruction. Terminology: Arm-weave passing control, Leg-weave control.\n\nThread the arm through the available leg gap and connect to the lower thigh or knee. Use aligned shoulder and chest pressure to bring the knees together without twisting the knee joint. Avoid leaving the weaving arm extended where the bottom player can sit up into a kimura.\n\nApply gradual body pressure and move the hip with the leg. Avoid forcing a planted knee sideways or leaving the weaving arm extended under a sudden kimura counter.\n\nInstructional sources: [Lachlan Giles — leg weave pass, no gi](https://www.youtube.com/watch?v=9rDzchSk4fw); [Lachlan Giles — leg-weave counter demonstration](https://bjjfanatics.com/blogs/news/interesting-leg-weave-counter-with-lachlan-giles).",
@@ -33,7 +33,7 @@
   ],
   "top": {
     "name": "Leg Weave Top",
-    "description": "Leg Weave top perspective: Thread the arm through the available leg gap and connect to the lower thigh or knee. Use aligned shoulder and chest pressure to bring the knees together without twisting the knee joint.",
+    "description": "From Leg Weave Top you press their knees together with shoulder and chest. Do not leave the weaving arm extended, and clear the last hook before you settle.",
     "tags": [
       "bjj",
       "position",
@@ -325,7 +325,7 @@
   },
   "bottom": {
     "name": "Leg Weave Bottom",
-    "description": "Leg Weave bottom perspective: The passer's arm connecting your legs is the relevant control, not a leg threaded across your hip. Maintain a useful knee angle and upper-body frame before the passer folds the legs together.",
+    "description": "Leg Weave Bottom has the passer's arm connecting your legs. Keep your knee angle and upper-body frame, pummel the knee back inside and use an underhook.",
     "tags": [
       "bjj",
       "position",

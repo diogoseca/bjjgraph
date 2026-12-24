@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Russian Cowboy Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defensive guide to maintaining Russian Cowboy against escape attempts. Learn retention techniques, escape recognition, and counter-strategies from the top position."
+description: "Against the Escape from Russian Cowboy, keep your chest on their back and fix the seatbelt at once when it slips. Let your hook move with their hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defensive guide to maintaining Russian Cowboy against escape attem
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Russian Cowboy Defender",
-  "description": "Defensive guide to maintaining Russian Cowboy against escape attempts. Learn retention techniques, escape recognition, and counter-strategies from the top position.",
+  "description": "Against the Escape from Russian Cowboy, keep your chest on their back and fix the seatbelt at once when it slips. Let your hook move with their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

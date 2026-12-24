@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke from Rear Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Essential defensive guide against the rear triangle choke finish. Learn recognition cues, arm extraction, escape timing, and survival techniques for BJJ competition."
+description: "In the Rear Triangle Choke, your own trapped shoulder closes one side of the neck. Tuck your chin, peel their locking ankle and work that arm free."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Essential defensive guide against the rear triangle choke finish. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke from Rear Triangle Defender",
-  "description": "Essential defensive guide against the rear triangle choke finish. Learn recognition cues, arm extraction, escape timing, and survival techniques for BJJ competition.",
+  "description": "In the Rear Triangle Choke, your own trapped shoulder closes one side of the neck. Tuck your chin, peel their locking ankle and work that arm free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

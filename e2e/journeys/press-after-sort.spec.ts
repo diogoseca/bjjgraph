@@ -13,6 +13,10 @@ import { journey } from "../dsl";
  * 400 or 600 ms back. A runner cannot press at 0.4 s to the tenth, and a wait would test the runner. That the app starts the clock at
  * the sort is asked first ("the hold began with the sort"), and the edges, 450 and 550 ms, are tests/press_hold.test.mjs's.
  *
+ * THE DICE. The opponent's strength and the length of the round are drawn when a roll starts, and the win chances hang on both. They
+ * are fixed here, as in the other journeys. Left free, 10 of 200 hands sorted only cards out of view (a weak opponent, a short round):
+ * each place in view kept its card, and no press can be aimed at one card and meet another.
+ *
  * MUTANTS (each in the served bundle, 24 Dec 2026):
  *   a hold of 0 ms                               → the mouse, the digit, Enter and the tap: another card is played
  *   a pointer asked where it is let go           → "however late the button comes up": Ankle Pick is played
@@ -47,6 +51,7 @@ const sortedAgo = (page: Page, type: "pointerdown" | "keydown", ms: number) => p
 
 /** a hand read by a player, its win chances not there yet; `land()` lets them in */
 async function hand(page: Page, at: string) {
+  await page.addInitScript(() => { (window as W).__NEURAL_RIG = { "ai-skill": [0.5], "max-moves": [0.5] }; });   // the roll's two dice (header)
   let free!: () => void;
   const held = new Promise<void>((r) => (free = r));
   await page.route(/\/app\/game-values\.js(?:\?|$)/, async (route) => { await held; await route.continue(); });

@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape from Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent the inversion escape from your leg entanglement by recognizing rolling attempts early, maintaining structural control, and capitalizing on failed inversions to advance to saddle."
+description: "Against the Inversion Escape from Leg Entanglement, pinch your knees on their leg and push your hips in. If they roll, turn with them or backstep to Saddle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Prevent the inversion escape from your leg entanglement by recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape from Leg Entanglement Defender",
-  "description": "Prevent the inversion escape from your leg entanglement by recognizing rolling attempts early, maintaining structural control, and capitalizing on failed inversions to advance to saddle.",
+  "description": "Against the Inversion Escape from Leg Entanglement, pinch your knees on their leg and push your hips in. If they roll, turn with them or backstep to Saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -57,7 +57,7 @@ description: "The Omoplata from Double Sleeve Guard starts with both their arms 
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "With the opponent flat and their arm isolated, lean your torso forward over their back while driving your hips toward their head. The finishing pressure comes from the combination of hip advancement and forward lean creating external rotation on their shoulder. Apply slowly and progressively — the shoulder joint has limited range before injury occurs. Maintain belt control throughout to prevent any late escape.",
+      "text": "With the opponent flat and their arm isolated, lean your torso forward over their back while driving your hips toward their head. The finishing pressure comes from the combination of hip advancement and forward lean creating internal rotation on their shoulder. Apply slowly, and at firm resistance hold there and wait for the tap — the shoulder joint has limited range before injury occurs. Maintain belt control throughout to prevent any late escape.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "The Omoplata from Double Sleeve Guard starts with both their arms 
       "name": "What anatomical structures does the omoplata from double sleeve guard primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The omoplata attacks the shoulder joint through external rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the AC (acromioclavicular) joint. The rotational pressure forces the humerus into external rotation beyond its normal range, creating pressure on the anterior shoulder capsule and the subscapularis tendon. Secondary stress affects the labrum and can aggravate existing labral tears."
+        "text": "The omoplata attacks the shoulder joint through internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the AC (acromioclavicular) joint. The rotational pressure forces the humerus into internal rotation beyond its normal range, creating pressure on the shoulder capsule and the rotator cuff tendons. Secondary stress affects the labrum and can aggravate existing labral tears."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "The Omoplata from Double Sleeve Guard starts with both their arms 
       "name": "What is the most common finishing error that causes the omoplata to fail at the final stage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common finishing error is leaning backward away from the opponent rather than driving the hips forward toward their head. Practitioners instinctively pull back thinking it creates rotation, but this actually reduces pressure on the shoulder and allows the opponent to sit up or roll. The correct finishing mechanic is to advance your hips toward the opponent's head while leaning your torso forward over their back, creating a shearing force that externally rotates the shoulder against the fulcrum of your leg."
+        "text": "The most common finishing error is leaning backward away from the opponent rather than driving the hips forward toward their head. Practitioners instinctively pull back thinking it creates rotation, but this actually reduces pressure on the shoulder and allows the opponent to sit up or roll. The correct finishing mechanic is to advance your hips toward the opponent's head while leaning your torso forward over their back, creating a shearing force that internally rotates the shoulder against the fulcrum of your leg."
       }
     },
     {
@@ -278,7 +278,7 @@ Attacking the omoplata from double sleeve guard leverages your existing bilatera
 4. **Clamp and control with legs**: Once your leg clears the shoulder, immediately squeeze your knees together to pinch their arm against your body. Your top leg hooks over their back while your bottom leg frames against their hip. This clamp prevents them from pulling their arm free and creates the rotational fulcrum point needed to generate shoulder pressure. (Timing: 1 second)
 5. **Sit up and secure waist control**: Drive yourself upright using your free hand posting behind you. Immediately reach across to grip the opponent's belt, far hip, or waistband with your outside hand. This grip is critical — it prevents the forward roll escape which is the primary defense at this stage. Your posture should be upright with chest facing the same direction as your opponent. (Timing: 1-2 seconds)
 6. **Consolidate and flatten opponent**: Use your waist grip and leg pressure to drive the opponent flat onto the mat. Walk your hips toward their head to increase the shoulder rotation angle. Their chest should be pressing into the mat with their trapped arm behind them. If they resist flattening, use your near-side hand to push their far shoulder down. (Timing: 2-3 seconds)
-7. **Apply finishing pressure**: With the opponent flat and their arm isolated, lean your torso forward over their back while driving your hips toward their head. The finishing pressure comes from the combination of hip advancement and forward lean creating external rotation on their shoulder. Apply slowly and progressively — the shoulder joint has limited range before injury occurs. Maintain belt control throughout to prevent any late escape. (Timing: 3-5 seconds, progressive)
+7. **Apply finishing pressure**: With the opponent flat and their arm isolated, lean your torso forward over their back while driving your hips toward their head. The finishing pressure comes from the combination of hip advancement and forward lean creating internal rotation on their shoulder. Apply slowly, and at firm resistance hold there and wait for the tap — the shoulder joint has limited range before injury occurs. Maintain belt control throughout to prevent any late escape. (Timing: 3-5 seconds, progressive)
 
 
 </section>

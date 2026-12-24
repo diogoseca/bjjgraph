@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Release to Guard | BJJ Technique | BJJ Graph"
-description: "The Buggy loop holder releases the choke, restores inside frames, and inserts a knee to recover bottom half guard while keeping the neck and raised knee unloaded."
+description: "Buggy Release to Guard lets go of the choke on purpose. The bottom player opens the loop, sets inside frames and slips a knee in to recover Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Buggy loop holder releases the choke, restores inside frames, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Release to Guard",
-  "description": "The Buggy loop holder releases the choke, restores inside frames, and inserts a knee to recover bottom half guard while keeping the neck and raised knee unloaded.",
+  "description": "Buggy Release to Guard lets go of the choke on purpose. The bottom player opens the loop, sets inside frames and slips a knee in to recover Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

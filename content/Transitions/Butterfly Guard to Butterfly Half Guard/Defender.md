@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Butterfly Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against butterfly hook clearing from bottom butterfly guard. Recognize hook clearing attempts, maintain hook retention, and counter with sweeps, back takes, and guard transitions."
+description: "Keep both hooks lifting to stop Butterfly Guard to Butterfly Half Guard. Sit upright, follow their hips with your hook, and sweep as they lean to clear it."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against butterfly hook clearing from bottom butterfly guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Butterfly Half Guard Defender",
-  "description": "Defend against butterfly hook clearing from bottom butterfly guard. Recognize hook clearing attempts, maintain hook retention, and counter with sweeps, back takes, and guard transitions.",
+  "description": "Keep both hooks lifting to stop Butterfly Guard to Butterfly Half Guard. Sit upright, follow their hips with your hook, and sweep as they lean to clear it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

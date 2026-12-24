@@ -4,7 +4,7 @@
 
 ---
 title: "Hindu Control Head and Leg Release | BJJ Technique | BJJ Graph"
-description: "The top player releases the head-and-leg enclosure of Hindu Control early, then restores posture in closed or open guard without forcing a neck twist or assuming a pass."
+description: "Hindu Control Head and Leg Release frees a top player from a leg hold around the head. Done early, with no twist of the neck, it ends in Closed or Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindu Control Head and Leg Release",
-  "description": "The top player releases the head-and-leg enclosure of Hindu Control early, then restores posture in closed or open guard without forcing a neck twist or assuming a pass.",
+  "description": "Hindu Control Head and Leg Release frees a top player from a leg hold around the head. Done early, with no twist of the neck, it ends in Closed or Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Invisible Collar Defender | BJJ Defense Guide | BJJ Graph"
-description: "Cross Collar Choke from Invisible Collar (defender): Fight collar access while the attacker has only a shallow connection. Keep an inside frame before the hands cross into a complete choke."
+description: "The Cross Collar Choke from Invisible Collar needs both hands on your collar. Fight a shallow grip early, frame inside and never jerk back once it is loaded."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Cross Collar Choke from Invisible Collar (defender): Fight collar 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Invisible Collar Defender",
-  "description": "Cross Collar Choke from Invisible Collar (defender): Fight collar access while the attacker has only a shallow connection. Keep an inside frame before the hands cross into a complete choke.",
+  "description": "The Cross Collar Choke from Invisible Collar needs both hands on your collar. Fight a shallow grip early, frame inside and never jerk back once it is loaded.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

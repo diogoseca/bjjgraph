@@ -57,7 +57,7 @@ description: "Step-by-step guide to finishing the Twister spinal lock from Twist
     {
       "@type": "HowToStep",
       "name": "Complete finish and monitor for tap",
-      "text": "Maintain steady rotational pressure until the opponent taps verbally, physically, or shows any sign of distress. The twister finishes when the rotational force on the spine exceeds the opponent's tolerance. Release immediately upon any tap signal. Do not apply additional force once you feel the submission is locked—the structural mechanics provide sufficient pressure without cranking.",
+      "text": "As soon as their trunk resists, hold there and wait for a verbal or physical tap. If none comes, or they show any sign of distress, let go: the spine gives no reliable warning before it is injured. Release immediately upon any tap signal. Do not apply additional force once you feel the submission is locked—the structural mechanics provide sufficient pressure without cranking.",
       "position": 7
     }
   ],
@@ -278,7 +278,7 @@ Attacking with the Twister from Twister Side Control requires methodical control
 4. **Secure clasping grip on far wrist**: Connect your threading hand to the opponent's far wrist using a gable grip or S-grip, locking your hands together behind their head with their own arm trapped. This grip creates the mechanical lever that will rotate the upper torso against the fixed lower body. Ensure the grip is tight and positioned behind the crown of the head for maximum rotational leverage. (Timing: 1-2 seconds for grip connection)
 5. **Establish opposing force structure**: With grip secured and legs anchored, position your body to create maximum separation between the fixed lower body and the upper torso control point. Shift your hips slightly away from the opponent's head to lengthen the lever arm. Your legs continue anchoring their hips in place while your arms prepare to rotate the head and shoulders in the opposite direction. (Timing: 2-3 seconds for positional adjustment)
 6. **Apply progressive spinal rotation**: Begin rotating the opponent's head and shoulders toward their hips by pulling with your clasped grip while maintaining the leg anchor. Apply pressure gradually over 5-7 seconds minimum, never jerking or spiking. The rotation should come from your entire body working as a unit—hips driving away, arms pulling the head toward the hips. Monitor for tap signals continuously throughout application. (Timing: 5-7 seconds minimum, NEVER rush)
-7. **Complete finish and monitor for tap**: Maintain steady rotational pressure until the opponent taps verbally, physically, or shows any sign of distress. The twister finishes when the rotational force on the spine exceeds the opponent's tolerance. Release immediately upon any tap signal. Do not apply additional force once you feel the submission is locked—the structural mechanics provide sufficient pressure without cranking. (Timing: Continuous until tap, release instantly)
+7. **Complete finish and monitor for tap**: As soon as their trunk resists, hold there and wait for a verbal or physical tap. If none comes, or they show any sign of distress, let go: the spine gives no reliable warning before it is injured. Release immediately upon any tap signal. Do not apply additional force once you feel the submission is locked—the structural mechanics provide sufficient pressure without cranking. (Timing: Continuous until tap, release instantly)
 
 
 </section>

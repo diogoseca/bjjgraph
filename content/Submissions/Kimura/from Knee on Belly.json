@@ -198,7 +198,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "With the elbow pinned and figure-four secure, slowly rotate the opponent's wrist away from their body in an arc toward their feet. Keep the rotation in the plane of the shoulder joint. Apply pressure progressively, giving the opponent time to tap. The finish comes from rotating the forearm past the plane of the back.",
+        "description": "With the elbow pinned and figure-four secure, slowly rotate the opponent's wrist away from their body in an arc toward their feet. Keep the rotation in the plane of the shoulder joint. The finish comes from rotating the forearm toward the plane of the back. Apply pressure slowly, and at firm resistance hold there and wait for the tap.",
         "timing": "3-5 seconds of progressive pressure — never jerk or spike"
       }
     ],
@@ -212,7 +212,7 @@
       {
         "counter": "Opponent straightens their arm to prevent the figure-four lock from closing",
         "effectiveness": "Medium",
-        "your_response": "Transition to an armbar by swinging your leg over their straightened arm, or re-bend the arm by driving their wrist toward their ear using your body weight. A straight arm is an armbar opportunity.",
+        "your_response": "Transition to an armbar by swinging your leg over their straightened arm, or re-bend the arm by driving their wrist toward their hip using your body weight. A straight arm is an armbar opportunity.",
         "targets_outcome": "Knee on Belly/Top"
       },
       {
@@ -360,7 +360,7 @@
       },
       {
         "question": "Your opponent straightens their arm as you attempt to secure the figure-four — how do you adapt?",
-        "answer": "A straightened arm is an armbar opportunity, not a failed kimura. Immediately transition by swinging your far leg over their extended arm and sitting back for an armbar finish. If the armbar angle is not available, use your body weight to re-bend their arm by driving their wrist toward their ear while threading the figure-four. The opponent's defense to one submission should open another — straightening against the kimura exposes the armbar.",
+        "answer": "A straightened arm is an armbar opportunity, not a failed kimura. Immediately transition by swinging your far leg over their extended arm and sitting back for an armbar finish. If the armbar angle is not available, use your body weight to re-bend their arm by driving their wrist toward their hip while threading the figure-four. The opponent's defense to one submission should open another — straightening against the kimura exposes the armbar.",
         "safety_critical": false,
         "answer_line": "Swing far leg over into armbar",
         "distractors": {
@@ -406,7 +406,7 @@
       },
       {
         "question": "When should you step off to north-south instead of finishing the Kimura in place from KOB?",
-        "answer": "Step off to north-south when the opponent has strong bridging ability, when they are actively turning into you and threatening guard recovery, or when they have created enough space that your knee is no longer effectively pinning them. North-south eliminates bridging leverage because you are perpendicular to their body. Finish in place when the opponent is flat, immobilized, and their elbow is solidly pinned — the in-place finish is faster and maintains KOB points.",
+        "answer": "Step off to north-south when the opponent has strong bridging ability, when they are actively turning into you and threatening guard recovery, or when they have created enough space that your knee is no longer effectively pinning them. North-south eliminates bridging leverage because your body lies in line with theirs, past their head. Finish in place when the opponent is flat, immobilized, and their elbow is solidly pinned — the in-place finish is faster and maintains KOB points.",
         "safety_critical": false,
         "answer_line": "Step off if they bridge hard",
         "distractors": {

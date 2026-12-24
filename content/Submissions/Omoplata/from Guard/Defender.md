@@ -83,7 +83,7 @@ description: "Defending the Omoplata from Guard depends on how far it has gone. 
       "name": "What posture maintenance habits prevent the Omoplata from being initiated in the first place?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maintain head over hips with spine straight at all times in closed guard - this prevents the posture break that precedes every Omoplata entry. Fight overhook attempts aggressively by swimming your arm back to the inside immediately when you feel the opponent threading under your arm. Keep elbows tight to your body rather than posting wide, which prevents arm isolation. When you feel your posture being pulled forward, drive hips back and push chest forward rather than fighting with neck strength alone. Break collar grips early before they develop full pulling power. These proactive habits eliminate the setup conditions the attacker needs."
+        "text": "Maintain head over hips with spine straight at all times in closed guard - this prevents the posture break that precedes every Omoplata entry. Fight overhook attempts aggressively by swimming your arm back to the inside immediately when you feel the opponent wrapping their arm over yours. Keep elbows tight to your body rather than posting wide, which prevents arm isolation. When you feel your posture being pulled forward, drive hips back and push chest forward rather than fighting with neck strength alone. Break collar grips early before they develop full pulling power. These proactive habits eliminate the setup conditions the attacker needs."
       }
     },
     {

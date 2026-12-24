@@ -185,7 +185,7 @@
       "Hip positioning and body angle are critical for generating safe, progressive rotational force",
       "The free hand controls the opponent's body or head preventing escape and maintaining position",
       "Standing applications require exceptional balance and base to safely control descent",
-      "The submission can be applied progressively from control position or explosively in scrambles (training vs competition distinction)"
+      "Apply the submission progressively from a controlled position; in a scramble keep the grip and settle first, in competition too"
     ],
     "setup_requirements": [
       "Secure control of opponent's wrist with your hand that will form the reverse grip",
@@ -224,7 +224,7 @@
       {
         "step_number": 5,
         "action": "Increase rotational pressure progressively",
-        "description": "As you feel the opponent's shoulder tighten, continue the rotation slowly and progressively. In training, stop well before the finish point. In competition, you may continue to completion but always respect the tap. The reverse Kimura can finish very suddenly compared to standard Kimura due to the grip angle, so extreme caution is required. If standing, you may need to change levels or pressure them toward the ground to maintain control and finish safely. Never spike or drop your weight explosively.",
+        "description": "As you feel the opponent's shoulder tighten, continue the rotation slowly and progressively. At firm resistance stop, in training and in competition, and hold there for the tap. The reverse Kimura can finish very suddenly compared to standard Kimura due to the grip angle, so extreme caution is required. If standing, you may need to change levels or pressure them toward the ground to maintain control and finish safely. Never spike or drop your weight explosively.",
         "timing": "Finishing phase, 2-3 seconds with progressive increase"
       },
       {
@@ -270,7 +270,7 @@
       {
         "error": "Applying rotational pressure too quickly or explosively",
         "consequence": "Immediate shoulder injury, torn rotator cuff, or dislocation",
-        "correction": "Always apply pressure slowly and progressively over 4-6 seconds minimum in training. Feel for increasing resistance and stop well before the breaking point. Save explosive applications only for competition if necessary."
+        "correction": "Always apply pressure slowly and progressively over 4-6 seconds minimum in training. Feel for increasing resistance and stop well before the breaking point. In competition too, turn steadily and never with a jerk."
       },
       {
         "error": "Shallow or incomplete reverse grip allowing slippage",
@@ -448,13 +448,13 @@
       },
       {
         "question": "Reverse Kimura: what does a resistance spike at 45° mean, and your response in training vs a match?",
-        "answer": "The sudden spike in resistance at approximately 45 degrees indicates you are approaching the shoulder's end range of motion for internal rotation. The joint capsule and surrounding ligaments are now bearing load, and further rotation will begin damaging tissue. In training, this is your absolute stopping point - hold position and wait for the tap, giving your partner time to recognize the submission and respond. Do not apply any additional force past this point. In competition, you may continue with slow progressive pressure, but the transition from controlled rotation to tissue failure can be instantaneous at this range. The key tactile cue is the feeling shifting from smooth muscular resistance to a sudden structural wall. Training yourself to recognize this distinction through thousands of controlled repetitions is essential for applying shoulder locks safely.",
+        "answer": "The sudden spike in resistance at approximately 45 degrees indicates you are approaching the shoulder's end range of motion for internal rotation. The joint capsule and surrounding ligaments are now bearing load, and further rotation will begin damaging tissue. In training, this is your absolute stopping point - hold position and wait for the tap, giving your partner time to recognize the submission and respond. Do not apply any additional force past this point. In competition too, hold there and add nothing: the step from controlled rotation to tissue failure can be instantaneous at this range. The key tactile cue is the feeling shifting from smooth muscular resistance to a sudden structural wall. Training yourself to recognize this distinction through thousands of controlled repetitions is essential for applying shoulder locks safely.",
         "safety_critical": true,
         "answer_line": "Stop, hold, wait for the tap",
         "distractors": {
           "plausible": [
             "Grind past the sticking point",
-            "Let go and reset the grip"
+            "Turn a little further to test it"
           ],
           "trap": [
             "Jerk it to force a fast finish"

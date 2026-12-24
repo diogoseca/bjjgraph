@@ -85,7 +85,7 @@ description: "The Outside Heel Hook from Honey Hole keeps your inside triangle t
       "name": "What physical indicators tell you the outside heel hook is reaching the breaking point?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You will feel progressive tightening as slack is eliminated, followed by resistance increasing sharply as the ligaments reach their tension limit. The opponent's body may involuntarily tense or twist. Any verbal distress, sharp intake of breath, frantic tapping, or sudden body rigidity means you must immediately release all rotational pressure without any delay. The LCL can fail with minimal warning compared to other ligaments."
+        "text": "You will feel progressive tightening as slack is eliminated, followed by resistance increasing sharply as the ligaments reach their tension limit. The opponent's body may involuntarily tense or twist. Any verbal distress, sharp intake of breath, frantic tapping, or sudden body rigidity means you must immediately release all rotational pressure without any delay. The LCL can fail with minimal warning, so do not go looking for these signs: stop when the slack is gone and wait for the tap."
       }
     },
     {

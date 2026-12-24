@@ -218,7 +218,7 @@ This submission is particularly effective in no-gi grappling where the smooth su
 
 - Counter-rotate your foot against the direction of the toe hold pressure to reduce strain on ankle ligaments and buy time for escape
 
-- Keep your toes pointed together and foot actively flexed to present a compact surface that is difficult to cup with the figure-four grip
+- Keep your toes together and pulled up toward your shin to present a compact surface that is difficult to cup with the figure-four grip
 
 - Use your free leg actively to push the attacker's hips and create the distance needed for leg extraction before the grip solidifies
 

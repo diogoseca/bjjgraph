@@ -261,7 +261,7 @@ The Omoplata to Back transition converts your opponent's forward roll escape int
 
 <p class="section-subtitle">What do you need before attempting Omoplata to Back?</p>
 
-- Established omoplata position with opponent's arm isolated, shoulder externally rotated, and your leg over their shoulder
+- Established omoplata position with opponent's arm isolated, shoulder internally rotated, and your leg over their shoulder
 - Opponent initiating or committed to a forward roll over their trapped shoulder to escape the shoulder lock
 - Your outside leg maintaining active pressure on the opponent's shoulder girdle with hip glued to the back of their shoulder
 - Belt, hip, or waist grip maintained with at least one hand to control rolling speed and direction

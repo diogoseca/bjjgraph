@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount Armbar Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide covering arm isolation, fall-back mechanics, grip management, and submission chains from this dominant attacking transition."
+description: "The S Mount Armbar Setup begins with the arm trapped between your thighs. Pin their free arm with your knee, seal your hips to their shoulder and fall back."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount Armbar Setup Attacker",
-  "description": "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide covering arm isolation, fall-back mechanics, grip management, and submission chains from this dominant attacking transition.",
+  "description": "The S Mount Armbar Setup begins with the arm trapped between your thighs. Pin their free arm with your knee, seal your hips to their shoulder and fall back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

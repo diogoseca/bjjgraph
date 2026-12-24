@@ -152,7 +152,7 @@
   "attacker": {
     "name": "from Honey Hole Attacker",
     "description": "The Honey Hole Kneebar keeps the inside leg triangle, which already holds their hip. Do not force a denied heel grip: trap the leg and extend in a steady push.",
-    "overview": "Attacking the kneebar from Honey Hole leverages the inside leg triangle control already established to hyperextend the opponent's knee. The key transition occurs when the opponent defends the heel hook by hiding their heel or stripping your grip. Rather than fighting for the heel, you redirect to the exposed knee joint. Your hips become the primary weapon, driving forward against the back of the opponent's knee while their leg is trapped tight against your chest and hip. The entanglement eliminates the normal escape routes that make open-position kneebars lower percentage, giving you time to properly secure the leg and apply progressive pressure.",
+    "overview": "Attacking the kneebar from Honey Hole leverages the inside leg triangle control already established to hyperextend the opponent's knee. The key transition occurs when the opponent defends the heel hook by hiding their heel or stripping your grip. Rather than fighting for the heel, you redirect to the exposed knee joint. Your hips become the primary weapon, driving forward into the front of the opponent's leg, just above the kneecap, while their leg is trapped tight against your chest and hip. The entanglement eliminates the normal escape routes that make open-position kneebars lower percentage, giving you time to properly secure the leg and apply progressive pressure.",
     "key_principles": [
       "Hip extension is the primary finishing mechanism - drive hips forward progressively to hyperextend the knee",
       "Transition to kneebar when heel hook is denied rather than forcing a grip that telegraphs your intent",
@@ -184,7 +184,7 @@
       {
         "step_number": 3,
         "action": "Adjust hip position for optimal leverage",
-        "description": "Shift your hips so they are positioned directly behind the opponent's knee joint. The back of their knee should sit on your hip bone or lower abdomen. This alignment ensures your hip extension drives directly into the knee joint rather than pushing at an angle that allows the leg to slip. Maintain your inside leg triangle throughout this adjustment.",
+        "description": "Shift your hips so they sit just above the opponent's kneecap. The front of their leg should rest on your hip bone or lower abdomen. This alignment ensures your hip extension drives directly into the knee joint rather than pushing at an angle that allows the leg to slip. Maintain your inside leg triangle throughout this adjustment.",
         "timing": "1-2 seconds of controlled hip repositioning"
       },
       {
@@ -202,13 +202,13 @@
       {
         "step_number": 6,
         "action": "Initiate progressive hip extension",
-        "description": "Drive your hips forward slowly and progressively, pushing the back of the opponent's knee against the fulcrum of your hip. The extension force should come from your glutes and hip flexors, not from pulling with your arms. Your arms maintain the leg position while your hips generate the breaking pressure. In training, apply over 3-5 seconds minimum.",
+        "description": "Drive your hips forward slowly and progressively, with the fulcrum of your hip pressing just above the opponent's kneecap. The extension force should come from your glutes and hip flexors, not from pulling with your arms. Your arms maintain the leg position while your hips generate the breaking pressure. In training, apply over 3-5 seconds minimum.",
         "timing": "3-5 seconds minimum in training, progressive pressure"
       },
       {
         "step_number": 7,
         "action": "Complete the finish with controlled full extension",
-        "description": "Continue hip extension while maintaining the tight arm clamp and ankle control. The opponent's knee will reach its natural range of motion limit, at which point further pressure creates submission-level pain and structural threat to the PCL and joint capsule. Be prepared to release instantly upon tap signal - do not apply additional pressure once the tap is received.",
+        "description": "Continue hip extension while maintaining the tight arm clamp and ankle control. When the leg is straight, hold there and wait for the tap: further pressure threatens the PCL and the joint capsule. Be prepared to release instantly upon tap signal - do not apply additional pressure once the tap is received.",
         "timing": "Immediate release upon tap, controlled finish in competition"
       }
     ],
@@ -216,7 +216,7 @@
       {
         "counter": "Bend the knee and curl the leg to prevent extension",
         "effectiveness": "High",
-        "your_response": "Maintain arm clamp pressure and wait for their hamstring to fatigue, or walk your hips further toward their foot to increase leverage angle. If they maintain the bend, consider transitioning back to heel hook as their heel may become exposed during the curl.",
+        "your_response": "Maintain arm clamp pressure and wait for their hamstring to fatigue, or walk your grip toward their ankle for a longer lever, with your hips still just above the kneecap. If they maintain the bend, consider transitioning back to heel hook as their heel may become exposed during the curl.",
         "targets_outcome": "Honey Hole/Top"
       },
       {
@@ -247,7 +247,7 @@
       {
         "error": "Holding the leg too far from your hip creating a loose clamp",
         "consequence": "Insufficient leverage for the finish because the fulcrum point is not aligned with the knee joint, allowing the opponent to bend their knee and withdraw the leg through the gap",
-        "correction": "Pull the leg tight against your hip bone so there is zero space between your body and their thigh. Your hip should be directly behind their knee joint as the fulcrum."
+        "correction": "Pull the leg tight against your hip bone so there is zero space between your body and their thigh. Your hip should sit just above their kneecap as the fulcrum."
       },
       {
         "error": "Failing to control the ankle allowing knee rotation",
@@ -274,7 +274,7 @@
       {
         "phase": "Phase 1: Mechanics Isolation",
         "focus": "Hip extension finishing mechanics",
-        "description": "Practice the hip extension movement against a training dummy or compliant partner. Focus on arm clamp position, hip alignment behind the knee, and progressive pressure application. Drill 20-30 repetitions per session focusing on smooth, controlled extension. No resistance."
+        "description": "Practice the hip extension movement against a training dummy or compliant partner. Focus on arm clamp position, hip alignment just above the kneecap, and progressive pressure application. Drill 20-30 repetitions per session focusing on smooth, controlled extension. No resistance."
       },
       {
         "phase": "Phase 2: Transition Drilling",
@@ -300,7 +300,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the kneebar from Honey Hole primarily attack?",
-        "answer": "The kneebar primarily attacks the posterior cruciate ligament (PCL) and the knee joint capsule through hyperextension. Secondary stress is placed on the medial collateral ligament (MCL) and menisci. The hyperextension force is generated by driving your hips forward against the back of the opponent's knee while their thigh is clamped against your chest, creating a lever that exceeds the knee's natural extension range.",
+        "answer": "The kneebar primarily attacks the posterior cruciate ligament (PCL) and the knee joint capsule through hyperextension. Secondary stress is placed on the medial collateral ligament (MCL) and menisci. The hyperextension force is generated by driving your hips forward into the front of the opponent's leg, just above the kneecap, while their thigh is clamped against your chest, creating a lever that exceeds the knee's natural extension range.",
         "safety_critical": false,
         "answer_line": "PCL and knee joint capsule",
         "distractors": {
@@ -345,13 +345,13 @@
       },
       {
         "question": "They curl their leg against your kneebar extension: what adjustment stops them holding the bend?",
-        "answer": "Walk your hips further toward their foot to increase the lever arm length, which multiplies the force your hip extension generates against their hamstring curl. Simultaneously squeeze your elbows tighter together to prevent any slack in the arm clamp. If they maintain the curl despite these adjustments, their hamstring will fatigue within 15-30 seconds of sustained effort. You can also apply micro-pulses of pressure during their grip adjustments when their curl momentarily weakens.",
+        "answer": "Walk your grip further toward their ankle to lengthen the lever, which multiplies the force your hip extension generates against their hamstring curl. Your hips stay just above the kneecap. Simultaneously squeeze your elbows tighter together to prevent any slack in the arm clamp. If they maintain the curl despite these adjustments, their hamstring will fatigue within 15-30 seconds of sustained effort. You can also apply micro-pulses of pressure during their grip adjustments when their curl momentarily weakens.",
         "safety_critical": false,
-        "answer_line": "Walk hips toward their foot",
+        "answer_line": "Walk your grip toward their ankle",
         "distractors": {
           "plausible": [
             "Squeeze elbows only",
-            "Pull the leg toward you"
+            "Walk your hips toward their foot"
           ],
           "trap": [
             "Yank explosively for the tap"
@@ -420,7 +420,7 @@
       },
       {
         "question": "What grip configuration provides the strongest arm clamp for the kneebar finish?",
-        "answer": "A gable grip with palms together and fingers interlocked behind the opponent's knee provides the strongest clamp. Position your forearms so they cross behind the knee joint with your hands clasped on the far side of their thigh. Squeeze your elbows together to eliminate any lateral play. Your chest presses against the front of their thigh while the grip holds the back of the knee against your hip fulcrum. An S-grip is acceptable as a secondary option when hand positioning makes gable grip difficult.",
+        "answer": "A gable grip with palms together and fingers interlocked behind the opponent's knee provides the strongest clamp. Position your forearms so they cross behind the knee joint with your hands clasped on the far side of their thigh. Squeeze your elbows together to eliminate any lateral play. Your chest presses against the front of their thigh while the grip holds the front of the knee against your hip fulcrum. An S-grip is acceptable as a secondary option when hand positioning makes gable grip difficult.",
         "safety_critical": false,
         "answer_line": "Gable grip behind the knee",
         "distractors": {
@@ -429,7 +429,7 @@
             "Grip above the knee cap"
           ],
           "trap": [
-            "Grip the ankle for leverage"
+            "Hold the leg with one loose hand"
           ]
         }
       },
@@ -484,10 +484,10 @@
     ],
     "recognition_cues": [
       "Attacker releases your heel or ankle and their hands move up toward your thigh or knee area",
-      "You feel the attacker's hips shifting to align directly behind your knee joint rather than alongside your leg",
+      "You feel the attacker's hips shifting to line up just above your kneecap rather than alongside your leg",
       "Attacker wraps both arms around your thigh just above the knee and begins pulling your leg tight against their chest",
       "The pressure dynamic changes from rotational force on your heel to linear extension force on your knee",
-      "Attacker's body weight settles more heavily against the back of your knee as they prepare hip extension"
+      "Attacker's body weight settles more heavily against the front of your knee as they prepare hip extension"
     ],
     "defensive_options": [
       {
@@ -559,7 +559,7 @@
     "flashcards": [
       {
         "question": "What is the first cue that the attacker is switching from a heel hook to a kneebar?",
-        "answer": "The primary cue is feeling the attacker release your heel or ankle grip and their hands moving up toward your thigh area above the knee. You will also feel their hips shift from alongside your leg to directly behind your knee joint. This grip transition takes 1-2 seconds and is your window to implement knee bend defense before the arm clamp is established.",
+        "answer": "The primary cue is feeling the attacker release your heel or ankle grip and their hands moving up toward your thigh area above the knee. You will also feel their hips shift from alongside your leg to just above your kneecap. This grip transition takes 1-2 seconds and is your window to implement knee bend defense before the arm clamp is established.",
         "safety_critical": false,
         "answer_line": "Heel release, hands move up",
         "distractors": {
@@ -589,7 +589,7 @@
       },
       {
         "question": "What defensive options remain once the attacker has locked the arm clamp and begun extending?",
-        "answer": "Once the arm clamp is locked and extension has begun, your realistic options are extremely limited. Maximum effort knee bend may delay the finish temporarily, and explosive rotation with bridge may disrupt alignment if attempted immediately. However, if the extension is progressing and your knee is being straightened, the safest option is to tap. Attempting heroic escapes at this stage carries high injury risk with low success probability. Prevention and early defense are far more effective than late-stage attempts.",
+        "answer": "Once the arm clamp is locked and extension has begun, your realistic options are extremely limited. Pull your heel in to keep the knee bent, but do not twist: turning a knee under finishing pressure adds torque to it. If your knee is being straightened, tap. Attempting heroic escapes at this stage carries high injury risk with low success probability. Prevention and early defense are far more effective than late-stage attempts.",
         "safety_critical": true,
         "answer_line": "Few good options; tapping is safest",
         "distractors": {

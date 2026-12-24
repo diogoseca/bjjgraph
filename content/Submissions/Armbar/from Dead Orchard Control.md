@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Dead Orchard Control | BJJ Submission | BJJ Graph"
-description: "The short armbar from Dead Orchard uses the high triangle around both opposing arms to isolate a wrist and extend one elbow with controlled, immediately releasable pressure."
+description: "The Armbar from Dead Orchard Control is a short arm lock from below. A high leg triangle holds both arms while one wrist is isolated and the elbow extended."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Dead Orchard Control",
-  "description": "The short armbar from Dead Orchard uses the high triangle around both opposing arms to isolate a wrist and extend one elbow with controlled, immediately releasable pressure.",
+  "description": "The Armbar from Dead Orchard Control is a short arm lock from below. A high leg triangle holds both arms while one wrist is isolated and the elbow extended.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -203,7 +203,7 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 - **Align the arm**: Adjust through a comfortable hip angle so the elbow extends along its natural line, with no wrist or...
 
-- **Apply pressure gradually**: Take up slack gradually. The trained partner taps before the elbow is forced beyond its range; never...
+- **Apply pressure gradually**: Take up slack gradually. When the arm is straight, hold there and wait for the tap; never chase a la...
 
 - **Release at the first signal**: Stop immediately for a hand tap, foot tap, verbal stop, or other distress. Remove the extension befo...
 

@@ -238,7 +238,7 @@ Successful defense depends on early recognition and proactive response. Once the
 
 - Opponent reaches for your foot and begins pulling it toward their armpit—this is the earliest warning sign and your best window for prevention
 - Opponent's body angle shifts to become perpendicular to your trapped leg, indicating they are positioning their hip as a fulcrum across your knee
-- You feel your opponent's hip bone pressing against the back of your knee joint while their legs squeeze tightly around your thigh
+- You feel your opponent's hip bone pressing against the front of your knee joint while their legs squeeze tightly around your thigh
 - Opponent's free hand moves to your belt, hip, or far leg rather than engaging in grip fighting—this indicates they are establishing upper body control to prevent you from sitting up
 
 
@@ -307,7 +307,7 @@ Successful defense depends on early recognition and proactive response. Once the
 <p class="section-subtitle">How do you escape Kneebar from 50-50?</p>
 
 - Rotate knee inward aggressively while pulling foot free from armpit control, then immediately establish distance by pushing off opponent's hip with your free leg and sitting up to face them
-- Bridge explosively to displace opponent's hip from your knee line, then thread your leg out of the entanglement using internal hip rotation while opponent is off-balance from the bridge
+- Before the finishing pressure starts, bridge hard to displace opponent's hip from your knee line, then thread your leg out of the entanglement using internal hip rotation while opponent is off-balance from the bridge
 - Establish counter leg entanglement on opponent's exposed leg, creating mutual threat that forces them to release your leg and address their own defense
 
 

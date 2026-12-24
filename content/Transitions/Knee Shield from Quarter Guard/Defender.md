@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield from Quarter Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against Knee Shield recovery from Quarter Guard top. Learn to maintain passing pressure, prevent knee insertion, and complete guard passes against recovery attempts."
+description: "Against Knee Shield from Quarter Guard you are the passer on top. Flatten them with a crossface, pin their near knee to the mat and drive your hip across."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against Knee Shield recovery from Quarter Guard top. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield from Quarter Guard Defender",
-  "description": "Defend against Knee Shield recovery from Quarter Guard top. Learn to maintain passing pressure, prevent knee insertion, and complete guard passes against recovery attempts.",
+  "description": "Against Knee Shield from Quarter Guard you are the passer on top. Flatten them with a crossface, pin their near knee to the mat and drive your hip across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

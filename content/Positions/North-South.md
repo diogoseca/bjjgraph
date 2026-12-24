@@ -67,7 +67,7 @@ description: "North-South lays your chest over the opponent's head and upper che
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "North-South",
-  "description": "North-South is a dominant top pin where the controlling player drapes their chest over the opponent's head and upper chest, bodies aligned head-to-head in opposite directions, generating crushing perpendicular pressure for control and submissions.",
+  "description": "North-South is a dominant top pin where the controlling player drapes their chest over the opponent's head and upper chest, bodies in one line, facing opposite directions, generating crushing perpendicular pressure for control and submissions.",
   "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
@@ -89,13 +89,13 @@ description: "North-South lays your chest over the opponent's head and upper che
 
 <section id="overview" class="content-section">
 
-**North-South is a dominant top pin where the controlling player drapes their chest over the opponent's head and upper chest, bodies aligned head-to-head in opposite directions, generating crushing perpendicular pressure for control and submissions.**
+**North-South is a dominant top pin where the controlling player drapes their chest over the opponent's head and upper chest, bodies in one line, facing opposite directions, generating crushing perpendicular pressure for control and submissions.**
 
-North-South position represents one of the most controlling pin positions in Brazilian Jiu-Jitsu, characterized by perpendicular body alignment where the top player's chest covers the bottom player's head and chest while facing opposite directions. This position creates immense pressure and control through strategic weight distribution across the opponent's upper body.
+North-South position represents one of the most controlling pin positions in Brazilian Jiu-Jitsu, characterized by in-line body alignment where the top player's chest covers the bottom player's head and chest while facing opposite directions. This position creates immense pressure and control through strategic weight distribution across the opponent's upper body.
 
-From the top perspective, North-South offers exceptional control with minimal energy expenditure once established. The position allows the top player to distribute their entire body weight across the opponent's chest and shoulders, creating a crushing pressure that restricts breathing and movement. The head-to-head alignment provides natural control of the opponent's upper body while the hands can secure underhooks, overhooks, or control the arms directly. While North-South is primarily a control position, it opens pathways to powerful submissions including the North-South choke, Kimura, and various arm attacks.
+From the top perspective, North-South offers exceptional control with minimal energy expenditure once established. The position allows the top player to distribute their entire body weight across the opponent's chest and shoulders, creating a crushing pressure that restricts breathing and movement. The in-line alignment provides natural control of the opponent's upper body while the hands can secure underhooks, overhooks, or control the arms directly. While North-South is primarily a control position, it opens pathways to powerful submissions including the North-South choke, Kimura, and various arm attacks.
 
-The strategic value of North-South lies in its ability to maintain control while transitioning between other dominant positions. Skilled practitioners use North-South as a checkpoint position when passing guard or transitioning from side control to mount. The position's stability makes it ideal for recovering stamina while maintaining offensive pressure, though the perpendicular alignment can make certain transitions more challenging than from parallel positions like side control.
+The strategic value of North-South lies in its ability to maintain control while transitioning between other dominant positions. Skilled practitioners use North-South as a checkpoint position when passing guard or transitioning from side control to mount. The position's stability makes it ideal for recovering stamina while maintaining offensive pressure, though the in-line alignment can make certain transitions more challenging than from positions like side control.
 
 From the bottom perspective, North-South represents a highly disadvantageous position requiring immediate escape efforts. The crushing chest pressure and arm control severely limit mobility options, making this one of the most difficult pins to escape. Bottom players must focus on hip movement, frame creation, and explosive timing to create space and reestablish guard or achieve a reversal.
 
@@ -134,7 +134,7 @@ The position demands different strategic approaches based on whether you're esta
 
 - Bottom player must create frames and hip mobility to generate escape opportunities
 
-- Perpendicular alignment provides stability but limits certain transition options
+- In-line alignment provides stability but limits certain transition options
 
 - Arms must be controlled or isolated to prevent bottom player from creating defensive frames
 
@@ -159,7 +159,7 @@ The position demands different strategic approaches based on whether you're esta
 | **Energy Cost** | High | Low |
 | **Time** | Short | Long |
 
-**Key Difference:** Perpendicular alignment maximizes pressure
+**Key Difference:** In-line alignment maximizes pressure
 
 
 

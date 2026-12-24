@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Invisible Collar Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Cross Collar Choke from Invisible Collar (attacker): Keep the opponent close enough to reach the collar without extending both arms unsupported. Take a secure collar grip beside the neck rather than a shallow handful of cloth."
+description: "Your Cross Collar Choke from Invisible Collar starts by letting go of the high leg clinch. Keep them close, grip beside the neck, then cross the other hand."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Cross Collar Choke from Invisible Collar (attacker): Keep the oppo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Invisible Collar Attacker",
-  "description": "Cross Collar Choke from Invisible Collar (attacker): Keep the opponent close enough to reach the collar without extending both arms unsupported. Take a secure collar grip beside the neck rather than a shallow handful of cloth.",
+  "description": "Your Cross Collar Choke from Invisible Collar starts by letting go of the high leg clinch. Keep them close, grip beside the neck, then cross the other hand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -67,7 +67,7 @@ description: "Against Hand Fight from Seat Belt Control, you have the back. Tigh
       "name": "How do you maintain seat belt control when opponent uses hip escapes coordinated with hand fighting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow their hip movement by adjusting your own hip position to maintain perpendicular alignment with their spine. Deepen your hooks in response to hip escapes, using your bottom hook to prevent the shrimp motion from completing. Increase chest pressure to close any space created by the hip escape before it can compound into rotational angle. The combination of hook adjustment, hip following, and chest pressure neutralizes the mechanical advantage that hip escapes provide to their grip fighting."
+        "text": "Follow their hip movement by adjusting your own hip position to keep your chest in line with their spine. Deepen your hooks in response to hip escapes, using your bottom hook to prevent the shrimp motion from completing. Increase chest pressure to close any space created by the hip escape before it can compound into rotational angle. The combination of hook adjustment, hip following, and chest pressure neutralizes the mechanical advantage that hip escapes provide to their grip fighting."
       }
     },
     {

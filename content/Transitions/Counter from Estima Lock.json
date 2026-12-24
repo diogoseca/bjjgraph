@@ -186,7 +186,7 @@
       {
         "counter": "Opponent switches to toe hold grip when your counter-rotation exposes toes",
         "effectiveness": "Medium",
-        "your_response": "Recognize the grip change and apply boot defense by pointing toes and flexing ankle; address the new submission threat before continuing escape sequence",
+        "your_response": "Recognize the grip change and apply boot defense by pulling your toes up toward your shin; address the new submission threat before continuing escape sequence",
         "targets_outcome": "Estima Lock Control/Bottom"
       }
     ],
@@ -345,8 +345,8 @@
       },
       {
         "question": "They switch from the Estima Lock to a toe hold mid-escape. How does your defense change?",
-        "answer": "Switch immediately from counter-rotation to boot defense by pointing your toes and flexing your ankle to prevent the toe hold grip from achieving proper rotational angle on the metatarsals. The toe hold attacks a different mechanical axis than the Estima Lock, requiring adjusted ankle positioning and different grip-fighting angles. Address the new submission threat before continuing your escape sequence, as the grip transition creates a momentary window where neither submission is fully consolidated.",
-        "answer_line": "Point toes, flex ankle vs toe hold",
+        "answer": "Switch immediately from counter-rotation to boot defense by pulling your toes up toward your shin to prevent the toe hold grip from achieving proper rotational angle on the metatarsals. The toe hold attacks a different mechanical axis than the Estima Lock, requiring adjusted ankle positioning and different grip-fighting angles. Address the new submission threat before continuing your escape sequence, as the grip transition creates a momentary window where neither submission is fully consolidated.",
+        "answer_line": "Pull toes up against the toe hold",
         "distractors": {
           "plausible": [
             "Keep counter-rotating the same",
@@ -374,7 +374,7 @@
   },
   "defender": {
     "name": "Counter from Estima Lock Defender",
-    "description": "Defend against Counter from Estima Lock attempts in BJJ. Strategies for maintaining Estima Lock control, grip adjustment, and transitioning when opponent initiates escape.",
+    "description": "With the lock on, expect the Counter from Estima Lock to make space. Keep both hands on your grip, follow their hips, and pass if you must let go.",
     "overview": "Defending against the Counter from Estima Lock means maintaining your submission control when your opponent initiates a systematic escape from the bottom Estima Lock position. As the practitioner holding the Estima Lock, your defensive priority is recognizing early escape indicators such as counter-rotation, frame establishment, and free leg activation, then responding with appropriate adjustments to maintain grip integrity, positional pressure, and submission threat. When the primary lock becomes compromised, transitioning to alternative attacks or positional advancement preserves offensive momentum rather than wasting energy forcing an ineffective submission. The defender must balance between finishing the submission and maintaining positional control, choosing the option that offers the highest probability of success based on the current state of the exchange.",
     "key_principles": [
       "Maintain two-handed grip control throughout all escape attempts, never releasing one hand to chase secondary control points",

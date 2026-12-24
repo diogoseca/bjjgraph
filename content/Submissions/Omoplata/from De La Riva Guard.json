@@ -22,7 +22,7 @@
     "gi": 52,
     "nogi": 52
   },
-  "summary": "The omoplata from De La Riva Guard is a shoulder lock attacked from the DLR open guard, swinging the hooking leg over the opponent's extended arm to trap and externally rotate their shoulder for the finish or a follow-up sweep.",
+  "summary": "The omoplata from De La Riva Guard is a shoulder lock attacked from the DLR open guard, swinging the hooking leg over the opponent's extended arm to trap and internally rotate their shoulder for the finish or a follow-up sweep.",
   "overview": "Because De La Riva guard already positions the hips at the angle an omoplata requires, the shoulder lock integrates into DLR offense with far less rotational adjustment than entries from closed guard or half guard. The DLR hook and sleeve control that drive sweeps and berimbolo threats double as the off-balancing and arm isolation the omoplata needs. When the top player extends an arm to strip the ankle grip or establish a collar tie, the guard player redirects the hooking leg over the trapped shoulder while maintaining the cross sleeve grip to prevent arm extraction.\n\nThis entry carries strategic value because opponents defending DLR sweeps and berimbolo threats tend to neglect upper body submissions. The cross grip used for standard DLR offense doubles as the arm isolation needed for omoplata control. The transition from guard play to submission requires minimal grip adjustment, allowing the technique to flow within existing DLR attack sequences. When the omoplata finish is defended, the position chains into sweeps, wrist lock threats, and transitions to triangle or back take attempts.\n\nThe finishing sequence follows standard omoplata mechanics once the leg clears the shoulder: control the opponent's far hip to shut down the forward roll escape, sit up perpendicular to the opponent, and apply controlled downward pressure through the shoulder while maintaining wrist control. The primary technical challenge specific to this DLR entry is completing the hip switch from the angled DLR configuration to the perpendicular finishing position, which demands precise timing and active hip mobility throughout the transition.",
   "safety_considerations": {
     "injury_risks": [
@@ -218,7 +218,7 @@
       {
         "step_number": 8,
         "action": "Finish or transition",
-        "description": "Continue progressive pressure until the opponent taps. If they begin to posture up or extract the arm, immediately transition to a sweep by lifting with your legs and driving forward, or switch to a triangle by bringing your free leg across their neck. Never force a stalled omoplata against strong resistance.",
+        "description": "As soon as the shoulder resists, hold there and wait for the tap. If they begin to posture up or extract the arm, immediately transition to a sweep by lifting with your legs and driving forward, or switch to a triangle by bringing your free leg across their neck. Never force a stalled omoplata against strong resistance.",
         "timing": "Variable"
       }
     ],
@@ -310,7 +310,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the omoplata attack when applied from De La Riva Guard?",
-        "answer": "The omoplata primarily attacks the shoulder joint by forcing external rotation beyond its normal range. The structures at risk include the rotator cuff muscles and tendons, the glenohumeral joint capsule, the AC joint, and the labrum. The lever created by the leg across the shoulder blade generates torque that rotates the humerus relative to the scapula, stressing the entire shoulder girdle.",
+        "answer": "The omoplata primarily attacks the shoulder joint by forcing internal rotation beyond its normal range. The structures at risk include the rotator cuff muscles and tendons, the glenohumeral joint capsule, the AC joint, and the labrum. The lever created by the leg across the shoulder blade generates torque that rotates the humerus relative to the scapula, stressing the entire shoulder girdle.",
         "safety_critical": false,
         "answer_line": "Shoulder rotated past its limit",
         "distractors": {

@@ -26,7 +26,7 @@ description: "Stopping a Scissor Sweep from inside Closed Guard, post your free 
     },
     {
       "@type": "HowToStep",
-      "name": "Step over the bottom leg (the shin across your abdomen) by driving your knee past their leg and re-establishing base on the other side",
+      "name": "Step over the top leg (the shin across your abdomen) by driving your knee past their leg and re-establishing base on the other side",
       "text": "When you recognize the shin placement across your abdomen early before the full scissor motion develops, and you have enough posture to move your hips If successful: You neutralize the sweep entirely by removing the pushing leg from the equation and can immediately initiate a guard pass from the new angle, passing through to side control",
       "position": 2
     },
@@ -182,7 +182,7 @@ Defending the Scissor Sweep requires understanding the mechanical prerequisites 
 
 The critical defensive window occurs during the setup phase, not during the sweep execution itself. Once the bottom player has established proper grips, created their angle, and positioned both legs for the scissor, the sweep becomes extremely difficult to stop through reactive defense alone. Effective Scissor Sweep defense is therefore proactive: deny the collar grip that breaks your posture, strip the sleeve grip that prevents your posting arm, and maintain wide knee base that resists lateral displacement. Recognizing the setup sequence early gives you time to neutralize the attack and potentially advance your own guard passing game.
 
-When prevention fails and the sweep is in motion, your defensive options narrow to posting the free hand, stepping over the bottom leg to nullify the push, or driving your weight forward into the sweep to collapse the lever system. Each emergency defense carries risks - posting exposes the arm to kimura attacks, stepping over can lead to half guard entanglement, and driving forward can accelerate the sweep if mistimed. Understanding which emergency response matches each stage of the sweep is essential for reliable defense.
+When prevention fails and the sweep is in motion, your defensive options narrow to posting the free hand, stepping over the top leg to nullify the push, or driving your weight forward into the sweep to collapse the lever system. Each emergency defense carries risks - posting exposes the arm to kimura attacks, stepping over can lead to half guard entanglement, and driving forward can accelerate the sweep if mistimed. Understanding which emergency response matches each stage of the sweep is essential for reliable defense.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
@@ -217,7 +217,7 @@ When prevention fails and the sweep is in motion, your defensive options narrow 
 <p class="section-subtitle">How do you know when someone is attempting Scissor Sweep?</p>
 
 - Opponent uncrosses ankles and opens their closed guard while maintaining strong collar and sleeve grips, beginning to angle their body perpendicular to yours
-- You feel a shin sliding across your lower abdomen or belt line while the opponent's other leg hooks behind your shoulder or upper back
+- You feel a shin sliding across your lower abdomen or belt line while the opponent's other leg drops to the mat against the outside of your knee
 - Strong lateral pulling force from the collar grip combined with sleeve control preventing you from posting your arm on the sweeping side
 
 
@@ -252,7 +252,7 @@ When prevention fails and the sweep is in motion, your defensive options narrow 
 - **If successful**: You stabilize your base and remain in top position inside their now-open guard, allowing you to recover posture and resume passing
 - **Risk**: The posted arm becomes vulnerable to kimura attack if the bottom player releases their collar grip and captures your wrist
 
-### 2. Step over the bottom leg (the shin across your abdomen) by driving your knee past their leg and re-establishing base on the other side
+### 2. Step over the top leg (the shin across your abdomen) by driving your knee past their leg and re-establishing base on the other side
 
 - **When to use**: When you recognize the shin placement across your abdomen early before the full scissor motion develops, and you have enough posture to move your hips
 - **Targets**: [[Positions/Side Control]]
@@ -289,7 +289,7 @@ Maintain strong posture and wide base throughout. Strip grips proactively to den
 
 ### → [[Positions/Side Control]]
 
-Step over the bottom leg when you recognize the shin placement early, landing on the opposite side with your base re-established. Use the opponent's failed sweep attempt to drive an immediate guard pass: their guard is already open from the sweep entry, so pin their legs, clear the knee line, and advance to a dominant angle, passing through to side control while they are recovering from the failed technique.
+Step over the top leg when you recognize the shin placement early, landing on the opposite side with your base re-established. Use the opponent's failed sweep attempt to drive an immediate guard pass: their guard is already open from the sweep entry, so pin their legs, clear the knee line, and advance to a dominant angle, passing through to side control while they are recovering from the failed technique.
 
 
 
@@ -343,7 +343,7 @@ Partner works through the Scissor Sweep setup at 30% speed while you practice re
 Partner attempts full Scissor Sweep setups at 50% resistance. Practice stripping both collar and sleeve grips using two-on-one breaks while maintaining your base. Work on widening your knees and lowering your center of gravity the moment you feel the sweep developing. Drill 15-20 defensive sequences per round, resetting after each successful defense or completed sweep.
 
 **Week 5-8: Emergency Defense and Recovery** - Posting, stepping over, and managing failed defense into guard recovery
-Partner executes full-speed Scissor Sweeps while you practice emergency defenses: posting with the free hand, stepping over the bottom leg, and driving forward to collapse the angle. When defense fails and you are swept, immediately practice mount defense and guard recovery. This phase develops the reflex to post automatically and the composure to transition between defensive layers without panicking.
+Partner executes full-speed Scissor Sweeps while you practice emergency defenses: posting with the free hand, stepping over the top leg, and driving forward to collapse the angle. When defense fails and you are swept, immediately practice mount defense and guard recovery. This phase develops the reflex to post automatically and the composure to transition between defensive layers without panicking.
 
 **Week 9-12: Integrated Closed Guard Defense** - Defending Scissor Sweep within complete closed guard defense system
 Positional sparring starting in closed guard top where partner attacks with Scissor Sweep combined with Hip Bump, Pendulum, and submission threats. Practice reading which attack is coming and applying the correct defensive response to each. Build the ability to defend multiple sweep threats while maintaining your own guard passing progression. Full resistance with focus on not just surviving but advancing your position.

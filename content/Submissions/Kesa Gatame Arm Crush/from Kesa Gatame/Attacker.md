@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame Arm Crush from Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the Kesa Gatame Arm Crush submission. Step-by-step guide covering arm isolation, fulcrum positioning, hip drive mechanics, and finishing sequences from scarf hold."
+description: "For the Kesa Gatame Arm Crush, stay low with your base leg wide. Seat their near elbow on your hip, clamp the arm and press your hips forward slowly."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Execute the Kesa Gatame Arm Crush submission. Step-by-step guide c
     {
       "@type": "HowToStep",
       "name": "Complete the Finish",
-      "text": "Maintain steady increasing hip pressure until the opponent taps. If they resist, add a slight torque by rotating your torso toward their head while maintaining the hip fulcrum. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while the arm crush intensifies.",
+      "text": "Hold steady hip pressure and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while the arm crush stays on.",
       "position": 7
     }
   ],
@@ -130,7 +130,7 @@ description: "Execute the Kesa Gatame Arm Crush submission. Step-by-step guide c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame Arm Crush from Kesa Gatame Attacker",
-  "description": "Execute the Kesa Gatame Arm Crush submission. Step-by-step guide covering arm isolation, fulcrum positioning, hip drive mechanics, and finishing sequences from scarf hold.",
+  "description": "For the Kesa Gatame Arm Crush, stay low with your base leg wide. Seat their near elbow on your hip, clamp the arm and press your hips forward slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -238,7 +238,7 @@ Executing the Kesa Gatame Arm Crush requires precise arm isolation and hip posit
 4. **Seat the Elbow Against Your Hip**: Walk the opponent's elbow into position so that the back of their elbow joint sits directly against your hip bone or the crest of your iliac bone. This creates the fulcrum point that the entire submission depends upon. Adjust your hip position if needed to ensure bone-on-bone contact at the elbow. (Timing: 1-3 seconds of precise placement)
 5. **Lock the Arm Tight Against Your Body**: Clamp the opponent's arm tightly against your torso by squeezing your elbows together and pulling the wrist firmly into your chest. There should be zero slack—the arm must be completely immobilized against your body with the elbow locked onto your hip fulcrum. This is the point of no return for the opponent. (Timing: 1-2 seconds to secure)
 6. **Apply Hip Drive and Arch**: Drive your hips forward into the back of the opponent's elbow while simultaneously pulling their wrist toward your chest and slightly arching your upper back. The hip pressure creates hyperextension force against the elbow joint. Apply this pressure gradually and progressively, building the crush over 2-3 seconds to allow time for the tap. (Timing: 2-4 seconds of progressive pressure)
-7. **Complete the Finish**: Maintain steady increasing hip pressure until the opponent taps. If they resist, add a slight torque by rotating your torso toward their head while maintaining the hip fulcrum. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while the arm crush intensifies. (Timing: 1-3 seconds to completion)
+7. **Complete the Finish**: Hold steady hip pressure and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while the arm crush stays on. (Timing: 1-3 seconds to completion)
 
 
 </section>

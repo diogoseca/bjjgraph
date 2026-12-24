@@ -161,7 +161,7 @@ Strategically, the toe hold from Inside Sankaku functions as part of a dilemma s
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute and finish | Escape and survive |
-| **Key Principles** | Maintain Inside Sankaku leg entanglement throughout the enti... | Deny the figure-four grip by curling toes and pointing your ... |
+| **Key Principles** | Maintain Inside Sankaku leg entanglement throughout the enti... | Deny the figure-four grip by curling your toes and pulling t... |
 | **Options** | 7 execution steps | 3 defensive options |
 
 </section>
@@ -203,7 +203,7 @@ Strategically, the toe hold from Inside Sankaku functions as part of a dilemma s
 
 - **Tighten core connection**: Pull the captured foot tight against your chest and abdomen, eliminating all slack in the grip chain...
 
-- **Apply rotational pressure**: Slowly twist the foot toward the opponent's same-side hip using your entire body rotation rather tha...
+- **Apply rotational pressure**: Slowly twist the foot toward the opponent's opposite hip using your entire body rotation rather than...
 
 - **Increase pressure incrementally**: Gradually increase rotational pressure over five to seven seconds minimum, allowing the opponent cle...
 
@@ -235,7 +235,7 @@ Strategically, the toe hold from Inside Sankaku functions as part of a dilemma s
 ### Key Principles
 
 
-- Deny the figure-four grip by curling toes and pointing your foot downward before the opponent can wrap your forefoot
+- Deny the figure-four grip by curling your toes and pulling the foot up toward your shin before the opponent can wrap your forefoot
 
 - Address the grip early - stripping hands during initial contact is far easier than breaking a locked figure-four
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Estima Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Kneebar from Estima Lock transition in BJJ. Recognition cues, escape sequences, and defensive strategies to prevent kneebar consolidation when your opponent redirects from footlock to knee attack."
+description: "To stop the Kneebar from Estima Lock, act the moment they release your foot. Post your free leg on their hip, bend your knee and turn toward them."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Defend the Kneebar from Estima Lock transition in BJJ. Recognition
       "name": "At what point should you abandon escape attempts and tap to the kneebar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap when the attacker has their hips directly across your knee crease, and their legs clamped tightly around your isolated leg, so that you cannot bend the knee. Do not wait for their hips to lift. At this point, the mechanical advantage is overwhelmingly in their favor and continued resistance risks catastrophic knee ligament injury. Do not wait for sharp pain either: the ligaments can tear before you feel it. Tap early and decisively—no match or training round is worth a knee reconstruction."
+        "text": "Tap when the attacker has their hips set just above your kneecap, and their legs clamped tightly around your isolated leg, so that you cannot bend the knee. Do not wait for their hips to lift. At this point, the mechanical advantage is overwhelmingly in their favor and continued resistance risks catastrophic knee ligament injury. Do not wait for sharp pain either: the ligaments can tear before you feel it. Tap early and decisively—no match or training round is worth a knee reconstruction."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Defend the Kneebar from Estima Lock transition in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Estima Lock Defender",
-  "description": "Defend the Kneebar from Estima Lock transition in BJJ. Recognition cues, escape sequences, and defensive strategies to prevent kneebar consolidation when your opponent redirects from footlock to knee attack.",
+  "description": "To stop the Kneebar from Estima Lock, act the moment they release your foot. Post your free leg on their hip, bend your knee and turn toward them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -323,7 +323,7 @@ Bend your knee aggressively and rotate toward the attacker during the hip switch
 ### 5. Failing to tap when the kneebar is fully locked with hips on knee and legs clamped
 
 - **Consequence**: Catastrophic knee injury including ACL, PCL, or meniscus damage requiring months of recovery and potentially career-ending consequences
-- **Correction**: Recognize the point of no return—when the attacker has hips directly on your knee crease, legs clamped tight, and your knee will not bend again. Tap at once, before they begin bridging. Joint preservation is always the priority.
+- **Correction**: Recognize the point of no return—when the attacker has hips just above your kneecap, legs clamped tight, and your knee will not bend again. Tap at once, before they begin bridging. Joint preservation is always the priority.
 
 
 

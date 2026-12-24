@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Kuzure Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against bridge escapes from Kuzure Kesa Gatame top. Learn recognition cues, weight distribution adjustments, and counter-techniques to maintain this dominant pin or advance position."
+description: "When the Bridge from Kuzure Kesa Gatame comes, post a hand on the side they roll toward and press your chest low. If space opens, walk your knees into Mount."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Defend against bridge escapes from Kuzure Kesa Gatame top. Learn r
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Kuzure Kesa Gatame Defender",
-  "description": "Defend against bridge escapes from Kuzure Kesa Gatame top. Learn recognition cues, weight distribution adjustments, and counter-techniques to maintain this dominant pin or advance position.",
+  "description": "When the Bridge from Kuzure Kesa Gatame comes, post a hand on the side they roll toward and press your chest low. If space opens, walk your knees into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

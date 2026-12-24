@@ -265,7 +265,7 @@ The Americana from Modified Mount is a strong finishing option, with the positio
 ### Escape Paths
 
 
-- Straighten the trapped arm forcefully to break the figure-four structure, then immediately recover the elbow tight to your hip before the opponent can transition to armbar
+- Straighten the trapped arm forcefully before the figure-four closes, then immediately recover the elbow tight to your hip before the opponent can transition to armbar
 
 - Bridge toward the posted leg side during grip establishment and hip escape aggressively to recover closed guard or half guard before the figure-four locks
 

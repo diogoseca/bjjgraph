@@ -179,7 +179,7 @@
       {
         "counter": "Opponent posts their free hand on the ground",
         "effectiveness": "Medium",
-        "your_response": "If they post during the descent phase, maintain control of their other arm and leg, then circle away from the posted hand while driving your shoulder into them. You can also attack the posted arm with a kimura grip as they try to base.",
+        "your_response": "If they post during the descent phase, maintain control of their other arm and leg, then circle away from the posted hand and set them down slowly on the side without one. You can also attack the posted arm with a kimura grip as they try to base.",
         "targets_outcome": "Clinch/Top"
       },
       {
@@ -427,11 +427,11 @@
       },
       {
         "question": "They post their free hand during the descent of your Fireman's Carry — how do you finish it?",
-        "answer": "When the opponent posts their free hand during the descent phase, you must address the post while maintaining your existing controls. Circle your body away from the posted hand so their arm has to support increasing bodyweight at a worsening angle. Simultaneously drive your shoulder hard into their midsection to collapse the post. If the post is too strong to overcome, transition your grip from their leg to the posted arm and attack a kimura grip, which converts the defensive post into a submission vulnerability. Never release your original arm control during this adjustment - it remains your primary anchor throughout the recovery.",
-        "answer_line": "Circle away, collapse the post",
+        "answer": "When the opponent posts their free hand during the descent phase, you must address the post while maintaining your existing controls. Circle your body away from the posted hand and set them down slowly on the side without one. Do not drive your shoulder on over the posted arm: a straight arm that carries a falling body breaks at the wrist or the elbow. If the hand stays where it is, stop the roll, transition your grip from their leg to the posted arm and attack a kimura grip, which converts the defensive post into a submission vulnerability. Never release your original arm control during this adjustment - it remains your primary anchor throughout the recovery.",
+        "answer_line": "Circle away, set them down slowly",
         "distractors": {
           "plausible": [
-            "Release grip to grab the post",
+            "Drive the shoulder in harder",
             "Pull straight through the post"
           ],
           "trap": [

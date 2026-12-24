@@ -21,13 +21,13 @@ description: "The Von Flue Choke from Side Control uses their own trapped arm on
     {
       "@type": "HowToStep",
       "name": "Secure side control position",
-      "text": "As you pass the guard or establish side control against an opponent holding a guillotine, ensure your chest is heavy on their chest and your hips are low. Your head should be on the far side of their body, away from the arm executing the guillotine grip. Do not try to pull your head out of any partial guillotine pressure—instead, accept the position and focus on establishing dominant control.",
+      "text": "As you pass the guard or establish side control against an opponent holding a guillotine, ensure your chest is heavy on their chest and your hips are low. Your head should be on the far side of their body, under the arm executing the guillotine grip. Do not try to pull your head out of any partial guillotine pressure—instead, accept the position and focus on establishing dominant control.",
       "position": 1
     },
     {
       "@type": "HowToStep",
       "name": "Position your shoulder against their neck",
-      "text": "Drive your near-side shoulder (the shoulder closest to their head) directly into the side of their neck on the same side as their gripping arm. This shoulder should make contact with the soft tissue of the neck, not the jaw or chin. Your shoulder becomes the primary pressure point that will compress one carotid artery. Ensure your posture is tight with your head connected to their far shoulder.",
+      "text": "Drive your near-side shoulder (the shoulder closest to their head) directly into the side of their neck away from their gripping arm. This shoulder should make contact with the soft tissue of the neck, not the jaw or chin. Your shoulder becomes the primary pressure point that will compress one carotid artery. Ensure your posture is tight with your head connected to their far shoulder.",
       "position": 2
     },
     {
@@ -57,7 +57,7 @@ description: "The Von Flue Choke from Side Control uses their own trapped arm on
     {
       "@type": "HowToStep",
       "name": "Maintain position until tap or release",
-      "text": "Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip.",
+      "text": "Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal, and at once if they go limp. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip.",
       "position": 7
     }
   ],
@@ -312,13 +312,13 @@ The Von Flue Choke is a devastating counter-submission that punishes opponents w
 
 <p class="section-subtitle">How do you execute Von Flue Choke from Side Control step by step?</p>
 
-1. **Secure side control position**: As you pass the guard or establish side control against an opponent holding a guillotine, ensure your chest is heavy on their chest and your hips are low. Your head should be on the far side of their body, away from the arm executing the guillotine grip. Do not try to pull your head out of any partial guillotine pressure—instead, accept the position and focus on establishing dominant control. (Timing: 2-3 seconds)
-2. **Position your shoulder against their neck**: Drive your near-side shoulder (the shoulder closest to their head) directly into the side of their neck on the same side as their gripping arm. This shoulder should make contact with the soft tissue of the neck, not the jaw or chin. Your shoulder becomes the primary pressure point that will compress one carotid artery. Ensure your posture is tight with your head connected to their far shoulder. (Timing: 1-2 seconds)
+1. **Secure side control position**: As you pass the guard or establish side control against an opponent holding a guillotine, ensure your chest is heavy on their chest and your hips are low. Your head should be on the far side of their body, under the arm executing the guillotine grip. Do not try to pull your head out of any partial guillotine pressure—instead, accept the position and focus on establishing dominant control. (Timing: 2-3 seconds)
+2. **Position your shoulder against their neck**: Drive your near-side shoulder (the shoulder closest to their head) directly into the side of their neck away from their gripping arm. This shoulder should make contact with the soft tissue of the neck, not the jaw or chin. Your shoulder becomes the primary pressure point that will compress one carotid artery. Ensure your posture is tight with your head connected to their far shoulder. (Timing: 1-2 seconds)
 3. **Establish crossface control**: Your near arm should cross their face, with your hand gripping behind their far shoulder or under their far armpit. This crossface serves multiple purposes: it prevents them from turning into you, it helps you maintain head position, and it allows you to drive additional pressure through your shoulder into their neck. Your elbow should be tight to their near side to prevent space. (Timing: 1-2 seconds)
 4. **Control the far hip**: Your far arm should reach across their body to control their far hip, either by gripping their belt, pants, or simply posting your hand on their hip bone. This control prevents them from shrimping away or turning into you. Keep your elbow tight to their ribs to maintain connection and prevent them from creating the space needed to adjust their position. (Timing: 1-2 seconds)
 5. **Drive weight through the shoulder**: Begin to gradually transfer your body weight through your shoulder into their neck. The key is to drive your weight forward and down at approximately a 45-degree angle, as if you're trying to push their head toward their far shoulder. This angle maximizes carotid compression while their own arm (still holding the guillotine) compresses the opposite carotid. Apply pressure progressively over 3-5 seconds, not suddenly. (Timing: 3-5 seconds progressive application)
 6. **Walk your hips toward their head**: To increase the pressure and eliminate any escape routes, walk your hips in small steps toward their head. This movement serves multiple functions: it increases the downward angle of your shoulder pressure, it prevents them from using their legs to push you away, and it makes it nearly impossible for them to turn into you. Your chest should remain heavy throughout this movement. (Timing: 2-3 seconds)
-7. **Maintain position until tap or release**: Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip. (Timing: Hold until tap)
+7. **Maintain position until tap or release**: Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal, and at once if they go limp. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip. (Timing: Hold until tap)
 
 
 </section>

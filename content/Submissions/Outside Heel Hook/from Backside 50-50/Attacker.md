@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Backside 50-50 Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the Outside Heel Hook from Backside 50-50 with systematic precision. Step-by-step attacking guide covering grip mechanics, rotational finishing, and training progressions."
+description: "In Backside 50-50 you sit behind the trapped leg for the Outside Heel Hook. Cup the heel, elbow inside their thigh, turn it slowly and wait for the tap."
 ---
 
 
@@ -63,7 +63,7 @@ description: "Execute the Outside Heel Hook from Backside 50-50 with systematic 
     {
       "@type": "HowToStep",
       "name": "Complete submission and release on tap",
-      "text": "Hold the finishing position with controlled, steady pressure until your opponent taps verbally, physically, or shows any sign of distress. Do not release and re-apply the submission in a pumping motion, as this dramatically increases injury risk. Upon receiving any tap signal, immediately release all rotational pressure first, then disengage your heel grip, and finally separate from the leg entanglement in a controlled manner.",
+      "text": "When the slack is gone, add nothing: hold the position until your opponent taps verbally, physically, or shows any sign of distress. Do not release and re-apply the submission in a pumping motion, as this dramatically increases injury risk. Upon receiving any tap signal, immediately release all rotational pressure first, then disengage your heel grip, and finally separate from the leg entanglement in a controlled manner.",
       "position": 8
     }
   ],
@@ -136,7 +136,7 @@ description: "Execute the Outside Heel Hook from Backside 50-50 with systematic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Backside 50-50 Attacker",
-  "description": "Execute the Outside Heel Hook from Backside 50-50 with systematic precision. Step-by-step attacking guide covering grip mechanics, rotational finishing, and training progressions.",
+  "description": "In Backside 50-50 you sit behind the trapped leg for the Outside Heel Hook. Cup the heel, elbow inside their thigh, turn it slowly and wait for the tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -304,7 +304,7 @@ Executing the Outside Heel Hook from Backside 50-50 requires systematic control 
 5. **Position elbow inside opponent's thigh**: Thread your primary controlling elbow to the inside of the opponent's thigh, positioning it tight against their inner thigh. This elbow placement creates the fulcrum for your rotational leverage. Without this inside positioning, the rotation dissipates into space rather than loading directly onto the knee ligaments. Your forearm should create a perpendicular angle against their shin line. (Timing: 1-2 seconds for elbow threading and final positioning)
 6. **Apply controlled lateral rotation**: Begin applying steady lateral rotation by turning the opponent's heel outward, away from their centerline, while your elbow anchors against their inner thigh as the fulcrum. The rotation must be progressive and controlled, never explosive. Increase rotational pressure gradually over two to three seconds minimum, providing your training partner adequate time to recognize the submission building and tap before structural damage occurs. (Timing: 2-3 seconds of progressive, controlled rotation)
 7. **Extend hips to amplify finishing pressure**: While maintaining lateral heel rotation, drive your hips forward in a posterior extension movement. This hip drive amplifies the rotational torque on the knee by adding a secondary force vector perpendicular to the rotation. The combination of lateral rotation and hip extension creates compound pressure on the lateral knee structures that becomes extremely difficult to defend once fully established. (Timing: Simultaneous with final rotation phase, 1-2 seconds)
-8. **Complete submission and release on tap**: Hold the finishing position with controlled, steady pressure until your opponent taps verbally, physically, or shows any sign of distress. Do not release and re-apply the submission in a pumping motion, as this dramatically increases injury risk. Upon receiving any tap signal, immediately release all rotational pressure first, then disengage your heel grip, and finally separate from the leg entanglement in a controlled manner. (Timing: Immediate release upon tap signal, controlled separation over 2-3 seconds)
+8. **Complete submission and release on tap**: When the slack is gone, add nothing: hold the position until your opponent taps verbally, physically, or shows any sign of distress. Do not release and re-apply the submission in a pumping motion, as this dramatically increases injury risk. Upon receiving any tap signal, immediately release all rotational pressure first, then disengage your heel grip, and finally separate from the leg entanglement in a controlled manner. (Timing: Immediate release upon tap signal, controlled separation over 2-3 seconds)
 
 
 </section>

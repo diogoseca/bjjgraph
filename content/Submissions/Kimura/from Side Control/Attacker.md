@@ -57,7 +57,7 @@ description: "For a Side Control Kimura, reach under the near arm, set your knee
     {
       "@type": "HowToStep",
       "name": "Finish with Walking Motion",
-      "text": "If needed for the finish, walk your hips toward their head while maintaining the figure-four grip and continuing the rotation. This walking motion increases the angle and pressure on the shoulder joint. Continue applying slow, steady pressure until the tap, never jerking or spiking the submission.",
+      "text": "If needed for the finish, walk your hips toward their head while maintaining the figure-four grip and continuing the rotation. This walking motion increases the angle and pressure on the shoulder joint. At firm resistance in the joint, hold there and wait for the tap, never jerking or spiking the submission.",
       "position": 7
     }
   ],
@@ -300,7 +300,7 @@ The Kimura from Side Control is one of the most fundamental and high-percentage 
 4. **Control the Hip and Establish Base**: Post your near-side knee tight against the opponent's near hip to prevent them from turning into you. Your far leg should be posted wide and back for base. This hip control is critical - if they can turn toward you, they escape the submission. Maintain chest pressure throughout this adjustment. (Timing: 1-2 seconds)
 5. **Elevate the Elbow**: With the figure-four grip secured, begin lifting their elbow toward the ceiling while keeping it close to their body. The elevation should be smooth and controlled, not sudden. As you lift, maintain downward pressure with your chest to keep their shoulder pinned to the mat. This creates the initial stretch on the shoulder. (Timing: 2-3 seconds gradual elevation)
 6. **Rotate the Arm Behind the Back**: Once the elbow is elevated to approximately 90 degrees from their body, begin rotating their hand toward their back (like a hammerlock position). The rotation should be slow and progressive. The combination of elevation and rotation creates the shoulder lock. Stop immediately upon feeling tap or resistance. (Timing: 3-5 seconds progressive rotation)
-7. **Finish with Walking Motion**: If needed for the finish, walk your hips toward their head while maintaining the figure-four grip and continuing the rotation. This walking motion increases the angle and pressure on the shoulder joint. Continue applying slow, steady pressure until the tap, never jerking or spiking the submission. (Timing: 2-4 seconds if additional pressure needed)
+7. **Finish with Walking Motion**: If needed for the finish, walk your hips toward their head while maintaining the figure-four grip and continuing the rotation. This walking motion increases the angle and pressure on the shoulder joint. At firm resistance in the joint, hold there and wait for the tap, never jerking or spiking the submission. (Timing: 2-4 seconds if additional pressure needed)
 
 
 </section>

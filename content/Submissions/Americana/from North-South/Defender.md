@@ -33,7 +33,7 @@ description: "Defend against the Americana shoulder lock from North-South. Recog
     {
       "@type": "HowToStep",
       "name": "Explosive hip escape to change body angle and recover guard",
-      "text": "At any stage but most effective before the figure-four is fully locked, timed during attacker's weight shift If successful: Changes the perpendicular alignment and allows knee insertion for half guard recovery",
+      "text": "At any stage but most effective before the figure-four is fully locked, timed during attacker's weight shift If successful: Changes the in-line alignment and allows knee insertion for half guard recovery",
       "position": 3
     },
     {
@@ -83,7 +83,7 @@ description: "Defend against the Americana shoulder lock from North-South. Recog
       "name": "Why is hip escaping particularly effective as a defense against the North-South Americana?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Americana from North-South depends on the perpendicular chest-over-elbow alignment for its mechanical advantage. Hip escaping changes your body angle relative to the attacker, disrupting this alignment and reducing the effectiveness of their elbow pin. The movement also creates space to insert your knee between your bodies, potentially recovering half guard. The attacker must choose between following your hip escape and abandoning the grip, or maintaining the grip while losing positional control."
+        "text": "The Americana from North-South depends on the chest-over-elbow alignment for its mechanical advantage. Hip escaping changes your body angle relative to the attacker, disrupting this alignment and reducing the effectiveness of their elbow pin. The movement also creates space to insert your knee between your bodies, potentially recovering half guard. The attacker must choose between following your hip escape and abandoning the grip, or maintaining the grip while losing positional control."
       }
     },
     {
@@ -248,7 +248,7 @@ Defending the Americana from North-South requires early recognition and immediat
 
 - Keep elbows tight to your body at all times and never allow your arm to extend away from your torso where it can be isolated and pinned
 - Recognize the submission attempt early by feeling the attacker's weight shift toward your near arm and their hands beginning to work on your wrist
-- Use hip escapes to change your body angle relative to the attacker, reducing the effectiveness of their perpendicular alignment over your elbow
+- Use hip escapes to change your body angle relative to the attacker, reducing the effectiveness of their chest over your elbow
 - Fight the grip before the figure-four is completed because once both hands connect escape difficulty increases dramatically
 - Protect your near arm by actively framing rather than leaving it flat on the mat where it becomes an easy isolation target
 - Maintain mental composure under crushing North-South pressure to execute technical defensive movements rather than wasting energy on panic scrambles
@@ -282,7 +282,7 @@ Defending the Americana from North-South requires early recognition and immediat
 
 - **When to use**: At any stage but most effective before the figure-four is fully locked, timed during attacker's weight shift
 - **Targets**: [[Positions/Half Guard]]
-- **If successful**: Changes the perpendicular alignment and allows knee insertion for half guard recovery
+- **If successful**: Changes the in-line alignment and allows knee insertion for half guard recovery
 - **Risk**: Requires significant energy expenditure and may expose the far arm if the hip escape is incomplete
 
 ### 4. Bridge toward the attacked arm to disrupt attacker's base

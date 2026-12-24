@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from S Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the Armbar from S Mount with precision. Step-by-step finishing mechanics, grip sequences, counter-responses, and progressive training methods for this high-percentage submission."
+description: "For the Armbar from S Mount, pin their free arm to the chest and break any clasped hands. Keep your hips tight to the shoulder until you lean back."
 ---
 
 
@@ -85,7 +85,7 @@ description: "Execute the Armbar from S Mount with precision. Step-by-step finis
       "name": "What are the breaking point indicators that tell you the submission is close to causing injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary indicators include the opponent's arm reaching near-full extension with visible muscle trembling as they resist, any audible popping or clicking sound from the elbow joint, sudden loss of resistance indicating ligament failure, and the opponent's verbal or physical expressions of pain. The elbow reaches its breaking point within 2-3 degrees of full extension under load. As the attacker, you must apply pressure slowly enough to recognize these signs and allow adequate tap time before injury occurs."
+        "text": "The sign to act on is the opponent's arm reaching near-full extension with visible muscle trembling as they resist. A popping or clicking sound, a sudden loss of resistance or an expression of pain comes too late: the ligament may already be damaged. The elbow reaches its breaking point within 2-3 degrees of full extension under load. As the attacker, stop adding pressure at the first sign, hold, and wait for the tap."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the Armbar from S Mount with precision. Step-by-step finis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from S Mount Attacker",
-  "description": "Execute the Armbar from S Mount with precision. Step-by-step finishing mechanics, grip sequences, counter-responses, and progressive training methods for this high-percentage submission.",
+  "description": "For the Armbar from S Mount, pin their free arm to the chest and break any clasped hands. Keep your hips tight to the shoulder until you lean back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

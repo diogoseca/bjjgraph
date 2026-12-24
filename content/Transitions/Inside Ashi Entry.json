@@ -125,7 +125,7 @@
       {
         "step_number": 2,
         "action": "Thread inside leg",
-        "description": "Simultaneously as you pull their leg, thread your inside leg (the leg on the same side as the leg you're attacking) between their legs, driving your knee and shin through the gap between their thighs. Your shin should end up across their far hip, creating a wedge that prevents hip rotation."
+        "description": "Simultaneously as you pull their leg, thread your inside leg (the leg on the same side as the leg you're attacking) between their legs, driving your knee and shin through the gap between their thighs. Your shin should end up across their near hip, creating a wedge that prevents hip rotation."
       },
       {
         "step_number": 3,
@@ -182,9 +182,9 @@
     ],
     "common_errors": [
       {
-        "error": "Threading inside leg too shallow, failing to wedge across opponent's far hip",
+        "error": "Threading inside leg too shallow, failing to wedge across opponent's near hip",
         "consequence": "Opponent easily rotates their hip away and extracts their leg, or drives forward to pass your guard. You lose all control and end up in a scramble or defensive position.",
-        "correction": "Drive your inside knee and shin all the way through until your shin is firmly across their far hip. Feel for the wedge pressure that prevents hip rotation. Your knee should be visible past their far thigh."
+        "correction": "Drive your inside knee and shin all the way through until your shin is firmly across their near hip. Feel for the wedge pressure that prevents hip rotation. Your knee should be visible past their far thigh."
       },
       {
         "error": "Staying square to opponent instead of creating proper off-angle position",
@@ -216,7 +216,7 @@
       {
         "phase": "Phase 1: Fundamental Mechanics (Weeks 1-2)",
         "focus": "Learn basic leg threading and inside position establishment",
-        "description": "Practice the inside leg threading motion in isolation with a static partner. Focus on getting your shin fully across their far hip and creating the wedge. Partner offers no resistance but maintains standing posture. Drill 20-30 repetitions per side daily, emphasizing proper leg placement and angle creation."
+        "description": "Practice the inside leg threading motion in isolation with a static partner. Focus on getting your shin fully across their near hip and creating the wedge. Partner offers no resistance but maintains standing posture. Drill 20-30 repetitions per side daily, emphasizing proper leg placement and angle creation."
       },
       {
         "phase": "Phase 2: Grip and Control Integration (Weeks 3-4)",
@@ -247,12 +247,12 @@
     "flashcards": [
       {
         "question": "Inside ashi: where does your inside shin sit on their hips?",
-        "answer": "The inside position is defined by having your outside leg positioned between your opponent's legs, creating a wedge across their far hip. This inside leg acts as a blocking mechanism that prevents hip rotation and escape, distinguishing inside ashi from outside ashi where your legs are positioned on the outside of their leg.",
-        "answer_line": "Shin wedges across far hip",
+        "answer": "The inside position is defined by having your inside leg positioned between your opponent's legs, creating a wedge across their near hip. This inside leg acts as a blocking mechanism that prevents hip rotation and escape, distinguishing inside ashi from outside ashi where your legs are positioned on the outside of their leg.",
+        "answer_line": "Shin wedges across near hip",
         "distractors": {
           "plausible": [
             "Legs positioned outside their leg",
-            "Hook controls the near hip"
+            "Shin sits across the far hip"
           ],
           "trap": [
             "Cross your ankles to lock legs"
@@ -307,7 +307,7 @@
       },
       {
         "question": "Inside Ashi: what do your inside leg and your outside leg each do?",
-        "answer": "The inside leg (shin across opponent's far hip) serves as the primary wedge that prevents hip rotation and escape, creating the defining inside position. The outside leg (hooked behind opponent's near thigh or calf) acts as a secondary control that prevents circular escape and creates a pinching effect. Together they trap the leg between two points of control, making escape very difficult.",
+        "answer": "The inside leg (shin across opponent's near hip) serves as the primary wedge that prevents hip rotation and escape, creating the defining inside position. The outside leg (hooked behind opponent's near thigh or calf) acts as a secondary control that prevents circular escape and creates a pinching effect. Together they trap the leg between two points of control, making escape very difficult.",
         "answer_line": "Inside wedge, outside hook pins",
         "distractors": {
           "plausible": [
@@ -404,7 +404,7 @@
     "overview": "Defending the Inside Ashi Entry requires early recognition and immediate action before your opponent can consolidate leg control. The entry is most vulnerable during the threading phase when their inside leg has not yet crossed your hip, making this the critical window for prevention. Once the entanglement is established with both legs controlling yours and a heel grip secured, escape becomes exponentially more difficult and dangerous due to heel hook threats. Your defensive strategy should prioritize denying the inside leg position entirely through hip management and distance control, with secondary options focused on extracting your heel and clearing your leg before submissions can be applied. Understanding the attacker's sequence allows you to disrupt each phase systematically rather than panicking once caught.",
     "key_principles": [
       "React to the initial grip on your ankle or knee immediately - early defense prevents the entanglement from forming",
-      "Control your own hip rotation to deny the inside leg wedge across your far hip",
+      "Control your own hip rotation to deny the inside leg wedge across your near hip",
       "Never allow your heel to be controlled while your leg remains trapped between their legs",
       "Maintain upright posture and forward pressure to prevent attacker from creating the off-angle needed for control",
       "Address your own leg safety first before attempting to pass or advance position when legs become entangled",
@@ -412,7 +412,7 @@
     ],
     "recognition_cues": [
       "Opponent grips your ankle or calf with both hands and begins pulling your leg toward them while seated or lying in open guard",
-      "You feel their inside leg threading between your thighs with shin pressure moving across your near hip toward your far hip",
+      "You feel their inside leg threading between your thighs with shin pressure moving across your near hip",
       "Opponent's outside leg swings upward and hooks behind your knee or thigh while their body angles away from you at 45-90 degrees",
       "Your base becomes compromised as opponent pulls your leg forward and you feel your weight shifting onto the attacked leg",
       "Opponent transitions from standard open guard grips (collar/sleeve) to two-on-one leg control with both hands on the same leg"

@@ -415,16 +415,16 @@
       },
       {
         "question": "In competition, how do you adjust your Honey Hole heel hook finish with the referee watching?",
-        "answer": "In competition, secure the full control sequence before attacking the heel to demonstrate positional dominance and avoid premature stalling calls. Apply the finish decisively but progressively — competition application is faster than training but still controlled, taking 2-3 seconds of escalating pressure. Maintain the position after the tap signal until the referee intervenes. If the opponent does not tap, continue progressive pressure and look for the referee to stop the match. Never release because you assume the opponent should have tapped.",
+        "answer": "In competition, secure the full control sequence before attacking the heel to demonstrate positional dominance and avoid premature stalling calls. Apply the finish decisively but progressively — competition application is faster than training but still controlled, taking 2-3 seconds until the slack is gone. At the tap signal take all rotation off at once; keep only the position until the referee intervenes. If the opponent does not tap, hold the pressure without increasing it and look for the referee to stop the match. If you feel the knee give, let go.",
         "safety_critical": false,
         "answer_line": "Control first, finish progressively",
         "distractors": {
           "plausible": [
             "Snatch the heel before control",
-            "Ease off if they stiffen up"
+            "Hold the pressure after the tap"
           ],
           "trap": [
-            "Let go the second they grimace"
+            "Crank it when the clock runs down"
           ]
         }
       },

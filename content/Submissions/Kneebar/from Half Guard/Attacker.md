@@ -45,7 +45,7 @@ description: "A Half Guard Kneebar attacks from bottom. Once your legs isolate t
     {
       "@type": "HowToStep",
       "name": "Position the knee joint on your centerline",
-      "text": "Adjust your body so the opponent's knee joint sits directly on your body's centerline—typically this means their knee is positioned between your chest and hip. The back of their knee should be pressed against your torso, creating the fulcrum point for the submission. Your legs should be squeezing their lower leg toward your hips, creating tension on the joint. Ensure their toes are pointed away from you (preventing knee rotation) and their leg is straight or slightly bent. Curl their foot toward their shin using your arm if needed to increase pressure.",
+      "text": "Adjust your body so the opponent's knee joint sits directly on your body's centerline—typically this means their knee is positioned between your chest and hip. The front of their leg, just above the kneecap, should be pressed against your torso, creating the fulcrum point for the submission. Your legs should be squeezing their lower leg toward your hips, creating tension on the joint. Ensure their toes are pointed away from you (preventing knee rotation) and their leg is straight or slightly bent. Curl their foot toward their shin using your arm if needed to increase pressure.",
       "position": 5
     },
     {
@@ -111,7 +111,7 @@ description: "A Half Guard Kneebar attacks from bottom. Once your legs isolate t
       "name": "What injuries can a poorly applied kneebar cause, and why is progressive pressure critical?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Improperly applied kneebars (particularly when jerked or spiked rapidly) can cause: posterior cruciate ligament (PCL) tears requiring 6-12 months recovery with surgery, medial collateral ligament (MCL) damage requiring 4-8 weeks recovery, patellar tendon strains or ruptures requiring 3-6 months recovery, and meniscus tears that may require surgery. Progressive pressure application (3-5 seconds minimum) is critical because knee ligaments have relatively poor proprioception compared to other joints—the pain response is delayed, meaning injury can occur before the person realizes they need to tap. Slow application gives the nervous system time to register danger and allows the training partner adequate time to recognize the submission and tap safely."
+        "text": "Improperly applied kneebars (particularly when jerked or spiked rapidly) can cause: posterior cruciate ligament (PCL) tears requiring 6-12 months recovery with surgery, medial collateral ligament (MCL) damage requiring 4-8 weeks recovery, patellar tendon strains or ruptures requiring 3-6 months recovery, and meniscus tears that may require surgery. Progressive pressure application (3-5 seconds minimum) is critical because the pain response of the knee is delayed, meaning injury can occur before the person realizes they need to tap. Slow application gives your partner time to recognize the submission and tap, and gives you time to stop."
       }
     }
   ]
@@ -309,7 +309,7 @@ The Kneebar from Half Guard represents a powerful offensive submission option th
 2. **Transition hips to perpendicular angle**: Shrimp your hips out toward the trapped leg side while maintaining your leg entanglement. Your goal is to create a 90-degree angle between your torso and the opponent's body. As you shrimp, begin to swing your top leg (the leg not in the half guard lockdown) over the opponent's back or shoulder. This rotation is critical—you must achieve perpendicular alignment to create proper kneebar mechanics. Keep the bottom leg (half guard hook) tight to prevent them from pulling their leg free during the transition. (Timing: 2-3 seconds)
 3. **Establish leg isolation with both legs**: Complete your hip rotation so your body is perpendicular to your opponent. Your bottom leg (the original half guard hook) should now be positioned behind their knee, while your top leg swings over their hip or back to prevent them from rolling forward or standing. Create a figure-four position with your legs if possible—bottom leg behind their knee, top leg crossed over, locking at the ankles. This isolation is crucial: their trapped leg should be completely immobilized between your legs with no ability to rotate or pull free. (Timing: 1-2 seconds)
 4. **Control opponent's hip and secure position**: With your legs controlling the knee and preventing rotation, immediately address their hip with your hands. Your primary objective is to prevent them from rotating toward you (which would relieve pressure on the knee) or away from you (which could allow them to roll out). Cup their hip or belt with both hands, or use one hand on the hip and one controlling their far leg. Pull their hip toward you slightly to flatten them and eliminate rotation potential. This hip control is often the difference between a successful finish and a failed attempt. (Timing: 1 second)
-5. **Position the knee joint on your centerline**: Adjust your body so the opponent's knee joint sits directly on your body's centerline—typically this means their knee is positioned between your chest and hip. The back of their knee should be pressed against your torso, creating the fulcrum point for the submission. Your legs should be squeezing their lower leg toward your hips, creating tension on the joint. Ensure their toes are pointed away from you (preventing knee rotation) and their leg is straight or slightly bent. Curl their foot toward their shin using your arm if needed to increase pressure. (Timing: 1-2 seconds)
+5. **Position the knee joint on your centerline**: Adjust your body so the opponent's knee joint sits directly on your body's centerline—typically this means their knee is positioned between your chest and hip. The front of their leg, just above the kneecap, should be pressed against your torso, creating the fulcrum point for the submission. Your legs should be squeezing their lower leg toward your hips, creating tension on the joint. Ensure their toes are pointed away from you (preventing knee rotation) and their leg is straight or slightly bent. Curl their foot toward their shin using your arm if needed to increase pressure. (Timing: 1-2 seconds)
 6. **Apply progressive hip extension to finish**: With all controls in place, initiate the finish by arching your hips upward while maintaining the opponent's leg position. Drive your hips up toward the ceiling while simultaneously pulling their ankle or foot toward your chest. The combination creates hyperextension at the knee joint across the fulcrum point of your body. Apply pressure SLOWLY and progressively—this is not a sudden jerk but a steady increase in tension. Watch for the tap signal and be prepared to release immediately. The finish comes from hip thrust, not from pulling the leg down with your arms. (Timing: 3-5 seconds progressive application)
 
 
@@ -362,12 +362,12 @@ The Kneebar from Half Guard represents a powerful offensive submission option th
 ### 3. Allowing the knee joint to slip off your centerline
 
 - **Consequence**: Loss of the fulcrum point, failed submission, and potential for opponent to escape or counter
-- **Correction**: Keep the back of their knee pinned to your torso centerline throughout the finish. Adjust your body position, not just their leg position, to maintain alignment.
+- **Correction**: Keep the front of their knee pinned to your torso centerline throughout the finish. Adjust your body position, not just their leg position, to maintain alignment.
 
 ### 4. Jerking or spiking the submission rapidly in training
 
 - **Consequence**: High risk of severe knee injury including PCL tears, meniscus damage, or patellar tendon rupture requiring surgery
-- **Correction**: ALWAYS apply progressive pressure over 3-5 seconds minimum in training. Save explosive finishes for competition only. Your training partner's safety is more important than the tap.
+- **Correction**: ALWAYS apply progressive pressure over 3-5 seconds minimum in training. In competition too, stretch the leg slowly, hold when it is straight and wait for the tap. Your training partner's safety is more important than the tap.
 
 ### 5. Failing to secure leg isolation before finishing
 

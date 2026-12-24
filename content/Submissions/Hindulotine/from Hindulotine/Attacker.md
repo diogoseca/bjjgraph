@@ -4,7 +4,7 @@
 
 ---
 title: "Hindulotine from Hindulotine Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Hindulotine from Hindulotine (attacker): Turn onto the hip and keep the knee close so the foot is reached through body position. Bring the elbow above the raised foot and the hand around the shoulder into the head-control space."
+description: "For the Hindulotine, turn onto your hip and keep the knee close. Loop your elbow over your raised foot, send the hand around their shoulder and lock the grip."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Hindulotine from Hindulotine (attacker): Turn onto the hip and kee
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindulotine from Hindulotine Attacker",
-  "description": "Hindulotine from Hindulotine (attacker): Turn onto the hip and keep the knee close so the foot is reached through body position. Bring the elbow above the raised foot and the hand around the shoulder into the head-control space.",
+  "description": "For the Hindulotine, turn onto your hip and keep the knee close. Loop your elbow over your raised foot, send the hand around their shoulder and lock the grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

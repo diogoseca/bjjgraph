@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Shoulder of Justice Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the Arm Triangle from Shoulder of Justice. Learn grip transitions, finishing angles, and how to capitalize on jaw pressure defense."
+description: "Jaw pressure sets up the Arm Triangle from Shoulder of Justice. Keep it on while you switch grips, lock your hands and walk your hips out to the angle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Shoulder of 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Shoulder of Justice Attacker",
-  "description": "Step-by-step guide to finishing the Arm Triangle from Shoulder of Justice. Learn grip transitions, finishing angles, and how to capitalize on jaw pressure defense.",
+  "description": "Jaw pressure sets up the Arm Triangle from Shoulder of Justice. Keep it on while you switch grips, lock your hands and walk your hips out to the angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

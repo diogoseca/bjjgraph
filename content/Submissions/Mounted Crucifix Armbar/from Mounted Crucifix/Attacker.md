@@ -57,7 +57,7 @@ description: "The Mounted Crucifix Armbar starts with their arms already trapped
     {
       "@type": "HowToStep",
       "name": "Apply breaking pressure and finish",
-      "text": "Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pull toward your chest. Increase pressure gradually and steadily, allowing the opponent time to recognize the submission and tap before joint damage occurs. Keep your heels pulled toward your glutes and knees squeezed to maintain the arm clamp throughout the finish.",
+      "text": "Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pull toward your chest. Increase pressure gradually and steadily, and when the arm is straight, hold there and wait for the tap: with both arms caught it may only be a word. Keep your heels pulled toward your glutes and knees squeezed to maintain the arm clamp throughout the finish.",
       "position": 7
     }
   ],
@@ -316,7 +316,7 @@ Executing the Mounted Crucifix Armbar requires understanding how the crucifix's 
 4. **Begin hip pivot toward the target arm**: Shift your hips incrementally toward the side of the target arm, creating the perpendicular angle necessary for the armbar while maintaining leg control over the trapped arm. Keep your weight heavy throughout the pivot—lifting your hips creates escape space. The pivot should feel like sliding your hips along the opponent's torso rather than jumping to a new position. (Timing: 2-4 seconds for controlled pivot)
 5. **Position legs for armbar control**: Adjust your leg positioning so that one leg crosses over the opponent's face or upper chest while the other secures behind their shoulder, creating the classic armbar clamp. Keep your knees pinched tightly together to form a seal that prevents the opponent from pulling the arm free or sitting up into your armbar. (Timing: 1-2 seconds for leg adjustment)
 6. **Extend the arm past the hip line**: With wrist control secured and legs positioned, straighten the opponent's arm by pulling the wrist toward your chest while pressing your hips forward. The arm should extend against your hip line with the elbow joint positioned directly over the center of your pelvis. The thumb should point toward the ceiling to ensure proper alignment for hyperextension. (Timing: 2-3 seconds for controlled extension)
-7. **Apply breaking pressure and finish**: Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pull toward your chest. Increase pressure gradually and steadily, allowing the opponent time to recognize the submission and tap before joint damage occurs. Keep your heels pulled toward your glutes and knees squeezed to maintain the arm clamp throughout the finish. (Timing: Slow progressive pressure until tap)
+7. **Apply breaking pressure and finish**: Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pull toward your chest. Increase pressure gradually and steadily, and when the arm is straight, hold there and wait for the tap: with both arms caught it may only be a word. Keep your heels pulled toward your glutes and knees squeezed to maintain the arm clamp throughout the finish. (Timing: Slow pressure until the arm is straight, then hold)
 
 
 </section>

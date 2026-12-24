@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame Arm Crush from Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the Kesa Gatame Arm Crush. Recognition cues, defensive options, arm recovery techniques, and escape strategies for surviving this compression lock."
+description: "A bent arm stops the Kesa Gatame Arm Crush. Grip your own lapel to hold the elbow to your body, and bridge toward them when they let go of your head."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend and escape the Kesa Gatame Arm Crush. Recognition cues, def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame Arm Crush from Kesa Gatame Defender",
-  "description": "Defend and escape the Kesa Gatame Arm Crush. Recognition cues, defensive options, arm recovery techniques, and escape strategies for surviving this compression lock.",
+  "description": "A bent arm stops the Kesa Gatame Arm Crush. Grip your own lapel to hold the elbow to your body, and bridge toward them when they let go of your head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

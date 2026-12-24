@@ -230,8 +230,8 @@
       {
         "step_number": 8,
         "action": "Complete the finish with controlled pressure",
-        "description": "Continue steady rotational pressure through your torso while maintaining hip drive and entanglement integrity. The breaking mechanism attacks the ACL and collateral ligaments through rotation of the tibia relative to the femur. In training, apply pressure progressively and pause at each increment to allow your partner time to tap. Never accelerate through the finish.",
-        "timing": "3-5 seconds of progressive controlled pressure until tap"
+        "description": "Turn your torso slowly until the slack is gone, then hold there and wait for the tap, with your legs locked as they are. The breaking mechanism attacks the ACL and collateral ligaments through rotation of the tibia relative to the femur. In training, apply pressure progressively and pause at each increment to allow your partner time to tap. Never accelerate through the finish.",
+        "timing": "3-5 seconds until the slack is gone, then hold"
       }
     ],
     "common_counters": [
@@ -457,7 +457,7 @@
       },
       {
         "question": "In competition, what factors determine when you commit to the heel hook finish?",
-        "answer": "In competition, consider the time remaining on the clock, the current score, and the ruleset's leg lock permissions. If ahead on points or advantages, patient positional control forces the opponent to take risks. If behind, a more aggressive finishing attempt may be warranted. In submission-only formats, patience is always rewarded since there is no time pressure. Also assess the opponent's defensive skill level from earlier exchanges to determine whether a single committed attack or a sustained chain approach is more appropriate.",
+        "answer": "In competition, consider the time remaining on the clock, the current score, and the ruleset's leg lock permissions. If ahead on points or advantages, patient positional control forces the opponent to take risks. If behind, you may have to commit to the finish sooner, still with a steady turn. In submission-only formats, patience is always rewarded since there is no time pressure. Also assess the opponent's defensive skill level from earlier exchanges to determine whether a single committed attack or a sustained chain approach is more appropriate.",
         "safety_critical": false,
         "answer_line": "Clock, score, ruleset legality",
         "distractors": {

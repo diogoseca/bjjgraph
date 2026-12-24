@@ -57,7 +57,7 @@ description: "The Belly Down Armbar Transition starts when they roll. Tighten on
     {
       "@type": "HowToStep",
       "name": "Apply finishing extension",
-      "text": "Drive your hips toward the mat while simultaneously pulling the trapped wrist toward your chest. The mat acts as an immovable backstop against the opponent's body while gravity assists the hyperextension force across the elbow joint. Raise your hips slightly and arch your back to maximize the lever arm. Apply pressure gradually and listen for the tap, as the prone position limits the opponent's ability to signal.",
+      "text": "Drive your hips toward the mat while simultaneously pulling the trapped wrist toward your chest. The mat acts as an immovable backstop against the opponent's body while gravity assists the hyperextension force across the elbow joint. Keep your hips down and arch your back gently to maximize the lever arm. Apply pressure gradually and listen for the tap, as the prone position limits the opponent's ability to signal.",
       "position": 7
     }
   ],
@@ -275,7 +275,7 @@ The belly down armbar transition from the attacker's perspective requires decisi
 4. **Reposition your legs**: Transition your legs from the supine armbar configuration by swinging them to the opposite side of the opponent's body. Your leg that was across their face lifts and swings over their back as they turn, while your other leg posts on the mat for base. Walk your feet to establish position on the far side of their now-prone body.
 5. **Establish belly-down control**: Once the opponent is fully prone, position your body perpendicular to their spine with the isolated arm trapped firmly between your thighs. Pinch your knees together tightly to create a clamp on the upper arm. Your chest should face the mat with your weight distributed through your hips directly over their shoulder area.
 6. **Pin the opponent flat**: Drive your hip weight through the opponent's shoulder blade area to flatten them completely against the mat. Prevent them from posting on their free hand or creating any space to rotate by keeping heavy downward pressure. Their face-down position should be locked by your leg and hip weight making any escape attempt require moving your entire bodyweight.
-7. **Apply finishing extension**: Drive your hips toward the mat while simultaneously pulling the trapped wrist toward your chest. The mat acts as an immovable backstop against the opponent's body while gravity assists the hyperextension force across the elbow joint. Raise your hips slightly and arch your back to maximize the lever arm. Apply pressure gradually and listen for the tap, as the prone position limits the opponent's ability to signal.
+7. **Apply finishing extension**: Drive your hips toward the mat while simultaneously pulling the trapped wrist toward your chest. The mat acts as an immovable backstop against the opponent's body while gravity assists the hyperextension force across the elbow joint. Keep your hips down and arch your back gently to maximize the lever arm. Apply pressure gradually and listen for the tap, as the prone position limits the opponent's ability to signal.
 
 
 </section>
