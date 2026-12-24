@@ -5954,7 +5954,7 @@ class Component extends DCLogic {
     // back down to the end of boot() and it flips to false, which is what the structural test pins.
     if (this._cs) this._cs.armedBefore = this._cs.at.app_ready == null;
     // `gone`: the page itself goes, and with it the wait of a class's Save (`_saveClass`): kept in the copy this tab has, as a Save did before it
-    // waited. Not in the moment an account's app has no graph yet: a list takes only techniques it knows, and an empty one would be left
+    // waited. Not in the moment an account's app has no graph yet: a list takes only techniques it knows, so an empty one would be written, and the class marked as saved
     const flush = (gone) => { try { if (this._progressLoaded) { if (gone && this._idIndex) this._progressHost?.owed?.forEach((inc) => inc && this.saveSharedList(inc)); this._flushSave(); } } catch (e) { /* durability is best-effort */ } this._saveMarksFlush(); };
     this._onPageHide = () => { flush(1); this._stopSystemPreview(); this._csAbandon("pagehide"); };
     this._onVisHide = () => {

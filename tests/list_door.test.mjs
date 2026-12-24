@@ -258,7 +258,7 @@ test("8b. a guest's tab, signed in since in another tab: Save there makes this t
     const one = tab(link), two = tab(link); await one.boot(); await two.boot(); two.app.prep["Mount|Top"] = 3;
     await one.signIn(what); if (before) one.app._saveClass();
     assert.deepEqual([two.app._progressOwner.kind, offered(two), two.app._listDoor()], ["guest", true, false], what + ", premise: the other tab heard of no sign-in, offers the class, and has no door");
-    if (moved) two.path = "/Positions/Mount/Top";   // rolled on: the page's address is no link now, and the class stands on offer in the drawer
+    if (moved) two.path = "/Positions/Mount/Top";   // an article's link followed: the page's address is no class's link now, and the class stands on offer in the drawer
     two.app._saveClass();
     assert.ok(await settled(() => two.app._progressOwner.kind === "account" && two.app._pulled && two.lists().length && !offered(two)), what + ": this tab is the account's, and the class is off its offer");
     await pause();
@@ -319,7 +319,7 @@ test("8e. the account holds the class already, from another device, and its list
   }
 }));
 
-const GONE = "/Positions/Mount/Top", P = { id: "P", email: "p@example.com" };   // a technique of the class was opened since: the page's address is no longer its link
+const GONE = "/Positions/Mount/Top", P = { id: "P", email: "p@example.com" };   // a link in an article was followed since: the page's address is no longer the class's link
 
 test("10. Not for me while Save is at work, before this tab has changed over or on the account's own offer after it: nothing is kept, nothing says it was, and a later Save works", () => twoTabs(async ({ tab, link, CLASS, settled, pause, fresh, shared, known, stand }) => {
   for (const moved of [false, true]) for (const after of [false, true]) {
@@ -399,7 +399,10 @@ test("13. the page closed while a Save waits: the class is there at the next loa
   b.silent = false; for (const x of b.waits) x(); assert.ok(await settled(() => b.app._pulled), "premise: back, and signed in after all"); await pause(); assert.deepEqual([b.app._progressOwner.kind, b.lists(), b.said], ["account", [CLASS], ["Saved"]], "put aside and back: once, in the account, and said once");
   // KNOWN: in the moment after the change-over with no graph yet a list can take no technique, so nothing is made of it (an empty list neither); the link offers the class again
   fresh(); known(); const e = tab(link); await e.boot(); shared.session = P; e.graphLate = 5000; e.app._saveClass(); assert.ok(await settled(() => e.app._progressOwner.kind === "account"), "premise: changed over, no graph");
-  assert.deepEqual((await closed(e)).lists(), [], "no graph yet: no empty list is left");
+  { const c = await closed(e); assert.deepEqual([c.lists(), c.app.get("shareSeen") || {}], [[], {}], "no graph yet: no empty list is left, and the class is not written down as saved"); }
+  // Save, and then a sign-in's note asks for the same class (another tab's door): it is still a Save's, and the page may close
+  fresh(); known(); const q = tab(link); await q.boot(); shared.session = P; q.silent = true; q.app._saveClass(); q.app._keepClass(link.slice(3)); await pause();
+  assert.deepEqual([q.app._progressOwner.kind, q.lists()], ["guest", []], "asked twice, premise: not kept yet"); assert.deepEqual((await closed(q)).lists(), [CLASS], "asked by Save and by the note: kept, once");
   const d = await ask(GONE, "login", { unread: true }); hear(d); assert.ok(await settled(() => offered(d) && d.app._progressOwner.kind === "account"), "premise: the door's class on offer, the account's lists not read");
   assert.deepEqual((await closed(d)).lists(), [], "asked for at the door: not kept unread, by a page that closes either");
   fresh(); known(); const r = tab(link); await r.boot(); shared.session = P; r.silent = true; r.app._saveClass(); await pause(); r.app.dismissSharedList(); assert.deepEqual((await closed(r)).lists(), [], "refused, then closed: not kept");
@@ -473,15 +476,26 @@ test("5. the guest's foot is a definite guest's, Master the game shut; an accoun
   assert.deepEqual(foot(GUEST, { ...some, _progressLocalOnly: true }), [false, null, "", false, false], "an account played offline");
 }));
 
-// MUTANTS (app.src.jsx, in a scratch copy; 30 of 30 red, and the 16 marked v1.418.2, each at its own test and nowhere else; the clean file green before and after):
+// MUTANTS (app.src.jsx, in a scratch copy, each red at its own test, the clean file green before and after: 30 rows of 1 to 5, the 7 of
+// 4b marked v1.418.2, and the 34 of 6 to 14, v1.424.5):
 //   1  _listDoor without: the lists · __SUPABASE_URL · _progressLocalOnly · ngAuthIsGuest · the user (five)
 //   2  openAuth keeps the last technique · the note leaves it out
 //   3  _signinCompleted reopens in any tab · a later load on any page · any tab at the front door · only at the front door
 //   4  _listBack does not wait for the pull · takes a star not drawn · opens over a menu · for an app taken down · for a technique
 //      the graph does not know · waits 10 s for a star · looks for the star by its own id
-//   6  (v1.418.2, 7 of 7) _listBack keeps a class before the pull · whatever class is on offer · by its first 12 characters · with the
-//      account holding it · never when it was once dismissed · not with a menu open · asks the record alone, not the list
-//   7  (v1.418.2, 2 of 2) a refused class stays in the note · any class's note is forgotten
+//   6 to 14 (v1.424.5, a class owed by the tab; each red at the test named):
+//   6  in the same run as the Save · another offer taken off · the offer stays · the record alone asked, not the list ·
+//      a longer list counts as the class · the record not written
+//   7  the note keeps a class refused
+//   8  storage not asked before keeping · the lists not asked · 8b a signed-in player's class kept only here · 8c every guest asks the
+//      account · a wait for the sign-in with no end · never kept when the account is not read · a guest waits too · 8d the record only ·
+//      8e kept before the pull
+//   9  the note only in this tab · only with a live app · a technique taken for a class
+//   10 not on offer meanwhile · a refusal does not end it · Dismiss without its answer
+//   11 no write first · owed to the instance that is gone · dropped before the graph is in
+//   12b kept without the pull · a guest given a list by the note · a dead code owed for ever · a guest still owes
+//   13 a page closed loses it · with no graph the class marked as saved · asked twice, the note ends what Save owes · a note's class kept at the close
+//   14 a sign-in that throws ends it
 //   4b the refresh shuts it too · any caller leaves it · with the drawer moving · with its star gone · with no star · the hook not a refresh
 //      (v1.418.2, 7 of 7) a star built again is not looked for · on any surface · though not drawn · is not told its menu is open · the
 //      menu is not moved to it · a class's Save is not looked for · any class's Save is taken
