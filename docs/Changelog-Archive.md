@@ -29313,3 +29313,9 @@ The first card of "Master the game" waits in an empty frame, 3 seconds at most (
 What a player can do with practice still open was measured by pressing every control of the page at 1440x900 and 390x844: Feedback is the one field; Settings, the account and the legal pages hold the focus the same way; "/" leaves practice for the search, so no card comes there. A card the player opens takes the focus as before.
 
 **Tests.** `e2e/journeys/practice-card-frame.spec.ts` 5 to 9, and its header's list of what was not covered is one line shorter.
+
+## v1.424.9 — Newer versions of build tools (24 Dec 2026)
+
+`source/package-lock.json` moves five packages the site builder installs: glob 14.0.9, minimatch 11.0.13, brace-expansion 5.1.6, @isaacs/nonrecursive-glob-match 1.1.0, and ws 8.23.4. `source/package.json` keeps its ranges, and nothing else in the lockfile moves.
+
+**Measured.** The site was built twice on one machine, with the old and with the new lockfile: 16,344 files, 6,132 of them pages, all the same byte for byte. The one thing the build does with glob, emptying its output folder first, was tried with a file in a folder whose name has a bracket: gone, as before. A hidden file stays, as before. ws serves only the local server's reload signal, which no site build starts; two connections to it with the new version both got their signal.
