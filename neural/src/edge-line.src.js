@@ -41,9 +41,11 @@ export function installEdgeLine(app) {
   const number = (k) => { const m = app._pins.get(k); return m?.of[1] ? m : null; };
   // A held dot IS on its edge for the rest of the frame (the place's lines, its orb, its name, the light on it): its place is LENT, and
   // given back at the frame's end, also when the frame threw. Nothing in the graph moves, and nobody outside a frame reads a lent place.
+  // `was` holds what the lines read (`LY` reads `z` and `h`): a plain object, so that no dot becomes a prototype, which makes every read of
+  // it slow in the whole frame (Side Control, a frame's script: 6.7 ms so, 3.1 with a plain one, 1.8 without marks).
   // (`rep`, `rSite`: drawn at its own size and strength, also a pair's second half while the two are one dot)
-  const lend = (LY) => { for (const [k, m] of app._pins) { const n = app.nodes[k], { x, y, r, rep, rSite } = n, own = { x, y, r, rep, rSite, pin: 0, was: 0 }; lent.push([n, own]); n.was = Object.assign(Object.create(n), own); n.x = m.wx; n.y += m.wy - LY(n); n.rep = true; n.rSite = n.r = Math.min(r, m.r0); n.pin = !m.of[1] ? 1 : m.k === k ? 2 : 3; } };
-  const back = () => { for (const [n, was] of lent) Object.assign(n, was); lent = []; };
+  const lend = (LY) => { for (const [k, m] of app._pins) { const n = app.nodes[k], { x, y, z, h, r, rep, rSite } = n; lent.push(n); n.was = { x, y, z, h, r, rep, rSite, pin: 0, was: 0 }; n.x = m.wx; n.y += m.wy - LY(n); n.rep = true; n.rSite = n.r = Math.min(r, m.r0); n.pin = !m.of[1] ? 1 : m.k === k ? 2 : 3; } };
+  const back = () => { for (const n of lent) Object.assign(n, n.was); lent = []; };
 
   const line = (LY, sc, f) => {
     const { W, H, cam, _camOpen: dop, _lastPosCand: U, _pins: was } = app, me = app.nodes[f], pins = app._pins = new Map(), p0 = place;

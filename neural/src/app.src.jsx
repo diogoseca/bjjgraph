@@ -26918,8 +26918,8 @@ class Component extends DCLogic {
           if (li === this.focusIdx && !this.activeMove && w + q > 0) ways.push({ n: o, x: o.x, y: oy, k: out ? 1 : -1, r: out ? Math.sqrt(rel) : q / 9 });
           ctx.lineWidth = (0.8 + 1.4 * rel) / scale;
           const g2 = ctx.createLinearGradient(cn.x, cy, o.x, oy);
-          g2.addColorStop(0, this.rgba(this._mapColor(o), (0.04 + 0.06 * rel) * A * dim));
-          g2.addColorStop(1, this.rgba(this._mapColor(o), (0.10 + 0.28 * rel) * A * dim));
+          g2.addColorStop(0, this.rgba(this._mapColor(p), (0.04 + 0.06 * rel) * A * dim));
+          g2.addColorStop(1, this.rgba(this._mapColor(p), (0.10 + 0.28 * rel) * A * dim));
           ctx.strokeStyle = g2;
           ctx.beginPath(); ctx.moveTo(cn.x, cy); ctx.lineTo(o.x, oy); ctx.stroke();
         }

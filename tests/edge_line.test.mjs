@@ -408,6 +408,10 @@ test("a frame drawn again at the same instant is the same picture: a mark slides
     const end = f.rest().marks; assert.ok(end.some((m, i) => !one[i] || Math.hypot(m.x - one[i][0], m.y - one[i][1]) > 3), `premise: they were on their way (${sliding})`);
   }
 });
+test("a held dot's true place is kept in a plain object: a dot that is another object's prototype is slow to read in the whole frame", () => {
+  const f = stand("side-control", "top", "390x691", (a) => { a._drawChain = () => { kept = a.nodes.filter((n) => n.was).map((n) => n.was); }; }); let kept = []; f.rest();
+  assert.ok(kept.length > 100, `premise: ${kept.length} kept`); assert.deepEqual([...new Set(kept.map((w) => Object.getPrototypeOf(w) === Object.prototype))], [true]);
+});
 test("the light lies over the numbers, and stands clear where the dots truly are, not at their marks", () => {
   for (const size of ["390x691", "1280x800"]) {
     let f, seen; f = stand("side-control", "top", size, (a) => { a._drawLight = (_ctx, F) => { seen = { at: f?.map.length, held: [...a._pins].map(([k, m]) => [k, a.nodes[k].x, F.LY(a.nodes[k]), m.wx, m.wy, a.nodes[k].pin || 0]) }; }; a._drawChain = (_ctx, F) => { seen.after = [...a._pins].filter(([k, m]) => Math.hypot(a.nodes[k].x - m.wx, F.LY(a.nodes[k]) - m.wy) > 1e-6).length; }; });
