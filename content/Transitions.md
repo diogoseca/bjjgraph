@@ -9599,7 +9599,7 @@ The Straighten Leg Defense answers the Electric Chair. You secure your upper bod
 
 ### [[Transitions/Straighten Leg Kneebar Defense|Straighten Leg Kneebar Defense]]
 
-The Straighten Leg Kneebar Defense turns your hips toward them, posts your free foot and rotates your ankle to spoil their grip so you can pull the leg out.
+Escape a kneebar with the knee bent: hold your own shin, turn toward them and bring the knee past their hips to half guard top. A straight leg finishes it.
 
 ### [[Transitions/Strip Grip from Zombie|Strip Grip from Zombie]]
 
