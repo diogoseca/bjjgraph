@@ -10,52 +10,11 @@
 // Writes <name>.json per shot and scene.json (nodes, links, how strong each move is, the belt).
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { knowledgeSource } from "../tests/_knowledge_profile_harness.mjs";
-import { ngGoldCache } from "../neural/src/mastery-gold.src.js";
 import { NG_BELT_KNOT, ngBeltArtSVG } from "../neural/src/belt-art.src.js";
+import { beltColors, mapOf, recorder } from "./_map_recorder.mjs";
 
 const [WIRE, SHOTS, OUT] = process.argv.slice(2);
-const src = readFileSync(new URL("../neural/src/app.src.jsx", import.meta.url), "utf8");
-const { Component, beltColors } = new Function(
-  "DCLogic", "React", `${knowledgeSource}\n${src}\nreturn { Component, beltColors: NG_BELT_ROW_COLORS };`,
-)(class DCLogic {}, { createRef: () => ({ current: null }) });
-
-/** A 2D context that paints nothing and writes down everything. */
-function recorder() {
-  const ops = [], grads = [], state = {};
-  const gradient = (kind, args) => {
-    const id = grads.push({ kind, args, stops: [] }) - 1;
-    return { __grad: id, addColorStop: (at, color) => { grads[id].stops.push([at, String(color)]); } };
-  };
-  const plain = (v) => (v && typeof v === "object" && "__grad" in v ? { grad: v.__grad } : v);
-  const ctx = new Proxy(state, {
-    get(t, key) {
-      if (typeof key !== "string") return undefined;
-      if (key in t) return t[key];
-      if (key === "createLinearGradient") return (...a) => gradient("linear", a);
-      if (key === "createRadialGradient") return (...a) => gradient("radial", a);
-      if (key === "measureText") return (text) => ({ width: String(text).length * 7 });
-      if (key === "getLineDash") return () => [];
-      if (key === "canvas") return { width: 0, height: 0 };
-      return (...a) => { ops.push([key, ...a.map(plain)]); };
-    },
-    set(t, key, value) { t[key] = value; ops.push(["=", key, plain(value)]); return true; },
-  });
-  return { ctx, ops, grads };
-}
-
-const app = new Component({});
-Object.assign(app, { props: {}, settings: {}, beats: [], track() {}, _saveProgress() {}, get: (_k, d) => d, set() {} });
-app.ingest(JSON.parse(readFileSync(WIRE, "utf8")));
-// the overview's colours: a merged pair wears the two halves' pigments averaged (mastery-gold.js, lazy in the app)
-Object.assign(app, { _mapPaintReady: true, _mapPaint: ngGoldCache(app), _warmMapPaint() {} });
-// a still picture: nothing breathes, blinks or is named
-Object.assign(app, {
-  anim: (key, d) => (key === "idleBreath" ? 0 : d), _amb: () => 0, _syncSeatStars() {},
-  _nameBlocks: () => ({ blocks: [], l: 0, r: app.W, b: app.H, v: "" }),
-  cfg: () => ({ signalSpeed: 1, glow: 4.5, decisionTime: 3.4, cameraMode: "Hybrid", showLabels: false }),
-});
-const node = (id) => app.nodes.find((n) => n.id === id) ?? (() => { throw new Error(`no node ${id} on the map`); })();
+const { app, node } = mapOf(WIRE);
 
 const N = app.nodes.length;
 writeFileSync(join(OUT, "scene.json"), JSON.stringify({

@@ -97,28 +97,35 @@ def colour(text):
     raise ValueError(f"a colour the replay does not read: {text}")
 
 
-def replay(frame):
-    """Paint a recorded frame. A canvas call this does not know RAISES: a picture with a hole in it must never ship."""
-    n = round(frame["size"] * frame["dpr"])
-    surface = cairo.ImageSurface(cairo.FORMAT_ARGB32, n, n)
+def replay(frame, onto=None, skip=None, halo=True, links=(1, 1), raw=False):
+    """Paint a recorded frame. A canvas call this does not know RAISES: a picture with a hole in it must never ship.
+
+    scripts/render_share_pictures.py paints a frame's light over a finished ground: `onto` is that surface (the frame's own first
+    fill, its background, is then left out), `skip` a pattern of plain colours to leave out, `halo=False` leaves out the round
+    gradients, `links` = (width, strength) scales the strokes that carry a line gradient, the lit links. `raw`: the surface itself."""
+    w, h = (frame["w"] * frame["scale"], frame["h"] * frame["scale"]) if "scale" in frame else (frame["size"],) * 2
+    surface = onto or cairo.ImageSurface(cairo.FORMAT_ARGB32, round(w * frame["dpr"]), round(h * frame["dpr"]))
+    skip, ground = re.compile(skip) if skip else None, onto is not None
+    kind = lambda style: frame["grads"][style["grad"]]["kind"] if isinstance(style, dict) else None
+    left_out = lambda style: bool(skip and isinstance(style, str) and skip.match(style))
     cr = cairo.Context(surface)
     cr.set_antialias(cairo.ANTIALIAS_BEST)
     st = {"fillStyle": "#000", "strokeStyle": "#000", "lineWidth": 1, "globalAlpha": 1, "globalCompositeOperation": "source-over",
           "lineCap": "butt", "lineJoin": "miter", "dash": [], "lineDashOffset": 0}
     stack = []
 
-    def paint(style):
+    def paint(style, strength=1):
         cr.set_operator(OPERATORS[st["globalCompositeOperation"]])
         if isinstance(style, dict):
             g = frame["grads"][style["grad"]]
             pattern = (cairo.LinearGradient if g["kind"] == "linear" else cairo.RadialGradient)(*g["args"])
             for at, c in g["stops"]:
                 r, gr, b, a = colour(c)
-                pattern.add_color_stop_rgba(max(0, min(1, at)), r, gr, b, a * st["globalAlpha"])
+                pattern.add_color_stop_rgba(max(0, min(1, at)), r, gr, b, min(1, a * st["globalAlpha"] * strength))
             cr.set_source(pattern)
         else:
             r, gr, b, a = colour(style)
-            cr.set_source_rgba(r, gr, b, a * st["globalAlpha"])
+            cr.set_source_rgba(r, gr, b, min(1, a * st["globalAlpha"]))
 
     def arc(x, y, r, a0, a1, ccw=False):
         (cr.arc_negative if ccw else cr.arc)(x, y, max(0, r), a0, a1)
@@ -134,16 +141,25 @@ def replay(frame):
         cr.set_fill_rule(cairo.FILL_RULE_EVEN_ODD if rule == "evenodd" else cairo.FILL_RULE_WINDING)
 
     def fill(rule=None):
+        if left_out(st["fillStyle"]) or (not halo and kind(st["fillStyle"]) == "radial"):
+            return
         region(rule); paint(st["fillStyle"]); cr.fill_preserve()
 
     def clip(rule=None):
         region(rule); cr.clip_preserve()
 
     def stroke():
-        paint(st["strokeStyle"]); cr.set_line_width(st["lineWidth"]); cr.set_line_cap(CAPS[st["lineCap"]]); cr.set_line_join(JOINS[st["lineJoin"]])
+        if left_out(st["strokeStyle"]):
+            return
+        width, strength = links if kind(st["strokeStyle"]) == "linear" else (1, 1)
+        paint(st["strokeStyle"], strength); cr.set_line_width(st["lineWidth"] * width); cr.set_line_cap(CAPS[st["lineCap"]]); cr.set_line_join(JOINS[st["lineJoin"]])
         cr.set_dash(st["dash"], st["lineDashOffset"]); cr.stroke_preserve()
 
     def fill_rect(x, y, w, h):
+        nonlocal ground
+        if ground:
+            ground = False
+            return
         paint(st["fillStyle"]); cr.save(); cr.new_path(); cr.rectangle(x, y, w, h); cr.fill(); cr.restore()
 
     calls = {"setTransform": lambda *m: cr.set_matrix(cairo.Matrix(*m)), "translate": cr.translate, "scale": cr.scale, "rotate": cr.rotate,
@@ -163,7 +179,7 @@ def replay(frame):
             calls[name](*args)
         else:
             raise ValueError(f"the app made a canvas call the replay does not paint: {name}")
-    return pil(surface)
+    return surface if raw else pil(surface)
 
 
 def pil(surface):
