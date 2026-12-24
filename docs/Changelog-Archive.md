@@ -29182,15 +29182,19 @@ Measured on the app's own planner, schedule and rating with every review done on
 
 **What stays.** Nothing stored is added or changed. A player in the middle of his day keeps the cards already dealt to him that day. Every stripe and belt stands: the row's level never goes down.
 
-**The days to the next stripe** (`NG_BELT_NEW_COST`, 3 → 2). The line counted a new thing at a third of a held one, which was true of the old order. Measured again with `tests/artifacts/_forecast_measure.mjs` on fifteen simulated roads. The figure is the forecast over the days truly left, at the middle morning:
+**The days to the next stripe** (`NG_BELT_NEW_COST`, 3 → 2). The line counted a new thing at a third of a held one, which was true of the old order. Measured again with `tests/artifacts/_forecast_measure.mjs` on sixteen simulated roads. The figure is the forecast over the days truly left, at the middle morning, at the pace the player really kept:
 
 | answers a day | every answer right, gi / no-gi | nine in ten right, gi / no-gi |
 |---|---|---|
-| 20 | 1.19 / 1.30 | 0.75, 0.84, 0.97 / 0.77, 0.83 |
+| 20 | 1.19 / 1.30 | 0.75, 0.84, 0.97 / 0.77, 0.82, 0.83 |
 | 50 | 1.68 / 1.67 | 1.63 / 1.03 |
 | 100 | 1.50 / 1.00 | 1.00 / 1.25 |
 
-With 3 the first row read 1.81 / 2.03. The aim was within 15 in 100, and no single number reaches it: a player who misses one answer in ten needs more new things for the same points, and the line cannot know it, because a miss is not stored. 1.6 fits the player who never misses, 2.3 the one who misses one in ten. At 50 and 100 a day the whole road is 5 to 17 days, so the figure moves by whole days: the middle miss there is 0 to 4 days.
+With 3 the first row read 1.81 / 2.03. The aim was within 15 in 100, and no single number reaches it: a player who misses one answer in ten needs more new things for the same points, and the line cannot know it, because a miss is not stored. 1.6 fits the player who never misses, 2.3 the one who misses one in ten.
+
+What the line SHOWS is at the pace it remembers, and that starts at the goal. At 20 a day the two are the same within 0.04. A new player at 50 or 100 a day has his stripe after 5 to 17 days, before the memory has caught up with him: the line reads 1.4 to 3.8 times too long at the middle morning, 2 to 11 days (with the pace of a seventh, before the opening's change, 1.6 to 4.8 times). So it errs towards good news, and the constant is not what would mend it.
+
+The opening's example is another one on this order. Three weeks of 20 a day, then one day of 100: 28 days that morning, 1 that evening, 8 the next morning, and after two more weeks of 20 the stripe is two points away. The evening's 1 is too good: right after a big day the forecast takes the number as it stands, and part of it is what fades by the morning. Left as it is; it is the forecast's rule, not the plan's.
 
 **Tests.** `tests/plan_deeper.test.mjs` (11): the rule worked out a second time the plain way must give the app's order for three records times three rolling habits, gi and no-gi; the price of over 4,000 things exactly; what counts as met; the opponent on and off; a place met since the last plan; the two sorts; nothing stored; the middle of the day. Seventeen mutants (`tests/artifacts/deeper_plan_mutants.mjs`), each red at the test that names it. The sample players' frozen lists (`plan_value_first20.json`) are written again, equal to those of the plan as it was measured. One older claim is weaker now: the strong player who cannot escape mount or side control is asked those escapes first and among his first three places, no longer as his first two (no-gi: a question many places hold comes between). `plan-start-standing.spec.ts` said a new player's first place is standing; it now requires all his places, in order, to be the frozen list's, with standing among the first two.
 
