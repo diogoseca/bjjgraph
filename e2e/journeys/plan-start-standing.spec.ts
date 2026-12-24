@@ -59,10 +59,9 @@ import { barTakes, journey, masterListSeam } from "../dsl";
  *  L9R no stop words (the button greys without one)                                        → claim 2 red at "it says why it stops" (mouse size)
  * MUTANTS, v1.400.0 (the late landing on a day that opens on moves; built, the served neural.js by sha256, the source restored after):
  *  KA  `ready` takes the "still empty" branch first again → "a day of moves alone" red at "the priced plan is the session's", both sizes
- *  KC  no opening as the button after the landing        → "a day of moves alone" red at "it opens on the priced plan's first place"
- *      (nothing open) and "moves due at the first place" red at "the landing opens…" (Closed Guard, bottom), both sizes
- *  KK  that opening only for a day of no deck of cards   → practice-list-route.spec.ts's G8, the price forced late, red 3 of 3 (Closed
- *      Guard, bottom); not run against this journey
+ *  KC, KK (the landing's own opening of the first place, missing or for some days only) have nothing to change since v1.424.4:
+ *      a landing opens no place any more. The frame waits for the price and the list opens the plan's first place, and a card
+ *      already shown stays. What they turned red is claimed of that card now; the faults that undo it are practice-card-frame.spec.ts's
  *  KM  `_masterStep` not marking a step from cloze to cloze as the player's move (the landing fix alone) → "a step to the next
  *      place's moves" red at "the place the player stepped to is still the one open" (Mount, bottom), both sizes
  * NOT covered here: which places come after the first visit (tests/plan_blend.test.mjs freezes the first 20 for every sample

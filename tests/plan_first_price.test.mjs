@@ -115,6 +115,9 @@ test(`the page opens no place the whole price would not open, and what it shows 
       assert.equal(new Set(R.map((r) => r.key)).size, R.length, `${say}: no deck twice`); assert.equal(new Set(k.visits.map((v) => v.seat)).size, k.visits.length, `${say}: no place twice`);
       const own = asks(rows(p).filter((r) => r.visit <= n), (p.moves || []).filter((m) => m.visit <= n));
       assert.ok(day(k) < Math.max(day(whole), own) + 4, `${say}: the day asks ${day(k)}, the whole price's ${day(whole)}`); c.short = Math.max(c.short, day(whole) - day(k));
+      // shorter only by what the price would have added at the shown place itself, which stays as it was shown
+      const w = whole.visits.findIndex((v) => v.seat === p.visits[n].seat), there = asks(rows(whole).filter((r) => r.visit === w), (whole.moves || []).filter((m) => m.visit === w));
+      assert.ok(day(whole) - day(k) <= Math.max(0, there - own), `${say}: the day asks ${day(k)}, the whole price's ${day(whole)}, its place ${own} and there ${there}`);
       const owes = (x) => rows(x).flatMap((r) => r.owed).concat((x.moves || []).filter((m) => m.owed).map((m) => m.id)).sort(); c.owed += owes(k).length;
       assert.deepEqual(owes(k), owes(whole), `${say}: everything owed is still asked`);
       const rest = k.visits.slice(n + 1).map((v) => v.seat);
