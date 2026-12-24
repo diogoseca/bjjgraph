@@ -339,7 +339,7 @@ Choose a familiar early submission setup with no finishing pressure. The defende
 
 **Intermediate Level**:
 - Recognizes major submission categories during setup phase, can identify attacks before full lock-in occurs
-- Executes technical escape sequences for common submissions with reasonable success rate (40-60%) against similarly skilled opponents
+- Executes technical escape sequences for common submissions against similarly skilled opponents, though not every time
 - Maintains relatively controlled breathing and avoids panic reactions during familiar defensive situations
 - Demonstrates proper grip fighting and frame creation to prevent submission setups from dominant positions
 - Shows ability to create space through hip movements and can chain multiple defensive techniques when initial escapes fail
@@ -347,7 +347,7 @@ Choose a familiar early submission setup with no finishing pressure. The defende
 
 **Advanced Level**:
 - Recognizes submission threats through subtle cues before opponent commits—weight distribution changes, minor grip adjustments, postural shifts
-- Successfully escapes 70-80% of submission attempts from skilled opponents through early intervention and technical precision
+- Escapes most submission attempts from skilled opponents through early intervention and technical precision
 - Remains calm and maintains steady breathing even when caught in tight submissions, executes escapes without apparent panic
 - Demonstrates sophisticated grip fighting and positioning that prevents most submission setups before they materialize
 - Can defend submission chains and combinations, adapting defensive responses as opponents transition between related attacks
@@ -356,7 +356,7 @@ Choose a familiar early submission setup with no finishing pressure. The defende
 
 **Expert Level**:
 - Anticipates submission attempts before opponent fully commits based on previous patterns, positioning context, and minimal physical cues
-- Escapes 85%+ of submission attempts from high-level opponents, rarely caught in same submission repeatedly
+- Rarely submitted by high-level opponents, and rarely caught in the same submission repeatedly
 - Maintains complete composure in all defensive situations, using breath control and mental state management as performance tools
 - Proactively manipulates positioning and connections to make submission attempts mechanically impossible rather than defending after setup begins
 - Integrates counter-attacks seamlessly with defensive movements, transitioning from defense to offense when opponent overcommits to submissions

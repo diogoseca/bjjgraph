@@ -352,28 +352,28 @@ Start in open guard. The partner slowly shifts weight between the feet while you
 - Can execute basic sweeps from closed guard (scissor, pendulum, hip bump) with compliant partner using correct grip and leg placement
 - Understands conceptually that sweeps require disrupting opponent's base but struggles to identify timing windows during live training
 - Tends to use muscular effort rather than leverage and frequently releases grips prematurely during sweep execution
-- Success rate 20-35% against similarly skilled opponents, primarily succeeding when opponent makes gross positional errors
+- Sweeps similarly skilled opponents mainly when they make gross positional errors
 
 
 **Intermediate Level**:
 - Can execute sweeps from multiple guard positions (butterfly, De La Riva, half guard) with proper timing against moderate resistance
 - Recognizes when opponent shifts weight forward during passing attempts and capitalizes on these timing windows with appropriate sweeps
 - Begins chaining 2-3 related sweeps together when initial attempt is defended, maintaining offensive pressure rather than resetting
-- Success rate 40-55% against similarly skilled opponents, with higher percentages when opponent is actively passing versus stationary
+- Sweeps similarly skilled opponents, more easily while they are passing than when they stay still
 
 
 **Advanced Level**:
 - Demonstrates seamless transitions between guard retention, sweep attempts, and submission threats based on opponent reactions
 - Can create false attacks and reactions specifically to open desired sweep opportunities rather than waiting for natural timing
 - Executes complex sweep mechanics (berimbolo, kiss of the dragon, waiter sweep) with technical precision under full resistance
-- Success rate 55-70% against similarly skilled opponents, with ability to sweep even defensively postured opponents through reaction creation
+- Sweeps even defensively postured opponents by creating reactions
 
 
 **Expert Level**:
 - Possesses encyclopedic knowledge of sweep options from all guard positions with ability to exploit subtle weight distribution changes
 - Demonstrates predictive timing where sweep execution begins before opponent's weight commitment is obvious to observers
 - Can adjust sweep mechanics mid-execution based on opponent's defensive reactions, changing direction or leverage points fluidly
-- Success rate 65-80% against similarly skilled opponents with ability to sweep higher-level practitioners through superior timing and mechanical understanding
+- Sweeps higher-level practitioners through superior timing and mechanical understanding
 
 
 

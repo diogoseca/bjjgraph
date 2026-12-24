@@ -382,7 +382,7 @@ From open guard, move slowly between longer frames and closer connections. Name 
 - Creates space even against specialist top players through superior timing and sensitivity
 - Often creates space preemptively before opponent can fully establish compression
 - Uses sophisticated feints and false escape attempts to manipulate opponent weight distribution
-- Space creation success rate exceeds 70% even against high-level resistance
+- Creates space reliably, even against high-level resistance
 - Can verbally explain and demonstrate the specific mechanics of space creation across all positions
 - Teaching others effective space creation techniques with clear technical breakdown
 - Integrates space creation seamlessly into comprehensive defensive system
