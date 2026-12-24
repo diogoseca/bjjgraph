@@ -67,17 +67,13 @@ import { seatsWithoutVideos } from "../decks";
  *   the lift's edge takes 1 s                         → the lift unit (camera_motion.test.mjs); here
  *                                                       the re-aimed flight still clears the node in time
  *   ...and flights take ≥1.5 s too (slow clearing)    → "CLEAR_SEC"
- *   no pre-lift (the arrival makes no room)           → "ZERO overlap" (URL arrival; the roll start is the
- *                                                       directed arrival since v1.237.0, whose own mutants
- *                                                       are in opening-camera.spec.ts's header);
- *                                                       scripted since D-350b as noprelift-url-arrival,
- *                                                       killed under the on-screen filter (H45)
- *   the directed arrival's board does not ride        → "ZERO overlap roll start" (390): the rows stand at
- *                                                       their settled place under the held node; scripted
- *                                                       as noride-roll-start (PR #320's review), replacing
- *                                                       the retired noprelift-roll-start
+ *   the opening lands its place 90 px low             → "ZERO overlap" (URL arrival, 1440x720; roll start, 390):
+ *                                                       open-lands-low-page and -roll (v1.424.3). Until v1.422.0
+ *                                                       these were noprelift-url-arrival and noride-roll-start: the
+ *                                                       opening frames the place itself since, asks for no pre-lift,
+ *                                                       and its board does not ride (a restart's does: opening-camera's)
  *   no prediction (`ahead` ignored)                   → NON-KILL since the reading view (D-350b, H45):
- *                                                       noahead-exchange-1440/-390 pass under the
+ *                                                       noahead-exchange-1440/-390 (rows until v1.424.3) pass under the
  *                                                       filtered AND the pre-D-350b helper, so no kill
  *                                                       was lost to the filter. A reading-view exchange
  *                                                       frames through the reader's frameExecution, so
@@ -85,13 +81,9 @@ import { seatsWithoutVideos } from "../decks";
  *                                                       no journey here runs. H139 / ORCH-377 again
  *                                                       measured both as NON-KILLS on green baselines;
  *                                                       neither is prediction coverage.
- *   fixed 30px band-flight gate                     → "ZERO overlap URL arrival" (ORCH-382; SIDE-R3 N7)
- *     Historical NON-KILL at 1440x900 on the drawer bundle. The added 1440x720 viewport restores
- *     flight-lift-fixed-margin's kill with band 74..218: label bottom 235.82 vs required <232.
- *     Both heights pass unmutated; the ZERO-overlap assertion and 74px inset remain unchanged.
- *   track the hold only after that gate opens         → "ZERO overlap URL arrival" (ORCH-382)
- *     H140 before the fix: final 0/10, CI-green 3c3a4f949 10/10, video-cards 76891e049 10/10.
- *     The actual silhouette and zero-offset tracking preserve the existing frame bounds and hover.
+ *   the lift of a flight inside the reading band      → NON-KILL since v1.422.0, whatever is broken in it (gone, a fixed
+ *                                                       30px gate, no tracking): the arrival was its only flight
+ *                                                       here, and the opening lifts nothing.
  *   the escape's stand-in takes the camera            → "the stand-in does not take the camera" and "MOVE"
  *                                                       (a pick after the catch's lease; inside it the
  *                                                       lease decides, so the earlier escape case cannot)

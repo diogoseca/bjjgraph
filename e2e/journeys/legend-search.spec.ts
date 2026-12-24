@@ -366,8 +366,8 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
 //     search-icon-capture (the icon's pointerdown stop removed, §6.1) ...... a press opens the drawer
 //     search-icon-over-drawer / search-no-focus (390 by touch) ............. a press opens the drawer
 //     slash-own-path ("/" off the seam) .................................... "/" takes the same seam
-//     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button (v1.401.0: "under the
-//                                                                            drawer button, in its column")
+//     search-phone-seat-lost (neural.css) .................................. in the drawer button's column (v1.424.3: it was "6px right
+//                                                                            of the drawer button", a wording the app has left)
 //   reading.css, alone on the served build (PR #513's L3): the index's `touch-action:pan-y` -> none ... a finger's drag scrolls the
 //   index to its end.
 //   tests/artifacts/article_sections_mutants.mjs (on the reader)

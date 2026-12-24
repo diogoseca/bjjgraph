@@ -65,9 +65,8 @@ import { ngWireConcepts } from "../../neural/src/wire-keys.src.js";
  * There is no action retry; an element handle models the locate-before-repaint race
  * in the diagnostic probe, not a claimed failure of the 20 unchanged repetitions.
  *
- * SIDE-R3 N7: concept-fit-reveal-lost historically survived at 1440x900 because the taller drawer
- * already fit its first portrait frame. At 1440x700 the same portrait-and-close-button fit assertion
- * kills it; both desktop and phone controls pass. No fit bound is relaxed.
+ * v1.424.3: concept-fit-reveal-lost is retired. A Principle's clip plays over the drawer since v1.281.0, so no portrait
+ * grows inside it, and the reveal that row removed is gone from the app. No row stands for the fit at 1440x700 now.
  *
  * NON-KILLS, recorded so nobody reads this spec as covering them (CLAUDE.md section 6.3):
  *  · Learning's complete 26-page inventory, native disclosures and three migrated guide routes
@@ -760,8 +759,7 @@ test("arriving on a System's own page opens it and starts NOTHING", async ({
   expect(errors, "no page error across the journey").toEqual([]);
 });
 
-// SIDE-R3 N7: 700px restores the short reading pane needed to observe the portrait
-// transition-end reveal (concept-fit-reveal-lost); 900px already fits its first frame.
+// SIDE-R3 N7: 700px is the short reading pane; at 900px the clip fits its first frame whatever the app does.
 for (const viewport of [
   { width: 1440, height: 700 },
   { width: 390, height: 844 },

@@ -29295,3 +29295,41 @@ Until the list is opened again the days never go up. The rating is read when the
 **Payload.** The rule added 1,102 B to `gameplan.js`, more than the 361 B left under the later downloads' ceiling. So the same module was made smaller where it held a thing twice: the mastery read, the id map (built up to five times a plan), the "related" loop, four long phrases, long null checks, and a research switch nothing used (`spread`). Nothing it does changes. Against v1.422.0: first download 401,350 → 401,399 B gzip (+49; the line is 404,000); the later downloads 597,309 → 597,172 B raw (-137: `gameplan.js` -385, `choice-values.js` +224 for the badge on a tie, `belt-art.js` +26, `settings-ui.js` -2), and their ceiling steps down to that, from 597,324. No other ceiling and no baseline moves.
 
 **What the day's plan costs to work out.** The whole warm-up of an empty record's plan, in processor time, against the module before it, 56 pairs in two runs: 2 to 3 in 100 less for a player who never rolls, 2 to 3 more for one who has rolled some, 5 more for one who has played 700 techniques and stood in 150 places. The number of solves is the same (5), and so is the longest task of the warm-up (18 ms at the middle on a phone slowed 4x, 38 at the most; the bound is 50).
+
+## v1.424.3 — Tests that cannot lie and do not waver (TEST HEALTH, 24 Dec 2026)
+
+Tests, their helpers and one table of controls. No app file changes.
+
+**The browser controls of the app.** `tests/artifacts/neural_app_mutants.mjs` breaks the served bundle one way per row and asks that one journey goes red at one claim. Replayed against the bundle of v1.423.0, 87 of its 282 rows matched nothing: the minifier had given the locals in their targets other names, or the code had changed shape. No gate runs the table, so nothing said so. Three more things came out while mending it:
+
+- A row could still match and mean something else. `u47-reveal-scroll-writer` called a method of `e`; `e` had been the card and is the deck now, so the mutant could only throw. `concept-fit-reveal-lost` matched a listener of the opening, which came long after it.
+- A claim was looked for in the whole error message, and Playwright prints the source lines around the failing one there. A neighbour's message in those lines counted as the claim.
+- One claim was a line number. The line had become the phone's branch of the same assertion.
+
+Now a target's locals are variables (`tests/artifacts/_minified_edit.mjs`): a name of one or two characters that is no property stands for whatever the minifier calls it, the same one wherever the row repeats it. The replacement may name only what the target holds, or what it declares itself. A claim is looked for in what the failing assertion says (`ownWords`). `tests/neural_app_mutants.test.mjs` builds the bundle in a folder of its own (`tests/_app_bundle.mjs`; both files' hashes equal the committed census) and fails when a row does not match exactly one place, does not parse, or changes nothing.
+
+**Then every row was run in a browser, on GitHub, each after its journey on the clean app.** The rows were written over three months, and many had never been run again. What that showed, beside the rows that went red at their claim:
+
+| what | rows | done |
+|---|---|---|
+| the opening of v1.422.0 frames the place itself, lifts nothing, and a first opening's board does not ride | `noprelift-url-arrival`, `d355-flight-lift-lost`, `flight-lift-fixed-margin`, `flight-lift-tracking-lost`, `noride-roll-start` | removed; the claim (nothing of the board over the named place) is `open-lands-low-page`'s and `-roll`'s, the ride `noride-restart`'s |
+| recorded non-kills | `noahead-exchange-1440`, `-390`, `ask-fit-late` | removed, the record stays in the header |
+| the journey was gone (v1.253.0) | `slowclear` | removed; a step of the full run now asks Playwright's list for every row's journey (`--listed`) |
+| red, but at another claim than the row's: the old match had found it in the source lines | `form-link-area-greedy`, `fault-hold-too-long-keys` | the edit made to reach it |
+| the journey was green on a broken app, always or now and then | `lights-wake-the-map`, `list-room`, `open-moves-named-in-the-glide` | the journeys mended, below |
+
+- `map-lights.spec.ts` waited up to 60 s for the map to fall asleep with the lights on, and the lights rest 45 s after the last touch. A map they kept awake slept then. The touch stays new while it waits.
+- `lists-menu.spec.ts` asked for room above a row's menu with the last row in the list's middle, which has had room to spare since the list grew. A test of its own puts a row 16 and 40 px short of the menu's height.
+- `opening-once.spec.ts` had no claim that the map keeps silent until it names the place. With the dealt moves named during the zoom it was red in one run and green in the next, because it was red only when one of those moves had the place's own name. QUIET says it now: from the pick until the map names the place it writes nothing. It is read on the app's own moment, not on the name's first visible frame: the name fades in over 0.55 s and its neighbours are there at once, so that reading would be red on a correct app whenever a frame falls into the first 27 ms.
+
+282 rows before, 273 now: 13 removed, 4 new, 40 rewritten by hand; the others match again because their locals are variables.
+
+**The reward's notice.** It leaves by itself after 4.8 s of wall clock, and 26 places in 19 journeys asked whether its ✕ was there and then pressed it. On a busy machine it could go in between. `heldReward` (e2e/dsl.ts) stops the notice's timer in the turn that sees it, and `Journey.dismissReward` presses the ✕. Every such place comes through them now, and so do ten that read its place or its words first. `article-sections.spec.ts` keeps two looks of its own, which another change of that file mends. In two journeys the claim is stronger for it: "the showing notice yields to the executing move" and "an open theater holds the notice already showing" could both be true because 4.8 s had passed. `harness-reward.spec.ts` holds the helper in a browser; `tests/reward_look.test.mjs` refuses a journey that looks for itself.
+
+**The sign-in's note.** `tests/signin_return.test.mjs` waited 30 ms for a lock granted after 5. With the lock 60 ms late, nine of its cases were red on a correct app. It waits for the note to be counted now, at most 5 s, and a new case has the lock 80 ms late.
+
+**The map's pulse.** The pulses were already measured against the frames the browser drew (v1.421.0). Left was the jitter test, which took a pulse's start from the first frame drawn of it: a machine that stood still for 0.2 s there made the third pulse late. It reads the pulse's own start now, and its bound is 0.05 s instead of 0.15.
+
+**The clip verifier.** Its deadline test slept 0.15 s against a limit of 0.1 s of the machine's clock, which could pass before the first check began. The check moves the verifier's clock itself now. Its pace test read each start in the request; it reads what the pacer gave out, and holds the first request until a second runs beside it, so "never two at once" cannot pass as "at most two".
+
+**Folders left behind.** `card_carry_build.py`, `redirect_targets_test.py` and `ci_local.test.mjs` made 21, 13 and 7 temporary folders per run and cleared none. The Python files take theirs from `tests/_scratch_folder.py`, which clears them when the file ends; the third clears its own in an `after` hook. 12, 12 and 9 tests, as before.

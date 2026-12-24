@@ -2,7 +2,8 @@
 // way per row and asks that one journey goes red at one claim. No gate runs it (each row is a browser), so a row whose target had left the bundle
 // said nothing to anybody: 87 of 282 had. This builds the bundle and makes every row's edit, in seconds, without a browser.
 //
-// WHAT IT DOES NOT SEE: whether the journey still goes red. That is a run of the table itself.
+// WHAT IT DOES NOT SEE: whether the journey still goes red. That is a run of the table itself. (That a row's journey is still there is asked of
+// Playwright's own list where the site is built: `neural_app_mutants.mjs --listed`, e2e-full.)
 // MUTANTS, each red here by name: a row's target gone, or standing twice; a replacement naming a local its target does not hold; one that does
 // not parse; a stylesheet target gone; `ownWords` keeping the source lines, or the matcher's words beside a message; the matcher asking for the
 // row's own local names, or letting one name stand for two.
@@ -10,7 +11,7 @@ import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { depsPromised, SOURCE_DEPS } from "./_deps_promised.mjs";
 import { appBundle } from "./_app_bundle.mjs";
-import { controls, mutate, ownWords } from "./artifacts/neural_app_mutants.mjs";
+import { controls, mutate, ownWords, unlisted } from "./artifacts/neural_app_mutants.mjs";
 import { edit, places } from "./artifacts/_minified_edit.mjs";
 
 const { test, assert } = depsPromised(import.meta.url, { ...SOURCE_DEPS, modules: ["esbuild"] });
@@ -33,6 +34,14 @@ test("every row has a name of its own, a journey that exists, something to chang
     if (typeof claim !== "string" || claim.length < 4) said.push(`${name}: its claim is not words of a message (${claim})`);
   }
   assert.deepEqual(said, []);
+});
+
+test("a row whose journey is gone from Playwright's list is named", () => {
+  const specs = Array.from({ length: 1000 }, (_, i) => ({ title: `case ${i}`, file: "journeys/a.spec.ts" }));
+  const list = { suites: [{ title: "journeys/a.spec.ts", file: "journeys/a.spec.ts", suites: [{ title: "390px", file: "journeys/a.spec.ts", specs }] }] };
+  const rows = [["there", "a.spec.ts", "390px.*CASE 7"], ["renamed", "a.spec.ts", "390px.*state 7"], ["another file's", "b.spec.ts", "case 7"]];
+  assert.deepEqual(unlisted(rows, list).map(([name]) => name), ["renamed", "another file's"]);
+  assert.throws(() => unlisted(rows, { suites: [] }), /lists 0 tests/, "an empty list is no list");
 });
 
 test("a target's locals are whatever the minifier calls them now; everything longer is as written", () => {

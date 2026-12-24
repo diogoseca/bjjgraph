@@ -193,7 +193,7 @@ function wholeContent(d: Dash) {
 // U104 (owner, 2026-11-06, U108 a): the stage heads the columns, the question in the left and the film in the right, and each
 // column carries on under its own cell, both at one gap; a column with no cell starts at the stage's top line. Within a pixel is a
 // draw, as in the reader's own packer. Control (v1.252.0): u104-no-lead, the lead dropped, killed at "confused never runs under the
-// stage". The slide below: ask-fit-late (tests/artifacts/neural_app_mutants.mjs), the asking line fitted a frame late again,
+// stage". The slide below: ask-fit-late (a row of tests/artifacts/neural_app_mutants.mjs until v1.424.3), the asking line fitted a frame late again,
 // killed at "the asking line stays one line on every pass of the slide" (26 / 43). Its first catch, the line's drift, moved off
 // every page once the tables' top padding changed their heights, which is why the fix now has a claim of its own.
 // NOT KILLED since v1.253.0: the tease spans the row (owner, 2026-11-09), and no authored question needs fitting at that width, so
