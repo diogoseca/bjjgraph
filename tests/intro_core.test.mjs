@@ -58,7 +58,8 @@ test("4. a story left in the middle goes on on the front page, or where it was r
   const e = device(); await e.page({ app: { _sharedIncoming: { items: [] } } }).done; assert.deepEqual(e.sent, [], "a shared class is met first");
   const l = device(); await l.page({ look: "nonsense" }).done; await l.page({ look: "today" }).done; assert.deepEqual([l.sent, l.fetched, l.store.getItem(KEY)], [[], [], null]);
   const m = device(); m.page({ look: "map", slug: "Positions/Mount" }); await tick(30); assert.deepEqual([m.sent, m.fetched.map((f) => f[0]), m.store.getItem(KEY)], [[], ["intro-map.js"], null], "on request: anywhere, and nothing is kept");
-  const n = device(); n.page({ look: "map", now: true, slug: "Systems/x", app: { _optList: [] } }); await tick(30); assert.deepEqual(n.fetched.map((f) => f[0]), ["intro-map.js"], "from Settings also where no hand is dealt");
+  const n = device(), np = n.page({ look: "map", now: true, slug: "Systems/x", app: { _optList: [] } }); await tick(30); np.a.__ngDestroyed = true;   // (or a wait that should not be there runs its whole minute)
+  assert.deepEqual(n.fetched.map((f) => f[0]), ["intro-map.js"], "from Settings also where no hand is dealt");
 });
 
 test("5. an article is not stopped: one quiet line for a newcomer whose group has a story, once, and its press begins that story", async () => {
