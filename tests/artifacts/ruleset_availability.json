@@ -9,14 +9,14 @@
       "excluded_positions": 0,
       "excluded_techniques": 0,
       "unreachable_positions": 0,
-      "unreachable_techniques": 19,
+      "unreachable_techniques": 17,
       "acts": false
     },
     "nogi": {
       "excluded_positions": 24,
-      "excluded_techniques": 131,
+      "excluded_techniques": 130,
       "unreachable_positions": 24,
-      "unreachable_techniques": 131,
+      "unreachable_techniques": 130,
       "acts": true
     }
   },
@@ -248,10 +248,6 @@
         {
           "id": "half-guard-to-demi-guard",
           "name": "Half Guard to Demi Guard"
-        },
-        {
-          "id": "inside-heel-hook-from-inside-sankaku",
-          "name": "Inside Heel Hook from Inside Sankaku"
         },
         {
           "id": "inverted-lasso-sweep",
@@ -619,14 +615,6 @@
         {
           "id": "heel-hook-from-ushiro-ashi",
           "name": "Heel Hook from Ushiro Ashi"
-        },
-        {
-          "id": "inside-heel-hook-from-honey-hole",
-          "name": "Inside Heel Hook from Honey Hole"
-        },
-        {
-          "id": "inside-heel-hook-from-inside-sankaku",
-          "name": "Inside Heel Hook from Inside Sankaku"
         },
         {
           "id": "inside-heel-hook-from-ushiro-ashi-garami",
