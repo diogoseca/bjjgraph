@@ -182,6 +182,12 @@ test("both roles carry occupancy — the top-member collapse must never come bac
 // 2.1082% apart, and the wire reads them 0.06548 and 0.06586, the other way round. The Python kernel with
 // ONLY its attempt shares rounded to whole percents, as the emitter rounds them, reproduces the JS top 10
 // exactly, order and all, worst gap 0.000006 over the top 40 (gi: the same top 10, worst gap 0.000181).
+// v1.429.0 (the seat after a counter, 78 moves, and after 15 failures) moved no-gi's top-40 floor 39 -> 38 and the named flips
+// below. ROUNDING again, proved with one variable changed (the Python kernel with ONLY its attempt shares rounded to whole
+// percents and brought back to a sum of one, exact -> rounded): `Sit Out from Side Control|Attacker` 0.02078 -> 0.02203 (the
+// browser reads 0.02203) and `Underhook Pass|Attacker` 0.02015 -> 0.02136 (0.02136) come over the cut, `Side Control to
+// Mount|Attacker` 0.02108 -> 0.02069 (0.02069) and `Americana from Side Control|Defender` go under it, as ranks 36 to 44 lie
+// within 6%. The other three games keep their floors: gi 40/40, no-gi/standing 39/40, gi/standing 39/40.
 // v1.212.0 raised the no-gi worst-deck bounds 0.30 -> 0.35 and the top-10 near-tie 1% -> 1.5%, and
 // both are ROUNDING, proved rather than assumed: half-guard/bottom now deals Knee Shield Retention
 // (deal_here) and lost Lumberjack Sweep (re-homed), so its 1-point cards are 1.408% of the hand and
@@ -203,10 +209,27 @@ test("both roles carry occupancy — the top-member collapse must never come bac
 // — the aggregate L1 gap stays under 3% in every game, and the ORDER at the top is exact in all four,
 // up to one adjacent near-tie in no-gi (see the top-10 rule in the test).
 const GAMES = {
-  "nogi":          { frame: "nogi", start: null,     top40: 39, band: 0.85, worst: 0.35 },
+  "nogi":          { frame: "nogi", start: null,     top40: 38, band: 0.85, worst: 0.35 },
   "gi":            { frame: "gi",   start: null,     top40: 39, band: 0.85, worst: 0.35 },
   "nogi/standing": { frame: "nogi", start: STANDING, top40: 38, band: 0.60, worst: 0.35 },
   "gi/standing":   { frame: "gi",   start: STANDING, top40: 39, band: 0.70, worst: 0.35 },
+};
+// NAMED FLIPS OF THE SIGN ABOVE THE ZERO BAND, and named rather than the band widened: a band of 2e-6 would hold 102 decks of
+// gi/standing. Each is a hair-width deck of your defence, which the whole-percent shares carry over zero, proved one by one by the
+// Python kernel with ONLY its shares rounded (exact -> rounded; the browser):
+//   nogi         Overhook to Closed Guard      +3.27e-7 -> -9.3e-8
+//   gi           Gift Wrap Arm Recovery        +6.15e-6 -> -4.7e-6  (-4.9e-6)
+//   gi/standing  Gift Wrap Arm Recovery        +1.01e-7 -> -8.7e-6  (-8.8e-6)
+//                Technical Mount to Mount      +2.43e-7 -> -1.2e-6  (-8.1e-7)
+// They came with v1.429.0; `Overhook Extraction|Attacker` in gi (v1.250.2) and the rounding gap `Knee Shield Retention|Defender` in
+// no-gi (DEF1) went with it: both are ordinary decks now, 8.7e-4 and 3.5e-3, read alike by both kernels.
+// A named deck must still BE a flip this small, in both kernels, or the test fails and the row goes.
+// MUTATION, re-run at v1.250.2, on the fixture: a named deck at -1e-4, or at +1e-6 so it stops flipping, red here, by name. An
+// unnamed deck (`Americana from Mount|Attacker`) at -3e-6, or a row removed: red at the set, "the decks whose drilling LOWERS the score". At
+// v1.429.0: the gi row removed: red at that set; an ordinary deck named: red, by name.
+const FLIP = 1e-5, FLIPS = {
+  "nogi": ["Overhook to Closed Guard|Defender"], "gi": ["Gift Wrap Arm Recovery|Defender"], "nogi/standing": [],
+  "gi/standing": ["Gift Wrap Arm Recovery|Defender", "Technical Mount to Mount|Defender"],
 };
 function solveGame(key) {
   const g = GAMES[key], k = g.frame === "gi" ? KG : K;
@@ -271,17 +294,6 @@ for (const key of Object.keys(GAMES)) {
     assert.ok(jsOrder.slice(0, 10).every((d) => d.endsWith("|Top") || d.endsWith("|Bottom") || inBand(d)),
       "the ten highest-value decks are positions (a technique only from inside the near-tie band at the cut)");
     // magnitudes, deck by deck and in aggregate
-    // ONE NAMED ROUNDING GAP ABOVE THE WORST BOUND (DEF1), named rather than the bound raised for every deck. Your defence of
-    // his Knee Shield Retention is a HAIR-WIDTH deck: its gradient is the difference of his success and his miss, nearly equal
-    // for you, so the wire's whole-percent attempt shares (the move this header names, 1.408% of half-guard/bottom shipped as
-    // 1%) move it 70%: py -1.287e-4, js -2.193e-4, and the Python kernel with ONLY its shares rounded to whole percents gives
-    // -2.193e-4 (and Belly Down Armbar's 1.282e-3, Open Guard to Deep Half's -1.724e-4, the next two, exactly). It still counts
-    // in the band and the L1 gap below, and it must still BE a gap of the same sign, or this fails and the row goes.
-    const ROUNDED = { nogi: ["Knee Shield Retention|Defender"] }[key] || [];
-    for (const d of ROUNDED) {
-      const p = ref.py.get(d), j = run.grad[k.deckIdx.get(d)];
-      assert.ok(p < 0 === j < 0 && Math.abs(j - p) / Math.abs(p) >= g.worst, `${d}: named as a rounding gap, but py ${p} and js ${j} are not one`);
-    }
     let n = 0, ok = 0, worst = 0, worstDeck = "", l1 = 0, l1d = 0;
     for (const d of k.deckKeys) {
       const p = ref.py.get(d), j = run.grad[k.deckIdx.get(d)];
@@ -290,7 +302,7 @@ for (const key of Object.keys(GAMES)) {
       n++;
       const r = Math.abs(j - p) / Math.abs(p);
       if (r <= 0.05) ok++;
-      if (r > worst && !ROUNDED.includes(d)) { worst = r; worstDeck = d; }
+      if (r > worst) { worst = r; worstDeck = d; }
     }
     assert.ok(n > 900, `positive coverage: ${n} decks compared`);
     assert.ok(ok / n >= g.band, `${((ok / n) * 100).toFixed(1)}% within 5% (floor ${g.band * 100}%)`);
@@ -302,21 +314,12 @@ for (const key of Object.keys(GAMES)) {
     // py +3.94e-8 and js -1.03e-9 (exact shares: js +3.94e-8). The band is symmetric, its members
     // are counted, and a real sign error (any gradient either kernel prices above 1e-7) still fails.
     const ZERO = 1e-7;
-    // ONE NAMED FLIP ABOVE THAT BAND (v1.250.2, K2 batch 2), and named rather than the band widened:
-    // gi/standing sits at the cap of 12 below, and a band of 2e-6 would hold 102 of its decks. In gi,
-    // `Overhook Extraction|Attacker` is py -8.43e-7, js +1.94e-6, and the Python kernel with ONLY its
-    // shares rounded to whole percents gives +1.91e-6, so this is the same rounding, not a sign error.
-    // A named deck must still BE a flip this small, in both kernels, or this fails and the row goes.
-    // MUTATION, re-run at v1.250.2, on the fixture: this deck at -1e-4, or at +1e-6 so it stops flipping,
-    // red here, by name. An unnamed deck (`Americana from Mount|Attacker`) at -3e-6, or this row removed:
-    // red at the set below, "the decks whose drilling LOWERS the score".
-    const FLIP = 2e-6, FLIPS = { gi: ["Overhook Extraction|Attacker"] }[key] || [];
-    for (const d of FLIPS) {
+    for (const d of FLIPS[key]) {
       const p = ref.py.get(d), j = run.grad[k.deckIdx.get(d)];
       assert.ok(Math.abs(p) < FLIP && Math.abs(j) < FLIP && (p < 0) !== (j < 0),
         `${d}: named as a rounding flip, but py ${p} and js ${j} are not one`);
     }
-    const nil = (d) => FLIPS.includes(d) || (Math.abs(ref.py.get(d)) < ZERO && Math.abs(run.grad[k.deckIdx.get(d)]) < ZERO);
+    const nil = (d) => FLIPS[key].includes(d) || (Math.abs(ref.py.get(d)) < ZERO && Math.abs(run.grad[k.deckIdx.get(d)]) < ZERO);
     const jsNeg = k.deckKeys.filter((d, i) => run.grad[i] < -1e-12 && !nil(d)).sort();
     const pyNeg = ref.decks.filter((d) => ref.py.get(d) < -1e-12 && !nil(d)).sort();
     // Measured at v1.212.0: 0 decks in the band in three games, 10 of 1,560 in gi/standing (2 of them
@@ -325,7 +328,8 @@ for (const key of Object.keys(GAMES)) {
     // join the band. Measured: 0 and 0 from Anywhere, 36 in no-gi/standing (27 Defender), 59 in gi/standing (47 Defender).
     // So the cap is per game now, each its measurement plus 2, tighter than 12 from Anywhere.
     const BAND = { nogi: 2, gi: 2, "nogi/standing": 38, "gi/standing": 61 }[key];
-    assert.ok(k.deckKeys.filter(nil).length <= BAND, `${k.deckKeys.filter(nil).length} decks in the zero band (cap ${BAND})`);
+    const band = k.deckKeys.filter((d) => nil(d) && !FLIPS[key].includes(d)).length;   // the named ones are judged by name, above
+    assert.ok(band <= BAND, `${band} decks in the zero band (cap ${BAND})`);
     assert.deepEqual(jsNeg, pyNeg, "the decks whose drilling LOWERS the score are the reference's");
   });
 }
@@ -363,16 +367,18 @@ test("drilling can LOWER your score, and the negative set matches the reference 
   // |Defender deck of an opponent's move whose success leaves you better off than his miss, so defending it costs a hair;
   // the three kimura-trap entries (Kimura from Crab Ride, Kimura from Back, Shoulder of Justice Kimura Setup) are the named
   // ones, the rest by a hair. The owner sees the list (the PR's "For the owner"); no content changed.
+  // v1.429.0 (the seat after a counter): 107 -> 92 in no-gi, 113 -> 102 in gi.
   const jsNeg = K.deckKeys.filter((d, i) => RUN.grad[i] < -1e-12).sort();
   const pyNeg = NOGI.decks.filter((d) => PY.get(d) < -1e-12).sort();
-  assert.equal(jsNeg.length, 92, "107 decks backfire at lam 2 on a blank no-gi profile"); // census:negDecks
-  assert.deepEqual(jsNeg, pyNeg, "and they are the same 107");
+  assert.equal(jsNeg.length, 92, "the decks that backfire at lam 2 on a blank no-gi profile"); // census:negDecks
+  const firm = (list) => list.filter((d) => !FLIPS.nogi.includes(d));
+  assert.deepEqual(firm(jsNeg), firm(pyNeg), "and they are the same ones, but for the named flips");
   const gi = SOLVED.gi;
   const giNeg = gi.k.deckKeys.filter((d, i) => gi.run.grad[i] < -1e-12);
   // 22 since v1.210.0 (origin coherence): `De La Riva to Inverted Guard|Attacker` joined once 50-50 Entry
   // was listed at inverted-guard/bottom, its own origin, and inverted guard stopped being worth more than
   // the DLR it is entered from. Nothing left the set, and no-gi stayed at 24.
-  assert.equal(giNeg.length, 102, "113 decks backfire at lam 2 on a blank gi profile"); // census:negDecksGi
+  assert.equal(giNeg.length, 102, "the decks that backfire at lam 2 on a blank gi profile"); // census:negDecksGi
   // N4's approved Invisible Collar correction gives Bottom its attacks (restructure-numbers-n4.md
   // 335–345, 788–820, 854–860). D-431 follow-up preserves the sign claim on that new premise:
   // these two entries now help. D-366's exact N4 New York|Bottom gradient is +0.00282975265428865064,
