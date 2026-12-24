@@ -1,4 +1,4 @@
-// Mutants of the three motions of a roll (v1.428.0): each is one change of app.src.jsx, run through ROLL_MOTIONS_APP, and must turn the
+// Mutants of the three motions of a roll (v1.426.0): each is one change of app.src.jsx, run through ROLL_MOTIONS_APP, and must turn the
 // NAMED test of tests/roll_motions.test.mjs red; only that test is run on it. A neutral control runs first, on every test, and must stay green.
 //   node tests/artifacts/roll_motions_mutants.mjs [id ...]
 import { spawnSync } from "node:child_process";

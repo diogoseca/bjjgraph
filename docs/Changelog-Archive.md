@@ -29296,7 +29296,7 @@ Until the list is opened again the days never go up. The rating is read when the
 
 **What the day's plan costs to work out.** The whole warm-up of an empty record's plan, in processor time, against the module before it, 56 pairs in two runs: 2 to 3 in 100 less for a player who never rolls, 2 to 3 more for one who has rolled some, 5 more for one who has played 700 techniques and stood in 150 places. The number of solves is the same (5), and so is the longest task of the warm-up (18 ms at the middle on a phone slowed 4x, 38 at the most; the bound is 50).
 
-## v1.428.0 — Three motions of a roll: the needle, the landing, the opponent's turn (24 Dec 2026)
+## v1.426.0 — Three motions of a roll: the needle, the landing, the opponent's turn (24 Dec 2026)
 
 Paint only. The dice, the clocks, what a press does and when, and the sounds are as they were: one `resolve` draw, a verdict 1.08 s after the throw, the same beats in the same order.
 

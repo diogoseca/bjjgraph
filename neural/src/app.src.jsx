@@ -22768,7 +22768,7 @@ class Component extends DCLogic {
     this.after(kick + this.NG_ARRIVE_NAME + this.NG_ARRIVE_HANDOFF, end);
   }
 
-  // THE WAYS OUT LIGHT UP AS ONE (v1.428.0). The lights leave 0.04 s apart, all of them within 0.2 s however big the hand, and each
+  // THE WAYS OUT LIGHT UP AS ONE (v1.426.0). The lights leave 0.04 s apart, all of them within 0.2 s however big the hand, and each
   // takes 0.5 s: every move of a hand is lit 0.7 s after the landing (31 moves took 5.4 s when each light waited 0.13 s for the one
   // before it). THE ARROWHEADS THAT SHOW DIRECTION FOLLOW, they do not run along: from 0.6 s on (`_wayT`), and on a line whose own light
   // is still under way from its arrival, they come in over 0.3 s (the end of `draw()`). So a line never carries two kinds of light at
@@ -24072,7 +24072,7 @@ class Component extends DCLogic {
     this._chainBackTo = { idx, until: this.now + 1.5 };
   }
 
-  /** DRAWN IN ORDER (v1.428.0): an arrow's tip is where the move is right now. A leg a running pulse is on grows at its head; his
+  /** DRAWN IN ORDER (v1.426.0): an arrow's tip is where the move is right now. A leg a running pulse is on grows at its head; his
    *  failed attempt, which no pulse runs, is drawn out in 0.3 s; a cross is stamped once its leg is whole, from 2.2 times its size
    *  (a spring). `L.g` is how far the leg has got, 0 to 1, and never goes back: the next pulse may pass the same two places.
    *  Reduced motion: every leg whole at once, as before.
@@ -26750,7 +26750,7 @@ class Component extends DCLogic {
     ctx.stroke();
 
     ctx.globalCompositeOperation = "lighter";
-    // THE ROLL'S NEEDLE (v1.428.0): where it stops against the band, the move's own chance, IS the verdict (one rng draw, `tensionSweep`,
+    // THE ROLL'S NEEDLE (v1.426.0): where it stops against the band, the move's own chance, IS the verdict (one rng draw, `tensionSweep`,
     // whose timer owns the clock and the dice: read here, never written). Thrown, then it settles: drawn back 14 degrees while the
     // move waits, then a spring that passes the roll by 3 or 4 degrees and comes back, eased onto it over the last 60 ms, so at the
     // verdict it stands exactly on the roll. The verdict stays on the gauge for NG_SWEPT, paint over a game that goes on: in the band

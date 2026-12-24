@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
 /**
- * THREE MOTIONS OF A ROLL (v1.428.0), in a real browser: a press works during each of them as it does at rest, and nothing of them is
+ * THREE MOTIONS OF A ROLL (v1.426.0), in a real browser: a press works during each of them as it does at rest, and nothing of them is
  * left on the map when the board is taken away. What each frame draws, and under reduced motion, is tests/roll_motions.test.mjs.
  *
  * MUTANTS (by hand, on the served bundle): a hand that refuses a press while the lights travel → "one press, one move"; the player's
@@ -83,6 +83,7 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     expect(running.length, "premise: lines were painted while their light travelled").toBeGreaterThan(3)
     const lit = seen.find((f) => f.lit === hand)?.t ?? 99
     console.log(`${width}: ${hand} moves, all lit at ${lit.toFixed(2)} s; arrowheads painted under a travelling light: ${running.filter((w) => w.o > 0.02).length} of ${running.length}`)
+    // (0.7 s, and the 1/30 s of one frame: the first one after it)
     expect.soft(lit, "every move is lit within 0.7 s of the landing").toBeLessThan(0.75)
     expect.soft(running.filter((w) => w.o > 0.02).length, "no arrowhead on a line whose light travels").toBe(0)
     expect.soft(Math.min(...at1.map((w) => w.o / (end.find((e) => e.b === w.b)?.o || w.o))), "which way each line leads can be read 1 s after the landing").toBeGreaterThan(0.9)
