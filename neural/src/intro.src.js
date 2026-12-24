@@ -188,9 +188,11 @@ export class Intro {
     }
     const to = a.nodes[a.currentPos] ? a.posFamily(a.nodes[a.currentPos].t) : "";
     Object.assign(this.facts, { to, now: this.currentIsSeat() ? "still in " + to : "in " + to + " now" });
-    if (b.beat === "land") this.now("You are " + this.facts.now);
+    // (caught: the app lands the player in the opponent's attack first, and says so a moment later)
+    const sub = a.submissionNode(a.nodes[a.currentPos]), caught = b.beat === "caught" || b.beat === "land" && !!sub && a.playerRole !== sub.fromRole;
+    if (caught) this.now("You are caught in " + a.splitName(sub.t).main); else if (b.beat === "land") this.now("You are " + this.facts.now);
     this.dev.pass(5); await this.nap(500, true); this.stand(true); this.run = false;
-    await this.rest(); await t.after(this.line(AFTER[b.beat === "roll_end" ? "win" : b.beat === "caught" ? "caught" : this.hit === false ? "miss" : "hit"]));
+    await this.rest(); await t.after(this.line(AFTER[b.beat === "roll_end" ? "win" : caught ? "caught" : this.hit === false ? "miss" : "hit"]));
   }
   currentIsSeat() { const a = this.app, n = a.nodes[a.currentPos]; return !!n && n.posId === PLACE; }
 
