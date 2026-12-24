@@ -783,7 +783,9 @@ Path keeps its original corridor temporarily as the owner's UI reference (U86).
 **Inline deck keys.** Session queues and corridor lessons share `_miniReg`: `←/→`
 pages, `↑/↓` walks techniques (corridor lesson order, skipping folded belts), `Space` flips,
 and `⏎` grades *Got it* and advances. Opening a lesson focuses its deck box (`tabindex="-1"`),
-which owns neither activation key; Tab-then-Space on a lesson row still works. Evidence repaints
+which owns neither activation key; Tab-then-Space on a lesson row still works. A practice card the page
+opens by itself, however late, takes the focus only while it is where the press left it (`_ownFocus`): a
+player writing feedback or in Settings keeps it. Evidence repaints
 rebuild the registry and reopen the same deck/card. `_miniDeck` advances before grading, so a
 grade-triggered repaint shows the next card.
 
