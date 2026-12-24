@@ -158,7 +158,7 @@ export function installEdgeLine(app) {
   // A NUMBER PRESSED: twice as much map, never more, nor more than the wheel shows (2.6 graphs), and the place moved to the far side of what shows, so that the room is where the
   // dots it stands for are. The camera is the player's then, as after a drag.
   app._edgeShow = (m) => {
-    const R = app._viewRect(), me = app.nodes[app.focusIdx], n = app.nodes[m.k], y = app._LY(me), vw = Math.max(app.cam.vw, Math.min(2 * app.cam.vw, 2.6 * app.graphW)), dx = n.x - me.x, dy = app._LY(n) - y, k = 0.36 / (Math.hypot(dx, dy) || 1);
+    const R = app._viewRect(), me = app.nodes[app.focusIdx], n = app.nodes[m.k], y = app._LY(me), vw = Math.min(2 * app.cam.vw, 2.6 * app.graphW), dx = n.x - me.x, dy = app._LY(n) - y, k = 0.36 / (Math.hypot(dx, dy) || 1);
     app.camTarget = { vw, cx: me.x + dx * k * R.width * vw / app.W, cy: y + (dy * k * R.height + (app.H - R.top - R.bottom) / 2) * vw / app.W };   // (the drawer's share is the camera's own: `_paneCameraTarget`)
     app._stagedCamFree = false; app.holdCamera(6);
   };

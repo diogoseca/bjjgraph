@@ -150,7 +150,7 @@ test("your likeliest move there keeps a dot of its own", () => {
   }
 });
 test("the graph's own places are given back, also after a frame that failed", () => {
-  const f = stand("side-control", "top", "390x631"), { a } = f, at = () => a.nodes.map((n) => [n.x, n.y, n.rep, n.rSite, n.pin || 0]), was = at(); f.rest();
+  const f = stand("side-control", "top", "390x631"), { a } = f, at = () => a.nodes.map((n) => [n.x, n.y, n.r, n.rep, n.rSite, n.pin || 0, n.was || 0]), was = at(); f.rest();
   assert.ok(a._pins.size > 20, "premise: dots are held"); assert.deepEqual(at(), was);
   const draw = a._drawLight; a._drawLight = () => { throw Error("a frame that fails"); }; assert.throws(() => f.frame(), /a frame that fails/); a._drawLight = draw; f.frame();
   assert.deepEqual(at(), was);
