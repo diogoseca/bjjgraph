@@ -518,16 +518,21 @@ for (const [label, delay] of [['400ms', 400], ['2.6s, past the ceiling', 2600]] 
     let held = 0, passed = 0
     await j.boot('/Positions/Mount/Top', { beforeNavigate: async () => {
       await page.route('**/static/neural/content/*.json', async route => {
-        held++
-        // The ceiling counts from the card's first layout (`_filmHold`). The opening asks for this file long before that (v1.422.0): counted
-        // from the request, 2.6 s were over inside the ceiling on a slow machine, and the film was rightly in place with the question.
-        if (delay > 800) await page.waitForFunction(() => (window as any).__neural?._filmHold, undefined, { timeout: 30_000 }).catch(() => {})
-        await new Promise(r => setTimeout(r, delay)); await route.continue(); passed++
+        held++; const asked = Date.now()
+        // Past the ceiling = after the app has published the card without it (`_filmHold.done`), and 2.6 s after the request at least. The
+        // ceiling counts from the layout of the card that shows, and an opening builds the card up to five times before its board comes
+        // (v1.422.0): on a slow machine 2.6 s from the request were inside it, and the film was rightly in place with the question.
+        if (delay > 800) await page.waitForFunction(() => { const F = (window as any).__neural?._filmHold; return F?.done && F.card === (window as any).__neural._landEl }, undefined, { timeout: 30_000 }).catch(() => {})
+        await new Promise(r => setTimeout(r, Math.max(delay > 800 ? 300 : 0, asked + delay - Date.now()))); await route.continue(); passed++
       })
     } })
     await expect(page.locator(READY)).toBeVisible()
     await expect.poll(() => held > 0 && passed === held, { message: 'premise: the content chunk was held and let through', timeout: 40_000 }).toBe(true)
+    // looked at for 1.5 s from there, and for more than five frames of the open question, however slowly the machine draws them
+    const seen = await page.evaluate(() => (window as any).__lateFilm.length)
     await page.waitForTimeout(1500)
+    await expect.poll(() => page.evaluate(n => { const w = window as any, card = w.__neural._landEl
+      return w.__lateFilm.slice(n).filter((x: any) => x.card === card && x.answer).length }, seen), { message: 'premise: the question was published', timeout: 20_000 }).toBeGreaterThan(5)
     const T = await page.evaluate(() => { const w = window as any, card = w.__neural._landEl
       return w.__lateFilm.filter((x: any) => x.card === card).map((x: any) => ({ answer: x.answer, film: x.film })) })
     expect(held, 'premise: the content chunk was held').toBeGreaterThan(0)

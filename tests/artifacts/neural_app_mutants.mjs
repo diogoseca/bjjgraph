@@ -425,7 +425,7 @@ const controls = [
   ['film-close-unheard', 'land-layers.spec.ts', 'the article survives minimizing the question, videos and moves',
     [['f.stopPropagation(),this.setLayer("film",!1,"x")', 'f.stopPropagation()']], 'all three parts minimized'],
   ['defender-reel-from-the-attacker', 'defending-landing.spec.ts', 'each Knee Slice Pass half mounts its own clips',
-    [['return s==="defender"?i&&i.authored&&i.clips', 'return s==="nobody"?i&&i.authored&&i.clips']], 'RvIIpXaPyJM'],
+    [['e.perspectives?e.perspectives[s]:null;return s==="defender"', 'e.perspectives?e.perspectives.attacker:null;return s==="defender"']], 'RvIIpXaPyJM'],
   // WINBAR-F (the independent reader of PR #576, finding 1): the retired Feedback control's saved "off" read again, in its two shapes:
   // the toast hidden while it is off (as the reader's `ng-reader-no-feedback` did until v1.253.0), and nothing said at all.
   ['winbarf-feedback-hidden', 'land-layers.spec.ts', 'for the retired controls strands nobody',
@@ -734,7 +734,7 @@ const controls = [
   ['fault2-map-deaf-while-a-hand-stands', 'map-press-keeps-lit.spec.ts', "a System: the place's hand held as long as it can be",
     [['t?.hasAttribute("data-reader-pending")&&t.querySelector("[data-tech]")', 't?.querySelector("[data-tech]")']], 'the hold over, the first press on the bare map closes the page'],
   ['fault2-hold-never-lifts', 'map-press-keeps-lit.spec.ts', "a System: the place's hand held as long as it can be",
-    [['d<800?(o=801-d,', 'd<1/0?(o=801,']], 'premise: the hold ended by itself: the hand is dealt and shown'],
+    [['d<800?(a=801-d,', 'd<1/0?(a=801,']], 'premise: the hold ended by itself: the hand is dealt and shown'],
   ['fault2-press-down-not-judged', 'card-faults-2.spec.ts', 'G0, 1440x900, mouse a press begun while the hand is held and ended after it',
     [['p.size===0&&this._mapWaits()&&(a=!0),p.set(', 'p.set(']], 'the roll is still on, at its place and address'],
   ['fault2-lift-not-judged', 'card-faults-2.spec.ts', 'G0, 1440x900, mouse a press begun before the hand is dealt',
