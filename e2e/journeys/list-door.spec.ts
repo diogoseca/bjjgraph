@@ -459,6 +459,9 @@ for (const v of VIEWS) test.describe(v.name, () => {
     await page.reload(); await waitNeuralAuthOwner(page, A)
     expect([(await onOffer(page)).class, await page.evaluate(() => (window as W).__neural._pulled), await lists(page)], "premise: the account's page, the class on offer, its lists not here").toEqual([[...want].sort(), false, []])
     if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, "[data-share-open]", "the class's cue", v.touch)
+    // The drawer's own three files are in first. Each one that lands builds the whole list again, and the focus goes with the old button: a fault
+    // older than this journey. On a phone the drawer opens just before the press: `concepts.json` was measured 3 ms from it, and 2 presses of 4 lost the focus.
+    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return [!!a._aliasesReady, !!a.concepts?.length, !!a.systems?.length] }), { message: "premise: the drawer's aliases, concepts and systems are in" }).toEqual([true, true, true])
     const save = page.locator("[data-shared-save]")
     await expect(save, "premise").toHaveText("Save"); await press(page, "[data-shared-save]", "Save, before the lists", v.touch)
     await expect(save, "the press is seen to be taken").toHaveText("Saving…"); await expect(save, "and asks for no other").toBeDisabled()
