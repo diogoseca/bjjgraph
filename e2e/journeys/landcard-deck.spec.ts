@@ -541,7 +541,7 @@ for (const width of [1440, 390, 320]) {
     // CARDWIDTH (v1.263.1): the target abuts the face (WAS 8px clear of it, so this read toBeGreaterThan), never over it. WIDTH4
     // (p5): on a phone it stands over the face's own right padding, its outer 12px past the edge (card-section.spec.ts pins the rest).
     if (width < 600) expect(box!.x + box!.width - (face!.x + face!.width), "phone: Next reaches 12px past the face's right edge").toBeCloseTo(12, 0)
-    else expect(box!.x).toBeGreaterThanOrEqual(face!.x + face!.width - 0.5)
+    else expect(box!.x, "Next stands beside the face, never over it").toBeGreaterThanOrEqual(face!.x + face!.width - 0.5)
     expect(box!.x + box!.width).toBeLessThanOrEqual(width)
     expect(box!.y + box!.height / 2).toBeCloseTo(face!.y + face!.height / 2, 0)
     expect(box!.width).toBeGreaterThanOrEqual(44)
