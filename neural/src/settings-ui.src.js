@@ -636,6 +636,16 @@ renderSettings() {
         [["Quiet", "0.25"], ["Normal", "0.5"], ["Loud", "0.8"]], "soundVolume", "0.5", null, true);
       vol.setAttribute("class", vol.getAttribute("class") + " stack");
       sec.appendChild(vol);
+      // THE INTRODUCTION ONCE MORE (v1.427.0), for a device that has met it: its own telling, shown on request, so nothing of it is
+      // stored or counted (`IntroDevice`'s `look`). It is played on the real board, hence the new roll.
+      // The reader lays both on the app (`_introAgain`, reader.src.js), and comes with the first page: until then there is no row.
+      const met = this._introAgain?.met();
+      if (met) {
+        const r = words(el("div", "ng-set-row side"), "Introduction", "The first roll with its explanations, once more. It starts a new roll.");
+        const go = this.segBtn("Show it", false, false, () => { this.closeModal(); this._introAgain.show(met).catch(() => this.setEvent("The introduction could not load", "Please try again", "muted")); });
+        go.type = "button"; go.setAttribute("data-intro-again", "");
+        const s = el("div", "ng-set-seg ng-set-ctl"); s.appendChild(go); r.appendChild(s); sec.appendChild(r);
+      }
       // (the "Option ordering" row was RETIRED in v1.122.0, owner's decision. It offered
       // Potential / Popularity; `orderScore` forked on it but `edgeMark` did not, so choosing
       // Popularity re-ranked the hand while every card still printed EDGE — measured, 211 of the

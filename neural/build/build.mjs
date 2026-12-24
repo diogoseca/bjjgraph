@@ -501,6 +501,14 @@ await build({
   define: { NG_BELT_CSS_BUILD: JSON.stringify(beltCSS) },
 });
 
+// THE INTRODUCTION (v1.427.0): intro.js (the draw, what is counted, what the three tellings share), asked for by the reader for a
+// newcomer's device, and one file per telling, of which a device fetches its own group's. No static import between them: the story's
+// file is handed what it needs. Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
+for (const name of ["intro", "intro-light", "intro-film", "intro-map"]) await build({
+  entryPoints: [R("src/" + name + ".src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/" + name + ".js"), logLevel: "info",
+});
+
 // Independent article renderer: requested on reading intent or after the real first hand.
 // READER_ONLY_PROPS: minifying shortens locals but keeps a property name whole, and the deferred cap is exact. These names
 // live only inside reader.src.js, so they can shrink; the source stays readable. A name the app or a spec reads must

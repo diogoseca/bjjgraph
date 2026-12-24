@@ -213,6 +213,26 @@ guard: a session replaced by a new one before the set lands, a session still ope
 drawer shut, the Path open), and a page closed before it lands send nothing. Pinned by `tests/practice_page.test.mjs` and
 `e2e/journeys/practice-order.spec.ts` (the touched case).
 
+### The introduction (v1.427.0)
+
+A device nobody has played on is given one of four openings, once, by chance and in equal parts: `today` (the app as it is, no
+introduction), `light`, `film` or `map`. The group stands in the device's own key `bjj_onboarding` (`neural/src/intro-draw.src.js`).
+
+| Event | When |
+|-------|------|
+| `neural_onboarding_drawn` | Once per device, when the landing stands and the group is drawn. `loaded`: the library was there already; false means the event waited in the page's queue |
+| `neural_onboarding_step` | Once per step passed, with `step` (1 to 6) |
+| `neural_onboarding_left` | Once per device at most, with `step` (where) and `why`: `skip`, `closed` (the page was left, and the next one may go on with it) or `failed` |
+| `neural_onboarding_done` | The sixth step was passed |
+
+All four carry `group` and `how`: `auto` (the front page began it) or `asked` (the line "Show me how it works" on an article was offered). The
+two are never to be added up. After `drawn` every other event of that page carries `onboarding` and `onboarding_how`, and every event
+sent while the introduction stands carries `in_story: true`, none after it. **Which device is in which group is read from its `drawn`,
+and only from draws with `loaded: true`:** an event waiting in a page's queue is lost with the page, and how often that happens depends on
+the group. The label `onboarding` is a convenience, not a measure: a device through with its introduction names it only while the
+library keeps its copy. An introduction shown on request (Settings, or `?onboarding=` in the address) draws, keeps and sends none of the
+four. No name, address or answer is in any of them. Pinned by `tests/intro_draw.test.mjs` and `e2e/journeys/introduction.spec.ts`.
+
 ### The allowance's wall (v1.404.0, WALLEV1)
 
 **Since v1.418.0 the app no longer talks to the edge's hold** (`neural/src/meter.src.js`): `METER_HOLD` must not be switched on with

@@ -1,0 +1,314 @@
+// THE INTRODUCTION (v1.427.0): a newcomer sees the map, finds their place, answers one real question, plays one real move and sees the
+// needle decide. This file is app/intro.js, fetched by the reader (`installReader`) for a device nobody has played on, for one whose
+// story was left in the middle, or on request (`?onboarding=light|film|map`, Settings). It holds what the three tellings share: when it may
+// begin, the six steps, the camera, what is held back, Skip and giving everything back. Which telling a device gets, and what is
+// counted, is intro-draw.src.js, in the same file. HOW it is told, the look and the words, is one file of its own per telling
+// (`intro-<group>.src.js`, app/intro-<group>.js), fetched only for its group: `tell(T)` there returns the teller, a set of functions
+// this file calls at each step.
+//
+// THE STORY PLAYS ON THE REAL APP. It waits, and opens and holds back what is there; it draws no picture of the app and fakes no result:
+// the app grades the answer, draws the needle and keeps what was earned, as for any other roll.
+// ONE CLOCK LAW: while words stand the app is paused (`stand(true)`): its picture clock runs on, so the map's lights do too, but nothing
+// can happen behind the reader's back. The story's own waits are wall-clock timers of this file.
+// ENDING IS ONE CALL (`stop`): timers cleared, everything laid over the app taken off, camera, clock, hand and drawer given back. The
+// steps are one async function that simply never goes on after it: every wait here is answered by a timer, a press or a beat of the
+// story, and `stop` ends all three.
+import { IntroDevice, NG_INTRO_GROUPS, NG_INTRO_STEPS } from "./intro-draw.src.js";
+
+const PLACE = "side-control";   // on top: the same place for everybody, where most moves work about half the time or more
+// What the app shows, by part. A part is held back by CLIPPING: the hand's numbers are worked out only while it counts as shown, so
+// neither `opacity` nor `visibility` will do.
+const PARTS = {
+  hand: "#reader-hand-body,[data-hand-close]",
+  land: "#reader-card-body,.ng-landcard",
+  film: ".ng-landfilm,.ng-reader-media-home",
+  reader: ".ng-reader-article,.ng-reader-head,.ng-reader-closed-part",
+  chrome: ".ng-logo,.ng-search,[data-map-you],.ng-seat-star",
+};
+const CSS = `#ng-intro{position:fixed;inset:0;z-index:97;pointer-events:none;color:#f2f3f7;font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+#ng-intro *{box-sizing:border-box}#ng-intro button{font-family:inherit;cursor:pointer;pointer-events:auto}
+#ng-intro h2{margin:0;color:#f6f7fb;font-weight:700;letter-spacing:-.012em;text-wrap:balance}#ng-intro p{margin:0;color:#ced2de;text-wrap:pretty}
+#ng-intro :focus-visible{outline:2px solid #e2c877;outline-offset:4px;border-radius:6px}
+.ngi-skip{position:absolute;right:8px;top:8px;height:44px;padding:0 14px;border:0;background:radial-gradient(closest-side,rgba(12,13,22,.86) 45%,rgba(12,13,22,0));color:#aeb4c6;font-size:15px;font-weight:600;z-index:9}
+.ngi-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ngi-ground{position:relative}.ngi-ground:before{content:"";position:absolute;inset:-14px -30px -26px;background:#1a1a2e;filter:blur(12px);border-radius:26px;z-index:-1;animation:ngiCame .5s ease-out both}
+.ngi-in{animation:ngiIn .52s cubic-bezier(.2,.75,.25,1) both}.ngi-in2{animation-delay:.09s}.ngi-in3{animation-delay:.42s}@keyframes ngiIn{from{opacity:0;transform:translateY(14px)}}
+.ngi-out{animation:ngiOut .24s ease-in both!important}@keyframes ngiOut{to{opacity:0;transform:translateY(-10px)}}@keyframes ngiCame{from{opacity:.01}}
+.ngi-calm :is(.ngi-in,.ngi-out,.ngi-ground:before){animation-duration:.01s!important;animation-delay:0s!important}`;
+const AFTER = {
+  hit: ["It worked", "You are in {to} now."], win: ["They tapped. You won", "That was your first roll."],
+  miss: ["Not this time", "You are {now}. Play on."], caught: ["They have you", "Look for the way out."],
+};
+// line 2 with less motion: the app then shows still arrowheads on the lines, not running lights
+const CALM2 = "Arrows out are your moves. Arrows in lead here.";
+
+const real = (ms) => new Promise((ok) => setTimeout(ok, ms));
+const el = (tag, cls, html = "") => { const e = document.createElement(tag); e.className = cls; e.innerHTML = html; return e; };
+
+/** Called once per app, by the reader when it stands. `look`: the group asked for in the address, or null. */
+export async function ngIntro(app, look) {
+  if (look != null && !NG_INTRO_GROUPS.includes(look)) return;
+  // the page this app was opened on: `_syncUrl` has already given the address to the first landing
+  const front = document.body.dataset.slug === "index" && !app._sharedIncoming, dev = new IntroDevice(app, { look });
+  const left = dev.owed(), reload = performance.getEntriesByType("navigation")[0]?.type === "reload";
+  // a story left in the middle goes on on the front page, or where it was reloaded: never on another page somebody came to read
+  if (!(look || front || left?.begun && reload)) return app._sharedIncoming ? undefined : offer(app, dev);
+  if (!await settled(app, !look && !left?.begun)) return;
+  const got = left || await dev.draw("auto");
+  if (!got || got.g === "today") return;
+  if (!dev.begin()) return;   // that it began could not be kept: it would come back on every page
+  await new Intro(app, dev).play(got.g, got.s);
+}
+
+/** WHO CAME TO READ IS NOT STOPPED: one quiet line above the article, on the page the app was opened on and on no other, for a newcomer
+ *  whose group has a story. Drawing is what fills it, so it is drawn only where the line can stand, and as `asked`: apart from the test.
+ *  It takes the reading allowance's own place (`meterEl`: under the stage, across both columns) and gives way to it. The press starts a
+ *  roll, as any play from an article does: the browser's Back leads to the article again. */
+async function offer(app, dev) {
+  const r = app._reader;
+  for (let i = 0; r?.root.dataset.readerReady !== "true"; i++) { if (!r || i > 99 || app.__ngDestroyed) return; await real(100); }
+  // (every page the reader shows is a `body` of its own; its serial number has no name out here: READER_ONLY_PROPS, build.mjs)
+  const page = r.body, here = () => !app.__ngDestroyed && app._readerIntent && r.body === page && page?.isConnected && !r.meterEl;
+  if (!here()) return;
+  const got = await dev.draw("asked");
+  if (!got || got.g === "today" || !here()) return;
+  const line = r.meterEl = el("p", "ng-meter-left"), b = el("button", "", "Show me how it works");
+  line.dataset.introOffer = ""; b.type = "button"; b.style.cssText = "width:100%;padding:0;border:0;background:none;color:#adc9ff;text-align:left";
+  b.onclick = () => { line.remove(); r.meterEl = null; r.beginPlay(); if (dev.begin()) new Intro(app, dev).play(got.g, 0); };
+  line.append(b); page.prepend(line); r.layout();
+}
+
+/** The landing stands: the whole opening is over and its hand is dealt. False when the app is gone, after a minute, or (`fresh`: nobody
+ *  has been drawn yet) when the player has begun something of their own meanwhile: their game is not stopped. */
+async function settled(app, fresh) {
+  for (let i = 0; i < 300; i++) {
+    if (app.__ngDestroyed || fresh && (app._rollActed || app._execution || app.deckShown || app._readerIntent || app._landQ?.seen && !app._landAsk || app.modalRef.current?.style.display === "flex")) return false;
+    const op = app._camOpen;
+    if (app._optList?.length && (!op || op.boardDone && (op.landed || op.cancelled)) && !app.wrapRef.current.dataset.ngOpen && document.visibilityState === "visible") return true;
+    await real(200);
+  }
+  return false;
+}
+
+export class Intro {
+  constructor(app, dev) {
+    this.app = app; this.dev = dev; this.n = 0; this.on = true; this.undo = []; this.timers = new Set(); this.queue = []; this.hid = new Set();
+    this.facts = {}; this.calm = app._reducedMotion(); this.phone = innerWidth < 700;
+  }
+
+  /** The story from the step after `passed`. A roll is not kept over a reload, so 4 and 5 both begin with a fresh hand. */
+  async play(group, passed) {
+    let make;
+    try { make = (await import(this.app._appAsset("intro-" + group + ".js"))).tell; } catch (e) { console.warn("[intro] the story could not load", e); }
+    this.seat = this.app.posNodeForId(PLACE);
+    if (this.app.__ngDestroyed) return;
+    if (!make || this.seat < 0) { this.dev.leave("failed"); return; }
+    this.mount(); this.teller = make(this);
+    try { await this.steps(Math.min(passed + 1, NG_INTRO_STEPS)); }
+    catch (e) { console.warn("[intro]", e); if (this.on) { this.dev.leave("failed"); this.stop(); } }
+  }
+
+  // ───── the six steps ─────
+  async steps(first) {
+    const a = this.app, t = this.teller, dev = this.dev;
+    await this.open(first);
+    if (first === 1) { this.n = 1; await this.rest(); await t.say(1); dev.pass(1); this.into(); }
+    if (first <= 2) { this.n = 2; this.awake(); await this.rest(); await t.say(2); dev.pass(2); }
+    // the question first: it is about the place just named, and the numbers it raises are the ones the player then chooses by
+    if (first <= 3 && await this.question()) {
+      this.n = 3; await this.rest(); await t.say(3);
+      this.queue.length = 0; const answered = this.beat("land_q_answered"); this.show("land"); this.free = PARTS.land; if (a._landAsk) a._landReveal(); this.nap(350).then(() => this.fit());
+      this.right = !!(await answered).correct; this.free = ""; dev.pass(3); await this.nap(1100, true);
+    }
+    this.hush("land");
+    if (first <= 5) await this.move();
+    this.n = 6; this.skip.remove(); Object.assign(this.facts, a.practiceToday()); await t.say(6);
+    dev.pass(6); dev.done(); this.stop(); this.then?.();
+  }
+  /** Steps 4 and 5: one card pressed, the needle, and where it led. */
+  async move() {
+    const a = this.app, t = this.teller;
+    this.n = 4; this.show("hand"); this.stand(true); this.queue.length = 0;
+    const cards = (a._optionCards || []).map((c) => [c.opt.idx, a.choiceLabel(c.opt)]), picked = this.beat("commit"); this.hold = true;
+    await this.rest(); this.free = PARTS.hand; await t.say(4); await picked;
+    this.taken = (cards.find((c) => c[0] === a._execution?.idx)?.[1] || "").replace(/^Attack /, "");
+    this.free = ""; this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand");
+    let b = await this.beat("intro_needle", "land", "roll_end");
+    // an attack is entered before it is finished: its own hand is dealt there, and the needle comes with that press
+    if (b.beat === "land" && a.nodes[a.currentPos]?.ty === "submissions") {
+      const again = this.beat("intro_needle", "land", "roll_end"); this.show("hand"); await this.nap(700); this.stand(true); this.free = PARTS.hand; await t.again();
+      b = await again; this.free = ""; t.picked(); this.hush("hand");
+    }
+    this.hold = false;
+    if (b.beat === "intro_needle") {
+      this.n = 5; const n = a.nodes[a._sweep.idx];
+      if (!t.ownNeedle) this.onto(n, [innerWidth / 2, innerHeight * (this.phone ? 0.41 : 0.45)], a.W * 22 / (this.phone ? 92 : 118));   // its ring is 22 of the map's own units round the move
+      await this.rest(); await t.say(5); this.queue.length = 0;
+      const swung = this.beat("sweep_land"); this.stand(false); this.hit = !!(await swung).inBand; b = await this.beat("land", "roll_end", "caught");
+    }
+    this.dev.pass(5); await this.nap(500, true); this.stand(true);
+    const to = a.nodes[a.currentPos] ? a.posFamily(a.nodes[a.currentPos].t) : "";
+    Object.assign(this.facts, { to, now: this.currentIsSeat() ? "still in " + to : "in " + to + " now" });
+    await this.rest(); await t.after(this.line(AFTER[b.beat === "roll_end" ? "win" : b.beat === "caught" ? "caught" : this.hit === false ? "miss" : "hit"]));
+  }
+  currentIsSeat() { const a = this.app, n = a.nodes[a.currentPos]; return !!n && n.posId === PLACE; }
+
+  // ───── the beginning and the end ─────
+  mount() {
+    const a = this.app, root = this.root = el("div", this.calm ? "ngi-calm" : ""), style = this.style(CSS); root.id = "ng-intro";
+    root.setAttribute("role", "region"); root.setAttribute("aria-label", "Introduction");
+    this.live = el("p", "ngi-sr"); this.live.setAttribute("aria-live", "polite");   // in the tree before the first words, or they are often missed
+    this.skip = el("button", "ngi-skip", "Skip"); this.skip.type = "button"; this.skip.setAttribute("aria-label", "Skip the introduction"); this.skip.onclick = () => this.leave("skip");
+    root.append(this.skip, this.live); (a.__ngRoot || document.body).append(root); this.hides = this.style("");
+    this.undo.push(() => { root.remove(); style.remove(); this.hides.remove(); });
+    this.dev.stand(true); this.undo.push(() => this.dev.stand(false));
+    a._life?.signal.addEventListener("abort", () => this.stop(), { once: true });   // the app goes (a sign-in mounts a new one): its story with it
+    // the app's beats, from a queue: a win and the next roll can fall into one frame, and none may be missed
+    this.over("fx", (was) => (beat, props) => { const r = was.call(a, beat, props); this.heard(beat, props); return r; });
+    // the needle stands at twelve, its green arc drawn, until the player lets it go (a roll without one, `_studyRoll`, has nothing to hold)
+    this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
+    // THE MAP'S NAMES AND LIGHTS KEEP CLEAR OF WHAT LIES ON IT, and count every child of the app's frame as such (`_nameBlocks`): a layer the
+    // size of the screen, or a part held back, would put out all of them. Both are left out, and the words' own boxes put in.
+    this.over("_nameBlocks", (was) => () => {
+      const r = was.call(a), cv = a.canvas.getBoundingClientRect(), back = [...this.hid].map((k) => PARTS[k]).join(), all = r.blocks;
+      r.blocks = all.filter((b) => b.el !== root && !(back && b.el.closest(back)));
+      for (const e of root.querySelectorAll("[data-words]")) { const q = e.getBoundingClientRect(); if (q.width) r.blocks.push({ l: q.left - cv.left - 6, r: q.right - cv.left + 6, t: q.top - cv.top - 4, b: q.bottom - cv.top + 4, el: e, o: 1, cv, pick: false }); }
+      r.v = r.blocks.map((b) => [b.l, b.t, b.r, b.b].map(Math.round)).join(";"); return r;
+    });
+    // where the whole map is seen, the small names are only noise
+    this.over("_planNames", (was) => (pass, ctx, cands, claims, orbs, sig, ...more) => { const no = this.n < 2 || this.bare; return was.call(a, pass, ctx, no ? [] : cands, claims, orbs, sig + (no ? "|intro" : ""), ...more); });
+    const listen = (type, fn) => { addEventListener(type, fn, { capture: true, passive: false }); this.undo.push(() => removeEventListener(type, fn, { capture: true })); };
+    // ONLY WHAT THE STEP ASKS FOR TAKES A PRESS: a tap on the map in the middle would seat the player somewhere else. `free` names the
+    // part whose turn it is; the browser's own scrolling is left alone.
+    for (const type of ["pointerdown", "mousedown", "touchstart", "click", "dblclick", "wheel"]) listen(type, (e) => {
+      if (root.contains(e.target) || this.free && e.target.closest?.(this.free) && !e.target.closest("[data-hand-close],[data-land-close]")) return;
+      e.stopImmediatePropagation(); if (type === "click" || type === "wheel" && this.free === "") e.preventDefault();
+      if (type === "click" && this.anywhere) this.go?.();
+    });
+    listen("keydown", (e) => {
+      const mine = root.contains(e.target) && e.target.closest("button"), next = e.key === "Enter" || e.key === " ";
+      if (e.key === "Tab" || e.ctrlKey || e.metaKey || e.altKey || mine && next) return;
+      if (this.free && e.key !== "Escape" && /^([1-9a-d]|Enter| |Arrow.*|Home|End)$/i.test(e.key)) return;   // answers and cards keep the app's keys
+      if (!/^F\d/.test(e.key)) { e.stopImmediatePropagation(); if (next || e.key === "Escape") e.preventDefault(); }
+      if (e.key === "Escape") this.leave("skip"); else if (next) this.go?.();
+    });
+    // the page is left in the middle: sent before the library empties its queue for good (its own listener comes after a capturing one)
+    listen("pagehide", () => this.dev.leave("closed"));
+  }
+  /** From the landing to the story: what stands fades, a roll is dealt at the place, and the camera draws back from where it is, uncut. */
+  async open(first) {
+    const a = this.app;
+    if (!this.calm) { const f = this.parts("hand", "land", "film", "reader", "chrome").map((e) => e.animate([{}, { opacity: 0.01 }], { duration: 300, fill: "forwards" })); await this.nap(300); this.hush(...Object.keys(PARTS)); f.forEach((x) => x.cancel()); }
+    else this.hush(...Object.keys(PARTS));
+    const { cx, cy, vw } = a.cam; a.releaseCamera(); this.queue.length = 0; const dealt = this.beat("options_dealt");
+    a.rollFromPosition(this.seat, false, "top"); a.setPaused(false); if (!this.calm) Object.assign(a.cam, { cx, cy, vw });
+    if (first === 1) this.wide(); else this.into();
+    await Promise.race([dealt, this.nap(4000, true)]); this.want = null; this.stand(true); await this.nap(500);
+  }
+  leave(why) { if (!this.on) return; this.dev.leave(why); this.stop(); }
+  /** The end, whoever calls it: everything as it was, at the place the player stands in now. */
+  stop() {
+    if (!this.on) return; this.on = false; this.hold = false; this.want = this.go = null;
+    for (const id of this.timers) clearTimeout(id);
+    const a = this.app;
+    for (const f of this.undo.reverse()) try { f(); } catch (e) { console.warn("[intro]", e); }
+    if (a.__ngDestroyed) return;
+    if (this.opened && a.deckShown) a.toggleExplorer();
+    a.releaseCamera(); a.setPaused(false); a.requestFrame("intro");
+  }
+  style(css) { const s = document.createElement("style"); s.textContent = css; document.head.append(s); return s; }
+  el(tag, cls, html) { return el(tag, cls, html); }
+  /** "Create account" at the end: the story is over first (`go`, its last button, is pressed), then the app's own form comes. */
+  join(go) { this.then = () => this.app.openAuth("create"); go.click(); }
+  /** Lay `make(the app's own)` over one of its methods for as long as the story stands. */
+  over(name, make) {
+    const a = this.app, own = Object.hasOwn(a, name), was = a[name]; a[name] = make(was);
+    this.undo.push(() => { if (own) a[name] = was; else delete a[name]; });
+  }
+
+  // ───── waiting ─────
+  /** `read`: time to read or see something. The rest is motion, and nearly nothing with less motion. */
+  nap(ms, read) { return new Promise((ok) => { const id = setTimeout(() => { this.timers.delete(id); ok(); }, read || !this.calm ? ms : Math.min(ms, 60)); this.timers.add(id); }); }
+  heard(beat, props) { this.queue.push({ ...props, beat }); this.pump(); }
+  /** The first of these beats from now on, those still in the queue included. */
+  beat(...names) { return new Promise((ok) => { this.want = { names, ok }; this.pump(); }); }
+  pump() {
+    const w = this.want, i = w ? this.queue.findIndex((q) => w.names.includes(q.beat)) : -1; if (i < 0) return;
+    this.want = null; w.ok(this.queue.splice(0, i + 1)[i]);
+  }
+  /** Going on: a press on `on` (nothing: anywhere), Enter or Space, or by itself once `soon` is over. */
+  press(on, soon) {
+    return new Promise((ok) => {
+      const go = this.go = () => { if (this.go === go) { this.go = null; this.anywhere = false; ok(); } };
+      if (on) on.addEventListener("click", () => go()); else this.anywhere = true;
+      soon?.then(go);
+    });
+  }
+  /** What the step asks about is in: the place's question can come late. Without one after 8 s the story goes on to the hand. */
+  async question() { for (let i = 0; i < 40; i++) { if (this.app._landQ && this.app._landEl) return true; await this.nap(200, true); } return false; }
+
+  // ───── what is shown ─────
+  parts(...names) { return [...document.querySelectorAll(names.map((k) => PARTS[k]).join())]; }
+  hush(...names) { for (const k of names) this.hid.add(k); this.paint(); }
+  show(...names) {
+    for (const k of names) if (this.hid.delete(k) && !this.calm) for (const e of this.parts(k)) e.animate([{ opacity: 0.01 }, {}], 500);
+    this.paint();
+  }
+  paint() { this.hides.textContent = this.hid.size ? [...this.hid].map((k) => PARTS[k]).join() + "{clip-path:inset(0 0 100% 0)!important}" : ""; this.app.requestFrame("intro"); }
+  /** The roll and its clocks stand still while words do. */
+  stand(still) { this.app.setPaused(still); }
+  /** The app's lights rest 45 s after the last touch: not while the words speak of them. */
+  awake() { if (this.n !== 2) return; this.app._touchT = this.app.now; this.app.requestFrame("intro"); this.nap(8000, true).then(() => this.awake()); }
+  /** Lights have been seen round this place: there is light on the app's own layer there, and three seconds more for both directions. */
+  async lights() {
+    const a = this.app, g = a._wayG, c = g?.canvas; if (!c) return;
+    for (let i = 0; i < 40; i++) {
+      const [x, y] = this.xy(a.nodes[a.currentPos]), k = c.width / a.W, R = 90 * k, d = g.getImageData(Math.max(0, x * k - R), Math.max(0, y * k - R), 2 * R, 2 * R).data;
+      let n = 0; for (let j = 3; j < d.length; j += 16) if (d[j] > 60) n++;
+      if (n > 12) break; await this.nap(150, true);
+    }
+    await this.nap(3000, true);
+  }
+  /** The whole question on the screen, all its answers: the column is scrolled by what is missing. */
+  fit() {
+    const over = Math.max(0, ...[...document.querySelectorAll("[data-land-q] button")].map((b) => b.getBoundingClientRect().bottom)) + 14 - innerHeight, r = this.app._reader?.root;
+    if (over > 0 && r) r.scrollBy({ top: over, behavior: this.calm ? "auto" : "smooth" });
+  }
+
+  // ───── the words ─────
+  /** `[title, line, press line]` as said: places read from the app, "Tap" for a finger and "Click" for a mouse, and announced. */
+  line([t, b = "", go = ""]) {
+    const say = (s) => { s = s.replace(/\{(\w+)\}/g, (m, k) => this.facts[k] ?? ""); return matchMedia("(pointer:coarse)").matches ? s : s.replace(/\bTap\b/g, "Click").replace(/\btap\b/g, "click"); };
+    if (this.n === 2 && this.calm) b = CALM2;
+    // two short sentences break between them, never inside the second
+    return { t: say(t), b: say(b).replace(/\. (\S.*\.)$/, (m, q) => ". " + q.replace(/ /g, "\u00a0")), go: say(go) };
+  }
+  tellAloud(w) { this.live.textContent = [w.t, w.b, w.go].filter(Boolean).join(". ").replace(/\.\./g, "."); }
+  /** The first move of the hand, by its card's own name. */
+  firstMove() { const a = this.app, o = (a._optList || []).find((q) => !q.threat); return o ? a.choiceLabel(o) : "a card"; }
+
+  // ───── the camera, by the app's own means ─────
+  fly(c) {
+    const a = this.app; a.holdCamera(1e5); a.camTarget = { ...a.camTarget, ...c }; a._camHoldTarget = { ...a.camTarget };
+    if (this.calm) Object.assign(a.cam, c); a.requestFrame("intro");
+  }
+  /** Node `n` at the point `at` of the screen, `vw` of the map's units across. */
+  onto(n, at, vw) { const a = this.app, z = vw / a.W, y = a._LY ? a._LY(n) : n.y; this.fly({ cx: n.x - (at[0] - a.W / 2) * z, cy: y - (at[1] - a.H / 2) * z, vw }); }
+  into() { const s = this.teller.spot?.(); if (s) this.onto(this.here(), s.at, s.vw); else this.home(); }
+  /** The app's own framing of the place. */
+  home() { const a = this.app, n = this.here(), { cx, cy, vw } = a.rollCamTarget(n, false, n.idx); this.fly({ cx, cy, vw }); }
+  here() { return this.app.nodes[this.app.currentPos]; }
+  /** The whole map in the teller's frame, its few outliers left out. */
+  wide() {
+    const a = this.app, k = this.teller.frame, of = (d) => { const q = a.nodes.map((n) => n[d]).sort((x, y) => x - y); return [q[q.length * 0.01 | 0], q[q.length * 0.99 | 0]]; }, [x0, x1] = of("x"), [y0, y1] = of("y");
+    const vw = Math.max((x1 - x0) * a.W / (k.r - k.l), (y1 - y0) * a.H / (k.b - k.t) * a.W / a.H) * 1.1 * (this.phone ? 0.58 : 0.8), z = vw / a.W;
+    this.fly({ cx: (x0 + x1) / 2 - ((k.l + k.r) / 2 - a.W / 2) * z, cy: (y0 + y1) / 2 - ((k.t + k.b) / 2 - a.H / 2) * z, vw });
+  }
+  /** Words that point at something wait until the camera is at rest. */
+  async rest() {
+    const a = this.app;
+    for (let i = 0; i < 60; i++) { const c = a.cam, t = a.camTarget; if (Math.abs(c.vw / t.vw - 1) < 0.004 && Math.hypot(c.cx - t.cx, c.cy - t.cy) < 1.5 * t.vw / a.W) return; await this.nap(50, true); }
+  }
+  /** Where a node stands on the screen: [x, y, its radius, px per unit of the map]. */
+  xy(n) { const a = this.app, s = a.W / a.cam.vw, o = a.canvas.getBoundingClientRect(), y = a._LY ? a._LY(n) : n.y; return [(n.x - a.cam.cx) * s + a.W / 2 + o.left, (y - a.cam.cy) * s + a.H / 2 + o.top, n.r * (a._nodeK || 1) * s, s]; }
+}

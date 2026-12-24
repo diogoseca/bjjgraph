@@ -1,0 +1,175 @@
+import { test, expect, type Page } from "@playwright/test"
+import { journey, collectConsoleErrors } from "../dsl"
+
+/**
+ * THE INTRODUCTION IN THE BROWSER (v1.427.0): neural/src/intro.src.js and its three tellings. What is drawn, kept and counted is
+ * tests/intro_draw.test.mjs, when it begins tests/intro_core.test.mjs; here is what a newcomer sees and presses, start to end.
+ *
+ * The group is forced through the rig (`onboarding`, one draw), never by chance, and `__NG_INTRO__` lets the story come in test mode at
+ * all: every other journey runs without it. The app's clock is the rails' (`advance`), so a pump in the page drives it while the story
+ * waits in real time, as it does for a visitor. Presses are at measured coordinates and refuse a covered button (`press`).
+ * The statistics are an array, the real loader's own queue (path-visit-telemetry.spec.ts says why), so a keyed build reads the same.
+ */
+
+type W = any
+const U = { today: 0.1, light: 0.3, film: 0.6, map: 0.9 } as const
+type Group = keyof typeof U
+const TITLE = "#ng-intro [data-words]:not(.ngi-out) h2"
+/** what each telling has pressed, by step; "" is anywhere */
+const GO: Record<string, Record<string, string>> = {
+  film: { 1: "", 2: "", 3: ".ngf-go", 5: ".ngf-go", after: "", 6: ".ngf-play" },
+  light: { 1: ".ngl-hit", 2: ".ngl-hit", 3: ".ngl-hit", 5: ".ngl-hit", after: ".ngl-hit", 6: ".ngl-w button" },
+  map: { 1: ".ngm-hit", 2: ".ngm-hit", 3: ".ngm-w button", 5: ".ngm-hit", after: ".ngm-hit", 6: ".ngm-w button" },
+}
+const TITLES: Record<string, RegExp[]> = {
+  film: [/This is jiu-jitsu/, /You start here, on top/, /First, one question/, /Your turn/, /Stop in the green/, /Your first roll/],
+  light: [/Jiu-jitsu on one map/, /You are here/, /What you know makes you better/, /Pick your first move/, /The needle decides/, /This is yours now/],
+  map: [/Jiu-jitsu on one map/, /You are here/, /What you know makes you better/, /Pick your first move/, /The needle decides/, /This is yours now/],
+}
+
+const pump = () => { (window as W).__pump = setInterval(() => { const a = (window as W).__neural; if (a?.nodes?.length && !a.__ngDestroyed) a.advance(50) }, 50) }
+
+/** A newcomer's page: nothing saved, the statistics' queue, the group rigged, and the clock running once the rig is in. */
+async function arrive(page: Page, path: string, group: Group | null, opts: Record<string, any> = {}) {
+  const j = journey(page)
+  await page.addInitScript(() => {
+    const w = window as W, q: any = (w.posthog = []); w.__NG_INTRO__ = true
+    q.capture = (...a: any[]) => q.push(["capture", ...a]); q.register = () => {}
+  })
+  const { roll = 0.01, ...boot } = opts
+  await j.boot(path, { keepTutorial: true, seedRolls: { ...(group && { onboarding: [U[group]] }), resolve: [roll, roll] }, ...boot })
+  await page.evaluate(pump)
+  return j
+}
+const sent = (page: Page) => page.evaluate(() => [...(window as W).posthog].filter((c: any) => c[0] === "capture" && /^neural_onboarding_/.test(c[1]))
+  .map((c: any) => [c[1].slice(18), c[2].step, c[2].why].filter((x) => x != null).join(" ")))
+const key = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem("bjj_onboarding") || "null"))
+const files = (page: Page) => page.evaluate(() => performance.getEntriesByType("resource").map((r) => (r.name.match(/\/app\/(intro[\w-]*)\.js/) || [])[1]).filter(Boolean).sort())
+
+/** A finger or a mouse at the middle of what `sel` shows, once it stands still and nothing lies over it. "" is the middle of the screen. */
+async function press(page: Page, sel: string) {
+  const at = async () => page.evaluate((s) => {
+    if (!s) return { x: innerWidth / 2, y: innerHeight / 2, ok: true }
+    const e = [...document.querySelectorAll(s)].find((q) => q.getClientRects().length), r = e?.getBoundingClientRect(); if (!e || !r) return null
+    const x = Math.min(innerWidth - 4, Math.max(4, r.left + r.width / 2)), y = r.top + Math.min(r.height / 2, 30), hit = document.elementFromPoint(x, y)
+    return { x, y, ok: !!hit && (e === hit || e.contains(hit)), over: hit?.outerHTML.slice(0, 90) }
+  }, sel)
+  let was: any = null
+  await expect(async () => { const p: any = await at(), same = !!was && !!p && Math.hypot(p.x - was.x, p.y - was.y) < 1; was = p; expect(p, sel + " is on the page").toBeTruthy(); expect(p.ok, sel + " is under " + p.over).toBe(true); expect(same, sel + " stands still").toBe(true) }).toPass({ timeout: 30_000, intervals: [120] })
+  if (await page.evaluate(() => matchMedia("(pointer:coarse)").matches)) await page.touchscreen.tap(was.x, was.y); else await page.mouse.click(was.x, was.y)
+}
+const title = (page: Page, re: RegExp) => expect(page.locator(TITLE).last()).toHaveText(re, { timeout: 60_000 })
+/** Everything the words' own box holds is on the screen. */
+const onScreen = (page: Page, step: string) => expect.poll(() => page.evaluate(() => {
+  const e = document.querySelector("#ng-intro [data-words]:not(.ngi-out)"); if (!e) return "no words"
+  const bad = [...e.querySelectorAll("h2,p,button,dd")].map((x) => x.getBoundingClientRect()).filter((r) => r.width && (r.left < 0 || r.right > innerWidth + 1 || r.top < 0 || r.bottom > innerHeight + 1))
+  return bad.length ? JSON.stringify(bad[0]) : ""
+}), { message: "the words of step " + step + " are on the screen" }).toBe("")
+
+/** The story from step `from` to its end by finger or mouse. */
+async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01 } = {}) {
+  const T = TITLES[g]
+  for (const n of [1, 2, 3]) if (from <= n) { await title(page, T[n - 1]); await onScreen(page, String(n)); await press(page, GO[g][n]) }
+  if (from <= 3) {
+    await expect.poll(() => page.evaluate(() => { const m = (window as W).__neural._mc; return m?.surface === "land" ? m.n : 0 }), { timeout: 30_000 }).toBeGreaterThan(1)
+    await expect.poll(() => page.evaluate(() => Math.max(...[...document.querySelectorAll("[data-land-mc-opt]")].map((b) => b.getBoundingClientRect().bottom)) <= innerHeight), { message: "every answer is on the screen" }).toBe(true)
+    const m = await page.evaluate(() => { const q = (window as W).__neural._mc; return { correct: q.correct, n: q.n } })
+    await press(page, `[data-land-mc-opt="${right ? m.correct : (m.correct + 1) % m.n}"]`)
+  }
+  await title(page, T[3]); await onScreen(page, "4")
+  await press(page, g === "map" ? ".ngm-tag span" : ".ng-opttray [data-tech], [data-tech]")
+  await expect(page.locator(TITLE).last()).toHaveText(new RegExp(T[4].source + "|[Ff]inish it"), { timeout: 60_000 })
+  if (/inish it/.test((await page.locator(TITLE).last().textContent()) || "")) { await press(page, g === "map" ? ".ngm-tag span" : ".ng-opttray [data-tech], [data-tech]"); await title(page, T[4]) }
+  await onScreen(page, "5"); await press(page, GO[g][5])
+  await title(page, roll < 0.5 ? /It worked|You won/ : /Not this time|They have you/); await onScreen(page, "after"); await press(page, GO[g].after)
+  await title(page, T[5]); await onScreen(page, "6")
+}
+/** Nothing of the story is left over the app, its clock runs, and its hand can be seen. */
+async function givenBack(page: Page) {
+  await expect(page.locator("#ng-intro")).toHaveCount(0)
+  await expect.poll(() => page.evaluate(() => {
+    const a = (window as W).__neural, own = ["fx", "tensionSweep", "_nameBlocks", "_planNames", "draw"].filter((k) => Object.hasOwn(a, k))
+    const cut = [...document.querySelectorAll("#reader-hand-body,.ng-landcard,.ng-reader-article,.ng-logo,.ng-search")].filter((e) => getComputedStyle(e).clipPath !== "none").length
+    return { own, cut, paused: !!a.paused, held: a._camHoldTarget ? 1 : 0 }
+  })).toEqual({ own: [], cut: 0, paused: false, held: 0 })
+}
+const ALL = ["drawn", "step 1", "step 2", "step 3", "step 4", "step 5", "step 6", "done"]
+
+test.describe("on a phone", () => {
+  test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
+  for (const g of ["film", "light", "map"] as const)
+    test(`${g}: a newcomer goes from the landing to the end by touch, and gets the app back`, async ({ page }) => {
+      const errors = collectConsoleErrors(page)
+      await arrive(page, "/", g)
+      const region = page.getByRole("region", { name: "Introduction" }); await expect(region).toBeAttached({ timeout: 60_000 })
+      await play(page, g)
+      await expect(region.locator("[aria-live=polite]")).toContainText(/\d+ of (today.s )?\d+/, { timeout: 10_000 })
+      expect(await page.evaluate(() => { const a = (window as W).__neural, p = a.practiceToday(); return document.querySelector("#ng-intro")!.textContent!.replace(/\s+/g, " ").includes(`${p.done} of`) && p.done > 0 }), "the day's number is the app's own").toBe(true)
+      await press(page, GO[g][6]); await givenBack(page)
+      expect(await sent(page)).toEqual(ALL); expect(await key(page)).toMatchObject({ g, how: "auto", s: 6, d: 1 }); expect(await files(page)).toEqual(["intro", "intro-" + g])
+      expect(errors().errors, "no error on the way").toEqual([])
+    })
+
+  test("a wrong answer and a missed needle: the story says so and goes on", async ({ page }) => {
+    await arrive(page, "/", "film", { roll: 0.995 }); await play(page, "film", { right: false, roll: 0.995 })
+    await expect(page.locator("#ng-intro dl")).toContainText("learned"); await expect(page.locator("#ng-intro dl")).toContainText("past the green")
+    await press(page, GO.film[6]); await givenBack(page); expect(await sent(page)).toEqual(ALL)
+  })
+
+  test("left in the middle: a reload goes on after the last step passed, and a skip is for good", async ({ page }) => {
+    const j = await arrive(page, "/", "light")
+    await title(page, TITLES.light[0]); await press(page, GO.light[1]); await title(page, TITLES.light[1]); await press(page, GO.light[2]); await title(page, TITLES.light[2])
+    expect(await key(page)).toMatchObject({ g: "light", s: 2, d: 0 })
+    const again = async () => { await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1")); await page.reload(); await page.waitForFunction(() => (window as W).__neural?.nodes?.length); await page.evaluate(pump) }
+    await again(); await title(page, TITLES.light[2]); expect(await files(page)).toEqual(["intro", "intro-light"])
+    await press(page, ".ngi-skip"); await givenBack(page); expect(await sent(page)).toEqual(["left 3 skip"]); expect(await key(page)).toMatchObject({ s: 2, d: 1 })
+    await again(); await j.advance(6000); await page.waitForTimeout(1500); await expect(page.locator("#ng-intro")).toHaveCount(0); expect(await files(page), "nothing is fetched for it any more").toEqual([])
+  })
+
+  test("the day's app as it was: `today` gets no story and no file of one; a player who has played is not drawn", async ({ page }) => {
+    await arrive(page, "/", "today"); await expect.poll(() => sent(page), { timeout: 60_000 }).toEqual(["drawn"])
+    await page.waitForTimeout(1200); await expect(page.locator("#ng-intro")).toHaveCount(0); expect(await files(page)).toEqual(["intro"]); expect(await key(page)).toMatchObject({ g: "today", d: 1 })
+    const seat = await page.evaluate(() => (window as W).__neural.currentPos); expect(seat, "the landing it had").toBeGreaterThanOrEqual(0)
+    await arrive(page, "/", "film", { initialState: { v: 2, seen: {}, knowledge: { "Mount|Top": { right: 3, seen: 3 } } } })
+    await page.waitForTimeout(3000); expect([await sent(page), await key(page), await files(page)]).toEqual([[], null, []])
+  })
+
+  test("a story whose file does not come leaves the app alone and is told", async ({ page }) => {
+    await arrive(page, "/", "map", { beforeNavigate: (p: Page) => p.route("**/app/intro-map.js*", (r) => r.abort()) })
+    await expect.poll(() => sent(page), { timeout: 60_000 }).toEqual(["drawn", "left 1 failed"]); await givenBack(page); expect(await key(page)).toMatchObject({ d: 1 })
+  })
+
+  test("an article is not stopped: one quiet line above it, whose press begins the story, and Back is the article again", async ({ page }) => {
+    await arrive(page, "/Positions/Mount/Top", "film")
+    const line = page.getByRole("button", { name: "Show me how it works" }); await expect(line).toBeVisible({ timeout: 60_000 }); await expect(page.locator("#ng-intro")).toHaveCount(0)
+    expect((await line.boundingBox())!.height).toBeGreaterThanOrEqual(44); expect(await files(page)).toEqual(["intro"]); expect(await key(page)).toMatchObject({ g: "film", how: "asked", b: 0 })
+    await line.scrollIntoViewIfNeeded(); await press(page, "[data-intro-offer] button"); await title(page, TITLES.film[0]); await expect(line).toHaveCount(0)
+    await press(page, ".ngi-skip"); await givenBack(page); expect(await sent(page)).toEqual(["drawn", "left 1 skip"])
+    await page.goBack(); await expect(page).toHaveURL(/\/Positions\/Mount\/Top/)
+  })
+})
+
+test.describe("at a desk", () => {
+  test.use({ viewport: { width: 1280, height: 800 } })
+
+  test("the keyboard alone: Enter goes on, the answers and the cards keep the app's keys, Esc leaves", async ({ page }) => {
+    await arrive(page, "/", "map")
+    for (const n of [0, 1, 2]) { await title(page, TITLES.map[n]); await page.keyboard.press("Enter") }
+    await expect.poll(() => page.evaluate(() => (window as W).__neural._mc?.surface)).toBe("land"); await page.waitForTimeout(600)
+    await page.keyboard.press("abcd"[await page.evaluate(() => (window as W).__neural._mc.correct)])
+    await title(page, TITLES.map[3]); await page.keyboard.press("1"); await expect(page.locator(TITLE).last()).toHaveText(/The needle decides|finish it/, { timeout: 60_000 })
+    await page.keyboard.press("Escape"); await givenBack(page); expect((await sent(page)).at(-1)).toMatch(/^left [56] skip$/)
+  })
+
+  test("with less motion the story is the same, in cuts, and says still arrowheads", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" }); await arrive(page, "/", "light"); await title(page, TITLES.light[0]); await press(page, GO.light[1])
+    await title(page, TITLES.light[1]); await expect(page.locator("#ng-intro")).toContainText("Arrows out are your moves"); await press(page, GO.light[2]); await title(page, TITLES.light[2])
+    await page.keyboard.press("Escape"); await givenBack(page)
+  })
+
+  test("Settings shows it once more to who has met it, and counts nothing", async ({ page }) => {
+    const j = await arrive(page, "/", "film"); await title(page, TITLES.film[0]); await press(page, ".ngi-skip"); await givenBack(page)
+    const before = [await sent(page), await key(page)]; await j.openSettings(); await page.locator("[data-intro-again]").scrollIntoViewIfNeeded(); await press(page, "[data-intro-again]")
+    await play(page, "film"); await press(page, GO.film[6]); await givenBack(page); expect([await sent(page), await key(page)]).toEqual(before)
+  })
+})
