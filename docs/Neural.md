@@ -665,9 +665,9 @@ restyles a row at once; below 10% opacity the rows are hidden, so take no tap, a
 they show. A pan, pinch or drag takes the camera at once, until the next move, navigation or roll; a pause or a lease ends the
 flight without taking it. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and `tests/camera_opening.test.mjs`.
 
-**The introduction** (v1.427.0, `intro*.src.js`) follows the settled landing on three in four devices nobody has
-played on: six steps on the real board, a question, a move. Parts wait clipped, the roll stands while words do;
-Skip or Esc gives all back; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
+**The introduction** (v1.427.0, `intro*.src.js`) is the first landing on three in four devices nobody has played
+on: six steps, a question, a move. The opening waits 1.5 s for it, then has none. Parts wait clipped, the roll stands
+while words do; Skip or Esc gives all back; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The

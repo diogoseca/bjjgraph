@@ -34,7 +34,7 @@ const pump = () => {
   w.__pump = setInterval(() => {
     const a = w.__neural; if (!a?.nodes?.length || a.__ngDestroyed) return
     a.advance(50); if (first.words ||= !!document.querySelector("#ng-intro [data-words]")) return
-    first.word ||= document.querySelector("p[role=status]")?.textContent || ""
+    first.word ||= [...document.querySelectorAll("p[role=status]")].map((e) => e.textContent!).find((t) => /^Setting up/.test(t)) || ""
     const at = a.currentPos != null && a.nodes[a.currentPos]?.id; if (at && at !== first.places.at(-1)) first.places.push(at)
     for (const s of ["#reader-hand-body", ".ng-optionrow", ".ng-landcard", ".ng-landfilm", ".ng-reader-article"]) for (const e of document.querySelectorAll(s))
       if (!first.seen.includes(s) && e.childElementCount && e.getBoundingClientRect().height > 1 && e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true } as any) && !cut(e)) first.seen.push(s)
@@ -49,14 +49,14 @@ async function arrive(page: Page, path: string, group: Group | null, opts: Recor
   const j = journey(page)
   const { roll = 0.01, loaded = false, ...boot } = opts
   // `loaded`: the library itself, not its queue: a draw still in the queue of a page that is gone is told by nobody (intro_draw, 6)
-  await page.addInitScript((loaded) => {
-    const w = window as W, q: any = (w.posthog = []); w.__NG_INTRO__ = true
+  await page.addInitScript(({ loaded, u }) => {
+    const w = window as W, q: any = (w.posthog = []); w.__NG_INTRO__ = true; if (u) w.__NEURAL_RIG = { onboarding: [u] }   // before the app starts: the front page asks at once
     q.capture = (...a: any[]) => q.push(["capture", ...a]); q.register = () => {}
     // ...and what it was told outlives the page, as what the library sends does
     if (loaded) q.capture = (...a: any[]) => { sessionStorage.setItem("__told", JSON.stringify([...JSON.parse(sessionStorage.getItem("__told") || "[]"), ["capture", ...a]])); return q.push(["capture", ...a]) }
     if (loaded) Object.assign(q, { __loaded: true, config: {}, set_config: (c: any) => Object.assign(q.config, c) })
-  }, loaded)
-  await j.boot(path, { keepTutorial: true, seedRolls: { ...(group && { onboarding: [U[group]] }), resolve: [roll, roll] }, ...boot })
+  }, { loaded, u: group && U[group] })
+  await j.boot(path, { keepTutorial: true, seedRolls: { resolve: [roll, roll] }, ...boot })
   await page.evaluate(pump)
   return j
 }
@@ -225,7 +225,7 @@ test.describe("on a phone", () => {
       await arrive(page, "/", "map", { beforeNavigate: (p: Page) => p.route(`**/app/${file}.js*`, async (r) => { await gate; await r.continue() }) })
       await expect.poll(async () => (await landed(page)).places.length, { timeout: 60_000, message: file + ": the opening goes on without it" }).toBe(1)
       await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a._camOpen?.boardDone && a._optList?.length > 0 }), { timeout: 60_000 }).toBe(true); const was = await landed(page)
-      expect(await page.evaluate(() => [(window as W).__first.word, document.querySelectorAll("p[role=status]").length]), file + ": the wait for a story has a word on the map, and it is gone with the wait").toEqual([file === "intro" ? "" : "Setting up your first roll\u2026", 0])
+      expect(await page.evaluate(() => [(window as W).__first.word, [...document.querySelectorAll("p[role=status]")].filter((e) => /^Setting up/.test(e.textContent!)).length]), file + ": the wait for a story has a word on the map, and it is gone with the wait").toEqual([file === "intro" ? "" : "Setting up your first roll\u2026", 0])
       expect(await sent(page), file).toEqual(told); come(); await expect.poll(() => files(page)).toContain(file); await page.waitForTimeout(1500)
       await expect(page.locator("#ng-intro"), "nothing begins when it comes after all").toHaveCount(0); expect(await sent(page), file).toEqual(told); expect((await landed(page)).places, "and the game is where it was").toEqual(was.places)
       expect(await key(page)).toEqual(file === "intro" ? null : expect.objectContaining({ d: 1 })); await page.unroute(`**/app/${file}.js*`); await page.evaluate(() => { localStorage.clear(); clearInterval((window as W).__pump) })

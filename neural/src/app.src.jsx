@@ -1883,7 +1883,7 @@ class Component extends DCLogic {
     // may take by itself, and the visit then has none; `ngIntroFirst` lays its own over it, with its own limit, and lets go.
     if (location.pathname === "/" && ngIntroWanted(this)) {
       this._introHold = (t) => t < NG_CAM_OPEN_PICK;
-      import(this._appAsset("intro.js")).then((m) => m.ngIntroFirst(this)).catch(() => delete this._introHold);
+      import(this._appAsset("intro.js")).then((m) => m.ngIntroFirst(this)).catch(() => {});
     }
     let data = null, graphBytes = null;
     for (let attempt = 0; attempt < 5 && !data; attempt++) {
