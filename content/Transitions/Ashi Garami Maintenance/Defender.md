@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami Maintenance Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defending against Ashi Garami Maintenance, keep your heel safe and get a base first. Clear hooks one by one, pass your knee inside or entangle their leg."
+description: "Defending against Ashi Garami Maintenance, keep your heel safe and get a base first. Clear hooks one by one, pummel your knee inside or entangle their leg."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defending against Ashi Garami Maintenance, keep your heel safe and
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami Maintenance Defender",
-  "description": "Defending against Ashi Garami Maintenance, keep your heel safe and get a base first. Clear hooks one by one, pass your knee inside or entangle their leg.",
+  "description": "Defending against Ashi Garami Maintenance, keep your heel safe and get a base first. Clear hooks one by one, pummel your knee inside or entangle their leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

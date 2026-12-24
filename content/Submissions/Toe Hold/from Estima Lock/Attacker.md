@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Estima Lock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "The Toe Hold from Estima Lock changes grip without losing the leg. Cup across the toes, pass your near arm behind the Achilles and turn the foot gradually."
+description: "The Toe Hold from Estima Lock changes grip without losing the leg. Cup across the toes, thread your near arm behind the Achilles and turn the foot gradually."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The Toe Hold from Estima Lock changes grip without losing the leg.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Estima Lock Attacker",
-  "description": "The Toe Hold from Estima Lock changes grip without losing the leg. Cup across the toes, pass your near arm behind the Achilles and turn the foot gradually.",
+  "description": "The Toe Hold from Estima Lock changes grip without losing the leg. Cup across the toes, thread your near arm behind the Achilles and turn the foot gradually.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
