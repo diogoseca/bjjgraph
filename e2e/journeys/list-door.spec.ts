@@ -462,6 +462,8 @@ for (const v of VIEWS) test.describe(v.name, () => {
     const save = page.locator("[data-shared-save]")
     await expect(save, "premise").toHaveText("Save"); await press(page, "[data-shared-save]", "Save, before the lists", v.touch)
     await expect(save, "the press is seen to be taken").toHaveText("Saving…"); await expect(save, "and asks for no other").toBeDisabled()
+    // v1.424.11: the pressed button is painted, not built again, so it keeps the focus, and its new word is announced
+    await expect(save, "the focus stays on the button pressed").toBeFocused(); await expect(save, "its word is a live region's").toHaveAttribute("aria-live", "polite")
     await page.waitForTimeout(800)
     expect([await lists(page), (await onOffer(page)).class], "nothing is made while the lists are out, and the class stays on offer").toEqual([[], [...want].sort()])
     await expect(page.locator("[data-shared-dismiss]"), "with its Not for me").toBeEnabled()

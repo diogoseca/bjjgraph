@@ -14256,6 +14256,12 @@ class Component extends DCLogic {
     this._refreshListSurfaces();
     return true;
   }
+  /** Save on a received class, and "Saving…" once it is pressed and waits for a sign-in or for the account's lists (`_saveClass`). Painted in place, so
+   *  the button pressed keeps the focus; `aria-disabled`, since `disabled` drops it; its word is said when it changes (`aria-live`). */
+  _paintSharedSave(b) {
+    const waits = this._progressHost?.owed.get(b.getAttribute("data-shared-save"));
+    b.ariaDisabled = waits ? "true" : null; b.ariaLive = "polite"; b.textContent = waits ? "Saving…" : "Save";
+  }
   /** The block a RECIPIENT sees: what arrived, whether anything didn't resolve, and the two
    *  things they can do with it. A received link is offered, never silently adopted. */
   _sharedBlock() {
@@ -14298,10 +14304,9 @@ class Component extends DCLogic {
     const save = document.createElement("button");
     save.type = "button";
     save.setAttribute("data-shared-save", inc.code);   // its class, as a star's `data-list-add` is its technique (`_starOf`)
-    save.disabled = !!this._progressHost?.owed.get(inc.code);   // pressed, and waiting for a sign-in or for the account's lists (`_saveClass`)
-    save.textContent = save.disabled ? "Saving…" : "Save";
+    this._paintSharedSave(save);
     save.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:8px;border:1px solid rgba(126,224,168,.4);background:rgba(126,224,168,.12);color:#cdebd9;";
-    save.addEventListener("click", () => { if (this._listDoor()) this.openListPicker(inc.code, "shared-save", save); else this._saveClass(); });
+    save.addEventListener("click", () => { if (save.ariaDisabled) return; if (this._listDoor()) this.openListPicker(inc.code, "shared-save", save); else this._saveClass(); });
     acts.appendChild(save);
     box.appendChild(acts);
     for (const id of inc.ids) {
@@ -14470,7 +14475,7 @@ class Component extends DCLogic {
   async _keepClass(code, first) {
     const host = this._progressHost, owed = host.owed, again = owed.has(code);
     owed.set(code, owed.get(code) || (first && this._sharedIncoming));
-    if (first) this._refreshListSurfaces();   // the button says that it is taken (`_sharedBlock`)
+    if (first) document.querySelectorAll("[data-shared-save]").forEach((b) => this._paintSharedSave(b));   // the button says that it is taken
     if (again) return;
     try { await first?.(); } catch (e) { /* kept here, then */ }
     for (let n = 20; owed.has(code); ) {
