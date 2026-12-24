@@ -12,6 +12,8 @@
 // list or the hand's own hold not waited for, a file waited for only once it is asked for, a place with no questions waited for, no
 // bound to the wait, a failed reader waited for (front page, own page), late rows that take taps; a submission's choices not waited
 // for, or choices that failed keeping Retry out of sight; reduced motion ignored; the own page's seat ending its own opening; a drag that drops a board not up yet.
+// Four more of v1.425.0, on the map coming up over the page's outline: by the number of frames again, all at once after a stall, backwards on
+// a clock that steps back; and the brake on a late second frame tied to the fade, which steps the map away from the outline.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";

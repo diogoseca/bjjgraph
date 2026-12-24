@@ -29259,7 +29259,7 @@ A shared link to a page showed its category's picture (v1.420.0). Now it shows t
 
 **The outline leaves by the clock.** The map came up by the number of frames, 0.05 s of each at most, while the opening's zoom counts up to 0.25: at 5 frames a second the outline stood for 2.8 s on a place's own page and 3.8 on the front page, over a map come close, its dots grown to pale discs of 46 px on a phone and 75 on a computer. Both go by the clock now: at 10 and at 5 frames a second it is gone after 1.3 s, at 2 after 2.5, and it is never wider and stronger than on the map's first frame.
 
-**The hand's ✕ waits for its board.** It is the app's own child beside the hand, so the rules that hide a board not up yet did not know it, and it could stand at the edge alone. It comes when the board is whole.
+**The hand's ✕ waits for its board.** It is the app's own child beside the hand, so the rules that hide a board not up yet did not know it: on the front page, a place's own page and a submission's, at both sizes, it stood alone for 0.5 to 1.9 s before the hand came. It comes when the board is whole.
 
 **What fails leaves no outline.** It holds under the loader's own mark on the page, so the app's script missing or broken, or its graph missing or broken, brings the article back without it. An app that cannot start says so in a box that covers it. A map whose frames fail stands on the app's own ground, which the box takes in the moment the loader goes.
 
