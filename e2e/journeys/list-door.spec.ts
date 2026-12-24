@@ -585,10 +585,10 @@ test.describe("two tabs, 390x631 touch", () => {
   })
 
   test("17. one class kept in one tab, another refused in a second: the first one's link opened again shows its list, and offers no second copy", async ({ page, context }) => {
-    // a guest who holds a list keeps a class without the door
-    const HOLDS = { ...PRACTISED, lists: { la: { name: "Monday", items: [] as string[], t: 1 } } }
-    const { blob, want } = await classArrives(page), other = await techniques(page, [20, 40, 60]), shell = readFileSync(resolve(PUBLIC, "l.html"))
+    // a guest who holds a list keeps a class without the door (a list with something in it: the app keeps no empty one)
+    const { blob, want } = await classArrives(page), other = await techniques(page, [20, 40, 60]), monday = await techniques(page, [80]), shell = readFileSync(resolve(PUBLIC, "l.html"))
     const second = await page.evaluate((ids) => { const a = (window as W).__neural, id = a.newList(); for (const n of ids) a.addToList(n, id); const c = a.listShareCode(id); a.deleteList(id); return c as string }, other)
+    const HOLDS = { ...PRACTISED, lists: { la: { name: "Monday", items: monday, t: 1 } } }
     await journey(page).boot(`/l/${blob.code}`, { initialState: HOLDS }); await waitNeuralAuthOwner(page, null)
     const two = await context.newPage()
     await two.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
@@ -596,6 +596,7 @@ test.describe("two tabs, 390x631 touch", () => {
     await journey(two).boot(`/l/${second}`, { initialState: HOLDS, beforeNavigate: serve }); await waitNeuralAuthOwner(two, null)
     await playersWrites(page); await playersWrites(two)
     expect([(await onOffer(page)).class, (await onOffer(two)).class], "premise: each tab offers its own class").toEqual([[...want].sort(), [...other].sort()])
+    expect([(await lists(page)).length, (await lists(two)).length], "premise: a guest who holds one list, in both tabs").toEqual([1, 1])
     const cue = async (p: Page) => { if (!(await p.evaluate(() => !!(window as W).__neural.deckShown))) await press(p, "[data-share-open]", "the class's cue", true) }
     await page.bringToFront(); await cue(page); await press(page, "[data-shared-save]", "Save, in the first tab", true)
     await expect.poll(async () => (await lists(page)).length, { message: "the class is kept there" }).toBe(2)
@@ -609,7 +610,7 @@ test.describe("two tabs, 390x631 touch", () => {
     await two.evaluate((code) => { sessionStorage.setItem("__ng_keep", "1"); (window as W).__old = 1; location.replace("/l/" + code + location.search) }, blob.code)
     await two.waitForFunction(() => !(window as W).__old && !!(window as W).__neural, undefined, { timeout: 60_000 }); await waitNeuralAuthOwner(two, null)
     const held = (await lists(two)).map((l: W) => [...l.items].sort().join(" ")).sort()
-    expect(held, "premise: this browser holds the class, kept in the other tab").toEqual(["", kept.join(" ")])
+    expect(held, "premise: this browser holds the class, kept in the other tab").toEqual([kept.join(" "), monday.join(" ")].sort())
     expect((await onOffer(two)).class, "kept already: not offered again").toEqual([])
     await cue(two); await expect(two.locator("[data-shared-save]"), "and there is no Save to make a second copy").toHaveCount(0)
     expect(await two.evaluate(() => { const a = (window as W).__neural; return a.lists[a._listFocusId]?.items.length }), "it shows the list it was kept in").toBe(kept.length)
