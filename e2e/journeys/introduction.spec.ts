@@ -42,7 +42,7 @@ const pump = () => {
 }
 /** Every frame the page draws while a story stands: where each of its words is, what it says of the move while it happens, and what lies under that. */
 const watch = () => {
-  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", away: 0 }); let left: number | null = null
+  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", away: 0, needle: 0, won: 0 }); let left: number | null = null
   const note = (list: string[], text: string) => { if (list.length < 8 && !list.includes(text)) list.push(text) }
   const opacity = (e: Element | null): number => (e ? +getComputedStyle(e).opacity * opacity(e.parentElement) : 1), text = (e: Element) => (e.textContent || "").trim().replace(/\s+/g, " ")
   const box = (e: Element) => { const r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect() }
@@ -63,6 +63,8 @@ const watch = () => {
     // the light of a move on its way: how long at most, by the app's clock, it was off the picture (the camera catches up with it)
     const p = mine && a.pulse && !a.pulse.done ? a.headPos() : null
     if (p) { const s = a.W / a.cam.vw, x = (p.x - a.cam.cx) * s + a.W / 2, y = (p.y - a.cam.cy) * s + a.H / 2 + a.canvas.getBoundingClientRect().top; left = x > 0 && x < innerWidth && y > (root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0) && y < box(mine!).top ? null : left ?? a.now; if (left != null) log.away = Math.max(log.away, a.now - left) } else left = null
+    // how wide the picture is at the needle, and at its widest while a finish works
+    if (a._sweep) log.needle = a.cam.vw; if (mine && / works$/.test(text(mine)) && a.nodes[a.currentPos]?.ty === "submissions") log.won = Math.max(log.won, a.cam.vw)
     // the opponent's way, framed: every orb of it over the line and under what lies at the top
     const c = a._chain; if (c?.opp != null && c.out == null && mine) {
       const s = a.W / a.cam.vw, y0 = a.canvas.getBoundingClientRect().top, top = Math.max(0, root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0), low = box(mine).top
@@ -94,6 +96,7 @@ async function watched(page: Page, g: string, hit: boolean, from = 1) {
   expect(i < want.length ? { said: s.lines, missing: String(want[i]) } : "all", "what the move does is told where the words stand, while it happens").toBe("all")
   expect(s.lines.filter((t: string) => t.split(/\s+/).length > 10 || / from |:/.test(t)), "...one short line at a time").toEqual([])
   expect(s.away, "the picture goes with the move: seconds its light was out of sight").toBeLessThan(0.8)
+  if (hit) { expect(s.won, "premise: a finish worked").toBeGreaterThan(0); expect(s.won / s.needle, "a win is shown where it happens: the picture does not swing out and back").toBeLessThan(4) }   // (the last words' own picture is up to 2.5 times the needle's; a swing was 29)
   if (!hit) expect(s.way, "the opponent's way is seen, over that line").toBe("seen")
 }
 /** What a newcomer saw land before the first words. */

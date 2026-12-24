@@ -183,7 +183,9 @@ export class Intro {
       this.n = 5; const n = a.nodes[a._sweep.idx];
       if (!t.ownNeedle) this.onto(n, [innerWidth / 2, innerHeight * (this.phone ? 0.41 : 0.45)], a.W * 22 / (this.phone ? 92 : 118));   // its ring is 22 of the map's own units round the move
       await this.rest(); await t.say(5); this.queue.length = 0;
-      const name = a.splitName(n.t).main, swung = this.beat("sweep_land"); this.now("You go for " + name); this.stand(false); this.hit = !!(await swung).inBand; a.releaseCamera(); t.landed?.();   // (the camera stood on the needle: from here it goes with the move again, wherever that leads)
+      const name = a.splitName(n.t).main, swung = this.beat("sweep_land"); this.now("You go for " + name); this.stand(false); this.hit = !!(await swung).inBand;
+      if (!this.hit || n.ty !== "submissions") a.releaseCamera();   // the camera stood on the needle: from here it goes with the move again, wherever that leads. A finish that works ends right here
+      t.landed?.();
       if (this.hit) this.now(`Your ${name} works`); b = await this.beat("land", "roll_end", "caught");
     }
     const to = a.nodes[a.currentPos] ? a.posFamily(a.nodes[a.currentPos].t) : "";
