@@ -51,7 +51,7 @@ description: "For a Heel Hook from Inside Ashi-Garami, your inside leg stays acr
     {
       "@type": "HowToStep",
       "name": "Complete the finish with bridge and rotation",
-      "text": "Bridge your hips upward while continuing to turn the heel, adding your body weight and hip drive to the rotational pressure. Maintain constant awareness of your partner's tap signals throughout this phase. The finish comes from the combined force of hip extension, heel rotation, and bridge pressure creating irresistible torque on the knee joint. Release immediately upon any tap signal.",
+      "text": "Bridge your hips upward slowly while you keep the heel turned: the bridge only takes up the last slack. When the slack is gone, hold there and wait for the tap. Bridge and heel rotation load the knee ligaments together, so very little is needed. Release immediately upon any tap signal.",
       "position": 6
     }
   ],
@@ -271,7 +271,7 @@ Attacking the heel hook from Inside Ashi-Garami requires establishing secure leg
 3. **Transition to figure-four finishing grip**: Slide your primary gripping hand so that your wrist sits behind the opponent's Achilles tendon. Bring your secondary hand across and grip your own wrist, creating a figure-four (Kimura-style) grip configuration. Keep the heel pinned to your chest throughout the grip transition - do not allow any space to open during the changeover. (Timing: 2-3 seconds for smooth grip transition without heel slippage)
 4. **Clamp knees and isolate the joint**: Squeeze your knees together tightly to create a vise around the opponent's trapped leg, ensuring their knee cannot rotate freely. Your thighs should pin their lower leg in place so that all rotational stress transfers directly to the knee ligaments rather than being absorbed by leg movement. This isolation is what makes the heel hook mechanically effective. (Timing: 1-2 seconds to fully clamp and verify isolation)
 5. **Generate controlled rotational torque**: Begin turning the captured heel toward your centerline by rotating your forearms as a unit while simultaneously extending your hips away from the opponent. The combination of heel rotation and hip extension creates compound rotational force on the knee. Apply this force slowly and progressively, never jerking or explosively twisting. (Timing: 3-5 seconds of progressive pressure increase in training)
-6. **Complete the finish with bridge and rotation**: Bridge your hips upward while continuing to turn the heel, adding your body weight and hip drive to the rotational pressure. Maintain constant awareness of your partner's tap signals throughout this phase. The finish comes from the combined force of hip extension, heel rotation, and bridge pressure creating irresistible torque on the knee joint. Release immediately upon any tap signal. (Timing: 2-4 seconds to complete, with immediate release on tap)
+6. **Complete the finish with bridge and rotation**: Bridge your hips upward slowly while you keep the heel turned: the bridge only takes up the last slack. When the slack is gone, hold there and wait for the tap. Bridge and heel rotation load the knee ligaments together, so very little is needed. Release immediately upon any tap signal. (Timing: 2-4 seconds to complete, with immediate release on tap)
 
 
 </section>

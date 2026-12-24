@@ -156,7 +156,7 @@ From a competitive standpoint, the leg drag to mount sequence scores points imme
 
 - Step over with your far leg first while maintaining shoulder pressure to prevent opponent from sitting up
 
-- Your near knee slides across the opponent's belly as you complete the transition
+- Your near knee stays tight against their near side as you complete the transition
 
 - Keep your weight forward during the step-over to prevent the opponent from bridging you off
 
@@ -176,7 +176,7 @@ From a competitive standpoint, the leg drag to mount sequence scores points imme
 
 - **Step over with far leg**: Swing your far leg in a wide arc over the opponent's torso, placing your knee on the mat on the far ...
 
-- **Slide near knee across belly**: As your far leg establishes position, slide your near knee across the opponent's abdomen to complete...
+- **Close the near knee in tight**: As your far leg establishes position, close your near knee in tight against their near side to compl...
 
 - **Settle mount position**: Once both legs are in position, immediately settle your weight low on the mount with your hips drivi...
 

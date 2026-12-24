@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Rodeo Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Rear Naked Choke from Rodeo Ride. Recognition cues, hand fighting techniques, escape sequences, and survival strategies from turtle bottom position in BJJ."
+description: "The Rear Naked Choke from Rodeo reaches your turtle with little warning. Bring both hands to your throat, peel the wrist away and stand up or Granby roll."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Rear Naked Choke from Rodeo Ride. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Rodeo Defender",
-  "description": "Defend against the Rear Naked Choke from Rodeo Ride. Recognition cues, hand fighting techniques, escape sequences, and survival strategies from turtle bottom position in BJJ.",
+  "description": "The Rear Naked Choke from Rodeo reaches your turtle with little warning. Bring both hands to your throat, peel the wrist away and stand up or Granby roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

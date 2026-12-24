@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Dead Orchard Control | BJJ Technique | BJJ Graph"
-description: "The top player escapes Dead Orchard by protecting both captured arms, opening the high leg triangle, and freeing the shoulder line before recovering posture."
+description: "Escape Dead Orchard Control frees the top player's arms from a high leg triangle. The legs open first, the shoulders come out next and posture returns last."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The top player escapes Dead Orchard by protecting both captured ar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Dead Orchard Control",
-  "description": "The top player escapes Dead Orchard by protecting both captured arms, opening the high leg triangle, and freeing the shoulder line before recovering posture.",
+  "description": "Escape Dead Orchard Control frees the top player\u0027s arms from a high leg triangle. The legs open first, the shoulders come out next and posture returns last.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

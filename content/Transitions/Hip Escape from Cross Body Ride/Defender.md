@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Cross Body Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the hip escape from cross body ride in BJJ. Learn to maintain perpendicular control, follow lateral hip movement, and capitalize on escape attempts for back takes."
+description: "Against the Hip Escape from Cross Body Ride, keep your chest heavy and move sideways with their hips. If space opens anyway, take a seatbelt and your hooks."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the hip escape from cross body ride in BJJ. Learn t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Cross Body Ride Defender",
-  "description": "Defend against the hip escape from cross body ride in BJJ. Learn to maintain perpendicular control, follow lateral hip movement, and capitalize on escape attempts for back takes.",
+  "description": "Against the Hip Escape from Cross Body Ride, keep your chest heavy and move sideways with their hips. If space opens anyway, take a seatbelt and your hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Banana Split | BJJ Submission Family | BJJ Graph"
-description: "The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors until the tap, so go slowly."
+description: "The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors, so go slowly and hold once they resist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Banana Split pulls the legs apart from the truck or the lockdo
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Banana Split",
-  "description": "The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors until the tap, so go slowly.",
+  "description": "The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors, so go slowly and hold once they resist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

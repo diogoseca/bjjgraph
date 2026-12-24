@@ -186,7 +186,7 @@ At the purple and brown belt level, this technique punishes opponents who have d
 
 - **Apply the paintbrush finish**: With the elbow pinned and your weight settled, drive the opponent's wrist in a slow arc along the ma...
 
-- **Increase pressure to completion**: Progressively increase the arc of the wrist movement while maintaining the elbow pin. The opponent w...
+- **Increase pressure to completion**: Progressively increase the arc of the wrist movement while maintaining the elbow pin. At firm resist...
 
 
 ### Common Mistakes
@@ -267,7 +267,7 @@ At the purple and brown belt level, this technique punishes opponents who have d
 **Bait-and-Switch Americana**: Deliberately show an uncommitted Kimura attempt specifically to draw the defensive arm tuck, then immediately redirect into the Americana before the opponent can readjust. The Kimura threat is a setup tool rather than a genuine submission attempt. (When to use: Against opponents who have a strong, automatic Kimura defense—use their trained reaction against them)
 
 
-**North-South Americana Redirect**: From Kimura Trap Top transitioning through North-South, maintain the figure-four grip and use the perpendicular angle to drive the opponent's wrist toward the mat. The North-South angle provides additional leverage for the Americana finish that is not available from standard side control. (When to use: When the opponent successfully defends from side control angle and you need to change your finishing angle through positional transition)
+**North-South Americana Redirect**: From Kimura Trap Top transitioning through North-South, maintain the figure-four grip and use the angle from past their head to drive the opponent's wrist toward the mat. The North-South angle provides additional leverage for the Americana finish that is not available from standard side control. (When to use: When the opponent successfully defends from side control angle and you need to change your finishing angle through positional transition)
 
 
 

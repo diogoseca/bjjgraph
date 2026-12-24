@@ -323,9 +323,9 @@ Follow the belly-down rotation direction to relieve elbow pressure, extract your
 - **Consequence**: The extreme mechanical advantage of the prone position means elbow damage can occur within seconds — late taps frequently result in ligament injuries requiring months of recovery
 - **Correction**: Tap immediately and decisively when the belly-down rotation completes and you feel extension pressure — this position has a very narrow margin between pressure and structural damage
 
-### 4. Trying to use bicep strength to bend the arm against the attacker's hip bridge from the belly-down position
+### 4. Trying to use bicep strength to bend the arm against the attacker's hip pressure from the belly-down position
 
-- **Consequence**: The hip bridge force vastly exceeds what the bicep can resist, leading to rapid elbow hyperextension or bicep tendon strain under extreme load
+- **Consequence**: The force of the hips vastly exceeds what the bicep can resist, leading to rapid elbow hyperextension or bicep tendon strain under extreme load
 - **Correction**: Focus on positional escapes like the hitchhiker or following the rotation rather than attempting to muscle through the extension pressure with arm strength alone
 
 

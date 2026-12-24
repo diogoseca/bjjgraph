@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Gift Wrap Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition cues, early prevention, and escape paths to recover guard or prevent the shoulder lock finish."
+description: "Against the Kimura from Gift Wrap, act as they change grips, before the figure four locks. Hold your own belt or shorts with the trapped hand to stall it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Gift Wrap Defender",
-  "description": "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition cues, early prevention, and escape paths to recover guard or prevent the shoulder lock finish.",
+  "description": "Against the Kimura from Gift Wrap, act as they change grips, before the figure four locks. Hold your own belt or shorts with the trapped hand to stall it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

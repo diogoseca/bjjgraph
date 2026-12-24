@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from High Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the arm triangle from high mount. Learn setup mechanics, grip transitions, finishing angles, and systematic attack chains from mount."
+description: "Finish the Arm Triangle from High Mount by stepping over and walking to the trapped-arm side. Drop the near hip to the mat and expand your chest to squeeze."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the arm triangle from high mount. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from High Mount Attacker",
-  "description": "Step-by-step guide to finishing the arm triangle from high mount. Learn setup mechanics, grip transitions, finishing angles, and systematic attack chains from mount.",
+  "description": "Finish the Arm Triangle from High Mount by stepping over and walking to the trapped-arm side. Drop the near hip to the mat and expand your chest to squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

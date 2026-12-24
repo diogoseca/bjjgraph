@@ -67,7 +67,7 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
       "name": "What is the safest way to tap to the omoplata to prevent shoulder injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap early and clearly using verbal and physical signals simultaneously. The moment you feel increasing external rotation pressure on your shoulder that you cannot relieve through escape, tap immediately with your free hand on the opponent's body or the mat while verbally saying 'tap.' Do not wait until pain becomes severe — the shoulder joint transitions from discomfort to structural damage very quickly with rotational force. If your free hand is trapped, tap with your feet or use a loud verbal signal."
+        "text": "Tap early and clearly using verbal and physical signals simultaneously. The moment you feel increasing internal rotation pressure on your shoulder that you cannot relieve through escape, tap immediately with your free hand on the opponent's body or the mat while verbally saying 'tap.' Do not wait until pain becomes severe — the shoulder joint transitions from discomfort to structural damage very quickly with rotational force. If your free hand is trapped, tap with your feet or use a loud verbal signal."
       }
     },
     {

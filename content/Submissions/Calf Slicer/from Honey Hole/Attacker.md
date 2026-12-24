@@ -103,7 +103,7 @@ description: "The Calf Slicer from Honey Hole opens up when they defend the heel
       "name": "Your opponent starts straightening their leg during the fold - what adjustment prevents escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pull their foot harder toward their buttock while simultaneously squeezing your inside leg triangle tighter to resist the straightening force. Shift your near-side arm to hook deeper under their ankle, using your entire forearm as a lever against their foot. If the straightening is powerful, drive your hips forward aggressively to increase the fulcrum pressure, making straightening painful. If they successfully straighten past the fold point, abandon the calf slicer and return to heel hook attacks since their straightened leg may now expose the heel."
+        "text": "Pull their foot harder toward their buttock while simultaneously squeezing your inside leg triangle tighter to resist the straightening force. Shift your near-side arm to hook deeper under their ankle, using your entire forearm as a lever against their foot. If the straightening is powerful, drive your hips forward steadily to keep the shin seated behind the knee. If they successfully straighten past the fold point, abandon the calf slicer and return to heel hook attacks since their straightened leg may now expose the heel."
       }
     },
     {
@@ -220,7 +220,7 @@ description: "The Calf Slicer from Honey Hole opens up when they defend the heel
 
 <section id="overview" class="content-section">
 
-Attacking with the calf slicer from Honey Hole requires recognizing when heel hook defense creates an opening for compression attacks. The transition from heel hook hunting to calf slicer involves shifting grip from the heel to the top of the foot while maintaining your inside leg triangle as the compression fulcrum. This attack capitalizes on the opponent's defensive foot positioning, particularly when they hide their heel deep in their armpit or behind their body. The key to finishing lies in controlled, progressive hip drive that maximizes compression across the shin fulcrum, combined with steady foot folding that bends the knee against your triangled leg. Unlike rotational attacks that target ligaments, the calf slicer attacks muscle and tendon tissue, producing a distinct deep compression pain that opponents must respect immediately.
+Attacking with the calf slicer from Honey Hole requires recognizing when heel hook defense creates an opening for compression attacks. The transition from heel hook hunting to calf slicer involves shifting grip from the heel to the top of the foot while maintaining your inside leg triangle as the compression fulcrum. This attack capitalizes on the opponent's defensive foot positioning, particularly when they hide their heel deep in their armpit or behind their body. The key to finishing lies in controlled, progressive hip drive that maximizes compression across the shin fulcrum, combined with steady foot folding that bends the knee against your triangled leg. Unlike rotational attacks that target ligaments, the calf slicer attacks muscle and tendon tissue, and the calf can tear before the pain peaks, so apply it slowly, hold, and wait for the tap.
 
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 

@@ -57,7 +57,7 @@ description: "A High Elbow Guillotine from Front Headlock starts by pulling guar
     {
       "@type": "HowToStep",
       "name": "Complete finish with full extension",
-      "text": "Drive through with full hip extension and core rotation while maintaining the elevated elbow angle. The steep angle forces compression directly on both carotid arteries simultaneously, producing rapid blood flow restriction. If the opponent has not tapped within 5 seconds of full pressure, hold position and make micro-adjustments to the elbow height and hip angle rather than increasing force explosively.",
+      "text": "Drive through with full hip extension and core rotation while maintaining the elevated elbow angle. The steep angle forces compression directly on both carotid arteries simultaneously, producing rapid blood flow restriction. If the opponent has not tapped within 5 seconds of full pressure, hold position and make micro-adjustments to the elbow height and hip angle rather than increasing force. If they go limp, let go at once.",
       "position": 7
     }
   ],
@@ -297,7 +297,7 @@ Executing the High Elbow Guillotine from Front Headlock requires precise coordin
 4. **Rotate hips to feed the angle**: Simultaneously rotate your hips further toward your choking side to create additional space for elbow elevation. This hip rotation naturally feeds the elbow higher while increasing the rotational torque on the opponent's neck. The hip and elbow work as a unified system—one cannot achieve full finishing position without the other. (Timing: Simultaneous with step 3)
 5. **Lock legs and prevent escape**: Tighten your closed guard or reposition your butterfly hooks to prevent your opponent from posturing up or circling away from the choke. Your legs must absorb and redirect their escape attempts while your upper body focuses entirely on the finishing mechanics. Pull their hips toward you with your legs as you extend your own hips forward. (Timing: Continuous)
 6. **Apply progressive finishing squeeze**: Begin the finishing squeeze by pulling your choking elbow toward your opposite hip while simultaneously extending your hips forward into your opponent's neck. This creates a scissoring action between the elevated elbow and your hip pressure. The compound force compresses both carotid arteries. Apply pressure progressively over 3-5 seconds, monitoring constantly for tap signals. (Timing: 3-5 seconds)
-7. **Complete finish with full extension**: Drive through with full hip extension and core rotation while maintaining the elevated elbow angle. The steep angle forces compression directly on both carotid arteries simultaneously, producing rapid blood flow restriction. If the opponent has not tapped within 5 seconds of full pressure, hold position and make micro-adjustments to the elbow height and hip angle rather than increasing force explosively. (Timing: 2-5 seconds to tap)
+7. **Complete finish with full extension**: Drive through with full hip extension and core rotation while maintaining the elevated elbow angle. The steep angle forces compression directly on both carotid arteries simultaneously, producing rapid blood flow restriction. If the opponent has not tapped within 5 seconds of full pressure, hold position and make micro-adjustments to the elbow height and hip angle rather than increasing force. If they go limp, let go at once. (Timing: 2-5 seconds to tap)
 
 
 </section>

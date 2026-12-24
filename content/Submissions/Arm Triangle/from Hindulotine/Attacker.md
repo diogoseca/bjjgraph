@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Hindulotine Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Arm Triangle from Hindulotine (attacker): Maintain a stable guard connection while bringing one opposing arm across the neck. Place the attacking upper arm beside one side of the neck without levering the head backward."
+description: "Hindulotine starts you underneath with a leg-in guillotine. For the Arm Triangle, clear the raised leg, bring their arm across the neck and wrap the head."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Arm Triangle from Hindulotine (attacker): Maintain a stable guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Hindulotine Attacker",
-  "description": "Arm Triangle from Hindulotine (attacker): Maintain a stable guard connection while bringing one opposing arm across the neck. Place the attacking upper arm beside one side of the neck without levering the head backward.",
+  "description": "Hindulotine starts you underneath with a leg-in guillotine. For the Arm Triangle, clear the raised leg, bring their arm across the neck and wrap the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

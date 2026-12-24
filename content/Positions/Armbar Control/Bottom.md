@@ -70,7 +70,7 @@ description: "Armbar Control Bottom means your arm is under attack. Keep it bent
       "name": "What happens if you straightening the attacked arm in attempt to pull out?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Creates optimal finishing angle for opponent and dramatically increases submission success rate The correct approach is: Keep elbow bent at 90 degrees or more, pull wrist toward shoulder with free hand to maintain flexion"
+        "text": "Creates optimal finishing angle for opponent and dramatically increases submission success rate The correct approach is: Keep elbow bent at a right angle or tighter, pull wrist toward shoulder with free hand to maintain flexion"
       }
     },
     {
@@ -337,7 +337,7 @@ Mastery of armbar defense is essential for all practitioners, as the armbar is o
 ### 1. Straightening the attacked arm in attempt to pull out
 
 - ❌ **Consequence**: Creates optimal finishing angle for opponent and dramatically increases submission success rate
-- ✅ **Correction**: Keep elbow bent at 90 degrees or more, pull wrist toward shoulder with free hand to maintain flexion
+- ✅ **Correction**: Keep elbow bent at a right angle or tighter, pull wrist toward shoulder with free hand to maintain flexion
 
 ### 2. Trusting a thumb turned to the ceiling to protect the elbow
 

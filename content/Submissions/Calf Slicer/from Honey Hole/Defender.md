@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Honey Hole Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the calf slicer from Honey Hole. Recognition cues, escape techniques, leg straightening defense, and safety protocols for calf and knee protection."
+description: "Defending the Calf Slicer from Honey Hole starts when their hands leave your heel for your foot. Straighten the trapped leg at once, before the fold is set."
 ---
 
 
@@ -77,7 +77,7 @@ description: "Defend against the calf slicer from Honey Hole. Recognition cues, 
       "name": "They fold your foot toward your buttock and calf pressure builds — what is your response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fire your quadriceps to straighten your leg with maximum explosive force. Simultaneously push against the attacker's hip with your free leg to create separation. If straightening fails to break the fold within the first second, assess whether the compression is progressing. If the attacker has hip drive engaged and the fold is deepening, tap immediately rather than continuing to fight. The window between manageable compression and tissue damage is extremely narrow with this submission."
+        "text": "Straighten your leg with steady force from your quadriceps, not with a jerk: the shin is already behind your knee. Simultaneously push against the attacker's hip with your free leg to create separation. If straightening fails to break the fold within the first second, assess whether the compression is progressing. If the attacker has hip drive engaged and the fold is deepening, tap immediately rather than continuing to fight. The window between manageable compression and tissue damage is extremely narrow with this submission."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "Defend against the calf slicer from Honey Hole. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Honey Hole Defender",
-  "description": "Defend against the calf slicer from Honey Hole. Recognition cues, escape techniques, leg straightening defense, and safety protocols for calf and knee protection.",
+  "description": "Defending the Calf Slicer from Honey Hole starts when their hands leave your heel for your foot. Straighten the trapped leg at once, before the fold is set.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

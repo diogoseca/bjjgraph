@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke to Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Buggy Choke to Front Headlock (defender): Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg. Check that the loop contains the necessary upper-body configuration rather than merely hugging your leg."
+description: "From below, Buggy Choke to Front Headlock is their way out of your loop. Frame and turn to your side before reaching for the leg, and keep head and arm inside."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Buggy Choke to Front Headlock (defender): Use safe shoulder and hi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke to Front Headlock Defender",
-  "description": "Buggy Choke to Front Headlock (defender): Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg. Check that the loop contains the necessary upper-body configuration rather than merely hugging your leg.",
+  "description": "From below, Buggy Choke to Front Headlock is their way out of your loop. Frame and turn to your side before reaching for the leg, and keep head and arm inside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

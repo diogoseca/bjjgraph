@@ -20,7 +20,7 @@ description: "Defend the straight ankle lock from ankle lock control. Boot defen
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Boot defense with immediate grip fighting - point toes, rotate foot inward, and use both hands to strip the attacker's grip off the ankle",
+      "name": "Boot defense with immediate grip fighting - pull your toes toward your shin, rotate foot inward, and use both hands to strip the attacker's grip off the ankle",
       "text": "As soon as you feel the forearm making contact with the Achilles tendon, before the attacker can clamp the foot and establish a locked grip If successful: Prevents the submission finish and creates time to work a full escape sequence from the control position",
       "position": 1
     },
@@ -230,7 +230,7 @@ Defending the straight ankle lock from ankle lock control requires immediate rec
 <p class="section-subtitle">What are the key principles for defending Straight Ankle Lock from Straight Ankle Lock Control?</p>
 
 - Address the submission threat immediately—every second of delay allows the attacker to improve grip placement and tighten leg control
-- Activate boot defense by pointing toes and turning the foot inward to prevent the forearm from seating cleanly against the Achilles tendon
+- Activate boot defense by pulling your toes toward your shin and turning the foot inward to prevent the forearm from seating cleanly against the Achilles tendon
 - Fight the controlling grip with two-on-one grip breaks targeting the thumb line before the attacker can establish the figure-four or Gable grip
 - Maintain bent knee position throughout all defensive actions to preserve hip rotation capability and prevent dangerous full leg extension
 - Rotate hips in the direction that complicates the attacker's planned transitions rather than facilitating advancement to worse positions
@@ -247,7 +247,7 @@ Defending the straight ankle lock from ankle lock control requires immediate rec
 
 <p class="section-subtitle">What can you do to defend against Straight Ankle Lock from Straight Ankle Lock Control?</p>
 
-### 1. Boot defense with immediate grip fighting - point toes, rotate foot inward, and use both hands to strip the attacker's grip off the ankle
+### 1. Boot defense with immediate grip fighting - pull your toes toward your shin, rotate foot inward, and use both hands to strip the attacker's grip off the ankle
 
 - **When to use**: As soon as you feel the forearm making contact with the Achilles tendon, before the attacker can clamp the foot and establish a locked grip
 - **Targets**: [[Positions/Straight Ankle Lock Control]]

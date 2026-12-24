@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Jailbreak | BJJ Technique | BJJ Graph"
-description: "Enter the 10th Planet Jailbreak from bottom half guard. Secure the underhook, turn into the inversion, and convert crushing top pressure into an explosive escape junction."
+description: "Half Guard to Jailbreak suits a flattened bottom player. Instead of a knee shield, they keep an underhook, round their shoulders and load an inversion."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Enter the 10th Planet Jailbreak from bottom half guard. Secure the
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Jailbreak",
-  "description": "Enter the 10th Planet Jailbreak from bottom half guard. Secure the underhook, turn into the inversion, and convert crushing top pressure into an explosive escape junction.",
+  "description": "Half Guard to Jailbreak suits a flattened bottom player. Instead of a knee shield, they keep an underhook, round their shoulders and load an inversion.",
   "alternateName": ["Half Guard Jailbreak Entry", "Underhook to Jailbreak"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

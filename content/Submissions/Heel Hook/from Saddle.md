@@ -309,7 +309,7 @@ Strategically, the heel hook from saddle functions as the terminal threat within
 ### Escape Paths
 
 
-- Counter-entangle to 50-50 guard by hooking the attacker's far leg with your free leg and explosively rotating your hips to create symmetrical entanglement
+- Only once their hands are off your heel: counter-entangle to 50-50 guard by hooking the attacker's far leg with your free leg and explosively rotating your hips to create symmetrical entanglement
 
 - Systematic grip strip followed by hip escape: break the heel grip with two-on-one control, frame on attacker's hip with free leg, move body toward attacker to reduce tension, extract leg through the space created
 

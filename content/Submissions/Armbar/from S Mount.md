@@ -162,7 +162,7 @@ Defensively, the armbar from S Mount presents an extremely challenging scenario.
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute and finish | Escape and survive |
-| **Key Principles** | Maintain continuous two-on-one wrist control from arm isolat... | Keep the trapped arm bent at 90 degrees or greater at all ti... |
+| **Key Principles** | Maintain continuous two-on-one wrist control from arm isolat... | Keep the trapped arm bent at a right angle or tighter at all... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -238,7 +238,7 @@ Defensively, the armbar from S Mount presents an extremely challenging scenario.
 ### Key Principles
 
 
-- Keep the trapped arm bent at 90 degrees or greater at all times—a straight arm is an armbar
+- Keep the trapped arm bent at a right angle or tighter at all times—a straight arm is an armbar
 
 - Grip your own collar or lapel with the trapped hand to create a structural connection that resists extension
 

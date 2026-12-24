@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder Walk Escape from Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the shoulder walk escape from back control in BJJ. Step-by-step guide to systematic shoulder movement, hook clearing, and position recovery from this dominant position."
+description: "The Shoulder Walk Escape from Back is a slow grind. Guard your neck, press one shoulder blade into the mat, then the other, until a hip escape clears the hooks."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the shoulder walk escape from back control in BJJ. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder Walk Escape from Back Attacker",
-  "description": "Execute the shoulder walk escape from back control in BJJ. Step-by-step guide to systematic shoulder movement, hook clearing, and position recovery from this dominant position.",
+  "description": "The Shoulder Walk Escape from Back is a slow grind. Guard your neck, press one shoulder blade into the mat, then the other, until a hip escape clears the hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

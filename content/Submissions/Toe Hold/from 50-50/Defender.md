@@ -238,7 +238,7 @@ The bilateral nature of 50-50 creates a unique defensive dynamic: your best defe
 <p class="section-subtitle">What are the key principles for defending Toe Hold from 50-50?</p>
 
 - Deny the figure-four grip before it locks—this is the single most important defensive window, as the submission becomes exponentially harder to escape once the closed grip system is established
-- Use active foot retraction and ankle flexion to prevent perpendicular foot alignment—point your toes toward opponent rather than allowing them to position your foot sideways
+- Use active foot retraction and ankle flexion to prevent perpendicular foot alignment—pull your toes up toward your shin rather than allowing them to position your foot sideways
 - Rotate with the pressure rather than against it when the toe hold is partially locked—fighting the rotation increases torque and injury risk while following it relieves pressure
 - Maintain your own offensive threats throughout the defense—threatening counter toe holds or heel hooks forces the attacker to compromise their setup to defend
 - Tap early and decisively when the three-point control is established—ankle ligament damage occurs rapidly and permanent injury can happen in under one second of excessive force

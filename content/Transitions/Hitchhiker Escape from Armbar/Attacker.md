@@ -4,7 +4,7 @@
 
 ---
 title: "Hitchhiker Escape from Armbar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Hitchhiker Escape from Armbar in BJJ. Step-by-step rotational escape mechanics covering thumb positioning, bridge timing, body rotation, and guard recovery from armbar control."
+description: "The Hitchhiker Escape from Armbar takes a full turn of the body, not part of one. Keep your elbow bent, spin toward your thumb, free the arm and face them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Hitchhiker Escape from Armbar in BJJ. Step-by-step rot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hitchhiker Escape from Armbar Attacker",
-  "description": "Execute the Hitchhiker Escape from Armbar in BJJ. Step-by-step rotational escape mechanics covering thumb positioning, bridge timing, body rotation, and guard recovery from armbar control.",
+  "description": "The Hitchhiker Escape from Armbar takes a full turn of the body, not part of one. Keep your elbow bent, spin toward your thumb, free the arm and face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

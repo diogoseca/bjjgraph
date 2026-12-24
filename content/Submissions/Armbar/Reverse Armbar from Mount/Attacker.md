@@ -340,7 +340,7 @@ The Reverse Armbar is an advanced elbow hyperextension technique distinguished b
 ### 6. Jerking or spiking the armbar during final extension
 
 - **Consequence**: Serious elbow injury including ligament tears, potential for career-ending damage
-- **Correction**: Extension must be slow and progressive over 3-5 seconds minimum. In training, apply only enough pressure to feel the position lock, not to force tap. Save explosive finishes for competition only.
+- **Correction**: Extension must be slow and progressive over 3-5 seconds minimum. In training, apply only enough pressure to feel the position lock, not to force tap. In competition too, extend steadily and never with a jerk.
 
 
 

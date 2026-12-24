@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Modified Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the bridge escape from Modified Mount with precise directional mechanics. Step-by-step guide covering timing, hip power generation, posted leg capture, and half guard recovery."
+description: "For the Bridge Escape from Modified Mount, find the posted leg, set your heels by your hips and frame. Bridge that way as they reach for a grip, then shrimp."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the bridge escape from Modified Mount with precise directi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Modified Mount Attacker",
-  "description": "Execute the bridge escape from Modified Mount with precise directional mechanics. Step-by-step guide covering timing, hip power generation, posted leg capture, and half guard recovery.",
+  "description": "For the Bridge Escape from Modified Mount, find the posted leg, set your heels by your hips and frame. Bridge that way as they reach for a grip, then shrimp.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

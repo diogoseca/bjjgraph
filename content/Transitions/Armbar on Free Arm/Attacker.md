@@ -336,7 +336,7 @@ Apply technique in positional sparring starting from Gift Wrap. Chain with choke
 
 <p class="section-subtitle">What are the safety concerns for Armbar on Free Arm?</p>
 
-The armbar hyperextends the elbow joint and can cause serious ligament damage, dislocation, or fracture if applied too quickly or powerfully. Always apply pressure gradually in training, giving your partner adequate time to tap. Release immediately when you feel or hear a tap, and never hold through a tap during drilling. Partners should tap early before feeling significant pain, as joint damage can occur very quickly once the elbow begins extending past its natural range. Avoid explosive bridging during practice - save full-speed application for competition only. If your partner has elbow injuries or hyper-mobility issues, use extra caution or avoid this technique entirely. Never apply armbars on partners who are unfamiliar with proper tap protocols.
+The armbar hyperextends the elbow joint and can cause serious ligament damage, dislocation, or fracture if applied too quickly or powerfully. Always apply pressure gradually in training, giving your partner adequate time to tap. Release immediately when you feel or hear a tap, and never hold through a tap during drilling. Partners should tap early before feeling significant pain, as joint damage can occur very quickly once the elbow begins extending past its natural range. Never bridge explosively into the finish: in competition too, extend steadily and never with a jerk. If your partner has elbow injuries or hyper-mobility issues, use extra caution or avoid this technique entirely. Never apply armbars on partners who are unfamiliar with proper tap protocols.
 
 </section>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Mission Control Entry from Rubber Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Mission Control entry from Rubber Guard with precise grip transitions and hip mechanics. Step-by-step guide to securing the dominant 10th Planet control position."
+description: "In the Mission Control Entry from Rubber Guard, your opposite hand takes over the head. Pop your hips up, thread your arm under your own leg and lock the shin."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Mission Control entry from Rubber Guard with precise g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mission Control Entry from Rubber Guard Attacker",
-  "description": "Execute the Mission Control entry from Rubber Guard with precise grip transitions and hip mechanics. Step-by-step guide to securing the dominant 10th Planet control position.",
+  "description": "In the Mission Control Entry from Rubber Guard, your opposite hand takes over the head. Pop your hips up, thread your arm under your own leg and lock the shin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

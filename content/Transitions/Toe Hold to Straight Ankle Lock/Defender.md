@@ -67,7 +67,7 @@ description: "When their toe hold turns into a straight ankle lock, act as the h
       "name": "Why can successful toe hold defense leave you open to the straight ankle lock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Boot defense against the toe hold involves internally rotating your foot to hide the heel and resist rotational pressure. However, this internal rotation can simultaneously flatten and expose the posterior ankle area where the Achilles tendon sits. The attacker exploits this by redirecting from rotational attack to extension-based Achilles compression, essentially attacking the mechanical opening your own defense created."
+        "text": "Boot defense against the toe hold pulls the toes up and turns the knee inward to hide the heel and resist rotational pressure. However, this inward turn can also expose the posterior ankle area where the Achilles tendon sits. The attacker exploits this by redirecting from rotational attack to extension-based Achilles compression, essentially attacking the mechanical opening your own defense created."
       }
     },
     {

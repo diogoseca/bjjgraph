@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the North-South Choke from Ushiro Kesa Gatame Hold. Recognition cues, defensive timing, escape paths, and survival strategies for BJJ practitioners facing this blood choke."
+description: "The North-South Choke from Ushiro Kesa Gatame needs an arm beneath your neck. Tuck your chin and shrug early, then bridge and turn in while their hips move."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend and escape the North-South Choke from Ushiro Kesa Gatame Ho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Ushiro Kesa Gatame Defender",
-  "description": "Defend and escape the North-South Choke from Ushiro Kesa Gatame Hold. Recognition cues, defensive timing, escape paths, and survival strategies for BJJ practitioners facing this blood choke.",
+  "description": "The North-South Choke from Ushiro Kesa Gatame needs an arm beneath your neck. Tuck your chin and shrug early, then bridge and turn in while their hips move.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

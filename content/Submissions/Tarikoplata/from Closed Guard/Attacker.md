@@ -51,7 +51,7 @@ description: "The Tarikoplata from Closed Guard adds a second lever to the Omopl
     {
       "@type": "HowToStep",
       "name": "Final Pressure",
-      "text": "Continue hip extension while maintaining wrist rotation until opponent taps. The finish requires coordination of both pressures - wrist rotation prevents the roll escape while hip drive loads the shoulder joint. Apply pressure progressively, never explosively. Be prepared for immediate tap as shoulder locks can damage quickly.",
+      "text": "Extend the hips slowly while maintaining wrist rotation; as soon as the shoulder resists, hold there and wait for the tap. The finish requires coordination of both pressures - wrist rotation prevents the roll escape while hip drive loads the shoulder joint. Apply pressure progressively, never explosively. Be prepared for immediate tap as shoulder locks can damage quickly.",
       "position": 6
     },
     {
@@ -318,7 +318,7 @@ The Tarikoplata is an advanced shoulder lock submission that combines the mechan
 3. **Adjust Hip Position**: Sit up slightly and adjust your hips to be perpendicular to the opponent's body. Your leg over their shoulder should have your shin bone making firm contact across their upper back. This angle is critical - too parallel reduces pressure, too perpendicular allows escape. (Timing: 1-2 seconds)
 4. **Initiate Wrist Rotation**: Begin rotating the opponent's wrist counterclockwise (if controlling their right arm) or clockwise (if controlling their left arm). The rotation should turn their palm toward their head while maintaining the trapped arm position. This rotation pre-loads tension into the shoulder joint. (Timing: 2-3 seconds progressive rotation)
 5. **Drive Hips Forward**: Slowly extend your hips forward and upward, driving into the opponent's shoulder while maintaining wrist rotation. The combination of hip drive and wrist torque creates compound pressure on the shoulder joint. Your shin should remain tight across their upper back throughout. (Timing: 3-4 seconds progressive pressure)
-6. **Final Pressure**: Continue hip extension while maintaining wrist rotation until opponent taps. The finish requires coordination of both pressures - wrist rotation prevents the roll escape while hip drive loads the shoulder joint. Apply pressure progressively, never explosively. Be prepared for immediate tap as shoulder locks can damage quickly. (Timing: 2-3 seconds to tap)
+6. **Final Pressure**: Extend the hips slowly while maintaining wrist rotation; as soon as the shoulder resists, hold there and wait for the tap. The finish requires coordination of both pressures - wrist rotation prevents the roll escape while hip drive loads the shoulder joint. Apply pressure progressively, never explosively. Be prepared for immediate tap as shoulder locks can damage quickly. (Timing: 2-3 seconds to tap)
 7. **Immediate Release Protocol**: Upon tap signal, immediately release wrist grip first, then gradually remove leg from shoulder. Allow opponent to extract their arm naturally. Check for injury and ensure partner is safe before continuing training. (Timing: 1-2 seconds)
 
 

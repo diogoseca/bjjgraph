@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Essential guide to surviving and escaping heel hook attacks from the saddle. Recognition cues, defensive protocols, grip-fighting sequences, and emergency response for this career-threatening submission."
+description: "Facing the Heel Hook from Saddle, press your heel to your own hip and turn the knee inward. Fight the grip, never pull the leg out fast, and tap at any twist."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Essential guide to surviving and escaping heel hook attacks from t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Saddle Defender",
-  "description": "Essential guide to surviving and escaping heel hook attacks from the saddle. Recognition cues, defensive protocols, grip-fighting sequences, and emergency response for this career-threatening submission.",
+  "description": "Facing the Heel Hook from Saddle, press your heel to your own hip and turn the knee inward. Fight the grip, never pull the leg out fast, and tap at any twist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -285,7 +285,7 @@ Defending the heel hook from saddle is among the most urgent and dangerous defen
 
 <p class="section-subtitle">How do you escape Heel Hook from Saddle?</p>
 
-- Counter-entangle to 50-50 guard by hooking the attacker's far leg with your free leg and explosively rotating your hips to create symmetrical entanglement
+- Only once their hands are off your heel: counter-entangle to 50-50 guard by hooking the attacker's far leg with your free leg and explosively rotating your hips to create symmetrical entanglement
 - Systematic grip strip followed by hip escape: break the heel grip with two-on-one control, frame on attacker's hip with free leg, move body toward attacker to reduce tension, extract leg through the space created
 
 

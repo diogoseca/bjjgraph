@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Mounted Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the belly down armbar from mounted crucifix. Recognition cues, early intervention timing, and escape techniques to survive this high-danger submission attempt."
+description: "Against the Belly Down Armbar from Mounted Crucifix, act while they rotate. Pull your elbow back to your body or turn toward them before they lie prone."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend and escape the belly down armbar from mounted crucifix. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Mounted Crucifix Defender",
-  "description": "Defend and escape the belly down armbar from mounted crucifix. Recognition cues, early intervention timing, and escape techniques to survive this high-danger submission attempt.",
+  "description": "Against the Belly Down Armbar from Mounted Crucifix, act while they rotate. Pull your elbow back to your body or turn toward them before they lie prone.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

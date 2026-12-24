@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Worm Guard Sweep in BJJ. Recognition cues, base management, lapel stripping strategies, and recovery options when facing this advanced lapel-based sweep."
+description: "Your leg is already wrapped when the Worm Guard Sweep starts, so deal with the lapel. Strip the second grip, sit your hips back and low, and peel the wrap off."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Worm Guard Sweep in BJJ. Recognition cues, base managem
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard Sweep Defender",
-  "description": "Defend the Worm Guard Sweep in BJJ. Recognition cues, base management, lapel stripping strategies, and recovery options when facing this advanced lapel-based sweep.",
+  "description": "Your leg is already wrapped when the Worm Guard Sweep starts, so deal with the lapel. Strip the second grip, sit your hips back and low, and peel the wrap off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

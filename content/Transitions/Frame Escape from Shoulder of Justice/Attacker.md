@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from Shoulder of Justice Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Frame Escape from Shoulder of Justice with systematic framing, precise timing, and efficient hip escape mechanics to recover half guard under intense shoulder pressure."
+description: "Under the Shoulder of Justice, the Frame Escape lets bone, not muscle, hold them off. Shrimp, drive your inside knee across their hips and hook the near leg."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Frame Escape from Shoulder of Justice with systematic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from Shoulder of Justice Attacker",
-  "description": "Execute the Frame Escape from Shoulder of Justice with systematic framing, precise timing, and efficient hip escape mechanics to recover half guard under intense shoulder pressure.",
+  "description": "Under the Shoulder of Justice, the Frame Escape lets bone, not muscle, hold them off. Shrimp, drive your inside knee across their hips and hook the near leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

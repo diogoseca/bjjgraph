@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Up from Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Posture Up from Triangle in BJJ. Maintain triangle control by preventing posture recovery through angle management, head control, and active hip extension."
+description: "Against Posture Up from Triangle, pull the head down and squeeze your knees. Walk your hips to keep the angle, or go for the armbar if the lock gets loose."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Posture Up from Triangle in BJJ. Maintain trian
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Up from Triangle Defender",
-  "description": "Defend against the Posture Up from Triangle in BJJ. Maintain triangle control by preventing posture recovery through angle management, head control, and active hip extension.",
+  "description": "Against Posture Up from Triangle, pull the head down and squeeze your knees. Walk your hips to keep the angle, or go for the armbar if the lock gets loose.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

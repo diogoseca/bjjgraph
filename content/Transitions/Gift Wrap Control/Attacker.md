@@ -33,7 +33,7 @@ description: "Gift Wrap Control takes their far wrist, pins the elbow with your 
     {
       "@type": "HowToStep",
       "name": "Thread arm across throat",
-      "text": "Pull opponent's wrist toward their far shoulder while your chest pins their elbow. Their forearm should cross directly over their throat, with their elbow pointing toward their trapped-arm side.",
+      "text": "Pull opponent's wrist toward their near shoulder while your chest pins their elbow. Their forearm should cross directly over their throat, with their elbow pointing toward their trapped-arm side.",
       "position": 3
     },
     {
@@ -231,7 +231,7 @@ In competition and training contexts, the Gift Wrap serves as a transitional hub
 
 1. **Control far wrist**: While maintaining hip pressure, reach across with your near-side hand to grip opponent's far wrist. This initial control prevents them from framing against your hip or posting to bridge.
 2. **Pin elbow with chest**: Shift your chest weight onto opponent's far-side elbow, pinning it to the mat. This creates the mechanical leverage needed to thread their arm across their body without resistance.
-3. **Thread arm across throat**: Pull opponent's wrist toward their far shoulder while your chest pins their elbow. Their forearm should cross directly over their throat, with their elbow pointing toward their trapped-arm side.
+3. **Thread arm across throat**: Pull opponent's wrist toward their near shoulder while your chest pins their elbow. Their forearm should cross directly over their throat, with their elbow pointing toward their trapped-arm side.
 4. **Secure the wrap**: Release the wrist grip and reach under opponent's wrapped arm to grab your own bicep (or their far shoulder for deeper control). Your arm threads under their tricep, locking their arm in place.
 5. **Consolidate head position**: Drive your head past opponent's far shoulder, placing your ear against the mat on their far side. This prevents them from turning into you and adds pressure to the wrapped arm configuration.
 6. **Tighten and settle**: Squeeze your elbows together to compress the wrap while resettling your hip pressure. The opponent should feel significant pressure across their throat from their own arm, plus restricted breathing from your hip.

@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Chill Dog Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Guard Pass from Chill Dog (attacker): Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape."
+description: "In the Guard Pass from Chill Dog, keep the caught elbow near you and frame with your free hand. Loosen the high leg, draw the arm out, and only then pass."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Guard Pass from Chill Dog (attacker): Keep the free hand available
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Chill Dog Attacker",
-  "description": "Guard Pass from Chill Dog (attacker): Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape.",
+  "description": "In the Guard Pass from Chill Dog, keep the caught elbow near you and frame with your free hand. Loosen the high leg, draw the arm out, and only then pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -38,7 +38,7 @@ description: "Defending Arm Recovery to Guard, clamp their upper arm in your arm
     },
     {
       "@type": "HowToStep",
-      "name": "Switch to North-South by rotating perpendicular to their body when you feel the bridge coming, denying the guard recovery angle entirely",
+      "name": "Switch to North-South by rotating round their head, in line with their body, when you feel the bridge coming, denying the guard recovery angle entirely",
       "text": "When the opponent's bridge is powerful enough that maintaining Kuzure Kesa Gatame becomes difficult—rather than fighting their bridge strength, flow with it by transitioning to North-South where their guard recovery mechanics cannot function If successful: You transition to North-South control, which eliminates the guard recovery threat entirely since their legs cannot reach you from this angle. You maintain top control and can attack from the new position",
       "position": 4
     }
@@ -228,7 +228,7 @@ Advanced defense involves reading the escape attempt before it develops and pree
 - **If successful**: You re-establish side control or modified scarf hold with new grips on their now-free arm, denying the guard recovery and returning to a dominant control position
 - **Risk**: Driving forward aggressively into their hip escape may run you into a knee shield if they insert it faster than you advance, potentially creating a Half Guard situation rather than maintaining your original control
 
-### 4. Switch to North-South by rotating perpendicular to their body when you feel the bridge coming, denying the guard recovery angle entirely
+### 4. Switch to North-South by rotating round their head, in line with their body, when you feel the bridge coming, denying the guard recovery angle entirely
 
 - **When to use**: When the opponent's bridge is powerful enough that maintaining Kuzure Kesa Gatame becomes difficult—rather than fighting their bridge strength, flow with it by transitioning to North-South where their guard recovery mechanics cannot function
 - **Targets**: [[Positions/Side Control/Kuzure Kesa Gatame]]

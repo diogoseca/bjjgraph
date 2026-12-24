@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up from Ground Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Technical Stand Up from Ground in BJJ. Recognition cues, counter-timing, and pressure strategies to prevent your opponent from returning to standing."
+description: "Space is what the Technical Stand Up from Ground needs. Stay low, keep a grip on collar, sleeve or pants and drive in, or grab the ankle on the posting side."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Technical Stand Up from Ground in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up from Ground Defender",
-  "description": "Defend against the Technical Stand Up from Ground in BJJ. Recognition cues, counter-timing, and pressure strategies to prevent your opponent from returning to standing.",
+  "description": "Space is what the Technical Stand Up from Ground needs. Stay low, keep a grip on collar, sleeve or pants and drive in, or grab the ankle on the posting side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

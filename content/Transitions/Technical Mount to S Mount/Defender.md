@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount to S Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Technical Mount to S Mount transition in BJJ. Learn recognition cues, arm protection timing, and escape mechanics to prevent your opponent from achieving the dominant perpendicular angle."
+description: "Get your arm back before Technical Mount to S Mount is complete. Bend the elbow, pull it to your chest and hold your collar, or bridge as their weight shifts."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Technical Mount to S Mount transition in BJJ. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount to S Mount Defender",
-  "description": "Defend against the Technical Mount to S Mount transition in BJJ. Learn recognition cues, arm protection timing, and escape mechanics to prevent your opponent from achieving the dominant perpendicular angle.",
+  "description": "Get your arm back before Technical Mount to S Mount is complete. Bend the elbow, pull it to your chest and hold your collar, or bridge as their weight shifts.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

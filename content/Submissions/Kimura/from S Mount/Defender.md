@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from S Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from S Mount in BJJ. Recognition cues, arm protection strategies, escape techniques, and critical safety principles for grapplers at all levels."
+description: "Against the Kimura from S Mount, grip your own collar or belt and pin the elbow to your ribs. Frame on their near hip with the free hand and hip escape."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Kimura from S Mount in BJJ. Recognition cues, a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from S Mount Defender",
-  "description": "Defend against the Kimura from S Mount in BJJ. Recognition cues, arm protection strategies, escape techniques, and critical safety principles for grapplers at all levels.",
+  "description": "Against the Kimura from S Mount, grip your own collar or belt and pin the elbow to your ribs. Frame on their near hip with the free hand and hip escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

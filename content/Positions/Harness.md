@@ -315,7 +315,7 @@ Strategically, the harness position serves as a transitional control point and a
   - ✅ Correction: Actively adjust hook positions as opponent moves, sometimes removing one hook strategically to maintain the more important seat belt grip and overall back position
 
 - ❌ **Attacking submissions prematurely without establishing solid positional control first**
-  - Consequence: Gives opponent escape opportunities during transition, potentially losing a dominant 4-point position while attempting low-percentage submissions
+  - Consequence: Gives opponent escape opportunities during transition, potentially losing a dominant position while attempting low-percentage submissions
   - ✅ Correction: First secure all control elements - both hooks in, tight seat belt grip, chest connection, proper head position - before initiating submission attacks
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Posture in Triangle Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute posture recovery to escape triangle chokes in BJJ. Step-by-step guide to hip-driven spinal alignment, free hand placement, and systematic pressure against locked triangles."
+description: "For Posture in Triangle Escape, put your free hand on their hip and walk your knees under you. Extend your spine with the hips, and tap if the choke stays on."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute posture recovery to escape triangle chokes in BJJ. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture in Triangle Escape Attacker",
-  "description": "Execute posture recovery to escape triangle chokes in BJJ. Step-by-step guide to hip-driven spinal alignment, free hand placement, and systematic pressure against locked triangles.",
+  "description": "For Posture in Triangle Escape, put your free hand on their hip and walk your knees under you. Extend your spine with the hips, and tap if the choke stays on.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -228,7 +228,7 @@ Defending the Ten Finger Guillotine from Front Headlock requires intervention at
 <p class="section-subtitle">What are the key principles for defending Ten Finger Guillotine from Front Headlock?</p>
 
 - Defend the grip transition before the fingers interlace—this is the highest-percentage window for escape
-- Maintain posture at all costs by driving the chin up and creating upward shoulder pressure through the attacker's grip
+- Maintain posture at all costs by lifting the head with the chin tucked and creating upward shoulder pressure through the attacker's grip
 - Use two-handed grip fighting to prevent the non-choking hand from reaching the choking hand during transition
 - Turn your chin toward the choking arm to reduce direct throat exposure and create space for the jaw
 - Create distance between your neck and the attacker's chest to reduce compression effectiveness

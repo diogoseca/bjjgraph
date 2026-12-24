@@ -1,6 +1,6 @@
 ---
 title: "Narrow their options | BJJ Learning | BJJ Graph"
-description: "Use grips and position to limit a partner’s useful choices without assuming a forced reaction. Practice one clear route and keep control when a different answer appears."
+description: "Funneling uses grips, angle and body position to make some of an opponent's choices difficult. Keep a useful response ready for the choices that remain."
 tags: ["bjj", "strategy", "funneling", "control", "game-planning", "option-reduction"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "funneling", "control", "game-planning", "option-reduc
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Narrow their options",
-  "description": "Use grips and position to limit a partner’s useful choices without assuming a forced reaction. Practice one clear route and keep control when a different answer appears.",
+  "description": "Funneling uses grips, angle and body position to make some of an opponent's choices difficult. Keep a useful response ready for the choices that remain.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Funneling",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}

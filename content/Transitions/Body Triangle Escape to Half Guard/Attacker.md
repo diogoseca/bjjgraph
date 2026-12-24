@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Escape to Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the body triangle escape to half guard. Step-by-step clearing technique, hip escape mechanics, and guard recovery from the most dominant back control variation."
+description: "In the Body Triangle Escape to Half Guard, tuck your chin and turn toward the triangle leg. Clear the foot behind their knee, hip escape and thread your legs."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the body triangle escape to half guard. Step-by-step clear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Escape to Half Guard Attacker",
-  "description": "Execute the body triangle escape to half guard. Step-by-step clearing technique, hip escape mechanics, and guard recovery from the most dominant back control variation.",
+  "description": "In the Body Triangle Escape to Half Guard, tuck your chin and turn toward the triangle leg. Clear the foot behind their knee, hip escape and thread your legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -77,7 +77,7 @@ description: "Defend the toe hold from Inside Sankaku with grip fighting, body r
       "name": "When trapped in Inside Sankaku, how do you defend both the heel hook and toe hold simultaneously?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Adopt a combined defensive posture by hiding your heel against your own hip while simultaneously curling your toes and pointing your foot downward to deny toe hold grip access. Keep your near-side hand ready to fight grips on either your heel or toes depending on which attack the opponent pursues. This combined posture is energy-intensive to maintain, so use it to buy time while working positional escape protocols."
+        "text": "Adopt a combined defensive posture by hiding your heel against your own hip while simultaneously curling your toes and pulling your foot up toward your shin to deny toe hold grip access. Keep your near-side hand ready to fight grips on either your heel or toes depending on which attack the opponent pursues. This combined posture is energy-intensive to maintain, so use it to buy time while working positional escape protocols."
       }
     },
     {
@@ -221,7 +221,7 @@ Defending the toe hold from Inside Sankaku demands immediate recognition and pro
 
 <p class="section-subtitle">What are the key principles for defending Toe Hold from Inside Sankaku?</p>
 
-- Deny the figure-four grip by curling toes and pointing your foot downward before the opponent can wrap your forefoot
+- Deny the figure-four grip by curling your toes and pulling the foot up toward your shin before the opponent can wrap your forefoot
 - Address the grip early - stripping hands during initial contact is far easier than breaking a locked figure-four
 - Rotate your body in the direction of the toe hold pressure to neutralize rotational force on the ankle
 - Maintain awareness of both heel hook and toe hold threats simultaneously to avoid defending one and exposing the other

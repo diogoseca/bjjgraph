@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Escape to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Guide to maintaining body triangle control when opponent attempts escape to side control. Covers recognition, counter-techniques, and strategies for capitalizing on escape attempts."
+description: "Against the Body Triangle Escape to Side Control you hold the back. Tighten the squeeze as their hips shift, and use hooks if the figure four comes loose."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Guide to maintaining body triangle control when opponent attempts 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Escape to Side Control Defender",
-  "description": "Guide to maintaining body triangle control when opponent attempts escape to side control. Covers recognition, counter-techniques, and strategies for capitalizing on escape attempts.",
+  "description": "Against the Body Triangle Escape to Side Control you hold the back. Tighten the squeeze as their hips shift, and use hooks if the figure four comes loose.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

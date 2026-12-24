@@ -65,7 +65,7 @@ description: "Kneebar Entry from Inverted Guard goes under a standing passer. Tu
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kneebar Entry from Inverted Guard",
-  "description": "Kneebar Entry from Inverted Guard is a leg attack that inverts beneath a standing passer to thread and isolate their lead leg, aligning the back of the knee against your hip for a straight-line hyperextension finish.",
+  "description": "Kneebar Entry from Inverted Guard is a leg attack that inverts beneath a standing passer to thread and isolate their lead leg, aligning the front of the knee against your hip for a straight-line hyperextension finish.",
   "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
@@ -83,11 +83,11 @@ description: "Kneebar Entry from Inverted Guard goes under a standing passer. Tu
 
 <section id="overview" class="content-section">
 
-**Kneebar Entry from Inverted Guard is a leg attack that inverts beneath a standing passer to thread and isolate their lead leg, aligning the back of the knee against your hip for a straight-line hyperextension finish.**
+**Kneebar Entry from Inverted Guard is a leg attack that inverts beneath a standing passer to thread and isolate their lead leg, aligning the front of the knee against your hip for a straight-line hyperextension finish.**
 
-The Kneebar Entry from Inverted Guard Guard represents one of the highest-percentage leg attack entries available from inverted guard configurations. The inverted position provides unique access to the opponent's lead leg that standing passers rarely anticipate. By inverting and positioning your hips beneath their leg, you create immediate hyperextension threat on the knee joint before they can establish passing grips or pressure.
+The Kneebar Entry from Inverted Guard represents one of the highest-percentage leg attack entries available from inverted guard configurations. The inverted position provides unique access to the opponent's lead leg that standing passers rarely anticipate. By inverting and positioning your hips beneath their leg, you create immediate hyperextension threat on the knee joint before they can establish passing grips or pressure.
 
-This technique exploits the fundamental vulnerability of standing guard passers: their weight distribution and base require at least one leg to remain relatively stationary. When you invert into inverted, that stationary leg becomes your primary target. The entry involves threading your legs around their knee while your hips rotate to position the back of their knee directly against your hip crease - the optimal fulcrum point for kneebar mechanics.
+This technique exploits the fundamental vulnerability of standing guard passers: their weight distribution and base require at least one leg to remain relatively stationary. When you invert into inverted, that stationary leg becomes your primary target. The entry involves threading your legs around their knee while your hips rotate to set your hip crease just above their kneecap - the optimal fulcrum point for kneebar mechanics.
 
 From a systematic perspective, the Kneebar Entry from Inverted Guard functions as both a submission threat and a sweep setup. Even if the opponent defends the kneebar by straightening their leg or stepping back, your position often converts directly into X-Guard or Single Leg X entries. This chain-attack potential makes the technique valuable beyond just the submission itself - it forces defensive reactions that open other attacking pathways.
 
@@ -138,7 +138,7 @@ The inverted nature of this entry makes it particularly effective in no-gi compe
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute technique | Prevent or counter |
-| **Key Principles** | Hip positioning beneath opponent's knee creates the fulcrum ... | Early recognition beats late defense - identify the inversio... |
+| **Key Principles** | Hip positioning at opponent's knee creates the fulcrum for h... | Early recognition beats late defense - identify the inversio... |
 | **Options** | 6 execution steps | 4 defensive options |
 
 </section>
@@ -152,7 +152,7 @@ The inverted nature of this entry makes it particularly effective in no-gi compe
 ### Key Principles
 
 
-- Hip positioning beneath opponent's knee creates the fulcrum for hyperextension - your hip crease contacts the back of their knee
+- Hip positioning at opponent's knee creates the fulcrum for hyperextension - your hip crease sits just above their kneecap
 
 - Control the heel and ankle first before attempting to extend - grip security determines finishing success
 
@@ -174,7 +174,7 @@ The inverted nature of this entry makes it particularly effective in no-gi compe
 
 - **Thread outside leg**: Shoot your outside leg (the leg furthest from their target leg) behind their knee, hooking the back ...
 
-- **Hip rotation entry**: Explosively rotate your hips so that your hip crease positions directly behind their knee joint. You...
+- **Hip rotation entry**: Explosively rotate your hips so that your hip crease lands just above their kneecap. Your body shoul...
 
 - **Secure heel control**: As your hips rotate into position, your hands grip their heel and ankle, pulling their foot tight to...
 

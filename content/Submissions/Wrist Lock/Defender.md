@@ -4,7 +4,7 @@
 
 ---
 title: "Wrist Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Wrist Lock (mão de vaca): recognize the flexion attack on a posting hand, free the wrist by bending the elbow, and tap early to protect the small joint."
+description: "A stiff hand planted inside Closed Guard invites the Wrist Lock. Bend your elbow toward your body to unload the wrist, then posture and drive forward."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend the Wrist Lock (mão de vaca): recognize the flexion attack
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Wrist Lock Defender",
-  "description": "Defend the Wrist Lock (mão de vaca): recognize the flexion attack on a posting hand, free the wrist by bending the elbow, and tap early to protect the small joint.",
+  "description": "A stiff hand planted inside Closed Guard invites the Wrist Lock. Bend your elbow toward your body to unload the wrist, then posture and drive forward.",
   "alternateName": ["Wristlock", "M\u00e3o de Vaca", "Mao de Vaca", "Flexion Wristlock"],
   "isPartOf": {
     "@type": "WebSite",

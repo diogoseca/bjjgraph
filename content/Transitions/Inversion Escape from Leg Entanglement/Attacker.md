@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape from Leg Entanglement Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the inversion escape from leg entanglement with proper rolling mechanics, heel protection, and butterfly guard recovery to safely exit ashi garami positions."
+description: "In the Inversion Escape from Leg Entanglement, guard your heel, post the free hand behind you and tuck your chin. Roll all the way to Butterfly Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the inversion escape from leg entanglement with proper rol
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape from Leg Entanglement Attacker",
-  "description": "Execute the inversion escape from leg entanglement with proper rolling mechanics, heel protection, and butterfly guard recovery to safely exit ashi garami positions.",
+  "description": "In the Inversion Escape from Leg Entanglement, guard your heel, post the free hand behind you and tuck your chin. Roll all the way to Butterfly Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Ashi Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the heel hook from Ashi Garami with early recognition cues, grip stripping sequences, leg extraction mechanics, and counter-positioning strategies."
+description: "Defending the Heel Hook from Ashi Garami, keep the leg straight and point your knee inward to hide the heel. Strip their wrist before the figure four locks."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the heel hook from Ashi Garami with early recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Ashi Garami Defender",
-  "description": "Defend against the heel hook from Ashi Garami with early recognition cues, grip stripping sequences, leg extraction mechanics, and counter-positioning strategies.",
+  "description": "Defending the Heel Hook from Ashi Garami, keep the leg straight and point your knee inward to hide the heel. Strip their wrist before the figure four locks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

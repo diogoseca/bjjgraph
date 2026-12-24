@@ -4,7 +4,7 @@
 
 ---
 title: "New York Bottom | BJJ Position Guide | BJJ Graph"
-description: "Establish New York control from bottom position with overhook and shin control. Master rubber guard fundamentals, break opponent's posture, and transition to advanced attacks."
+description: "New York Bottom pairs a deep overhook with an active grip on your shin across their back. Break posture first, keep your hips moving and go on to an attack."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Establish New York control from bottom position with overhook and 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Bottom",
-  "description": "Establish New York control from bottom position with overhook and shin control. Master rubber guard fundamentals, break opponent's posture, and transition to advanced attacks.",
+  "description": "New York Bottom pairs a deep overhook with an active grip on your shin across their back. Break posture first, keep your hips moving and go on to an attack.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

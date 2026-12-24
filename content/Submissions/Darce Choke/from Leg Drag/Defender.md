@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Leg Drag Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the Darce choke from leg drag position. Recognition cues, prevention strategies, and escape techniques for surviving this dangerous arm-triangle attack."
+description: "When you turn in against a leg drag, the Darce Choke from Leg Drag opens at your neck and armpit. Tuck your chin, shrug the shoulder and frame on theirs."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend and escape the Darce choke from leg drag position. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Leg Drag Defender",
-  "description": "Defend and escape the Darce choke from leg drag position. Recognition cues, prevention strategies, and escape techniques for surviving this dangerous arm-triangle attack.",
+  "description": "When you turn in against a leg drag, the Darce Choke from Leg Drag opens at your neck and armpit. Tuck your chin, shrug the shoulder and frame on theirs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

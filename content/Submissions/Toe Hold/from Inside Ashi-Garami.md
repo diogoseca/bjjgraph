@@ -286,7 +286,7 @@ Inside Ashi-Garami provides a tactically valuable platform for the toe hold beca
 **Reverse Toe Hold (Estima-Style Grip)**: Instead of the standard figure-four, the attacker uses a reverse grip where the inside hand grabs the toes first and the outside arm threads underneath to complete the figure-four. This changes the rotational vector to lateral rotation rather than medial, attacking different ligament structures and surprising opponents who have drilled defense against the standard grip. (When to use: When the opponent is actively defending the standard toe hold grip direction and you can catch them off-guard with the reversed rotational force.)
 
 
-**Toe Hold to Calf Slicer Combination**: Begin the toe hold setup but when the opponent straightens their leg to defend, immediately transition to a calf slicer by threading your shin behind their knee and folding their leg over it. The toe hold threat forces the leg extension that opens the calf slicer, creating a two-attack combination from a single grip exchange. (When to use: When the opponent consistently defends the toe hold by extending their leg and pushing your body away, creating the space needed for the calf slicer entry.)
+**Toe Hold to Calf Slicer Combination**: Begin the toe hold setup but when the opponent keeps the knee bent and pulls the foot in to defend, immediately transition to a calf slicer by threading your shin behind their knee and folding their leg over it. The toe hold threat keeps the knee bent, which opens the calf slicer, creating a two-attack combination from a single grip exchange. (When to use: When the opponent consistently defends the toe hold by keeping the knee bent and pulling the foot in, which leaves the space behind the knee for the calf slicer entry.)
 
 
 

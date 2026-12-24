@@ -57,7 +57,7 @@ description: "The Kimura from Front Headlock takes the near arm when they defend
     {
       "@type": "HowToStep",
       "name": "Complete the finish and release on tap",
-      "text": "Continue the controlled rotation until the opponent signals submission. Their hand travels in an arc behind their back as the shoulder reaches its rotational limit. Maintain chest pressure to prevent them from rolling to relieve pressure. Release immediately upon feeling or hearing any tap signal.",
+      "text": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. Their hand travels in an arc behind their back as the shoulder reaches its rotational limit. Maintain chest pressure to prevent them from rolling to relieve pressure. Release immediately upon feeling or hearing any tap signal.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "The Kimura from Front Headlock takes the near arm when they defend
       "name": "You have the front headlock Kimura locked and they roll toward you — how do you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow their roll by stepping over with your far leg and transitioning to a belly-down Kimura finish position. As they roll, maintain your grip and let their rotation actually tighten the submission rather than fighting to keep them flat. You can also step over to mount while keeping the Kimura grip, which gives you gravity assistance for the finish. The key principle is not resisting their roll but adapting your body position to maintain and increase the rotational pressure throughout their movement."
+        "text": "Follow their roll by stepping over with your far leg and transitioning to a belly-down Kimura finish position. As they roll, keep your grip and move with them rather than fighting to keep them flat; their own turn can load the shoulder, so add no rotation during the roll. You can also step over to mount while keeping the Kimura grip, which gives you gravity assistance for the finish. The key principle is not resisting their roll but adapting your body position, and finishing slowly once they stop."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "The Kimura from Front Headlock takes the near arm when they defend
       "name": "What indicators show the shoulder is nearing its rotational limit during the Kimura?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. In training, you should feel a firm mechanical stop as the shoulder reaches its anatomical limit. Slow down and wait for the tap at this point rather than forcing through the barrier."
+        "text": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. In training, stop at the first firm resistance, before the shoulder reaches its anatomical limit. Hold there and wait for the tap."
       }
     },
     {
@@ -296,7 +296,7 @@ The Kimura from front headlock attacks the near arm when the opponent successful
 4. **Thread the figure-four lock**: Slide your head-control arm under the opponent's near arm from the outside, threading your hand between their arm and body. Connect your hands in a figure-four grip by clasping the wrist of your threading hand with the hand already gripping their wrist. (Timing: 1-2 seconds to thread and lock the grip securely)
 5. **Eliminate slack and pin the elbow**: Squeeze your elbows together to remove all slack from the figure-four grip. Pin their elbow tight against their ribs using your forearm as a wedge. Your chest remains heavy on their upper back throughout the locking sequence to maintain positional control. (Timing: Tighten grip over 1-2 seconds before initiating rotation)
 6. **Initiate controlled shoulder rotation**: Begin rotating the opponent's shoulder by driving their wrist toward their far hip while keeping their elbow pinned against their body. Use your body weight and hip drive rather than arm strength alone to generate smooth torque through the shoulder joint. (Timing: Slow and progressive, minimum 3-5 seconds in training)
-7. **Complete the finish and release on tap**: Continue the controlled rotation until the opponent signals submission. Their hand travels in an arc behind their back as the shoulder reaches its rotational limit. Maintain chest pressure to prevent them from rolling to relieve pressure. Release immediately upon feeling or hearing any tap signal. (Timing: Release within 1 second of tap signal)
+7. **Complete the finish and release on tap**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. Their hand travels in an arc behind their back as the shoulder reaches its rotational limit. Maintain chest pressure to prevent them from rolling to relieve pressure. Release immediately upon feeling or hearing any tap signal. (Timing: Release within 1 second of tap signal)
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Body Triangle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the bow and arrow choke from body triangle. Covers collar grip setup, leg extension mechanics, and countering defensive responses."
+description: "The Body Triangle holds them so both your hands can work on the Bow and Arrow Choke. Feed four fingers deep in the far collar, then grip the pants and arch."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the bow and arrow choke from body 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Body Triangle Attacker",
-  "description": "Step-by-step guide to finishing the bow and arrow choke from body triangle. Covers collar grip setup, leg extension mechanics, and countering defensive responses.",
+  "description": "The Body Triangle holds them so both your hands can work on the Bow and Arrow Choke. Feed four fingers deep in the far collar, then grip the pants and arch.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

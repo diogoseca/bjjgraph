@@ -65,7 +65,7 @@ description: "Mission Control Entry from Rubber Guard breaks posture, then threa
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Mission Control Entry from Rubber Guard",
-  "description": "Mission Control Entry from Rubber Guard is the 10th Planet transition where the bottom player threads the overhook arm under their own elevated shin and locks the grip, converting basic rubber guard into the shoulder-isolating Mission Control control position.",
+  "description": "Mission Control Entry from Rubber Guard is the 10th Planet transition where the bottom player threads the overhook arm under their own elevated shin and locks the grip, converting basic rubber guard into the shoulder-isolating Mission Control position.",
   "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
@@ -83,7 +83,7 @@ description: "Mission Control Entry from Rubber Guard breaks posture, then threa
 
 <section id="overview" class="content-section">
 
-**Mission Control Entry from Rubber Guard is the 10th Planet transition where the bottom player threads the overhook arm under their own elevated shin and locks the grip, converting basic rubber guard into the shoulder-isolating Mission Control control position.**
+**Mission Control Entry from Rubber Guard is the 10th Planet transition where the bottom player threads the overhook arm under their own elevated shin and locks the grip, converting basic rubber guard into the shoulder-isolating Mission Control position.**
 
 Within the 10th Planet rubber guard hierarchy, this entry is the structural lock that separates a player merely holding high guard from one operating a full submission platform. The transition occurs when the bottom player, having already established rubber guard with their leg threaded high across the opponent's back, secures their own shin or ankle with the same-side hand while maintaining aggressive posture control. The resulting Mission Control position creates severe shoulder isolation and opens systematic submission chains including triangles, omoplatas, and gogoplatas.
 

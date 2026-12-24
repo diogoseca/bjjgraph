@@ -270,7 +270,7 @@ Defending the Turtle to Truck transition requires early recognition and immediat
 - **When to use**: When you feel the attacker's leg threading behind your thigh but before they bring the second leg over to complete the figure-four
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: Extracted leg denies the triangle lock entirely, leaving the attacker in a compromised side position with no leg control
-- **Risk**: The straightening motion can be used against you if the attacker transitions to a calf slicer attempt during your extension
+- **Risk**: The straightening motion can be used against you if the attacker transitions to a banana split attempt during your extension
 
 
 

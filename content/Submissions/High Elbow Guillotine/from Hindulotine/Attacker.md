@@ -4,7 +4,7 @@
 
 ---
 title: "High Elbow Guillotine from Hindulotine Attacker | BJJ Submission Guide | BJJ Graph"
-description: "High Elbow Guillotine from Hindulotine (attacker): Control the lowered head with a stable base before seeking the finishing grip. Place the choking forearm beside the neck without pulling the head into extension."
+description: "The High Elbow Guillotine from Hindulotine asks you to control the lowered head first. Set the neck arm, join hands, then lift the support elbow high."
 ---
 
 
@@ -124,7 +124,7 @@ description: "High Elbow Guillotine from Hindulotine (attacker): Control the low
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Elbow Guillotine from Hindulotine Attacker",
-  "description": "High Elbow Guillotine from Hindulotine (attacker): Control the lowered head with a stable base before seeking the finishing grip. Place the choking forearm beside the neck without pulling the head into extension.",
+  "description": "The High Elbow Guillotine from Hindulotine asks you to control the lowered head first. Set the neck arm, join hands, then lift the support elbow high.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

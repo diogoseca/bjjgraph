@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Hindulotine Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Guillotine Choke from Hindulotine (attacker): Establish a chin-strap or equivalent front head control without twisting the jaw. Bring the forearm into the neck space while keeping the head aligned."
+description: "For a Guillotine Choke from Hindulotine you must grip again. Hold the head with a chin strap, place the choking forearm, join the support hand, then close in."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Guillotine Choke from Hindulotine (attacker): Establish a chin-str
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Hindulotine Attacker",
-  "description": "Guillotine Choke from Hindulotine (attacker): Establish a chin-strap or equivalent front head control without twisting the jaw. Bring the forearm into the neck space while keeping the head aligned.",
+  "description": "For a Guillotine Choke from Hindulotine you must grip again. Hold the head with a chin strap, place the choking forearm, join the support hand, then close in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

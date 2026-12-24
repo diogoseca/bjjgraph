@@ -4,7 +4,7 @@
 
 ---
 title: "Zombie Top | BJJ Position Guide | BJJ Graph"
-description: "Zombie top perspective: Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed."
+description: "Zombie Top is about keeping your forearm inside. When a hand works under yours, move elbow and hand together and draw the elbow back toward your ribs."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Zombie top perspective: Keep a useful forearm between the bodies b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Zombie Top",
-  "description": "Zombie top perspective: Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed.",
+  "description": "Zombie Top is about keeping your forearm inside. When a hand works under yours, move elbow and hand together and draw the elbow back toward your ribs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

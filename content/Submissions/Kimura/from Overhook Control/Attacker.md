@@ -57,7 +57,7 @@ description: "Turning an Overhook Control whizzer into a Kimura means keeping yo
     {
       "@type": "HowToStep",
       "name": "Complete the finish with progressive pressure",
-      "text": "As you feel resistance increase, maintain steady progressive pressure rather than jerking or spiking. If opponent attempts to roll, follow their rotation while maintaining the figure-four and hip angle. Continue the paint-brush arc until you feel the tap or verbal submission. In training, apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs.",
+      "text": "As you feel resistance increase, slow down; never jerk or spike. If opponent attempts to roll, follow their rotation while maintaining the figure-four and hip angle. At firm resistance in the joint, hold there and wait for the tap or verbal submission. In training, apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs.",
       "position": 7
     }
   ],
@@ -297,7 +297,7 @@ Attacking with the Kimura from Overhook Control requires converting your existin
 4. **Lock figure-four and consolidate control**: Once the figure-four is established, squeeze your elbows together to eliminate any slack in the grip. Pull their wrist toward your chest to remove their arm's range of motion. Keep your head pressed firmly against their head or upper back. Verify that your grip is at or below their wrist joint for maximum rotational leverage before committing to the finish. (Timing: 1-2 seconds)
 5. **Adjust hip position for torque generation**: Sprawl your hips away from their body or step over with your far leg to create the angle needed for rotational torque. Your hips should be close to their trapped shoulder with your bodyweight driving through the figure-four grip. If standing or on turtle, drop your level so your hips are below their shoulder line. The angle between your body and theirs determines your mechanical advantage. (Timing: 1-2 seconds)
 6. **Apply rotational pressure toward their back**: Begin driving their wrist in a slow, controlled arc toward their lower back using your entire body, not just arm strength. The motion should paint their wrist from its current position across their back and then upward toward their opposite shoulder. Keep your elbows tight and use hip rotation to generate the primary force. This is a whole-body movement, not an arm-isolation finish. (Timing: 2-4 seconds)
-7. **Complete the finish with progressive pressure**: As you feel resistance increase, maintain steady progressive pressure rather than jerking or spiking. If opponent attempts to roll, follow their rotation while maintaining the figure-four and hip angle. Continue the paint-brush arc until you feel the tap or verbal submission. In training, apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs. (Timing: 2-5 seconds)
+7. **Complete the finish with progressive pressure**: As you feel resistance increase, slow down; never jerk or spike. If opponent attempts to roll, follow their rotation while maintaining the figure-four and hip angle. At firm resistance in the joint, hold there and wait for the tap or verbal submission. In training, apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs. (Timing: 2-5 seconds)
 
 
 </section>

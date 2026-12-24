@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Estima Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the toe hold from Estima Lock in BJJ. Recognition cues, escape techniques, and defensive protocols to protect your ankle from this dangerous leg lock chain attack."
+description: "Defending the first lock can open you to the Toe Hold from Estima Lock. As the grip changes, pull your knee to your chest and turn the foot against the twist."
 ---
 
 
@@ -106,7 +106,7 @@ description: "Defend the toe hold from Estima Lock in BJJ. Recognition cues, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Estima Lock Defender",
-  "description": "Defend the toe hold from Estima Lock in BJJ. Recognition cues, escape techniques, and defensive protocols to protect your ankle from this dangerous leg lock chain attack.",
+  "description": "Defending the first lock can open you to the Toe Hold from Estima Lock. As the grip changes, pull your knee to your chest and turn the foot against the twist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -231,7 +231,7 @@ Defending the toe hold from Estima Lock requires immediate recognition of the gr
 
 - Recognize the grip transition from Estima Lock to toe hold immediately—the moment between grips is your best and often only viable escape window
 - Counter-rotate your foot against the direction of the toe hold pressure to reduce strain on ankle ligaments and buy time for escape
-- Keep your toes pointed together and foot actively flexed to present a compact surface that is difficult to cup with the figure-four grip
+- Keep your toes together and pulled up toward your shin to present a compact surface that is difficult to cup with the figure-four grip
 - Use your free leg actively to push the attacker's hips and create the distance needed for leg extraction before the grip solidifies
 - Address body position and hip framing before fighting individual grips—space creation makes grip maintenance structurally difficult
 - Tap immediately when rotational pressure reaches the ankle joint—small foot joints have extremely low injury thresholds and damage occurs rapidly
@@ -317,7 +317,7 @@ Frame on attacker's hips during the grip transition, push with both hands and fr
 ### 3. Relaxing or spreading toes during the toe hold grip establishment
 
 - **Consequence**: Spread toes create gaps that allow the attacker to establish a deeper, more secure cupping grip with better mechanical advantage for rotation
-- **Correction**: Keep toes pointed together and foot actively flexed throughout the entire defense, presenting the most compact and difficult-to-grip surface possible
+- **Correction**: Keep your toes together and pulled up toward your shin throughout the entire defense, presenting the most compact and difficult-to-grip surface possible
 
 ### 4. Waiting too long to tap when rotational pressure reaches the ankle joint
 

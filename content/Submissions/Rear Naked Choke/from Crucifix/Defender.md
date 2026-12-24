@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Rear Naked Choke from Crucifix. Recognition cues, defensive timing windows, hand fighting techniques, and escape strategies from this dominant control."
+description: "The Rear Naked Choke from Crucifix has to let go of your far arm first. Rush that hand to your throat, tuck your chin hard and pull the trapped arm out."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend the Rear Naked Choke from Crucifix. Recognition cues, defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Crucifix Defender",
-  "description": "Defend the Rear Naked Choke from Crucifix. Recognition cues, defensive timing windows, hand fighting techniques, and escape strategies from this dominant control.",
+  "description": "The Rear Naked Choke from Crucifix has to let go of your far arm first. Rush that hand to your throat, tuck your chin hard and pull the trapped arm out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

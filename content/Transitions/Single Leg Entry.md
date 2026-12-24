@@ -244,7 +244,7 @@ From a strategic perspective, the single leg entry represents a crucial bridge b
 
 - **Sprawl and establish front headlock - drop hips back explosively while driving weight onto opponent's upper back, then circle to their head side and secure a front headlock grip** - When: As soon as you recognize the level change and penetration step, before opponent secures tight leg control. Most effective during the first 0.5 seconds of the shot attempt.
 
-- **Whizzer defense with hip turn - secure a deep overhook on opponent's far arm while simultaneously turning your hips away from them and pushing their head down with your free hand** - When: When opponent has captured your leg and is beginning to stand up with it, but has not yet established tight head-to-hip connection. Particularly effective when their far arm is accessible.
+- **Whizzer defense with hip turn - secure a deep overhook on opponent's near arm while simultaneously turning your hips away from them and pushing their head down with your free hand** - When: When opponent has captured your leg and is beginning to stand up with it, but has not yet established tight head-to-hip connection. Particularly effective when their near arm is accessible.
 
 - **Guillotine counter - as opponent shoots and their head drops below your chest, wrap their neck with your arm in a guillotine configuration while defending the leg capture** - When: When opponent's head positioning is too high or in the centerline during their entry, giving you access to their neck. Most effective against sloppy entries where head position is not tight to your hip.
 

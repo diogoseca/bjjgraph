@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Armbar from Mounted Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand clasp defense, bridge timing, escape strategies, and survival tactics from this dangerous position."
+description: "The Mounted Crucifix Armbar attacks an arm that is already trapped. Bend the elbow when they grip your wrist, and bridge toward them as their hips turn."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Armbar from Mounted Crucifix Defender",
-  "description": "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand clasp defense, bridge timing, escape strategies, and survival tactics from this dangerous position.",
+  "description": "The Mounted Crucifix Armbar attacks an arm that is already trapped. Bend the elbow when they grip your wrist, and bridge toward them as their hips turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

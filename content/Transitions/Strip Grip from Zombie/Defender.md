@@ -4,7 +4,7 @@
 
 ---
 title: "Strip Grip from Zombie Defender | BJJ Defense Guide | BJJ Graph"
-description: "Strip Grip from Zombie (defender): Maintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward."
+description: "Against Strip Grip from Zombie you finish the pummel. Keep their posture controlled, find the gap by their hand and guide that wrist and forearm to the mat."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Strip Grip from Zombie (defender): Maintain posture control while 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Strip Grip from Zombie Defender",
-  "description": "Strip Grip from Zombie (defender): Maintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward.",
+  "description": "Against Strip Grip from Zombie you finish the pummel. Keep their posture controlled, find the gap by their hand and guide that wrist and forearm to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

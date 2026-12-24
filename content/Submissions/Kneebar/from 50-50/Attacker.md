@@ -51,7 +51,7 @@ description: "For a Kneebar from 50-50, trap their foot under your armpit, squee
     {
       "@type": "HowToStep",
       "name": "Apply hip extension for finish",
-      "text": "With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. Watch for tap signals continuously. The knee will bend backward (hyperextend) as you create this lever action.",
+      "text": "With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. When the leg is straight, hold there and wait for the tap: if you go on, the knee bends backward.",
       "position": 6
     },
     {
@@ -322,7 +322,7 @@ This submission represents a critical component of modern leg lock systems and i
 3. **Position hip across knee joint**: Adjust your body angle so your hip bone is positioned directly across opponent's knee joint. Think of your hip as the fulcrum of a lever system. Scoot your hips closer to their knee, eliminating all space. Your body should be roughly perpendicular to opponent's trapped leg. This positioning determines the efficiency of your leverage. (Timing: 2-3 seconds positioning)
 4. **Lock leg entanglement**: Squeeze your legs together tightly, using your top leg (over their thigh) to pin their hip and prevent escape. Your bottom leg (inside leg) should hook deeply behind their far hip. This creates a box-frame that immobilizes their entire lower body. Think of your legs as a vice grip around their thigh. (Timing: 1-2 seconds)
 5. **Secure upper body control**: Establish a grip on opponent's belt, pants at the hip, or their far leg to prevent them from sitting up or creating an angle. This control is essential—if they can sit up and face you, they can escape or counter-attack. Keep your chest low and pressure forward slightly to maintain their compromised posture. (Timing: 1-2 seconds)
-6. **Apply hip extension for finish**: With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. Watch for tap signals continuously. The knee will bend backward (hyperextend) as you create this lever action. (Timing: 5-7 seconds progressive pressure)
+6. **Apply hip extension for finish**: With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. When the leg is straight, hold there and wait for the tap: if you go on, the knee bends backward. (Timing: 5-7 seconds progressive pressure)
 7. **Maintain until tap or adjust**: Hold the position with steady pressure until opponent taps. Do not pump or jerk the submission. If opponent begins to escape, first focus on reclaiming positional control (hip position, foot control) rather than desperately finishing. In training, if 5 seconds of steady pressure produces no tap, consider releasing and resetting rather than forcing through resistance. (Timing: Until tap or reset)
 
 
@@ -370,7 +370,7 @@ This submission represents a critical component of modern leg lock systems and i
 ### 2. Positioning hip too high (across opponent's thigh) or too low (across their shin)
 
 - **Consequence**: Loss of mechanical advantage results in weak submission that won't finish even with full hip extension
-- **Correction**: Your hip bone must sit directly across the joint line of opponent's knee. Spend time in drilling finding this precise position. It should feel like your hip is nestled into the back of their knee.
+- **Correction**: Your hip bone must sit directly across the joint line of opponent's knee. Spend time in drilling finding this precise position. It should feel like the front of their knee is pinned to your hip.
 
 ### 3. Applying explosive or jerking motion to finish submission quickly
 

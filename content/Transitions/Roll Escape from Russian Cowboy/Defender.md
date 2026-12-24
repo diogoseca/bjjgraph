@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Escape from Russian Cowboy Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Roll Escape from Russian Cowboy in BJJ. Learn recognition cues, sprawl counters, truck transition timing, and positional maintenance strategies from top."
+description: "With one hook in, you smother the Roll Escape from Russian Cowboy with chest weight. Keep the seatbelt tight, or follow the roll and thread a leg to Truck."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Defend against the Roll Escape from Russian Cowboy in BJJ. Learn r
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Escape from Russian Cowboy Defender",
-  "description": "Defend against the Roll Escape from Russian Cowboy in BJJ. Learn recognition cues, sprawl counters, truck transition timing, and positional maintenance strategies from top.",
+  "description": "With one hook in, you smother the Roll Escape from Russian Cowboy with chest weight. Keep the seatbelt tight, or follow the roll and thread a leg to Truck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

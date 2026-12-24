@@ -57,7 +57,7 @@ description: "Switching to a Kimura from Armbar Control, keep hip contact and lo
     {
       "@type": "HowToStep",
       "name": "Complete the Finish with Combined Pressure",
-      "text": "Complete the submission by simultaneously maintaining hip pressure against the shoulder, squeezing your knees to prevent escape, and continuing the internal rotation until your partner taps. The three-dimensional pressure system of hip anchor, elbow fulcrum, and rotational force creates a finish that is extremely difficult to resist once properly locked in place.",
+      "text": "Complete the submission by simultaneously maintaining hip pressure against the shoulder, squeezing your knees to prevent escape, and continuing the internal rotation slowly. At firm resistance in the joint, hold there and wait for the tap. The three-dimensional pressure system of hip anchor, elbow fulcrum, and rotational force creates a finish that is extremely difficult to resist once properly locked in place.",
       "position": 7
     }
   ],
@@ -297,7 +297,7 @@ Attacking with the Kimura from Armbar Control requires recognizing the precise m
 4. **Secure Elbow-to-Chest Contact**: Pull the opponent's bent elbow tight against your chest using the figure-four grip. This creates the critical fulcrum point for the rotational finish. The closer their elbow sits to your sternum, the greater the mechanical advantage you generate when applying the internal rotation to the shoulder. (Timing: 0.5-1 second to establish contact)
 5. **Adjust Hip Angle for Rotation**: Scoot your hips slightly toward the opponent's head to create the optimal angle for internal rotation of their shoulder joint. Your hip bone should press firmly into the back of their shoulder, anchoring the joint in place while your arms control the lever formed by their forearm. (Timing: 1-2 seconds for positional adjustment)
 6. **Apply Controlled Internal Rotation**: Using your figure-four grip, rotate the opponent's forearm in a controlled arc toward their lower back and feet, driving their wrist behind their back. Drive the rotation through your core and hip pressure rather than arm strength alone. In training, apply pressure progressively over three to five seconds, giving your partner time to recognize the danger and tap safely. (Timing: 3-5 seconds progressive application in training)
-7. **Complete the Finish with Combined Pressure**: Complete the submission by simultaneously maintaining hip pressure against the shoulder, squeezing your knees to prevent escape, and continuing the internal rotation until your partner taps. The three-dimensional pressure system of hip anchor, elbow fulcrum, and rotational force creates a finish that is extremely difficult to resist once properly locked in place. (Timing: 1-3 seconds to finish once rotation begins)
+7. **Complete the Finish with Combined Pressure**: Complete the submission by simultaneously maintaining hip pressure against the shoulder, squeezing your knees to prevent escape, and continuing the internal rotation slowly. At firm resistance in the joint, hold there and wait for the tap. The three-dimensional pressure system of hip anchor, elbow fulcrum, and rotational force creates a finish that is extremely difficult to resist once properly locked in place. (Timing: 1-3 seconds to finish once rotation begins)
 
 
 </section>

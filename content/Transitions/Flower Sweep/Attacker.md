@@ -21,7 +21,7 @@ description: "The Flower Sweep asks you to open your ankles, turn your hips off 
     {
       "@type": "HowToStep",
       "name": "Establish grips",
-      "text": "From closed guard, grip the opponent's same-side sleeve with your same-side hand (right hand to their right sleeve). Your opposite hand controls their collar or wraps behind their head. Pull down to break their posture forward, bringing their chest close to yours.",
+      "text": "From closed guard, grip the opponent's same-side sleeve with your same-side hand (right hand to their left sleeve). Your opposite hand controls their collar or wraps behind their head. Pull down to break their posture forward, bringing their chest close to yours.",
       "position": 1
     },
     {
@@ -288,7 +288,7 @@ The Flower Sweep is a fundamental closed guard sweep that exploits the opponent'
 <p class="section-subtitle">What do you need before attempting Flower Sweep?</p>
 
 - Closed guard established with ankles crossed behind opponent's back
-- Strong grip on opponent's same-side sleeve (typically right hand grips right sleeve)
+- Strong grip on opponent's same-side sleeve (typically right hand grips left sleeve)
 - Control of opponent's posture with opposite hand gripping collar or behind the head
 - Opponent's posture broken forward or at least neutral (not fully upright)
 - Hip mobility to create angle and generate sweeping momentum
@@ -303,7 +303,7 @@ The Flower Sweep is a fundamental closed guard sweep that exploits the opponent'
 
 <p class="section-subtitle">How do you execute Flower Sweep step by step?</p>
 
-1. **Establish grips**: From closed guard, grip the opponent's same-side sleeve with your same-side hand (right hand to their right sleeve). Your opposite hand controls their collar or wraps behind their head. Pull down to break their posture forward, bringing their chest close to yours.
+1. **Establish grips**: From closed guard, grip the opponent's same-side sleeve with your same-side hand (right hand to their left sleeve). Your opposite hand controls their collar or wraps behind their head. Pull down to break their posture forward, bringing their chest close to yours.
 2. **Open guard and create angle**: Uncross your ankles and place your opposite foot (left foot if sweeping right) on the mat near their same-side hip. Simultaneously pivot your hips approximately 30-45 degrees away from the sweeping side, creating an angle with your body. Your other leg remains hooked around their back.
 3. **Insert butterfly hook**: Bring your same-side leg (right leg if sweeping right) underneath the opponent, inserting a butterfly hook with your instep against the inside of their thigh. Keep your knee pointing upward and outward to create maximum leverage.
 4. **Initiate sweep motion**: Pull strongly with both grips while simultaneously lifting with your butterfly hook and pushing with your posted foot. The motion should be circular and diagonal - sweeping them over your shoulder on the sweeping side. Your hips should rotate and elevate off the mat.

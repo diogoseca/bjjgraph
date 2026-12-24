@@ -56,14 +56,14 @@ description: "Execute the Electric Chair from lockdown half guard. Step-by-step 
     },
     {
       "@type": "HowToStep",
-      "name": "Intensify Pressure to Breaking Point",
-      "text": "Continue increasing the splitting pressure while monitoring the opponent's physical response and resistance patterns. Adjust the angle of the split based on where you feel the most structural resistance in their hip. Flex your core and extend your hips fully to maximize leverage through the three-point control system.",
+      "name": "Hold the Split at Firm Resistance",
+      "text": "Widen the split slowly, and at firm resistance in their hip hold there and wait for the tap. Adjust the angle only if the leg slips. Keep your core tight so that the three-point control system holds without more force.",
       "position": 7
     },
     {
       "@type": "HowToStep",
       "name": "Maintain Control Through Submission",
-      "text": "Keep all three control points active and maintain steady pressure until the opponent taps. Upon receiving any tap signal, slowly reduce pressure while maintaining positional control. Bring the opponent's legs back together carefully before releasing the lockdown configuration completely to prevent post-tap injury from sudden movement.",
+      "text": "Keep all three control points active and maintain steady pressure until the opponent taps. At any tap signal, take the pressure off at once while maintaining positional control. Bring the opponent's legs back together carefully before releasing the lockdown configuration completely to prevent post-tap injury from sudden movement.",
       "position": 8
     }
   ],
@@ -304,8 +304,8 @@ Executing the Electric Chair requires precise coordination of three control syst
 4. **Capture Opponent's Far Ankle**: Release your free hand from upper body control and reach down to capture the opponent's near ankle or foot. Pull their ankle firmly toward your outside hip to begin the splitting action. This grip must be maintained throughout the finish as it provides the primary directional force for the submission mechanism. (Timing: 1-2 seconds for grip transition)
 5. **Create Perpendicular Splitting Angle**: Angle your body approximately 45 to 90 degrees relative to the opponent by hip escaping away while maintaining all three control points simultaneously. This angle maximizes the mechanical advantage of the split by directing force perpendicular to the opponent's leg alignment rather than along it, dramatically increasing submission pressure. (Timing: 2-3 seconds of controlled hip movement)
 6. **Apply Progressive Splitting Force**: Begin the submission by simultaneously extending the lockdown, pulling the ankle toward your hip, and stretching with the underhook in the opposite direction. Apply force gradually and progressively, increasing the split over several seconds. Never jerk or spike the pressure as this risks catastrophic groin or hip injury to your partner. (Timing: 3-5 seconds of gradually increasing pressure)
-7. **Intensify Pressure to Breaking Point**: Continue increasing the splitting pressure while monitoring the opponent's physical response and resistance patterns. Adjust the angle of the split based on where you feel the most structural resistance in their hip. Flex your core and extend your hips fully to maximize leverage through the three-point control system. (Timing: 2-4 seconds of sustained maximum pressure)
-8. **Maintain Control Through Submission**: Keep all three control points active and maintain steady pressure until the opponent taps. Upon receiving any tap signal, slowly reduce pressure while maintaining positional control. Bring the opponent's legs back together carefully before releasing the lockdown configuration completely to prevent post-tap injury from sudden movement. (Timing: Immediate release upon tap signal)
+7. **Hold the Split at Firm Resistance**: Widen the split slowly, and at firm resistance in their hip hold there and wait for the tap. Adjust the angle only if the leg slips. Keep your core tight so that the three-point control system holds without more force. (Timing: 2-4 seconds, without adding pressure)
+8. **Maintain Control Through Submission**: Keep all three control points active and maintain steady pressure until the opponent taps. At any tap signal, take the pressure off at once while maintaining positional control. Bring the opponent's legs back together carefully before releasing the lockdown configuration completely to prevent post-tap injury from sudden movement. (Timing: Immediate release upon tap signal)
 
 
 </section>
