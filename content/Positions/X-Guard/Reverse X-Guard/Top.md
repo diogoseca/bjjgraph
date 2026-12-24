@@ -165,7 +165,7 @@ Reverse X-Guard Top is a controlling position where the top player defends again
 
 The top player's primary objectives are to maintain upright posture, prevent the bottom player from off-balancing them backward or to the side, and systematically remove the hooks while advancing to more dominant positions. Success in this position depends on understanding leg entanglement mechanics, proper base management, and recognizing when to disengage versus when to pressure through the guard. The position is common in modern no-gi grappling and requires specific technical knowledge to navigate safely while avoiding leg lock entries.
 
-Strategically, Reverse X-Guard Top represents a transitional state where the top player must make critical decisions about passing methodology. Pressure-based approaches involve driving weight forward to flatten the opponent, while mobility-based methods focus on creating angles and disengaging hooks. Understanding these options and reading the opponent's reactions determines success rates, with advanced practitioners achieving 60-70% pass rates through systematic application of passing principles.
+Strategically, Reverse X-Guard Top represents a transitional state where the top player must make critical decisions about passing methodology. Pressure-based approaches involve driving weight forward to flatten the opponent, while mobility-based methods focus on creating angles and disengaging hooks. Understanding these options and reading the opponent's reactions determines whether the pass succeeds.
 
 **Other side**: [[Positions/X-Guard/Reverse X-Guard/Bottom|Reverse X-Guard from the bottom]] · **Both sides**: [[Positions/X-Guard/Reverse X-Guard|Reverse X-Guard]]
 

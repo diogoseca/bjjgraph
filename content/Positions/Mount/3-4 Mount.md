@@ -69,7 +69,7 @@ From the top perspective, 3-4 Mount offers exceptional mobility for transitions 
 
 Strategically, 3-4 Mount functions as a transitional hub within the mount hierarchy rather than a static control position. Top players use it to create submission dilemmas, particularly targeting armbars, Americanas, and collar chokes, while the asymmetric pressure disrupts the opponent's breathing and defensive structure. Bottom players must recognize the configuration quickly and exploit the inherent instability before the top player consolidates to full mount or advances to more dominant variations. Success in this position depends on understanding the geometric and mechanical implications of asymmetric weight distribution.
 
-The position scores 4 points in IBJJF competition when held from top, placing it at the highest tier of positional control. Competition footage shows elite practitioners using 3-4 Mount as a launching point for armbar attacks and back takes, with retention rates averaging 60-75% at advanced levels. The position requires constant dynamic adjustment rather than static pressure, making it particularly effective against opponents who rely on timing-based escapes from traditional mount.
+The position scores 4 points in IBJJF competition when held from top, placing it at the highest tier of positional control. 3-4 Mount is a launching point for armbar attacks and back takes. The position requires constant dynamic adjustment rather than static pressure, making it particularly effective against opponents who rely on timing-based escapes from traditional mount.
 
 </section>
 
