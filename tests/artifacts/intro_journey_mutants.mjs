@@ -52,6 +52,7 @@ const M = [
   ["centre", "intro", "light: a newcomer", "does not lie over the move's name", 'this.over("showCenter", () => () => {});', ""],
   ["gold", "intro-light", "light: a newcomer", "a colour of its own", "color:#ffe7a6!important}", "color:#ffe7a6}"],
   ["foot", "intro-map", MAP, "the words of step 1 are on the screen", "Math.min(H - 10 - e.offsetHeight, y)", "y"],
+  ["flyin", "intro-map", MAP, "every title and line is on the screen", '"ngm-tag", `<span class="ngi-in">', '"ngm-tag ngi-in", `<span>'],
   ["tagwide", "intro-map", MAP, "every name tag has room", "w0 = broad(q.o);", "w0 = label(q.o).length * 8 + 64;"],
   ["dash", "intro-map", MAP, "a number that is not worked out yet", "if (/\\d/.test(p)) {", "{"],
   ["forget", "intro-map", MAP, "a number once written stays", "if (/\\d/.test(p)) {", 'if (!/\\d/.test(p)) b.querySelector("b").textContent = ""; else {'],

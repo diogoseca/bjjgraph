@@ -13,14 +13,15 @@ const CSS = `.ngm-w{position:absolute;width:max-content}.ngm-w>div{padding:22px 
 .ngm-w h2{font-size:36px;line-height:41px;letter-spacing:-.02em;max-width:calc(100vw - 52px)}.ngm-w p{margin-top:9px!important;font-size:17px;line-height:25px;max-width:290px;color:#dfe3ee!important}.ngm-w .ngm-go{margin-top:12px!important;font-size:16px;line-height:22px;font-weight:600;color:#e2c877!important}
 .ngm-w button{height:46px;margin-top:14px;padding:0 22px;border:0;border-radius:23px;background:#e2c877;color:#1a1608;font-size:16px;font-weight:700}.ngm-w button+button{background:none;color:#e3e6f0;padding:0 16px}
 .ngm-tag{position:absolute;left:0;top:0;height:44px;padding:0;border:0;background:none;color:#f2f3f7;font-size:15px;font-weight:600;line-height:44px;white-space:nowrap;text-align:center}.ngm-tag span{position:relative;display:block;border-radius:22px;background:#171a2d;box-shadow:inset 0 0 0 1.5px var(--c)}
-.ngm-tag i{position:absolute;left:50%;top:50%;height:1.5px;background:var(--c);opacity:.75;transform-origin:0 50%}.ngm-tag b{margin-left:8px;font-weight:700;color:#8fe3b2;font-variant-numeric:tabular-nums}
+.ngm-tag i{position:absolute;left:50%;top:50%;height:1.5px;background:var(--c);opacity:.75;transform-origin:0 50%;animation:ngiCame .5s ease-out both}.ngm-tag b{margin-left:8px;font-weight:700;color:#8fe3b2;font-variant-numeric:tabular-nums}
 .ngm-hit{position:absolute;left:0;top:0;padding:0;border:0;background:none;border-radius:50%}.ngm-hit i{position:absolute;inset:0;border-radius:50%;border:2px solid #e2c877;animation:ngmP 1.8s ease-out infinite}.ngi-calm .ngm-hit i{animation:none}@keyframes ngmP{0%{transform:scale(.45);opacity:0}30%{opacity:1}100%{transform:scale(1);opacity:0}}
 @media (min-width:700px){.ngm-w h2{font-size:58px;line-height:64px;max-width:560px}.ngm-w p{font-size:20px;line-height:30px;max-width:400px}.ngm-w .ngm-go{font-size:18px}.ngm-tag{font-size:16px}}`;
 
 export function tell(T) {
   const { root, app: a, phone } = T, style = T.style(CSS), items = new Set(), W = innerWidth, H = innerHeight, near = a.graphW * (phone ? 0.15 : 0.36);
   T.undo.push(() => style.remove());
-  // the rings and the name tags are pinned to the map: `x`, `y` in its own measure, `dx`, `dy` in pixels from there
+  // the rings and the name tags are pinned to the map by their transform: `x`, `y` in its own measure, `dx`, `dy` in pixels from there. (So
+  // they come by what is INSIDE them: `ngi-in` on a pinned thing is a transform of its own, and flew it in from the screen's corner.)
   const place = () => {
     const s = a.W / a.cam.vw, o = a.canvas.getBoundingClientRect();
     for (const i of items) i.e.style.transform = `translate(${((i.x - a.cam.cx) * s + a.W / 2 + o.left + i.dx).toFixed(1)}px,${((i.y - a.cam.cy) * s + a.H / 2 + o.top + i.dy).toFixed(1)}px)`;
@@ -41,7 +42,7 @@ export function tell(T) {
   /** A move as a name tag at `n`, with the very number its card prints, and still the last one where the app gives its sums up on a slow
    *  device and the card goes back to a dash: the words speak of it. Pressing the tag plays the card. */
   const tag = (o, n, dx, dy, w0) => {
-    const k = a._mapColor(a.nodes[o.idx]), name = label(o), b = T.el("button", "ngm-tag ngi-in", `<span>${a.escHTML(name)}<b></b></span>`), X = -dx - w0 / 2, Y = -dy - 22; b.type = "button"; b.style.width = w0 + "px"; b.style.setProperty("--c", `rgb(${k.r | 0},${k.g | 0},${k.b | 0})`);
+    const k = a._mapColor(a.nodes[o.idx]), name = label(o), b = T.el("button", "ngm-tag", `<span class="ngi-in">${a.escHTML(name)}<b></b></span>`), X = -dx - w0 / 2, Y = -dy - 22; b.type = "button"; b.style.width = w0 + "px"; b.style.setProperty("--c", `rgb(${k.r | 0},${k.g | 0},${k.b | 0})`);
     if (n.idx === o.idx && (Math.abs(dy + 22) > 4 || Math.abs(X) > w0 / 2 - 8)) b.insertAdjacentHTML("afterbegin", `<i style="width:${Math.hypot(X, Y).toFixed(0)}px;transform:rotate(${Math.atan2(Y, X).toFixed(4)}rad)"></i>`);   // stepped aside from its dot: a thin line keeps them together
     const read = () => { const p = T.works(o); if (/\d/.test(p)) { b.querySelector("b").textContent = p + "%"; b.setAttribute("aria-label", name + ", works " + p + " percent"); } if (b.isConnected) T.nap(400, true).then(read); };
     b.onclick = () => { const f = a._optPick; if (f) { a._handTouched = true; a.setPaused(false); f(o); } };
