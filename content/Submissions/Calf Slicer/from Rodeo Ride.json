@@ -1,6 +1,6 @@
 {
   "name": "Calf Slicer from Rodeo Ride",
-  "summary": "The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone while hyperextending the knee until the opponent taps.",
+  "summary": "The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone and forcing the folded knee until the opponent taps.",
   "description": "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled opponent. Slide your shin behind the knee, control the foot and figure four your legs.",
   "tags": [
     "bjj",
@@ -60,11 +60,11 @@
     "gi": 40,
     "nogi": 40
   },
-  "overview": "Built for the modern turtle-attack game, the Calf Slicer from Rodeo Ride converts a control-oriented riding position into a leg-attack threat, forcing the defender to divide their attention between defending the back take and protecting their own legs. From the rodeo ride—an advanced turtle control position where the attacker maintains asymmetric pressure on the turtled opponent—the attacker threads their shin behind the defender's knee and folds the leg to create devastating compression between the shin bone and the calf muscle, while simultaneously threatening knee hyperextension.\n\nThis submission is particularly effective because the rodeo ride's natural positioning places the attacker's legs in close proximity to the defender's knee line, making the entry relatively short compared to other calf slicer setups. The transitional nature of rodeo ride means the defender is already under pressure and dealing with multiple threats, often leaving their legs vulnerable as they focus on defending the back take and collar chokes. The compression submission adds another layer to the dilemma-based attack system that makes rodeo ride so effective.\n\nThe calf slicer from this position requires precise leg threading mechanics and proper understanding of when to commit to the submission versus maintaining positional control. Because the attacker must redirect their legs from a control orientation to a submission orientation, there is inherent risk of losing the dominant position if the technique fails. This risk-reward calculation makes timing and recognition of the right opportunity critical—the best entries come when the opponent's defensive reactions to other threats inadvertently expose the leg for the calf slicer entry.",
+  "overview": "Built for the modern turtle-attack game, the Calf Slicer from Rodeo Ride converts a control-oriented riding position into a leg-attack threat, forcing the defender to divide their attention between defending the back take and protecting their own legs. From the rodeo ride—an advanced turtle control position where the attacker maintains asymmetric pressure on the turtled opponent—the attacker threads their shin behind the defender's knee and folds the leg to create devastating compression between the shin bone and the calf muscle, while also forcing the knee past the limit of its fold (hyperflexion).\n\nThis submission is particularly effective because the rodeo ride's natural positioning places the attacker's legs in close proximity to the defender's knee line, making the entry relatively short compared to other calf slicer setups. The transitional nature of rodeo ride means the defender is already under pressure and dealing with multiple threats, often leaving their legs vulnerable as they focus on defending the back take and collar chokes. The compression submission adds another layer to the dilemma-based attack system that makes rodeo ride so effective.\n\nThe calf slicer from this position requires precise leg threading mechanics and proper understanding of when to commit to the submission versus maintaining positional control. Because the attacker must redirect their legs from a control orientation to a submission orientation, there is inherent risk of losing the dominant position if the technique fails. This risk-reward calculation makes timing and recognition of the right opportunity critical—the best entries come when the opponent's defensive reactions to other threats inadvertently expose the leg for the calf slicer entry.",
   "safety_considerations": {
     "injury_risks": [
       {
-        "injury": "Knee ligament damage (MCL/LCL tears) from hyperextension force applied through the compression lock",
+        "injury": "Knee ligament damage (MCL/LCL tears) from forced folding of the knee (hyperflexion) in the compression lock",
         "severity": "High",
         "recovery_time": "4-12 weeks depending on severity; partial tears may require 6-8 weeks, complete tears may require surgery and 4-6 months"
       },
@@ -79,7 +79,7 @@
         "recovery_time": "6-16 weeks; may require arthroscopic surgery with 3-6 month full recovery"
       },
       {
-        "injury": "Posterior knee capsule strain from sustained hyperextension pressure during the finishing sequence",
+        "injury": "Posterior knee capsule strain from sustained pressure on the folded knee during the finishing sequence",
         "severity": "Medium",
         "recovery_time": "2-4 weeks with rest and ice; chronic cases may require 6-8 weeks rehabilitation"
       }
@@ -99,7 +99,7 @@
       "After release, maintain safe distance and allow opponent to assess their knee and calf before resuming training"
     ],
     "training_restrictions": [
-      "Purple belt and above only for live application due to the rapid onset of knee hyperextension and compression damage potential",
+      "Purple belt and above only for live application because the folded knee and the calf can be damaged very quickly",
       "Always apply with slow, controlled pressure during drilling—never use explosive hip extension to finish",
       "Tap early and often when caught in this submission during training; ego tapping leads to preventable knee injuries",
       "Do not drill this technique on partners with pre-existing knee injuries, recent meniscus surgery, or ligament reconstruction"
@@ -212,7 +212,7 @@
       {
         "step_number": 6,
         "action": "Initiate Hip Extension for Compression",
-        "description": "Begin the finishing pressure by driving your hips forward and away from the opponent while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while applying progressive hyperextension pressure to the knee joint. The force vector should travel through the center of the calf toward the knee.",
+        "description": "Begin the finishing pressure by driving your hips forward while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while forcing the knee to fold further. The force vector should travel through the center of the calf toward the knee.",
         "timing": "2-3 seconds of gradual pressure increase"
       },
       {
@@ -315,7 +315,7 @@
     "flashcards": [
       {
         "question": "Calf slicer from rodeo ride: what does it compress, and how does the mechanism work?",
-        "answer": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is placed under hyperextension stress as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The combined compression pain and knee hyperextension threat forces the tap.",
+        "answer": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is forced past its limit as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The compression and the pressure on the folded knee force the tap.",
         "safety_critical": false,
         "answer_line": "Calf crushed against shin fulcrum",
         "distractors": {
@@ -330,7 +330,7 @@
       },
       {
         "question": "What signs show the rodeo ride calf slicer is near its limit and your opponent is about to tap?",
-        "answer": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee joint beginning to reach its hyperextension limit through increased structural resistance.",
+        "answer": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee reach the limit of its fold through increased resistance.",
         "safety_critical": false,
         "answer_line": "Tensing, kicking, hand reaching",
         "distractors": {
@@ -405,7 +405,7 @@
       },
       {
         "question": "What injury risks does the calf slicer carry, and what guidelines prevent training injuries?",
-        "answer": "The calf slicer carries risk of MCL and LCL tears from knee hyperextension (4-12 week recovery, potentially requiring surgery), calf muscle tears from direct compression (2-6 weeks), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), and posterior knee capsule strain (2-4 weeks). To prevent injuries: always apply progressive pressure rather than explosive jerking, release immediately upon any tap signal without finishing the motion, never drill at full speed on partners with knee history, and restrict live application to purple belt and above. The knee damage potential makes this one of the submissions where early tapping should be strongly encouraged.",
+        "answer": "The calf slicer carries risk of MCL and LCL tears from forced folding of the knee (4-12 week recovery, potentially requiring surgery), calf muscle tears from direct compression (2-6 weeks), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), and posterior knee capsule strain (2-4 weeks). To prevent injuries: always apply progressive pressure rather than explosive jerking, release immediately upon any tap signal without finishing the motion, never drill at full speed on partners with knee history, and restrict live application to purple belt and above. The knee damage potential makes this one of the submissions where early tapping should be strongly encouraged.",
         "safety_critical": true,
         "answer_line": "Progressive pressure, tap early",
         "distractors": {
@@ -608,7 +608,7 @@
       },
       {
         "question": "What calf slicer injury risks make early tapping essential in training?",
-        "answer": "The calf slicer threatens MCL and LCL knee ligament tears from hyperextension (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). Unlike chokes where you feel the submission approaching and have several seconds to escape, the calf slicer can cause structural knee damage before the full pain signal registers. Tapping early in training is not weakness—it is necessary self-preservation for long-term training ability.",
+        "answer": "The calf slicer threatens MCL and LCL knee ligament tears from forced folding of the knee (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). Unlike chokes where you feel the submission approaching and have several seconds to escape, the calf slicer can cause structural knee damage before the full pain signal registers. Tapping early in training is not weakness—it is necessary self-preservation for long-term training ability.",
         "safety_critical": true,
         "answer_line": "Ligament tears before pain warns",
         "distractors": {

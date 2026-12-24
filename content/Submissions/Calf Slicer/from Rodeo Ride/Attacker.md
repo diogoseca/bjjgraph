@@ -51,7 +51,7 @@ description: "The Calf Slicer from Rodeo Ride slides your shin behind a turtled 
     {
       "@type": "HowToStep",
       "name": "Initiate Hip Extension for Compression",
-      "text": "Begin the finishing pressure by driving your hips forward and away from the opponent while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while applying progressive hyperextension pressure to the knee joint. The force vector should travel through the center of the calf toward the knee.",
+      "text": "Begin the finishing pressure by driving your hips forward while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while forcing the knee to fold further. The force vector should travel through the center of the calf toward the knee.",
       "position": 6
     },
     {
@@ -77,7 +77,7 @@ description: "The Calf Slicer from Rodeo Ride slides your shin behind a turtled 
       "name": "Calf slicer from rodeo ride: what does it compress, and how does the mechanism work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is placed under hyperextension stress as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The combined compression pain and knee hyperextension threat forces the tap."
+        "text": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is forced past its limit as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The compression and the pressure on the folded knee force the tap."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "The Calf Slicer from Rodeo Ride slides your shin behind a turtled 
       "name": "What signs show the rodeo ride calf slicer is near its limit and your opponent is about to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee joint beginning to reach its hyperextension limit through increased structural resistance."
+        "text": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee reach the limit of its fold through increased resistance."
       }
     },
     {
@@ -296,7 +296,7 @@ Executing the Calf Slicer from Rodeo Ride requires precise leg threading from th
 3. **Thread Shin Behind Opponent's Knee**: Slide your near-side shin behind the target leg's knee joint, positioning the bony ridge of your shinbone directly against the back of their knee crease. The shin must pass completely behind the knee to serve as the fulcrum for the compression lock. Drive the threading motion with your hip rather than just your foot to ensure deep penetration behind the joint. (Timing: 1-2 seconds for clean insertion)
 4. **Secure Foot Control on Trapped Leg**: Immediately control the opponent's foot on the trapped leg by either hooking it with your far-side hand, pinning it against your hip, or trapping it under your armpit. The foot must be secured to prevent the opponent from straightening their leg and escaping the lock position. This is the critical control point—without foot control, the opponent can simply extend their leg and nullify the submission entirely. (Timing: 1 second to secure before opponent reacts)
 5. **Establish Figure-Four Leg Configuration**: Lock your legs in a figure-four or triangle configuration around the opponent's trapped leg. Your free leg crosses over and hooks behind your own knee or shin, creating a stable mechanical frame that prevents the opponent from extracting their leg. The figure-four transforms your legs into a unified structure that distributes the compression force evenly and prevents the opponent from prying your legs apart individually. (Timing: 1-2 seconds to lock configuration)
-6. **Initiate Hip Extension for Compression**: Begin the finishing pressure by driving your hips forward and away from the opponent while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while applying progressive hyperextension pressure to the knee joint. The force vector should travel through the center of the calf toward the knee. (Timing: 2-3 seconds of gradual pressure increase)
+6. **Initiate Hip Extension for Compression**: Begin the finishing pressure by driving your hips forward while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while forcing the knee to fold further. The force vector should travel through the center of the calf toward the knee. (Timing: 2-3 seconds of gradual pressure increase)
 7. **Apply Progressive Finishing Pressure**: Increase the compression gradually by continuing to extend your hips and pulling the trapped foot closer to their buttock. Monitor for tap signals throughout the finishing sequence. Arch your back slightly to maximize hip extension and increase the compression angle. The submission should be applied with controlled, steady pressure rather than explosive jerking—the compression builds progressively and the tap will come as the pain threshold is reached. (Timing: 3-5 seconds of controlled finishing pressure, monitoring for tap)
 
 
