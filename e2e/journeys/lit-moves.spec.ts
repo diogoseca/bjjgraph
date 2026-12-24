@@ -11,14 +11,17 @@ import { test, expect } from "@playwright/test"
 import { journey } from "../dsl"
 
 type W = any
-const PLACES = [["Triangle Escape Position, bottom", "/Positions/Triangle-Escape-Position/Bottom", 1], ["Half Guard, top", "/Positions/Half-Guard/Top", 15]] as const
+const PLACES = [["Triangle Escape Position", "bottom", "/Positions/Triangle-Escape-Position/Bottom", 1], ["Half Guard", "top", "/Positions/Half-Guard/Top", 15]] as const
 
-for (const [width, height] of [[390, 631], [1440, 900]] as const) for (const [name, path, least] of PLACES)
-  test(`${width}x${height} ${name}: the lines lit are the cards in the hand, and the brightest leads to one`, async ({ page }) => {
+for (const [width, height] of [[390, 631], [1440, 900]] as const) for (const [title, side, path, least] of PLACES)
+  test(`${width}x${height} ${title}, ${side}: the lines lit are the cards in the hand, and the brightest leads to one`, async ({ page }) => {
     await page.setViewportSize({ width, height })
     const j = journey(page)
     await j.boot(path)
     await expect.poll(() => page.locator('[data-choice-group="you"] [data-tech]').count(), { message: "premise: the hand is on the page" }).toBeGreaterThanOrEqual(least)
+    // the map at rest: before its opening is over it draws no lines yet, and none at all would pass for "none too many"
+    await expect.poll(async () => { await j.advance(200); return page.evaluate(() => { const a = (window as W).__neural, c = a.cam, k = [c.cx, c.cy, c.vw].map((v) => Math.round(v * 100)).join(); const same = a.__k === k; a.__k = k; return !!a.introDone && a.focusIdx >= 0 && same }) },
+      { message: "premise: the opening is over and the camera rests", timeout: 60_000 }).toBe(true)
     const seen = await page.evaluate(() => {
       const a = (window as W).__neural, c = a.ctx, make = c.createLinearGradient, ends: { x: number; y: number; s: number }[] = []
       // the strokes of one frame: where each gradient line ends, and its strongest stop
@@ -27,10 +30,11 @@ for (const [width, height] of [[390, 631], [1440, 900]] as const) for (const [na
       try { a.draw() } finally { delete c.createLinearGradient }
       const lines = a.adj[a.focusIdx].map((i: number) => a.nodes[i]).map((n: W) => ({ t: n.t as string, s: ends.find((e) => Math.abs(e.x - n.x) < 1e-6 && Math.abs(e.y - a._LY(n)) < 1e-6)?.s ?? 0 })).filter((l: W) => l.s > 0)
       const faint = Math.min(...lines.map((l: W) => l.s))
-      return { at: a.nodes[a.focusIdx].id as string, all: lines.length as number, lit: lines.filter((l: W) => l.s > faint * 1.02).sort((p: W, q: W) => q.s - p.s) as { t: string; s: number }[],
+      const here = a.nodes[a.focusIdx]
+      return { at: [here.t, here.role] as string[], all: lines.length as number, lit: lines.filter((l: W) => l.s > faint * 1.02).sort((p: W, q: W) => q.s - p.s) as { t: string; s: number }[],
         cards: [...document.querySelectorAll('[data-choice-group="you"] [data-tech]')].map((e) => e.getAttribute("data-tech")!) }
     })
-    expect("/" + seen.at, "premise: the place whose page it is").toBe(path)
+    expect([seen.at[0].replace(/ (Top|Bottom)$/, ""), seen.at[1]], "premise: the place whose page it is").toEqual([title, side])
     expect(seen.all, "premise: the place's other connections are drawn too").toBeGreaterThan(seen.lit.length)
     expect(seen.lit.map((l) => l.t).sort(), "the lines lit and the cards in the hand are the same moves").toEqual([...seen.cards].sort())
     expect(seen.cards, "the brightest line leads to a card").toContain(seen.lit[0].t)
