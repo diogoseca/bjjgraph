@@ -1167,14 +1167,14 @@ test("gi changed to no-gi in mid-session, a place owing only moves no-gi does no
   await openPractice(page, j, false, false)
   const now = () => page.evaluate((bar) => {
     const a = (window as W).__neural, s = a._session, m = a._focusedMini(), b = document.querySelector(bar + " .mn") as HTMLButtonElement
-    return { cz: s.czOpen as string | null, seat: s.czOpen ?? a._masterSeatOf(s, s.keys[s.idx]), at: JSON.stringify([s.czOpen ?? null, s.idx, m ? m.at() : null]), lit: !!b && !b.disabled, answered: !!m && a._gradedToday(s.keys[s.idx], m.card()),
+    return { cz: s.czOpen as string | null, seat: s.czOpen ?? a._masterSeatOf(s, s.keys[s.idx]), at: JSON.stringify([s.czOpen ?? null, s.idx, m ? m.at() : null]), lit: !!b && !b.disabled, answered: !!m?.card && a._gradedToday(s.keys[s.idx], m.card()),
       end: document.querySelectorAll("[data-session-complete]").length, sent: (window as W).__sent.filter((x: string) => x === "neural_session_completed").length }
   }, BAR)
   const next = async () => { await press(page, `${BAR} .mn`, "›", false); await page.waitForTimeout(80) }
-  // one card passed, so the session is under way and keeps its plan; the other place's moves not opened yet
-  const first = await now()
-  expect([first.cz, first.seat], "premise: the day begins with the other place's cards").toEqual([null, FIRST])
+  // the session is under way and keeps its plan; the place's moves, where the day begins with them, are passed: still owed, and none is open
+  for (let n = 0; n < 4 && (await now()).cz; n++) await next()
   await next()
+  expect((await now()).cz, "premise: a card is open, not the place's moves").toBeNull()
   expect(await page.evaluate((k) => (window as W).__neural._session.plan.moves.filter((m: W) => m.seat === k).length, GI), "premise: the day asks the place's moves").toBeGreaterThan(0)
   await page.evaluate(() => (window as W).__neural.setGiMode("nogi"))
   const walk: string[] = [], dead: string[] = []
@@ -1185,9 +1185,15 @@ test("gi changed to no-gi in mid-session, a place owing only moves no-gi does no
   }
   expect(dead, `every lit › leads somewhere (${JSON.stringify(walk)})`).toEqual([])
   expect(walk.filter((x) => !x.startsWith("[null")), "no moves card opens that no-gi could not fill").toEqual([])
-  for (let n = 0; n < 30 && !(await now()).end; n++) {
+  let back = false   // (the cards passed on the way are answered too: from the last one the walk goes back)
+  for (let n = 0; n < 60 && !(await now()).end; n++) {
     const at = await now()
-    if (at.answered) { if (!at.lit) break; await next(); continue }
+    if (at.answered) {
+      if (!at.lit) back = true
+      if (back && (await page.locator(`${BAR} .mp`).isDisabled())) back = false
+      if (back) { await press(page, `${BAR} .mp`, "‹", false); await page.waitForTimeout(80) } else await next()
+      continue
+    }
     const g = (await mini(page)).graded
     await press(page, `${BAR} [data-mini-reveal]`, "Show", false); await press(page, `${BAR} [data-mini-got]`, "Got it", false)
     await expect.poll(async () => (await mini(page)).graded, { message: "premise: the grade took" }).toBeGreaterThan(g); await page.waitForTimeout(700)
