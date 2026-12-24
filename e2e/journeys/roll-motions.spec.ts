@@ -35,7 +35,7 @@ const his = (page: Page) => page.evaluate(() => {
 const press = async (page: Page, selector: string, what: string) => {
   const c = page.locator(selector).first()
   await expect(c, `premise: ${what} is there`).toBeVisible()
-  await c.scrollIntoViewIfNeeded()
+  // (the press scrolls to it by itself, and takes the new one when the panel is drawn again under it; a scroll of its own did not)
   if (await page.evaluate(() => navigator.maxTouchPoints > 0)) await c.tap(); else await c.click()
 }
 
@@ -148,6 +148,14 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     for (const [tag, v] of Object.entries({ "opp-finish": .99, "opp-pick": 0, "ai-skill": .5, "max-moves": .9 })) await j.rig(tag, Array(16).fill(v))
     await j.land("Mount Top")
     await handStands(j, page)
+    // Last rolls offers no way back to the place you stand on, so this roll has moved on once before the miss
+    if (way === "a place of Last rolls") {
+      await j.rig("resolve", [0.001]); await j.rig("outcome", [0])
+      await j.pick(await page.evaluate(() => { const a = (window as any).__neural; return a._optList.find((o: any) => o.node.ty === "transitions" && a.resolveOutcomeTo(o.node.cal.outcomes.find((r: any) => r.result === "success").to).idx >= 0).node.t }))
+      for (let k = 0; k < 80 && await page.evaluate(() => (window as any).__neural.rollLog.length) < 2; k++) await j.advance(250)
+      await handStands(j, page)
+      expect(await page.evaluate(() => { const a = (window as any).__neural; return [a.rollLog.length, a.nodes[a._landIdx]?.t === "Mount Top"] }), "premise: one move on from Mount, top").toEqual([2, false])
+    }
     const name = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions" && o.node.cal.outcomes.find((r: any) => r.result !== "success")?.result === "failure").node.t)
     await j.rig("resolve", [0.999]); await j.rig("outcome", Array(16).fill(0))
     await j.pick(name)
