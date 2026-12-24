@@ -318,7 +318,7 @@ function ngGameplanRelate(rows, ranking, decks) {
 // `owed` lists those cards; any new card of the same deck rides along), a row of new cards only is a new row. "Keep practising
 // · more new cards" keeps the comparison's ranking when the player ran one, and otherwise, since PLAN2, the value order's own
 // price (`ngGameplanWorthPool`); until then the weak spots'.
-const ngByValue = (p) => p.value?.status === "ok" || p.value?.status === "first";   // new things by value, all of it in or the first price alone
+const ngByValue = (p) => /^(ok|first)$/.test(p.value?.status);   // new things by value, all of it in or the first price alone
 function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, reviewed, ranking, comparison, order, movesToday = 0 }) {
   const card = (n) => n + (n === 1 ? " card" : " cards");
   // THE VALUE ORDER (v1.340.0): when new things came by value, the words say so; when it could not be priced (FLOW cold), the
@@ -436,24 +436,6 @@ export function ngGameplanLines(plan, live, key) {
       // how many, and where they are, in the words the polite line uses for content that is not available
       (outside ? "; " + outside + (outside === 1 ? " due card isn't in this game; it stays due in " : " due cards aren't in this game; they stay due in ") +
         "\u201cEverything owed, oldest first\u201d" : "") };
-}
-
-// WHAT HAS BEEN SHOWN STAYS (v1.424.4): the plan `next`, its price in, behind the place the page is already showing: `plan`'s
-// visits up to that one (`shown`, its index), their rows and moves as they stand. The other places come in `next`'s order, without
-// those places and without a question or move they hold, until the day asks as much as `next` did. The price usually puts the
-// shown place there itself (practice-queue.src.js, "first"), and then only what comes after it changes
-export function ngGameplanKeep(plan, next, shown) {
-  const own = (x) => x.visit <= shown, all = (p) => p.due.concat(p.fresh), size = (rows, moves) => rows.reduce((n, r) => n + r.count, moves.length);
-  const R = all(plan).filter(own), M = (plan.moves || []).filter(own), visits = plan.visits.slice(0, shown + 1), most = size(all(next), next.moves || []);
-  const held = new Set([...R.flatMap((r) => [r.key, ...r.questions]), ...M.map((m) => m.id)]);
-  const rest = all(next).filter((r) => !held.has(r.key)).map((r) => { const questions = r.questions.filter((q) => !held.has(q)); return { ...r, questions, count: questions.length + r.pending }; });
-  next.visits.forEach((v, i) => {
-    const at = (x) => x.visit === i, rows = rest.filter((r) => at(r) && r.count), moves = (next.moves || []).filter((m) => at(m) && !held.has(m.id)), put = (x) => ({ ...x, visit: visits.length });
-    if (visits.some((o) => o.seat === v.seat) || !(rows.length + moves.length) || size(R, M) >= most) return;
-    R.push(...rows.map(put)); M.push(...moves.map(put));
-    visits.push({ ...v, keys: rows.map((r) => r.key), ...(v.moves && { moves: moves.map((m) => m.id) }) });
-  });
-  return { ...next, visits, queue: R.map((r) => r.key), due: R.filter((r) => r.kind === "due"), fresh: R.filter((r) => r.kind !== "due"), ...(next.moves && { moves: M }) };
 }
 
 // Hydration binds unknown question identities without reranking the plan. Known

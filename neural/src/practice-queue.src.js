@@ -691,11 +691,13 @@ function ngPqWarm(job) {
     let r;
     try { do r = steps.next(); while (!r.done && ngPqNow() - t0 < NG_PQ_SLICE); }
     catch (e) { ngPqJob = null; if (job.more) ngPqMoreFailed(job, true); throw e; }
-    if (job.first) { job.first = false; if (!r.done) { ngPqGen++; if (typeof job.ready === "function") job.ready(); } }
+    const landed = () => { ngPqGen++; if (typeof job.ready === "function") job.ready(); };
+    if (job.first && !r.done) landed();
+    job.first = false;
     if (!r.done) setTimeout(slice, 0);   // the next slice: a task of its own, input and the page's frames between; not a frame each
     else {
       ngPqJob = null;
-      if (r.value) { ngPqGen++; ngPqCounts.warmed++; if (typeof job.ready === "function") job.ready(); }
+      if (r.value) { ngPqCounts.warmed++; landed(); }
       else if (job.more) ngPqMoreFailed(job);
     }
     const dt = ngPqNow() - t0;

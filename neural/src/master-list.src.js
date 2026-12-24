@@ -110,8 +110,8 @@ export function ngMasterStart({ done = 0, goal = 20, first = null, newPlayer = f
 
 // the plan's visits as the list shows them: one row a place, IN THE PLAN'S OWN ORDER (v1.424.4), with what is still to answer
 // there today (an answer given today, here or anywhere, is no longer due). So what is due comes first, and the page opens there.
-// Until v1.424.4 the places asked for their moves stood before all others, since the loop below adds them first: a day with cards
-// due opened on new moves, and the due cards came after everything new. A place the plan did not number keeps its turn after the
+// Until v1.424.4 the loop below took only the places asked for their moves, so those stood before all others: a day with cards due
+// could open on new moves, and the due cards came after everything new. A place the plan did not number keeps its turn after the
 // rest. Pinned by tests/plan_first_price.test.mjs
 export function ngMasterPlanOf(app, s) {
   const seen = new Set(ngGameplanReviewed(app.srs, app._epochDay())), out = new Map();
@@ -122,7 +122,8 @@ export function ngMasterPlanOf(app, s) {
   // move is due, a new one is new
   if (s.plan && s.plan.order === "worth" && s.plan.moves) {
     const asked = new Set(s.plan.moves.map((m) => m.seat));
-    for (const v of s.plan.visits) if (v.seat && asked.has(v.seat)) put(v.seat);
+    const held = new Set(s.keys.map((k) => app._masterSeatOf(s, k)));
+    for (const v of s.plan.visits) if (asked.has(v.seat) || held.has(v.seat || "")) put(v.seat || "");
     for (const seat of asked) {
       const v = put(seat);
       for (const m of ngClozeLeft(app, s, seat)) { if (m.owed) v.due++; else { v.fresh++; v.newMoves++; } }
@@ -137,8 +138,7 @@ export function ngMasterPlanOf(app, s) {
     v.due += owed.filter((q) => !seen.has(q)).length;
     v.fresh += r.questions.filter((q) => !owed.includes(q) && !seen.has(q)).length + (r.pending || 0);
   }
-  const at = (v) => { const i = s.plan && s.plan.order === "worth" ? s.plan.visits.findIndex((x) => (x.seat || "") === v.seat) : -1; return i < 0 ? 1e9 : i; };
-  return [...out.values()].sort((a, b) => at(a) - at(b)).map((v) => ({ ...v, seat: v.seat || null }));
+  return [...out.values()].map((v) => ({ ...v, seat: v.seat || null }));
 }
 function ngMasterResolveIn(app, k) {
   const i = app.nodeForKey(k); if (i < 0) return null;
@@ -293,10 +293,11 @@ export function ngMasterPaint(app, s) {
   // THE EMPTY CARD FRAME (U266 a, app.src.jsx `_paintFrame`, `_unframe`) is lifted here when no card will open by itself:
   // the plan is in and this paint did not queue the open, or the queued open was given up (the list is the page then)
   if (s.list && !s.auto && !s.beltsOpen && !folds() && v && s.plan && first && !w.met) {
-    if (app._practiceWaits(s, first.seat)) return { w, open: true };   // no price is in yet: the frame waits for the right first card
-    s.auto = 1;
-    const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { s.own = true; try { app._masterStart(s); } finally { s.own = false; } app.fx("master_card_first", { seat: first.seat || "" }); } else if (s.list) app._unframe(s); };
-    Promise.resolve().then(() => { if (app._panePress) (app._paneOwed || (app._paneOwed = [])).push(go); else go(); });
+    if (!app._practiceWaits(s, first.seat)) {   // (else no price is in yet: the frame waits for the right first card)
+      s.auto = 1;
+      const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { s.own = true; try { app._masterStart(s); } finally { s.own = false; } app.fx("master_card_first", { seat: first.seat || "" }); } else if (s.list) app._unframe(s); };
+      Promise.resolve().then(() => { if (app._panePress) (app._paneOwed || (app._paneOwed = [])).push(go); else go(); });
+    }
   } else if (s.list && !s.auto && v && s.plan) app._unframe(s);
   return { w, open: !!first || !!w.keep || (!v && s.keys.length > 0) };
 }

@@ -8042,7 +8042,7 @@ class Component extends DCLogic {
   // the long task fix-plan-warmup took out (the press before the price measured 327 to 370 ms in that slice at 4x CPU, round 2)
   _practiceValueLanded(s) {
     setTimeout(() => this._afterPress(() => {
-      const p = s.plan, R = this._gameplanRuntime;
+      const p = s.plan;
       if (this._session !== s || !this._sessionInline() || !this._priceDue(p) || this._practiceTouched(s)) return;
       const next = this.planSummary(), shown = !s.list, seat = s.czOpen ?? this._masterSeatOf(s, s.keys[s.idx]), at = p.visits.findIndex((v) => (v.seat || "") === seat);   // ("": the place of cards without a position)
       if (shown && at < 0) return;   // (a card outside the plan's places is open: its plan stays)
@@ -8050,7 +8050,7 @@ class Component extends DCLogic {
       if (s.cz) for (const k of [...s.cz.keys()]) if (k !== s.czOpen) s.cz.delete(k);
       s.valueFace = null; s.guardFace = undefined;
       s.own = true; s.keepOpen = this._noCardIn = shown;   // the page's own doing: no focus taken from the player (`_ownFocus`), and no second fade
-      try { s.plan = null; this._practiceAppend(s, shown ? R.ngGameplanKeep(p, next, at) : next); } finally { s.own = s.keepOpen = this._noCardIn = false; }
+      try { s.plan = null; this._practiceAppend(s, shown ? ngGameplanKeep(p, next, at) : next); } finally { s.own = s.keepOpen = this._noCardIn = false; }
     }), 0);
   }
   // MORE NEW CARDS, PRICED AFTER THE FRAME (round 2, the reader's M2; the orchestrator's ruling: the 1 Dec rule stands, no plan
