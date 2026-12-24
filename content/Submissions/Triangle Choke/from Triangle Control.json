@@ -563,13 +563,13 @@
       },
       {
         "question": "Triangle Choke: when should you tap instead of continuing to defend?",
-        "answer": "Tap immediately whenever you feel bilateral neck pressure that you cannot relieve through posture or positioning, when your vision begins to darken or narrow, when you feel lightheaded or disoriented, or when you recognize that the attacker has achieved full angle, arm control, and hip elevation with your posture completely broken. In training, tapping early preserves your safety and allows you to reset and practice the escape from an earlier defensive window. There is no tactical value in losing consciousness.",
+        "answer": "Tap immediately whenever you feel bilateral neck pressure that you cannot relieve through posture or positioning, or when you recognize that the attacker has achieved full angle, arm control, and hip elevation with your posture completely broken. Do not wait until your vision darkens or you feel lightheaded: then you are already late. In training, tapping early preserves your safety and allows you to reset and practice the escape from an earlier defensive window. There is no tactical value in losing consciousness.",
         "safety_critical": true,
         "answer_line": "As soon as pressure won't clear",
         "distractors": {
           "plausible": [
             "Only after three failed escapes",
-            "Once you feel any leg pressure"
+            "When you cannot breathe at all"
           ],
           "trap": [
             "Push through the greying vision"

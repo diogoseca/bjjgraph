@@ -513,10 +513,10 @@
         "risk": "If the attacker has already secured hip control, the roll will be blocked and you will have wasted energy in a failed escape attempt"
       },
       {
-        "action": "Clasp hands together and resist shoulder rotation during the finish",
-        "when_to_use": "Last resort—when the attacker has fully consolidated the omoplata position with hip control and begun applying pressure",
+        "action": "Clasp hands together and resist the shoulder rotation before the finish",
+        "when_to_use": "Last resort—when the attacker is taking hip control but has not begun the finish; once there is pressure on your shoulder that you cannot relieve, tap",
         "targets_outcome": "Russian Leg Lasso/Bottom",
-        "if_successful": "Buys time for a training partner to call time, or creates a stalemate that may cause the attacker to adjust and open an escape window",
+        "if_successful": "Creates a stalemate that may cause the attacker to adjust and open an escape window",
         "risk": "This is a stalling defense that delays but rarely prevents the finish against a skilled attacker who will walk their hips to increase the angle"
       }
     ],
@@ -581,7 +581,7 @@
         "distractors": {
           "plausible": [
             "Wait until it starts to hurt",
-            "Tap only if hip control locked"
+            "Tap once the arm goes numb"
           ],
           "trap": [
             "Try to power through it"
@@ -605,7 +605,7 @@
       },
       {
         "question": "What defensive options are available at each stage of the omoplata from Russian Leg Lasso?",
-        "answer": "Early stage during hip pivot: posture up aggressively and retract trapped arm before leg crosses back. Mid-stage during leg transition: stack weight forward to flatten opponent and prevent sit-up. Late stage after sit-up: forward roll escape before hip control is established. Last resort after consolidation: clasp hands together to stall and create scramble opportunity. Each stage has progressively lower success rates, making early recognition and immediate response critical for successful defense.",
+        "answer": "Early stage during hip pivot: posture up aggressively and retract trapped arm before leg crosses back. Mid-stage during leg transition: stack weight forward to flatten opponent and prevent sit-up. Late stage after sit-up: forward roll escape before hip control is established. Last resort as they consolidate: clasp hands together to stall and create a scramble opportunity; once there is pressure on your shoulder that you cannot relieve, tap. Each stage has progressively lower success rates, making early recognition and immediate response critical for successful defense.",
         "safety_critical": false,
         "answer_line": "Posture early, stack mid, roll late",
         "distractors": {

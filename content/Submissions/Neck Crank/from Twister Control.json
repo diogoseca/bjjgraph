@@ -366,7 +366,7 @@
       },
       {
         "question": "Why must the neck crank from Twister Control be applied slowly rather than explosively?",
-        "answer": "The cervical spine provides minimal proprioceptive warning before catastrophic structural failure. Unlike joint locks on the elbow or knee where pain escalates progressively before damage occurs, cervical injuries can happen suddenly with little advance sensation. Additionally, the pre-existing body rotation from Twister Control means the cervical spine is already under significant load, so even moderate additional force can push past the injury threshold. Slow progressive application gives the defender time to recognize danger and tap safely.",
+        "answer": "The cervical spine provides minimal proprioceptive warning before catastrophic structural failure. Cervical injuries can happen suddenly with little advance sensation. Additionally, the pre-existing body rotation from Twister Control means the cervical spine is already under significant load, so even moderate additional force can push past the injury threshold. Slow progressive application gives the defender time to recognize danger and tap safely.",
         "safety_critical": true,
         "answer_line": "Cervical spine gives no warning",
         "distractors": {

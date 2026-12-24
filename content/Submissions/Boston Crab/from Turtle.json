@@ -570,7 +570,7 @@
       },
       {
         "error": "Failing to tap early when spinal pressure is felt",
-        "consequence": "Unlike joint locks where there is a distinct breaking point, spinal compression has a narrow window between discomfort and structural damage. Waiting too long to tap risks disc herniation or muscle tears that may not be immediately apparent.",
+        "consequence": "Spinal compression has a narrow window between discomfort and structural damage. Waiting too long to tap risks disc herniation or muscle tears that may not be immediately apparent.",
         "correction": "Tap as soon as you feel legitimate lower back pressure that you cannot reduce through defensive movement. There is no ego benefit to absorbing spinal compression. In training, tap early and reset. In competition, tap when defense has failed rather than risking long-term spinal injury."
       }
     ],
@@ -607,7 +607,7 @@
       },
       {
         "question": "When should you tap to a Boston Crab in training, and why is early tapping critical here?",
-        "answer": "You should tap as soon as you feel legitimate lower back pressure that you cannot reduce through active defensive movement such as knee retraction or rolling. Early tapping is critical because spinal compression submissions have a uniquely narrow margin between discomfort and structural damage compared to joint locks. With an armbar, you feel progressive pain that builds toward a break. With spinal compression, disc herniation can occur without the dramatic pain signal that precedes joint failure. Additionally, the damage may not be immediately apparent - you might feel only moderate discomfort during the submission but develop significant symptoms hours or days later. Training is never worth a spinal injury.",
+        "answer": "You should tap as soon as you feel legitimate lower back pressure that you cannot reduce through active defensive movement such as knee retraction or rolling. Early tapping is critical because there is very little margin between discomfort and structural damage: disc herniation can occur without any dramatic pain signal. Additionally, the damage may not be immediately apparent - you might feel only moderate discomfort during the submission but develop significant symptoms hours or days later. Training is never worth a spinal injury.",
         "safety_critical": true,
         "answer_line": "Tap at first real back pressure",
         "distractors": {

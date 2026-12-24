@@ -499,9 +499,9 @@
       },
       {
         "action": "Grip own clothing or shorts to anchor the arm against rotation",
-        "when_to_use": "As a last resort when the figure-four is fully secured and rotation is beginning",
+        "when_to_use": "As a last resort when the figure-four is secured but the rotation has not begun; once it turns and you cannot stop it, tap",
         "targets_outcome": "Crucifix/Top",
-        "if_successful": "Temporarily stalls the rotation, buying time for positional escape attempts or for the attacker to fatigue",
+        "if_successful": "Temporarily stalls the rotation, buying time for positional escape attempts",
         "risk": "The grip will eventually break under sustained mechanical pressure—this only delays the finish unless combined with escape movement"
       }
     ],
@@ -537,9 +537,9 @@
         "correction": "Channel energy into specific technical actions—directed hip escapes, controlled arm straightening, or purposeful bridging rather than unfocused thrashing"
       },
       {
-        "error": "Neglecting to tap when the rotation reaches the breaking point of the shoulder",
+        "error": "Neglecting to tap when you cannot stop the rotation",
         "consequence": "Rotator cuff tears, labral damage, or shoulder dislocation requiring months of recovery and potentially surgical intervention",
-        "correction": "Recognize the point of no return when the arm reaches behind your back with the elbow pinned. Tap early rather than risk a training injury—the crucifix Kimura has a very high finishing rate once rotation begins"
+        "correction": "Tap as soon as your elbow is pinned and you cannot stop the rotation; an arm already behind your back is late. Tap early rather than risk a training injury—the crucifix Kimura has a very high finishing rate once rotation begins"
       }
     ],
     "flashcards": [
@@ -590,9 +590,9 @@
       },
       {
         "question": "When should you prioritize tapping over continued escape attempts?",
-        "answer": "Tap immediately when: the figure-four grip is fully secured with your elbow pinned against the attacker's body and rotation has passed 45 degrees behind your back, you feel sharp or structural pain in the shoulder indicating you are at the anatomical limit, you cannot generate any meaningful defensive movement or positional change, or your energy is depleted and continued resistance only delays the inevitable while increasing injury risk. In training, always err on the side of early tapping—the crucifix Kimura has one of the highest injury rates when defended past the point of no return.",
+        "answer": "Tap immediately when the figure-four grip is secured with your elbow pinned against the attacker's body and you cannot stop the rotation, or when you cannot make any defensive movement that changes the position. Do not wait for sharp pain, and do not wait until your energy is gone. In training, always err on the side of early tapping—the crucifix Kimura has one of the highest injury rates when defended past the point of no return.",
         "safety_critical": true,
-        "answer_line": "Tap at the point of no return",
+        "answer_line": "Elbow pinned, can't stop rotation",
         "distractors": {
           "plausible": [
             "Tap only when you can't breathe",

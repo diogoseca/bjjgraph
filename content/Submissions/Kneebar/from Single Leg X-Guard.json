@@ -449,7 +449,7 @@
       },
       {
         "question": "Kneebar: what signals must make you release at once?",
-        "answer": "You must immediately recognize verbal taps (preferred for leg locks due to the speed of injury onset), multiple rapid hand taps on you or the mat, multiple foot taps, any vocalization of distress or pain, and frantic or panicked movement. Leg locks like the kneebar can cause injury extremely quickly, so any indication of submission must result in immediate release. Unlike some chokes where there is a gradual progression to unconsciousness, knee joint submissions cross the injury threshold much faster than the partner can react, making instant recognition and release of all tap signals absolutely critical.",
+        "answer": "You must immediately recognize verbal taps (preferred for leg locks due to the speed of injury onset), multiple rapid hand taps on you or the mat, multiple foot taps, any vocalization of distress or pain, and frantic or panicked movement. Leg locks like the kneebar can cause injury extremely quickly, so any indication of submission must result in immediate release. Knee joint submissions cross the injury threshold much faster than the partner can react, making instant recognition and release of all tap signals absolutely critical.",
         "safety_critical": true,
         "answer_line": "Any tap, sound, or panic",
         "distractors": {
@@ -620,7 +620,7 @@
     "flashcards": [
       {
         "question": "Why tap as soon as kneebar finishing pressure begins instead of trying a late escape?",
-        "answer": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Unlike chokes where unconsciousness provides a gradual progression, knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound injury risk. The cost of tapping is restarting the roll; the cost of a late escape attempt is potentially 6-12 months of surgical recovery.",
+        "answer": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound injury risk. The cost of tapping is restarting the roll; the cost of a late escape attempt is potentially 6-12 months of surgical recovery.",
         "safety_critical": true,
         "answer_line": "Ligaments tear in under a second",
         "distractors": {

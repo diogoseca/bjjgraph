@@ -575,7 +575,7 @@
       },
       {
         "question": "What defensive options are available at each stage of the Omoplata from Butterfly Guard?",
-        "answer": "Early stage: fight the overhook by keeping elbows tight and posturing up. Mid stage: stack forward aggressively to prevent the leg from clearing over your shoulder. Late stage: forward roll over the trapped shoulder before hip control is established. Final stage: turn into the attacker to reduce the rotation angle, or tap immediately if pressure becomes dangerous to your shoulder joint.",
+        "answer": "Early stage: fight the overhook by keeping elbows tight and posturing up. Mid stage: stack forward aggressively to prevent the leg from clearing over your shoulder. Late stage: forward roll over the trapped shoulder before hip control is established. Final stage: turn into the attacker to reduce the rotation angle, or tap immediately once you feel pressure on your shoulder joint that you cannot relieve.",
         "safety_critical": false,
         "answer_line": "Fight grip, stack, roll, turn in",
         "distractors": {
@@ -584,7 +584,7 @@
             "Stack, fight grip, tap, roll"
           ],
           "trap": [
-            "Pull guard, then tap early"
+            "Lie flat until they sit up"
           ]
         }
       }

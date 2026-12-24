@@ -666,7 +666,7 @@
       },
       {
         "action": "Turn your chin toward the choking pressure and tuck to protect your carotid arteries",
-        "when_to_use": "Emergency defense when the choke is deeply locked and other options have failed—buys time but does not escape",
+        "when_to_use": "Emergency defense when the choke is closing and other options have failed—buys time but does not escape; once it is locked, tap",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "Reduces carotid compression temporarily, allowing you to work on arm extraction or posture recovery",
         "risk": "This is a stalling defense only; opponent will maintain position and wait for your chin defense to fatigue"
@@ -743,7 +743,7 @@
       },
       {
         "question": "What should you do if you feel the Buggy Choke tightening and you cannot extract your arm?",
-        "answer": "If arm extraction fails and the choke is tightening, you must tap immediately rather than waiting to lose consciousness. Blood chokes can cause unconsciousness within seconds once fully locked. If you still have mobility, attempt one explosive posture change or guard pass completion, but if the choke is deeply locked with full compression, tapping is the correct response. In training, there is no benefit to enduring a fully locked blood choke.",
+        "answer": "If arm extraction fails and the choke is tightening, you must tap immediately rather than waiting to lose consciousness. Blood chokes can cause unconsciousness within seconds once fully locked. Only while the choke is still open, change your posture or finish the pass; once it closes on both sides of your neck, tap. In training, there is no benefit to enduring a fully locked blood choke.",
         "safety_critical": true,
         "answer_line": "Tap immediately, don't wait",
         "distractors": {

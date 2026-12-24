@@ -261,8 +261,8 @@
       },
       {
         "question": "In the Estima Lock, what signs mean you should tap rather than keep escaping?",
-        "answer": "Tap immediately when you experience sharp pain in the ankle joint or Achilles tendon, feel the ankle being twisted beyond normal range of motion, lose the ability to counter-rotate effectively, or recognize that the opponent's mechanical completion of the lock leaves no viable escape angle. Preserving joint health and training longevity always takes priority over escaping any single submission attempt.",
-        "answer_line": "Sharp pain or ankle at end range",
+        "answer": "Tap immediately when you lose the ability to counter-rotate effectively, feel the ankle being twisted toward the end of its range, or recognize that the opponent's mechanical completion of the lock leaves no viable escape angle. Do not wait for sharp pain. Preserving joint health and training longevity always takes priority over escaping any single submission attempt.",
+        "answer_line": "You can no longer counter-rotate",
         "distractors": {
           "plausible": [
             "Only tap when the knee feels pain",
@@ -358,7 +358,7 @@
         }
       }
     ],
-    "safety_considerations": "The Estima Lock attacks the ankle joint and Achilles tendon with rotational force that can cause serious ligament and tendon injury. Always tap early when pressure reaches dangerous levels rather than risking structural damage. During training, communicate clearly with partners about pressure levels and maintain controlled movements throughout escape attempts to prevent self-injury from explosive reactions. Never continue escaping when sharp pain indicates the lock has been mechanically completed. Ankle injuries from inverted footlocks can require months of recovery and significantly impact training consistency.",
+    "safety_considerations": "The Estima Lock attacks the ankle joint and Achilles tendon with rotational force that can cause serious ligament and tendon injury. Always tap early when pressure reaches dangerous levels rather than risking structural damage. During training, communicate clearly with partners about pressure levels and maintain controlled movements throughout escape attempts to prevent self-injury from explosive reactions. Never continue escaping once you can no longer counter-rotate; if you feel sharp pain, you are already late: tap. Ankle injuries from inverted footlocks can require months of recovery and significantly impact training consistency.",
     "clips": [
       {
         "id": "ESNrUEVZOL8",

@@ -152,7 +152,7 @@
   ],
   "attacker": {
     "name": "Williams Shoulder Lock from Williams Guard Attacker",
-    "description": "The Williams Shoulder Lock from Williams Guard rotates the shoulder outward from the bottom. Use your legs to stop them stacking, and release with care.",
+    "description": "The Williams Shoulder Lock from Williams Guard rotates the shoulder inward from the bottom. Use your legs to stop them stacking, and release with care.",
     "overview": "The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint through controlled internal rotation while maintaining bottom guard position. The figure-four overhook grip isolates the opponent's arm and creates progressive rotational torque, driving the forearm up and the humerus rearward in the kimura/omoplata direction, that compounds as you angle your hips and engage your full body structure. Unlike standing or top shoulder locks, this bottom-position variant uses guard retention mechanics to prevent escape while simultaneously applying submission pressure, creating a scenario where the opponent must choose between defending the lock and maintaining their passing position.",
     "key_principles": [
       "Maintain figure-four overhook integrity as the foundation of all control and finishing mechanics",
@@ -565,13 +565,13 @@
       },
       {
         "question": "When should you tap to the Williams Shoulder Lock to prevent injury?",
-        "answer": "Tap immediately when you feel progressive rotational pressure on your shoulder that you cannot relieve through defensive movement. The shoulder joint has minimal structural reinforcement compared to the elbow, and damage occurs rapidly once the lock reaches its mechanical endpoint. If you feel pressure building and your defensive options are exhausted, tap before pain becomes sharp. Shoulder injuries from delayed tapping can require 6-12 months of recovery and may cause chronic joint instability.",
+        "answer": "Tap immediately when you feel progressive rotational pressure on your shoulder that you cannot relieve through defensive movement. The shoulder joint has minimal structural reinforcement compared to the elbow, and damage occurs rapidly once the lock reaches its mechanical endpoint. If you feel pressure building and your defensive options are exhausted, tap before it hurts. Shoulder injuries from delayed tapping can require 6-12 months of recovery and may cause chronic joint instability.",
         "safety_critical": true,
         "answer_line": "When rotation can't be defended",
         "distractors": {
           "plausible": [
             "When the elbow starts to hurt",
-            "As soon as the grip is set"
+            "After one more pull on the arm"
           ],
           "trap": [
             "When sharp pain hits the shoulder"

@@ -474,8 +474,8 @@
         "risk": "Arm inside the guillotine can become trapped, but the arm-in position is generally less dangerous than clean no-arm guillotine"
       },
       {
-        "action": "Tap immediately if the choke locks in and you feel blood flow restriction",
-        "when_to_use": "When the ten finger grip is locked, squeeze is engaged, and you feel lightheadedness or tunnel vision beginning",
+        "action": "Tap immediately if the choke locks in and you cannot loosen it",
+        "when_to_use": "When the ten finger grip is locked and the squeeze is engaged; do not wait for lightheadedness or tunnel vision",
         "targets_outcome": "Front Headlock/Top",
         "if_successful": "You avoid injury and unconsciousness",
         "risk": "No risk—this is the correct and safe response when the choke is fully locked"
@@ -537,7 +537,7 @@
       },
       {
         "question": "Ten Finger Guillotine: what is the safest way to tap?",
-        "answer": "Tap immediately using the clearest available signal—verbal tap (saying 'tap'), physical hand tap on the attacker's body or the mat, or foot tap on the mat. Use multiple signals simultaneously for clarity. Do not wait to see if you can escape once you feel blood flow restriction or lightheadedness beginning. The ten finger grip tightens rapidly and consciousness can be lost within 4-6 seconds of full carotid compression. Tap early in training—there is no benefit to risking unconsciousness.",
+        "answer": "Tap immediately using the clearest available signal—verbal tap (saying 'tap'), physical hand tap on the attacker's body or the mat, or foot tap on the mat. Use multiple signals simultaneously for clarity. Do not wait to see if you can escape once the squeeze is engaged, and do not wait for lightheadedness. The ten finger grip tightens rapidly and consciousness can be lost within 4-6 seconds of full carotid compression. Tap early in training—there is no benefit to risking unconsciousness.",
         "safety_critical": true,
         "answer_line": "Tap early, multiple signals",
         "distractors": {
@@ -569,7 +569,7 @@
       },
       {
         "question": "What defensive options are available once the ten finger grip has already locked in?",
-        "answer": "Once locked, options are limited but include: turning your chin toward the choking arm to reduce direct throat exposure, swimming your near-side arm inside the grip to create a frame, driving forward to pass guard and change the choke angle, and circle-walking toward the choking arm side while posturing. If none of these work within 5-8 seconds and you feel the squeeze engaging, tap immediately rather than risking unconsciousness.",
+        "answer": "Once locked, options are limited but include: turning your chin toward the choking arm to reduce direct throat exposure, swimming your near-side arm inside the grip to create a frame, driving forward to pass guard and change the choke angle, and circle-walking toward the choking arm side while posturing. If you feel the squeeze engaging and none of these relieves it at once, tap immediately rather than risking unconsciousness.",
         "safety_critical": false,
         "answer_line": "Turn chin, frame, pass, circle",
         "distractors": {

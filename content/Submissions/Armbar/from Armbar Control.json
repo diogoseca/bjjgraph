@@ -617,12 +617,12 @@
       },
       {
         "question": "Armbar defense: when do you stop defending and tap?",
-        "answer": "Tap when your arm reaches full extension against your active resistance and you feel direct pressure on the elbow joint itself. If your defensive grip has broken, your arm is straightening despite your efforts, and the attacker's hips are bridging with full commitment, the mechanical advantage has shifted irreversibly. The threshold for injury is remarkably small—less than one inch of additional extension can cause ligament damage. Tap before you feel a pop or sharp pain. In training, err toward tapping early; in competition, the margin is slightly longer but still demands honest self-assessment.",
+        "answer": "Tap when your arm is pulled straight and you cannot bend it again at once; do not wait for direct pressure on the elbow joint itself. If your defensive grip has broken and your arm is straightening despite your efforts, the mechanical advantage has shifted irreversibly. The threshold for injury is remarkably small—less than one inch of additional extension can cause ligament damage. Tap before you feel a pop or sharp pain. In training, err toward tapping early; in competition, the elbow gives way just as fast.",
         "safety_critical": true,
         "answer_line": "Tap once arm straightens under load",
         "distractors": {
           "plausible": [
-            "Tap when your grip first slips",
+            "Tap after one more bridge attempt",
             "Tap only if you feel numbness"
           ],
           "trap": [

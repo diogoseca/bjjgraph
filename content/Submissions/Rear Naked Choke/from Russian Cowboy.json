@@ -533,13 +533,13 @@
       },
       {
         "question": "When should you tap to an RNC from Russian Cowboy and what tap signals are available to you?",
-        "answer": "Tap immediately when you feel blood flow restriction to your brain—symptoms include tunnel vision, lightheadedness, or a rushing sensation in your ears. Do not wait to see if you can escape once these symptoms appear. Available tap signals include hand tapping the attacker's body or the mat, foot tapping the mat, saying tap verbally, or making any vocal sound. In training, tap early and tap often. An ego-driven late tap risks unconsciousness and the secondary injuries that come with it.",
+        "answer": "Tap immediately once the choke is locked and the squeeze begins. Do not wait for tunnel vision, lightheadedness, or a rushing sensation in your ears: these mean you are already late. Available tap signals include hand tapping the attacker's body or the mat, foot tapping the mat, saying tap verbally, or making any vocal sound. In training, tap early and tap often. An ego-driven late tap risks unconsciousness and the secondary injuries that come with it.",
         "safety_critical": true,
-        "answer_line": "Tap at first dizziness, any signal",
+        "answer_line": "Tap as it locks, by hand or voice",
         "distractors": {
           "plausible": [
             "Tap the mat only, never the body",
-            "Wait till the arm is fully locked"
+            "Wait until your vision narrows"
           ],
           "trap": [
             "Grip the arm and ride it out"
@@ -563,7 +563,7 @@
       },
       {
         "question": "Defending RNC from Russian Cowboy: they have the figure-four but no squeeze yet, what is best?",
-        "answer": "With the figure-four already locked, grip stripping becomes very difficult. Your best option is to immediately tuck your chin hard into the crook of their elbow while pulling their choking wrist down with both hands to create any space between their forearm and your neck. Simultaneously begin an explosive hip escape toward their free leg side—this is your last positional escape window before the squeeze tightens. If you cannot create space or escape within a few seconds, tap immediately rather than fighting a locked figure-four to exhaustion and risking unconsciousness.",
+        "answer": "With the figure-four already locked, grip stripping becomes very difficult. Your best option is to immediately tuck your chin hard into the crook of their elbow while pulling their choking wrist down with both hands to create any space between their forearm and your neck. Simultaneously begin an explosive hip escape toward their free leg side—this is your last positional escape window before the squeeze tightens. Once the squeeze starts and you cannot loosen it at once, tap immediately rather than fighting a locked figure-four and risking unconsciousness.",
         "safety_critical": true,
         "answer_line": "Chin into the crook of their elbow",
         "distractors": {

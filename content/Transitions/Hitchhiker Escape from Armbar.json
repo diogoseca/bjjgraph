@@ -449,12 +449,12 @@
       },
       {
         "question": "When should you tap instead of attempting the Hitchhiker Escape?",
-        "answer": "You should tap immediately if: the arm is already fully extended, opponent has secured strong shoulder control in addition to the armbar, you lack the necessary shoulder flexibility, or you feel sharp pain during the rotation attempt. The escape is a last resort and should never be forced if the timing window has closed or if you feel unsafe.",
-        "answer_line": "Arm fully extended or sharp pain",
+        "answer": "You should tap immediately if: the arm is already straight and you cannot bend it, opponent has secured strong shoulder control in addition to the armbar, you lack the necessary shoulder flexibility, or the turn does not take the pressure off your elbow at once. Do not wait for sharp pain. The escape is a last resort and should never be forced if the timing window has closed or if you feel unsafe.",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
-            "Whenever opponent tightens knees",
-            "As soon as rotation stalls"
+            "After the turn has failed twice",
+            "When your arm goes numb"
           ],
           "trap": [
             "Only tap after shoulder pops"

@@ -375,7 +375,7 @@
       },
       {
         "question": "Why is it critical to apply kneebar pressure progressively rather than explosively in training?",
-        "answer": "The posterior cruciate ligament and knee joint capsule can sustain structural damage before the partner perceives sufficient pain to trigger a tap response. Unlike chokes where consciousness loss provides a natural stopping point, knee hyperextension can cause ligament tears in under one second of explosive force. Training partners may not tap fast enough to prevent injury from a spiked kneebar, resulting in 6-12 months of recovery from PCL reconstruction. Progressive pressure over 3-5 seconds gives adequate time for the tap signal.",
+        "answer": "The posterior cruciate ligament and knee joint capsule can sustain structural damage before the partner perceives sufficient pain to trigger a tap response. Knee hyperextension can cause ligament tears in under one second of explosive force. Training partners may not tap fast enough to prevent injury from a spiked kneebar, resulting in 6-12 months of recovery from PCL reconstruction. Progressive pressure over 3-5 seconds gives adequate time for the tap signal.",
         "safety_critical": true,
         "answer_line": "Injury can occur before pain",
         "distractors": {

@@ -396,7 +396,7 @@
       },
       {
         "question": "What is the correct application speed for heel hooks in training and why is this critical?",
-        "answer": "In training, rotational force must be applied over a minimum of 5-7 seconds from initial pressure to maximum engagement, with pauses at each increment to allow your partner to assess and tap. This is critical because heel hooks damage knee ligaments before significant pain is felt by the defender. Unlike joint locks where increasing pain provides a warning signal, heel hook damage can occur catastrophically and suddenly. Slow application gives both partners time to assess the position safely.",
+        "answer": "In training, rotational force must be applied over a minimum of 5-7 seconds from initial pressure to maximum engagement, with pauses at each increment to allow your partner to assess and tap. This is critical because heel hooks damage knee ligaments before significant pain is felt by the defender. Heel hook damage can occur catastrophically and suddenly. Slow application gives both partners time to assess the position safely.",
         "safety_critical": true,
         "answer_line": "Slow, 5-7 sec, pausing to check",
         "distractors": {

@@ -486,7 +486,7 @@
       "Time escape attempts during the attacker's grip transitions or weight shifts, not during settled control",
       "Hip escape toward the attacker's legs to create distance and change the submission angle",
       "Never expose both arms simultaneously—always maintain one defensive grip while the other frames",
-      "If the arm reaches full extension with the attacker's hips engaged, tap immediately to prevent injury"
+      "If your arm is pulled straight and you cannot bend it again at once, tap immediately to prevent injury"
     ],
     "recognition_cues": [
       "Opponent shifts from standard mount to perpendicular body angle with one leg swinging toward your head",
@@ -587,13 +587,13 @@
       },
       {
         "question": "S Mount armbar, defending: when do you tap?",
-        "answer": "Tap immediately when your arm reaches full extension with the attacker's hips engaged against your elbow and their knees squeezed together. At this point, the mechanical advantage is overwhelming and continued resistance will result in elbow ligament damage within 2-3 seconds. Other tap indicators include any popping sensation in the elbow, sudden sharp pain in the joint, or the feeling that the attacker's hip elevation is driving your elbow past its natural range. Training tomorrow is more important than defending a finished submission.",
+        "answer": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. Do not wait for the attacker's hips to press against your elbow: from there, the mechanical advantage is overwhelming and continued resistance will result in elbow ligament damage within 2-3 seconds. A popping sensation, sudden sharp pain or an elbow driven past its natural range means you are already late. Training tomorrow is more important than defending a finished submission.",
         "safety_critical": true,
-        "answer_line": "Full extension with hips engaged",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
-            "Tap once they isolate the arm",
-            "Tap when they squeeze the knees"
+            "Tap when the elbow really hurts",
+            "Tap after one more escape attempt"
           ],
           "trap": [
             "Hold out for the ligament pop"

@@ -542,8 +542,8 @@
       },
       {
         "error": "Refusing to tap when rotational pressure is felt on the knee joint",
-        "consequence": "Heel hook damage occurs extremely fast once ligaments reach their limit and there is no gradual pain warning like with arm locks—by the time you feel significant pain, structural damage has already occurred",
-        "correction": "Tap immediately when you feel any rotational pressure on the knee that you cannot stop through defensive technique. There is no ego worth a torn ACL and 12 months of rehabilitation"
+        "consequence": "Heel hook damage occurs extremely fast once ligaments reach their limit and there is no pain warning—by the time you feel significant pain, structural damage has already occurred",
+        "correction": "Tap immediately when you feel any rotational pressure on the knee. There is no ego worth a torn ACL and 12 months of rehabilitation"
       }
     ],
     "flashcards": [
@@ -564,13 +564,13 @@
       },
       {
         "question": "When should you tap to the inside heel hook from ushiro ashi-garami?",
-        "answer": "Tap immediately when you feel rotational pressure on your knee that your defensive techniques cannot stop. Unlike arm locks where there is a gradual pain curve, heel hooks damage knee ligaments rapidly once the breaking threshold is reached. Tap before feeling significant pain—if you wait for pain, structural damage has likely already begun. Use verbal tap, hand tap, or foot tap. Any delay in tapping can result in 6-12 months of rehabilitation from ACL surgery.",
+        "answer": "Tap immediately when you feel any rotational pressure on your knee. Heel hooks damage knee ligaments rapidly once the breaking threshold is reached. Tap before feeling significant pain—if you wait for pain, structural damage has likely already begun. Use verbal tap, hand tap, or foot tap. Any delay in tapping can result in 6-12 months of rehabilitation from ACL surgery.",
         "safety_critical": true,
         "answer_line": "Tap at pressure, before pain",
         "distractors": {
           "plausible": [
-            "Tap once you lose your grips",
-            "Tap when the heel is exposed"
+            "Tap after one more escape attempt",
+            "Tap when you hear a pop"
           ],
           "trap": [
             "Wait for sharp pain, then tap"

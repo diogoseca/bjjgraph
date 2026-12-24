@@ -348,7 +348,7 @@
       },
       {
         "question": "What is the most common toe hold finishing error from saddle, and why is it dangerous?",
-        "answer": "The most common finishing error is applying rotational pressure too quickly or explosively. Unlike chokes where the opponent gradually loses consciousness and can tap throughout, the toe hold attacks small ligaments and bones that can fail suddenly without significant warning pain. Explosive application can cause ankle ligament tears, toe fractures, or Lisfranc joint injuries before the opponent registers the danger and taps. All rotational pressure must build gradually over at least 5-7 seconds.",
+        "answer": "The most common finishing error is applying rotational pressure too quickly or explosively. The toe hold attacks small ligaments and bones that can fail suddenly without significant warning pain. Explosive application can cause ankle ligament tears, toe fractures, or Lisfranc joint injuries before the opponent registers the danger and taps. All rotational pressure must build gradually over at least 5-7 seconds.",
         "safety_critical": true,
         "answer_line": "Rotating too fast and explosively",
         "distractors": {
@@ -519,13 +519,13 @@
       },
       {
         "question": "When is the safest time to tap to a toe hold from saddle?",
-        "answer": "Tap as soon as you feel the figure-four grip locked with any rotational pressure beginning on your ankle. The toe hold attacks small ligaments and bones that can fail suddenly without gradual warning pain, unlike chokes where consciousness fades progressively. Once the figure-four is secured and rotation starts, the escape window is extremely small. Tap verbally and physically at the first sign of rotational stress on the ankle rather than waiting to see if you can escape.",
+        "answer": "Tap as soon as you feel the figure-four grip locked with any rotational pressure beginning on your ankle. The toe hold attacks small ligaments and bones that can fail suddenly without gradual warning pain. Once the figure-four is secured and rotation starts, the escape window is extremely small. Tap verbally and physically at the first sign of rotational stress on the ankle rather than waiting to see if you can escape.",
         "safety_critical": true,
         "answer_line": "At first rotational stress felt",
         "distractors": {
           "plausible": [
             "Once pain becomes severe",
-            "When you can't free the leg"
+            "After one more try to spin out"
           ],
           "trap": [
             "Tap only if you hear a pop"

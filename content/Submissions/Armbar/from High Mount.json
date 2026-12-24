@@ -588,9 +588,9 @@
       },
       {
         "question": "High Mount Armbar, defending: when do you tap?",
-        "answer": "Tap immediately when your arm is fully extended with the attacker's hips positioned under your elbow and their knees pinched around your upper arm. At this point, any hip elevation produces direct hyperextension force on the elbow joint. Early recognition is critical because the elbow can be damaged in a fraction of a second once full extension is achieved. There is no benefit to resisting a fully locked armbar—the risk of permanent injury far outweighs any competitive advantage.",
+        "answer": "Tap immediately when your arm is pulled straight and you cannot bend it again at once, with the attacker's hips under your elbow and their knees pinched around your upper arm. From there, any hip elevation produces direct hyperextension force on the elbow joint. Early recognition is critical because the elbow can be damaged in a fraction of a second once full extension is achieved. There is no benefit to resisting a fully locked armbar—the risk of permanent injury far outweighs any competitive advantage.",
         "safety_critical": true,
-        "answer_line": "Tap when arm fully extended",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
             "Struggle first, signal if stuck",

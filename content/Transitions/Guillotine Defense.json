@@ -121,8 +121,8 @@
       "Recognition of guillotine threat before choke is fully locked - earlier recognition means higher escape probability",
       "Awareness of opponent's grip configuration (high elbow, arm-in, ten-finger, chin strap) to select correct defensive variation",
       "Understanding of whether guillotine is from standing, closed guard, half guard, or front headlock position",
-      "Assessment of choking pressure depth and available time to execute defense before consciousness is affected",
-      "Clear mind despite oxygen restriction - controlled defensive response rather than panic",
+      "The choke is not locked, or you can loosen it at once; if you cannot, tap",
+      "Clear mind - controlled defensive response rather than panic",
       "Sufficient base and posture to execute circular movements without collapsing into worse positions"
     ],
     "execution_steps": [
@@ -190,7 +190,7 @@
       {
         "counter": "Opponent cranks neck violently attempting to finish before escape completes",
         "effectiveness": "Low",
-        "your_response": "Maintain calm and technical precision. Violent cranking often sacrifices proper choking mechanics, giving you opportunity to escape if you do not panic. Strengthen your frames, continue systematic defensive steps, and tap if necessary. Never sacrifice safety trying to escape an aggressive finish - protect your cervical spine by tapping when the crank transitions from choke to neck compression.",
+        "your_response": "If the crank bends your neck and you cannot relieve it at once, tap: a crank can injure the cervical spine with almost no warning. Only if your posture already holds it off, stay calm, strengthen your frames and continue the defensive steps; violent cranking often gives up the proper choking mechanics.",
         "targets_outcome": "Guillotine Control/Bottom"
       }
     ],
@@ -405,7 +405,7 @@
         }
       }
     ],
-    "safety_considerations": "Guillotine defense carries inherent risks due to the nature of blood chokes affecting consciousness rapidly, sometimes within 5-8 seconds of full compression. Practitioners must tap immediately when defense is not working and consciousness begins fading - typically indicated by vision narrowing, hearing changes, or lightheadedness. Never sacrifice safety for ego when defending guillotines. Training partners must release pressure immediately upon any tap signal (hand, foot, or verbal). During progressive training phases, use agreed-upon pressure levels and provide verbal feedback about choking intensity. Neck cranking injuries are possible with violent guillotine attempts, so communicate clearly when the submission transitions from blood choke to cervical compression. Beginners should only practice against experienced partners who understand proper pressure application and release timing. Never practice full-pressure guillotine defenses without qualified supervision. Recognize that some guillotine positions are too deep to defend safely - tapping is always the correct decision when defense is failing. Long-term cervical spine health requires respecting the submission and understanding when escape is no longer viable.",
+    "safety_considerations": "Guillotine defense carries inherent risks due to the nature of blood chokes affecting consciousness rapidly, sometimes within 5-8 seconds of full compression. Practitioners must tap immediately when the choke is locked and defense is not working. Vision narrowing, hearing changes, or lightheadedness mean you are already late. Never sacrifice safety for ego when defending guillotines. Training partners must release pressure immediately upon any tap signal (hand, foot, or verbal). During progressive training phases, use agreed-upon pressure levels and provide verbal feedback about choking intensity. Neck cranking injuries are possible with violent guillotine attempts, so communicate clearly when the submission transitions from blood choke to cervical compression. Beginners should only practice against experienced partners who understand proper pressure application and release timing. Never practice full-pressure guillotine defenses without qualified supervision. Recognize that some guillotine positions are too deep to defend safely - tapping is always the correct decision when defense is failing. Long-term cervical spine health requires respecting the submission and understanding when escape is no longer viable.",
     "clips": [
       {
         "id": "lvjRNWzKMPc",

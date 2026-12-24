@@ -490,7 +490,7 @@
   "defender": {
     "name": "Spine Lock Defender",
     "description": "Defending the Spine Lock from Truck starts with the leg hold that anchors it. Shift your hips off line, free the leg or roll through, and never bridge hard.",
-    "overview": "Defending the Spine Lock requires immediate recognition and decisive action because the spinal column is uniquely vulnerable to compression injury. Unlike joint lock defenses where you can often fight through incremental pressure, spinal compression creates systemic mechanical failure across multiple vertebrae simultaneously, meaning the window between discomfort and injury is dangerously narrow. The defender's primary challenge is that the Truck position already represents a severe positional disadvantage, and the addition of spinal compression compounds the urgency.\n\nThe defensive framework centers on three sequential priorities: first, prevent full compression from being established by disrupting hip positioning; second, address the leg control that anchors the entire attack; third, create enough rotational freedom to realign the spine and escape to a recoverable position. Critically, the defender must maintain composure and avoid explosive bridging movements that can worsen spinal loading. Early recognition is paramount because once full compression is locked with proper hip positioning and rotational control, escape options become severely limited and tapping becomes the safest response.",
+    "overview": "Defending the Spine Lock requires immediate recognition and decisive action because the spinal column is uniquely vulnerable to compression injury. Spinal compression creates systemic mechanical failure across multiple vertebrae simultaneously, meaning the window between discomfort and injury is dangerously narrow. The defender's primary challenge is that the Truck position already represents a severe positional disadvantage, and the addition of spinal compression compounds the urgency.\n\nThe defensive framework centers on three sequential priorities: first, prevent full compression from being established by disrupting hip positioning; second, address the leg control that anchors the entire attack; third, create enough rotational freedom to realign the spine and escape to a recoverable position. Critically, the defender must maintain composure and avoid explosive bridging movements that can worsen spinal loading. Early recognition is paramount because once full compression is locked with proper hip positioning and rotational control, escape options become severely limited and tapping becomes the safest response.",
     "key_principles": [
       "Recognize compression threat before full hip pressure is established - early defense is exponentially more effective than late defense",
       "Address the leg control first because it anchors the rotational constraint that enables compression",
@@ -564,8 +564,8 @@
       },
       {
         "error": "Delaying the tap when compression is fully locked",
-        "consequence": "Spinal injuries provide less warning than joint locks before permanent damage occurs. Intervertebral disc injuries and nerve impingement can result from seconds of additional resistance",
-        "correction": "Develop the judgment to recognize when escape is no longer viable. If attacker has secure leg control, proper hip positioning, and full compression established, tapping is the correct technical response."
+        "consequence": "Spinal injuries give little warning before permanent damage occurs. Intervertebral disc injuries and nerve impingement can result from seconds of additional resistance",
+        "correction": "Develop the judgment to recognize when escape is no longer viable. If the attacker has secure leg control and proper hip positioning and you cannot shift them at once, tapping is the correct technical response."
       },
       {
         "error": "Panicking and making explosive uncontrolled movements",
@@ -621,12 +621,12 @@
       },
       {
         "question": "At what point should you abandon escape attempts and tap to a spine lock?",
-        "answer": "Tap when the attacker has established all three elements simultaneously: secure Truck leg control preventing your rotation, proper hip positioning centered over your lumbar spine, and active compression with their body weight driving downward. If your initial defensive frame has been bypassed and lateral shifting cannot displace their hips, continued resistance risks spinal injury. The decision threshold is when you feel deep, sustained lumbar pressure with no ability to redirect the force. Unlike limb submissions where you can feel incremental stages, spinal compression can transition from discomfort to injury rapidly.",
+        "answer": "Tap when the attacker has secure Truck leg control preventing your rotation, their hips are centered over your lumbar spine and you cannot shift them at once. Do not wait for pressure on your lower back: spinal compression can transition from discomfort to injury rapidly.",
         "safety_critical": true,
-        "answer_line": "Tap once control and squeeze set",
+        "answer_line": "Control set, you can't shift them",
         "distractors": {
           "plausible": [
-            "Only after the leg is trapped",
+            "After one more try to roll out",
             "When you can no longer breathe"
           ],
           "trap": [

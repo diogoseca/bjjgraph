@@ -652,7 +652,7 @@
       "Keep the trapped elbow pinned to your ribcage as your primary structural defense—the finish requires the elbow to be separated from the body",
       "Use strong clasping grips (gable grip or S-grip) as your first defensive layer to prevent arm rotation behind your back",
       "Create counter-movement through bridging toward the Kimura side to disrupt the attacker's angle and pressure",
-      "Tap immediately when you feel sharp shoulder pain or when your hand has been driven past your hip line and you cannot stop the rotation",
+      "Tap immediately when you cannot stop the rotation, at the latest when your hand is driven past your hip line; do not wait for shoulder pain",
       "Never sacrifice neck exposure or back position while defending the Kimura—compound problems are worse than a single submission threat"
     ],
     "recognition_cues": [
@@ -714,7 +714,7 @@
       {
         "error": "Fighting the submission with ego rather than tapping when the arm is past the point of muscular defense",
         "consequence": "Shoulder dislocation, rotator cuff tear, or ligament damage requiring months of recovery and potentially surgery",
-        "correction": "Tap immediately when sharp pain occurs or when your hand has crossed behind your hip line and you cannot arrest the rotation—positions can be practiced again but shoulder reconstructions cannot be undone"
+        "correction": "Tap immediately when you cannot arrest the rotation, at the latest when your hand crosses behind your hip line, before it hurts—positions can be practiced again but shoulder reconstructions cannot be undone"
       }
     ],
     "flashcards": [
@@ -750,12 +750,12 @@
       },
       {
         "question": "At what point should you tap to a Kimura rather than continue defending?",
-        "answer": "Tap immediately when you feel sharp pain in the shoulder, when your hand has been driven past your hip line and you cannot arrest the rotational force, or when you have lost your defensive grip and the attacker has full rotational control of your arm. In training, tap early and tap often—shoulder injuries from Kimura submissions are among the most devastating in BJJ, potentially requiring surgical repair with recovery periods of six to twelve months. There is no tactical advantage worth risking a shoulder reconstruction.",
+        "answer": "Tap immediately when you cannot arrest the rotational force, at the latest when your hand is driven past your hip line, or when you have lost your defensive grip and the attacker has full rotational control of your arm. Do not wait for sharp pain. In training, tap early and tap often—shoulder injuries from Kimura submissions are among the most devastating in BJJ, potentially requiring surgical repair with recovery periods of six to twelve months. There is no tactical advantage worth risking a shoulder reconstruction.",
         "safety_critical": true,
-        "answer_line": "Sharp pain or lost grip control",
+        "answer_line": "Once you can't stop the rotation",
         "distractors": {
           "plausible": [
-            "When you feel mild discomfort",
+            "When the pain becomes sharp",
             "After trying one last bridge"
           ],
           "trap": [
@@ -815,7 +815,7 @@
         "answer_line": "Tap fast, leverage is deceptive",
         "distractors": {
           "plausible": [
-            "Tap as soon as they grab wrist",
+            "Tap once the pain gets sharp",
             "Wait for your coach to call it"
           ],
           "trap": [

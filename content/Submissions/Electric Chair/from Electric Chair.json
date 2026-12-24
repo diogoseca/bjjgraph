@@ -403,7 +403,7 @@
       },
       {
         "question": "Why must the Electric Chair be applied slowly and progressively rather than explosively in training?",
-        "answer": "The Electric Chair targets the hip joint and groin where flexibility varies enormously between individuals and can change day to day. Unlike chokes which provide clear warning sensations before danger, hip hyperabduction can cause catastrophic injury before the defender fully recognizes they are in danger. A partner may feel only mild discomfort one moment and suffer a severe groin tear or hip labral injury with just slightly more force. Progressive application gives the defender time to tap and gives the attacker critical feedback about their partner's flexibility limits.",
+        "answer": "The Electric Chair targets the hip joint and groin where flexibility varies enormously between individuals and can change day to day. Hip hyperabduction can cause catastrophic injury before the defender fully recognizes they are in danger. A partner may feel only mild discomfort one moment and suffer a severe groin tear or hip labral injury with just slightly more force. Progressive application gives the defender time to tap and gives the attacker critical feedback about their partner's flexibility limits.",
         "safety_critical": true,
         "answer_line": "Groin injury outpaces warning signs",
         "distractors": {
@@ -696,7 +696,7 @@
       },
       {
         "question": "Electric Chair pressure keeps rising and you can't escape — what should you do?",
-        "answer": "Tap immediately. The Electric Chair attacks the hip joint and groin where injury can occur rapidly and without adequate warning sensation. Unlike chokes which allow a brief period of defense before unconsciousness, the Electric Chair can cause a sudden groin tear or hip labral injury with just slightly more pressure than you can currently endure. There is no safe way to test your flexibility limits under live submission pressure. If the splitting pressure is significant and you cannot escape, tapping and resetting is always the correct decision.",
+        "answer": "Tap immediately. The Electric Chair attacks the hip joint and groin where injury can occur rapidly and without adequate warning sensation. The Electric Chair can cause a sudden groin tear or hip labral injury with just slightly more pressure than you can currently endure. There is no safe way to test your flexibility limits under live submission pressure. If the splitting pressure is significant and you cannot escape, tapping and resetting is always the correct decision.",
         "safety_critical": true,
         "answer_line": "Tap immediately",
         "distractors": {
@@ -781,8 +781,8 @@
       },
       {
         "question": "When should you tap rather than continue defending the Electric Chair?",
-        "answer": "Tap immediately if you feel sharp pain in your groin, hip flexor, or inner thigh, or if the splitting pressure reaches a level where you cannot close the angle through any defensive action. The groin and hip flexor structures can tear rapidly once their tolerance threshold is exceeded, and the injury risk increases exponentially as the split deepens. In training, there is no benefit to enduring dangerous levels of splitting pressure. Tap early, reset, and work on earlier defensive recognition.",
-        "answer_line": "Sharp groin or hip flexor pain",
+        "answer": "Tap immediately when the splitting pressure builds and you cannot close the angle through any defensive action. Do not wait for sharp pain in your groin, hip flexor, or inner thigh. The groin and hip flexor structures can tear rapidly once their tolerance threshold is exceeded, and the injury risk increases exponentially as the split deepens. In training, there is no benefit to enduring dangerous levels of splitting pressure. Tap early, reset, and work on earlier defensive recognition.",
+        "answer_line": "When you can't close the angle",
         "distractors": {
           "plausible": [
             "Once your partner asks if you're ok",

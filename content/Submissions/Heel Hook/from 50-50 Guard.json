@@ -22,7 +22,7 @@
     "gi": 45,
     "nogi": 45
   },
-  "overview": "The heel hook from 50-50 Guard is one of the most technically demanding leg lock finishes in modern grappling. The 50-50 position creates a symmetrical leg entanglement where both practitioners have mirrored leg configurations, making heel exposure the central tactical problem. Unlike heel hooks from asymmetrical entanglements such as the Saddle or Inside Ashi-Garami where the attacker has a built-in positional advantage, the 50-50 requires the attacker to first break positional parity through superior inside control, grip fighting, and hip positioning before the heel becomes accessible for the finishing rotation.\n\nThe key strategic element is the battle for inside position. The practitioner who establishes inside leg control gains priority access to the opponent's heel while simultaneously protecting their own. From top 50-50, the attacker uses downward hip pressure to flatten the defender and prevent them from matching inside control. Once inside position is secured and the heel is exposed, the attacker cups the heel with a two-handed grip and applies controlled rotational force through the ankle that transmits destructive torque into the knee ligaments, primarily targeting the ACL, MCL, and LCL.\n\nThis submission carries extreme injury risk because knee ligaments can rupture before the defender feels significant pain. Unlike arm locks or chokes that produce progressive discomfort, the heel hook's damage mechanism bypasses normal pain signals. This characteristic makes strict adherence to safety protocols essential during training and demands that both partners understand proper tap signals and release procedures.",
+  "overview": "The heel hook from 50-50 Guard is one of the most technically demanding leg lock finishes in modern grappling. The 50-50 position creates a symmetrical leg entanglement where both practitioners have mirrored leg configurations, making heel exposure the central tactical problem. Unlike heel hooks from asymmetrical entanglements such as the Saddle or Inside Ashi-Garami where the attacker has a built-in positional advantage, the 50-50 requires the attacker to first break positional parity through superior inside control, grip fighting, and hip positioning before the heel becomes accessible for the finishing rotation.\n\nThe key strategic element is the battle for inside position. The practitioner who establishes inside leg control gains priority access to the opponent's heel while simultaneously protecting their own. From top 50-50, the attacker uses downward hip pressure to flatten the defender and prevent them from matching inside control. Once inside position is secured and the heel is exposed, the attacker cups the heel with a two-handed grip and applies controlled rotational force through the ankle that transmits destructive torque into the knee ligaments, primarily targeting the ACL, MCL, and LCL.\n\nThis submission carries extreme injury risk because knee ligaments can rupture before the defender feels significant pain. The heel hook's damage mechanism bypasses normal pain signals. This characteristic makes strict adherence to safety protocols essential during training and demands that both partners understand proper tap signals and release procedures.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -436,7 +436,7 @@
       },
       {
         "question": "Why is the heel hook more dangerous than other joint locks, and how should that shape training?",
-        "answer": "The heel hook is more dangerous because knee ligaments lack significant pain receptors that would provide warning before structural failure. Unlike an armbar where progressive elbow pain signals increasing danger, the heel hook can rupture the ACL, MCL, or LCL before the defender feels meaningful discomfort. This means the attacker bears primary responsibility for controlled application speed. Training must always use slow progressive pressure over 5-7 seconds minimum, and both partners must understand tap signals and release protocols.",
+        "answer": "The heel hook is more dangerous because knee ligaments lack significant pain receptors that would provide warning before structural failure. The heel hook can rupture the ACL, MCL, or LCL before the defender feels meaningful discomfort. This means the attacker bears primary responsibility for controlled application speed. Training must always use slow progressive pressure over 5-7 seconds minimum, and both partners must understand tap signals and release protocols.",
         "safety_critical": true,
         "answer_line": "No pain warning before injury",
         "distractors": {
@@ -471,7 +471,7 @@
       "Fight grips early and aggressively before the attacker establishes a deep two-handed heel cup, since breaking established grips is exponentially harder",
       "Rotate your knee inward toward your opposite hip to mechanically hide the heel and reduce rotational vulnerability",
       "Assess inside position honestly within 3-5 seconds to determine whether reversal or extraction is the higher-percentage strategy",
-      "Tap early and without hesitation when rotational pressure exceeds your defensive capability, since knee ligament damage occurs without adequate pain warning",
+      "Tap early and without hesitation at the first rotational pressure on your knee, since knee ligament damage occurs without adequate pain warning",
       "Maintain constant hip mobility to prevent the attacker from settling weight and establishing dominant finishing position"
     ],
     "recognition_cues": [
@@ -538,9 +538,9 @@
         "correction": "Maintain a bent knee with inward rotation at all times. The knee rotation mechanically hides the heel and reduces the rotational torque that can reach the knee ligaments."
       },
       {
-        "error": "Delaying the tap when rotational pressure is already applied and increasing",
+        "error": "Delaying the tap when rotational pressure is already applied",
         "consequence": "Knee ligament damage can occur without adequate pain warning. By the time you feel significant pain, the ACL or MCL may already be partially or fully torn.",
-        "correction": "Tap early and without hesitation when you feel rotational pressure that exceeds your defensive capability. The cost of a late tap can be 6-12 months of recovery from ligament reconstruction surgery."
+        "correction": "Tap early and without hesitation at the first rotational pressure on your knee. The cost of a late tap can be 6-12 months of recovery from ligament reconstruction surgery."
       },
       {
         "error": "Remaining static on bottom without creating any hip movement or positional changes",

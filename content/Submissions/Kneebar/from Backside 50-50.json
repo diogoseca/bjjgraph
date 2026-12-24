@@ -368,7 +368,7 @@
       },
       {
         "question": "Why must you build kneebar finishing pressure over 5-7 seconds in training rather than explosively?",
-        "answer": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs far more rapidly than with most other submissions. Explosive application can cause immediate PCL tears, MCL ruptures, and meniscus damage before the training partner has any opportunity to recognize the danger and tap. Unlike chokes where unconsciousness provides a gradual warning, knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Progressive application over 5-7 seconds allows your partner to feel the increasing danger and tap safely.",
+        "answer": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs far more rapidly than with most other submissions. Explosive application can cause immediate PCL tears, MCL ruptures, and meniscus damage before the training partner has any opportunity to recognize the danger and tap. Knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Progressive application over 5-7 seconds allows your partner to feel the increasing danger and tap safely.",
         "safety_critical": true,
         "answer_line": "Knee has near-zero injury buffer",
         "distractors": {
@@ -559,7 +559,7 @@
     "flashcards": [
       {
         "question": "Why must you tap as kneebar finishing pressure begins instead of trying a late escape?",
-        "answer": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs in less than one second. Unlike chokes where unconsciousness provides gradual warning, knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk by loading the ACL in addition to the PCL. A controlled tap preserves all ligaments; a late escape attempt risks 6-12 months of surgical recovery and potential permanent instability.",
+        "answer": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs in less than one second. Knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk by loading the ACL in addition to the PCL. A controlled tap preserves all ligaments; a late escape attempt risks 6-12 months of surgical recovery and potential permanent instability.",
         "safety_critical": true,
         "answer_line": "Injury window is under one second",
         "distractors": {

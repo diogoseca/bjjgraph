@@ -554,12 +554,12 @@
       },
       {
         "question": "Omoplata defense: when do you tap to prevent injury?",
-        "answer": "Tap immediately when you feel your shoulder being forced into internal rotation beyond your comfortable range and you cannot execute any remaining escape option. If the attacker has seated position with hip control established and your shoulder is rotating despite your defensive efforts, the mechanical advantage has shifted irreversibly. Tap before you feel sharp pain or a popping sensation — the shoulder joint can suffer permanent damage quickly once the rotational threshold is exceeded. Never hesitate to tap early in training.",
+        "answer": "Tap immediately when you feel your shoulder being forced toward the end of your comfortable range and you cannot stop it. If the attacker has seated position with hip control established and your shoulder is rotating despite your defensive efforts, the mechanical advantage has shifted irreversibly. Tap before you feel sharp pain or a popping sensation — the shoulder joint can suffer permanent damage quickly once the rotational threshold is exceeded. Never hesitate to tap early in training.",
         "safety_critical": true,
         "answer_line": "Shoulder rotating, escape gone",
         "distractors": {
           "plausible": [
-            "The instant your arm is trapped",
+            "When the pain becomes sharp",
             "Only once you're flat on your back"
           ],
           "trap": [

@@ -382,17 +382,17 @@
       },
       {
         "question": "What body position signals that the rolling escape window has closed and you must tap?",
-        "answer": "Tap immediately once your shoulder hits its range limit, you are flattened out, your arm is driven behind your back, or you cannot tuck your chin. Specifically: joint compression or sharp pain at the shoulder's range of motion limit; complete flattening that eliminates your ability to generate rolling momentum; the arm driven behind your back at an extreme angle where rolling would worsen the lock geometry; or the opponent's head or shoulder positioning blocking your rotation path so you cannot tuck your chin properly. The escape window closes when explosive forward movement is no longer possible without causing immediate joint damage.",
+        "answer": "Tap immediately once you cannot stop the rotation, you are flattened out, your arm is driven behind your back, or you cannot tuck your chin. Specifically: rotation you cannot stop, without waiting for pain; complete flattening that eliminates your ability to generate rolling momentum; the arm driven behind your back at an extreme angle where rolling would worsen the lock geometry; or the opponent's head or shoulder positioning blocking your rotation path so you cannot tuck your chin properly. The escape window closes when explosive forward movement is no longer possible without causing immediate joint damage.",
         "distractors": {
           "plausible": [
-            "Grip feels slightly tighter",
-            "Opponent shifts their hips"
+            "Only when the shoulder really hurts",
+            "After a second failed roll"
           ],
           "trap": [
             "Keep fighting for the roll"
           ]
         },
-        "answer_line": "Flattened out, can't tuck chin"
+        "answer_line": "Flattened, can't stop the rotation"
       },
       {
         "question": "In the rolling kimura escape, which way do you roll relative to the lock's force, and why?",

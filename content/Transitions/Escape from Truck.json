@@ -61,7 +61,7 @@
     {
       "variant_name": "Forward Roll to Top",
       "description": "Rolling forward over your own head using the opponent's leg entanglement as a pivot point, ending up in a top position. This escape uses the opponent's leg control against them by rolling through rather than fighting out of the entanglement directly.",
-      "when_to_use": "When the opponent attacks the calf slicer and extends your trapped leg, creating the leverage needed for a forward roll escape that ends in deep half guard or top position"
+      "when_to_use": "When the opponent goes for the calf slicer and you have straightened the trapped leg, which gives the leverage for a forward roll that ends in deep half guard or top position. Never roll while your knee is folded over their shin"
     },
     {
       "variant_name": "Hip Escape to Half Guard",
@@ -184,7 +184,7 @@
       {
         "counter": "Opponent attacks calf slicer on your trapped leg when you begin extraction",
         "effectiveness": "Medium",
-        "your_response": "Sharply bend your knee to reduce compression on the joint while using the opponent's leg extension commitment to initiate a forward roll escape. Their weight shift for the calf slicer creates a window for rolling through.",
+        "your_response": "Straighten the trapped leg at once, chin tucked and far arm tight. Once the leg is straight, their weight shift for the calf slicer creates a window for the forward roll. If you cannot straighten it, do not roll: tap.",
         "targets_outcome": "Truck/Bottom"
       },
       {
@@ -302,12 +302,12 @@
       },
       {
         "question": "Truck bottom: they switch from twister to calf slicer mid-escape. How do you adjust?",
-        "answer": "When the opponent switches from twister to calf slicer, your trapped leg is being extended and compressed at the knee. Immediately bend your knee sharply to reduce joint pressure and buy time. Then use the opponent's changed weight distribution and commitment to the leg attack to initiate your forward roll escape. The transition between attacks creates a brief window where their positional control is less stable than during either settled attack.",
-        "answer_line": "Bend knee sharp, then roll free",
+        "answer": "When the opponent switches from twister to calf slicer, your trapped leg is being folded over their shin. Straighten it at once, steadily and not with a jerk. Keep your chin tucked and your far arm tight against the twister; if you cannot straighten it, tap. Once the leg is straight, use the opponent's changed weight distribution and commitment to the leg attack to initiate your forward roll escape. The transition between attacks creates a brief window where their positional control is less stable than during either settled attack.",
+        "answer_line": "Straighten the leg, guard your neck",
         "distractors": {
           "plausible": [
-            "Straighten leg to resist slicer",
-            "Tuck chin, defend the twister"
+            "Fold the knee tighter and wait",
+            "Tuck the chin, leave the leg bent"
           ],
           "trap": [
             "Kick leg free explosively"

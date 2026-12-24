@@ -179,9 +179,9 @@
         "targets_outcome": "Truck/Bottom"
       },
       {
-        "counter": "Opponent attacks calf slicer by extending your leg during the extraction attempt",
+        "counter": "Opponent attacks calf slicer during the extraction attempt",
         "effectiveness": "Medium",
-        "your_response": "Immediately bend the knee sharply to reduce compression on the joint. The calf slicer attack often loosens the figure-four configuration, so use the changed geometry to accelerate extraction through the new angle. Tap immediately if compression becomes dangerous.",
+        "your_response": "Straighten the trapped leg at once, chin tucked and far arm tight. The calf slicer attack often loosens the figure-four configuration, so continue the extraction with the leg straight. If you cannot straighten it, tap immediately.",
         "targets_outcome": "Truck/Bottom"
       },
       {
@@ -315,12 +315,12 @@
       },
       {
         "question": "Your opponent attacks a calf slicer during your leg extraction from the truck — what do you do?",
-        "answer": "Immediately bend your knee sharply to reduce compression on the joint and prevent injury. Then assess whether the calf slicer attack has changed the geometry of the figure-four in your favor—the opponent extending your leg for the slicer often loosens the hook configuration around the ankle. If so, accelerate extraction through the new angle. If compression is significant and increasing, tap immediately to preserve training longevity rather than fighting through a locked submission.",
-        "answer_line": "Bend knee, then assess angle",
+        "answer": "Straighten the trapped leg at once, with steady force and not with a jerk: the slicer folds your knee over their shin, and a straight leg cannot be compressed. Keep your chin tucked and your far arm tight against the twister, then continue the extraction. If you cannot straighten the leg, or the pressure builds and you cannot relieve it, tap immediately rather than fighting through a locked submission.",
+        "answer_line": "Straighten the leg, or tap",
         "distractors": {
           "plausible": [
             "Push through extraction faster",
-            "Straighten leg to create space"
+            "Fold the knee tighter and wait"
           ],
           "trap": [
             "Refuse to tap, fight it out"

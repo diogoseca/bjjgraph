@@ -440,9 +440,9 @@
       },
       {
         "action": "Bend the elbow and grip your own wrist or lapel to create a defensive frame preventing extension",
-        "when_to_use": "When the arm is already trapped between the attacker's legs and the belly-down rotation is beginning or complete",
+        "when_to_use": "When the arm is already trapped between the attacker's legs and the belly-down rotation is beginning; once it is complete, tap",
         "targets_outcome": "Spider Guard/Bottom",
-        "if_successful": "Buy time and prevent the immediate finish, creating an opportunity to work the arm free or wait for the attacker to transition",
+        "if_successful": "Buy time and prevent the immediate finish, creating an opportunity to work the arm free",
         "risk": "This is a temporary delay, not an escape. The attacker can systematically break this grip from belly-down position, so you must combine it with other escape efforts"
       }
     ],

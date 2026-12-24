@@ -460,7 +460,7 @@
       "Recognize the transition from heel hook to calf slicer threat early - the moment the attacker shifts from your heel to threading behind your knee",
       "Create hip movement and angles to prevent the attacker from settling their knee-line control and locking the figure-four",
       "Fight the foot grip immediately - once the attacker controls your foot, straightening your leg becomes nearly impossible",
-      "Tap early and clearly when compression is applied, as calf slicers cause rapid tissue damage with little warning compared to joint locks",
+      "Tap early and clearly when compression is applied, as calf slicers cause rapid tissue damage with little warning",
       "Prioritize leg extraction over counter-attacks when the compression is partially set"
     ],
     "recognition_cues": [
@@ -547,7 +547,7 @@
       },
       {
         "question": "What is the safest way to tap to the calf slicer from backside 50-50?",
-        "answer": "Tap verbally first since your hands may be trapped in the leg entanglement. Simultaneously tap physically with your free hand on the opponent's body or the mat with multiple rapid taps. If both hands are trapped, use your free foot to tap the mat audibly. Do not wait to see if you can escape once meaningful compression is applied, as calf slicers cause tissue damage faster than joint locks with less warning sensation before injury occurs.",
+        "answer": "Tap verbally first since your hands may be trapped in the leg entanglement. Simultaneously tap physically with your free hand on the opponent's body or the mat with multiple rapid taps. If both hands are trapped, use your free foot to tap the mat audibly. Do not wait to see if you can escape once meaningful compression is applied, as calf slicers can cause tissue damage with little warning.",
         "safety_critical": true,
         "answer_line": "Tap verbally, then free-hand taps",
         "distractors": {

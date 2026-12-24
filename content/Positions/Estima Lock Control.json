@@ -559,7 +559,7 @@
       {
         "error": "Waiting too long to tap when lock is fully secured and deepening",
         "consequence": "Risk of serious ankle, Achilles tendon, or foot ligament injury that can require months of recovery and impact training consistency",
-        "correction": "Recognize point of no return based on pain level and mechanical completion—tap early and preserve joint health for long-term training"
+        "correction": "Recognize the point of no return by the lock, not by pain: once it is closed and you cannot counter-rotate, tap early and preserve joint health for long-term training"
       },
       {
         "error": "Focusing only on the trapped leg while neglecting upper body positioning",
@@ -700,12 +700,12 @@
       },
       {
         "question": "Estima Lock, they rotate: what do you feel that means tap?",
-        "answer": "Tap signals include: sharp pain in the ankle joint or Achilles tendon area, sensation of the ankle being twisted beyond normal range, inability to reduce pressure through counter-rotation, loss of hip mobility preventing escape attempts, and recognition that the mechanical completion of the lock has occurred. When any of these signals appear, immediate tap preserves joint health and training longevity.",
-        "answer_line": "Sharp ankle or Achilles pain",
+        "answer": "Tap signals include: pressure you cannot reduce through counter-rotation, the ankle being twisted toward the end of its range, loss of hip mobility preventing escape attempts, and recognition that the lock is fully closed. When any of these signals appear, immediate tap preserves joint health and training longevity. Do not wait for sharp pain: if it already hurts, you are late.",
+        "answer_line": "Pressure that turning won't ease",
         "distractors": {
           "plausible": [
-            "Mild pressure, no real pain",
-            "Slight stretch, stay calm"
+            "Only a sharp pain means tap",
+            "Nothing until the ankle pops"
           ],
           "trap": [
             "Wait to see if it worsens"

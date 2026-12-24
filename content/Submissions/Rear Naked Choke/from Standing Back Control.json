@@ -575,7 +575,7 @@
       },
       {
         "question": "When should you tap to a rear naked choke rather than continuing to fight the escape?",
-        "answer": "Tap immediately when you feel the figure-four locked behind your head and bilateral pressure on both carotid arteries, or when you notice any vision changes such as tunnel vision or darkening. In training, there is no benefit to fighting a fully locked blood choke — loss of consciousness occurs within 4-10 seconds and continuing to fight risks going unconscious without tapping. Tap early, learn from the positional failure, and drill the earlier defensive windows.",
+        "answer": "Tap immediately when you feel the figure-four locked behind your head and pressure on both sides of your neck. Tunnel vision or darkening mean you are already late. In training, there is no benefit to fighting a fully locked blood choke — loss of consciousness occurs within 4-10 seconds and continuing to fight risks going unconscious without tapping. Tap early, learn from the positional failure, and drill the earlier defensive windows.",
         "safety_critical": true,
         "answer_line": "Tap once figure-four is locked",
         "distractors": {
@@ -665,9 +665,9 @@
       },
       {
         "question": "How do you tell a blood choke needing an immediate tap from a jaw or neck crank?",
-        "answer": "A properly applied blood choke produces a sensation of lightheadedness, visual narrowing or tunnel vision, and a feeling of fading consciousness without necessarily causing sharp pain. A jaw crank or neck crank produces localized pain in the jaw, teeth, or cervical spine without the lightheadedness. However, in training you should tap to both — a crank can cause injury and a choke can render you unconscious within seconds. The distinction matters for defensive positioning: against a blood choke, immediate grip stripping is paramount; against a crank, adjusting head angle can relieve pressure while you work the escape.",
+        "answer": "A blood choke squeezes both sides of the neck, often without sharp pain; lightheadedness and tunnel vision come late, so do not wait for them. A jaw crank or neck crank presses on one place: the jaw, the teeth or the cervical spine. However, in training you should tap to both — a crank can cause injury and a choke can render you unconscious within seconds. The distinction matters for defensive positioning: against a blood choke, immediate grip stripping is paramount; against a crank, adjusting head angle can relieve pressure while you work the escape.",
         "safety_critical": true,
-        "answer_line": "Lightheaded vs localized pain",
+        "answer_line": "Both neck sides vs one sore spot",
         "distractors": {
           "plausible": [
             "Both cause identical pain",

@@ -386,7 +386,7 @@
       },
       {
         "question": "How fast should you apply the kneebar, and why is progressive pressure critical for safety?",
-        "answer": "In training, the kneebar must be applied with slow, progressive hip extension over a minimum of 3-5 seconds from initial engagement to full pressure. Progressive application is critical because knee ligament damage occurs rapidly once the hyperextension threshold is crossed, and the defender has very little warning between feeling pressure and experiencing injury. Unlike chokes where blood flow restriction provides gradual warning signs, knee hyperextension can tear the PCL with a sudden spike of force. Slow application gives the defender time to recognize danger and tap safely.",
+        "answer": "In training, the kneebar must be applied with slow, progressive hip extension over a minimum of 3-5 seconds from initial engagement to full pressure. Progressive application is critical because knee ligament damage occurs rapidly once the hyperextension threshold is crossed, and the defender has very little warning between feeling pressure and experiencing injury. Knee hyperextension can tear the PCL with a sudden spike of force. Slow application gives the defender time to recognize danger and tap safely.",
         "safety_critical": true,
         "answer_line": "Slow, progressive, 3-5 seconds",
         "distractors": {

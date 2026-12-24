@@ -373,7 +373,7 @@
       },
       {
         "question": "How fast should you apply the Estima Lock, and why does that speed matter so much?",
-        "answer": "Application speed must be extremely slow — minimum five to seven seconds from initial pressure to maximum force. This is critical because the foot contains small bones and ligaments that have limited pain feedback before structural failure occurs. Unlike chokes where discomfort builds gradually, foot locks can cause ligament tears or fractures with minimal warning. The slow application gives your training partner adequate time to recognize the pressure, evaluate their escape options, and tap before any structural damage occurs.",
+        "answer": "Application speed must be extremely slow — minimum five to seven seconds from initial pressure to maximum force. This is critical because the foot contains small bones and ligaments that have limited pain feedback before structural failure occurs. Foot locks can cause ligament tears or fractures with minimal warning. The slow application gives your training partner adequate time to recognize the pressure, evaluate their escape options, and tap before any structural damage occurs.",
         "safety_critical": true,
         "answer_line": "Slow, five to seven seconds min",
         "distractors": {
@@ -490,7 +490,7 @@
       {
         "error": "Delaying the tap when dorsiflexion pressure is applied hoping to escape",
         "consequence": "Catastrophic foot and ankle injury including torn ligaments, Lisfranc joint damage, or metatarsal fracture. Foot structures fail with minimal pain warning before structural damage",
-        "correction": "Tap immediately when you feel dorsiflexion pressure with the forearm locked in position. The foot has far less pain tolerance buffer than the knee or shoulder — structural failure occurs before significant pain in many cases"
+        "correction": "Tap immediately when you feel dorsiflexion pressure with the forearm locked in position. In the foot, structural failure often comes before significant pain"
       },
       {
         "error": "Using only one hand to fight the grip while keeping the other hand on heel defense",
@@ -516,7 +516,7 @@
       },
       {
         "question": "The Estima Lock is locked and dorsiflexion is building — what is the safest response?",
-        "answer": "Tap immediately using any available signal — verbal, hand tap, or foot tap. The Estima Lock attacks small foot and ankle structures that have minimal pain buffer before structural failure. Unlike shoulder locks where progressive discomfort provides warning, foot locks can cause torn ligaments or fractures with very little advance pain. Once the forearm is locked across the ankle and pressure is building, escape probability is near zero and injury risk escalates rapidly with each second of delay.",
+        "answer": "Tap immediately using any available signal — verbal, hand tap, or foot tap. The Estima Lock attacks small foot and ankle structures that have minimal pain buffer before structural failure. Foot locks can cause torn ligaments or fractures with very little advance pain. Once the forearm is locked across the ankle and pressure is building, escape probability is near zero and injury risk escalates rapidly with each second of delay.",
         "safety_critical": true,
         "answer_line": "Tap immediately, any signal",
         "distractors": {
@@ -561,7 +561,7 @@
       },
       {
         "question": "Why is delaying the tap to an Estima Lock more dangerous than to other leg locks?",
-        "answer": "The Estima Lock targets the foot and ankle through dorsiflexion, attacking small ligaments and bones that have significantly less pain tolerance before structural failure compared to larger joints. Heel hooks attack the knee with some progressive discomfort, and armbars create clear escalating pain in the elbow. Foot locks can cause torn tarsometatarsal ligaments or metatarsal fractures with minimal warning pain. Additionally, the compact lever system means pressure increases rapidly with small attacker adjustments, leaving almost no reaction time once breaking force is reached.",
+        "answer": "The Estima Lock targets the foot and ankle through dorsiflexion, attacking small ligaments and bones that can fail before they really hurt. Foot locks can cause torn tarsometatarsal ligaments or metatarsal fractures with minimal warning pain. Additionally, the compact lever system means pressure increases rapidly with small attacker adjustments, leaving almost no reaction time once breaking force is reached.",
         "safety_critical": true,
         "answer_line": "Small bones give little warning",
         "distractors": {
@@ -570,7 +570,7 @@
             "The ankle has the most mobility"
           ],
           "trap": [
-            "Ride it out like a heel hook"
+            "Ride it out until it really hurts"
           ]
         }
       }

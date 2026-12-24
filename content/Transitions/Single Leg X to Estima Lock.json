@@ -391,11 +391,11 @@
       },
       {
         "question": "When should you stop trying to extract your foot and instead respect the lock by tapping?",
-        "answer": "Once the figure-four is set, the calf is clamped, and rotational pressure is being applied to a heel that is firmly anchored, the inversion is consolidated and the ankle and Achilles are loaded. At that point further struggle risks injury with little chance of escape - tap to the rotational pressure before the joint is compromised.",
-        "answer_line": "As rotation loads the anchored heel",
+        "answer": "Once the figure-four is set and the calf is clamped so that you cannot pull the heel out, tap. Do not wait until rotational pressure loads the ankle and Achilles: from there further struggle risks injury with little chance of escape.",
+        "answer_line": "Calf clamped, heel won't come out",
         "distractors": {
           "plausible": [
-            "As soon as the calf gets clamped",
+            "Once the whole foot goes numb",
             "Only after your escape stalls out"
           ],
           "trap": [

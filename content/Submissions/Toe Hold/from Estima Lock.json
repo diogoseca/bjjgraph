@@ -598,7 +598,7 @@
         "answer_line": "The instant you feel ankle rotation",
         "distractors": {
           "plausible": [
-            "The moment they grab your foot",
+            "After one more pull on the foot",
             "Once the pain gets sharp"
           ],
           "trap": [
@@ -658,7 +658,7 @@
         "answer_line": "Tap once the figure-four seats",
         "distractors": {
           "plausible": [
-            "When your calf is fully trapped",
+            "Tap once the ankle really hurts",
             "After one failed escape attempt"
           ],
           "trap": [
@@ -740,11 +740,11 @@
       },
       {
         "question": "Which signs mean you should tap immediately instead of defending the toe hold further?",
-        "answer": "Tap when you feel sharp pain through the ankle joint or surrounding ligaments, when rotational pressure reaches a level where your counter-rotation cannot reduce it, when the attacker's figure-four is fully locked with hip pressure driving forward and deepening, or when you feel stress transmitting through to your knee joint. The toe hold attacks multiple structures simultaneously through the kinetic chain, and delayed tapping risks injury to the ankle, surrounding ligaments, and potentially the knee.",
-        "answer_line": "Sharp pain, locked figure-four",
+        "answer": "Tap when your counter-rotation no longer reduces the rotational pressure, when the attacker's figure-four is fully locked with hip pressure driving forward and deepening, or when you feel stress transmitting through to your knee joint. Do not wait for sharp pain. The toe hold attacks multiple structures simultaneously through the kinetic chain, and delayed tapping risks injury to the ankle, surrounding ligaments, and potentially the knee.",
+        "answer_line": "Figure-four locked, can't unwind it",
         "distractors": {
           "plausible": [
-            "Mild stretch, rotation still free",
+            "Only a pain that will not go away",
             "Breathing quickens from effort"
           ],
           "trap": [

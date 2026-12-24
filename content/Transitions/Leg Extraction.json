@@ -334,8 +334,8 @@
       },
       {
         "question": "How do you know when Leg Extraction is no longer viable and you should tap?",
-        "answer": "Tap when you recognize: sharp pain in ankle joint or Achilles area, sensation of ankle being twisted beyond normal range, complete loss of hip mobility preventing any escape mechanics, or the feeling that mechanical completion of the lock has occurred. Preserving joint health for continued training is always more important than escaping.",
-        "answer_line": "Sharp pain or joint twisting",
+        "answer": "Tap when you recognize: pressure on the ankle that you cannot relieve, the ankle being twisted toward the end of its range, complete loss of hip mobility preventing any escape mechanics, or a lock that is fully closed. Do not wait for sharp pain. Preserving joint health for continued training is always more important than escaping.",
+        "answer_line": "Hips stuck, pressure won't ease",
         "distractors": {
           "plausible": [
             "Only when foot goes numb",

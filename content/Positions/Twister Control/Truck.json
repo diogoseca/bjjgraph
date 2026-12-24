@@ -862,12 +862,12 @@
         }
       },
       {
-        "question": "Truck, they extend your trapped leg for a calf slicer: what do you do?",
-        "answer": "When leg is being extended for calf slicer, attempt to bend your knee sharply to reduce pressure on the joint while simultaneously working to extract the leg. If extraction isn't possible, forward roll toward your head using the extended leg as a pivot point to end up in deep half guard. If submission pressure becomes significant, tap early to prevent knee injury.",
-        "answer_line": "Bend knee, extract, or roll",
+        "question": "Truck, they go for a calf slicer on your trapped leg: what do you do?",
+        "answer": "They may stretch you out to reach the leg, but the slicer itself folds your knee over their shin. So straighten the trapped leg at once, with steady force and not with a jerk: a straight leg cannot be compressed. Tuck your chin and keep your far arm tight at the same time, because the straight leg opens the way to the twister. If you cannot straighten the leg, or the pressure builds and you cannot relieve it, tap at once.",
+        "answer_line": "Straighten the leg, guard your neck",
         "distractors": {
           "plausible": [
-            "Straighten leg to ease pressure",
+            "Fold the knee tighter to hide it",
             "Roll backward away from them"
           ],
           "trap": [

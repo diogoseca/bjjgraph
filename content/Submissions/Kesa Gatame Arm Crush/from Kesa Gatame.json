@@ -516,9 +516,9 @@
       },
       {
         "question": "Your arm is fully extended with the elbow on their hip for the arm crush — what do you do?",
-        "answer": "At this point the submission is nearly complete and escape is extremely unlikely. Attempt to rotate your forearm to slide the elbow off the bone fulcrum—this is your last mechanical option. If the rotation fails and you feel pressure building on the elbow joint, tap immediately. Do not attempt explosive escape movements against a locked arm crush as this can cause self-inflicted ligament damage or elbow dislocation. Accepting the tap and learning to defend earlier in the sequence is far better than risking a serious training injury.",
+        "answer": "At this point the submission is nearly complete and escape is extremely unlikely. Attempt to rotate your forearm to slide the elbow off the bone fulcrum—this is your last mechanical option. If the elbow does not slide off at once, tap immediately; do not wait for pressure on the joint. Do not attempt explosive escape movements against a locked arm crush as this can cause self-inflicted ligament damage or elbow dislocation. Accepting the tap and learning to defend earlier in the sequence is far better than risking a serious training injury.",
         "safety_critical": true,
-        "answer_line": "Try rotating forearm, then tap",
+        "answer_line": "Rotate the forearm at once, or tap",
         "distractors": {
           "plausible": [
             "Shrimp hips away to make space",

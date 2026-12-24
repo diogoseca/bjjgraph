@@ -575,12 +575,12 @@
       },
       {
         "question": "S Mount Armbar, defending: when do you tap instead of keep defending?",
-        "answer": "Tap immediately if your arm reaches full extension with the attacker's hips tight against your shoulder and their legs controlling your upper body. At that point, the armbar is mechanically complete and further resistance risks serious elbow ligament damage. Also tap if you feel any sharp pain or popping sensation in the elbow joint. Training safety always takes absolute priority over positional survival.",
-        "answer_line": "Full extension or sharp pain",
+        "answer": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. At that point, the armbar is mechanically complete and further resistance risks serious elbow ligament damage. Do not wait for sharp pain or a popping sensation in the elbow joint: these mean you are already late. Training safety always takes absolute priority over positional survival.",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
-            "When you feel any discomfort",
-            "When your shoulder feels stretched"
+            "After one more bridge attempt",
+            "When your arm goes numb"
           ],
           "trap": [
             "Wait to see if it truly breaks"

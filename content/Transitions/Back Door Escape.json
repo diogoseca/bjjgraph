@@ -287,8 +287,8 @@
       },
       {
         "question": "Back Door Escape, they tighten the Darce: what do you do?",
-        "answer": "If the choke tightens significantly during your escape attempt, immediately reassess. A partially executed back door that stalls puts you in worse position than the starting point. If you cannot complete the rotation and head extraction within 2-3 seconds, abandon the attempt and either return to arm extraction defense or tap if the choke is dangerously tight.",
-        "answer_line": "Abort if stalled 2-3 seconds",
+        "answer": "If the choke tightens significantly during your escape attempt, immediately reassess. A partially executed back door that stalls puts you in worse position than the starting point. If you cannot complete the rotation and head extraction at once, abandon the attempt and return to arm extraction defense; once the choke is sealed and you cannot open it, tap.",
+        "answer_line": "Abort, free the arm, or tap",
         "distractors": {
           "plausible": [
             "Wait out their grip to tire",

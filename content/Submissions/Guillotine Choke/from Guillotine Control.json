@@ -511,7 +511,7 @@
       "Feeling of compression on one or both sides of your neck as the opponent clasps hands behind your head",
       "Your posture being pulled downward with head driven toward opponent's chest or hip",
       "Opponent's chest tightening against the back of your head, creating a sealed compression chamber",
-      "Difficulty breathing or sudden lightheadedness indicating blood flow restriction has begun"
+      "Difficulty breathing or sudden lightheadedness: you are already late and must tap immediately"
     ],
     "defensive_options": [
       {
@@ -578,7 +578,7 @@
       {
         "error": "Failing to recognize the point of no return and not tapping in time",
         "consequence": "Loss of consciousness, potential brain injury from prolonged blood restriction, and possible tracheal damage from sustained compression",
-        "correction": "If you feel lightheaded, vision narrows, or you cannot create any defensive progress after 3-4 seconds of effort, tap immediately. Your safety is more important than any training round or competition match."
+        "correction": "If the choke is locked and you cannot loosen it at once, tap immediately; do not wait until you feel lightheaded or your vision narrows. Your safety is more important than any training round or competition match."
       },
       {
         "error": "Holding the guillotine from bottom guard while the opponent passes to side control",
@@ -604,13 +604,13 @@
       },
       {
         "question": "When should you tap to a guillotine choke rather than continuing to fight the escape?",
-        "answer": "Tap immediately if you feel lightheadedness, vision changes (tunneling or darkening), inability to create any defensive movement or progress, or if the choke has been locked for more than 3-4 seconds with full compression and you have no viable escape path remaining. In training, always err on the side of tapping early—there is no training scenario that justifies risking unconsciousness or injury. The 'tough it out' mentality with chokes leads to preventable injuries.",
+        "answer": "Tap immediately once the choke is locked and you cannot loosen it at once. Do not wait for lightheadedness or vision changes (tunneling or darkening): these mean you are already late. In training, always err on the side of tapping early—there is no training scenario that justifies risking unconsciousness or injury. The 'tough it out' mentality with chokes leads to preventable injuries.",
         "safety_critical": true,
-        "answer_line": "Tap at lightheadedness or tunneling",
+        "answer_line": "Choke locked and you can't loosen it",
         "distractors": {
           "plausible": [
             "When sharp neck pain sets in",
-            "Only once every escape is gone"
+            "Once your vision starts to narrow"
           ],
           "trap": [
             "Tough it out—defense may still work"

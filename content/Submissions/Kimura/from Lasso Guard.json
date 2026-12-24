@@ -480,7 +480,7 @@
       },
       {
         "action": "Roll with the Kimura rotation toward the attacker to relieve pressure and create a scramble situation",
-        "when_to_use": "Last resort when rotation has begun and the submission is approaching the finishing range",
+        "when_to_use": "Last resort at the first rotation; if the roll does not relieve the shoulder at once, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "The roll disrupts the attacker's base and may create a scramble opportunity or transition to a less dangerous position",
         "risk": "If the attacker follows the roll while maintaining the grip, you may end up in a worse position with the Kimura still locked from mount or side control"
@@ -546,7 +546,7 @@
         "answer_line": "As soon as you can't stop rotation",
         "distractors": {
           "plausible": [
-            "Once your lasso hook is cleared",
+            "After one more try to roll out",
             "Only if they step over your head"
           ],
           "trap": [

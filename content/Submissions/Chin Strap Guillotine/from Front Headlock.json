@@ -662,7 +662,7 @@
       "Create space between your neck and the attacker's shoulder by framing against their hip or chest to neutralize the shoulder drive component of the compression",
       "Address hip control by fighting to free your legs or turning your body to create angles that reduce the attacker's ability to maintain both choke and positional control",
       "Never pull straight back against the choking arm as this tightens the choke - instead move perpendicular to the force by circling, turning, or rolling",
-      "Recognize the difference between early-stage defense (preventing the grip) and late-stage defense (surviving the locked choke) and adjust your response accordingly",
+      "Recognize the difference between early-stage defense (preventing the grip) and late-stage defense (loosening a grip that is closing) and adjust your response accordingly; once the choke is sealed, tap",
       "Stay calm under pressure and work systematically rather than panicking, as explosive uncontrolled movements often accelerate the choke and waste energy"
     ],
     "recognition_cues": [
@@ -696,7 +696,7 @@
       },
       {
         "action": "Roll through toward the choking arm side to invert the position and relieve choking pressure",
-        "when_to_use": "As a last resort when the chin strap is fully locked and other defenses have failed - the roll changes the angle and can create momentary space to extract",
+        "when_to_use": "As a last resort while the chin strap is closing and other defenses have failed - the roll changes the angle and can create momentary space to extract; once the choke is sealed, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You end up in a scramble or guard position where the chin strap angle is disrupted and the attacker must re-establish control",
         "risk": "The attacker may follow the roll and maintain the grip, finishing from a mounted or side position - this is a desperation defense"
@@ -808,9 +808,9 @@
       },
       {
         "question": "With the chin strap fully locked including leg control, what is your last-resort escape?",
-        "answer": "When the chin strap is fully locked with figure-four grip and leg control established, your last-resort option is to roll through toward the choking arm side. This roll disrupts the choking angle by inverting the spatial relationship between your neck and the attacker's arms. As you roll, the shoulder drive loses its compression angle, creating a brief window where the choke loosens. Use this moment to fight the grip with both hands and extract your chin. This is high-risk because the attacker may follow the roll and finish from mount, but it is preferable to remaining in a fully locked choke where the finish is inevitable. You must also tap immediately if the choke tightens during the roll attempt rather than continuing to fight a lost position.",
+        "answer": "When the chin strap is fully locked with figure-four grip and leg control established, your last-resort option is to roll through toward the choking arm side. This roll disrupts the choking angle by inverting the spatial relationship between your neck and the attacker's arms. As you roll, the shoulder drive loses its compression angle, creating a brief window where the choke loosens. Use this moment to fight the grip with both hands and extract your chin. This is high-risk: the attacker may follow the roll and finish from mount. Try it only while the grip still gives; if the choke is sealed, or does not loosen at once as you roll, tap immediately.",
         "safety_critical": true,
-        "answer_line": "Roll toward the choking arm side",
+        "answer_line": "Roll to the choking arm side, or tap",
         "distractors": {
           "plausible": [
             "Roll away from the choking arm",

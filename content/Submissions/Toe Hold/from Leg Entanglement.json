@@ -391,7 +391,7 @@
       },
       {
         "question": "What are the key safety rules for applying the toe hold in training versus competition?",
-        "answer": "In training, the toe hold must be applied with extreme gradual pressure over 5-7 seconds minimum because the rotational mechanism can damage ankle ligaments, the midfoot Lisfranc joint, and even the knee before the defender feels significant pain. Unlike chokes where discomfort provides warning, toe hold damage can accumulate without proportional pain feedback. Always allow the defender clear access to tap with both hands and their free foot. In competition, controlled escalation remains important but the pace can increase. Never apply sudden rotational force in any context. Release by unwinding the rotation before opening the grip to prevent rebound injury.",
+        "answer": "In training, the toe hold must be applied with extreme gradual pressure over 5-7 seconds minimum because the rotational mechanism can damage ankle ligaments, the midfoot Lisfranc joint, and even the knee before the defender feels significant pain. Toe hold damage can accumulate without proportional pain feedback. Always allow the defender clear access to tap with both hands and their free foot. In competition, controlled escalation remains important but the pace can increase. Never apply sudden rotational force in any context. Release by unwinding the rotation before opening the grip to prevent rebound injury.",
         "safety_critical": true,
         "answer_line": "Apply slow, allow easy tap access",
         "distractors": {

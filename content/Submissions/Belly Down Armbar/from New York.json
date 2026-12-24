@@ -511,9 +511,9 @@
       },
       {
         "action": "Hand clasp and elbow bend defense",
-        "when_to_use": "Last resort when the belly down rotation is complete and you cannot escape the position - buy time to create a micro-opening",
+        "when_to_use": "Last resort while the belly down rotation is closing and your arm is still bent - buy time to create a micro-opening; once it is complete and you cannot free the arm, tap",
         "targets_outcome": "New York/Bottom",
-        "if_successful": "Prevents the immediate tap and creates time to find an extraction angle, though the position remains deeply unfavorable",
+        "if_successful": "Prevents the extension and creates time to find an extraction angle, though the position remains deeply unfavorable",
         "risk": "This is a temporary delay, not an escape - the attacker's mechanical advantage will eventually break the clasp, and prolonged resistance risks sudden elbow damage when the grip fails"
       }
     ],

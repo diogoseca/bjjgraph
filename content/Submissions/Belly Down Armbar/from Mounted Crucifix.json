@@ -500,9 +500,9 @@
       },
       {
         "action": "Hand clasping to delay extension",
-        "when_to_use": "As a last resort when belly down is already established—clasp your hands together or grab your own lapel to prevent arm straightening",
+        "when_to_use": "As a last resort while the belly down is closing and your arm is still bent—clasp your hands together or grab your own lapel to prevent arm straightening; once it is established and you cannot free the arm, tap",
         "targets_outcome": "Mounted Crucifix/Top",
-        "if_successful": "Buys time for a training partner or referee to intervene, or for the attacker to make a positional error you can exploit",
+        "if_successful": "Buys time for the attacker to make a positional error you can exploit",
         "risk": "The attacker's hip drive will eventually overcome your grip strength—this only delays, it does not escape"
       }
     ],
@@ -576,7 +576,7 @@
       },
       {
         "question": "What defensive options are available against the belly down armbar from mounted crucifix?",
-        "answer": "The highest-percentage defense is elbow retraction during the rotation transition, when the attacker's leg control momentarily loosens. Turning into the attacker during mid-rotation can disrupt the prone angle and create a scramble. Explosive bridging during the hip slide phase can topple the off-balance attacker. As a last resort, clasping hands together once belly down delays the extension but will not escape it. The critical principle is that all effective defenses happen during the transition—once the belly down position is established with full extension control, options are nearly exhausted.",
+        "answer": "The highest-percentage defense is elbow retraction during the rotation transition, when the attacker's leg control momentarily loosens. Turning into the attacker during mid-rotation can disrupt the prone angle and create a scramble. Explosive bridging during the hip slide phase can topple the off-balance attacker. Clasping your hands together once belly down only delays the extension: if you cannot free the arm at once, tap. The critical principle is that all effective defenses happen during the transition—once the belly down position is established with full extension control, options are nearly exhausted.",
         "safety_critical": false,
         "answer_line": "Retract elbow during transition",
         "distractors": {

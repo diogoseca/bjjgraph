@@ -669,10 +669,10 @@
       {
         "question": "Inside Sankaku bottom: what tells you to tap instead of keep escaping?",
         "answer": "Tap immediately when: (1) opponent has secured a firm two-on-one grip on your heel with their wrist blade positioned against the Achilles, (2) you feel rotational pressure beginning on your heel, or (3) you cannot freely move your foot within their grip. If your heel is still hidden, they don't have grip control, or you can still rotate your foot, escape is possible. The inside heel hook can cause career-ending injury in milliseconds once locked - there is no time to assess mid-submission.",
-        "answer_line": "Tap: blade grip + rotation begins",
+        "answer_line": "Tap once the blade grip is on",
         "distractors": {
           "plausible": [
-            "Tap the moment they touch your foot",
+            "Tap after one more escape attempt",
             "Wait for pain before tapping"
           ],
           "trap": [

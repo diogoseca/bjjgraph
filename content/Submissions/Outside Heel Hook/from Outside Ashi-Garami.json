@@ -377,7 +377,7 @@
       },
       {
         "question": "Why must rotation be applied progressively over 5-7 seconds minimum during training?",
-        "answer": "Heel hooks cause ligament damage at speeds faster than the human nervous system can register pain. Unlike joint locks where increasing pain provides a clear warning signal before structural damage, the heel hook can tear ligaments before the defender feels significant discomfort. Progressive 5-7 second rotation gives the defender time to recognize pressure buildup and tap before structural damage occurs. Explosive rotation in training creates unacceptable injury risk because the damage occurs before any tap signal is possible.",
+        "answer": "Heel hooks cause ligament damage at speeds faster than the human nervous system can register pain. The heel hook can tear ligaments before the defender feels significant discomfort. Progressive 5-7 second rotation gives the defender time to recognize pressure buildup and tap before structural damage occurs. Explosive rotation in training creates unacceptable injury risk because the damage occurs before any tap signal is possible.",
         "safety_critical": true,
         "answer_line": "Damage precedes pain signal",
         "distractors": {
@@ -523,10 +523,10 @@
       },
       {
         "action": "Roll with rotation and counter-entangle - roll in the direction of the heel hook rotation while establishing your own leg control",
-        "when_to_use": "When the attacker has established grip and begun rotation, as a last resort before tapping",
+        "when_to_use": "As the attacker takes the grip, before the rotation reaches your knee; once your knee is being turned, tap",
         "targets_outcome": "Outside Ashi-Garami/Bottom",
         "if_successful": "Reduces rotational pressure on knee and may create a scramble or mutual leg entanglement situation",
-        "risk": "If rotation has already engaged the ligaments significantly, rolling may not relieve enough pressure and you should tap instead"
+        "risk": "If the rotation is already on your knee, rolling may not relieve enough pressure: tap instead"
       },
       {
         "action": "Standing posture escape - post on free leg and drive upward to create height advantage and extraction angle",
@@ -591,7 +591,7 @@
       },
       {
         "question": "When is the correct time to tap to an outside heel hook and why is early tapping critical?",
-        "answer": "Tap immediately at the first sensation of rotational pressure on your knee joint. Unlike other submissions where increasing pain provides a gradual warning before structural damage, heel hooks can tear knee ligaments faster than the nervous system can register pain. By the time you feel significant pain, the ACL or other ligaments may already be compromised. Develop the habit of tapping as soon as you feel rotational engagement on the knee, not when pain becomes severe.",
+        "answer": "Tap immediately at the first sensation of rotational pressure on your knee joint. Heel hooks can tear knee ligaments faster than the nervous system can register pain. By the time you feel significant pain, the ACL or other ligaments may already be compromised. Develop the habit of tapping as soon as you feel rotational engagement on the knee, not when pain becomes severe.",
         "safety_critical": true,
         "answer_line": "Tap at first rotational pressure",
         "distractors": {
@@ -606,7 +606,7 @@
       },
       {
         "question": "What defensive options are available against the outside heel hook from outside ashi-garami?",
-        "answer": "The primary defense is the boot defense, hiding your heel behind your opposite knee before the attacker can grip it. If they have a partial grip, strip it while straightening your leg to extract from the entanglement. If they have begun rotation, you can attempt to roll with the direction of rotation to reduce pressure, but if significant rotational force is engaged, the only safe option is an immediate tap. Standing posture escape works when the leg triangle is loose enough to allow upward movement.",
+        "answer": "The primary defense is the boot defense, hiding your heel behind your opposite knee before the attacker can grip it. If they have a partial grip, strip it while straightening your leg to extract from the entanglement. You can roll with the direction of the rotation before it reaches your knee; once your knee is being turned, the only safe option is an immediate tap. Standing posture escape works when the leg triangle is loose enough to allow upward movement.",
         "safety_critical": false,
         "answer_line": "Boot defense before grip locks",
         "distractors": {

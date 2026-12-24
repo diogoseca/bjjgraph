@@ -831,12 +831,12 @@
       },
       {
         "question": "Armbar defense: what tells you it's time to tap?",
-        "answer": "Tap when your arm reaches full extension against your resistance and you feel pressure on the elbow joint itself. If your arm is straightening despite your defensive efforts and their hips are tight to your shoulder, the mechanical advantage has shifted irreversibly. Tap before you feel a pop or sharp pain - the goal is to train another day. There is no shame in tapping to a well-executed submission.",
-        "answer_line": "Tap at elbow pressure, arm straight",
+        "answer": "Tap when your arm is pulled straight and you cannot bend it again at once; do not wait for pressure on the elbow joint itself. If your arm is straightening despite your defensive efforts and their hips are tight to your shoulder, the mechanical advantage has shifted irreversibly. Tap before you feel a pop or sharp pain - the goal is to train another day. There is no shame in tapping to a well-executed submission.",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
-            "Tap as soon as the arm is grabbed",
-            "Tap when their legs cross your chest"
+            "Tap only once the elbow hurts",
+            "Tap after one more bridge attempt"
           ],
           "trap": [
             "Keep fighting, try to power out"

@@ -508,7 +508,7 @@
       {
         "error": "Waiting too long to tap when the lock reaches mechanical completion",
         "consequence": "Risk of serious ankle ligament tear, Achilles tendon damage, or foot ligament injury requiring weeks or months of recovery that removes you from training entirely",
-        "correction": "Recognize the mechanical completion point based on pain level, inability to counter-rotate, and loss of escape angles. Tap immediately and decisively. One tap from a training position preserves months of productive training."
+        "correction": "Recognize the closed lock by what you can no longer do, counter-rotate or find an escape angle, not by pain. Tap immediately and decisively. One tap from a training position preserves months of productive training."
       }
     ],
     "flashcards": [
@@ -530,13 +530,13 @@
       },
       {
         "question": "Estima Lock, defending: when do you tap instead of defending?",
-        "answer": "Tap immediately when you experience sharp pain in the ankle joint or Achilles tendon area, when you can no longer effectively counter-rotate against the lock angle, when your free leg has been controlled and you have no remaining escape tools, or when you feel the distinctive sensation of ligaments being loaded beyond their comfortable range. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury.",
+        "answer": "Tap immediately when you can no longer effectively counter-rotate against the lock angle, when your free leg has been controlled and you have no remaining escape tools, or when you feel the ankle being loaded toward the end of its range. Do not wait for sharp pain. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury.",
         "safety_critical": true,
-        "answer_line": "Sharp pain or no counters left",
+        "answer_line": "Lock closed, no counters left",
         "distractors": {
           "plausible": [
-            "Once your grips are broken",
-            "After your hips get flattened"
+            "Once the ankle really hurts",
+            "After one more try to twist out"
           ],
           "trap": [
             "Tough it out and hope it slips"
