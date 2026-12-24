@@ -184,10 +184,12 @@ test("both roles carry occupancy — the top-member collapse must never come bac
 // exactly, order and all, worst gap 0.000006 over the top 40 (gi: the same top 10, worst gap 0.000181).
 // THE CUT AT 40 (v1.429.0). A deck may stand on one side of the cut here and on the other in the reference only when rounding the
 // shares, and nothing else, carries it over: the reference holds the same Python sum with ONLY its shares rounded as the wire rounds
-// them (`whole`), and a deck whose distance to the cut that movement covers counts as equal and belongs to both lists. Every such deck is printed with its distance and that movement; the floor counts the others and stays 39.
+// them (`whole`), and a deck whose distance to the cut that movement covers counts as equal and belongs to both lists.
+// Every such deck is printed with its distance and that movement; any other one is red: the floor is 40.
 // Until then a swap was only counted, whatever its cause. Measured at v1.429.0: no-gi 4 decks, gi 0, no-gi/standing 2, gi/standing 2,
-// each the very deck the rounded sum names, so all four games share 40 of 40 (and no-gi/standing's floor of 38 is 39 like the rest).
-// MUTANTS (v1.429.0): two decks of no-gi's top 40 at x0.8 in the browser's sum, or no deck ever equal: red, 38 of 40.
+// each the very deck the rounded sum names, so all four games share 40 of 40 (the floors were 39, and 38 in no-gi/standing).
+// MUTANTS (v1.429.0): ONE deck wrong in the browser's sum, the reference's 29th put 10% under the cut: red in each of the four
+// games, 39 of 40. No deck ever equal: red in the three games with a swap.
 // v1.212.0 raised the no-gi worst-deck bounds 0.30 -> 0.35 and the top-10 near-tie 1% -> 1.5%, and
 // both are ROUNDING, proved rather than assumed: half-guard/bottom now deals Knee Shield Retention
 // (deal_here) and lost Lumberjack Sweep (re-homed), so its 1-point cards are 1.408% of the hand and
@@ -203,16 +205,16 @@ test("both roles carry occupancy — the top-member collapse must never come bac
 // (v1.209.0, before the orphaned techniques were listed at their origins: nogi 2.45% / 40/40 / 87.0% /
 // 23.6% / 1.47%; gi 0.68% / 39/40 / 88.7% / 29.0% / 1.44%; nogi/standing 1.05% / 39/40 / 65.1% / 24.6%
 // / 2.19%; gi/standing 0.49% / 40/40 / 75.2% / 23.6% / 1.67%.)
-// A 39/40 is a boundary swap, not a disagreement: in no-gi it is `Arm Extraction|Attacker`, newly
+// A 39/40 in these older figures is a boundary swap, not a disagreement: in no-gi it is `Arm Extraction|Attacker`, newly
 // listed at side-control/bottom, at py 40 against js 42, its two gradients within 3%. A standing start concentrates all the mass on two hands (standing has
 // the largest, 34 cards, many at 1-2%), so whole-percent rounding moves individual magnitudes more
 // — the aggregate L1 gap stays under 3% in every game, and the ORDER at the top is exact in all four,
 // up to one adjacent near-tie in no-gi (see the top-10 rule in the test).
 const GAMES = {
-  "nogi":          { frame: "nogi", start: null,     top40: 39, band: 0.85, worst: 0.35 },
-  "gi":            { frame: "gi",   start: null,     top40: 39, band: 0.85, worst: 0.35 },
-  "nogi/standing": { frame: "nogi", start: STANDING, top40: 39, band: 0.60, worst: 0.35 },
-  "gi/standing":   { frame: "gi",   start: STANDING, top40: 39, band: 0.70, worst: 0.35 },
+  "nogi":          { frame: "nogi", start: null,     top40: 40, band: 0.85, worst: 0.35 },
+  "gi":            { frame: "gi",   start: null,     top40: 40, band: 0.85, worst: 0.35 },
+  "nogi/standing": { frame: "nogi", start: STANDING, top40: 40, band: 0.60, worst: 0.35 },
+  "gi/standing":   { frame: "gi",   start: STANDING, top40: 40, band: 0.70, worst: 0.35 },
 };
 // NAMED FLIPS OF THE SIGN ABOVE THE ZERO BAND, and named rather than the band widened: a band of 2e-6 would hold 102 decks of
 // gi/standing. Each is a hair-width deck of your defence, which the whole-percent shares carry over zero, proved one by one by the
