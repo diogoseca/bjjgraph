@@ -402,11 +402,11 @@
     ],
     "defensive_options": [
       {
-        "action": "Drop hips and sit back immediately to deny inversion space",
+        "action": "Drop hips low and stay heavy immediately to deny inversion space",
         "when_to_use": "At the earliest recognition of inversion initiation, before the guard player's shoulders have rotated past the midline",
         "targets_outcome": "Reverse X-Guard/Bottom",
         "if_successful": "Guard player is unable to complete the inversion and remains in Reverse X-Guard bottom, allowing you to re-establish passing posture",
-        "risk": "Sitting back too aggressively can compromise your own base and make you vulnerable to the original elevation sweep"
+        "risk": "Dropping too aggressively can compromise your own base and make you vulnerable to the original elevation sweep"
       },
       {
         "action": "Post near hand firmly on the mat and turn aggressively to face the guard player",

@@ -63,7 +63,7 @@
     },
     {
       "variant_name": "Knee Block Transition",
-      "description": "Inserts the near-side knee against the opponent's far hip to block guard recovery while simultaneously driving shoulder pressure to flatten. The knee creates a physical barrier preventing the opponent from turning into you or inserting a knee shield during the transition to side control.",
+      "description": "Inserts the near-side knee against the opponent's near hip to block guard recovery while simultaneously driving shoulder pressure to flatten. The knee creates a physical barrier preventing the opponent from turning into you or inserting a knee shield during the transition to side control.",
       "when_to_use": "Against opponents who have strong hip movement and frequently attempt guard recovery during positional transitions from turtle"
     }
   ],
@@ -117,7 +117,7 @@
     "key_principles": [
       "Maintain continuous chest-to-back pressure throughout the entire transition without creating space",
       "Drive shoulder pressure downward through opponent's near shoulder to collapse their posting arm",
-      "Control opponent's far hip with your near-side knee or hand to prevent guard recovery during transition",
+      "Block opponent's near hip with your near-side knee or hold the far hip with your hand to prevent guard recovery during transition",
       "Progress weight placement from across the back to across the chest as opponent flattens",
       "Block opponent's ability to re-turtle by establishing hip-to-hip contact as you slide into side control",
       "Use incremental pressure rather than explosive movement to avoid creating scramble opportunities"
@@ -158,7 +158,7 @@
       {
         "step_number": 6,
         "action": "Block hip with near-side knee",
-        "description": "Position your near-side knee tight against the opponent's far hip to create a physical barrier preventing knee insertion for guard recovery. This knee block is the primary structural element that prevents the opponent from recovering half guard during the final phase of the transition to side control."
+        "description": "Position your near-side knee tight against the opponent's near hip to create a physical barrier preventing knee insertion for guard recovery. This knee block is the primary structural element that prevents the opponent from recovering half guard during the final phase of the transition to side control."
       },
       {
         "step_number": 7,
@@ -206,7 +206,7 @@
       {
         "error": "Failing to control opponent's far hip during the flattening phase",
         "consequence": "Opponent rotates away, recovers half guard or full guard, negating the positional advantage of cross body ride",
-        "correction": "Establish far hip control with near-side hand or knee before initiating the flattening sequence. This blocks the primary guard recovery pathway."
+        "correction": "Hold the far hip with your hand or block the near hip with your near-side knee before initiating the flattening sequence. This blocks the primary guard recovery pathway."
       },
       {
         "error": "Rushing the transition without first collapsing the turtle structure",
@@ -216,7 +216,7 @@
       {
         "error": "Ending up too high on opponent's chest without hip-to-hip contact",
         "consequence": "Opponent easily inserts knee for half guard recovery since there is no barrier between their hips and yours",
-        "correction": "Ensure your hips slide down to contact their hips as you establish side control. The near-side knee should block their far hip to prevent knee insertion."
+        "correction": "Ensure your hips slide down to contact their hips as you establish side control. The near-side knee should block their near hip to prevent knee insertion."
       },
       {
         "error": "Neglecting crossface establishment after completing the positional change",
@@ -329,7 +329,7 @@
       },
       {
         "question": "What role does far hip control play during this transition?",
-        "answer": "Far hip control is the primary structural element preventing guard recovery. Without it, the opponent can freely rotate their hips, insert a knee between your bodies, and recover half guard or full guard. Establishing far hip control with your near-side hand or knee before initiating the flatten ensures the most common counter—guard recovery through hip rotation—is blocked.",
+        "answer": "Far hip control is the primary structural element preventing guard recovery. Without it, the opponent can freely rotate their hips, insert a knee between your bodies, and recover half guard or full guard. Holding the far hip with your hand, with your near-side knee against the near hip, before initiating the flatten ensures the most common counter—guard recovery through hip rotation—is blocked.",
         "answer_line": "Blocks hip rotation to guard",
         "distractors": {
           "plausible": [
@@ -357,7 +357,7 @@
       },
       {
         "question": "What distinguishes the knee block from other hip control methods during this transition?",
-        "answer": "The near-side knee block creates a physical barrier at the opponent's far hip that passively prevents knee insertion for guard recovery. Unlike hand-based hip control which requires grip strength and can be stripped, the knee block uses skeletal structure to maintain the barrier. This frees your hands to establish crossface and underhook control while the knee handles hip management automatically.",
+        "answer": "The near-side knee block creates a physical barrier at the opponent's near hip that passively prevents knee insertion for guard recovery. Unlike hand-based hip control which requires grip strength and can be stripped, the knee block uses skeletal structure to maintain the barrier. This frees your hands to establish crossface and underhook control while the knee handles hip management automatically.",
         "answer_line": "Passive barrier, frees hands",
         "distractors": {
           "plausible": [
@@ -430,7 +430,7 @@
     "recognition_cues": [
       "Opponent begins driving shoulder pressure downward through your near-side shoulder rather than across your back toward hooks",
       "Opponent's hips start walking toward your body rather than staying perpendicular, indicating they are sliding into side control position",
-      "Opponent's near-side hand or knee reaches for your far hip to block guard recovery",
+      "Opponent's hand reaches for your far hip or their near-side knee closes against your near hip to block guard recovery",
       "Weight distribution shifts from across your upper back to concentrated on one shoulder, targeting your posting arm",
       "Opponent releases back-take oriented grips like seatbelt or collar tie in favor of hip and shoulder control"
     ],
@@ -513,7 +513,7 @@
       },
       {
         "question": "What is the optimal timing window for a granby roll defense against the flatten?",
-        "answer": "The optimal window is during the initial flattening phase before the attacker has established far hip control. Once they block your far hip with their knee or hand, the granby roll's hip rotation is severely restricted. The moment you feel concentrated downward pressure on your near shoulder but your far hip is still free is the ideal trigger for the granby roll escape.",
+        "answer": "The optimal window is during the initial flattening phase before the attacker has established far hip control. Once they block your hips with their knee or hand, the granby roll's hip rotation is severely restricted. The moment you feel concentrated downward pressure on your near shoulder but your far hip is still free is the ideal trigger for the granby roll escape.",
         "answer_line": "Before far hip is controlled",
         "distractors": {
           "plausible": [

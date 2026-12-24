@@ -1,6 +1,6 @@
 {
   "name": "Reverse Mount Transition",
-  "summary": "The Reverse Mount Transition is a North-South-to-reverse-mount spin where the top player rotates 180 degrees to sit on the opponent's torso facing their legs, unlocking armbar attacks on both arms and bridge-resistant hip control.",
+  "summary": "The Reverse Mount Transition is a North-South-to-reverse-mount slide where the top player moves down, without turning, to sit on the opponent's torso facing their legs, unlocking armbar attacks on both arms and bridge-resistant hip control.",
   "description": "The Reverse Mount Transition spins you from North-South to sit on their torso facing their legs. Slide your weight to their hips and turn without stepping over.",
   "tags": [
     "bjj",
@@ -98,7 +98,7 @@
     "key_principles": [
       "Maintain continuous pressure throughout the transition by sliding weight from chest to hips without ever lifting off the opponent",
       "Secure hip control with your legs before releasing North-South chest pressure to eliminate the vulnerability window",
-      "Use a spinning motion rather than stepping over to maintain balance and continuous contact",
+      "Use a sliding motion rather than stepping over to maintain balance and continuous contact",
       "Establish reverse mount low on the opponent's hips to minimize bridge effectiveness and prevent forward rolls",
       "Control both arms immediately upon achieving the position to shut down defensive frames and open submission entries",
       "Keep your weight slightly forward initially to prevent the opponent from sitting up into you",
@@ -107,9 +107,9 @@
     "setup_requirements": [
       "Established North-South control with chest pressure consolidated on opponent's sternum and upper torso",
       "Opponent's arms are controlled or at least one arm is isolated to prevent immediate frame establishment",
-      "Your base is stable with wide knee positioning providing a solid foundation for the spinning motion",
+      "Your base is stable with wide knee positioning providing a solid foundation for the sliding motion",
       "Opponent is flat on their back without active bridge or escape attempts currently in progress",
-      "You have identified the optimal spin direction based on opponent's arm positioning and defensive posture"
+      "You have identified which arm to keep trapped based on opponent's arm positioning and defensive posture"
     ],
     "execution_steps": [
       {
@@ -129,8 +129,8 @@
       },
       {
         "step_number": 4,
-        "action": "Complete the 180-degree spin",
-        "description": "Execute the spinning motion to fully rotate your body 180 degrees from the original North-South orientation. Your seat should land on the opponent's lower abdomen or hip area. Keep your weight heavy throughout the entire rotation, never allowing any space to develop beneath you."
+        "action": "Sit up into reverse mount",
+        "description": "Sit up without turning: from North-South you already face their legs. Your seat should land on the opponent's lower abdomen or hip area. Keep your weight heavy throughout the entire slide, never allowing any space to develop beneath you."
       },
       {
         "step_number": 5,
@@ -145,27 +145,27 @@
     ],
     "common_counters": [
       {
-        "counter": "Bridge and hip escape during the spin: Opponent times their bridge to coincide with your weight shift, creating space to escape hips and recover half guard",
+        "counter": "Bridge and hip escape during the slide: Opponent times their bridge to coincide with your weight shift, creating space to escape hips and recover half guard",
         "effectiveness": "High",
-        "your_response": "Maintain heavy hip pressure throughout the transition. If they begin bridging, pause the spin and re-consolidate North-South before attempting again, or follow their movement to standard mount instead",
+        "your_response": "Maintain heavy hip pressure throughout the transition. If they begin bridging, pause the slide and re-consolidate North-South before attempting again, or follow their movement to standard mount instead",
         "targets_outcome": "Half Guard/Bottom"
       },
       {
         "counter": "Frame establishment with arms: Opponent creates strong forearm frames against your hips as you transition, preventing you from completing the mount and maintaining distance",
         "effectiveness": "Medium",
-        "your_response": "Control at least one arm before initiating the transition. During the spin, use your hands to actively strip frames and pin arms to the mat as you settle into position",
+        "your_response": "Control at least one arm before initiating the transition. During the slide, use your hands to actively strip frames and pin arms to the mat as you settle into position",
         "targets_outcome": "North-South/Top"
       },
       {
-        "counter": "Sit-up escape: Opponent sits up explosively as you complete the spin, attempting to off-balance you forward or achieve a scramble position",
+        "counter": "Sit-up escape: Opponent sits up explosively as you complete the slide, attempting to off-balance you forward or achieve a scramble position",
         "effectiveness": "Medium",
         "your_response": "Keep your legs tight against their shoulders and head to block the sit-up. Lean your weight forward and use your hands to push their chest back down if they begin sitting up",
         "targets_outcome": "North-South/Top"
       },
       {
-        "counter": "Knee insertion to half guard: Opponent threads a knee between your bodies as you spin, catching your leg and recovering to half guard bottom",
+        "counter": "Knee insertion to half guard: Opponent threads a knee between your bodies as you slide, catching your leg and recovering to half guard bottom",
         "effectiveness": "Medium",
-        "your_response": "Keep your knees pinched tight against their torso throughout the spin. If they insert a knee, immediately switch to a half guard passing sequence rather than forcing the reverse mount completion",
+        "your_response": "Keep your knees pinched tight against their torso throughout the slide. If they insert a knee, immediately switch to a half guard passing sequence rather than forcing the reverse mount completion",
         "targets_outcome": "Half Guard/Bottom"
       }
     ],
@@ -186,9 +186,9 @@
         "correction": "Make arm control your immediate priority upon landing. Trap both wrists or elbows within the first two seconds of achieving reverse mount"
       },
       {
-        "error": "Spinning too slowly and telegraphing the transition",
+        "error": "Sliding too slowly and telegraphing the transition",
         "consequence": "Opponent has time to defend by bridging, framing, or adjusting position during the extended transition window",
-        "correction": "Execute the spin as a single smooth motion. Once you commit to the transition, complete it without pausing in an intermediate position"
+        "correction": "Execute the slide as a single smooth motion. Once you commit to the transition, complete it without pausing in an intermediate position"
       },
       {
         "error": "Leaning too far back once in reverse mount",
@@ -197,20 +197,20 @@
       },
       {
         "error": "Attempting the transition with both opponent arms free and active",
-        "consequence": "Opponent creates double frames during the spin and prevents completion, often escaping to half guard or recovering full guard",
-        "correction": "Isolate at least one arm before committing to the spin. Use underhook, wrist control, or kimura grip to eliminate one frame before transitioning"
+        "consequence": "Opponent creates double frames during the slide and prevents completion, often escaping to half guard or recovering full guard",
+        "correction": "Isolate at least one arm before committing to the slide. Use underhook, wrist control, or kimura grip to eliminate one frame before transitioning"
       }
     ],
     "training_progressions": [
       {
         "phase": "Week 1-2",
         "focus": "Movement mechanics",
-        "description": "Practice the spinning transition from North-South to reverse mount with a non-resisting partner. Focus on maintaining continuous pressure throughout the movement and landing in the correct position on the opponent's hips. Drill both directions of the spin to develop bilateral comfort."
+        "description": "Practice the sliding transition from North-South to reverse mount with a non-resisting partner. Focus on maintaining continuous pressure throughout the movement and landing in the correct position on the opponent's hips. Drill it with either arm trapped to develop bilateral comfort."
       },
       {
         "phase": "Week 3-4",
         "focus": "Timing and entry recognition",
-        "description": "Partner provides light defensive reactions including minor bridging and arm framing during the transition. Practice recognizing when North-South control is sufficiently established to initiate the spin, and timing the transition to exploit moments of defensive passivity."
+        "description": "Partner provides light defensive reactions including minor bridging and arm framing during the transition. Practice recognizing when North-South control is sufficiently established to initiate the slide, and timing the transition to exploit moments of defensive passivity."
       },
       {
         "phase": "Week 5-6",
@@ -244,18 +244,19 @@
         }
       },
       {
-        "question": "What is the critical mechanical principle during the spinning motion?",
-        "answer": "The critical principle is maintaining continuous pressure throughout the transition without ever lifting off the opponent. Your weight should transfer from chest pressure to hip pressure as you spin, sliding across their body rather than creating space. Any lift allows the opponent to bridge, insert frames, or escape.",
+        "question": "What is the critical mechanical principle during the sliding motion?",
+        "answer": "The critical principle is maintaining continuous pressure throughout the transition without ever lifting off the opponent. Your weight should transfer from chest pressure to hip pressure as you slide down their body rather than creating space. Any lift allows the opponent to bridge, insert frames, or escape.",
         "answer_line": "Never lift, slide weight across",
         "distractors": {
           "plausible": [
-            "Lift hips to spin faster",
-            "Post hands, then spin"
+            "Lift hips to slide faster",
+            "Post hands, then slide"
           ],
           "trap": [
             "Pop up for a better angle"
           ]
-        }
+        },
+        "id": "bf5f43fd"
       },
       {
         "question": "Where exactly should you land when completing the transition to reverse mount?",
@@ -272,7 +273,7 @@
         }
       },
       {
-        "question": "Your opponent begins bridging as you initiate the spin - how do you respond?",
+        "question": "Your opponent begins bridging as you initiate the slide - how do you respond?",
         "answer": "Pause the transition immediately and re-consolidate your North-South control. Do not try to force through an active bridge. Alternatively, if their bridge creates enough momentum, follow their movement and transition to standard mount instead of reverse mount, then return to North-South or re-attempt the entry when stable.",
         "answer_line": "Pause, re-secure North-South",
         "distractors": {
@@ -283,11 +284,12 @@
           "trap": [
             "Post a hand down and lean back"
           ]
-        }
+        },
+        "id": "53c7be13"
       },
       {
         "question": "What are the key grips or control points needed before initiating the transition?",
-        "answer": "Before initiating, you need stable North-South chest pressure with a wide base from your knees. Control of at least one arm through underhook, overhook, or wrist control is essential to prevent immediate frames during the transition. If both arms are free and active, establish arm control first before attempting the spin.",
+        "answer": "Before initiating, you need stable North-South chest pressure with a wide base from your knees. Control of at least one arm through underhook, overhook, or wrist control is essential to prevent immediate frames during the transition. If both arms are free and active, establish arm control first before attempting the slide.",
         "answer_line": "Secure N-S base plus one arm",
         "distractors": {
           "plausible": [
@@ -295,7 +297,7 @@
             "Wide base, no arm control needed"
           ],
           "trap": [
-            "Spin with both arms free"
+            "Slide with both arms free"
           ]
         }
       },
@@ -314,8 +316,8 @@
         }
       },
       {
-        "question": "They frame their forearms on your hips mid reverse mount spin. What is your response?",
-        "answer": "If frames are established during the spin, use your hands to actively strip them by pinning their wrists or elbows to the mat as you continue the rotation. If the frames are too strong to overcome, abort the transition entirely and return to North-South to re-establish control and isolate an arm before attempting the spin again.",
+        "question": "They frame their forearms on your hips mid reverse mount slide. What is your response?",
+        "answer": "If frames are established during the slide, use your hands to actively strip them by pinning their wrists or elbows to the mat as you continue the slide. If the frames are too strong to overcome, abort the transition entirely and return to North-South to re-establish control and isolate an arm before attempting the slide again.",
         "answer_line": "Pin wrists/elbows, strip frames",
         "distractors": {
           "plausible": [
@@ -323,9 +325,10 @@
             "Switch immediately to a back take"
           ],
           "trap": [
-            "Force the spin over the frames"
+            "Force the slide over the frames"
           ]
-        }
+        },
+        "id": "64f4b44d"
       },
       {
         "question": "What are the primary submission options available immediately after achieving reverse mount?",
@@ -356,9 +359,9 @@
         }
       },
       {
-        "question": "What determines whether you should spin left or right when initiating the transition?",
-        "answer": "The spin direction is determined by which arm you have controlled and the opponent's defensive posture. Spin toward the side of the controlled arm, as this allows you to maintain that arm trap throughout the transition. If you have a wrist control or underhook on their right arm, spin clockwise so the controlled arm stays on your dominant side upon landing.",
-        "answer_line": "Spin toward the controlled arm",
+        "question": "North-south to reverse mount: which way do you turn?",
+        "answer": "You do not turn at all. From North-South you already face the opponent's legs, so you slide down onto their torso and sit up, and keep hold of the arm you control throughout. A 180-degree turn would leave you facing their head, which is standard mount.",
+        "answer_line": "No turn, you already face their legs",
         "distractors": {
           "plausible": [
             "Spin away from controlled arm",
@@ -367,10 +370,11 @@
           "trap": [
             "Spin toward their free arm"
           ]
-        }
+        },
+        "id": "453a5fdb"
       },
       {
-        "question": "They insert a knee between you as you finish the reverse mount spin. What adjustment do you make?",
+        "question": "They insert a knee between you as you finish the reverse mount slide. What adjustment do you make?",
         "answer": "If they insert a knee, the reverse mount completion is compromised. Rather than forcing the position, immediately transition to a half guard passing sequence by addressing the knee insertion with crossface pressure and working to extract your trapped leg. Alternatively, use the partial position to set up a knee slice pass or switch to standard mount by rotating over their knee shield.",
         "answer_line": "Shift to half-guard pass",
         "distractors": {
@@ -381,12 +385,13 @@
           "trap": [
             "Release crossface and sit back"
           ]
-        }
+        },
+        "id": "26320e19"
       },
       {
         "question": "How does the Reverse Mount Transition chain with other attacks from North-South?",
-        "answer": "The transition integrates into a North-South attack system where threats create openings for other attacks. If the opponent defends the North-South choke by tucking their chin, their arms often become exposed for the kimura. If they defend the kimura by keeping elbows tight, they become passive, creating the ideal window for the reverse mount spin. The reverse mount itself opens armbars, S-mount entries, and back take opportunities based on their defensive reactions.",
-        "answer_line": "Kimura/choke defense opens spin",
+        "answer": "The transition integrates into a North-South attack system where threats create openings for other attacks. If the opponent defends the North-South choke by tucking their chin, their arms often become exposed for the kimura. If they defend the kimura by keeping elbows tight, they become passive, creating the ideal window for the reverse mount slide. The reverse mount itself opens armbars, S-mount entries, and back take opportunities based on their defensive reactions.",
+        "answer_line": "Kimura/choke defense opens slide",
         "distractors": {
           "plausible": [
             "Reverse mount replaces N-S choke",
@@ -398,52 +403,52 @@
         }
       }
     ],
-    "safety_considerations": "The Reverse Mount Transition is generally low-risk for both practitioners when performed with control. The primary safety concern is ensuring the spinning motion is controlled to avoid accidentally striking the opponent with knees during the transition. When drilling, communicate with your partner about the pace of the spin and gradually increase speed. Once in reverse mount, be mindful that armbar attacks can develop quickly from this position, so maintain controlled transitions and give partners adequate time to tap. Avoid dropping your full weight suddenly when landing in the position, as this can wind an unprepared training partner. Always settle into the position gradually rather than crashing down.",
+    "safety_considerations": "The Reverse Mount Transition is generally low-risk for both practitioners when performed with control. The primary safety concern is ensuring the sliding motion is controlled to avoid accidentally striking the opponent with knees during the transition. When drilling, communicate with your partner about the pace of the slide and gradually increase speed. Once in reverse mount, be mindful that armbar attacks can develop quickly from this position, so maintain controlled transitions and give partners adequate time to tap. Avoid dropping your full weight suddenly when landing in the position, as this can wind an unprepared training partner. Always settle into the position gradually rather than crashing down.",
     "clips": []
   },
   "defender": {
     "name": "Reverse Mount Transition Defender",
     "description": "Stopping the Reverse Mount Transition is a matter of timing. As they leave North-South, bridge, frame on their hips or knee your way into half guard.",
-    "overview": "Defending the Reverse Mount Transition requires early recognition and immediate action during the narrow window when the opponent shifts from North-South chest pressure to the spinning mount entry. The defender is already in a disadvantaged North-South bottom position, so the primary goal is to prevent the positional deterioration from North-South to reverse mount, where armbar threats become immediate and escape options narrow significantly.\n\nThe critical defensive window occurs during the opponent's weight transfer from chest to hips. This is the moment when their pressure is lightest and most distributed, creating brief opportunities for bridging, frame establishment, and hip escape. A defender who recognizes the transition early can exploit this vulnerability to recover guard, establish half guard through knee insertion, or at minimum force the opponent to abort the transition and return to North-South.\n\nDefense against this transition relies on three pillars: maintaining active arm positioning that prevents easy isolation, timing explosive defensive movements to coincide with the opponent's weight shift, and using hip mobility to create angles that disrupt the spinning motion. Passive defense from North-South bottom virtually guarantees the opponent will complete the transition, so the defender must stay proactive with continuous frame creation and escape attempts even before the transition is initiated.",
+    "overview": "Defending the Reverse Mount Transition requires early recognition and immediate action during the narrow window when the opponent shifts from North-South chest pressure to the sliding mount entry. The defender is already in a disadvantaged North-South bottom position, so the primary goal is to prevent the positional deterioration from North-South to reverse mount, where armbar threats become immediate and escape options narrow significantly.\n\nThe critical defensive window occurs during the opponent's weight transfer from chest to hips. This is the moment when their pressure is lightest and most distributed, creating brief opportunities for bridging, frame establishment, and hip escape. A defender who recognizes the transition early can exploit this vulnerability to recover guard, establish half guard through knee insertion, or at minimum force the opponent to abort the transition and return to North-South.\n\nDefense against this transition relies on three pillars: maintaining active arm positioning that prevents easy isolation, timing explosive defensive movements to coincide with the opponent's weight shift, and using hip mobility to create angles that disrupt the sliding motion. Passive defense from North-South bottom virtually guarantees the opponent will complete the transition, so the defender must stay proactive with continuous frame creation and escape attempts even before the transition is initiated.",
     "key_principles": [
       "Maintain active arms with elbows tight to prevent isolation - free arms are your primary tool for frames during the transition window",
-      "Time your bridge and hip escape to coincide with the opponent's weight shift, when their pressure is lightest during the spin",
+      "Time your bridge and hip escape to coincide with the opponent's weight shift, when their pressure is lightest during the slide",
       "Create frames against their hips immediately when you feel them sliding toward your waist from North-South",
-      "Insert a knee between your bodies during the spin to prevent them from completing the mount and recover half guard",
+      "Insert a knee between your bodies during the slide to prevent them from completing the mount and recover half guard",
       "Never remain passive in North-South bottom - continuous defensive activity makes the transition harder to initiate",
-      "Turn toward the opponent during the spin rather than away, as turning away exposes your back for potential back takes"
+      "Turn toward the opponent during the slide rather than away, as turning away exposes your back for potential back takes"
     ],
     "recognition_cues": [
       "Opponent's chest pressure shifts from your sternum toward your abdomen, indicating they are sliding their weight toward your hips",
-      "You feel the opponent's knees and legs beginning to move around your head and shoulder area as they initiate the rotation",
-      "The opponent releases or loosens their arm control from North-South, indicating they are preparing to use their hands for the spinning transition",
+      "You feel the opponent's knees and legs beginning to move around your head and shoulder area as they initiate the slide",
+      "The opponent releases or loosens their arm control from North-South, indicating they are preparing to use their hands for the sliding transition",
       "Chest-to-chest pressure momentarily decreases as the opponent transfers weight from their upper body to their hips during the slide"
     ],
     "defensive_options": [
       {
         "action": "Bridge and hip escape during the weight transfer: As the opponent shifts from chest pressure toward your hips, bridge explosively and shrimp your hips away to create distance and prevent them from settling into the mounted position",
-        "when_to_use": "Immediately when you feel chest pressure decrease and weight shifting toward your waist, before the spin is completed",
+        "when_to_use": "Immediately when you feel chest pressure decrease and weight shifting toward your waist, before the slide is completed",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "You recover half guard by inserting a knee during the scramble created by your bridge, resetting to a more defensible position with established frames",
-        "risk": "If poorly timed, the bridge may be absorbed and the opponent completes the spin with momentum, landing in reverse mount with your hips already displaced"
+        "risk": "If poorly timed, the bridge may be absorbed and the opponent completes the slide with momentum, landing in reverse mount with your hips already displaced"
       },
       {
         "action": "Forearm frame against hips: Establish strong forearm frames against the opponent's hips as they slide toward your waist, creating a structural barrier that prevents them from completing the seated mount position",
-        "when_to_use": "When you recognize the opponent beginning to shift weight from North-South toward your hips but before they have committed to the full spin",
+        "when_to_use": "When you recognize the opponent beginning to shift weight from North-South toward your hips but before they have committed to the full slide",
         "targets_outcome": "North-South/Top",
         "if_successful": "The opponent cannot complete the transition and must either return to North-South or attempt to strip your frames, buying you time and creating further escape opportunities",
-        "risk": "Extending arms for frames exposes them to potential wrist control or kimura grip if the opponent abandons the spin and attacks your extended arm"
+        "risk": "Extending arms for frames exposes them to potential wrist control or kimura grip if the opponent abandons the slide and attacks your extended arm"
       },
       {
-        "action": "Knee insertion to half guard: As the opponent spins, drive your near knee upward between your bodies to catch their leg and establish half guard before they can fully seat in reverse mount",
-        "when_to_use": "During the middle of the opponent's spinning motion when there is momentary space between your torso and their rotating body",
+        "action": "Knee insertion to half guard: As the opponent slides, drive your near knee upward between your bodies to catch their leg and establish half guard before they can fully seat in reverse mount",
+        "when_to_use": "During the middle of the opponent's sliding motion when there is momentary space between your torso and their moving body",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "You catch their leg in half guard, converting a potential reverse mount into a far more defensible half guard bottom position with sweep and recovery options",
         "risk": "If the knee insertion is too late, the opponent may land in reverse mount with your knee partially elevated, which can be cleared and may expose you to immediate armbar attacks"
       },
       {
         "action": "Turn and turtle: Roll to your stomach and establish turtle position during the transition window, denying the opponent a flat surface to mount",
-        "when_to_use": "When the bridge and frame options have failed and the opponent is about to complete the spin, as a last resort to deny the reverse mount",
+        "when_to_use": "When the bridge and frame options have failed and the opponent is about to complete the slide, as a last resort to deny the reverse mount",
         "targets_outcome": "North-South/Top",
         "if_successful": "You avoid reverse mount and establish turtle, which offers different escape pathways including granby rolls and sit-out escapes",
         "risk": "Turning to turtle from North-South can expose your back to immediate back control attempts, and the opponent may secure hooks rather than completing the reverse mount"
@@ -452,21 +457,21 @@
     "favorable_outcomes": [
       {
         "outcome": "North-South/Top",
-        "how": "Establish strong forearm frames against the opponent's hips as they initiate the transition, preventing them from completing the spin. Combined with active hip escape and continuous frame pressure, force the opponent to abandon the transition and return to North-South where you can continue your standard escape sequence."
+        "how": "Establish strong forearm frames against the opponent's hips as they initiate the transition, preventing them from completing the slide. Combined with active hip escape and continuous frame pressure, force the opponent to abandon the transition and return to North-South where you can continue your standard escape sequence."
       },
       {
         "outcome": "Half Guard/Bottom",
-        "how": "Time a bridge and hip escape to coincide with the opponent's weight shift during the spin. During the momentary space created, drive your knee between your bodies to catch their leg and establish half guard. From half guard bottom, you have established sweeping, back take, and guard recovery options that are far more developed than defending reverse mount."
+        "how": "Time a bridge and hip escape to coincide with the opponent's weight shift during the slide. During the momentary space created, drive your knee between your bodies to catch their leg and establish half guard. From half guard bottom, you have established sweeping, back take, and guard recovery options that are far more developed than defending reverse mount."
       }
     ],
     "common_errors": [
       {
         "error": "Remaining passive and flat during North-South, allowing the opponent to initiate the transition unopposed",
-        "consequence": "Opponent completes the spin with no resistance and achieves a fully consolidated reverse mount with arm control, leaving minimal escape options",
+        "consequence": "Opponent completes the slide with no resistance and achieves a fully consolidated reverse mount with arm control, leaving minimal escape options",
         "correction": "Maintain continuous defensive activity in North-South bottom with active frames, hip escapes, and bridge attempts. Make every transition attempt difficult by never allowing the opponent to settle comfortably."
       },
       {
-        "error": "Extending arms away from body in panic when feeling the spin begin",
+        "error": "Extending arms away from body in panic when feeling the slide begin",
         "consequence": "Extended arms are immediately trapped during the transition, giving the opponent both reverse mount and arm isolation for immediate armbar attacks",
         "correction": "Keep elbows tight to your ribs throughout. Use forearm frames with elbows connected to your body rather than pushing with extended arms. Compact positioning protects your arms while still allowing frame creation."
       },
@@ -476,9 +481,9 @@
         "correction": "Turn toward the opponent when escaping, not away. Face them as you hip escape so that any scramble results in a guard recovery rather than back exposure."
       },
       {
-        "error": "Attempting to bridge after the opponent has fully completed the spin and seated in reverse mount",
+        "error": "Attempting to bridge after the opponent has fully completed the slide and seated in reverse mount",
         "consequence": "Bridge from reverse mount bottom is ineffective because the opponent's weight is centered on your hips with legs framing your upper body, making the bridge easily absorbed",
-        "correction": "Time your bridge during the transition, not after completion. The defensive window is during the weight shift and spin, not once reverse mount is established. After completion, switch to reverse mount escape strategies instead."
+        "correction": "Time your bridge during the transition, not after completion. The defensive window is during the weight shift and slide, not once reverse mount is established. After completion, switch to reverse mount escape strategies instead."
       },
       {
         "error": "Failing to protect arms once reverse mount is established",
@@ -489,12 +494,12 @@
     "flashcards": [
       {
         "question": "What is the primary defensive window during the Reverse Mount Transition?",
-        "answer": "The primary defensive window occurs during the opponent's weight transfer from North-South chest pressure to the spinning mount entry. This is when their pressure is lightest and most distributed across your body, creating brief opportunities for bridging, frame establishment, and hip escape before they complete the rotation and settle into reverse mount.",
+        "answer": "The primary defensive window occurs during the opponent's weight transfer from North-South chest pressure to the sliding mount entry. This is when their pressure is lightest and most distributed across your body, creating brief opportunities for bridging, frame establishment, and hip escape before they complete the slide and settle into reverse mount.",
         "answer_line": "During the weight transfer",
         "distractors": {
           "plausible": [
             "Right after landing seated",
-            "Right when the spin begins"
+            "Before they leave north-south"
           ],
           "trap": [
             "Once fully seated in mount"
@@ -503,7 +508,7 @@
       },
       {
         "question": "From north-south bottom, what are the earliest cues of a reverse mount transition?",
-        "answer": "The earliest cues are a shift in chest pressure from your sternum toward your abdomen as the opponent slides their weight toward your hips, a loosening of their arm control from North-South as they prepare hands for the spin, and the feeling of their knees and legs beginning to move around your head and shoulder area as they initiate the rotation.",
+        "answer": "The earliest cues are a shift in chest pressure from your sternum toward your abdomen as the opponent slides their weight toward your hips, a loosening of their arm control from North-South as they prepare hands for the slide, and the feeling of their knees and legs beginning to move around your head and shoulder area as they initiate the rotation.",
         "answer_line": "Pressure shifts hip-ward, legs move",
         "distractors": {
           "plausible": [
@@ -530,7 +535,7 @@
         }
       },
       {
-        "question": "Your opponent completes the spin into reverse mount. What is your immediate priority?",
+        "question": "Your opponent completes the slide into reverse mount. What is your immediate priority?",
         "answer": "Your immediate priority is arm protection. Bring your arms tight to your chest with elbows pinched to your ribs to deny the opponent easy armbar targets. Once arms are protected, begin working to turn and face the opponent by hip escaping and creating angles. Do not attempt explosive bridges from established reverse mount as they are easily absorbed by the seated opponent.",
         "answer_line": "Tuck elbows, protect arms first",
         "distractors": {
@@ -541,11 +546,12 @@
           "trap": [
             "Post an arm to sit up"
           ]
-        }
+        },
+        "id": "44707036"
       },
       {
         "question": "How does knee insertion defense work during the Reverse Mount Transition?",
-        "answer": "During the opponent's spinning motion, there is a momentary gap between your torso and their rotating body. Drive your near knee upward into this gap to catch their leg before they can fully seat in the mount. This converts the potential reverse mount into half guard bottom, a far more defensible position with established sweep and recovery systems. Timing is critical - too early and the knee gets cleared, too late and they seat over it.",
+        "answer": "During the opponent's sliding motion, there is a momentary gap between your torso and their moving body. Drive your near knee upward into this gap to catch their leg before they can fully seat in the mount. This converts the potential reverse mount into half guard bottom, a far more defensible position with established sweep and recovery systems. Timing is critical - too early and the knee gets cleared, too late and they seat over it.",
         "answer_line": "Drive knee into the gap",
         "distractors": {
           "plausible": [
@@ -559,7 +565,7 @@
       },
       {
         "question": "Which habits from north-south bottom make the reverse mount transition harder to initiate?",
-        "answer": "Maintaining active forearm frames against the opponent's chest, performing continuous small hip escapes to prevent them from settling comfortably, keeping elbows tight to deny arm isolation, and threatening escapes that force the opponent to focus on maintaining North-South rather than advancing. A defensive active bottom player creates an unstable platform that makes the precise weight transfer required for the spin much more difficult.",
+        "answer": "Maintaining active forearm frames against the opponent's chest, performing continuous small hip escapes to prevent them from settling comfortably, keeping elbows tight to deny arm isolation, and threatening escapes that force the opponent to focus on maintaining North-South rather than advancing. A defensive active bottom player creates an unstable platform that makes the precise weight transfer required for the slide much more difficult.",
         "answer_line": "Frames, hip escapes, tight elbows",
         "distractors": {
           "plausible": [
@@ -586,7 +592,7 @@
       {
         "phase": "Week 5-6",
         "focus": "Knee insertion and guard recovery",
-        "description": "Partner performs the transition at near-full speed. Practice combining the bridge with knee insertion to catch their leg during the spin. Work on converting the scramble into established half guard bottom with proper frames and underhook positioning."
+        "description": "Partner performs the transition at near-full speed. Practice combining the bridge with knee insertion to catch their leg during the slide. Work on converting the scramble into established half guard bottom with proper frames and underhook positioning."
       },
       {
         "phase": "Week 7+",
@@ -599,12 +605,12 @@
   "variants_and_adaptations": [
     {
       "variant_name": "Arm-trap reverse mount entry",
-      "description": "Secure a kimura grip or double wrist control before initiating the spin, bringing the trapped arm with you as you transition. This eliminates one potential frame and provides an immediate submission target upon achieving the position.",
+      "description": "Secure a kimura grip or double wrist control before initiating the slide, bringing the trapped arm with you as you transition. This eliminates one potential frame and provides an immediate submission target upon achieving the position.",
       "when_to_use": "When you have already isolated an arm from North-South and the opponent is defending the kimura effectively"
     },
     {
-      "variant_name": "Quick spin to armbar",
-      "description": "Rather than establishing reverse mount as a control position, use the spinning motion to immediately attack an armbar. As you spin, catch an arm and fall directly into the armbar finish without pausing in the mounted position.",
+      "variant_name": "Quick slide to armbar",
+      "description": "Rather than establishing reverse mount as a control position, use the sliding motion to immediately attack an armbar. As you slide, catch an arm and fall directly into the armbar finish without pausing in the mounted position.",
       "when_to_use": "When the opponent's arms are extended and vulnerable, or when you want to capitalize on surprise before they can establish defense"
     },
     {

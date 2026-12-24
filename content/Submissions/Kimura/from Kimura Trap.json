@@ -511,7 +511,7 @@
       },
       {
         "question": "Why does chest pressure matter more in north-south than in other top positions?",
-        "answer": "North-south control relies heavily on chest pressure to prevent opponent's hip escape and rotation. Unlike side control where you have more points of control (crossface, hip positioning), north-south offers fewer control mechanisms. Your chest pressure is the primary tool preventing opponent from shrimping away or turning into you. If you lighten this pressure while attempting the Kimura, opponent can create the hip movement necessary to escape or reverse position. Additionally, the perpendicular body alignment in north-south means your weight distribution must remain constant—any shift away from the chest pressure allows opponent to exploit the gap. Maintain heavy chest pressure throughout the entire submission sequence to ensure positional security.",
+        "answer": "North-south control relies heavily on chest pressure to prevent opponent's hip escape and rotation. Unlike side control where you have more points of control (crossface, hip positioning), north-south offers fewer control mechanisms. Your chest pressure is the primary tool preventing opponent from shrimping away or turning into you. If you lighten this pressure while attempting the Kimura, opponent can create the hip movement necessary to escape or reverse position. Additionally, the in-line body alignment in north-south means your weight distribution must remain constant—any shift away from the chest pressure allows opponent to exploit the gap. Maintain heavy chest pressure throughout the entire submission sequence to ensure positional security.",
         "safety_critical": false,
         "answer_line": "Fewer control points than side",
         "distractors": {
@@ -525,19 +525,20 @@
         }
       },
       {
-        "question": "What leverage advantage does perpendicular hip positioning give the north-south Kimura?",
-        "answer": "The perpendicular hip position (your hips at a 90-degree angle to opponent's body) creates optimal leverage for the Kimura because it allows you to rotate their arm away from their head while maintaining stable base and control. When your hips are perpendicular, rotating your upper body naturally creates torque on their shoulder joint without requiring significant strength. This angle also prevents opponent from following the rotation by turning their body—their hips are pinned by your chest pressure while your perpendicular positioning allows you freedom of movement. If your hips were parallel to theirs, you would lose this mechanical advantage and have to muscle the submission, reducing effectiveness and increasing escape opportunities.",
+        "question": "What leverage does your hip position give the north-south Kimura?",
+        "answer": "The hip position past their head (your body in line with theirs, facing their legs) creates optimal leverage for the Kimura because it allows you to rotate their arm away from their head while maintaining stable base and control. From there, rotating your upper body naturally creates torque on their shoulder joint without requiring significant strength. This angle also prevents opponent from following the rotation by turning their body—their hips are pinned by your chest pressure while your place past their head allows you freedom of movement. If your hips were beside theirs, as in side control, you would lose this mechanical advantage and have to muscle the submission, reducing effectiveness and increasing escape opportunities.",
         "safety_critical": false,
         "answer_line": "Rotates arm without needing strength",
         "distractors": {
           "plausible": [
-            "Parallel hips give same leverage",
+            "Hips beside theirs work just as well",
             "Only helps with base stability"
           ],
           "trap": [
             "Square hips up for more torque"
           ]
-        }
+        },
+        "id": "648fadbd"
       },
       {
         "question": "They roll toward your north-south Kimura: how do you adjust, and what better position can you take?",
@@ -810,7 +811,7 @@
       },
       {
         "question": "When should you tap to the north-south Kimura, and why is early tapping vital there?",
-        "answer": "You should tap as soon as you feel meaningful rotational pressure on your shoulder that you cannot stop with your remaining defensive options. From north-south, early tapping is especially critical because the perpendicular leverage angle creates deceptive force—the attacker can generate extreme torque with relatively small movements, meaning the gap between 'uncomfortable pressure' and 'structural damage' is much shorter than with Kimuras from other positions. The north-south position also restricts your ability to monitor your own shoulder position visually, making it harder to gauge how close you are to injury. When in doubt, tap immediately. A shoulder injury from a Kimura can require months of recovery and potentially surgery, making ego-driven late tapping extremely dangerous.",
+        "answer": "You should tap as soon as you feel meaningful rotational pressure on your shoulder that you cannot stop with your remaining defensive options. From north-south, early tapping is especially critical because the leverage from past your head creates deceptive force—the attacker can generate extreme torque with relatively small movements, meaning the gap between 'uncomfortable pressure' and 'structural damage' is much shorter than with Kimuras from other positions. The north-south position also restricts your ability to monitor your own shoulder position visually, making it harder to gauge how close you are to injury. When in doubt, tap immediately. A shoulder injury from a Kimura can require months of recovery and potentially surgery, making ego-driven late tapping extremely dangerous.",
         "safety_critical": true,
         "answer_line": "Tap fast, leverage is deceptive",
         "distractors": {
@@ -855,9 +856,9 @@
       },
       {
         "question": "Why do side control Kimura defenses fail against the north-south Kimura?",
-        "answer": "The fundamental difference is the attacker's leverage angle. From side control, the Kimura rotation moves your arm toward your hips with the attacker parallel to your body, giving you opportunities to straighten the arm, grip fight, or hip escape along their body line. From north-south, the attacker is perpendicular, which means their body rotation naturally generates shoulder torque without requiring significant arm strength. Standard side control defenses like gripping your belt or grabbing your own thigh are less effective because the north-south angle can overwhelm static grips more easily. Additionally, the chest pressure from north-south restricts your breathing and hip mobility more severely than side control, limiting the explosive movement available for escapes. You must defend earlier from north-south and be more willing to tap, because the submission develops faster and with less warning.",
+        "answer": "The fundamental difference is the attacker's leverage angle. From side control, the Kimura rotation moves your arm toward your hips with the attacker across your body, giving you opportunities to straighten the arm, grip fight, or hip escape along their body line. From north-south, the attacker lies in line with you, past your head, which means their body rotation naturally generates shoulder torque without requiring significant arm strength. Standard side control defenses like gripping your belt or grabbing your own thigh are less effective because the north-south angle can overwhelm static grips more easily. Additionally, the chest pressure from north-south restricts your breathing and hip mobility more severely than side control, limiting the explosive movement available for escapes. You must defend earlier from north-south and be more willing to tap, because the submission develops faster and with less warning.",
         "safety_critical": false,
-        "answer_line": "Perpendicular torque beats grips",
+        "answer_line": "North-south torque beats grips",
         "distractors": {
           "plausible": [
             "Same defenses work, just slower",

@@ -44,7 +44,7 @@
     "gi": 55,
     "nogi": 55
   },
-  "overview": "Within the modern leg-lock game, the Rolling Kneebar is the most aggressive committed entry available from the inverted inverted platform, trading positional safety for a high-momentum attack that becomes difficult to defend once launched. This technique leverages the inverted positioning inherent to inverted guard, converting the guard player's elevated hips and leg entanglement into an aggressive rolling submission entry.\n\nThe attack works by using the bottom player's existing leg contact as an anchor point while rolling underneath and through the opponent's base. As you roll, your legs trap the opponent's leg while your hips rotate to create the breaking angle across their knee joint. The momentum of the roll makes this attack difficult to defend once initiated properly, as the opponent must deal with both the rotational force and the sudden positional change.\n\nStrategically, the Rolling Kneebar excels when opponents attempt to back step away from inverted guard. Their retreating motion actually facilitates the roll by creating space and providing directional momentum. The technique also works when opponents freeze against your leg engagement, as their static positioning gives you time to set the roll. However, against opponents who drive forward aggressively, the roll becomes harder to execute and other attacks like X-Guard sweeps become preferable.\n\nThis submission requires significant timing and body coordination, as the roll must be executed smoothly while maintaining leg control throughout. Rushing the roll or losing hip connection mid-technique typically results in the opponent extracting their leg and passing. Mastery requires understanding the precise moment when your hip elevation, leg grip, and opponent's positioning align to create the ideal rolling window.",
+  "overview": "Within the modern leg-lock game, the Rolling Kneebar is the most aggressive committed entry available from the inverted platform, trading positional safety for a high-momentum attack that becomes difficult to defend once launched. This technique leverages the inverted positioning inherent to inverted guard, converting the guard player's elevated hips and leg entanglement into an aggressive rolling submission entry.\n\nThe attack works by using the bottom player's existing leg contact as an anchor point while rolling underneath and through the opponent's base. As you roll, your legs trap the opponent's leg while your hips rotate to create the breaking angle across their knee joint. The momentum of the roll makes this attack difficult to defend once initiated properly, as the opponent must deal with both the rotational force and the sudden positional change.\n\nStrategically, the Rolling Kneebar excels when opponents attempt to back step away from inverted guard. Their retreating motion actually facilitates the roll by creating space and providing directional momentum. The technique also works when opponents freeze against your leg engagement, as their static positioning gives you time to set the roll. However, against opponents who drive forward aggressively, the roll becomes harder to execute and other attacks like X-Guard sweeps become preferable.\n\nThis submission requires significant timing and body coordination, as the roll must be executed smoothly while maintaining leg control throughout. Rushing the roll or losing hip connection mid-technique typically results in the opponent extracting their leg and passing. Mastery requires understanding the precise moment when your hip elevation, leg grip, and opponent's positioning align to create the ideal rolling window.",
   "conditions": [
     "Established inverted guard with hips elevated",
     "At least one leg hooked behind opponent's knee or controlling their ankle",
@@ -96,7 +96,7 @@
   "attacker": {
     "name": "Rolling Kneebar Attacker",
     "description": "The Rolling Kneebar uses your raised hips. Turn them toward the trapped leg, push off hands and shoulder, then pull their foot to your chest and squeeze.",
-    "overview": "The Rolling Kneebar Entry from Inverted Guard Guard uses rotational momentum to capture and hyperextend the opponent's knee. The inverted positioning inherent to inverted guard converts the guard player's elevated hips and leg entanglement into an aggressive rolling submission entry. The attack uses the bottom player's existing leg contact as an anchor point while rolling underneath and through the opponent's base, threading legs into a figure-four configuration around the trapped leg during the roll.\n\nStrategically, the Rolling Kneebar excels when opponents back step away from inverted guard or freeze against leg engagement. Their retreating motion facilitates the roll by creating space and directional momentum. Against opponents who drive forward aggressively, the roll becomes harder to execute and X-Guard sweeps become preferable. Mastery requires understanding the precise moment when hip elevation, leg grip, and opponent positioning align to create the ideal rolling window.",
+    "overview": "The Rolling Kneebar Entry from Inverted Guard uses rotational momentum to capture and hyperextend the opponent's knee. The inverted positioning inherent to inverted guard converts the guard player's elevated hips and leg entanglement into an aggressive rolling submission entry. The attack uses the bottom player's existing leg contact as an anchor point while rolling underneath and through the opponent's base, threading legs into a figure-four configuration around the trapped leg during the roll.\n\nStrategically, the Rolling Kneebar excels when opponents back step away from inverted guard or freeze against leg engagement. Their retreating motion facilitates the roll by creating space and directional momentum. Against opponents who drive forward aggressively, the roll becomes harder to execute and X-Guard sweeps become preferable. Mastery requires understanding the precise moment when hip elevation, leg grip, and opponent positioning align to create the ideal rolling window.",
     "key_principles": [
       "Maintain leg contact throughout the entire rolling motion to prevent escape",
       "Use hip elevation from inverted as launching point for rotational momentum",
@@ -228,8 +228,8 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary mechanical advantage of the Rolling Kneebar Entry from Inverted Guard Guard?",
-        "answer": "The primary mechanical advantage is using rotational momentum from the inverted inverted position to carry the opponent's leg into a belly-down kneebar control. The roll generates force that the opponent cannot easily resist because they must simultaneously deal with both the rotational pull on their leg and the sudden positional shift beneath them.",
+        "question": "What is the primary mechanical advantage of the Rolling Kneebar Entry from Inverted Guard?",
+        "answer": "The primary mechanical advantage is using rotational momentum from the inverted position to carry the opponent's leg into a belly-down kneebar control. The roll generates force that the opponent cannot easily resist because they must simultaneously deal with both the rotational pull on their leg and the sudden positional shift beneath them.",
         "answer_line": "Rotational momentum traps the leg",
         "distractors": {
           "plausible": [
@@ -239,7 +239,8 @@
           "trap": [
             "Muscle the leg with your arms"
           ]
-        }
+        },
+        "id": "58622ac1"
       },
       {
         "question": "They back step away from your inverted guard; how does that affect rolling kneebar timing?",

@@ -214,7 +214,7 @@
       {
         "step_number": 3,
         "action": "Secure Wrist and Elbow Control",
-        "description": "Grip the opponent's wrist with your near-side hand using a palm-to-palm grip, with your thumb positioned on the back of their hand. Simultaneously bring your far-side arm over their arm and grip your own wrist, creating a figure-four configuration. Your forearm should slide under their elbow, capturing it securely. The opponent's elbow should now be trapped between your two arms.",
+        "description": "Grip the opponent's wrist with your near-side hand using a palm-to-palm grip, with your thumb positioned on the back of their hand. Simultaneously slide your far-side arm under their arm and grip your own wrist, creating a figure-four configuration. Your forearm should slide under their elbow, capturing it securely. The opponent's elbow should now be trapped between your two arms.",
         "timing": "Complete the grip connection within 1-2 seconds"
       },
       {
@@ -554,7 +554,7 @@
     ],
     "recognition_cues": [
       "Opponent's near-side hand slides underneath your elbow or grabs your wrist while maintaining side control, indicating the beginning of arm isolation",
-      "Opponent shifts their weight forward and removes their cross-face to bring their far arm over your trapped arm, signaling figure-four grip establishment",
+      "Opponent shifts their weight forward and removes their cross-face to slide their far arm under your trapped arm, signaling figure-four grip establishment",
       "You feel your wrist being pinned to the mat while simultaneous pressure appears under your elbow from their forearm threading through",
       "Opponent begins walking their grip toward your head, repositioning your elbow in line with your shoulder to create the 90-degree angle"
     ],
@@ -568,7 +568,7 @@
       },
       {
         "action": "Bridge and turn into your opponent while they establish the figure-four, threading your trapped arm across their body",
-        "when_to_use": "During the grip transition phase when the opponent lifts their weight to bring their far arm over yours, creating a momentary base weakness",
+        "when_to_use": "During the grip transition phase when the opponent lifts their weight to slide their far arm under yours, creating a momentary base weakness",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You recover to closed guard or half guard by using their submission commitment to create space for hip escape",
         "risk": "If mistimed, the turn can accelerate the submission by placing your shoulder in a worse angle for the lock"
@@ -681,7 +681,7 @@
       },
       {
         "question": "Americana, wrist caught but no figure-four yet: how do you stop it?",
-        "answer": "With only wrist control established, you have a critical window before the figure-four locks. First, immediately grip your own opposite bicep or collar with the captured hand, creating a two-on-one defensive structure they must break. Second, use your free arm to frame against their hip and begin a hip escape to create distance. Third, bridge toward them to prevent them from sliding their far arm over yours to complete the figure-four. The combination of defensive grip, hip movement, and closing the distance makes it extremely difficult for them to complete the grip configuration needed for the submission.",
+        "answer": "With only wrist control established, you have a critical window before the figure-four locks. First, immediately grip your own opposite bicep or collar with the captured hand, creating a two-on-one defensive structure they must break. Second, use your free arm to frame against their hip and begin a hip escape to create distance. Third, bridge toward them to prevent them from sliding their far arm under yours to complete the figure-four. The combination of defensive grip, hip movement, and closing the distance makes it extremely difficult for them to complete the grip configuration needed for the submission.",
         "safety_critical": false,
         "answer_line": "Grip bicep, frame, hip escape",
         "distractors": {

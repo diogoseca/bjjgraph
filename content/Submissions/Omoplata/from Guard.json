@@ -176,7 +176,7 @@
     "setup_requirements": [
       "Establish closed guard or open guard with at least one sleeve grip and posture control",
       "Break opponent's posture forward to prevent them from stacking or posturing out",
-      "Control opponent's arm with same-side grip (right hand controls their right arm for right-side Omoplata)",
+      "Control opponent's arm with same-side grip (left hand controls their right arm for right-side Omoplata)",
       "Create angle by shifting hips away from the controlled arm side",
       "Have enough hip flexibility to swing leg over opponent's shoulder while maintaining guard connection",
       "Establish overhook or deep grip on controlled arm to prevent early extraction",
@@ -186,25 +186,25 @@
       {
         "step_number": 1,
         "action": "Establish initial control and break posture",
-        "description": "From closed guard or open guard, secure a same-side sleeve grip (right hand to opponent's right wrist) and use your legs or opposite hand to break their posture forward. Pull their head down or use your legs to prevent them from sitting back. The goal is to get their weight forward and their arm isolated.",
+        "description": "From closed guard or open guard, secure a same-side sleeve grip (left hand to opponent's right wrist) and use your legs or opposite hand to break their posture forward. Pull their head down or use your legs to prevent them from sitting back. The goal is to get their weight forward and their arm isolated.",
         "timing": "2-3 seconds to establish solid control"
       },
       {
         "step_number": 2,
-        "action": "Swim arm under for overhook control",
-        "description": "Release or adjust your gripping hand and swim your same-side arm underneath their controlled arm to establish a deep overhook. Your armpit should be tight to their tricep with your hand reaching toward their opposite lat or belt. This overhook prevents them from extracting their arm during the leg swing.",
+        "action": "Wrap arm over for overhook control",
+        "description": "Release or adjust your gripping hand and wrap your same-side arm over their controlled arm to establish a deep overhook. Your armpit should be tight to their tricep with your hand reaching toward their opposite lat or belt. This overhook prevents them from extracting their arm during the leg swing.",
         "timing": "1-2 seconds, must be quick before they posture"
       },
       {
         "step_number": 3,
         "action": "Create angle and swing leg over shoulder",
-        "description": "Shift your hips significantly to the side opposite the controlled arm (if controlling their right arm, shift hips to your left). Open your guard and swing your same-side leg (right leg for right-side Omoplata) over their shoulder and neck, with your calf landing across their upper back. Keep your overhook tight as you swing to prevent arm extraction.",
+        "description": "Shift your hips significantly to the side opposite the controlled arm (if controlling their right arm, shift hips to your right). Open your guard and swing your same-side leg (left leg for their right arm) over their shoulder and neck, with your calf landing across their upper back. Keep your overhook tight as you swing to prevent arm extraction.",
         "timing": "One fluid motion, 2-3 seconds"
       },
       {
         "step_number": 4,
         "action": "Establish leg triangle and hip connection",
-        "description": "Bring your opposite leg (left leg for right-side Omoplata) up and triangle your legs by placing your left ankle behind your right knee or by crossing your feet. Simultaneously, ensure your hips are tight to their back with no space. This connection prevents them from rolling forward to escape and creates the control frame for finishing.",
+        "description": "Bring your opposite leg (right leg for their right arm) up and triangle your legs by placing your left ankle behind your right knee or by crossing your feet. Simultaneously, ensure your hips are tight to their back with no space. This connection prevents them from rolling forward to escape and creates the control frame for finishing.",
         "timing": "2-3 seconds to secure triangle"
       },
       {
@@ -664,7 +664,7 @@
       },
       {
         "question": "What posture maintenance habits prevent the Omoplata from being initiated in the first place?",
-        "answer": "Maintain head over hips with spine straight at all times in closed guard - this prevents the posture break that precedes every Omoplata entry. Fight overhook attempts aggressively by swimming your arm back to the inside immediately when you feel the opponent threading under your arm. Keep elbows tight to your body rather than posting wide, which prevents arm isolation. When you feel your posture being pulled forward, drive hips back and push chest forward rather than fighting with neck strength alone. Break collar grips early before they develop full pulling power. These proactive habits eliminate the setup conditions the attacker needs.",
+        "answer": "Maintain head over hips with spine straight at all times in closed guard - this prevents the posture break that precedes every Omoplata entry. Fight overhook attempts aggressively by swimming your arm back to the inside immediately when you feel the opponent wrapping their arm over yours. Keep elbows tight to your body rather than posting wide, which prevents arm isolation. When you feel your posture being pulled forward, drive hips back and push chest forward rather than fighting with neck strength alone. Break collar grips early before they develop full pulling power. These proactive habits eliminate the setup conditions the attacker needs.",
         "safety_critical": false,
         "answer_line": "Keep head over hips, fight overhook",
         "distractors": {

@@ -1,6 +1,6 @@
 {
   "name": "Kesa Gatame to Ushiro Kesa Gatame",
-  "summary": "Kesa Gatame to Ushiro Kesa Gatame is a 180-degree top-side rotation that swings the hips from beside the opponent's head toward their legs, trapping the far arm under the armpit and erasing the frames the bottom player built against standard scarf hold.",
+  "summary": "Kesa Gatame to Ushiro Kesa Gatame is a 180-degree top-side rotation that swings the hips round beside the opponent's head to face their legs, trapping the far arm under the armpit and erasing the frames the bottom player built against standard scarf hold.",
   "description": "Kesa Gatame to Ushiro Kesa Gatame turns you around to face their legs. Keep your chest down as the pivot and trap their far arm under your own armpit.",
   "tags": [
     "bjj",
@@ -53,7 +53,7 @@
     },
     {
       "variant_name": "Pressure pivot with hip switch",
-      "description": "Maintain heavy chest pressure throughout the rotation by switching hips in a single explosive movement rather than gradually walking around. Keep your chest glued to their sternum as your hips swing from head-side to leg-side in one motion.",
+      "description": "Maintain heavy chest pressure throughout the rotation by switching hips in a single explosive movement rather than gradually walking around. Keep your chest glued to their sternum as your hips swing round to the head-side in one motion.",
       "when_to_use": "Against opponents who are actively shrimping or creating movement during standard Kesa Gatame. The explosive pivot prevents them from exploiting transitional gaps."
     },
     {
@@ -110,7 +110,7 @@
   "attacker": {
     "name": "Kesa Gatame to Ushiro Kesa Gatame Attacker",
     "description": "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. Pivot around your chest toward their legs, then settle and attack the far arm.",
-    "overview": "Executing the Transition to Ushiro Kesa Gatame requires the top player to rotate 180 degrees while maintaining continuous chest pressure on the pinned opponent. The rotation pivots around the chest contact point, with the hips swinging from the head-side to the leg-side of the opponent's body. The critical skill is maintaining heavy downward pressure throughout the pivot so the bottom player cannot exploit the transitional movement to create space or initiate escapes. Properly executed, the opponent feels increased pressure during the transition rather than relief, because the rotation compresses their torso from a new angle before they can establish defensive frames for the new orientation.\n\nThe transition creates an immediate tactical advantage by trapping the opponent's far arm, which was their primary defensive tool in standard Kesa Gatame. Once in Ushiro Kesa Gatame, the top player faces the opponent's legs with the far arm isolated under their armpit, opening direct pathways to Kimura, Americana, and arm triangle submissions without additional positional work.",
+    "overview": "Executing the Transition to Ushiro Kesa Gatame requires the top player to rotate 180 degrees while maintaining continuous chest pressure on the pinned opponent. The rotation pivots around the chest contact point, with the hips swinging round to the head-side of the opponent's body. The critical skill is maintaining heavy downward pressure throughout the pivot so the bottom player cannot exploit the transitional movement to create space or initiate escapes. Properly executed, the opponent feels increased pressure during the transition rather than relief, because the rotation compresses their torso from a new angle before they can establish defensive frames for the new orientation.\n\nThe transition creates an immediate tactical advantage by trapping the opponent's far arm, which was their primary defensive tool in standard Kesa Gatame. Once in Ushiro Kesa Gatame, the top player faces the opponent's legs with the far arm isolated under their armpit, opening direct pathways to Kimura, Americana, and arm triangle submissions without additional positional work.",
     "key_principles": [
       "Maintain continuous chest-to-chest pressure throughout the entire rotation, never lifting your weight off the opponent",
       "Initiate the pivot from your hips while your chest remains the fixed contact point, allowing your lower body to swing around",
@@ -140,8 +140,8 @@
       },
       {
         "step_number": 3,
-        "action": "Initiate hip rotation toward opponent's legs",
-        "description": "Using your chest as the fixed pivot point pressed into the opponent's sternum, begin swinging your hips from the head-side toward the leg-side of their body. Your posted far leg drives the rotation by stepping in an arc around the opponent. Keep your core tight and your chest heavy throughout the swing. The rotation should feel like your lower body is orbiting around your chest contact point."
+        "action": "Initiate the turn to face opponent's legs",
+        "description": "Using your chest as the fixed pivot point pressed into the opponent's sternum, begin swinging your hips round to the head-side of their body, so that you turn to face their legs. Your posted far leg drives the rotation by stepping in an arc around the opponent. Keep your core tight and your chest heavy throughout the swing. The rotation should feel like your lower body is orbiting around your chest contact point."
       },
       {
         "step_number": 4,
@@ -409,7 +409,7 @@
     ],
     "recognition_cues": [
       "Top player releases arm wrapped around your head while maintaining or increasing chest pressure, indicating they are freeing a limb for the rotation",
-      "Top player's hips begin shifting direction, moving from beside your head toward your legs in an arcing motion",
+      "Top player's hips begin shifting direction, swinging round beside your head in an arcing motion as they turn to face your legs",
       "You feel the top player's weight shift from your upper chest toward your sternum and lower chest as they pivot around the contact point",
       "Top player's near arm begins threading toward your far arm rather than maintaining the head wrap position",
       "The angle of chest pressure changes, pressing more centrally on your sternum rather than across your face and neck"
@@ -479,7 +479,7 @@
     "flashcards": [
       {
         "question": "What is the earliest recognition cue that your opponent is transitioning to Ushiro Kesa Gatame?",
-        "answer": "The earliest cue is the release of head control, where you feel the arm unwrap from around your head while chest pressure simultaneously increases or maintains. This indicates the top player is freeing their arm to begin the rotation. The hip direction change follows shortly after, with their hips starting to swing from beside your head toward your legs. Feeling for this head control release is critical because it provides the maximum defensive response time.",
+        "answer": "The earliest cue is the release of head control, where you feel the arm unwrap from around your head while chest pressure simultaneously increases or maintains. This indicates the top player is freeing their arm to begin the rotation. The hip direction change follows shortly after, with their hips starting to swing round beside your head as they turn to face your legs. Feeling for this head control release is critical because it provides the maximum defensive response time.",
         "answer_line": "Head control releases, chest holds",
         "distractors": {
           "plausible": [
