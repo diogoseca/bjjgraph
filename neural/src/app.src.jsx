@@ -14428,7 +14428,9 @@ class Component extends DCLogic {
     for (const k of keys.slice(0, 24)) trimmed[k] = seen[k];
     const at = this._settingsAt?.shareSeen;
     this.set("shareSeen", trimmed); // settings are LWW per key → follows the user across devices
-    if (this._settingsAt.shareSeen === at) this._settingsAt.shareSeen++;   // in the very millisecond of the answer it has just read (another tab's): the later one all the same, a tie keeps each tab its own
+    // the later answer than the one it has just read, whatever that one's clock said (another tab's in this very millisecond, a device whose clock
+    // runs ahead): settings join by this stamp, and a tie keeps each its own. The same reason as `_listStamp`'s
+    if (this._settingsAt.shareSeen <= at) this._settingsAt.shareSeen = at + 1;
   }
   /**
    * SAVE, PRESSED (v1.424.5). A guest's tab loads no sign-in code, so it hears of no sign-in made in another tab: it plays the guest's copy
