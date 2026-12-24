@@ -8044,7 +8044,7 @@ class Component extends DCLogic {
     setTimeout(() => this._afterPress(() => {
       const p = s.plan, R = this._gameplanRuntime;
       if (this._session !== s || !this._sessionInline() || !this._priceDue(p) || this._practiceTouched(s)) return;
-      const next = this.planSummary(), shown = !s.list, seat = s.czOpen ?? this._masterSeatOf(s, s.keys[s.idx]), at = p.visits.findIndex((v) => v.seat === seat);
+      const next = this.planSummary(), shown = !s.list, seat = s.czOpen ?? this._masterSeatOf(s, s.keys[s.idx]), at = p.visits.findIndex((v) => (v.seat || "") === seat);   // ("": the place of cards without a position)
       if (shown && at < 0) return;   // (a card outside the plan's places is open: its plan stays)
       if (next.order !== "worth" || !next.value || (next.value.status !== "ok" && next.value.status !== "first")) return;
       if (s.cz) for (const k of [...s.cz.keys()]) if (k !== s.czOpen) s.cz.delete(k);

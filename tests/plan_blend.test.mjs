@@ -646,7 +646,7 @@ test("a deck whose cards land after the value was priced is priced when read, ne
     moveSeats: a._practiceSeatsAt.mseats, flow: a.flowScore(), mastery: (k) => a.mastery(k) };
   const settle = async (decks, flow = base.flow) => {
     let o = ngPracticeOrder({ ...base, flow, decks, lazy: 1 });
-    for (let i = 0; i < 4000 && o.value && o.value.status === "pending"; i++) {
+    for (let i = 0; i < 4000 && o.value && (o.value.status === "pending" || o.value.status === "first"); i++) {   // until all of it is in
       await new Promise((r) => setTimeout(r, 0));
       if (!ngPracticeCounts().pending) o = ngPracticeOrder({ ...base, flow, decks, lazy: 1 });
     }

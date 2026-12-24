@@ -1,4 +1,4 @@
-// WHAT HAS BEEN SHOWN STAYS (v1.424.4; neural/src/practice-queue.src.js "THE FIRST PRICE DEALS THE DAY", gameplan.src.js
+// WHAT HAS BEEN SHOWN STAYS (v1.424.4; neural/src/practice-queue.src.js "THE FIRST PRICE DEALS THE DAY", gameplan-debt.src.js
 // `ngGameplanKeep`, app.src.jsx `_practiceWaits` and `_practiceValueLanded`). The page waits for ONE price, the one before any new
 // thing, and deals the day by it. It opens the plan's first place: one that owes something at once, since what is due comes first
 // at any price; one of new things alone by that first price, the same place the whole price puts first, for any player. When the
@@ -70,10 +70,18 @@ const at = (p, i) => ({ seat: p.visits[i].seat, rows: rows(p).filter((r) => r.vi
 const list = (a, p) => gameplanRuntime.ngMasterPlanOf(a, { practice: true, plan: p, keys: p.queue.slice(), owedMoves: new Map() });
 const opens = (a, p) => { const r = list(a, p).find((v) => v.due || v.fresh); return p.visits.findIndex((v) => (v.seat || null) === r.seat); };
 const waits = (a, p) => Comp.prototype._practiceWaits.call(a, { frame: true, plan: p }, p.visits[opens(a, p)].seat);
+/** the price lands on a page that shows `p`'s first card: the app's own landing, its own "touched" rule; only the drawing is left out */
+async function lands(a, p) {
+  const b = Object.assign(Object.create(a), { _afterPress: (job) => job(), _sessionInline: () => true, _practiceAppend: (s, plan) => { s.plan = plan; } });
+  const s = (b._session = { practice: true, plan: p, keys: p.queue.slice(), idx: 0, list: false, started: a.practiceToday().done, owedMoves: new Map() });
+  if (!rows(p).some((r) => r.visit === 0)) s.czOpen = p.visits[0].seat;   // a place asked for its moves alone shows its cloze
+  s.valueFace = b._practiceFace(s); b._practiceValueLanded(s); await pause();
+  return s.plan;
+}
 const owesAt = (p, i) => rows(p).some((r) => r.visit === i && r.owed.length) || (p.moves || []).some((m) => m.visit === i && m.owed);
 
 test(`the page opens no place the whole price would not open, and what it shows stays (${N} players at random)`, async (t) => {
-  const c = { priced: 0, first: 0, other: 0, now: 0, one: 0, all: 0, due: 0, back: 0, moves: 0, kept: 0, owed: 0, short: 0 };
+  const c = { priced: 0, first: 0, other: 0, now: 0, one: 0, all: 0, due: 0, back: 0, moves: 0, kept: 0, owed: 0, short: 0, landed: 0 };
   for (let i = 0; i < N; i++) {
     const a = app(i % 2 ? "nogi" : "gi"), who = { know: i < 2 ? 0 : [0.02, 0.1, 0.3, 0.6][i % 4] * rnd() * 2, owe: 0, goal: [20, 20, 5, 50][i % 4], rolls: i < 2 ? 0 : Math.floor(rnd() * 30) };
     // returning players owe a part of the day, one in five more than the day; one in five nothing
@@ -118,10 +126,29 @@ test(`the page opens no place the whole price would not open, and what it shows 
       assert.deepEqual(inQueue(k, R), inQueue(k, R).sort((x, y) => x - y), `${say}: place by place`);
       assert.deepEqual(inQueue(whole, rows(whole)), inQueue(whole, rows(whole)).sort((x, y) => x - y), `${say}: as the shipped plan's is`);
       if (p === first && day(k) === day(whole)) c.kept++;
+      if (p.value.status !== "ok") { const l = await lands(a, p); assert.equal(l.value.status, "ok", `${say}: the price reaches the page that shows it`); assert.deepEqual(at(l, 0), at(p, 0), `${say}: and leaves its place`); c.landed++; }
     }
   }
   t.diagnostic(`${c.back} of ${N} players came back to something due; ${c.priced} players had a price to wait for (another first place without it: ${c.other}); the page opened at once for ${c.now} (${c.due} with something due), by the first price for ${c.one}, by the whole for ${c.all}; at the place opened at once the price would have added new moves for ${c.moves}; the first price came before the rest for ${c.first}; ${c.owed} owed asks kept; behind a shown place at most ${c.short} short of the whole price's day`);
-  assert.ok(c.priced >= N / 2 && c.first >= c.priced / 2 && c.other > 0 && c.one > 0 && c.due >= N / 4 && c.all === 0, `it looked: ${JSON.stringify(c)}`);
+  assert.ok(c.priced >= N / 2 && c.first >= c.priced / 2 && c.other > 0 && c.one > 0 && c.due >= N / 4 && c.all === 0 && c.landed >= c.priced, `it looked: ${JSON.stringify(c)}`);
+});
+
+// Nearly two hundred decks in each ruleset have no position to be asked at (their place is "Other cards", `seat` null on the plan
+// and "" on its rows): one due card at such a deck and that place is the plan's first
+test("a place without a position is shown and kept like any other", async () => {
+  for (const f of ["gi", "nogi"]) {
+    const a = app(f); player(a, { know: 0, owe: 0, goal: 20, rolls: 0 });
+    const game = a._ratingGame(f), seats = a._practiceSeats(game), D = a._gameplanDecks(true), none = Object.keys(D).filter((k) => D[k].allowed !== false && game.deckUnit.has(k) && !seats[k]);
+    assert.ok(none.length > 50, `${f}: ${none.length} decks without a position`);
+    const k = none[Math.floor(rnd() * none.length)], q = fnv(k + "#0"), day = a._epochDay();
+    a.srs[k] = { [q]: [day - 1, 5, day - 9] }; a.stage[k] = { [q]: 2 }; a.prep[k] = 1; a._publishKnowledge();
+    const { before, first, whole } = await plans(a);
+    assert.equal(whole.value.status, "ok", `${f}, ${k}: the rest of the day is new, by its price`);
+    for (const p of [before, first, whole]) { assert.equal(p.visits[0].seat, null, `${f}, ${k}: due, so first`); assert.equal(opens(a, p), 0, `${f}, ${k}: and the page opens it`); }
+    assert.equal(before.value.status, "pending", `${f}, ${k}: shown before any price is in`); assert.equal(waits(a, before), false, `${f}, ${k}: it waits for none`);
+    const l = await lands(a, before);
+    assert.equal(l.value.status, "ok", `${f}, ${k}: the price reaches the page that shows it`); assert.deepEqual(at(l, 0), at(before, 0), `${f}, ${k}: and leaves the place`);
+  }
 });
 
 test("a walk under way is not started again by a plan for the same player", async () => {
