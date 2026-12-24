@@ -599,7 +599,7 @@ Merged = one orb (`kLOD=0`); mitosis = separation (`0<kLOD<1`); split = two (`kL
 **Strength/coverage register.** Recompute:
 `npm run regenerate:neural && node tests/artifacts/mastery_gold_survey.mjs`.
 v1.225.2 exceptions: **empty**. All 2,896 halves / 1,448 sites have strength and decks;
-no unresolved/duplicate keys. The survey names missing halves/keys.
+no unresolved/duplicate keys (see the survey).
 
 | Category | With deck | Without | Cards |
 |---|---:|---:|---:|
@@ -609,15 +609,8 @@ no unresolved/duplicate keys. The survey names missing halves/keys.
 | Total | 2,896 | 0 | 21,761 |
 
 The survey's visible position/transition/submission halves: gi 242/2,050/580, no-gi 220/1,872/510.
-All have decks and shared knowledge. Resolved heuristic entries:
-
-| Former attacker entry | Former defender entry |
-|---|---|
-| Fireman's Carry — Attacker | Fireman's Carry — Defender |
-| Counter Entry to Opponent's Leg — Attacker | Counter Entry to Opponent's Leg — Defender |
-| 100% Sweep — Attacker | 100% Sweep — Defender |
-
-All now use strength; no application allowlist.
+All have decks and shared knowledge. Resolved heuristic entries (both halves):
+Fireman's Carry, Counter Entry to Opponent's Leg, 100% Sweep. All use strength; no allowlist.
 
 **Mastery gold (switch retired v1.280.0).** **Turn what you know gold** left Settings; the key
 `masteryGold` stays stored and synced and nothing reads it for paint. Knowledge shows as the marks
@@ -641,9 +634,8 @@ qualified lower roles join the subtitle stack. `richLabel` retains name/qualifie
 in on its ways in, more where likelier; after 45 s untouched or under reduced motion, still
 arrowheads. None on other lines or while a move travels.
 
-**What is lit (v1.427.1).** The lines lit from a place are the moves its hand deals, each by its share
-against the likeliest of them; a move listed there that starts elsewhere has a line as faint as any
-other connection. One filter, `_dealt`, makes the hand and answers the map (`_plays`).
+**What is lit (v1.427.1).** The moves a place's hand deals, by share against the likeliest;
+others listed stay faint. One filter, `_dealt`, for hand and map (`_plays`).
 
 ---
 
