@@ -23,6 +23,9 @@ import { barTakes, journey } from "../dsl"
  *      on the page. (2's player until v1.423.0. A new card's price takes in half its share of the game since then, and for a
  *      player who holds every move a new card adds no win chance, so the priced plan opens the card the first plan opened:
  *      nothing is swapped, and 4 waited for a card whose own deck it held back.)
+ *   5 to 9. 1440x900, a first card LATER THAN THE FRAME'S 3 S (v1.424.1; the frame lifts onto the card while its deck is on its
+ *      way, 5 and 7, or onto the list while the planner is, 6, 8 and 9): it takes Space as one that comes sooner (5, 6), and it
+ *      takes nothing from a player who is writing meanwhile (7, 8, and 9 with a "Guess the moves" card).
  * Read at every change of the drawer from the press (a MutationObserver, after each batch of changes, before the next paint):
  * the sheet's and the bar's boxes (top, left, width, height) within 1 px of the frame's to the end of the read, and no text on
  * screen in them until the first ask is there.
@@ -63,7 +66,7 @@ import { barTakes, journey } from "../dsl"
  * NON-KILL (#535's reader, L4): with multiple choice as the answer mode, the replaced row's late `render()` also spent the
  * page's live choices block (app.src.jsx `_mcBlock`). The guard stops that too, but 4 answers in classic mode, so no test here
  * goes red on that half alone.
- * NOT COVERED: a card whose deck lands after the frame's 3 s (the timer lifts it, and no focus is given then); a corridor door (it asks for the list: no frame), the planner failing to load (the list, as before), a door that
+ * NOT COVERED: a corridor door (it asks for the list: no frame), the planner failing to load (the list, as before), a door that
  * names a place (`openMasterAt`: its card fills the frame by the same lifter as 1's).
  */
 
@@ -195,6 +198,30 @@ async function landed(page: Page, f: W, what: string) {
   return lift
 }
 
+/** THE FIRST CARD COMES AFTER THE FRAME'S 3 S (v1.424.1): the planner in and every deck held (the frame lifts onto the card, its
+ *  deck on the way), or the planner itself held (it lifts onto the list, and the plan then opens the card). `meanwhile`: what
+ *  the player does while the frame waits; `moves`: 1's returning player, whose first card is "Guess the moves". Returns, the
+ *  frame lifted, what lets the card come */
+async function lateCard(page: Page, slow: "deck" | "planner", meanwhile?: () => Promise<void>, moves = false) {
+  const j = await (moves ? boot(page, true) : boot(page, false, true, true)), held: (() => void)[] = []
+  let open = slow === "planner"
+  await page.route(/\/flashcards\/[0-9a-f]{8}\.json/, async (r) => { if (!open) await new Promise<void>((go) => held.push(go)); await r.fallback() })
+  await openFramed(page, j, false)
+  if (slow === "deck") j.releasePayload("app/gameplan.js")
+  if (meanwhile) { await meanwhile(); expect((await now(page)).busy, "premise: done before the frame lifted").toBe("true") }
+  await expect.poll(async () => (await now(page)).busy, { timeout: 8_000, message: "the frame lifted at 3 s" }).toBe(null)
+  expect(await page.evaluate(() => { const s = (window as W).__neural._session; return { list: !!s.list, card: !!document.querySelector("[data-master-ask]:not([hidden]) [data-mini-deck]") } }),
+    slow === "deck" ? "premise: lifted onto the card, its deck not in" : "premise: lifted onto the list").toEqual({ list: slow === "planner", card: false })
+  return async () => {
+    open = true; held.splice(0).forEach((go) => go())
+    if (slow === "planner") j.releasePayload("app/gameplan.js")
+    await expect.poll(() => page.evaluate(() => { const s = (window as W).__neural._session; return !!(s && s.plan && s.plan.value && s.plan.value.status === "ok") }),
+      { timeout: 30_000, message: "the value priced and taken" }).toBe(true)
+    await expect.poll(async () => { const r = await now(page); return r.ask && r.busy === null && !/Loading/.test(r.text) }, { timeout: 30_000, message: "the first card drawn" }).toBe(true)
+  }
+}
+const answers = "[data-master-ask] [data-mini-a]:visible"
+
 test.describe("1440x900, mouse", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
 
@@ -271,6 +298,32 @@ test.describe("1440x900, mouse", () => {
     await expect.poll(() => page.evaluate((k) => (window as W).__neural.deckStatus(k), first.key), { timeout: 30_000, message: "the first card's deck lands, late" }).toBe("ready")
     await barTakes(page); await page.keyboard.press("Space")
     await expect(page.locator("[data-master-ask] [data-mini-a]:visible"), "Space: the answer of the card on the page").toHaveCount(1)
+  })
+
+  for (const [n, slow] of [["5", "deck"], ["6", "planner"]] as const) test(`${n}: a first card later than 3 s (its ${slow} slow): it takes Space as one that comes sooner`, async ({ page }) => {
+    const come = await lateCard(page, slow)
+    await come()
+    expect(await page.evaluate(() => !!document.activeElement?.closest("[data-master-ask]")), "the card holds the focus, not the control that opened practice").toBe(true)
+    await barTakes(page); await page.keyboard.press("Space")
+    await expect(page.locator(answers), "Space: the answer").toHaveCount(1)
+    expect(await page.evaluate(() => (window as W).__neural.practiceOpen()), "and practice still open").toBe(true)
+  })
+
+  for (const [n, slow, moves] of [["7", "deck", false], ["8", "planner", false], ["9", "planner", true]] as const) test(`${n}: a player who writes meanwhile (the card's ${slow} slow${moves ? ", Guess the moves" : ""}) keeps the focus, and every letter`, async ({ page }) => {
+    // the one field a player can write in with practice still open (every control of the page pressed, at 1440 and 390: "/"
+    // leaves practice for the search; Settings, the account and the legal pages keep their own focus the same way)
+    const field = page.getByRole("textbox", { name: "Feedback" })
+    const come = await lateCard(page, slow, async () => {
+      await press(page, '[data-last="feedback"]', "Feedback", false)
+      await expect(field, "premise: Feedback holds the focus").toBeFocused()
+      await page.keyboard.type("The map ")
+    }, moves)
+    await come()
+    await expect(field, "the card that came did not take the focus").toBeFocused()
+    await page.keyboard.type("is fast")
+    await expect(field, "every letter is in the field").toHaveValue("The map is fast")
+    if (moves) await expect(page.locator("[data-cloze] [data-cz-row=ask][data-hid]").first(), "and none of them showed the moves").toBeAttached()
+    else await expect(page.locator(answers), "and none of them answered the card").toHaveCount(0)
   })
 })
 

@@ -4554,7 +4554,20 @@ class Component extends DCLogic {
   _unframe(s) {
     if (!s.frame || this._session !== s) return;
     s.frame = false;
-    if (s.cta) this._masterMode(s);
+    if (s.cta) { this._masterMode(s); if (!s.list) this._ownFocus(s); }   // the 3 s lifted it onto a card whose deck is still on its way
+  }
+  /**
+   * THE KEYS OF A CARD THE PAGE OPENS BY ITSELF (v1.424.1). Space and the arrows follow the focus, which a pressed control keeps:
+   * without this the first card's Space went to the button in the sidebar. The card takes the focus where the press left it
+   * (nowhere, the pressed control, or the ask itself), and nowhere else: a search the player types in meanwhile, a menu they
+   * opened, a control they went to with Tab keep it. `s.own` is up while the page opens a card by itself (the plan landing on
+   * the list, `ngMasterPaint`'s `go`; the priced plan taken late, `_practiceValueLanded`), and the two openers (`_sessionRow`'s
+   * `open`, `ngClozeShow`) then ask here; a card the player opens takes the focus as always. The frame's two lifters that
+   * show a card ask here too (`_unframe`, `ngMasterCard`): an opener's own focus cannot land on a hidden frame.
+   */
+  _ownFocus(s) {
+    const f = document.activeElement, el = s.czOpen != null ? s.czHost : this._openMini && this._openMini.el;
+    if (el && (!f || f === document.body || f === s.origin?.focus || s.ask.contains(f))) el.focus({ preventScroll: true });
   }
   // render whichever body the active tab owns (no-op while a study surface holds the pane)
   _renderPaneBody() {
@@ -8026,6 +8039,8 @@ class Component extends DCLogic {
       // the page's controls stay, PLAN3), its moves first (L2: plan-start-standing.spec.ts reads "moves at Standing Position")
       if (s.czOpen != null && R && R.ngClozeClose) R.ngClozeClose(this, s);
       s.cz = null; s.valueFace = null; s.guardFace = undefined;
+      s.own = true;   // the page's own doing, both opens below: no focus taken from the player (`_ownFocus`)
+      try {
       s.plan = null; this._practiceAppend(s, next);
       // ...ON ITS FIRST PLACE, AS THE BUTTON OPENS IT (`_masterStart`, the card-first open; v1.400.0). The redraw above opens the
       // place of the plan's first deck of CARDS (`_practiceReopen`), so a first place that asks only moves (moves due there, no
@@ -8037,6 +8052,7 @@ class Component extends DCLogic {
       this._masterPaint(s);
       const f = s.first, at = s.czOpen != null ? s.czOpen : s.keys.length ? this._masterSeatOf(s, s.keys[s.idx]) : null;
       if (f && at !== (f.seat || "")) this._masterStart(s);
+      } finally { s.own = false; }
     }), 0);
   }
   // MORE NEW CARDS, PRICED AFTER THE FRAME (round 2, the reader's M2; the orchestrator's ruling: the 1 Dec rule stands, no plan
@@ -8987,7 +9003,8 @@ class Component extends DCLogic {
         // an opened card is the press (L1): the list gives way to the slim line and the navigation, the card under its row
         if (s.list) { s.list = false; this._masterMode(s); }
         this._masterPlace(s);
-        detail.tabIndex = -1; detail.focus({ preventScroll: true }); this._paintPractice(s);
+        detail.tabIndex = -1; if (s.own) this._ownFocus(s); else detail.focus({ preventScroll: true });
+        this._paintPractice(s);
       }
       // the graph follows the queue; Master the game's card is the one look (PUX1, `_cardLook`)
       if (s.practice) this._cardLook(key); else { const ni = this.nodeForKey(key); if (ni >= 0) this.locateNode(ni); }
@@ -10382,6 +10399,8 @@ class Component extends DCLogic {
    * paint (`_paintBeltRow`, every reading), `_syncBelt` (every grade, load, merge and ruleset flip) and `updateAccountUI`.
    * THE BELT IS DRAWN A MOMENT LATER (v1.401.0, U264 a): the drawing is the deferred belt-art.js (`_ensureBeltArt`); once it is
    * here, the first paint puts it in each host (`ngBeltArtHTML`, ids unique per host), under the attributes written below.
+   * THE BROWSER TAB IS THE THIRD PLACE (v1.424.0): the same module's `ngTabBelt` (tab-belt.src.js) puts what the avatars wear on
+   * the tab's icon, for an account; a guest's tab keeps the served one.
    */
   _paintYou(v) {
     const root = this.wrapRef?.current; if (!root) return;   // nothing drawn yet: nothing to paint
@@ -10389,6 +10408,7 @@ class Component extends DCLogic {
     if (A) for (const host of root.querySelectorAll("[data-you-av]")) if (!host.querySelector(".ng-belt-art")) host.insertAdjacentHTML("beforeend", A.ngBeltArtHTML("ngyou-" + host.getAttribute("data-you-av")));
     if (!v) { const r = this._beltReading, frame = this._giMode === "nogi" ? "nogi" : "gi"; v = ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null); }
     const w = ngBeltAvatarState(v, NG_BELT_IDS, NG_BELT_ROW_COLORS);
+    A?.ngTabBelt(this, w);
     for (const el of root.querySelectorAll(".ng-you-av[data-belt]")) {
       if (el.getAttribute("data-belt") !== w.belt) el.setAttribute("data-belt", w.belt);
       if (el.getAttribute("data-stripes") !== String(w.stripes)) el.setAttribute("data-stripes", String(w.stripes));

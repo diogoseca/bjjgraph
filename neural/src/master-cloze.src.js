@@ -494,7 +494,7 @@ function ngClozeShow(app, s, seat, mine) {
   if (s.list) { s.list = false; app._masterMode(s); }
   ngClozeDraw(app, s, c);
   app._masterPlace(s);
-  if (mine) { app._masterShow(s); s.czHost.focus({ preventScroll: true }); }
+  if (mine) { app._masterShow(s); if (s.own) app._ownFocus(s); else s.czHost.focus({ preventScroll: true }); }
   app._czSync();
   app._paintPractice(s);
   if (fresh || mine) ngClozeMap(app, c);   // the map goes to the place and its moves (L2b S2)

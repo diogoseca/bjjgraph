@@ -290,7 +290,7 @@ export function ngMasterPaint(app, s) {
   // the plan is in and this paint did not queue the open, or the queued open was given up (the list is the page then)
   if (s.list && !s.auto && !s.beltsOpen && !folds() && v && s.plan && first && !w.met) {
     s.auto = 1;
-    const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { app._masterStart(s); app.fx("master_card_first", { seat: first.seat || "" }); } else if (s.list) app._unframe(s); };
+    const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { s.own = true; app._masterStart(s); s.own = false; app.fx("master_card_first", { seat: first.seat || "" }); } else if (s.list) app._unframe(s); };
     Promise.resolve().then(() => { if (app._panePress) (app._paneOwed || (app._paneOwed = [])).push(go); else go(); });
   } else if (s.list && !s.auto && v && s.plan) app._unframe(s);
   return { w, open: !!first || !!w.keep || (!v && s.keys.length > 0) };
@@ -477,11 +477,9 @@ export function ngMasterCard(app, s) {
   for (const r of s.rowEls ? s.rowEls.values() : []) { const h = !s.list && r.hasAttribute("data-on"); if (h !== (r.getAttribute("tabindex") === "-1")) { if (h) r.tabIndex = -1; else r.removeAttribute("tabindex"); } if (r.inert !== h) r.inert = h; }
   // the first ask drawn whole fills the empty frame (U266 a): a cloze, or a card whose deck is in (not "Loading N cards…").
   // The ask's focus (a cloze's `ngClozeShow`, a card's opener in app.src.jsx: Space and the arrows follow it) cannot land on
-  // a hidden frame, so it is given here, unless the player put it somewhere outside the drawer meanwhile
+  // a hidden frame, so it is given here, unless the player put it somewhere else meanwhile (`_ownFocus`)
   if (s.frame && !s.list && !s.ask.querySelector("[data-mini-deck-state=pending],[data-mini-deck-state=loading]")) {
-    s.frame = false; app._paintFrame();
-    const f = document.activeElement, d = app.drillRef.current, el = s.czOpen != null ? s.czHost : app._openMini && app._openMini.el;
-    if (el && d.contains(el) && (!f || f === document.body || d.contains(f))) el.focus({ preventScroll: true });
+    s.frame = false; app._paintFrame(); app._ownFocus(s);
   }
   // THE BELT READS AFTER EACH ANSWER (BELTROW, PUX1): the number is read again when the knowledge moved (a card's answer, a
   // cloze's grade: the revisions `rating()` keys its cache on, so a read with nothing moved costs nothing), for the list's
