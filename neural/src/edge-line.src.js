@@ -36,7 +36,7 @@
 export function installEdgeLine(app) {
   if (app._edge || app.__ngDestroyed) return;
   const { draw, _drawLight: light, _nameBlocks: blocks, _nodeHalfW: half, _pickAt: pick, _pressSelects: selects, _updateHover: hover } = app;
-  let lent = [], place, nb, down, when = 0; const BIG = 24;
+  let lent = [], place, nb, down, last, took, when = 0; const BIG = 24;
   app._pins = new Map(); app._marks = [];
   const number = (k) => { const m = app._pins.get(k); return m?.of[1] ? m : null; };
   // A held dot IS on its edge for the rest of the frame (the place's lines, its orb, its name, the light on it): its place is LENT, and
@@ -159,7 +159,7 @@ export function installEdgeLine(app) {
   // a number is no node: nothing lights, and a press there shows more map
   app._updateHover = (e, press) => {
     hover.call(app, e); const h = app._hover, m = h && !h.star ? number(h.idx) : null, on = m || press && down;
-    if (on) app._hover = null; if (m && press) app._edgeShow(m);
+    if (on) { app._hover = null; if (press) last = e; } if (m && press) app._edgeShow(m);
     return on;
   };
   // A NUMBER PRESSED: twice as much map, never more, nor more than the wheel shows (2.6 graphs), and the place moved to the far side of what shows, so that the room is where the
@@ -172,7 +172,19 @@ export function installEdgeLine(app) {
   // A FINGER IS HEARD BEFORE THE CONTROL: the hand's row keeps its presses to itself, so a touch the browser moved THERE (`_mapTouch`)
   // never came to the map. A finger is 20 to 30 px wide, and every number over a phone's hand was dead to one, pressed in its middle too
   // (measured at 390x691; a tap without a width, as Playwright's own, was not). On the way down, then: the row never sees it.
+  // A PRESS WHERE A NUMBER WAS PRESSED IS THAT NUMBER'S for half a second and 28 px around, whatever stands there by then: the first tap of
+  // two moves the map, the number is often gone when the second finger comes down, and it began a roll nobody chose (18 of 75 at rest) or left
+  // the one in play (16 of 75).
+  // The time is the event's own: between two frames the map's clock stands at the last one, seconds behind the finger on a busy page. Kept of every press that
+  // was a number's, also one that showed nothing because the map was moving already and carried the number off before the finger was lifted.
+  // AND ITS CLICK IS THE NUMBER'S TOO (`took`): the click goes to the control the browser gave the finger to, whoever holds the pointer, so a number
+  // pressed beside "Your moves · Shown" hid the moves as well. (A key's click has no `detail`: it is the control's.)
   const el = app.wrapRef?.current;
-  if (el) app._on(el, "pointerdown", (e) => { down = under(e.clientX, e.clientY); if (e.target !== el && e.target !== app.canvas && app._mapTouch(e) >= 0) { e.stopPropagation(); app._mapDown(e); } }, true);
+  if (el) app._on(el, "click", (e) => { if (took && e.detail) { e.stopPropagation(); e.preventDefault(); } }, true);
+  if (el) app._on(el, "pointerdown", (e) => {
+    const again = last && e.timeStamp - last.timeStamp < 500 && Math.hypot(e.clientX - last.clientX, e.clientY - last.clientY) < 28;
+    down = again || under(e.clientX, e.clientY); took = 0;
+    if (e.target !== el && e.target !== app.canvas && (again || app._mapTouch(e) >= 0)) { took = down; e.stopPropagation(); app._mapDown(e); }
+  }, true);
   app.requestFrame("edge");
 }

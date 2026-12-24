@@ -3,7 +3,7 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
 /**
  * ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.427.0), in the page as a player has it: the real cards, buttons, drawer and
  * hand. A dot linked to the place you stand on that is out of sight stands on the edge its line leaves by; dots that would touch are
- * one number. The rule itself, frame by frame against the wire, needs no browser: tests/edge_line.test.mjs (63 mutants). Here:
+ * one number. The rule itself, frame by frame against the wire, needs no browser: tests/edge_line.test.mjs (73 mutants). Here:
  *   at rest and in EVERY frame the map draws under a real drag, at 390x631, 390x691 and 1280x800, Side Control Top (the busiest
  *   place) and Rubber Guard Bottom: one line on each edge, no two marks touching, none under a card or a button (asked of the page
  *   itself, `elementFromPoint`), none on a name, and every dot out of sight counted once;
@@ -17,6 +17,8 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  *   map-number-press-goes-on         the app goes on with it as with the bare map → "the press did nothing else"
  *   edge-touch-unheard               the map asks for dots only at a finger   → "twice as much map" (over the hand, a roll in play)
  *   edge-touch-heard-too-late        the map hears of it only after the hand  → the same
+ *   edge-second-tap-forgotten        a second tap is a press like any other   → "SECOND TAP"
+ *   edge-click-goes-on               the control gets the click of the finger → "SWITCH"
  *   edge-under-a-button              marks do not keep off the buttons        → "a number under"
  *   edge-not-packed-on-the-way       not packed again while they slide        → "two marks touch"
  *   edge-under-the-drawer            the screen's edge under an open drawer   → "one line, beside the drawer"
@@ -147,6 +149,38 @@ for (const what of ["the first number", "the last number", "a dot", "a number, a
   }
   const to = await page.evaluate(() => (window as unknown as W).__to as string[])
   expect(to.length === 1 && to[0] !== "the map", `premise: the browser gave the touch to the hand (${JSON.stringify(to)})`).toBe(true)
+})
+
+for (const which of ["first", "last"] as const) test(`390x691: a second quick tap where the ${which} number over the hand was starts no roll`, async ({ browser }) => {
+  // the first tap has moved the map, and the number has gone from under the finger: what lay there by then was opened. The two are 300 ms
+  // apart by the finger's own clock (the stamp of the event), however slow the machine
+  const page = await open(browser, "390x691", SIDE), cdp = await page.context().newCDPSession(page)
+  await page.evaluate(() => { const w = window as unknown as W, a = w.__neural; w.__to = []; for (const n of ["pointerdown", "pointerup"]) document.addEventListener(n, (e: any) => w.__to.push({ n, t: e.timeStamp, map: e.target === a.canvas || e.target === a.wrapRef.current, on: [...new Set<any>(a._pins.values())].some((m) => m.of[1] && e.clientX > m.l && e.clientX < m.r && e.clientY > m.t && e.clientY < m.b) }), true) })
+  const over = (await now(page)).marks.filter((m) => m.id === 3 && m.n > 1), m = which === "last" ? over[over.length - 1] : over[0]; expect(m, "premise: a number over the cards").toBeTruthy()
+  const board = () => page.evaluate(() => { const a = (window as unknown as W).__neural; return [location.pathname, a.focusIdx, a.currentPos, !!a._played, [...document.querySelectorAll("[data-tech]")].filter((e) => e.getBoundingClientRect().width > 60).length] }), before = await board(); expect(before[4], "premise: a hand").toBeGreaterThan(0)
+  const at = Date.now() / 1000, tap = async (t: number) => { await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", timestamp: t, touchPoints: [{ x: m.x, y: m.y, id: 1, radiusX: 12, radiusY: 12, force: 1 }] }); await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", timestamp: t + 0.05, touchPoints: [] }) }
+  await tap(at)
+  await page.waitForFunction(({ x, y }) => { const a = (window as unknown as W).__neural; return ![...new Set<any>(a._pins.values())].some((q) => q.of[1] && x > q.l - 2 && x < q.r + 2 && y > q.t - 2 && y < q.b + 2) }, { x: m.x, y: m.y }, { timeout: 15_000 })
+  await tap(at + 0.35)
+  const to = await page.evaluate(() => (window as unknown as W).__to as { n: string; t: number; map: boolean; on: boolean }[]), down = to.filter((e) => e.n === "pointerdown")
+  expect(down.length, "premise: two taps").toBe(2); expect([down[1].on, down[1].map], `premise: the number was gone, and the browser gave the touch to the hand (${JSON.stringify(to)})`).toEqual([false, false])
+  expect(Math.round(down[1].t - to[1].t), "premise: 300 ms after the first").toBeLessThan(450)
+  await asleep(page); expect(await board(), "SECOND TAP: the page, its place and its hand stay, and no roll has begun").toEqual(before)
+})
+
+test("390x691: a finger on the number beside the hand's switch shows more map and leaves the switch alone, a second quick tap too", async ({ browser }) => {
+  // the browser gives a finger of 18 px there to "Shown", and its click with it, whoever holds the pointer: the number's press hid the moves as well
+  const page = await open(browser, "390x691", SIDE), cdp = await page.context().newCDPSession(page), from = await focus(page)
+  await page.evaluate(() => { const w = window as unknown as W; w.__to = []; for (const n of ["pointerdown", "click"]) document.addEventListener(n, (e) => w.__to.push(n + " " + !!(e.target as HTMLElement).closest?.("[data-hide-switch]")), true) })
+  const at = await page.evaluate(() => { const r = document.querySelector("[data-hide-switch]")!.getBoundingClientRect(); return (r.left + r.right) / 2 })
+  const m = (await now(page)).marks.filter((q) => q.id === 3 && q.n > 1).sort((p, q) => Math.abs(p.x - at) - Math.abs(q.x - at))[0]; expect(m, "premise: a number over the hand").toBeTruthy()
+  const hidden = () => page.evaluate(() => [!!(window as unknown as W).__neural._hideMoves(), document.querySelector("[data-hide-switch]")!.textContent, location.pathname]), before = await hidden()
+  const t = Date.now() / 1000, tap = async (t: number) => { await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", timestamp: t, touchPoints: [{ x: m.x, y: m.y, id: 1, radiusX: 18, radiusY: 18, force: 1 }] }); await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", timestamp: t + 0.05, touchPoints: [] }) }
+  await tap(t); await expect.poll(() => page.evaluate(() => (window as unknown as W).__to.length), { message: "premise: a press and its click" }).toBe(2)
+  expect(await page.evaluate(() => (window as unknown as W).__to), "premise: the browser gave the finger to the switch, and its click").toEqual(["pointerdown true", "click true"])
+  expect(await hidden(), "SWITCH: the number's press leaves it").toEqual(before)
+  await tap(t + 0.35); await expect.poll(async () => (await focus(page)).vw / from.vw, { message: "the number was heard: more map", timeout: 15_000 }).toBeGreaterThan(1.97); await asleep(page)
+  expect(await hidden(), "SWITCH: the second tap leaves it too").toEqual(before)
 })
 
 test("390x691, reduced motion: a mark never slides", async ({ browser }) => {

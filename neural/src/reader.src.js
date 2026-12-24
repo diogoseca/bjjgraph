@@ -1692,12 +1692,13 @@ class Reader {
       // v1.251.0 (U97 b): the free width, not the grid's. The grid now stands at 902px through most of a pane slide, while the
       // film still flips from beside the question to under it and grows the stage: 143-168px with no anchor to hold the line.
       // v1.427.0: `late` (the app sets it to 1): a submission's choices came later than the opening waits for them, above an article that
-      // is being read if it is scrolled at all: on a computer its head is still on the screen then, and it all went down 488px. The
+      // is being read once its top has reached the upper third of the screen: on a computer its head is still there then, and it all went
+      // down 488px. (Not from the first pixel scrolled on: who has moved 20px still waits for the hand, and it came in above the screen.) The
       // line is held then too, for 1.5 s from here on, because the hand is fitted over several passes (27px and 9px on a phone after
       // the first). And a film comes with them, at the head of the right column: until the next article both columns start under it
       // (`evened`), or the right one goes down alone (303px) and the tiles after it change sides. Asked once, here: a player who
       // starts to scroll a second later has seen the board as it is.
-      const now = performance.now(); if (this.late === 1) this.late = (this.evened = root.scrollTop > 0) && now + 1500;
+      const now = performance.now(); if (this.late === 1) this.late = (this.evened = rect(art).top < innerHeight / 3) && now + 1500;
       const late = now < this.late;
       keep = (this.gridW - (this.gridW = free.width) || late) && (late || rect(art).top < top) && (this.placeTop === this.heldAt && this.held?.offsetWidth
         ? (was = this.heldY, this.held) : (was = 1 / 0, [...art.querySelectorAll("p,li")].reduce((line, e) => { const y = rect(e).top; return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line; }, null)));

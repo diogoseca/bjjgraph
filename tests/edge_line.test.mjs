@@ -4,7 +4,7 @@
 // ingest and the real `draw()`, on a recording context: what is held to the rule is what the frame DREW, at rest and in every frame of
 // a drag and of a zoom. In the page itself, under a real hand: e2e/journeys/edge-line.spec.ts.
 //
-// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 63 RED:
+// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 73 RED:
 //   where: the nearest edge wrong · the cards' top no edge · the drawer's edge taken as the screen's, or as the eased one · an edge kept under
 //     a page scrolled over the map · the index taken for a card · a control, a corner button or the place's name not kept clear, or the
 //     name on its usual side alone
@@ -20,6 +20,8 @@
 //   the boxes over the map: kept until the next frame · measured twice a frame
 //   the hover: a hovered place's lines to the marks, or from the ground · the way to a star on the left lost, or its orb not told
 //   the press: a number lights as a dot · its edge given to a dot lying under it · the second tap goes on · a number shuts the drawer ·
+//     where it was: forgotten, or kept only when it showed more map · the half second for ever, on the map's clock, or anywhere on the map ·
+//     a control under the finger hears the second tap, gets its click, or loses a key's or its own next one · a link there is followed ·
 //     past the wheel's limit · not twice the map · away from its dots · not held
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";
@@ -342,7 +344,7 @@ test("after any drag every mark stands within a second, and the map sleeps", () 
 });
 /** the map's own input on a wrap that is no page: `press(type, x, y)`, a finger on the map (its target the canvas) */
 function hand(f, live = true) {
-  const { a, W, H } = f, on = { pointerdown: [], pointerup: [], pointermove: [] }, did = [], box = { left: 0, top: 0, width: W, height: H };
+  let stamp = 0; const { a, W, H } = f, on = { pointerdown: [], pointerup: [], pointermove: [], click: [] }, did = [], box = { left: 0, top: 0, width: W, height: H };
   const el = { style: {}, dataset: {}, addEventListener: (n, fn, o) => { (on[n] ||= [])[o === true || o?.capture ? "unshift" : "push"](fn); }, setPointerCapture() {}, releasePointerCapture() {}, closest: () => null };
   a.canvas = { getBoundingClientRect: () => box, closest: () => null }; a.wrapRef = { current: el }; globalThis.document = { addEventListener() {}, elementFromPoint: () => a.canvas };
   Object.assign(a, { _on: (t, n, fn, o) => { if (t === el) el.addEventListener(n, fn, o); }, _engage() {}, holdCamera() {}, releaseCamera() {}, _cancelCamOpen() {}, _lookEnd() {}, _landTapGuard: () => false, _handHeld: () => false, _landSurfaces: () => [], _trackExplore() {},
@@ -350,22 +352,46 @@ function hand(f, live = true) {
     stageRollAt: (i) => did.push("a roll at " + a.nodes[i].t), openDossier: (i) => did.push("opened " + a.nodes[i].t), _tapBackground: () => did.push("the bare map's press"), setDeckOpen: (v) => did.push(v ? "drawer open" : "drawer shut") });
   if (live) Object.assign(a, { paused: false, _played: true, _roam: false, optionIdxs: [] });
   a.attachInput();
-  return { did, press: (type, x, y, more = {}) => { for (const fn of on[type]) fn({ type, clientX: x, clientY: y, pointerId: 1, pointerType: "touch", timeStamp: ++a.now, target: a.canvas, button: 0, preventDefault() {}, stopPropagation() {}, ...more }); } };
+  return { did, press: (type, x, y, more = {}) => { for (const fn of on[type]) fn({ type, clientX: x, clientY: y, pointerId: 1, pointerType: "touch", timeStamp: stamp = Math.max(stamp + 1, a.now * 1000), target: a.canvas, button: 0, preventDefault() {}, stopPropagation() {}, ...more }); } };
 }
-test("a double tap on a number in a live roll deals nothing and starts no roll, wherever the first tap has carried the map", () => {
-  let taps = 0, gone = 0; const bad = [];
-  for (const size of ["390x691", "1280x800"]) for (const [slug, role] of PLACES) for (const live of slug === "mount" ? [true, false] : [true]) {
+// (the map moves from the first tap on, so the second finger often comes down where the number has gone: that is the case, not one to skip)
+test("a double tap on a number deals nothing and starts no roll, in a live roll or at rest, wherever the first tap has carried the map", () => {
+  let taps = 0, gone = 0, off = 0, early = 0, nth = 0; const bad = [];
+  for (const size of ["390x691", "1280x800"]) for (const [slug, role] of PLACES) for (const live of [true, false]) {
     let h; const f = stand(slug, role, size, (a) => { a.ctx = blank(); h = hand({ a, W: SCREENS[size][0], H: SCREENS[size][1] }, live); }), { a } = f, home = { ...a.cam };
-    for (const m of f.rest().marks.filter((q) => q.count > 1)) for (const ms of [30, 120]) {
-      a.cam = { ...home }; for (let i = 0; i < 6; i++) f.frame(0.3); h.did.length = 0; if (!a._pins.get(m.k)?.of[1]) continue;
+    for (const m of f.rest().marks.filter((q) => q.count > 1)) for (const ms of nth++ % 2 ? [30, 220] : [120, 300]) {
+      a.cam = { ...home }; a.camTarget = { ...home }; for (let i = 0; i < 6; i++) f.frame(0.3); h.did.length = 0; if (!a._pins.get(m.k)?.of[1]) continue;
       const step = (n) => { for (let i = 0; i < n; i++) { const u = 1 - Math.exp(-6 / 60); for (const k of ["cx", "cy", "vw"]) a.cam[k] += (a.camTarget[k] - a.cam[k]) * u; f.frame(); } };
-      h.press("pointerdown", m.x, m.y); step(4); h.press("pointerup", m.x, m.y); assert.deepEqual(h.did, [], "one tap shows more map, and that is all"); step(Math.round(ms * 0.06));
-      const on = a._marks.some((q) => q.of[1] && m.x > q.l && m.x < q.r && m.y > q.t && m.y < q.b); if (!on) continue;   // (the second finger comes down on a number too: else it is a press on the map as it is by then)
-      h.press("pointerdown", m.x, m.y); step(6); taps++; if (!a._marks.some((q) => q.of[1] && m.x > q.l && m.x < q.r && m.y > q.t && m.y < q.b)) gone++;
-      h.press("pointerup", m.x, m.y); if (h.did.length) bad.push(`${size} ${slug}${live ? ", live" : ""}: ${h.did.join(", ")}`);
+      const there = () => a._marks.some((q) => q.of[1] && m.x > q.l && m.x < q.r && m.y > q.t && m.y < q.b), flying = nth % 3 === 0;
+      // (every third number is pressed while the map still flies from something else, and is often gone when the first finger is lifted)
+      h.press("pointerdown", m.x, m.y); if (flying) a.camTarget = { ...home, vw: 3 * home.vw }; step(4); if (!there()) early++; h.press("pointerup", m.x, m.y); assert.deepEqual(h.did, [], "one tap shows more map, and that is all"); step(Math.round(ms * 0.06));
+      const on = there(); if (!on) off++;
+      h.press("pointerdown", m.x, m.y); step(6); taps++; if (!there()) gone++;
+      h.press("pointerup", m.x, m.y); if (h.did.length) bad.push(`${size} ${slug}${live ? ", live" : ""}, ${ms} ms, ${on ? "on a number" : "the number gone"}: ${h.did.join(", ")}`);
     }
   }
-  assert.ok(taps > 19 && gone > 3, `premise: ${taps} double taps, the number gone at ${gone} lifts`); assert.deepEqual(tally(bad), []);
+  assert.ok(taps > 60 && gone > 20 && off > 15 && early > 9, `premise: ${taps} double taps, the number gone at ${early} first lifts, under ${off} second fingers and at ${gone} of their lifts`); assert.deepEqual(tally(bad), []);
+});
+test("the place where a number was pressed is the map's own again: half a second later, and beside it at once", () => {
+  // (a busy page draws no frame for a while, and the map's clock stands at the last one: the half second is the finger's, read from the event)
+  let h; const f = stand("side-control", "top", "390x691", (a) => { a.ctx = blank(); h = hand({ a, W: 390, H: 691 }, false); }), { a } = f, m = f.rest().marks.find((q) => q.count > 1), t = a.now * 1000;
+  const tap = (x, y, at) => { h.did.length = 0; h.press("pointerdown", x, y, { timeStamp: at }); h.press("pointerup", x, y, { timeStamp: at + 50 }); return h.did.length; };
+  const first = () => { a._edgeShow = () => { a._pins.clear(); a._marks = []; }; };   // (the number is gone, and no frame is drawn)
+  first(); assert.equal(tap(m.x, m.y, t), 0, "the number's own press"); assert.equal(a._marks.length, 0, "premise: it is gone");
+  assert.equal(tap(m.x, m.y, t + 450), 0, "0.4 s after its lift: still the number's");
+  assert.equal(tap(m.x, m.y, t + 600), 0, "a third quick tap: too"); assert.equal(tap(m.x, m.y, t + 1200), 1, "0.55 s after the last of them: a press on the map"); f.frame();
+  const n = f.rest().marks.find((q) => q.count > 1), u = a.now * 1000; assert.ok(n, "premise: a number again"); assert.equal(tap(n.x, n.y, u), 0);
+  assert.equal(tap(n.x, n.y - 40, u + 200), 1, "40 px beside it: a press on the map");
+});
+test("a finger on a number that the browser gives to a control is the number's whole: the control sees neither the press nor its click", () => {
+  let h; const f = stand("side-control", "top", "390x691", (a) => { a.ctx = blank(); h = hand({ a, W: 390, H: 691 }, false); }), { a } = f, m = f.rest().marks.find((q) => q.count > 1), t = a.now * 1000, control = { closest: () => null };
+  const seen = (type, y, at, detail) => { let on = true, goes = true; h.press(type, m.x, y, { target: control, timeStamp: at, detail, stopPropagation() { on = false; }, preventDefault() { goes = false; } }); return type === "click" && on !== goes ? "a link is followed all the same" : on; };
+  const tap = (y, at) => { const down = seen("pointerdown", y, at), up = h.press("pointerup", m.x, y, { timeStamp: at + 50 }); return [down, seen("click", y, at + 52, 1)]; };
+  let shown = 0; a._edgeShow = () => { shown++; a._pins.clear(); a._marks = []; a._pickAt = () => [-1, 0]; };   // (the number is gone, and nothing lies there)
+  assert.deepEqual(tap(m.y, t), [false, false], "the press on the number, and its click"); assert.equal(shown, 1, "it was heard");
+  assert.equal(seen("click", m.y, t + 100, 0), true, "a key on the control right after it is the control's");
+  assert.deepEqual(tap(m.y + 9, t + 300), [false, false], "the second tap where the number was"); assert.equal(shown, 1); assert.deepEqual(h.did, [], "no roll, no page");
+  assert.deepEqual(tap(m.y + 40, t + 500), [true, true], "a tap on the control itself, 40 px away"); assert.deepEqual(tap(m.y, t + 1200), [true, true], "and at the same point later");
 });
 test("a number pressed beside the open drawer leaves it open", () => {
   let h; const f = stand("side-control", "top", "1280x800", (a) => { drawer(a, 1); a.cards = [B(560, 330, 1130, 560), B(560, 575, 1130, 1200)]; h = hand({ a, W: 1280, H: 800 }, false); }), { a } = f, m = f.rest().marks.find((q) => q.count > 1); assert.ok(m, "premise: a number");
