@@ -5298,10 +5298,22 @@ class Component extends DCLogic {
   // Pinned by e2e/journeys/practice-tap-plan.spec.ts (a tap and a click must give the same plan).
   _afterPress(job) {
     const list = this.explorerListRef && this.explorerListRef.current;
-    if (this._panePress) (this._paneOwed || (this._paneOwed = [])).push(job);
+    if (this._panePress) (this._paneOwed || (this._paneOwed = [])).push(() => this._keepsFocus(list, job));
     else if (list && !this._paneHoverTouch && list.matches(":hover"))
       list.addEventListener("pointerleave", () => this._afterPress(job), { once: true });
-    else job();
+    else this._keepsFocus(list, job);
+  }
+  /** A REBUILD NOBODY PRESSED FOR LEAVES THE FOCUS WHERE IT WAS. A file that lands late builds the drawer's list from nothing, and the button that
+   *  had the focus went with the old list: on to <body>, so the next key did nothing, and a screen reader lost its place. Its new copy, known
+   *  by all its data- attributes (and its place among several the same), gets it again. A button with none, or one that is gone, does not, and a
+   *  job that sets the focus itself keeps its own. Only here: a rebuild a player's own press asks for can take rows away.
+   *  tests/pane_focus.test.mjs; e2e/journeys/list-door.spec.ts 16, 18 */
+  _keepsFocus(list, job) {
+    const at = list && document.activeElement;
+    const sel = at && list.contains(at) ? [...at.attributes].filter((a) => a.name.startsWith("data-")).map((a) => `[${a.name}="${CSS.escape(a.value)}"]`).join("") : "";
+    const n = sel ? [...list.querySelectorAll(sel)].indexOf(at) : -1;
+    job();
+    if (n >= 0 && !at.isConnected && document.activeElement === document.body) list.querySelectorAll(sel)[n]?.focus({ preventScroll: true });
   }
   // member graph nodes, resolved once per concept against the ingested id index (systemNodeIdxs
   // is the same shape one payload over — a concept lights the techniques its author linked).
