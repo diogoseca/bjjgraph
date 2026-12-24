@@ -63,6 +63,12 @@ import { barTakes, journey } from "../dsl"
  *      at "no text before the ask, and no wait lifted before it", 3 of 3 each; GREEN 6 of 6 under the read before v1.401.3,
  *      which read the sheet's wait only. (A first form, the bar lifted once the session has keys, was red at "the frame is up
  *      at once" under both reads: it has keys at the press already.)
+ *   v1.424.1 and v1.424.4, `_ownFocus`, each on the served bundle by one exact replacement:
+ *   G1 the 3 s lifter gives no focus (`_unframe`) → 5   ·   G2 the focus taken always (`_ownFocus` without its test) → 7, 8, 9
+ *   G3 the list's own open not marked the page's (`s.own` in `ngMasterPaint`'s `go`) → 8, 9   ·   G4 the landing's → 7, 8, 9
+ *   G5 no focus ever (`_ownFocus` returns) → 1, 2, 5, 6   ·   G6 the pressed control not counted as nowhere → 1, 2, 5, 6
+ *   G8 the cloze's opener takes it always (master-cloze.src.js) → 9   ·   G9 the card's opener takes it always → 7, 8
+ *   On the app before v1.424.1: 5, 8 and 9 red, 6 and 7 green
  * NON-KILL (#535's reader, L4): with multiple choice as the answer mode, the replaced row's late `render()` also spent the
  * page's live choices block (app.src.jsx `_mcBlock`). The guard stops that too, but 4 answers in classic mode, so no test here
  * goes red on that half alone.

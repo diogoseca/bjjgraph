@@ -1,7 +1,7 @@
 // WHAT HAS BEEN SHOWN STAYS (v1.424.4; neural/src/practice-queue.src.js "THE FIRST PRICE DEALS THE DAY", gameplan.src.js
 // `ngGameplanKeep`, app.src.jsx `_practiceWaits` and `_practiceValueLanded`). The page waits for ONE price, the one before any new
-// thing, and deals the day by it: its first place must be the first place of the whole price, for any player. When the rest of
-// the price lands, or when the page had to show a card before any price (3 s), the place shown stays and the others follow.
+// thing, and deals the day by it; it opens a place only when the whole price would open the same one, for any player. When the
+// rest of the price lands, or when the page had to show a card before any price (3 s), the place shown stays, the others follow.
 //
 // THE PLAYERS ARE DRAWN AT RANDOM (seeded): a share of the decks and moves known, some of it due, some rolls played, some places
 // stood in, gi and no-gi, a goal of 5, 20 or 50. `BJJ_PLAYERS=300 BJJ_SEED=2` runs more of them (8 by default: each costs a whole price).
@@ -59,42 +59,49 @@ async function plans(a) {
   for (let i = 0; i < 20000 && (whole.value.status === "pending" || whole.value.status === "first"); i++) { await pause(); whole = a.planSummary(); if (!first && whole.value.status !== "pending") first = whole; }
   return { before, first: first || whole, whole };
 }
-const rows = (p) => p.due.concat(p.fresh), at = (p, i) => ({ seat: p.visits[i]?.seat, rows: rows(p).filter((r) => r.visit === i).map((r) => [r.key, r.questions.join(), r.count]), moves: (p.moves || []).filter((m) => m.visit === i).map((m) => m.id) });
-const asks = (p) => rows(p).reduce((n, r) => n + r.count, 0) + (p.moves || []).length;
+const rows = (p) => p.due.concat(p.fresh), asks = (R, M) => R.reduce((n, r) => n + r.count, M.length), day = (p) => asks(rows(p), p.moves || []);
+const at = (p, i) => ({ seat: p.visits[i].seat, rows: rows(p).filter((r) => r.visit === i).map((r) => [r.key, r.questions.join(), r.count]), moves: (p.moves || []).filter((m) => m.visit === i).map((m) => m.id) });
+/** the place the page opens by itself: the list's first row (master-list.src.js `ngMasterPlanOf`): the first place asked for its moves, else the first */
+const opens = (p) => Math.max(0, p.visits.findIndex((v, i) => (p.moves || []).some((m) => m.visit === i)));
+const waits = (a, p) => Comp.prototype._practiceWaits.call(a, { frame: true, plan: p }, p.visits[opens(p)].seat);
 
-test(`the first price's first place is the whole price's, and the day by it is whole (${N} players at random)`, async (t) => {
-  let priced = 0, moved = 0, wasOther = 0, kept = 0, places = 0, short = 0, owed = 0;
+test(`the page opens no place the whole price would not open, and what it shows stays (${N} players at random)`, async (t) => {
+  const c = { priced: 0, first: 0, other: 0, now: 0, one: 0, all: 0, kept: 0, owed: 0, short: 0 };
   for (let i = 0; i < N; i++) {
     const a = app(i % 2 ? "nogi" : "gi"), who = { know: i < 2 ? 0 : [0.02, 0.1, 0.3, 0.6][i % 4] * rnd() * 2, due: i % 3 === 2 ? 0.02 : 0, goal: [20, 20, 5, 50][i % 4], rolls: i < 2 ? 0 : Math.floor(rnd() * 30) };
     player(a, who);
     const { before, first, whole } = await plans(a), say = JSON.stringify(who);
     if (whole.value.status !== "ok") { assert.equal(whole.value.status, "unused", say); continue; }   // a day of reviews asks no price
-    priced++;
+    c.priced++; if (first.value.status === "first") c.first++;
     assert.equal(before.value.status, "pending", `${say}: nothing priced in the call that asked`);
-    if (first.value.status === "first") moved++;
-    assert.deepEqual(at(first, 0), at(whole, 0), `${say}: the first place by one price`);
-    assert.ok(asks(first) >= Math.min(who.goal, asks(whole)) - 4, `${say}: the day by one price asks ${asks(first)}, the whole ${asks(whole)}`);
-    if (before.visits[0].seat !== whole.visits[0].seat) wasOther++;
-    // the place shown stays: the traffic day's, or the first price's, with the whole price behind it
+    const seat = (p) => p.visits[opens(p)].seat, last = seat(whole);
+    if (seat(before) !== last) c.other++;
+    // the page opens as soon as it does not wait: then it is the place the whole price opens
+    if (!waits(a, before)) { c.now++; assert.equal(seat(before), last, `${say}: opened before any price`); }
+    else if (!waits(a, first)) { c.one++; assert.equal(seat(first), last, `${say}: opened by the first price`); }
+    else c.all++;
+    assert.equal(waits(a, whole), false, `${say}: nothing to wait for once all is in`);
+    assert.ok(day(first) >= Math.min(who.goal, day(whole)), `${say}: the day by one price asks ${day(first)}, the whole ${day(whole)}`);
+    // what is shown stays, whichever order put it there (the 3 s run out on `before`), with the whole price behind it
     for (const p of [before, first]) {
-      const k = gameplanRuntime.ngGameplanKeep(p, whole), R = rows(k), qs = R.flatMap((r) => r.questions), ms = (k.moves || []).map((m) => m.id);
-      assert.deepEqual(at(k, 0), at(p, 0), `${say}: the place shown stays, its cards and moves as they were`);
+      const n = opens(p), k = gameplanRuntime.ngGameplanKeep(p, whole, n), R = rows(k), qs = R.flatMap((r) => r.questions), M = k.moves || [], ms = M.map((m) => m.id);
+      for (let v = 0; v <= n; v++) assert.deepEqual(at(k, v), at(p, v), `${say}: place ${v}, up to the one shown, as it was`);
+      assert.equal(opens(k), n, `${say}: and it is still the one the list opens`);
       assert.equal(new Set(qs).size, qs.length, `${say}: no card twice`); assert.equal(new Set(ms).size, ms.length, `${say}: no move twice`);
-      assert.equal(new Set(R.map((r) => r.key)).size, R.length, `${say}: no deck twice`);
-const own = asks({ due: rows(p).filter((r) => r.visit === 0), fresh: [], moves: (p.moves || []).filter((m) => m.visit === 0) });
-      assert.ok(asks(k) < Math.max(asks(whole), own) + 4, `${say}: the day asks ${asks(k)}, the whole price's ${asks(whole)}`); short = Math.max(short, asks(whole) - asks(k));
-      const owes = (x) => rows(x).flatMap((r) => r.owed).concat((x.moves || []).filter((m) => m.owed).map((m) => m.id)).sort(); owed += owes(k).length;
+      assert.equal(new Set(R.map((r) => r.key)).size, R.length, `${say}: no deck twice`); assert.equal(new Set(k.visits.map((v) => v.seat)).size, k.visits.length, `${say}: no place twice`);
+      const own = asks(rows(p).filter((r) => r.visit <= n), (p.moves || []).filter((m) => m.visit <= n));
+      assert.ok(day(k) < Math.max(day(whole), own) + 4, `${say}: the day asks ${day(k)}, the whole price's ${day(whole)}`); c.short = Math.max(c.short, day(whole) - day(k));
+      const owes = (x) => rows(x).flatMap((r) => r.owed).concat((x.moves || []).filter((m) => m.owed).map((m) => m.id)).sort(); c.owed += owes(k).length;
       assert.deepEqual(owes(k), owes(whole), `${say}: everything owed is still asked`);
-      assert.deepEqual(k.visits.slice(1).map((v) => v.seat), whole.visits.map((v) => v.seat).filter((s) => k.visits.slice(1).some((v) => v.seat === s)), `${say}: the others in the whole price's order`);
-      for (const [n, v] of k.visits.entries()) assert.ok(at(k, n).rows.length + at(k, n).moves.length > 0 && v.seat, `${say}: place ${n} asks something`);
-      assert.deepEqual([...new Set(R.map((r) => r.visit).concat((k.moves || []).map((m) => m.visit)))].sort((x, y) => x - y), k.visits.map((_, n) => n), `${say}: every row and move at a place of the day`);
-      assert.deepEqual(k.queue, R.map((r) => r.key).sort((x, y) => k.queue.indexOf(x) - k.queue.indexOf(y)), `${say}: the queue holds the rows`);
-      if (p === first && asks(k) === asks(whole)) kept++;
+      const rest = k.visits.slice(n + 1).map((v) => v.seat);
+      assert.deepEqual(rest, whole.visits.map((v) => v.seat).filter((x) => rest.includes(x)), `${say}: the others in the whole price's order`);
+      assert.deepEqual([...new Set(R.concat(M).map((x) => x.visit))].sort((x, y) => x - y), k.visits.map((_, v) => v), `${say}: every place asks something, and every ask is at one`);
+      assert.deepEqual(k.queue, R.map((r) => r.key), `${say}: the queue holds the rows`);
+      if (p === first && day(k) === day(whole)) c.kept++;
     }
-    places += whole.visits.length;
   }
-  t.diagnostic(`${priced} of ${N} players had a price to wait for; the first price dealt ${moved} of their days before the rest was in; traffic's first place was another one for ${wasOther}; behind the first price's place the day was the whole price's length for ${kept}; at most ${short} short of it behind either; ${owed} owed asks kept; ${places} places`);
-  assert.ok(priced >= N / 2 && moved >= priced * 0.8 && wasOther > 0, `it looked: ${priced} priced, ${moved} by one price first, ${wasOther} where traffic's first place was another`);
+  t.diagnostic(`${c.priced} of ${N} players had a price to wait for (another first place without it: ${c.other}); the page opened at once for ${c.now}, by the first price for ${c.one}, by the whole for ${c.all}; the first price came before the rest for ${c.first}; ${c.owed} owed asks kept; behind a shown place at most ${c.short} short of the whole price's day`);
+  assert.ok(c.priced >= N / 2 && c.first >= c.priced * 0.8 && c.other > 0 && c.one > 0, `it looked: ${JSON.stringify(c)}`);
 });
 
 test("a walk under way is not started again by a plan for the same player", async () => {

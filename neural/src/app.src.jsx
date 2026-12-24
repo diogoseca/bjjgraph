@@ -8023,13 +8023,20 @@ class Component extends DCLogic {
   // the plan's order still waits on a price: none is in ("pending": traffic's order), or only the first ("first": the first place
   // is the whole price's, the later ones by the first price; practice-queue.src.js)
   _priceDue(p) { return !!(p && p.order === "worth" && p.value && (p.value.status === "pending" || p.value.status === "first")); }
-  // NO CARD COMES YET: a day of new things alone with no price in. Its first card would be traffic's, and the price would want
-  // another (a new player's: 16 of 16, replaced after 0.7 s here and 2 to 4 s on a slow phone). The empty frame waits for the
-  // first price instead, one solve, 3 s at most (`_unframe`). What is due comes first at any price, so a day that owes waits for nothing
-  _practiceWaits(s) { const p = s.plan; return !!s.frame && this._priceDue(p) && p.value.status === "pending" && !p.due.length && !(p.moves || []).some((m) => m.owed); }
+  // NO CARD COMES YET: the place the page would open (`seat`, the list's first row) is not settled by the prices that are in, so
+  // the price could want another (a new player's first card was replaced on every visit, 0.7 s after it came here, 2 to 4 s on a
+  // slow phone). Settled: before the day's first place with something new, at any price (what is due comes first); that place, by the
+  // first price; a later one (the list puts a place asked for its moves first), by the whole. The empty frame waits, 3 s at
+  // most (`_unframe`), and for a new player that is one solve of about five
+  _practiceWaits(s, seat) {
+    const p = s.plan; if (!s.frame || !this._priceDue(p)) return false;
+    const isNew = (v, i) => p.due.concat(p.fresh).some((r) => r.visit === i && r.count > r.owed.length) || (p.moves || []).some((m) => m.visit === i && !m.owed);
+    const n = p.visits.findIndex(isNew), at = p.visits.findIndex((v) => v.seat === seat);
+    return n >= 0 && (p.value.status === "first" ? at > n : at >= n);
+  }
   // THE PRICE LANDS (called for the first price and again for the whole; v1.424.4, what has been shown stays). A session nobody has
   // touched (`_practiceTouched`) takes the priced plan, after any press in flight. NOTHING SHOWN YET (the frame, or the list): the
-  // plan whole, and the page opens its first place. A CARD SHOWN: it stays, its place first, and the priced places come after it
+  // plan whole, and the page opens its first place. A CARD SHOWN: it stays, its place where it was, and the priced places come after it
   // (`ngGameplanKeep`), as `_practiceGuard` takes a plan again. Until v1.424.4 the price's first place replaced the open card
   // (v1.398.0, round 2's M1): a new player read a question and it went away. A touched session keeps its rows. Pinned by
   // e2e/journeys/plan-start-standing.spec.ts and practice-card-frame.spec.ts.
@@ -8039,13 +8046,13 @@ class Component extends DCLogic {
     setTimeout(() => this._afterPress(() => {
       const p = s.plan, R = this._gameplanRuntime;
       if (this._session !== s || !this._sessionInline() || !this._priceDue(p) || this._practiceTouched(s)) return;
-      const next = this.planSummary(), shown = !s.list, at = s.czOpen ?? this._masterSeatOf(s, s.keys[s.idx]);
-      if (shown && at !== p.visits[0]?.seat) return;   // (another place is open: its plan stays whole)
+      const next = this.planSummary(), shown = !s.list, seat = s.czOpen ?? this._masterSeatOf(s, s.keys[s.idx]), at = p.visits.findIndex((v) => v.seat === seat);
+      if (shown && at < 0) return;   // (a card outside the plan's places is open: its plan stays)
       if (next.order !== "worth" || !next.value || (next.value.status !== "ok" && next.value.status !== "first")) return;
       if (s.cz) for (const k of [...s.cz.keys()]) if (k !== s.czOpen) s.cz.delete(k);
       s.valueFace = null; s.guardFace = undefined;
       s.own = true; s.keepOpen = this._noCardIn = shown;   // the page's own doing: no focus taken from the player (`_ownFocus`), and no second fade
-      try { s.plan = null; this._practiceAppend(s, shown ? R.ngGameplanKeep(p, next) : next); } finally { s.own = s.keepOpen = this._noCardIn = false; }
+      try { s.plan = null; this._practiceAppend(s, shown ? R.ngGameplanKeep(p, next, at) : next); } finally { s.own = s.keepOpen = this._noCardIn = false; }
     }), 0);
   }
   // MORE NEW CARDS, PRICED AFTER THE FRAME (round 2, the reader's M2; the orchestrator's ruling: the 1 Dec rule stands, no plan
