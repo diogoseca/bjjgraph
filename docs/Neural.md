@@ -658,16 +658,17 @@ landing's rows mount it frames into the band they will leave.
 The camera has velocity (v1.219.0, `_camStep`): a new destination is an eased flight (zooming
 out for a long pan), tracking is a damped spring, and a row that mounts unannounced is cleared
 within 0.35 s, never in one frame.
-Horizontally it parks the node at ~44% of the width on desktop, because a name runs left-to-right
-*from* its node; on a phone it centres the **orb + label block**, with `NG_LABEL_LEFT_MIN` as a floor
+Horizontally it parks the node at ~44% of the width on desktop, as a name runs right
+of its node; on a phone it centres the **orb + label block**, with `NG_LABEL_LEFT_MIN` as a floor
 on the drawn silhouette.
 
-**Until the app can draw, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots where its first frame
+**Until the app draws, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots where its first frame
 draws them; words: only reduced motion, high contrast.
+**A covered map is not drawn** (`_mapCovered`: a box over the page, a phone's panel); all else runs.
 **The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one zoom, 2.4 s from the
 pick, landing at rest. **The first opening turns about its place** ("/" and a place's own page): the whole
-map glides once, unlit, until the place stands where it will end (0.9 s); then it lights with its name and only the
-distance changes. **Its board comes once**: hand, film and article fade in together where they stand, when the
+map glides once, unlit, till the place stands where it ends (0.9 s); then it lights, named; only the
+distance changes. **Its board comes once**: hand, film and article fade in as one once the
 reader has placed them; an article later than 0.8 s leaves its room empty, wordless; under reduced motion nothing flies.
 **A restart** breathes out while the old board fades, its article held; the named node holds until the reader section
 mounts, then rises into the band over 0.8 s with its board; **the name is one text**

@@ -29638,3 +29638,33 @@ Now the lines lit are the cards in the hand, on every half and in both rulesets,
 **A move with no share.** The wire has one table of shares, no-gi's. 64 of the 1,350 moves dealt in gi are of the gi alone and have none; each is lit as the least likely of its hand. Six halves (the bottoms of Lapel, Piranha, Worm and Inverted Lasso Guard, both sides of Demi Guard) hold only such moves: they are lit alike. Before, three of the six lit nothing and three only moves with no card.
 
 **Tests.** `tests/lit_moves.test.mjs` (every half of the real wire in both rulesets, on the strokes `draw()` makes; seven mutants in its header), `e2e/journeys/lit-moves.spec.ts` (the cards on the page against the lines, at 390x631 and 1440x900). `tests/map_lights.test.mjs` judges the ways out by where a move starts on the wire.
+
+## v1.427.2 — A map under a box is not drawn (COVERED, 24 Dec 2026)
+
+**What a player sees.** A box opened over the page (Contact, a legal page, the settings, the sheet that asks before a place is played) comes at once, also when the side panel was opened while the map was still far out. On a machine without a graphics card it came after 3 seconds, and the page stood still for 4. The map behind the box stays as it was, and shows where things stand as soon as the box goes.
+
+**Why it was slow.** The box lies on a ground that dims and blurs what is under it. Opening the panel during the first flight stops the camera in the start view, the whole map in sight, and there one picture under that ground took the browser 0.85 s, its own work and no script's. The map drew picture after picture behind the box, and the box waited in the same line.
+
+**How.** One place asks whether the map is covered (`_mapCovered`): a box over the whole page, the sheet of `confirmPlayFrom`, a phone's open panel (88 % of the width). Then a frame does all it does but draw: the camera, the roll and its clock go on, so the first frame after the cover shows the map as it stands. A computer's open panel stands beside the map and covers nothing.
+
+**One picture is owed (`_bare`)** where the canvas holds none that is whole: a new size, a context that came back, a map still coming up. It then comes up whole in that one picture. Behind a legal page's own box the camera used to go in from 2.3 map widths to 1.0 while no one saw it. It now waits in the start view, where the page's outline of the map stands, and flies in once the box is gone, as on the front page.
+
+**What a drawn frame did besides its picture** had to go on without one:
+- the lift of a pair at the camera's zoom, which the camera, the reader and a press ask (`_liftNow`): a flight that ended under a box left them the lift of the start view, 8.5 in place of 5.1;
+- the light on a place, and the button that leads back from a look at one: none stands under a phone's open panel, or on top of it, so both go in one picture as the panel opens;
+- the lights on the ways have a loop of their own, and ran on at 12 to 30 pictures a second over a map that stood still.
+
+**Measured**, one build with the change put back and in, in turn, three rounds, a new browser each time, 4 cores and no graphics card; middle values:
+
+| | the box comes after | the page stands still | pictures of the map in 4 s |
+|---|---|---|---|
+| computer, panel opened in the first flight | 3,173 → 13 ms | 4,183 → 0 ms | 6 → 0 |
+| computer, no panel | 126 → 29 ms | 627 → 0 ms | 69 → 0 |
+| phone, panel open | 39 → 17 ms | 0 → 0 ms | 99 → 0 |
+| /privacy opened by its address, 8 s | 376 → 343 ms | 0 → 0 ms | 72 → 1 |
+
+**Tests.** `e2e/journeys/map-covered.spec.ts`, in production mode, for all three covers: 40 frames run, the camera goes, no picture of the map and none of its lights; the next frame after the cover draws; a new size and a returned context get one picture each. A move played and the opening's flight under a box end where they would have. `/privacy` gets one picture, where the outline stood, then flies in. A place lit on a phone goes dark in one picture as the panel opens. 14 broken versions, the rows `covered-*` of `neural_app_mutants.mjs`.
+
+**What is lost, on purpose.** The strip of map beside a phone's open panel stands still, and so does the map one could guess at behind a box.
+
+**Price.** 99 B gzip on the first download.

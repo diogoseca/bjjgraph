@@ -1206,6 +1206,15 @@ class Component extends DCLogic {
     this._czWayM = { f, v };
     return v;
   }
+  /** The lift at the camera's zoom now, published for the camera, the reader and the presses: every frame's, drawn or not (`_mapCovered`) */
+  _liftNow() {
+    const nodeK = Math.max(0.4, Math.min(1, this.cam.vw / (this.graphW * 0.5)));
+    const kRaw = (this.W / this.cam.vw - 1.15) / (2.20 - 1.15);          // px per world unit: MERGE 1.15, SPLIT 2.20
+    const kLOD = kRaw <= 0 ? 0 : kRaw >= 1 ? 1 : kRaw * kRaw * (3 - 2 * kRaw);   // smoothstep
+    this._lodK = kLOD; this._nodeK = nodeK;   // published, as the lift is: a spec reads a node's drawn width through `_nodeHalfW`
+    const lift = nodeK * kLOD;
+    return this._LY = (n) => (n.z ? n.y + n.z * n.h * (1 - lift) : n.y);   // ONE definition — `pairMid` reads the same lift the frame draws with
+  }
   _drawLight(ctx, F) {
     const n = this._lightOf(), wall = performance.now(), game = (this.now || 0) * 1000, look = this._czLookOn();
     // A CLOZE'S LOOK'S WAY BACK (S3): the pill is shown exactly while the look is on, seated at the foot of the visible map
@@ -4298,6 +4307,7 @@ class Component extends DCLogic {
     // before (`_pickHeld`). list-door.spec.ts 11 and 13.
     if (this._pickEl && !(refresh && !open === !wasShown && this._pickHeld())) this.closeListPicker();
     this.deckShown = open;
+    if (open && this._lastLight && this.isMobile()) { this._lightK = 0; this._bare = true; }   // no light stands under a phone's open drawer: one picture without it, and in it a look's way back goes too (`_drawLight`), which stands over the drawer
     if (open !== wasShown) this._seatReplayBar();   // a film's bar stands in the drawer where it cannot stand whole beside it, on the map otherwise (FOLLOW1; FOLLOW2-R1)
     if (!open) this._searchAsked = false;   // the search row's "asked for" ends with the panel (`_syncExploreTools`)
     // The pane owns landing shortcuts until it closes; exposed pointer controls remain live.
@@ -25107,7 +25117,7 @@ class Component extends DCLogic {
   /** The map comes up in 1.3 s, and the page's outline leaves under it: by the clock, `s` being what the frame lasted, where all else that
    *  moves counts 0.05 s of a frame at most. At 5 frames a second the fade took 5.2 s so, the zoom 2.4 (it counts up to 0.25, below), and the
    *  outline's dots stood as pale discs over a map come close (v1.425.0). */
-  _mapComesUp(s) { if (this.alpha < 1) this.alpha = Math.min(1, this.alpha + Math.max(0, Math.min(0.25, s)) / 1.3); }
+  _mapComesUp(s) { if (this.alpha < 1) { this._bare = true; this.alpha = this._mapCovered() ? 1 : Math.min(1, this.alpha + Math.max(0, Math.min(0.25, s)) / 1.3); } }
   /** The directed arrival's PANE-FREE pose {x, y, w} for this frame (see NG_CAM_OPEN_*),
    *  or null once it has landed. Closed-form in `now`, so the frame pump and a live 144 Hz screen
    *  draw the same curve; `_camStep` only records it. Everything the board and the heading need
@@ -25418,7 +25428,7 @@ class Component extends DCLogic {
     const stagedIdle = this._staged != null && !this._played && this.paused && !this._replay
       && this._stagedCamFree !== false;
     if (!this.introDone) {
-      tgt = { cx: this.gcx, cy: this.gcy, vw: el < 1.6 ? this.graphW * 2.3 - this.graphW * 0.3 * (el / 1.6) : this.graphW };
+      tgt = { cx: this.gcx, cy: this.gcy, vw: this._legalHold ? this.graphW * 2.3 : el < 1.6 ? this.graphW * 2.3 - this.graphW * 0.3 * (el / 1.6) : this.graphW };   // (behind a legal page's box the map waits where the page's outline of it stood, `_mapCovered`)
       // LEGAL3: while a legal page's box is up on arrival the intro does not hand over (nothing is dealt); closing it lets this run.
       // A boot that minted an opening hands over on ITS clock, whether or not a pause or a drag has since ended it: on the first frame
       // that holds the curriculum its draw leans on (the weak spots' start waits for all it ranks), at NG_CAM_OPEN_PICK without it.
@@ -25963,7 +25973,7 @@ class Component extends DCLogic {
     this._on(window, "blur", (e) => { if (e.target === window) { this._winBlur = true; wake(); } });
     this._on(window, "focus", (e) => { if (e.target === window) { this._winBlur = false; wake(); } });
     // a 2D canvas whose context the GPU lost is blank when it comes back, until a frame draws it (the reader of PR #518)
-    if (this.canvas) this._on(this.canvas, "contextrestored", () => this.requestFrame("context"));
+    if (this.canvas) this._on(this.canvas, "contextrestored", () => { this._bare = true; this.requestFrame("context"); });
     this._on(document, "visibilitychange", () => this.requestFrame("shown"));
     try {
       // A WRITE OF THE VALUE ALREADY THERE IS NO CHANGE, and the browser records it all the same (`setAttribute`, `hidden`, a
@@ -26031,13 +26041,30 @@ class Component extends DCLogic {
         this.trail = this.trail.filter((e) => this.now - e.time < 2.8);
         if (this.trail.length) this._live("trail");
         if (this.now - (this._litT ?? -99) < 3.2) this._live("flare");   // a lit node's bloom (1.9 s) and its name (3.2 s) fade
-        if (!this._noDraw) { this.draw(); this._paintMapYield(); }
+        if (this._noDraw) return;
+        if (this._bare || !this._mapCovered()) { this._bare = false; this.draw(); this._paintMapYield(); }
+        else this._liftNow();   // (what a drawn frame says besides its picture)
       }
     }
   }
 
+  /**
+   * IS THE MAP COVERED? Then a frame does all it does but draw (`_tick`), and the picture that was there stays. A box over the whole page
+   * (`openModal`, a legal page's too, and the sheet of `confirmPlayFrom`) lies on a ground that dims the map; a phone's open panel leaves 12 %
+   * of the width. WHY: seen from far out (a panel opened during the first flight stops it there) a picture under such a box took the browser 0.7
+   * to 1.8 s on a machine without a graphics card, its own work and not a script's: the page stood still for 6.5 s and the box came after 4.9 s.
+   * The camera, the roll and its clock go on, so the first frame after the cover draws the map as it stands; whatever takes the cover away
+   * changes the page, which wakes a sleeping map ("dom").
+   * `_bare`: the canvas holds no whole picture (a new size, a context that came back, the map still coming up), so one is owed, covered or not,
+   * and one only: the map comes up whole in it (`_mapComesUp`), a light goes out in it as a phone's drawer opens (`applyDeckVisibility`). Behind a legal page's box the camera waits in the start view (`_legalHold`, in
+   * `updateCamera`): the picture stands where the page's outline of the map stood, and the box gone the way in is flown as on the front page.
+   * What a drawn frame says besides its picture is said by a covered one too (`_liftNow`); the lights on the ways stand (`_wayRaf`).
+   * Pinned by e2e/journeys/map-covered.spec.ts.
+   */
+  _mapCovered() { return this.modalRef?.current?.style.display === "flex" || !!this._playConfirmClose || !!this.deckShown && this.isMobile(); }
+
   resize() {
-    this.requestFrame("resize");   // (SLEEP1) a canvas given a new size is blank until a frame draws it
+    this._bare = true; this.requestFrame("resize");   // (SLEEP1) a canvas given a new size is blank until a frame draws it
     const el = this.wrapRef.current; if (!el) return;
     if (!el.clientWidth || !el.clientHeight) return;   // mid-mount: never seed a 0-size viewport
     const phone = this.isMobile();
@@ -26912,13 +26939,7 @@ class Component extends DCLogic {
     //
     // `n.z` is 0 for singles and for the entire production payload, so LY() is the identity there
     // and this whole mechanism costs one comparison per node off `?dual`.
-    const nodeK = Math.max(0.4, Math.min(1, this.cam.vw / (this.graphW * 0.5)));
-    const kRaw = (scale - 1.15) / (2.20 - 1.15);          // px per world unit: MERGE 1.15, SPLIT 2.20
-    const kLOD = kRaw <= 0 ? 0 : kRaw >= 1 ? 1 : kRaw * kRaw * (3 - 2 * kRaw);   // smoothstep
-    this._lodK = kLOD; this._nodeK = nodeK;   // published, as the lift is: a spec reads a node's drawn width through `_nodeHalfW`
-    const lift = nodeK * kLOD;
-    const LY = (n) => (n.z ? n.y + n.z * n.h * (1 - lift) : n.y);
-    this._LY = LY;   // ONE definition — `pairMid` reads the same lift the frame just drew with
+    const LY = this._liftNow(), nodeK = this._nodeK, kLOD = this._lodK;
     const hv = this._lastHoverLit = this._hoverLit(drawFocus, LY, scale);   // the node a resting mouse lights (HOVER2), published
     // ONE ruleset mask for the whole frame, hoisted out of six enumerations below. Reading it per
     // pass rather than per node is the difference between a filter and a stutter at ~1500 nodes.
@@ -28171,7 +28192,7 @@ class Component extends DCLogic {
           }
         }
       }
-      if (!still && this._fr) this._wayRaf = requestAnimationFrame(paint);
+      if (!still && this._fr && !this._mapCovered()) this._wayRaf = requestAnimationFrame(paint);   // (covered, they stand with the map)
     };
     if (g) { cancelAnimationFrame(this._wayRaf); paint(performance.now()); }
   }
