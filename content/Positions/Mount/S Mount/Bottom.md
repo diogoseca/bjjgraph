@@ -82,7 +82,7 @@ description: "Defend against S Mount attacks in BJJ. Critical escape techniques,
       "name": "What happens if you attempting to sit up or crunch toward opponent while arm is trapped?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feeds arm deeper into opponent's control, makes armbar completion easier by removing defensive space The correct approach is: Stay flat or slightly turned away, create frames with free arm, escape hips away from opponent"
+        "text": "Feeds arm deeper into opponent's control, makes armbar completion easier by removing defensive space The correct approach is: Stay flat with square shoulders, create frames with free arm, escape hips away from opponent"
       }
     },
     {
@@ -308,7 +308,7 @@ Mental composure under pressure is perhaps the most critical factor in S Mount b
 ### 4. Attempting to sit up or crunch toward opponent while arm is trapped
 
 - ❌ **Consequence**: Feeds arm deeper into opponent's control, makes armbar completion easier by removing defensive space
-- ✅ **Correction**: Stay flat or slightly turned away, create frames with free arm, escape hips away from opponent
+- ✅ **Correction**: Stay flat with square shoulders, create frames with free arm, escape hips away from opponent
 
 ### 5. Failing to control opponent's near leg with free hand during escape attempts
 

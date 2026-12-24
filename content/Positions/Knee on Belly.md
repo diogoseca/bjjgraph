@@ -211,7 +211,7 @@ Within the BJJ positional hierarchy, Knee on Belly occupies a distinctive role b
 
 - ❌ **Lying completely flat without turning to side or creating frames**
   - Consequence: Maximum surface area exposed to pressure makes breathing extremely difficult and prevents any hip movement necessary for escape
-  - ✅ Correction: Immediately turn slightly to side facing away from knee pressure while establishing forearm frames to reduce pressure and enable hip escape mechanics
+  - ✅ Correction: Immediately turn slightly to your side, facing the opponent, while establishing forearm frames to reduce pressure and enable hip escape mechanics
 
 - ❌ **Reaching up to grab opponent's gi or arms during escape attempts**
   - Consequence: Exposes arms to submission attacks and prevents proper framing structure needed for effective hip escapes

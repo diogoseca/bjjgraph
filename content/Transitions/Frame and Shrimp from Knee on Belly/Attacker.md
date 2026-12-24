@@ -27,7 +27,7 @@ description: "Learn how to execute the Frame and Shrimp escape from Knee on Bell
     {
       "@type": "HowToStep",
       "name": "Turn to your side",
-      "text": "Rotate your body to face away from the opponent's knee pressure, turning onto your near-side hip. This reduces the surface area exposed to the crushing knee pressure and creates the hip angle necessary for effective shrimping. Your shoulders should angle toward the mat on the side away from the knee. This rotation is the prerequisite for all subsequent escape movement.",
+      "text": "Rotate your body to face the opponent, turning onto your near-side hip. This reduces the surface area exposed to the crushing knee pressure and creates the hip angle necessary for effective shrimping. Your near-side shoulder goes to the mat. This rotation is the prerequisite for all subsequent escape movement.",
       "position": 2
     },
     {
@@ -269,7 +269,7 @@ As the bottom player executing the Frame and Shrimp escape, your objective is to
 <p class="section-subtitle">How do you execute Frame and Shrimp from Knee on Belly step by step?</p>
 
 1. **Establish defensive frames**: Place your near-side forearm against the opponent's knee with your elbow tight to your body. Your far-side hand controls their hip, belt, or pants at the waistline. These dual frames create structural resistance against the downward knee pressure without exposing your arms to submission attacks. Do not push with extended arms — maintain compact, structural frames.
-2. **Turn to your side**: Rotate your body to face away from the opponent's knee pressure, turning onto your near-side hip. This reduces the surface area exposed to the crushing knee pressure and creates the hip angle necessary for effective shrimping. Your shoulders should angle toward the mat on the side away from the knee. This rotation is the prerequisite for all subsequent escape movement.
+2. **Turn to your side**: Rotate your body to face the opponent, turning onto your near-side hip. This reduces the surface area exposed to the crushing knee pressure and creates the hip angle necessary for effective shrimping. Your near-side shoulder goes to the mat. This rotation is the prerequisite for all subsequent escape movement.
 3. **Bridge to create space**: Execute a short, explosive bridge by driving both feet into the mat and lifting your hips. This momentarily unweights the opponent's knee from your torso and creates the gap needed for your hip escape. The bridge should be quick and sharp rather than slow and sustained — a sustained bridge allows the opponent to simply ride the movement and re-settle their weight.
 4. **Shrimp hips away from knee**: Immediately following the bridge, shrimp your hips laterally away from the opponent's knee toward your own feet. The direction is critical — move away from the knee, not into it. Use both feet to drive the shrimp while your frames simultaneously push the opponent's knee in the opposite direction. This coordinated movement creates maximum lateral displacement between your torso and the knee contact point.
 5. **Insert near-side knee**: As space opens between your torso and the opponent's knee, drive your near-side knee across your body and into the gap between yourself and the opponent. This knee insertion creates a physical barrier that prevents the opponent from re-establishing Knee on Belly and begins the transition to half guard. Angle the knee to point toward the opponent's far hip for maximum blocking effect.
@@ -319,7 +319,7 @@ As the bottom player executing the Frame and Shrimp escape, your objective is to
 ### 2. Attempting to hip escape while remaining flat on your back instead of turning to your side first
 
 - **Consequence**: Hip escape mechanics are severely compromised when flat — the hips cannot generate meaningful lateral movement without the rotation that comes from being on your side. The escape stalls and the opponent re-settles weight.
-- **Correction**: Always rotate to your side before shrimping. Turn your body to face away from the knee, placing your weight on the near-side hip. This rotation activates the correct hip musculature for lateral escape movement.
+- **Correction**: Always rotate to your side before shrimping. Turn your body to face the opponent, placing your weight on the near-side hip. This rotation activates the correct hip musculature for lateral escape movement.
 
 ### 3. Shrimping directly into the opponent's knee instead of away from it
 

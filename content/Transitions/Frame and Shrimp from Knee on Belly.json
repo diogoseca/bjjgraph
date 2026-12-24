@@ -137,7 +137,7 @@
       {
         "step_number": 2,
         "action": "Turn to your side",
-        "description": "Rotate your body to face away from the opponent's knee pressure, turning onto your near-side hip. This reduces the surface area exposed to the crushing knee pressure and creates the hip angle necessary for effective shrimping. Your shoulders should angle toward the mat on the side away from the knee. This rotation is the prerequisite for all subsequent escape movement."
+        "description": "Rotate your body to face the opponent, turning onto your near-side hip. This reduces the surface area exposed to the crushing knee pressure and creates the hip angle necessary for effective shrimping. Your near-side shoulder goes to the mat. This rotation is the prerequisite for all subsequent escape movement."
       },
       {
         "step_number": 3,
@@ -194,7 +194,7 @@
       {
         "error": "Attempting to hip escape while remaining flat on your back instead of turning to your side first",
         "consequence": "Hip escape mechanics are severely compromised when flat — the hips cannot generate meaningful lateral movement without the rotation that comes from being on your side. The escape stalls and the opponent re-settles weight.",
-        "correction": "Always rotate to your side before shrimping. Turn your body to face away from the knee, placing your weight on the near-side hip. This rotation activates the correct hip musculature for lateral escape movement."
+        "correction": "Always rotate to your side before shrimping. Turn your body to face the opponent, placing your weight on the near-side hip. This rotation activates the correct hip musculature for lateral escape movement."
       },
       {
         "error": "Shrimping directly into the opponent's knee instead of away from it",

@@ -78,7 +78,7 @@ description: "Master escaping Knee on Belly Bottom in BJJ. Defensive position re
       "name": "What happens if you lying completely flat without turning to side or creating frames?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maximum surface area exposed to pressure makes breathing extremely difficult and prevents any hip movement necessary for escape The correct approach is: Immediately turn slightly to side facing away from knee pressure while establishing forearm frames to reduce pressure and enable hip escape mechanics"
+        "text": "Maximum surface area exposed to pressure makes breathing extremely difficult and prevents any hip movement necessary for escape The correct approach is: Immediately turn slightly to your side, facing the opponent, while establishing forearm frames to reduce pressure and enable hip escape mechanics"
       }
     },
     {
@@ -346,7 +346,7 @@ Knee on Belly Bottom is a highly disadvantageous defensive position where the pr
 ### 2. Lying completely flat without turning to side or creating frames
 
 - ❌ **Consequence**: Maximum surface area exposed to pressure makes breathing extremely difficult and prevents any hip movement necessary for escape
-- ✅ **Correction**: Immediately turn slightly to side facing away from knee pressure while establishing forearm frames to reduce pressure and enable hip escape mechanics
+- ✅ **Correction**: Immediately turn slightly to your side, facing the opponent, while establishing forearm frames to reduce pressure and enable hip escape mechanics
 
 ### 3. Reaching up to grab opponent's gi or arms during escape attempts
 

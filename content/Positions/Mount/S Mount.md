@@ -213,7 +213,7 @@ Historically, S Mount has been a fundamental component of Japanese judo groundwo
 
 - ❌ **Attempting to sit up or crunch toward opponent while arm is trapped**
   - Consequence: Feeds arm deeper into opponent's control, makes armbar completion easier by removing defensive space
-  - ✅ Correction: Stay flat or slightly turned away, create frames with free arm, escape hips away from opponent
+  - ✅ Correction: Stay flat with square shoulders, create frames with free arm, escape hips away from opponent
 
 - ❌ **Failing to control opponent's near leg with free hand during escape attempts**
   - Consequence: Opponent easily steps over head to complete armbar or transitions to mounted triangle

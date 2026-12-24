@@ -59,7 +59,7 @@ description: "How to defend against Knee on Belly in BJJ. Recognition cues, defe
       "name": "Knee on Belly, they just got it: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately create frames using your near elbow against the opponent's knee and your far hand on their hip. Do not push with extended arms. Simultaneously begin turning to your side facing away from the knee to reduce pressure surface area and enable hip escape mechanics. Speed of initial response is critical because the opponent is waiting for panicked reactions to exploit."
+        "text": "Immediately create frames using your near elbow against the opponent's knee and your far hand on their hip. Do not push with extended arms. Simultaneously begin turning to your side, facing the opponent, to reduce pressure surface area and enable hip escape mechanics. Speed of initial response is critical because the opponent is waiting for panicked reactions to exploit."
       }
     },
     {
@@ -237,7 +237,7 @@ The defender's primary objective is to remove the knee from the torso through co
 <p class="section-subtitle">What are the key principles for defending Knee on Belly?</p>
 
 - Create immediate frames on the opponent's knee and hip rather than pushing with extended arms that expose submission entries
-- Turn to the side facing away from the knee to reduce pressure surface area and enable hip escape mechanics
+- Turn to your side, facing the opponent, to reduce pressure surface area and enable hip escape mechanics
 - Maintain tight elbows throughout all defensive actions to prevent armbar and Kimura attacks on extended limbs
 - Time escape attempts with the opponent's grip changes or transition attempts when their base is momentarily compromised
 - Use controlled breathing through the nose to manage respiratory distress rather than panicking under pressure
@@ -316,7 +316,7 @@ Time a strong bridge toward the opponent's posting foot when they shift weight f
 ### 2. Lying completely flat on your back without turning to the side or creating any defensive structure
 
 - **Consequence**: Maximum surface area exposed to pressure makes breathing extremely difficult. Flat positioning eliminates hip mobility needed for escape and allows the opponent to settle their full weight without resistance.
-- **Correction**: Immediately turn to your side facing away from the knee pressure. This reduces the pressure surface area, enables hip escape mechanics, and creates the angle needed to insert a knee shield for guard recovery.
+- **Correction**: Immediately turn to your side, facing the opponent. This reduces the pressure surface area, enables hip escape mechanics, and creates the angle needed to insert a knee shield for guard recovery.
 
 ### 3. Panicking and making explosive, uncontrolled movements without a specific escape plan
 

@@ -83,10 +83,10 @@ description: "Master escaping Side Control Bottom in BJJ. Systematic defensive f
     },
     {
       "@type": "Question",
-      "name": "What happens if you turning toward opponent attempting to face them?",
+      "name": "What happens if you turning away from the opponent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gives up back control, exposes neck to chokes, and transitions from bad position to worse position The correct approach is: Turn away from opponent if must turn, always protect back and neck, work systematic escape sequences rather than desperate turning"
+        "text": "Opens the back: the top player only has to follow the turn to take it The correct approach is: Turn in to face the opponent, onto your near-side hip with frames in place; turn away only in an escape built on it, like the roll to turtle"
       }
     },
     {
@@ -350,10 +350,10 @@ Side Control Bottom is one of the most challenging defensive positions in Brazil
 - ❌ **Consequence**: Exposes arms to kimura and americana submissions, weakens defensive structure, and provides opponent with easy submission opportunities
 - ✅ **Correction**: Keep elbows tight to body, frame against opponent's hips and shoulders rather than pushing their head or chest directly
 
-### 3. Turning toward opponent attempting to face them
+### 3. Turning away from the opponent
 
-- ❌ **Consequence**: Gives up back control, exposes neck to chokes, and transitions from bad position to worse position
-- ✅ **Correction**: Turn away from opponent if must turn, always protect back and neck, work systematic escape sequences rather than desperate turning
+- ❌ **Consequence**: Opens the back: the top player only has to follow the turn to take it
+- ✅ **Correction**: Turn in to face the opponent, onto your near-side hip with frames in place; turn away only in an escape built on it, like the roll to turtle
 
 ### 4. Lying flat without creating any defensive structure
 

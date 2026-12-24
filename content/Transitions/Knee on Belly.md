@@ -208,7 +208,7 @@ From a strategic perspective, Knee on Belly functions as a pressure multiplier t
 
 - Create immediate frames on the opponent's knee and hip rather than pushing with extended arms that expose submission entries
 
-- Turn to the side facing away from the knee to reduce pressure surface area and enable hip escape mechanics
+- Turn to your side, facing the opponent, to reduce pressure surface area and enable hip escape mechanics
 
 - Maintain tight elbows throughout all defensive actions to prevent armbar and Kimura attacks on extended limbs
 

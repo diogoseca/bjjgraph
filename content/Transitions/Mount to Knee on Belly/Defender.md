@@ -85,7 +85,7 @@ description: "Learn to defend the Mount to Knee on Belly transition. Recognize s
       "name": "Knee on belly, your frame failed: what escape sequence do you chain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the initial frame fails and the knee lands on your torso, immediately shift from prevention to escape mode. First, turn to your side facing away from the knee pressure to reduce the surface area and create hip escape angles. Second, frame on their posted knee and far hip to prevent full weight settlement. Third, execute a hip escape away from the knee while inserting a knee shield or butterfly hook to begin guard recovery. Do not pause between these actions, as each creates incremental space that makes the next step possible, and stopping allows the top player to consolidate full KOB control."
+        "text": "If the initial frame fails and the knee lands on your torso, immediately shift from prevention to escape mode. First, turn to your side, facing the opponent, to reduce the surface area and create hip escape angles. Second, frame on their posted knee and far hip to prevent full weight settlement. Third, execute a hip escape away from the knee while inserting a knee shield or butterfly hook to begin guard recovery. Do not pause between these actions, as each creates incremental space that makes the next step possible, and stopping allows the top player to consolidate full KOB control."
       }
     }
   ]
