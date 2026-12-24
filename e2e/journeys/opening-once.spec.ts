@@ -395,9 +395,9 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`the ou
     const styled = await lit(page, d, own)
     expect(Math.abs(styled.on - first.on) + Math.abs(styled.ground - first.ground), "the app's styles move nothing").toBeLessThan(3)
     app(); await expect(status(page), "premise: the app is there, its graph is not").toBeAttached({ timeout: 30_000 })
+    expect(await status(page).evaluate((e) => [+getComputedStyle(e).opacity, e.getAnimations().length]), "QUIET: no words on the screen, and none on their way").toEqual([0, 0])
     const mounted = await lit(page, d, own)
     expect(Math.abs(mounted.on - first.on) + Math.abs(mounted.ground - first.ground), "the app comes without covering them").toBeLessThan(3)
-    expect(await status(page).evaluate((e) => [+getComputedStyle(e).opacity, e.getAnimations().length]), "QUIET: no words on the screen, and none on their way").toEqual([0, 0])
     graph(); await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
     // the frame after the first comes late: the graph is read in, the reader asked for (0.33 s measured, here and on a phone's page)
     const looks: (Cam & { alpha: number; on: number; n: number; ground: number })[] = [], close = 12
