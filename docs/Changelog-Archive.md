@@ -29430,7 +29430,7 @@ Tests and workflow only; the app is unchanged.
 **Four waits for nothing**, about 3 of the 149 minutes the suite takes:
 
 - `boot()` (`e2e/dsl.ts`) gives `curriculum.json` up to 15 s to land. Nine journeys forbid that file themselves (`{ never: true }`), so each stood there for all of it: `esc-leaves-roll` (the intro, four), `early-presses` (two), `coldstart-late-payload` (two), `harness-contract`. A boot no longer waits for a file it forbids; one that is only late is waited for as before.
-- `restart-notice`: the polls that move the game's clock themselves paused up to a second of real time between two looks. They pause 50 ms; the limits are the same.
+- `restart-notice`: the polls that move the game's clock themselves paused up to a second of real time between two looks. They pause 50 ms; the limits are the same. (Corrected in v1.425.1: only the first poll of a process did. The polls shared one list of pauses, and Playwright empties the list it is given, so every later poll paused a full second from its first look and six tests took 2 s longer. Each poll has a list of its own now.)
 - `card-faults` ("gi changed to no-gi in mid-session"): 0.7 s after every grade, now until the next card is open, at most the same 0.7 s.
 
 What stays slow stays for a reason: `map-sleeps` counts three pulses 2.6 s apart, `map-lights` and `settings-tabs` watch real glides, `hidden-sections` a message of 5 s, `card-faults` holds of 400 ms; `map-gold`, `roll-execution`, `opening-camera` and `defending-landing` compute.
@@ -29452,6 +29452,16 @@ A press that begins within half a second after such a sort now plays nothing, by
 That build was blind in two ways, and the pull request's own run found it: a tap in `moves-mastery` fell into the half second. The build took a hand that was already marked touched for one that had been asked, and several tests set that mark themselves (`_handTouched = true`) or put the focus on a card before Enter; the mark stops a later sort, not the half second after one that has just happened. And it ran 54 files, not all. Every direct press in the browser tests was then read (tap, click, button down, Enter, digit): twelve more places in eleven files ask now. The others press no card of the hand, or a card that must not play.
 
 **Tests that keep the hand's order wait for its one sort.** `handSettled` (`e2e/dsl.ts`) waits until the line says "Sorted by win chance", or "Win chance unavailable" with its Retry; `land` and `decksSettled` do not. Seven tests kept the cards or their order before that and could be red for the sort alone: `article-sections`, `hidden-moves` (two), `legal-pages` (two), `option-hand`, `ask-line`, `option-edge`. `panic-card` had it the other way round: it compared the escapes' odds by index and asked for one that rose, so a sort alone could pass it; it now asks every escape, by name.
+
+## v1.425.2 — The cards travel to their new places when the hand sorts itself (24 Dec 2026)
+
+When its win chances land, an untouched hand sorts itself once. The cards changed places between two frames: a player saw that something had changed, and not what. Now they travel, 0.25 s, inside the half second in which no press plays a card (v1.424.8). The opponent's threats beside them sort by the same movement (`_slideCards`, `neural/src/app.src.jsx`).
+
+**The card that rises passes in front.** In the row's own order it stands before the cards it overtakes and was drawn under them: in the first recording, at Standing, top, a gap opened in third place and nothing was seen to fill it. Flying Kneebar, from eleventh to third, is now over the ones that give way.
+
+`translate` alone moves, so no frame lays the page out and the hover's `transform` is left alone. A slide broken off lands at once: a finger, a button, a wheel that moves the row, a move played from the map. (On a page, a wheel down the page scrolls the page and leaves the row as it is.) Under reduced motion the cards stand in their places at once, as before. "Sort by win chance", the player's own press, puts the focus on the first card and so lands at once too. The first download grows by about 0.2 KB.
+
+**Tests.** `e2e/journeys/sort-slide.spec.ts` (new): the slide is stopped as it starts and seeked, so where each card starts, where it ends, what lies over what and what a wheel, a button, a new hand and reduced motion do are read, not raced.
 
 ## v1.425.0 — A page shows the outline of its map until the app can draw it (SHELL, 24 Dec 2026)
 
@@ -29526,3 +29536,69 @@ Tests only; no page changes.
 **Mutants.** On the real rows of 2563813b5: every page the build time and all pages one instant, red on 6,038; one page the build time, one page another page's date, red on that page by name; no page compared, red; the walk cut to 40 commits or to half its bytes, red before a page is read. The checker's own are listed in `tests/publication_date_health.test.mjs`, which makes its own repository.
 
 **Not covered.** `validate:sitemap-dates` still asks for 5 days, and the sitemap of this release has exactly 5.
+
+## v1.425.1 — Newer versions of build tools, a faster page generator, faster browser tests (24 Dec 2026)
+
+`source/package-lock.json` moves five packages the site builder installs: glob 14.0.9, minimatch 11.0.13, brace-expansion 5.1.6, @isaacs/nonrecursive-glob-match 1.1.0, and ws 8.23.4. `source/package.json` keeps its ranges, and nothing else in the lockfile moves.
+
+**Measured.** The site was built twice on one machine, with the old and with the new lockfile: 16,344 files, 6,132 of them pages, all the same byte for byte. The one thing the build does with glob, emptying its output folder first, was tried with a file in a folder whose name has a bracket: gone, as before. A hidden file stays, as before. ws serves only the local server's reload signal, which no site build starts; two connections to it with the new version both got their signal.
+
+**The page generator makes its templates once a run.** `regenerate_md_from_json.py --all` compiled its 13 templates again for each of 4,527 pages and checked its 10 schemas again for each of 1,665 files. Both are kept now, by their text (`_TEMPLATES`, `_VALIDATORS`): a changed template or schema is another text and is made anew. On one busy machine a full run went from 952 seconds to 56; on GitHub the step that compares every page with its generator took 106 to 127 seconds before. Three proofs: a full run on an unchanged tree, four pages spoiled first, leaves git clean; a file made invalid stops with the same output and exit code as before; a run of one file writes what the full run writes.
+
+**Four browser specs take 323 s where they took 539, and two reds that were no fault of the app are gone.** Seconds on GitHub's machines, before and after: `restart-notice` 133 → 68, `opening-camera` 158 → 87, `map-gold` 77 → 40, `article-order` 171 → 128; 86 tests green, no claim dropped, no limit widened, no retry added. `article-order` swept the choices row over 17 widths with a page load each; it loads the page twice and resizes the window to the other fifteen. `map-gold` searched each orb's size in 40 halvings; 20 find the same size to 0.00005 px, and 14 would be too few. `opening-camera` flew the first opening in calls of one frame; it goes in half seconds, to the same settled camera. `restart-notice` gave eight polls one shared list of pauses, and Playwright empties the list it is given: the first poll of a process paused 50 ms, every later one a full second. Each poll has a list of its own, and `tests/playwright_intervals.test.mjs` finds a shared one anywhere in the suite. `scripts/key_tested_site.mjs` started its two fixture builds at the same moment, and both write the same code files, so one could read a chunk the other had just replaced ("does not provide an export named"): 1 red in 120 pairs before, 0 in 120 since they run one after the other, for 2 s more; `tests/key_tested_site.test.mjs` is red as soon as two builds overlap. Mutants: three new rows for the two faster camera and gold tests, and the rows of the changed waits name the claim that fails; ten rows, each red at its own claim.
+
+## v1.425.1 — Every date in the sitemap is checked against its own source's commit (SITEMAP DATES, 24 Dec 2026)
+
+Tests and workflow text only; the sitemap does not change.
+
+**The same weakness as v1.425.0's, one gate further.** `validate:sitemap-dates` asked for at least 5 different days, to notice a build clock. v1.425.0 changed 4,450 of the 4,537 addresses on 24 December, and its sitemap stands on exactly 5 days (4,450, 73, 10, 2 and 2 addresses): one more honest commit, to the pages of two of the small days, and both deploys and `e2e-full.yml` would have been red. A clock on some pages, or one page with another page's date, passed that floor.
+
+**The rule now.** Each `<lastmod>` is, as text, the date Git gives for the page's own Markdown file at the built commit: all addresses, by `source_dates()` of `scripts/check_publication_dates.py`, the walk that already holds `dateModified`. The number compared is printed and must be at least 4,000. Red by name: `NOT_ITS_SOURCE`, `NO_SOURCE` (a dated address with no file), `AMBIGUOUS` (two files for one address), `HISTORY` (a shallow checkout or a walk cut short), `COMPARED`. `DISTINCT_DAYS` is gone; the days are still printed. `URLS`, `DATED_SHARE`, `AFTER_HEAD`, `FUTURE`, `INVALID`, the tag listings' checks and the family files' checks are as they were. The family files hold to Git through `SPLIT_DATE`: every address is in one of them with `sitemap.xml`'s own text.
+
+**One direction of import.** `quartz_slug` moved from the sitemap gate to `check_publication_dates.py` and is now the shared `quartz_page_path` of `scripts/_slug.py` plus the `_index` rule, one copy of the page-path rule fewer; the two agree on all 4,539 paths. `--commit` and `--repo` name the build a past sitemap came from.
+
+**Measured.** On the captures of 7de1b09ae and 2563813b5: 4,537 of 4,537 addresses compared, 0 mismatches on both; 2 of 4,539 sources are not in the sitemap (Game Over, Tree). The gate takes about 2.8 s of processor time. The three jobs that run it check out the whole history (`fetch-depth: 0`).
+
+**Mutants.** On the real sitemap of 2563813b5, each red: one address with another page's date, or with the build's time, named; all addresses one instant, 4,537 for a clock and 417 for a real commit's time, which nothing but this comparison sees; one address in its family file alone (`SPLIT_DATE`); no date printed, no address with a source, the walk cut to 40 commits. The gate's own twelve are listed in `tests/sitemap_dates.test.mjs`, where every case now has a real history of its own.
+
+**The unit file's time.** With a repository and a content tree per case, one case after the other, `tests/sitemap_dates.test.mjs` took 100 s; with one repository for the file, a branch where a case needs another history, and three cases side by side, it takes 36 s (measured one after the other on a loaded machine; 180 s and 66 s in a second, busier round). The 40 cases are the same.
+
+## v1.425.3 — In no-gi a move lands in the finish it names (24 Dec 2026)
+
+**What came.** In no-gi, whoever landed "Inside Sankaku Heel Hook" stood in the finish "Inside Heel Hook from Inside Sankaku" with no card, and a second later the roll began again somewhere else.
+
+**Why.** What a ruleset has is walked from standing (`frame_reachable`), and the walk followed a move into positions only. Sixteen authored outcomes land in a finish, fifteen finishes in all. Fourteen of them a position lists in no-gi as well, so the walk found them there; this one no position lists, and it was called absent although a move that is dealt ends in it.
+
+**What changed.** The walk follows a landing in a finish that the ruleset gives a share, in the shared table and in a listing's own. The finish is there; it is no card at Inside Sankaku itself, because no table gives it a share there (`absentAt`, named by `listing_absences`): the entry is the way to it. Nothing authored changed, and nothing in gi.
+
+**Win chances.** All 532 first hands of no-gi solved on the data before and after (a player without a record): 8 of 2,812 cards move, all at Inside Sankaku. The entry on top goes from 39 to 77 %, its hand stays at 81 % (another card is its best); underneath the hand goes from 51 to 54 %. A landing that led to an empty hand had counted as neither won nor lost. The solver's gi data is the same file, byte for byte.
+
+**The gate.** `validate:availability` reads every landing of every move a ruleset reaches, counts them, those in a finish apart, and fails when one leads to a place that ruleset does not have or to a name nothing knows. A synthetic graph holds the walk to it (`selftest_landing_walk`).
+
+**Tests.** `tests/ruleset_availability.test.mjs` (every landing of a move the game deals, on the real app), `tests/listing_absence.test.mjs`, `tests/listing_tables_test.py`, `e2e/journeys/nogi-landing.spec.ts`.
+
+## v1.425.3 — A shared class is kept once: the last two ways (24 Dec 2026)
+
+**1. Save before the account's lists are in.** An account's page offers a shared class as soon as its map is there, and after a log-in at the door the class stands on offer on any page. A Save in that moment made a list at once; then the account's own lists came, the same class among them, kept on another device: two of it. That Save is owed by the tab now, as one in a guest's tab already was (v1.424.5, `_keepClass`): it waits until the lists are read, and the class is found there or kept, once. A reading that failed is asked for again by the press, also on the offer after a log-in. When the lists do not come within 5 seconds the class is kept in this browser's copy of the account all the same, so a Save is never lost, and a page closed or put in the background in the wait keeps it too, since a phone may throw such a page away without a word; in those cases a second copy is still possible. An account played offline waits for nothing. A class the sign-in's note owes becomes a Save's when Save is pressed on it. While it waits the button says "Saving…" and takes no second press, also in the wait for a sign-in, where nothing was shown before; "Not for me" stays beside it.
+
+**2. An answer in one tab took back the other tab's.** What was answered to which link is one setting, and settings join by the later whole value. "Not for me" wrote it from what its own tab had read at its start, so a class kept in another tab since was forgotten: its link offered it again, and where its list had a technique added to it, Save made a second copy. Every answer reads what the browser holds first now (`_classHeld`). An answer always counts as later than the one it has just read, given in the same millisecond or stamped by a device whose clock runs ahead: settings join by their time stamps, and an answer with the earlier stamp was dropped. And a class refused that is in a list already (kept in another tab, or on another device whose lists came in under the offer) goes off its offer, with the record still naming that list.
+
+**3. A corrected link was called saved.** The record of an answer is by the first 12 characters of a link. A class of five or more techniques sent again with one of them swapped can share those, and then it was not offered: "Already saved", with the new technique in no list. The record counts only if its list holds the whole class now; else the class is on offer, and kept beside the first.
+
+**The button.** Pressed, it is painted "Saving…" where it stands, so it keeps the focus, and a screen reader hears the word.
+
+Known, and older than this. Two devices that answer two different links before either has read the other's answer still keep the later record alone. An answer given before the account's lists are in (a refusal at once, or a Save after its 5 seconds) replaces the account's whole record, so other classes answered there are offered again. A guest's list with a technique added to it, then a log-in to an account made before: the list joins and its record does not, so its link is offered again, and Save makes a second copy. In all of these no list and no technique is lost. Lists that are there twice from before are left as they are.
+
+**Tests.** `tests/list_door.test.mjs` 13, 15, 16, 18 and 19, with an account that holds lists; `e2e/journeys/list-door.spec.ts` 16 and 17. On the app before, both ways gave two lists of one class; now one.
+
+## v1.425.3 — An answer to a corrected link leaves the first link's record alone, and the drawer keeps the focus (24 Dec 2026)
+
+The record of what a player answered to a shared class is kept by the first 12 characters of its link. A class sent again with one technique swapped can share them, and it is offered now (3 above). Its answer alone would have taken the place of the first class's record: with a technique added to the first class's list since, the first link would have been on offer again, and Save would have made a second list of it.
+
+Where the short id names a list that is there and does not hold the class, the answer is written under the whole code now, beside the record that stands (`_shareKey`). Of the two, the one whose list holds the class whole is read first. So each link shows its own list, a refusal takes nothing away from a list, and a list cut and made whole again is found again.
+
+Only an entry is added. An older version of the app reads the short id alone, as it did. The record still holds the newest 24 answers, and a class can take two of them.
+
+**The focus in the drawer.** The drawer's first opening asks for three files, and each one that lands builds its list from nothing. The button that had the focus went with the old list: the focus fell to the page, and a keyboard or a screen reader lost its place. On a phone the drawer opens just before the press, and Save on a received class lost the focus in 2 presses of 4. Now the new copy of that button has it again (`_keepsFocus`, called by `_afterPress`), also when the rebuild was held back until a press had ended. Not covered: a rebuild that runs elsewhere, as when the account's lists land or the systems' file fails.
+
+**Tests.** `tests/list_door.test.mjs` 20, as a guest and in an account, with Save and with "Not for me": added to, cut, made whole, deleted. 6 and 19 follow the change. Seven faults, each red at its own claim. `tests/pane_focus.test.mjs` holds the rule of the focus, with seven faults of its own; `e2e/journeys/list-door.spec.ts` 18 holds each of the three files back until a button has the focus, Save first, and 16 lets one land after the press.

@@ -261,12 +261,13 @@ jobs:
 
       # SITEMAP1 (v1.393.1): the sitemap prints each page's modified date (its own last commit, what dateModified
       # prints), never this checkout's clock. Until v1.393.1 all 4,547 were the second this job's checkout wrote the
-      # files, because the sitemap printed each file's birth time. The gate proves the dates spread over at least 5 UTC
-      # days and that none is later than the built commit or the clock (a checkout's clock always is), with at least
-      # 4,000 URLs and 99% dated; it needs the full history this job checks out (fetch-depth: 0). Deploy-only
+      # files, because the sitemap printed each file's birth time. The gate proves that each date is the one Git gives
+      # for that page's own source at the built commit (v1.425.1; until then only that they spread over 5 UTC days), and
+      # that none is later than that commit or the clock (a checkout's clock always is), with at least 4,000 URLs and 99%
+      # dated; it needs the full history this job checks out (fetch-depth: 0) and is red without it. Deploy-only
       # (scripts/check_build_chains.py).
       # Since v1.412.0 it also holds the sitemap index to its files, and the files to sitemap.xml, address by address.
-      - name: Sitemap dates spread over days, none after the built commit (gate)
+      - name: Sitemap dates are their sources' own, none after the built commit (gate)
         run: python3 scripts/check_sitemap_dates.py
 
       # LINKS1 (v1.411.0): every internal link of every built page leads to a page this build emitted. Until v1.411.0,

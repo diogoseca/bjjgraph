@@ -5310,10 +5310,22 @@ class Component extends DCLogic {
   // Pinned by e2e/journeys/practice-tap-plan.spec.ts (a tap and a click must give the same plan).
   _afterPress(job) {
     const list = this.explorerListRef && this.explorerListRef.current;
-    if (this._panePress) (this._paneOwed || (this._paneOwed = [])).push(job);
+    if (this._panePress) (this._paneOwed || (this._paneOwed = [])).push(() => this._keepsFocus(list, job));
     else if (list && !this._paneHoverTouch && list.matches(":hover"))
       list.addEventListener("pointerleave", () => this._afterPress(job), { once: true });
-    else job();
+    else this._keepsFocus(list, job);
+  }
+  /** A REBUILD NOBODY PRESSED FOR LEAVES THE FOCUS WHERE IT WAS. A file that lands late builds the drawer's list from nothing, and the button that
+   *  had the focus went with the old list: on to <body>, so the next key did nothing, and a screen reader lost its place. Its new copy, known
+   *  by all its data- attributes (and its place among several the same), gets it again. A button with none, or one that is gone, does not, and a
+   *  job that sets the focus itself keeps its own. Only here: a rebuild a player's own press asks for can take rows away.
+   *  tests/pane_focus.test.mjs; e2e/journeys/list-door.spec.ts 16, 18 */
+  _keepsFocus(list, job) {
+    const at = list && document.activeElement;
+    const sel = at && list.contains(at) ? [...at.attributes].filter((a) => a.name.startsWith("data-")).map((a) => `[${a.name}="${CSS.escape(a.value)}"]`).join("") : "";
+    const n = sel ? [...list.querySelectorAll(sel)].indexOf(at) : -1;
+    job();
+    if (n >= 0 && !at.isConnected && document.activeElement === document.body) list.querySelectorAll(sel)[n]?.focus({ preventScroll: true });
   }
   // member graph nodes, resolved once per concept against the ingested id index (systemNodeIdxs
   // is the same shape one payload over — a concept lights the techniques its author linked).
@@ -5946,8 +5958,8 @@ class Component extends DCLogic {
     // NOT a constant: true only because arming happens before app_ready is recorded. Move this call
     // back down to the end of boot() and it flips to false, which is what the structural test pins.
     if (this._cs) this._cs.armedBefore = this._cs.at.app_ready == null;
-    // `gone`: the page itself goes, and with it the wait of a class's Save (`_saveClass`): kept in the copy this tab has, as a Save did before it
-    // waited. Not in the moment an account's app has no graph yet: a list takes only techniques it knows, so an empty one would be written, and the class marked as saved
+    // `gone`: the page itself goes, or is put in the background, where a phone may throw it away without a further word, and with it the wait of a
+    // class's Save (`_saveClass`): kept in the copy this tab has, as a Save did before it waited (a copy too many before a press that is lost). Not in the moment an account's app has no graph yet: a list takes only techniques it knows, so an empty one would be written, and the class marked as saved
     const flush = (gone) => { try { if (this._progressLoaded) { if (gone && this._idIndex) this._progressHost?.owed?.forEach((inc) => inc && this.saveSharedList(inc)); this._flushSave(); } } catch (e) { /* durability is best-effort */ } this._saveMarksFlush(); };
     this._onPageHide = () => { flush(1); this._stopSystemPreview(); this._csAbandon("pagehide"); };
     this._onVisHide = () => {
@@ -5959,7 +5971,7 @@ class Component extends DCLogic {
       // What the BROWSER does to a hidden tab is its own (measured, docs/Changelog-Archive.md VIDTAB1): Chrome pauses a
       // MUTED video while its tab is hidden and resumes it where it was on return, and plays one with sound throughout.
       // Pinned by systems-surface.spec.ts ("survives a tab switch").
-      if (document.visibilityState === "hidden") { flush(); this._csAbandon("hidden"); }
+      if (document.visibilityState === "hidden") { flush(1); this._csAbandon("hidden"); }
       else {
         // A TAB LEFT OPEN OVERNIGHT (v1.266.0): a known move dealt face up yesterday may be due today, and its answer
         // must not sit face up when the player comes back. Nothing else may re-read the day before the next deal, so
@@ -14268,6 +14280,12 @@ class Component extends DCLogic {
     this._refreshListSurfaces();
     return true;
   }
+  /** Save on a received class, and "Saving…" once it is pressed and waits for a sign-in or for the account's lists (`_saveClass`). Painted in place, so
+   *  the button pressed keeps the focus; `aria-disabled`, since `disabled` drops it; its word is said when it changes (`aria-live`). */
+  _paintSharedSave(b) {
+    const waits = this._progressHost?.owed.get(b.getAttribute("data-shared-save"));
+    b.ariaDisabled = waits ? "true" : null; b.ariaLive = "polite"; b.textContent = waits ? "Saving…" : "Save";
+  }
   /** The block a RECIPIENT sees: what arrived, whether anything didn't resolve, and the two
    *  things they can do with it. A received link is offered, never silently adopted. */
   _sharedBlock() {
@@ -14310,9 +14328,9 @@ class Component extends DCLogic {
     const save = document.createElement("button");
     save.type = "button";
     save.setAttribute("data-shared-save", inc.code);   // its class, as a star's `data-list-add` is its technique (`_starOf`)
-    save.textContent = "Save";
+    this._paintSharedSave(save);
     save.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:8px;border:1px solid rgba(126,224,168,.4);background:rgba(126,224,168,.12);color:#cdebd9;";
-    save.addEventListener("click", () => { if (this._listDoor()) this.openListPicker(inc.code, "shared-save", save); else this._saveClass(); });
+    save.addEventListener("click", () => { if (save.ariaDisabled) return; if (this._listDoor()) this.openListPicker(inc.code, "shared-save", save); else this._saveClass(); });
     acts.appendChild(save);
     box.appendChild(acts);
     for (const id of inc.ids) {
@@ -14427,8 +14445,17 @@ class Component extends DCLogic {
   // ── has this code already been answered? ───────────────────────────────────────────────
   // A received link is offered ONCE. Without a record, every reload at that URL re-offers a
   // list the recipient already saved (a duplicate trap) or already dismissed (nagging, forever).
-  // Keyed by share_id, which is canonical, so the record is stable across devices too.
+  // Keyed by share_id, which is canonical, so the record is stable across devices too; by the whole code where that id is taken (`_shareKey`).
   _shareSeen() { const v = this.get("shareSeen", null); return v && typeof v === "object" && !Array.isArray(v) ? v : {}; }
+  /** THE RECORD THIS CLASS GOES BY. share_id is a link's first 12 characters, and a corrected link, one technique swapped, can share them: one
+   *  record for two classes, so an answer to the second took away what the first was kept in, and the first link made a second list of it. The record
+   *  whose list holds the class whole comes first, the one under the whole code before the short one (a list cut and made whole again is found
+   *  again). With none, an answer is written under the whole code where the short id names a list that is there (that record is another class's, or
+   *  this one's before its list was cut) or an answer is there already; else under the short id, where an older version of the app reads it. */
+  _shareKey(inc) {
+    const s = this._shareSeen(), list = (k) => this._listsMap()[s[k]?.listId];
+    return [inc.code, inc.shareId].find((k) => list(k) && inc.ids.every((x) => list(k).items.includes(x))) || (s[inc.code] || list(inc.shareId) ? inc.code : inc.shareId);
+  }
   _markShareSeen(shareId, state, listId) {
     if (!shareId) return;
     const seen = this._shareSeen();
@@ -14437,7 +14464,11 @@ class Component extends DCLogic {
     const keys = Object.keys(seen).sort((a, b) => (seen[b].t || 0) - (seen[a].t || 0));
     const trimmed = {};
     for (const k of keys.slice(0, 24)) trimmed[k] = seen[k];
+    const at = this._settingsAt?.shareSeen;
     this.set("shareSeen", trimmed); // settings are LWW per key → follows the user across devices
+    // the later answer than the one it has just read, whatever that one's clock said (another tab's in this very millisecond, a device whose clock
+    // runs ahead): settings join by this stamp, and a tie keeps each its own. The same reason as `_listStamp`'s
+    if (this._settingsAt.shareSeen <= at) this._settingsAt.shareSeen = at + 1;
   }
   /**
    * SAVE, PRESSED (v1.424.5). A guest's tab loads no sign-in code, so it hears of no sign-in made in another tab: it plays the guest's copy
@@ -14447,11 +14478,15 @@ class Component extends DCLogic {
    * A sign-in that fails, was ended since, or gives no answer in 5 s: kept here, as a guest's, once, as before. ONE WRITE FIRST: a storage that
    * refuses would stop the page at the change-over, so then nothing changes over and the class is kept here, in this tab, as before.
    * Copies made before this are left as they are. tests/list_door.test.mjs 8, 8b, 8c, 11
+   * AN ACCOUNT WHOSE LISTS ARE NOT READ YET (a page that has just loaded, the offer after a log-in at the door) waits for them the same way: it
+   * may hold the class from another device. A read that failed is asked for again, here and not in the wait: a class the note of
+   * a sign-in owes already waits, and a second wait never starts (one under way goes on). Played offline there is none to wait for. 15
    */
   _saveClass() {
-    const inc = this._sharedIncoming;
-    if (inc && this._progressOwner?.kind === "guest" && this._auth()?.isAuthenticated?.() && this._persistNow().status === "saved")
+    const inc = this._sharedIncoming, guest = this._progressOwner?.kind === "guest";
+    if (inc && guest && this._auth()?.isAuthenticated?.() && this._persistNow().status === "saved")
       return this._keepClass(inc.code, () => Promise.race([this._initAuth(), new Promise((r) => setTimeout(r, 5000))]));
+    if (inc && !guest && !this._pulled && !this._progressLocalOnly) { this._pullAndMerge(); return this._keepClass(inc.code, () => 0); }
     this.saveSharedList();
   }
   /**
@@ -14462,21 +14497,23 @@ class Component extends DCLogic {
    *   · a sign-in's note (the door, `_signinCompleted`): kept after the account's first pull, never before: its own lists are in, and one it
    *     holds whole is not kept twice (`saveSharedList`). With no pull it stays on offer, and is kept if one lands after all. A guest
    *     again: on offer, and owed no more (a guest's first list is behind the door);
-   *   · Save itself, in a tab that must sign in first (`_saveClass`, `first`): that Save kept the class every time, so it does here:
-   *     5 s after the graph is in with no pull, in the account's copy in this browser; with no sign-in, or signed out since, as a guest's.
+   *   · Save itself, where it must wait for a sign-in or for the account's lists (`_saveClass`, `first`): that Save kept the class every time,
+   *     so it does here: 5 s after the graph is in with no pull, in the account's copy in this browser; with no sign-in, or signed out since,
+   *     as a guest's. A class a note owes already is a Save's from the press on, and a note never takes that back.
    * A page that closes meanwhile keeps what a Save owes, in the copy it has (`_csArmHide`), so `owed` holds that class; a note's it does not.
    * While it waits the class is on offer, on any page, so "Not for me" is there to press; that, or a Save by hand, answers it
    * (`_classAnswered`). A page still owed to the sign-in opens first: it does so in the run that takes the note, or in the run that brings the graph.
    * A code that says nothing here (the note comes from localStorage) owes nothing.
    */
   async _keepClass(code, first) {
-    const host = this._progressHost, owed = host.owed;
-    if (owed.has(code)) return;
-    owed.set(code, first && this._sharedIncoming);
+    const host = this._progressHost, owed = host.owed, again = owed.has(code);
+    owed.set(code, owed.get(code) || (first && this._sharedIncoming));
+    if (first) document.querySelectorAll("[data-shared-save]").forEach((b) => this._paintSharedSave(b));   // the button says that it is taken
+    if (again) return;
     try { await first?.(); } catch (e) { /* kept here, then */ }
     for (let n = 20; owed.has(code); ) {
       const a = host.live(), inc = a?._idIndex && a._classOf(code), guest = a?._progressOwner.kind === "guest";
-      if (inc && (a._pulled || (first && (guest || n-- <= 0)))) { owed.delete(code); a.saveSharedList(inc); return; }
+      if (inc && (a._pulled || (owed.get(code) && (guest || n-- <= 0)))) { owed.delete(code); a.saveSharedList(inc); return; }
       if (inc && !a._sharedIncoming) { a._sharedIncoming = inc; a._refreshListSurfaces(); }
       if (inc === null || (inc && guest)) owed.delete(code);
       else await new Promise((r) => setTimeout(r, 250));
@@ -14496,19 +14533,25 @@ class Component extends DCLogic {
     if (this._sharedIncoming?.code === inc.code) this._sharedIncoming = null;
     this._arrivalSay = null; // it is answered: a held sentence about it is stale, and must not land on top of "Saved"
   }
+  /** [the list that holds this class, the one the record names]. STORAGE FIRST (v1.424.5): another tab may have kept or refused a class since
+   *  this one last wrote, and a write is what brings that in (`_flushSave`: this tab's own changes are written with it, and nothing is dropped).
+   *  Every answer comes through here before it writes the record, which is ONE setting, the later whole map winning: without it an answer here
+   *  took back the other tab's */
+  _classHeld(inc) {
+    this._flushSave();
+    const m = this._listsMap(), rec = this._shareSeen()[this._shareKey(inc)]?.listId, whole = (k) => m[k] && inc.ids.every((x) => m[k].items.includes(x));
+    return [whole(rec) ? rec : Object.keys(m).find((k) => m[k].items.length === inc.ids.length && whole(k)), rec];
+  }
   /** Kept as a new list, unless a list here has EVERY technique of this class already: the one this link was kept in before, or one of exactly
    *  these techniques, whatever the record says (kept as a guest's, then joined to an account that has its own record; refused for another class
-   *  of the same first 12 characters). Then it is told so, and gets no second copy. (The record is by those 12 characters, so the list is
-   *  asked.) STORAGE FIRST (v1.424.5): another tab may have kept it since this one last wrote, and a write is what brings that in
-   *  (`_flushSave`: this tab's own changes are written with it, and nothing is dropped). tests/list_door.test.mjs 6, 8, 8b, 8d */
+   *  of the same first 12 characters). Then it is told so, and gets no second copy. (The record alone does not say so: the list is
+   *  asked, `_classHeld`.) tests/list_door.test.mjs 6, 8, 8b, 8d */
   saveSharedList(inc = this._sharedIncoming) {
     if (!inc) return "";
-    this._flushSave();
-    const m = this._listsMap(), rec = this._shareSeen()[inc.shareId]?.listId, whole = (k) => m[k] && inc.ids.every((x) => m[k].items.includes(x));
-    const had = whole(rec) ? rec : Object.keys(m).find((k) => m[k].items.length === inc.ids.length && whole(k));
+    const [had, rec] = this._classHeld(inc);
     if (had) {
       this._classAnswered(inc);
-      if (had !== rec) this._markShareSeen(inc.shareId, "saved", had);
+      if (had !== rec) this._markShareSeen(this._shareKey(inc), "saved", had);
       this._classSaved(inc.shareId, had);
       this._refreshListSurfaces();
       return had;
@@ -14517,7 +14560,7 @@ class Component extends DCLogic {
     for (const nid of inc.ids) this.addToList(nid, id);
     this._classAnswered(inc);
     this._listFocusId = id;
-    this._markShareSeen(inc.shareId, "saved", id);
+    this._markShareSeen(this._shareKey(inc), "saved", id);
     this._flushSave();
     // the cue follows the class into its new home, so ◉ keeps working after Save
     this._setShareCue({ kind: "class", n: inc.ids.length, target: id });
@@ -14526,10 +14569,13 @@ class Component extends DCLogic {
     this._refreshListSurfaces();
     return id;
   }
+  /** "Not for me" takes the offer away, never the word of the list that holds the class (kept in another tab, or on another device: its lists came
+   *  in under the offer): the link goes on finding it. tests/list_door.test.mjs 7, 16 */
   dismissSharedList() {
     const inc = this._sharedIncoming; if (!inc) return;
+    const [had] = this._classHeld(inc);
     this._classAnswered(inc);
-    this._markShareSeen(inc.shareId, "dismissed");
+    this._markShareSeen(this._shareKey(inc), had ? "saved" : "dismissed", had);
     this._setShareCue(null); // they said no: the pill stops offering it too
     this.clearFocus();
     this._flushSave();
@@ -14589,7 +14635,7 @@ class Component extends DCLogic {
       return;
     }
     // already answered? (see _markShareSeen) — a reload is the same visit, not a second offer
-    const seen = this._shareSeen()[shareId];
+    const seen = this._shareSeen()[this._shareKey({ code, shareId, ids: res.ids })];
     const nav = (() => { try { const e = performance.getEntriesByType("navigation")[0]; return e ? e.type : ""; } catch (e) { return ""; } })();
     const sameVisit = nav === "reload" || nav === "back_forward";
     // RECONCILE THE RECORD AGAINST REALITY. "saved" is a claim about a list that may no longer
@@ -14597,9 +14643,11 @@ class Component extends DCLogic {
     // the list is gone the old code answered with perfect silence: nothing lit, no offer, no
     // message, on a URL whose entire job is to show a class. The record loses to the list set.
     if (seen && seen.s === "saved") {
-      const mine = seen.listId && this._listsMap()[seen.listId] && this._listsMap()[seen.listId].items.length ? seen.listId : null;
-      if (mine) { this._classSaved(shareId, mine); return; }
-      this.track("neural_share_list_reoffered", { share_id: shareId, reason: "saved_list_missing" });
+      // ...AND ONLY IF THE LIST HOLDS ALL OF THIS CLASS (v1.425.3), as a Save asks (`_classHeld`): a list can be cut after the class was
+      // kept in it, and the short id can be another class's (`_shareKey`): that one was never offered, and its player was told that they had it.
+      const list = this._listsMap()[seen.listId];
+      if (list && res.ids.every((id) => list.items.includes(id))) { this._classSaved(shareId, seen.listId); return; }
+      this.track("neural_share_list_reoffered", { share_id: shareId, reason: list ? "saved_list_differs" : "saved_list_missing" });
       // fall through and OFFER it again — exactly as if it had never been saved
     } else if (seen && seen.s === "dismissed" && sameVisit) {
       this.track("neural_share_list_reopened", { share_id: shareId, state: "dismissed" });
@@ -18291,7 +18339,7 @@ class Component extends DCLogic {
   }
   /**
    * MAY A PRESS PLAY A CARD OF THE HAND (v1.424.8; found by pressing today's app)? Not one that begins within half a second after the
-   * hand sorted itself. The cards change places at once, 2.6 to 3.1 s after the deal on a GitHub runner, about when a player has read
+   * hand sorted itself. The cards change places 2.6 to 3.1 s after the deal on a GitHub runner, about when a player has read
    * the hand and reaches for a card, and the press played whatever had come to lie under it: at Standing, top, the pointer on Deashi
    * Harai, Ankle Pick was played. A wrong card costs the roll, a dropped press one more press. The hold is the practice bar's own
    * (`_held`, `_drawn`), a tenth longer: a hand is read anew, a bar is not. ONE ANSWER for a mouse, a finger, a pen, Enter on a card
@@ -18307,6 +18355,30 @@ class Component extends DCLogic {
     row.addEventListener("click", (e) => { if (e.detail ? late : !this._handTakes(e)) e.stopPropagation(); }, true);
     this._drawn(row);
   }
+  /**
+   * THE CARDS TRAVEL TO THEIR NEW PLACES (v1.425.2). They changed places between two frames, so a player saw that something had
+   * changed and not what. `place` puts them where they belong, at once; each card that moved is then drawn from where it stood and
+   * travels for 0.25 s, inside the half second in which no press plays a card (`_handTakes`). THE CARD THAT RISES PASSES IN FRONT: in
+   * the row's own order it comes before the cards it overtakes and was drawn under them, and the eye saw a gap open and nothing fill it.
+   * `translate` alone, so no frame lays the page out, and `transform` stays the hover's. Every place is read before the first
+   * animation starts: one layout. The curve starts slowly: nobody asked for this movement, so the eye needs its beginning.
+   * BROKEN OFF, IT LANDS (`_slidesLand`): a finger, a button or a wheel that moves the row, and a move played from the map. A new
+   * hand's cards are new. Reduced motion: in place at once. The opponent's threats sort by the same movement.
+   * Pinned by e2e/journeys/sort-slide.spec.ts.
+   */
+  _slideCards(cards, place) {
+    const at = cards.map((c) => c.card.offsetLeft);
+    place();
+    if (this._reducedMotion()) return;
+    const by = cards.map((c, i) => at[i] - c.card.offsetLeft);
+    cards.forEach((c, i) => {
+      if (!by[i]) return;
+      const el = c.card, a = el.animate([{ translate: by[i] + "px" }, { translate: "0px" }], { duration: 250, easing: "cubic-bezier(.4,0,.2,1)" });
+      if (by[i] > 0) { el.style.zIndex = 2; a.onfinish = () => el.style.zIndex = ""; }
+      (this._slides ||= []).push(a);
+    });
+  }
+  _slidesLand() { this._slides?.forEach((a) => a.finish()); this._slides = null; }
   sortChoiceValues(auto = false) {
     // An explicit player action is a safe reorder boundary, and so is the ONE automatic sort when
     // values arrive on an untouched hand (paintChoiceValues). Keep the exact opt objects/pick
@@ -18322,10 +18394,10 @@ class Component extends DCLogic {
     this._optList = sorted.map(c => c.opt);
     sorted.forEach((c, i) => {
       c.num = i + 1;
-      c.card.parentElement.appendChild(c.card);
       const number = c.card.querySelector("[data-choice-number]");
       if (number) number.textContent = c.num <= 9 && this.get("cardNumbers", true) ? c.num : "";
     });
+    this._slideCards(sorted, () => sorted.forEach(c => c.card.parentElement.appendChild(c.card)));
     this._optionCards = sorted.concat(this._optionCards.filter(c => c.opt.threat));
     if (this._decision) this._decision.opts = this._optList;
     this.paintChoiceValues();
@@ -18399,8 +18471,8 @@ class Component extends DCLogic {
     // slot's press (Retry) sit in the title row inside this tray, so their pointerdown, key and focus used to latch
     // "touched" and a hand whose values had not landed yet never sorted itself, after nothing but a Hidden/Shown press
     // or a Retry. Those three are skipped for the title's controls; a wheel anywhere still counts (it scrolls the hand).
-    this._handTouched = false;
-    const touched = e => { if (e.type !== "wheel" && e.target?.closest?.("[data-hide-switch], [data-choice-value-press]")) return; this._handTouched = true; };
+    this._handTouched = false; this._slides = null;
+    const touched = e => { if (e.type !== "wheel" && e.target?.closest?.("[data-hide-switch], [data-choice-value-press]")) return; this._handTouched = true; this._slidesLand(); };
     for (const type of ["pointerdown", "keydown", "wheel", "touchstart", "focusin"]) el.addEventListener(type, touched, { capture: true, passive: true });
     this.fitChoiceTitles();
     this._observeChoiceMedia();
@@ -19215,7 +19287,7 @@ class Component extends DCLogic {
     const order = runtime.ngChoiceValueThreatOrder([...new Set(keyed.map(k => k[0]))], snapshot)
       .flatMap(id => keyed.filter(k => k[0] === id).map(k => k[1]));
     if (order.length !== cards.length) return;
-    order.forEach(c => c.card.parentElement.appendChild(c.card));
+    this._slideCards(order, () => order.forEach(c => c.card.parentElement.appendChild(c.card)));
     this._optionCards = this._optionCards.filter(c => !c.opt.threat).concat(order);
   }
   // THE NUMBERS MOVE, THE CARDS DO NOT (v1.118.0). Grading during a decision raises this
@@ -23461,7 +23533,7 @@ class Component extends DCLogic {
     const how = this._playState(opt, card, key);
     if (how === "show") this._showCard(card);
     if (how !== "play") return;
-    this._handTouched = true;
+    this._handTouched = true; this._slidesLand();
     if (pick) { this.setPaused(false); pick(opt); }
   }
   executionCard(opt) {
