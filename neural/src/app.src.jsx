@@ -5934,8 +5934,8 @@ class Component extends DCLogic {
     // NOT a constant: true only because arming happens before app_ready is recorded. Move this call
     // back down to the end of boot() and it flips to false, which is what the structural test pins.
     if (this._cs) this._cs.armedBefore = this._cs.at.app_ready == null;
-    // `gone`: the page itself goes, and with it the wait of a class's Save (`_saveClass`): kept in the copy this tab has, as a Save did before it
-    // waited. Not in the moment an account's app has no graph yet: a list takes only techniques it knows, so an empty one would be written, and the class marked as saved
+    // `gone`: the page itself goes, or is put in the background, where a phone may throw it away without a further word, and with it the wait of a
+    // class's Save (`_saveClass`): kept in the copy this tab has, as a Save did before it waited (a copy too many before a press that is lost). Not in the moment an account's app has no graph yet: a list takes only techniques it knows, so an empty one would be written, and the class marked as saved
     const flush = (gone) => { try { if (this._progressLoaded) { if (gone && this._idIndex) this._progressHost?.owed?.forEach((inc) => inc && this.saveSharedList(inc)); this._flushSave(); } } catch (e) { /* durability is best-effort */ } this._saveMarksFlush(); };
     this._onPageHide = () => { flush(1); this._stopSystemPreview(); this._csAbandon("pagehide"); };
     this._onVisHide = () => {
@@ -5947,7 +5947,7 @@ class Component extends DCLogic {
       // What the BROWSER does to a hidden tab is its own (measured, docs/Changelog-Archive.md VIDTAB1): Chrome pauses a
       // MUTED video while its tab is hidden and resumes it where it was on return, and plays one with sound throughout.
       // Pinned by systems-surface.spec.ts ("survives a tab switch").
-      if (document.visibilityState === "hidden") { flush(); this._csAbandon("hidden"); }
+      if (document.visibilityState === "hidden") { flush(1); this._csAbandon("hidden"); }
       else {
         // A TAB LEFT OPEN OVERNIGHT (v1.266.0): a known move dealt face up yesterday may be due today, and its answer
         // must not sit face up when the player comes back. Nothing else may re-read the day before the next deal, so
