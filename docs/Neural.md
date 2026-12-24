@@ -658,8 +658,8 @@ Horizontally it parks the node at ~44% of the width on desktop, because a name r
 *from* its node; on a phone it centres the **orb + label block**, with `NG_LABEL_LEFT_MIN` as a floor
 on the drawn silhouette.
 
-**Until the app can draw, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots where its first
-frame has them; reduced motion: only the colour.
+**Until the app can draw, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots as in its first
+frame; words: only reduced motion, high contrast.
 **The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one zoom, 2.4 s from the
 pick, landing at rest. **The first opening turns about its place** ("/" and a place's own page): the whole
 map glides once, unlit, until the place stands where it ends (0.9 s), lights with its name, and only the

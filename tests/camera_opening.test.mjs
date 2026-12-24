@@ -12,6 +12,8 @@
 // list or the hand's own hold not waited for, a file waited for only once it is asked for, a place with no questions waited for, no
 // bound to the wait, a failed reader waited for (front page, own page), late rows that take taps; a submission's choices not waited
 // for, or choices that failed keeping Retry out of sight; reduced motion ignored; the own page's seat ending its own opening; a drag that drops a board not up yet.
+// Four more of v1.425.0, on the map coming up over the page's outline: by the number of frames again, all at once after a stall, backwards on
+// a clock that steps back; and the brake on a late second frame tied to the fade, which steps the map away from the outline.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -164,8 +166,8 @@ test("the frame after the first comes late: the map does not step away from the 
     const run = (gap) => {
       const { a, q } = world(), op = a._camOpen = { url, pick: null, cancelled: false, ...(url && { idx: 0 }) };
       if (url) { a.currentPos = null; a.focusIdx = -1; }
-      let was = 0; a.alpha = 0;   // (the map's fade, as `_tick` moves it before the camera: 1.3 s, no frame for more than 0.05 of it)
-      const fade = (t) => { a.alpha = Math.min(1, a.alpha + Math.min(0.05, t - was) / 1.3); was = t; if (!url && t > 0) op.pick ??= t; };
+      let was = 0; a.alpha = 0;   // (the map comes up before the camera moves, as in `_tick`)
+      const fade = (t) => { a._mapComesUp(t - was); was = t; if (!url && t > 0) op.pick ??= t; };
       const live = fly(a, q, op, 1, 0, fade).concat(fly(a, q, op, 300, gap, fade)).filter(Boolean);
       return { step: Math.log(live[0].pose.w / live[1].pose.w), lands: live.findIndex((f) => f.pose.last) };
     };
@@ -173,6 +175,36 @@ test("the frame after the first comes late: the map does not step away from the 
     assert.ok(late.step > 0 && late.step < 0.02, `${who}: the late frame brings the map ${(100 * late.step).toFixed(1)} % closer (${(100 * onTime.step).toFixed(1)} on time)`);
     assert.ok(onTime.lands > 100 && Math.abs(late.lands - onTime.lands) <= 3, `${who}: and it lands as many frames later as on time (${late.lands}, ${onTime.lands})`);
   }
+});
+
+test("the outline leaves by the opening's own clock: on a slow machine it is not left standing over a map that has come close", () => {
+  // `draw` draws it at 1 - alpha. The fade counted at most 0.05 s of a frame and the zoom up to 0.25: at 5 frames a second the fade took
+  // 5.2 s and the zoom 2.4, and discs as wide as a dot is on the whole map grew over the one being opened
+  const run = (fps, url, size) => {
+    const { a, q } = world(), op = a._camOpen = { url, pick: null, cancelled: false, ...(url && { idx: 0 }) }, seen = [];
+    Object.assign(a, size); if (url) { a.currentPos = null; a.focusIdx = -1; } a.alpha = 0;
+    for (let i = 0; i < 12 * fps && !op.landed; i++) {   // (as `_tick` does: the map comes up, then the camera moves)
+      a.now = i / fps; a._mdt = i ? Math.min(0.05, 1 / fps) : 0; a._mapComesUp(i ? 1 / fps : 0);
+      if (!url && i) op.pick ??= a.now;
+      const pose = a._openingPose(op); a.cam = { cx: pose.x, cy: pose.y, vw: pose.w };
+      seen.push({ t: a.now, near: Math.log(3965.2 / pose.w), left: 1 - a.alpha });
+    }
+    return { seen, landed: op.landed };
+  };
+  for (const url of [true, false]) for (const size of [{ W: 390, H: 691 }, { W: 1280, H: 800 }]) {
+    const fast = run(60, url, size).seen, at60 = (near) => (fast.find((f) => f.near >= near) || fast.at(-1)).left;
+    for (const fps of [10, 5, 2]) {
+      const { seen, landed } = run(fps, url, size), who = `${url ? "a place's own page" : "the front page"}, ${size.W} wide, ${fps} frames a second`;
+      assert.ok(landed, `premise: ${who}: it lands`);
+      const over = seen.map((f) => ({ ...f, more: f.left - at60(f.near) })).sort((x, y) => y.more - x.more)[0];
+      assert.ok(over.more < 0.05, `${who}: at ${over.t.toFixed(1)} s, the map ${Math.exp(over.near).toFixed(1)} times as close, the outline stands at ${over.left.toFixed(2)} of its strength (${at60(over.near).toFixed(2)} on a fast machine)`);
+      assert.equal(seen.at(-1).left, 0, `${who}: none of it is left when the map lands`);
+    }
+  }
+  // ...and so when a hand has taken the camera, and there is no opening left to go by
+  const a = Object.assign(make(), { alpha: 0 }); let frames = 0; while (a.alpha < 1 && frames < 99) { a._mapComesUp(0.2); frames++; }
+  assert.equal(frames, 7, "1.3 s at 5 frames a second");
+  a.alpha = 0; a._mapComesUp(9); assert.ok(a.alpha < 0.2, "but a tab that comes back after 9 s does not have it all at once"); a.alpha = 0; a._mapComesUp(-0.01); assert.equal(a.alpha, 0);
 });
 
 test("a place's own page follows the seat its reader takes: the place it lights is the one the board stands on", () => {
@@ -251,8 +283,10 @@ test("the board is wrap state the CSS turns into styles; a row is styled by wher
   assert.match(css, /\[data-ng-open=faint\] \.ng-reader :is\(\[data-reader-media\],\[data-reader-game-media\]\)\{visibility:hidden!important\}/, "...the homed film too, over reading.css (F3)");
   const hides = css.split("}").filter((r) => /visibility/.test(r));
   // ...and the arrival's centre block, whose name and role lines paint nothing: the map's label is the one name (OPEN1)
-  assert.ok(hides.length >= 1 && hides.every((r) => r.startsWith("[data-ng-open=faint]") || r === "[data-ng-name] :is(.ng-evc-name,.ng-evc-sub){visibility:hidden"),
-    "and only a faint board, or the arrival's name lines, hide anything: " + hides.join(" | "));
+  // ...and the hand's own ✕, which stands beside the hand, outside every row: it comes when the board is whole (v1.425.0)
+  const more = ["[data-ng-name] :is(.ng-evc-name,.ng-evc-sub){visibility:hidden", "[data-ng-open] [data-hand-close]{visibility:hidden!important"];
+  assert.ok(more.every((r) => hides.includes(r)) && hides.every((r) => r.startsWith("[data-ng-open=faint]") || more.includes(r)),
+    "and only a faint board, the arrival's name lines and the hand's ✕ hide: " + hides.join(" | "));
   withDocument((nodes) => {
     const { a, wrap } = boardApp(); a.now = 2.5;
     const op = a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.4, riseDy: 120 };

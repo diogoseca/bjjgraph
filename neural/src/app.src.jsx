@@ -337,6 +337,8 @@ const NG_CAM_OPEN_CSS = "@property --ng-open-o{syntax:'<number>';inherits:false;
   // the index was not faded at all, and either still takes the wheel, which pauses the game as reading (v1.280.3, STAR1: a
   // round's end board held so under its verdict); hidden, the map takes it
   + "[data-ng-open=faint] :is(.ng-reader,.ng-reader-toc){visibility:hidden}"
+  // ...and the hand's own ✕, the wrap's child beside the hand: it stands once the board does, where it stood first, alone (v1.425.0)
+  + "[data-ng-open] [data-hand-close]{visibility:hidden!important}"
   // ...but the line that says the first article is loading (opacity 0, `load` in reader.src.js) stays in a screen reader's reach
   + "[data-ng-open=faint] .ng-reader-article>p{visibility:visible;pointer-events:none}"
   + "[data-ng-open=release] :is(.ng-reader," + NG_CAM_OPEN_ROWS + "){transition:opacity .2s ease,translate .2s ease}"
@@ -24944,6 +24946,10 @@ class Component extends DCLogic {
    *  An alias of a submission has no orb in any ruleset, so no dot; a place that needs a gi has one always, for the page cannot know the ruleset.
    *  The page's copy is a file, static/opening/outline.svg, made and checked from this by tests/opening_outline.test.mjs. */
   _mapOutline() { return this.nodes.filter((n) => n.rep && n.siteDeg > 9 && !n.cal?.stateAlias).map((n) => [n.x, n.z ? n.y + n.z * n.h : n.y]); }
+  /** The map comes up in 1.3 s, and the page's outline leaves under it: by the clock, `s` being what the frame lasted, where all else that
+   *  moves counts 0.05 s of a frame at most. At 5 frames a second the fade took 5.2 s so, the zoom 2.4 (it counts up to 0.25, below), and the
+   *  outline's dots stood as pale discs over a map come close (v1.425.0). */
+  _mapComesUp(s) { if (this.alpha < 1) this.alpha = Math.min(1, this.alpha + Math.max(0, Math.min(0.25, s)) / 1.3); }
   /** The directed arrival's PANE-FREE pose {x, y, w} for this frame (see NG_CAM_OPEN_*),
    *  or null once it has landed. Closed-form in `now`, so the frame pump and a live 144 Hz screen
    *  draw the same curve; `_camStep` only records it. Everything the board and the heading need
@@ -24961,7 +24967,7 @@ class Component extends DCLogic {
     // 1.4 s without a frame, and the zoom was over before its place was named). What a frame lasts beyond 0.25 s moves the clock on
     // ...and less while the map is only coming up over the page's outline of it (v1.425.0): the second frame came 0.33 s after the first
     // (the graph read in, the reader asked for), and the map stepped 14 % closer on it, away from the outline
-    const lost = op.restart ? 0 : t - (op.at ?? t) - Math.min(0.25, 0.02 + this.alpha); op.at = t;
+    const lost = op.restart ? 0 : t - (op.at ?? t) - Math.min(0.25, 0.02 + (op.at - op.t0) / 1.3); op.at = t;
     if (lost > 0) { op.t0 += lost; if (op.land) { op.pick += lost; op.land += lost; if (this._arriveLabelT) this._arriveLabelT += lost; } }
     // the whole map comes slowly closer about its centre until there is a place; then one zoom of NG_CAM_OPEN_LAND, from that speed
     const Lp = op.L0 - NG_CAM_OPEN_V0 * (op.L0 - lstar) / NG_CAM_OPEN_LAND * ((op.pick ?? t) - op.t0);
@@ -25821,7 +25827,7 @@ class Component extends DCLogic {
     {
       {
         this.now = nowSec;
-        let dt = this.now - this.lastT; this.lastT = this.now;
+        let dt = this.now - this.lastT; this.lastT = this.now; const lasted = dt;
         if (dt > 0.05) dt = 0.05; else if (dt < 0) dt = 0;   // (the first frame after a wake can start a hair before the wake's stamp)
         this._mdt = dt;
         const el = this.wrapRef.current;
@@ -25834,7 +25840,7 @@ class Component extends DCLogic {
           this.camTarget = { cx: this.cam.cx, cy: this.cam.cy, vw: vw0 };
         }
         if (this.startTime == null) this.startTime = this.now; // start intro clock once sized
-        if (this.alpha < 1) this.alpha = Math.min(1, this.alpha + dt / 1.3);
+        this._mapComesUp(lasted);
         if (this.alpha < 1 || !this.introDone && !this._legalHold) this._live("intro");   // the fade in, and the intro's clock to its hand-over
         if (this.now < (this._cssT || 0)) this._live("css");   // a card's box moving under a CSS transition (`startLoop`)
         let gdt = this.paused ? 0 : dt;
