@@ -179,7 +179,7 @@ test("6. a class owed to a sign-in is kept after the first pull, once, by the or
     [undefined, { M: { items: ["x", "z"] } }, "save", "no record, and a list with more in it is the player's own: kept"],
   ]) await browser({}, async ({ timers }) => {
     const { a, did } = made({ _idIndex: known, _pulled: true, settings: { shareSeen: { [shareId]: seen } }, lists: structuredClone(lists) }); a._keepClass(code); await wait(timers); assert.deepEqual([...did], [want], what);
-    assert.deepEqual([a._sharedIncoming, did.seen], [null, want === "told L" ? undefined : [shareId, "saved", want === "save" ? "N" : "M"]], what + ": off its offer, and the record says which list, written only where it did not"); if (want === "save") assert.deepEqual(a.lists.N.items, ["x"], what + ": the class, whole");
+    assert.deepEqual([a._sharedIncoming, did.seen], [null, want === "told L" ? undefined : [lists[seen?.listId] ? code : shareId, "saved", want === "save" ? "N" : "M"]], what + ": off its offer, and the record says which list, written only where it did not"); if (want === "save") assert.deepEqual(a.lists.N.items, ["x"], what + ": the class, whole");
   });
   await browser({}, async ({ timers }) => { const { a, did } = made({ _idIndex: known, _pulled: true, _pickEl: {} }); a._keepClass(code); await wait(timers); assert.deepEqual([...did], ["save"], "a menu the player opened meanwhile does not cost them the class"); });
 });
@@ -512,8 +512,25 @@ test("19. a corrected link, one technique swapped, whose first characters are th
     const same = await open(link); assert.deepEqual([offered(same), same.sent.includes("neural_share_list_reopened")], [false, true], what + ": its own link still shows the list it is in");
     const next = await open(link2); assert.deepEqual([offered(next), next.sent.includes("neural_share_list_reopened"), next.app._sharedIncoming?.ids.join()], [true, false, TWO], what + ": the corrected class is on offer, whole");
     next.app._saveClass(); await pause(); assert.deepEqual([next.lists().sort(), next.said], [[ONE, TWO].sort(), ["Saved"]], what + ": kept beside the first, which stays as it was");
-    // the record names the second now; the first link is offered again, and a Save finds the list it is in
-    const back = await open(link); assert.equal(offered(back), true, what + ": the first link again"); back.app._saveClass(); await pause(); assert.deepEqual([back.lists().sort(), back.said], [[ONE, TWO].sort(), ["Already saved"]], what + ": no second copy of it");
+    for (const [l, holds] of [[link, ONE], [link2, TWO]]) { const back = await open(l); assert.deepEqual([offered(back), back.said, back.app.lists[back.app._listFocusId]?.items.join()], [false, ["Already saved"], holds], what + ": each link again shows its own list, and offers nothing"); }
+  }
+}, LONG, { is: LONG.slice(0, 10), two: [...LONG.slice(0, 9), LONG[10]] }));
+
+test("20. an answer to the corrected link leaves the first one's record alone: its list, added to or cut since, is found again; and the record an older version reads stays as it was", () => twoTabs(async ({ tab, link, link2, settled, pause, fresh, shared, known, stand }) => {
+  const id = ngListShareId(link.slice(3)), ONE = LONG.slice(0, 10), TWO = [...LONG.slice(0, 9), LONG[10]], EXTRA = LONG[11], keys = (t) => Object.keys(t.app._shareSeen()).sort(), names = (t, k) => t.app._shareSeen()[k];
+  for (const signed of [false, true]) for (const answer of ["Save", "Not for me"]) { const what = `${signed ? "an account" : "a guest"}, ${answer}`, open = async (path) => { const t = tab(path, signed); stand(t); await t.boot(); if (signed) assert.ok(await settled(() => t.app._pulled)); return t; };
+    fresh(); if (signed) { known(); shared.session = P; } const say = (t) => (answer === "Save" ? t.app._saveClass() : t.app.dismissSharedList());
+    const first = await open(link); first.app._saveClass(); const L = first.app.listsArray()[0]; first.app.addToList(EXTRA, L); first.app._flushSave(); await pause(); const was = structuredClone(names(first, id)); assert.deepEqual([was.s, was.listId], ["saved", L], "premise: the first class is kept, and a technique added to its list");
+    const next = await open(link2); assert.equal(offered(next), true, "premise: the corrected class is on offer"); say(next); await pause();
+    assert.deepEqual([names(next, id), keys(next)], [was, [id, link2.slice(3)].sort()], what + ": the first record stands as it was, the answer beside it under the whole code");
+    const back = await open(link), all = answer === "Save" ? 2 : 1; assert.deepEqual([offered(back), back.said, back.app._listFocusId, back.lists().length], [false, ["Already saved"], L, all], what + ": the first link shows its list, and offers no second copy of it");
+    // a technique of the class taken out: the link offers the class whole again; refused, and the technique put back, the link finds the list again
+    back.app.removeFromList(ONE[0], L); back.app._flushSave(); await pause(); const cut = await open(link); assert.equal(offered(cut), true, what + ": its list has not all of it any more: on offer"); cut.app.dismissSharedList(); await pause(); assert.deepEqual(names(cut, id), was, what + ": refused, and the record goes on naming the list");
+    cut.app.addToList(ONE[0], L); cut.app._flushSave(); await pause(); const again = await open(link); assert.deepEqual([offered(again), again.said, again.app._listFocusId, again.lists().length], [false, ["Already saved"], L, all], what + ": put back: found again");
+    // the corrected link, once more: kept, it shows its own list; refused, it is on offer at a new visit, as every class refused is
+    const two = await open(link2); assert.deepEqual([offered(two), two.lists().includes(TWO.join())], answer === "Save" ? [false, true] : [true, false], what + ": the corrected link goes by its own answer"); if (answer === "Save") assert.equal(two.app.lists[two.app._listFocusId].items.join(), TWO.join(), what + ": and shows its own list");
+    // the first list gone: the record is free again, and is written as before
+    two.app.deleteList(L); two.app._flushSave(); await pause(); const gone = await open(link); assert.equal(offered(gone), true, what + ": its list deleted: on offer"); gone.app._saveClass(); await pause(); assert.equal(gone.lists().filter((x) => x === ONE.join()).length, 1, what + ": and kept, once");
   }
 }, LONG, { is: LONG.slice(0, 10), two: [...LONG.slice(0, 9), LONG[10]] }));
 
