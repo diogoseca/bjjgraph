@@ -1,6 +1,6 @@
 {
   "name": "Elbow Escape to Guard",
-  "description": "The Elbow Escape to Guard wedges your near elbow between your neck and their choking forearm, then shrimps diagonally away until a knee gets in for guard.",
+  "description": "The Elbow Escape to Guard frees you from under a pin: the elbow makes a gap at their hip, your hips slide away, and the knee follows it in until you have guard.",
   "tags": [
     "bjj",
     "transition",
@@ -110,7 +110,7 @@
   ],
   "attacker": {
     "name": "Elbow Escape to Guard Attacker",
-    "description": "Elbow Escape to Guard frees you from a choke: tuck your chin, wedge your near elbow between neck and forearm, shrimp diagonally away and slide a knee in.",
+    "description": "Elbow Escape to Guard gets you out from under side control: frame, turn onto your side, slide the hips away and bring the near knee up to your elbow.",
     "overview": "The Elbow Escape to Guard, also called the elbow-knee escape, brings you from under a pin back to a guard. It is taught from the bottom of side control, and the same three movements work under mount, knee on belly and north-south: the elbow makes a gap, the hips slide away from it, and the knee follows the elbow in. When elbow and knee touch between you and them, the pin is broken.\n\nStrength does not open the gap. Nobody lifts a settled weight with the arms. Your forearms only hold the weight where it is, a small bridge makes it light for a moment, and then your own hips move, not theirs. That is why you turn onto your side first: flat on your back the hips do not slide. One hip escape is rarely enough, and two or three small ones in a row are normal.\n\nWhich guard you get depends on the space you have won. If you hold one of their legs between yours, it is half guard. If both feet get in front, on the hips or as hooks, it is open guard, and if you can close your legs around them, closed guard. The danger lies in the turn itself: whoever leaves space between elbow and knee gives the top player the way into mount, and whoever turns away instead of in gives them the back.",
     "key_principles": [
       "Elbow and knee belong together: the elbow opens the gap at their hip or knee, and your knee follows it in",
@@ -426,7 +426,7 @@
   },
   "defender": {
     "name": "Elbow Escape to Guard Defender",
-    "description": "From on top, you counter the Elbow Escape to Guard by driving the choking forearm deeper, keeping your chest heavy and following their hips, or take the back.",
+    "description": "From on top, you stop the Elbow Escape to Guard with a heavy chest and low hips: clear the near elbow early, follow their hips, step over into mount.",
     "overview": "The player under your pin wants to bring first an elbow and then a knee between you. Your task is to keep that gap closed: chest heavy, hips low, the near elbow under control. That is true in side control, and in the same way from mount, knee on belly and north-south.\n\nThe escape has an order: frame, turn onto the side, hips away, knee in. You can answer at every step, and early costs you less than late. Take the elbow away before it stands as a frame. Follow with your hips when theirs move. And use what the turn gives you: when they lie on their side and leave space between elbow and knee, the way into mount is open. If the knee is already in, do not fight for the old pin at any price, but change the position or begin to pass the half guard.",
     "key_principles": [
       "Your weight goes through chest and hips, not through your hands: a chest that comes up makes the space they need",
