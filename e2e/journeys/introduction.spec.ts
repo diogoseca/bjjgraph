@@ -95,11 +95,11 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
     await expect.poll(() => clear(page), { message: "the place stands clear above the hand while its question is asked" }).toBe("")
     if (think) { await page.evaluate((ms) => (window as W).__neural.advance(ms), think); expect(await page.evaluate(() => (window as W).__neural._mc?.surface), "nobody is hurried: the question still waits after " + think + " ms").toBe("land") }
     const m = await page.evaluate(() => { const q = (window as W).__neural._mc; return { correct: q.correct, n: q.n } })
-    // the cards' numbers held back from the answer on, as on a slow device: "late" for 5 s, "never" until the words of the hand stand
-    if (numbers) await page.evaluate((late) => {
-      const w = window as W, was = new Map<Element, string>(), hold = () => { for (const c of w.__neural._optionCards || []) { const e = c.card.querySelector(".ngodds"); if (e && e.textContent !== "\u2014") { was.set(e, e.textContent); e.textContent = "\u2014" } } }
-      hold(); const t = setInterval(hold, 20); w.__give = () => { clearInterval(t); for (const [e, text] of was) e.textContent = text }; if (late) setTimeout(w.__give, 5000)
-    }, numbers === "late")
+    // the cards' numbers held back from the answer on, as on a slow device: "late" for 5 s, "never" until the words of the hand stand, "part" the same but for the first card
+    if (numbers) await page.evaluate((how) => {
+      const w = window as W, was = new Map<Element, string>(), hold = () => { for (const c of w.__neural._optionCards || []) { if (how === "part" && c.opt === w.__neural._optList.find((q: any) => !q.threat)) continue; const e = c.card.querySelector(".ngodds"); if (e && e.textContent !== "\u2014") { was.set(e, e.textContent); e.textContent = "\u2014" } } }
+      hold(); const t = setInterval(hold, 20); w.__give = () => { clearInterval(t); for (const [e, text] of was) e.textContent = text }; if (how === "late") setTimeout(w.__give, 5000)
+    }, numbers)
     await press(page, `[data-land-mc-opt="${right ? m.correct : (m.correct + 1) % m.n}"]`)
   }
   await title(page, T[3]); await onScreen(page, "4")
@@ -107,13 +107,16 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
   if (g !== "map") await expect.poll(() => clear(page), { message: "...and again once it is answered" }).toBe("")
   const said = expect(page.locator("#ng-intro [data-words]:not(.ngi-out)").last(), "a number is spoken of where there is one, late as it may come, and nowhere else")
   await (numbers === "never" ? said.not : said).toContainText("says how often it works"); if (numbers === "never") await page.evaluate(() => (window as W).__give())
-  if (g === "map") expect(await page.evaluate(() => [...document.querySelectorAll<HTMLElement>(".ngm-tag span")].map((s) => { const r = document.createRange(); r.selectNodeContents(s); return [s.textContent, Math.round(s.getBoundingClientRect().width - r.getBoundingClientRect().width)] }).filter((q) => +q[1] < 16)), "every name tag has room for its name and number").toEqual([])
-  if (g === "map" && think) {   // (held for as long as it is looked at: the app paints its numbers again whenever they get finer)
+  if (numbers === "part") {
+    const all = (ok: RegExp) => page.evaluate((src) => { const t = [...document.querySelectorAll(".ngm-tag b")].map((b) => b.textContent!); return t.length > 2 ? t.filter((x) => !new RegExp(src).test(x)) : ["only " + t.length + " tags"] }, ok.source)
+    expect(await all(/^\d+%$/), "premise: some tags have no number yet").not.toEqual([]); expect(await all(/^(\d+%)?$/), "a number that is not worked out yet is not written").toEqual([])
+    await page.evaluate(() => (window as W).__give()); await expect.poll(() => all(/^\d+%$/), { message: "...and is written once it is" }).toEqual([])
+    // the app gives its sums up on a slow device: a submission's card goes back to a dash (looked at after several of the tags' own readings)
     await page.evaluate(() => { const w = window as W, hold = () => { for (const c of w.__neural._optionCards) c.card.querySelector(".ngodds").textContent = "\u2014" }; hold(); w.__dash = setInterval(hold, 20) })
-    await expect.poll(() => page.evaluate(() => [...document.querySelectorAll(".ngm-tag span")].map((s) => s.textContent).filter((t) => /\u2014|%/.test(t!))), { message: "a number that is not worked out yet is not written" }).toEqual([])
+    await page.waitForTimeout(1500); expect(await all(/^\d+%$/), "a number once written stays, also where its card loses its own").toEqual([])
     await page.evaluate(() => { clearInterval((window as W).__dash); (window as W).__neural.paintChoiceValues() })
-    await expect.poll(() => page.evaluate(() => [...document.querySelectorAll(".ngm-tag span")].some((s) => /\d%/.test(s.textContent!))), { message: "...and is written once it is" }).toBe(true)
   }
+  if (g === "map") expect(await page.evaluate(() => [...document.querySelectorAll<HTMLElement>(".ngm-tag span")].map((s) => { const r = document.createRange(); r.selectNodeContents(s); return [s.textContent, Math.round(s.getBoundingClientRect().width - r.getBoundingClientRect().width)] }).filter((q) => +q[1] < 16)), "every name tag has room for its name and number").toEqual([])
   await expect.poll(() => page.evaluate(() => { const e = [...document.querySelectorAll(".ng-landcard,.ng-landstack,[data-land-nav]")].filter((x) => x.getClientRects().length); return [e.length > 0, e.filter((x) => getComputedStyle(x).clipPath === "none").map((x) => x.className)] }), { message: "nothing of the answered card is left under the words" }).toEqual([true, []])
   await press(page, g === "map" ? ".ngm-tag span" : ".ng-opttray [data-tech], [data-tech]")
   await expect(page.locator(TITLE).last()).toHaveText(new RegExp(T[4].source + "|[Ff]inish it"), { timeout: 60_000 })
@@ -157,7 +160,7 @@ test.describe("on a phone", () => {
       const errors = collectConsoleErrors(page)
       await arrive(page, "/", g)
       const region = page.getByRole("region", { name: "Introduction" }); await expect(region).toBeAttached({ timeout: 60_000 })
-      await play(page, g, { think: 30_000, numbers: g === "map" ? "" : "late" })
+      await play(page, g, { think: 30_000, numbers: g === "map" ? "part" : "late" })
       await expect(region.locator("[aria-live=polite]")).toContainText(/\d+ of (today.s )?\d+/, { timeout: 10_000 })
       expect(await page.evaluate(() => { const a = (window as W).__neural, p = a.practiceToday(); return document.querySelector("#ng-intro")!.textContent!.replace(/\s+/g, " ").includes(`${p.done} of`) && p.done > 0 }), "the day's number is the app's own").toBe(true)
       await press(page, GO[g][6]); await givenBack(page)
