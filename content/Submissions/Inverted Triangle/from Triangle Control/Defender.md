@@ -59,7 +59,7 @@ description: "Stopping the Inverted Triangle from Triangle Control hinges on the
       "name": "Triangle Control: how do you recognize they are going inverted?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary recognition cues are the attacker uncrossing their ankles from the standard figure-four configuration while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition during the ankle uncrossing phase provides the maximum defensive window."
+        "text": "The primary recognition cues are the attacker opening the figure-four of the standard triangle while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition while the figure-four opens provides the maximum defensive window."
       }
     },
     {
@@ -251,7 +251,7 @@ Defending the inverted triangle from triangle control requires recognizing the t
 
 <p class="section-subtitle">How do you know when someone is attempting Inverted Triangle from Triangle Control?</p>
 
-- Attacker begins uncrossing their ankles from the standard triangle configuration while maintaining head control grip
+- Attacker begins opening the figure-four of the standard triangle while maintaining head control grip
 - Hip movement initiating toward the opposite side from the current standard triangle angle, visible as a lateral shift in the attacker's lower body
 - Shift in leg pressure direction as the attacker swings the choking leg to the other side of your neck during reconfiguration
 - Attacker's grip adjustments on your trapped arm or head, often tightening head control just before initiating the hip rotation
@@ -378,7 +378,7 @@ Exploit the transition window during the attacker's hip rotation by either extra
 <p class="section-subtitle">How do you train defense against Inverted Triangle from Triangle Control?</p>
 
 **Phase 1: Recognition Training** - Identifying the inverted triangle transition cues early
-Partner initiates the inverted triangle transition slowly from triangle control. Practice recognizing the ankle uncrossing, hip movement, and grip changes that signal the inversion is beginning. Call out the transition verbally before it completes. Build pattern recognition at increasing speeds until you can identify the switch at realistic tempo.
+Partner initiates the inverted triangle transition slowly from triangle control. Practice recognizing the opening figure-four, hip movement, and grip changes that signal the inversion is beginning. Call out the transition verbally before it completes. Build pattern recognition at increasing speeds until you can identify the switch at realistic tempo.
 
 **Phase 2: Escape Timing Drills** - Executing defensive techniques during the transition window
 Partner performs the inverted transition at moderate speed. Practice each defensive option—posture explosion, arm extraction, and forward drive—individually during the transition window. Focus on timing the defense to the exact moment the legs are loosest. Gradually increase the partner's transition speed as your timing improves.

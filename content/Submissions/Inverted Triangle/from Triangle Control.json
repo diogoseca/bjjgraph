@@ -180,7 +180,7 @@
       {
         "step_number": 2,
         "action": "Secure head control and release ankle lock",
-        "description": "Reinforce your grip pulling the opponent's head down firmly, then uncross your ankles from the standard triangle configuration while keeping both legs pressed against the opponent's neck and shoulder. The critical element is maintaining constant head control throughout this release phase—if the opponent senses the momentary looseness in your legs and postures up, the entire opportunity is lost and you may lose the position entirely.",
+        "description": "Reinforce your grip pulling the opponent's head down firmly, then open the figure-four of the standard triangle while keeping both legs pressed against the opponent's neck and shoulder. The critical element is maintaining constant head control throughout this release phase—if the opponent senses the momentary looseness in your legs and postures up, the entire opportunity is lost and you may lose the position entirely.",
         "timing": "0.5-1 second"
       },
       {
@@ -198,7 +198,7 @@
       {
         "step_number": 5,
         "action": "Secure the inverted figure-four lock",
-        "description": "Cross your ankles behind the opponent's neck in the new inverted configuration, ensuring the lock sits high on the back of the neck rather than sliding down toward the shoulders. Pull your knees together firmly to establish initial compression before focusing on angle refinement. The lock must be completely secured with both legs engaged before committing to finishing pressure, as a loose inverted lock leaks pressure and allows defensive space.",
+        "description": "Lock the figure-four again behind the opponent's neck, one ankle in the crook of the other knee, ensuring the lock sits high on the back of the neck rather than sliding down toward the shoulders. Pull your knees together firmly to establish initial compression before focusing on angle refinement. The lock must be completely secured with both legs engaged before committing to finishing pressure, as a loose inverted lock leaks pressure and allows defensive space.",
         "timing": "1-2 seconds"
       },
       {
@@ -387,9 +387,9 @@
       },
       {
         "question": "How should you release the inverted triangle immediately after your training partner taps?",
-        "answer": "First, uncross your ankles to open the figure-four lock, removing the primary compression mechanism. Then remove the leg crossing behind the opponent's neck. Release the trapped arm carefully without jerking it, as it may be in a compromised position. Create space to allow the opponent to turn their head and restore normal blood flow to the brain. Check for consciousness and breathing immediately. If the opponent appears disoriented or unconscious, support their neck during release and position them on their side. Never simply release and walk away—always verify your partner's condition after a blood choke.",
+        "answer": "First, open the figure-four lock, removing the primary compression mechanism. Then remove the leg crossing behind the opponent's neck. Release the trapped arm carefully without jerking it, as it may be in a compromised position. Create space to allow the opponent to turn their head and restore normal blood flow to the brain. Check for consciousness and breathing immediately. If the opponent appears disoriented or unconscious, support their neck during release and position them on their side. Never simply release and walk away—always verify your partner's condition after a blood choke.",
         "safety_critical": true,
-        "answer_line": "Uncross ankles first, then check",
+        "answer_line": "Open the figure-four, then check",
         "distractors": {
           "plausible": [
             "Pull the trapped arm out first",
@@ -488,7 +488,7 @@
       "Drive forward during the rotation to disrupt the attacker's hip swing and prevent them from completing the angle change"
     ],
     "recognition_cues": [
-      "Attacker begins uncrossing their ankles from the standard triangle configuration while maintaining head control grip",
+      "Attacker begins opening the figure-four of the standard triangle while maintaining head control grip",
       "Hip movement initiating toward the opposite side from the current standard triangle angle, visible as a lateral shift in the attacker's lower body",
       "Shift in leg pressure direction as the attacker swings the choking leg to the other side of your neck during reconfiguration",
       "Attacker's grip adjustments on your trapped arm or head, often tightening head control just before initiating the hip rotation"
@@ -559,9 +559,9 @@
     "flashcards": [
       {
         "question": "Triangle Control: how do you recognize they are going inverted?",
-        "answer": "The primary recognition cues are the attacker uncrossing their ankles from the standard figure-four configuration while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition during the ankle uncrossing phase provides the maximum defensive window.",
+        "answer": "The primary recognition cues are the attacker opening the figure-four of the standard triangle while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition while the figure-four opens provides the maximum defensive window.",
         "safety_critical": false,
-        "answer_line": "Ankles uncross, hips shift",
+        "answer_line": "Figure-four opens, hips shift",
         "distractors": {
           "plausible": [
             "Attacker squares hips to you",
@@ -642,7 +642,7 @@
       {
         "phase": "Phase 1: Recognition Training",
         "focus": "Identifying the inverted triangle transition cues early",
-        "description": "Partner initiates the inverted triangle transition slowly from triangle control. Practice recognizing the ankle uncrossing, hip movement, and grip changes that signal the inversion is beginning. Call out the transition verbally before it completes. Build pattern recognition at increasing speeds until you can identify the switch at realistic tempo."
+        "description": "Partner initiates the inverted triangle transition slowly from triangle control. Practice recognizing the opening figure-four, hip movement, and grip changes that signal the inversion is beginning. Call out the transition verbally before it completes. Build pattern recognition at increasing speeds until you can identify the switch at realistic tempo."
       },
       {
         "phase": "Phase 2: Escape Timing Drills",
