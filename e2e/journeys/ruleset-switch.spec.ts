@@ -8,6 +8,8 @@ import { journey } from "../dsl"
  * group, Gi or No-gi, Escape. The cards are dealt again for the same seat and the same player; the question on the card, the
  * place, the count and the log stay. A place no-gi does not have keeps its cards until Settings is closed, then a new roll begins
  * and says why; a belt test in that roll is left as New roll leaves it, with nothing written; a page being read stays.
+ * That new roll is not the player's own press: its clock runs although reading had stopped the one before, and what the drawer
+ * shows, a practice or a unit's quiz, stays and goes on. A film playing over the hand keeps the cards under it from being pressed.
  * On the app before: the gi cards stayed on the table, and "Attack Cross Collar Choke" at Mount, played in no-gi, left the player
  * without a card until the roll began again by itself.
  * Every hand, both ways, and each rule with its mutants: tests/ruleset_switch.test.mjs.
@@ -29,7 +31,8 @@ function whiteReady() {
 
 type J = ReturnType<typeof journey>
 async function openGeneral(page: Page, j: J) {
-  await j.openSettings(undefined, "Settings, from the cog")
+  // on the page the drawer shows, a practice or a quiz too: the DSL's way goes by the drawer's list where the badge is not drawn
+  if (await page.locator(".ng-you-cog").isVisible()) await j.clickByMouse(".ng-you-cog", "Settings, from the cog"); else await j.openSettings(undefined, "Settings, from the cog")
   await expect(page.locator('[data-settings-tab="app"]'), "the Settings UI has loaded").toBeVisible()
   await j.clickByMouse('[data-settings-tab="app"]', "the General group"); await j.settingsAtRest()
 }
@@ -130,4 +133,73 @@ test("a page being read that needs the gi: closing Settings in no-gi leaves the 
     expect(await rolls(page), `${how}: no new roll`).toBe(0); expect(page.url(), `${how}: the same address`).toBe(url); expect([(await state(page)).at, await cards(page)], how).toEqual([was.at, gi])
     await openGeneral(page, j); await press(page, "Gi"); await close(page)
   }
+})
+
+/** a point on the article's own words, clear of the game's parts and of every link */
+const words = (page: Page) => page.evaluate(() => { const root = (window as any).__neural._reader.root as HTMLElement, b = root.getBoundingClientRect()
+  for (let y = Math.min(b.bottom, innerHeight) - 12; y > b.top + 12; y -= 14) for (let x = b.left + 30; x < b.right - 30; x += 40) { const e = document.elementFromPoint(x, y); if (e?.closest("article") && root.contains(e) && !e.closest("a,button")) return { x, y } }
+  return null })
+async function openDrawer(page: Page, j: J) { await j.clickByMouse(".ng-logo", "the drawer's icon"); await expect.poll(() => page.evaluate(() => !!(window as any).__neural.deckShown)).toBe(true) }
+/** the guard's hand, then No-gi in Settings, closed: the new roll has begun */
+async function leave(page: Page, j: J) { await openGeneral(page, j); await press(page, "No-gi"); await close(page); expect(await rolls(page), "a new roll").toBe(1) }
+
+for (const phone of [false, true]) test.describe(phone ? "a phone" : "a desktop", () => {
+  test.use(phone ? { viewport: { width: 390, height: 631 }, hasTouch: true } : { viewport: { width: 1440, height: 900 } })
+  test("reading had stopped the roll: the new roll's clock runs once the drawer is closed, and a hand is dealt", async ({ page }) => {
+    const j = journey(page); await j.boot("/"); await seated(page, j, "gi", "Lasso Guard Top"); await j.readerLayoutSettled(); await j.advance(600)
+    let at = await words(page)
+    if (!at) { await page.evaluate(() => { const r = (window as any).__neural._reader.root; r.scrollTop = r.scrollHeight / 2 }); await j.readerLayoutSettled(); at = await words(page) }
+    expect(at, "premise: words of the article on the screen").not.toBeNull()
+    if (phone) await page.touchscreen.tap(at!.x, at!.y); else { await page.mouse.move(at!.x, at!.y); await page.mouse.wheel(0, 120) }
+    await expect.poll(() => page.evaluate(() => (window as any).__neural.paused), { message: "premise: the article stops the roll" }).toBe(true)
+    await openDrawer(page, j); await leave(page, j)
+    await j.clickByMouse(".ng-explorer-close", "the drawer's close"); await expect.poll(() => page.evaluate(() => !!(window as any).__neural.deckShown)).toBe(false)
+    await expect.poll(async () => { await j.advance(500); return (await cards(page)).length }, { message: "the new roll deals a hand", timeout: 45_000 }).toBeGreaterThan(0)
+    expect(await page.evaluate(() => (window as any).__neural.paused), "and its clock runs").toBe(false)
+  })
+})
+
+test("a practice open in the drawer: the new roll leaves it on its card, and it goes on", async ({ page }) => {
+  const j = journey(page); await j.boot("/"); await j.answerMode("classic"); await seated(page, j, "gi", "Lasso Guard Top"); await openDrawer(page, j)
+  await j.clickByMouse('[data-explore-stats] [data-b="due"]', "Master the game")
+  const card = page.locator("[data-master-ask] :is([data-mini-deck],[data-cloze])").locator("visible=true").first(); await expect(card, "premise: a practice card is up").toBeVisible({ timeout: 45_000 }); await j.planSettled()
+  const was = await card.innerText(); await leave(page, j); await j.advance(300)
+  await expect(card, "the practice is still open").toBeVisible(); expect(await card.innerText(), "on the same card").toBe(was)
+  await page.locator("[data-master-bar] :is([data-mini-reveal],[data-cz-show])").locator("visible=true").first().click()
+  await expect(page.locator("[data-master-bar] :is([data-mini-got],[data-cz-got])").locator("visible=true").first(), "Show shows its answer").toBeVisible()
+})
+
+test("a unit's quiz open in the drawer: the new roll leaves it on its question, and the answer brings the next", async ({ page }) => {
+  const white = JSON.parse(readFileSync(resolve(__dirname, "../../source/public/static/neural/curriculum.json"), "utf8")).belts[0], unit = white.units[0], j = journey(page)
+  await j.boot("/", { initialState: { ...whiteReady(), units: {} } }); await seated(page, j, "gi", "Lasso Guard Top")
+  await j.openCorridor(); await page.locator(`[data-checkpoint="${white.id}/${unit.id}"]`).first().click(); await j.advance(400)
+  const quiz = () => page.evaluate(() => { const a = (window as any).__neural, q = a._checkpoint; return q ? { i: q.i, of: q.picks.length, card: a._posKey } : null })
+  await expect(page.locator(".ng-drill [data-mc-opt]").first(), "premise: a quiz question is up").toBeVisible(); const was = await quiz(); expect(was, "premise").toMatchObject({ i: 0 })
+  await leave(page, j); await j.advance(300); expect(await quiz(), "the quiz is where it was").toEqual(was)
+  await page.locator(".ng-drill [data-mc-opt]").nth(await page.evaluate(() => (window as any).__neural._mc.correct)).click(); await j.advance(900)
+  expect(await quiz(), "the answer brings its second question").toMatchObject({ i: 1, of: was!.of }); await expect(page.locator(".ng-drill [data-mc-opt]").first()).toBeVisible()
+})
+
+test("a page kept at such a guard, then played: Practice opened next stays open, and the roll goes on", async ({ page }) => {
+  const j = journey(page); await page.addInitScript(() => localStorage.setItem("bjj_gi_mode", "gi")); await j.boot("/Positions/Lasso-Guard/Bottom")
+  await expect.poll(async () => { await j.advance(300); return (await cards(page)).length }, { message: "premise: the page's board has its cards", timeout: 45_000 }).toBeGreaterThan(0); await j.readerLayoutSettled()
+  await openGeneral(page, j); await press(page, "No-gi"); await close(page); expect(await rolls(page), "premise: the page is kept").toBe(0)
+  if (await page.evaluate(() => !!(window as any).__neural.deckShown)) await j.clickByMouse(".ng-explorer-close", "the drawer's close")
+  if (await page.locator("[data-land-ask-go]").locator("visible=true").count()) { await j.clickByMouse("[data-land-ask-go]", "the question taken up"); await j.readerLayoutSettled() }
+  const q = await j.landQuestion(); expect(q, "premise: the page asks a question").not.toBeNull(); await j.pressAnswer(`[data-land-mc-opt="${q!.correct}"]`, "its right answer")
+  await expect.poll(() => page.evaluate(() => (window as any).__neural._played), { message: "premise: the answer starts the roll" }).toBe(true)
+  const was = await state(page); await openDrawer(page, j); await j.clickByMouse('[data-explore-stats] [data-b="due"]', "Master the game")
+  await expect(page.locator("[data-master-ask] :is([data-mini-deck],[data-cloze])").locator("visible=true").first(), "Practice is open").toBeVisible({ timeout: 45_000 })
+  expect(await rolls(page), "no new roll").toBe(0); expect((await state(page)).at, "the same place").toBe(was.at)
+})
+
+test("a film over the hand: the cards dealt again under it cannot be pressed, and can when it ends", async ({ page }) => {
+  const j = journey(page); await j.boot("/"); await seated(page, j, "gi", "Mount Top"); const first = await state(page)
+  await j.rig("resolve", [0.99]); await j.pick((await cards(page))[0])
+  await expect.poll(async () => { await j.advance(300); const n = (await cards(page)).length; return n > 0 && (await state(page)).log !== first.log && page.evaluate(() => { const a = (window as any).__neural; return a.rollLog.length > 1 && a.rsAllowsIdx(a.currentPos) }) }, { message: "premise: a second hand", timeout: 45_000 }).toBe(true)
+  await openDrawer(page, j); expect(await page.evaluate(() => { const a = (window as any).__neural; return !!a.startReplay({ ts: 1, log: a.rollLog.slice(), outcome: null }) }), "premise: the film plays").toBe(true); await j.advance(100)
+  const tray = () => page.evaluate(() => { const a = (window as any).__neural; return [!!a._replay, getComputedStyle(a.optionsRef.current).pointerEvents] })
+  expect(await tray(), "premise: under a film no card can be pressed").toEqual([true, "none"])
+  await openGeneral(page, j); await press(page, "No-gi"); expect(await tray(), "nor after the switch").toEqual([true, "none"]); await close(page); expect(await tray()).toEqual([true, "none"])
+  await page.evaluate(() => (window as any).__neural.stopReplay("test")); expect((await tray())[1], "the film over: the cards can be pressed").toBe("auto")
 })
