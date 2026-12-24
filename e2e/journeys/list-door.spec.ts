@@ -32,7 +32,8 @@ import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-au
  *  15. the class of 5 with a link in a technique's article followed first, so that the page is no longer its link: kept by the log-in all the same.
  *  16. Save on an account's own page before its lists have come, the class among them, kept on another device and added to since: the button
  *      says "Saving…", nothing is made meanwhile, and then it is found there, no second copy;
- *  17. one class kept in one tab, another refused in a second one: the first class's link, opened again, shows its list and offers nothing.
+ *  17. one class kept in one tab, another refused in a second one: the first class's link, opened again, shows its list and offers nothing;
+ *  18. a file of the drawer's that lands late (its concepts, aliases, systems) builds its list again: the button that had the focus has it again.
  * WHO MEETS IT (a build with no accounts, an account played offline, a sign-in being verified) and which tab the menu opens in are
  * rules, in tests/list_door.test.mjs.
  *
@@ -228,6 +229,12 @@ async function builtAgain(page: Page, payload: string, touch: boolean) {
   expect(after, "what it hangs from now says that its menu is open").toMatchObject({ on: true, says: "true" })
   expect(after.gap, "the door stands beside it, as it stood before").toBe(before.gap)
   return after.top - before.top
+}
+/** one of the drawer's files lands: its list is built again, with a new copy of the button in `__btn` */
+async function landsLate(page: Page, payload: string, v: typeof VIEWS[number]) {
+  journey(page).releasePayload(payload)
+  if (!v.touch) await page.mouse.move(v.viewport.width - 8, 300, { steps: 4 })   // a mouse on the list holds it as it is (`_afterPress`)
+  await expect.poll(() => page.evaluate(() => (window as W).__btn.isConnected), { message: `premise: ${payload} built the drawer's list again` }).toBe(false)
 }
 /** exactly these lists, on the device and in the account's cloud, a while after too; the class no longer on offer, no menu open, no note left */
 async function keptOnce(page: Page, want: string[][], what: string) {
@@ -450,7 +457,7 @@ for (const v of VIEWS) test.describe(v.name, () => {
 
   test(`16. Save on an account's page before its lists have come, the class among them: taken, and then found there, no second copy (${v.name})`, async ({ page }) => {
     journey(page).allowNavigation(/\/l\/[\w-]+(\?ngb=1)?$/, "the class's link, loaded again in a browser that is signed in")
-    const { want } = await classArrives(page), more = await techniques(page, [20, 40]), held = [[...want, more[0]], more]   // (one technique added since: the list is known by its record alone)
+    const CONCEPTS = "concepts.json", { want } = await classArrives(page, undefined, { [CONCEPTS]: { never: true } }), more = await techniques(page, [20, 40]), held = [[...want, more[0]], more]   // (one technique added since: the list is known by its record alone)
     // this browser is signed in and has never read the account: its session is stored, and its lists are held back
     await page.evaluate(([id, a, b]) => { const w = window as W, share = w.__neural._sharedIncoming.shareId
       w.__authOwnerFixture.seedCloud(id, { v: 2, lists: { la: { name: "Monday", items: b, t: 1 }, lb: { name: "Class", items: a, t: 2 } }, settings: { shareSeen: { [share]: { s: "saved", t: 2, listId: "lb" } } }, settingsAt: { shareSeen: 2 } })
@@ -459,20 +466,35 @@ for (const v of VIEWS) test.describe(v.name, () => {
     await page.reload(); await waitNeuralAuthOwner(page, A)
     expect([(await onOffer(page)).class, await page.evaluate(() => (window as W).__neural._pulled), await lists(page)], "premise: the account's page, the class on offer, its lists not here").toEqual([[...want].sort(), false, []])
     if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, "[data-share-open]", "the class's cue", v.touch)
-    // The drawer's own three files are in first. Each one that lands builds the whole list again, and the focus goes with the old button: a fault
-    // older than this journey. On a phone the drawer opens just before the press: `concepts.json` was measured 3 ms from it, and 2 presses of 4 lost the focus.
-    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return [!!a._aliasesReady, !!a.concepts?.length, !!a.systems?.length] }), { message: "premise: the drawer's aliases, concepts and systems are in" }).toEqual([true, true, true])
+    // two of the drawer's three files are in; the third is let land after the press (18)
+    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return [!!a._aliasesReady, !!a.systems?.length, !!a.concepts?.length] }), { message: "premise: the drawer's aliases and systems are in, its concepts are not" }).toEqual([true, true, false])
+    await page.evaluate(() => { (window as W).__btn = document.querySelector("[data-shared-save]") })
     const save = page.locator("[data-shared-save]")
     await expect(save, "premise").toHaveText("Save"); await press(page, "[data-shared-save]", "Save, before the lists", v.touch)
     await expect(save, "the press is seen to be taken").toHaveText("Saving…"); await expect(save, "and asks for no other").toBeDisabled()
     // v1.425.3: the pressed button is painted, not built again, so it keeps the focus, and its new word is announced
     await expect(save, "the focus stays on the button pressed").toBeFocused(); await expect(save, "its word is a live region's").toHaveAttribute("aria-live", "polite")
+    expect(await page.evaluate(() => (window as W).__btn.isConnected), "the very button that was pressed").toBe(true)
+    await landsLate(page, CONCEPTS, v)
+    await expect(save, "the drawer built again: the new button has the focus").toBeFocused(); await expect(save, "and its state").toHaveText("Saving…")
     await page.waitForTimeout(800)
     expect([await lists(page), (await onOffer(page)).class], "nothing is made while the lists are out, and the class stays on offer").toEqual([[], [...want].sort()])
     await expect(page.locator("[data-shared-dismiss]"), "with its Not for me").toBeEnabled()
     await page.evaluate(() => sessionStorage.removeItem("__holdLists"))
     await keptOnce(page, held, "the lists are in: found there, no second copy")
     expect((await lists(page)).map((l: W) => l.name).sort(), "the account's lists are as they were").toEqual(["Class", "Monday"])
+  })
+
+  test(`18. a list of the drawer's lands late, held back until Save has the focus: Save has it again, in its new copy; and so for the other two files, with other buttons (${v.name})`, async ({ page }) => {
+    const FILES = ["concepts.json", "aliases.json", "systems-index.json"], held = Object.fromEntries(FILES.map((f) => [f, { never: true }]))
+    const { want } = await classArrives(page, undefined, held)   // a guest's; the pressed button of an account is in 16
+    if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, "[data-share-open]", "the class's cue", v.touch)
+    const buttons = ["[data-shared-save]", `[data-shared-item="${want[1]}"]`, '[data-explore-section="Positions"]'], ringed = (sel: string) => page.locator(sel).evaluate((e) => e.matches(":focus-visible"))
+    for (const [i, file] of FILES.entries()) {
+      const b = page.locator(buttons[i]); await b.focus(); await b.evaluate((e) => { (window as W).__btn = e }); const ring = await ringed(buttons[i])
+      await landsLate(page, file, v)
+      await expect(b, `${file} landed: the focus is on the new copy`).toBeFocused(); expect(await ringed(buttons[i]), "with its ring as it was").toBe(ring)
+    }
   })
 
   test(`9. a class received, Save, then a sign-up by email: the page is loaded again while the mail is out, and the confirmation keeps it once; Not now, a form closed and a pull that fails keep nothing (${v.name})`, async ({ page }) => {

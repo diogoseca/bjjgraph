@@ -877,6 +877,9 @@ export const controls = [
     [['.forEach(r=>this._paintSharedSave(r))', '']], 'the press is seen to be taken'],
   ['class-save-rebuilt', 'list-door.spec.ts', "16\\. Save on an account's page.*1280x800 mouse",
     [['document.querySelectorAll("[data-shared-save]").forEach(r=>this._paintSharedSave(r))', 'this._refreshListSurfaces()']], 'the focus stays on the button pressed'],
+  // a list of the drawer's lands late and builds it again: the button that had the focus has it again (`_keepsFocus`)
+  ['class-focus-lost-late', 'list-door.spec.ts', "18\\. a list of the drawer's lands late.*390x631 touch",
+    [['n>=0&&!s.isConnected&&document.activeElement===document.body', '!1']], 'concepts.json landed: the focus is on the new copy'],
   ['class-answer-forgotten', 'list-door.spec.ts', '17\\. one class kept in one tab',
     [['_classHeld(t){this._flushSave();', '_classHeld(t){']], 'kept already: not offered again'],
   ['form-link-area', 'list-door.spec.ts', '10\\. the sign-in form.*390x631',

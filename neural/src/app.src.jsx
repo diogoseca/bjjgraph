@@ -5303,10 +5303,22 @@ class Component extends DCLogic {
   // Pinned by e2e/journeys/practice-tap-plan.spec.ts (a tap and a click must give the same plan).
   _afterPress(job) {
     const list = this.explorerListRef && this.explorerListRef.current;
-    if (this._panePress) (this._paneOwed || (this._paneOwed = [])).push(job);
+    if (this._panePress) (this._paneOwed || (this._paneOwed = [])).push(() => this._keepsFocus(list, job));
     else if (list && !this._paneHoverTouch && list.matches(":hover"))
       list.addEventListener("pointerleave", () => this._afterPress(job), { once: true });
-    else job();
+    else this._keepsFocus(list, job);
+  }
+  /** A REBUILD NOBODY PRESSED FOR LEAVES THE FOCUS WHERE IT WAS. A file that lands late builds the drawer's list from nothing, and the button that
+   *  had the focus went with the old list: on to <body>, so the next key did nothing, and a screen reader lost its place. Its new copy, known
+   *  by all its data- attributes (and its place among several the same), gets it again. A button with none, or one that is gone, does not, and a
+   *  job that sets the focus itself keeps its own. Only here: a rebuild a player's own press asks for can take rows away.
+   *  tests/pane_focus.test.mjs; e2e/journeys/list-door.spec.ts 16, 18 */
+  _keepsFocus(list, job) {
+    const at = list && document.activeElement;
+    const sel = at && list.contains(at) ? [...at.attributes].filter((a) => a.name.startsWith("data-")).map((a) => `[${a.name}="${CSS.escape(a.value)}"]`).join("") : "";
+    const n = sel ? [...list.querySelectorAll(sel)].indexOf(at) : -1;
+    job();
+    if (n >= 0 && !at.isConnected && document.activeElement === document.body) list.querySelectorAll(sel)[n]?.focus({ preventScroll: true });
   }
   // member graph nodes, resolved once per concept against the ingested id index (systemNodeIdxs
   // is the same shape one payload over — a concept lights the techniques its author linked).
@@ -14426,8 +14438,17 @@ class Component extends DCLogic {
   // ── has this code already been answered? ───────────────────────────────────────────────
   // A received link is offered ONCE. Without a record, every reload at that URL re-offers a
   // list the recipient already saved (a duplicate trap) or already dismissed (nagging, forever).
-  // Keyed by share_id, which is canonical, so the record is stable across devices too.
+  // Keyed by share_id, which is canonical, so the record is stable across devices too; by the whole code where that id is taken (`_shareKey`).
   _shareSeen() { const v = this.get("shareSeen", null); return v && typeof v === "object" && !Array.isArray(v) ? v : {}; }
+  /** THE RECORD THIS CLASS GOES BY. share_id is a link's first 12 characters, and a corrected link, one technique swapped, can share them: one
+   *  record for two classes, so an answer to the second took away what the first was kept in, and the first link made a second list of it. The record
+   *  whose list holds the class whole comes first, the one under the whole code before the short one (a list cut and made whole again is found
+   *  again). With none, an answer is written under the whole code where the short id names a list that is there (that record is another class's, or
+   *  this one's before its list was cut) or an answer is there already; else under the short id, where an older version of the app reads it. */
+  _shareKey(inc) {
+    const s = this._shareSeen(), list = (k) => this._listsMap()[s[k]?.listId];
+    return [inc.code, inc.shareId].find((k) => list(k) && inc.ids.every((x) => list(k).items.includes(x))) || (s[inc.code] || list(inc.shareId) ? inc.code : inc.shareId);
+  }
   _markShareSeen(shareId, state, listId) {
     if (!shareId) return;
     const seen = this._shareSeen();
@@ -14511,19 +14532,19 @@ class Component extends DCLogic {
    *  took back the other tab's */
   _classHeld(inc) {
     this._flushSave();
-    const m = this._listsMap(), rec = this._shareSeen()[inc.shareId]?.listId, whole = (k) => m[k] && inc.ids.every((x) => m[k].items.includes(x));
+    const m = this._listsMap(), rec = this._shareSeen()[this._shareKey(inc)]?.listId, whole = (k) => m[k] && inc.ids.every((x) => m[k].items.includes(x));
     return [whole(rec) ? rec : Object.keys(m).find((k) => m[k].items.length === inc.ids.length && whole(k)), rec];
   }
   /** Kept as a new list, unless a list here has EVERY technique of this class already: the one this link was kept in before, or one of exactly
    *  these techniques, whatever the record says (kept as a guest's, then joined to an account that has its own record; refused for another class
-   *  of the same first 12 characters). Then it is told so, and gets no second copy. (The record is by those 12 characters, so the list is
+   *  of the same first 12 characters). Then it is told so, and gets no second copy. (The record alone does not say so: the list is
    *  asked, `_classHeld`.) tests/list_door.test.mjs 6, 8, 8b, 8d */
   saveSharedList(inc = this._sharedIncoming) {
     if (!inc) return "";
     const [had, rec] = this._classHeld(inc);
     if (had) {
       this._classAnswered(inc);
-      if (had !== rec) this._markShareSeen(inc.shareId, "saved", had);
+      if (had !== rec) this._markShareSeen(this._shareKey(inc), "saved", had);
       this._classSaved(inc.shareId, had);
       this._refreshListSurfaces();
       return had;
@@ -14532,7 +14553,7 @@ class Component extends DCLogic {
     for (const nid of inc.ids) this.addToList(nid, id);
     this._classAnswered(inc);
     this._listFocusId = id;
-    this._markShareSeen(inc.shareId, "saved", id);
+    this._markShareSeen(this._shareKey(inc), "saved", id);
     this._flushSave();
     // the cue follows the class into its new home, so ◉ keeps working after Save
     this._setShareCue({ kind: "class", n: inc.ids.length, target: id });
@@ -14547,7 +14568,7 @@ class Component extends DCLogic {
     const inc = this._sharedIncoming; if (!inc) return;
     const [had] = this._classHeld(inc);
     this._classAnswered(inc);
-    this._markShareSeen(inc.shareId, had ? "saved" : "dismissed", had);
+    this._markShareSeen(this._shareKey(inc), had ? "saved" : "dismissed", had);
     this._setShareCue(null); // they said no: the pill stops offering it too
     this.clearFocus();
     this._flushSave();
@@ -14607,7 +14628,7 @@ class Component extends DCLogic {
       return;
     }
     // already answered? (see _markShareSeen) — a reload is the same visit, not a second offer
-    const seen = this._shareSeen()[shareId];
+    const seen = this._shareSeen()[this._shareKey({ code, shareId, ids: res.ids })];
     const nav = (() => { try { const e = performance.getEntriesByType("navigation")[0]; return e ? e.type : ""; } catch (e) { return ""; } })();
     const sameVisit = nav === "reload" || nav === "back_forward";
     // RECONCILE THE RECORD AGAINST REALITY. "saved" is a claim about a list that may no longer
@@ -14615,8 +14636,8 @@ class Component extends DCLogic {
     // the list is gone the old code answered with perfect silence: nothing lit, no offer, no
     // message, on a URL whose entire job is to show a class. The record loses to the list set.
     if (seen && seen.s === "saved") {
-      // ...AND ONLY IF THE LIST HOLDS ALL OF THIS CLASS (v1.425.3), as a Save asks (`_classHeld`): the record is by the link's first 12 characters, so
-      // a corrected link, one technique swapped, can share them: it was never offered, and its player was told that they had it.
+      // ...AND ONLY IF THE LIST HOLDS ALL OF THIS CLASS (v1.425.3), as a Save asks (`_classHeld`): a list can be cut after the class was
+      // kept in it, and the short id can be another class's (`_shareKey`): that one was never offered, and its player was told that they had it.
       const list = this._listsMap()[seen.listId];
       if (list && res.ids.every((id) => list.items.includes(id))) { this._classSaved(shareId, seen.listId); return; }
       this.track("neural_share_list_reoffered", { share_id: shareId, reason: list ? "saved_list_differs" : "saved_list_missing" });
