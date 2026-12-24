@@ -9568,7 +9568,8 @@ class Component extends DCLogic {
         // page load that began after the press), or on the page the door was opened on: a log-in by email never leaves it, and the tab
         // an email sign-up was sent from may hear the confirmation first. A tab standing on any other page opens no menu.
         // A CLASS ASKED TO BE KEPT IS KEPT BY THE TAB THAT TAKES THE NOTE, WHEREVER IT STANDS (v1.424.5; a code never holds a "/"): the
-        // asking tab may have opened a technique of the class since, or hear a sign-up's confirmation before the tab the mail opened
+        // asking tab may have followed a link in an article since (the one step that takes the address off a class's link: a
+        // technique opened from the class leaves it, `_pushUrl`), or hear a sign-up's confirmation before the tab the mail opened
         // does. It spent the note, and nobody kept the class or said so.
         if (intent.list && !/\//.test(intent.list)) this._keepClass(intent.list);
         else if (live && intent.list && here) live._listBack(intent.list);
