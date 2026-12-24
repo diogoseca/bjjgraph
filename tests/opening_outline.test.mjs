@@ -2,8 +2,9 @@
 // dots under its map while that fades in (`_mapOutline`), so the picture changes hands without a step; on the screen itself:
 // e2e/journeys/opening-once.spec.ts, "the outline".
 // RED AFTER A CHANGE OF THE MAP'S LAYOUT? Give the outline a NEW file name in source/quartz/opening.inline.ts (browsers keep the old
-// file for hours), then `node tests/opening_outline.test.mjs --write`, and remove the old file. It is a change of every page's script,
-// so of the build's census too.
+// file for hours), then `node tests/opening_outline.test.mjs --write`. KEEP THE OLD FILE FOR ONE RELEASE and remove it in the next: a
+// browser may run its stored copy of the page's script for up to 28 hours (4 fresh, a day stale: static/_headers), and that one asks for
+// the old name. It is a change of every page's script, so of the build's census too.
 import test from "node:test"
 import assert from "node:assert/strict"
 import { createRequire } from "node:module"

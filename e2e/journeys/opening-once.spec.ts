@@ -321,7 +321,7 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
  *             while the map takes over (its first 12 frames, the late second one among them)
  *   QUIET     no words and no spinner stand in it; a screen reader is told that the graph is loading
  *   LEAVES    whatever fails (the app's script, its data, its start, a frame of its map), no outline is left over the article or the app
- *   CALM      reduced motion: the page's colour alone, and after a second the words; nothing under the map
+ *   CALM      reduced motion: the page's colour alone, and after a second the words (in high contrast too); nothing under the map
  *   BY THE CLOCK  on a slow machine the outline leaves in the same time, not in the same number of frames
  *   PLAIN     a reader without script gets the page as it was
  * RED BEFORE: all but PLAIN on v1.422.0's page, which has no outline; its late second frame brought the map 7 to 14 % closer in one step.
@@ -397,7 +397,7 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`the ou
     app(); await expect(status(page), "premise: the app is there, its graph is not").toBeAttached({ timeout: 30_000 })
     const mounted = await lit(page, d, own)
     expect(Math.abs(mounted.on - first.on) + Math.abs(mounted.ground - first.ground), "the app comes without covering them").toBeLessThan(3)
-    expect(await status(page).evaluate((e) => +getComputedStyle(e).opacity), "QUIET: no words on the screen").toBe(0)
+    expect(await status(page).evaluate((e) => [+getComputedStyle(e).opacity, e.getAnimations().length]), "QUIET: no words on the screen, and none on their way").toEqual([0, 0])
     graph(); await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
     // the frame after the first comes late: the graph is read in, the reader asked for (0.33 s measured, here and on a phone's page)
     const looks: (Cam & { alpha: number; on: number; n: number; ground: number })[] = [], close = 12
@@ -425,15 +425,18 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`the ou
 // dots grown to pale discs of 46 px on a phone and 75 on a computer (tests/camera_opening.test.mjs has the same without a browser)
 for (const size of SIZES) for (const path of ["/", PLACE]) for (const fps of [10, 5]) test.describe(`${path === "/" ? "the front page" : "a place's own page"}, ${size.name}, ${fps} frames a second`, () => {
   test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
-  test("BY THE CLOCK: the outline is gone in 1.5 s, and never wider and stronger than on the map's first frame", async ({ page }) => {
+  test("BY THE CLOCK: the outline is gone in 1.5 s, never wider and stronger than on the map's first frame, and none is left when the camera lands", async ({ page }) => {
     await page.addInitScript(STEPPED); await page.addInitScript(OUTLINED)
     await page.goto(path, { waitUntil: "commit" })
     await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
-    const seen: { t: number; px: number; a: number }[] = []; let alpha = 0
-    for (let i = 0; i < 4 * fps; i++) {
-      const f = await page.evaluate((ms) => { const w = window as W; w.__outlined.length = 0; const c = w.__step(ms); return { alpha: c.alpha, drew: w.__outlined[0] } }, i ? 1000 / fps : 0)
-      alpha = f.alpha; if (f.drew) seen.push({ t: i / fps, ...f.drew })
+    const seen: { t: number; px: number; a: number }[] = [], late: { t: number; px: number; a: number }[] = []; let alpha = 0, landed = 0
+    for (let i = 0; i < 12 * fps && (landed < 3 || i < 3 * fps); i++) {
+      const f = await page.evaluate((ms) => { const w = window as W, a = w.__neural; w.__outlined.length = 0; const c = w.__step(ms); return { alpha: c.alpha, landed: a.focusIdx >= 0 && (!a._camOpen || !!a._camOpen.landed), drew: w.__outlined[0] } }, i ? 1000 / fps : 0)
+      alpha = f.alpha; if (f.landed) landed++
+      if (f.drew) { seen.push({ t: i / fps, ...f.drew }); if (f.landed) late.push(seen.at(-1)!) }
     }
+    expect(landed, "premise: the camera has landed").toBeGreaterThan(2)
+    expect.soft(late, "BY THE CLOCK: nothing of it is left when the camera has landed").toEqual([])
     expect(alpha, "premise: the map has come up").toBe(1)
     expect(seen.length, "premise: the outline was drawn on more than one frame").toBeGreaterThan(3)
     console.log(`${fps}/s (s, px, strength): ` + seen.map((f) => `${f.t.toFixed(1)} ${f.px.toFixed(0)} ${f.a.toFixed(2)}`).join(" | "))
@@ -493,21 +496,33 @@ test("the outline stands again when the app comes back on the next page", async 
   graph(); await page.waitForFunction(() => (window as W).__neural?._fr?.drawn > 0, undefined, { timeout: 30_000 })
 })
 
+/** The words that say so: nobody is left before a page with nothing to see on it, and a fast one shows none (a spinner turned there until v1.425.0). */
+async function words(page: Page) {
+  const w = await status(page).evaluate((e) => {
+    const A = e.getAnimations({ subtree: true }), at = (ms: number) => { A.forEach((x) => { x.pause(); x.currentTime = ms }); return +getComputedStyle(e).opacity }
+    const shown = [0, 900, 1100, 9000].map(at), r = document.createRange(); r.selectNodeContents(e); const b = r.getBoundingClientRect()
+    return { shown, parts: e.childElementCount, middle: [b.left + b.width / 2 - innerWidth / 2, b.top + b.height / 2 - innerHeight / 2].map((v) => Math.abs(Math.round(v))) }
+  })
+  expect(w.shown, "WORDS: not at once; after a second they stand, at full strength").toEqual([0, 0, 1, 1])
+  expect(w.parts, "...nothing turns beside them").toBe(0)
+  expect(Math.max(...w.middle), "...in the middle of the screen (px off)").toBeLessThan(3)
+}
+test("high contrast: the outline is faint dots on white there, so after a second the words say that the graph is loading", async ({ page }) => {
+  await page.emulateMedia({ forcedColors: "active" })
+  const graph = await gate(page, GRAPH)
+  await page.goto("/", { waitUntil: "commit" })
+  await expect(status(page)).toBeAttached({ timeout: 30_000 })
+  await words(page); graph()
+  await expect(status(page), "...and they are gone with the map").toHaveCount(0, { timeout: 30_000 })
+})
+
 test("CALM: reduced motion: the page's colour alone, then, after a second, the words that the graph is loading; no picture under the map", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" }); await page.addInitScript(STEPPED); await page.addInitScript(OUTLINED)
   const graph = await gate(page, GRAPH)
   await page.goto("/", { waitUntil: "commit" })
   await expect(status(page)).toBeAttached({ timeout: 30_000 })
   expect(await page.evaluate(() => { const s = getComputedStyle(document.body); return [s.backgroundImage, s.backgroundColor] })).toEqual(["none", "rgb(26, 26, 46)"])
-  // the words: nobody who asked for less motion is left before an empty page, and a fast one shows none (a spinner turned there until v1.425.0)
-  const words = await status(page).evaluate(async (e) => {
-    const A = e.getAnimations({ subtree: true }), at = (ms: number) => { A.forEach((x) => { x.pause(); x.currentTime = ms }); return +getComputedStyle(e).opacity }
-    const shown = [0, 900, 1100, 9000].map(at), r = document.createRange(); r.selectNodeContents(e); const b = r.getBoundingClientRect()
-    return { shown, parts: e.childElementCount, middle: [b.left + b.width / 2 - innerWidth / 2, b.top + b.height / 2 - innerHeight / 2].map((v) => Math.abs(Math.round(v))) }
-  })
-  expect(words.shown, "CALM: not at once; after a second they stand, at full strength").toEqual([0, 0, 1, 1])
-  expect(words.parts, "...nothing turns beside them").toBe(0)
-  expect(Math.max(...words.middle), "...in the middle of the screen (px off)").toBeLessThan(3)
+  await words(page)
   graph(); await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
   for (let i = 0; i < 12; i++) await page.evaluate(() => (window as W).__step(50))
   expect(await page.evaluate(() => (window as W).__outlined.length), "the app draws no outline either").toBe(0)
