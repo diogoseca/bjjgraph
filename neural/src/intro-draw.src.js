@@ -16,21 +16,24 @@
 // Both are asked at a page's start: "newcomer" is fixed there, and does not see what is played after it.
 // THE KEY, `bjj_onboarding`: a plain browser key beside `bjj_meter` and `bjj_gi_mode`, `{g, how, s, b, r, c, l, d}`: the group, the way
 // in, the last step passed (0 to 6), `b` the story has begun, `r` how often it began since the last new step, `c` whether the draw was
-// counted (below), `l` "left" was sent, `d` the story is over. Never in the saved progress, never a setting, never read for an account: no sync, pull or guest join can carry it, a
+// counted (below), `l` "left" was sent, `d` the story is over. All of them stand there from the draw on, one digit each, so the key never
+// grows: a storage that has filled up since still takes a skip. Never in the saved progress, never a setting, never read for an account: no sync, pull or guest join can carry it, a
 // sign-in leaves it alone, and it goes when the browser's data for this site is cleared. No storage, no introduction: a key that
 // cannot be written and read back draws nothing, because the device would be drawn again on every visit. A damaged value is a device
 // already drawn, and over.
 //
 // A STORY NEVER FOLLOWS ANYBODY ABOUT. Left in the middle it is gone on with, but:
 //   · twice without a new step is enough (`NG_INTRO_TRIES`): a story that kills its page would else come back on every visit. Then it is
-//     over, told as `failed`. It is counted at `begin`, and a beginning that cannot be written does not happen.
+//     over, told as `failed`. It is counted at `begin`, which comes BEFORE the telling's own file is fetched (a file can kill the page
+//     too), and a beginning that cannot be written does not happen. All six steps passed is done, though the page went before it was said.
 //   · once an account is used here, or being signed in to, it is over, silently: drawn, never done.
 //   · ended on this page it is over for as long as the page lives (`PAGES`), also when the end could not be written.
 //
 // WHAT IS SENT, through the app's own `track` (nothing without a key in the build, or for a visitor who opted out):
 //   neural_onboarding_drawn {group, how, loaded}       once per device, for `today` too, before anything is shown. `loaded`: the library
 //                          was there. If not, the event waits in the page and is lost when the page closes first, and how soon that is
-//                          depends on the group: only draws with `loaded: true` may be compared
+//                          depends on the group: only draws with `loaded: true` may be compared. For the same reason it does not wait in
+//                          the library either, which sends every 3 s (posthog-js 1.447.12, `send_instantly`; it keeps the queue's options)
 //   neural_onboarding_step  {group, step, how}         1 to 6, when the player has passed it, once each
 //   neural_onboarding_left  {group, step, why, how}    `skip`, `closed` or `failed`, with the step they were in; once
 //   neural_onboarding_done  {group, how}               once
@@ -89,6 +92,11 @@ export function ngIntroWanted(app, win = window) {
   } catch (e) { return false; }
 }
 
+/** The telling Settings can show once more: the one this device has met, or none (never met, or `today`, whose app stays as it is). */
+export function ngIntroMet(win = window) {
+  try { const v = JSON.parse(win.localStorage.getItem(NG_INTRO_KEY)); return v.b && v.g !== "today" && NG_INTRO_GROUPS.includes(v.g) ? NG_INTRO_WINNER || v.g : ""; } catch (e) { return ""; }
+}
+
 export class IntroDevice {
   /** `look`: a group shown on request (`?onboarding=`, Settings): draws nothing, stores nothing, sends none of the four. */
   constructor(app, { look = "", winner = NG_INTRO_WINNER, store, win = window } = {}) {
@@ -121,27 +129,35 @@ export class IntroDevice {
   take(how) {
     if (this.page.over || this.read() || !ngIntroNewcomer(this.app, this.store, this.win.location?.search)) return null;
     const g = this.winner || NG_INTRO_GROUPS[Math.floor(this.app.rng("onboarding") * NG_INTRO_GROUPS.length)];
-    const v = { g, how, s: 0, b: how === "auto" ? 1 : 0, r: 0, c: this.winner ? 0 : this.counting(), d: g === "today" ? 1 : 0 };
+    const v = { g, how, s: 0, b: how === "auto" ? 1 : 0, r: 0, c: this.winner ? 0 : this.counting(), l: 0, d: g === "today" ? 1 : 0 };
     this.write(v);
     if (this.read()?.g !== g) return null;   // a store that takes a value and does not keep it
-    if (v.c) { this.page.queued = v.c === 1; this.sent.call(this.app, "neural_onboarding_drawn", { group: g, how, loaded: v.c === 2 }); this.carry(v); }
+    if (v.c) {
+      this.page.queued = v.c === 1;
+      // not through `track`, which has no options to hand on: `counting` is its own test, `variant` its own mark
+      try { this.win.posthog.capture("neural_onboarding_drawn", { variant: "neural", group: g, how, loaded: v.c === 2 }, { send_instantly: true }); } catch (e) { /* the statistics never break the app */ }
+      this.carry(v);
+    }
     return { g, how, s: 0 };
   }
   /** A story owed to this device on a new page, `{g, how, s, begun}`: one left in the middle (`s`, the last step passed), or one never
-   *  begun, which only a newcomer still gets. Null: nothing is owed. Either way the device's events name its group from here on. */
+   *  begun, which only a newcomer still gets. Null: nothing is owed. Either way this page's events name the group from here on.
+   *  THAT LABEL IS A CONVENIENCE: a device through with it fetches this file no more (`ngIntroWanted`), and then has the label only while the
+   *  library keeps its copy. Whose group is whose is read from `drawn`, never from a chart filtered by `onboarding`. */
   owed() {
     if (this.look) return null;
     try {
       const v = this.read(); if (!v) return null;
       if (this.counts(v)) this.carry(v);
       if (v.d || this.page.over) return null;
+      if (v.s === NG_INTRO_STEPS) { this.done(); return null; }
       const search = this.win.location?.search;
       if ((this.winner && v.g !== this.winner) || (v.b ? ngIntroAccount(this.app, this.store, search) : !ngIntroNewcomer(this.app, this.store, search))) { v.d = 1; this.write(v); return null; }
       if (v.r >= NG_INTRO_TRIES) { this.leave("failed"); return null; }
       return { g: v.g, how: v.how, s: v.s, begun: !!v.b };
     } catch (e) { return null; }
   }
-  /** The story begins now, for the first time or again. False: it may not, because that could not be kept. */
+  /** The story begins now, for the first time or again: called before its own file is fetched. False: it may not, because that could not be kept. */
   begin() {
     if (this.look) return true;
     try {

@@ -7,7 +7,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 const ROOT = resolve(import.meta.dirname, "../.."), FILE = "neural/src/intro-draw.src.js", TEST = "tests/intro_draw.test.mjs";
 const src = readFileSync(join(ROOT, FILE), "utf8");
-const TESTS = 22;
+const TESTS = 26;
 // [name, the test that must be red, old, new]
 const M = [
   ["shares: a quarter more for one group", 1, "* NG_INTRO_GROUPS.length)]", "* 5) % 4]"],
@@ -22,7 +22,7 @@ const M = [
   ["an account played offline is drawn", 3, "app._progressLocalOnly || ", ""],
   ["coming back from a sign-in is drawn", 3, "|| /[?&](code|error)=/.test(search)", ""],
   ["an account signed out of here is drawn", 11, "if (/^bjj-neural-owner:account:/.test(store.key(i))) return true;", ""],
-  ["`today` is not counted", 4, "if (v.c) { this.page.queued", 'if (v.c && g !== "today") { this.page.queued'],
+  ["`today` is not counted", 4, "if (v.c) {\n      this.page.queued", 'if (v.c && g !== "today") {\n      this.page.queued'],
   ["`today` is left open", 4, 'd: g === "today" ? 1 : 0', "d: 0"],
   ["a step is sent twice", 4, "|| n <= v.s) return; v.s = n;", ") return; v.s = n;"],
   ["done is sent twice", 4, "done() { this.end(); this.tell((v) => { if (v.d) return; v.d = 1;", "done() { this.end(); this.tell((v) => { v.d = 1;"],
@@ -84,7 +84,7 @@ const M = [
   ["an app that is gone has a story", 18, "|| (on && this.app.__ngDestroyed)", ""],
   ["a second tab takes the draw for lost", 19, "      if (v.d || this.page.over) return null;", "      if (v.c === 1 && !this.page.queued) { v.c = 0; this.write(v); }\n      if (v.d || this.page.over) return null;"],
   ["a second tab's library takes the draw for sent", 19, "if (v.c !== 1 || !self.page.queued) return;", "if (v.c !== 1) return;"],
-  ["the page that holds the draw is not known", 19, "this.page.queued = v.c === 1; ", ""],
+  ["the page that holds the draw is not known", 19, "this.page.queued = v.c === 1;", ""],
   ["a story goes on over an account", 20, "(v.b ? ngIntroAccount(this.app, this.store, search) : !ngIntroNewcomer(this.app, this.store, search))", "(!v.b && !ngIntroNewcomer(this.app, this.store, search))"],
   ["over an account it is only put off", 20, "{ v.d = 1; this.write(v); return null; }", "return null;"],
   ["over an account it is told as failed", 20, "{ v.d = 1; this.write(v); return null; }", '{ this.leave("failed"); return null; }'],
@@ -94,6 +94,14 @@ const M = [
   ["a device drawn fetches the file on every page", 22, 'return raw == null ? !app._returningVisitor() : /"d":0/.test(raw);', 'return !app._returningVisitor() || /"d":0/.test(raw);'],
   ["a player's device fetches the file", 22, "return raw == null ? !app._returningVisitor() :", "return raw == null ? true :"],
   ["a journey meets it", 22, "if (app.isTest() && !win.__NG_INTRO__) return false;", ""],
+  ["Settings offers `today` something", 23, 'v.b && v.g !== "today" &&', "v.b &&"],
+  ["Settings offers what was never met", 23, 'return v.b && v.g !== "today"', 'return v.g !== "today"'],
+  ["Settings offers a telling there is none of", 23, '&& NG_INTRO_GROUPS.includes(v.g) ? NG_INTRO_WINNER || v.g : "";', '? NG_INTRO_WINNER || v.g : "";'],
+  ["`drawn` waits for the library's next batch", 24, "}, { send_instantly: true });", "});"],
+  ["`drawn` is none of the app's events", 24, '{ variant: "neural", group: g, how, loaded', "{ group: g, how, loaded"],
+  ["six steps passed is begun again", 25, "if (v.s === NG_INTRO_STEPS) { this.done(); return null; }", ""],
+  ["six steps passed is over without a word", 25, "if (v.s === NG_INTRO_STEPS) { this.done(); return null; }", "if (v.s === NG_INTRO_STEPS) { v.d = 1; this.write(v); return null; }"],
+  ["the key grows when the story is left", 26, "this.counting(), l: 0, d:", "this.counting(), d:"],
   ["a request fetches nothing", 22, "if (/[?&]onboarding=/.test(win.location.search)) return true;", ""],
 ];
 const base = mkdtempSync(join(process.env.TMPDIR || tmpdir(), "intro-draw-"));

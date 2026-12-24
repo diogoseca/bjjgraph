@@ -12,6 +12,8 @@
 //   15. `drawn` says whether the library was there   16. a drawn device names its group on every page this runs on   17. a story that kills
 //   its page, and an end that cannot be written   18. the app taken down in the middle   19. two tabs, the library late in the first
 //   20. an account in the middle   21. a filter somebody else sets meanwhile   22. on which pages the file is fetched at all
+//   23. what Settings can show once more   24. `drawn` does not wait in the library   25. six steps passed is done
+//   26. a storage that has filled up since. That a try is counted before the telling's file is fetched is tests/intro_core.test.mjs
 // Mutants: tests/artifacts/intro_draw_mutants.mjs, each red at the claim it names.
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -44,7 +46,8 @@ class Library {
   register(p) { Object.assign(this.kept, p); }
   set_config(c) { for (const k in c) if (c[k] !== undefined) this.config[k] = c[k]; }
   has_opted_out_capturing() { return !!this.optedOut; }
-  capture(event, props) {
+  capture(event, props, options) {
+    if (options) this.options = [...(this.options || []), [event, options]];
     let e = { event, properties: { ...this.kept, ...props } };
     for (const f of [].concat(this.config.before_send ?? [])) { e = f(e); if (!e) return; }
     this.out.push(e);
@@ -162,7 +165,7 @@ test("4. the four events: exact, in order, each once", async () => {
   // each is written before it is sent: a page that dies in between loses one and never doubles one
   const d = device(), p = d.page({ u: [U.film] }), at = []; const cap = p.w.posthog.capture; p.w.posthog.capture = function (e, x) { at.push([e, d.key?.s, d.key?.l, d.key?.d]); return cap.call(this, e, x); };
   await p.draw("auto"); p.pass(1); p.leave("closed"); p.pass(2); p.done();
-  assert.deepEqual(at.map((x) => x.slice(1)), [[0, undefined, 0], [1, undefined, 0], [1, 1, 0], [2, 1, 0], [2, 1, 1]]);
+  assert.deepEqual(at.map((x) => x.slice(1)), [[0, 0, 0], [1, 0, 0], [1, 1, 0], [2, 1, 0], [2, 1, 1]]);
 });
 
 test("5. no step, left or done of a device whose draw was never counted; the story runs all the same", async () => {
@@ -391,4 +394,37 @@ test("22. the file is fetched for a newcomer never drawn, a story not over and a
   assert.equal(wanted(over, { search: "?a=1&onboarding=film" }), true, "asked for by name"); assert.equal(wanted(none, { test: true }), false, "a journey does not meet it"); assert.equal(wanted(none, { test: true, flag: true }), true, "unless it asks");
   const refused = { location: { search: "" } }; Object.defineProperty(refused, "localStorage", { get() { throw new Error("SecurityError"); } });
   assert.equal(D.ngIntroWanted({ isTest: () => false, _returningVisitor: () => false }, refused), false, "nor one that can keep nothing");
+});
+
+test("23. Settings can show a device the telling it has met, and `today` or a device that met none nothing", async () => {
+  const met = (d) => D.ngIntroMet({ localStorage: d.store }), none = device(); assert.equal(met(none), "");
+  for (const g of NG_INTRO_GROUPS) {
+    const d = device(), p = d.page({ u: [U[g]] }); await p.draw("auto"); p.begin(); p.stand(true); p.leave("skip"); assert.equal(met(d), g === "today" ? "" : g, g);
+  }
+  const line = device(), p = line.page({ u: [U.light] }); await p.draw("asked"); assert.equal(met(line), "", "offered on a page and never asked for"); p.begin(); assert.equal(met(line), "light");
+  for (const bad of ["", "null", "7", '{"g":"other","b":1}']) assert.equal(met(device({ [NG_INTRO_KEY]: bad })), "", bad);
+  assert.equal(D.ngIntroMet({}), "", "no storage at all");
+});
+
+test("24. `drawn` is sent at once, not with the library's next batch, whether it was there or came later", async () => {
+  for (const stats of ["here", "coming"]) {
+    const p = device().page({ stats, u: [U.film] }); await p.draw("auto"); p.begin(); p.stand(true); p.pass(1); p.done(); const lib = stats === "here" ? p.w.posthog : p.land();
+    assert.deepEqual(lib.options, [["neural_onboarding_drawn", { send_instantly: true }]], stats); assert.deepEqual(names(four(lib.out)), ["drawn", "step", "done"], stats);
+    assert.equal(lib.out[0].properties.variant, "neural", "and is one of the app's own events");
+  }
+});
+
+test("25. all six steps passed is done, though the page went before it was said", async () => {
+  for (const account of [false, true]) {
+    const d = device(), p = d.page({ u: [U.map] }); await p.draw("auto"); p.begin(); p.stand(true); for (let n = 1; n <= NG_INTRO_STEPS; n++) p.pass(n);
+    const q = d.page(account ? { app: { user: { id: "x" } } } : {}); assert.equal(q.owed(), null); assert.deepEqual(four(q.out).map(bare), [{ event: "neural_onboarding_done", group: "map", how: "auto" }]);
+    const r = d.page(); assert.equal(r.owed(), null); assert.deepEqual(names(four(r.out)), []); assert.equal(d.key.d, 1);
+  }
+});
+
+test("26. a storage that has filled up since the draw still takes every step and the skip", async () => {
+  const d = device(), p = d.page({ u: [U.light] }), size = () => [...d.store.rows].reduce((n, [k, v]) => n + k.length + v.length, 0); await p.draw("auto");
+  const full = size(), write = d.store.setItem; d.store.setItem = (k, v) => { if (size() - (d.store.getItem(k) || "").length + String(v).length > full) throw new Error("QuotaExceededError"); write(k, v); };
+  assert.throws(() => d.store.setItem("x", "1"), /Quota/, "premise: full"); assert.equal(p.begin(), true); p.stand(true); p.pass(1); assert.equal(d.key.s, 1); p.leave("skip");
+  assert.equal(d.key.d, 1); assert.equal(d.page().owed(), null, "and it does not come back"); assert.deepEqual(names(four(p.out)), ["drawn", "step", "left"]); assert.equal(size(), full);
 });
