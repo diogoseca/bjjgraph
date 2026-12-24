@@ -97,7 +97,7 @@ Master [Position] in BJJ. Complete guide covering control, techniques, and trans
 Learn [Technique] in BJJ. Step-by-step from [Start] to [End].
 ```
 
-A description names no success rate by belt or experience level: rates are authored per ruleset (gi, no-gi) only.
+A description names no success rate at all, on any page: the page shows the one from `success_rate`, which moves with each calibration, and a sentence does not. `validate:json` fails on a percent sign in a description, names excepted (100% Sweep).
 
 **Submissions:**
 ```
