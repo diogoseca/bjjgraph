@@ -8,19 +8,21 @@ import { join, resolve } from "node:path";
 import test from "node:test";
 
 const E2E = resolve(import.meta.dirname, "../e2e");
-// Two looks of its own, in an open change of that file: it goes from here with them.
+// Two looks of its own. The branch feat-opening-shell (v1.425.0) mends both; whoever merges it takes the name out of here. A file named
+// here that has no look of its own any more is red below, so the line cannot outlive its reason.
 const NOT_YET = new Set(["journeys/article-sections.spec.ts"]);
 
 test("no journey looks for the reward notice's ✕ by itself before pressing it", () => {
-  let asked = 0; const found = [];
+  let asked = 0; const found = [], left = new Set();
   for (const dir of ["journeys", "gen", "screens"]) for (const name of readdirSync(join(E2E, dir)).filter((f) => f.endsWith(".ts"))) {
     const file = `${dir}/${name}`;
     readFileSync(join(E2E, file), "utf8").split("\n").forEach((line, i) => {
       if (/heldReward\(|dismissReward\(/.test(line)) asked++;
       const look = /\[data-reward-close\]["']\)\.isVisible\(\)|document\.querySelector\(["']\[data-reward-close\]["']\).*getBoundingClientRect\(\)/.test(line);
-      if (look && !NOT_YET.has(file)) found.push(`${file}:${i + 1}`);
+      if (look) NOT_YET.has(file) ? left.add(file) : found.push(`${file}:${i + 1}`);
     });
   }
   assert.deepEqual(found, [], "use j.dismissReward(), or heldReward(page) before a press of the spec's own (e2e/dsl.ts)");
+  assert.deepEqual([...NOT_YET].filter((f) => !left.has(f)), [], "mended: take these names out of NOT_YET");
   assert.ok(asked >= 30, `the journeys that ask it were read (${asked})`);
 });
