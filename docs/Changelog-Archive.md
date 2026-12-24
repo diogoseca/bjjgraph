@@ -29430,7 +29430,7 @@ Tests and workflow only; the app is unchanged.
 **Four waits for nothing**, about 3 of the 149 minutes the suite takes:
 
 - `boot()` (`e2e/dsl.ts`) gives `curriculum.json` up to 15 s to land. Nine journeys forbid that file themselves (`{ never: true }`), so each stood there for all of it: `esc-leaves-roll` (the intro, four), `early-presses` (two), `coldstart-late-payload` (two), `harness-contract`. A boot no longer waits for a file it forbids; one that is only late is waited for as before.
-- `restart-notice`: the polls that move the game's clock themselves paused up to a second of real time between two looks. They pause 50 ms; the limits are the same.
+- `restart-notice`: the polls that move the game's clock themselves paused up to a second of real time between two looks. They pause 50 ms; the limits are the same. (Corrected in v1.425.1: only the first poll of a process did. The polls shared one list of pauses, and Playwright empties the list it is given, so every later poll paused a full second from its first look and six tests took 2 s longer. Each poll has a list of its own now.)
 - `card-faults` ("gi changed to no-gi in mid-session"): 0.7 s after every grade, now until the next card is open, at most the same 0.7 s.
 
 What stays slow stays for a reason: `map-sleeps` counts three pulses 2.6 s apart, `map-lights` and `settings-tabs` watch real glides, `hidden-sections` a message of 5 s, `card-faults` holds of 400 ms; `map-gold`, `roll-execution`, `opening-camera` and `defending-landing` compute.
