@@ -166,7 +166,7 @@ test("a practice open in the drawer: the new roll leaves it on its card, and it 
   const was = await card.innerText(); await leave(page, j); await j.advance(300)
   await expect(card, "the practice is still open").toBeVisible(); expect(await card.innerText(), "on the same card").toBe(was)
   await page.locator("[data-master-bar] :is([data-mini-reveal],[data-cz-show])").locator("visible=true").first().click()
-  await expect(page.locator("[data-master-bar] :is([data-mini-got],[data-cz-got])").locator("visible=true").first(), "Show shows its answer").toBeVisible()
+  await expect(page.locator("[data-master-bar] :is([data-mini-got],[data-cz-hide])").locator("visible=true").first(), "Show shows its answer").toBeVisible()
 })
 
 test("a unit's quiz open in the drawer: the new roll leaves it on its question, and the answer brings the next", async ({ page }) => {
@@ -185,7 +185,7 @@ test("a page kept at such a guard, then played: Practice opened next stays open,
   await expect.poll(async () => { await j.advance(300); return (await cards(page)).length }, { message: "premise: the page's board has its cards", timeout: 45_000 }).toBeGreaterThan(0); await j.readerLayoutSettled()
   await openGeneral(page, j); await press(page, "No-gi"); await close(page); expect(await rolls(page), "premise: the page is kept").toBe(0)
   if (await page.evaluate(() => !!(window as any).__neural.deckShown)) await j.clickByMouse(".ng-explorer-close", "the drawer's close")
-  if (await page.locator("[data-land-ask-go]").locator("visible=true").count()) { await j.clickByMouse("[data-land-ask-go]", "the question taken up"); await j.readerLayoutSettled() }
+  await j.openQuestion()
   const q = await j.landQuestion(); expect(q, "premise: the page asks a question").not.toBeNull(); await j.pressAnswer(`[data-land-mc-opt="${q!.correct}"]`, "its right answer")
   await expect.poll(() => page.evaluate(() => (window as any).__neural._played), { message: "premise: the answer starts the roll" }).toBe(true)
   const was = await state(page); await openDrawer(page, j); await j.clickByMouse('[data-explore-stats] [data-b="due"]', "Master the game")
