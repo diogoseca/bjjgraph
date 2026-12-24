@@ -184,22 +184,20 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 
   });
 }
 
-// THE HAND'S ORDER DECIDED (v1.424.0). A shard was red once here: "Choose Gift Wrap is reachable by mouse where it sits:
-// elementFromPoint(1269,465) is <a>". No link lay on the card. The win chances come from a worker in real time, and an untouched
-// hand sorts itself once when they land. That time it was between `pick`'s two steps: the scroll had brought the card to the
-// middle of the row (x 720, seventh), the sort made it the tenth, three places on and out of the row, and the press was measured
-// on the page's index beside it. Shown with the win chances held until the scroll was made, 12 runs on two builds: red with that
-// message whenever the opponent drawn made it the tenth (4), green where it became the ninth, still in the row (8); no link lay on
-// a card in the row on any frame. So the test waits for the line a player reads, "Sorted by win chance", as map-light.spec.ts does
-// (green 4 of 4 under the same hold); `readerLayoutSettled` does not wait for it. A player's own scroll (wheel, finger, key)
-// freezes the hand; the harness's does not.
+// A CARD THAT MOVED BETWEEN THE SCROLL AND THE PRESS (v1.424.6). A shard was red once here: "Choose Gift Wrap is reachable by mouse
+// where it sits: elementFromPoint(1269,465) is <a>". No link lay on the card. The win chances come from a worker in real time, and an
+// untouched hand sorts itself once when they land. That time it was between `pick`'s two steps: the scroll had brought the card to
+// the middle of the row (x 720, seventh), the sort made it the tenth, out of the row, and the press was measured on the page's index
+// beside it. Shown with the win chances held until the scroll was made: red each time the opponent drawn made it the tenth (4 of
+// 12), green where it became the ninth; no link lay on a card in the row on any frame. `pick` freezes the hand now, as a player's own
+// scroll does. The wait for "Sorted by win chance" that v1.424.0 put here is gone with it: on a machine slowed until the solver
+// reached its own limit the line read "Win chance unavailable", and the test was red for that (1 of 5).
 test('a played transition replaces the URL with its revealed landing', async ({ page }) => {
   const j = journey(page);
   await j.boot('/Positions/Mount');
   await j.advance(8000);
   // Simulated time does not await the deferred reader that prepares this hand.
   await expect(page.locator('[data-tech]').first()).toBeVisible();
-  await expect(page.locator('[data-choice-value-status]').first(), "premise: the hand's win chances landed and it sorted itself").toHaveText('Sorted by win chance', { timeout: 30_000 });
   const pick = await page.evaluate(() => {
     const a = (window as any).__neural;
     const opt = a._optList.find((o: any) => o.node.ty === 'transitions' && o.res >= 0 && o.res !== a.currentPos);
