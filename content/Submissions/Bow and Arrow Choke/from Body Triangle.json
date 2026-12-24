@@ -114,7 +114,7 @@
       "result": "success"
     },
     {
-      "to": "Body Triangle/Bottom",
+      "to": "Body Triangle/Top",
       "probability": {
         "gi": 25,
         "nogi": 25
@@ -198,13 +198,13 @@
         "counter": "Two-on-one grip fighting to strip the collar grip before it is set deep",
         "effectiveness": "High",
         "your_response": "Use your body triangle squeeze to restrict breathing and distract the opponent. Time your collar feed during grip transitions when both their hands are moving. If they commit both hands to collar defense, their arms are exposed for armbar or crucifix transitions.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       },
       {
         "counter": "Deep chin tuck and shoulder shrug to block collar access to the neck",
         "effectiveness": "Medium",
         "your_response": "Work the collar grip behind the chin rather than over it. Use your free hand to frame against their forehead and create space for deeper collar penetration. Pulsing body triangle pressure often forces them to prioritize breathing over chin defense.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       },
       {
         "counter": "Turning into the attacker to face them and neutralize the choking angle",
@@ -216,7 +216,7 @@
         "counter": "Stripping the pants grip by kicking the controlled leg free",
         "effectiveness": "Low",
         "your_response": "Regrip the pants immediately or switch to controlling the belt or hip. The collar grip alone still produces significant choking pressure even without the pants anchor. Use the freed hand to pull their wrist away from their collar defense instead.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       }
     ],
     "common_errors": [
@@ -454,7 +454,7 @@
       {
         "action": "Two-on-one grip strip on the collar hand before the grip is fully established",
         "when_to_use": "As soon as you feel fingers entering your collar behind your neck, before the attacker has pulled slack and consolidated the grip",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Returns to body triangle defense without choke threat, forcing attacker to restart their setup",
         "risk": "Both hands committed to collar defense leaves your body exposed if attacker switches to armbar or crucifix transition"
       },
@@ -468,7 +468,7 @@
       {
         "action": "Chin tuck with shoulder shrug to create structural barrier preventing deep collar penetration",
         "when_to_use": "Preventatively before the attacker begins their collar grip attempt, maintained throughout the entire defensive sequence",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Blocks the collar grip from reaching sufficient depth for an effective blood choke, forcing the attacker to work around your defensive posture",
         "risk": "Sustained chin tuck is tiring and limits your vision, and skilled attackers can work around it with forehead frames or grip changes"
       }

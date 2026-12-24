@@ -145,7 +145,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 17,
         "nogi": 17
@@ -239,7 +239,7 @@
         "counter": "Forward roll through the choke to invert and recover guard",
         "effectiveness": "Low",
         "your_response": "Maintain heavy hip pressure and sprawl your hips back as they attempt to roll. The leg over their head acts as a hook that prevents clean forward rolls. If they do manage to roll partially, follow the roll and finish the choke from the new angle — the grip and leg position usually survive the roll.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -496,7 +496,7 @@
       {
         "action": "Forward roll through the choke to invert and recover guard",
         "when_to_use": "Last resort when the leg is already over the head and the grip is locked — you must act before the sit-through completes",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Inverts the position and can recover to closed guard or half guard, completely escaping the choke threat",
         "risk": "If the attacker follows the roll and maintains the grip and leg position, the choke may tighten during the roll and result in a faster finish"
       }
@@ -512,7 +512,7 @@
         "how": "Posture up before the leg lands over the head, strip the gable grip, and re-engage in the front headlock battle from bottom with improved defensive positioning and awareness of the necktie threat"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Forward roll through the choke attempt during the transition when the attacker commits to the sit-through, using their momentum to invert and pull them into your closed guard"
       }
     ],

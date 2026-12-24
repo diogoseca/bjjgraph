@@ -80,7 +80,7 @@
       "result": "failure"
     },
     {
-      "to": "Back Control/Bottom",
+      "to": "Back Control/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -215,7 +215,7 @@
         "counter": "Attempting to roll forward through the crucifix",
         "effectiveness": "Medium",
         "your_response": "Widen your base, drop your hips to the mat, and use your legs to prevent the roll. If they commit hard to the roll, you can sometimes follow through and end up in mounted crucifix with even better control. Keep your chest heavy and your legs tight throughout.",
-        "targets_outcome": "Back Control/Bottom"
+        "targets_outcome": "Back Control/Top"
       },
       {
         "counter": "Bridging explosively to create space",
@@ -227,7 +227,7 @@
         "counter": "Trying to free one arm to defend the choke",
         "effectiveness": "High",
         "your_response": "This is the most dangerous defense. Immediately reinforce your leg control on whichever arm they're attempting to free. If necessary, abandon the choke temporarily to re-secure the arm trap. The submission only works if positional control remains intact. Never sacrifice position for submission.",
-        "targets_outcome": "Back Control/Bottom"
+        "targets_outcome": "Back Control/Top"
       }
     ],
     "common_errors": [
@@ -524,14 +524,14 @@
       {
         "action": "Hip escape and rolling attempt to disrupt attacker's base and create arm extraction opportunity",
         "when_to_use": "When attacker commits both hands to the choke and reduces leg pressure on your trapped arms during the finishing attempt. Time the explosive hip movement to the moment of their weight shift.",
-        "targets_outcome": "Back Control/Bottom",
+        "targets_outcome": "Back Control/Top",
         "if_successful": "Disrupts attacker's position enough to extract one or both arms, transitioning to standard back control defense where hands are available for grip fighting",
         "risk": "If poorly timed, can actually help attacker flatten you further and expose your neck more. Requires precise timing with attacker's weight commitment."
       },
       {
         "action": "Forward roll through the crucifix to scramble and recover position",
         "when_to_use": "When attacker's base is high and they are focused on choking arm insertion rather than maintaining low hip pressure. Best attempted before the choke is fully seated.",
-        "targets_outcome": "Back Control/Bottom",
+        "targets_outcome": "Back Control/Top",
         "if_successful": "Disrupts the entire crucifix position, often resulting in a scramble where you can recover to turtle or guard. Even partial success removes the immediate choking threat.",
         "risk": "High energy expenditure and if attacker follows the roll, you may end up in mounted crucifix which is worse. Only attempt when base disruption is likely."
       }
@@ -547,7 +547,7 @@
         "how": "Deny the choke through persistent chin tuck and shoulder defense, forcing the attacker to abandon the submission attempt and reset to pure positional control where you can work standard crucifix escapes"
       },
       {
-        "outcome": "Back Control/Bottom",
+        "outcome": "Back Control/Top",
         "how": "Successfully extract one or both arms during the attacker's choke attempt through well-timed hip movement, converting from crucifix bottom to standard back control bottom where full defensive hand fighting becomes available"
       }
     ],

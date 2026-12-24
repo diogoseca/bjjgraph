@@ -77,7 +77,7 @@
       "result": "success"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 25,
         "nogi": 25
@@ -85,7 +85,7 @@
       "result": "failure"
     },
     {
-      "to": "Side Control/Top",
+      "to": "Side Control/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -230,25 +230,25 @@
         "counter": "Pulling arm back and stepping away when they feel the grip",
         "effectiveness": "High",
         "your_response": "Maintain grip and follow their movement, using their backward motion to help your jumping entry. If they fully retract arm, abandon technique and return to guard.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Sprawling back and lowering hips to avoid the jump",
         "effectiveness": "High",
         "your_response": "Do not attempt the flying armbar if opponent sprawls - this is the primary defensive response. Instead, transition to standard guard or sweep attempts.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Stacking you forward during your aerial rotation",
         "effectiveness": "Medium",
         "your_response": "If stacked during flight, release the submission attempt and establish guard. Never fight from inferior stacked position with joint lock - injury risk is too high.",
-        "targets_outcome": "Side Control/Top"
+        "targets_outcome": "Side Control/Bottom"
       },
       {
         "counter": "Locking hands together in defensive grip (RNC grip or Gable grip)",
         "effectiveness": "Medium",
         "your_response": "Before initiating jump, break any defensive hand configurations. If opponent locks hands during your entry, land in guard position and attack grip break rather than forcing armbar.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Posturing up aggressively to create space",
@@ -703,28 +703,28 @@
       {
         "action": "Retract arm and step back immediately upon feeling two-on-one grip establishment",
         "when_to_use": "As soon as you feel opponent securing strong two-on-one control on your arm before any jumping motion begins. This is the highest-percentage defense because it eliminates the precondition for the technique.",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Opponent falls back to guard without establishing any submission position. You maintain standing position and can resume guard passing.",
         "risk": "Low risk. If you over-retract, opponent may transition to different guard attacks, but this is far preferable to being caught in an aerial submission."
       },
       {
         "action": "Sprawl hips back and drive shoulder pressure forward as opponent initiates the jump",
         "when_to_use": "The moment you feel the opponent's hips elevating and their weight shifting upward for the aerial entry. Your sprawl must be immediate and decisive to prevent their rotation from completing.",
-        "targets_outcome": "Side Control/Top",
+        "targets_outcome": "Side Control/Bottom",
         "if_successful": "Attacker's jump is stuffed and they land underneath you in a compromised position. You can immediately transition to passing or establish side control from their failed attempt.",
         "risk": "Medium risk. If your timing is late and they've already committed to the rotation, your sprawl may not fully prevent the armbar but will compromise their position. If you sprawl too early, they may not have committed and can adjust."
       },
       {
         "action": "Stack forward and drive weight onto attacker during their mid-air rotation",
         "when_to_use": "When the attacker has already left the ground and is rotating into armbar position. Drive your hips and chest forward, stacking their body onto their neck and shoulders to prevent them from establishing a flat armbar position.",
-        "targets_outcome": "Side Control/Top",
+        "targets_outcome": "Side Control/Bottom",
         "if_successful": "Attacker is compressed and cannot extend their hips for the armbar finish. You can work to extract your arm and pass to side control.",
         "risk": "Medium risk. Requires sufficient balance to drive forward without falling into the submission. If the attacker has already secured proper leg position, stacking alone may not be sufficient and you must combine with arm extraction."
       },
       {
         "action": "Clasp hands together and turn into attacker after landing to prevent arm isolation",
         "when_to_use": "After the attacker has landed and is attempting to isolate your arm for the finish. Immediately lock your hands together in a Gable grip or RNC grip configuration and rotate your body toward the attacker to close the space between you.",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Prevents arm extension and creates time to work a proper armbar escape. Turning into the attacker eliminates the perpendicular angle they need for the finish.",
         "risk": "Medium-high risk. This is a reactive defense that only buys time - you must follow up with an actual escape. If you only grip without turning, the attacker can eventually break your grip with hip pressure."
       }
@@ -736,11 +736,11 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Prevent the flying armbar by retracting your arm and maintaining strong posture as soon as you recognize the two-on-one grip setup. Step back out of range and allow the attacker to fall back to guard without completing any aerial attack. Resume guard passing from a neutral position."
       },
       {
-        "outcome": "Side Control/Top",
+        "outcome": "Side Control/Bottom",
         "how": "Successfully sprawl on the attacker's jump or stack them during their aerial rotation. Use their failed flying attempt to immediately advance position while they are compromised on their back. Drive through the stack and pass directly to side control as they struggle to recover guard from the awkward landing position."
       }
     ],

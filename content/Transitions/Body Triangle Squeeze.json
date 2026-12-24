@@ -22,7 +22,7 @@
       "result": "success"
     },
     {
-      "to": "Body Triangle/Bottom",
+      "to": "Body Triangle/Top",
       "probability": {
         "gi": 45,
         "nogi": 45
@@ -171,7 +171,7 @@
         "counter": "Opponent turns torso toward triangle leg side to reduce squeeze angle and compression surface area",
         "effectiveness": "Medium",
         "your_response": "Follow their rotation with your hips to maintain optimal squeeze angle. Use seatbelt grip to pull them back flat. If they persist in turning, the rotation often exposes their neck for choke entry, converting their defensive movement into a submission opportunity.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       },
       {
         "counter": "Opponent attacks the locked foot behind your knee, attempting to pry it free and break the figure-four configuration",
@@ -183,13 +183,13 @@
         "counter": "Opponent bridges aggressively and creates space between their torso and your legs to relieve compression",
         "effectiveness": "Medium",
         "your_response": "Follow the bridge by maintaining chest-to-back connection and tightening your seatbelt grip. Use the bridge momentum to adjust your hip position and re-establish optimal compression angle. Their bridging effort consumes energy under restricted breathing, accelerating their fatigue.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       },
       {
         "counter": "Opponent tucks elbows tight against ribs to create structural defense absorbing squeeze pressure",
         "effectiveness": "Medium",
         "your_response": "Angle your squeeze to target the side without elbow protection, or use your upper body to strip their arms away from their torso. With their hands occupied defending the squeeze rather than protecting their neck, transition to choke attacks to exploit the opening.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       }
     ],
     "common_errors": [
@@ -457,7 +457,7 @@
       {
         "action": "Turn torso toward triangle leg to reduce squeeze angle",
         "when_to_use": "Immediately upon recognizing the transition from control to active squeeze, before maximum compression is established",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Reduces compression surface area and squeeze effectiveness, buying time to work on clearing the figure-four lock or forcing opponent to readjust angle",
         "risk": "Turning may create neck exposure for choke if you do not maintain hand protection throughout the rotation"
       },
@@ -471,14 +471,14 @@
       {
         "action": "Bridge and create space to relieve compression pressure",
         "when_to_use": "When squeeze pressure is building and you need immediate relief before working on clearing the triangle lock",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Creates temporary space between your torso and opponent's legs, reducing compression and allowing a recovery breath before executing escape technique",
         "risk": "Bridging consumes energy under restricted breathing, and if opponent follows the bridge with maintained connection the relief may be insufficient to create meaningful escape opportunity"
       },
       {
         "action": "Tuck elbows against ribs and manage breathing to outlast the squeeze",
         "when_to_use": "When you cannot immediately clear the triangle and need to survive the squeeze while waiting for an opening to escape or for opponent's legs to fatigue",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Elbows create structural support absorbing compression pressure while controlled breathing maintains oxygen supply, allowing you to outlast the squeeze attempt until opponent transitions to a different attack",
         "risk": "Passive survival without active escape attempts allows opponent to maintain dominant position indefinitely and attempt multiple finishing sequences"
       }
@@ -489,7 +489,7 @@
         "how": "Attack the foot locked behind opponent's knee by creating space through hip movement first, then using your hand to push the ankle out of the figure-four configuration. Once the triangle breaks, immediately insert your elbow between your body and their legs to prevent re-establishment. This downgrades their control from body triangle to standard back control, eliminating the breathing restriction and opening standard back escape pathways."
       },
       {
-        "outcome": "Body Triangle/Bottom",
+        "outcome": "Body Triangle/Top",
         "how": "Survive the active squeeze attempt by managing breathing with shallow chest breaths, turning toward the triangle leg to reduce compression angle, and tucking elbows against ribs for structural defense. The opponent will eventually abandon the squeeze due to leg fatigue or opportunity for a different attack. Although you remain in body triangle, the immediate submission threat passes and you reset to defending standard back control attacks."
       }
     ],

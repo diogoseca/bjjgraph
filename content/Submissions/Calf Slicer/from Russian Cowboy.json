@@ -122,7 +122,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -215,7 +215,7 @@
         "counter": "Rolling through toward attacker to relieve compression angle",
         "effectiveness": "Medium",
         "your_response": "Follow the roll by maintaining chest contact and adjusting your hip angle to preserve the compression. Use the roll momentum to deepen your shin placement rather than fighting against the rotation. Often the roll actually tightens the slicer if you stay connected.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Pushing the hooking knee away to create space before shin threads",
@@ -501,7 +501,7 @@
       {
         "action": "Hip escape away while pushing the hooking knee out to break the fulcrum angle",
         "when_to_use": "When the shin is partially behind your knee but the foot has not been captured yet",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates separation that may allow you to rotate and recover to closed guard or half guard",
         "risk": "If the attacker follows your hip escape, the movement may help them deepen the hook"
       },
@@ -519,7 +519,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "When the attacker releases upper body control to grab your foot, use that window to turn your hips into them aggressively while framing against their chest. Thread your legs into closed guard before they can re-establish back control."
       },
       {

@@ -140,7 +140,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 19,
         "nogi": 19
@@ -251,7 +251,7 @@
         "counter": "Counter leg entanglement - opponent reaches for your legs attempting to establish 50-50 or their own ashi garami to neutralize your positional advantage",
         "effectiveness": "Medium",
         "your_response": "Maintain your grip on the heel and prioritize finishing the submission before they can establish meaningful counter control. Use your free hand to strip their grips on your legs. If they establish 50-50, your pre-existing grip advantage means you finish first.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Stiff-arming the knee - opponent posts both hands on their own knee to prevent heel exposure and create a structural barrier",
@@ -527,7 +527,7 @@
       {
         "action": "Counter leg entanglement - reach for opponent's legs to establish 50-50 Guard and neutralize their positional advantage",
         "when_to_use": "When boot defense and hip escape have failed and attacker is patient with sustained control but has not yet locked the finishing grip",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Transitions to a symmetrical entanglement where neither player has dominant control, neutralizing the immediate submission threat",
         "risk": "Engaging opponent's legs while your own leg is trapped can result in double entanglement where the attacker still has grip advantage"
       },
@@ -546,7 +546,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully extract trapped leg through persistent hip escaping and counter-entanglement, transitioning to pull the off-balanced attacker into your closed guard where their leg lock advantage is completely neutralized"
       }
     ],

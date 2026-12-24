@@ -84,7 +84,7 @@
       "result": "failure"
     },
     {
-      "to": "Side Control/Top",
+      "to": "Side Control/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -255,7 +255,7 @@
         "counter": "Turning away from the submission toward their trapped arm",
         "effectiveness": "Low",
         "your_response": "Encourage this movement as it exposes their back. As they turn, maintain your leg triangle and climb onto their back for back control. This is one of the primary reasons the Omoplata is valuable - failed escapes lead directly to back takes.",
-        "targets_outcome": "Side Control/Top"
+        "targets_outcome": "Side Control/Bottom"
       }
     ],
     "common_errors": [
@@ -561,7 +561,7 @@
       {
         "action": "Stack and drive weight forward to flatten opponent before they can sit up",
         "when_to_use": "Immediately when you feel the leg swing beginning - drive your weight forward and down to prevent opponent from creating the perpendicular angle needed for the finish",
-        "targets_outcome": "Side Control/Top",
+        "targets_outcome": "Side Control/Bottom",
         "if_successful": "Flatten opponent on their back, preventing them from sitting up, and work to extract arm and pass guard to side control",
         "risk": "Driving forward can accelerate the Omoplata if opponent redirects your weight into the shoulder rotation. Also vulnerable to Triangle transition if opponent adjusts leg position."
       },
@@ -585,7 +585,7 @@
         "how": "Extract trapped arm early during setup phase by posturing aggressively and pulling elbow back before opponent's leg swing completes, returning to standard closed guard engagement"
       },
       {
-        "outcome": "Side Control/Top",
+        "outcome": "Side Control/Bottom",
         "how": "Stack opponent flat by driving weight forward to prevent the sit-up, then systematically extract arm while maintaining heavy top pressure and pass to side control as they struggle to re-establish guard"
       }
     ],

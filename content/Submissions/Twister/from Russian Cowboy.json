@@ -83,7 +83,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -223,7 +223,7 @@
         "counter": "Opponent turns into you aggressively before spinal rotation is established, attempting to face you and recover guard",
         "effectiveness": "Medium",
         "your_response": "Use your figure-four leg lock and chest pressure to prevent the turn. If they partially succeed in turning, follow their rotation and convert to a standard back take with hooks or transition to front headlock position. The key is maintaining leg control regardless of their upper body rotation.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent straightens their body explosively to create distance and relieve the rotational pressure on their spine",
@@ -511,14 +511,14 @@
       {
         "action": "Turn aggressively into the attacker by bridging toward them and rotating your hips to face them, driving your near shoulder into their chest while the figure-four is not yet locked",
         "when_to_use": "During the transition window when the attacker is threading their free leg and has temporarily reduced base and upper body control",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You face the attacker and recover to half guard or closed guard, completely eliminating the Twister threat and forcing them to disengage the hook or work from guard",
         "risk": "If the attacker maintains seatbelt control during your turn, they may convert your rotation into a tighter back control position or use your momentum to complete the figure-four"
       },
       {
         "action": "Straighten your body explosively while pushing the attacker's hooking leg away with both hands, extending your hips to break the pinching pressure of the figure-four",
         "when_to_use": "After the figure-four has been established but before the attacker secures head and shoulder control for the rotational finish",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The figure-four loosens or breaks entirely, allowing you to extract your trapped leg and recover to half guard or scramble to turtle position",
         "risk": "If extension fails to break the figure-four, you have straightened your leg into a position vulnerable to calf slicer attack and expended significant energy without improving position"
       },
@@ -540,7 +540,7 @@
         "how": "Prevent the figure-four from completing by gripping your own leg early, maintaining the position in standard Russian Cowboy where back escape options remain available and the Twister is not yet threatening. Deny the arm controls needed for spinal rotation even if the figure-four locks by tucking arms tight."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Turn aggressively into the attacker during the transition window when their base is compromised from threading the free leg. Drive your near shoulder into their chest and rotate your hips to face them, extracting your trapped leg and recovering to half guard where you can establish frames and begin standard half guard bottom offense."
       }
     ],

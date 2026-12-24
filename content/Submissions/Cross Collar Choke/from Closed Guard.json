@@ -134,7 +134,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -227,7 +227,7 @@
         "counter": "Opponent stands up and attempts to open your guard to disengage from the choke entirely",
         "effectiveness": "Medium",
         "your_response": "If the first grip is deep, maintain it and follow their posture upward with your hips, using a high guard to keep them within choking range. If they fully stand, transition to pendulum sweep or armbar from the elevated angle rather than abandoning the choke for a weaker position.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -514,7 +514,7 @@
       {
         "action": "Stand up in base to open guard and disengage from choke range entirely",
         "when_to_use": "When you recognize the choke setup early and want to remove all collar choke threat by creating maximum distance; best when first grip is shallow",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Opens the guard entirely and puts you in standing position where closed guard collar chokes cannot be applied; transitions to guard passing",
         "risk": "Standing up while a deep grip exists can allow the opponent to follow with a high guard or transition to a different attack; ensure grip is stripped before committing to standing"
       },
@@ -533,7 +533,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Strip grips early, recover full upright posture, and stand up in base to open the guard. The opponent's offensive momentum is broken, and you transition to a passing position where collar chokes from bottom are no longer threatening."
       },
       {

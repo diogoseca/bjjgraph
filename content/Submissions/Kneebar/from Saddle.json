@@ -93,7 +93,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Top",
+      "to": "Half Guard/Bottom",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -255,7 +255,7 @@
         "counter": "Stepping free leg over the attacker's head to establish a defensive hook",
         "effectiveness": "Medium",
         "your_response": "Angle your body further away from their free leg during the kneebar setup. If they successfully step over, the defensive hook disrupts your angle significantly. You may need to release the kneebar and transition back to standard Saddle attacks or adjust to a belly-down kneebar position that is less vulnerable to the step-over defense.",
-        "targets_outcome": "Half Guard/Top"
+        "targets_outcome": "Half Guard/Bottom"
       },
       {
         "counter": "Rolling with the kneebar direction to relieve hyperextension pressure",
@@ -558,7 +558,7 @@
       {
         "action": "Step your free leg over the opponent's head and hook behind their far shoulder, then use this hook to rotate your body toward them while pulling your trapped leg back through the loosened entanglement",
         "when_to_use": "When the opponent has committed to the kneebar but has not established strong upper body control with their free leg. Requires hip mobility and timing to execute before they address the stepping leg.",
-        "targets_outcome": "Half Guard/Top",
+        "targets_outcome": "Half Guard/Bottom",
         "if_successful": "The step-over disrupts the opponent's perpendicular angle and Saddle leg configuration, creating enough space to extract your trapped leg and transition to half guard top",
         "risk": "Requires significant hip flexibility and precise timing. If the opponent angles away from your stepping leg or has strong upper body control, the step-over fails and you may end up in a worse position."
       }
@@ -570,7 +570,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Top",
+        "outcome": "Half Guard/Bottom",
         "how": "Step your free leg over the opponent's head to establish a defensive hook, rotate to face them, and extract your trapped leg from the Saddle entanglement to achieve half guard top position where you have passing pressure"
       },
       {

@@ -122,7 +122,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -234,7 +234,7 @@
         "counter": "Opponent bridges explosively and recovers guard during hip drop transition",
         "effectiveness": "Medium",
         "your_response": "Widen your base and sprawl your hips to ride out the bridge, then reestablish chest pressure and reattempt the choke once they flatten back out",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -507,7 +507,7 @@
       {
         "action": "Fight the grip and hip escape to recover guard",
         "when_to_use": "When the arm has threaded under your neck but the grip is not yet secured - last viable defense window",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recover to closed guard and escape the submission threat entirely",
         "risk": "Very narrow timing window; if grip locks before you clear, the choke finishes"
       }
@@ -519,7 +519,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Fight the grip before it locks and hip escape continuously to create enough distance to insert both knees and close your guard around the opponent's torso"
       },
       {

@@ -110,7 +110,7 @@
       "result": "success"
     },
     {
-      "to": "Body Triangle/Bottom",
+      "to": "Body Triangle/Top",
       "probability": {
         "gi": 27,
         "nogi": 27
@@ -205,13 +205,13 @@
         "counter": "Chin tuck and jaw clamp to block lapel feed",
         "effectiveness": "High",
         "your_response": "Work the lapel along the jawline rather than trying to force it under the chin. Use your free hand to apply gentle upward pressure on the forehead or pull the collar to create a gap between chin and chest. Patience is critical—the body triangle gives you unlimited time to find the opening.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       },
       {
         "counter": "Two-hand grip strip on the choking arm or lapel",
         "effectiveness": "Medium",
         "your_response": "If both their hands are on your arm, their neck is momentarily unprotected. Quickly switch your attack angle or transition to a rear naked choke setup since their hands are occupied below. Alternatively, squeeze the body triangle hard to force them to address breathing, pulling at least one hand away from the grip fight.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       },
       {
         "counter": "Turning into the attacker to face them and relieve collar pressure",
@@ -223,7 +223,7 @@
         "counter": "Attacking the body triangle lock to create space and escape",
         "effectiveness": "Low",
         "your_response": "Their hands on your feet means their neck is completely undefended. Accelerate the lapel feed while they are distracted with the triangle. If they do manage to partially loosen the lock, re-squeeze to re-establish control before continuing the choke setup.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       }
     ],
     "common_errors": [
@@ -467,14 +467,14 @@
       {
         "action": "Chin tuck with hand collar defense",
         "when_to_use": "Immediately upon recognizing the opponent is working toward the lapel feed, before any fabric crosses your neck",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Blocks the lapel feed entirely, forcing the opponent to abandon the short choke attempt and return to positional control or try a different submission",
         "risk": "Occupies one hand for collar defense, limiting your ability to work on clearing the body triangle simultaneously"
       },
       {
         "action": "Two-hand grip strip on the choking arm or lapel",
         "when_to_use": "When the lapel has partially crossed your neck but the cross-grip is not yet secured—you have a narrow window to strip the fabric before the choke locks in",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Removes the lapel from your neck and forces the opponent to restart the entire feeding sequence, buying significant time",
         "risk": "Both hands committed to grip stripping leaves your neck momentarily unprotected if the opponent releases and switches to a rear naked choke"
       },
@@ -488,7 +488,7 @@
       {
         "action": "Attack the body triangle lock to force position reset",
         "when_to_use": "When the opponent pauses choke attacks to readjust grips or when you have successfully defended the immediate choke threat",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Clears the body triangle lock and forces the opponent back to standard hooks, which are easier to clear and escape from",
         "risk": "Hands on the feet means your neck is unprotected—the opponent may abandon the short choke and immediately transition to a rear naked choke"
       }

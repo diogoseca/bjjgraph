@@ -122,7 +122,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -210,7 +210,7 @@
         "counter": "Rolling toward the collar grip side to relieve extension pressure and invert",
         "effectiveness": "Medium",
         "your_response": "Follow the roll by maintaining collar tension and adjusting your body angle. If they complete the roll, you may end up in a top position with the collar grip still intact. Use the pants grip to prevent full rotation and redirect the extension angle.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Extracting the trapped arm from the triangle during the collar feed transition",
@@ -483,7 +483,7 @@
       {
         "action": "Roll toward the collar grip side to reduce extension leverage and work toward guard recovery",
         "when_to_use": "When the collar grip is already established and the attacker begins the extension finish - this is a last-resort escape when grip fighting has failed",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Reduces the choking pressure by shortening the extension distance and may allow you to invert and recover to closed guard or half guard",
         "risk": "If the roll is incomplete, the attacker follows and may finish from an even more dominant angle with the collar grip still intact"
       }
@@ -495,7 +495,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Roll toward the collar grip side during the extension phase to reduce leverage, continue the rotation to invert under the attacker, and use the momentum to recover closed guard with your legs around their waist"
       },
       {

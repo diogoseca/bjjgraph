@@ -134,7 +134,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 11,
         "nogi": 11
@@ -239,13 +239,13 @@
         "counter": "Explosive bridge and hip escape to disrupt base and create space",
         "effectiveness": "Medium",
         "your_response": "Widen your base immediately and ride the bridge by staying connected rather than tensing against it. If they create significant space, transition to mount or knee-on-belly rather than losing position chasing the submission.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Turning into the attacker to close distance and prevent rotational leverage",
         "effectiveness": "Low",
         "your_response": "Maintain arm control and follow their rotation. If they turn in, their back becomes exposed for a back take, or switch to an arm triangle as their arm naturally crosses their own neck during the turn.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -476,14 +476,14 @@
       {
         "action": "Bridge and hip escape toward the trapped arm side to disrupt base and recover guard",
         "when_to_use": "When the attacker lifts their chest pressure to focus on arm control, creating a window for hip movement",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to insert a knee shield and begin systematic guard recovery to closed or half guard",
         "risk": "Failed bridge attempt wastes significant energy and may result in the attacker transitioning to mount if your hips are exposed"
       },
       {
         "action": "Turn into the attacker to close distance and eliminate the rotational angle needed for the finish",
         "when_to_use": "When the figure-four is partially established but full rotation has not yet begun",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Closes the angle needed to complete the Americana and may allow guard recovery or half guard establishment",
         "risk": "Turning in exposes your back if the attacker releases the submission and transitions to back control"
       }
@@ -495,7 +495,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time a bridge and hip escape for when the attacker lifts chest pressure to work on arm control. Use the space created to insert a knee shield, then work to establish closed guard by pulling the attacker into your guard with leg hooks and hip movement."
       },
       {

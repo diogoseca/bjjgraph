@@ -142,7 +142,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 17,
         "nogi": 17
@@ -231,7 +231,7 @@
         "counter": "Drive forward aggressively to bulldoze through guard structure",
         "effectiveness": "Medium",
         "your_response": "Use their forward momentum to accelerate omoplata or triangle transition rather than fighting the pressure directly—forward drive feeds your attack chains",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Pull trapped arm back forcefully to break figure-four grip",
@@ -502,14 +502,14 @@
       {
         "action": "Extract arm using circular movements and immediately transition to guard pass",
         "when_to_use": "After partially neutralizing shoulder lock pressure through posture or angle change",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Arm is freed and you transition to standard guard passing position with no submission threat",
         "risk": "Partial extraction can be recaptured if you pause after freeing the arm instead of immediately advancing to pass"
       },
       {
         "action": "Drive forward with controlled pressure to collapse guard structure",
         "when_to_use": "When opponent's leg frames are weak and cannot maintain distance effectively",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Guard structure breaks down and shoulder lock loses the distance needed for effective rotation",
         "risk": "Forward drive directly feeds omoplata and triangle transitions if opponent's legs remain active"
       }
@@ -521,7 +521,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Extract trapped arm through systematic circular grip breaking movements, then immediately transition to guard passing position before opponent can re-establish Williams Guard control or switch to alternative guard"
       }
     ],

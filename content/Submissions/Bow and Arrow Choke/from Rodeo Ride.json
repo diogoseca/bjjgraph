@@ -126,7 +126,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -201,7 +201,7 @@
         "counter": "Opponent sits back explosively to pull you into closed guard before you can establish the leg grip",
         "effectiveness": "Medium",
         "your_response": "Maintain your posted leg wide and heavy hips to resist the sit-back. If they commit to sitting through, follow them down and transition to a standard Bow and Arrow from back control as you end up behind them with the collar grip intact.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent turtles tighter and brings elbows to knees to deny collar access entirely",
@@ -463,7 +463,7 @@
       {
         "action": "Explosive sit-back to closed guard: drive your hips backward and thread your legs between you and the attacker to establish guard before the choke locks in",
         "when_to_use": "When the attacker begins transitioning their hips to the finishing side and releases near-arm control to grab your leg",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recovers to closed guard where the bow and arrow configuration cannot be completed",
         "risk": "If the attacker maintains the collar grip during your sit-back, they may follow you down and finish from a modified position"
       },
@@ -490,7 +490,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute an explosive sit-back during the attacker's grip transition phase—when they release near-arm control to grab the far leg, drive your hips backward and thread your legs to establish closed guard before the choke configuration completes"
       }
     ],

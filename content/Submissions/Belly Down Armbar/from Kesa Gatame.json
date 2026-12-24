@@ -118,7 +118,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -223,7 +223,7 @@
         "counter": "Opponent bridges explosively during the step-over phase to disrupt base and create space for arm extraction",
         "effectiveness": "Medium",
         "your_response": "Stay heavy on their chest during the transition. If the bridge is strong, either re-establish Kesa Gatame or use their upward momentum to complete your rotation faster by timing the step-over with their bridge.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent pulls elbow tight to body and rolls away toward turtle position to prevent isolation",
@@ -502,7 +502,7 @@
       {
         "action": "Bridge explosively during the step-over to disrupt base and create space for arm extraction",
         "when_to_use": "The moment the opponent lifts their far leg to step over your head, creating a window of reduced base and balance",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to pull your elbow free and immediately work to recover closed guard or half guard",
         "risk": "If bridge is timed poorly, opponent uses the upward momentum to complete their rotation to belly-down faster"
       },
@@ -521,7 +521,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully bridge during the step-over transition to disrupt attacker's base, extract your arm from the isolation attempt, and immediately pull them into your closed guard before they can re-establish top control"
       },
       {

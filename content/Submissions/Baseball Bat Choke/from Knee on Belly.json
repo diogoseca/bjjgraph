@@ -116,7 +116,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -205,7 +205,7 @@
         "counter": "Opponent hip escapes and recovers closed guard during the spin",
         "effectiveness": "Medium",
         "your_response": "If you feel them recovering guard during the spin, complete the rotation anyway — the baseball bat choke can finish from inside closed guard if the grips are deep. Alternatively, disengage one grip and work to pass guard and re-establish KOB.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent tucks chin and defends collar depth",
@@ -484,7 +484,7 @@
       {
         "action": "Hip escape during the spin transition when the attacker lifts their knee",
         "when_to_use": "When the attacker lifts their knee to initiate the spinning finish — this brief moment of reduced pinning pressure is your last escape window",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recover to closed guard or half guard, nullifying the choke even if grips remain because the attacker cannot complete the spin",
         "risk": "If grips are already deep, the attacker may complete the choke from inside your guard"
       },
@@ -503,7 +503,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Hip escape aggressively during the spin transition when the attacker lifts their knee, wrapping legs around their waist before they can complete the rotation. Even with collar grips, the closed guard position prevents the spin completion needed to finish the choke."
       },
       {

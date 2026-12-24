@@ -125,7 +125,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -223,7 +223,7 @@
         "counter": "Hip escape and leg extraction during the shin threading phase",
         "effectiveness": "Medium",
         "your_response": "Maintain shoulder pressure throughout the transition to limit hip mobility. If the opponent begins extracting, redirect to the twister or back take rather than forcing the calf slicer from a deteriorating position.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Grabbing own foot or ankle to prevent the fold from completing",
@@ -485,7 +485,7 @@
       {
         "action": "Hip escape while fighting the fold to extract the trapped leg from the entanglement",
         "when_to_use": "When the attacker releases shoulder pressure to focus on the leg attack, creating space for hip movement that was previously unavailable",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You extract the trapped leg and recover to closed guard or half guard, completely neutralizing the calf slicer and improving your overall position",
         "risk": "Hip escape during leg entanglement is technically demanding and may fail if the attacker maintains any shoulder control"
       },
@@ -504,7 +504,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute a hip escape during the transition phase when the attacker releases shoulder pressure to focus on the leg attack, creating enough space to extract the trapped leg and bring your free leg across to establish closed guard"
       }
     ],

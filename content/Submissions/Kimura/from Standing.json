@@ -93,7 +93,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -268,7 +268,7 @@
         "counter": "Jumping guard or pulling guard to escape standing pressure",
         "effectiveness": "Medium",
         "your_response": "Expected and advantageous response. Maintain Kimura grip as they pull guard, landing in their guard with established submission control. Immediately pass guard using Kimura as control handle, transitioning to side control or north-south with superior finishing position.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -573,7 +573,7 @@
       {
         "action": "Controlled guard pull to closed guard",
         "when_to_use": "When the Kimura grip is locked and standing escape options are diminishing. Pull guard deliberately rather than being taken down on attacker's terms.",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Removes all standing fall risk and places you in closed guard where you have superior defensive tools including hip control, frame creation, and grip breaking leverage from the mat.",
         "risk": "Attacker maintains Kimura grip through guard pull and may immediately begin passing with submission control. Must establish closed guard quickly and begin grip fighting on the ground."
       },
@@ -596,7 +596,7 @@
         "how": "Strip wrist control early before figure-four locks using explosive retraction and two-on-one grip fighting, then circle away to neutral distance and reset stance. Alternatively, drive forward through attacker's compromised base to break their structure and force grip release."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "When the Kimura grip is locked and standing defense is deteriorating, deliberately pull guard by sitting and wrapping closed guard around attacker's waist. This removes standing fall risk entirely and provides mat bracing for shoulder defense. Immediately begin ground-based grip fighting to break the figure-four before attacker can transition to ground Kimura finish."
       }
     ],

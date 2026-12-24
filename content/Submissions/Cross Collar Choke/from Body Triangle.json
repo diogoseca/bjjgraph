@@ -104,7 +104,7 @@
       "result": "success"
     },
     {
-      "to": "Body Triangle/Bottom",
+      "to": "Body Triangle/Top",
       "probability": {
         "gi": 27,
         "nogi": 27
@@ -182,13 +182,13 @@
         "counter": "Defender strips collar grips by two-on-one grip fighting before choke is set",
         "effectiveness": "High",
         "your_response": "Immediately switch to RNC attempt when hands come off your wrists, as grip fighting exposes the neck. Alternate between collar and RNC threats to keep defender reactive.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       },
       {
         "counter": "Defender tucks chin deep and hunches shoulders to block collar access",
         "effectiveness": "Medium",
         "your_response": "Use the body triangle squeeze to force them to address breathing, which loosens chin tuck. Alternatively, switch to bow and arrow by grabbing the collar from the bottom up rather than over the shoulder.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       },
       {
         "counter": "Defender turns toward you to face you and escape back control entirely",
@@ -200,7 +200,7 @@
         "counter": "Defender reaches back to attack the body triangle lock while you work collar grips",
         "effectiveness": "Low",
         "your_response": "Their hands attacking your legs means their neck is completely undefended. Accelerate collar grip insertion and immediately apply the choke. This is a favorable exchange for the attacker.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       }
     ],
     "common_errors": [
@@ -414,14 +414,14 @@
       {
         "action": "Two-on-one grip strip: grab the attacker's wrist with both hands and peel their fingers from your collar before the second grip is established",
         "when_to_use": "As soon as you feel the first hand entering your collar, before the grip is set deep",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Removes the immediate choking threat and forces attacker to restart grip work",
         "risk": "Both hands on their wrist means your neck is temporarily exposed to RNC if they switch attacks"
       },
       {
         "action": "Chin tuck and shoulder hunch: drop chin deep into chest and raise shoulders to block collar entry around the neck",
         "when_to_use": "When you sense the attacker beginning to work collar grips but before fingers enter the collar",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Creates a physical barrier preventing deep collar grip insertion, buying time for escape work",
         "risk": "Purely defensive posture that does not advance your escape and can be overcome with persistent grip work"
       },
@@ -435,7 +435,7 @@
       {
         "action": "Frame on the choking arm: insert your forearm across the attacker's forearm to block the finishing motion",
         "when_to_use": "When both collar grips are set and the attacker begins pulling elbows back to finish the choke",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Prevents the choke from tightening to a finishing level, creating time to work grip strips",
         "risk": "Late-stage defense with lower success rate than early grip prevention"
       }
@@ -451,7 +451,7 @@
         "how": "Successfully turn into the attacker while stripping collar grips, recovering to closed guard where you are now the top player in their guard"
       },
       {
-        "outcome": "Body Triangle/Bottom",
+        "outcome": "Body Triangle/Top",
         "how": "Strip both collar grips through disciplined hand fighting, forcing the attacker back to neutral body triangle control without an active choke threat"
       }
     ],

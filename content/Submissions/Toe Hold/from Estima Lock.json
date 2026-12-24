@@ -124,7 +124,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -205,7 +205,7 @@
         "counter": "Opponent rolls toward the attack direction to relieve rotational pressure and recover guard",
         "effectiveness": "Low",
         "your_response": "Follow the roll while maintaining your figure-four grip, using their rolling momentum to adjust your own body position into a more favorable finishing angle. Re-establish hip contact and continue gradual pressure from the new position.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -538,7 +538,7 @@
       {
         "action": "Hip escape toward trapped leg side and thread free leg to recover closed guard",
         "when_to_use": "When you have partially disrupted the attacker's grip or created significant distance through framing and free leg pushing",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recover to closed guard position which fully neutralizes both the Estima Lock and toe hold submission threats",
         "risk": "Incomplete hip escape leaves you in a worse position with the attacker maintaining partial control and submission angle"
       }
@@ -549,7 +549,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Frame on attacker's hips during the grip transition, push with both hands and free leg to create distance, retract the trapped leg while simultaneously threading your free leg around the attacker's waist to establish closed guard and neutralize all leg attack threats"
       }
     ],

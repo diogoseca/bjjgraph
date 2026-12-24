@@ -121,7 +121,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -197,7 +197,7 @@
         "counter": "Turning into the attacker and pulling guard before the extension",
         "effectiveness": "Medium",
         "your_response": "Maintain the collar grip and follow the rotation. If they turn fully, transition to a cross-collar choke from inside their guard. If they only partially turn, use the collar grip to pull them back to the side and re-establish the Russian Cowboy angle.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Tucking chin and grabbing the collar material to create slack",
@@ -444,7 +444,7 @@
       {
         "action": "Turn into the attacker and recover to closed guard before extension begins",
         "when_to_use": "When the attacker has secured the collar grip but has not yet obtained the pant grip or begun the extension—the narrow mid-phase window",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Collapses the choking angle and recovers to closed guard where the Bow and Arrow cannot be finished",
         "risk": "Turning in with the collar grip secured may tighten the choke temporarily during rotation—must be committed and explosive"
       },
@@ -463,7 +463,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Turn into the attacker before the extension phase, using rotation to collapse the choking angle and establish closed guard around their waist. The collar grip becomes ineffective when you are facing the attacker directly."
       },
       {

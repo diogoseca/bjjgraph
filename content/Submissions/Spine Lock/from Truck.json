@@ -88,7 +88,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -246,7 +246,7 @@
         "counter": "Explosive escape attempt or scrambling",
         "effectiveness": "High",
         "your_response": "If opponent begins explosive movement, immediately reduce pressure to prevent injury during uncontrolled motion. Reassess position and either re-establish control or transition to safer submission.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       }
     ],
     "common_errors": [
@@ -517,14 +517,14 @@
       {
         "action": "Aggressive leg extraction by circling trapped leg and attacking Truck hooks",
         "when_to_use": "When compression is beginning but attacker has not fully committed weight, creating a window where their leg control may be loosened",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "Freeing the trapped leg collapses the entire Truck structure, removing the anchor for both rotational control and spinal compression",
         "risk": "Explosive leg movement during active compression can increase spinal loading momentarily before the leg comes free"
       },
       {
         "action": "Forward roll through the compression to invert and escape the Truck entirely",
         "when_to_use": "When attacker's weight is committed forward and their balance is compromised by the compression attempt, creating opportunity to use their momentum",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "Rolling through breaks the compression angle entirely and can leave you in turtle or half guard with the attacker displaced behind you",
         "risk": "Failed roll with active compression can result in worse spinal loading if attacker follows and re-establishes on the other side"
       },
@@ -547,7 +547,7 @@
         "how": "Displace attacker's hip alignment through lateral shifting and framing, reducing the spine lock to a standard Truck situation where established Truck bottom escape sequences become available"
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Extract trapped leg from Truck hooks during the compression attempt when attacker's focus shifts from leg retention to hip pressure application, then immediately recover to turtle and work standard escape sequences"
       }
     ],

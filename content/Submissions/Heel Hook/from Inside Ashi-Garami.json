@@ -136,7 +136,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 19,
         "nogi": 19
@@ -235,7 +235,7 @@
         "counter": "Leg extraction and guard recovery - opponent strips heel free and retracts leg to re-establish closed guard",
         "effectiveness": "High",
         "your_response": "Follow the retracting leg by scooting your hips forward immediately. If they successfully extract, transition to a leg drag or guard pass rather than chasing the leg lock from a compromised position. Prevention is key - tighten leg clamp at first sign of extraction attempt.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Sitting up and hand fighting - opponent posts up and reaches for your hands to strip the heel grip",
@@ -651,7 +651,7 @@
       {
         "action": "Leg extraction through hip movement and grip stripping - sit up, control attacker's hands, and retract leg while pushing their hips away with free leg",
         "when_to_use": "When you have successfully denied the heel or stripped the figure-four grip and need to fully disengage from the entanglement",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Fully extracts trapped leg from entanglement and allows recovery to closed guard or standing position",
         "risk": "Requires significant energy expenditure and if the attacker follows your retreating leg, you may end up in a worse entanglement position"
       },
@@ -669,7 +669,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully extract your trapped leg from the entanglement by combining heel grip stripping with hip movement, then immediately close your guard around the opponent's torso to prevent them from re-entering leg entanglement"
       },
       {

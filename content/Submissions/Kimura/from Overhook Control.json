@@ -144,7 +144,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -232,7 +232,7 @@
         "counter": "Opponent pulls guard and uses closed guard to control your posture and prevent finishing mechanics",
         "effectiveness": "Medium",
         "your_response": "If they pull closed guard before you establish the figure-four, the Kimura attempt is largely neutralized from top. Disengage the submission attempt, posture up to break their guard, and work to pass. If the figure-four is already locked, posture up within their guard and stack them to finish.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent rotates their body toward you to reduce the rotational angle on their shoulder",
@@ -495,7 +495,7 @@
       {
         "action": "Pull guard by closing your legs around the attacker's waist while retracting your trapped arm",
         "when_to_use": "During the grip switch moment when the attacker releases the overhook to capture your wrist—use their momentary control loss to pull them into your closed guard",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You recover to closed guard where the attacker's Kimura finishing mechanics are severely limited by your guard structure and posture control",
         "risk": "If timed poorly, you may end up in closed guard with the figure-four already locked, which still allows a stacking Kimura finish"
       },
@@ -514,7 +514,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Counter the grip transition by retracting your arm during the switch moment while simultaneously closing your guard around the attacker's waist. Pull them forward to break their posture and nullify Kimura finishing mechanics from inside your closed guard."
       },
       {

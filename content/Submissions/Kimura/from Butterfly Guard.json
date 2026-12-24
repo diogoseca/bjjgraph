@@ -118,7 +118,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -223,7 +223,7 @@
         "counter": "Opponent circles toward the Kimura side to relieve rotational pressure",
         "effectiveness": "Low",
         "your_response": "Follow their rotation by scooting your hips and adjusting your angle to maintain perpendicular alignment to the trapped shoulder, or use the movement to transition to a sweep",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -494,7 +494,7 @@
       {
         "action": "Drive forward aggressively to stack the opponent and pass the butterfly guard while the attacker is committed to the grip",
         "when_to_use": "When the attacker is flat on their back with the grip and has lost their seated posture and active hook pressure",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Passes the butterfly hooks and transitions to top position, though attacker may retain the Kimura grip in the Kimura Trap",
         "risk": "If the attacker maintains hooks and posture, driving forward increases the rotational leverage and accelerates the submission"
       },
@@ -518,7 +518,7 @@
         "how": "Retract the arm early before the figure-four is established or break the grip connection to return to neutral guard position"
       },
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Drive forward to stack and pass the butterfly hooks while the attacker is committed to the Kimura grip and has sacrificed their guard structure"
       }
     ],

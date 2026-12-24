@@ -80,7 +80,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 25,
         "nogi": 25
@@ -221,7 +221,7 @@
         "counter": "Opponent uses free arm to push against your head or body to create space and escape hips",
         "effectiveness": "Medium",
         "your_response": "Drive your shoulder into their pushing arm while maintaining wrist control on the trapped arm. Their free arm has limited leverage from the bottom of kesa gatame. If they create meaningful space, re-consolidate kesa gatame with head control before the arm crush attempt.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -431,7 +431,7 @@
       {
         "action": "Bridge explosively toward attacker when they release head control to grab your wrist",
         "when_to_use": "During the transition moment when the attacker has released head control but has not yet secured full two-on-one wrist grip",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Create enough space to extract trapped arm or recover half guard as the attacker scrambles to maintain position",
         "risk": "If timed poorly, the bridge expends energy without creating meaningful positional change"
       },
@@ -457,7 +457,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time an explosive bridge during the attacker's grip transition when head control is released, create space with the bridge, and immediately hip escape to insert a knee and recover half guard before the attacker can re-consolidate kesa gatame"
       }
     ],

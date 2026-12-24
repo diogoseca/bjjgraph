@@ -88,7 +88,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -242,7 +242,7 @@
         "counter": "Opponent attempts to turn toward you and roll through to escape the front headlock",
         "effectiveness": "Medium",
         "your_response": "Maintain heavy hip pressure and sprawl your legs back to prevent the roll. If they commit to turning in, follow them and maintain the chin strap configuration as you transition to a mounted or side position. Use your legs to hook and control their hips during the roll.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent stands up and lifts you off the ground (if starting from guard)",
@@ -683,7 +683,7 @@
       {
         "action": "Turn into the attacker and drive forward to close the shoulder drive angle while working to extract your head",
         "when_to_use": "When the chin strap grip is partially established but the shoulder drive has not yet compressed fully - turning in reduces the near-side carotid pressure",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You establish a guard position or scramble to a neutral position, neutralizing the immediate choke threat through angle change",
         "risk": "Turning in can expose your back if the attacker releases the choke and transitions to back control during your rotation"
       },
@@ -697,7 +697,7 @@
       {
         "action": "Roll through toward the choking arm side to invert the position and relieve choking pressure",
         "when_to_use": "As a last resort when the chin strap is fully locked and other defenses have failed - the roll changes the angle and can create momentary space to extract",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You end up in a scramble or guard position where the chin strap angle is disrupted and the attacker must re-establish control",
         "risk": "The attacker may follow the roll and maintain the grip, finishing from a mounted or side position - this is a desperation defense"
       }
@@ -714,7 +714,7 @@
         "how": "Successfully strip the chin strap grip before it is fully established by fighting the choking arm wrist and tucking the chin. This returns you to a standard front headlock situation where you can work proven escape sequences without the immediate submission threat."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Turn into the attacker and drive forward to neutralize the shoulder drive angle, then use the forward momentum to establish closed guard where the chin strap loses its optimal finishing angle and you can begin standard guillotine defense from guard bottom."
       }
     ],

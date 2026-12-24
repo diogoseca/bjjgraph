@@ -128,7 +128,7 @@
       "result": "failure"
     },
     {
-      "to": "Ashi Garami/Bottom",
+      "to": "Ashi Garami/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -209,7 +209,7 @@
         "counter": "Counter-entanglement on your free leg during the grip establishment phase",
         "effectiveness": "Medium",
         "your_response": "Use your outside leg to actively push their attacking leg away from your center. If they succeed in establishing counter-entanglement, accelerate your toe hold finish before they can load their own submission pressure.",
-        "targets_outcome": "Ashi Garami/Bottom"
+        "targets_outcome": "Ashi Garami/Top"
       },
       {
         "counter": "Straightening the trapped foot by forcefully dorsiflexing and pulling toes toward shin",
@@ -452,7 +452,7 @@
       {
         "action": "Counter-entangle the attacker's free leg by hooking it with your own free leg during their grip transition",
         "when_to_use": "When the attacker releases leg pressure to reach for your foot, exposing their own legs to counter-attack",
-        "targets_outcome": "Ashi Garami/Bottom",
+        "targets_outcome": "Ashi Garami/Top",
         "if_successful": "You reverse the leg lock exchange and establish your own attacking ashi-garami position on the attacker's leg",
         "risk": "Requires timing and creates a double-attack scenario where both competitors have submission threats active"
       },
@@ -478,7 +478,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Ashi Garami/Bottom",
+        "outcome": "Ashi Garami/Top",
         "how": "Counter-entangle the attacker's free leg during their grip transition phase when they release leg control to reach for your foot, reversing the leg lock exchange and establishing your own attacking position"
       }
     ],

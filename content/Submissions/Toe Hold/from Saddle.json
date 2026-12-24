@@ -134,7 +134,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -222,7 +222,7 @@
         "counter": "Framing on your hips and beginning leg extraction from the saddle during your grip transition",
         "effectiveness": "High",
         "your_response": "Abandon the toe hold attempt and re-tighten saddle control by increasing hip pressure and addressing frames. Preserving the dominant position is more valuable than forcing a submission from compromised control.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Rolling in the direction of the twist to relieve rotational pressure on the ankle joint",
@@ -462,7 +462,7 @@
       {
         "action": "Frame on opponent's hips and extract the trapped leg during the grip transition when positional control is momentarily reduced",
         "when_to_use": "During the grip transition window when the attacker is releasing heel hook grip and reaching for toe hold grip",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Complete escape from the leg entanglement, recovering to closed guard or open guard",
         "risk": "If extraction fails, the opponent may reestablish deeper saddle control with the toe hold grip already partially set"
       }
@@ -474,7 +474,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Exploit the grip transition moment when the attacker switches from positional grips to toe hold grip. Frame on their hips to create space, extract the trapped leg from the saddle entanglement, and immediately close your guard to establish a new defensive position."
       }
     ],

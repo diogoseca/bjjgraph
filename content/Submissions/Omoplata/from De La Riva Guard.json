@@ -128,7 +128,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 17,
         "nogi": 17
@@ -239,7 +239,7 @@
         "counter": "Stack and drive forward to pass the guard during the hip switch",
         "effectiveness": "Medium",
         "your_response": "Use the stacking momentum to invert underneath and complete the omoplata from the inverted angle, or release the omoplata attempt and recover to closed guard or DLR using the stacking energy to reset your hip position.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Limp arm and withdraw before the leg clears the shoulder",
@@ -514,7 +514,7 @@
       {
         "action": "Stack weight onto attacker and drive forward to collapse the omoplata angle",
         "when_to_use": "When the attacker is still completing the hip switch and has not fully achieved the perpendicular position. Drive your weight into them before they can sit up.",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Collapses the omoplata position and allows you to establish inside the opponent's closed guard or half guard",
         "risk": "If the attacker has a strong position, stacking may increase shoulder pressure and accelerate the submission"
       },
@@ -537,7 +537,7 @@
         "how": "Successfully retract the arm before the leg clears the shoulder, or complete a forward roll escape that resets to the standard DLR guard passing engagement"
       },
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Stack into the attacker during the hip switch, collapsing the omoplata angle and driving forward to establish inside their closed guard with top position"
       }
     ],

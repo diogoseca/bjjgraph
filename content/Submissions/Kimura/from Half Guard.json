@@ -76,7 +76,7 @@
       "result": "success"
     },
     {
-      "to": "Half Guard/Top",
+      "to": "Half Guard/Bottom",
       "probability": {
         "gi": 25,
         "nogi": 25
@@ -248,7 +248,7 @@
         "counter": "Opponent grabs their own belt or gi pants to prevent figure-four completion",
         "effectiveness": "High",
         "your_response": "Control their wrist first with both hands, break the defensive grip by extending their arm away from their body, then quickly swim your figure-four through before they can re-grip",
-        "targets_outcome": "Half Guard/Top"
+        "targets_outcome": "Half Guard/Bottom"
       },
       {
         "counter": "Opponent rolls forward over their trapped shoulder to escape rotational pressure",
@@ -717,21 +717,21 @@
       {
         "action": "Grip strip and arm retraction - use your free hand to peel their grip on your wrist while pulling your elbow tight to your ribs",
         "when_to_use": "Early in the attack sequence when they have wrist control but before figure-four is completed. This is the highest-percentage defense window",
-        "targets_outcome": "Half Guard/Top",
+        "targets_outcome": "Half Guard/Bottom",
         "if_successful": "You recover your arm to a safe position and can resume your half guard passing sequence with improved awareness of the Kimura threat",
         "risk": "Low risk - failing to strip the grip simply returns you to the same defensive situation without worsening your position"
       },
       {
         "action": "Drive forward with heavy crossface pressure to flatten the bottom player and eliminate the angle they need for rotation",
         "when_to_use": "When figure-four is being established but before they have created the perpendicular angle. Most effective against lighter opponents or when you have superior upper body strength",
-        "targets_outcome": "Half Guard/Top",
+        "targets_outcome": "Half Guard/Bottom",
         "if_successful": "Bottom player is flattened with your weight driving through their chest, removing their ability to create rotation. They must abandon the Kimura to re-establish frames",
         "risk": "Medium risk - if they already have strong figure-four and angle, driving forward can feed into their sweep mechanics"
       },
       {
         "action": "Grab your own thigh or belt with your trapped hand to create a defensive anchor preventing figure-four completion or rotation",
         "when_to_use": "When you feel wrist control being established and cannot immediately retract your arm. Buys time while you work to improve position and break their control",
-        "targets_outcome": "Half Guard/Top",
+        "targets_outcome": "Half Guard/Bottom",
         "if_successful": "Their rotation is blocked by your defensive grip, stalling the submission. You can then systematically work to break their figure-four while maintaining top pressure",
         "risk": "Medium risk - experienced attackers know grip breaks for this defense and may switch to alternative attacks while you're anchored"
       },
@@ -751,7 +751,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Top",
+        "outcome": "Half Guard/Bottom",
         "how": "Strip the figure-four grip early in the sequence before rotation begins. Break their wrist control with your free hand, retract your arm tight to your body, and immediately re-establish crossface pressure and heavy top control. This is the best-case outcome as you maintain your passing position with improved awareness of the Kimura threat."
       },
       {

@@ -124,7 +124,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 17,
         "nogi": 17
@@ -235,7 +235,7 @@
         "counter": "Counter leg entanglement on attacker's exposed legs",
         "effectiveness": "Low",
         "your_response": "Maintain offensive priority by keeping your hips heavy and legs tight. Their counter-entanglement attempt from the defensive position is lower percentage. If they commit to counter-attack, their escape defense weakens and creates a finishing window for your heel hook.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -492,14 +492,14 @@
       {
         "action": "Counter-entangle the attacker's leg by entering your own outside ashi-garami during their grip adjustment phase",
         "when_to_use": "When the attacker releases leg control momentarily to adjust their hand position for the heel hook",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates a mutual leg lock exchange that neutralizes the attacker's positional advantage",
         "risk": "Committing to counter-attack while your own heel is threatened can result in being finished if timing is wrong"
       },
       {
         "action": "Grip strip and leg extraction by controlling attacker's wrists and pulling trapped leg away",
         "when_to_use": "When the attacker has not yet established a strong heel grip and you have hand control",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Clears the entanglement and returns to open or closed guard where leg lock threats are neutralized",
         "risk": "Using hands for grip stripping means they are not available for boot defense simultaneously"
       }
@@ -511,7 +511,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully strip the attacker's grips, extract the trapped leg, and close guard to fully neutralize the leg lock threat. Use hands to control their wrists while free leg pushes their hips away to create extraction space."
       },
       {

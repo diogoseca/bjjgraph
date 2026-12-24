@@ -120,7 +120,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -231,7 +231,7 @@
         "counter": "Opponent turns into you and attempts to sit up, closing the distance",
         "effectiveness": "Low",
         "your_response": "Use the across-body knee to drive them back flat. Their turning motion actually helps isolate the near-side arm further from their body. If they persist, transition to a mounted triangle or back take as the turning exposes their back.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -502,14 +502,14 @@
       {
         "action": "Bridge toward the posted leg and hip escape to recover guard",
         "when_to_use": "When the attacker has committed both hands to the Kimura grip, removing their ability to post against your bridge",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to hip escape and recover closed guard or half guard, escaping both the mount and the submission",
         "risk": "If the bridge is poorly timed, the posted leg absorbs the momentum. The attacker may also follow your bridge while maintaining the Kimura grip."
       },
       {
         "action": "Turn into the attacker to close the shoulder angle and reduce rotational pressure",
         "when_to_use": "Late stage — if the figure-four is locked and the wrist is being driven toward the mat. Turn your body to face the attacker to reduce the effective rotation angle.",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Relieves immediate shoulder pressure and may create enough space to extract the arm or transition to a scramble",
         "risk": "The across-body knee may prevent effective turning. If only partially successful, you may end up in a worse position with the Kimura still locked."
       }
@@ -521,7 +521,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Bridge explosively toward the posted leg when both of the attacker's hands are committed to the Kimura grip, then hip escape and recover closed guard by locking your legs around their waist before they can re-establish mount control"
       }
     ],

@@ -143,7 +143,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 19,
         "nogi": 19
@@ -237,7 +237,7 @@
         "counter": "Full leg extraction—opponent clears your leg configuration and withdraws the trapped leg entirely",
         "effectiveness": "High",
         "your_response": "If the leg clears your entanglement, immediately transition to a guard position or re-enter the leg entanglement through an ashi garami variation. If extraction is partial, backstep to re-establish the saddle before they complete the escape.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -495,7 +495,7 @@
       {
         "action": "Full leg extraction through hip escape and systematic clearing of attacker's leg configuration",
         "when_to_use": "When you have successfully broken the attacker's grips and reduced their hip pressure through framing with your free leg",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Complete escape from the leg entanglement into a neutral or guard position",
         "risk": "Attempting extraction before clearing grips and hip pressure can tighten the entanglement or accelerate submission mechanics"
       }
@@ -511,7 +511,7 @@
         "how": "Successfully strip the attacker's heel cup through two-on-one grip fighting before the figure-four is established, then immediately begin working positional escapes from the saddle"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "After breaking grips and clearing hip pressure, extract the trapped leg through a hip escape sequence and immediately close guard to establish a safer defensive position"
       }
     ],

@@ -124,7 +124,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -223,7 +223,7 @@
         "counter": "Turning into the attacker and recovering closed guard during the rotation",
         "effectiveness": "Medium",
         "your_response": "Maintain heavy chest pressure and sprawl your hips to prevent them from turning their hips toward you. If they partially turn, redirect to mount transition instead of forcing the choke.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Bridging explosively to create space and disrupt the arm threading phase",
@@ -486,7 +486,7 @@
       {
         "action": "Turn your hips toward the attacker and work to recover closed guard by getting your knees between your bodies during the rotation",
         "when_to_use": "During the mid-rotation phase when the attacker is between Kesa Gatame and North-South and their base is least stable",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You recover closed guard and the choke attempt is fully neutralized with you in a relatively safe position",
         "risk": "If the attacker's arm is already deep enough, turning toward them can actually tighten the choke as you rotate into the compression"
       },
@@ -512,7 +512,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Turn your body toward the attacker during the rotation phase, get your hips underneath them, and close your legs around their torso to recover full closed guard before the choke can lock in North-South"
       },
       {

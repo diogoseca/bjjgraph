@@ -124,7 +124,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -229,7 +229,7 @@
         "counter": "Boot foot free by kicking explosively through the ankle grip",
         "effectiveness": "Low",
         "your_response": "Reinforce grip by clasping hands tighter and tucking foot deep into your armpit. If they manage to extract despite this, immediately re-engage the heel hook before they can fully disengage from the entanglement.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -502,7 +502,7 @@
       {
         "action": "Roll away from attacker to relieve compression angle and work toward guard recovery",
         "when_to_use": "When the shin is partially threaded but compression is not yet at maximum — use as a last option before tapping becomes necessary",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Relieves the compression angle and may allow you to extract your leg into closed guard or half guard, neutralizing the entanglement",
         "risk": "Rolling may expose your heel toward the attacker's centerline, opening a direct inside heel hook if you cannot fully disengage"
       },
@@ -521,7 +521,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Roll away from the attacker to relieve compression, extract the trapped leg during the transitional scramble, and close your guard to fully neutralize the leg entanglement"
       },
       {

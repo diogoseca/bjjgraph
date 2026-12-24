@@ -85,7 +85,7 @@
       "result": "failure"
     },
     {
-      "to": "Back Control/Bottom",
+      "to": "Back Control/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -247,7 +247,7 @@
         "counter": "Explosive hip escape creating enough space to extract trapped arm and turn to guard",
         "effectiveness": "Medium",
         "your_response": "If the opponent times a hip escape during your transition to the armbar, immediately abandon the armbar attempt and re-consolidate crucifix control. Use your leg that was threading across their face to re-hook their armpit. Follow their hip movement and maintain chest-to-back connection. If they successfully extract one arm, transition to back control before they can fully recover guard.",
-        "targets_outcome": "Back Control/Bottom"
+        "targets_outcome": "Back Control/Top"
       }
     ],
     "common_errors": [
@@ -837,7 +837,7 @@
       {
         "action": "Time an explosive hip escape toward the side of the trapped arm during the moment your opponent threads their leg across your face, using the brief gap in control to extract your trapped arm",
         "when_to_use": "When your opponent lifts or repositions their top leg to thread it across your face/shoulder - this is the moment their leg control over your trapped arm is weakest and creates a brief window for arm extraction",
-        "targets_outcome": "Back Control/Bottom",
+        "targets_outcome": "Back Control/Top",
         "if_successful": "Frees the trapped arm and disrupts the crucifix position, reverting to standard back control where you have both arms available for defense and escape",
         "risk": "Mistiming the hip escape can accelerate the armbar by helping your opponent position their leg. If unsuccessful, you may be in a worse position with your arm more extended"
       },
@@ -851,7 +851,7 @@
       {
         "action": "Bridge explosively while turning your body toward the trapped arm side, using the momentum to disrupt your opponent's hip positioning and create space for arm extraction",
         "when_to_use": "When your opponent has committed to the armbar but has not yet fully secured the finishing position - particularly effective when their weight is shifted toward the armbar side, making them vulnerable to being rolled",
-        "targets_outcome": "Back Control/Bottom",
+        "targets_outcome": "Back Control/Top",
         "if_successful": "Disrupts the armbar positioning and may reverse the crucifix entirely, returning to a scramble or back control situation where defensive options improve significantly",
         "risk": "Failed bridges waste significant energy and can result in your opponent tightening their leg control. If your opponent anticipates the bridge, they may use your momentum to accelerate the armbar finish"
       }
@@ -867,7 +867,7 @@
         "how": "Maintain defensive grip preventing arm extension until your opponent abandons the armbar attempt and returns to crucifix control - this resets the attack sequence and buys time for further escape attempts from the crucifix position itself"
       },
       {
-        "outcome": "Back Control/Bottom",
+        "outcome": "Back Control/Top",
         "how": "Extract the trapped arm during the leg repositioning window using a well-timed hip escape, reverting from crucifix to standard back control where both arms are available for defense, creating significantly better escape prospects"
       }
     ],
