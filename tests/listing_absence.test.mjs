@@ -6,7 +6,8 @@
 // names those listings per frame (`absentAt`, regenerate_neural_data.listing_absences), and both
 // dealers skip them. Cases 2 and 3 inject one at a state both rulesets reach.
 //   1. Today (v1.216.0, B2) the only absences are B2's 4 gi-only `deal_here` tables at states no-gi
-//      masks (worm, spider, lasso and double-sleeve guard).
+//      masks (worm, spider, lasso and double-sleeve guard), and one finish that a move lands in while no position
+//      lists it in no-gi (Inside Heel Hook from Inside Sankaku): reached by its landing, no card at its origin.
 //   2. Injected on a real dealt listing (a `deal_here` one and an origin one): the card is not dealt
 //      there in no-gi, is dealt there in gi, and every OTHER hand is exactly what it was.
 //   3. The app-vs-_mdp_mechanics differential (tests/mdp_data_corpus.test.mjs) passes on that wire, in
@@ -85,9 +86,24 @@ function hands(a) {
 }
 
 // every absence on today's wire, as [node, posId, frame]
-const TODAY = WIRE.nodes.filter((n) => n.absentAt).flatMap((n) => Object.entries(n.absentAt).flatMap(([fr, ps]) => ps.map((p) => [n, p, fr])));
+const ABSENT = WIRE.nodes.filter((n) => n.absentAt).flatMap((n) => Object.entries(n.absentAt).flatMap(([fr, ps]) => ps.map((p) => [n, p, fr])));
+// a finish its own origin does not list, reached by a landing alone; every other absence is a listing's
+const landedOnly = ([n, posId]) => n.ty === "submissions" && n.fromPositionId === posId
+  && !(GRAPH.positions[`${posId}/${n.fromRole}`].transitions || []).some((t) => t.technique === n.t);
+const TODAY = ABSENT.filter((x) => !landedOnly(x)), LANDED = ABSENT.filter(landedOnly);
 
-test("today the only absences are at states no-gi masks", () => {
+test("a finish no position lists in no-gi is reached by the move that lands in it, and is no card at its origin", () => {
+  assert.deepEqual(LANDED.map(([n, posId, fr]) => [n.t, posId, fr]), [["Inside Heel Hook from Inside Sankaku", "inside-sankaku", "nogi"]]);
+  for (const [n, posId, fr] of LANDED) {
+    const a = app(WIRE, fr), at = a.nodes.find((m) => m.ty === "positions" && m.posId === posId && m.role === n.fromRole);
+    assert.ok(a.rsAllows(at) && a.rsAllows(a.nodes.find((m) => m.id === n.id)), "the position and the finish are both there");
+    const dealt = a.optionsFor(at.idx, n.fromRole).map((o) => o.node), landing = (m) => (m.cal?.outcomes || []).some((o) => a.resolveOutcomeTo(o.to).idx === a.nodes.findIndex((x) => x.id === n.id));
+    assert.ok(dealt.length > 1 && !dealt.some((m) => m.t === n.t), "the hand holds no card for the finish itself");
+    assert.ok(dealt.some(landing), "and holds a move that lands in it");
+  }
+});
+
+test("today the only listings absent are at states no-gi masks", () => {
   // 4 until v1.250.2: H52 added Technical Stand Up to Single Leg at Lapel Guard, which no-gi masks.
   assert.equal(TODAY.length, 5, "the 5 gi-only deal_here tables at states no-gi never reaches");
   const a = app(WIRE, "nogi");

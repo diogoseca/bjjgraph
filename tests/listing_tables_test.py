@@ -222,14 +222,31 @@ class Absence(unittest.TestCase):
 
     # v1.216.0 (B2): the only absences are the gi-only deal_here tables at states no-gi never reaches.
     # 4 until v1.250.2, when H52 dealt Technical Stand Up to Single Leg at Lapel Guard, a seat no-gi masks.
-    TODAY = {"bolo-sweep": {"nogi": ["worm-guard"]}, "leg-weave-pass": {"nogi": ["lasso-guard", "spider-guard"]},
+    # And one finish that no-gi reaches by a landing alone: its own origin does not list it, so it is no card there.
+    LANDED = {"inside-heel-hook-from-inside-sankaku": {"nogi": ["inside-sankaku"]}}
+    TODAY = {**LANDED, "bolo-sweep": {"nogi": ["worm-guard"]}, "leg-weave-pass": {"nogi": ["lasso-guard", "spider-guard"]},
              "technical-stand-up-to-single-leg": {"nogi": ["lapel-guard"]},
              "x-pass": {"nogi": ["double-sleeve-guard"]}}
 
     def test_today_only_masked_states_are_named(self):
         st = {}
         self.assertEqual(self.rnd.listing_absences(GRAPH, self.reach, st), self.TODAY)
-        self.assertEqual(st["masked_state"], {"gi": 0, "nogi": 5}, "every absence today is at a state no-gi masks")
+        self.assertEqual(st["masked_state"], {"gi": 0, "nogi": 5}, "every listing absent today is at a state no-gi masks")
+        self.assertEqual(st["unlisted"], 1, "and one finish is reached by landing alone")
+        self.assertGreater(st["origins"], 1200, "the origins were read")
+
+    def test_a_finish_its_origin_does_not_list_is_named_only_where_a_landing_reaches_it(self):
+        """Taken out of its origin's list, a finish is still reached by the move that lands in it: named. One that no-gi
+        does not reach is masked already: not named. Gi is never named (EXCLUDING_FRAMES)."""
+        slug, (pk, want) = "darce-choke-from-darce-control", ("darce-control/top", ["darce-control"])
+        g = copy.deepcopy(GRAPH)
+        before = len(g["positions"][pk]["transitions"])
+        g["positions"][pk]["transitions"] = [t for t in g["positions"][pk]["transitions"] if t["target"] != slug]
+        self.assertEqual(len(g["positions"][pk]["transitions"]), before - 1, "the finish was listed there")
+        got = self.rnd.listing_absences(g, self.reach)
+        self.assertEqual(got, {**self.TODAY, slug: {"nogi": want}})
+        unreached = {fr: {**r, "techniques": set(r["techniques"]) - {slug}} for fr, r in self.reach.items()}
+        self.assertEqual(self.rnd.listing_absences(g, unreached), self.TODAY)
 
     def test_a_dealt_listing_nulled_in_a_frame_is_named(self):
         g = copy.deepcopy(GRAPH)
@@ -262,9 +279,9 @@ class Absence(unittest.TestCase):
         Without the exemption the worm guard one empties its main pass, and since v1.250.2 so does
         H52's at Lapel Guard/Bottom, a seat no-gi masks too."""
         ab = self.rnd.listing_absences(GRAPH, self.reach)
-        self.assertEqual(self.rnd.check_absence_hands(GRAPH, ab, self.reach), (0, 5, []))
+        self.assertEqual(self.rnd.check_absence_hands(GRAPH, ab, self.reach), (1, 5, []))   # the one: LANDED, at a state no-gi has
         checked, exempt, bad = self.rnd.check_absence_hands(GRAPH, ab)
-        self.assertEqual((checked, exempt), (5, 0))
+        self.assertEqual((checked, exempt), (6, 0))
         self.assertEqual(sorted(bad), ["lapel-guard/bottom [nogi]: absent technical-stand-up-to-single-leg leaves no main-pass card",
                                        "worm-guard/bottom [nogi]: absent bolo-sweep leaves no main-pass card"])
 

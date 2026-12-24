@@ -332,6 +332,11 @@ def listing_absences(graph: dict, reach: dict, stats: dict | None = None) -> dic
     scalar fallback. Those absences are counted apart (`masked_state`), and `check_absence_hands`
     exempts them.
 
+    A FINISH ITS OWN ORIGIN DOES NOT LIST is absent there too. The walk reaches a finish by a landing alone
+    (`frame_reachable`), and the origin rule would then deal it as a card although no table gives it a share: a new
+    card at Inside Sankaku in no-gi, straight to the finish its entry move leads to. Only in a frame that excludes
+    (EXCLUDING_FRAMES); gi deals that card today and is left as it is. Counted as `unlisted`, of `origins` read.
+
     POSITIVE COVERAGE (full-game review OCABS1, CLAUDE.md 6.6): `stats`, when given, receives how
     many dealt listings were examined, the null cells per frame at dealt listings, how many of those
     are masked moves, how many null cells sit on away listings no rule deals, and the absences. The
@@ -342,7 +347,8 @@ def listing_absences(graph: dict, reach: dict, stats: dict | None = None) -> dic
     tech = {k[:-len("/attacker")]: v for sec in ("transitions", "submissions")
             for k, v in (graph.get(sec) or {}).items() if k.endswith("/attacker")}
     st = {"examined": 0, "away_null": {"gi": 0, "nogi": 0}, "dealt_null": {"gi": 0, "nogi": 0},
-          "masked": {"gi": 0, "nogi": 0}, "masked_state": {"gi": 0, "nogi": 0}, "absences": {"gi": 0, "nogi": 0}}
+          "masked": {"gi": 0, "nogi": 0}, "masked_state": {"gi": 0, "nogi": 0}, "absences": {"gi": 0, "nogi": 0},
+          "origins": 0, "unlisted": 0}
     out = {}
     for pk, p in (graph.get("positions") or {}).items():
         hub, role = p.get("hub"), p.get("role")
@@ -368,6 +374,17 @@ def listing_absences(graph: dict, reach: dict, stats: dict | None = None) -> dic
                     st["masked_state"][fr] += 1
                 st["absences"][fr] += 1
                 out.setdefault(t["target"], {}).setdefault(fr, set()).add(hub)
+    for slug, tv in tech.items():
+        origin = (graph.get("positions") or {}).get(f"{tv.get('fromPositionId')}/{tv.get('fromRole')}")
+        if not origin:
+            continue
+        st["origins"] += 1
+        if any(t.get("target") == slug for t in origin.get("transitions") or []):
+            continue
+        for fr in EXCLUDING_FRAMES:
+            if slug in reach[fr]["techniques"]:
+                st["unlisted"] += 1
+                out.setdefault(slug, {}).setdefault(fr, set()).add(origin["hub"])
     if stats is not None:
         stats.update(st)
     return {k: {fr: sorted(v) for fr, v in sorted(m.items())} for k, m in sorted(out.items())}
@@ -628,7 +645,8 @@ def build_graph_data(layout: dict, graph: dict, ordinals: dict) -> dict:
           f"no-gi {_as['masked']['nogi']}), "
           f"on away listings gi {_as['away_null']['gi']} / no-gi {_as['away_null']['nogi']}; "
           f"absences gi {_as['absences']['gi']} / no-gi {_as['absences']['nogi']} "
-          f"(at masked states gi {_as['masked_state']['gi']} / no-gi {_as['masked_state']['nogi']})")
+          f"(at masked states gi {_as['masked_state']['gi']} / no-gi {_as['masked_state']['nogi']}); "
+          f"{_as['unlisted']} reached by landing alone, of {_as['origins']} origins read")
     if not _as["examined"]:
         raise SystemExit("[neural] listing_absences examined 0 dealt listings: the dealing-rule join matched "
                          "nothing, which reads exactly like 0 absences (CLAUDE.md 6.6). Refusing to emit.")
