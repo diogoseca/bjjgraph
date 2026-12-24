@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Posture Recovery in BJJ. Step-by-step guide for regaining upright posture from broken position inside guard."
+description: "Posture Recovery rebuilds your base after the guard player pulls you down. Check for submissions, frame on hips or biceps, then move your hips away."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Posture Recovery in BJJ. Step-by-step guide for reg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery Attacker",
-  "description": "How to execute Posture Recovery in BJJ. Step-by-step guide for regaining upright posture from broken position inside guard.",
+  "description": "Posture Recovery rebuilds your base after the guard player pulls you down. Check for submissions, frame on hips or biceps, then move your hips away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Posture Recovery in BJJ. Step-by-step guide for reg
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,7 +149,7 @@ description: "Buggy Choke to North-South (attacker): Watch for an arm reaching p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

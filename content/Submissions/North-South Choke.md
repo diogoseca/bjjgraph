@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke | BJJ Submission Family | BJJ Graph"
-description: "Master North-South Choke in BJJ. Complete guide with setup from top control, execution mechanics, safety protocols. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The North-South Choke looks like a heavy pin. Your bicep and shoulder press on the neck with bodyweight, and the opponent often notices it late."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master North-South Choke in BJJ. Complete guide with setup from to
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "North-South Choke",
-  "description": "Master North-South Choke in BJJ. Complete guide with setup from top control, execution mechanics, safety protocols. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The North-South Choke looks like a heavy pin. Your bicep and shoulder press on the neck with bodyweight, and the opponent often notices it late.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master North-South Choke in BJJ. Complete guide with setup from to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "North-South Choke", "item": "https://bjjgraph.org/Submissions/North-South-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master North-South Choke in BJJ. Complete guide with setup from to
   "@type": "DefinedTerm",
   "name": "North-South Choke",
   "description": "The North-South Choke is a body-pressure blood choke finished from North-South and related top pins, burying the attacker's bicep and shoulder into both carotid arteries with bodyweight rather than a visible arm wrap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

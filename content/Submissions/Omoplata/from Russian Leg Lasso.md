@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Russian Leg Lasso | BJJ Submission | BJJ Graph"
-description: "Master the omoplata from Russian Leg Lasso. Complete guide covering finishing mechanics, defensive counters, and progressive training for advanced grapplers."
+description: "The Omoplata from Russian Leg Lasso starts with your leg already threaded past their arm. Break posture by the collar, pivot and swing the leg over their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata from Russian Leg Lasso. Complete guide coverin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Russian Leg Lasso",
-  "description": "Master the omoplata from Russian Leg Lasso. Complete guide covering finishing mechanics, defensive counters, and progressive training for advanced grapplers.",
+  "description": "The Omoplata from Russian Leg Lasso starts with your leg already threaded past their arm. Break posture by the collar, pivot and swing the leg over their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the omoplata from Russian Leg Lasso. Complete guide coverin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Russian Leg Lasso", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Russian-Leg-Lasso" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Russian Leg Lasso", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Russian-Leg-Lasso" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "Master the omoplata from Russian Leg Lasso. Complete guide coverin
   "@type": "DefinedTerm",
   "name": "Omoplata from Russian Leg Lasso",
   "description": "The omoplata from Russian Leg Lasso is a shoulder lock that converts the deep lasso's already-threaded leg into an omoplata, pivoting the hips perpendicular to trap and internally rotate the opponent's controlled arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard to Single Leg X | BJJ Technique | BJJ Graph"
-description: "Master the K-Guard to Single Leg X transition in BJJ. Step-by-step guide covering hook mechanics, timing, entries, and defensive counters for this guard flow."
+description: "K-Guard to Single Leg X follows them as they rise or pull the leg back. Scoot in, wrap the ankle with your inside leg and move the other foot to the hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the K-Guard to Single Leg X transition in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard to Single Leg X",
-  "description": "Master the K-Guard to Single Leg X transition in BJJ. Step-by-step guide covering hook mechanics, timing, entries, and defensive counters for this guard flow.",
+  "description": "K-Guard to Single Leg X follows them as they rise or pull the leg back. Scoot in, wrap the ankle with your inside leg and move the other foot to the hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the K-Guard to Single Leg X transition in BJJ. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "K-Guard to Single Leg X", "item": "https://bjjgraph.org/Transitions/K-Guard-to-Single-Leg-X" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the K-Guard to Single Leg X transition in BJJ. Step-by-step
   "@type": "DefinedTerm",
   "name": "K-Guard to Single Leg X",
   "description": "K-Guard to Single Leg X is a bottom-game guard transition where the player converts K-Guard's inverted inside hook into an SLX ankle wrap while repositioning the butterfly hook to the hip, unlocking stronger sweeps and leg-lock entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

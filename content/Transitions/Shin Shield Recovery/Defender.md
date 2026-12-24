@@ -4,7 +4,7 @@
 
 ---
 title: "Shin Shield Recovery Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Shin Shield Recovery in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "As the top player facing Shin Shield Recovery, drop your hips and shoulder onto the shin, steer it aside by ankle or pants, or speed up your knee slice."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Shin Shield Recovery in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin Shield Recovery Defender",
-  "description": "How to defend against Shin Shield Recovery in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "As the top player facing Shin Shield Recovery, drop your hips and shoulder onto the shin, steer it aside by ankle or pants, or speed up your knee slice.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Shin Shield Recovery in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

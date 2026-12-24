@@ -141,19 +141,19 @@ description: "Kimura from an established triangle entanglement, with attack and 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Triangle-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Triangle-Control/Attacker"
     }
   ]
 }

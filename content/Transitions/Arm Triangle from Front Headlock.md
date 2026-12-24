@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Front Headlock | BJJ Technique | BJJ Graph"
-description: "Learn Arm Triangle from Front Headlock in BJJ. Transition head-arm choke from front headlock control with systematic setup and finishing mechanics."
+description: "The Arm Triangle from Front Headlock traps the near arm while they are bent over. Wrap behind the neck, clasp your hands and circle to the trapped side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Arm Triangle from Front Headlock in BJJ. Transition head-arm
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Front Headlock",
-  "description": "Learn Arm Triangle from Front Headlock in BJJ. Transition head-arm choke from front headlock control with systematic setup and finishing mechanics.",
+  "description": "The Arm Triangle from Front Headlock traps the near arm while they are bent over. Wrap behind the neck, clasp your hands and circle to the trapped side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Arm Triangle from Front Headlock in BJJ. Transition head-arm
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Front Headlock", "item": "https://bjjgraph.org/Transitions/Arm-Triangle-from-Front-Headlock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Arm Triangle from Front Headlock in BJJ. Transition head-arm
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Front Headlock",
   "description": "Arm Triangle from Front Headlock is a no-gi head-and-arm choke transition where, from front headlock control, you trap the opponent's near arm against their own neck and walk to side control to finish the bilateral carotid compression.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

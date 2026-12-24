@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Crucifix Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Back Control to Crucifix in BJJ. Attacking perspective with setup, execution steps, and counters for arm-trapping control."
+description: "Back Control to Crucifix opens when they reach to defend your choke. Take out your top hook, pin that arm with your shin and tuck the far one in your armpit."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Back Control to Crucifix in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Crucifix Attacker",
-  "description": "How to execute Back Control to Crucifix in BJJ. Attacking perspective with setup, execution steps, and counters for arm-trapping control.",
+  "description": "Back Control to Crucifix opens when they reach to defend your choke. Take out your top hook, pin that arm with your shin and tuck the far one in your armpit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Back Control to Crucifix in BJJ. Attacking perspect
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

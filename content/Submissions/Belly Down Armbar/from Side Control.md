@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from side control in BJJ. Learn prone armbar mechanics, grip control, rotation technique, and safe application from top position."
+description: "From Side Control, the Belly Down Armbar scoops their near arm up before you step over the head. Pivot on your knees to face the mat and shut out the stack."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from side control in BJJ. Lear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Side Control",
-  "description": "Master the belly down armbar finish from side control in BJJ. Learn prone armbar mechanics, grip control, rotation technique, and safe application from top position.",
+  "description": "From Side Control, the Belly Down Armbar scoops their near arm up before you step over the head. Pivot on your knees to face the mat and shut out the stack.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the belly down armbar finish from side control in BJJ. Lear
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Side-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the belly down armbar finish from side control in BJJ. Lear
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Side Control",
   "description": "The belly down armbar from side control is a prone elbow lock where the attacker isolates an arm, steps over the opponent's head, and rotates face-down to hyperextend the elbow while eliminating the stacking and hitchhiker escapes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

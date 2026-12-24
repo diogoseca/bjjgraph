@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Deep Half | BJJ Technique | BJJ Graph"
-description: "Learn Open Guard to Deep Half transition in BJJ. Step-by-step execution from Open Guard Bottom to Deep Half Guard with sweep setups and timing."
+description: "Open Guard to Deep Half is a dive under a passing opponent. You hip escape for an angle, get your head below their near leg and underhook the far one."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Open Guard to Deep Half transition in BJJ. Step-by-step exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Deep Half",
-  "description": "Learn Open Guard to Deep Half transition in BJJ. Step-by-step execution from Open Guard Bottom to Deep Half Guard with sweep setups and timing.",
+  "description": "Open Guard to Deep Half is a dive under a passing opponent. You hip escape for an angle, get your head below their near leg and underhook the far one.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Open Guard to Deep Half transition in BJJ. Step-by-step exec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard to Deep Half", "item": "https://bjjgraph.org/Transitions/Open-Guard-to-Deep-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Open Guard to Deep Half transition in BJJ. Step-by-step exec
   "@type": "DefinedTerm",
   "name": "Open Guard to Deep Half",
   "description": "Open Guard to Deep Half is a bottom-player guard recovery where you dive your head and shoulders beneath a passing opponent's hips, secure a deep underhook on the far leg, and immediately flow into a sweep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

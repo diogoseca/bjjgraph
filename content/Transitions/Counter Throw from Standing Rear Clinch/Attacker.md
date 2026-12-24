@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Throw from Standing Rear Clinch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing counter throws from standing rear clinch bottom position. Step-by-step lateral drops, hip throws, and sacrifice throws to reverse rear clinch control into mount."
+description: "The Counter Throw from Standing Rear Clinch uses their forward drive: control their arms with both hands, bend deep, turn your hips and hold on as they land."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing counter throws from standing rear clinch bottom p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Throw from Standing Rear Clinch Attacker",
-  "description": "Master executing counter throws from standing rear clinch bottom position. Step-by-step lateral drops, hip throws, and sacrifice throws to reverse rear clinch control into mount.",
+  "description": "The Counter Throw from Standing Rear Clinch uses their forward drive: control their arms with both hands, bend deep, turn your hips and hold on as they land.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master executing counter throws from standing rear clinch bottom p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

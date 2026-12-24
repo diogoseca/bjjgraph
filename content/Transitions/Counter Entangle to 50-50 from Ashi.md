@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Entangle to 50-50 from Ashi | BJJ Technique | BJJ Graph"
-description: "Master the counter entangle to 50-50 from ashi garami. Complete guide to leg threading mechanics, timing windows, and attack transitions in leg lock systems."
+description: "From Inside Ashi-Garami, the Counter Entangle to 50-50 from Ashi passes your free leg over their near thigh when your first attack has been defended."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the counter entangle to 50-50 from ashi garami. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Entangle to 50-50 from Ashi",
-  "description": "Master the counter entangle to 50-50 from ashi garami. Complete guide to leg threading mechanics, timing windows, and attack transitions in leg lock systems.",
+  "description": "From Inside Ashi-Garami, the Counter Entangle to 50-50 from Ashi passes your free leg over their near thigh when your first attack has been defended.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the counter entangle to 50-50 from ashi garami. Complete gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Entangle to 50-50 from Ashi", "item": "https://bjjgraph.org/Transitions/Counter-Entangle-to-50-50-from-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the counter entangle to 50-50 from ashi garami. Complete gu
   "@type": "DefinedTerm",
   "name": "Counter Entangle to 50-50 from Ashi",
   "description": "The counter entangle to 50-50 from ashi is a leg-lock system change in which the bottom player in Inside Ashi-Garami threads their free leg over the opponent's near thigh to build the symmetrical 50-50 entanglement, unlocking fresh heel hook angles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 {
   "name": "Mounted Crucifix Armbar from Mounted Crucifix",
-  "description": "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm isolation finishing mechanics, step-by-step execution, escape defense, and safety protocols.",
+  "description": "The Mounted Crucifix Armbar from Mounted Crucifix: pick a trapped arm, take the wrist, pivot your hips toward it and cross a leg over before straightening it.",
   "tags": [
     "bjj",
     "submission",
@@ -131,7 +131,7 @@
   ],
   "attacker": {
     "name": "Mounted Crucifix Armbar Attacker",
-    "description": "Learn to execute the Mounted Crucifix Armbar as the attacker. Step-by-step arm isolation, wrist control, hip pivot mechanics, and finishing details for BJJ.",
+    "description": "The Mounted Crucifix Armbar starts with their arms already trapped by your legs. Keep that hold, take one wrist, pivot to that side and straighten the arm.",
     "overview": "Executing the Mounted Crucifix Armbar requires understanding how the crucifix's pre-existing arm isolation creates a fundamentally different armbar dynamic than standard mount attacks. The trapped arm is already partially controlled by your legs, meaning your primary focus shifts from the arm isolation phase to wrist control, hip pivot angle, and controlled extension. The key tactical consideration is timing—attacking the armbar when the defender is focused on neck defense creates the highest percentage finishing window. Premature armbar attempts without proper grip setup risk losing the crucifix control entirely. Approach the finish as the natural culmination of positional dominance rather than a rushed attack, and the conversion rate from this position becomes exceptionally high.",
     "key_principles": [
       "Maintain crucifix leg control throughout the entire armbar sequence—never sacrifice arm traps for the finish",
@@ -583,9 +583,9 @@
       },
       {
         "question": "When should you tap to a Mounted Crucifix Armbar, and why does that differ from a standard armbar?",
-        "answer": "Tap the instant you feel the arm reach full extension against the attacker's hips with their legs locked around the arm. The tap decision differs from standard armbar because: (1) your normal armbar escape techniques (hitchhiker, stack, turn) are unavailable due to crucifix arm traps, (2) the attacker needs less force to finish because your defensive resistance is mechanically compromised, and (3) your ability to tap physically may be limited since your primary hand is trapped—be prepared to use verbal tap or foot tap immediately. There is no ego-worthy reason to fight a fully locked armbar from mounted crucifix.",
+        "answer": "Tap the instant your arm is pulled straight and you cannot bend it again at once, with the attacker's legs locked around it. The tap decision differs from standard armbar because: (1) your normal armbar escape techniques (hitchhiker, stack, turn) are unavailable due to crucifix arm traps, (2) the attacker needs less force to finish because your defensive resistance is mechanically compromised, and (3) your ability to tap physically may be limited since your primary hand is trapped—be prepared to use verbal tap or foot tap immediately. There is no ego-worthy reason to fight a fully locked armbar from mounted crucifix.",
         "safety_critical": true,
-        "answer_line": "Tap at full extension, hips locked",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
             "Wait for an audible pop first",

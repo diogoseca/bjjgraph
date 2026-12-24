@@ -4,7 +4,7 @@
 
 ---
 title: "Homer Simpson Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Homer Simpson Sweep from deep half guard. Detailed technical guide covering leverage mechanics, timing cues, defensive counters, and drill progressions."
+description: "The Homer Simpson Sweep comes up from Deep Half Guard. Keep the deep underhook, grip over their back and drive straight through until they fall backward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Homer Simpson Sweep from deep half guard. Detailed tech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Homer Simpson Sweep",
-  "description": "Master the Homer Simpson Sweep from deep half guard. Detailed technical guide covering leverage mechanics, timing cues, defensive counters, and drill progressions.",
+  "description": "The Homer Simpson Sweep comes up from Deep Half Guard. Keep the deep underhook, grip over their back and drive straight through until they fall backward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Homer Simpson Sweep from deep half guard. Detailed tech
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Homer Simpson Sweep", "item": "https://bjjgraph.org/Transitions/Homer-Simpson-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Homer Simpson Sweep from deep half guard. Detailed tech
   "@type": "DefinedTerm",
   "name": "Homer Simpson Sweep",
   "description": "The Homer Simpson Sweep is a forward-driving come-up sweep from deep half guard bottom that uses a deep underhook and an over-the-back grip to topple the top player straight backward through the centerline into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

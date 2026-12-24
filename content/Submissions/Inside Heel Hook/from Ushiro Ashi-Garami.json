@@ -1,6 +1,6 @@
 {
   "name": "Inside Heel Hook from Ushiro Ashi-Garami",
-  "description": "Master the inside heel hook from ushiro ashi-garami with detailed finishing mechanics, grip adjustments, and safety protocols for this advanced leg lock.",
+  "description": "The Inside Heel Hook from Ushiro Ashi-Garami catches someone spinning out of a leg entanglement. Follow them, pinch above the knee and cup the turned heel.",
   "summary": "The inside heel hook from ushiro ashi-garami is a rotational knee submission that attacks the medial ligaments by cupping and turning an inverted opponent's heel after they spin away to escape a standard ashi-garami entanglement.",
   "tags": [
     "bjj",
@@ -151,7 +151,7 @@
   ],
   "attacker": {
     "name": "Inside Heel Hook from Ushiro Ashi-Garami Attacker",
-    "description": "Learn to attack with the inside heel hook from ushiro ashi-garami. Step-by-step guide covering grip mechanics, finishing details, and counter responses.",
+    "description": "When they spin out of Ashi Garami, follow into the Inside Heel Hook from Ushiro Ashi-Garami. Cup the heel from the new side and drive it toward their buttock.",
     "overview": "Attacking with the inside heel hook from ushiro ashi-garami requires adapting standard heel hook mechanics to the reversed orientation created by the opponent's inversion escape. The attacker has followed the opponent's rotation and maintained leg entanglement, creating a finishing opportunity from an angle that many defenders do not adequately prepare for. Success depends on quickly establishing proper heel grip placement, positioning hips to generate rotational force along the correct vector, and maintaining entanglement integrity while the opponent attempts to complete their escape. The reversed geometry demands that the attacker adjust their entire finishing sequence rather than applying standard inside heel hook mechanics from an unusual angle.",
     "key_principles": [
       "Adjust heel grip placement to account for the reversed hip orientation, cupping the heel from the opposite side compared to standard ashi-garami",
@@ -542,8 +542,8 @@
       },
       {
         "error": "Refusing to tap when rotational pressure is felt on the knee joint",
-        "consequence": "Heel hook damage occurs extremely fast once ligaments reach their limit and there is no gradual pain warning like with arm locks—by the time you feel significant pain, structural damage has already occurred",
-        "correction": "Tap immediately when you feel any rotational pressure on the knee that you cannot stop through defensive technique. There is no ego worth a torn ACL and 12 months of rehabilitation"
+        "consequence": "Heel hook damage occurs extremely fast once ligaments reach their limit and there is no pain warning—by the time you feel significant pain, structural damage has already occurred",
+        "correction": "Tap immediately when you feel any rotational pressure on the knee. There is no ego worth a torn ACL and 12 months of rehabilitation"
       }
     ],
     "flashcards": [
@@ -564,13 +564,13 @@
       },
       {
         "question": "When should you tap to the inside heel hook from ushiro ashi-garami?",
-        "answer": "Tap immediately when you feel rotational pressure on your knee that your defensive techniques cannot stop. Unlike arm locks where there is a gradual pain curve, heel hooks damage knee ligaments rapidly once the breaking threshold is reached. Tap before feeling significant pain—if you wait for pain, structural damage has likely already begun. Use verbal tap, hand tap, or foot tap. Any delay in tapping can result in 6-12 months of rehabilitation from ACL surgery.",
+        "answer": "Tap immediately when you feel any rotational pressure on your knee. Heel hooks damage knee ligaments rapidly once the breaking threshold is reached. Tap before feeling significant pain—if you wait for pain, structural damage has likely already begun. Use verbal tap, hand tap, or foot tap. Any delay in tapping can result in 6-12 months of rehabilitation from ACL surgery.",
         "safety_critical": true,
         "answer_line": "Tap at pressure, before pain",
         "distractors": {
           "plausible": [
-            "Tap once you lose your grips",
-            "Tap when the heel is exposed"
+            "Tap after one more escape attempt",
+            "Tap when you hear a pop"
           ],
           "trap": [
             "Wait for sharp pain, then tap"

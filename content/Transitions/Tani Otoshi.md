@@ -4,7 +4,7 @@
 
 ---
 title: "Tani Otoshi | BJJ Technique | BJJ Graph"
-description: "Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice throw execution from standing to side control with setup, timing, and defensive strategies."
+description: "Tani Otoshi, or Valley Drop, steps to the side, drops you to a seat and blocks their leg with yours. Pull them back over it and come up in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tani Otoshi",
-  "description": "Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice throw execution from standing to side control with setup, timing, and defensive strategies.",
+  "description": "Tani Otoshi, or Valley Drop, steps to the side, drops you to a seat and blocks their leg with yours. Pull them back over it and come up in Side Control.",
   "alternateName": ["Valley Drop"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Tani Otoshi", "item": "https://bjjgraph.org/Transitions/Tani-Otoshi" }
   ]
 }
@@ -78,7 +78,7 @@ description: "Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice th
   "@type": "DefinedTerm",
   "name": "Tani Otoshi",
   "description": "Tani Otoshi (Valley Drop) is a Judo-derived sacrifice throw where you drop to a seated hip position while blocking the opponent's leg and pulling their upper body across it to land directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

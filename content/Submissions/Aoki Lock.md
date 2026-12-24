@@ -27,7 +27,7 @@ description: "The Aoki Lock is a rotational foot lock that captures a turned-out
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Aoki Lock", "item": "https://bjjgraph.org/Submissions/Aoki-Lock" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Aoki Lock is a rotational foot lock that captures a turned-out
   "@type": "DefinedTerm",
   "name": "Aoki Lock",
   "description": "The Aoki Lock is a rotational foot lock that captures a turned-out foot against the upper body while controlling the leg and hip, potentially stressing both the ankle and knee.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Osoto Gari | BJJ Technique | BJJ Graph"
-description: "Master Osoto Gari, the fundamental judo throw adapted for BJJ. Step-by-step takedown from Standing Position to Side Control with complete attacker and defender guides."
+description: "Osoto Gari is a throw from standing. You take collar and sleeve, load their weight onto one leg and reap it from outside while driving them backward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Osoto Gari, the fundamental judo throw adapted for BJJ. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Osoto Gari",
-  "description": "Master Osoto Gari, the fundamental judo throw adapted for BJJ. Step-by-step takedown from Standing Position to Side Control with complete attacker and defender guides.",
+  "description": "Osoto Gari is a throw from standing. You take collar and sleeve, load their weight onto one leg and reap it from outside while driving them backward.",
   "alternateName": ["Major Outer Reap", "O Soto Gari"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Osoto Gari, the fundamental judo throw adapted for BJJ. Ste
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Osoto Gari", "item": "https://bjjgraph.org/Transitions/Osoto-Gari" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master Osoto Gari, the fundamental judo throw adapted for BJJ. Ste
   "@type": "DefinedTerm",
   "name": "Osoto Gari",
   "description": "Osoto Gari (Major Outer Reap) is a foundational judo throw where you reap your opponent's weight-bearing leg from the outside while driving their upper body backward, off-balancing them straight into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

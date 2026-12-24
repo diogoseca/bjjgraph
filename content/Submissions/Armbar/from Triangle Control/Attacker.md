@@ -141,19 +141,19 @@ description: "Armbar from an established triangle entanglement, with attack and 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Triangle-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Triangle-Control/Attacker"
     }
   ]
 }

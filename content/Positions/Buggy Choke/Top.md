@@ -128,13 +128,13 @@ description: "Buggy Choke top perspective: Watch for an arm reaching past your h
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Buggy Choke Top",
-      "item": "https://bjjgraph.org/Positions/Buggy-Choke-Top"
+      "item": "https://bjjgraph.org/Positions/Buggy-Choke/Top"
     }
   ]
 }

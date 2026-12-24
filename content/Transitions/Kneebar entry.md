@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar entry | BJJ Technique | BJJ Graph"
-description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg control to Kneebar Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Kneebar entry starts in 50-50 Guard. Angle your hips, thread the inside leg and pin the thigh above the knee before you think of the finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar entry",
-  "description": "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg control to Kneebar Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Kneebar entry starts in 50-50 Guard. Angle your hips, thread the inside leg and pin the thigh above the knee before you think of the finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg cont
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar entry", "item": "https://bjjgraph.org/Transitions/Kneebar-entry" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg cont
   "@type": "DefinedTerm",
   "name": "Kneebar entry",
   "description": "Kneebar entry from 50-50 Guard is a leg-attack transition in which the top player isolates and hyperextends the opponent's knee joint, redirecting offense to Kneebar Control when heel hooks are defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -233,7 +233,7 @@ This entry is particularly effective against opponents who focus entirely on hee
 
 - Prevent the leg triangle above your knee by keeping your thigh pressed tight against the attacker's body, denying them space to close their legs
 
-- If caught in the late stage, straighten your entire body and drive your hips forward to reduce the hyperextension angle rather than pulling backward
+- If caught in the late stage, clasp both hands around your own knee and keep it bent rather than pulling backward; if they pull the leg straight and you cannot bend it again at once, tap
 
 
 ### Recognition Cues
@@ -255,7 +255,7 @@ This entry is particularly effective against opponents who focus entirely on hee
 
 - **Turn your hips aggressively toward the attacker while driving your weight forward to collapse their perpendicular angle** - When: Mid stage - when attacker has secured ankle control but has not yet triangled their legs above your knee
 
-- **Strip the foot from attacker's armpit by posting your free hand on their hip and extending your leg forcefully while rotating knee outward** - When: Late stage - when foot is trapped in armpit but legs have not yet fully triangled above the knee
+- **Free the foot from the attacker's armpit: fight their arm with your free hand and keep the knee bent while you do it** - When: Late stage - when foot is trapped in armpit but legs have not yet fully triangled above the knee
 
 
 </section>

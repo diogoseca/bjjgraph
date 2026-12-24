@@ -140,13 +140,13 @@ description: "Buggy Choke bottom perspective: Use safe shoulder and hip frames t
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Buggy Choke Bottom",
-      "item": "https://bjjgraph.org/Positions/Buggy-Choke-Bottom"
+      "item": "https://bjjgraph.org/Positions/Buggy-Choke/Bottom"
     }
   ]
 }

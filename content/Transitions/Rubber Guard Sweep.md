@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Rubber Guard Sweep in BJJ. Complete guide to sweeping from rubber guard to mount position using 10th Planet control mechanics and leverage."
+description: "The Rubber Guard Sweep uses their trapped arm and your angled hip bridge to topple them as their weight moves back, so you follow over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rubber Guard Sweep in BJJ. Complete guide to sweeping f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard Sweep",
-  "description": "Master the Rubber Guard Sweep in BJJ. Complete guide to sweeping from rubber guard to mount position using 10th Planet control mechanics and leverage.",
+  "description": "The Rubber Guard Sweep uses their trapped arm and your angled hip bridge to topple them as their weight moves back, so you follow over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Rubber Guard Sweep in BJJ. Complete guide to sweeping f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rubber Guard Sweep", "item": "https://bjjgraph.org/Transitions/Rubber-Guard-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Rubber Guard Sweep in BJJ. Complete guide to sweeping f
   "@type": "DefinedTerm",
   "name": "Rubber Guard Sweep",
   "description": "The Rubber Guard Sweep is a 10th Planet reversal from Mission Control where the bottom player uses the leg-trapped arm and an angled hip bridge to topple a posturing opponent and arrive in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

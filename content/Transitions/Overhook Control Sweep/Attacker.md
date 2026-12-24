@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Control Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Overhook Control Sweep from bottom position. Step-by-step technique guide covering setup, timing, hip mechanics, and follow-through to mount."
+description: "Overhook Control Sweep seals your armpit over their arm. Control them with the free hand, hook under a thigh, angle your hips and lift as you pull."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master executing the Overhook Control Sweep from bottom position. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Control Sweep Attacker",
-  "description": "Master executing the Overhook Control Sweep from bottom position. Step-by-step technique guide covering setup, timing, hip mechanics, and follow-through to mount.",
+  "description": "Overhook Control Sweep seals your armpit over their arm. Control them with the free hand, hook under a thigh, angle your hips and lift as you pull.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master executing the Overhook Control Sweep from bottom position. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

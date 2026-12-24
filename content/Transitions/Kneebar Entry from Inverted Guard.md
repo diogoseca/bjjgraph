@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Entry from Inverted Guard | BJJ Technique | BJJ Graph"
-description: "Master Kneebar Entry from Inverted Guard Guard. Complete execution guide with inverted entry mechanics, defensive counters, and chain attack options."
+description: "Kneebar Entry from Inverted Guard goes under a standing passer. Turn your hips beneath their lead leg, hold the heel, pinch your knees and bridge into it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kneebar Entry from Inverted Guard Guard. Complete execution
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Entry from Inverted Guard",
-  "description": "Master Kneebar Entry from Inverted Guard Guard. Complete execution guide with inverted entry mechanics, defensive counters, and chain attack options.",
+  "description": "Kneebar Entry from Inverted Guard goes under a standing passer. Turn your hips beneath their lead leg, hold the heel, pinch your knees and bridge into it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Kneebar Entry from Inverted Guard Guard. Complete execution
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar Entry from Inverted Guard", "item": "https://bjjgraph.org/Transitions/Kneebar-Entry-from-Inverted-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Kneebar Entry from Inverted Guard Guard. Complete execution
   "@type": "DefinedTerm",
   "name": "Kneebar Entry from Inverted Guard",
   "description": "Kneebar Entry from Inverted Guard is a leg attack that inverts beneath a standing passer to thread and isolate their lead leg, aligning the back of the knee against your hip for a straight-line hyperextension finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

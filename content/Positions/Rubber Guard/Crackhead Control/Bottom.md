@@ -140,13 +140,13 @@ description: "Crackhead Control bottom perspective: Establish the first high leg
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crackhead Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Crackhead-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Crackhead-Control/Bottom"
     }
   ]
 }

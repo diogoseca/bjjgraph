@@ -1,6 +1,6 @@
 {
   "name": "High Elbow Guillotine from Guillotine Control",
-  "description": "Master the High Elbow Guillotine from Guillotine Control. Complete guide covering ceiling-elbow mechanics, carotid compression, and proven defensive counters.",
+  "description": "The High Elbow Guillotine from Guillotine Control sends your choking elbow toward the ceiling, getting past a tucked chin. Anchor them with your guard.",
   "tags": [
     "bjj",
     "submission",
@@ -157,7 +157,7 @@
   ],
   "attacker": {
     "name": "High Elbow Guillotine from Guillotine Control Attacker",
-    "description": "Learn to attack with the High Elbow Guillotine from Guillotine Control. Step-by-step ceiling-elbow finish, grip transitions, and counter responses.",
+    "description": "With their posture broken, the High Elbow Guillotine from Guillotine Control has you cup your choking hand, lock guard, raise that elbow and arch.",
     "overview": "Attacking with the High Elbow Guillotine from Guillotine Control means you already own the most valuable real estate in guillotine finishing—deep head control with broken posture. Your task is converting the existing grip into the high elbow configuration and finishing before the defender can recover posture or strip your hands. The ceiling-elbow angle generates bilateral carotid compression that bypasses chin tuck defense entirely, making this the highest-percentage guillotine variation against technically proficient defenders. From Guillotine Control you have the luxury of working a deliberate grip transition rather than racing to secure the head during a scramble, which allows precise forearm placement across the arteries.",
     "key_principles": [
       "Drive the choking elbow vertically toward the ceiling to close the far-side carotid against your chest and shoulder",
@@ -512,7 +512,7 @@
         "correction": "Commit both hands to the choking wrist for maximum stripping power. Accept temporary positional disadvantage to survive the submission—you cannot be passed if you are unconscious."
       },
       {
-        "error": "Waiting too long to tap when the choke is locked and escape attempts have failed",
+        "error": "Waiting too long to tap when the choke is locked",
         "consequence": "Blood chokes produce unconsciousness within five to ten seconds of full bilateral compression. Delayed tapping risks involuntary loss of consciousness and potential injury.",
         "correction": "Tap immediately and decisively when you feel bilateral carotid compression with no available escape path. There is no benefit to resisting a locked blood choke—the window to unconsciousness is too short to outlast."
       }
@@ -535,7 +535,7 @@
       },
       {
         "question": "What is the safest way to tap to the High Elbow Guillotine and when should you tap?",
-        "answer": "Tap clearly by slapping the attacker's body, your own body, or the mat with your hand, or by verbal signal. Tap immediately when you feel bilateral carotid compression with the elbow fully elevated and your escape attempts have failed. Do not attempt to tough out a locked blood choke—the window from full compression to unconsciousness is five to ten seconds. A clear early tap prevents injury and allows you to resume training safely.",
+        "answer": "Tap clearly by slapping the attacker's body, your own body, or the mat with your hand, or by verbal signal. Tap immediately when you feel bilateral carotid compression and you cannot loosen it. Do not attempt to tough out a locked blood choke—the window from full compression to unconsciousness is five to ten seconds. A clear early tap prevents injury and allows you to resume training safely.",
         "safety_critical": true,
         "answer_line": "Slap clearly as soon as it sets",
         "distractors": {
@@ -565,7 +565,7 @@
       },
       {
         "question": "What defensive options are available when the attacker has fully locked the high elbow position?",
-        "answer": "Once the elbow reaches full ceiling height with bilateral carotid compression, your options are extremely limited. Your best chance is turning hard into the choking arm to reduce bilateral compression to single-side pressure, buying seconds to strip the wrist grip. If the attacker has closed guard locked, you can attempt to open the guard and pass to threaten a Von Flue counter. However, if neither escape is working within a few seconds, you must tap immediately to prevent loss of consciousness.",
+        "answer": "Once the elbow reaches full ceiling height with bilateral carotid compression, your options are extremely limited. Your best chance is turning hard into the choking arm to reduce bilateral compression to single-side pressure, buying seconds to strip the wrist grip. If the attacker has closed guard locked, you can attempt to open the guard and pass to threaten a Von Flue counter. However, if this does not loosen the choke at once, tap immediately: the window to unconsciousness is too short to outlast.",
         "safety_critical": true,
         "answer_line": "Turn into the arm, peel the grip",
         "distractors": {

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Armbar Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Armbar Finish in BJJ. Recognition cues, defensive options, and escape strategies from Armbar Control."
+description: "Caught in Armbar Control, keep the arm bent and hold your own hand or lapel. The hitchhiker turns your thumb toward your head; stacking folds their hips."
 ---
 
 
@@ -59,7 +59,7 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
       "name": "Armbar defense, they start the finish: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately bend your trapped elbow to 90 degrees or tighter and rotate your forearm so the thumb points toward the ceiling. Simultaneously, use your free hand to grip your trapped wrist, your own lapel, or clasp your hands together to reinforce the bent-arm position. These two actions—bending and connecting—address the attacker's primary finishing requirement (arm extension) and buy critical seconds for positional escape work."
+        "text": "Immediately bend your trapped elbow to 90 degrees or tighter. Simultaneously, use your free hand to grip your trapped wrist, your own lapel, or clasp your hands together to reinforce the bent-arm position. These two actions—bending and connecting—address the attacker's primary finishing requirement (arm extension) and buy critical seconds for positional escape work."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
       "name": "Armbar defense: when do you stop defending and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap when your arm reaches full extension against your active resistance and you feel direct pressure on the elbow joint itself. If your defensive grip has broken, your arm is straightening despite your efforts, and the attacker's hips are bridging with full commitment, the mechanical advantage has shifted irreversibly. The threshold for injury is remarkably small—less than one inch of additional extension can cause ligament damage. Tap before you feel a pop or sharp pain. In training, err toward tapping early; in competition, the margin is slightly longer but still demands honest self-assessment."
+        "text": "Tap when your arm is pulled straight and you cannot bend it again at once; do not wait for direct pressure on the elbow joint itself. If your defensive grip has broken and your arm is straightening despite your efforts, the mechanical advantage has shifted irreversibly. The threshold for injury is remarkably small—less than one inch of additional extension can cause ligament damage. Tap before you feel a pop or sharp pain. In training, err toward tapping early; in competition, the elbow gives way just as fast."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Armbar Control Defender",
-  "description": "How to defend against the Armbar Finish in BJJ. Recognition cues, defensive options, and escape strategies from Armbar Control.",
+  "description": "Caught in Armbar Control, keep the arm bent and hold your own hand or lapel. The hitchhiker turns your thumb toward your head; stacking folds their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Armbar Control",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Armbar-Control"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Armbar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Armbar-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Armbar-Control/Defender"
     }
   ]
 }
@@ -199,7 +199,7 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
 
 Defending the Armbar Finish is one of the most time-critical defensive situations in Brazilian Jiu-Jitsu. Once the attacker has established Armbar Control and begins the finishing sequence, the defender operates within a rapidly closing window where every second of inaction brings the elbow closer to hyperextension. The defender's primary objective is preventing full arm extension while simultaneously working to dismantle the attacker's control system—specifically their hip proximity, knee pinch, leg control, and wrist grip.
 
-The key defensive insight is that the armbar finish requires all five of the attacker's control checkpoints functioning simultaneously. Removing even one checkpoint—creating a hip gap, rotating the arm, clearing the leg from your face, breaking the wrist grip, or opening the knee pinch—degrades the finish enough to create an escape window. Effective defense layers multiple checkpoint disruptions rather than relying on a single explosive movement. The defender who bends the arm, rotates the thumb, stacks the hips, and controls the face-side leg has addressed the entire finishing system.
+The key defensive insight is that the armbar finish requires all five of the attacker's control checkpoints functioning simultaneously. Removing even one checkpoint—creating a hip gap, rotating the arm, clearing the leg from your face, breaking the wrist grip, or opening the knee pinch—degrades the finish enough to create an escape window. Effective defense layers multiple checkpoint disruptions rather than relying on a single explosive movement. The defender who bends the arm, clasps the hands, stacks the hips, and controls the face-side leg has addressed the entire finishing system.
 
 Strategically, the defender must recognize the difference between early-phase defense (attacker still tightening control) and late-phase defense (attacker actively bridging for the finish). Early defense permits grip fighting, positional adjustments, and systematic escape work. Late defense demands immediate action—either a committed hitchhiker escape, an explosive stack, or a tap. Attempting methodical defense against an actively loaded armbar is how elbows get injured. The defender's training must emphasize recognizing which phase they are in and selecting the appropriate defensive intensity.
 
@@ -260,7 +260,7 @@ Strategically, the defender must recognize the difference between early-phase de
 <p class="section-subtitle">What are the key principles for defending Armbar from Armbar Control?</p>
 
 - Bend the trapped arm immediately and maintain flexion at all costs—a straight arm is a finished arm regardless of other defensive actions
-- Rotate your forearm so the thumb points toward the ceiling, strengthening the elbow joint's structural resistance to hyperextension
+- Clasp your hands or grip your own wrist to hold the bend; a thumb turned to the ceiling does not protect the elbow
 - Connect your trapped hand to your own body by clasping hands, gripping your lapel, or grabbing your own bicep to create a unified defensive structure
 - Control the attacker's leg crossing your face with your free hand to prevent them from dropping back and generating finishing leverage
 - Stack the attacker's hips by driving forward and upward to compromise their bridge angle and reduce hyperextension force
@@ -352,10 +352,10 @@ Stack the attacker by driving your hips forward and walking your feet toward the
 - **Consequence**: A straight arm in armbar control is a finished arm—full extension creates the exact mechanical configuration the attacker needs, and the submission occurs almost immediately regardless of other defensive actions
 - **Correction**: Keep the elbow bent at 90 degrees or tighter at all times. Use your free hand to grip your trapped wrist and reinforce the bend. Pull your trapped hand toward your own shoulder rather than away from the attacker. The bent arm buys time; a straight arm ends the exchange.
 
-### 2. Allowing the thumb to rotate downward toward the mat, weakening the elbow joint's structural integrity
+### 2. Trusting a thumb turned to the ceiling to protect the elbow
 
-- **Consequence**: Thumb-down orientation places the elbow ligaments in their most vulnerable configuration, requiring significantly less force from the attacker to achieve hyperextension and dramatically increasing injury risk
-- **Correction**: Consciously rotate your forearm so the thumb points toward the ceiling. This engages the pronator muscles and creates a stronger anatomical alignment that resists hyperextension. Make thumb-up rotation an automatic defensive reflex trained through repetition.
+- **Consequence**: Thumb-up orientation places the elbow ligaments in their most vulnerable configuration, requiring significantly less force from the attacker to achieve hyperextension and dramatically increasing injury risk
+- **Correction**: Keep the elbow bent and the hands clasped. Turn the thumb toward your own head only as the start of the hitchhiker escape, with the whole body turning after it.
 
 ### 3. Remaining flat on the back without creating angles or stacking pressure against the attacker
 
@@ -383,7 +383,7 @@ Stack the attacker by driving your hips forward and walking your feet toward the
 <p class="section-subtitle">How do you train defense against Armbar from Armbar Control?</p>
 
 **Week 1-2** - Defensive reflexes and arm protection
-Partner establishes armbar control with zero finishing pressure. Practice the immediate defensive response: bend arm, thumb to ceiling, clasp hands, control face-side leg. Perform 20 repetitions per side focusing on making the four-point defensive checklist automatic. Partner provides feedback on speed and completeness of the defensive response.
+Partner establishes armbar control with zero finishing pressure. Practice the immediate defensive response: bend arm, clasp hands, control face-side leg. Perform 20 repetitions per side focusing on making the four-point defensive checklist automatic. Partner provides feedback on speed and completeness of the defensive response.
 
 **Week 3-4** - Individual escape technique drilling
 Drill each escape in isolation with cooperative partner at 30-50% resistance. Practice hitchhiker escape (20 reps each side), stack defense (20 reps), grip defense to escape transition (20 reps), and bridge-and-roll (20 reps). Focus on mechanical precision: correct thumb rotation angle for hitchhiker, proper hip drive angle for stacking, timing of grip break to positional escape.

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount Transition | BJJ Technique | BJJ Graph"
-description: "Master the Reverse Mount Transition from North-South. Step-by-step guide to securing reverse mount for armbar attacks and positional advancement."
+description: "The Reverse Mount Transition spins you from North-South to sit on their torso facing their legs. Slide your weight to their hips and turn without stepping over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse Mount Transition from North-South. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount Transition",
-  "description": "Master the Reverse Mount Transition from North-South. Step-by-step guide to securing reverse mount for armbar attacks and positional advancement.",
+  "description": "The Reverse Mount Transition spins you from North-South to sit on their torso facing their legs. Slide your weight to their hips and turn without stepping over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Reverse Mount Transition from North-South. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse Mount Transition", "item": "https://bjjgraph.org/Transitions/Reverse-Mount-Transition" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Reverse Mount Transition from North-South. Step-by-step
   "@type": "DefinedTerm",
   "name": "Reverse Mount Transition",
   "description": "The Reverse Mount Transition is a North-South-to-reverse-mount spin where the top player rotates 180 degrees to sit on the opponent's torso facing their legs, unlocking armbar attacks on both arms and bridge-resistant hip control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

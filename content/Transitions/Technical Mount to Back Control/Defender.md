@@ -129,7 +129,7 @@ description: "Defend the Technical Mount to Back Control transition in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

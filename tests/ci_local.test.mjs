@@ -3,7 +3,7 @@
 // its order, substitutes (out loud) only the steps that cannot run on a seat, stops at the first red,
 // fails closed on what it cannot interpret, and never reports a clean pass for nothing.
 // Runs with --list or tiny fixture workflows only: it never executes the real job (no recursion).
-import { test } from "node:test";
+import { after, test } from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
@@ -14,8 +14,11 @@ import { createHash } from "node:crypto";
 const run = (args, workflow, env = {}) => spawnSync("bash", ["scripts/ci-local.sh", ...args], {
   encoding: "utf8", env: { ...process.env, ...(workflow ? { CI_LOCAL_WORKFLOW: workflow } : {}), ...env },
 });
+const made = [];
+after(() => made.forEach((dir) => rmSync(dir, { recursive: true, force: true })));
 const fixture = (yamlText) => {
   const dir = mkdtempSync(join(tmpdir(), "ci-local-"));
+  made.push(dir);
   const p = join(dir, "wf.yml");
   writeFileSync(p, yamlText);
   return p;

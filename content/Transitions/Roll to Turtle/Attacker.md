@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Roll to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Roll to Turtle is for when other exits from Side Control are blocked. Frame on their near hip, drive your hips away and slide your near knee under you."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Roll to Turtle in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Turtle Attacker",
-  "description": "How to execute Roll to Turtle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Roll to Turtle is for when other exits from Side Control are blocked. Frame on their near hip, drive your hips away and slide your near knee under you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Roll to Turtle in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

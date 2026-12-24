@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke Side | BJJ Submission Family | BJJ Graph"
-description: "Master Triangle Choke Side from top position in BJJ. Complete safety guide covering setup from side control, execution mechanics, and defense patterns."
+description: "The Triangle Choke Side is a triangle from on top, as in Side Control. One of their arms is trapped across the neck and your legs close at a right angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Choke Side from top position in BJJ. Complete safe
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Triangle Choke Side",
-  "description": "Master Triangle Choke Side from top position in BJJ. Complete safety guide covering setup from side control, execution mechanics, and defense patterns.",
+  "description": "The Triangle Choke Side is a triangle from on top, as in Side Control. One of their arms is trapped across the neck and your legs close at a right angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Triangle Choke Side from top position in BJJ. Complete safe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Choke Side", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Triangle Choke Side from top position in BJJ. Complete safe
   "@type": "DefinedTerm",
   "name": "Triangle Choke Side",
   "description": "The Triangle Choke Side is a blood choke applied from a top position like side control or north-south, trapping one of the opponent's arms across their neck while the attacker's legs form a perpendicular triangle to compress the carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

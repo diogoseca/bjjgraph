@@ -129,19 +129,19 @@ description: "Defend the Cross Collar Choke from High Mount in BJJ. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-High-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-High-Mount/Defender"
     }
   ]
 }

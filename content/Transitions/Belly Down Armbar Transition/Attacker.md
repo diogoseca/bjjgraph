@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the belly down armbar transition. Step-by-step instructions for following the roll, maintaining arm control, and finishing the submission from prone position."
+description: "The Belly Down Armbar Transition starts when they roll. Tighten on the wrist, pivot your hips after their shoulder, pin them flat and lever the elbow."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the belly down armbar transition. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar Transition Attacker",
-  "description": "Complete guide to executing the belly down armbar transition. Step-by-step instructions for following the roll, maintaining arm control, and finishing the submission from prone position.",
+  "description": "The Belly Down Armbar Transition starts when they roll. Tighten on the wrist, pivot your hips after their shoulder, pin them flat and lever the elbow.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the belly down armbar transition. Step
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

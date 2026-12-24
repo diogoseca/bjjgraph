@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Straight Ankle Lock Control | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from straight ankle lock control in BJJ. Complete guide covering setup mechanics, finishing details, defensive counters, and safety protocols."
+description: "The Kneebar from Straight Ankle Lock Control catches a leg that straightens against the ankle lock. Take the thigh, set your hips under the knee and bridge."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from straight ankle lock control in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Straight Ankle Lock Control",
-  "description": "Master the kneebar from straight ankle lock control in BJJ. Complete guide covering setup mechanics, finishing details, defensive counters, and safety protocols.",
+  "description": "The Kneebar from Straight Ankle Lock Control catches a leg that straightens against the ankle lock. Take the thigh, set your hips under the knee and bridge.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from straight ankle lock control in BJJ. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Straight Ankle Lock Control", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Straight-Ankle-Lock-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Straight Ankle Lock Control", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Straight-Ankle-Lock-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the kneebar from straight ankle lock control in BJJ. Comple
   "@type": "DefinedTerm",
   "name": "Kneebar from Straight Ankle Lock Control",
   "description": "The kneebar from straight ankle lock control is a chain leg-lock submission that hyperextends the opponent's knee when their defense against the ankle lock—straightening the leg, standing, or rotating in—exposes the joint over the attacker's hip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

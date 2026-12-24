@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Ashi-Garami Escape | BJJ Technique | BJJ Graph"
-description: "Learn Ushiro Ashi-Garami Escape in BJJ. Systematic leg extraction from reversed entanglement to Open Guard with heel protection and sequential clearing."
+description: "The Ushiro Ashi-Garami Escape guards your heel by flexing your foot, holds their inside knee, clears the outside leg and then draws your leg free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Ushiro Ashi-Garami Escape in BJJ. Systematic leg extraction 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Ashi-Garami Escape",
-  "description": "Learn Ushiro Ashi-Garami Escape in BJJ. Systematic leg extraction from reversed entanglement to Open Guard with heel protection and sequential clearing.",
+  "description": "The Ushiro Ashi-Garami Escape guards your heel by flexing your foot, holds their inside knee, clears the outside leg and then draws your leg free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Ushiro Ashi-Garami Escape in BJJ. Systematic leg extraction 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ushiro Ashi-Garami Escape", "item": "https://bjjgraph.org/Transitions/Ushiro-Ashi-Garami-Escape" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Ushiro Ashi-Garami Escape in BJJ. Systematic leg extraction 
   "@type": "DefinedTerm",
   "name": "Ushiro Ashi-Garami Escape",
   "description": "The Ushiro Ashi-Garami Escape is a systematic leg-clearing sequence that frees the trapped leg from a reversed figure-four entanglement, protecting the heel through constant dorsiflexion while sequentially clearing the attacker's legs to recover open guard or turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

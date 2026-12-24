@@ -1,7 +1,7 @@
 {
   "name": "Neck Crank from Mounted Crucifix",
   "summary": "The Neck Crank from Mounted Crucifix is a cervical-spine compression finish applied from mount with both of the opponent's arms leg-trapped, freeing the attacker's hands to crank the head against a pinned, frame-less torso.",
-  "description": "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cervical spine compression finish using arm-trapped control for high-percentage taps.",
+  "description": "The Neck Crank from Mounted Crucifix uses your free hands while your legs hold both their arms. Cup the skull and chin, pin your elbows and bend the neck.",
   "tags": [
     "bjj",
     "submission",
@@ -124,7 +124,7 @@
   ],
   "attacker": {
     "name": "from Mounted Crucifix Attacker",
-    "description": "Learn to finish the Neck Crank from Mounted Crucifix. Step-by-step head control, grip mechanics, and progressive force application for safe taps.",
+    "description": "The Neck Crank from Mounted Crucifix starts by checking both arm traps. Put your weight on their chest, anchor your elbows and draw the head to one side.",
     "overview": "Attacking the neck crank from mounted crucifix gives you a finishing option that exploits the position's defining advantage: total elimination of defensive frames. With both of the opponent's arms trapped by your legs, your hands are free to control and manipulate the head without interference. The finish requires securing a strong head grip—typically a gable grip behind the skull or a chin cup with interlocked fingers—then applying lateral flexion or forward compression against the opponent's pinned torso. The key attacking insight is that you do not need explosive force; the position's mechanical advantage means slow, steady pressure produces the tap. Your primary challenge is grip placement precision, not strength.",
     "key_principles": [
       "Secure mount stability and arm traps completely before initiating any head control for the crank",
@@ -321,7 +321,7 @@
       },
       {
         "question": "How fast should neck crank force be applied, and why is that speed critical for safety?",
-        "answer": "Force must be applied slowly and progressively over 3-5 seconds minimum, never with explosive or jerking movements. This is critical because the cervical spine provides minimal proprioceptive warning before catastrophic failure—unlike a joint lock where the defender feels increasing pain along a gradient, spinal compression can transition from uncomfortable to structurally damaging in a fraction of a second. Slow application gives the defender adequate time to recognize the submission and tap before the injury threshold is reached.",
+        "answer": "Force must be applied slowly and progressively over 3-5 seconds minimum, never with explosive or jerking movements. This is critical because the cervical spine provides minimal proprioceptive warning before catastrophic failure: spinal compression can transition from uncomfortable to structurally damaging in a fraction of a second. Slow application gives the defender adequate time to recognize the submission and tap before the injury threshold is reached.",
         "safety_critical": true,
         "answer_line": "Slow, progressive, 3-5+ seconds",
         "distractors": {
@@ -520,7 +520,7 @@
       },
       {
         "question": "When should you tap to a neck crank, and why is early tapping essential for this submission?",
-        "answer": "Tap immediately when you feel any real compressive or rotational pressure on your cervical spine—do not attempt to endure or escape once the crank engages. Unlike joint locks that provide a pain gradient before damage occurs, the cervical spine can transition from moderate discomfort to disc herniation or vertebral injury with almost no warning. The proprioceptive feedback from neck structures is poor compared to limbs, meaning by the time you feel real pain, structural damage may already be occurring. Early tapping is the only safe choice.",
+        "answer": "Tap immediately when you feel any real compressive or rotational pressure on your cervical spine—do not attempt to endure or escape once the crank engages. The cervical spine can transition from moderate discomfort to disc herniation or vertebral injury with almost no warning. The proprioceptive feedback from neck structures is poor compared to limbs, meaning by the time you feel real pain, structural damage may already be occurring. Early tapping is the only safe choice.",
         "safety_critical": true,
         "answer_line": "Immediately, no pain gradient warns",
         "distractors": {
@@ -550,9 +550,9 @@
       },
       {
         "question": "Your attacker has locked a gable grip behind your head—what is your best remaining defensive option?",
-        "answer": "With the grip established, your priority shifts to disrupting the finish rather than preventing the setup. Execute an explosive bridge timed to the moment the attacker begins applying cranking pressure, as their weight commitment to the finish compromises their base. Simultaneously drive your hips toward the side opposite the crank direction to create a twisting angle that reduces cervical compression. If you feel genuine spinal pressure at any point, tap immediately—once the grip is locked, the margin between defense and injury narrows rapidly.",
+        "answer": "With the grip established, your priority shifts to disrupting the finish rather than preventing the setup. Bridge explosively at once, while the attacker is still settling the grip and before any cranking pressure is on your neck. Simultaneously drive your hips toward the side opposite the crank direction to create a twisting angle that reduces cervical compression. Once you feel any pressure on your spine, do not bridge: tap immediately. The margin between defense and injury is too narrow.",
         "safety_critical": true,
-        "answer_line": "Bridge hard, hips away from crank",
+        "answer_line": "Bridge before the crank, else tap",
         "distractors": {
           "plausible": [
             "Stay still and wait it out",

@@ -1,6 +1,6 @@
 {
   "name": "Single Leg X-Guard to Inside Sankaku",
-  "description": "Master the Single Leg X-Guard to Inside Sankaku entry in BJJ. Elevate, off-balance, and spin under to lock the Honey Hole figure-four with inside heel exposure.",
+  "description": "Single Leg X-Guard to Inside Sankaku off-balances them, spins you underneath and folds your outside leg over the trapped one to lock a figure-four.",
   "tags": [
     "bjj",
     "transition",
@@ -89,7 +89,7 @@
   ],
   "attacker": {
     "name": "Single Leg X-Guard to Inside Sankaku Attacker",
-    "description": "How to enter Inside Sankaku from Single Leg X-Guard in BJJ. Attacking perspective with elevation, the spin-under, the leg fold, and finishing the figure-four entanglement.",
+    "description": "Single Leg X-Guard to Inside Sankaku asks you to lift them off their base, spin underneath, swing the outside leg over the thigh and lock a figure-four.",
     "overview": "As the attacker entering Inside Sankaku from single leg X-guard, your job is to convert the control you already have on the opponent's leg into a deep figure-four that exposes the inside heel. The entry hinges on two simultaneous actions: spinning your body underneath the captured leg and folding your outside leg over the opponent's thigh to lock the entanglement. You already control the leg with your shin behind their knee and your X-guard foot hooking their far hip, so the transition is less about capturing the leg and more about reorganizing your legs into the figure-four while denying the opponent the chance to step free.\n\nTiming is everything. The window opens when the opponent's weight is loaded onto the entangled leg and their free base is light - typically when they are trying to step around to pass, when they reach down to fight your grips, or immediately after you elevate them and break their posture. In that moment you spin your hips underneath, pass your outside leg over their thigh, and cross it under your inside leg to complete the figure-four. The inside heel should rotate toward your centerline as you finish, signaling the inside heel hook is available.\n\nThe entry must be drilled as a controlled positional sequence before any submission is added. Arriving in Inside Sankaku is the goal of this transition; the heel hook is a separate finishing step that demands slow, deliberate application because of the catastrophic and instantaneous nature of knee and ankle ligament injury from inside heel hooks.",
     "key_principles": [
       "Elevate and off-balance the opponent before spinning so their base is compromised and they cannot simply step out of the entanglement",
@@ -307,7 +307,7 @@
   },
   "defender": {
     "name": "Single Leg X-Guard to Inside Sankaku Defender",
-    "description": "How to defend the Single Leg X-Guard to Inside Sankaku entry in BJJ. Recognition cues, base management, hook stripping, and escaping before the figure-four locks.",
+    "description": "In Single Leg X-Guard to Inside Sankaku your leg is the target. Drop your weight, post your free foot, strip the hook behind your knee or stand clear.",
     "overview": "As the defender against the single leg X-guard to Inside Sankaku entry, you are the standing or top player whose leg is captured in single leg X-guard while the bottom player tries to spin underneath and fold you into the Honey Hole. Your defense is far easier before the figure-four locks than after, so the priority is preventing the entanglement from completing rather than escaping it once your heel is exposed. The two pillars of that prevention are maintaining your base so you cannot be elevated and off-balanced, and clearing or controlling the bottom player's inside hook before they can spin.\n\nRecognition is the first skill. The danger spikes the instant the bottom player elevates your hips and lightens your free foot, because that off-balance is what buys them the time to spin underneath your leg. If you can keep your weight settled and your free foot heavy, the spin becomes very difficult and the entry stalls into a stalemate or a simple single leg X-guard exchange you can pass out of. The moment you feel yourself being lifted, drop your weight, widen your base, and step your free foot to a strong post.\n\nIf the spin is already underway, your goal shifts to denying the leg fold and protecting the heel. Pull your captured knee toward your own center to deny the over-the-thigh fold, keep your heel pointed away from their centerline, and look to step over and free the leg or clear to a passing position. Once the figure-four is locked and the inside heel hook is threatened, defense becomes about damage control: hide the heel and tap early, because the inside heel hook injures instantly and there is no time to assess mid-submission.",
     "key_principles": [
       "Keep your weight settled and your free foot heavy so the bottom player cannot elevate and off-balance you to create the spin window",

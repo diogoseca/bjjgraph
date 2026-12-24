@@ -129,19 +129,19 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Open Guard",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Open-Guard"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Open-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Open-Guard/Defender"
     }
   ]
 }

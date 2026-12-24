@@ -4,7 +4,7 @@
 
 ---
 title: "Stand Up from Combat Base Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the stand up from combat base in BJJ. Recognition cues, timing windows, and defensive responses to prevent opponent from reaching standing guard passing position."
+description: "When they Stand Up from Combat Base, strike while their base is changing. Lock your ankles behind them, attack the posted leg or add a De La Riva hook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend against the stand up from combat base in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stand Up from Combat Base Defender",
-  "description": "Learn to defend against the stand up from combat base in BJJ. Recognition cues, timing windows, and defensive responses to prevent opponent from reaching standing guard passing position.",
+  "description": "When they Stand Up from Combat Base, strike while their base is changing. Lock your ankles behind them, attack the posted leg or add a De La Riva hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend against the stand up from combat base in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Whizzer",
   "summary": "The Whizzer is an overhook control where you thread your arm over the opponent's underhooking arm and clamp their shoulder, neutralizing their underhook while opening direct paths to back control, kimuras, and reversal sweeps.",
-  "description": "Master the Whizzer overhook control in BJJ. Essential defensive and offensive technique for back takes, takedown defense, and scramble control.",
+  "description": "The Whizzer clamps your arm over their underhooking arm. Angle your hips away, press the shoulder down, control the head and work round to their back.",
   "tags": [
     "bjj",
     "transition",
@@ -128,7 +128,7 @@
   "position_integration": "The Whizzer functions as a critical connecting technique within the broader BJJ system, serving as both a defensive tool and an offensive transition mechanism. Defensively, it is essential for single-leg takedown defense, preventing back takes from turtle, and stopping underhook-based guard passes. Offensively, it creates direct pathways to back control, kimura attacks, and reversal sweeps. The Whizzer integrates particularly well with front headlock systems, wrestling-based scrambling, and no-gi grappling where underhook battles are constant. Understanding Whizzer control is fundamental for anyone developing turtle defense, takedown defense, or back attack systems. It bridges the gap between pure positional grappling and submission hunting by creating control structures that enable safe transitions to dominant positions. In modern BJJ competition, the Whizzer appears across all rule sets and is equally valuable in gi and no-gi contexts.",
   "attacker": {
     "name": "Whizzer Attacker",
-    "description": "How to execute the Whizzer overhook in BJJ. Complete attacking guide with setup, execution steps, counters, and transition chains to back control.",
+    "description": "A Whizzer is an overhook you keep tight with your elbow against their underhook. It jams that arm and opens Back Control, kimuras and reversal sweeps.",
     "overview": "The Whizzer is a fundamental overhook control position that serves as both a powerful defensive mechanism and an offensive transition tool in Brazilian Jiu-Jitsu. Borrowed from wrestling, this technique involves threading your arm over your opponent's arm and controlling their shoulder, creating a mechanical advantage that neutralizes underhook-based attacks while opening pathways to dominant positions. The Whizzer excels in multiple contexts: defending single-leg takedowns, preventing back takes from turtle, controlling scrambles, and setting up your own offensive transitions to back control or reversal positions. Understanding when to establish, maintain, and abandon the Whizzer separates competent grapplers from those who get swept or taken down repeatedly. The position's effectiveness stems from its ability to control your opponent's posture and limit their hip mobility while preserving your own defensive structure and offensive options.",
     "key_principles": [
       "Deep overhook with elbow control creates maximum leverage against opponent's shoulder",
@@ -455,7 +455,7 @@
   },
   "defender": {
     "name": "Whizzer Defender",
-    "description": "How to defend against the Whizzer overhook in BJJ. Recognition cues, escape strategies, and counter-attacks to neutralize overhook control.",
+    "description": "Escaping a Whizzer, keep your head up and your elbow tight. Circle toward the overhook to square your hips, or turn your shoulder in to limp the arm out.",
     "overview": "Defending against the Whizzer requires understanding that the overhook controls your shoulder joint and limits your underhook's effectiveness through hip angle and downward pressure. As the defender, your underhook was your primary offensive tool - the Whizzer has neutralized it, and now you must either recover your underhook's function by closing the hip angle, extract your arm entirely and reset, or exploit the commitment of the Whizzer to advance your own position. The critical insight is that the Whizzer player has committed one arm to controlling yours, which means their free arm and their base are the vulnerable points. Successful defense combines posture recovery, hip repositioning to square up with the opponent, and reading whether to fight through the Whizzer or abandon the underhook and redirect your attack. Patience and methodical grip adjustment outperform explosive escape attempts, which typically worsen your position by creating momentum the Whizzer player can redirect into back takes or submissions.",
     "key_principles": [
       "Maintain posture and resist downward shoulder pressure by keeping your head up and driving your hips forward underneath you",

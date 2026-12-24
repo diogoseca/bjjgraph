@@ -140,13 +140,13 @@ description: "Defensive strategies and escape techniques when opponent has estab
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Body Lock Bottom",
-      "item": "https://bjjgraph.org/Positions/Body-Lock-Bottom"
+      "item": "https://bjjgraph.org/Positions/Body-Lock/Bottom"
     }
   ]
 }

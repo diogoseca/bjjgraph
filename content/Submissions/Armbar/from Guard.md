@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Guard | BJJ Submission | BJJ Graph"
-description: "Master the armbar from guard with systematic technique breakdown, safety protocols, and execution details. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "The Armbar from Guard starts with posture: break it first, or the opponent can defend. Trap the arm, cut an angle and swing the other leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the armbar from guard with systematic technique breakdown, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Guard",
-  "description": "Master the armbar from guard with systematic technique breakdown, safety protocols, and execution details. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Armbar from Guard starts with posture: break it first, or the opponent can defend. Trap the arm, cut an angle and swing the other leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the armbar from guard with systematic technique breakdown, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Guard", "item": "https://bjjgraph.org/Submissions/Armbar-from-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Guard", "item": "https://bjjgraph.org/Submissions/Armbar/from-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the armbar from guard with systematic technique breakdown, 
   "@type": "DefinedTerm",
   "name": "Armbar from Guard",
   "description": "The Armbar from Guard is a joint lock attacked from the bottom, where you isolate one arm, break the opponent's posture, swing a leg across their head to create a perpendicular angle, and extend your hips to hyperextend their elbow.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 {
   "name": "Reverse Mount to Mount",
-  "description": "Master the Reverse Mount to Mount transition in BJJ. Complete guide to rotating from reverse mount into standard mount with control retention.",
+  "description": "Reverse Mount to Mount turns you to face their head. Sink your hips, post a hand on the side you pick, pivot on the inside knee and swing the other leg over.",
   "summary": "Reverse Mount to Mount is the 180-degree rotation that converts the unstable, backward-facing reverse mount into standard mount, trading a transient pin for jiu-jitsu's highest-percentage control-and-submission platform while keeping constant hip pressure throughout the turn.",
   "tags": [
     "bjj",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Reverse Mount to Mount Attacker",
-    "description": "Master the rotation from reverse mount to standard mount. Learn weight transfer mechanics, spin direction selection, and control retention during the 180-degree conversion.",
+    "description": "Reverse Mount to Mount trades a backward seat for a forward one. Keep your weight down, anchor the inside knee by their ribs and drop into a crossface.",
     "overview": "Executing the Reverse Mount to Mount transition requires solving a fundamental biomechanical problem: rotating 180 degrees while maintaining continuous downward pressure on a resisting opponent. The attacker must treat their hips as the fixed point of a compass, spinning their upper and lower body around that central anchor without ever lifting their weight off the opponent's torso. This demands core engagement, proprioceptive awareness, and precise timing to complete the rotation before the opponent can exploit the momentary instability inherent in any turning movement.\n\nThe attacker's decision-making centers on two variables: which direction to spin and how quickly to execute. Spinning toward the opponent's stronger defensive side risks encountering frames but may be necessary to establish the crossface. Spinning away from their frames avoids immediate resistance but may leave the opponent's strong side uncontrolled upon arrival. Speed must be calibrated to the opponent's energy level—an exhausted opponent allows a deliberate stepover while a fresh opponent requires a committed, explosive spin that outpaces their defensive reaction time.",
     "key_principles": [
       "Maintain constant hip-to-chest pressure throughout the entire rotation arc without any lift or gap",
@@ -386,7 +386,7 @@
   },
   "defender": {
     "name": "Reverse Mount to Mount Defender",
-    "description": "Learn to defend and counter the reverse mount to standard mount rotation. Recognize the transition window and exploit the attacker's compromised weight distribution.",
+    "description": "Reverse Mount to Mount leaves a gap mid spin. From below, slide in a knee shield, bridge at the halfway point or hip away from the direction they turn.",
     "overview": "Defending the Reverse Mount to Mount transition requires recognizing the brief window of vulnerability that exists when the top player initiates their 180-degree rotation. During this spin, the attacker's weight distribution shifts through a series of compromised angles, creating opportunities for the bottom player to bridge, insert a knee shield, or escape to half guard that do not exist when the top player is stationary. The defender's primary objective is to exploit this rotational instability before the attacker consolidates standard mount, which is a significantly more difficult position to escape.\n\nThe defender must balance two competing priorities: acting early enough to catch the attacker mid-rotation when their base is weakest, while not overcommitting to a defense so early that the attacker simply aborts the spin and re-establishes reverse mount. Timing the defensive action to the midpoint of the rotation—when the attacker is perpendicular to the defender's body with the narrowest possible base—provides the highest probability of disrupting the transition. Proprioceptive awareness is critical since the defender cannot see the attacker's upper body position from reverse mount bottom and must read the rotation through hip pressure changes and weight shifts.",
     "key_principles": [
       "Monitor weight distribution changes through proprioception—the rotation begins with a subtle shift of pressure to one side",

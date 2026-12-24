@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Single Leg Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping a Single Leg Entry begins with stance, distance and grip fighting. Once they shoot, drop your hips back, take a whizzer or wrap the neck."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Single Leg Entry in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg Entry Defender",
-  "description": "How to defend against Single Leg Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping a Single Leg Entry begins with stance, distance and grip fighting. Once they shoot, drop your hips back, take a whizzer or wrap the neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Single Leg Entry in BJJ. Recognition cues, d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

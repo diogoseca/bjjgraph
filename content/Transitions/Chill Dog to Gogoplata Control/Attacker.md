@@ -149,7 +149,7 @@ description: "The bottom Chill Dog holder uses the cleared-neck angle to establi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Strip Lapel from Piranha | BJJ Technique | BJJ Graph"
-description: "Master the Strip Lapel from Piranha technique. Essential grip-fighting skill for neutralizing Piranha Guard's lapel control and restoring open guard passing."
+description: "Strip Lapel from Piranha takes hip control, breaks their main grip with both hands and pulls the collar back out from between their legs before you pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Strip Lapel from Piranha technique. Essential grip-figh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Strip Lapel from Piranha",
-  "description": "Master the Strip Lapel from Piranha technique. Essential grip-fighting skill for neutralizing Piranha Guard\u0027s lapel control and restoring open guard passing.",
+  "description": "Strip Lapel from Piranha takes hip control, breaks their main grip with both hands and pulls the collar back out from between their legs before you pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Strip Lapel from Piranha technique. Essential grip-figh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Strip Lapel from Piranha", "item": "https://bjjgraph.org/Transitions/Strip-Lapel-from-Piranha" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Strip Lapel from Piranha technique. Essential grip-figh
   "@type": "DefinedTerm",
   "name": "Strip Lapel from Piranha",
   "description": "Strip Lapel from Piranha is a top-player grip-fighting sequence that breaks the bottom player's lapel grips and extracts the collar threaded through their legs, dismantling Piranha Guard's pulley leverage to reset into standard open-guard passing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

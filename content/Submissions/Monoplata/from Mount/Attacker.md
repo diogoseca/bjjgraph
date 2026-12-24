@@ -4,7 +4,7 @@
 
 ---
 title: "Monoplata from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Monoplata from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Monoplata from Mount climbs high toward their head. Hold one arm, swing the leg on that side over their head, thread it through and lock a figure four."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Monoplata from Mount in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Monoplata from Mount Attacker",
-  "description": "How to execute Monoplata from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Monoplata from Mount climbs high toward their head. Hold one arm, swing the leg on that side over their head, thread it through and lock a figure four.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Monoplata from Mount in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Monoplata from Mount",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Mount/Attacker"
     }
   ]
 }

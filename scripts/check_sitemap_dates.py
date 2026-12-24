@@ -18,8 +18,8 @@ WHY THESE CHECKS, AND NOT "MANY DISTINCT VALUES". Cardinality passes the broken 
   DATED_SHARE    at least MIN_DATED_SHARE of them carry a <lastmod>.
   DISTINCT_DAYS  at least MIN_DISTINCT_DAYS UTC days. A build clock gives 1 (2 across midnight).
                  This is a collapse detector, not a spread policy: the same dates are dateModified,
-                 whose spread tests/artifacts/publication_date_policy.json already holds in both
-                 deploys (scripts/check_publication_dates.py, run by published-time.spec.ts).
+                 and scripts/check_publication_dates.py (run by published-time.spec.ts in both
+                 deploys) holds each of those against its own source's date in Git.
   AFTER_HEAD     ZERO dates later than the built commit's own committer time. This is the sharp
                  check: every honest date is a commit in HEAD's history, so it is no later than
                  HEAD, while a checkout or build clock is always later. It also fails a partial

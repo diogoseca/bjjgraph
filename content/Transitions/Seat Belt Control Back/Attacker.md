@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt Control Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Seat Belt Control Back in BJJ. Attacking perspective with setup, execution steps, and counters from mounted crucifix to back control."
+description: "Seat Belt Control Back starts as they turn their back in your crucifix. Reach over one shoulder and under the other arm, connect the hands and move behind."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Seat Belt Control Back in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt Control Back Attacker",
-  "description": "How to execute Seat Belt Control Back in BJJ. Attacking perspective with setup, execution steps, and counters from mounted crucifix to back control.",
+  "description": "Seat Belt Control Back starts as they turn their back in your crucifix. Reach over one shoulder and under the other arm, connect the hands and move behind.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Seat Belt Control Back in BJJ. Attacking perspectiv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

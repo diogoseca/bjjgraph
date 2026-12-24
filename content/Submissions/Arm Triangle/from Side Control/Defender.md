@@ -39,7 +39,7 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
     {
       "@type": "HowToStep",
       "name": "Lock hands together and straighten the trapped arm to prevent shoulder compression",
-      "text": "As a last resort when the arm triangle is locked and the attacker is walking to the angle but has not fully sealed the position If successful: Prevents your own shoulder from compressing your carotid artery, buying time to work the angle defense or wait for the attacker to fatigue",
+      "text": "As a last resort when the arm triangle is locked and the attacker is walking to the angle but has not fully sealed the position If successful: Prevents your own shoulder from compressing your carotid artery, buying time to work the angle defense",
       "position": 4
     }
   ],
@@ -129,19 +129,19 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Side-Control/Defender"
     }
   ]
 }
@@ -327,7 +327,7 @@ Defending the arm triangle from side control requires awareness of your near arm
 
 - **When to use**: As a last resort when the arm triangle is locked and the attacker is walking to the angle but has not fully sealed the position
 - **Targets**: [[Positions/Side Control]]
-- **If successful**: Prevents your own shoulder from compressing your carotid artery, buying time to work the angle defense or wait for the attacker to fatigue
+- **If successful**: Prevents your own shoulder from compressing your carotid artery, buying time to work the angle defense
 - **Risk**: This is a stalling defense only—the attacker can break the grip with knee pressure or body repositioning, and it does not create an escape path
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Half Butterfly Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Pass Half Butterfly in BJJ. Step-by-step hook neutralization, weight distribution, and passing mechanics to reach side control from half butterfly top."
+description: "Pass Half Butterfly starts with a crossface and chest weight forward. Spread your knees, smother the hook, block their far hip and slide the knee through."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Pass Half Butterfly in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Half Butterfly Attacker",
-  "description": "Complete guide to executing the Pass Half Butterfly in BJJ. Step-by-step hook neutralization, weight distribution, and passing mechanics to reach side control from half butterfly top.",
+  "description": "Pass Half Butterfly starts with a crossface and chest weight forward. Spread your knees, smother the hook, block their far hip and slide the knee through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Pass Half Butterfly in BJJ. Step-b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

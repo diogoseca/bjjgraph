@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Entry from Top | BJJ Technique | BJJ Graph"
-description: "Master the Saddle Entry from Top in BJJ. Step-by-step leg entanglement technique for entering the Saddle from passing positions with expert execution details."
+description: "Saddle Entry from Top captures their near leg from a passing position, steps over it and threads your leg under, locking the Saddle as you fall to a hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Saddle Entry from Top in BJJ. Step-by-step leg entangle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Entry from Top",
-  "description": "Master the Saddle Entry from Top in BJJ. Step-by-step leg entanglement technique for entering the Saddle from passing positions with expert execution details.",
+  "description": "Saddle Entry from Top captures their near leg from a passing position, steps over it and threads your leg under, locking the Saddle as you fall to a hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Saddle Entry from Top in BJJ. Step-by-step leg entangle
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Saddle Entry from Top", "item": "https://bjjgraph.org/Transitions/Saddle-Entry-from-Top" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Saddle Entry from Top in BJJ. Step-by-step leg entangle
   "@type": "DefinedTerm",
   "name": "Saddle Entry from Top",
   "description": "Saddle Entry from Top is a leg-entanglement transition where the top player captures the opponent's near leg from a passing position and threads through to lock the Saddle (Inside Sankaku), establishing perpendicular inside-heel-hook control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -161,7 +161,7 @@ description: "Execute the Meathook Entry from Rubber Guard bottom. Master the 10
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Backside 50-50 | BJJ Submission | BJJ Graph"
-description: "Master the calf slicer from backside 50-50 with expert finishing mechanics, defensive strategies, safety protocols, and progressive training methods."
+description: "A bent knee is the cue for the Calf Slicer from Backside 50-50. Your near shin goes in behind it, then you control their foot and push your hips up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the calf slicer from backside 50-50 with expert finishing m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Backside 50-50",
-  "description": "Master the calf slicer from backside 50-50 with expert finishing mechanics, defensive strategies, safety protocols, and progressive training methods.",
+  "description": "A bent knee is the cue for the Calf Slicer from Backside 50-50. Your near shin goes in behind it, then you control their foot and push your hips up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the calf slicer from backside 50-50 with expert finishing m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Backside-50-50" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the calf slicer from backside 50-50 with expert finishing m
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Backside 50-50",
   "description": "The calf slicer from backside 50-50 is a leg-compression submission that folds the opponent's bent knee over the attacker's shin, crushing the calf muscle and Achilles tendon when they curl the leg to hide their heel from a heel hook.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -262,7 +262,7 @@ This submission serves as a critical secondary threat within the backside 50-50 
 
 - Fight the foot grip immediately - once the attacker controls your foot, straightening your leg becomes nearly impossible
 
-- Tap early and clearly when compression is applied, as calf slicers cause rapid tissue damage with little warning compared to joint locks
+- Tap early and clearly when compression is applied, as calf slicers cause rapid tissue damage with little warning
 
 - Prioritize leg extraction over counter-attacks when the compression is partially set
 

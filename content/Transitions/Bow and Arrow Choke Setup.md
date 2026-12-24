@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke Setup | BJJ Technique | BJJ Graph"
-description: "Master the Bow and Arrow Choke Setup from Gift Wrap in BJJ. Step-by-step collar grip transition to back control with perpendicular angle mechanics."
+description: "From Gift Wrap, the Bow and Arrow Choke Setup trades the trapped arm for a deep collar grip, then angles your hips out to build the choking position."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke Setup from Gift Wrap in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke Setup",
-  "description": "Master the Bow and Arrow Choke Setup from Gift Wrap in BJJ. Step-by-step collar grip transition to back control with perpendicular angle mechanics.",
+  "description": "From Gift Wrap, the Bow and Arrow Choke Setup trades the trapped arm for a deep collar grip, then angles your hips out to build the choking position.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Bow and Arrow Choke Setup from Gift Wrap in BJJ. Step-b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke Setup", "item": "https://bjjgraph.org/Transitions/Bow-and-Arrow-Choke-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Bow and Arrow Choke Setup from Gift Wrap in BJJ. Step-b
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke Setup",
   "description": "The Bow and Arrow Choke Setup is a gi-based back attack entry from Gift Wrap where the attacker trades trapped-arm control for a deep collar grip and a perpendicular hip angle, building the bow-and-arrow finishing frame.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

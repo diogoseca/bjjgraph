@@ -4,7 +4,7 @@
 
 ---
 title: "Straighten Leg Defense from Electric Chair Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Straighten Leg Defense from Electric Chair as the top player. Step-by-step guide to extending your trapped leg against the lockdown and escaping to half guard top."
+description: "Straighten Leg Defense from Electric Chair works early, before they reach full extension. Keep your chest pressing forward as your glutes drive the leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Straighten Leg Defense from Electric Chair as the top p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straighten Leg Defense from Electric Chair Attacker",
-  "description": "Master the Straighten Leg Defense from Electric Chair as the top player. Step-by-step guide to extending your trapped leg against the lockdown and escaping to half guard top.",
+  "description": "Straighten Leg Defense from Electric Chair works early, before they reach full extension. Keep your chest pressing forward as your glutes drive the leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the Straighten Leg Defense from Electric Chair as the top p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

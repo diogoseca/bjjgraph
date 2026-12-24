@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag While Clearing Lapel | BJJ Technique | BJJ Graph"
-description: "Master the Leg Drag While Clearing Lapel pass in BJJ. Simultaneous lapel clearing and leg drag technique for passing modern lapel guard systems."
+description: "Leg Drag While Clearing Lapel passes Lapel Guard in one motion. You hold their lapel hand, grip the pants and pull the legs across as the wrap comes off."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Drag While Clearing Lapel pass in BJJ. Simultaneous
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag While Clearing Lapel",
-  "description": "Master the Leg Drag While Clearing Lapel pass in BJJ. Simultaneous lapel clearing and leg drag technique for passing modern lapel guard systems.",
+  "description": "Leg Drag While Clearing Lapel passes Lapel Guard in one motion. You hold their lapel hand, grip the pants and pull the legs across as the wrap comes off.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Leg Drag While Clearing Lapel pass in BJJ. Simultaneous
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag While Clearing Lapel", "item": "https://bjjgraph.org/Transitions/Leg-Drag-While-Clearing-Lapel" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Leg Drag While Clearing Lapel pass in BJJ. Simultaneous
   "@type": "DefinedTerm",
   "name": "Leg Drag While Clearing Lapel",
   "description": "Leg Drag While Clearing Lapel is a gi guard pass that strips an opponent's lapel-guard wrap and drags their legs across the body in one motion, converting lapel control directly into dominant leg drag passing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

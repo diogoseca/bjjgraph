@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Stack Pass in BJJ. Recognition cues, defensive options, and escape strategies for maintaining guard or countering the pass."
+description: "Facing a Stack Pass, act before your hips are lifted. Keep the ankles locked, frame and shrimp away, or threaten a guillotine or Triangle Choke."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Stack Pass in BJJ. Recognition cues, defensi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass Defender",
-  "description": "How to defend against Stack Pass in BJJ. Recognition cues, defensive options, and escape strategies for maintaining guard or countering the pass.",
+  "description": "Facing a Stack Pass, act before your hips are lifted. Keep the ankles locked, frame and shrimp away, or threaten a guillotine or Triangle Choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Stack Pass in BJJ. Recognition cues, defensi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

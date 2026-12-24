@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Mounted Crucifix Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for finishing the rear naked choke from mounted crucifix. Master grip threading, choking arm placement, and squeeze mechanics."
+description: "The Rear Naked Choke from Mounted Crucifix meets little hand defense. Stay heavy, turn the face away with one hand and sink the other arm to the elbow crease."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for finishing the rear naked choke from m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Mounted Crucifix Attacker",
-  "description": "Complete attacking guide for finishing the rear naked choke from mounted crucifix. Master grip threading, choking arm placement, and squeeze mechanics.",
+  "description": "The Rear Naked Choke from Mounted Crucifix meets little hand defense. Stay heavy, turn the face away with one hand and sink the other arm to the elbow crease.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Complete attacking guide for finishing the rear naked choke from m
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Mounted-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Mounted-Crucifix/Attacker"
     }
   ]
 }

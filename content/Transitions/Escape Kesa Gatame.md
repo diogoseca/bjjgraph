@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Kesa Gatame in BJJ. Complete guide to bridge-and-turn mechanics, frame creation, and guard recovery from kesa gatame."
+description: "Escaping Kesa Gatame means bridging up at an angle and turning, not shrimping sideways. Frame on their head, hook their near leg and grab their far arm first."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Kesa Gatame in BJJ. Complete guide to bridg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Kesa Gatame",
-  "description": "Master the Escape from Kesa Gatame in BJJ. Complete guide to bridge-and-turn mechanics, frame creation, and guard recovery from kesa gatame.",
+  "description": "Escaping Kesa Gatame means bridging up at an angle and turning, not shrimping sideways. Frame on their head, hook their near leg and grab their far arm first.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Escape from Kesa Gatame in BJJ. Complete guide to bridg
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Escape-Kesa-Gatame" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Escape from Kesa Gatame in BJJ. Complete guide to bridg
   "@type": "DefinedTerm",
   "name": "Escape Kesa Gatame",
   "description": "Escape Kesa Gatame is the bottom player's system for breaking free of kesa gatame, using frames, base disruption, and a 45-degree bridge-and-turn rather than lateral shrimping to recover half guard or reach turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

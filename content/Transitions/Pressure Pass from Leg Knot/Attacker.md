@@ -155,7 +155,7 @@ description: "Execute the Pressure Pass from Leg Knot as the top player. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

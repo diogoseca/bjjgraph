@@ -129,19 +129,19 @@ description: "Defend against the Kimura from Twister Side Control. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Twister Side Control",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Twister-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Twister-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Twister-Side-Control/Defender"
     }
   ]
 }

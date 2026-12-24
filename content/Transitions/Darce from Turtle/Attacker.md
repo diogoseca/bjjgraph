@@ -4,7 +4,7 @@
 
 ---
 title: "Darce from Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Darce from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters from turtle top position."
+description: "Darce from Turtle starts on top. Thread your arm under their near armpit and across the neck, then lock a figure-four grip to settle into Darce Control."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Darce from Turtle in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce from Turtle Attacker",
-  "description": "How to execute Darce from Turtle in BJJ. Attacking perspective with setup, execution steps, and counters from turtle top position.",
+  "description": "Darce from Turtle starts on top. Thread your arm under their near armpit and across the neck, then lock a figure-four grip to settle into Darce Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Darce from Turtle in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

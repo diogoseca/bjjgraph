@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Underhook Sweep from Butterfly Guard in BJJ. Recognition cues, underhook denial, whizzer counters, and base management for the top player."
+description: "Defending the Underhook Sweep in Butterfly Guard, base wide with hips back. Win the underhook, whizzer theirs or push down the hooking leg to stop the lift."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the Underhook Sweep from Butterfly Guard in BJJ. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep Defender",
-  "description": "How to defend the Underhook Sweep from Butterfly Guard in BJJ. Recognition cues, underhook denial, whizzer counters, and base management for the top player.",
+  "description": "Defending the Underhook Sweep in Butterfly Guard, base wide with hips back. Win the underhook, whizzer theirs or push down the hooking leg to stop the lift.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend the Underhook Sweep from Butterfly Guard in BJJ. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

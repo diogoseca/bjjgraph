@@ -1,7 +1,7 @@
 {
   "name": "Knee on Belly",
   "slug": "knee-on-belly",
-  "description": "Master Knee on Belly in BJJ. Strategic control position balancing mobility with pressure. Complete guide covering both top control and bottom escapes.",
+  "description": "Knee on Belly is a top control with one knee across the torso and the other leg posted wide. It trades stability for quick transitions and heavy pressure.",
   "aliases": [
     "Knee Mount",
     "Knee on Stomach",
@@ -57,7 +57,7 @@
   ],
   "top": {
     "name": "Knee on Belly Top",
-    "description": "Master Knee on Belly Top control in BJJ. Dynamic offensive position balancing mobility with pressure. Complete guide covering setup, transitions, and submission attacks.",
+    "description": "Knee on Belly Top drives the knee into the ribs or solar plexus. Grip the near collar and far pants so they cannot turn, and stay ready to move.",
     "tags": [
       "bjj",
       "position",
@@ -457,7 +457,7 @@
   },
   "bottom": {
     "name": "Knee on Belly Bottom",
-    "description": "Master escaping Knee on Belly Bottom in BJJ. Defensive position requiring immediate frame creation and hip escape mechanics. Complete guide covering pressure management and re-guard strategies.",
+    "description": "Knee on Belly Bottom has you flat on your back under their knee. Frame with forearms and elbows, turn to your side, tuck your chin and hip away to re-guard.",
     "tags": [
       "bjj",
       "position",
@@ -583,7 +583,7 @@
       {
         "error": "Lying completely flat without turning to side or creating frames",
         "consequence": "Maximum surface area exposed to pressure makes breathing extremely difficult and prevents any hip movement necessary for escape",
-        "correction": "Immediately turn slightly to side facing away from knee pressure while establishing forearm frames to reduce pressure and enable hip escape mechanics"
+        "correction": "Immediately turn slightly to your side, facing the opponent, while establishing forearm frames to reduce pressure and enable hip escape mechanics"
       },
       {
         "error": "Reaching up to grab opponent's gi or arms during escape attempts",
@@ -811,7 +811,7 @@
       },
       {
         "question": "Why is turning to your side essential for escaping Knee on Belly?",
-        "answer": "Turning to your side reduces the surface area exposed to the opponent's pressure and creates the hip angles necessary for shrimping. When flat on your back, the opponent's full pressure drives into your diaphragm and your hips cannot generate escape movement. By turning to face away from the knee pressure, you enable the hip escape mechanics that create space for re-guard entry.",
+        "answer": "Turning to your side reduces the surface area exposed to the opponent's pressure and creates the hip angles necessary for shrimping. When flat on your back, the opponent's full pressure drives into your diaphragm and your hips cannot generate escape movement. By turning to face the opponent, you enable the hip escape mechanics that create space for re-guard entry.",
         "answer_line": "Shrinks target, enables shrimp",
         "distractors": {
           "plausible": [

@@ -113,7 +113,7 @@ description: "Defend against the heel hook from Ashi Garami with early recogniti
   "mainEntityOfPage": {
     "@type": "CollectionPage",
     "name": "Heel Hook",
-    "url": "https://bjjgraph.org/Families/heel-hook"
+    "url": "https://bjjgraph.org/Submissions/Heel-Hook"
   }
 }
 </script>
@@ -134,19 +134,19 @@ description: "Defend against the heel hook from Ashi Garami with early recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Ashi Garami",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ashi-Garami/Defender"
     }
   ]
 }

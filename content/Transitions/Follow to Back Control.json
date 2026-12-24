@@ -1,6 +1,6 @@
 {
   "name": "Follow to Back Control",
-  "description": "Master Follow to Back Control from Ushiro Ashi-Garami. Learn timing, hip positioning, and hook insertion for this critical leg-to-back transition.",
+  "description": "Follow to Back Control lets the heel go when they invert and turn away from Ushiro Ashi-Garami. Your hips chase theirs and you lock a seat belt.",
   "tags": [
     "bjj",
     "transition",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Follow to Back Control Attacker",
-    "description": "How to execute Follow to Back Control in BJJ. Attacking perspective with setup, execution steps, and counters from Ushiro Ashi-Garami.",
+    "description": "Follow to Back Control begins once they commit to turning away. Uncross your legs, chase with your hips, take the seat belt, then add one hook at a time.",
     "overview": "Follow to Back Control from Ushiro Ashi-Garami is a high-level transitional technique that converts a degrading leg entanglement into the most dominant position in grappling. The attacker must read the opponent's inversion commitment, time the release of the figure-four configuration, and follow the rotation with hips-first movement to establish chest-to-back connection before the opponent can consolidate a defensive turtle.\n\nThe technique demands a fundamental mindset shift from leg hunter to positional player. When the opponent's rotation crosses the commitment threshold, continuing to chase heel hooks yields diminishing returns while back exposure increases. The attacker who recognizes this inflection point and transitions smoothly captures a 4-point position with immediate submission threats. The entire sequence from release to hooks should take under three seconds against a committed inverter.\n\nSuccess depends on three sequential priorities: follow with hips to eliminate space, establish seat belt to control upper body, then insert hooks bottom-first to anchor the position. Each priority builds on the previous one, and skipping steps is the most common cause of failure. The attacker must resist the urge to reach for grips before their body has arrived at the opponent's back.",
     "key_principles": [
       "Recognize when opponent's inversion momentum makes leg attacks low-percentage and back take becomes optimal",
@@ -385,7 +385,7 @@
   },
   "defender": {
     "name": "Follow to Back Control Defender",
-    "description": "How to defend against Follow to Back Control in BJJ. Recognition cues, defensive options, and escape strategies from Ushiro Ashi-Garami inversion.",
+    "description": "Turning out of Ushiro Ashi-Garami can feed Follow to Back Control. Finish the spin into a tight turtle, reverse it or frame on their shoulder and shrimp.",
     "overview": "Defending Follow to Back Control requires understanding that your inversion escape from Ushiro Ashi-Garami creates a critical vulnerability window. As you rotate away from the leg entanglement, your back becomes progressively exposed to the attacker who can abandon the leg game and follow your rotation. The defender's challenge is completing the escape sequence—either fully clearing to turtle with strong defensive structure or recovering guard—before the attacker can establish seat belt control and hooks.\n\nThe defensive framework operates on a timing continuum. Early in the inversion, when the attacker still holds the figure-four, your priority is completing rotation speed to outpace their release. Mid-transition, when the attacker has released legs but not yet arrived at your back, you must either accelerate to consolidated turtle or reverse direction to re-engage guard. Late in the transition, when the attacker has chest-to-back contact, your priority shifts to preventing hook insertion and fighting the seat belt to create escape angles.\n\nSuccessful defense demands awareness of where the attacker is in their follow sequence. The most critical defensive window is the moment between their leg release and seat belt establishment—this is when framing, hip movement, and directional changes are most effective. Once both hooks and seat belt are secured, you are in full back control defense, which is a significantly worse position than any earlier defensive intervention point.",
     "key_principles": [
       "Complete your inversion escape with maximum speed and commitment—half-rotations invite the back take",

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle from Closed Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Triangle Choke from Closed Guard means posture first: clasp your hands and stack them, or stand up and drive their hips down to the mat."
 ---
 
 
@@ -91,7 +91,7 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
       "name": "Locked Triangle: which warning signs mean you must tap now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Physical warning signs include: vision narrowing or darkening at the edges (tunnel vision), a feeling of pressure building in your head and face, hearing becoming muffled or distant, difficulty thinking clearly or processing defensive options, involuntary relaxation of your muscles despite wanting to resist, and a warm or tingling sensation in your face and ears from blood pooling. If you experience any of these signs, you must tap immediately rather than continuing escape attempts, as unconsciousness can follow within seconds. In training, there is no tactical benefit to pushing past these warning signs - tap, reset, and drill the defense from an earlier stage."
+        "text": "The first sign is the one to tap to: the triangle is locked, it presses on both sides of your neck and you cannot open it or regain posture. Do not wait for the later signs: vision narrowing or darkening at the edges (tunnel vision), hearing becoming muffled or distant, difficulty thinking clearly, muscles that relax despite wanting to resist, or a warm or tingling sensation in your face. They mean you are already late, as unconsciousness can follow within seconds. In training, there is no tactical benefit to pushing past these warning signs - tap, reset, and drill the defense from an earlier stage."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Closed Guard Defender",
-  "description": "How to defend against Triangle from Closed Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Triangle Choke from Closed Guard means posture first: clasp your hands and stack them, or stand up and drive their hips down to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Closed-Guard/Defender"
     }
   ]
 }

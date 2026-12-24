@@ -1,7 +1,7 @@
 {
   "name": "Half Guard to Back Take",
   "summary": "Half Guard to Back Take is a bottom half guard transition that uses a deep far-side underhook to create a perpendicular angle, block the opponent's hip, and climb onto their back to establish dominant back control.",
-  "description": "Master the Half Guard to Back Take in BJJ. Complete guide to underhook mechanics, angle creation, and hook insertion for this high-percentage back take.",
+  "description": "Half Guard to Back Take starts under your partner. Use a deep far underhook to angle out, block their hip, free your inside leg and climb onto their back.",
   "tags": [
     "bjj",
     "transition",
@@ -98,7 +98,7 @@
   ],
   "attacker": {
     "name": "Half Guard to Back Take Attacker",
-    "description": "How to execute Half Guard to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Half Guard to Back Take turns your body across theirs with the far underhook. A knee blocks the hip, then your inside leg unlocks and hooks in as you climb.",
     "overview": "Half Guard to Back Take represents an advanced positional transition that transforms a defensive half guard position into the highly dominant back control. This transition is fundamental to modern half guard systems and represents one of the highest-percentage paths to dominance from bottom position. The technique relies on establishing an underhook, creating a perpendicular angle to the opponent, and systematically climbing to their back while they attempt to maintain top pressure. This transition is particularly effective because it exploits the opponent's forward pressure against them, using their own weight commitment to facilitate the back take. Mastery of this transition is essential for any serious half guard player and represents a key component of offensive half guard systems.",
     "key_principles": [
       "Underhook Control: Deep underhook acts as primary control point for rotation and prevents opponent's crossface",
@@ -461,7 +461,7 @@
   },
   "defender": {
     "name": "Half Guard to Back Take Defender",
-    "description": "How to defend against Half Guard to Back Take in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Shutting down Half Guard to Back Take: flatten them with a crossface, whizzer the underhook arm and keep your hips heavy before they make an angle.",
     "overview": "Defending the half guard to back take requires the top player to recognize early warning signs and address the bottom player's offensive structure before the perpendicular angle is established. The primary defensive goal is to prevent the underhook from becoming deep enough to generate rotational leverage, or failing that, to deny the angle creation that precedes the climb. Top players who understand the mechanics of this transition can shut it down at multiple stages: during underhook establishment through crossface and shoulder pressure, during angle creation through hip positioning and base adjustments, or during the climb itself through turning into the bottom player and recovering guard position. The key defensive principle is that prevention is far more effective than reaction - once the bottom player achieves a perpendicular angle with a deep underhook and hip block in place, the back take becomes extremely difficult to stop. Effective defense therefore focuses on controlling the positional hierarchy early, winning the underhook battle or neutralizing it with a whizzer, and maintaining heavy forward pressure that prevents the bottom player from rotating to their side.",
     "key_principles": [
       "Crossface dominance: Establish and maintain strong crossface pressure to prevent bottom player from turning on their side and creating the angle needed for the back take",

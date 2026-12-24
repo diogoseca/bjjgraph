@@ -4,7 +4,7 @@
 
 ---
 title: "Transition to Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Learn the Transition to Clamp Guard in BJJ. Complete guide to establishing shin-on-bicep arm isolation from open guard for armbars, triangles, and sweeps."
+description: "Transition to Clamp Guard catches a reaching arm. Grip the wrist, hip escape, lay your shin across their bicep and close the clamp with your far leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Transition to Clamp Guard in BJJ. Complete guide to esta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Transition to Clamp Guard",
-  "description": "Learn the Transition to Clamp Guard in BJJ. Complete guide to establishing shin-on-bicep arm isolation from open guard for armbars, triangles, and sweeps.",
+  "description": "Transition to Clamp Guard catches a reaching arm. Grip the wrist, hip escape, lay your shin across their bicep and close the clamp with your far leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Transition to Clamp Guard in BJJ. Complete guide to esta
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Transition to Clamp Guard", "item": "https://bjjgraph.org/Transitions/Transition-to-Clamp-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn the Transition to Clamp Guard in BJJ. Complete guide to esta
   "@type": "DefinedTerm",
   "name": "Transition to Clamp Guard",
   "description": "The Transition to Clamp Guard is an open-guard entry where the bottom player intercepts the opponent's reaching arm and traps it between the legs with a shin across the bicep, isolating the limb to set up armbars, triangles, and sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

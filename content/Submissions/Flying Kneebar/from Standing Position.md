@@ -4,7 +4,7 @@
 
 ---
 title: "Flying Kneebar from Standing Position | BJJ Submission | BJJ Graph"
-description: "Master the Flying Kneebar in BJJ. Complete guide with safety protocols, setup, execution, and counters. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%."
+description: "The Flying Kneebar from Standing Position is timed to a forward step. Jump, grip the leg, turn your hips around it and land already in control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Flying Kneebar in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flying Kneebar from Standing Position",
-  "description": "Master the Flying Kneebar in BJJ. Complete guide with safety protocols, setup, execution, and counters. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.",
+  "description": "The Flying Kneebar from Standing Position is timed to a forward step. Jump, grip the leg, turn your hips around it and land already in control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Flying Kneebar in BJJ. Complete guide with safety proto
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Flying Kneebar from Standing Position", "item": "https://bjjgraph.org/Submissions/Flying-Kneebar-from-Standing-Position" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Flying Kneebar from Standing Position", "item": "https://bjjgraph.org/Submissions/Flying-Kneebar/from-Standing-Position" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Flying Kneebar in BJJ. Complete guide with safety proto
   "@type": "DefinedTerm",
   "name": "Flying Kneebar from Standing Position",
   "description": "The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip behind the knee to hyperextend the joint and threaten the PCL, MCL, and LCL.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

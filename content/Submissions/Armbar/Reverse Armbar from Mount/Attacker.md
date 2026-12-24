@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Armbar from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Reverse Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "Reverse Armbar from Mount: you turn all the way to face their feet, so their usual armbar defense meets pressure from another side. Turn before extending."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Reverse Armbar in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Armbar from Mount Attacker",
-  "description": "How to execute Reverse Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "Reverse Armbar from Mount: you turn all the way to face their feet, so their usual armbar defense meets pressure from another side. Turn before extending.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Reverse Armbar in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Armbar from Mount",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Armbar-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Reverse-Armbar-from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Armbar-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Reverse-Armbar-from-Mount/Attacker"
     }
   ]
 }

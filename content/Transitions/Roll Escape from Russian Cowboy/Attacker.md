@@ -155,7 +155,7 @@ description: "Execute the Roll Escape from Russian Cowboy in BJJ. Step-by-step g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

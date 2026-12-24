@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Roll from Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the forward roll escape from saddle. Recognition cues, counter-timing for maintaining leg control or converting to back control when opponents attempt rolling escapes."
+description: "Holding the Saddle, you stop the Forward Roll from Saddle by blocking their posting hand, or else ride the spin in your leg lock or follow to the back."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Learn to defend against the forward roll escape from saddle. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Roll from Saddle Defender",
-  "description": "Learn to defend against the forward roll escape from saddle. Recognition cues, counter-timing for maintaining leg control or converting to back control when opponents attempt rolling escapes.",
+  "description": "Holding the Saddle, you stop the Forward Roll from Saddle by blocking their posting hand, or else ride the spin in your leg lock or follow to the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "Learn to defend against the forward roll escape from saddle. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

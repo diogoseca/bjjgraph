@@ -234,7 +234,7 @@ PR with `validate:build-shape:update`) · `validate:seo`
 crawlable-surface ratchet · `validate:sitemap-dates` the built sitemap's `<lastmod>`: none after the
 built commit or the clock, ≥5 UTC days, ≥99% dated; and `sitemap-index.xml`'s files, one per family
 (`regenerate:sitemaps`), add up to `sitemap.xml` (both deploys, e2e-full) ·
-`validate:internal-links` every internal link of the built site reaches a page it emitted, 0 dead
+`validate:internal-links` every link and JSON-LD address of the built site reaches its page, 0 dead
 (both deploys, e2e-full) ·
 `validate:headers` cache/security headers · `validate:redirect-limits` the built `_redirects`
 through an exact port of Cloudflare's parser (it loads 100 wildcard rules, and every rule after
@@ -511,7 +511,7 @@ content are inputs to what the bots write, and a change here changes their outpu
 | workflow | trigger | what it does |
 |---|---|---|
 | `ci-validate.yml` | PR, push to dev | schemas, units, ordinals, MC viability, graph ratchet, **this file's budget + refs** |
-| `e2e-full.yml` | PR, push to dev, weekly, manual | five core shards, `e2e:gen` vs its ledger, `@curated` keyed |
+| `e2e-full.yml` | PR, push to dev, weekly, manual | ten core shards, `e2e:gen` vs its ledger, `@curated` keyed |
 | `e2e-gen.yml` | weekly, manual | `e2e:gen` on **dev**, judged by its ledger |
 | `deploy.yaml` / `deploy-dev.yaml` | push | build, stamp deploy-time values, all gates, Cloudflare Pages, the gate's time; production adds Lighthouse and IndexNow |
 | `share-pictures.yml` | push to dev | draws both deploys' share pictures |

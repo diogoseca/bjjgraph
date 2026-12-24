@@ -4,7 +4,7 @@
 
 ---
 title: "KOB to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the KOB to Side Control transition. Learn to recognize the transition window, time your guard recovery, and exploit the brief pressure gap to escape."
+description: "Against KOB to Side Control, you have a short window as their knee leaves your belly. Shrimp, slide in a knee shield or frame off the crossface arm."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the KOB to Side Control transition. Learn to reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "KOB to Side Control Defender",
-  "description": "Master defending the KOB to Side Control transition. Learn to recognize the transition window, time your guard recovery, and exploit the brief pressure gap to escape.",
+  "description": "Against KOB to Side Control, you have a short window as their knee leaves your belly. Shrimp, slide in a knee shield or frame off the crossface arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Master defending the KOB to Side Control transition. Learn to reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

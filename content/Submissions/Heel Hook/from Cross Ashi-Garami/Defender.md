@@ -129,19 +129,19 @@ description: "Defend the heel hook from Cross Ashi-Garami with recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Cross Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Cross-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Cross-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Cross-Ashi-Garami/Defender"
     }
   ]
 }

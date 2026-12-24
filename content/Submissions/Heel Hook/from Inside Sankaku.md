@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Inside Sankaku position. Complete guide to grip mechanics, rotational finishing, defensive responses, and safe training protocols."
+description: "The Heel Hook from Inside Sankaku begins with your hips tight to theirs and their knee held. Expose the heel, tuck the foot into your armpit and rotate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Inside Sankaku position. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inside Sankaku",
-  "description": "Master the heel hook from Inside Sankaku position. Complete guide to grip mechanics, rotational finishing, defensive responses, and safe training protocols.",
+  "description": "The Heel Hook from Inside Sankaku begins with your hips tight to theirs and their knee held. Expose the heel, tuck the foot into your armpit and rotate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from Inside Sankaku position. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Sankaku" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Sankaku" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the heel hook from Inside Sankaku position. Complete guide 
   "@type": "DefinedTerm",
   "name": "Heel Hook from Inside Sankaku",
   "description": "The heel hook from Inside Sankaku is a high-percentage rotational knee submission that traps the leg in a figure-four entanglement, clamps the exposed inside heel, and rotates the tibia to attack the ACL and collateral ligaments.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

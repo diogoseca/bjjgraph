@@ -161,7 +161,7 @@ description: "Execute the Crossface from Old School to pass lockdown half guard.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

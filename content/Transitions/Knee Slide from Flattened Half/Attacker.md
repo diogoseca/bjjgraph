@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Flattened Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker guide for the knee slide pass from flattened half guard. Execution mechanics, pressure maintenance, and passing chains for BJJ practitioners."
+description: "The Knee Slide from Flattened Half Guard passes a flattened opponent. Shift your hips, point your trapped knee across their thigh and drive it through."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacker guide for the knee slide pass from flattened hal
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Flattened Half Attacker",
-  "description": "Complete attacker guide for the knee slide pass from flattened half guard. Execution mechanics, pressure maintenance, and passing chains for BJJ practitioners.",
+  "description": "The Knee Slide from Flattened Half Guard passes a flattened opponent. Shift your hips, point your trapped knee across their thigh and drive it through.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacker guide for the knee slide pass from flattened hal
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

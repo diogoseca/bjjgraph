@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl Defense | BJJ Technique | BJJ Graph"
-description: "Master the sprawl defense in BJJ. Essential takedown defense technique with hip drive, cross-face pressure, and front headlock transitions for competition success."
+description: "With the Sprawl Defense you shoot both legs straight back out of their grip, crossface, wrap the head and drop your hips to keep the shooter flat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the sprawl defense in BJJ. Essential takedown defense techn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl Defense",
-  "description": "Master the sprawl defense in BJJ. Essential takedown defense technique with hip drive, cross-face pressure, and front headlock transitions for competition success.",
+  "description": "With the Sprawl Defense you shoot both legs straight back out of their grip, crossface, wrap the head and drop your hips to keep the shooter flat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the sprawl defense in BJJ. Essential takedown defense techn
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sprawl Defense", "item": "https://bjjgraph.org/Transitions/Sprawl-Defense" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the sprawl defense in BJJ. Essential takedown defense techn
   "@type": "DefinedTerm",
   "name": "Sprawl Defense",
   "description": "The sprawl is a takedown defense where you explosively drive your hips back and down while shooting your legs away from the attacker's grip, stuffing a double or single leg shot and transitioning to front headlock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

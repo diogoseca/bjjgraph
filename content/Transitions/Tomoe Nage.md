@@ -4,7 +4,7 @@
 
 ---
 title: "Tomoe Nage | BJJ Technique | BJJ Graph"
-description: "Learn Tomoe Nage sacrifice throw for BJJ. Master execution from standing, guard transitions, and follow-up attacks. Complete guide with defense strategies."
+description: "With collar and sleeve grips, Tomoe Nage pulls them forward as you sit back, plants a foot on their hip or stomach and throws them over your head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Tomoe Nage sacrifice throw for BJJ. Master execution from st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tomoe Nage",
-  "description": "Learn Tomoe Nage sacrifice throw for BJJ. Master execution from standing, guard transitions, and follow-up attacks. Complete guide with defense strategies.",
+  "description": "With collar and sleeve grips, Tomoe Nage pulls them forward as you sit back, plants a foot on their hip or stomach and throws them over your head.",
   "alternateName": ["Circle Throw", "Wheel Throw"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Learn Tomoe Nage sacrifice throw for BJJ. Master execution from st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Tomoe Nage", "item": "https://bjjgraph.org/Transitions/Tomoe-Nage" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Learn Tomoe Nage sacrifice throw for BJJ. Master execution from st
   "@type": "DefinedTerm",
   "name": "Tomoe Nage",
   "description": "Tomoe Nage is a judo sacrifice throw where you drop to your back and plant a foot on the opponent's hip or lower abdomen to launch them overhead in a circular arc, landing in closed guard or following through to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

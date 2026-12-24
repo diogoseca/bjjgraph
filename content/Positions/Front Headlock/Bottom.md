@@ -140,13 +140,13 @@ description: "Escape front headlock control in BJJ. Defensive strategies for avo
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Front Headlock Bottom",
-      "item": "https://bjjgraph.org/Positions/Front-Headlock-Bottom"
+      "item": "https://bjjgraph.org/Positions/Front-Headlock/Bottom"
     }
   ]
 }

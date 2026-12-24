@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recognition cues, collar defense strategies, and escape techniques for guard players."
+description: "Defending the Loop Choke from Half Guard means guarding your collar before you shrimp or reach for an underhook. Those moves are their cue to thread it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Half Guard Defender",
-  "description": "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recognition cues, collar defense strategies, and escape techniques for guard players.",
+  "description": "Defending the Loop Choke from Half Guard means guarding your collar before you shrimp or reach for an underhook. Those moves are their cue to thread it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Half-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Half-Guard/Defender"
     }
   ]
 }

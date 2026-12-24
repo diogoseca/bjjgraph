@@ -4,7 +4,7 @@
 
 ---
 title: "Stand Up from Combat Base | BJJ Technique | BJJ Graph"
-description: "Master the stand up from combat base in BJJ. Complete guide to safely transitioning from kneeling to standing guard passing position with proper timing and base."
+description: "Stand Up from Combat Base takes you from your knees to your feet. With grips on their legs, you shift weight forward, step up and rise hips first."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the stand up from combat base in BJJ. Complete guide to saf
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stand Up from Combat Base",
-  "description": "Master the stand up from combat base in BJJ. Complete guide to safely transitioning from kneeling to standing guard passing position with proper timing and base.",
+  "description": "Stand Up from Combat Base takes you from your knees to your feet. With grips on their legs, you shift weight forward, step up and rise hips first.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the stand up from combat base in BJJ. Complete guide to saf
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stand Up from Combat Base", "item": "https://bjjgraph.org/Transitions/Stand-Up-from-Combat-Base" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the stand up from combat base in BJJ. Complete guide to saf
   "@type": "DefinedTerm",
   "name": "Stand Up from Combat Base",
   "description": "Stand Up from Combat Base is a guard-passing transition in which the top player rises from a kneeling combat base to a standing posture, unlocking dynamic standing passes while managing the brief sweep-vulnerable window during elevation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X to Ashi Garami Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Reverse X to Ashi Garami Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Reverse X to Ashi Garami Entry turns a stuffed sweep into a leg attack. Raise your hips, bring the second leg across their waist and pinch your knees tight."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Reverse X to Ashi Garami Entry in BJJ. Attacking pe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X to Ashi Garami Entry Attacker",
-  "description": "How to execute Reverse X to Ashi Garami Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Reverse X to Ashi Garami Entry turns a stuffed sweep into a leg attack. Raise your hips, bring the second leg across their waist and pinch your knees tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Reverse X to Ashi Garami Entry in BJJ. Attacking pe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

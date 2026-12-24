@@ -121,7 +121,7 @@ description: "Counter the Frame and Shrimp escape from S Mount top. Maintain dom
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

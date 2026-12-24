@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag from Headquarters | BJJ Technique | BJJ Graph"
-description: "Master the leg drag pass from headquarters in BJJ. Step-by-step guide covering execution mechanics, defensive counters, and training drills for guard passing."
+description: "Leg Drag from Headquarters starts with their leg held between yours. You grip the ankle or heel, pull that leg across their body and pin it with your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the leg drag pass from headquarters in BJJ. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag from Headquarters",
-  "description": "Master the leg drag pass from headquarters in BJJ. Step-by-step guide covering execution mechanics, defensive counters, and training drills for guard passing.",
+  "description": "Leg Drag from Headquarters starts with their leg held between yours. You grip the ankle or heel, pull that leg across their body and pin it with your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the leg drag pass from headquarters in BJJ. Step-by-step gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag from Headquarters", "item": "https://bjjgraph.org/Transitions/Leg-Drag-from-Headquarters" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the leg drag pass from headquarters in BJJ. Step-by-step gu
   "@type": "DefinedTerm",
   "name": "Leg Drag from Headquarters",
   "description": "The leg drag from headquarters is a guard pass where the top player drags the opponent's controlled leg across their centerline and pins it, killing guard recovery and opening direct paths to side control and the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

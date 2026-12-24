@@ -1,6 +1,6 @@
 {
   "name": "RDLR Pass",
-  "description": "Learn Reverse De La Riva Pass in BJJ. Step-by-step guard pass from RDLR top to Side Control with hook clearing, pressure, and circling mechanics.",
+  "description": "The RDLR Pass clears the Reverse De La Riva hook and shuts down the berimbolo. Widen your base, press their inside thigh and break the ankle grip first.",
   "summary": "The RDLR Pass is a top-side guard pass against Reverse De La Riva that breaks the ankle grip, clears the inverted hook, and circles into side control while neutralizing berimbolo and kiss-of-the-dragon back-take threats.",
   "tags": [
     "bjj",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "RDLR Pass Attacker",
-    "description": "How to execute the RDLR Pass in BJJ. Complete attacking guide covering grip setup, hook clearing mechanics, pressure application, and passing chains.",
+    "description": "The RDLR Pass takes apart Reverse De La Riva Guard. Control their far hip, break the ankle grip, clear the hook and circle round to Side Control.",
     "overview": "The RDLR Pass from the attacker perspective focuses on systematically dismantling the bottom player's Reverse De La Riva guard structure through controlled pressure, precise grip work, and calculated circling movement. The passer must address the RDLR hook, control the opponent's hip rotation to prevent back exposure, and progressively advance position toward side control. The technique demands a balance between forward pressure to collapse guard structure and defensive awareness to prevent the guard player's primary threats of back takes and sweeps.\n\nSuccess with this pass requires reading the guard player's weight distribution and grip configuration before committing to the clearing sequence. The passer should establish dominant grips on the far hip and the hooking-side wrist or sleeve, then use chest pressure on the inside thigh to flatten the guard before clearing the hook. The entire sequence must flow as a continuous chain of pressure rather than isolated steps, as any pause gives the guard player time to recover hooks, transition guards, or launch counter-attacks. Integration with complementary passing systems like leg drag, knee slice, and long step creates a multi-threat passing game that overwhelms defensive guard retention.",
     "key_principles": [
       "Control the opponent's far hip to prevent back exposure and maintain forward pressure throughout the passing sequence",
@@ -414,7 +414,7 @@
   },
   "defender": {
     "name": "RDLR Pass Defender",
-    "description": "How to defend the RDLR Pass in BJJ. Recognition cues, guard retention strategies, back take counters, and re-guard sequences from bottom RDLR.",
+    "description": "Under the RDLR Pass, hold the ankle and keep your hips off the mat. Your far leg frames on their hip, and you can switch to X Guard or invert to the back.",
     "overview": "Defending against the RDLR Pass requires the bottom player to maintain the structural integrity of their Reverse De La Riva guard while actively threatening sweeps and back takes that discourage the passer from committing to the clearing sequence. The defender's primary advantages are the rotational off-balancing power of the inverted hook, the ability to transition to secondary guards like X-Guard and Single Leg X, and the ever-present back take threat through berimbolo and kiss of the dragon entries. Effective defense is not purely reactive—the guard player should be creating offensive dilemmas that make the passer choose between addressing threats and advancing the pass.\n\nThe defensive framework operates on multiple layers: maintaining the ankle grip that steers the hook's force, keeping hips elevated to preserve dynamic mobility, controlling the opponent's far leg to prevent stable base establishment, and reading the passer's weight distribution to time counter-attacks. When the passer begins their clearing sequence, the defender must decide whether to fight to maintain the RDLR hook, transition proactively to a secondary guard position, or capitalize on the passer's committed movement to launch a back take or sweep. The best defenders layer all three options simultaneously, making the pass a high-risk proposition for the top player.",
     "key_principles": [
       "Maintain the ankle grip as the primary steering mechanism—this grip controls the direction and effectiveness of the entire RDLR hook structure",

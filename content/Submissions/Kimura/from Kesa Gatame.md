@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Kesa Gatame. Complete guide covering grip transition mechanics, finishing rotation, defense, and safety for BJJ practitioners."
+description: "The Kimura from Kesa Gatame begins with their near arm held under your armpit. Shift your weight, swap the headlock for a figure four and pull the wrist round."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Kesa Gatame. Complete guide c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kesa Gatame",
-  "description": "Master the Kimura shoulder lock from Kesa Gatame. Complete guide covering grip transition mechanics, finishing rotation, defense, and safety for BJJ practitioners.",
+  "description": "The Kimura from Kesa Gatame begins with their near arm held under your armpit. Shift your weight, swap the headlock for a figure four and pull the wrist round.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura shoulder lock from Kesa Gatame. Complete guide c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura-from-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura/from-Kesa-Gatame" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Kimura shoulder lock from Kesa Gatame. Complete guide c
   "@type": "DefinedTerm",
   "name": "Kimura from Kesa Gatame",
   "description": "The Kimura from Kesa Gatame is a figure-four shoulder lock executed from the scarf hold, using the pre-trapped near arm to force internal rotation of the opponent's shoulder while crushing body pressure maintains the pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -245,7 +245,7 @@ From a strategic standpoint, the Kimura from Kesa Gatame creates a powerful subm
 
 - Use bridges timed to the grip transition to exploit the momentary loss of head control
 
-- Tap early and without hesitation when rotation approaches your shoulder's structural limit—the injury risk is not worth resistance
+- Tap early and without hesitation when you cannot stop the rotation—do not wait until it nears your shoulder's limit
 
 
 ### Recognition Cues

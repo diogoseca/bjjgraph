@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame | BJJ Position Guide | BJJ Graph"
-description: "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering control mechanics, submissions, escapes, and transitions with complete perspective analysis for both bottom and top players."
+description: "Kesa Gatame, the Scarf Hold from judo, sits sideways to an opponent on their back, trapping head and near arm. It leaves your own back somewhat open."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame",
-  "description": "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering control mechanics, submissions, escapes, and transitions with complete perspective analysis for both bottom and top players.",
+  "description": "Kesa Gatame, the Scarf Hold from judo, sits sideways to an opponent on their back, trapping head and near arm. It leaves your own back somewhat open.",
   "alternateName": ["Scarf Hold", "Scarf Hold Position", "Hon Kesa Gatame"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,8 +28,8 @@ description: "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kesa Gatame", "item": "https://bjjgraph.org/Positions/Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Kesa Gatame", "item": "https://bjjgraph.org/Positions/Side-Control/Kesa-Gatame" }
   ]
 }
 </script>
@@ -89,7 +89,7 @@ description: "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering c
   "@type": "DefinedTerm",
   "name": "Kesa Gatame",
   "description": "Kesa Gatame (Scarf Hold) is a judo-derived side pin where the top player sits perpendicular to a supine opponent, trapping the head and near arm to immobilize the upper body while trading some back exposure for crushing chest control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

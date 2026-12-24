@@ -4,7 +4,7 @@
 
 ---
 title: "Tripod Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Tripod Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Standing against the Tripod Sweep, break the sleeve grip first and step back. Sit your weight onto your heels and move the targeted leg back and to the side."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Tripod Sweep in BJJ. Recognition cues, defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tripod Sweep Defender",
-  "description": "How to defend against Tripod Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Standing against the Tripod Sweep, break the sleeve grip first and step back. Sit your weight onto your heels and move the targeted leg back and to the side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Tripod Sweep in BJJ. Recognition cues, defen
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

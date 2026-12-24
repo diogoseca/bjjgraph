@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Rear Triangle | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn collar grip mechanics, leg extension finish, and defensive strategies for this gi technique."
+description: "The Bow and Arrow Choke from Rear Triangle keeps your legs locked round their neck and arm. Grip the far collar, take the pants at the knee and arch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Rear Triangle",
-  "description": "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn collar grip mechanics, leg extension finish, and defensive strategies for this gi technique.",
+  "description": "The Bow and Arrow Choke from Rear Triangle keeps your legs locked round their neck and arm. Grip the far collar, take the pants at the knee and arch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rear-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rear-Triangle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn co
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Rear Triangle",
   "description": "The Bow and Arrow Choke from Rear Triangle is a gi blood choke that fuses rear-triangle control of the neck and trapped arm with a deep cross-collar grip and body extension to shear both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

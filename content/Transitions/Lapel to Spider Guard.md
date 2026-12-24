@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel to Spider Guard | BJJ Technique | BJJ Graph"
-description: "Master the Lapel to Spider Transition in BJJ. Convert lapel guard to spider control when grips are stripped. Complete guide with attacker and defender perspectives."
+description: "Lapel to Spider Guard starts as they strip your lapel grip. You secure both sleeves, let the lapel go and plant your feet in their biceps before they pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel to Spider Transition in BJJ. Convert lapel guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel to Spider Guard",
-  "description": "Master the Lapel to Spider Transition in BJJ. Convert lapel guard to spider control when grips are stripped. Complete guide with attacker and defender perspectives.",
+  "description": "Lapel to Spider Guard starts as they strip your lapel grip. You secure both sleeves, let the lapel go and plant your feet in their biceps before they pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lapel to Spider Transition in BJJ. Convert lapel guard 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel to Spider Guard", "item": "https://bjjgraph.org/Transitions/Lapel-to-Spider-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Lapel to Spider Transition in BJJ. Convert lapel guard 
   "@type": "DefinedTerm",
   "name": "Lapel to Spider Guard",
   "description": "The Lapel to Spider Guard transition is a gi guard-recovery technique where the bottom player, as their lapel grip is being stripped, abandons it to plant both feet in the opponent's biceps and establish spider guard before the pass develops.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Far Side Armbar from KOB Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of the far side armbar from knee on belly. Step-by-step execution, setup timing, grip transitions, and chain attacks for this high-percentage submission setup."
+description: "The Far Side Armbar from KOB uses their push on your knee. Seize the far wrist with both hands, swing your leg over the head, sit and pinch your knees."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacking mechanics of the far side armbar from knee on
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Far Side Armbar from KOB Attacker",
-  "description": "Master the attacking mechanics of the far side armbar from knee on belly. Step-by-step execution, setup timing, grip transitions, and chain attacks for this high-percentage submission setup.",
+  "description": "The Far Side Armbar from KOB uses their push on your knee. Seize the far wrist with both hands, swing your leg over the head, sit and pinch your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacking mechanics of the far side armbar from knee on
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

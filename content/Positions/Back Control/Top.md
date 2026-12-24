@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master attacking from back control in BJJ. Learn hook control, harness grip, submission entries, and systematic breakdown of this dominant 4-point position."
+description: "Back Control Top keeps your chest tight to their back, feet inside their thighs. Stop them turning to face you and control their arms to win the hand fight."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master attacking from back control in BJJ. Learn hook control, har
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control Top",
-  "description": "Master attacking from back control in BJJ. Learn hook control, harness grip, submission entries, and systematic breakdown of this dominant 4-point position.",
+  "description": "Back Control Top keeps your chest tight to their back, feet inside their thighs. Stop them turning to face you and control their arms to win the hand fight.",
   "alternateName": ["Back Mount", "Rear Mount"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master attacking from back control in BJJ. Learn hook control, har
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Back Control Top",
-      "item": "https://bjjgraph.org/Positions/Back-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Back-Control/Top"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Rodeo Ride | BJJ Position Guide | BJJ Graph"
-description: "Master Rodeo Ride position in BJJ. Advanced turtle attack with asymmetric control mechanics. Complete guide covering both offensive attacks and defensive escapes with strategic analysis."
+description: "Rodeo Ride is a moving ride on a turtled opponent, borrowed from wrestling. Lopsided grips and shifting pressure lead toward the back or the Truck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Rodeo Ride position in BJJ. Advanced turtle attack with asy
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rodeo Ride",
-  "description": "Master Rodeo Ride position in BJJ. Advanced turtle attack with asymmetric control mechanics. Complete guide covering both offensive attacks and defensive escapes with strategic analysis.",
+  "description": "Rodeo Ride is a moving ride on a turtled opponent, borrowed from wrestling. Lopsided grips and shifting pressure lead toward the back or the Truck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Rodeo Ride position in BJJ. Advanced turtle attack with asy
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Rodeo Ride", "item": "https://bjjgraph.org/Positions/Rodeo-Ride" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Rodeo Ride position in BJJ. Advanced turtle attack with asy
   "@type": "DefinedTerm",
   "name": "Rodeo Ride",
   "description": "Rodeo Ride is an advanced turtle-attack position where the top player rides a turtled opponent with asymmetric grips and dynamic, shifting pressure, using constant micro-adjustments to flow between back takes, the truck, and submissions while denying escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

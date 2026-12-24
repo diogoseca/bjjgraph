@@ -129,7 +129,7 @@ description: "John Wayne Sweep (defender): A shallow lower-leg anchor with the o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

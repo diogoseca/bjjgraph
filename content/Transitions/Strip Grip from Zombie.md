@@ -27,7 +27,7 @@ description: "Defending the Zombie pummel recovers the hand and elbow inside bef
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Strip Grip from Zombie", "item": "https://bjjgraph.org/Transitions/Strip-Grip-from-Zombie" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Defending the Zombie pummel recovers the hand and elbow inside bef
   "@type": "DefinedTerm",
   "name": "Strip Grip from Zombie",
   "description": "Defending the Zombie pummel recovers the hand and elbow inside before the bottom player secures the knee hug and New York.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

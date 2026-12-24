@@ -107,19 +107,19 @@ description: "Recognize Triangle Choke from Crackhead Control and interrupt its 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Crackhead Control",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Crackhead-Control"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Crackhead-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Crackhead-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Crackhead-Control/Defender"
     }
   ]
 }

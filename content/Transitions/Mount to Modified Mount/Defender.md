@@ -107,7 +107,7 @@ description: "Defend against the Mount to Modified Mount transition in BJJ. Lear
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Mount | BJJ Submission | BJJ Graph"
-description: "Master the Loop Choke from Mount in BJJ. Complete guide with safety protocols, setup requirements, and execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Loop Choke from Mount takes a deep collar grip on the far side and the other lapel, then pulls on a diagonal while your base stays solid."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Loop Choke from Mount in BJJ. Complete guide with safet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Mount",
-  "description": "Master the Loop Choke from Mount in BJJ. Complete guide with safety protocols, setup requirements, and execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Loop Choke from Mount takes a deep collar grip on the far side and the other lapel, then pulls on a diagonal while your base stays solid.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Loop Choke from Mount in BJJ. Complete guide with safet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Mount", "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Mount", "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Loop Choke from Mount in BJJ. Complete guide with safet
   "@type": "DefinedTerm",
   "name": "Loop Choke from Mount",
   "description": "The Loop Choke from Mount is a gi blood choke where the top player threads one hand deep into the far collar and grips the opposite lapel, turning the opponent's own jacket into a noose that compresses both carotid arteries without ever giving up mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

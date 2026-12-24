@@ -161,7 +161,7 @@ description: "Execute the hip escape from Ushiro Kesa Gatame. Step-by-step guide
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

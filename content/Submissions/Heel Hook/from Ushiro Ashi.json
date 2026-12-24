@@ -1,6 +1,6 @@
 {
   "name": "Heel Hook from Ushiro Ashi",
-  "description": "Master the Heel Hook from Ushiro Ashi-Garami. Complete guide covering reversed leg entanglement finishing mechanics, grip adjustments, safety, and defense.",
+  "description": "The Heel Hook from Ushiro Ashi is finished with their hips inverted. Keep their free leg away, seat your wrist behind the Achilles and turn your upper body.",
   "tags": [
     "bjj",
     "submission",
@@ -170,7 +170,7 @@
   ],
   "attacker": {
     "name": "from Ushiro Ashi Attacker",
-    "description": "Master the attacking mechanics of the Heel Hook from Ushiro Ashi-Garami. Grip adjustments, hip positioning, and controlled finishing sequences for the reversed leg entanglement.",
+    "description": "In Ushiro Ashi, the Heel Hook needs a compact grip because their hips face away. Strip their hands off the heel and keep your hips joined to their thigh.",
     "overview": "Executing the heel hook from ushiro ashi-garami demands precise mechanical adjustments that account for the reversed hip orientation of the entanglement. The attacker must adapt standard heel hook grips, hip positioning, and rotational force application to the inverted geometry, where the opponent's hip faces away rather than toward the attacker. Success depends on capitalizing on narrow finishing windows that open during the opponent's escape transitions, combining disciplined positional control with decisive grip establishment and controlled rotational force. The attacker who understands the specific biomechanical differences between ushiro and standard heel hooks can finish from positions that less experienced practitioners abandon, turning defensive scrambles into submission opportunities.",
     "key_principles": [
       "Adapt grip placement for the reversed orientation by seating the blade of the wrist behind the Achilles from a more compact angle than standard heel hooks",
@@ -529,8 +529,8 @@
         "risk": "High risk as counter-entanglement attempt delays escape and keeps you in leg lock exchange territory"
       },
       {
-        "action": "Tap immediately and reset when rotational force is being applied and escape is not possible",
-        "when_to_use": "When the attacker has established a deep two-handed grip with body rotation initiated and your defensive options are exhausted",
+        "action": "Tap immediately and reset as soon as rotational force is applied to a closed heel grip",
+        "when_to_use": "When the attacker has established a deep two-handed grip and the rotation begins; do not try one more defense first",
         "targets_outcome": "game-over",
         "if_successful": "Prevents catastrophic knee injury from a submission that provides minimal pain warning before ligament failure",
         "risk": "No physical risk - this is the safest option when the submission is locked and represents intelligent defensive decision-making"
@@ -611,7 +611,7 @@
       },
       {
         "question": "Why is it critical to tap early rather than late when a heel hook from ushiro is fully locked?",
-        "answer": "Heel hooks attack the knee ligaments through rotational force, and these ligaments provide minimal to no pain warning before catastrophic structural failure. Unlike arm locks where increasing pain signals approaching danger, the knee can transition from feeling manageable pressure to complete MCL, LCL, or meniscus tear in a fraction of a second. Once the attacker has a deep two-handed grip with body rotation initiated, the mechanical advantage favors the attacker overwhelmingly. Tapping early preserves your ability to train and compete long-term.",
+        "answer": "Heel hooks attack the knee ligaments through rotational force, and these ligaments provide minimal to no pain warning before catastrophic structural failure. The knee can transition from feeling manageable pressure to complete MCL, LCL, or meniscus tear in a fraction of a second. Once the attacker has a deep two-handed grip with body rotation initiated, the mechanical advantage favors the attacker overwhelmingly. Tapping early preserves your ability to train and compete long-term.",
         "safety_critical": true,
         "answer_line": "Knee gives no pain warning",
         "distractors": {
@@ -626,7 +626,7 @@
       },
       {
         "question": "When should you accept turtle instead of fighting to extract your leg from ushiro?",
-        "answer": "Accept turtle when the attacker's control is too deep to safely extract your leg with dorsiflexion alone, when their heel hook grip is established and continuing rotation is the only way to prevent the finish, when you have been defending for more than five seconds without measurable escape progress, or when your energy is depleting rapidly from grip fighting. Turtle is a significantly safer transitional position than remaining in deep ushiro entanglement with an active submission threat.",
+        "answer": "Accept turtle when the attacker's control is too deep to safely extract your leg with dorsiflexion alone, when their heel hook grip is established and continuing rotation is the only way to prevent the finish, when you have been defending for more than five seconds without measurable escape progress, or when your energy is depleting rapidly from grip fighting. Turtle is a significantly safer transitional position than remaining in deep ushiro entanglement. Go only while nothing turns your knee: once you feel rotational force on a closed grip, tap.",
         "safety_critical": false,
         "answer_line": "When control's too deep to pull out",
         "distractors": {

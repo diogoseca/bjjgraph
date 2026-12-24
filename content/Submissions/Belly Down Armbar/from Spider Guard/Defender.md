@@ -33,7 +33,7 @@ description: "Defend and escape the belly down armbar finish from Spider Guard. 
     {
       "@type": "HowToStep",
       "name": "Bend the elbow and grip your own wrist or lapel to create a defensive frame preventing extension",
-      "text": "When the arm is already trapped between the attacker's legs and the belly-down rotation is beginning or complete If successful: Buy time and prevent the immediate finish, creating an opportunity to work the arm free or wait for the attacker to transition",
+      "text": "When the arm is already trapped between the attacker's legs and the belly-down rotation is beginning; once it is complete, tap If successful: Buy time and prevent the immediate finish, creating an opportunity to work the arm free",
       "position": 3
     }
   ],
@@ -115,19 +115,19 @@ description: "Defend and escape the belly down armbar finish from Spider Guard. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Spider Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Spider-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Spider-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Spider-Guard/Defender"
     }
   ]
 }
@@ -266,9 +266,9 @@ Defending the belly down armbar finish from Spider Guard requires recognizing th
 
 ### 3. Bend the elbow and grip your own wrist or lapel to create a defensive frame preventing extension
 
-- **When to use**: When the arm is already trapped between the attacker's legs and the belly-down rotation is beginning or complete
+- **When to use**: When the arm is already trapped between the attacker's legs and the belly-down rotation is beginning; once it is complete, tap
 - **Targets**: [[Positions/Spider Guard]]
-- **If successful**: Buy time and prevent the immediate finish, creating an opportunity to work the arm free or wait for the attacker to transition
+- **If successful**: Buy time and prevent the immediate finish, creating an opportunity to work the arm free
 - **Risk**: This is a temporary delay, not an escape. The attacker can systematically break this grip from belly-down position, so you must combine it with other escape efforts
 
 

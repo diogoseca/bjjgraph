@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Inside Ashi-Garami with expert finishing mechanics, grip configurations, safety protocols, and defensive strategies for serious BJJ practitioners."
+description: "The Heel Hook from Inside Ashi-Garami first catches the heel with your fingers wrapped round it, then builds a figure four, clamps the knees and turns inward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Inside Ashi-Garami with expert finishing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inside Ashi-Garami",
-  "description": "Master the heel hook from Inside Ashi-Garami with expert finishing mechanics, grip configurations, safety protocols, and defensive strategies for serious BJJ practitioners.",
+  "description": "The Heel Hook from Inside Ashi-Garami first catches the heel with your fingers wrapped round it, then builds a figure four, clamps the knees and turns inward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from Inside Ashi-Garami with expert finishing
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the heel hook from Inside Ashi-Garami with expert finishing
   "@type": "DefinedTerm",
   "name": "Heel Hook from Inside Ashi-Garami",
   "description": "The heel hook from Inside Ashi-Garami is a rotational knee-ligament attack that twists the captured heel toward your centerline while your inside leg pins the opponent's hip to prevent the defensive rotation that would otherwise spin them free.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -1,7 +1,7 @@
 {
   "name": "Smash from Butterfly Hook Control",
   "summary": "Smash from Butterfly Hook Control is a pressure-passing transition where the top player drives diagonal weight and one knee through a single butterfly hook to collapse it, halving the guard's elevation power and entering Half Guard Top.",
-  "description": "Master the Butterfly Smash in BJJ. Learn to collapse butterfly hooks with pressure passing, transitioning to half guard for systematic guard passing success.",
+  "description": "Smash from Butterfly Hook Control loads your weight onto one hook and drives your knee down along the mat past it, collapsing the hook into Half Guard.",
   "tags": [
     "butterfly guard passing",
     "pressure passing",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Smash from Butterfly Hook Control Attacker",
-    "description": "Master the Butterfly Smash attack in BJJ. Step-by-step guide to collapsing butterfly hooks through pressure, weight distribution, and systematic hook neutralization for guard passing.",
+    "description": "Smash from Butterfly Hook Control secures the head or collar, picks one hook and loads it, then drives your knee through to settle into Half Guard.",
     "overview": "The Butterfly Smash from the attacker's perspective is a pressure-based guard neutralization technique that converts an active butterfly guard into a more manageable half guard passing position. As the attacker, your primary objective is to drive your weight through one of the opponent's hooks while maintaining upper body control, effectively halving their guard's offensive capability. Success requires coordinating upper body pressure with directional knee drive, ensuring the opponent cannot create the elevation angles needed for butterfly sweeps. The technique rewards patience and systematic weight transfer over explosive movement, making it accessible to practitioners regardless of athletic attributes. Mastery of the butterfly smash transforms the challenging butterfly guard passing problem into a series of manageable half guard exchanges.",
     "key_principles": [
       "Drive weight diagonally through one hook rather than straight forward, as diagonal pressure prevents the opponent from redirecting force into sweep momentum",

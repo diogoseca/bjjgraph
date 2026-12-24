@@ -1,7 +1,7 @@
 {
   "name": "Double Sleeve to Spider",
   "summary": "Double Sleeve to Spider is a gi guard transition where the bottom player slides their feet from the opponent's hips to the biceps one foot at a time, keeping both sleeve grips to upgrade distance control into spider guard's stronger leg-against-arm leverage.",
-  "description": "Master the Double Sleeve to Spider Guard transition in BJJ. Learn grip transfer, bicep hook placement, and systematic foot positioning for effective guard control.",
+  "description": "Double Sleeve to Spider moves your feet from their hips to their biceps, one at a time. Your sleeve pulls draw their arms out to meet each new hook.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Double Sleeve to Spider Attacker",
-    "description": "Learn to execute the Double Sleeve to Spider Guard transition. Step-by-step guide covering grip maintenance, foot placement sequence, and timing for establishing spider guard hooks.",
+    "description": "Double Sleeve to Spider builds on your cuff grips: pull their arms long, move one foot from hip to bicep, extend it, then bring the second foot up.",
     "overview": "As the attacker executing the Double Sleeve to Spider transition, your primary objective is to upgrade your foot positioning from the opponent's hips to their biceps while maintaining your existing sleeve grips throughout. This transition converts your distance management guard into an active attacking platform with superior mechanical advantage. The key challenge is managing the transition window—the brief period where your feet leave the hips but have not yet established on the biceps. During this window, your sleeve grips become your primary line of defense, making grip quality and tension critical to success. Expert execution involves reading the opponent's weight distribution, selecting the correct foot to move first based on their posture, and using the transition itself as an offensive opportunity rather than a purely positional adjustment.",
     "key_principles": [
       "Maintain constant sleeve grip tension throughout the entire transition to prevent grip breaks during the vulnerable foot repositioning phase",
@@ -371,7 +371,7 @@
   },
   "defender": {
     "name": "Double Sleeve to Spider Defender",
-    "description": "Learn to defend the Double Sleeve to Spider Guard transition. Recognition cues, grip stripping timing, and forward pressure strategies to prevent spider guard establishment.",
+    "description": "Stopping Double Sleeve to Spider is about the moment a foot leaves your hip. Keep your elbows in, then strip a grip, drive forward or circle to one side.",
     "overview": "As the defender against the Double Sleeve to Spider transition, your objective is to prevent the bottom player from upgrading their guard to spider guard, which would give them superior distance control and attacking options. The transition window—when their feet leave your hips to travel to your biceps—represents your best opportunity to strip grips, close distance, and initiate passing sequences. Recognizing the early indicators of this transition attempt allows you to act preemptively rather than reactively. Your defensive strategy centers on three options: preventing the transition by maintaining arm position and stripping grips, exploiting the transition window to advance position, or managing the partially-established spider guard if prevention fails.",
     "key_principles": [
       "Recognize early indicators of the transition attempt—foot sliding upward from hip, increased sleeve tension, hip angle adjustments",

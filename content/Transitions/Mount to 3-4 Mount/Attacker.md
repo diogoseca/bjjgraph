@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to 3-4 Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Transition to 3-4 Mount from standard mount. Step-by-step mechanics for leg extraction, weight shifting, and maintaining control during the positional adjustment."
+description: "The Mount to 3-4 Mount shift begins with a grip on the side you keep. Move your weight there, then draw the other knee out in an arc and post that foot."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Transition to 3-4 Mount from stand
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to 3-4 Mount Attacker",
-  "description": "Complete guide to executing the Transition to 3-4 Mount from standard mount. Step-by-step mechanics for leg extraction, weight shifting, and maintaining control during the positional adjustment.",
+  "description": "The Mount to 3-4 Mount shift begins with a grip on the side you keep. Move your weight there, then draw the other knee out in an arc and post that foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Transition to 3-4 Mount from stand
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

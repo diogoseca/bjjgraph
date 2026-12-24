@@ -4,7 +4,7 @@
 
 ---
 title: "Whip-up Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Whip-up Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Caught in Lockdown against the Whip-up Sweep, keep your weight back over your base. Crossface them flat, or strip the underhook before they can rise."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Whip-up Sweep in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Whip-up Sweep Defender",
-  "description": "How to defend against Whip-up Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Caught in Lockdown against the Whip-up Sweep, keep your weight back over your base. Crossface them flat, or strip the underhook before they can rise.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Whip-up Sweep in BJJ. Recognition cues, defe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

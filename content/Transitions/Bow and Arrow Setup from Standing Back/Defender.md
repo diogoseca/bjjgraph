@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Setup from Standing Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Bow and Arrow Setup from Standing Back Control. Recognize collar grip attempts, strip grips early, and exploit the transition window for defensive recovery."
+description: "Watch for the released seat belt in the Bow and Arrow Setup from Standing Back. Strip the collar hand, widen your base or turn in as they take you down."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to defend and escape the Bow and Arrow Setup from Standing B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Setup from Standing Back Defender",
-  "description": "Learn to defend and escape the Bow and Arrow Setup from Standing Back Control. Recognize collar grip attempts, strip grips early, and exploit the transition window for defensive recovery.",
+  "description": "Watch for the released seat belt in the Bow and Arrow Setup from Standing Back. Strip the collar hand, widen your base or turn in as they take you down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "Learn to defend and escape the Bow and Arrow Setup from Standing B
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "North-South",
   "slug": "north-south",
-  "description": "Master North-South position in BJJ. Complete guide covering top control dominance, bottom escape strategies, submission attacks, and positional transitions with expert analysis.",
+  "description": "North-South lays your chest over the opponent's head and upper chest, bodies pointing opposite ways. The weight goes on chest and shoulders, not the hips.",
   "disambiguations": [
     {
       "name": "North-South Choke",
@@ -65,7 +65,7 @@
   ],
   "top": {
     "name": "North-South Top",
-    "description": "Master North-South top position in BJJ. Complete guide to establishing crushing pressure control, submission attacks, and positional transitions from this dominant pinning position.",
+    "description": "North-South Top keeps your hips low and base wide against bridge and roll. Press the chest down while your hands claim their arms before you move on.",
     "tags": [
       "position",
       "top",

@@ -4,7 +4,7 @@
 
 ---
 title: "SLX to X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the SLX to X-Guard transition in BJJ. Learn leg threading mechanics, hook placement, and how to upgrade from single leg X to full X-Guard control."
+description: "SLX to X-Guard keeps your inside hook on their trapped leg while your outside foot leaves their hip and threads behind the free knee to hook both legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the SLX to X-Guard transition in BJJ. Learn leg threading m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "SLX to X-Guard",
-  "description": "Master the SLX to X-Guard transition in BJJ. Learn leg threading mechanics, hook placement, and how to upgrade from single leg X to full X-Guard control.",
+  "description": "SLX to X-Guard keeps your inside hook on their trapped leg while your outside foot leaves their hip and threads behind the free knee to hook both legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the SLX to X-Guard transition in BJJ. Learn leg threading m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "SLX to X-Guard", "item": "https://bjjgraph.org/Transitions/SLX-to-X-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the SLX to X-Guard transition in BJJ. Learn leg threading m
   "@type": "DefinedTerm",
   "name": "SLX to X-Guard",
   "description": "SLX to X-Guard is a positional upgrade where the bottom player threads their outside foot behind a standing opponent's free knee, capturing the second leg to convert single-leg X control into the higher-leverage double-leg X-Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

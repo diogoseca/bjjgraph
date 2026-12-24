@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard Entry | BJJ Technique | BJJ Graph"
-description: "Learn Worm Guard Entry in BJJ. Step-by-step lapel threading from Lapel Guard to Worm Guard with sweeps and back takes. Essential gi guard transition."
+description: "For the Worm Guard Entry, pull out their lapel, hip escape, feed it under their lead thigh, catch it around your shin and take up all the slack."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Worm Guard Entry in BJJ. Step-by-step lapel threading from L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard Entry",
-  "description": "Learn Worm Guard Entry in BJJ. Step-by-step lapel threading from Lapel Guard to Worm Guard with sweeps and back takes. Essential gi guard transition.",
+  "description": "For the Worm Guard Entry, pull out their lapel, hip escape, feed it under their lead thigh, catch it around your shin and take up all the slack.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Worm Guard Entry in BJJ. Step-by-step lapel threading from L
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Worm Guard Entry", "item": "https://bjjgraph.org/Transitions/Worm-Guard-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Worm Guard Entry in BJJ. Step-by-step lapel threading from L
   "@type": "DefinedTerm",
   "name": "Worm Guard Entry",
   "description": "Worm Guard Entry is the gi-only transition where the bottom player threads the opponent's extracted lapel under their lead thigh and wraps it to their own shin, locking that leg to set up Worm Guard sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

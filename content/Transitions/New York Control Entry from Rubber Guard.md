@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control Entry from Rubber Guard | BJJ Technique | BJJ Graph"
-description: "Master the New York Control entry from Rubber Guard in 10th Planet BJJ. Walk the controlling leg up and lock the deep overhook. Success: Beginner 30%, Advanced 65%."
+description: "The New York Control Entry from Rubber Guard keeps a deep overhook locked as the anchor while you walk the controlling leg up onto the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the New York Control entry from Rubber Guard in 10th Planet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control Entry from Rubber Guard",
-  "description": "Master the New York Control entry from Rubber Guard in 10th Planet BJJ. Walk the controlling leg up and lock the deep overhook. Success: Beginner 30%, Advanced 65%.",
+  "description": "The New York Control Entry from Rubber Guard keeps a deep overhook locked as the anchor while you walk the controlling leg up onto the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the New York Control entry from Rubber Guard in 10th Planet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "New York Control Entry from Rubber Guard", "item": "https://bjjgraph.org/Transitions/New-York-Control-Entry-from-Rubber-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the New York Control entry from Rubber Guard in 10th Planet
   "@type": "DefinedTerm",
   "name": "New York Control Entry from Rubber Guard",
   "description": "New York Control Entry from Rubber Guard is a 10th Planet no-gi transition where the bottom player walks the high controlling leg from across the back up onto the opponent's shoulder and locks a deep overhook, establishing the submission-ready New York Control configuration.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

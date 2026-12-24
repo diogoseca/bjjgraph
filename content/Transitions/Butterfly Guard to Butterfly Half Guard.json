@@ -1,7 +1,7 @@
 {
   "name": "Butterfly Guard to Butterfly Half Guard",
   "summary": "Butterfly Guard to Butterfly Half Guard is a top-game transition where the passer clears one of the opponent's butterfly hooks and traps the remaining leg in half guard, downgrading the symmetric double-hook sweep threat into a more controllable asymmetric position.",
-  "description": "Learn to transition from butterfly guard top to butterfly half guard by clearing one hook. Master grip sequences, hip positioning, and timing to advance past butterfly guard.",
+  "description": "Butterfly Guard to Butterfly Half Guard is a move for the top player: pin or compress one hook, step past it and keep that side from coming back.",
   "tags": [
     "bjj",
     "guard-passing",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Butterfly Guard to Butterfly Half Guard Attacker",
-    "description": "Master the top player's technique for clearing butterfly hooks to reach butterfly half guard. Step-by-step execution with grip sequences, hip positioning, and timing for systematic butterfly guard advancement.",
+    "description": "For Butterfly Guard to Butterfly Half Guard, crossface, squeeze their hooks between your knees, then pin one knee with your hips and step past that side.",
     "overview": "As the attacker executing this transition, your objective is to methodically dismantle one of the two butterfly hooks while maintaining top pressure and preventing the bottom player from recovering or transitioning to more dangerous guards. This requires integrating upper body control, precise weight distribution, and strategic hip movement into a coordinated sequence that eliminates one hook without sacrificing your base or creating scramble opportunities for your opponent. The transition demands patience and technical precision rather than explosive athleticism, as forcing the hook clear against an active butterfly player typically results in sweep exposure or guard recovery.\n\nThe key insight is that you are not simply removing a hook but replacing it with a more favorable leg entanglement. As one butterfly hook is cleared, your leg passes through and becomes trapped in a half guard configuration. This is a deliberate trade: you exchange the dangerous bilateral elevator threat of full butterfly for the asymmetric and more controllable butterfly half guard, where you have superior passing options and the bottom player's sweeping power is significantly reduced.",
     "key_principles": [
       "Control opponent's upper body through crossface or collar tie before attempting hook clearance to prevent posture recovery and re-insertion",

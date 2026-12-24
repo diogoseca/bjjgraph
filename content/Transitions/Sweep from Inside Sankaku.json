@@ -1,6 +1,6 @@
 {
   "name": "Sweep from Inside Sankaku",
-  "description": "Master the Sweep from Inside Sankaku in BJJ. Learn to reverse leg entanglements using hip mechanics and leverage to achieve mount from bottom position.",
+  "description": "The Sweep from Inside Sankaku begins by hiding your heel. Grip their upper body, wait for their weight to shift, bridge and rotate over their far shoulder.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Sweep from Inside Sankaku Attacker",
-    "description": "Master attacking the Sweep from Inside Sankaku. Learn hip mechanics, timing windows, grip requirements, and execution details for reversing the Inside Sankaku entanglement into mount.",
+    "description": "While they reach for your heel, the Sweep from Inside Sankaku uses the joined legs as a lever. You arrive on top and start to free your trapped leg.",
     "overview": "As the attacker executing the Sweep from Inside Sankaku, you are the bottom player whose leg is trapped in the opponent's figure-four entanglement. Your objective is to exploit the mechanical connection of the entanglement itself as a lever to off-balance and reverse your opponent, landing in mount. This requires a disciplined sequence: first neutralize the submission threat by hiding your heel, then establish upper body connections, read the opponent's weight distribution, and execute the sweep at the precise moment their base is compromised. The technique demands patience, accurate timing, and commitment to the sweep direction once initiated, as half-measures result in energy loss and increased submission exposure.",
     "key_principles": [
       "Protect the heel first - no sweep attempt should begin until the immediate submission threat is neutralized through heel hiding",
@@ -391,7 +391,7 @@
   },
   "defender": {
     "name": "Sweep from Inside Sankaku Defender",
-    "description": "Master defending the Sweep from Inside Sankaku. Learn to recognize sweep attempts, maintain base and control, and counter the bottom player's reversal while preserving submission opportunities.",
+    "description": "Defending the Sweep from Inside Sankaku, you are on top. Post your far hand and widen your base, move on to the Saddle, or strip their grips early.",
     "overview": "As the defender against the Sweep from Inside Sankaku, you are the top player maintaining the Inside Sankaku entanglement who must prevent the bottom player from reversing your dominant position. Your defensive strategy balances maintaining submission pressure with base preservation, recognizing that over-commitment to the heel hook creates the weight shifts that enable the sweep. Effective defense requires reading the bottom player's setup indicators including grip establishment, hip loading, and directional preparation, then responding with base adjustments, weight redistribution, and positional advancement before the sweep can develop. The defender who maintains awareness of sweep threats while systematically pursuing the submission creates an unsolvable problem for the bottom player.",
     "key_principles": [
       "Maintain low center of gravity and balanced weight distribution to resist bridge-based sweep mechanics",

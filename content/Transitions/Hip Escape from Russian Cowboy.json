@@ -1,6 +1,6 @@
 {
   "name": "Hip Escape from Russian Cowboy",
-  "description": "Master the hip escape from Russian Cowboy in BJJ. Learn systematic escape mechanics, frame creation, and half guard recovery from single-hook back control.",
+  "description": "Hip Escape from Russian Cowboy attacks the lone hook. Hold the hooking ankle, turn your hips to their free leg side, shrimp out and trap a leg in Half Guard.",
   "tags": [
     "escape",
     "hip_escape",
@@ -104,7 +104,7 @@
   ],
   "attacker": {
     "name": "Hip Escape from Russian Cowboy Attacker",
-    "description": "Complete guide to executing the hip escape from Russian Cowboy bottom. Learn frame creation, hook management, and systematic escape mechanics for half guard recovery.",
+    "description": "Your Hip Escape from Russian Cowboy starts with the neck protected. Frame their hip, grab the hooking ankle and shrimp toward their free leg to Half Guard.",
     "overview": "Executing the hip escape from Russian Cowboy requires a disciplined, sequential approach that addresses each layer of the opponent's control system before committing to the escape movement. The bottom player must first neutralize immediate submission threats through hand fighting and chin protection, then establish structural frames against the opponent's body to create the space necessary for hip movement. The escape itself involves a coordinated lateral hip escape combined with active hook management, directing movement toward the opponent's free leg side to avoid feeding into truck position. Success depends on recognizing the precise moment when the opponent's control is weakest and executing the escape with commitment and proper direction.",
     "key_principles": [
       "Protect the neck as absolute priority before any escape attempt - submission defense precedes positional escape",
@@ -368,7 +368,7 @@
   },
   "defender": {
     "name": "Hip Escape from Russian Cowboy Defender",
-    "description": "Complete guide to preventing the hip escape from Russian Cowboy top. Learn control maintenance, escape anticipation, and counter-techniques for position retention.",
+    "description": "From Russian Cowboy, stop their Hip Escape by pressing your chest forward and following their hips. Threaten the neck so their hands go back to defence.",
     "overview": "Defending against the hip escape from Russian Cowboy top requires proactive control maintenance and the ability to read the bottom player's escape preparation. The top player must recognize the warning signs of an impending hip escape, specifically frame establishment, ankle grip attempts, and hip angle changes, and address each preparatory step before the bottom player can commit to the escape movement. Effective defense combines constant chest-to-back pressure, active hook management, and strategic submission threats that force the bottom player to choose between escape preparation and survival defense. The most effective Russian Cowboy top players prevent escape attempts from materializing rather than relying on reactions to escape movements already in progress.",
     "key_principles": [
       "Maintain constant chest-to-back pressure to eliminate the space needed for frame creation and hip escape movement",

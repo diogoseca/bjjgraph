@@ -1,6 +1,6 @@
 {
   "name": "Tani Otoshi",
-  "description": "Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice throw execution from standing to side control with setup, timing, and defensive strategies.",
+  "description": "Tani Otoshi, or Valley Drop, steps to the side, drops you to a seat and blocks their leg with yours. Pull them back over it and come up in Side Control.",
   "tags": [
     "bjj",
     "takedown",
@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Tani Otoshi Attacker",
-    "description": "How to execute Tani Otoshi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Tani Otoshi is a sacrifice throw with roots in Judo. Block at or below their knee and commit to the drop fully, or you end up in a worse position.",
     "overview": "Executing Tani Otoshi requires committing fully to a sacrifice motion that exchanges your standing base for a powerful mechanical lever. The attacker must create a lateral angle through footwork, establish strong upper body control, then explosively drop their hips while blocking the opponent's leg at or below the knee. The technique rewards precise timing over raw athleticism - the optimal window opens when the opponent steps forward, shifts weight, or is momentarily distracted by grip exchanges. Success depends on the attacker's ability to maintain pulling pressure through the entire arc of the throw and immediately convert the landing into dominant top position. The psychological element is significant: because you willingly sacrifice your base, opponents who are prepared for traditional forward throws or shot-based takedowns are often caught off guard by the lateral dropping motion.",
     "key_principles": [
       "Create lateral movement and angle to disrupt opponent's base before committing",
@@ -412,7 +412,7 @@
   },
   "defender": {
     "name": "Tani Otoshi Defender",
-    "description": "How to defend against Tani Otoshi in BJJ. Recognition cues, defensive options, and escape strategies from the valley drop sacrifice throw.",
+    "description": "Defending Tani Otoshi, keep your weight centered or back. As they drop, sprawl your hips, take a wide step over the blocking leg or post your free hand.",
     "overview": "Defending Tani Otoshi requires early recognition and immediate reaction, because once the thrower commits to the sacrifice drop with proper angle and leg placement, the mechanical advantage makes escape extremely difficult. The defender's primary goal is to prevent the throw from developing by recognizing the setup cues - the lateral angle step, the grip tightening, and the weight shift that precede the drop. If the throw is already in progress, the defender must choose between widening their base to step over the blocking leg, sprawling their hips back to deny the rotational pull, or posting a hand to arrest the fall and convert to a scramble. Understanding the attacker's mechanics is essential: the throw relies on your forward weight commitment combined with the rigid leg block, so maintaining a balanced, reactive stance with hips slightly back is the strongest preventive posture. Successful defense often leads to advantageous positions because a failed sacrifice throw leaves the attacker seated on the mat.",
     "key_principles": [
       "Maintain balanced stance with weight centered or slightly back to deny the forward loading that Tani Otoshi exploits",

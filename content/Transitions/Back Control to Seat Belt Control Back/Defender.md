@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Seat Belt Control Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent seat belt establishment from back control in BJJ. Learn grip fighting, hand positioning, and escape timing to defend the harness transition."
+description: "Against Back Control to Seat Belt Control Back, fight one arm at a time. Strip the arm coming over your shoulder with both hands and keep your elbows in."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to prevent seat belt establishment from back control in BJJ. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Seat Belt Control Back Defender",
-  "description": "How to prevent seat belt establishment from back control in BJJ. Learn grip fighting, hand positioning, and escape timing to defend the harness transition.",
+  "description": "Against Back Control to Seat Belt Control Back, fight one arm at a time. Strip the arm coming over your shoulder with both hands and keep your elbows in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to prevent seat belt establishment from back control in BJJ. L
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

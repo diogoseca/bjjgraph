@@ -129,7 +129,7 @@ description: "Arm Extraction and Pass (defender): Establish the first high leg a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

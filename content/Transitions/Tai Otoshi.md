@@ -4,7 +4,7 @@
 
 ---
 title: "Tai Otoshi | BJJ Technique | BJJ Graph"
-description: "Master Tai Otoshi (body drop) in BJJ and Judo. Complete execution from standing clinch to dominant position with kuzushi, blocking mechanics, and follow-ups."
+description: "Tai Otoshi, or body drop, is a forward throw over your extended leg. Pull them off balance, step across, block their shins and turn them down to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Tai Otoshi (body drop) in BJJ and Judo. Complete execution 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tai Otoshi",
-  "description": "Master Tai Otoshi (body drop) in BJJ and Judo. Complete execution from standing clinch to dominant position with kuzushi, blocking mechanics, and follow-ups.",
+  "description": "Tai Otoshi, or body drop, is a forward throw over your extended leg. Pull them off balance, step across, block their shins and turn them down to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Tai Otoshi (body drop) in BJJ and Judo. Complete execution 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Tai Otoshi", "item": "https://bjjgraph.org/Transitions/Tai-Otoshi" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Tai Otoshi (body drop) in BJJ and Judo. Complete execution 
   "@type": "DefinedTerm",
   "name": "Tai Otoshi",
   "description": "Tai Otoshi (body drop) is a forward judo throw adapted for BJJ in which the attacker breaks the opponent's balance forward and projects them over an extended, near-straight blocking leg, landing in a dominant top position such as side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

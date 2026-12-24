@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Rotation from Toe Hold | BJJ Technique | BJJ Graph"
-description: "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutralize ankle torque by rotating with the submission pressure, transitioning into 50-50 Guard."
+description: "Counter Rotation from Toe Hold spins with the pressure on your ankle, removing the torque. Your free leg hooks in and you finish in 50-50 Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutral
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Rotation from Toe Hold",
-  "description": "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutralize ankle torque by rotating with the submission pressure, transitioning into 50-50 Guard.",
+  "description": "Counter Rotation from Toe Hold spins with the pressure on your ankle, removing the torque. Your free leg hooks in and you finish in 50-50 Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutral
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Rotation from Toe Hold", "item": "https://bjjgraph.org/Transitions/Counter-Rotation-from-Toe-Hold" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutral
   "@type": "DefinedTerm",
   "name": "Counter Rotation from Toe Hold",
   "description": "Counter Rotation from Toe Hold is a defensive escape from Toe Hold Control Bottom where you spin your body in the same direction as the ankle's rotational pressure, zeroing out the torque and landing in a neutral 50-50 Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

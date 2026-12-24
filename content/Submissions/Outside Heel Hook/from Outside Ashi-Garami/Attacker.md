@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Outside Ashi-Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the outside heel hook from outside ashi-garami covering grip mechanics, hip extension, rotational finishing, and safety protocols."
+description: "With the Outside Heel Hook from Outside Ashi-Garami, your near hand takes the heel and the far hand locks under it. Pull your inside leg tight before rotating."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Complete attacking guide for the outside heel hook from outside as
       "name": "Why must rotation be applied progressively over 5-7 seconds minimum during training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Heel hooks cause ligament damage at speeds faster than the human nervous system can register pain. Unlike joint locks where increasing pain provides a clear warning signal before structural damage, the heel hook can tear ligaments before the defender feels significant discomfort. Progressive 5-7 second rotation gives the defender time to recognize pressure buildup and tap before structural damage occurs. Explosive rotation in training creates unacceptable injury risk because the damage occurs before any tap signal is possible."
+        "text": "Heel hooks cause ligament damage at speeds faster than the human nervous system can register pain. The heel hook can tear ligaments before the defender feels significant discomfort. Progressive 5-7 second rotation gives the defender time to recognize pressure buildup and tap before structural damage occurs. Explosive rotation in training creates unacceptable injury risk because the damage occurs before any tap signal is possible."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "Complete attacking guide for the outside heel hook from outside as
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Outside Ashi-Garami Attacker",
-  "description": "Complete attacking guide for the outside heel hook from outside ashi-garami covering grip mechanics, hip extension, rotational finishing, and safety protocols.",
+  "description": "With the Outside Heel Hook from Outside Ashi-Garami, your near hand takes the heel and the far hand locks under it. Pull your inside leg tight before rotating.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Complete attacking guide for the outside heel hook from outside as
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Outside Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Outside-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Outside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Outside-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Outside-Ashi-Garami/Attacker"
     }
   ]
 }

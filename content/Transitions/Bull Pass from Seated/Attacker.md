@@ -155,7 +155,7 @@ description: "Execute the Bull Pass from Seated Guard with expert technique. Ste
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

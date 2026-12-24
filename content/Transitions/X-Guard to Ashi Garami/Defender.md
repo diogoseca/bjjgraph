@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard to Ashi Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against X-Guard to Ashi Transition in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "When X-Guard to Ashi Garami begins, free your trapped leg or drop your hips and drive into them. Keep your knee bent and the heel pulled back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against X-Guard to Ashi Transition in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard to Ashi Garami Defender",
-  "description": "How to defend against X-Guard to Ashi Transition in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "When X-Guard to Ashi Garami begins, free your trapped leg or drop your hips and drive into them. Keep your knee bent and the heel pulled back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against X-Guard to Ashi Transition in BJJ. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

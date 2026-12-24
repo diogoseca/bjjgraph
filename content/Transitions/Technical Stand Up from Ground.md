@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up from Ground | BJJ Technique | BJJ Graph"
-description: "Master the Technical Stand Up from Ground in BJJ. Essential guide covering safe standing mechanics, proper base, hand posting, and maintaining distance."
+description: "The Technical Stand Up from Ground begins with frames for distance. Post a hand behind your hip, push off your planted foot and pull the other leg through."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Technical Stand Up from Ground in BJJ. Essential guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up from Ground",
-  "description": "Master the Technical Stand Up from Ground in BJJ. Essential guide covering safe standing mechanics, proper base, hand posting, and maintaining distance.",
+  "description": "The Technical Stand Up from Ground begins with frames for distance. Post a hand behind your hip, push off your planted foot and pull the other leg through.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Technical Stand Up from Ground in BJJ. Essential guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Technical Stand Up from Ground", "item": "https://bjjgraph.org/Transitions/Technical-Stand-Up-from-Ground" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Technical Stand Up from Ground in BJJ. Essential guide 
   "@type": "DefinedTerm",
   "name": "Technical Stand Up from Ground",
   "description": "The Technical Stand Up from Ground is BJJ's foundational method for safely returning to standing from the ground, posting a hand behind the hip and kicking a leg through while maintaining a defensive frame against the opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -191,9 +191,9 @@ The effectiveness of this technique hinges on proper sequencing: creating distan
 
 - **Establish Posting Hand Behind Hip**: Place your strong-side hand flat on the mat directly behind your hip with fingers pointed away from ...
 
-- **Position Support Foot Flat on Mat**: Plant the foot on the same side as your posting hand flat on the mat with the knee bent at approxima...
+- **Position Support Foot Flat on Mat**: Plant the foot opposite your posting hand flat on the mat with the knee bent at approximately ninety...
 
-- **Execute Hip Lift and Leg Kick-Through**: Drive your hips upward using the support foot while simultaneously kicking your opposite leg through...
+- **Execute Hip Lift and Leg Kick-Through**: Drive your hips upward using the support foot while simultaneously kicking your other leg through un...
 
 - **Base on Three Points with Low Center of Gravity**: At the midpoint of the movement, you should be based on your posting hand, support foot, and the foo...
 

@@ -37,10 +37,10 @@
     },
     "description": {
       "type": "string",
-      "description": "Hub meta description for SEO (140-180 characters recommended)",
+      "description": "Hub meta description for SEO (140-160 characters)",
       "minLength": 1,
       "examples": [
-        "Master turtle position in BJJ. Strategic guide covering when to use turtle, defensive escapes, and offensive attacks with complete perspective analysis."
+        "Turtle is a defensive position on knees and elbows, with the neck and arms tucked in. It protects against the pass, but the back is open to hooks and chokes."
       ]
     },
     "aliases": {
@@ -241,7 +241,7 @@
         },
         "description": {
           "type": "string",
-          "description": "Meta description for SEO (140-180 characters)",
+          "description": "Meta description for SEO (140-160 characters)",
           "minLength": 10
         },
         "tags": {
@@ -329,7 +329,7 @@
         },
         "description": {
           "type": "string",
-          "description": "Meta description for SEO (140-180 characters)",
+          "description": "Meta description for SEO (140-160 characters)",
           "minLength": 10
         },
         "tags": {

@@ -27,7 +27,7 @@ description: "Open Guard to Demi Guard in gi BJJ: learn the starting controls, m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard to Demi Guard", "item": "https://bjjgraph.org/Transitions/Open-Guard-to-Demi-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Open Guard to Demi Guard in gi BJJ: learn the starting controls, m
   "@type": "DefinedTerm",
   "name": "Open Guard to Demi Guard",
   "description": "Open Guard to Demi Guard establishes a gi lapel guard by arranging collar control, the lapel behind the passer's knee, and a foot on its tail while keeping the legs in front.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

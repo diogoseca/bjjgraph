@@ -4,7 +4,7 @@
 
 ---
 title: "Worm to Squid Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Worm to Squid Guard transition as the bottom player. Step-by-step lapel reconfiguration guide with grip sequencing, timing windows, and counter management for advanced gi guard play."
+description: "For Worm to Squid Guard, first take a sleeve or collar grip and turn your hips away. Unwind the wrap, hook your leg behind their knee and reroute the lapel."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Worm to Squid Guard transition as the bottom player. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm to Squid Guard Attacker",
-  "description": "Master the Worm to Squid Guard transition as the bottom player. Step-by-step lapel reconfiguration guide with grip sequencing, timing windows, and counter management for advanced gi guard play.",
+  "description": "For Worm to Squid Guard, first take a sleeve or collar grip and turn your hips away. Unwind the wrap, hook your leg behind their knee and reroute the lapel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the Worm to Squid Guard transition as the bottom player. St
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

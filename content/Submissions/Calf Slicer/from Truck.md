@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Truck | BJJ Submission | BJJ Graph"
-description: "Master the Calf Slicer from Truck in BJJ. Complete guide with safety protocols, setup, execution from the 10th Planet system. Success: Beginner 30%, Intermediate 50%, Advanced 70%."
+description: "The Calf Slicer from Truck puts your shin behind the calf and folds the leg over it. Secure the Truck first, then control the heel and press slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Calf Slicer from Truck in BJJ. Complete guide with safe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Truck",
-  "description": "Master the Calf Slicer from Truck in BJJ. Complete guide with safety protocols, setup, execution from the 10th Planet system. Success: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The Calf Slicer from Truck puts your shin behind the calf and folds the leg over it. Secure the Truck first, then control the heel and press slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Calf Slicer from Truck in BJJ. Complete guide with safe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Truck", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Truck" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Truck", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Truck" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Calf Slicer from Truck in BJJ. Complete guide with safe
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Truck",
   "description": "The Calf Slicer from Truck is a 10th Planet leg compression submission that wedges your shin across the opponent's trapped calf and folds their heel toward their hamstring, crushing the gastrocnemius for the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -222,7 +222,7 @@ Emerging from the 10th Planet system's leg-attack arsenal, the Calf Slicer from 
 
 - **Don't Panic Pull** - Yanking your leg explosively to escape can cause self-injury if the shin wedge is locked in; use controlled, progressive leg extension
 
-- **Protect Your Knee** - If you feel sharp knee pain rather than calf compression, tap immediately; knee ligament damage has far worse consequences than calf bruising
+- **Protect Your Knee** - Tap when the shin is wedged deep and you cannot start to straighten the leg. If your knee already hurts, you are late: knee ligament damage has far worse consequences than calf bruising
 
 - **Create Sequential Escapes** - Address the submission threat first (leg extension), then the position (boot clearing, hip realignment), then recover guard
 

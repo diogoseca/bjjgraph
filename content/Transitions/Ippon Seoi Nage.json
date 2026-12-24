@@ -1,7 +1,7 @@
 {
   "name": "Ippon Seoi Nage",
   "summary": "Ippon Seoi Nage is a classical judo one-arm shoulder throw adapted for BJJ, where you load a grip-controlled opponent across your back and rotate them forward to the mat, landing directly in side control.",
-  "description": "Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation covering grip fighting, entry mechanics, throwing execution, and ground transitions.",
+  "description": "Ippon Seoi Nage is a judo shoulder throw on one arm. Break their balance forward, turn in with low hips, load them on your back and land in Side Control.",
   "tags": [
     "bjj",
     "takedown",
@@ -99,7 +99,7 @@
   ],
   "attacker": {
     "name": "Ippon Seoi Nage Attacker",
-    "description": "How to execute Ippon Seoi Nage in BJJ. Attacking perspective covering kuzushi, entry mechanics, loading, throwing execution, and ground transition.",
+    "description": "For Ippon Seoi Nage, you grip the sleeve and lapel, step your lead foot across, swing the back leg around and bend forward to throw them over you.",
     "overview": "As the attacker executing Ippon Seoi Nage, your objective is to break your opponent's balance forward, rotate beneath their center of gravity, load their weight onto your back and shoulders, and complete a powerful forward rotation that deposits them on the mat while you maintain grip control to immediately establish a dominant ground position. This throw rewards precise timing and coordinated body mechanics over raw strength. The entry must be decisive and committed once you recognize the opening, because hesitation allows defensive reactions that neutralize your positional advantage.\n\nThe throw works best when integrated into a broader standing game plan. Using foot sweeps like Kouchi Gari or Ouchi Gari to push your opponent's weight forward creates the ideal kuzushi for the Seoi Nage entry. Similarly, threatening guard pulls forces opponents to posture up and resist being pulled down, which places their weight exactly where you need it for the throw. The most successful competition applications chain multiple standing threats so the Seoi Nage becomes one option in a sequence rather than an isolated technique.",
     "key_principles": [
       "Break opponent's balance forward and to the pulling-arm side before committing to entry",
@@ -400,7 +400,7 @@
   },
   "defender": {
     "name": "Ippon Seoi Nage Defender",
-    "description": "How to defend Ippon Seoi Nage in BJJ. Recognition cues, sprawl defense, hip blocking, and counter-attack strategies from the defender perspective.",
+    "description": "Stopping Ippon Seoi Nage happens before the turn is done. Post on their near hip, drop your own hips back or slip behind them and take the standing back.",
     "overview": "Defending against Ippon Seoi Nage requires recognizing the technique early in its setup phase and responding before the attacker completes their turning entry. Once the thrower achieves deep hip insertion below your center of gravity with their back turned and your arm loaded across their shoulder, the throw becomes extremely difficult to stop through strength alone. Effective defense therefore focuses on three sequential windows: preventing the kuzushi that creates the opening, disrupting the entry step and hip insertion, and countering the loading phase if the first two defenses fail.\n\nThe defender's primary tools are posture management to resist off-balancing, hip blocking to prevent the attacker's hips from penetrating below yours, and circling movement to deny the angle needed for the rotational entry. Understanding the attacker's mechanical requirements allows you to systematically remove the conditions they need: if their hips cannot get below yours, the throw cannot work. If you deny the forward off-balance, they have no entry window. If you circle away from their throwing side, they cannot complete the rotation. The defender who understands these principles can shut down the Seoi Nage threat while creating counter-attack opportunities from the attacker's committed and often over-extended position.",
     "key_principles": [
       "Maintain upright posture with hips back to deny the forward off-balance the attacker requires for their entry",

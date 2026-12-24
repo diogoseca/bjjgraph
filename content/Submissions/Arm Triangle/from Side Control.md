@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Arm Triangle from Side Control in BJJ. Complete finishing mechanics, defensive counters, and progressive training drills for this high-percentage blood choke."
+description: "From Side Control, the Arm Triangle uses your crossface to get their near arm across the neck. Thread behind the head and walk your hips to a right angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Triangle from Side Control in BJJ. Complete finishi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Side Control",
-  "description": "Master the Arm Triangle from Side Control in BJJ. Complete finishing mechanics, defensive counters, and progressive training drills for this high-percentage blood choke.",
+  "description": "From Side Control, the Arm Triangle uses your crossface to get their near arm across the neck. Thread behind the head and walk your hips to a right angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Arm Triangle from Side Control in BJJ. Complete finishi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Side Control", "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Side Control", "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Arm Triangle from Side Control in BJJ. Complete finishi
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Side Control",
   "description": "The arm triangle from side control is a head-and-arm blood choke that pins the defender's own shoulder against one carotid while the attacker's forearm compresses the other, finished by walking to a perpendicular angle and dropping chest weight.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Inverted Lasso Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the inverted lasso guard pass from top. Step-by-step arm extraction, stack pressure, and counter-inversion techniques for completing the pass to side control."
+description: "To Pass Inverted Lasso Guard, react as soon as they invert and keep your weight neutral. Control the free leg first, then flatten them and draw your arm out."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master executing the inverted lasso guard pass from top. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Inverted Lasso Guard Attacker",
-  "description": "Master executing the inverted lasso guard pass from top. Step-by-step arm extraction, stack pressure, and counter-inversion techniques for completing the pass to side control.",
+  "description": "To Pass Inverted Lasso Guard, react as soon as they invert and keep your weight neutral. Control the free leg first, then flatten them and draw your arm out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master executing the inverted lasso guard pass from top. Step-by-s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

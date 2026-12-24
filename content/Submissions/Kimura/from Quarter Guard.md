@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Quarter Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Quarter Guard top. Expert guide covering figure-four grip attacks, finishing mechanics, counters, and training drills for BJJ."
+description: "The Kimura from Quarter Guard comes when your pass is nearly done. Keep the crossface, take the wrist with your far hand and pin their elbow to your hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Quarter Guard top. Expert gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Quarter Guard",
-  "description": "Master the Kimura shoulder lock from Quarter Guard top. Expert guide covering figure-four grip attacks, finishing mechanics, counters, and training drills for BJJ.",
+  "description": "The Kimura from Quarter Guard comes when your pass is nearly done. Keep the crossface, take the wrist with your far hand and pin their elbow to your hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura shoulder lock from Quarter Guard top. Expert gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Quarter Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Quarter-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Quarter Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Quarter-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Kimura shoulder lock from Quarter Guard top. Expert gui
   "@type": "DefinedTerm",
   "name": "Kimura from Quarter Guard",
   "description": "The Kimura from Quarter Guard is a figure-four shoulder lock applied from the dominant top passing position, attacking the bottom player's near arm with forced internal rotation as their underhook or framing attempts expose the wrist.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

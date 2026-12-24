@@ -59,10 +59,12 @@
 // about; spread separates all of them. So the assertion is three parts, all required:
 // **distinct_days**, **span_days**, and **no single day holding more than a fraction**.
 //
-// FLOORS ARE PER-FIELD AND COME FROM MEASUREMENT. A 25% single-day floor sounds generous and is a
-// FALSE RED on correct data: healthy `modified` has 37.8% on one day because content lands in
-// batches. And the floors cannot be shared — healthy `modified` has 16 distinct days, healthy
-// `published` should have hundreds, so one floor would make the other field's rule useless.
+// **THAT IS THE RULE FOR `published`. `modified` HAS NO FLOORS SINCE v1.425.0.** Fixed floors kept
+// being wrong about correct data (25% on one day, 50%, 104 days of span, then 95%), because content
+// lands in batches: v1.425.0 gave 5,949 of 6,038 pages a new description on one day. No number tells such
+// a release from a clock. Git does: every page must print its own source's date at the capture's own
+// commit, and the spread is compared with what Git gives for the same pages. That rule has ONE
+// implementation, scripts/check_publication_dates.py, which the census below runs on the golden.
 //
 // ── WHAT THIS FILE DOES NOT COVER (CLAUDE.md §6.9) ────────────────────────────────────────────
 //  · It does not pin the libgit2 pathspec derivation — `tests/lastmod_git_path.test.mjs` does that
@@ -82,7 +84,8 @@
 import { test } from "node:test"
 import assert from "node:assert/strict"
 import fs from "node:fs"
-import { execFileSync } from "node:child_process"
+import { execFileSync, spawnSync } from "node:child_process"
+import os from "node:os"
 import path from "node:path"
 import { REPO, harnessAvailable, runPipeline, commitFixture } from "./_quartz_pipeline.mjs"
 
@@ -252,29 +255,10 @@ test("TIER ORDER — frontmatter beats git (closes the reordering non-kill)", as
   assert.equal(tiers.length, 3, "the priority list this asserts an ordering within must be intact")
 })
 
-// Per-field floors. DERIVED FROM MEASUREMENT, never from intuition — see GOLDEN-RECAPTURE.md's
-// calibration section. A floor picked from the shape of the worry rather than from the data is a
-// false red waiting to happen, and one was: a 25% single-day floor sounds generous and FAILS on
-// data everyone agrees is correct, because content legitimately lands in batches.
-const modifiedPolicy = JSON.parse(fs.readFileSync(path.join(REPO, "tests/artifacts/publication_date_policy.json"), "utf8")).modified
-const FLOORS = {
-  // D-308 authorizes honest bulk modification dates (5,284/6,119 = 86.35%).
-  // Use the same measured policy as the emitted-tree gate, read above, never copied:
-  // its span floor is re-measured when a commit truly modifies much of the corpus. The
-  // historical build-clock control below must still fail all three.
-  modified: { minDistinctDays: modifiedPolicy.min_distinct_days, minSpanDays: modifiedPolicy.min_span_days, maxDayShare: modifiedPolicy.max_day_share },
-  // DELIBERATELY EMPTY SLOT. `published` is absent today, so there is nothing to measure and any
-  // number here would be invented. When git-derived publication dates land, fill it FROM THE
-  // MEASUREMENT — and not from whatever the first run happens to produce, because a floor set just
-  // under the first run is a baseline that can never fail (CLAUDE.md §8).
-  // It must clear the known failure shape by a wide margin: a naive `git log --diff-filter=A`
-  // collapses to ~4 distinct dates, because 05bcc83c2 added 1,057 content files in one commit.
-  // ~2 years of real provenance across 4,600 files should give HUNDREDS of distinct days, so a
-  // floor of 100+ clears four by 25x. THE distinct_days FLOOR IS THE LOAD-BEARING ONE: four bulk
-  // days at ~25% each pass a 50% single-day floor, and if they span a year they pass the span
-  // floor too. Neither of the other two rules catches that collapse alone.
-  published: { minDistinctDays: null, minSpanDays: null, maxDayShare: 0.5 },
-}
+const POLICY = JSON.parse(fs.readFileSync(path.join(REPO, "tests/artifacts/publication_date_policy.json"), "utf8"))
+// The pre-fix control below is a set of PUBLICATION dates, so it is held against the policy's own
+// figures for datePublished. No figure for `modified` exists any more (see the header).
+const PUBLISHED = { ...POLICY.published, ...POLICY.published.surfaces.datePublished }
 
 /** Profile a field for SPREAD, not cardinality. Cardinality is printed and explicitly not the test:
  *  build0's `datePublished` has 1,077 distinct values and all of them fall inside 1.557 seconds. */
@@ -300,8 +284,7 @@ function profile(values) {
 //
 // If `"filesystem"` is ever dropped from `quartz.config.ts`'s priority array, the dormant
 // `?? new Date()` at `lastmod.ts:159` goes live and `modified` becomes BUILD TIME on every page.
-// Run the three parts against that and ALL THREE FAIL: distinct_days 1, span ~0, max_day_share
-// 100% — the exact profile the pre-fix `datePublished` control exhibits below.
+// The census reads the golden once more with exactly that fault put in, and every page is red.
 //
 // So there are two independent guards on the same failure, catching it at different scales:
 //   · the fixture test above    — exact mtime equality, one file, fails immediately on the edit
@@ -310,7 +293,7 @@ function profile(values) {
 //                                 thought to add a fixture
 // Neither subsumes the other. The fixture is fast and precise; the census cannot be evaded by
 // making one file look right.
-test("GOLDEN CENSUS — SPREAD, not cardinality: three parts, all of which must hold", async (t) => {
+test("GOLDEN CENSUS — every page's modified date is its own source's in Git, at the capture's commit", async (t) => {
   if (skip) return t.skip("harness unavailable")
   // CTO CAPTURE-TIP / RECOVERY-RULING: the committed census names the actual new
   // snapshot and carries its completed input receipt. Use V's canonical guard at
@@ -343,6 +326,7 @@ guard.finish()
 
   const modified = []
   const published = []
+  const rows = {}
   let pages = 0
   const walk = (d) => {
     for (const e of fs.readdirSync(d, { withFileTypes: true })) {
@@ -355,6 +339,12 @@ guard.finish()
         const q = s.match(/"datePublished":"([^"]*)"/)
         if (m) modified.push(m[1])
         if (q) published.push(q[1])
+        // Every date the page prints, in the checker's own row shape (its --write-dates).
+        const row = {}
+        const tags = [...s.matchAll(/<meta property="article:modified_time" content="([^"]*)"/g)].map((x) => x[1])
+        if (tags.length) row["property=article:modified_time"] = tags.join(" and ")
+        ;[...s.matchAll(/"dateModified":"([^"]*)"/g)].forEach((x, i) => (row[`jsonld[${i}].dateModified`] = x[1]))
+        rows[path.relative(GOLDEN, p).split(path.sep).join("/")] = row
       }
     }
   }
@@ -371,17 +361,37 @@ guard.finish()
   assert.ok(pages > 6000, `expected the full golden tree, walked ${pages} pages`)
   assert.ok(mp.pages > 6000, `expected dateModified on nearly every page, found ${mp.pages}`)
 
-  const f = FLOORS.modified
-  assert.ok(
-    mp.distinctDays >= f.minDistinctDays,
-    `distinct_days ${mp.distinctDays} >= ${f.minDistinctDays}. THIS IS THE LOAD-BEARING RULE: a ` +
-      "derivation that collapses to a handful of bulk-commit days passes the other two.",
+  // THE COMMIT IS THE CAPTURE'S OWN, never HEAD: the golden is older than the tree this runs in.
+  const commit = baseline._meta?.content_provenance?.capture_git_head
+  assert.match(commit ?? "", /^[0-9a-f]{40}$/, "the census must name the commit its capture was built from")
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "golden-dates-"))
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }))
+  const against = (dates) => {
+    fs.writeFileSync(path.join(dir, "dates.json"), JSON.stringify(dates))
+    return spawnSync(
+      "python3",
+      ["-B", "scripts/check_publication_dates.py", "--only", "modified", "--commit", commit, "--captured-dates", path.join(dir, "dates.json")],
+      { cwd: REPO, encoding: "utf8" },
+    )
+  }
+  const verdict = against(rows)
+  console.log(verdict.stdout.trimEnd().split("\n").map((l) => `  ${l.slice(0, 260)}`).join("\n"))
+  assert.equal(verdict.status, 0, verdict.stdout + verdict.stderr)
+  const compared = Number(verdict.stdout.match(/article:modified_time (\d+) pages compared, 0 mismatches/)?.[1] ?? 0)
+  assert.ok(compared >= mp.pages, `every dated page must have been compared with Git: ${compared} of ${mp.pages}`)
+
+  // THE CONTROL, on this same tree: the dormant `?? new Date()` gone live. Each page prints the
+  // moment it was built, a millisecond after the last, and not one of them may pass.
+  const built = Date.now()
+  const clock = Object.fromEntries(
+    Object.entries(rows).map(([page, row], i) => [
+      page,
+      Object.fromEntries(Object.keys(row).map((k) => [k, new Date(built + i).toISOString()])),
+    ]),
   )
-  assert.ok(mp.spanDays >= f.minSpanDays, `span_days ${mp.spanDays.toFixed(1)} >= ${f.minSpanDays}`)
-  assert.ok(
-    mp.maxDayShare <= f.maxDayShare,
-    `max_day_share ${mp.maxDayShare.toFixed(3)} <= ${f.maxDayShare} (busiest ${mp.busiestDay})`,
-  )
+  const broken = against(clock)
+  assert.equal(broken.status, 1, broken.stdout + broken.stderr)
+  assert.match(broken.stdout, new RegExp(`article:modified_time NOT_ITS_SOURCE ${compared} of ${compared} pages`))
 
   const currentPublished = profile(published)
   assert.ok(published.length > 6000, "git-derived publication must have positive corpus coverage")
@@ -409,17 +419,19 @@ guard.finish()
   assert.equal(oldPublished.length, 6110, "historical control must match its exact measured scope")
   const pp = profile(oldPublished)
   assert.ok(
-    pp.distinctDays < f.minDistinctDays && pp.spanDays < f.minSpanDays && pp.maxDayShare > f.maxDayShare,
+    pp.distinctDays < PUBLISHED.min_distinct_days &&
+      pp.spanDays < PUBLISHED.min_span_days &&
+      pp.maxDayShare > PUBLISHED.max_day_share,
     "the pre-fix control must FAIL all three spread parts",
   )
   console.log(`  legacy publication control: ${pp.pages} matches, all 3 spread parts fail; input-UNVERIFIED`)
   assertContent()
 
-  // The census walks the golden tree; if that walk ever returns few or no pages the three spread
-  // parts above become vacuously satisfiable, so the walked total is the coverage number here.
+  // The census walks the golden tree; if that walk ever returns few or no pages the comparison above
+  // becomes vacuously satisfiable, so the walked total is the coverage number here.
   console.log(
     `  coverage: ${pages} golden pages walked · ${mp.pages} carrying dateModified · ` +
-      `3 spread parts asserted (distinct days, span, busiest-day share)`,
+      `${compared} compared with Git at ${commit.slice(0, 9)}, and red on all ${compared} with a build clock`,
   )
-  assert.ok(pages > 6000 && mp.pages > 6000, "a small walk would make the spread parts vacuous")
+  assert.ok(pages > 6000 && mp.pages > 6000, "a small walk would make the comparison vacuous")
 })

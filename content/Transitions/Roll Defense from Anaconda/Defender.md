@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Defense from Anaconda Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to counter the Roll Defense from Anaconda as the attacker with the anaconda grip. Overcome posting defense, complete the roll-through finish, and maintain control when the defense succeeds."
+description: "Roll Defense from Anaconda is what stalls your finishing roll. Trap their free wrist first, commit to a fast roll, or stay put and squeeze or switch grips."
 ---
 
 
@@ -82,7 +82,7 @@ description: "Learn to counter the Roll Defense from Anaconda as the attacker wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Defense from Anaconda Defender",
-  "description": "Learn to counter the Roll Defense from Anaconda as the attacker with the anaconda grip. Overcome posting defense, complete the roll-through finish, and maintain control when the defense succeeds.",
+  "description": "Roll Defense from Anaconda is what stalls your finishing roll. Trap their free wrist first, commit to a fast roll, or stay put and squeeze or switch grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -107,7 +107,7 @@ description: "Learn to counter the Roll Defense from Anaconda as the attacker wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

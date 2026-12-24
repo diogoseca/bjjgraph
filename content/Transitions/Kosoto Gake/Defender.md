@@ -4,7 +4,7 @@
 
 ---
 title: "Kosoto Gake Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kosoto Gake in BJJ. Recognition cues, defensive options, and escape strategies for the minor outer reaping throw."
+description: "To stop Kosoto Gake, keep your weight off the rear leg. Step it back, drive your hips into them or strip the collar grip before your chests meet."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kosoto Gake in BJJ. Recognition cues, defens
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kosoto Gake Defender",
-  "description": "How to defend against Kosoto Gake in BJJ. Recognition cues, defensive options, and escape strategies for the minor outer reaping throw.",
+  "description": "To stop Kosoto Gake, keep your weight off the rear leg. Step it back, drive your hips into them or strip the collar grip before your chests meet.",
   "alternateName": ["Minor Outer Hook", "Ko Soto Gake"],
   "isPartOf": {
     "@type": "WebSite",
@@ -130,7 +130,7 @@ description: "How to defend against Kosoto Gake in BJJ. Recognition cues, defens
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

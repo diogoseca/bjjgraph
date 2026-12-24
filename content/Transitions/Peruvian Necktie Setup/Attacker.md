@@ -4,7 +4,7 @@
 
 ---
 title: "Peruvian Necktie Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Peruvian Necktie Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Peruvian Necktie Setup puts you beneath a turtled opponent. After the overhook, thread your outside leg under their chest and triangle your legs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Peruvian Necktie Setup in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peruvian Necktie Setup Attacker",
-  "description": "How to execute Peruvian Necktie Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Peruvian Necktie Setup puts you beneath a turtled opponent. After the overhook, thread your outside leg under their chest and triangle your legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Peruvian Necktie Setup in BJJ. Attacking perspectiv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

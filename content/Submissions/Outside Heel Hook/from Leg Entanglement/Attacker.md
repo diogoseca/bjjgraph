@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Leg Entanglement Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the outside heel hook from leg entanglement. Step-by-step execution, grip mechanics, and finishing sequences for advanced practitioners."
+description: "The Outside Heel Hook from Leg Entanglement places your wrist blade across their Achilles. Back it with a figure four or S-grip, then bring your hips forward."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the outside heel hook from leg entanglement. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Leg Entanglement Attacker",
-  "description": "Learn to attack with the outside heel hook from leg entanglement. Step-by-step execution, grip mechanics, and finishing sequences for advanced practitioners.",
+  "description": "The Outside Heel Hook from Leg Entanglement places your wrist blade across their Achilles. Back it with a figure four or S-grip, then bring your hips forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the outside heel hook from leg entanglement. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Leg Entanglement",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Leg-Entanglement"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Leg-Entanglement/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Leg-Entanglement/Attacker"
     }
   ]
 }

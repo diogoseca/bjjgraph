@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 
 /** MOVES MASTERY, STAGE 2 (v1.256.0, owner U124 a and U122 a, 11 Nov 2026).
  *
@@ -149,6 +149,7 @@ async function line(page: Page, j: ReturnType<typeof journey>) {
 
 /** A point on the card's title row that a real pointer reaches (§6.1) */
 async function pointOn(page: Page, sel: string) {
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   const at = await page.evaluate((sel) => {
     const c = document.querySelector(sel) as HTMLElement
     c.scrollIntoView({ inline: "nearest", block: "nearest" })

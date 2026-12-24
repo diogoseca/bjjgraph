@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Heel Hook Counter Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Reverse Heel Hook Counter in BJJ. Attacking perspective with setup, execution steps, and counters from ushiro ashi-garami."
+description: "The Reverse Heel Hook Counter answers an attack on your heel from Ushiro Ashi-Garami. Keep it safe, turn into their leg and take Inside Ashi-Garami."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Reverse Heel Hook Counter in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Heel Hook Counter Attacker",
-  "description": "How to execute Reverse Heel Hook Counter in BJJ. Attacking perspective with setup, execution steps, and counters from ushiro ashi-garami.",
+  "description": "The Reverse Heel Hook Counter answers an attack on your heel from Ushiro Ashi-Garami. Keep it safe, turn into their leg and take Inside Ashi-Garami.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Reverse Heel Hook Counter in BJJ. Attacking perspec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

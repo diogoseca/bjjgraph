@@ -1,7 +1,7 @@
 {
   "name": "Anaconda Setup",
   "summary": "The Anaconda Setup is a front-headlock attack from turtle top where the attacker threads a choking arm under the opponent's neck to trap their near arm against it, locking the arm-in anaconda grip that threatens the choke.",
-  "description": "Master the Anaconda Setup from front headlock. Learn arm threading, grip mechanics, and control principles for securing anaconda control position.",
+  "description": "The Anaconda Setup traps their near arm against their neck from a front headlock. Thread your arm under the neck, meet it with your other hand and lock.",
   "tags": [
     "bjj",
     "technique",
@@ -94,7 +94,7 @@
   ],
   "attacker": {
     "name": "Anaconda Setup Attacker",
-    "description": "How to execute Anaconda Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Anaconda Setup attacks a turtle. Pull their near arm so it cannot post, shoot your arm under the neck and drive their weight onto the trapped arm.",
     "overview": "The Anaconda Setup is a fundamental front headlock attack that capitalizes on an opponent's defensive turtle position. This technique involves securing a specific arm-in configuration where you thread your arm under the opponent's neck and trap their near-side arm, creating the distinctive anaconda grip position. The setup is particularly effective in no-gi grappling but translates well to gi competition with proper adaptations.\n\nUnlike the traditional guillotine or Darce choke setups, the anaconda requires precise arm positioning and body mechanics to create the crushing pressure characteristic of this submission. The key distinguishing feature is the direction of your choking arm - it threads under the opponent's neck from the near side, wrapping around to capture their far shoulder while your other arm completes the gable grip or S-grip configuration.\n\nThis technique exemplifies the modern front headlock system's emphasis on control, patience, and positional dominance before attempting the finish. Rushing the setup often results in the opponent escaping to guard or achieving a single leg position, making methodical execution essential for success at all levels of competition.",
     "key_principles": [
       "Secure tight front headlock control before attempting arm capture",
@@ -436,7 +436,7 @@
   },
   "defender": {
     "name": "Anaconda Setup Defender",
-    "description": "How to defend against Anaconda Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the Anaconda Setup, keep your chin tucked and elbow tight. Sit back to guard, circle away from the choking arm, or stand up and face them.",
     "overview": "Defending the Anaconda Setup requires immediate recognition and decisive action during the narrow window between your opponent establishing front headlock control and completing the arm-in grip configuration. The defender is typically in turtle or a compromised bent-forward position when this attack is initiated, and the primary challenge lies in preventing the attacker from threading their arm deeply enough under your neck to trap your near-side arm. Once the anaconda grip is fully secured, escape becomes exponentially more difficult, making early intervention the highest-percentage defensive strategy.\n\nThe defensive hierarchy against the Anaconda Setup follows a clear sequence: first, protect your near-side arm by keeping it tucked tight to your body to deny the arm-in configuration; second, fight the attacker's head control and choking arm to prevent deep threading; third, create distance or change angles to disrupt the setup mechanics. Understanding the attacker's biomechanical requirements - specifically that they need your arm exposed, their arm threaded past your far shoulder, and heavy chest pressure on your back - allows you to systematically deny each element.\n\nSuccessful defense depends on maintaining composure and avoiding the common panic response of pulling straight back or lifting your head, both of which accelerate the attacker's setup. Instead, the defender should work methodically through tactical options including sitting back to guard, circling away from the choking arm, or standing up to neutralize the front headlock entirely. Each defensive option carries specific timing requirements and risks that must be weighed against the urgency of the situation.",
     "key_principles": [
       "Tuck your near-side arm tight to your ribs immediately when you feel front headlock pressure to deny the arm-in configuration",

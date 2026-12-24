@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Inverted Guard | BJJ Submission | BJJ Graph"
-description: "Master the omoplata from inverted guard in BJJ. Complete guide to setup, execution, and finishing this advanced shoulder lock from the inverted position."
+description: "The Omoplata from Inverted Guard threads your far leg over their shoulder while you are upside down, then uses the spin to sit up beside the trapped arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata from inverted guard in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Inverted Guard",
-  "description": "Master the omoplata from inverted guard in BJJ. Complete guide to setup, execution, and finishing this advanced shoulder lock from the inverted position.",
+  "description": "The Omoplata from Inverted Guard threads your far leg over their shoulder while you are upside down, then uses the spin to sit up beside the trapped arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the omoplata from inverted guard in BJJ. Complete guide to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Inverted Guard", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Inverted-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Inverted Guard", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Inverted-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the omoplata from inverted guard in BJJ. Complete guide to 
   "@type": "DefinedTerm",
   "name": "Omoplata from Inverted Guard",
   "description": "The omoplata from inverted guard is a shoulder lock that threads the attacking leg over the opponent's shoulder from an upside-down position, then uses rotational momentum to swing perpendicular and torque the trapped arm against the shoulder joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { handTakes } from "../dsl"
 
 /**
  * THE MAP SLEEPS WHEN IT IS STILL (SLEEP1, v1.388.0). The owner, 7 Dec: "when nothing is moving yeah, the map should stop
@@ -545,7 +546,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
   test("a move played runs to its end, then the map sleeps", async ({ page }) => {
     await boot(page)
     const card = page.locator("[data-tech]").first()
-    await card.waitFor({ state: "visible", timeout: 30_000 })
+    await card.waitFor({ state: "visible", timeout: 30_000 }); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const box = (await card.boundingBox())!
     const beats0 = await page.evaluate(() => (window as any).__neural.beats.length)
     // THE PULSE NEVER STANDS STILL MID-FLIGHT: sampled every 10 ms from the press, a pulse in flight (`pulse`, not `done`, the
@@ -801,6 +802,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
    *   X2  the window's blur ignored                                          red at "after the blur: no dash"
    *   O1  an element coming under a still mouse ignored (HOVER6 L3)          red at "under the box: no rest"
    *   J1  the pulses' clock not carried (every move a new rest; HOVER7 R3)    red at "a jitter is no new rest"
+   *       (since v1.424.3 a row of tests/artifacts/neural_app_mutants.mjs: map-sleeps-jitter-new-rest)
    *   Measured on the build (3 runs): pulses at 0.36 to 0.38, 2.95 to 2.96 and 5.56 to 5.58 s after the rest, 43 to 54 frames
    *   each from k 0.01 to 0.99 (the longest step 0.05 s), 3 or 4 calm frames between two, then asleep; 3 `hoverpulse` wakes.
    */
@@ -874,12 +876,14 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     }
     expect(held, "premise: every jitter on the node").toEqual(held.map(() => t.idx))
     const F: { now: number; k: number | null; lit: number; why: string | null }[] = (await page.evaluate(() => (window as any).__neural.__hp)).filter((f: any) => f.now >= rest)
-    const starts = F.filter((f, i) => f.k != null && f.k >= 0 && !(i > 0 && F[i - 1].k != null && F[i - 1].k! >= 0)).map((f) => +(f.now - rest).toFixed(3))
+    // a pulse began `k` of its 1.1 s before the frame that shows it: its own start, not the first frame drawn of it. (Until v1.424.3 it was that
+    // frame's time: a machine that stood still for 0.2 s as the third pulse began gave it a late start, red on a correct app.)
+    const starts = F.filter((f, i) => f.k != null && f.k >= 0 && !(i > 0 && F[i - 1].k != null && F[i - 1].k! >= 0)).map((f) => +(f.now - rest - 1.1 * f.k!).toFixed(3))
     const late = F.filter((f) => f.now >= rest + 6.75)
     test.info().annotations.push({ type: "measured", description: JSON.stringify({ node: t.id, pulseStarts: starts, framesAfterThird: late.length }) })
     expect([F.length > 0 && F.every((f) => f.lit === t.idx), starts.length >= 2, late.length > 0],
       `premise: the node lit throughout, its pulses drawn, and frames drawn after the third (the jitter's own wakes): ${JSON.stringify(starts)}`).toEqual([true, true, true])
-    expect([starts.filter((s) => s > 5.55 + 0.15).length, late.filter((f) => f.k != null && f.k >= 0).length, late.filter((f) => f.why === "hoverpulse").length],
+    expect([starts.filter((s) => s > 5.55 + 0.05).length, late.filter((f) => f.k != null && f.k >= 0).length, late.filter((f) => f.why === "hoverpulse").length],
       `a jitter is no new rest: no pulse starts after the third, no dash after it, no frame the pulse kept going (starts ${JSON.stringify(starts)}, ${late.length} frames after the third)`).toEqual([0, 0, 0])
     const w0 = (await stats(page)).woke.hoverpulse || 0
     await asleep(page, 10_000)

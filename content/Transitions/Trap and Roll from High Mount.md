@@ -4,7 +4,7 @@
 
 ---
 title: "Trap and Roll from High Mount | BJJ Technique | BJJ Graph"
-description: "Master the Trap and Roll escape from High Mount in BJJ. Learn timing, arm trapping mechanics, and bridge techniques to reverse this dominant position."
+description: "From under High Mount, the Trap and Roll waits for a posting hand or weight shift. Trap that arm and foot, bridge diagonally and get your knee shield in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Trap and Roll escape from High Mount in BJJ. Learn timi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Trap and Roll from High Mount",
-  "description": "Master the Trap and Roll escape from High Mount in BJJ. Learn timing, arm trapping mechanics, and bridge techniques to reverse this dominant position.",
+  "description": "From under High Mount, the Trap and Roll waits for a posting hand or weight shift. Trap that arm and foot, bridge diagonally and get your knee shield in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Trap and Roll escape from High Mount in BJJ. Learn timi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Trap and Roll from High Mount", "item": "https://bjjgraph.org/Transitions/Trap-and-Roll-from-High-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Trap and Roll escape from High Mount in BJJ. Learn timi
   "@type": "DefinedTerm",
   "name": "Trap and Roll from High Mount",
   "description": "The Trap and Roll from High Mount is a reactive bridging escape where the bottom player traps the top player's posting arm and same-side foot, then bridges diagonally during a weight shift to recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

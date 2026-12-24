@@ -4,7 +4,7 @@
 
 ---
 title: "Combat Base to Headquarters | BJJ Technique | BJJ Graph"
-description: "Master the Combat Base to Headquarters transition in BJJ. Systematic leg control entry for guard passing with knee pinning mechanics and base structure."
+description: "Combat Base to Headquarters grips one of their legs, drives your posted knee past it and pins it between your legs while your other leg posts wide."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Combat Base to Headquarters transition in BJJ. Systemat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Combat Base to Headquarters",
-  "description": "Master the Combat Base to Headquarters transition in BJJ. Systematic leg control entry for guard passing with knee pinning mechanics and base structure.",
+  "description": "Combat Base to Headquarters grips one of their legs, drives your posted knee past it and pins it between your legs while your other leg posts wide.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Combat Base to Headquarters transition in BJJ. Systemat
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Combat Base to Headquarters", "item": "https://bjjgraph.org/Transitions/Combat-Base-to-Headquarters" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Combat Base to Headquarters transition in BJJ. Systemat
   "@type": "DefinedTerm",
   "name": "Combat Base to Headquarters",
   "description": "Combat Base to Headquarters is a top-position guard-passing advancement where the passer isolates and pins one of the opponent's legs between their knees, converting a mobile combat-base stance into the controlling Headquarters platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

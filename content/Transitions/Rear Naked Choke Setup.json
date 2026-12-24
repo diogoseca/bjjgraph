@@ -1,7 +1,7 @@
 {
   "name": "Rear Naked Choke Setup",
   "summary": "The Rear Naked Choke Setup is the back-control sequence of stripping defensive grips, threading the choking arm beneath the chin, and locking the figure-four to expose the neck for the sport's highest-percentage finish.",
-  "description": "Master the Rear Naked Choke Setup from back control. Complete guide to arm insertion, grip stripping, figure-four mechanics, and systematic neck exposure.",
+  "description": "The Rear Naked Choke Setup clears the way to their neck from Back Control. Take the harness, peel their hands off, slide your arm under the chin and lock it.",
   "tags": [
     "bjj",
     "transition",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Rear Naked Choke Setup Attacker",
-    "description": "How to execute Rear Naked Choke Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Rear Naked Choke Setup starts with a seatbelt grip. Peel off their defending hands, slip your arm beneath the chin, lock the figure four and hold the head.",
     "overview": "The Rear Naked Choke Setup represents the critical transition phase between maintaining back control and securing the highest-percentage submission in Brazilian Jiu-Jitsu. This technique encompasses the systematic process of breaking down your opponent's defensive hand fighting, inserting your choking arm beneath their chin, and establishing the figure-four grip configuration that enables the finishing squeeze. Unlike many submission setups that expose you to counters, the RNC setup maintains dominant positional control throughout the sequence, making it exceptionally safe relative to its finishing potential.\n\nThe setup phase is arguably more important than the finish itself, as experienced grapplers rarely submit to a rear naked choke once it's fully locked—they tap during the setup when they recognize the position is compromised. Understanding the mechanical principles of arm insertion, grip fighting, and angle creation allows you to systematically dismantle even the most stubborn neck defenses. The technique requires patience, precision in hand placement, and the ability to maintain chest-to-back pressure while manipulating your opponent's defensive structures.\n\nFrom a strategic perspective, the RNC setup integrates seamlessly with other back control attacks. Opponents who successfully defend the choke often expose themselves to arm attacks, bow and arrow choke entries, or crucifix transitions. This creates a dilemma-based attack system where defending one threat opens another, making the RNC setup not just a submission path but a positional control tool that forces reactions you can exploit.",
     "key_principles": [
       "Maintain constant chest-to-back pressure throughout the setup to prevent opponent from creating escape space or turning to face you",
@@ -444,7 +444,7 @@
   },
   "defender": {
     "name": "Rear Naked Choke Setup Defender",
-    "description": "How to defend against Rear Naked Choke Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Surviving the Rear Naked Choke Setup starts with both your hands on the choking arm. Tuck your chin, slide your hips away or turn in to face them.",
     "overview": "Defending the Rear Naked Choke Setup is the most critical defensive skill in Brazilian Jiu-Jitsu, as the RNC is the highest-percentage finish from the most dominant position. As the defender, your situation is precarious but far from hopeless—the attacker must complete a multi-step sequence of grip stripping, angle creation, arm insertion, and grip locking before the choke threatens consciousness. Each step in that sequence represents a defensive window you can exploit. Your goal is not necessarily to escape back control entirely during this phase, but to prevent the choke from being established while working toward positional improvements.\n\nDefensive success requires understanding the attacker's sequence and disrupting it at the earliest possible point. The highest-percentage defensive window is during the grip-stripping phase, where maintaining two-on-one control of the choking arm prevents the entire sequence from progressing. If the attacker clears your grip defense, the next critical moment is during arm insertion—chin tuck and shoulder elevation create physical barriers that block the forearm from reaching the carotid arteries. Once the arm is beneath your chin, your options narrow dramatically, making early-phase defense essential.\n\nStrategically, your defensive priorities follow a strict hierarchy: protect the neck first, maintain hand fighting control second, work to disrupt the attacker's positional base third, and pursue escape opportunities fourth. Violating this hierarchy—for example, fighting hooks before defending the neck—consistently results in submission. Effective defenders combine stubborn grip fighting with calculated escape timing, recognizing that the attacker's commitment to the choke sequence creates momentary positional vulnerabilities you can exploit for escape to turtle, half guard, or standing positions.",
     "key_principles": [
       "Two-on-one control of the choking arm is your primary defense—never voluntarily release this grip to address secondary threats like hooks",

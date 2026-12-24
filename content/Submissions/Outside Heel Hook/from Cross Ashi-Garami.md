@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Cross Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from cross ashi-garami. Learn grip mechanics, rotational finishing details, defensive counters, and critical safety protocols."
+description: "The Outside Heel Hook from Cross Ashi-Garami cups the heel from underneath with your bottom hand, layers the top hand over it and rotates it outward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from cross ashi-garami. Learn grip me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Cross Ashi-Garami",
-  "description": "Master the outside heel hook from cross ashi-garami. Learn grip mechanics, rotational finishing details, defensive counters, and critical safety protocols.",
+  "description": "The Outside Heel Hook from Cross Ashi-Garami cups the heel from underneath with your bottom hand, layers the top hand over it and rotates it outward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the outside heel hook from cross ashi-garami. Learn grip me
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Cross Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Cross-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Cross Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Cross-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the outside heel hook from cross ashi-garami. Learn grip me
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook from Cross Ashi-Garami",
   "description": "The outside heel hook from cross ashi-garami is a rotational knee submission in which the attacker traps the leg in a crossed figure-four, cups the exposed heel with both hands, and applies external rotation to torque the knee ligaments until the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

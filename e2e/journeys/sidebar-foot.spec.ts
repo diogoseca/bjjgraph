@@ -1,7 +1,7 @@
 import { test, expect, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk"
 
 /**
@@ -681,6 +681,7 @@ test.describe("a late sign-out failure, 1440x900 by mouse", () => {
       await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
       const m0 = await moves()
       await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
+      await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
       await page.keyboard.press("1")
       await j.advance(300)
       expect(await page.evaluate((m) => { const a = (window as W).__neural; return a.moveCount > m || !!a._execution || !!a.pulse }, m0), what).toBe(true)

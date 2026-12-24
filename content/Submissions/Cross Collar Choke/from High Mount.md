@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from High Mount | BJJ Submission | BJJ Graph"
-description: "Master the Cross Collar Choke from High Mount in BJJ. Complete guide to grip placement, finishing mechanics, defense strategies, and safety protocols."
+description: "From High Mount, the Cross Collar Choke starts with your knees walked up to their armpits. Set one deep collar grip, then the other, and pull elbows apart."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cross Collar Choke from High Mount in BJJ. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from High Mount",
-  "description": "Master the Cross Collar Choke from High Mount in BJJ. Complete guide to grip placement, finishing mechanics, defense strategies, and safety protocols.",
+  "description": "From High Mount, the Cross Collar Choke starts with your knees walked up to their armpits. Set one deep collar grip, then the other, and pull elbows apart.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Cross Collar Choke from High Mount in BJJ. Complete gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from High Mount", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-High-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from High Mount", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-High-Mount" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Cross Collar Choke from High Mount in BJJ. Complete gui
   "@type": "DefinedTerm",
   "name": "Cross Collar Choke from High Mount",
   "description": "The Cross Collar Choke from High Mount is a gi blood choke in which deep crossed collar grips and a scissoring wrist action compress both carotid arteries simultaneously, finishing from the bridge-proof, knees-to-armpits platform of high mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

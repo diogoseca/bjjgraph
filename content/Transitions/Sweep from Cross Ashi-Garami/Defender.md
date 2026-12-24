@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Cross Ashi-Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Sweep from Cross Ashi-Garami. Recognition cues, base maintenance techniques, and counter-attacks to maintain dominant leg entanglement control."
+description: "Stopping the Sweep from Cross Ashi-Garami, you hold the legs on top. Watch their free hand, keep a hand ready to post and punish the bridge with a heel hook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the Sweep from Cross Ashi-Garami. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Cross Ashi-Garami Defender",
-  "description": "Master defending the Sweep from Cross Ashi-Garami. Recognition cues, base maintenance techniques, and counter-attacks to maintain dominant leg entanglement control.",
+  "description": "Stopping the Sweep from Cross Ashi-Garami, you hold the legs on top. Watch their free hand, keep a hand ready to post and punish the bridge with a heel hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Master defending the Sweep from Cross Ashi-Garami. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

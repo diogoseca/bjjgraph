@@ -4,7 +4,7 @@
 
 ---
 title: "High Guard to Rubber Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the High Guard to Rubber Guard transition from top position. Recognize early cues, prevent Mission Control establishment, and counter the 10th Planet system."
+description: "Stopping High Guard to Rubber Guard from inside their Closed Guard: straighten your back, keep your elbows tight and react as soon as their legs climb."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the High Guard to Rubber Guard transition from top
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Guard to Rubber Guard Defender",
-  "description": "Learn to defend the High Guard to Rubber Guard transition from top position. Recognize early cues, prevent Mission Control establishment, and counter the 10th Planet system.",
+  "description": "Stopping High Guard to Rubber Guard from inside their Closed Guard: straighten your back, keep your elbows tight and react as soon as their legs climb.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend the High Guard to Rubber Guard transition from top
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Kneebar",
   "summary": "The Kneebar is a leg-lock submission attacked from Backside 50-50 Top that hyperextends the opponent's knee by trapping their leg against your hips and arching to drive straight-line breaking pressure against the joint.",
-  "description": "Master the Kneebar from Backside 50-50 in BJJ. Complete technique guide covering execution steps, defensive counters, and leg lock system integration for competition.",
+  "description": "The Kneebar from Backside 50-50 traps their leg against your hips. You pin their hip, turn across the leg and arch into it to straighten the knee too far.",
   "tags": [
     "bjj",
     "leg-lock",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Kneebar Attacker",
-    "description": "How to execute the Kneebar from Backside 50-50 in BJJ. Attacking perspective with setup requirements, step-by-step execution, and counter responses.",
+    "description": "The Kneebar from Backside 50-50 pins their hip first. Lock your legs round the upper thigh, set your hip as the fulcrum and pull the ankle to your chest.",
     "overview": "The Kneebar is a powerful leg lock attack that hyperextends the knee joint by trapping the opponent's leg between your hips and applying breaking pressure against the natural bend of the knee. From Backside 50-50 Top, the kneebar becomes particularly effective because your knee-line control and positional dominance limit your opponent's defensive options while their extended leg presents an obvious target.\n\nThis submission capitalizes on the inherent vulnerability of the knee joint when isolated and controlled. The attacking practitioner secures the opponent's leg across their hip line, creates a fulcrum point at or just above the knee cap, and applies controlled extension force by arching their hips forward while pulling the ankle toward their chest. The mechanical advantage is substantial when executed correctly, requiring minimal strength to generate significant breaking pressure.\n\nThe kneebar from Backside 50-50 integrates seamlessly into modern leg lock systems as a complementary attack to heel hooks and toe holds. When opponents defend heel hooks effectively by hiding their heel or rotating their knee outward, they often inadvertently straighten their leg, creating the exact configuration needed for kneebar entry. This makes the kneebar an essential tool for creating dilemmas within leg entanglement exchanges, forcing opponents to choose between exposing their heel or extending their leg.",
     "key_principles": [
       "Control the hip before attacking the knee - pinning opponent's hip prevents rotation and escape while isolating the leg for attack",
@@ -394,7 +394,7 @@
   },
   "defender": {
     "name": "Kneebar Defender",
-    "description": "How to defend and escape the Kneebar from Backside 50-50 in BJJ. Recognition cues, defensive options, and escape strategies for leg lock defense.",
+    "description": "Defending the Kneebar from Backside 50-50, bend your knee at once and turn your hip toward them. Push them off with your free leg or roll into them.",
     "overview": "Defending the kneebar from Backside 50-50 requires immediate recognition and disciplined defensive responses before the attacker establishes full control. The defender's primary weapon is maintaining a bent knee - a fully extended leg under the attacker's hip control is extremely difficult to save. Early recognition of the attacker's transition from knee-line control to perpendicular body alignment gives you the critical window to implement defensive measures before the fulcrum is established.\n\nThe defender must understand that kneebar defense operates on a timeline: the earlier you react, the higher your success rate. During the attacker's rotation phase, before they establish their leg triangle and fulcrum position, simple knee bending and hip rotation can nullify the attack entirely. Once the attacker has secured your leg across their hips with a proper triangle and fulcrum, your defensive options narrow dramatically and the risk of injury increases. Training yourself to recognize the earliest possible cues and respond with automatic defensive patterns is the foundation of surviving leg lock exchanges in modern grappling.",
     "key_principles": [
       "Bend the knee immediately - a bent knee cannot be hyperextended, making knee flexion your most powerful and universal defensive response against kneebar attacks",
@@ -472,9 +472,9 @@
         "correction": "Chain defensive options: bend the knee first, then strip grips, then boot and push. If all fail, roll toward the attacker as a last resort. Each defense flows naturally into the next when the previous one is partially successful"
       },
       {
-        "error": "Panicking and tapping prematurely before the attacker has established real hyperextension pressure",
-        "consequence": "Conceding a submission that you could have escaped, losing the match or training exchange unnecessarily. Some practitioners feel positional control and mistake it for finishing pressure",
-        "correction": "Learn to distinguish between positional control pressure and actual hyperextension on the joint. If your knee is bent, you are safe regardless of how tight their grip feels. Only tap when you feel genuine extension pressure against a straightened knee that you cannot re-bend"
+        "error": "Waiting for hard pressure on a leg that is already straight",
+        "consequence": "The ligaments can tear before you feel pain. A tight grip on a bent knee is only control, but a straight leg that will not bend again is the finish",
+        "correction": "While your knee is bent, keep working. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift, and do not wait for pain"
       }
     ],
     "flashcards": [
@@ -494,11 +494,11 @@
       },
       {
         "question": "How do you tell positional kneebar pressure from dangerous finishing pressure?",
-        "answer": "Safe positional pressure feels like tightness and compression around your leg without genuine extension against the knee joint. Dangerous finishing pressure is characterized by a distinct stretching sensation at the knee as the attacker drives their hips forward while your ankle is anchored. If your knee remains bent, the pressure is positional. If you feel your knee being forcefully straightened with increasing extension, that is finishing pressure requiring immediate tap if you cannot re-bend.",
-        "answer_line": "A true stretch at the knee = danger",
+        "answer": "Safe positional pressure feels like tightness and compression around your leg without genuine extension against the knee joint. Dangerous finishing pressure begins when your leg is pulled straight while your ankle is anchored. Do not wait for a stretch at the knee. If your knee remains bent, the pressure is positional. If you feel your knee being forcefully straightened with increasing extension, that is finishing pressure requiring immediate tap if you cannot re-bend.",
+        "answer_line": "Leg being pulled straight = danger",
         "distractors": {
           "plausible": [
-            "Any tightness means tap immediately",
+            "Tightness around the leg = danger",
             "Ankle discomfort signals the finish"
           ],
           "trap": [

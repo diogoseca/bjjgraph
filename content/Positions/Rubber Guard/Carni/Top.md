@@ -110,13 +110,13 @@ description: "Carni top perspective: A leg clearing the head with an overhook is
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Carni Top",
-      "item": "https://bjjgraph.org/Positions/Carni-Top"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Carni/Top"
     }
   ]
 }

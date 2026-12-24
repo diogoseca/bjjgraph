@@ -1,6 +1,6 @@
 {
   "name": "Toe Hold from Inside Ashi-Garami",
-  "description": "Master the toe hold from Inside Ashi-Garami. Complete guide to grip mechanics, rotational finishing pressure, and safe training progression for leg locks.",
+  "description": "The Toe Hold from Inside Ashi-Garami follows a defended Straight Ankle Lock. Your outside hand takes the toes and your inside arm completes the grip.",
   "summary": "The toe hold from Inside Ashi-Garami is a rotational foot lock that uses a figure-four grip on the toes and forefoot to twist the ankle inward, forcing a tap when the opponent has defended the straight ankle lock.",
   "tags": [
     "bjj",
@@ -157,7 +157,7 @@
   ],
   "attacker": {
     "name": "from Inside Ashi-Garami Attacker",
-    "description": "Learn to finish the toe hold from Inside Ashi-Garami with proper figure-four grip mechanics, rotational pressure, and systematic training progressions.",
+    "description": "The Toe Hold from Inside Ashi-Garami places your inside elbow against the foot to steer the twist. Lose the leg control and their hips move, so hold it tight.",
     "overview": "Attacking the toe hold from Inside Ashi-Garami requires establishing secure leg control before transitioning to the figure-four foot grip. The attacker must maintain perpendicular body alignment, control the opponent's hip movement with the inside leg, and generate rotational pressure through proper elbow positioning and hip extension rather than arm strength alone. Success depends on recognizing when the opponent's foot is vulnerable and applying the grip before they can curl their toes or retract their leg. The toe hold is most effective as a secondary attack after the straight ankle lock has been threatened, because the opponent's defensive reaction to the ankle lock often exposes the foot for the figure-four grip.",
     "key_principles": [
       "Secure heel and foot control before committing to the figure-four grip - premature grip attempts without positional control lead to easy escapes",
@@ -406,7 +406,7 @@
       },
       {
         "question": "Why must the toe hold be applied slowly, and which injury risks justify that?",
-        "answer": "The toe hold must be applied slowly because the ankle ligaments and foot structures provide minimal proprioceptive warning before failure. Unlike a kimura where shoulder pain builds gradually, the toe hold can go from manageable pressure to ligament tear with very little change in force. Specific risks include lateral ankle ligament tears requiring 6-12 weeks recovery, Lisfranc midfoot joint dislocation requiring potential surgery and 3-6 months recovery, and plantar fascia rupture requiring 8-16 weeks. All rotational pressure must be applied over at least 5-7 seconds in training.",
+        "answer": "The toe hold must be applied slowly because the ankle ligaments and foot structures provide minimal proprioceptive warning before failure. The toe hold can go from manageable pressure to ligament tear with very little change in force. Specific risks include lateral ankle ligament tears requiring 6-12 weeks recovery, Lisfranc midfoot joint dislocation requiring potential surgery and 3-6 months recovery, and plantar fascia rupture requiring 8-16 weeks. All rotational pressure must be applied over at least 5-7 seconds in training.",
         "safety_critical": true,
         "answer_line": "Minimal warning before failure",
         "distractors": {
@@ -467,7 +467,7 @@
       },
       {
         "question": "Why apply toe hold rotation so slowly in training, and what minimum time is recommended?",
-        "answer": "Rotational pressure must be applied slowly (minimum 5-7 seconds in training) because the ankle and knee ligaments can tear catastrophically with sudden rotational force. Unlike chokes where there's a gradual progression of discomfort before unconsciousness, or joint locks with clear pain feedback, the toe hold can cause severe ligament damage before the opponent feels significant pain due to the rotational mechanics affecting multiple structures. Slow, progressive application allows training partners to feel the danger and tap safely before injury occurs.",
+        "answer": "Rotational pressure must be applied slowly (minimum 5-7 seconds in training) because the ankle and knee ligaments can tear catastrophically with sudden rotational force. The toe hold can cause severe ligament damage before the opponent feels significant pain due to the rotational mechanics affecting multiple structures. Slow, progressive application allows training partners to feel the danger and tap safely before injury occurs.",
         "safety_critical": true,
         "answer_line": "5-7 seconds, minimal pain warning",
         "distractors": {

@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body to Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for Cross Body to Back Control. Learn systematic back takes from perpendicular turtle ride including seatbelt threading, hook insertion sequences, and pressure maintenance throughout the transition."
+description: "Cross Body to Back Control turns your Cross Body Ride into back control: get the seatbelt first and keep your chest glued on as you circle behind."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the attacker perspective for Cross Body to Back Control. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body to Back Control Attacker",
-  "description": "Master the attacker perspective for Cross Body to Back Control. Learn systematic back takes from perpendicular turtle ride including seatbelt threading, hook insertion sequences, and pressure maintenance throughout the transition.",
+  "description": "Cross Body to Back Control turns your Cross Body Ride into back control: get the seatbelt first and keep your chest glued on as you circle behind.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the attacker perspective for Cross Body to Back Control. Le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

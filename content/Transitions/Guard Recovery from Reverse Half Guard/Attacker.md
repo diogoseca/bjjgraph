@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Reverse Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover standard half guard from Reverse Half Guard as the bottom player in BJJ. Complete guide covering hip rotation, back protection, and knee shield reestablishment from the inverted half guard position."
+description: "Guard Recovery from Reverse Half Guard keeps your leg hook and far elbow tight. Frame, bridge toward them, take the underhook and add a knee shield."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to recover standard half guard from Reverse Half Guard as th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Reverse Half Guard Attacker",
-  "description": "Learn to recover standard half guard from Reverse Half Guard as the bottom player in BJJ. Complete guide covering hip rotation, back protection, and knee shield reestablishment from the inverted half guard position.",
+  "description": "Guard Recovery from Reverse Half Guard keeps your leg hook and far elbow tight. Frame, bridge toward them, take the underhook and add a knee shield.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to recover standard half guard from Reverse Half Guard as th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

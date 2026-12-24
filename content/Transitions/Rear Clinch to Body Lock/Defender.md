@@ -129,7 +129,7 @@ description: "Defensive strategies against the Rear Clinch to Body Lock transiti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

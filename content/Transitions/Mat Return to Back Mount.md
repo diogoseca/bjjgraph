@@ -4,7 +4,7 @@
 
 ---
 title: "Mat Return to Back Mount | BJJ Technique | BJJ Graph"
-description: "Learn Mat Return to Back Mount in BJJ. Step-by-step execution from Standing Back Control to grounded Back Control with hook establishment and control consolidation."
+description: "Mat Return to Back Mount takes your standing back control to the floor. Tighten the harness, break their base, land connected and drive your heels inside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Mat Return to Back Mount in BJJ. Step-by-step execution from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mat Return to Back Mount",
-  "description": "Learn Mat Return to Back Mount in BJJ. Step-by-step execution from Standing Back Control to grounded Back Control with hook establishment and control consolidation.",
+  "description": "Mat Return to Back Mount takes your standing back control to the floor. Tighten the harness, break their base, land connected and drive your heels inside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Mat Return to Back Mount in BJJ. Step-by-step execution from
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mat Return to Back Mount", "item": "https://bjjgraph.org/Transitions/Mat-Return-to-Back-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Mat Return to Back Mount in BJJ. Step-by-step execution from
   "@type": "DefinedTerm",
   "name": "Mat Return to Back Mount",
   "description": "The Mat Return to Back Mount is a transition from standing back control to grounded back control, using a locked harness grip and lower-body base breaks to bring a standing opponent to the mat while preserving back exposure for the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

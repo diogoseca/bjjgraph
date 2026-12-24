@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi to Leg Knot Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to weave from outside ashi-garami into the Leg Knot in BJJ. Setup, step-by-step leg weave, counters, and chain attacks for leg-lock practitioners."
+description: "Outside Ashi to Leg Knot starts with your hips settled and their leg squeezed. Cross your legs beneath the trapped one, remove the slack and seek the heel."
 ---
 
 
@@ -116,7 +116,7 @@ description: "How to weave from outside ashi-garami into the Leg Knot in BJJ. Se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi to Leg Knot Attacker",
-  "description": "How to weave from outside ashi-garami into the Leg Knot in BJJ. Setup, step-by-step leg weave, counters, and chain attacks for leg-lock practitioners.",
+  "description": "Outside Ashi to Leg Knot starts with your hips settled and their leg squeezed. Cross your legs beneath the trapped one, remove the slack and seek the heel.",
   "alternateName": ["Leg Weave to Leg Knot", "Cross-Leg Entry to Leg Knot"],
   "isPartOf": {
     "@type": "WebSite",
@@ -142,7 +142,7 @@ description: "How to weave from outside ashi-garami into the Leg Knot in BJJ. Se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

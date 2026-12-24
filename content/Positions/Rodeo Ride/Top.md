@@ -4,7 +4,7 @@
 
 ---
 title: "Rodeo Ride Top | BJJ Position Guide | BJJ Graph"
-description: "Master Rodeo Ride attacks in BJJ. Advanced turtle control position with dynamic pressure mechanics. Learn transitions to back control, submissions, and maintenance with 68% advancement rate."
+description: "Rodeo Ride Top keeps hip pressure on a turtled opponent while you stay ready to move. The back, the truck and the crucifix are all near."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Rodeo Ride attacks in BJJ. Advanced turtle control position
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rodeo Ride Top",
-  "description": "Master Rodeo Ride attacks in BJJ. Advanced turtle control position with dynamic pressure mechanics. Learn transitions to back control, submissions, and maintenance with 68% advancement rate.",
+  "description": "Rodeo Ride Top keeps hip pressure on a turtled opponent while you stay ready to move. The back, the truck and the crucifix are all near.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Rodeo Ride attacks in BJJ. Advanced turtle control position
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rodeo Ride Top",
-      "item": "https://bjjgraph.org/Positions/Rodeo-Ride-Top"
+      "item": "https://bjjgraph.org/Positions/Rodeo-Ride/Top"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Worm Guard Sweep in BJJ. Complete guide to this advanced lapel-based sweep covering setup, execution, counters, and defense for serious gi competitors."
+description: "The Worm Guard Sweep grips their far collar, angles your hips, pulls the wrapped lapel and lifts with your legs until you follow them over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Worm Guard Sweep in BJJ. Complete guide to this advance
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard Sweep",
-  "description": "Master the Worm Guard Sweep in BJJ. Complete guide to this advanced lapel-based sweep covering setup, execution, counters, and defense for serious gi competitors.",
+  "description": "The Worm Guard Sweep grips their far collar, angles your hips, pulls the wrapped lapel and lifts with your legs until you follow them over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Worm Guard Sweep in BJJ. Complete guide to this advance
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Worm Guard Sweep", "item": "https://bjjgraph.org/Transitions/Worm-Guard-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Worm Guard Sweep in BJJ. Complete guide to this advance
   "@type": "DefinedTerm",
   "name": "Worm Guard Sweep",
   "description": "The Worm Guard Sweep is an advanced gi-only lapel sweep where you wrap the opponent's lapel under their trapped leg and elevate, turning that rigid lapel-leg connection into an irresistible off-balancing force that topples them into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

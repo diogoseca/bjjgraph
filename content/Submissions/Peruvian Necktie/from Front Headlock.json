@@ -1,6 +1,6 @@
 {
   "name": "Peruvian Necktie from Front Headlock",
-  "description": "Master the Peruvian Necktie from front headlock. Learn leg-over-head blood choke mechanics, grip details, and finishing techniques for competitive BJJ.",
+  "description": "The Peruvian Necktie from Front Headlock needs your forearm deep across the throat first. Pin the far arm, step a leg over their neck and sit to the side.",
   "summary": "The Peruvian Necktie from front headlock is a bilateral blood choke where you lock a gable grip and drape a leg over the back of a bent-forward opponent's neck, driving their head into the choking forearm to seal both carotid arteries.",
   "tags": [
     "bjj",
@@ -155,7 +155,7 @@
   ],
   "attacker": {
     "name": "Peruvian Necktie from Front Headlock Attacker",
-    "description": "Learn to attack with the Peruvian Necktie from front headlock. Step-by-step execution, grip mechanics, counters, and finishing details for BJJ.",
+    "description": "The Peruvian Necktie from Front Headlock locks a gable grip under the neck, steps a leg over the back of the head and sits through to tighten the choke.",
     "overview": "Attacking with the Peruvian Necktie from front headlock requires precise grip positioning, controlled leg placement over the opponent's neck, and proper falling mechanics to generate bilateral carotid compression. The submission leverages your entire body structure against the opponent's neck, making it extraordinarily efficient once locked. The key to success lies in disguising the setup within your normal front headlock attack chain — transitioning seamlessly from guillotine or darce threats into the necktie grip before the opponent recognizes the danger and adjusts their defense. Understanding the correct sit-through angle and the timing of the leg throw determines whether you achieve a clean tap or simply squeeze without compressing the arteries.",
     "key_principles": [
       "Secure a deep forearm-across-throat grip before initiating the leg throw — shallow grips produce trachea pressure instead of carotid compression",
@@ -170,7 +170,7 @@
       "Opponent's posture broken with their head driven below their shoulder line, preventing them from standing or posturing out",
       "Far arm or shoulder controlled to prevent the opponent from rolling away, posting, or creating distance",
       "Stable base with at least one foot posted wide, providing the platform needed to throw the leg over without losing balance",
-      "Opponent's near arm positioned where it will be trapped against their own neck once the gable grip is locked"
+      "Opponent's far arm positioned where it will be trapped against their own neck once the gable grip is locked"
     ],
     "execution_steps": [
       {
@@ -495,7 +495,7 @@
       },
       {
         "action": "Forward roll through the choke to invert and recover guard",
-        "when_to_use": "Last resort when the leg is already over the head and the grip is locked — you must act before the sit-through completes",
+        "when_to_use": "Last resort when the leg is already over the head and the grip is locked — you must act before the sit-through completes; if the choke already presses on both sides of your neck, tap instead of rolling",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Inverts the position and can recover to closed guard or half guard, completely escaping the choke threat",
         "risk": "If the attacker follows the roll and maintains the grip and leg position, the choke may tighten during the roll and result in a faster finish"
@@ -586,7 +586,7 @@
       },
       {
         "question": "Why does the forward roll escape work against the Peruvian Necktie and what makes it risky?",
-        "answer": "The forward roll works because the attacker commits their weight to the sit-through in one direction, and rolling forward exploits the gap in their pressure. If timed during the sit-through transition when the attacker's base is shifting, the roll can carry you through the choke and into an inverted position where you recover guard. The risk is significant: if the attacker anticipates the roll and sprawls their hips back or if the roll is too slow, the choke tightens during the rotation as your own forward momentum drives your neck deeper into the compression. The roll should only be attempted as a last resort when posturing and grip fighting have already failed.",
+        "answer": "The forward roll works because the attacker commits their weight to the sit-through in one direction, and rolling forward exploits the gap in their pressure. If timed during the sit-through transition when the attacker's base is shifting, the roll can carry you through the choke and into an inverted position where you recover guard. The risk is significant: if the attacker anticipates the roll and sprawls their hips back or if the roll is too slow, the choke tightens during the rotation as your own forward momentum drives your neck deeper into the compression. The roll is only a last resort when posturing and grip fighting have already failed; if the choke already presses on both sides of your neck, tap instead of rolling.",
         "safety_critical": false,
         "answer_line": "Exploits gap during sit-through",
         "distractors": {
@@ -616,7 +616,7 @@
       },
       {
         "question": "How does freeing your trapped far arm change the dynamics of defending the Peruvian Necktie?",
-        "answer": "Freeing the trapped far arm eliminates one side of the bilateral carotid compression, which is critical for the choke to produce unconsciousness. With the arm free, blood can flow through the far-side carotid artery even if the near side remains compressed by the forearm. This buys significant survival time and converts a finishing choke into uncomfortable pressure that you can endure while working other escape mechanics. To free the arm, drive your elbow toward your own hip to extract it from the pinch between your neck and the attacker's torso, or rotate your shoulder to create the space needed to pull the arm through.",
+        "answer": "Freeing the trapped far arm eliminates one side of the bilateral carotid compression, which is critical for the choke to produce unconsciousness. With the arm free, blood can flow through the far-side carotid artery even if the near side remains compressed by the forearm. This buys significant survival time and takes the finish out of the choke while you work other escape mechanics; if it closes on both sides again, tap. To free the arm, drive your elbow toward your own hip to extract it from the pinch between your neck and the attacker's torso, or rotate your shoulder to create the space needed to pull the arm through.",
         "safety_critical": false,
         "answer_line": "Frees far carotid, buys time",
         "distractors": {

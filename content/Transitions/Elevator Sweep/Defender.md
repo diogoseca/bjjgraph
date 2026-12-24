@@ -4,7 +4,7 @@
 
 ---
 title: "Elevator Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Elevator Sweep in BJJ. Recognition cues, defensive options, counter strategies, and escape techniques from the top perspective."
+description: "Defending the Elevator Sweep from on top, you post your far hand on the falling side, or sprawl your hips back, or pull your overhooked elbow free."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Elevator Sweep in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elevator Sweep Defender",
-  "description": "How to defend against the Elevator Sweep in BJJ. Recognition cues, defensive options, counter strategies, and escape techniques from the top perspective.",
+  "description": "Defending the Elevator Sweep from on top, you post your far hand on the falling side, or sprawl your hips back, or pull your overhooked elbow free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Elevator Sweep in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

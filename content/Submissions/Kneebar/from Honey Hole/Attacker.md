@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Honey Hole Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the kneebar from Honey Hole position. Step-by-step execution, hip extension mechanics, counter-responses, and progressive training drills."
+description: "The Honey Hole Kneebar keeps the inside leg triangle, which already holds their hip. Do not force a denied heel grip: trap the leg and extend in a steady push."
 ---
 
 
@@ -117,7 +117,7 @@ description: "Learn to attack the kneebar from Honey Hole position. Step-by-step
       "name": "Why is it critical to apply kneebar pressure progressively rather than explosively in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The posterior cruciate ligament and knee joint capsule can sustain structural damage before the partner perceives sufficient pain to trigger a tap response. Unlike chokes where consciousness loss provides a natural stopping point, knee hyperextension can cause ligament tears in under one second of explosive force. Training partners may not tap fast enough to prevent injury from a spiked kneebar, resulting in 6-12 months of recovery from PCL reconstruction. Progressive pressure over 3-5 seconds gives adequate time for the tap signal."
+        "text": "The posterior cruciate ligament and knee joint capsule can sustain structural damage before the partner perceives sufficient pain to trigger a tap response. Knee hyperextension can cause ligament tears in under one second of explosive force. Training partners may not tap fast enough to prevent injury from a spiked kneebar, resulting in 6-12 months of recovery from PCL reconstruction. Progressive pressure over 3-5 seconds gives adequate time for the tap signal."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to attack the kneebar from Honey Hole position. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Honey Hole Attacker",
-  "description": "Learn to attack the kneebar from Honey Hole position. Step-by-step execution, hip extension mechanics, counter-responses, and progressive training drills.",
+  "description": "The Honey Hole Kneebar keeps the inside leg triangle, which already holds their hip. Do not force a denied heel grip: trap the leg and extend in a steady push.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the kneebar from Honey Hole position. Step-by-step
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Honey-Hole/Attacker"
     }
   ]
 }

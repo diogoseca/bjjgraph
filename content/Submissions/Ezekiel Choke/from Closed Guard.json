@@ -1,7 +1,7 @@
 {
   "name": "Ezekiel Choke from Closed Guard",
   "summary": "The Ezekiel Choke from Closed Guard is a surprise gi choke the top player applies from inside the opponent's closed guard, threading one hand into the opposite sleeve and dragging the forearm blade across the throat to compress the carotid arteries.",
-  "description": "Master the Ezekiel Choke from inside closed guard top. Gi sleeve grip setup, surprise attack timing, finishing mechanics, and complete defensive counter guide.",
+  "description": "From Closed Guard top, the Ezekiel Choke attacks from inside their legs. Thread one hand into the other sleeve and slide your free forearm on the throat.",
   "tags": [
     "bjj",
     "submission",
@@ -147,7 +147,7 @@
   ],
   "attacker": {
     "name": "from Closed Guard Attacker",
-    "description": "Learn to attack with the Ezekiel Choke from closed guard top. Step-by-step sleeve grip setup, finishing mechanics, and strategies for handling defensive counters.",
+    "description": "With the Ezekiel Choke from Closed Guard, you give up posture to attack. Disguise the sleeve grip, then sink your chest on them and your head to the mat.",
     "overview": "Attacking with the Ezekiel Choke from inside closed guard requires precise timing and full commitment to an unconventional strategy. You are deliberately choosing to attack from what is traditionally a defensive position for the top player, sacrificing posture maintenance for an offensive opportunity that most opponents will not anticipate. Success depends on disguising the sleeve grip entry, controlling the opponent's upper body reactions, and finishing decisively before they can mount effective defense. The tight quarters of closed guard actually work in your favor once grips are established, as the bottom player's own leg lock keeps you at ideal choking distance. The key distinction from the mount-based Ezekiel is that you have less margin for error and must commit fully once the setup is initiated, because a failed attempt from closed guard leaves you in a far more vulnerable position than a failed attempt from mount.",
     "key_principles": [
       "Disguise the sleeve grip entry by making it appear like a normal gi adjustment or posture settlement",
@@ -579,8 +579,8 @@
         "answer_line": "Blade on throat, strip failing",
         "distractors": {
           "plausible": [
-            "As soon as the arm nears your neck",
-            "After you fail to bridge out"
+            "Once your vision starts to narrow",
+            "After one more bridge attempt"
           ],
           "trap": [
             "Gut it out and break the grip"

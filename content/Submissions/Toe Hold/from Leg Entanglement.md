@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Leg Entanglement | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from leg entanglement positions in BJJ. Expert guide to figure-four grip mechanics, rotational finishing, and safe training protocols."
+description: "The Toe Hold from Leg Entanglement needs no open heel, so it works from nearly any tangle. Cup the foot, pull your elbows in and turn your torso."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from leg entanglement positions in BJJ. Expert
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Leg Entanglement",
-  "description": "Master the toe hold from leg entanglement positions in BJJ. Expert guide to figure-four grip mechanics, rotational finishing, and safe training protocols.",
+  "description": "The Toe Hold from Leg Entanglement needs no open heel, so it works from nearly any tangle. Cup the foot, pull your elbows in and turn your torso.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the toe hold from leg entanglement positions in BJJ. Expert
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Leg Entanglement", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Leg-Entanglement" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Leg Entanglement", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Leg-Entanglement" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the toe hold from leg entanglement positions in BJJ. Expert
   "@type": "DefinedTerm",
   "name": "Toe Hold from Leg Entanglement",
   "description": "The toe hold from leg entanglement is a rotational ankle lock that uses a figure-four grip across the ball of the foot to twist the toes inward toward the opponent's midline, attacking the ankle ligaments and midfoot from any ashi garami variant.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

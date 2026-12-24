@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction from Clamp Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to extract your trapped arm from clamp guard in BJJ. Step-by-step guide covering rotational mechanics, grip stripping, and safe extraction paths that avoid feeding submissions."
+description: "Arm Extraction from Clamp Guard is for the top player. Put a hand on their hip, wedge your knee in, shift sideways away from the trapped arm and pull it out."
 ---
 
 
@@ -107,7 +107,7 @@ description: "Learn to extract your trapped arm from clamp guard in BJJ. Step-by
       "name": "You feel their hips elevate into your shoulder mid-extraction. What is happening and what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The hip elevation indicates the opponent is loading an armbar. Your extraction motion has likely straightened your arm enough to create the extension angle they need for the finish. Immediately abandon the extraction attempt, bend your elbow aggressively, and rotate your thumb toward the ceiling for armbar defense. Pull your elbow toward your own ribcage and re-establish posture before reattempting. Never fight through an armbar load — reset completely and address the angle that created the threat before trying again."
+        "text": "The hip elevation indicates the opponent is loading an armbar. Your extraction motion has likely straightened your arm enough to create the extension angle they need for the finish. Immediately abandon the extraction attempt and bend your elbow aggressively. If your arm is already straight and you cannot bend it again at once, tap. Pull your elbow toward your own ribcage and re-establish posture before reattempting. Never fight through an armbar load — reset completely and address the angle that created the threat before trying again."
       }
     },
     {
@@ -136,7 +136,7 @@ description: "Learn to extract your trapped arm from clamp guard in BJJ. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction from Clamp Guard Attacker",
-  "description": "Learn to extract your trapped arm from clamp guard in BJJ. Step-by-step guide covering rotational mechanics, grip stripping, and safe extraction paths that avoid feeding submissions.",
+  "description": "Arm Extraction from Clamp Guard is for the top player. Put a hand on their hip, wedge your knee in, shift sideways away from the trapped arm and pull it out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to extract your trapped arm from clamp guard in BJJ. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -268,7 +268,7 @@ As the top player caught in clamp guard, your immediate priority is freeing your
 <p class="section-subtitle">How might your opponent counter Arm Extraction from Clamp Guard?</p>
 
 - **Opponent tightens clamp and re-angles hips to follow your movement before extraction completes** (Effectiveness: High) - Your Response: Reset and re-strip their wrist grip before re-attempting. Increase knee wedge pressure and address their hip angle by pushing their far hip with your free hand before the next extraction attempt. → Leads to [[Positions/Clamp Guard]]
-- **Opponent attacks armbar by extending hips against your shoulder as your arm straightens during extraction** (Effectiveness: High) - Your Response: Immediately bend your elbow and rotate thumb upward for armbar defense. Do not continue extraction if your arm begins to straighten — retract toward your body and re-establish posture before attempting a different extraction angle. → Leads to [[Positions/Armbar Control]]
+- **Opponent attacks armbar by extending hips against your shoulder as your arm straightens during extraction** (Effectiveness: High) - Your Response: Immediately bend your elbow and hold the bend with your free hand. Do not continue extraction if your arm begins to straighten — retract toward your body and re-establish posture before attempting a different extraction angle. → Leads to [[Positions/Armbar Control]]
 - **Opponent shoots their leg over your shoulder to enter triangle when you create lateral angle during extraction** (Effectiveness: Medium) - Your Response: Keep your posture tall and drive your trapped-side shoulder forward into their thigh to prevent the leg from clearing over your head. If the triangle is partially locked, posture immediately and begin standard triangle defense protocols. → Leads to [[Positions/Clamp Guard]]
 - **Opponent uses sweep attempt exploiting your compromised base during the weight shift phase of extraction** (Effectiveness: Medium) - Your Response: Maintain wide base with your free leg posted far to the side. Keep your center of gravity low and distribute weight evenly rather than fully committing to the extraction direction. If partially swept, post with your free hand and recover base before continuing. → Leads to [[Positions/Clamp Guard]]
 

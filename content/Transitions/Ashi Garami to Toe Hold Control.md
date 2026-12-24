@@ -28,7 +28,7 @@ description: "Enter Toe Hold Control from Ashi Garami in BJJ. Switch from the st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ashi Garami to Toe Hold Control", "item": "https://bjjgraph.org/Transitions/Ashi-Garami-to-Toe-Hold-Control" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Enter Toe Hold Control from Ashi Garami in BJJ. Switch from the st
   "@type": "DefinedTerm",
   "name": "Ashi Garami to Toe Hold Control",
   "description": "The Ashi Garami to Toe Hold Control entry switches the leg-locker's straight-ankle-lock grip into a figure-four around the trapped foot, isolating the ankle to establish a dominant toe hold control position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

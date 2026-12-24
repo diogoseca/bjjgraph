@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar on Free Arm Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Armbar on Free Arm in BJJ. Recognition cues, defensive options, and escape strategies from Gift Wrap armbar."
+description: "Defending the Armbar on Free Arm, clamp your elbow to your ribs and grip your own body. Turn into their hip pivot, or spin out with a hitchhiker escape."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Armbar on Free Arm in BJJ. Recognition cues,
       "name": "Gift Wrap armbar, can't pull your free arm back: last-resort defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rotate your forearm so your thumb points toward the ceiling, which strengthens the elbow joint's resistance to hyperextension. Simultaneously grip your own wrist with whatever reach your trapped Gift Wrap arm allows, or clasp your hands together if possible. Bridge your hips toward the attacker to stack them and compromise their finishing angle. If extension continues, tap before feeling a pop - preserving your elbow is more important than the round."
+        "text": "Grip your own wrist with whatever reach your trapped Gift Wrap arm allows, or clasp your hands together if possible. Bridge your hips toward the attacker to stack them and compromise their finishing angle. If they pull the arm straight and you cannot bend it again at once, tap - preserving your elbow is more important than the round."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Armbar on Free Arm in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar on Free Arm Defender",
-  "description": "How to defend against Armbar on Free Arm in BJJ. Recognition cues, defensive options, and escape strategies from Gift Wrap armbar.",
+  "description": "Defending the Armbar on Free Arm, clamp your elbow to your ribs and grip your own body. Turn into their hip pivot, or spin out with a hitchhiker escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Armbar on Free Arm in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

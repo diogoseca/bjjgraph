@@ -61,7 +61,7 @@ description: "Defend and escape the Kimura from Kuzure Kesa Gatame. Recognition 
       "name": "At what point should you tap to the Kimura from Kuzure Kesa Gatame to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel your wrist being rotated behind the plane of your back. Once the shoulder's internal rotation limit has been exceeded, there is no muscular defense available and the joint structures begin to fail rapidly. In training, always err on the side of tapping early—the shoulder joint is slow to heal and injuries frequently become chronic. Use verbal tap, hand tap, or foot tap, whichever signal is available fastest."
+        "text": "Tap immediately when you cannot stop the rotation, at the latest when you feel your wrist being rotated behind the plane of your back. Once the shoulder's internal rotation limit has been exceeded, there is no muscular defense available and the joint structures begin to fail rapidly. In training, always err on the side of tapping early—the shoulder joint is slow to heal and injuries frequently become chronic. Use verbal tap, hand tap, or foot tap, whichever signal is available fastest."
       }
     },
     {
@@ -115,19 +115,19 @@ description: "Defend and escape the Kimura from Kuzure Kesa Gatame. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Kuzure Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kuzure-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kuzure-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kuzure-Kesa-Gatame/Defender"
     }
   ]
 }

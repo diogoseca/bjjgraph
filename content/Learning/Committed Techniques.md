@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "strategy", "committed-techniques"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Attack with a fallback", "item": "https://bjjgraph.org/Learning/Committed-Techniques"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "strategy", "committed-techniques"]
   "@type": "DefinedTerm",
   "name": "Attack with a fallback",
   "description": "An attack with a fallback gives you a useful next position when the opponent stops the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

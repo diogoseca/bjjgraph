@@ -91,7 +91,7 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
       "name": "S-Mount Armbar, they grab their collar: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Address the collar grip before continuing the transition. Use both hands to pry their fingers off the collar one at a time, or wedge your forearm under their wrist to lever the grip open. If the grip is too strong to break, switch to a mounted triangle by threading your leg under their chin, as the bent arm creates the necessary opening for the triangle configuration."
+        "text": "Address the collar grip before continuing the transition. Use both hands to pry their fingers off the collar one at a time, or wedge your forearm under their wrist to lever the grip open. If the grip is too strong to break, switch to a mounted triangle by threading your leg under their neck, as the bent arm creates the necessary opening for the triangle configuration."
       }
     },
     {
@@ -161,7 +161,7 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -326,7 +326,7 @@ The S Mount Armbar Setup from the attacker's perspective is about converting sup
 
 <p class="section-subtitle">How might your opponent counter S Mount Armbar Setup?</p>
 
-- **Opponent bends trapped arm and grips own collar or lapel to prevent extension** (Effectiveness: High) - Your Response: Break the grip by prying fingers from collar one at a time, or wedge your forearm under their wrist to lever the grip open. If grip is unbreakable, transition to mounted triangle by threading your leg under their chin. → Leads to [[Positions/Mount/S Mount]]
+- **Opponent bends trapped arm and grips own collar or lapel to prevent extension** (Effectiveness: High) - Your Response: Break the grip by prying fingers from collar one at a time, or wedge your forearm under their wrist to lever the grip open. If grip is unbreakable, transition to mounted triangle by threading your leg under their neck. → Leads to [[Positions/Mount/S Mount]]
 - **Opponent bridges explosively and hip escapes during the fall-back transition window** (Effectiveness: Medium) - Your Response: Follow their hip movement while maintaining wrist control and complete the armbar from the adjusted angle. If they create too much space, abandon the attempt and recover mount position immediately. → Leads to [[Positions/Half Guard]]
 - **Opponent turns into you and attempts to come to knees during the transition** (Effectiveness: Medium) - Your Response: Use your leg over their head to block the turn, driving your shin across their face to prevent rotation. If they successfully turn, transition to back take as their turning movement exposes the back. → Leads to [[Positions/Mount/S Mount]]
 - **Opponent pushes your near leg off their head with their free hand during setup** (Effectiveness: Low) - Your Response: Immediately re-step the leg over their head while maintaining wrist control. The brief disruption is insufficient for escape if two-on-one arm control remains intact throughout their defensive attempt. → Leads to [[Positions/Mount/S Mount]]

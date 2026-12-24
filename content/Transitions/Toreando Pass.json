@@ -1,7 +1,7 @@
 {
   "name": "Toreando Pass",
   "summary": "The Toreando Pass is a standing open-guard pass where you grip both of the opponent's knees or pant legs and step laterally while redirecting their legs the opposite way, clearing a direct path to side control.",
-  "description": "Master the Toreando Pass in BJJ. Control opponent's legs, create angles, pass to dominant position. Success: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Toreando Pass beats Open Guard with grips on the knees or pants. Step to the side, send the legs the other way and drive your hips past them.",
   "tags": [
     "bjj",
     "guard passing",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Toreando Pass Attacker",
-    "description": "How to execute Toreando Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "In the Toreando Pass, you push down on their legs, then swing them one way as you step the other. Drop chest pressure onto them to take Side Control.",
     "overview": "The Toreando Pass is a standing guard pass built on bilateral leg control and explosive lateral movement. The passer grips both of the opponent's knees or pant legs, then simultaneously steps to one side while redirecting the opponent's legs to the opposite side. This opposing-vector motion breaks the guard player's hip connection and clears a direct path to side control. The technique rewards practitioners who develop strong grip fighting, explosive footwork, and the ability to read defensive reactions in real time. Because the Toreando creates a binary choice for the defender — either allow the pass or turn and expose the back — it functions as both a standalone pass and a forcing mechanism that opens chain-passing opportunities.\n\nNeutralize obstructing grips before securing both legs; release one hand deliberately if another grip must be stripped. Control the outside of the knees or trouser fabric, redirect the elevated legs laterally, and circle the other way before the guard player tracks your hips. Clear the knees and consolidate torso control. Keep fingers outside trouser openings.",
     "key_principles": [
       "Establish dominant grips on opponent's knees or pants before initiating the pass",
@@ -470,7 +470,7 @@
   },
   "defender": {
     "name": "Toreando Pass Defender",
-    "description": "How to defend against Toreando Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "To stop the Toreando Pass, strip the knee grips early and keep a foot on their hip or bicep. Turn your hips with them or drag the collar as they step.",
     "overview": "Defending the Toreando Pass requires early recognition, disciplined grip fighting, and active hip engagement to prevent the passer from establishing the bilateral leg control and lateral angle that make this pass so effective. The guard player's primary objective is to deny the passer's knee or pant grips, maintain at least one foot-on-hip frame, and keep the hips aligned toward the passer so that any lateral movement can be tracked. Because the Toreando relies on explosive speed and simultaneous leg redirection, the defender must respond in the earliest stages of the pass — once the passer has committed to the lateral step with strong grips, the window for effective defense narrows dramatically. Successful defense creates opportunities to either retain open guard through hip tracking and re-framing, or to capitalize on the passer's lateral commitment by attacking with sweeps that exploit their displaced base. The best defenders treat Toreando defense not as a passive survival exercise but as an offensive opportunity: the passer's movement creates predictable angles that can be countered with well-timed inversions, hip switches, and collar drags.",
     "key_principles": [
       "Deny bilateral grip control through proactive grip fighting — strip or redirect any hand that reaches for your knees or pant legs before the passer can establish the second grip",

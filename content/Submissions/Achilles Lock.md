@@ -4,7 +4,7 @@
 
 ---
 title: "Achilles Lock | BJJ Submission Family | BJJ Graph"
-description: "Master the Achilles Lock leg submission in BJJ. Complete guide covering setup mechanics, finishing details, and safety protocols from Ashi Garami positions."
+description: "The Achilles Lock wedges your forearm or wrist bone across their Achilles tendon. Extending your hips then compresses the tendon and overextends the ankle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Achilles Lock leg submission in BJJ. Complete guide cov
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Achilles Lock",
-  "description": "Master the Achilles Lock leg submission in BJJ. Complete guide covering setup mechanics, finishing details, and safety protocols from Ashi Garami positions.",
+  "description": "The Achilles Lock wedges your forearm or wrist bone across their Achilles tendon. Extending your hips then compresses the tendon and overextends the ankle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Achilles Lock leg submission in BJJ. Complete guide cov
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Achilles Lock", "item": "https://bjjgraph.org/Submissions/Achilles-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Achilles Lock leg submission in BJJ. Complete guide cov
   "@type": "DefinedTerm",
   "name": "Achilles Lock",
   "description": "The Achilles Lock is a straight-ankle leg lock that wedges the forearm or wrist bone across the Achilles tendon and extends the hips, compressing the tendon and hyperextending the ankle to force a tap from Ashi Garami positions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

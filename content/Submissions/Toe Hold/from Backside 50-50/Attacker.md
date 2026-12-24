@@ -155,19 +155,19 @@ description: "Attack the toe hold from Backside 50-50 with precision. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Backside-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Backside-50-50/Attacker"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Kouchi Gari",
-  "description": "Master Kouchi Gari in BJJ. Small inner reap takedown from standing clinch with diagonal off-balancing. Complete guide with execution steps and combinations.",
+  "description": "Kouchi Gari from the Clinch is a small inner reap. Off balance them diagonally backward, hook behind their near ankle and drive them down to Side Control.",
   "tags": [
     "bjj",
     "judo",
@@ -98,7 +98,7 @@
   ],
   "attacker": {
     "name": "Kouchi Gari Attacker",
-    "description": "How to execute Kouchi Gari in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Kouchi Gari needs a collar grip and a sleeve or wrist. Step deep with your base leg, reap their ankle and keep driving your hips into the top pin.",
     "overview": "As the attacker executing Kouchi Gari, your primary objective is to remove your opponent's base through a coordinated upper-body pull and lower-body reap that dumps them diagonally backward onto the mat. The technique demands precise timing: you must read when your opponent's weight settles onto the target leg, generate diagonal kuzushi with your grips, and execute the small reaping motion in a single fluid sequence. Unlike power throws, Kouchi Gari rewards sensitivity and combination thinking over brute force. The attacker who treats this as the opening move in a series—rather than a standalone throw—will find dramatically higher returns, because every defensive reaction your opponent makes opens a clear follow-up attack.",
     "key_principles": [
       "Off-balance opponent diagonally backward before attempting the reap",
@@ -399,7 +399,7 @@
   },
   "defender": {
     "name": "Kouchi Gari Defender",
-    "description": "How to defend against Kouchi Gari in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Kouchi Gari draws its power from the upper body pull. React to that first: stay upright, widen your stance or step the targeted leg back early.",
     "overview": "Defending Kouchi Gari requires understanding that the throw's power comes primarily from upper body kuzushi, not the reaping leg. As the defender, your priority is to deny the diagonal off-balance by maintaining strong posture, active grip fighting, and awareness of your weight distribution. The moment you feel your collar being pulled diagonally and sense a foot approaching your ankle, you must react immediately—Kouchi Gari's window of execution is extremely short, and late reactions result in clean takedowns. Effective defense combines pre-emptive grip denial, reactive footwork, and the ability to convert failed Kouchi Gari attempts into your own offensive opportunities through counter throws or level changes.",
     "key_principles": [
       "Maintain upright posture and active grip fighting to deny the diagonal kuzushi needed for the throw",

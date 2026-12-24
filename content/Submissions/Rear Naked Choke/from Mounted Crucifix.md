@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Mounted Crucifix | BJJ Submission | BJJ Graph"
-description: "Learn to finish and defend the rear naked choke from mounted crucifix. Expert guide covering grip mechanics, choking arm placement, and escape methods."
+description: "The Rear Naked Choke from Mounted Crucifix is done from mount. Your legs hold their arms, one hand steers the head and the other arm slides under the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to finish and defend the rear naked choke from mounted cruci
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Mounted Crucifix",
-  "description": "Learn to finish and defend the rear naked choke from mounted crucifix. Expert guide covering grip mechanics, choking arm placement, and escape methods.",
+  "description": "The Rear Naked Choke from Mounted Crucifix is done from mount. Your legs hold their arms, one hand steers the head and the other arm slides under the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn to finish and defend the rear naked choke from mounted cruci
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Mounted-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Mounted-Crucifix" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "Learn to finish and defend the rear naked choke from mounted cruci
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Mounted Crucifix",
   "description": "The rear naked choke from mounted crucifix is a blood choke finished from the mount with the opponent's arms trapped by the legs, threading the choking arm under the chin to compress both carotid arteries against minimal defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

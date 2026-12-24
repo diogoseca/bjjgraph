@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Half Guard Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Butterfly Half Guard Sweep. Setup requirements, step-by-step execution, timing, and adjustments for sweeping from butterfly half guard bottom."
+description: "For the Butterfly Half Guard Sweep, dig a deep underhook, angle your hips, load them onto the hook and lift while pulling toward your opposite hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Butterfly Half Guard Sweep. Setup 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Half Guard Sweep Attacker",
-  "description": "Complete guide to executing the Butterfly Half Guard Sweep. Setup requirements, step-by-step execution, timing, and adjustments for sweeping from butterfly half guard bottom.",
+  "description": "For the Butterfly Half Guard Sweep, dig a deep underhook, angle your hips, load them onto the hook and lift while pulling toward your opposite hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Butterfly Half Guard Sweep. Setup 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

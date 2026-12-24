@@ -149,19 +149,19 @@ description: "High Elbow Guillotine from Hindulotine (attacker): Control the low
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "High Elbow Guillotine from Hindulotine",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Hindulotine"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Hindulotine/Attacker"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Hindulotine/Attacker"
     }
   ]
 }

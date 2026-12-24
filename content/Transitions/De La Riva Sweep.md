@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva Sweep | BJJ Technique | BJJ Graph"
-description: "Learn De La Riva Sweep in BJJ. Step-by-step execution from De La Riva Guard to top position. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%."
+description: "The De La Riva Sweep starts with the hook deep behind the opponent's knee. Tip them sideways, extend the hook, pull, and come up in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn De La Riva Sweep in BJJ. Step-by-step execution from De La R
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva Sweep",
-  "description": "Learn De La Riva Sweep in BJJ. Step-by-step execution from De La Riva Guard to top position. Success rates: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The De La Riva Sweep starts with the hook deep behind the opponent\u0027s knee. Tip them sideways, extend the hook, pull, and come up in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn De La Riva Sweep in BJJ. Step-by-step execution from De La R
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "De La Riva Sweep", "item": "https://bjjgraph.org/Transitions/De-La-Riva-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn De La Riva Sweep in BJJ. Step-by-step execution from De La R
   "@type": "DefinedTerm",
   "name": "De La Riva Sweep",
   "description": "The De La Riva Sweep is a hook-based off-balancing sweep from De La Riva Guard where the bottom player extends the DLR hook while pulling the sleeve and collar to topple a posturing passer and come up to top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

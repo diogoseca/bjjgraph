@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey, masterListSeam } from "../dsl"
+import { heldReward, journey, masterListSeam } from "../dsl"
 
 /** MASTER THE GAME OPENS ON ITS FIRST CARD, AND THE MAP SHOWS THE NODE IN FOCUS ONE WAY (PUX1). The owner, 1 Dec 2026, about
  * the page under the belt line: "should instead show the first card open ready to be solved, with card navigation buttons on
@@ -315,6 +315,7 @@ for (const touch of [true, false]) {
       await expect(page.locator("[data-master-dock]"), "premise: a card is open").toBeVisible({ timeout: 30_000 })
       await j.advance(600)
       await page.evaluate(() => (window as W).__neural.queueChallengeReward("coin", "frame-job"))
+      await heldReward(page)
       // the card enters (ngCardIn, 0.24 s, from opacity 0): pressed once it is there, as a player sees it
       await page.locator(".ng-challenge-reward").evaluate((el) => Promise.all(el.getAnimations().map((x) => x.finished)))
       await press(page, "[data-reward-collection]", "View Collection", touch)

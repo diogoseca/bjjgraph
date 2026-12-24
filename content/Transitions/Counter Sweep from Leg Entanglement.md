@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Sweep from Leg Entanglement | BJJ Technique | BJJ Graph"
-description: "Master the counter sweep from leg entanglement in BJJ. Complete guide to reversing leg lock attacks, sweeping to side control, and punishing overcommitted ashi garami players."
+description: "Counter Sweep from Leg Entanglement waits for the attacker's balance to tip, then posts a hand and drives your hips forward to end up on top of them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the counter sweep from leg entanglement in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Sweep from Leg Entanglement",
-  "description": "Master the counter sweep from leg entanglement in BJJ. Complete guide to reversing leg lock attacks, sweeping to side control, and punishing overcommitted ashi garami players.",
+  "description": "Counter Sweep from Leg Entanglement waits for the attacker\u0027s balance to tip, then posts a hand and drives your hips forward to end up on top of them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the counter sweep from leg entanglement in BJJ. Complete gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Sweep from Leg Entanglement", "item": "https://bjjgraph.org/Transitions/Counter-Sweep-from-Leg-Entanglement" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the counter sweep from leg entanglement in BJJ. Complete gu
   "@type": "DefinedTerm",
   "name": "Counter Sweep from Leg Entanglement",
   "description": "The Counter Sweep from Leg Entanglement is a bottom-position reversal in which the defender weaponizes a leg-lock attacker's committed weight and compromised base, off-balancing them with explosive hip drive to sweep into Side Control before the submission finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

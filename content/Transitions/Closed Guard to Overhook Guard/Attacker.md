@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Overhook Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to establish overhook guard from closed guard bottom in BJJ. Step-by-step guide to securing the overhook grip, breaking posture, and converting to offensive guard."
+description: "Closed Guard to Overhook Guard has you pull their posture down with a collar grip, wrap the reaching arm and reach deep to their lat or shoulder blade."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to establish overhook guard from closed guard bottom in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Overhook Guard Attacker",
-  "description": "How to establish overhook guard from closed guard bottom in BJJ. Step-by-step guide to securing the overhook grip, breaking posture, and converting to offensive guard.",
+  "description": "Closed Guard to Overhook Guard has you pull their posture down with a collar grip, wrap the reaching arm and reach deep to their lat or shoulder blade.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to establish overhook guard from closed guard bottom in BJJ. S
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Arm Triangle Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Arm Triangle Setup from North-South keeps chest pressure while your hips travel to Side Control. There you drop your ear to the mat and squeeze."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Arm Triangle Setup in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle Setup Attacker",
-  "description": "How to execute Arm Triangle Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Arm Triangle Setup from North-South keeps chest pressure while your hips travel to Side Control. There you drop your ear to the mat and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Arm Triangle Setup in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

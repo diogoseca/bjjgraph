@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Mounted Crucifix Entry in BJJ. Recognition cues, defensive options, and escape strategies when opponent attempts crucifix from S Mount."
+description: "Stop the Mounted Crucifix Entry by keeping your far arm tight and never reaching across. When they shift forward to thread the leg, bridge toward it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Mounted Crucifix Entry in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Entry Defender",
-  "description": "How to defend against Mounted Crucifix Entry in BJJ. Recognition cues, defensive options, and escape strategies when opponent attempts crucifix from S Mount.",
+  "description": "Stop the Mounted Crucifix Entry by keeping your far arm tight and never reaching across. When they shift forward to thread the leg, bridge toward it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Mounted Crucifix Entry in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

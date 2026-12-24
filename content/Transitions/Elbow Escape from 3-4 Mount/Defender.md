@@ -129,7 +129,7 @@ description: "Prevent the Elbow Escape from 3-4 Mount as the top player. Learn t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

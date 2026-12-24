@@ -61,7 +61,7 @@ description: "Defend against the Bow and Arrow Choke from Rear Triangle. Recogni
       "name": "When should you tap to the Bow and Arrow Choke from Rear Triangle and what signals should you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the collar grip is deep on your neck and the extension begins with both grips established. Use any available tap signal: verbal tap, physical hand tap on the attacker's body or the mat, or foot tap on the mat. If you feel lightheadedness, vision changes, or tingling, tap immediately regardless of your defensive position. In training, always err on the side of tapping early since this blood choke can produce unconsciousness in seconds."
+        "text": "Tap immediately when you feel the collar grip is deep on your neck and the extension begins with both grips established. Use any available tap signal: verbal tap, physical hand tap on the attacker's body or the mat, or foot tap on the mat. Lightheadedness, vision changes or tingling mean you are already late: tap at once. In training, always err on the side of tapping early since this blood choke can produce unconsciousness in seconds."
       }
     },
     {
@@ -123,19 +123,19 @@ description: "Defend against the Bow and Arrow Choke from Rear Triangle. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Rear Triangle",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rear-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rear-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rear-Triangle/Defender"
     }
   ]
 }

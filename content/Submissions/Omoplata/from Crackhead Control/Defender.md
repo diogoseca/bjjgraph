@@ -107,19 +107,19 @@ description: "Recognize Omoplata from Crackhead Control and interrupt its requir
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Crackhead Control",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Crackhead-Control"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Crackhead-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Crackhead-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Crackhead-Control/Defender"
     }
   ]
 }

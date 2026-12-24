@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Entangle to 50-50 from Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the counter entangle to 50-50 from ashi garami. Step-by-step leg threading mechanics, grip transitions, and immediate attack options from the new entanglement position."
+description: "Counter Entangle to 50-50 from Ashi starts in your own Inside Ashi-Garami: hold their heel, turn your hips in and thread your free leg over their thigh."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the counter entangle to 50-50 from ashi garami. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Entangle to 50-50 from Ashi Attacker",
-  "description": "Learn to execute the counter entangle to 50-50 from ashi garami. Step-by-step leg threading mechanics, grip transitions, and immediate attack options from the new entanglement position.",
+  "description": "Counter Entangle to 50-50 from Ashi starts in your own Inside Ashi-Garami: hold their heel, turn your hips in and thread your free leg over their thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the counter entangle to 50-50 from ashi garami. S
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

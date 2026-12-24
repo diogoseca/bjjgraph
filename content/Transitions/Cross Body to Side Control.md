@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body to Side Control | BJJ Technique | BJJ Graph"
-description: "Master Cross Body to Side Control in BJJ. Complete guide to flattening turtled opponents into side control using perpendicular pressure and weight transfer."
+description: "Cross Body to Side Control gives up the back take. Shoulder pressure from a perpendicular ride folds their turtle, and you pin them on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Cross Body to Side Control in BJJ. Complete guide to flatte
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body to Side Control",
-  "description": "Master Cross Body to Side Control in BJJ. Complete guide to flattening turtled opponents into side control using perpendicular pressure and weight transfer.",
+  "description": "Cross Body to Side Control gives up the back take. Shoulder pressure from a perpendicular ride folds their turtle, and you pin them on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Cross Body to Side Control in BJJ. Complete guide to flatte
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Body to Side Control", "item": "https://bjjgraph.org/Transitions/Cross-Body-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Cross Body to Side Control in BJJ. Complete guide to flatte
   "@type": "DefinedTerm",
   "name": "Cross Body to Side Control",
   "description": "Cross Body to Side Control is a turtle-attack transition where the top player abandons the back take and instead drives perpendicular shoulder pressure to collapse a turtled opponent's structure, flattening them onto their back into dominant side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

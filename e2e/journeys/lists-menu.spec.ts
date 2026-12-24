@@ -387,4 +387,28 @@ test.describe("at 390x631 by touch", () => {
     await tapAt(page, dots);
     await menuWhole(page, last, 390, 631, true, "390, a scrolled drawer");
   });
+
+  // THE LIST MAKES THE ROOM (v1.409.0). The row stands by the menu's own height: too high for its menu above it, the hand under it. Until v1.424.3
+  // this was asked of the last row in the list's middle alone, which has had room to spare since the list grew: green without the rule.
+  test("a row too high for its menu above it, the hand under it: the list scrolls it down by what it lacks", async ({ page }) => {
+    const j = journey(page);
+    await j.boot("/");
+    await j.land("Mount Top");
+    await seed(page, Array.from({ length: 9 }, (_, i) => ({ name: "Class " + (i + 1) + ": a longer name for the row", n: 1 })));
+    const row = (await page.evaluate(() => (window as W).__neural.listsArray())).slice(-4)[0] as string, dots = `[data-list-menu="${row}"]`;
+    await openByTouch(page);
+    await page.locator(`[data-list-row="${row}"]`).evaluate((el) => el.scrollIntoView({ block: "center" }));
+    await page.waitForTimeout(150);
+    await tapAt(page, dots);
+    const tall = (await boxOf(page, menuSel(row))).height;
+    for (const short of [16, 40]) {
+      await page.keyboard.press("Escape");
+      await page.locator(`[data-list-row="${row}"]`).evaluate((el, top) => { el.closest(".ng-learning-list")!.scrollTop += el.getBoundingClientRect().top - top; }, tall - short);
+      await page.waitForTimeout(150);
+      const at = (await boxOf(page, dots)).y;
+      expect(Math.abs(at - (tall - short)), `premise: the row stands ${short} px short of its menu's height (${at}, ${tall})`).toBeLessThan(8);
+      await tapAt(page, dots);
+      await menuWhole(page, row, 390, 631, true, `390, a row ${short} px short of room above`);
+    }
+  });
 });

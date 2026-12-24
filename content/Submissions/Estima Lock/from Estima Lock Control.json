@@ -1,7 +1,7 @@
 {
   "name": "Estima Lock from Estima Lock Control",
   "summary": "The Estima Lock from Estima Lock Control is the direct finishing sequence of an inverted footlock, applying progressive dorsiflexion pressure that drives the forefoot upward over the fulcrum through a consolidated figure-four grip and hip line once positional control is fully secured.",
-  "description": "Master the Estima Lock finish from Estima Lock control. Complete guide to foot lock mechanics, grip configuration, dorsiflexion pressure, and safe application.",
+  "description": "The Estima Lock from Estima Lock Control finishes a held inverted footlock. Deepen your forearm on their foot, drive your hips in and bend the forefoot.",
   "tags": [
     "bjj",
     "submission",
@@ -145,7 +145,7 @@
   ],
   "attacker": {
     "name": "from Estima Lock Attacker",
-    "description": "Learn to execute the Estima Lock finish from Estima Lock control. Step-by-step guide covering grip mechanics, dorsiflexion pressure, and competition strategy.",
+    "description": "With the Estima Lock already held in Estima Lock Control, check your figure four, deal with their free leg and keep their heel fixed as you press.",
     "overview": "Finishing the Estima Lock from an already-established control position provides the methodical advantage of having all positional prerequisites secured before initiating the submission sequence. The figure-four grip is consolidated, hip pressure against the opponent's calf creates the fulcrum, and the opponent's foot is trapped in the inverted orientation. From here, the finishing sequence focuses on optimizing the fulcrum angle, deepening the forearm fulcrum across the dorsal surface of the foot, and progressively applying dorsiflexion pressure through coordinated body mechanics rather than isolated arm strength. The distinction between a stalled Estima Lock and a finishing Estima Lock lies entirely in the precision of the final mechanical adjustments—small changes in forearm angle, hip pressure direction, and grip depth produce dramatic differences in submission effectiveness.",
     "key_principles": [
       "Coordinate hip drive with grip tightening so that pressure increases come from body mechanics rather than forearm strength alone",
@@ -429,7 +429,7 @@
   },
   "defender": {
     "name": "from Estima Lock Defender",
-    "description": "Learn to defend against the Estima Lock finish from Estima Lock control. Recognition cues, escape sequences, grip defense, and safe tap protocols for this foot lock.",
+    "description": "Caught in the Estima Lock from Estima Lock Control, turn your ankle against it early and use your free leg to push their hips away off your calf.",
     "overview": "Defending the Estima Lock finish from an established control position is significantly more challenging than defending during transitional catches because the attacker has already consolidated their positional control. The inverted foot orientation, figure-four grip, and hip fulcrum are all in place, meaning the defender must work against a mechanically optimized attack. Successful defense requires immediate counter-rotation of the ankle to reduce joint strain and buy time, active deployment of the free leg to disrupt the attacker's base and fulcrum connection, and systematic frame creation on the attacker's hips to generate the space needed for leg extraction. Critically, defenders must recognize the point at which the lock has reached mechanical completion and tap immediately—preserving ankle health for continued training is always more important than escaping any single submission attempt.",
     "key_principles": [
       "Counter-rotate the trapped ankle immediately upon recognizing the lock is being tightened to reduce strain on joint structures and buy escape time",
@@ -508,7 +508,7 @@
       {
         "error": "Waiting too long to tap when the lock reaches mechanical completion",
         "consequence": "Risk of serious ankle ligament tear, Achilles tendon damage, or foot ligament injury requiring weeks or months of recovery that removes you from training entirely",
-        "correction": "Recognize the mechanical completion point based on pain level, inability to counter-rotate, and loss of escape angles. Tap immediately and decisively. One tap from a training position preserves months of productive training."
+        "correction": "Recognize the closed lock by what you can no longer do, counter-rotate or find an escape angle, not by pain. Tap immediately and decisively. One tap from a training position preserves months of productive training."
       }
     ],
     "flashcards": [
@@ -530,13 +530,13 @@
       },
       {
         "question": "Estima Lock, defending: when do you tap instead of defending?",
-        "answer": "Tap immediately when you experience sharp pain in the ankle joint or Achilles tendon area, when you can no longer effectively counter-rotate against the lock angle, when your free leg has been controlled and you have no remaining escape tools, or when you feel the distinctive sensation of ligaments being loaded beyond their comfortable range. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury.",
+        "answer": "Tap immediately when you can no longer effectively counter-rotate against the lock angle, when your free leg has been controlled and you have no remaining escape tools, or when you feel the ankle being loaded toward the end of its range. Do not wait for sharp pain. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury.",
         "safety_critical": true,
-        "answer_line": "Sharp pain or no counters left",
+        "answer_line": "Lock closed, no counters left",
         "distractors": {
           "plausible": [
-            "Once your grips are broken",
-            "After your hips get flattened"
+            "Once the ankle really hurts",
+            "After one more try to twist out"
           ],
           "trap": [
             "Tough it out and hope it slips"

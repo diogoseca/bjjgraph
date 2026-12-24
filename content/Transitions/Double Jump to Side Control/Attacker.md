@@ -4,7 +4,7 @@
 
 ---
 title: "Double Jump to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Double Jump to Side Control transition. Step-by-step guide covering hook extraction, lateral hip-walk, and side control consolidation from turtle top."
+description: "Double Jump to Side Control swaps your hooks for a pin: hold the crossface or seat belt, pull the far hook first and walk your hips around their turtle."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Double Jump to Side Control transition. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Jump to Side Control Attacker",
-  "description": "Learn to execute the Double Jump to Side Control transition. Step-by-step guide covering hook extraction, lateral hip-walk, and side control consolidation from turtle top.",
+  "description": "Double Jump to Side Control swaps your hooks for a pin: hold the crossface or seat belt, pull the far hook first and walk your hips around their turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the Double Jump to Side Control transition. Step-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

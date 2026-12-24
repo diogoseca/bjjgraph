@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix | BJJ Position Guide | BJJ Graph"
-description: "Master Crucifix position in BJJ. Dominant arm-trapping control with high submission rate. Complete guide covering both perspectives, entries, submissions, and escapes."
+description: "The Crucifix traps both of the opponent's arms, one with your legs and the other with your hands. With their defences stripped, the chokes open up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Crucifix position in BJJ. Dominant arm-trapping control wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix",
-  "description": "Master Crucifix position in BJJ. Dominant arm-trapping control with high submission rate. Complete guide covering both perspectives, entries, submissions, and escapes.",
+  "description": "The Crucifix traps both of the opponent\u0027s arms, one with your legs and the other with your hands. With their defences stripped, the chokes open up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Crucifix position in BJJ. Dominant arm-trapping control wit
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Crucifix", "item": "https://bjjgraph.org/Positions/Crucifix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Crucifix position in BJJ. Dominant arm-trapping control wit
   "@type": "DefinedTerm",
   "name": "Crucifix",
   "description": "The Crucifix is a dominant BJJ control position that isolates both of the opponent's arms simultaneously—one trapped by the legs, the other pinned by the hands—stripping their defenses and opening high-percentage choke and arm-attack finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

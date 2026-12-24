@@ -1,6 +1,6 @@
 {
   "name": "Cross Collar Choke from Closed Guard",
-  "description": "Master the cross collar choke from closed guard with detailed grip mechanics, posture breaking sequences, and finishing details for gi BJJ practitioners.",
+  "description": "The Cross Collar Choke from Closed Guard breaks their posture with a collar drag. Both hands then cross into the collar while your knees keep them down.",
   "summary": "The cross collar choke from closed guard is a gi blood choke applied from the bottom by feeding two deep cross-collar grips and scissoring the forearm bones against both carotid arteries once the opponent's posture is broken.",
   "tags": [
     "bjj",
@@ -144,7 +144,7 @@
   ],
   "attacker": {
     "name": "from Closed Guard Attacker",
-    "description": "Learn to execute the cross collar choke from closed guard with deep grip placement, posture breaking mechanics, and systematic finishing sequences for gi BJJ.",
+    "description": "The Cross Collar Choke from Closed Guard begins with their posture broken. Feed a deep cross grip, add the second hand, drop your elbows and turn your wrists.",
     "overview": "Executing the cross collar choke from closed guard requires establishing a deep initial grip while your opponent's posture is broken, then methodically threading the second hand while maintaining control through your legs. The key attacking challenge is managing the grip sequence against gravity, since you are working from bottom position. Your locked legs provide the posture control necessary to prevent your opponent from sitting back and stripping grips, while your hips create angles that improve access to the far collar for your finishing hand. Patience is paramount: the first grip must be deep and secure before attempting the second, and your legs must do the heavy work of keeping the opponent's head and shoulders pulled forward throughout the entire sequence.",
     "key_principles": [
       "Establish deep first grip before any attempt at the second hand; a shallow first grip cannot generate sufficient choking pressure regardless of second grip quality",
@@ -582,7 +582,7 @@
       },
       {
         "question": "Closed Guard, caught in a cross collar choke: when and how do you tap?",
-        "answer": "Tap immediately when you feel bilateral pressure on the sides of your neck that restricts blood flow, indicated by a sensation of tightening or lightheadedness. Use a clear physical tap on your opponent's body, arm, or the mat with your hand, or verbally say 'tap' loudly. Blood chokes can cause unconsciousness in as few as 8-12 seconds under full pressure, so do not attempt to wait out the choke hoping it will loosen. If your hands are trapped, tap with your feet on the mat or on your opponent. Tapping early prevents unnecessary risk of unconsciousness and associated complications. There is no shame in tapping to a well-executed technique.",
+        "answer": "Tap immediately when you feel the collar tighten on both sides of your neck and you cannot loosen it. Do not wait for lightheadedness. Use a clear physical tap on your opponent's body, arm, or the mat with your hand, or verbally say 'tap' loudly. Blood chokes can cause unconsciousness in as few as 8-12 seconds under full pressure, so do not attempt to wait out the choke hoping it will loosen. If your hands are trapped, tap with your feet on the mat or on your opponent. Tapping early prevents unnecessary risk of unconsciousness and associated complications. There is no shame in tapping to a well-executed technique.",
         "safety_critical": true,
         "answer_line": "Tap early with hand, arm, or mat",
         "distractors": {

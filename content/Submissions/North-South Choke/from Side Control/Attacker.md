@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the North-South Choke from Side Control. Step-by-step transition, grip threading, shoulder pressure, and finishing mechanics."
+description: "The North-South Choke from Side Control doubles as a move to North-South. Thread your arm deep under the neck first, then walk round with your chest heavy."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the North-South Choke from Side Contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Side Control Attacker",
-  "description": "Complete attacking guide for the North-South Choke from Side Control. Step-by-step transition, grip threading, shoulder pressure, and finishing mechanics.",
+  "description": "The North-South Choke from Side Control doubles as a move to North-South. Thread your arm deep under the neck first, then walk round with your chest heavy.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Complete attacking guide for the North-South Choke from Side Contr
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Side Control",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Side-Control/Attacker"
     }
   ]
 }

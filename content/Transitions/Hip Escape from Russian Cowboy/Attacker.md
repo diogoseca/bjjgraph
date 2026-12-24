@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Russian Cowboy Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the hip escape from Russian Cowboy bottom. Learn frame creation, hook management, and systematic escape mechanics for half guard recovery."
+description: "Your Hip Escape from Russian Cowboy starts with the neck protected. Frame their hip, grab the hooking ankle and shrimp toward their free leg to Half Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the hip escape from Russian Cowboy bot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Russian Cowboy Attacker",
-  "description": "Complete guide to executing the hip escape from Russian Cowboy bottom. Learn frame creation, hook management, and systematic escape mechanics for half guard recovery.",
+  "description": "Your Hip Escape from Russian Cowboy starts with the neck protected. Frame their hip, grab the hooking ankle and shrimp toward their free leg to Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete guide to executing the hip escape from Russian Cowboy bot
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

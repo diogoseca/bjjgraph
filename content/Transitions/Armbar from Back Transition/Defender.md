@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Armbar from Back Transition in BJJ. Recognition cues, defensive timing windows, escape strategies, and recovery options from standing back control."
+description: "Defending the Armbar from Back Transition, keep your elbows in. If they take your wrist, tuck it back, turn into their leg swing or drop to turtle."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against the Armbar from Back Transition in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back Transition Defender",
-  "description": "How to defend against the Armbar from Back Transition in BJJ. Recognition cues, defensive timing windows, escape strategies, and recovery options from standing back control.",
+  "description": "Defending the Armbar from Back Transition, keep your elbows in. If they take your wrist, tuck it back, turn into their leg swing or drop to turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -135,7 +135,7 @@ description: "How to defend against the Armbar from Back Transition in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -200,7 +200,7 @@ Advanced defenders use the transition attempt as an escape opportunity. When the
 - Recognize the shift from choke to armbar early through tactile cues, particularly when the attacker's hand moves from your neck to your wrist or forearm
 - Retract any exposed arm immediately by pulling elbow to ribs and tucking your hand to your chest the moment you feel the attacker abandon the choke threat
 - Exploit the structural instability of the transition - the attacker's leg swing and rotation momentarily weaken their back control, creating escape opportunities
-- If caught in the armbar position, prioritize bending your arm and turning your thumb toward the ceiling to create the strongest anatomical resistance to hyperextension
+- If caught in the armbar position, prioritize bending your arm and clasping your hands to hold the bend
 - Stay connected to the attacker's body during the descent rather than trying to separate, as connection gives you more control over the landing position and escape angles
 
 

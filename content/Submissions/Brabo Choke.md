@@ -4,7 +4,7 @@
 
 ---
 title: "Brabo Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Brabo Choke is an arm-in blood choke, close to the Darce and the Anaconda. Your arm crosses the neck and the opponent's own shoulder closes the rest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Brabo Choke",
-  "description": "Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Brabo Choke is an arm-in blood choke, close to the Darce and the Anaconda. Your arm crosses the neck and the opponent\u0027s own shoulder closes the rest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Brabo Choke", "item": "https://bjjgraph.org/Submissions/Brabo-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
   "@type": "DefinedTerm",
   "name": "Brabo Choke",
   "description": "The Brabo Choke is an arm-in blood choke from the front headlock and top pins where you thread an arm across the opponent's neck and trap their own near-side shoulder against it, compressing the carotid arteries until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

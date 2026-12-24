@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Trap to Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and counter the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Recognition cues, frame timing, and guard recovery techniques."
+description: "When their feet start circling from Kimura Trap toward Ushiro Kesa Gatame, frame on the neck or shoulder, or slip a knee between you as they turn."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend and counter the Kimura Trap to Ushiro Kesa Gatame tr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Trap to Ushiro Kesa Gatame Defender",
-  "description": "How to defend and counter the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Recognition cues, frame timing, and guard recovery techniques.",
+  "description": "When their feet start circling from Kimura Trap toward Ushiro Kesa Gatame, frame on the neck or shoulder, or slip a knee between you as they turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend and counter the Kimura Trap to Ushiro Kesa Gatame tr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -115,7 +115,7 @@ description: "Defend against the Frame and Shrimp escape from Knee on Belly. Top
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

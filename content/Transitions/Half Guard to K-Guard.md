@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to K-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Transition to K-Guard from Half Guard Bottom in BJJ. Complete guide with inverted hook entry mechanics, counters, and defensive strategies."
+description: "Half Guard to K-Guard swaps your inside hook for an inverted one across their trapped leg and adds a butterfly hook at the hip, all behind active frames."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to K-Guard from Half Guard Bottom in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to K-Guard",
-  "description": "Master the Transition to K-Guard from Half Guard Bottom in BJJ. Complete guide with inverted hook entry mechanics, counters, and defensive strategies.",
+  "description": "Half Guard to K-Guard swaps your inside hook for an inverted one across their trapped leg and adds a butterfly hook at the hip, all behind active frames.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Transition to K-Guard from Half Guard Bottom in BJJ. Co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to K-Guard", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-K-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Transition to K-Guard from Half Guard Bottom in BJJ. Co
   "@type": "DefinedTerm",
   "name": "Half Guard to K-Guard",
   "description": "Half Guard to K-Guard is a bottom-game reconfiguration in which the half-guard player swaps a standard inside hook for an inverted hook crossing the opponent's trapped leg plus an elevating butterfly hook, turning passing pressure into sweep and back-take threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

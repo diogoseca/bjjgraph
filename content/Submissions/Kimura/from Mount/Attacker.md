@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kimura from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "A Mount Kimura starts from High Mount. Once your figure four is on, shift toward the trapped arm, raise the elbow and circle the hand down to the hip."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kimura from Mount in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Mount Attacker",
-  "description": "How to execute Kimura from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "A Mount Kimura starts from High Mount. Once your figure four is on, shift toward the trapped arm, raise the elbow and circle the hand down to the hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Kimura from Mount in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Mount",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount/Attacker"
     }
   ]
 }

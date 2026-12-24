@@ -1,6 +1,6 @@
 {
   "name": "Triangle from Diamond Guard",
-  "description": "Master the triangle setup from Diamond Guard in BJJ. Convert overhook and head control into a locked triangle through systematic grip switching and hip angling.",
+  "description": "For the Triangle from Diamond Guard, trade the hand on their head for a wrist grip, open your guard, angle your hips and shoot a leg over the neck.",
   "summary": "Triangle from Diamond Guard is a bottom-player submission entry that converts the diamond's overhook and head control into a locked triangle by switching to wrist control and shooting the choking leg over the opponent's neck.",
   "tags": [
     "bjj",
@@ -217,7 +217,7 @@
       {
         "error": "Locking the triangle too low on the opponent's back instead of high behind the neck",
         "consequence": "A low lock lacks choking pressure and gives the opponent space to begin posture recovery and escape sequences even with the triangle technically locked",
-        "correction": "Pull the lock as high as possible by using your hands to push the opponent's head down while simultaneously walking your legs higher behind their neck before crossing ankles"
+        "correction": "Pull the lock as high as possible by using your hands to push the opponent's head down while simultaneously walking your legs higher behind their neck before tucking the ankle behind the knee"
       },
       {
         "error": "Attempting the triangle when the overhook is shallow with elbow only at bicep level",

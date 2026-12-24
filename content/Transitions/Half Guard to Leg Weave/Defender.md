@@ -122,7 +122,7 @@ description: "Half Guard to Leg Weave (defender): The passer's arm connecting yo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

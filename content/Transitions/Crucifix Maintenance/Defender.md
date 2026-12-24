@@ -129,7 +129,7 @@ description: "Defend against crucifix maintenance in BJJ. Recognition cues, syst
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

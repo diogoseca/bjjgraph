@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Guillotine Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Front Headlock to Guillotine in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "When Front Headlock to Guillotine begins, bury your chin in your chest and take the choking arm at wrist and elbow while their grips are still changing."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Front Headlock to Guillotine in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Guillotine Defender",
-  "description": "How to defend against Front Headlock to Guillotine in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "When Front Headlock to Guillotine begins, bury your chin in your chest and take the choking arm at wrist and elbow while their grips are still changing.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Front Headlock to Guillotine in BJJ. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

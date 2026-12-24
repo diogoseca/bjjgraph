@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Choke | BJJ Technique | BJJ Graph"
-description: "Master the Anaconda Choke in BJJ. Step-by-step execution from Front Headlock to submission finish with gator roll mechanics and arm-in choke details."
+description: "The Anaconda Choke locks their neck and near arm in one loop of your arms from Front Headlock. Clasp your hands on the far side and roll to tighten it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Anaconda Choke in BJJ. Step-by-step execution from Fron
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Choke",
-  "description": "Master the Anaconda Choke in BJJ. Step-by-step execution from Front Headlock to submission finish with gator roll mechanics and arm-in choke details.",
+  "description": "The Anaconda Choke locks their neck and near arm in one loop of your arms from Front Headlock. Clasp your hands on the far side and roll to tighten it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Anaconda Choke in BJJ. Step-by-step execution from Fron
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda Choke", "item": "https://bjjgraph.org/Transitions/Anaconda-Choke" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Anaconda Choke in BJJ. Step-by-step execution from Fron
   "@type": "DefinedTerm",
   "name": "Anaconda Choke",
   "description": "The Anaconda Choke is a no-gi blood strangle finished from the front headlock by threading your choking arm under the opponent's near armpit and around their neck, then gator-rolling to compress the carotids against their own trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

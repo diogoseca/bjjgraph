@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master armbar control from top position in BJJ. Learn arm isolation, finishing mechanics, and defensive counters for high-percentage submission setups."
+description: "Armbar Control Top means you hold their arm isolated with your legs, hips and grips. Stay close to the shoulder with your knees pinched and finish the arm."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master armbar control from top position in BJJ. Learn arm isolatio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Control Top",
-  "description": "Master armbar control from top position in BJJ. Learn arm isolation, finishing mechanics, and defensive counters for high-percentage submission setups.",
+  "description": "Armbar Control Top means you hold their arm isolated with your legs, hips and grips. Stay close to the shoulder with your knees pinched and finish the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master armbar control from top position in BJJ. Learn arm isolatio
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar Control Top",
-      "item": "https://bjjgraph.org/Positions/Armbar-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Armbar-Control/Top"
     }
   ]
 }

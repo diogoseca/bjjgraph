@@ -4,7 +4,7 @@
 
 ---
 title: "Turn to Turtle from Knee on Belly | BJJ Technique | BJJ Graph"
-description: "Master the Turn to Turtle escape from Knee on Belly in BJJ. Complete guide covering timing, rotational mechanics, and back defense for this critical pressure escape."
+description: "Turn to Turtle from Knee on Belly frames on their hip, bridges, then spins you away on your near shoulder onto your knees, at the risk of a back take."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Turn to Turtle escape from Knee on Belly in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn to Turtle from Knee on Belly",
-  "description": "Master the Turn to Turtle escape from Knee on Belly in BJJ. Complete guide covering timing, rotational mechanics, and back defense for this critical pressure escape.",
+  "description": "Turn to Turtle from Knee on Belly frames on their hip, bridges, then spins you away on your near shoulder onto your knees, at the risk of a back take.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Turn to Turtle escape from Knee on Belly in BJJ. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn to Turtle from Knee on Belly", "item": "https://bjjgraph.org/Transitions/Turn-to-Turtle-from-Knee-on-Belly" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Turn to Turtle escape from Knee on Belly in BJJ. Comple
   "@type": "DefinedTerm",
   "name": "Turn to Turtle from Knee on Belly",
   "description": "Turn to Turtle from Knee on Belly is a defensive escape in which the pinned bottom player corkscrews away from the crushing knee to reach a four-point turtle base, trading suffocating diaphragm pressure for the lesser risk of temporary back exposure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

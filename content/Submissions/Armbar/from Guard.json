@@ -1,6 +1,6 @@
 {
   "name": "Armbar from Guard",
-  "description": "Master the armbar from guard with systematic technique breakdown, safety protocols, and execution details. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Armbar from Guard starts with posture: break it first, or the opponent can defend. Trap the arm, cut an angle and swing the other leg over.",
   "tags": [
     "bjj",
     "submission",
@@ -160,7 +160,7 @@
   ],
   "attacker": {
     "name": "Armbar from Guard Attacker",
-    "description": "How to execute Armbar from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Armbar from Guard attacks the elbow from your back: pull the arm across your middle, open your guard, turn sideways and raise your hips.",
     "overview": "The armbar from guard is one of the most fundamental and highest-percentage submissions in Brazilian Jiu-Jitsu. This technique targets the elbow joint by hyperextending it against the natural range of motion, forcing a tap or causing structural damage. From closed guard, the armbar represents a perfect marriage of positional control and finishing mechanics—you maintain the defensive safety of guard position while simultaneously attacking with a fight-ending submission. The armbar from guard is typically the first submission taught to beginners because it introduces the essential concepts of angle creation, hip control, and limb isolation that underpin all joint lock attacks. What makes this technique particularly effective is that it can be entered from multiple guard variations and combined seamlessly with other attacks like triangles and omoplatas, creating powerful submission chains that are difficult to defend.",
     "key_principles": [
       "Break posture first—opponent cannot defend armbar effectively from broken posture",
@@ -523,7 +523,7 @@
   },
   "defender": {
     "name": "Armbar from Guard Defender",
-    "description": "How to defend against Armbar from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Stop the Armbar from Guard at the earliest step: keep your back upright and elbows in. Later you stack and stand, or turn the thumb and walk around.",
     "overview": "Defending the armbar from guard requires understanding the attacker's sequential mechanics and intervening at the earliest possible stage. The armbar from guard follows a predictable chain—posture break, arm isolation, angle creation, leg positioning, and finish—and your defensive options become progressively worse at each stage. Early defense through posture maintenance and grip fighting is far more energy-efficient and reliable than late-stage escapes from a locked armbar position. Your defensive strategy must prioritize prevention over escape: keeping strong posture denies the attacker the broken-down position they need, while disciplined elbow positioning prevents the arm isolation that initiates the attack sequence. When prevention fails and you find yourself in an active armbar attempt, your survival depends on recognizing which stage of the attack you are in and selecting the appropriate escape—stacking early, hitchhiker mid-sequence, or grip defense in the late stage. The defender who understands the attacker's mechanics will always have better timing on defensive responses than one who simply reacts to pressure.",
     "key_principles": [
       "Posture is your primary defense—maintain upright spine with head over hips to deny the attacker's first requirement for the armbar",
@@ -663,7 +663,7 @@
       },
       {
         "question": "Deep armbar from guard, both legs locked, hips tight: what do you do?",
-        "answer": "Defense becomes significantly more difficult once the attacker achieves hip-to-shoulder tightness with both legs locked—one across your face and one across your chest—and your arm is fully extended between their legs. At this stage, your primary option is grip defense (clasping hands) to buy time while you assess stack or hitchhiker opportunities. You must act within 3-5 seconds because sustained hip pressure will eventually break any grip. If you cannot escape, tap early and decisively to protect your elbow—there is no shame in recognizing a completed submission.",
+        "answer": "Defense becomes significantly more difficult once the attacker achieves hip-to-shoulder tightness with both legs locked—one across your face and one across your chest—and your arm lies between their legs. At this stage, your primary option is grip defense (clasping hands) to buy time while you assess stack or hitchhiker opportunities. Act at once, because sustained hip pressure will eventually break any grip. If the grip breaks, or your arm is straight and you cannot bend it again, tap early and decisively to protect your elbow—there is no shame in recognizing a completed submission.",
         "safety_critical": true,
         "answer_line": "Clasp own hands, tap if grip breaks",
         "distractors": {

@@ -27,7 +27,7 @@ description: "Lapel Clear from Demi Guard in gi BJJ: learn the starting controls
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Clear from Demi Guard", "item": "https://bjjgraph.org/Transitions/Lapel-Clear-from-Demi-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lapel Clear from Demi Guard in gi BJJ: learn the starting controls
   "@type": "DefinedTerm",
   "name": "Lapel Clear from Demi Guard",
   "description": "A lapel clear from Demi Guard removes the foot-supported fabric connection while preserving top balance, returning the exchange to ordinary open guard without claiming a completed pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine from Guillotine Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to finish the Ten Finger Guillotine from Guillotine Control. Grip mechanics, finishing sequence, and counter-responses for this choke."
+description: "The Ten Finger Guillotine from Guillotine Control laces all your fingers around the neck. Set the arm deep, keep your elbows in, shrug and arch your back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to finish the Ten Finger Guillotine from Guillotine Control. G
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine from Guillotine Control Attacker",
-  "description": "How to finish the Ten Finger Guillotine from Guillotine Control. Grip mechanics, finishing sequence, and counter-responses for this choke.",
+  "description": "The Ten Finger Guillotine from Guillotine Control laces all your fingers around the neck. Set the arm deep, keep your elbows in, shrug and arch your back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to finish the Ten Finger Guillotine from Guillotine Control. G
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ten Finger Guillotine from Guillotine Control",
-      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine-from-Guillotine-Control"
+      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine/from-Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine-from-Guillotine-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine/from-Guillotine-Control/Attacker"
     }
   ]
 }
