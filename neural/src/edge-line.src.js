@@ -179,11 +179,13 @@ export function installEdgeLine(app) {
   // was a number's, also one that showed nothing because the map was moving already and carried the number off before the finger was lifted.
   // AND ITS CLICK IS THE NUMBER'S TOO (`took`): the click goes to the control the browser gave the finger to, whoever holds the pointer, so a number
   // pressed beside "Your moves · Shown" hid the moves as well. (A key's click has no `detail`: it is the control's.)
+  // WHOSE THE PRESS IS the map's own pick says, here as at the lift (`_updateHover`): up to 28 px from a number. Asked of the number's box alone
+  // (`under`), a finger 3 px beside it showed more map and hid the moves all the same.
   const el = app.wrapRef?.current;
   if (el) app._on(el, "click", (e) => { if (took && e.detail) { e.stopPropagation(); e.preventDefault(); } }, true);
   if (el) app._on(el, "pointerdown", (e) => {
     const again = last && e.timeStamp - last.timeStamp < 500 && Math.hypot(e.clientX - last.clientX, e.clientY - last.clientY) < 28;
-    down = again || under(e.clientX, e.clientY); took = 0;
+    down = again || number(app._pickAt(e.clientX, e.clientY)[0]); took = 0;
     if (e.target !== el && e.target !== app.canvas && (again || app._mapTouch(e) >= 0)) { took = down; e.stopPropagation(); app._mapDown(e); }
   }, true);
   app.requestFrame("edge");

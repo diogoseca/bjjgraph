@@ -19,6 +19,7 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  *   edge-touch-heard-too-late        the map hears of it only after the hand  → the same
  *   edge-second-tap-forgotten        a second tap is a press like any other   → "SECOND TAP"
  *   edge-click-goes-on               the control gets the click of the finger → "SWITCH"
+ *   edge-click-beside-goes-on        ...of one just beside the number's box   → "SWITCH"
  *   edge-under-a-button              marks do not keep off the buttons        → "a number under"
  *   edge-not-packed-on-the-way       not packed again while they slide        → "two marks touch"
  *   edge-under-the-drawer            the screen's edge under an open drawer   → "one line, beside the drawer"
@@ -174,14 +175,32 @@ for (const which of ["first", "last"] as const) test(`390x691: a second quick ta
   await asleep(page); expect(await board(), "SECOND TAP: the page, its place and its hand stay, and no roll has begun").toEqual(before)
 })
 
-test("390x691: a finger on the number beside the hand's switch shows more map and leaves the switch alone, a second quick tap too", async ({ browser }) => {
-  // the browser gives a finger of 18 px there to "Shown", and its click with it, whoever holds the pointer: the number's press hid the moves as well
+for (const where of ["on", "just beside"] as const) test(`390x691: a finger ${where} the number beside the hand's switch shows more map and leaves the switch alone, a second quick tap too`, async ({ browser }) => {
+  // the browser gives a finger of 18 px there to "Shown", and its click with it, whoever holds the pointer: the number's press hid the moves as well.
+  // A press up to 28 px from a number is the number's too, so its click is as well: a few px outside its box the switch still got it
   const page = await open(browser, "390x691", SIDE), cdp = await page.context().newCDPSession(page), from = await focus(page)
   await page.evaluate(() => { const w = window as unknown as W; w.__to = []; for (const n of ["pointerdown", "click"]) document.addEventListener(n, (e) => w.__to.push(n + " " + !!(e.target as HTMLElement).closest?.("[data-hide-switch]")), true) })
   const at = await page.evaluate(() => { const r = document.querySelector("[data-hide-switch]")!.getBoundingClientRect(); return (r.left + r.right) / 2 })
   const m = (await now(page)).marks.filter((q) => q.id === 3 && q.n > 1).sort((p, q) => Math.abs(p.x - at) - Math.abs(q.x - at))[0]; expect(m, "premise: a number over the hand").toBeTruthy()
   const hidden = () => page.evaluate(() => [!!(window as unknown as W).__neural._hideMoves(), document.querySelector("[data-hide-switch]")!.textContent, location.pathname]), before = await hidden()
-  const t = Date.now() / 1000, tap = async (t: number) => { await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", timestamp: t, touchPoints: [{ x: m.x, y: m.y, id: 1, radiusX: 18, radiusY: 18, force: 1 }] }); await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", timestamp: t + 0.05, touchPoints: [] }) }
+  let p = { x: m.x, y: m.y }
+  const tap = async (t: number) => { await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", timestamp: t, touchPoints: [{ ...p, id: 1, radiusX: 18, radiusY: 18, force: 1 }] }); await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", timestamp: t + 0.05, touchPoints: [] }) }
+  if (where === "just beside") {
+    // the points 2 to 6 px outside the box where a press is the number's, the nearest to the switch first; and of them the first one whose finger the
+    // browser gives to the switch, found by taps that nothing in the page hears
+    const near = await page.evaluate((m) => {
+      const a = (window as unknown as W).__neural, s = document.querySelector("[data-hide-switch]")!.getBoundingClientRect(), out: { x: number; y: number; d: number }[] = []
+      const off = (x: number, y: number, q: { l: number; r: number; t: number; b: number }) => Math.hypot(Math.max(q.l - x, 0, x - q.r), Math.max(q.t - y, 0, y - q.b))
+      for (let x = Math.floor(m.l) - 6; x <= m.r + 6; x++) for (let y = Math.floor(m.t) - 6; y <= m.b + 6; y++) { const g = off(x, y, m); if (g >= 2 && g <= 6 && a._pins.get(a._pickAt(x, y)[0])?.k === m.k && a._mapTouch({ pointerType: "touch", clientX: x, clientY: y }) >= 0) out.push({ x, y, d: off(x, y, { l: s.left, r: s.right, t: s.top, b: s.bottom }) }) }
+      const w = window as unknown as W; w.__dry = 1; for (const n of ["pointerdown", "pointerup", "touchstart", "touchend", "mousedown", "mouseup", "click"]) window.addEventListener(n, (e) => { if (!w.__dry) return; if (n === "pointerdown") w.__got = !!(e.target as HTMLElement).closest?.("[data-hide-switch]"); e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault() }, { capture: true, passive: false })
+      return out.sort((p, q) => p.d - q.d)
+    }, m); let given = false, tried = 0
+    for (const q of near.slice(0, 60)) { p = { x: q.x, y: q.y }; tried++; await tap(Date.now() / 1000); if ((given = await page.evaluate(() => (window as unknown as W).__got))) break }
+    console.log(`[edge-line] beside the number: ${near.length} points, tap ${tried} at ${JSON.stringify(p)}, its box ${JSON.stringify([m.l, m.r, m.t, m.b].map(Math.round))}`)
+    expect(given, "premise: a finger beside the number that the browser gives to the switch").toBe(true)
+    await page.waitForTimeout(600); expect(await page.evaluate(() => { const w = window as unknown as W; w.__dry = 0; return w.__to.length }), "premise: nothing heard yet").toBe(0); expect([(await focus(page)).vw, await hidden()], "premise: nothing done yet").toEqual([from.vw, before])
+  }
+  const t = Date.now() / 1000
   await tap(t); await expect.poll(() => page.evaluate(() => (window as unknown as W).__to.length), { message: "premise: a press and its click" }).toBe(2)
   expect(await page.evaluate(() => (window as unknown as W).__to), "premise: the browser gave the finger to the switch, and its click").toEqual(["pointerdown true", "click true"])
   expect(await hidden(), "SWITCH: the number's press leaves it").toEqual(before)
