@@ -259,7 +259,7 @@ Attacking with the Peruvian Necktie from front headlock requires precise grip po
 - Opponent's posture broken with their head driven below their shoulder line, preventing them from standing or posturing out
 - Far arm or shoulder controlled to prevent the opponent from rolling away, posting, or creating distance
 - Stable base with at least one foot posted wide, providing the platform needed to throw the leg over without losing balance
-- Opponent's near arm positioned where it will be trapped against their own neck once the gable grip is locked
+- Opponent's far arm positioned where it will be trapped against their own neck once the gable grip is locked
 
 
 </section>
