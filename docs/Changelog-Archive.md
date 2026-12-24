@@ -29413,7 +29413,7 @@ That sign-in replaces the app's instance, so what was asked must outlive it. A c
 
 **Tests.** `tests/master_cloze.test.mjs`, `tests/press_hold.test.mjs`, `tests/list_door.test.mjs` 6 to 14 (two tabs with one storage, each writing 0.4 s after a change, as for a player); `e2e/journeys/card-faults.spec.ts` ("gi changed to no-gi in mid-session"), `e2e/journeys/list-door.spec.ts` 14 and 15. Red on the app before, each at its own claim: the unit cases, the ruleset's journey (the same walk, card for card, and no end card) and 14.
 
-## A shared class is kept once: the last two ways (24 Dec 2026)
+## v1.424.10 — A shared class is kept once: the last two ways (24 Dec 2026)
 
 **1. Save before the account's lists are in.** An account's page offers a shared class as soon as its map is there, and after a log-in at the door the class stands on offer on any page. A Save in that moment made a list at once; then the account's own lists came, the same class among them, kept on another device: two of it. That Save is owed by the tab now, as one in a guest's tab already was (v1.424.5, `_keepClass`): it waits until the lists are read, and the class is found there or kept, once. A reading that failed is asked for again by the press. When the lists do not come within 5 seconds the class is kept in this browser's copy of the account all the same, so a Save is never lost, and a page closed in the wait keeps it too; in those two cases a second copy is still possible. An account played offline waits for nothing. A class the sign-in's note owes becomes a Save's when Save is pressed on it. While it waits the button says "Saving…" and takes no second press, also in the wait for a sign-in, where nothing was shown before; "Not for me" stays beside it.
 
