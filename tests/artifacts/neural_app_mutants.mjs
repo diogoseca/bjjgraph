@@ -89,7 +89,7 @@ const controls = [
   // WHAT YOU CAN PLAY FROM HERE IS WHAT IS LIT (v1.428.1, `_plays`): every listed move lit again, dealt or not. (Seven more of the source,
   // on every half: the header of tests/lit_moves.test.mjs.)
   ['lit-the-whole-list', 'lit-moves.spec.ts', '390x631 Triangle Escape Position, bottom: the lines lit',
-    [['a=this._dealt(t,this.nodes[t].role)', 'a=this.adj[t].filter(h=>n&&n.get(t*r+h))']], 'the lines lit and the cards in the hand are the same moves'],
+    [['a=this._dealt(t,this.nodes[t].role)', 'a=this.adj[t].filter(h=>this._edgeW.get(t*this.nodes.length+h))']], 'the lines lit and the cards in the hand are the same moves'],
   // D10-N1: a genuinely held deck manifest lands while Watch is open. Suppress only that backfill;
   // the new question-presence claim must fail, rather than passing on an already-mounted card.
   // VID1 (v1.283.0): Watch is the theater, so the suppression keys on `_filmTheater` (WAS `_choiceWatch`, a field VID1
