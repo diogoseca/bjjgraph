@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 
 // VIDEO1: native input through the published technique's own card. Only the
 // provider transport is hermetic: its API still loads on click, replaces its
@@ -226,6 +226,7 @@ test("VIDEO1 a reward waits for the theater to close", async ({ page }) => {
   await expect(reward, "premise: arrival's own notice has finished").toHaveCount(0, { timeout: 12_000 })
   await page.evaluate(() => { const a = (window as any).__neural; for (let i = 0; i < 3; i++) a.fx("escape", { via: "Elbow Escape" }) })
   await expect(reward, "premise: a notice is showing at Play").toBeVisible()
+  expect(await heldReward(page), "premise: and it will not leave by itself").not.toBeNull()
   const minted = await page.evaluate(() => (window as any).__neural._challengeRewardActive)
   expect(minted, "premise: the notice is a real queued reward").toMatchObject({ kind: "coin" })
   await j.clickByMouse(PLAY)
@@ -234,7 +235,7 @@ test("VIDEO1 a reward waits for the theater to close", async ({ page }) => {
   expect(await reward.count(), "VIDEO1 an open theater holds the notice already showing").toBe(0)
   await page.keyboard.press("Escape")
   await expect(reward, "VIDEO1 a held notice shows once the theater closes").toBeVisible()
-  await j.clickByMouse("[data-reward-close]", "dismiss the released notice")
+  expect(await j.dismissReward("dismiss the released notice"), "premise: it is dismissed by its ✕").toBe(true)
   await expect(reward).toHaveCount(0)
   await j.clickByMouse(PLAY)
   await expect(page.locator(THEATER + " iframe")).toBeVisible()
@@ -243,6 +244,7 @@ test("VIDEO1 a reward waits for the theater to close", async ({ page }) => {
   expect(await reward.count(), "VIDEO1 no notice opens behind the theater").toBe(0)
   await page.keyboard.press("Escape")
   await expect(reward, "VIDEO1 a notice raised during playback shows once the theater closes").toBeVisible()
+  await heldReward(page)
   expect(await reward.evaluate(el => { const b = el.querySelector("[data-reward-close]")!.getBoundingClientRect()
     return el.contains(document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2)) }), "VIDEO1 the released notice is on top").toBe(true)
 })

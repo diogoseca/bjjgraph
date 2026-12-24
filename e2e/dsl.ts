@@ -236,6 +236,18 @@ export async function lateSettingsGlide(page: Page) {
   });
 }
 
+/** Where the ✕ of the reward notice on screen stands (its centre), or null with none up. THE LOOK HOLDS THE NOTICE: it leaves by itself
+ *  4.8 s of WALL clock after it came (challenge-feedback.src.js), whatever the pumped clock says, so on a busy machine it could go between a
+ *  test's look and its press, and the press then found nothing there (26 places in 19 specs until v1.424.3). The look stops that timer in the
+ *  same turn. Whoever asks presses the ✕: `Journey.dismissReward`, or the spec's own press. harness-reward.spec.ts holds this;
+ *  tests/reward_look.test.mjs refuses a look that does not come here. */
+export const heldReward = (page: Page) => page.evaluate((): [number, number] | null => {
+  const el = document.querySelector("[data-reward-close]"), r = el?.getBoundingClientRect();
+  if (!el || !r || !r.width || !r.height || getComputedStyle(el).visibility !== "visible") return null;
+  clearTimeout((window as W).__neural._challengeRewardTimer);
+  return [r.left + r.width / 2, r.top + r.height / 2];
+});
+
 export class Journey {
   /** `opts.answerMode`: the answer mode a FILE of journeys was written under (v1.282.0, see `answerMode` below), written
    *  after every boot that reaches a ready app, the way the Settings row writes it. */
@@ -902,6 +914,13 @@ export class Journey {
     });
   }
 
+  /** Put the reward notice on screen away by its ✕, as a player does; false with none up (`heldReward`: the look keeps it there). */
+  async dismissReward(what = "dismiss the earned reward"): Promise<boolean> {
+    if (!(await heldReward(this.page))) return false;
+    await this.clickByMouse("[data-reward-close]", what);
+    return true;
+  }
+
   /** D-318 U6a: change the read role through the actual other canvas half.
    * The map is always shown with the article (D-338 retired Focus, which hid it); do not
    * call the navigation or seating methods. Return after the native click so callers can
@@ -911,16 +930,8 @@ export class Journey {
     await this.readerLayoutSettled();
     await this.advance(6000); // drive the existing flight to the visible pair
     // A newly minted reward is a deliberate screen above the map. Dismiss it
-    // through its real control before asking the map to own the next click. It also goes by itself, 4.8 s of WALL clock after it
-    // came, which a pumped opening can use up between a look and the press: the look that finds it stops that timer, so the ✕ closes it.
-    const notice = await this.page.evaluate(() => {
-      const el = document.querySelector('[data-reward-close]');
-      if (el) clearTimeout((window as W).__neural._challengeRewardTimer);
-      return !!el;
-    });
-    if (notice) {
-      await this.clickByMouse('[data-reward-close]', 'dismiss the earned reward before changing role');
-    }
+    // through its real control before asking the map to own the next click.
+    await this.dismissReward('dismiss the earned reward before changing role');
     // The node being READ owns the other half (D-318 U6a). A paused arrival, such as a
     // shared-list read through openDossier, never lands, so focusIdx stays -1 while the read
     // node's pair is drawn. Resolve the read member from the reader's own path, and wherever a

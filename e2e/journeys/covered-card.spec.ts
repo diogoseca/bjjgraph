@@ -310,7 +310,7 @@ test.describe('touch', () => {
     // this whole test. On a fast runner the fling's touch events land ~17-18 ms apart and park Answer for Points
     // under its View Collection button. Dismiss it as a player would (landcard-deck.spec.ts's pattern), so the
     // take-up below is about THIS question. Forced at 17 and 18 ms apart: 15/15 per bundle with the dismissal.
-    if (await page.locator('[data-reward-close]').isVisible()) await j.clickByMouse('[data-reward-close]', "dismiss the harness visitor's earned patch")
+    await j.dismissReward("dismiss the harness visitor's earned patch")
     await expect(page.locator('.ng-challenge-reward')).toHaveCount(0)
     expect((await state(page)).asking, 'dismissing the notice leaves the question asking').toBe(true)
     await j.openQuestion()
