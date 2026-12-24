@@ -67,7 +67,7 @@ description: "Defend the kneebar from straight ankle lock control. Recognition c
       "name": "When should you tap to the kneebar from straight ankle lock control to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel significant extension pressure on your knee and your primary defenses (knee flexion, hip rotation, leg triangle prevention) have failed. Kneebar injuries occur suddenly because the ligaments have a sharp failure threshold - the transition from uncomfortable to catastrophic damage happens faster than your pain response can warn you. When in doubt, always tap early and reset rather than risk a ligament tear."
+        "text": "Tap immediately when they pull the leg straight and you cannot bend it again at once. Do not wait for extension pressure on your knee. Kneebar injuries occur suddenly because the ligaments have a sharp failure threshold - the transition from uncomfortable to catastrophic damage happens faster than your pain response can warn you. When in doubt, always tap early and reset rather than risk a ligament tear."
       }
     },
     {
