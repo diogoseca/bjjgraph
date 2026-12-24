@@ -29419,6 +29419,24 @@ An untouched hand sorts itself once, when its win chances land from a worker, 2.
 
 The same wait went into one test that kept the hand's cards too early. `e2e/journeys/article-sections.spec.ts` ("choices precede section cards") takes the cards when the article is ready and asks at the end for the same elements in the same order, so a hand that sorted itself in between read as a hand built again. It now takes them once the line says "Sorted by win chance", or "Win chance unavailable", after which a hand sorts itself no more; what it asks at the end is as strict as before.
 
+## v1.424.7 — The browser suite runs in ten groups, and a promotion counts them (24 Dec 2026)
+
+Tests and workflow only; the app is unchanged.
+
+**Ten shards in place of five.** On six runs of `e2e-full.yml` of 24 Dec (51590685742, 51595507414, 51597468098, 51601576710, 51603943146, 51611127659) the build took 6 to 8 minutes, a shard waited 5 to 196 s for a machine and took 1 to 1.5 minutes to its first test, and the longest of five took 33 to 42 minutes; the first shard to end stood 6.5 to 21 minutes before the last. The same measured seconds, cut anew (longest shard with its setup, median of the six runs; machine minutes of all shards): 5: 33.6 and 153; 6: 27.9 and 154; 8: 22.1 and 157; 10: 18.1 and 159; 12: 14.7 and 162. Twenty machines serve the whole repository. In a model of that day's jobs, twelve answer a minute sooner than ten at the median, and later when two pull requests come together. The weights are the medians of the six runs, the files below at their new times. `tests/artifacts/_shard_weights.py` sorted a run's shards by name, which from ten on puts "10/10" before "2/10" and so deals the files in a wrong order; it sorts by number.
+
+**A missing shard is not a green one.** GitHub calls a run green when every job it has is green or was skipped, so a matrix that lost a number leaves a tenth of the suite unrun in a green run, and the production gate (`scripts/deploy_gate.mjs promotion`) asked for nothing more than the green. It now reads the run's jobs and lets it vouch only when the build, the generated suite and every shard the shards' own names speak of ("E2E shard 3/10": ten) are there once, each green; jobs that cannot be read fail closed. The number is read from the names, so runs of five and of ten are each judged by their own. The workflow says its number in four places (the matrix, the names, the command, the weights): `tests/deploy_gate.test.mjs` holds them to one.
+
+**Four waits for nothing**, about 3 of the 149 minutes the suite takes:
+
+- `boot()` (`e2e/dsl.ts`) gives `curriculum.json` up to 15 s to land. Nine journeys forbid that file themselves (`{ never: true }`), so each stood there for all of it: `esc-leaves-roll` (the intro, four), `early-presses` (two), `coldstart-late-payload` (two), `harness-contract`. A boot no longer waits for a file it forbids; one that is only late is waited for as before.
+- `restart-notice`: the polls that move the game's clock themselves paused up to a second of real time between two looks. They pause 50 ms; the limits are the same.
+- `card-faults` ("gi changed to no-gi in mid-session"): 0.7 s after every grade, now until the next card is open, at most the same 0.7 s.
+
+What stays slow stays for a reason: `map-sleeps` counts three pulses 2.6 s apart, `map-lights` and `settings-tabs` watch real glides, `hidden-sections` a message of 5 s, `card-faults` holds of 400 ms; `map-gold`, `roll-execution`, `opening-camera` and `defending-landing` compute.
+
+**Tests.** `tests/deploy_gate.test.mjs` (two PROMOTION tests, the workflow's number), `e2e/journeys/harness-contract.spec.ts` ("a boot does not wait for the file it forbids"). Browser rows: `wait-*`.
+
 ## v1.425.0 — A page shows the outline of its map until the app can draw it (SHELL, 24 Dec 2026)
 
 **What a player sees.** From its first paint a page shows the map's own colour and, faint, the map's own outline: its 175 best-connected places as dots, each where the map will stand. When the app can draw, the real map comes up in the same places and the outline leaves with its fade. Nothing is replaced, and no frame is empty. Until now the page was near black, then a spinner over the words "Loading the graph…", then nothing, then the map. On a modelled slow connection (1.6 Mbit, 150 ms, the processor slowed four times; three visits each, middle value) the first picture stands after 0.7 to 0.8 s, on a phone and on a computer, on the front page and on a place's own page; before, the first thing to see came after 2.5 to 2.7 s, the spinner, and the map after 4.3 to 4.8 s. The map comes when it came (4.1 to 4.4 s now; on the phone's front page 0.08 s later, within the spread of three visits): what is gained is the first picture.
