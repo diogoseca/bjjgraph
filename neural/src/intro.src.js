@@ -43,6 +43,8 @@ const AFTER = {
 // line 2 with less motion: the app then shows still arrowheads on the lines, not running lights
 const CALM2 = "Arrows out are your moves. Arrows in lead here.";
 
+/** ms: how long the front page's opening waits for the story's file once it is ready itself. */
+const LATE = 1500;
 const real = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const el = (tag, cls, html = "") => { const e = document.createElement(tag); e.className = cls; e.innerHTML = html; return e; };
 
@@ -52,22 +54,25 @@ const busy = (app) => !!(app._refPage || app._sharedIncoming || app._staged != n
 /** THE FRONT PAGE, asked for by the app at its start, beside the graph (app.src.jsx, `_introHold`). THE STORY'S OWN PLACE IS THE FIRST THING
  *  THAT LANDS, OR THERE IS NO STORY: the story used to wait for the landing, and a newcomer saw a place with its hand, question and film come
  *  up and be taken away again. So its file is fetched as soon as this one is here, unread, and the app asks `_introHold` when it is ready to
- *  choose its first place: that is when the group is drawn, in every group alike. The opening is held, the map standing, until the story's
- *  file has run, and by its own limit (`NG_INTRO_LATE`) at the most; a file later than that is one that failed, and the opening goes on. */
+ *  choose its first place: that is when the group is drawn, in every group alike. The opening is then held, the whole map standing, until the
+ *  story's file has run, and for `LATE` at the most: by the clock, not by frames, which come seldom where a machine is slow. A wait one
+ *  can notice has a word on the map. A file later than that has lost its visit: it is told as `late`, in its own group, and the opening goes on. */
 export async function ngIntroFirst(app) {
-  const hold = app._introHold, free = () => { app._introHold = null; }, look = new URLSearchParams(location.search).get("onboarding");
-  if (!hold || app.introDone || app.__ngDestroyed || look != null && !NG_INTRO_GROUPS.includes(look)) return free();
+  const line = el("p", "", "Setting up your first roll\u2026"), look = new URLSearchParams(location.search).get("onboarding");
+  let word, over; const free = () => { app._introHold = null; clearTimeout(word); line.remove(); };
+  if (app.introDone || app.__ngDestroyed || look != null && !NG_INTRO_GROUPS.includes(look)) return free();
   const dev = new IntroDevice(app, { look }), left = dev.owed(), g = dev.coming(left);
   if (!g) return free();
   if (g !== "today") { const ahead = el("link", ""); ahead.rel = "modulepreload"; ahead.href = app._appAsset("intro-" + g + ".js"); document.head.append(ahead); }
-  let late; const over = new Promise((ok) => { late = ok; });
-  await new Promise((ready) => { app._introHold = (t) => { ready(); return hold(t) || late(); }; });
+  await new Promise((ready) => { app._introHold = () => { over ||= real(LATE).then(() => { free(); return 0; }); ready(); return true; }; });
   if (busy(app)) return free();
   const got = left || await dev.draw("auto");
   if (!got || got.g === "today" || !dev.begin()) return free();   // (not begun: that it began could not be kept, and it would come back on every page)
-  const story = new Intro(app, dev), make = await Promise.race([story.load(got.g), over]);
-  if (app.__ngDestroyed) return;
-  if (!make || busy(app)) { dev.leave(make ? "skip" : "failed"); return free(); }
+  line.setAttribute("role", "status"); line.style.cssText = "position:absolute;left:0;right:0;bottom:22%;z-index:9;margin:0;text-align:center;color:#ced2de;font:600 15px var(--bodyFont);text-shadow:0 0 8px #1a1a2e;pointer-events:none";
+  if (app._introHold) word = setTimeout(() => (app.__ngRoot || document.body).append(line), 350);
+  const story = new Intro(app, dev), make = await Promise.race([over, story.load(got.g)]);
+  if (app.__ngDestroyed) return free();
+  if (!make || busy(app)) { dev.leave(make ? "skip" : make === 0 ? "late" : "failed"); return free(); }
   free(); app.introDone = true;
   await story.play(make, got.s, true);
 }

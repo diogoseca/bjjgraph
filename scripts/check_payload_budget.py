@@ -190,7 +190,7 @@ DEFERRED = (
     "app/mastery-gold.js",
     # v1.401.0 (U264 a): the belt drawn and the slab's pace, imported after the first playable hand or on intent.
     "app/belt-art.js",
-    # v1.427.0: the introduction, for a newcomer's device after the reader: what its tellings share, and one file per telling.
+    # v1.427.0: the introduction, for a newcomer's device alone, beside the graph: what its tellings share, and one file per telling.
     "app/intro.js",
     "app/intro-light.js",
     "app/intro-film.js",

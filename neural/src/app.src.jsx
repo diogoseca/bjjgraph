@@ -291,9 +291,6 @@ const NG_CAM_OPEN_LOST = 8;
 // needs ~1.2 s, more than the kicker, so a restart's board waits for it (`_openRestartPath`, `op.kick`)
 const NG_CAM_OPEN_OUT = 0.6;
 const NG_CAM_OPEN_OUT_SPEED = 3.2; // ln-width/s at the breath out's peak (sine: pi/2 x travel / duration)
-// s of the map standing there: how long the front page's opening waits for a newcomer's introduction (`_introHold`, intro.src.js), its
-// story's file included. Past it the opening goes on as ever, and that visit has no story: never a second beginning.
-const NG_INTRO_LATE = 3;
 const NG_INTRO_HANDOVER = 3.2;     // s: the intro of a boot with no opening (a reference page, a shared list) ends, as before OPEN1
 // THE SLEEP (SLEEP1, `startLoop`): calm frames in a row before the loop stops asking for frames. Three, not one: a change
 // measured on the frame after it (a docked card's rect, a band the camera then frames) gets its frame before the sleep.
@@ -1882,9 +1879,10 @@ class Component extends DCLogic {
     // LEGAL3: on /privacy, /terms or /contact the box is the page. It opens here, from the article the server sent, before the graph is fetched.
     { const k = NG_LEGAL_PAGE.exec(location.pathname); if (k) { this._legalHold = true; this.openLegal(k[1], { arrival: true, hash: location.hash }); } }
     // THE INTRODUCTION (v1.427.0): asked for beside the graph, so that a newcomer's first landing on the front page is the story's own
-    // place. `_introHold` is asked by updateCamera when it is ready to choose that place; `ngIntroFirst` lays its own over it and lets go.
+    // place. `_introHold` is asked by updateCamera when it is ready to choose that place. For this file the opening waits no longer than it
+    // may take by itself, and the visit then has none; `ngIntroFirst` lays its own over it, with its own limit, and lets go.
     if (location.pathname === "/" && ngIntroWanted(this)) {
-      this._introHold = (t) => t < NG_INTRO_LATE;
+      this._introHold = (t) => t < NG_CAM_OPEN_PICK;
       import(this._appAsset("intro.js")).then((m) => m.ngIntroFirst(this)).catch(() => delete this._introHold);
     }
     let data = null, graphBytes = null;

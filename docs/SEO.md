@@ -220,9 +220,9 @@ introduction), `light`, `film` or `map`. The group stands in the device's own ke
 
 | Event | When |
 |-------|------|
-| `neural_onboarding_drawn` | Once per device, when the landing stands and the group is drawn. `loaded`: the library was there already; false means the event waited in the page's queue |
+| `neural_onboarding_drawn` | Once per device, when the group is drawn: on the front page when the app is ready to choose its first place, before anything of a story shows; on an article with the line. `loaded`: the library was there already; false means the event waited in the page's queue |
 | `neural_onboarding_step` | Once per step passed, with `step` (1 to 6) |
-| `neural_onboarding_left` | Once per device at most, with `step` (where) and `why`: `skip`, `closed` (the page was left, and the next one may go on with it) or `failed` |
+| `neural_onboarding_left` | Once per device at most, with `step` (where) and `why`: `skip`, `closed` (the page was left, and the next one may go on with it), `failed` (its file did not load or broke) or `late` (its file missed the opening, so this visit had no introduction). A device that is `failed` or `late` stays in its group when groups are compared |
 | `neural_onboarding_done` | The sixth step was passed |
 
 All four carry `group` and `how`: `auto` (the front page began it) or `asked` (the line "Show me how it works" on an article was offered). The

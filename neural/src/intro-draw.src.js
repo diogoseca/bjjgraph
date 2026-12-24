@@ -187,7 +187,7 @@ export class IntroDevice {
   }
   /** The player has passed step `n`. */
   pass(n) { this.tell((v) => { if (v.d || n <= v.s) return; v.s = n; v.r = 1; return ["step", { step: n }]; }); }
-  /** The story ends early: `skip` or `failed`. `closed` is no end: the page was left in the middle, and the next one may go on with it. */
+  /** The story ends early: `skip`, `failed` or `late` (its file missed the opening: the visit had no story, and stays in its group). `closed` is no end: the page was left in the middle, and the next one may go on with it. */
   leave(why) {
     if (why !== "closed") this.end();
     this.tell((v) => {

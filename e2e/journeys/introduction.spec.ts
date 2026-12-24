@@ -29,11 +29,12 @@ const TITLES: Record<string, RegExp[]> = {
 
 /** The app's clock, and what stood on the screen before the story's first words: every place the game was at, and every part of a landing that could be seen. */
 const pump = () => {
-  const w = window as W, first = (w.__first = { places: [] as string[], seen: [] as string[], words: false })
+  const w = window as W, first = (w.__first = { places: [] as string[], seen: [] as string[], words: false, word: "" })
   const cut = (e: Element | null): boolean => !!e && (getComputedStyle(e).clipPath === "inset(0px 0px 100%)" || cut(e.parentElement))
   w.__pump = setInterval(() => {
     const a = w.__neural; if (!a?.nodes?.length || a.__ngDestroyed) return
     a.advance(50); if (first.words ||= !!document.querySelector("#ng-intro [data-words]")) return
+    first.word ||= document.querySelector("p[role=status]")?.textContent || ""
     const at = a.currentPos != null && a.nodes[a.currentPos]?.id; if (at && at !== first.places.at(-1)) first.places.push(at)
     for (const s of ["#reader-hand-body", ".ng-optionrow", ".ng-landcard", ".ng-landfilm", ".ng-reader-article"]) for (const e of document.querySelectorAll(s))
       if (!first.seen.includes(s) && e.childElementCount && e.getBoundingClientRect().height > 1 && e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true } as any) && !cut(e)) first.seen.push(s)
@@ -219,11 +220,12 @@ test.describe("on a phone", () => {
   })
 
   test("a file that is late is waited for to a limit, and then the visit has no story: no second beginning", async ({ page }) => {
-    for (const [file, told] of [["intro-map", ["drawn", "left 1 failed"]], ["intro", []]] as const) {
+    for (const [file, told] of [["intro-map", ["drawn", "left 1 late"]], ["intro", []]] as const) {
       let come = () => {}; const gate = new Promise<void>((ok) => { come = ok })
       await arrive(page, "/", "map", { beforeNavigate: (p: Page) => p.route(`**/app/${file}.js*`, async (r) => { await gate; await r.continue() }) })
       await expect.poll(async () => (await landed(page)).places.length, { timeout: 60_000, message: file + ": the opening goes on without it" }).toBe(1)
       await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a._camOpen?.boardDone && a._optList?.length > 0 }), { timeout: 60_000 }).toBe(true); const was = await landed(page)
+      expect(await page.evaluate(() => [(window as W).__first.word, document.querySelectorAll("p[role=status]").length]), file + ": the wait for a story has a word on the map, and it is gone with the wait").toEqual([file === "intro" ? "" : "Setting up your first roll\u2026", 0])
       expect(await sent(page), file).toEqual(told); come(); await expect.poll(() => files(page)).toContain(file); await page.waitForTimeout(1500)
       await expect(page.locator("#ng-intro"), "nothing begins when it comes after all").toHaveCount(0); expect(await sent(page), file).toEqual(told); expect((await landed(page)).places, "and the game is where it was").toEqual(was.places)
       expect(await key(page)).toEqual(file === "intro" ? null : expect.objectContaining({ d: 1 })); await page.unroute(`**/app/${file}.js*`); await page.evaluate(() => { localStorage.clear(); clearInterval((window as W).__pump) })
