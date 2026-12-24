@@ -417,7 +417,7 @@ test.describe("G1", () => {
     test("with the article still on its way every answer shows, and none moves when it comes", async ({ page }) => {
       let free!: () => void; const gate = new Promise<void>((r) => { free = r }); let kept = 0
       const { j, first, to } = await takeUp(page, "Mount Top", true, "/", () => page.route((u) => /^\/(Positions|Transitions|Submissions)\/.+\/(Top|Bottom|Attacker|Defender)$/.test(u.pathname), async (route) => {
-        if (route.request().resourceType() === "fetch") { kept++; await gate }
+        if (route.request().resourceType() !== "document") { kept++; await gate }   // a first landing asks for it by a preload (v1.422.0)
         await route.continue().catch(() => {})
       }))
       const ends = () => page.evaluate(() => (window as W).__neural._reader.root.scrollHeight as number)

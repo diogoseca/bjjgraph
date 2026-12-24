@@ -385,6 +385,10 @@ test("the worth plan plays as today's page plays it", () => {
   // often they come up in your rolls and how close you are to forgetting them" (forgetting is the reviews', not the new cards')
   assert.equal(G.ngGameplanLines({ ...plan, newCards: 0, fresh: [], counts: { built: { outsideDue: 0 } } }, { dueCards: 3 }, "A|Top").count,
     "2 positions: 3 cards to review · new cards come when nothing is due");
+  // new cards priced by value say both reasons, for one card as for several (v1.423.0)
+  const byValue = (newCards) => G.ngGameplanLines({ ...plan, newCards, value: { status: "ok" }, counts: { built: { outsideDue: 0 } } }, { dueCards: 0 }, "A|Top").count;
+  assert.equal(byValue(8), "2 positions: 8 new, by how much and how often they help");
+  assert.equal(byValue(1), "2 positions: 1 new, by how much and how often it helps");
   assert.equal(G.ngGameplanLines({ order: "oldest" }, {}, "A|Top"), null, "today's order keeps today's lines");
 });
 

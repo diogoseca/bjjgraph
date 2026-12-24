@@ -838,8 +838,11 @@ test.describe("1440x900", () => {
     expect(p, "premise: a point of empty map").not.toBeNull()
     await page.mouse.move(p!.x, p!.y); await j.advance(100)
     const after = await along(page, way, ats)
-    expect(after.f, "premise: the same points read").toEqual(before.f)
-    const worst = Math.max(...ats.map((_, i) => Math.max(0, ...after.v[i].map((q, k) => Math.abs(q - before.v[i][k])))))
+    // a name written keeps its place and one the mouse was on is placed afresh (`_planNames`), so the names may cover other points
+    // of the way than before (v1.422.0: the first names are placed as the board comes in): read at the points both reads hold
+    const both = before.f.map((q: number, k: number) => [k, after.f.indexOf(q)]).filter(([, m]: number[]) => m >= 0)
+    expect(both.length, `premise: 40 or more points read both times (${before.f.length} before, ${after.f.length} after)`).toBeGreaterThanOrEqual(40)
+    const worst = Math.max(...ats.map((_, i) => Math.max(0, ...both.map(([k, m]: number[]) => Math.abs(after.v[i][m] - before.v[i][k])))))
     test.info().annotations.push({ type: "measured", description: JSON.stringify({ leftWorst: worst, pub: after.pub }) })
     expect([after.pub, worst < 24], `the mouse gone: no pulse published, and over a whole cycle no dash where there was none before the mouse came (${worst})`).toEqual([null, true])
   })

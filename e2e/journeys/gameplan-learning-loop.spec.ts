@@ -105,7 +105,7 @@ async function worthLine(page: any, plan: any) {
     // ANKI1: new cards only when nothing is due, and a day of reviews says so; until then "N new, by how often they come up in
     // your rolls and how close you are to forgetting them"
     // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
-    (plan.newCards ? plan.newCards + (plan.byValue ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls") : "new cards come when nothing is due")));
+    (plan.newCards ? plan.newCards + (plan.byValue ? " new, by how much and how often " + (plan.newCards === 1 ? "it helps" : "they help") : " new, by how often they come up in your rolls") : "new cards come when nothing is due")));
 }
 // answer every card the session holds, through its own controls: Reveal, then Got it (or Review again for the first, when
 // `again`), the deck's next card, and the queue's own walk to the next unfinished row (`_sessionGraded`, 520 ms). ONE action
@@ -206,8 +206,8 @@ test("dashboard and opened plan share counts, target overrun and keyboard-access
   // value order. Mutant W2 (the words back): red here and in tests/plan_blend.test.mjs
   // v1.402.0 (the reader's M1): the clause says the rule, "first what most improves a roll from standing, the way you play: more
   // wins, fewer losses"; until then "the ones that most raise your chance of winning a roll from standing first", false at a win +1
-  // and a loss -1
-  await expect(reasons, "no loss weight named; the rule said as it is").toContainText("first what most improves a roll from standing, the way you play: more wins, fewer losses; a card due");
+  // and a loss -1. v1.423.0 (the deeper plan): how often it comes up counts too, and what the player has met goes first
+  await expect(reasons, "no loss weight named; the rule said as it is").toContainText("first what helps you win and comes up most, and of two close ones the one you have met; a card due");
   // v1.248.0: the owner's plain copy (item 9) ends on what the ranking is NOT. A compaction once cut it
   // while the sentence above was the only pin, so the caveat carries its own. Mutant: drop that sentence.
   await expect(reasons, "the ranking's own caveat stays").toContainText("that is not a measure of real grappling");
@@ -519,20 +519,22 @@ test("D1, PLAN2: a new player with no comparison still gets a plan, its new rows
     { timeout: 90_000, message: "the value is priced for a player with no answer" }).toBe("ok");
   await openPractice(page, isMobile);
   await inDetails(page, async () => {
-    await expect(page.locator('[data-session-section="Practice"]'), "the count line of a plan by value").toContainText("new, by how much they raise your win chance");
-    await expect(page.locator('[data-gameplan-summary]')).toContainText("new ones by how much they raise your chance of winning from standing");
+    await expect(page.locator('[data-session-section="Practice"]'), "the count line of a plan by value").toContainText("new, by how much and how often they help");
+    await expect(page.locator('[data-gameplan-summary]')).toContainText("new ones by how much they help you win and how often they come up");
     // item 9's caveat on the path every first session takes, in the plan's own words: the game is not the mat
     await expect(page.locator('[data-gameplan-summary]'), "the game caveat stays").toContainText("that is not a measure of real grappling");
   });
   const got = await page.evaluate(() => {
     const a = (window as any).__neural, s = a._session;
     return { status: s.plan.status, order: s.plan.order, value: s.plan.value && [s.plan.value.status, s.plan.value.start], comparison: s.plan.comparison,
-      fresh: s.plan.fresh.map((r: any) => r.key), first: s.plan.visits[0] && s.plan.visits[0].seat };
+      fresh: s.plan.fresh.map((r: any) => r.key), first: s.plan.visits.slice(0, 2).map((v: any) => v.seat) };
   });
   expect(got.status, "no comparison: the ranking the plan holds is the weak spots").toBe("weak-spots");
   expect([got.order, got.value], "its new things by value, from standing").toEqual(["worth", ["ok", "standing-position"]]);
   expect(got.fresh.length, "a new player is dealt new techniques").toBeGreaterThan(0);
-  expect(got.first, "standing first").toMatch(/^Standing Position\|(Top|Bottom)$/);
+  // first of all until v1.423.0; now a place as good to win from, and more often met, can come just before it (plan-start-standing.spec.ts
+  // pins the whole order)
+  expect(got.first, "standing among the first two places").toContainEqual(expect.stringMatching(/^Standing Position\|/));
   await expect(page.locator("[data-plan-more]"), "More new cards, by the same rule").toHaveText("More new cards \u00b7 for rolls that start standing");
   // the cell is painted by `_refreshGameplanUI`'s zero-delay timer (`_paintTrain`), so it is waited on, not read once
   // (FLAKE1: green as a one-shot read even under a 60 ms repaint delay, the plan landing before the press; nothing promises it)
@@ -542,7 +544,7 @@ test("D1, PLAN2: a new player with no comparison still gets a plan, its new rows
   // dev's D1 read it from the page because the weak spots' first deck had a row. A returning player's plan is the same since
   // v1.340.0
   expect(await page.evaluate(() => (window as any).__neural._session.plan.fresh[0].reason), "one plain sentence: why it is here")
-    .toBe("New cards, picked for how much they raise your chance of winning a roll from standing.");
+    .toBe("New cards, picked for how much they help you win and how often they come up in rolls.");
 });
 
 // P1 deliberately replaces the old completion gate: more work belongs to the same visit.

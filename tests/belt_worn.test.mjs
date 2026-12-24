@@ -526,6 +526,18 @@ test("the carry-over's clock: a held stamp in this device's future is clamped to
   assert.equal(carried(b), false);
 });
 
+test("the carry-over reads the clock once: a clock that moves on between two readings changes nothing", () => {
+  // `_syncBelt` stamps `openAt` and clamps the held stamp to now a line later. Two readings a millisecond apart put the clamped
+  // belt AFTER the stamp: the test above was red about once in twenty runs. Here every reading is a millisecond later than the last.
+  const real = Date.now, t0 = real(); let n = 0;
+  Date.now = () => t0 + n++;
+  try {
+    const a = boot({ blob: { belts: { won: {}, gf: 5, held: { id: "blue", t: t0 + 1e9 } } } });
+    assert.ok(n > 1 && a._openAt >= t0, "premise: the clock was read, and it moved");
+    assert.equal(a._recallCarry, true, "clamped to the very moment stamped, the belt predates the rule here");
+  } finally { Date.now = real; }
+});
+
 test("two devices: a stale device that syncs before its pull never brings Recall Mode back over the Off chosen on the other", async () => {
   async function pull(a, cloud) {
     const facade = { neuralSyncVersion: 2, pullNeural: async (id) => ({ userId: id, blob: JSON.parse(JSON.stringify(cloud)) }) };

@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk"
 
-/** THE BROWSER TAB WEARS THE PLAYER'S BELT (v1.426.0), on the served build, through the page's own icon links:
+/** THE BROWSER TAB WEARS THE PLAYER'S BELT (v1.424.0), on the served build, through the page's own icon links:
  *   1. AN ACCOUNT'S BELT IS ON THE TAB, in the colour the avatars wear; a new belt changes it at once, a stripe does not, and
  *      signing out puts the head back as served.
  *   2. NO OTHER ICON ON THE WAY: a reload shows the served icon until the belt's drawing lands, then the belt and nothing between;

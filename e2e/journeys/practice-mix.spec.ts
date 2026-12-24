@@ -140,7 +140,7 @@ test("Practice: a fresh player's session is new cards, by value from standing", 
   // plan-start-standing.spec.ts and tests/plan_blend.test.mjs)
   expect(await page.evaluate(() => { const p = (window as any).__neural._session.plan; return [p.order, p.value && p.value.status, p.value && p.value.start]; }),
     "the worth plan, from standing").toEqual(["worth", "ok", "standing-position"]);
-  await inDetails(page, () => expect(page.locator('[data-session-section="Practice"]')).toContainText("new, by how much they raise your win chance"));
+  await inDetails(page, () => expect(page.locator('[data-session-section="Practice"]')).toContainText("new, by how much and how often they help"));
   await expect(page.locator("[data-plan-more]"), "More new cards, by the same rule").toHaveText("More new cards \u00b7 for rolls that start standing");
   await expect(page.locator("[data-practice-goal]")).toHaveText("Daily goal: 0 of 20 today");
 });

@@ -1,4 +1,4 @@
-// THE BROWSER TAB WEARS THE PLAYER'S BELT (v1.426.0). Bundled into the deferred `app/belt-art.js` (belt-art.src.js exports it on), so
+// THE BROWSER TAB WEARS THE PLAYER'S BELT (v1.424.0). Bundled into the deferred `app/belt-art.js` (belt-art.src.js exports it on), so
 // nothing of it is in the first download but one call: `_paintYou`, the one painter of both avatars, hands over what it has just
 // read (`ngBeltAvatarState`). No second reckoning of the belt, nothing stored, nothing sent.
 //

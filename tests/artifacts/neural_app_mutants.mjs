@@ -37,6 +37,33 @@ const cssPath = process.env.NEURAL_MUTANT_CSS, cssOriginal = cssPath ? readFileS
 // v1.255.1 (the dossier retired): the minifier renamed locals in four rows' functions; noahead-exchange-1440/-390, ask-fit-late
 // and film-none-close-back are retargeted (f -> m), and replay against the served bundle as before.
 const controls = [
+  // OPENC (v1.422.0): the opening comes once and turns about its place. (What needs no browser: those in the header of
+  // tests/camera_opening.test.mjs. By hand, in reader.js: the first article's line without its opacity 0 → WORDS.)
+  ['open-board-not-held', 'opening-once.spec.ts', 'the front page, phone a slow reader',
+    [['t.still=this._boardWhole(t)?', 't.still=t.mounted?']], 'ONCE'],
+  ['open-rows-shown-unplaced', 'opening-rows-wait.spec.ts', 'W1 the reader arrives 4.2 s in.*390',
+    [['t.still=this._boardWhole(t)?', 't.still=t.mounted?']], 'no part of the board shows'],
+  ['open-question-not-waited', 'opening-once.spec.ts', 'place.s own page, phone a slow question',
+    [['readerReady==="true"&&!r||', 'readerReady==="true"||']], 'ONCE'],
+  ['open-glide-as-long-as-the-zoom', 'opening-once.spec.ts', 'the front page, phone the hand, the film and the article come once',
+    [['let T=r((i-t.pick)/qi)', 'let T=r((i-t.pick)/us)']], 'TURN'],
+  ['open-named-at-the-end', 'opening-once.spec.ts', 'place.s own page, phone the hand, the film and the article come once',
+    [['t.url&&(t.pick=i,this._arriveLabelT=i+qi)', 't.url&&(t.pick=i,this._arriveLabelT=i+us)']], 'SOON'],
+  ['open-film-asked-late', 'opening-once.spec.ts', 'place.s own page, phone EARLY',
+    [['this._refPage=!1,this.ngContentFor(this.nodes[s.idx]))', 'this._refPage=!1)']], 'did not wait for the reader'],
+  ['open-reduced-motion-flies', 'opening-once.spec.ts', 'place.s own page, phone reduced motion',
+    [['if(this._reducedMotion()){if(t.restart?', 'if(this._reducedMotion()&&t.restart){if(t.restart?']], 'CALM'],
+  ['open-moves-named-in-the-glide', 'opening-once.spec.ts', 'a submission.s own page, computer Attacker',
+    [['r&&(G=[]),t.textBaseline', 't.textBaseline']], 'TURN'],
+  ['open-submission-landing-ends-it', 'opening-once.spec.ts', 'a submission.s own page, phone late choices',
+    [['x&&(x.mine=!0),this.enterLand(t,e,s)', 'this.enterLand(t,e,s)']], 'the opening is still on'],
+  // (v1.422.0, the reader's second look) an answer to a question nobody has seen; the section's focus, asked for while its heading was hidden
+  ['open-answered-unseen-front', 'opening-once.spec.ts', 'the front page: UNSEEN',
+    [['||this.wrapRef?.current?.dataset?.ngOpen==="faint"||', '||']], 'nothing is graded and nothing is stored'],
+  ['open-answered-unseen-place', 'opening-once.spec.ts', 'place.s own page: UNSEEN',
+    [['||this.wrapRef?.current?.dataset?.ngOpen==="faint"||', '||']], 'nothing is graded and nothing is stored'],
+  ['open-focus-not-asked-again', 'opening-once.spec.ts', 'its article in before the board',
+    [['try{this._reader?.anchor(location.hash)}catch{}', ';']], 'the section named in the address has it'],
   // MAPL1 (v1.417.0): the lights that show direction, on their own layer over the map. (What needs no browser: the 25 in the header
   // of tests/map_lights.test.mjs.)
   ['lights-layer-a-control', 'map-lights.spec.ts', 'the names stand',
@@ -44,11 +71,11 @@ const controls = [
   ['lights-layer-takes-press', 'map-lights.spec.ts', 'the names stand',
     [['t.style.pointerEvents="none",this.canvas.after(t)', 'this.canvas.after(t)']], 'what a press at the place meets'],
   ['lights-wake-the-map', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
-    [['(this._wayRaf=requestAnimationFrame(In))', '(this._wayRaf=requestAnimationFrame(P=>{In(P),this.requestFrame("lights")}))']], 'the map falls asleep, lights or not'],
+    [['(this._wayRaf=requestAnimationFrame(Dn))', '(this._wayRaf=requestAnimationFrame(P=>{Dn(P),this.requestFrame("lights")}))']], 'the map falls asleep, lights or not'],
   ['lights-no-loop', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
-    [['(this._wayRaf=requestAnimationFrame(In))', '0']], 'pictures in 2 s'],
+    [['(this._wayRaf=requestAnimationFrame(Dn))', '0']], 'pictures in 2 s'],
   ['lights-whole-line', 'map-lights.spec.ts', '390x691 /Positions/Side-Control/Top: within',
-    [['pt*Math.min(1,((_t<0?rs.l:e)-H)/_t,((ut<0?0:et)-B)/ut)-V,', 'pt-V,']], 'ways on which no light was seen to run'],
+    [['dt*Math.min(1,((ft<0?os.l:e)-H)/ft,((ht<0?0:et)-B)/ht)-V,', 'dt-V,']], 'ways on which no light was seen to run'],
   ['lights-too-few', 'map-lights.spec.ts', '390x691 /Positions/Side-Control/Top: within',
     [['/(2.5+12*', '/(.7+12*']], 'ways on which no light was seen to run'],
   ['lights-touch-unheard', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
@@ -56,7 +83,7 @@ const controls = [
   ['lights-focus-unheard', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
     [['"focus",s=>{s.target===window&&(this._winBlur=!1,t())}', '"focus",s=>{s.target===window&&(this._winBlur=!1)}']], 'the window in front again: they run'],
   ['lights-over-names', 'map-lights.spec.ts', 'the names stand',
-    [['&&!Q.some(Be=>Ae>Be.l&&Ae<Be.r&&Me>Be.t&&Me<Be.b)&&', '&&']], 'pixels of a light on a name'],
+    [['&&!Q.some(Be=>Ce>Be.l&&Ce<Be.r&&Ae>Be.t&&Ae<Be.b)&&', '&&']], 'pixels of a light on a name'],
   ['lights-while-travelling', 'map-lights.spec.ts', '390x691: while a move travels',
     [['B===this.focusIdx&&!this.activeMove&&', 'B===this.focusIdx&&']], 'a light or an arrowhead while the move travels'],
   // D10-N1: a genuinely held deck manifest lands while Watch is open. Suppress only that backfill;
@@ -149,9 +176,9 @@ const controls = [
   // D-370 (2), D-325: a published question never moves for its film; the hold waits for the node's content chunk.
   // v1.253.0: retargeted, and they name the assertion they turn red; the test checks the late film stays unmounted before it checks the answers.
   ['d370-late-film-unheld-390', 'reading-media-placement.spec.ts', '390px a film chunk landing after 2.6s',
-    [['a&&!a.done&&o<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
+    [['o&&!o.done&&a<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
   ['d370-late-film-unheld-1440', 'reading-media-placement.spec.ts', '1440px a film chunk landing after 2.6s',
-    [['a&&!a.done&&o<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
+    [['o&&!o.done&&a<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
   // D-355: the band's soft hold engages only for a flight that reaches its lower edge (a URL arrival), never for one
   // inside the band (a hover's re-aim), and it is what keeps the arrival clear of the Moves row.
   // CLEAR_SEC (v1.219.0's hand mutant `slowclear`, scripted at APTS-CI2): the lift's edge takes 1 s and every flight
@@ -394,6 +421,11 @@ const controls = [
   ['winbarf-bar-back-put-away', 'winbar-retired.spec.ts', 'its card and its moves put away.*\\(1440\\)',
     [['<div ref="{{ legendRef }}" class="ng-legendkey"', '<div class="ng-winbar" style="display:flex;gap:8px;"><span data-legend-win>Win</span><span>Lose</span></div><div ref="{{ legendRef }}" class="ng-legendkey"']],
     'a landing, its card and moves put away: there is no win bar'],
+  // the two older tests the opening made red now and then (v1.422.0): what each of them would still catch
+  ['film-close-unheard', 'land-layers.spec.ts', 'the article survives minimizing the question, videos and moves',
+    [['f.stopPropagation(),this.setLayer("film",!1,"x")', 'f.stopPropagation()']], 'all three parts minimized'],
+  ['defender-reel-from-the-attacker', 'defending-landing.spec.ts', 'each Knee Slice Pass half mounts its own clips',
+    [['e.perspectives?e.perspectives[s]:null;return s==="defender"', 'e.perspectives?e.perspectives.attacker:null;return s==="defender"']], 'RvIIpXaPyJM'],
   // WINBAR-F (the independent reader of PR #576, finding 1): the retired Feedback control's saved "off" read again, in its two shapes:
   // the toast hidden while it is off (as the reader's `ng-reader-no-feedback` did until v1.253.0), and nothing said at all.
   ['winbarf-feedback-hidden', 'land-layers.spec.ts', 'for the retired controls strands nobody',
@@ -456,6 +488,19 @@ const controls = [
   // with that wait gone, at the label's own deadline.
   ['winbar3-m10-no-deadline-timer', 'map-sleeps.spec.ts', "due: the pointer's label goes half a second",
     [['this._zzTo=setTimeout(', 'this._zzTo=(()=>0)(']], 'the name goes'],
+  // the hover's pulse and the roll's, held to the browser's own frames (`browserFrames`): one that skips frames, one that stops short,
+  // one that begins 0.3 s late with the map awake (so in its right place from then on: only its first frame tells).
+  ...[['hover', 'hoverpulse: a resting mouse sends a pulse'], ['roll', 'rollpulse: over a roll']].flatMap(([k, title]) => [
+    ['map-sleeps-pulse-skips-' + k, 'map-sleeps.spec.ts', title, [['this._live("hoverpulse")', 'this._due(this.now+.05,"hoverpulse")']], 'its whole way, on every frame the browser drew'],
+    ['map-sleeps-pulse-short-' + k, 'map-sleeps.spec.ts', title, [['%2.6<1.1?', '%2.6<.98?']], 'its whole way, on every frame the browser drew'],
+    ['map-sleeps-pulse-late-' + k, 'map-sleeps.spec.ts', title, [['H>=0&&H%2.6<1.1?H%2.6/1.1:-1', 'H%2.6>.3&&H%2.6<1.1?H%2.6/1.1:-1'], ['$>=0?this._live("hoverpulse")', 'H>=0&&H%2.6<1.1?this._live("hoverpulse")']], 'its whole way, on every frame the browser drew'],
+  ]),
+  // the drawer's slide, there in one frame: opened, closed by its key, closed by a press on the map (`recordSlide`).
+  ['map-sleeps-drawer-opens-at-once', 'map-sleeps.spec.ts', 'the drawer opened at rest', [['*(1-Math.exp(-t/.4))', '*(e?1:1-Math.exp(-t/.4))']], 'no frame of the slide jumps ({"n"'],
+  ...[['key', 'the drawer opened at rest'], ['press', 'a press on the bare map beside the open drawer']].map(([k, title]) =>
+    ['map-sleeps-drawer-shuts-at-once-' + k, 'map-sleeps.spec.ts', title, [['*(1-Math.exp(-t/.4))', '*(e?1-Math.exp(-t/.4):1)']], 'no frame of the slide back jumps ({"n"']),
+  // map-sleeps' M11 (built alone from source on v1.388.0): a travel past its edge's tension no longer keeps the map awake.
+  ['map-sleeps-m11-travel', 'map-sleeps.spec.ts', 'travel: a pulse sent from outside any frame', [['t>0&&this._live("travel");', '']], 'a pulse in flight on a sleeping map (frozen where it was drawn)'],
   // v1.254.0: the search icon beside the drawer button: its own press path (§6.1), hidden with the drawer open, one seam with "/".
   ['search-icon-capture', 'legend-search.spec.ts', 'search icon.*1440x900',
     [['querySelectorAll(".ng-logo,.ng-search"))n.addEventListener', 'querySelectorAll(".ng-logo"))n.addEventListener']], 'a press opens the drawer'],
@@ -542,7 +587,7 @@ const controls = [
   ['press-trusted', 'footer-feedback.spec.ts', 'what a press is, 390x631 by touch',
     [['if(this._pressed||!t.isTrusted)return;let e=this._pressAt;', 'if(this._pressed)return;let e=this._pressAt;']], "a script's click: no request"],
   ['press-click', 'footer-feedback.spec.ts', 'what a press is, 390x631 by touch',
-    [['this._on(window,"click",o=>this._firstPress(o),!0),', '']], 'a tap on a control, the sidebar up: asks once'],
+    [['this._on(window,"click",a=>this._firstPress(a),!0),', '']], 'a tap on a control, the sidebar up: asks once'],
   ['press-drag', 'footer-feedback.spec.ts', 'what a press is, 1440x900 by mouse',
     [['!(t.detail&&e&&Math.abs(t.clientX-e[0])+Math.abs(t.clientY-e[1])>=5)&&', '!0&&']], 'a drag of the map: no request'],
   // focus goes back to the opener after a KEY press only (`_modalBack`, set when the click's detail is 0): kept after a tap too,
@@ -663,7 +708,7 @@ const controls = [
   ['fault-grades-act-in-the-hold', 'card-faults.spec.ts', "F6, 1440x900, mouse two quick presses on a recall card's Show .its right",
     [['this._barTakes(t,n)||n.stopPropagation()', '0']], 'the second press on Show wrote nothing'],
   ['fault-arrow-acts-in-the-hold', 'card-faults.spec.ts', 'F6, 1440x900, mouse the keys keep the same hold',
-    [['!this._session.list&&this._barTakes(this._session,o)&&this._masterStep(', '!this._session.list&&this._masterStep(']],
+    [['!this._session.list&&this._barTakes(this._session,a)&&this._masterStep(', '!this._session.list&&this._masterStep(']],
     '→ and ⏎ inside the hold wrote nothing'],
   ['fault-hold-reads-the-clock', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse Show, then a second pointer press 131 ms on',
     [['||Math.abs(e?.timeStamp-t?._by)<400', '']], 'the second press, made in the hold, wrote nothing'],
@@ -689,19 +734,21 @@ const controls = [
   ['fault2-map-deaf-while-a-hand-stands', 'map-press-keeps-lit.spec.ts', "a System: the place's hand held as long as it can be",
     [['t?.hasAttribute("data-reader-pending")&&t.querySelector("[data-tech]")', 't?.querySelector("[data-tech]")']], 'the hold over, the first press on the bare map closes the page'],
   ['fault2-hold-never-lifts', 'map-press-keeps-lit.spec.ts', "a System: the place's hand held as long as it can be",
-    [['d<800?(o=801-d,', 'd<1/0?(o=801,']], 'premise: the hold ended by itself: the hand is dealt and shown'],
+    [['d<800?(a=801-d,', 'd<1/0?(a=801,']], 'premise: the hold ended by itself: the hand is dealt and shown'],
   ['fault2-press-down-not-judged', 'card-faults-2.spec.ts', 'G0, 1440x900, mouse a press begun while the hand is held and ended after it',
     [['p.size===0&&this._mapWaits()&&(a=!0),p.set(', 'p.set(']], 'the roll is still on, at its place and address'],
   ['fault2-lift-not-judged', 'card-faults-2.spec.ts', 'G0, 1440x900, mouse a press begun before the hand is dealt',
     [['&&!a&&!d&&!this._mapWaits()){', '&&!a&&!d){']], 'the roll is still on, at its place and address'],
   ['fault2-finger-plays-the-hidden-card', 'card-faults-2.spec.ts', 'G0, 390x631, touch a press begun while the hand is held and ended after it',
-    [['==="pointerdown"&&(w=this._handHeld())', '==="pointerdown"&&(w=!1)']], 'and no card was played by it'],
+    [['==="pointerdown"&&(b=this._handHeld())', '==="pointerdown"&&(b=!1)']], 'and no card was played by it'],
   ['fault2-enter-refused', 'card-faults-2.spec.ts', 'G0, 390x631, touch while the hand is held a drag still pans',
-    [['w&&k.detail&&[this._landEl', 'w&&[this._landEl']], 'Enter on a card then plays it'],
+    [['b&&k.detail&&[this._landEl', 'b&&[this._landEl']], 'Enter on a card then plays it'],
   ['fault2-take-up-not-asked', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a double click on Answer for Points',
     [['return this._handHeld()||this._landTapGuard("land")', 'return this._handHeld()']], 'the question is still open, the page and the address as they were'],
+  ['fault2-held-press-not-asked', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a press begun inside the guard',
+    [['return this._handHeld()||this._landTapGuard("land")', 'return this._handHeld()']], 'the question is still open, the page and the address as they were'],
   ['fault2-hand-waits-too', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse only the map waits',
-    [['==="pointerdown"&&(w=this._handHeld())', '==="pointerdown"&&(w=this._mapWaits())']], 'the move is played'],
+    [['==="pointerdown"&&(b=this._handHeld())', '==="pointerdown"&&(b=this._mapWaits())']], 'the move is played'],
   ['fault2-back-by-the-old-rule', 'card-faults.spec.ts', "G3, 1440x900, mouse on the session's first card",
     [['i.disabled=!this._masterBack(t)', 'i.disabled=t.idx<=0&&s[0]<=0']], '‹ is on where ← steps'],
   ['fault2-back-always-on', 'card-faults.spec.ts', 'G3, 1440x900, mouse at every ask of a walk',
@@ -726,7 +773,7 @@ const controls = [
   ['fault2-pop-left-of-its-number', 'card-faults-2.spec.ts', 'G4, 1440x900, mouse a hand of 3', [], 'stays inside its own card',
     [['.ng-hitpop{display:flex;', '.ng-hitpop{margin-left:-104px;display:flex;']]],
   ['fault2-pop-over-its-number', 'card-faults-2.spec.ts', 'G4, 390x631, touch a hand of 6',
-    [['f.top-m*1.35', 'f.top-m*.6']], 'does not cover the number'],
+    [['p.top-g*1.35', 'p.top-g*.6']], 'does not cover the number'],
   ['fault2-take-up-stays-put', 'card-faults-2.spec.ts', 'G1 390x631, Mount Top',
     [['&&innerHeight<844){', '&&innerHeight<0){']], "each answer's four corners are on the screen"],
   ['fault2-take-up-by-the-700-line', 'card-faults-2.spec.ts', 'G1 390x740, Guillotine Control Top',
@@ -813,7 +860,7 @@ const controls = [
   ['list-door-rebuilt-moves', 'list-door.spec.ts', '11\\. a door opened.*390x631 touch',
     [['e.setAttribute("aria-expanded","true"),this._placeListPicker(this._pickEl,e)', 'e.setAttribute("aria-expanded","true")']], 'the door stands beside it'],
   ['class-kept-refused', 'list-door.spec.ts', '12\\. a class received.*390x631 touch',
-    [['localStorage.setItem(Te,localStorage.getItem(Te).replace(\'"\'+this._sharedIncoming.code+\'"\',"0"))', 'void 0']], 'a class refused is not kept'],
+    [['localStorage.setItem(Ee,localStorage.getItem(Ee).replace(\'"\'+this._sharedIncoming.code+\'"\',"0"))', 'void 0']], 'a class refused is not kept'],
   ['list-door-save-rebuilt', 'list-door.spec.ts', '13\\. a class received.*390x631 touch',
     [['"[data-list-add],[data-shared-save]"', '"[data-list-add]"']], 'the same door is still there'],
   ['form-link-area', 'list-door.spec.ts', '10\\. the sign-in form.*390x631',

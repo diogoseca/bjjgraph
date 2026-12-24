@@ -1,4 +1,4 @@
-// THE BROWSER TAB WEARS THE PLAYER'S BELT (v1.426.0): neural/src/tab-belt.src.js, imported as the module it is, against a head of
+// THE BROWSER TAB WEARS THE PLAYER'S BELT (v1.424.0): neural/src/tab-belt.src.js, imported as the module it is, against a head of
 // five icon links written as the site's (source/quartz/components/Head.tsx). The page's half, on the built app with a real sign-in
 // and a page-to-page navigation, is e2e/journeys/tab-belt.spec.ts.
 //

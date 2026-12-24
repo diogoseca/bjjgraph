@@ -168,7 +168,7 @@ function ngMasterOwedIn(app, s, game, map) {
   const day = app._epochDay();
   // L2: with the moves, as the plan is handed them (`_asksMoves`: never on "Multiple choice"). `s.owedMoves`: place → its
   // owed moves, heaviest first (the builder's own order), which a place outside today's plan asks as its cloze
-  const moves = app._asksMoves() ? { moves: app.moves || {}, moveSeats: (app._practiceSeatsAt && app._practiceSeatsAt.mseats) || {} } : {};
+  const moves = app._asksMoves() ? { moves: app.moves || {}, moveSeats: app._practiceSeatsAt?.mseats || {} } : {};
   const built = game && game.status === "ok" ? ngPracticeItems({ day, srs: app.srs, stage: app.stage, decks: app._gameplanDecks(true), game, seats: map, live: app._ratingLiveNow(), ...moves }) : null;
   s.owedMoves = new Map();
   if (!built || built.status !== "ok") return (s.owedAt = null);
@@ -194,7 +194,7 @@ function ngMasterViewIn(app, s) {
   const at = ngMasterOwedIn(app, s, game, map), n = (k) => { let c = (s.owedMoves.get(k) || []).length; for (const q of (at.get(k) || new Map()).values()) c += q.length; return c; };
   // the cards answered at a place today: its own deck's and the decks the plan files under it, a question counted once;
   // and the moves answered there today (L2: a move answered is one, as a card is, so the open place's figure still agrees)
-  const day = app._epochDay(), ms = (app._practiceSeatsAt && app._practiceSeatsAt.mseats) || {}, movesAt = new Map();
+  const day = app._epochDay(), ms = app._practiceSeatsAt?.mseats || {}, movesAt = new Map();
   if (app._asksMoves()) for (const st in app.moves || {}) {
     const seat = ms[st], rows = app.moves[st];
     if (seat && rows) for (const mv in rows) if (Array.isArray(rows[mv]) && rows[mv][2] === day) movesAt.set(seat, (movesAt.get(seat) || 0) + 1);
