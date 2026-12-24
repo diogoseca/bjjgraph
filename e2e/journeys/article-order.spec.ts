@@ -307,17 +307,32 @@ test('a transition keeps the words Also known as, which only a position\'s own t
 // Measured before this change at 1408: grid 236-1384, row 236-1172, first card 260. Sweep from the brief: 1024 to 1920 by 64.
 const widths: number[] = [1349, 1350]
 for (let w = 1024; w <= 1920; w += 64) widths.push(w)
+widths.sort((a, b) => a - b)
+// ONE PAGE FOR THE SWEEP (v1.424.8). Each width was a page load of its own, 49 s in all. A window resized to a width measures what a page
+// loaded at it does: all 17 widths, up and down, every figure below and every tile's edge and width, 0 of 68 readings apart. So the page is
+// loaded at 1024 (no index) and at 1350 (the first width with one), and resized to the others; that it took the width is a premise here.
+// MUTANTS (reader.src.js, run on this form of the test): row-keeps-inset and row-full-width → red at 1024; width-right-edge, and the index 6px
+// into its clearance → red at 1350; the same 6px at W === 1600 alone → red at 1600. NON-KILL, named: the reader's own ResizeObserver taken
+// out; the app lays the page out on a window's resize by itself.
+const LOADED = [1024, 1350]
 test('the choices row and the grid share both edges and stay centred, 1024 to 1920', async ({ page }) => {
   test.setTimeout(240000)
   const seen: number[] = []
+  let j!: Awaited<ReturnType<typeof boot>>
   for (const width of widths) {
-    await boot(page, width, 900)
+    if (LOADED.includes(width)) j = await boot(page, width, 900)
+    else {
+      await page.setViewportSize({ width, height: 900 })
+      await page.waitForFunction((w) => (window as any).__neural.W === w, width)
+      await j.readerLayoutSettled()
+    }
     const e = await page.evaluate(() => {
       const a = (window as any).__neural, r = a._reader, g = r.body.getBoundingClientRect(), row = a.optionsRef.current, b = row.getBoundingClientRect(), s = getComputedStyle(row)
       const cards = [...row.querySelectorAll('[data-tech],[data-threat-tech]')].map((c: any) => c.getBoundingClientRect().left)
       return { left: g.left, right: g.right, rowLeft: b.left + parseFloat(s.paddingLeft), rowRight: b.right - parseFloat(s.paddingRight), first: Math.min(...cards), free: a._paneLayout().center,
-        index: r.contents.hidden ? null : r.contents.getBoundingClientRect().left }
+        index: r.contents.hidden ? null : r.contents.getBoundingClientRect().left, W: a.W }
     })
+    expect(e.W, 'premise: the page has the width asked for').toBe(width)
     expect(Math.abs(e.rowLeft - e.left), `left edges at ${width}`).toBeLessThanOrEqual(1)
     expect(Math.abs(e.rowRight - e.right), `right edges at ${width}`).toBeLessThanOrEqual(1)
     expect(Math.abs(e.first - e.left), `the first card sits on the edge at ${width}`).toBeLessThanOrEqual(1)
