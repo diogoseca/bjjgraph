@@ -1,0 +1,165 @@
+// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.426.0). A dot linked to the place you stand on that is out of sight stands on
+// the edge of the map its own line leaves by; dots that would touch are one number; one single line, never a second row.
+//
+// A FILE OF ITS OWN, fetched with the belt's drawing after the first playable hand (`_ensureBeltArt`, app.src.jsx): no part of the first
+// download, and where it does not come the map is as it was without it. It hangs itself on the app it is given. The app's own part, all
+// of it in `draw()` and `attachInput`:
+//   `_edge`     the links the frame draws; the generator's end is the moment after them, when the held dots' places are lent
+//   `n.pin`     on a node, for the rest of the frame: 1 a mark of its own, 2 the dot a number speaks for (its line is drawn, the dot is
+//               not), 3 any other dot of a number (neither is)
+//   `_marks`    the boxes names and lights keep clear of
+//   `_mapDown`  the map's own pointerdown, for a finger the browser gave to the hand
+//   `_updateHover(e, 1)`  a press: true where it was a number's
+// Published for the specs: `_pins`, the mark of every held dot by its index:
+//   of    the dots it stands for (`{ k, w, out }`); two or more: a number
+//   k     the one its line, light and press speak for, the strongest
+//   out   moves you can make from here (a number never mixes them with the rest)
+//   x, y  its middle in px, `wx`, `wy` on the map; l, r, t, b its box; `e`, `u` its edge and its place along it
+//
+// 1. The map you see has straight edges: the screen's, the drawer's, and the top and sides of the cards, taken as ONE box down to the
+//    foot (11 px above them, so that a number there is whole). A gap under 60 px beside the cards is no edge. A small control is no edge
+//    either; a mark keeps off it.
+// 2. A dot whose middle is on that map is left alone.
+// 3. Free stretches: an edge less 21 px at each corner and whatever stands within 35 px of it: a control, the place's own name (where the
+//    last frame wrote it, carried along with the place), the place and its other half, a linked dot on the screen. One too short for a
+//    mark of each kind, a number or the biggest dot, is none.
+// 4. On one stretch dots of a kind (your likeliest move there, your other moves, all the rest) nearer than a REACH are one mark. The reach
+//    grows by a quarter until the line fits: all inside, none pushed far from where its line leaves. The likeliest gives up its own dot
+//    only when the line has no room at all.
+// 5. Under a hand a mark slides along its line (14 a second) and is packed again on the way, so none crosses or touches another in any
+//    frame. Reduced motion: it is there at once.
+export function installEdgeLine(app) {
+  if (app._edge || app.__ngDestroyed) return;
+  const { draw, _nameBlocks: blocks, _nodeHalfW: half, _pickAt: pick, _pressSelects: selects, _updateHover: hover } = app;
+  let lent = [], place, nb, at;
+  app._pins = new Map(); app._marks = [];
+  const number = (k) => { const m = app._pins.get(k); return m?.of[1] ? m : null; };
+  // A held dot IS on its edge for the rest of the frame (the place's lines, its orb, its name, the light on it): its place is LENT, and
+  // given back at the frame's end, also when the frame threw. Nothing in the graph moves, and nobody outside a frame reads a lent place.
+  // (`rep`, `rSite`: drawn at its own size and strength, also a pair's second half while the two are one dot)
+  const lend = (LY) => { for (const [k, m] of app._pins) { const n = app.nodes[k], { x, y, rep, rSite } = n; lent.push([n, { x, y, rep, rSite, pin: 0 }]); n.x = m.wx; n.y += m.wy - LY(n); n.rep = true; n.rSite = n.r; n.pin = !m.of[1] ? 1 : m.k === k ? 2 : 3; } };
+  const back = () => { for (const [n, was] of lent) Object.assign(n, was); lent = []; };
+
+  const line = (LY, sc, f) => {
+    const { W, H, cam, _camOpen: dop, _lastPosCand: U, _pins: was } = app, me = app.nodes[f], pins = app._pins = new Map(), p0 = place;
+    place = 0;
+    // held while nothing else moves the eye: not while a move or the opening flies, over a film or the opponent's turn. (A phone's open
+    // drawer covers the whole map)
+    if (!me || f !== app.focusIdx || !app.adj || app.deckShown && app.isMobile() || app.pulse && !app.pulse.done || dop && !dop.cancelled || app._replay || app._chain) return pins;
+    nb = blocks.call(app); at = app._frameN;
+    const px = (n) => [(n.x - cam.cx) * sc + W / 2, (LY(n) - cam.cy) * sc + H / 2], P = place = px(me), kp = app._nodeK * sc, l = nb.l, K = [], rows = [];
+    P[2] = f;
+    // the place's own name is known once it is written: a place just come to holds its dots from its second frame
+    if (p0?.[2] !== f) { app._live("edge"); return pins; }
+    // what a mark keeps off, as [left, top, right, bottom]
+    const box = (q, x = 0, y = 0) => K.push([q.l + x, q.t + y, q.r + x, q.b + y]), ball = ([x, y], d) => K.push([x - d, y - d, x + d, y + d]);
+    // (the name on either side of the place: it may change sides in any frame, and never onto a mark)
+    if (U) for (const q of [U.usual, U.mirror]) box(q, P[0] - p0[0], P[1] - p0[1]);
+    if (nb.you) box(nb.you);
+    let x0 = W, x1 = l, t = H, big = 0;
+    for (const b of nb.blocks) if (b.r > l + 1) {   // (not the drawer itself: its edge is `l`)
+      const h = b.b - b.t;
+      if (h > 60 && h * (b.r - b.l) > 12e3 && b.b > H * 0.6) { x0 = Math.min(x0, b.l); x1 = Math.max(x1, b.r); t = Math.min(t, b.t - 11); } else if (h > 12) box(b);
+    }
+    if (t >= H || x0 - l < 60) x0 = l;
+    if (t >= H || W - x1 < 60) x1 = W;
+    t = Math.min(t, H);
+    if (t < 60) { t = 0; K.push([x0, -9, x1, 9]); }   // the page scrolled up over the map: no edge there
+    const out = ([x, y]) => x < l || x > W || y < 0 || y > (x > x0 && x < x1 ? t : H), w = (a, b) => app._edgeW?.get(a * app.nodes.length + b) || 0;
+    ball(P, me.r * kp + 8); if (me.pi >= 0) ball(px(app.nodes[me.pi]), me.r * kp);
+    for (const k of app.adj[f]) {
+      const n = app.nodes[k]; if (!n || !app._rulesetMask()[k] || k === me.pi) continue;
+      const z = px(n), go = w(f, k), back = w(k, f), d = Math.max(3.4, n.r * kp) * 1.24;
+      if (out(z)) { big = Math.max(big, d); rows.push({ k, z, d, w: go || back, out: go > 0 && (me.ty === "positions" || !back) }); } else ball(z, d);
+    }
+    // the edges: 0 upright, 1 lying; where; from, to; which way the map lies. Then the free stretches of each
+    const A = x0 > l ? H : t, B = x1 < W ? H : t, F = [[0, l, 0, A, 1], [0, W, 0, B, -1], [1, 0, l, W, 1], [1, t, x0, x1, -1], [1, H, l, x0, -1], [0, x0, t, A, -1], [1, H, x1, W, -1], [0, x1, t, B, 1]].flatMap(([i, c, lo, hi, n], id) => {
+      const room = ([a, b]) => b - a > Math.max(i ? 80 : 55, 4 * big + 10); let S = [[lo + 21, hi - 21]].filter(room);
+      for (const q of K) if (q[i] < c + 17 * n + 18 && q[i + 2] > c + 17 * n - 18) S = S.flatMap(([a, b]) => [[a, Math.min(b, q[1 - i] - 4)], [Math.max(a, q[3 - i] + 4), b]].filter(room));
+      return S.map(([lo, hi]) => ({ i, c, n, id, lo, hi, it: [] }));
+    });
+    if (!F.length) return pins;
+    // where each line leaves the map, by halving (from a place out of sight: the dot's own side); then the nearest free place on an edge
+    for (const r of rows) {
+      const way = (u) => [P[0] + (r.z[0] - P[0]) * u, P[1] + (r.z[1] - P[1]) * u]; let u = 1, best = 1e9, to;
+      if (!out(P)) for (let g = 0.5; g > 1e-4; g /= 2) u += out(way(u)) ? -g : g;
+      const z = way(u);
+      for (const e of F) { const a = z[1 - e.i], s = Math.max(e.lo, Math.min(e.hi, a)), d = Math.hypot(s - a, e.c - z[e.i]); if (d < best) { best = d; to = e; r.s = s; } }
+      to.it.push(r);
+    }
+    // side by side in their order, each near the place it asks for: 2 all inside and none pushed far, 1 all inside, 0 no room
+    const pack = (M, e) => {
+      let q = e.lo, fits = 2; M.sort((a, b) => a.s - b.s);
+      for (const m of M) { m.u = Math.max(m.s, q + m.z); q = m.u + m.z; }
+      q = e.hi; for (const m of [...M].reverse()) { m.u = Math.min(m.u, q - m.z); q = m.u - m.z; if (Math.abs(m.u - m.s) > (m.out ? 110 : 46)) fits = 1; }
+      return q < e.lo - 0.1 ? 0 : fits;
+    }, first = (L) => [...L].sort((a, b) => b.w - a.w)[0];
+    for (const e of F) {
+      const I = e.it.sort((a, b) => a.s - b.s), top = first(I.filter((r) => r.out)); let M, tired = 0;
+      for (let g = 60 + W / 12; ; g *= 1.25) {
+        const last = []; M = []; if (g / 6 > e.hi - e.lo) tired++;   // at the end of its reach a line may push further than it likes; only then the likeliest move gives up its dot
+        for (const r of I) { const i = !r.out ? 0 : r === top && tired < 2 ? 2 : 1, m = last[i]; if (m && r.s - m.of[0].s < (i ? Math.max(22, g / 6) : g)) m.of.push(r); else M.push(last[i] = { of: [r], out: r.out }); }
+        for (const m of M) { const { of } = m, n = of.length; m.a = n > 1 ? Math.max(12, 3.5 * String(n).length + 7) : of[0].d; m.b = n > 1 ? 10 : m.a; m.z = Math.max(11, (e.i ? m.a : m.b) + 2.5); m.s = of.reduce((a, r) => a + r.s, 0) / n; }
+        if (pack(M, e) + tired > 1) break;
+      }
+      for (const m of M) { const o = was.get(m.of[0].k), u = o?.e.id === e.id ? o.u : m.u; m.s = u + (m.u - u) * (app._reducedMotion() ? 1 : 1 - Math.exp(-14 * (app._mdt ?? 1))); if (Math.abs(m.s - m.u) > 0.4) app._live("edge"); else m.s = m.u; }
+      pack(M, e);
+      for (const m of M) {
+        const { a, b, of } = m, c = e.c + (of[1] ? e.i ? e.c === t && t < H ? 0 : 10 * e.n : a * e.n : 0), [x, y] = e.i ? [m.u, c] : [c, m.u];
+        Object.assign(m, { e, x, y, l: x - a, r: x + a, t: y - b, b: y + b, w: "mark", k: first(of).k, wx: (x - W / 2) / sc + cam.cx, wy: (y - H / 2) / sc + cam.cy });
+        for (const r of of) pins.set(r.k, m);
+      }
+    }
+    return pins;
+  };
+
+  app._edge = (LY, sc, f) => {
+    const pins = line(LY, sc, f); app._marks = [...new Set(pins.values())];
+    return pins.size ? (function* () { for (const l of app.links) if (!(l[0] === f && pins.has(l[1]) || l[1] === f && pins.has(l[0]))) yield l; lend(LY); })() : app.links;
+  };
+  // (the controls over the map are measured once a frame, for the marks and the names alike)
+  app._nameBlocks = () => at === app._frameN ? nb : blocks.call(app);
+  app._nodeHalfW = (n, sc, k, lod, bare) => half.call(app, n, sc, k, lod, bare || n.pin);   // (a mark wears no rings)
+  app.draw = function () {
+    app._marks = [];
+    try { draw.apply(app, arguments); } finally { back(); }
+    // the numbers, flush with their edge (the end beyond it is off the screen, or under the card): filled in your side's colour for
+    // moves you can make, an outline for the rest
+    const { ctx, dpr, _marks: marks } = app; if (!marks.length) return;
+    app._lastNameBoxes = app._lastNameBoxes.filter((q) => q.w !== "mark");
+    ctx.save(); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.lineCap = "round"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "700 11px 'Plus Jakarta Sans', sans-serif"; ctx.globalAlpha = app.alpha * app._fogLow;
+    for (const m of marks) if (m.of[1]) {
+      const h = (m.r - m.l) / 2 - 10, { i, c, n } = m.e;
+      for (const [w, col] of m.out ? [[20, app.rgba(app._mapColor(app.nodes[app.focusIdx]), 1)]] : [[20, "#4f587c"], [18, "#1c1e34"]]) { ctx.lineWidth = w; ctx.strokeStyle = col; ctx.beginPath(); ctx.moveTo(i ? m.x - h : c, m.y); ctx.lineTo(i ? m.x + h : m.x + n * h, m.y); ctx.stroke(); }
+      ctx.fillStyle = m.out ? "#12162a" : "#dbe2f0"; ctx.fillText(m.of.length, m.x, m.y + 1);
+    }
+    ctx.restore();
+  };
+
+  // A PRESS picks a mark where it is drawn, and all of a number takes it, whatever dot lies under it.
+  app._pickAt = (cx, cy) => {
+    const r = app.canvas.getBoundingClientRect(), x = cx - r.left, y = cy - r.top, m = app._marks.find((q) => q.of[1] && x > q.l && x < q.r && y > q.t && y < q.b);
+    if (m) return [m.k, 0];
+    lend(app._LY); try { return pick.call(app, cx, cy); } finally { back(); }
+  };
+  app._pressSelects = (i) => selects.call(app, i) || !!number(i);
+  // a number is no node: nothing lights, and a press there shows more map
+  app._updateHover = (e, press) => {
+    hover.call(app, e); const h = app._hover, m = h && !h.star ? number(h.idx) : null;
+    if (m) { app._hover = null; if (press) app._edgeShow(m); }
+    return m;
+  };
+  // A NUMBER PRESSED: twice as much map, never more, and the place moved to the far side of what shows, so that the room is where the
+  // dots it stands for are. The camera is the player's then, as after a drag.
+  app._edgeShow = (m) => {
+    const R = app._viewRect(), me = app.nodes[app.focusIdx], n = app.nodes[m.k], y = app._LY(me), vw = 2 * app.cam.vw, dx = n.x - me.x, dy = app._LY(n) - y, k = 0.36 / (Math.hypot(dx, dy) || 1);
+    app.camTarget = { vw, cx: me.x + dx * k * R.width * vw / app.W, cy: y + (dy * k * R.height + (app.H - R.top - R.bottom) / 2) * vw / app.W };   // (the drawer's share is the camera's own: `_paneCameraTarget`)
+    app._stagedCamFree = false; app.holdCamera(6);
+  };
+  // A FINGER IS HEARD BEFORE THE CONTROL: the hand's row keeps its presses to itself, so a touch the browser moved THERE (`_mapTouch`)
+  // never came to the map. A finger is 20 to 30 px wide, and every number over a phone's hand was dead to one, pressed in its middle too
+  // (measured at 390x691; a tap without a width, as Playwright's own, was not). On the way down, then: the row never sees it.
+  const el = app.wrapRef?.current;
+  if (el) app._on(el, "pointerdown", (e) => { if (e.target !== el && e.target !== app.canvas && app._mapTouch(e) >= 0) { e.stopPropagation(); app._mapDown(e); } }, true);
+  app.requestFrame("edge");
+}

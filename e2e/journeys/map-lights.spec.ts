@@ -70,7 +70,7 @@ async function read(page: Page, at: number[], still = false) {
   return page.evaluate(({ at, still }) => {
     const a = (window as unknown as W).__neural, cv = a._wayG.canvas, d = a.dpr, sc = a.W / a.cam.vw, zz = a._zz, touch = a._touchT
     const pt = (n: any) => [(n.x - a.cam.cx) * sc + a.W / 2, (a._LY(n) - a.cam.cy) * sc + a.H / 2], grey = (r: number, g: number, b: number) => 0.2126 * r + 0.7152 * g + 0.0722 * b
-    const [x, y] = pt(a.nodes[a.focusIdx]), names = [...a._lastNameBoxes, ...new Set(a._pins.values())], bare = new Map<number, boolean>()
+    const [x, y] = pt(a.nodes[a.focusIdx]), names = [...a._lastNameBoxes, ...new Set(a._pins?.values() || [])], bare = new Map<number, boolean>()
     // a player sees the map there: the page's topmost thing is the map (asked once a 2 px cell; a star's press area is
     // wider than its star and shows the map), and no name is written on it, nor a mark of a dot out of sight (EDGE1, `_pins`)
     const map = (px: number, py: number) => { const k = Math.floor(px / 2) * 1000 + Math.floor(py / 2); if (!bare.has(k)) { const e = document.elementFromPoint(px, py); bare.set(k, e === a.canvas || !!e?.closest("[data-seat-star]")) }; return bare.get(k) && !names.some((b: any) => px > b.l && px < b.r && py > b.t && py < b.b) }

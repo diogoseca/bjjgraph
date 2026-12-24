@@ -17,6 +17,7 @@
 // (24 Dec, with the dots out of sight on the map's edge, EDGE1: as many on every way · under a control · dealt out anew · out and in
 //  swapped, run again: RED)
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
+import { installEdgeLine } from "../neural/src/edge-line.src.js";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -68,7 +69,7 @@ function stand(pick, [W, H] = SIZES[1], more = () => {}) {
   const vw = a.graphW * a.ROLL_ZOOM;
   a.cam = { cx: n.x, cy: n.y, vw };
   more(a, n);
-  a._mdt = 10; a.draw();   // (the dots out of sight stand on the map's edge from a place's second frame, and go there at once after a long gap: EDGE1)
+  if (!a.bare) installEdgeLine(a); a._mdt = 10; a.draw();   // (the dots out of sight stand on the map's edge from a place's second frame, and go there at once after a long gap: EDGE1)
   const at = (now) => { a.now = now; map.length = lights.length = 0; a.draw(); return { map: map.slice(), lights: lights.slice() }; };
   return { a, n, at };
 }
@@ -86,8 +87,8 @@ const drawn = (f, frame) => { const ends = frame.map.filter((d) => d.op === "str
   return new Set(f.a.adj[f.n.idx].map((i) => f.a.nodes[i]).filter((m) => ends.some((e) => meets(e, standsAt(f.a, m)))).map((m) => m.id)); };
 /** where a node stands in the frame just drawn: on its mark at the map's edge when it is out of sight (EDGE1: tests/edge_line.test.mjs), else its own
  *  place; and everything a line speaks for: a number's dots have one line between them (it counts dots linked by a line that is no way, too) */
-const standsAt = (a, m) => { const e = a._pins.get(m.idx); return e ? [e.wx, e.wy] : [m.x, a._LY(m)]; }, meets = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]) < 1e-6;
-const speaksFor = (a, w) => (a._pins.get(w.n.idx)?.of.filter((q) => q.w > 0).map((q) => a.nodes[q.k]) ?? [w.n]).map((m) => m.id);
+const standsAt = (a, m) => { const e = a._pins?.get(m.idx); return e ? [e.wx, e.wy] : [m.x, a._LY(m)]; }, meets = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]) < 1e-6;
+const speaksFor = (a, w) => (a._pins?.get(w.n.idx)?.of.filter((q) => q.w > 0).map((q) => a.nodes[q.k]) ?? [w.n]).map((m) => m.id);
 /** each way's shapes on the layer: the fills in order against the ways in order (one fill a way; a way too short to see has none),
  *  each shape by its middle's distance along the line THE MAP drew this frame to that neighbour, and where its point points */
 function along(f, frame) {
@@ -185,7 +186,7 @@ for (const size of SIZES) {
   });
   test(`${size.join("x")}: a way often taken carries more lights than a rare one`, () => {
     // (the lights' own rule, so each way on a line of its own: a number's line is as strong as its strongest, EDGE1, and the five rarest would be numbers)
-    const f = stand(SIDE, size, (a) => { a._edgeLine = () => a._pins = new Map(); }), p = along(f, f.at(10)), out = f.a._ways.filter((w) => w.k > 0).sort((u, v) => v.r - u.r), dense = (ws) => { const s = ws.map((w) => p.get(w.n.id)); return s.reduce((n, x) => n + x.marks.length, 0) / s.reduce((n, x) => n + reach(f, x), 0); };
+    const f = stand(SIDE, size, (a) => { a.bare = true; }), p = along(f, f.at(10)), out = f.a._ways.filter((w) => w.k > 0).sort((u, v) => v.r - u.r), dense = (ws) => { const s = ws.map((w) => p.get(w.n.id)); return s.reduce((n, x) => n + x.marks.length, 0) / s.reduce((n, x) => n + reach(f, x), 0); };
     assert.ok(out[0].r > 0.99 && out[out.length - 1].r < 0.5, "premise: a likely and a rare way");
     assert.ok(dense(out.slice(0, 5)) > 1.5 * dense(out.slice(-5)), `lights a px: ${dense(out.slice(0, 5)).toFixed(3)} on the five likeliest, ${dense(out.slice(-5)).toFixed(3)} on the five rarest`);
   });

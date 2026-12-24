@@ -7,10 +7,12 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  *   at rest and in EVERY frame the map draws under a real drag, at 390x631, 390x691 and 1280x800, Side Control Top (the busiest
  *   place) and Rubber Guard Bottom: one line on each edge, no two marks touching, none under a card or a button (asked of the page
  *   itself, `elementFromPoint`), none on a name, and every dot out of sight counted once;
- *   what a press on a dot and on a number does; reduced motion; an open drawer; the map asleep again after all of it.
+ *   what a press on a dot and on a number does; reduced motion; an open drawer; the map asleep again after all of it;
+ *   and the map without the marks' own file (edge-line.js, fetched after the first hand): as it was before there were any.
  *
  * MUTANTS of the served bundle (tests/artifacts/neural_app_mutants.mjs, `edge-*`), each RED at the claim named:
  *   edge-press-unheard               a number pressed does nothing            → "twice as much map" (1280x800)
+ *   map-number-press-goes-on         the app goes on with it as with the bare map → "the press did nothing else"
  *   edge-touch-unheard               the map asks for dots only at a finger   → "twice as much map" (over the hand)
  *   edge-touch-heard-too-late        the map hears of it only after the hand  → the same
  *   edge-under-a-button              marks do not keep off the buttons        → "a number under"
@@ -22,17 +24,20 @@ type W = Window & { __neural: any; [k: string]: any }
 const SIDE = "/Positions/Side-Control/Top", RUBBER = "/Positions/Rubber-Guard/Bottom"
 const SIZES = { "390x631": { width: 390, height: 631 }, "390x691": { width: 390, height: 691 }, "1280x800": { width: 1280, height: 800 } } as const
 
-async function open(browser: Browser, size: keyof typeof SIZES, path: string, reducedMotion: "reduce" | "no-preference" = "no-preference") {
+let refused = 0   // the marks' file, asked for and not given (`file` false)
+async function open(browser: Browser, size: keyof typeof SIZES, path: string, reducedMotion: "reduce" | "no-preference" = "no-preference", file = true) {
   const viewport = SIZES[size], phone = viewport.width < 500
   const page = await (await browser.newContext({ viewport, hasTouch: phone, isMobile: phone, deviceScaleFactor: 2, reducedMotion })).newPage()
   await page.route("**/*", (r) => {
     const u = r.request().url()
+    if (!file && /\/edge-line\.js/.test(u)) { refused++; return r.abort() }
     if (/^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(u)) return r.continue()
     if (/fonts\.(googleapis|gstatic)\.com/.test(u)) return r.fulfill({ status: 200, contentType: "text/css", body: "" })
     return r.abort()
   })
   await page.goto(path, { waitUntil: "commit" })
   await page.waitForFunction(() => { const a = (window as unknown as W).__neural; return !!(a && a._fr && a.nodes?.length > 1000 && a.introDone && a.focusIdx >= 0) }, null, { timeout: 120_000 })
+  if (file) await page.waitForFunction(() => !!(window as unknown as W).__neural._edge, null, { timeout: 30_000 })
   await page.evaluate(watch); await asleep(page)
   return page
 }
@@ -101,9 +106,11 @@ for (const size of ["390x691", "1280x800"] as const)
     const page = await open(browser, size, SIDE), from = await focus(page), num = (await now(page)).marks.filter((m) => m.n > 1).sort((p, q) => q.n - p.n)[0]
     expect(num, "premise: a number is on the edge").toBeTruthy()
     const press = (x: number, y: number) => (size === "1280x800" ? page.mouse.click(x, y) : page.touchscreen.tap(x, y))
+    const open = () => page.evaluate(() => [location.pathname, [...document.querySelectorAll("[data-tech]")].filter((e) => e.getBoundingClientRect().width > 60).length]), before = await open(); expect(before[1], "premise: a hand").toBeGreaterThan(0)
     await press((num.l + num.r) / 2, num.y)
     await expect.poll(async () => (await focus(page)).vw / from.vw, { message: "twice as much map", timeout: 15_000 }).toBeGreaterThan(1.97); await asleep(page)
     const wide = await focus(page); expect(wide.vw / from.vw).toBeLessThan(2.03); expect(wide.idx, "you still stand on the place").toBe(from.idx)
+    expect(await open(), "the press did nothing else: the page and its hand stay").toEqual(before)
     const me = await page.evaluate(() => { const a = (window as unknown as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, x = (n.x - a.cam.cx) * k + a.W / 2, y = (a._LY(n) - a.cam.cy) * k + a.H / 2, e = document.elementFromPoint(x, y); return e === a.canvas || !!e?.closest("[data-seat-star]") })
     expect(me, "the place is in plain sight").toBe(true); expect(tally((await now(page)).bad), "one line, in the wider view too").toEqual([])
     const dot = (await now(page)).marks.find((m) => m.n < 2 && m.out) || (await now(page)).marks.find((m) => m.n < 2)
@@ -145,4 +152,20 @@ test("1280x800, the drawer open: the map's left edge is the drawer's", async ({ 
   const page = await open(browser, "1280x800", SIDE); await page.evaluate(() => (window as unknown as W).__neural.setDeckOpen(true)); await page.waitForTimeout(1200); await asleep(page)
   const f = await now(page), left = await page.evaluate(() => (window as unknown as W).__neural._paneLayout().left); expect(left, "premise: a drawer beside the map").toBeGreaterThan(200)
   expect(tally(f.bad), "one line, beside the drawer").toEqual([]); expect(f.marks.filter((m) => m.id === 0).length, "marks on the drawer's edge").toBeGreaterThan(0); expect(f.marks.every((m) => m.r > left && (m.id !== 0 || m.c === left))).toBe(true)
+})
+
+test("390x691, the marks' file does not come: the map draws, sleeps and takes a press as before", async ({ browser }) => {
+  refused = 0; const errors: string[] = []
+  const page = await open(browser, "390x691", SIDE, "no-preference", false); page.on("pageerror", (e) => errors.push(e.message))
+  await expect.poll(() => refused, { message: "premise: the file was asked for", timeout: 20_000 }).toBeGreaterThan(0)
+  const f = await page.evaluate(() => { const a = (window as unknown as W).__neural; a.draw(); return { hook: !!a._edge, pins: a._pins?.size || 0, lent: a.nodes.filter((n: any) => n.pin).length, ways: a._ways.length } })
+  expect(f, "no mark and nothing lent; the place's lines drawn").toMatchObject({ hook: false, pins: 0, lent: 0 }); expect(f.ways).toBeGreaterThan(3)
+  // a dot in plain sight, pressed with a finger, is opened
+  const from = await focus(page), dot = await page.evaluate(() => {
+    const a = (window as unknown as W).__neural, k = a.W / a.cam.vw, ok = a._rulesetMask()
+    for (const i of a.adj[a.focusIdx]) { const n = a.nodes[i], x = (n.x - a.cam.cx) * k + a.W / 2, y = (a._LY(n) - a.cam.cy) * k + a.H / 2; if (ok[i] && i !== a.nodes[a.focusIdx].pi && x > 8 && x < a.W - 8 && y > 60 && document.elementFromPoint(x, y) === a.canvas && a._pickAt(x, y)[0] === i) return { i, x, y } }
+    return null
+  }); expect(dot, "premise: a linked dot in plain sight").toBeTruthy()
+  await page.touchscreen.tap(dot!.x, dot!.y); await expect.poll(async () => (await focus(page)).idx, { message: "the dot pressed is opened" }).toBe(dot!.i); expect(dot!.i).not.toBe(from.idx)
+  expect(errors, "no error on the page").toEqual([])
 })

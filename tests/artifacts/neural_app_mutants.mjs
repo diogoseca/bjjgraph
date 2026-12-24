@@ -100,22 +100,23 @@ const controls = [
     [['&&!Q.some(Be=>Ce>Be.l&&Ce<Be.r&&Ae>Be.t&&Ae<Be.b)&&', '&&']], 'pixels of a light on a name'],
   ['lights-while-travelling', 'map-lights.spec.ts', '390x691: while a move travels',
     [['B===this.focusIdx&&!this.activeMove&&', 'B===this.focusIdx&&']], 'a light or an arrowhead while the move travels'],
-  // EDGE1 (v1.426.0): the dots out of sight, one line of marks along every edge of the map. (What needs no browser: the 31 in the
-  // header of tests/edge_line.test.mjs.)
+  // EDGE1 (v1.426.0): the dots out of sight, one line of marks along every edge of the map. (What needs no browser: those in the
+  // header of tests/edge_line.test.mjs.) THE `edge-*` ROWS AIM AT edge-line.js, the late file: NEURAL_MUTANT_APP names it, and
+  // NEURAL_MUTANT_ONLY is '^edge-'.
   ['edge-press-unheard', 'edge-line.spec.ts', '1280x800: a number pressed',
-    [['if(k)this._edgeShow(k);else if(f>=0)', 'if(k);else if(f>=0)']], 'twice as much map'],
+    [['f&&t._edgeShow(e)', 'f&&0']], 'twice as much map'],
   ['edge-touch-unheard', 'edge-line.spec.ts', '390x691: a finger on the first number',
-    [['(this._pressSelects(e)||this._pins?.get(e)?.of[1])?e:-1', 'this._pressSelects(e)?e:-1']], 'twice as much map'],
+    [['et.call(t,s)||!!J(s)', 'et.call(t,s)']], 'twice as much map'],
   ['edge-touch-heard-too-late', 'edge-line.spec.ts', '390x691: a finger on the first number',
-    [['(_.stopPropagation(),b(_))},{capture:!0})', '(_.stopPropagation(),b(_))},{capture:!1})']], 'twice as much map'],
+    [['t._mapDown(s))},!0)', 't._mapDown(s))},!1)']], 'twice as much map'],
   ['edge-under-a-button', 'edge-line.spec.ts', '390x691 /Positions/Side-Control/Top: one line',
-    [[':F>12&&S(I)', ':0']], 'a number under'],
+    [[':n>12&&R(o)', ':0']], 'a number under'],
   ['edge-not-packed-on-the-way', 'edge-line.spec.ts', '1280x800 /Positions/Side-Control/Top: one line',
-    [['B(J,I);for(let Z of J){let{', 'for(let Z of J)Z.u=Z.s;for(let Z of J){let{']], 'two marks touch'],
+    [['$(_,o);for(let r of _){let{', 'for(let r of _)r.u=r.s;for(let r of _){let{']], 'two marks touch'],
   ['edge-under-the-drawer', 'edge-line.spec.ts', "1280x800, the drawer open: the map's left edge",
-    [['b=s.l,x=[]', 'b=0,x=[]']], 'one line, beside the drawer'],
+    [['S=B.l,T=[]', 'S=0,T=[]']], 'one line, beside the drawer'],
   ['edge-slides-under-reduced-motion', 'edge-line.spec.ts', '390x691, reduced motion: a mark never slides',
-    [['(this._reducedMotion()?1:1-Math.exp(-14*', '(0?1:1-Math.exp(-14*']], 'px between two frames of one camera'],
+    [['(t._reducedMotion()?1:1-Math.exp(-14*', '(0?1:1-Math.exp(-14*']], 'px between two frames of one camera'],
   // D10-N1: a genuinely held deck manifest lands while Watch is open. Suppress only that backfill;
   // the new question-presence claim must fail, rather than passing on an already-mounted card.
   // VID1 (v1.283.0): Watch is the theater, so the suppression keys on `_filmTheater` (WAS `_choiceWatch`, a field VID1
@@ -933,7 +934,8 @@ try {
     if (cssEdits) writeFileSync(cssPath, once(cssOriginal.toString(), cssEdits))
     // D-354: a mutant that does not parse never boots; its run waited out the 240s timeout, orphaned
     // the private server, and every later baseline read red on the busy port. Refuse it here instead.
-    try { new Script(mutant) } catch (e) { throw Error(name + ': the mutant does not parse: ' + e.message) }
+    // (a late file is an ES module: its one closing `export {…}` is no part of a script)
+    try { new Script(mutant.replace(/export\s*\{[^{}]*\};?\s*$/, '')) } catch (e) { throw Error(name + ': the mutant does not parse: ' + e.message) }
     writeFileSync(app, mutant)
     const report = resolve(out, name + '.json')
     const run = spawnSync(resolve(root, 'node_modules/.bin/playwright'), ['test', '-c', config, journeyFilter(spec), '--grep', grep, '--max-failures=1', '--output', resolve(out, name + '-results'), '--reporter=list,json'], {

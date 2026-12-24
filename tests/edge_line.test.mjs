@@ -1,9 +1,10 @@
 // ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.426.0): a dot linked to the place you stand on that is out of sight stands
-// on the edge its line leaves by; dots that would touch are one number (`_edgeLine`, app.src.jsx). The real wire through the real
+// on the edge its line leaves by; dots that would touch are one number (edge-line.src.js, a file that comes after the first hand and hangs
+// itself on the app; `_edge` and `pin` in app.src.jsx are its places in a frame). The real wire through the real
 // ingest and the real `draw()`, on a recording context: what is held to the rule is what the frame DREW, at rest and in every frame of
 // a drag and of a zoom. In the page itself, under a real hand: e2e/journeys/edge-line.spec.ts.
 //
-// MUTANTS of the source, each run through EDGE_LINE_APP after a neutral control that stayed green, 24 Dec 2026; all 32 RED:
+// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 32 RED:
 //   where: the first edge instead of the nearest · the cards' line 40 px too low · the drawer's edge taken as the screen's · an edge
 //     kept under a page scrolled over the map · a control or the place's name not kept clear, or the name on its usual side alone
 //   what: kinds in one number · every move called yours · your likeliest lost in a number · a number led by any of its dots · its
@@ -18,12 +19,13 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const WIRE = JSON.parse(readFileSync(resolve(HERE, "../source/quartz/static/neural/graph-data.json"), "utf8"));
 const src = readFileSync(process.env.EDGE_LINE_APP || resolve(HERE, "../neural/src/app.src.jsx"), "utf8");
 const Component = new Function("DCLogic", "React", `${knowledgeSource}\n${src}\nreturn Component;`)(class DCLogic {}, { createRef: () => ({ current: null }) });
+const { installEdgeLine } = await import(pathToFileURL(process.env.EDGE_LINE_FILE ? resolve(process.env.EDGE_LINE_FILE) : resolve(HERE, "../neural/src/edge-line.src.js")));
 globalThis.cancelAnimationFrame ??= () => {};
 
 /** a context that keeps, in order, what was stroked, filled and written; paths in the units they were given in */
@@ -55,7 +57,7 @@ const SCREENS = {
 const PLACES = [["side-control", "top"], ["rubber-guard", "bottom"], ["mount", "bottom"]];
 
 let GRAPH = null;   // the wire ingested once: every stand below has its own app on the same nodes (a frame gives their places back: tested)
-function stand(slug, role, size, more = () => {}) {
+function stand(slug, role, size, more = () => {}, install = installEdgeLine) {
   const [W, H, cards] = SCREENS[size], a = new Component({}), map = [], first = !GRAPH;
   Object.assign(a, GRAPH || {}, { W, H, props: {}, settings: {}, beats: [], track() {}, _saveProgress() {}, get: (_k, f) => f, set() {}, anim: (_k, f) => f, _syncSeatStars() {}, _reducedMotion: () => !!a.calm, requestFrame() {} });
   a._hides = () => true;
@@ -66,7 +68,7 @@ function stand(slug, role, size, more = () => {}) {
   Object.assign(a, { ctx: recorder(map), dpr: 1, alpha: 1, now: 10, startTime: 0, focusIdx: n.idx, currentPos: n.idx, playerRole: "top", paused: true, pulse: null, activeMove: null, optionIdxs: [], trail: [], ripples: [], _mdt: 1 / 60 });
   const vw = a.graphW * a.ROLL_ZOOM, band = cards.length ? cards[0].t : H;
   a.cam = { cx: n.x, cy: n.y + (H - band) / 2 * vw / W, vw };   // the place in the middle of the band over the cards, as the app frames it
-  more(a, n);
+  more(a, n); install(a);
   const f = { a, n, W, H, map, frame(dt = 1 / 60) { a._mdt = dt; a.now += dt; map.length = 0; a.draw(); return read(f); }, rest() { let r; for (let i = 0; i < 90; i++) r = f.frame(); return r; } };
   return f;
 }
@@ -139,7 +141,7 @@ test("your likeliest move there keeps a dot of its own", () => {
   }
 });
 test("the graph's own places are given back, also after a frame that failed", () => {
-  const f = stand("side-control", "top", "390x631"), { a } = f, at = () => a.nodes.map((n) => [n.x, n.y]), was = at(); f.rest();
+  const f = stand("side-control", "top", "390x631"), { a } = f, at = () => a.nodes.map((n) => [n.x, n.y, n.rep, n.rSite, n.pin || 0]), was = at(); f.rest();
   assert.ok(a._pins.size > 20, "premise: dots are held"); assert.deepEqual(at(), was);
   const draw = a._drawLight; a._drawLight = () => { throw Error("a frame that fails"); }; assert.throws(() => f.frame(), /a frame that fails/); a._drawLight = draw; f.frame();
   assert.deepEqual(at(), was);
@@ -156,7 +158,7 @@ test("each mark has one line from the place, and no line runs on past it to wher
 });
 test("the place's own name is written where it is without the marks, in every frame of a drag and of a zoom", () => {
   for (const size of Object.keys(SCREENS)) for (const [slug, role] of PLACES) {
-    const [f, g] = [0, 1].map(() => stand(slug, role, size)), bad = []; g.a._edgeLine = () => new Map(); g.a._giveBack = () => {}; f.rest(); g.rest();
+    const [f, g] = [installEdgeLine, () => {}].map((install) => stand(slug, role, size, undefined, install)), bad = []; f.rest(); g.rest();
     let held = 0, both = new Set(); const same = (what) => { f.frame(); g.map.length = 0; g.a.now = f.a.now; g.a.draw(); held += f.a._pins.size; const [p, q] = [f, g].map((z) => z.a._lastPosCand?.at); both.add(q); if (p !== q) bad.push(`${what}: ${p}, without ${q}`); };
     const home = { ...f.a.cam };
     for (let i = 0; i < 160; i++) { const u = i / 160 * 6.283, k = f.W / home.vw; for (const { a } of [f, g]) { a.cam.cx += Math.cos(u) * (f.W < 500 ? 13 : 30) / k; a.cam.cy += Math.sin(2 * u) * 5 / k; } same("drag " + i); }
@@ -203,6 +205,22 @@ test("a move's name keeps clear of the marks", () => {
     }
   }
   assert.ok(names > 60, `premise: ${names} names of moves written`); assert.deepEqual(tally(bad), []);
+});
+test("a dot held on the edge wears no ring, and one in plain sight wears its own", () => {
+  const f = stand("side-control", "top", "1280x800"), r = f.rest(), { a } = f, kinds = [["your moves", 2.4, (s) => { a.optionIdxs = s; }], ["a lit set", 2.7, (s) => { a._focusIdxSet = new Set(s); }], ["a session's", 3, (s) => { a._sessionRings = () => new Set(s); }]];
+  const held = r.marks.filter((m) => m.count < 2).map((m) => m.k), shown = r.linked.filter((n) => !a._pins.has(n.idx)).map((n) => n.idx); assert.ok(held.length > 2 && shown.length > 2, "premise: dots of both kinds");
+  for (const [what, size, wear] of kinds) {
+    wear([...held, ...shown]); f.frame();
+    const rings = (k) => { const n = a.nodes[k], m = a._pins.get(k), [x, y] = m ? [m.wx, m.wy] : [n.x, a._LY(n)]; return f.map.filter((d) => d.op === "stroke" && d.path.length === 1 && Math.abs(d.path[0][2] - n.r * a._nodeK * size) < 1e-6 && Math.hypot(d.path[0][0] - x, d.path[0][1] - y) < 1e-6).length; };
+    assert.deepEqual(held.map(rings), held.map(() => 0), `${what}: on the edge`); assert.ok(shown.some((k) => rings(k) > 0), `${what}: in plain sight`);
+    a.optionIdxs = []; a._focusIdxSet = null; a._sessionRings = () => null;
+  }
+});
+test("without its file the map draws as ever: no mark, and a line to every linked dot where it is", () => {
+  const f = stand("side-control", "top", "1280x800", undefined, () => {}), r = f.rest(), { a } = f;
+  assert.equal(r.marks.length, 0); assert.ok(!f.map.some((d) => d.op === "text" && /^\d+$/.test(d.s)), "no number");
+  const lit = f.map.filter((d) => d.op === "stroke" && d.style?.ends).map((d) => d.path[1]), far = r.linked.filter((n) => !region(f).seen(...r.px(n))); assert.ok(far.length > 20, "premise: dots are out of sight");
+  assert.deepEqual(far.filter((n) => !lit.some((p) => Math.hypot(p[0] - n.x, p[1] - a._LY(n)) < 1e-6)).map((n) => n.t), []);
 });
 test("a press on a mark picks its dot; on a number, all it stands for", () => {
   for (const size of ["390x631", "1280x800"]) {

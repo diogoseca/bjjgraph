@@ -640,7 +640,7 @@ qualified lower roles join the subtitle stack. `richLabel` retains name/qualifie
 in on its ways in, more where likelier; after 45 s untouched or under reduced motion, still
 arrowheads. None on other lines or while a move travels.
 
-**Out of sight** (`_edgeLine`), linked dots stand where their lines leave the map; touching ones are a number.
+**Out of sight** (`edge-line.src.js`), linked dots stand where lines leave the map; touching ones, a number.
 
 ---
 
