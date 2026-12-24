@@ -72,10 +72,10 @@ description: "Counter the turn and extract escape from kneebar control. Learn to
     },
     {
       "@type": "Question",
-      "name": "How does your kneebar control differ against a turn and extract versus a straighten leg defense?",
+      "name": "They turn out of your kneebar, to turtle or half guard: what differs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Against a turn and extract, focus on preventing hip rotation by keeping your leg entanglement tight around their thigh and driving hips forward to maintain the extension angle. Against a straighten leg defense, focus on arm grip positioning and breaking their knee bend through pulling mechanics. The key difference is the direction of defensive force: the turn and extract comes from lateral rotation while the straighten leg defense is direct linear resistance. Against the turn, your legs control their hips; against the straighten leg, your arms control the finish angle."
+        "text": "The hold is the same: in both escapes they bend the knee and turn toward you, so keep your hips tight to the knee and follow the turn. Only the way out differs. In the turn and extract they post their hands and go to turtle. In the Straighten Leg Kneebar Defense, which keeps the knee bent despite its name, they come up into half guard top, so let go early and set your guard."
       }
     },
     {

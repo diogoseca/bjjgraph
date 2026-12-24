@@ -42,7 +42,7 @@
     "gi": 45,
     "nogi": 45
   },
-  "overview": "Within the broader landscape of leg lock defense, the turn and extract occupies the role of the primary positional escape from kneebar control, deployed once an opponent has already secured the entanglement from bottom position. The technique centers on rotating the body toward the attacker's hips to reduce the hyperextension angle on the knee joint, then systematically extracting the trapped leg from the entanglement. This escape addresses one of the most common leg lock control positions in modern grappling and represents a critical skill for any practitioner training in leg lock defense systems.\n\nThe mechanics rely on two coordinated actions: rotation and extraction. The rotation component involves turning the hips and torso toward the kneebar attacker, which collapses the extension angle and immediately relieves submission pressure. This must happen before the attacker achieves full extension, making timing the decisive factor. The extraction phase requires using the freed rotation angle to pull the knee past the attacker's hip line while posting with the hands to create a base for movement into turtle position.\n\nStrategically, the turn and extract occupies a specific window in the kneebar defense hierarchy. It sits between early prevention and last-resort defenses like the boot defense or straightening the leg against the finish. The technique works best in the mid-phase of kneebar attacks, after control is established but before the attacker has broken defensive posture and achieved full extension. Practitioners who master this escape force kneebar attackers to commit more fully to control before attempting the finish, which in turn opens other defensive options and transitional pathways.",
+  "overview": "Within the broader landscape of leg lock defense, the turn and extract occupies the role of the primary positional escape from kneebar control, deployed once an opponent has already secured the entanglement from bottom position. The technique centers on rotating the body toward the attacker's hips to reduce the hyperextension angle on the knee joint, then systematically extracting the trapped leg from the entanglement. This escape addresses one of the most common leg lock control positions in modern grappling and represents a critical skill for any practitioner training in leg lock defense systems.\n\nThe mechanics rely on two coordinated actions: rotation and extraction. The rotation component involves turning the hips and torso toward the kneebar attacker, which collapses the extension angle and immediately relieves submission pressure. This must happen before the attacker achieves full extension, making timing the decisive factor. The extraction phase requires using the freed rotation angle to pull the knee past the attacker's hip line while posting with the hands to create a base for movement into turtle position.\n\nStrategically, the turn and extract occupies a specific window in the kneebar defense hierarchy. It sits between early prevention and the tap. Straightening the leg is not a defense: it finishes the kneebar. The technique works best in the mid-phase of kneebar attacks, after control is established but before the attacker has broken defensive posture and achieved full extension. Practitioners who master this escape force kneebar attackers to commit more fully to control before attempting the finish, which in turn opens other defensive options and transitional pathways.",
   "variants_and_adaptations": [
     {
       "variant_name": "Inside Turn Extraction",
@@ -50,17 +50,12 @@
       "when_to_use": "When attacker has inside ashi control with a loose outside leg configuration"
     },
     {
-      "variant_name": "Outside Spin Extraction",
-      "description": "Rotate to the outside of the attacker's body, spinning away from their leg entanglement while pulling the knee free. Requires more explosive hip movement but avoids threading through the attacker's legs, reducing the risk of getting caught in saddle during the turn.",
-      "when_to_use": "When attacker has outside ashi control or when inside turn path is blocked by tight entanglement"
-    },
-    {
       "variant_name": "Standing Extract",
       "description": "Combine the rotation with an upward drive to standing position rather than dropping to turtle. Post on both hands, rotate and extract the leg, then drive up to a standing base. Higher risk but avoids the vulnerable turtle position entirely.",
       "when_to_use": "When attacker's leg entanglement is loose and you have strong base to drive upward during extraction"
     }
   ],
-  "position_integration": "The turn and extract escape connects the kneebar control position to turtle recovery within the broader leg lock defense framework. It serves as the primary positional escape from kneebar attacks, complementing submission-specific defenses like the straighten leg defense and boot-style defenses. Within a complete leg lock defense system, this escape is the go-to option when prevention has failed but the submission has not yet been locked tight. It chains naturally into turtle recovery sequences and guard re-establishment, making it a critical link between leg entanglement defense and positional recovery. The technique also integrates with broader scramble awareness, as a well-timed turn and extract can create momentum for immediate guard recovery rather than settling in turtle.",
+  "position_integration": "The turn and extract escape connects the kneebar control position to turtle recovery within the broader leg lock defense framework. It serves as the primary positional escape from kneebar attacks, beside the Straighten Leg Kneebar Defense, which keeps the knee bent despite its name and ends in half guard top. Within a complete leg lock defense system, this escape is the go-to option when prevention has failed but the submission has not yet been locked tight. It chains naturally into turtle recovery sequences and guard re-establishment, making it a critical link between leg entanglement defense and positional recovery. The technique also integrates with broader scramble awareness, as a well-timed turn and extract can create momentum for immediate guard recovery rather than settling in turtle.",
   "conditions": [
     "Opponent has established kneebar control but has not achieved full extension on the knee joint",
     "Defender retains enough hip mobility to initiate rotation toward the attacker",
@@ -82,7 +77,7 @@
     },
     {
       "name": "Straighten Leg Kneebar Defense",
-      "relationship": "Alternative kneebar defense using linear resistance rather than rotation"
+      "relationship": "The same turn with the knee bent, ending in half guard top instead of turtle"
     },
     {
       "name": "Kneebar Control Maintenance",
@@ -98,7 +93,7 @@
     },
     {
       "name": "Reversal from Kneebar Control",
-      "relationship": "Alternative escape option that reverses position rather than extracting to turtle"
+      "relationship": "The sweep of the player who holds the kneebar, for when the finish is well defended"
     },
     {
       "name": "Kneebar to Ashi Garami",
@@ -119,7 +114,7 @@
       "Timing is the decisive factor - execute before the attacker achieves full extension when the escape becomes significantly harder",
       "Posting hands establish base for transitioning to turtle, preventing you from being flat during extraction",
       "Maintain defensive foot position throughout to prevent the attacker from switching to heel hook during rotation",
-      "Speed of execution matters more than strength - explosive committed rotation defeats grip strength"
+      "Speed matters more than strength, but only while the knee is bent: never turn fast on a straight leg"
     ],
     "setup_requirements": [
       "Attacker has established kneebar control but has not achieved full hyperextension on the knee joint",
@@ -169,7 +164,7 @@
       {
         "counter": "Attacker tightens grip and drives hips forward aggressively to maintain the extension angle during rotation attempt",
         "effectiveness": "High",
-        "your_response": "Increase rotation speed with explosive hip movement to overcome the grip before they can fully re-establish extension pressure",
+        "your_response": "Do not turn harder against it. Keep the knee bent, the heel close to your glute, and push their hip with the free foot before you turn again. If they pull the leg straight and you cannot bend it again at once, tap.",
         "targets_outcome": "Kneebar Control/Bottom"
       },
       {
@@ -261,8 +256,9 @@
         }
       },
       {
-        "question": "They have tight kneebar control and drive their hips forward to finish. What do you do?",
-        "answer": "Immediately initiate explosive hip rotation toward the attacker while simultaneously bending the captured knee and pulling the heel toward your glute. Post your free hand on the mat for base. The key is committing fully to the rotation before the extension reaches a critical angle where the knee is at risk. Hesitation allows the attacker to achieve full extension, at which point this escape becomes significantly more dangerous to attempt and you should consider tapping.",
+        "id": "5b7b5156",
+        "question": "Tight kneebar control, your knee is still bent: what do you do?",
+        "answer": "Immediately initiate explosive hip rotation toward the attacker while simultaneously bending the captured knee and pulling the heel toward your glute. Post your free hand on the mat for base. The key is committing fully to the rotation before the extension reaches a critical angle where the knee is at risk. Hesitation allows the attacker to achieve full extension, and then this escape is over. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift.",
         "answer_line": "Spin toward attacker, bend knee",
         "distractors": {
           "plausible": [
@@ -276,7 +272,7 @@
       },
       {
         "question": "What grip configuration on your leg makes the turn and extract most difficult to execute?",
-        "answer": "A tight figure-four grip with the attacker's arms positioned around the lower calf, combined with their hips pressed directly against the back of the knee joint. This configuration creates maximum leverage and makes rotation harder because the grip is close to the fulcrum point. When facing this grip, you need more explosive rotation and may need to address the grip pressure with your free hand before completing the extraction by pushing against their clasped hands.",
+        "answer": "A tight figure-four grip with the attacker's arms positioned around the lower calf, combined with their hips pressed directly against the back of the knee joint. This configuration creates maximum leverage and makes rotation harder because the grip is close to the fulcrum point. When facing this grip, keep the knee bent and loosen their clasped hands with your free hand before you turn.",
         "answer_line": "Figure-four grip near the knee",
         "distractors": {
           "plausible": [
@@ -318,7 +314,7 @@
       },
       {
         "question": "Your turn and extract attempt fails and the attacker re-grips your leg - what should you do next?",
-        "answer": "Immediately reassess rather than repeating the same escape. If the attacker's grip has loosened even slightly from your attempt, try a second rotation with greater explosiveness and commitment. If they have actually tightened their control beyond the pre-attempt level, switch to an alternative defense such as the straighten leg defense to address the extension directly, rather than repeatedly attempting rotation. Chain your defenses together so each attempt flows into the next option without resetting to static defense.",
+        "answer": "Immediately reassess rather than repeating the same escape. If the attacker's grip has loosened even slightly from your attempt, try a second rotation with greater explosiveness and commitment. If they have tightened their control, do not force the turn: take your own shin with both hands, keep the knee bent and push their hip with the free foot before you turn again. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift.",
         "answer_line": "Reassess, then chain defenses",
         "distractors": {
           "plausible": [
@@ -359,7 +355,7 @@
         }
       }
     ],
-    "safety_considerations": "The turn and extract must be executed with careful awareness of knee joint loading during the rotation. Never force the rotation if the attacker has achieved full hyperextension, as this can create dangerous rotational stress on an already compromised knee. Tap immediately if you feel sharp pain in the knee joint during the escape attempt. In training, communicate with your partner about resistance levels and practice the rotation at controlled speeds until mechanics are well-established. The knee is particularly vulnerable during this escape because rotation occurs while the joint is under extension stress, creating compound force vectors on the ligaments.",
+    "safety_considerations": "The turn and extract must be executed with careful awareness of knee joint loading during the rotation. Never force the rotation if the attacker has achieved full hyperextension, as this can create dangerous rotational stress on an already compromised knee. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift, and do not wait for pain. In training, communicate with your partner about resistance levels and practice the rotation at controlled speeds until mechanics are well-established. The knee is particularly vulnerable during this escape because rotation occurs while the joint is under extension stress, creating compound force vectors on the ligaments.",
     "clips": []
   },
   "defender": {
@@ -473,13 +469,14 @@
         }
       },
       {
-        "question": "How does your kneebar control differ against a turn and extract versus a straighten leg defense?",
-        "answer": "Against a turn and extract, focus on preventing hip rotation by keeping your leg entanglement tight around their thigh and driving hips forward to maintain the extension angle. Against a straighten leg defense, focus on arm grip positioning and breaking their knee bend through pulling mechanics. The key difference is the direction of defensive force: the turn and extract comes from lateral rotation while the straighten leg defense is direct linear resistance. Against the turn, your legs control their hips; against the straighten leg, your arms control the finish angle.",
-        "answer_line": "Block rotation vs control arms",
+        "id": "3364ef0e",
+        "question": "They turn out of your kneebar, to turtle or half guard: what differs?",
+        "answer": "The hold is the same: in both escapes they bend the knee and turn toward you, so keep your hips tight to the knee and follow the turn. Only the way out differs. In the turn and extract they post their hands and go to turtle. In the Straighten Leg Kneebar Defense, which keeps the knee bent despite its name, they come up into half guard top, so let go early and set your guard.",
+        "answer_line": "Same hold, only their exit differs",
         "distractors": {
           "plausible": [
-            "Same grip works for both",
-            "Focus arms for both defenses"
+            "Block the turn or the arms",
+            "Finish faster against turtle"
           ],
           "trap": [
             "Loosen legs to save energy"

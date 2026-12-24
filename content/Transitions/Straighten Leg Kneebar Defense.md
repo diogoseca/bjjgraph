@@ -4,7 +4,7 @@
 
 ---
 title: "Straighten Leg Kneebar Defense | BJJ Technique | BJJ Graph"
-description: "The Straighten Leg Kneebar Defense turns your hips toward them, posts your free foot and rotates your ankle to spoil their grip so you can pull the leg out."
+description: "Escape a kneebar with the knee bent: hold your own shin, turn toward them and bring the knee past their hips to half guard top. A straight leg finishes it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Straighten Leg Kneebar Defense turns your hips toward them, po
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straighten Leg Kneebar Defense",
-  "description": "The Straighten Leg Kneebar Defense turns your hips toward them, posts your free foot and rotates your ankle to spoil their grip so you can pull the leg out.",
+  "description": "Escape a kneebar with the knee bent: hold your own shin, turn toward them and bring the knee past their hips to half guard top. A straight leg finishes it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -43,7 +43,7 @@ description: "The Straighten Leg Kneebar Defense turns your hips toward them, po
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Straighten Leg Kneebar Defense",
-  "description": "The Straighten Leg Kneebar Defense is a bottom-position escape where the defender forcibly extends their trapped knee against kneebar pressure, denying the bent-leg fulcrum required for hyperextension and creating space to extract the leg to half guard top.",
+  "description": "This escape from kneebar control keeps the trapped knee bent: you hold your own shin, turn toward the opponent and bring the knee past their hips into half guard top. Despite its name, the knee stays bent the whole way.",
   "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
@@ -61,13 +61,13 @@ description: "The Straighten Leg Kneebar Defense turns your hips toward them, po
 
 <section id="overview" class="content-section">
 
-**The Straighten Leg Kneebar Defense is a bottom-position escape where the defender forcibly extends their trapped knee against kneebar pressure, denying the bent-leg fulcrum required for hyperextension and creating space to extract the leg to half guard top.**
+**This escape from kneebar control keeps the trapped knee bent: you hold your own shin, turn toward the opponent and bring the knee past their hips into half guard top. Despite its name, the knee stays bent the whole way.**
 
-When an opponent has locked kneebar control and is pulling your knee toward hyperextension, the straighten leg defense attacks the finish at its mechanical root rather than waiting to escape after the joint is loaded. The core mechanic involves actively extending the knee against the attacker's finishing pressure, denying them the bent-leg position necessary to create the fulcrum for hyperextension. This defense relies on a combination of quadriceps strength, hip positioning, and timing to create enough resistance to either prevent the finish entirely or create space for leg extraction and escape.
+Despite its name, this defense does not straighten the trapped leg. A kneebar finishes by straightening the knee over the opponent's hips, and a bent knee cannot be hyperextended. While they hold the leg, a straight knee does their work for them. Once they pull the leg straight and you cannot bend it again at once, there is one answer left: tap.
 
-This defense occupies a critical role in the leg lock defense hierarchy because it addresses the kneebar at its most dangerous phase—when the attacker has control but has not yet achieved full extension. Unlike rotational leg lock defenses that focus on controlling the foot and ankle, the straighten leg defense targets the knee angle directly, making it mechanically straightforward but physically demanding. The defender must generate enough extension force through their quadriceps to overcome the attacker's pulling pressure with both arms and hip bridge, while simultaneously working to free their leg from the entanglement.
+The escape has three parts. First, bend: pull the heel toward your glute and lock both hands around your own shin. Second, turn: sit up toward them and turn your hips toward their body, which takes the knee out of the line of the finish. Turning away makes the kneebar tighter. Third, extract: with the knee still bent, bring it past their hips, pull the leg free and come up into half guard top.
 
-Successful application of this defense typically results in the defender extracting their leg and establishing half guard top position over the now-prone attacker. However, the defense carries inherent risk—if the attacker anticipates the straightening attempt and times a sharp re-break of the leg angle, the resulting snap can accelerate into a finish before the defender can react. This makes timing and commitment level crucial decisions that separate effective kneebar defense from dangerous gambles.
+The order decides it. Pull the leg out before you turn, and the finish is still in place. Let the knee straighten on the way out, and they have the kneebar again. The escape belongs to the time before the leg is straight; after that, twisting out only makes the injury worse.
 
 **From Position**: [[Positions/Kneebar Control]] (Bottom)
 **Success Rate**: 45%
@@ -96,7 +96,7 @@ Successful application of this defense typically results in the defender extract
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute technique | Prevent or counter |
-| **Key Principles** | Never allow your knee to fully bend under the attacker's con... | Recognize the straighten leg defense early through tactile c... |
+| **Key Principles** | Tap early: if they pull the leg straight and you cannot bend... | Keep your hips tight to the knee; any gap lets them bend it,... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -110,51 +110,53 @@ Successful application of this defense typically results in the defender extract
 ### Key Principles
 
 
-- Never allow your knee to fully bend under the attacker's control—maintain constant muscular tension in your quadriceps as your first line of defense
+- Tap early: if they pull the leg straight and you cannot bend it again at once, the time to escape is over
 
-- Hip rotation is as important as raw leg strength; changing the angle of force reduces the attacker's leverage exponentially
+- Keep the trapped knee bent the whole way; a bent knee cannot be hyperextended
 
-- Time your maximum extension effort when the attacker adjusts their grip or repositions, not when they are at peak control
+- Never straighten the leg while they hold it, whatever this defense is called
 
-- Combine leg straightening with forward pressure to deny the attacker's hip bridge and reduce their finishing space
+- Turn toward them, never away; turning away makes the kneebar tighter
 
-- Transition immediately after extraction—never pause in a vulnerable intermediate position between kneebar control and half guard
+- Turn first and pull the leg out second
 
-- Use your free leg as a structural post for base and whole-body leverage rather than relying solely on quad strength
+- Move toward them; pulling back makes their lever stronger
+
+- Keep the heel close to your glute and the toes toward your shin, so the turn does not offer a heel hook
 
 
 ### Execution Steps
 
 
-- **Recognize Kneebar Threat**: Feel the opponent's hips positioning against your knee joint and their arms wrapping around your low...
+- **Check How Late It Is**: Feel where their hips are and whether your knee is still bent. If the leg is already straight, tap n...
 
-- **Maintain Initial Knee Bend Resistance**: Immediately engage your quadriceps to resist the initial pull toward hyperextension. Keep your knee ...
+- **Bend the Knee and Hold Your Shin**: Pull the heel toward your glute and lock both hands around your own shin, with the leg tight to your...
 
-- **Create Defensive Hip Angle**: Rotate your hips toward the attacker to reduce the effectiveness of their fulcrum against your knee....
+- **Sit Up Toward Them**: Sit up and bring your chest forward. Up close their lever is weaker. Do not lean back or pull away, ...
 
-- **Post Free Leg for Base**: Plant your free foot firmly on the mat to establish a base point for generating extension force. Wit...
+- **Turn Your Hips Toward Them**: Turn hips and chest toward their body, so that the knee leaves the line of the finish. Keep the knee...
 
-- **Drive Leg Toward Full Extension**: Using the combined force of your quadriceps, posted foot drive, and hip rotation, begin straightenin...
+- **Make Room With the Free Leg**: Put the free foot on their hip and push, or step the free leg over their head. Hold the trapped knee...
 
-- **Break Grip Alignment**: As your leg approaches extension, rotate your foot and ankle to misalign the attacker's figure-four ...
+- **Bring the Bent Knee Past Their Hips**: Use the turn to drive the knee past their hips and out of their legs. The knee stays bent and the he...
 
-- **Extract Leg and Advance to Half Guard**: Once sufficient extension is achieved and grip alignment is broken, pull your leg free from the enta...
+- **Come Up Into Half Guard Top**: As the leg comes free, move forward without a pause and settle your chest on them in half guard top....
 
 
 ### Common Mistakes
 
 
-- **Attempting to straighten the leg without first creating a proper hip angle through rotation**
-  - Consequence: Results in a brute-force contest where the attacker's two-arm pull plus hip bridge typically overpowers the defender's single-leg push, leading to rapid fatigue and submission
-  - Correction: Always rotate your hips toward the attacker before committing to the extension—this changes the force angle and dramatically reduces the strength needed to extend
+- **Straightening the leg to pull it out, as the name of this defense suggests**
+  - Consequence: A straight leg is what the kneebar needs, so you finish it for them. The ligaments can tear before you feel the pain.
+  - Correction: Keep the knee bent from start to end. When you need room, push their hips with the free leg, and hold the trapped knee bent while you do.
 
-- **Relying solely on quadriceps strength without posting the free foot for base and whole-body leverage**
-  - Consequence: Isolated muscle effort fatigues rapidly and generates insufficient force to overcome a well-positioned attacker's grip and hip pressure
-  - Correction: Plant the free foot firmly on the mat and use it to drive your hips forward, converting the defense from an isolated quad effort into a full-body extension movement
+- **Turning away from them, or pulling back**
+  - Consequence: Turning away tightens the kneebar, and pulling back makes their lever longer.
+  - Correction: Sit up and turn toward them. Your chest comes closer, never farther away.
 
-- **Panicking and attempting an explosive straightening without controlling the speed and direction of movement**
-  - Consequence: Uncontrolled explosive movement can accelerate knee hyperextension if the attacker times a counter-pull, causing injury rather than escape
-  - Correction: Apply steady, progressive extension force with controlled acceleration—maintain awareness of the knee angle throughout and be ready to stop immediately if pressure increases dangerously
+- **Holding the shin with one hand and posting the other**
+  - Consequence: They fight one hand with two, break the grip and straighten the leg.
+  - Correction: Lock both hands around your own shin first. Post a hand later, and only if the knee stays bent without it.
 
 
 </section>
@@ -168,37 +170,37 @@ Successful application of this defense typically results in the defender extract
 ### Key Principles
 
 
-- Recognize the straighten leg defense early through tactile cues—quad engagement and hip rotation are the first indicators before visible leg movement begins
+- Keep your hips tight to the knee; any gap lets them bend it, turn or slide it out
 
-- Maintain constant hip-to-knee connection with forward drive to preserve your finishing fulcrum against their extension pressure
+- Straighten the leg before you finish; a bent knee cannot be hyperextended
 
-- Use your entire body structure to keep the leg bent rather than fighting extension with arm strength alone
+- Follow their turn with your hips instead of fighting it with your arms
 
-- Set a clear mental threshold for transitioning to alternative attacks when the defense is succeeding rather than fighting a losing grip battle
+- When the knee is past your hips, the kneebar is gone: take the next attack or your guard
 
-- Control the opponent's free leg through entanglement adjustments to deny them the base needed to power the extension
+- Finish slowly and let go at the tap, because the knee gives little warning
 
 
 ### Recognition Cues
 
 
-- Opponent's quadriceps begins to engage and create resistance against your pulling pressure before visible leg movement
+- The knee bends and the heel is pulled toward their glute
 
-- Opponent shifts hips to rotate toward you, changing the force angle and reducing your fulcrum effectiveness
+- Both of their hands go to their own shin
 
-- Opponent's free foot begins searching for and planting on the mat to establish a base for extension force generation
+- Their chest comes toward you and their hips begin to turn
 
-- Opponent attempts to rotate their foot and ankle within your grip to break the alignment of your figure-four or gable grip
+- Their free foot lands on your hip, or the free leg swings over your head
 
 
 ### Defensive Options
 
 
-- **Sharply re-break the leg bend by driving hips forward and pulling the leg back to bent position with a quick two-arm pull** - When: Early in the defense when the opponent has begun extending but has not yet reached past 50% extension
+- **Peel their hands off the shin and pull the leg tight to your chest again** - When: Early, when the knee is bent but they have not turned yet
 
-- **Transition to heel hook by rotating the opponent's foot during their extension attempt, exploiting the rotational angles created by their defensive movement** - When: When the opponent's extension is succeeding and kneebar pressure is diminishing, but their foot is still within your control
+- **Leave the knee and take the heel as their turn shows it** - When: When they turn with the foot loose and the heel in reach
 
-- **Readjust hip fulcrum by driving hips higher on the opponent's leg while squeezing elbows tighter to maintain grip despite extension pressure** - When: When the opponent's extension is gradual and you have time to make positional adjustments rather than requiring urgent counter
+- **Move your hips back onto the knee and squeeze your knees together** - When: When you feel a gap between your hips and their knee
 
 
 </section>
@@ -209,13 +211,13 @@ Successful application of this defense typically results in the defender extract
 ## Variations
 
 
-**Hip Escape Extension**: Combines hip escape movement with leg straightening to simultaneously change the force angle and extend the knee. The lateral hip movement reduces the attacker's leverage while the extension denies the finish. (When to use: When the attacker has strong hip-to-knee connection and direct leg extension alone cannot overcome their pulling pressure.)
+**Shin Grip First**: Lock both hands around your own shin and pull the leg tight to your body before anything else. They have to break that grip before they can straighten the leg. (When to use: As soon as their hold moves from your foot to your whole lower leg, before their legs lock around yours.)
 
 
-**Bridge-Powered Extension**: Uses a full hip bridge to generate extension force when quadriceps strength alone is insufficient. The bridge creates upward force that lifts the attacker's body while driving the knee toward full extension. (When to use: Against heavier opponents or when fatigue has reduced quadriceps output, allowing whole-body power generation.)
+**Sit Up and Strip the Heel Grip**: Sit up toward them with your chest forward, and peel their hands off your heel with both of yours. Up close their lever is weaker. Keep the knee bent while you do it. If the leg starts to go straight, both hands go back to the shin. (When to use: When their hips are across your leg but the heel grip is not tight yet. Once it is tight, sitting up late can help them.)
 
 
-**Rolling Extension**: Rolls toward the attacker while extending the leg, completely changing the pressure angle and disrupting the attacker's body position. The rolling motion forces them to readjust their entire control structure. (When to use: When the attacker has established strong conventional control and standard extension attempts are being countered effectively.)
+**Step Over the Head**: Step the free leg over their head and hook it behind their shoulder. Then turn to face them and pull the trapped leg out, still bent. (When to use: When they have only begun to turn for the kneebar, and their free leg does not hold your upper body away yet.)
 
 
 
@@ -227,7 +229,7 @@ Successful application of this defense typically results in the defender extract
 
 ## Position Integration
 
-The straighten leg kneebar defense integrates directly into the broader leg lock defense system as the primary initial response to kneebar attacks. It serves as the first line of defense before more complex escapes like rotation-based escapes or transition-based defenses become necessary. Within the positional hierarchy, successful execution returns the defender to a dominant or neutral position, typically half guard top, while failure risks submission. This defense connects to the general principle that preventing the attacker from achieving optimal finishing position is more energy-efficient than escaping after full extension is achieved. It chains naturally with other leg lock defenses when the kneebar attacker transitions to alternative submissions.
+This defense answers kneebar control while the knee can still bend. Turn and Extract from Kneebar uses the same turn and the same bent knee, and ends in turtle; this one comes up into half guard top. Before the ankle is secured, pulling the foot out is simpler. Once they pull the leg straight and you cannot bend it again, the only answer is the tap.
 
 </section>
 
@@ -241,15 +243,17 @@ The straighten leg kneebar defense integrates directly into the broader leg lock
 
 - [[Positions/Half Guard]] - Primary escape destination after successful leg extraction and positional advancement
 
-- [[Transitions/Reversal from Kneebar Control]] - Alternative kneebar escape that reverses position instead of extracting
+- [[Transitions/Turn and Extract from Kneebar]] - The same bend and turn, ending in turtle instead of half guard top
+
+- [[Transitions/Reversal from Kneebar Control]] - The sweep of the player who holds the kneebar, for when the finish is well defended
 
 - [[Transitions/Kneebar Control Maintenance]] - Opposing technique used by kneebar attacker to prevent this defense
 
 - [[Transitions/Heel Hook Defense Escape]] - Related leg lock defense addressing rotational attacks rather than extension attacks
 
-- [[Transitions/Ankle Lock Escape to Standing]] - Similar defensive pattern against straight ankle lock with comparable escape mechanics
+- [[Transitions/Ankle Lock Escape to Standing]] - Escape from the straight ankle lock, which they may take as your knee comes free
 
-- [[Transitions/Boot Defense from Toe Hold]] - Complementary leg lock defense using foot positioning to neutralize rotational attacks
+- [[Transitions/Boot Defense from Toe Hold]] - Defense of the foot against a twisting leg lock
 
 - [[Positions/Ashi Garami]] - Parent leg entanglement system from which kneebar control positions originate
 
