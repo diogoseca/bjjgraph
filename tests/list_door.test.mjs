@@ -8,7 +8,7 @@
 //      gives up on a technique the graph does not know, a menu the player opened meanwhile, and an app taken down;
 //   4b a payload that lands leaves the menu up; everything else that shut it shuts it (list-door.spec.ts 6 has the landing itself);
 //   6  a received class: kept after the first pull, once, never a second copy of one the account holds, never another class;
-//   8  (8b, 8c) two tabs of one browser on the class's link: Save in the second keeps no second copy, signed in like the first or still a
+//   8  (8b, 8c, 8d) two tabs of one browser on the class's link: Save in the second keeps no second copy, signed in like the first or still a
 //      guest's; and where that tab cannot be signed in, the class is kept all the same;
 //   9  the note of a class's Save is left by a tab that cannot keep it;
 //   7  a class refused while a sign-up waits for its mail is taken out of the sign-in's note;
@@ -194,7 +194,7 @@ async function twoTabs(run) {
   for (const k in world) { old[k] = Object.getOwnPropertyDescriptor(globalThis, k); Object.defineProperty(globalThis, k, { configurable: true, writable: true, value: world[k] }); }
   const tab = (path) => {
     let app; const t = { path, said: [], reads: 0, get app() { return app; } }; open.push(t);
-    const auth = { neuralSyncVersion: 2, isAuthenticated: () => !!shared.session, resolveNeuralUser: async () => { t.reads++; if (t.offline) throw new Error("no answer"); if (t.silent) await new Promise(() => {}); return t.ended ? null : shared.session; },
+    const auth = { neuralSyncVersion: 2, isAuthenticated: () => !!shared.session, resolveNeuralUser: async () => { t.reads++; if (t.offline) throw new Error("no answer"); if (t.silent) await new Promise((r) => { (t.waits ||= []).push(r); }); return t.ended ? null : shared.session; },
       pullNeural: async (id) => t.unread ? Promise.reject(new Error("not read")) : ({ userId: id, blob: cloud.has(id) ? clone(cloud.get(id)) : null }), pushNeural: async (b, id) => { cloud.set(id, clone(b)); return true; } };
     const host = ngProgressCreateHost({ storage, resolveUser: () => auth.resolveNeuralUser(), hold() {}, mount(b) {
       const a = app = new Component({}); host.bind(a, b);
@@ -274,6 +274,21 @@ test("8c. that sign-in fails, was ended since, or never answers: the class is ke
   // a guest where nobody is signed in: the account is not asked for at all, so no sign-in code is loaded for them
   fresh(); const guest = tab(link); await guest.boot(); const asked = guest.reads; guest.app._saveClass();
   assert.deepEqual([guest.lists(), guest.reads - asked], [[CLASS], 0], "nobody signed in: kept at once, and no account asked for");
+}));
+
+test("8d. an answer that comes after those seconds: this tab becomes the account's with the class and the practice in it, and a further Save makes no other", () => twoTabs(async ({ tab, link, CLASS, settled, pause, fresh, shared }) => {
+  for (const [moved, other] of [[false, false], [true, false], [false, true]]) {
+    fresh(); const one = tab(link), two = tab(link), what = `${moved ? "gone on to another page" : "on the class's page"}${other ? ", kept in the other tab" : ""}`; await one.boot(); await two.boot(); two.app.prep["Mount|Top"] = 3;
+    await one.signIn(); if (other) { one.app._saveClass(); await pause(); }
+    two.silent = true; shared.hurry = true; if (moved) two.path = "/Positions/Mount/Top"; two.app._saveClass();
+    assert.ok(await settled(() => two.lists().length), what + ": kept without an answer"); assert.equal(two.app._progressOwner.kind, "guest", what + ", premise: as a guest's");
+    shared.hurry = two.silent = false; for (const r of two.waits) r();   // the answer
+    assert.ok(await settled(() => two.app._progressOwner.kind === "account" && two.app._pulled), what + ", premise: signed in after all"); await pause();
+    // KNOWN, AND AS BEFORE v1.424.5: kept by the guest here and by the account in the other tab, it is there twice once the two are joined; nothing is taken out
+    const n = other ? 2 : 1; assert.deepEqual([two.lists(), two.app.prep["Mount|Top"]], [Array(n).fill(CLASS), 3], what + ": nothing lost");
+    // (on the class's own page the account's copy was opened before the guest's joined it, so the class can stand on offer once more)
+    if (offered(two)) { two.app._saveClass(); await pause(); assert.deepEqual([two.lists().length, offered(two), two.said.at(-1)], [n, false, "Already saved"], what + ": Save again makes no other"); }
+  }
 }));
 
 test("9. the note of a class's Save is left by a tab that cannot keep it, uncounted, for the tab that can; every other note is spent as before", async () => {
