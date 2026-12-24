@@ -24390,7 +24390,7 @@ class Component extends DCLogic {
    *  moves with their own table here. Moved as it was; nothing in it changed. */
   _oppOptions() {
     // gather the opponent's adjacent options, split into finishes vs positional counters
-    const subs = []; let trans = []; const seen = new Set();
+    let subs = [], trans = []; const held = [], seen = new Set();
     const rsOk = this._rulesetMask();
     // a move with its OWN table here (v1.214.0) is played and aimed by that table; every other move
     // keeps exactly the node and the landing it always had
@@ -24404,7 +24404,7 @@ class Component extends DCLogic {
       // about the EXCHANGE, not about your hand); availability is not a role question.
       if (!rsOk[k]) continue;
       // STRICT during a belt test: the opponent only goes for finishes in the belt's vocabulary
-      if (n.ty === "submissions") { if (this._beltPoolAllows(n)) subs.push(k); }
+      if (n.ty === "submissions") { held.push(k); if (this._beltPoolAllows(n)) subs.push(k); }
       else trans.push(k);
     }
     if (this._beltTest) {
@@ -24412,6 +24412,10 @@ class Component extends DCLogic {
       const pt = trans.filter((k) => this._beltPoolAllows(this.nodes[k]));
       if (pt.length) trans = pt;
     }
+    // THE POOL NEVER LEAVES THEM WITHOUT A MOVE (v1.424.13): finishes alone, none of them in the belt's pool, and the test ended on
+    // the spot, on points. There they play what they hold. The seats, per belt and ruleset: tests/opp_finish_chance.test.mjs; the
+    // planner's copy: `opponent` in mdp-adapter.src.js.
+    if (!subs.length && !trans.length) subs = held;
     return { subs, trans, ownAt };
   }
   /** THE CHANCE THE OPPONENT GOES FOR A FINISH at the player's seat (`opponentDefend` draws `opp-finish` against it).
