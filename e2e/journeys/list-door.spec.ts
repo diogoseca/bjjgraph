@@ -614,6 +614,8 @@ for (const [w, h] of [[390, 631], [320, 568], [1280, 800]]) test(`10. the sign-i
  *   list-door-rebuilt-says · -moves   the new star says its menu is shut · the menu stays where it was   11 "… says that its menu is open" · "the door stands beside it …"
  *   class-kept-refused  Dismiss leaves the class in the sign-in's note                       12 "a class refused is not kept"
  *   list-door-save-rebuilt  a class's Save built again is not looked for                     13 "the same door is still there"
+ *   class-kept-by-a-guest-tab  Save in a guest's tab does not ask whether the browser holds a session   14 "loaded again …: still one"
+ *   class-kept-on-its-page-alone  the note's class kept only where its page is on screen    15 "signed in on another page"
  *   form-link-area      the link is its words again, 14 px tall                              10 "44 px tall, 8 px past the words …"
  *   form-link-area-moves   its room is not given back                                        10 "nothing drawn moves for it"
  *   form-link-area-greedy  its room lies over the button above                               10 "every other control keeps its own …"
