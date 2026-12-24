@@ -29296,6 +29296,16 @@ Until the list is opened again the days never go up. The rating is read when the
 
 **What the day's plan costs to work out.** The whole warm-up of an empty record's plan, in processor time, against the module before it, 56 pairs in two runs: 2 to 3 in 100 less for a player who never rolls, 2 to 3 more for one who has rolled some, 5 more for one who has played 700 techniques and stood in 150 places. The number of solves is the same (5), and so is the longest task of the warm-up (18 ms at the middle on a phone slowed 4x, 38 at the most; the bound is 50).
 
+## v1.428.0 — Three motions of a roll: the needle, the landing, the opponent's turn (24 Dec 2026)
+
+Paint only. The dice, the clocks, what a press does and when, and the sounds are as they were: one `resolve` draw, a verdict 1.08 s after the throw, the same beats in the same order.
+
+**The needle is thrown, then settles.** While the move waits (0.38 s) the needle is drawn back 14°, slowing. Then it is let go as a spring: past the roll by 3 to 4°, back, and eased exactly onto it over the last 60 ms, so where it stands at the verdict is still where the draw says. It used to run to its place on one smooth curve, and at the verdict the whole gauge was gone in that frame, so nobody could read by how much a move had worked or missed. The verdict stays on the gauge for 0.45 s now, as paint over a game that goes on: in the band, the band brightens and a ring leaves it; outside, band and needle turn red. The ring is 22 map units and at most 72 px out: at 1280x800 it was 192 px and its top stood above the window.
+
+**Reduced motion** keeps fades and loses the travel: the needle is never anywhere but on the roll and fades in before the verdict, no ring leaves, the map does not shake on a miss (it did until now); a landing's moves light at once with the still arrowheads beside them; the opponent's path is whole at once, as before.
+
+**Tests.** `tests/roll_motions.test.mjs` (10) runs the app's own `draw()`, `tensionSweep`, `startLandRipple` and `_drawChain` on a recording context, over the real wire. `tests/artifacts/roll_motions_mutants.mjs` holds 28 mutants, each red at the claim it breaks after a green control. `e2e/journeys/roll-motions.spec.ts` presses a move while the lights still travel, by mouse at 1280x800 and by touch at 390x631, and restarts with the verdict still on the gauge.
+
 ## v1.424.2 — Code nothing runs any more leaves the first download (24 Dec 2026)
 
 1,906 B gzip less in `neural.js` and `neural.css` (279,326 → 277,420). Nothing a player sees or can do changes. Each piece had a name that a search finds, which is why it stayed; each was shown to be unreachable by reading every place that writes the name.

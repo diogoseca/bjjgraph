@@ -145,6 +145,7 @@ const NG_LIGHT_IN_MS = 250, NG_LIGHT_OUT_MS = 400;
 //            the place he is left in, at the exchange's quick pace, so it is there when the hand can be pressed (0.6 s later)
 //   settle   OPP1-R1 (the ruling): a reward notice held through his turn shows this long after the hand, or after his next
 //            exchange if he presses first
+const NG_SWEPT = 0.45;   // how long a roll's verdict stays on its gauge, in seconds
 const NG_CHAIN = { in: 0.25, out: 0.6, leg: 1.0, calm: [34, 38, 34, 37], dim: 0.22, back: 0.45, settle: 1.2 };
 const NG_MAP_MARKS = { gold: { r: 240, g: 192, b: 90 }, goldA: 0.95, borderA: 0.87, line: 1, borderK: 0.32, borderMin: 1.2, borderMax: 2.2, inFrom: 2.4, inFull: 3.2 };
 // The videos row's fade, in units of the ONE token it is sized from: the card's side padding, measured
@@ -364,6 +365,11 @@ function ngBezier(p, x) {
 /** The opening's zoom progress in [0, 1] at u in [0, 1]: z'(u) = (1-u)(v0 + b u + c u^2), integral 1,
  *  peak at `up`. `v0` is the normalised start speed; `up` stays in [1/3, 2/3], outside which the
  *  velocity polynomial dips below zero (from v0 = 0). */
+/** A spring from 0 to 1, released at rest: `d` its duration in seconds, `b` its bounce (0 none; 0.22 passes 1 by 2%, 0.35 by 7%). */
+const ngSpring = (t, d, b) => {
+  const w = 2 * Math.PI / d, z = (1 - b) * w, q = Math.sqrt(w * w - z * z);
+  return t <= 0 ? 0 : 1 - Math.exp(-z * t) * (Math.cos(q * t) + z / q * Math.sin(q * t));
+};
 function ngOpenZoom(u, v0, up) {
   u = Math.max(0, Math.min(1, u));
   up = Math.max(0.34, Math.min(0.66, up));
@@ -1324,7 +1330,7 @@ class Component extends DCLogic {
     // (any other caller) and `_bareMap` (the close).
     this._decision = null; this._optPick = null; this._optList = null;
     this._defendSub = null; this._panicKey = null; this._stagedDefense = null;
-    this._sweep = null; this._hitStop = null; this._shake = null;
+    this._sweep = this._swept = null; this._hitStop = null; this._shake = null;
     this.killVignette(false);
   }
 
@@ -23817,9 +23823,10 @@ class Component extends DCLogic {
     sweep.timer = this.after(1.08, () => {
       if (this._sweep !== sweep) return;
       this._sweep = null;
+      this._swept = { ...sweep, hit: success, end: this.now + NG_SWEPT };
       this.fx("sweep_land", { inBand: success, roll: Math.round(roll * 100) });
       if (success) { this.fx("detonation", { technique: act.t }); this.flare(opt.idx); }
-      else { this.fx("hit_stop", { technique: act.t }); this._hitStop = this.now; this._shake = { idx: opt.idx, t0: this.now }; }
+      else { this.fx("hit_stop", { technique: act.t }); this._hitStop = this.now; if (!this._reducedMotion()) this._shake = { idx: opt.idx, t0: this.now }; }
       this.resolve(opt, success);
     });
   }
@@ -26732,25 +26739,29 @@ class Component extends DCLogic {
     ctx.stroke();
 
     ctx.globalCompositeOperation = "lighter";
-    // tension sweep: a needle arcs the committed node toward its landing angle vs a band
-    // sized to the move's success chance — where it stops IS the verdict (same rng draw).
-    if (this._sweep && !this._replay) {
-      const sw = this._sweep, sn = this.nodes[sw.idx], sa2 = this.sweepElapsed(sw);
-      if (sw.timer && sw.timer.id != null) this._live("sweep");   // its needle runs on its timer (a held one stands)
-      if (sn) {
-        const R0 = 22, a0 = -Math.PI / 2;
-        ctx.lineWidth = 5 / scale; ctx.strokeStyle = "rgba(126,224,168,.55)";
-        ctx.beginPath(); ctx.arc(sn.x, LY(sn), R0, a0, a0 + sw.band * Math.PI * 2); ctx.stroke();
-        const prog = Math.max(0, Math.min(1, (sa2 - sw.hold) / sw.dur));
-        const ease = 1 - Math.pow(1 - prog, 3);
-        const ang = a0 + sw.roll * Math.PI * 2 * ease;
-        const pulse = prog <= 0 ? 1 + 0.25 * Math.sin(sa2 * 18) : 1;
-        ctx.lineWidth = 2.5 / scale; ctx.strokeStyle = "rgba(255,255,255,.92)";
-        ctx.beginPath();
-        ctx.moveTo(sn.x + Math.cos(ang) * (R0 - 8) * pulse, LY(sn) + Math.sin(ang) * (R0 - 8) * pulse);
-        ctx.lineTo(sn.x + Math.cos(ang) * (R0 + 8) * pulse, LY(sn) + Math.sin(ang) * (R0 + 8) * pulse);
-        ctx.stroke();
-      }
+    // THE ROLL'S NEEDLE (v1.428.0): where it stops against the band, the move's own chance, IS the verdict (one rng draw, `tensionSweep`,
+    // whose timer owns the clock and the dice: read here, never written). Thrown, then it settles: drawn back 14 degrees while the
+    // move waits, then a spring that passes the roll by 3 or 4 degrees and comes back, eased onto it over the last 60 ms, so at the
+    // verdict it stands exactly on the roll. The verdict stays on the gauge for NG_SWEPT, paint over a game that goes on: in the band
+    // the band brightens and a ring leaves it, outside it band and needle turn red. The ring is 22 map units, at most 72 px (at
+    // 1280x800 it was 192 px, and its top stood above the window). REDUCED MOTION: no throw. The band fades in, the needle fades in
+    // on the roll itself before the verdict; nothing leaves the band and the map does not shake.
+    if (this._swept && !this._before(this._swept.end)) this._swept = null;
+    const sw = this._sweep || this._swept, sn = sw && !this._replay && this.nodes[sw.idx];
+    if (sn) {
+      const t = sw.end ? sw.hold + sw.dur : this.sweepElapsed(sw), v = sw.end ? 1 - (sw.end - this.now) / NG_SWEPT : 0;
+      if (sw.end || sw.timer && sw.timer.id != null) this._live("sweep");   // its needle runs on its timer (a held one stands)
+      const calm = this._reducedMotion(), u = t - sw.hold, in1 = (x) => Math.max(0, Math.min(1, x)), back = 14 / 360;
+      const k = Math.min(1, 72 / 22 / scale), R = 22 * k, y = LY(sn), a0 = -Math.PI / 2, x = ngSpring(u, 0.42, 0.22);
+      const at = a0 + 2 * Math.PI * (calm ? sw.roll : u < 0 ? back * (Math.pow(u / sw.hold, 2) - 1) : (sw.roll + back) * (x + (1 - x) * in1(1 + (u - sw.dur) / 0.06)) - back);
+      const out = in1((1 - v) / 0.3), red = sw.end && !sw.hit;   // (the last third of the verdict's stay is its way out)
+      const arc = (r, to, w, col, al) => { ctx.globalAlpha = al * out; ctx.lineWidth = w / scale; ctx.strokeStyle = col; ctx.beginPath(); ctx.arc(sn.x, y, r, a0, to); ctx.stroke(); };
+      arc(R, a0 + sw.band * Math.PI * 2, 5, red ? "rgba(255,110,110,.8)" : sw.end ? "rgba(126,224,168,.95)" : "rgba(126,224,168,.55)", calm ? in1(t / 0.2) : 1);
+      if (sw.end && sw.hit && !calm) arc(R * (1 + 0.35 * (1 - Math.pow(1 - v, 3))), a0 + Math.PI * 2, 2, "rgba(126,224,168,.8)", 1 - v);
+      ctx.globalAlpha = (calm ? in1((u - sw.dur) / 0.22 + 1) : 1) * out;
+      ctx.lineWidth = 2.5 / scale; ctx.strokeStyle = red ? "rgba(255,110,110,.95)" : "rgba(255,255,255,.92)";
+      ctx.beginPath(); ctx.moveTo(sn.x + Math.cos(at) * (R - 8 * k), y + Math.sin(at) * (R - 8 * k)); ctx.lineTo(sn.x + Math.cos(at) * (R + 8 * k), y + Math.sin(at) * (R + 8 * k)); ctx.stroke();
+      ctx.globalAlpha = 1;
     }
     // active edges: the selected node's connections take the destination's color, with width and
     // brightness scaled by the PRECOMPUTED likelihood of actually taking that edge (occurrence% ×

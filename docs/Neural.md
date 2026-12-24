@@ -241,6 +241,8 @@ result. Submission entry shows Entering and remains deterministic; it does not a
 or a new interpretation of its printed odds. The existing sweep lasts **1.08 seconds** and
 uses the same probability and conditional outcome draws. Its band and needle use the drawn
 orb coordinate, and its progress pauses with its verdict timer.
+The needle is drawn back, thrown as a spring and stands exactly on the roll at the verdict, which stays on the gauge
+for 0.45 s over a game that goes on (`_swept`, v1.428.0); reduced motion only fades it in.
 
 Execution owns the announcer and frames the whole painted pair/name in free 2-D space,
 retaining above-card bounds where that band exists and the clicked rectangle within 2px.

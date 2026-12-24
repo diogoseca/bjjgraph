@@ -1,0 +1,41 @@
+// Mutants of the three motions of a roll (v1.428.0): each is one change of app.src.jsx, run through ROLL_MOTIONS_APP, and must turn the
+// NAMED test of tests/roll_motions.test.mjs red; only that test is run on it. A neutral control runs first, on every test, and must stay green.
+//   node tests/artifacts/roll_motions_mutants.mjs [id ...]
+import { spawnSync } from "node:child_process";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = fileURLToPath(new URL("../..", import.meta.url)), src = readFileSync(join(ROOT, "neural/src/app.src.jsx"), "utf8");
+const N = "the needle is drawn back", F = "the ring is 22 map units", V = "the verdict stays", C = "reduced motion: the needle";
+const M = {
+  control: [null, "ngSpring(u, 0.42, 0.22)", "ngSpring(u, 0.42, 0.220)"],
+  "needle-not-drawn-back": [N, "back = 14 / 360", "back = 0"],
+  "needle-stiff": [N, "ngSpring(u, 0.42, 0.22)", "ngSpring(u, 0.42, 0.001)"],
+  "needle-off-the-roll": [N, "(x + (1 - x) * in1(1 + (u - sw.dur) / 0.06))", "x"],
+  "needle-ring-any-size": [F, "k = Math.min(1, 72 / 22 / scale)", "k = 1"],
+  "verdict-gone-at-once": [V, "end: this.now + NG_SWEPT }", "end: this.now }"],
+  "verdict-one-colour": [V, "red = sw.end && !sw.hit", "red = false"],
+  "verdict-no-ring": [V, "if (sw.end && sw.hit && !calm) arc(", "if (false) arc("],
+  "verdict-for-ever": [V, "if (this._swept && !this._before(this._swept.end)) this._swept = null;", ""],
+  "verdict-outlives-the-board": [V, "this._sweep = this._swept = null; this._hitStop", "this._sweep = null; this._hitStop"],
+  "needle-second-draw": [V, "this._swept = { ...sweep, hit: success,", "this._swept = { ...sweep, hit: this.rng(\"resolve\") < chance,"],
+  "calm-needle-thrown": [C, "calm ? sw.roll :", "false ? sw.roll :"],
+  "calm-map-shakes": [C, "if (!this._reducedMotion()) this._shake", "this._shake"],
+};
+const ALL = readFileSync(join(ROOT, "tests/roll_motions.test.mjs"), "utf8").match(/^test\(/gm).length;
+const only = process.argv.slice(2), dir = mkdtempSync(join(tmpdir(), "roll-motions-")); let bad = 0, ran = 0;
+for (const [id, [claim, ...edits]] of Object.entries(M)) {
+  if (only.length && !only.includes(id) && id !== "control") continue;
+  let s = src;
+  for (let i = 0; i < edits.length; i += 2) { const n = s.split(edits[i]).length - 1; if (n !== 1) { console.log(`${id}: the text to change stands ${n} times`); bad++; } s = s.replace(edits[i], () => edits[i + 1]); }
+  const f = join(dir, id + ".jsx"); writeFileSync(f, s);
+  const r = spawnSync(process.execPath, ["--test", "--test-reporter=tap", ...(claim ? ["--test-name-pattern", "^" + claim] : []), "tests/roll_motions.test.mjs"], { cwd: ROOT, encoding: "utf8", env: { ...process.env, ROLL_MOTIONS_APP: f } });
+  const red = [...r.stdout.matchAll(/^not ok \d+ - (.*)$/gm)].map((m) => m[1]), green = [...r.stdout.matchAll(/^ok \d+ - /gm)].length; ran++;
+  const ok = claim ? red.length === 1 && red[0].startsWith(claim) : !red.length && green === ALL;
+  if (!ok) bad++;
+  console.log(`${ok ? "ok  " : "MISS"} ${id}: ${red.length ? "red: " + red.map((t) => t.slice(0, 48)).join(" | ") : green + " green"}`);
+}
+rmSync(dir, { recursive: true, force: true });
+console.log(bad ? `${bad} of ${ran} not as claimed` : `all ${ran - 1} mutants red at the claim they break, the control green`); process.exit(bad ? 1 : 0);
