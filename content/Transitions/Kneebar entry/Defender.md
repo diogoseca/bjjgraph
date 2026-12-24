@@ -32,14 +32,14 @@ description: "Against the Kneebar entry from 50-50 Guard, bend your knee and pul
     },
     {
       "@type": "HowToStep",
-      "name": "Strip the foot from attacker's armpit by posting your free hand on their hip and extending your leg forcefully while rotating knee outward",
+      "name": "Free the foot from the attacker's armpit: fight their arm with your free hand and keep the knee bent while you do it",
       "text": "Late stage - when foot is trapped in armpit but legs have not yet fully triangled above the knee If successful: Breaking the foot trap removes the anchor for the kneebar finish, allowing you to retract and re-establish defensive position",
       "position": 3
     },
     {
       "@type": "HowToStep",
-      "name": "Straighten your entire body and drive hips forward while clasping your own knee to prevent hyperextension if fully caught",
-      "text": "Emergency defense - both foot trap and leg triangle are established, kneebar is being applied If successful: You buy time by reducing the hyperextension angle, potentially allowing you to peel their legs off your thigh and extract",
+      "name": "Clasp both hands around your own knee, keep it bent and push their hip with the free foot",
+      "text": "Emergency defense: both foot trap and leg triangle are established, but your knee is still bent If successful: You buy time with the knee bent, potentially allowing you to peel their legs off your thigh and extract",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Against the Kneebar entry from 50-50 Guard, bend your knee and pul
       "name": "Kneebar, foot trapped and leg triangle on: what is your last defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Clasp both hands around your own knee to resist the extension, then drive your hips forward toward the attacker to reduce the hyperextension angle. Simultaneously try to peel their top leg off your thigh by pushing at the knee. This is a survival position only - if you cannot create meaningful improvement within a few seconds, tap immediately to protect your knee ligaments."
+        "text": "Clasp both hands around your own knee to keep it bent, and push their hip with the free foot. This is a survival position only. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift."
       }
     },
     {
@@ -158,7 +158,7 @@ description: "Against the Kneebar entry from 50-50 Guard, bend your knee and pul
 
 Defending the Kneebar entry from 50-50 Guard requires understanding the attacker's mechanical sequence and intervening at the earliest possible stage. The most dangerous moment occurs when the attacker successfully traps your foot and triangles their legs above your knee, because once both control points are established, escape becomes extremely difficult and the hyperextension threat is immediate.
 
-Your defensive priority hierarchy is: first, prevent the foot trap by maintaining a bent knee and controlling your own ankle; second, if the foot is trapped, prevent the leg triangle above your knee by keeping your thigh tight and rotating toward the attacker; third, if both controls are established, address the finish by straightening your body line and creating distance. Early intervention is exponentially more effective than late-stage defense, so recognizing the entry cues and reacting within the first one to two seconds determines whether you return to neutral 50-50 or find yourself fighting a fully locked kneebar.
+Your defensive priority hierarchy is: first, prevent the foot trap by maintaining a bent knee and controlling your own ankle; second, if the foot is trapped, prevent the leg triangle above your knee by keeping your thigh tight and rotating toward the attacker; third, if both controls are established, hold your own knee bent with both hands and push their hip with the free foot. If they pull the leg straight and you cannot bend it again at once, tap. Early intervention is exponentially more effective than late-stage defense, so recognizing the entry cues and reacting within the first one to two seconds determines whether you return to neutral 50-50 or find yourself fighting a fully locked kneebar.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
@@ -192,7 +192,7 @@ Your defensive priority hierarchy is: first, prevent the foot trap by maintainin
 - Rotate your hips toward the attacker rather than away, as turning toward them collapses the perpendicular angle they need for the kneebar
 - Fight the foot trap aggressively with your free hand - once your foot is secured in their armpit, defensive options decrease dramatically
 - Prevent the leg triangle above your knee by keeping your thigh pressed tight against the attacker's body, denying them space to close their legs
-- If caught in the late stage, straighten your entire body and drive your hips forward to reduce the hyperextension angle rather than pulling backward
+- If caught in the late stage, clasp both hands around your own knee and keep it bent rather than pulling backward; if they pull the leg straight and you cannot bend it again at once, tap
 
 
 </section>
@@ -217,19 +217,19 @@ Your defensive priority hierarchy is: first, prevent the foot trap by maintainin
 - **If successful**: You flatten the attacker and re-establish top pressure in the 50-50, nullifying their kneebar angle entirely
 - **Risk**: If your hip rotation is too slow, attacker's inside leg hook prevents the turn and you end up in a worse position with partial control established
 
-### 3. Strip the foot from attacker's armpit by posting your free hand on their hip and extending your leg forcefully while rotating knee outward
+### 3. Free the foot from the attacker's armpit: fight their arm with your free hand and keep the knee bent while you do it
 
 - **When to use**: Late stage - when foot is trapped in armpit but legs have not yet fully triangled above the knee
 - **Targets**: [[Positions/Ashi Garami/50-50 Guard]]
 - **If successful**: Breaking the foot trap removes the anchor for the kneebar finish, allowing you to retract and re-establish defensive position
 - **Risk**: Using your hand to strip the foot temporarily removes it from grip fighting, potentially allowing attacker to advance to a different submission
 
-### 4. Straighten your entire body and drive hips forward while clasping your own knee to prevent hyperextension if fully caught
+### 4. Clasp both hands around your own knee, keep it bent and push their hip with the free foot
 
-- **When to use**: Emergency defense - both foot trap and leg triangle are established, kneebar is being applied
+- **When to use**: Emergency defense: both foot trap and leg triangle are established, but your knee is still bent
 - **Targets**: [[Positions/Ashi Garami/50-50 Guard]]
-- **If successful**: You buy time by reducing the hyperextension angle, potentially allowing you to peel their legs off your thigh and extract
-- **Risk**: This is a survival defense only - if it fails you must tap immediately to avoid ligament damage
+- **If successful**: You buy time with the knee bent, potentially allowing you to peel their legs off your thigh and extract
+- **Risk**: This is a survival defense only: if they pull the leg straight and you cannot bend it again at once, tap
 
 
 
@@ -293,10 +293,10 @@ Turn your hips aggressively toward the attacker to collapse their perpendicular 
 Partner performs the kneebar entry at 30% speed from 50-50. Focus on identifying the grip change and hip angle shift. Practice the knee bend retraction response and hip rotation toward the attacker. No resistance from the attacker on your defensive movements.
 
 **Week 3-4** - Mid-stage defense and foot extraction
-Partner performs the entry at 50% speed and holds the foot trap position. Practice stripping your foot from the armpit using hand posting and leg extension. Work on clearing the inside leg hook. Partner provides moderate resistance but does not finish.
+Partner performs the entry at 50% speed and holds the foot trap position. Practice freeing your foot from the armpit with your free hand, the knee bent. Work on clearing the inside leg hook. Partner provides moderate resistance but does not finish.
 
 **Week 5-6** - Late-stage survival and tap discipline
-Partner establishes full kneebar control with both foot trap and leg triangle. Practice emergency defense with clasped hands and hip driving forward. Develop tap awareness - learn the threshold where defense is no longer viable and immediate tap is required to prevent injury.
+Partner establishes full kneebar control with both foot trap and leg triangle. Practice holding your own knee bent with both hands and pushing their hip with the free foot. Tap as soon as the leg is pulled straight and will not bend again.
 
 **Week 7+** - Live defensive sparring
 Start in 50-50 with partner attacking freely. Defend kneebar entries in live rolling while also managing heel hook threats. Develop the ability to recognize and counter the entry while maintaining offensive options of your own. Full resistance from both partners.

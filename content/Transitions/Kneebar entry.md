@@ -233,7 +233,7 @@ This entry is particularly effective against opponents who focus entirely on hee
 
 - Prevent the leg triangle above your knee by keeping your thigh pressed tight against the attacker's body, denying them space to close their legs
 
-- If caught in the late stage, straighten your entire body and drive your hips forward to reduce the hyperextension angle rather than pulling backward
+- If caught in the late stage, clasp both hands around your own knee and keep it bent rather than pulling backward; if they pull the leg straight and you cannot bend it again at once, tap
 
 
 ### Recognition Cues
@@ -255,7 +255,7 @@ This entry is particularly effective against opponents who focus entirely on hee
 
 - **Turn your hips aggressively toward the attacker while driving your weight forward to collapse their perpendicular angle** - When: Mid stage - when attacker has secured ankle control but has not yet triangled their legs above your knee
 
-- **Strip the foot from attacker's armpit by posting your free hand on their hip and extending your leg forcefully while rotating knee outward** - When: Late stage - when foot is trapped in armpit but legs have not yet fully triangled above the knee
+- **Free the foot from the attacker's armpit: fight their arm with your free hand and keep the knee bent while you do it** - When: Late stage - when foot is trapped in armpit but legs have not yet fully triangled above the knee
 
 
 </section>
