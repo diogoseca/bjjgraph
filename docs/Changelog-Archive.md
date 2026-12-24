@@ -29510,3 +29510,17 @@ Tests only; no page changes.
 **Mutants.** On the real rows of 2563813b5: every page the build time and all pages one instant, red on 6,038; one page the build time, one page another page's date, red on that page by name; no page compared, red; the walk cut to 40 commits or to half its bytes, red before a page is read. The checker's own are listed in `tests/publication_date_health.test.mjs`, which makes its own repository.
 
 **Not covered.** `validate:sitemap-dates` still asks for 5 days, and the sitemap of this release has exactly 5.
+
+## v1.425.1 — Every date in the sitemap is checked against its own source's commit (SITEMAP DATES, 24 Dec 2026)
+
+Tests and workflow text only; the sitemap does not change.
+
+**The same weakness as v1.425.0's, one gate further.** `validate:sitemap-dates` asked for at least 5 different days, to notice a build clock. v1.425.0 changed 4,450 of the 4,537 addresses on 24 December, and its sitemap stands on exactly 5 days (4,450, 73, 10, 2 and 2 addresses): one more honest commit, to the pages of two of the small days, and both deploys and `e2e-full.yml` would have been red. A clock on some pages, or one page with another page's date, passed that floor.
+
+**The rule now.** Each `<lastmod>` is, as text, the date Git gives for the page's own Markdown file at the built commit: all addresses, by `source_dates()` of `scripts/check_publication_dates.py`, the walk that already holds `dateModified`. The number compared is printed and must be at least 4,000. Red by name: `NOT_ITS_SOURCE`, `NO_SOURCE` (a dated address with no file), `AMBIGUOUS` (two files for one address), `HISTORY` (a shallow checkout or a walk cut short), `COMPARED`. `DISTINCT_DAYS` is gone; the days are still printed. `URLS`, `DATED_SHARE`, `AFTER_HEAD`, `FUTURE`, `INVALID`, the tag listings' checks and the family files' checks are as they were. The family files hold to Git through `SPLIT_DATE`: every address is in one of them with `sitemap.xml`'s own text.
+
+**One direction of import.** `quartz_slug` moved from the sitemap gate to `check_publication_dates.py` and is now the shared `quartz_page_path` of `scripts/_slug.py` plus the `_index` rule, one copy of the page-path rule fewer; the two agree on all 4,539 paths. `--commit` and `--repo` name the build a past sitemap came from.
+
+**Measured.** On the captures of 7de1b09ae and 2563813b5: 4,537 of 4,537 addresses compared, 0 mismatches on both; 2 of 4,539 sources are not in the sitemap (Game Over, Tree). The gate takes about 2.8 s of processor time. The three jobs that run it check out the whole history (`fetch-depth: 0`).
+
+**Mutants.** On the real sitemap of 2563813b5, each red: one address with another page's date, or with the build's time, named; all addresses one instant, 4,537 for a clock and 417 for a real commit's time, which nothing but this comparison sees; one address in its family file alone (`SPLIT_DATE`); no date printed, no address with a source, the walk cut to 40 commits. The gate's own twelve are listed in `tests/sitemap_dates.test.mjs`, where every case now has a repository of its own.
