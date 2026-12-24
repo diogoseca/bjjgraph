@@ -22768,16 +22768,18 @@ class Component extends DCLogic {
     this.after(kick + this.NG_ARRIVE_NAME + this.NG_ARRIVE_HANDOFF, end);
   }
 
+  // THE WAYS OUT LIGHT UP AS ONE (v1.428.0). The lights leave 0.04 s apart, all of them within 0.2 s however big the hand, and each
+  // takes 0.5 s: every move of a hand is lit 0.7 s after the landing (31 moves took 5.4 s when each light waited 0.13 s for the one
+  // before it). THE ARROWHEADS THAT SHOW DIRECTION FOLLOW, they do not run along: from 0.6 s on (`_wayT`), and on a line whose own light
+  // is still under way from its arrival, they come in over 0.3 s (the end of `draw()`). So a line never carries two kinds of light at
+  // once, and which way each leads can be read within 1 s of the landing. Reduced motion: nothing travels and nothing waits, the
+  // moves' orbs light at once and fade as every flare does.
   startLandRipple(centerIdx, neighborIdxs) {
-    const c = this.nodes[centerIdx]; if (!c) return;
-    this.ripples = [];
-    let i = 0;
-    for (const nb of neighborIdxs) {
-      const n = this.nodes[nb]; if (!n) continue;
-      const len = Math.hypot(n.x - c.x, n.y - c.y);
-      this.ripples.push({ a: centerIdx, b: nb, t0: this.now + i * 0.13, dur: 0.95 + len / 850, done: false });
-      i++;
-    }
+    if (!this.nodes[centerIdx]) return;
+    const to = neighborIdxs.filter((i) => this.nodes[i]), still = this._reducedMotion();
+    this.ripples = still ? [] : to.map((b, i) => ({ a: centerIdx, b, t0: this.now + i * Math.min(0.04, 0.2 / (to.length - 1)), dur: 0.5, done: false }));
+    if (still) for (const i of to) this.flare(i, 0, 1);
+    else this._wayT = this.now + 0.6;
   }
   updateRipples() {
     if (!this.ripples || !this.ripples.length) return;
@@ -27842,14 +27844,16 @@ class Component extends DCLogic {
           const x = c.x * scale + ox, y = LY(c) * scale + oy, a = c.r * nodeK * scale, taken = [...nb.blocks, ...this._lastNameBoxes]; let foot = H;
           still = this._reducedMotion() || this._winBlur || this.now - (this._touchT || 0) > 45;
           for (const b of nb.blocks) if (b.l < x && b.r > x && b.b > y) if (b.t > y) foot = Math.min(foot, b.t); else still = true;   // (over the place itself: the page is scrolled over the map)
+          const op = this._camOpen, wait = op?.rip && !op.landed && !op.cancelled;   // (a first opening's own lights leave as its camera lands)
           for (const { n, k, r } of ways) {
             const dx = n.x * scale + ox - x, dy = LY(n) * scale + oy - y, L = Math.hypot(dx, dy), own = Math.sin(n.idx),
               len = L * Math.min(1, ((dx < 0 ? nb.l : W) - x) / dx, ((dy < 0 ? 0 : foot) - y) / dy) - a, put = (u) => {   // one arrowhead `u` px along the stretch, in the line's own axes; it grows from nothing at the stretch's ends
                 const h = k * Math.min(still ? 2 : 1.2, u / 5, (len - u) / 5), v = u + a, px = x + dx / L * v, py = y + dy / L * v;
                 return h * k > still && !taken.some((b) => px > b.l && px < b.r && py > b.t && py < b.b) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
               };
+            const up = still ? 1 : wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples?.find((q) => q.b === n.idx)?.t0 || 0) + 0.5)) / 0.3));   // (after the landing's own light on this line: `startLandRipple`)
             g.save(); g.translate(x, y); g.rotate(Math.atan2(dy, dx));
-            g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow);   // (a lit page fades them with the rest of the map)
+            g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow * up);   // (a lit page fades them with the rest of the map)
             g.beginPath();
             if (still) for (let d = 0, u = len * (0.5 + 0.3 * own); d < len && !put(u + d) && !put(u - d); d += 4);
             else for (let gap = 1 << Math.max(3, Math.log2(len / (2.5 + 12 * r))), from = k * this.now * (26 + 6 * own), m = (-from / gap | 0) - 1, u; (u = from + (m + Math.sin(m) / 6) * gap) < len; m++) put(u);

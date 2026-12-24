@@ -131,3 +131,43 @@ test("reduced motion: the needle is never anywhere but on the roll, it and the b
     f.a.now = 11.08; f.land(); assert.equal(f.gauge(1.08, 11.2).arcs.length, 1, "no ring"); assert.ok(!f.a._shake, "no shake");
   }
 });
+
+// ── the landing ────────────────────────────────────────────────────────────────────────────────────────────────────────────
+test("a landing's lights leave 0.04 s apart, all within 0.2 s however big the hand, and each takes 0.5 s", () => {
+  const { a, n } = stand(), many = a.nodes.filter((q) => q.ty === "transitions").map((q) => q.idx);
+  for (const size of [1, 2, 4, 6, 7, 31, 60]) {
+    a.startLandRipple(n.idx, many.slice(0, size));
+    const t0 = a.ripples.map((r) => r.t0 - a.now), gap = Math.min(0.04, 0.2 / (size - 1));
+    assert.equal(a.ripples.length, size); assert.ok(a.ripples.every((r) => r.dur === 0.5 && r.a === n.idx));
+    t0.forEach((t, i) => assert.ok(Math.abs(t - i * gap) < 1e-9, `light ${i} of ${size}`));
+    assert.ok(t0.at(-1) <= 0.2 + 1e-9); assert.ok(Math.abs(a._wayT - a.now - 0.6) < 1e-9, "the arrowheads' turn comes 0.6 s after the landing");
+  }
+});
+
+test("the arrowheads that show direction come in from 0.6 s, on each line only once its own light is there, and are whole within 1 s", () => {
+  const f = stand(), { a, n } = f, hand = a.optionsFor(n.idx).map((o) => o.idx);
+  const ink = (d) => d.lights.filter((q) => q.op === "fill" && q.path.length).map((q) => +q.style.match(/,\s*([\d.e-]+)\)$/)[1]);
+  const full = ink(f.frame(10)); assert.ok(full.length > 5 && Math.min(...full) > 0.3, `premise: ${full.length} ways lit before`);
+  // one fill a way, in the ways' order: each with its own line's light, if the landing sent one along it
+  const by = (t) => { const d = f.frame(10 + t).lights.filter((q) => q.op === "fill"); assert.equal(d.length, a._ways.length); return d.map((q, i) => ({ x: ink({ lights: [q] })[0], light: a.ripples.find((r) => r.b === a._ways[i].n.idx) })).filter((q) => q.x != null); };
+  a.now = 10; a.startLandRipple(n.idx, hand); let shared = 0, late = 0, first = null;
+  for (let t = 0; t < 1.0001; t += 0.02) for (const { x, light } of by(t)) {
+    if (t < 0.6 - 1e-9) assert.equal(x, 0, "none before 0.6 s, at " + t.toFixed(2));
+    if (light && 10 + t < light.t0 + light.dur - 1e-9) { shared++; if (t > 0.6) late++; assert.equal(x, 0, "never on a line whose light is under way, at " + t.toFixed(2)); }
+    if (x > 0) first ??= t;
+  }
+  assert.ok(shared > 50 && late > 0, `premise: lines with a light under way were read (${shared}), some after 0.6 s (${late})`); assert.ok(first < 0.65, "from 0.6 s on: " + first);
+  const end = by(1.001).map((q) => q.x); assert.ok(end.length > 5); end.forEach((x, i) => assert.ok(Math.abs(x - full[i]) < 0.02, "every line whole 1 s after the landing"));
+  // a first opening's lights leave as its camera lands: until then the arrowheads wait, and never for ever (a drag cancels the opening)
+  const g = stand(), op = (g.a._camOpen = { rip: [n.idx, hand], landed: false, cancelled: false });
+  assert.ok(ink(g.frame(10)).every((x) => x === 0), "none before the camera lands"); op.cancelled = true;
+  assert.ok(Math.min(...ink(g.frame(10.05))) > 0.3, "there once the opening is cancelled");
+});
+
+test("reduced motion: nothing travels and nothing waits, every move's orb is lit in the landing's own frame and the arrowheads stand", () => {
+  const f = stand({ calm: true }), { a, n } = f, hand = a.optionsFor(n.idx).map((o) => o.idx);
+  a.startLandRipple(n.idx, hand);
+  assert.equal(a.ripples.length, 0); assert.ok(hand.length > 5 && hand.every((i) => a.nodes[i].lit === a.now));
+  const fills = f.frame(10.05).lights.filter((q) => q.op === "fill" && q.path.length);
+  assert.ok(fills.length > 5 && fills.every((q) => !/,\s*0\)$/.test(q.style)), "arrowheads at once");
+});

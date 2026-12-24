@@ -8,7 +8,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../..", import.meta.url)), src = readFileSync(join(ROOT, "neural/src/app.src.jsx"), "utf8");
-const N = "the needle is drawn back", F = "the ring is 22 map units", V = "the verdict stays", C = "reduced motion: the needle";
+const N = "the needle is drawn back", F = "the ring is 22 map units", V = "the verdict stays", C = "reduced motion: the needle", L = "a landing's lights", W = "the arrowheads that show direction", Q = "reduced motion: nothing travels";
 const M = {
   control: [null, "ngSpring(u, 0.42, 0.22)", "ngSpring(u, 0.42, 0.220)"],
   "needle-not-drawn-back": [N, "back = 14 / 360", "back = 0"],
@@ -23,6 +23,15 @@ const M = {
   "needle-second-draw": [V, "this._swept = { ...sweep, hit: success,", "this._swept = { ...sweep, hit: this.rng(\"resolve\") < chance,"],
   "calm-needle-thrown": [C, "calm ? sw.roll :", "false ? sw.roll :"],
   "calm-map-shakes": [C, "if (!this._reducedMotion()) this._shake", "this._shake"],
+  "lights-one-by-one": [L, "i * Math.min(0.04, 0.2 / (to.length - 1))", "i * 0.04"],
+  "lights-slow": [L, "dur: 0.5, done", "dur: 0.95, done"],
+  "arrowheads-at-once": [W, "up = still ? 1 : wait", "up = true ? 1 : wait"],
+  "arrowheads-beside-a-light": [W, "(this.ripples?.find((q) => q.b === n.idx)?.t0 || 0) + 0.5", "0"],
+  "arrowheads-after-a-second": [W, "this._wayT = this.now + 0.6", "this._wayT = this.now + 0.8"],
+  "arrowheads-before-the-camera-lands": [W, "wait = op?.rip && !op.landed && !op.cancelled", "wait = false"],
+  "arrowheads-gone-for-ever": [W, "wait = op?.rip && !op.landed && !op.cancelled", "wait = op?.rip && !op.landed"],
+  "calm-lights-travel": [Q, "to = neighborIdxs.filter((i) => this.nodes[i]), still = this._reducedMotion()", "to = neighborIdxs.filter((i) => this.nodes[i]), still = false"],
+  "calm-arrowheads-wait": [Q, "else this._wayT = this.now", "this._wayT = this.now", "up = still ? 1 : wait", "up = wait"],
 };
 const ALL = readFileSync(join(ROOT, "tests/roll_motions.test.mjs"), "utf8").match(/^test\(/gm).length;
 const only = process.argv.slice(2), dir = mkdtempSync(join(tmpdir(), "roll-motions-")); let bad = 0, ran = 0;
