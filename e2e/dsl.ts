@@ -1215,8 +1215,8 @@ export class Journey {
     await this.openAccount();
     await this.clickByMouse('[data-settings-group="account"] [data-account="signout"]', what);
   }
-  /** an item of the last line under the card, by mouse: Feedback, Terms or Privacy */
-  async pressLast(item: "feedback" | "terms" | "privacy", what?: string) {
+  /** an item of the last line under the card, by mouse: Feedback, Terms, Privacy or Contact */
+  async pressLast(item: "feedback" | "terms" | "privacy" | "contact", what?: string) {
     await this.openFoot();
     await this.clickByMouse(`[data-last="${item}"]`, what || item);
   }

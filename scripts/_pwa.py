@@ -59,6 +59,35 @@ def png_size(path: Path) -> tuple[int, int]:
     return struct.unpack(">II", data[16:24])
 
 
+# Served from the site ROOT, where a browser asks for them by name whatever a page's head says. Quartz copies its static
+# tree under /static/ only, so regenerate_pwa.py puts these there after the engine, from pwa/icons/.
+ROOT_ICONS = {"favicon.ico": [(16, 16), (32, 32), (48, 48)], "apple-touch-icon.png": [(180, 180)]}
+
+
+def picture_sizes(path: Path) -> list[tuple[int, int]]:
+    """Every pixel size a PNG, JPEG or ICO holds, read from its own bytes (an ICO's from its PNG entries, not its directory)."""
+    data = path.read_bytes()
+    if data[:4] == b"\0\0\1\0":
+        sizes = []
+        for i in range(struct.unpack("<H", data[4:6])[0]):
+            length, at = struct.unpack("<II", data[6 + 16 * i + 8:6 + 16 * i + 16])
+            entry = data[at:at + length]
+            if entry[:8] != b"\x89PNG\r\n\x1a\n":
+                raise ValueError(f"An entry that is not a PNG: {path}")
+            sizes.append(struct.unpack(">II", entry[16:24]))
+        return sorted(sizes)
+    if data[:2] == b"\xff\xd8":
+        at = 2
+        while at + 9 < len(data) and data[at] == 0xFF:
+            marker, length = data[at + 1], struct.unpack(">H", data[at + 2:at + 4])[0]
+            if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
+                h, w = struct.unpack(">HH", data[at + 5:at + 9])
+                return [(w, h)]
+            at += 2 + length
+        raise ValueError(f"No frame size in the JPEG: {path}")
+    return [png_size(path)]
+
+
 def icon_path(icon: dict) -> Path:
     # All install icons are same-origin assets, outside Quartz's input static tree:
     # only the final copies are emitted, after the engine clears its output.

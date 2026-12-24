@@ -134,7 +134,7 @@ async function respond(context, redirects) {
   }
   const inCategory = CATEGORIES.has(path.split("/")[1]);
   const isPublic =
-    path === "/" || path === "/terms" || path === "/privacy" || inCategory;
+    ["/", "/terms", "/privacy", "/contact"].includes(path) || inCategory;
   if (
     !isPublic ||
     !readable ||

@@ -593,12 +593,12 @@ test.describe("on a phone with the drawer open, 390x631 by touch", () => {
     expect(label.left, "and start on the screen").toBeGreaterThanOrEqual(0)
 
     // EVERY ITEM OF THE FOOT TAKES A PRESS WITH THE FILM RUNNING (SIDE2, v1.409.0): the goal slab, the badge, the guest's link,
-    // the cog and the last line (Feedback, Terms, Privacy, GitHub), each whole on the screen and what a touch at its middle, both
+    // the cog and the last line (Feedback, Terms, Privacy, Contact, GitHub's star), each whole on the screen and what a touch at its middle, both
     // ends and top and bottom reaches. Until v1.409.0 this step opened the account's menu upward over the bar's row and pressed its
     // items; the menu is gone, and the foot's own items are what stand there now.
     const foot = await reach(page, ".ng-acctwrap button, .ng-acctwrap a[href]", { left: 0, top: 0, right: 390, bottom: 631, width: 390, height: 631 })
-    expect(foot.map((c) => c.what), "premise: the foot's items, the last line's four among them").toEqual(expect.arrayContaining(["Feedback", "Terms", "Privacy", "GitHub ★"]))
-    expect(foot.length, "premise: the slab, the badge, the cog and the last line's four at least").toBeGreaterThanOrEqual(7)
+    expect(foot.map((c) => c.what), "premise: the foot's items, the last line's five among them").toEqual(expect.arrayContaining(["Feedback", "Terms", "Privacy", "Contact", "★"]))
+    expect(foot.length, "premise: the slab, the badge, the cog and the last line's five at least").toBeGreaterThanOrEqual(8)
     for (const c of foot) expect(c, `the foot's "${c.what}": whole on the screen and reached by a touch, the film running`).toMatchObject({ whole: true, hit: true })
     expect((await barGeo(page)).film, "premise: the film is still running").toBe(true)
 

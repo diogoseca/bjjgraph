@@ -3,7 +3,8 @@
 
 Portable seam for both engines: python3 scripts/regenerate_pwa.py --output <site-root>.
 Inputs live in pwa/ so manifest/DAL never acquire duplicate /static/ copies. PNGs
-are checked in; render_pwa_icons.py is a maintainer tool, not a build dependency.
+are checked in; render_brand_marks.py is a maintainer tool, not a build dependency.
+/favicon.ico and /apple-touch-icon.png are emitted here too (ROOT_ICONS), at the site root.
 """
 from __future__ import annotations
 
@@ -13,7 +14,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from _pwa import DEFAULT_OUTPUT, INPUT, PLACEHOLDER_PACKAGE, asset_links, icon_path, manifest, png_size
+from _pwa import DEFAULT_OUTPUT, INPUT, PLACEHOLDER_PACKAGE, ROOT_ICONS, asset_links, icon_path, manifest, picture_sizes, png_size
 
 
 def emit(output: Path, release: bool = False) -> None:
@@ -25,6 +26,9 @@ def emit(output: Path, release: bool = False) -> None:
         w, h = png_size(source)
         if f"{w}x{h}" != sizes:
             raise ValueError(f"Wrong dimensions for {source}: {w}x{h}, expected {sizes}")
+    for name, sizes in ROOT_ICONS.items():
+        if (found := picture_sizes(INPUT / "icons" / name)) != sizes:
+            raise ValueError(f"Wrong sizes in {name}: {found}, expected {sizes}")
     output.mkdir(parents=True, exist_ok=True)
     (output / ".well-known").mkdir(exist_ok=True)
     (output / "manifest.webmanifest").write_text(json.dumps(app, indent=2) + "\n")
@@ -33,8 +37,10 @@ def emit(output: Path, release: bool = False) -> None:
         destination = output / relative
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, destination)
+    for name in ROOT_ICONS:
+        shutil.copyfile(INPUT / "icons" / name, output / name)
     placeholder = links[0]["target"]["package_name"] == PLACEHOLDER_PACKAGE
-    print(f"[pwa] emitted manifest + DAL + {len(icons)} icons to {output}")
+    print(f"[pwa] emitted manifest + DAL + {len(icons)} icons + {len(ROOT_ICONS)} root icons to {output}")
     if placeholder:
         print("[pwa] PLACEHOLDER Android identity: web manifest ready, TWA ownership NOT verified")
 

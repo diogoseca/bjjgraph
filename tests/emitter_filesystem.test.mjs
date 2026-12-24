@@ -1343,14 +1343,57 @@ test("FolderPage mints one index per folder, and keeps the authored slug on a pa
 })
 
 // ---------------------------------------------------------------------------------------------
+// CategoryNav's six links, as the two page emitters render them
+// ---------------------------------------------------------------------------------------------
+
+// The nav is the only link scaffold outside the article, on every page. It used to link each hub's
+// slash form, which since v1.410.5 costs every click and every crawl a redirect. This reads the EMITTED links and
+// resolves each from the page's own address, so a wrong depth fails as well as a slash;
+// e2e/journeys/category-nav.spec.ts asks the same of the built site.
+// Mutants, each red here: the slash put back; a link one level too shallow; one category dropped.
+test("the category nav links each hub's own address, from every depth and from a folder listing", () => {
+  const root = tmp("bjj-categorynav-")
+  const page = (slug) => ({ slug, frontmatter: { title: slug, tags: [] } })
+  const emit = (kind, pages) => {
+    const output = path.join(root, kind)
+    probe(SNIPPET, { env: { BJJ_PROBE_ARGS: JSON.stringify({ kind, root, output, pages }) } })
+    return (file) => fs.readFileSync(path.join(output, file), "utf8")
+  }
+  const flat = emit("contentpage", ["index", "Systems", "Positions/Mount", "Positions/Mount/Top"].map(page))
+  const listing = emit("folderpage", [page("Submissions/Neck-Crank/from-Turtle")])
+
+  const HUBS = ["Learning", "Principles", "Positions", "Transitions", "Submissions", "Systems"]
+  let read = 0
+  for (const [address, html] of [
+    ["/", flat("index.html")],
+    ["/Systems", flat("Systems.html")],
+    ["/Positions/Mount", flat("Positions/Mount.html")],
+    ["/Positions/Mount/Top", flat("Positions/Mount/Top.html")],
+    ["/Submissions/Neck-Crank/", listing("Submissions/Neck-Crank/index.html")],
+  ]) {
+    const nav = html.match(/<nav class="category-nav[^"]*"[^>]*>.*?<\/nav>/s)?.[0] ?? ""
+    const hrefs = [...nav.matchAll(/<a href="([^"]*)"/g)].map((m) => m[1])
+    assert.deepEqual(
+      hrefs.map((href) => new URL(href, "https://bjjgraph.org" + address).pathname),
+      HUBS.map((hub) => "/" + hub),
+      `${address}: the nav's links do not land on the six hubs' own addresses (links as written: ${JSON.stringify(hrefs)})`,
+    )
+    read += hrefs.length
+  }
+  assert.equal(read, 30, "five pages of six links each were not read")
+  console.log(`  [coverage] CategoryNav: ${read} links read from 5 emitted pages at 4 depths`)
+})
+
+// ---------------------------------------------------------------------------------------------
 // TagPage
 // ---------------------------------------------------------------------------------------------
 
-// 11 pages in production: 10 tags plus `tags/index.html`. UNGATED before this (recon §2.1).
-// The 11 ship indexable zero-character <article>s with no `meta robots` — the same soft-404 shape
-// Head.tsx documents as deliberately fixed for /Game-Over (recon R6). Inherited under D-03; this
-// test pins the SET and the minting rules, and asserts nothing about that emptiness in either
-// direction so that fixing it later is not reported as a regression.
+// 73 pages in production: 72 tags plus `tags/index.html`, 55 of them listing one page. Their <article> is
+// empty and no page links to one, so since v1.420.0 each says `noindex, follow`, as a folder with no page of
+// its own does. This test pins the SET, the minting rules and that robots line; the emptiness itself is not
+// asserted in either direction, so filling a tag page later is not reported as a regression.
+// Red-proof (v1.420.0, each mutant applied to tagPage.tsx, run, restored): `noindex: true` removed -> the synthetic
+// pages; the authored tuple given `noindex` too -> tags/alpha.
 
 test("TagPage mints a page per tag plus the index, expanding nested tags to every prefix", () => {
   const root = tmp("bjj-tagpage-")
@@ -1391,6 +1434,15 @@ test("TagPage mints a page per tag plus the index, expanding nested tags to ever
   )
   const gamma = fs.readFileSync(path.join(output, "tags", "gamma.html"), "utf8")
   assert.ok(gamma.includes("gamma"), "the synthetic tag page lost its tag title")
+
+  const robots = (file) => fs.readFileSync(path.join(output, file), "utf8").match(/<meta name="robots"[^>]*>/g) ?? []
+  for (const file of emitted.filter((f) => f !== "tags/alpha.html"))
+    assert.deepEqual(
+      robots(file),
+      ['<meta name="robots" content="noindex, follow"/>'],
+      `${file} is a bare listing and does not say noindex exactly once`,
+    )
+  assert.deepEqual(robots("tags/alpha.html"), [], "an authored tag page tells search engines not to index it")
 
   const returned = value.returned ?? []
   assert.equal(returned.length, emitted.length, "TagPage's return value and its output disagree")

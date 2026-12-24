@@ -1,0 +1,142 @@
+{
+  "drawnBy": "scripts/render_brand_marks.py",
+  "knot": "a2710f2bb6b4a30da1f723214ad56e3bf4e19c07fa7c86eef56a05f490d88417",
+  "files": {
+    "branding/icon-256.png": {
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "0c69bf6f2fc7629c474e9800a9812d00e2b8e7b62923afc8fe506ce42c713416"
+    },
+    "branding/icon-512.png": {
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "11a7acbc847d05e57dfd936d829758dfa2adb4505208880e8c04853409b19f6e"
+    },
+    "pwa/icons/apple-touch-icon.png": {
+      "size": [
+        180,
+        180
+      ],
+      "sha256": "9416bd6128ddb11d51b951c1eb2f8c273087ff9dc99ff48c06a7aed9e170a31e"
+    },
+    "pwa/icons/favicon.ico": {
+      "size": [
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          48,
+          48
+        ]
+      ],
+      "sha256": "fc0c93a4eaf3e43dbf3c4c50562256376ddc9c9a468aa2779b35030124f24970"
+    },
+    "pwa/icons/icon-192.png": {
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "c2ebe7b1b629ef691e72ae65ea0e45a60df5e42a22d74594a48af0c8a93da473"
+    },
+    "pwa/icons/icon-512.png": {
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "b7595666e60a4e58e5b9f4e334934ef3129643aca7e85d0605bd1a00fe62f030"
+    },
+    "pwa/icons/icon-maskable-512.png": {
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "26edf17de9d9e9f09052768bdbaca9d4604feb8ba507eadd99fee127cb0b2a07"
+    },
+    "source/quartz/static/icon-144.png": {
+      "size": [
+        144,
+        144
+      ],
+      "sha256": "b567dc0cc22995bcad04fbf2480d82ce35298f3844ab6484a3bc6afc6f4c2391"
+    },
+    "source/quartz/static/icon-48.png": {
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "521ab7d1ccc59c3ac24cef33733d4a7bc0fabdfea83af62bacc7a879a9582280"
+    },
+    "source/quartz/static/icon-96.png": {
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "b4b2d30947f3ccd835dc464f784bc497ffb600dde4c0faaff7d70249b8d858dc"
+    },
+    "source/quartz/static/icon.png": {
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "0c69bf6f2fc7629c474e9800a9812d00e2b8e7b62923afc8fe506ce42c713416"
+    },
+    "source/quartz/static/og-image.png": {
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "0c530581d6321d9f62a52a23681023e7f533b09ff24314749c423b6deab8cc09"
+    },
+    "source/quartz/static/og/learning.jpg": {
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "2bab9798afe7f99902e9b939744236755ad29c069d36ce2819a66cd9e90df03b"
+    },
+    "source/quartz/static/og/positions.jpg": {
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "e7de1b26c345942d638d2295c36812e8bb56b064ddac66d1612c7c3940215ed5"
+    },
+    "source/quartz/static/og/principles.jpg": {
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "fd1d31d8a33dd3ad85435ca8c8d855fc37c1ead1efe43d624d61fbd89236a65e"
+    },
+    "source/quartz/static/og/submissions.jpg": {
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "ea7b6ef502de4777a19092902f3b7c9bb71b4f83d006958ce42af11d2e03494d"
+    },
+    "source/quartz/static/og/systems.jpg": {
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "3f2b10b80403c6d56f2e3aafeb8c153dab15f5ee43009f304bdf9eadf9bc8aeb"
+    },
+    "source/quartz/static/og/transitions.jpg": {
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "15de18bab261ba915c082f4f735e200a4e27f78b3988e35345fc9e856cf73c32"
+    }
+  }
+}

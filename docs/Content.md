@@ -522,8 +522,7 @@ templates render the guide as "Injury risks" (U113 b: the heading names it once,
 the injury-risk table and one closing line, `Go slow. Apply this
 gradually, with a partner who knows it is coming, and let go the moment they tap, by hand, foot or voice.`
 Application speed, tap signals, release protocol and training restrictions stay required in the source,
-and reach no page, no markdown export and no app dossier. The md-only `Cross Collar Choke/Finish` page
-has no source and was cut by hand the same way.
+and reach no page, no markdown export and no app dossier.
 
 Keep warnings prominent and before execution instructions. Submission templates carry one line
 directly above the steps: `Release immediately upon tap. Injury risks ↓` above Execution Steps on the

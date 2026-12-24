@@ -690,7 +690,7 @@ order: Search, **Explore** (an expandable list: Positions, Transitions, Submissi
 Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (drawn at once, belt later): the goal
 slab (Master the game's door, with days to the next step) over the **badge**
 (not on a short phone, card up), a belted avatar (the map's, black's numbered), a cog (Settings); the badge opens
-Account; under: Feedback, Terms, Privacy, GitHub. A guest's: Create account. A card or a settled hover is the map's one look (`_lookAt`).
+Account; under: Feedback, Terms, Privacy, Contact, GitHub. A guest's: Create account. A card or a settled hover is the map's one look (`_lookAt`).
 Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game
 (`openCorridor`), and a stored `challenges` lands on the list, not written back. A lit page fades the rest of the

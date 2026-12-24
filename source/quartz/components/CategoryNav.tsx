@@ -6,6 +6,8 @@ import { SimpleSlug, resolveRelative } from "../util/path"
 // tree rendered ~4,600 links (~648KB) into EVERY page — 3.7GB of the 4.7GB build output and
 // most of its emit time. Deep navigation lives in Search, the graph, TreeDrawer and the
 // category hub pages this links to. Pure static markup: no data-tree, no client script.
+// Each link is the hub's own address, WITHOUT a trailing slash: the edge answers /Positions/ with a
+// redirect to /Positions (site/agent-response.mjs), so the slash cost every click and crawl a hop.
 const CATEGORIES = [
   "Learning",
   "Principles",
@@ -21,7 +23,7 @@ const CategoryNav: QuartzComponent = ({ fileData, displayClass }: QuartzComponen
       <ul>
         {CATEGORIES.map((cat) => (
           <li>
-            <a href={resolveRelative(fileData.slug!, (cat + "/") as SimpleSlug)} data-cat={cat}>
+            <a href={resolveRelative(fileData.slug!, cat as SimpleSlug)} data-cat={cat}>
               {cat}
             </a>
           </li>

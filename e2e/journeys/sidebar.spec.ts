@@ -19,7 +19,7 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *      open their views, and the brand leads back to the list (Path's row and its units words left with the Path, v1.287.0).
  *   6. A lit page (a principle) fades the rest of the map to ~20%, smoothly, not at once.
  *   7. Keyboard: real Tab presses walk the foot in reading order (the goal slab, the badge, the guest's link, the cog, then
- *      the last line: Feedback, Terms, Privacy, GitHub); Enter on the cog opens Settings with focus on General, Esc closes
+ *      the last line: Feedback, Terms, Privacy, Contact, GitHub); Enter on the cog opens Settings with focus on General, Esc closes
  *      it and hands focus back to the cog with the drawer still open, and Terms works by key the same way. Until v1.409.0
  *      (SIDE2, the owner's 17 Dec) the badge and the cog opened a menu with its own arrow keys (SIDE-R2 M7).
  *   8. A guest's badge offers to log in, and to save once he has something here (the lab's #10; until v1.401.0 always
@@ -371,11 +371,11 @@ test("keyboard: Tab walks the foot, every control once, Enter on the cog opens S
   for (; presses < 80 && (await focused()) !== "join"; presses++) await page.keyboard.press("Tab")
   console.log("[sidebar] Tab presses from search to a guest's Create account: " + presses)
   const walk = [String(await focused())]
-  for (let i = 0; i < 8; i++) { await page.keyboard.press("Tab"); walk.push(String(await focused())) }
+  for (let i = 0; i < 9; i++) { await page.keyboard.press("Tab"); walk.push(String(await focused())) }
   // v1.418.0: the button first. The order is the page's own, which is the drawn order of the signed-in foot; in a guest's, moved by
   // rules alone, "Log in" stands beside the button and the goal right of the badge, so Tab meets those two later and earlier than the eye
-  expect(walk, "real Tab presses walk the foot, every control of it once").toEqual(["join", "slab", "badge", "link", "cog", "feedback", "terms", "privacy", "github"])
-  for (const sel of ['[data-last="feedback"]', '[data-last="terms"]', '[data-last="privacy"]', "[data-gh-chip]"]) {
+  expect(walk, "real Tab presses walk the foot, every control of it once").toEqual(["join", "slab", "badge", "link", "cog", "feedback", "terms", "privacy", "contact", "github"])
+  for (const sel of ['[data-last="feedback"]', '[data-last="terms"]', '[data-last="privacy"]', '[data-last="contact"]', "[data-gh-chip]"]) {
     expect(["BUTTON", "A"], sel + " is a real control").toContain(await page.locator(".ng-last " + sel).evaluate((el) => el.tagName))
   }
   // Enter on the cog: Settings on General, focus on its group; Esc closes it, focus back on the cog, the drawer still open

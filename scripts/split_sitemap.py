@@ -3,7 +3,7 @@
 
 sitemap.xml stays as the build left it, to the byte, and stays the one full list that the
 build's own scripts, gates and tests read. Beside it this writes sitemap-index.xml and ten
-files: the pages of their own (home, privacy, terms), then one per folder, with the role
+files: the pages of their own (home, privacy, terms, contact), then one per folder, with the role
 pages (Top and Bottom, Attacker and Defender) of positions, transitions and submissions in
 files of their own. A search engine reports its indexing per sitemap file, so the families
 can be read apart. Nothing is trimmed: every address is in exactly one file.
