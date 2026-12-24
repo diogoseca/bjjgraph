@@ -373,8 +373,8 @@ calmly. Only an in-roll opponent catch enables the vignette and defensive questi
 `optionsFor` deals **every legal move** — origin-filtered (or a `deal_here` listing, wire `alsoFrom`) and role-filtered, uncapped — ranked by
 EDGE, then sorted ONCE by Win chance (§4). The order is otherwise **frozen at deal time**: `ord` and `ordOdds` are stamped once, and `_cmpDealt`
 compares only stamped values (EDGE desc → odds desc → attempt% desc → name asc, unvalued last and
-never as 0). A study grade must move the printed numbers and must never re-sort a tray the
-player is already reaching into.
+never as 0). A grade moves the numbers, never the order of a tray in reach. A ruleset switched in Settings
+deals the hand again; a place it lacks: a new roll on close.
 
 Choice cards show a direct title, approved video, immediate chance and Win chance; the shortcut
 sits inside the same category shape used on the map. A threat card's colour is your win chance.
@@ -494,15 +494,15 @@ seats, gi/no-gi, move counter, momentum, sharpness, question penalty, belt verdi
 value through ONE module (`knowledge-profile.src.js`), so a correct answer moves the numbers.
 
 - **Card**: equal score columns under **Move % / Works % / Submit % / Escape %** and
-  **Win %**, whole numbers, no percent sign. Certified intervals and honest
+  **Win %**, whole numbers, no percent sign. Certified intervals and
   endpoint qualifiers stay. A stale value reads “52…” and is announced “…, updating”. A
-  submission entry prints **Works**, the follow-up finish chance, never the certain step's
+  submission entry prints **Works**, the follow-up finish chance, never the step's
   100%. The best card is **Suggested** (certified) or **Recommended** (exact).
-  The tooltip keeps the engine's decomposition
+  The tooltip keeps the decomposition
   `P(lands)·[win | lands] + P(misses)·[win | misses]`; a non-reconciling split is dropped.
-- **Order**: dealt by EDGE, **sorted once** by Win chance when every card has one unless touched
-  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. No press plays
-  for 0.5 s after (`_handTakes`). Then
+- **Order**: dealt by EDGE, **sorted once** by Win chance when all have one unless touched
+  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. They slide
+  0.25 s (`_slideCards`); no press plays for 0.5 s (`_handTakes`). Then
   "Sorted by win chance", or that sort offered.
 - **Threat cards**: YOUR win chance if the opponent tries that move now (threat probes,
   `threatIds`; on your submission, their escapes), most dangerous first. Defending: V(s).

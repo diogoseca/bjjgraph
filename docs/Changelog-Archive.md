@@ -29453,6 +29453,16 @@ That build was blind in two ways, and the pull request's own run found it: a tap
 
 **Tests that keep the hand's order wait for its one sort.** `handSettled` (`e2e/dsl.ts`) waits until the line says "Sorted by win chance", or "Win chance unavailable" with its Retry; `land` and `decksSettled` do not. Seven tests kept the cards or their order before that and could be red for the sort alone: `article-sections`, `hidden-moves` (two), `legal-pages` (two), `option-hand`, `ask-line`, `option-edge`. `panic-card` had it the other way round: it compared the escapes' odds by index and asked for one that rose, so a sort alone could pass it; it now asks every escape, by name.
 
+## v1.425.2 — The cards travel to their new places when the hand sorts itself (24 Dec 2026)
+
+When its win chances land, an untouched hand sorts itself once. The cards changed places between two frames: a player saw that something had changed, and not what. Now they travel, 0.25 s, inside the half second in which no press plays a card (v1.424.8). The opponent's threats beside them sort by the same movement (`_slideCards`, `neural/src/app.src.jsx`).
+
+**The card that rises passes in front.** In the row's own order it stands before the cards it overtakes and was drawn under them: in the first recording, at Standing, top, a gap opened in third place and nothing was seen to fill it. Flying Kneebar, from eleventh to third, is now over the ones that give way.
+
+`translate` alone moves, so no frame lays the page out and the hover's `transform` is left alone. A slide broken off lands at once: a finger, a button, a wheel that moves the row, a move played from the map. (On a page, a wheel down the page scrolls the page and leaves the row as it is.) Under reduced motion the cards stand in their places at once, as before. "Sort by win chance", the player's own press, puts the focus on the first card and so lands at once too. The first download grows by about 0.2 KB.
+
+**Tests.** `e2e/journeys/sort-slide.spec.ts` (new): the slide is stopped as it starts and seeked, so where each card starts, where it ends, what lies over what and what a wheel, a button, a new hand and reduced motion do are read, not raced.
+
 ## v1.425.0 — A page shows the outline of its map until the app can draw it (SHELL, 24 Dec 2026)
 
 **What a player sees.** From its first paint a page shows the map's own colour and, faint, the map's own outline: its 175 best-connected places as dots, each where the map will stand. When the app can draw, the real map comes up in the same places and the outline leaves with its fade. Nothing is replaced, and no frame is empty. Until now the page was near black, then a spinner over the words "Loading the graph…", then nothing, then the map. On a modelled slow connection (1.6 Mbit, 150 ms, the processor slowed four times; three visits each, middle value) the first picture stands after 0.7 to 0.8 s, on a phone and on a computer, on the front page and on a place's own page; before, the first thing to see came after 2.5 to 2.7 s, the spinner, and the map after 4.3 to 4.8 s. The map comes when it came (4.1 to 4.4 s now; on the phone's front page 0.08 s later, within the spread of three visits): what is gained is the first picture.
@@ -29552,6 +29562,54 @@ Tests and workflow text only; the sitemap does not change.
 **Mutants.** On the real sitemap of 2563813b5, each red: one address with another page's date, or with the build's time, named; all addresses one instant, 4,537 for a clock and 417 for a real commit's time, which nothing but this comparison sees; one address in its family file alone (`SPLIT_DATE`); no date printed, no address with a source, the walk cut to 40 commits. The gate's own twelve are listed in `tests/sitemap_dates.test.mjs`, where every case now has a real history of its own.
 
 **The unit file's time.** With a repository and a content tree per case, one case after the other, `tests/sitemap_dates.test.mjs` took 100 s; with one repository for the file, a branch where a case needs another history, and three cases side by side, it takes 36 s (measured one after the other on a loaded machine; 180 s and 66 s in a second, busier round). The 40 cases are the same.
+
+## v1.425.3 — In no-gi a move lands in the finish it names (24 Dec 2026)
+
+**What came.** In no-gi, whoever landed "Inside Sankaku Heel Hook" stood in the finish "Inside Heel Hook from Inside Sankaku" with no card, and a second later the roll began again somewhere else.
+
+**Why.** What a ruleset has is walked from standing (`frame_reachable`), and the walk followed a move into positions only. Sixteen authored outcomes land in a finish, fifteen finishes in all. Fourteen of them a position lists in no-gi as well, so the walk found them there; this one no position lists, and it was called absent although a move that is dealt ends in it.
+
+**What changed.** The walk follows a landing in a finish that the ruleset gives a share, in the shared table and in a listing's own. The finish is there; it is no card at Inside Sankaku itself, because no table gives it a share there (`absentAt`, named by `listing_absences`): the entry is the way to it. Nothing authored changed, and nothing in gi.
+
+**Win chances.** All 532 first hands of no-gi solved on the data before and after (a player without a record): 8 of 2,812 cards move, all at Inside Sankaku. The entry on top goes from 39 to 77 %, its hand stays at 81 % (another card is its best); underneath the hand goes from 51 to 54 %. A landing that led to an empty hand had counted as neither won nor lost. The solver's gi data is the same file, byte for byte.
+
+**The gate.** `validate:availability` reads every landing of every move a ruleset reaches, counts them, those in a finish apart, and fails when one leads to a place that ruleset does not have or to a name nothing knows. A synthetic graph holds the walk to it (`selftest_landing_walk`).
+
+**Tests.** `tests/ruleset_availability.test.mjs` (every landing of a move the game deals, on the real app), `tests/listing_absence.test.mjs`, `tests/listing_tables_test.py`, `e2e/journeys/nogi-landing.spec.ts`.
+
+## v1.425.3 — A shared class is kept once: the last two ways (24 Dec 2026)
+
+**1. Save before the account's lists are in.** An account's page offers a shared class as soon as its map is there, and after a log-in at the door the class stands on offer on any page. A Save in that moment made a list at once; then the account's own lists came, the same class among them, kept on another device: two of it. That Save is owed by the tab now, as one in a guest's tab already was (v1.424.5, `_keepClass`): it waits until the lists are read, and the class is found there or kept, once. A reading that failed is asked for again by the press, also on the offer after a log-in. When the lists do not come within 5 seconds the class is kept in this browser's copy of the account all the same, so a Save is never lost, and a page closed or put in the background in the wait keeps it too, since a phone may throw such a page away without a word; in those cases a second copy is still possible. An account played offline waits for nothing. A class the sign-in's note owes becomes a Save's when Save is pressed on it. While it waits the button says "Saving…" and takes no second press, also in the wait for a sign-in, where nothing was shown before; "Not for me" stays beside it.
+
+**2. An answer in one tab took back the other tab's.** What was answered to which link is one setting, and settings join by the later whole value. "Not for me" wrote it from what its own tab had read at its start, so a class kept in another tab since was forgotten: its link offered it again, and where its list had a technique added to it, Save made a second copy. Every answer reads what the browser holds first now (`_classHeld`). An answer always counts as later than the one it has just read, given in the same millisecond or stamped by a device whose clock runs ahead: settings join by their time stamps, and an answer with the earlier stamp was dropped. And a class refused that is in a list already (kept in another tab, or on another device whose lists came in under the offer) goes off its offer, with the record still naming that list.
+
+**3. A corrected link was called saved.** The record of an answer is by the first 12 characters of a link. A class of five or more techniques sent again with one of them swapped can share those, and then it was not offered: "Already saved", with the new technique in no list. The record counts only if its list holds the whole class now; else the class is on offer, and kept beside the first.
+
+**The button.** Pressed, it is painted "Saving…" where it stands, so it keeps the focus, and a screen reader hears the word.
+
+Known, and older than this. Two devices that answer two different links before either has read the other's answer still keep the later record alone. An answer given before the account's lists are in (a refusal at once, or a Save after its 5 seconds) replaces the account's whole record, so other classes answered there are offered again. A guest's list with a technique added to it, then a log-in to an account made before: the list joins and its record does not, so its link is offered again, and Save makes a second copy. In all of these no list and no technique is lost. Lists that are there twice from before are left as they are.
+
+**Tests.** `tests/list_door.test.mjs` 13, 15, 16, 18 and 19, with an account that holds lists; `e2e/journeys/list-door.spec.ts` 16 and 17. On the app before, both ways gave two lists of one class; now one.
+
+## v1.425.3 — An answer to a corrected link leaves the first link's record alone, and the drawer keeps the focus (24 Dec 2026)
+
+The record of what a player answered to a shared class is kept by the first 12 characters of its link. A class sent again with one technique swapped can share them, and it is offered now (3 above). Its answer alone would have taken the place of the first class's record: with a technique added to the first class's list since, the first link would have been on offer again, and Save would have made a second list of it.
+
+Where the short id names a list that is there and does not hold the class, the answer is written under the whole code now, beside the record that stands (`_shareKey`). Of the two, the one whose list holds the class whole is read first. So each link shows its own list, a refusal takes nothing away from a list, and a list cut and made whole again is found again.
+
+Only an entry is added. An older version of the app reads the short id alone, as it did. The record still holds the newest 24 answers, and a class can take two of them.
+
+**The focus in the drawer.** The drawer's first opening asks for three files, and each one that lands builds its list from nothing. The button that had the focus went with the old list: the focus fell to the page, and a keyboard or a screen reader lost its place. On a phone the drawer opens just before the press, and Save on a received class lost the focus in 2 presses of 4. Now the new copy of that button has it again (`_keepsFocus`, called by `_afterPress`), also when the rebuild was held back until a press had ended. Not covered: a rebuild that runs elsewhere, as when the account's lists land or the systems' file fails.
+
+**Tests.** `tests/list_door.test.mjs` 20, as a guest and in an account, with Save and with "Not for me": added to, cut, made whole, deleted. 6 and 19 follow the change. Seven faults, each red at its own claim. `tests/pane_focus.test.mjs` holds the rule of the focus, with seven faults of its own; `e2e/journeys/list-door.spec.ts` 18 holds each of the three files back until a button has the focus, Save first, and 16 lets one land after the press.
+
+## v1.425.4 — The ruleset switched under a hand, and a belt's pool that left the opponent nothing (24 Dec 2026)
+
+**Found by counting.** Every landing of every move, both players, walked with the app's own functions: 12,951 in gi and 11,610 in no-gi, none without cards. Two things stood beside it.
+
+**The switch.** Settings, gi to no-gi, changed all but the cards already dealt. 27 of 1,581 cards at seats no-gi has, and 9 of 134 at seats it lacks, then led to a place no-gi does not have: no cards, and the roll began again. Now `setGiMode` deals the hand again (`_dealAgain`) and touches nothing else of the roll. A seat the ruleset lacks (12 guards that need the gi, and the gi finishes) keeps its cards until Settings closes; then a new roll begins (`_seatGone`, `startRoll`: what New roll does, a belt test included) and says why. That roll is not the player's press: its clock runs although reading had stopped the one before, and a practice or a unit's quiz in the drawer stays and goes on (`_studyShown`). Only the first close after a switch asks, since every window closes there, one on the way into Practice too. A move under way that lands in such a place does the same. The escapes of a finish already begun stay; so does a page opened and not yet played. Older, and mended with it: a move cut short by any new roll left its aim to the first line of the next one in Last rolls (`clearEngagement`).
+
+**The pool.** In a belt test the opponent finishes only from the belt's pool. Where they hold finishes alone and none is in it, they had no move and the test ended, on points: white and blue at Twister Control underneath, and in no-gi white, blue and purple at Backside 50-50 underneath. There they play what they hold (`_oppOptions`, and the planner's copy in mdp-adapter.src.js); every other seat is as before.
 
 ## v1.426.0 — Hands and legs, Reverse Mount from below, where a joint lock stops, and points as the book gives them (page texts, second round, 24 Dec 2026)
 
