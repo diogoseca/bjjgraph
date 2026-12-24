@@ -29343,3 +29343,13 @@ A press that begins within half a second after such a sort now plays nothing, by
 **Not mended here.** The cards still jump to their new places. A slide of 0.25 s, off under reduced motion, was measured at about 0.1 KB more and not built.
 
 **Tests.** `e2e/journeys/press-after-sort.spec.ts` (new: mouse, digit and tap at 0.4 and 0.6 s, and the button already down), `tests/press_hold.test.mjs` 3. The harness waits the half second out before it presses a card (`handTakes`, `e2e/dsl.ts`), as `barTakes` does for the practice bar.
+
+## v1.424.8 — The cards travel to their new places when the hand sorts itself (24 Dec 2026)
+
+When its win chances land, an untouched hand sorts itself once. The cards changed places between two frames: a player saw that something had changed, and not what. Now they travel, 0.25 s, inside the half second in which no press plays a card (v1.424.7). The opponent's threats beside them sort by the same movement (`_slideCards`, `neural/src/app.src.jsx`).
+
+**The card that rises passes in front.** In the row's own order it stands before the cards it overtakes and was drawn under them: in the first recording, at Standing, top, a gap opened in third place and nothing was seen to fill it. Flying Kneebar, from eleventh to third, is now over the ones that give way.
+
+`translate` alone moves, so no frame lays the page out and the hover's `transform` is left alone. A slide broken off lands at once: a finger, a button, a wheel that moves the row, a move played from the map. (On a page, a wheel down the page scrolls the page and leaves the row as it is.) Under reduced motion the cards stand in their places at once, as before. "Sort by win chance", the player's own press, puts the focus on the first card and so lands at once too. The first download grows by about 0.2 KB.
+
+**Tests.** `e2e/journeys/sort-slide.spec.ts` (new): the slide is stopped as it starts and seeked, so where each card starts, where it ends, what lies over what and what a wheel, a button, a new hand and reduced motion do are read, not raced.
