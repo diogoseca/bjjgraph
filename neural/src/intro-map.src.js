@@ -45,9 +45,10 @@ export function tell(T) {
     const k = a._mapColor(a.nodes[o.idx]), name = label(o), b = T.el("button", "ngm-tag", `<span class="ngi-in">${a.escHTML(name)}<b></b></span>`), X = -dx - w0 / 2, Y = -dy - 22; b.type = "button"; b.style.width = w0 + "px"; b.style.setProperty("--c", `rgb(${k.r | 0},${k.g | 0},${k.b | 0})`);
     if (n.idx === o.idx && (Math.abs(dy + 22) > 4 || Math.abs(X) > w0 / 2 - 8)) b.insertAdjacentHTML("afterbegin", `<i style="width:${Math.hypot(X, Y).toFixed(0)}px;transform:rotate(${Math.atan2(Y, X).toFixed(4)}rad)"></i>`);   // stepped aside from its dot: a thin line keeps them together
     const read = () => { const p = T.works(o); if (/\d/.test(p)) { b.querySelector("b").textContent = p + "%"; b.setAttribute("aria-label", name + ", works " + p + " percent"); } if (b.isConnected) T.nap(400, true).then(read); };
-    b.onclick = () => { const f = a._optPick; if (f) { a._handTouched = true; a.setPaused(false); f(o); } };
+    b.onclick = () => { const f = a._optPick; if (f) { untag(); a._handTouched = true; a.setPaused(false); f(o); } };   // (gone with the press: the camera sets off for the needle at once, and would carry it along)
     pin(b, n, dx, dy, { tag: true }); read();
   };
+  const untag = () => { for (const i of [...items]) if (i.tag) { items.delete(i); i.e.remove(); } };
   const ink = document.createElement("canvas").getContext("2d"); ink.font = (phone ? "600 15px " : "600 16px ") + getComputedStyle(root).fontFamily;
   const broad = (o) => Math.ceil(ink.measureText(label(o) + "99%").width) + 44;   // a tag's width: its name, its number and the room round them
   const label = (o) => a.choiceLabel(o).replace(/^Attack /, ""), join = ["Keep playing", "Create account"];
@@ -83,7 +84,7 @@ export function tell(T) {
       if (n === 5) { const q = a.nodes[a._sweep.idx], R = phone ? 84 : 112; T.onto(q, phone ? [W / 2, H * 0.34] : [W * 0.66, H * 0.47], a.W * 22 / R); await T.nap(700); await T.rest(); write(w, phone ? 14 : 60, phone ? H * 0.34 + R + 34 : H * 0.47 - 120); await hit(q, R + 22, w); }
       if (n === 6) { T.hush("hand", "land"); T.bare = true; T.wide(); await T.nap(900); await T.rest(); const [go, more] = write(w, phone ? 8 : 60, H * (phone ? 0.68 : 0.34), join).querySelectorAll("button"); more.onclick = () => T.join(go); go.focus({ preventScroll: true }); await T.press(go); }
     },
-    picked() { leave(); T.bare = false; for (const i of [...items]) if (i.tag) { items.delete(i); i.e.remove(); } },
+    picked() { leave(); T.bare = false; untag(); },
     // inside a submission there is one way on: its own name tag stands under the place
     async again() { const c = T.here(), o = a._optList.find((q) => !q.threat); T.hush("hand"); T.onto(c, phone ? [W * 0.5, H * 0.36] : [W * 0.62, H * 0.42], near); await T.rest(); write(T.line(["Now finish it", "One press, and the needle comes."]), ...side(phone ? 0.36 : 0.42, -110, 128)); tag(o, c, -75, 52, 150); },
     async after(w) { const c = T.here(); T.into(); await T.nap(700); await T.rest(); w.go = T.line(["", "", "Tap to go on"]).go; write(w, ...side(phone ? 0.36 : 0.45, -20, 78)); await hit(c, 46, w); },
