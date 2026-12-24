@@ -29389,7 +29389,7 @@ New cards come by what they add to winning (v1.340.0), and that price is worked 
 | phone, processor 4 times slower | 0.38 / 0.44 | 1.27 / 1.48 | 3.1 / 3.5 | 1.27 / 1.48 |
 | phone, 6 times slower | 0.58 / 0.62 | 2.16 / 2.63 | 4.9 / 5.2 | 2.16 / 2.63 |
 
-With something due nothing waits (0.44 and 0.61 s on the two phones, as before). The 3 seconds of the frame ran out in none of the 45 runs. A shorter limit would show a slow phone a card sooner, and it could be the wrong first one again.
+With something due nothing waits (0.44 and 0.61 s on the two phones, as before). The 3 seconds of the frame ran out in none of the 45 runs. So no test met that moment either: with the card that opens then taken out, all of them stayed green, a gap until v1.424.6, whose test holds the price back past the 3 seconds (`practice-card-frame.spec.ts`, 10). A shorter limit would show a slow phone a card sooner, and it could be the wrong first one again.
 
 **What due first changes over time.** Simulated players in pairs, the old order against this one, with the same luck, forgetting included. For one who answers all 20 of the day nothing changes (30 pairs, 90 days, the same to the last card): the order only decides what is left out. For one who stops after 8 of 20 the day goes to what is due first. After 90 days (120 pairs, 95% ranges) he has started 1.2 fewer new things of 134 (0.3 to 2.2) and so remembers 1.1 fewer of 130 (0.1 to 2.0); the share he still remembers is the same 97%, and so is the chance of winning. His first stripe comes 8 days sooner, on day 181 instead of 189 (40 pairs, 2 to 13 days).
 
