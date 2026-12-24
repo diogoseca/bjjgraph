@@ -106,12 +106,10 @@ jobs:
       - name: Run the generated suite against the ledger
         run: npm run e2e:gen
 
-      # Every change judges a sample of hands (test:units); here all of them, whatever the suite above said.
+      # Every change judges a few hands (test:units); here all of them, whatever the suite above said. Up to 3 GB.
       - name: Judge the win chances of every hand by the solver
         if: ${{ !cancelled() && steps.neural.outcome == 'success' }}
-        env:
-          HAND_ODDS_HANDS: all
-        run: node --test tests/hand_odds.test.mjs
+        run: node --max-old-space-size=5000 tests/hand_odds_all.mjs
 
       - name: Upload failure artifacts
         if: failure()

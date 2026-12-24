@@ -5,32 +5,34 @@
 // misses, the finish's own odds of an entry, the opponent's cards, and the order of both rows. The losing chance too, and the card
 // called Suggested.
 //
-// THIS FILE takes a sample on every change: a first hand and later moments of a roll, in both rulesets. HAND_ODDS_HANDS=all
-// deals every place at each of those moments (weekly; about three minutes). A hand that differs is named with its place and seed.
+// THIS FILE asks for a few hands that hold every rule (HANDS), one after the other, in both rulesets: under 800 MB. Every place of 34
+// players in one comparison is tests/hand_odds_all.mjs, a script run by hand (up to 3 GB). A hand that differs is named.
 //
-// WHERE THE SOLVER GIVES A RANGE. A chance of exactly 0 carries the solver's margin of a rounding (at most 2e-15), which it prints as
-// "0–1%", and a hand with such a win chance it does not rank. There, and only there, the sum's number must lie inside the margin; the
-// sum prints "0%" and the hand is sorted. RANGES says how many such figures the hands of this file hold, exactly: one more is a new
-// case to look at, one fewer means the comparison has lost a hand.
+// WHERE THE SOLVER GIVES A RANGE. A chance of exactly 0 carries the solver's margin of a rounding (at most 1e-14), which it prints as
+// "0–1%", and a hand with such a win chance it does not rank. That is common on the LAST MOVE, where a card that cannot win any more
+// stands at 0, and rare before it. For such a figure, and for no other, the sum's number must lie inside the margin; the sum prints "0%" and
+// the hand is sorted. RANGES names the hands of this file that hold such figures and how many: one more is a new case to look at, one fewer
+// means the comparison has lost a hand.
 //
 // ONE PLACE BY NAME. In no-gi the ruleset leaves out the finish Inside Heel Hook from Inside Sankaku, and still one move leads
 // into it. The solver counts that place as nobody's win while the game deals its escapes. The sum follows the solver (the line
 // with `rsAllows` in `escapes`), so that the number on the card is the one shown until now. When the move is mended, "the one
 // move into a finish the ruleset leaves out" goes red: then that line of the sum and that test both go.
 //
-// MUTANTS (each one turns the test in brackets red): the clock not looked at after a landing [sample] · the opponent's three
-// best moves cut to two [sample] · the question's penalty dropped [sample] · a recent answer that never fades [sample] · a
-// belt test's draw counted as nobody's [sample] · a play switched for an equally good one on the last move [circles] · one
+// MUTANTS (each one turns the test in brackets red; [hands] is the comparison in no-gi, by the hand made for the rule): the clock not
+// looked at after a landing [hands] · the opponent's three best moves cut to two [hands] · the question's penalty dropped [hands] · a
+// combo dropped [hands] · a recent answer that never fades [hands] · one on the finish an entry leads to read a move too early, or not
+// at all [hands] · the deck you hold when caught left out [hands] · a rate the player has set, or the films, dropped [hands] · a belt
+// test's draw counted as nobody's [hands] · a play switched for an equally good one on the last move [circles] · one
 // letter of the ways text [ways].
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { appFor, boardFor, Choice, data, dealt, draws, finish, finishSeats, finishesOf, honest, judgeAll, K, Odds, seatsOf, sit, solved, solverTables, standAt, step, tally, ways } from "./_hand_odds_harness.mjs";
+import { appFor, boardFor, Choice, data, dealt, draws, finish, finishSeats, honest, judge, K, Odds, recent, seatsOf, sit, solved, solverTables, standAt, step, tally, ways } from "./_hand_odds_harness.mjs";
 
 const belts = JSON.parse(readFileSync(resolve(data, "curriculum.json"), "utf8")).belts;
 const FRAMES = ["nogi", "gi"], apps = Object.fromEntries(FRAMES.map(f => [f, appFor(f)])), boards = Object.fromEntries(FRAMES.map(f => [f, boardFor(apps[f])]));
-const ALL = process.env.HAND_ODDS_HANDS === "all";
 let tables; const solver = frame => (tables ||= solverTables())[frame];
 
 test("the ways out of every finish are the ones the game deals", () => {
@@ -48,30 +50,50 @@ test("the ways out of every finish are the ones the game deals", () => {
   assert.throws(() => Odds.ngOddsWays(ways.text + " t", apps.gi.nodes), /another graph/, "a text of another graph is refused");
 });
 
-// The moments: seed 0 is a first hand of somebody who knows nothing. The others are chosen for what they hold (see the floors).
-// Player 3 has practised nothing in no-gi, 11 has; in gi both have.
-const MOMENTS = { nogi: [0, 3, 11], gi: [0, 3, 9] };
-// Hands by name, asked in the sample too: each holds a chance of exactly 0 (RANGES). The gi player of seed 1 is asked for these two alone.
-const NAMED = { nogi: { 3: ["Positions/Kimura-Trap/Bottom bottom"] }, gi: { 1: ["Positions/Collar-Sleeve-Guard/Bottom bottom", "Positions/Mount/Mounted-Triangle top"] } };
-const RANGES = ALL ? { nogi: { win: 0, loss: 22, threat: 0, hands: 0 }, gi: { win: 2, loss: 2, threat: 0, hands: 2 } }
-  : { nogi: { win: 0, loss: 1, threat: 0, hands: 0 }, gi: { win: 2, loss: 2, threat: 0, hands: 2 } };
+// THE HANDS, each for a rule: [what it holds, moves left (0: the whole roll), its place, what the player and the roll are like]. The solver's
+// work doubles with every move left, so only the first hand has them all. A `player` is a drawn one (`standAt`): 0 knows nothing.
+const seatAt = (id, role) => a => ({ idx: a.nodes.findIndex(n => n.id === id), role }), finishAt = (caught, n) => a => finishSeats(a, caught)[n];
+const learned = a => { let n = 1; do standAt(a, draws(n++ * 7919), true, seatsOf(a)[0], belts); while (!recent(a) || !(Object.keys(a.prep).length > 40) || a._beltTest || a.userMods.length); a._qMod = 0; a._combo = 0; };
+const entries = (a, s) => a.optionsFor(s.idx, s.role).filter(o => o.node.ty === "submissions");
+const HANDS = [
+  ["a first hand", 0, a => seatsOf(a)[11], () => {}],
+  ["practice and recent answers, which fade", 3, a => seatsOf(a)[7], learned],
+  ["a recent answer on the finish an entry leads to", 3, a => seatsOf(a).slice(30).find(s => entries(a, s).length), (a, seat) => { learned(a); for (const o of entries(a, seat)) { const key = a.deckKeyFor(o.node).key; a._sharp[key] = .1; a._ready[key] = true; } }],
+  ["caught in a finish", 3, finishAt(true, 20), learned], ["caught in another", 2, finishAt(true, 90), () => {}],
+  ["finishing", 3, finishAt(false, 33), learned], ["finishing another", 2, finishAt(false, 120), () => {}],
+  ["the last move", 1, a => seatsOf(a)[50], learned],
+];
+// these rules know no ruleset: once is enough
+const ONCE = [
+  ["a question answered wrong, and a combo", 3, a => seatsOf(a)[18], a => { a._qMod = -.08; a._combo = 3; }],
+  ["a rate the player has set, and films looked at", 3, a => seatsOf(a)[25], a => { for (const n of a.nodes.filter(n => n.ty === "transitions").slice(0, 400)) a._filmLook[n.t] = true; a.userMods = [{ on: true, name: a.optionsFor(a.currentPos, a.playerRole).find(o => o.node.ty === "transitions").node.t, pct: 85 }]; }],
+  ["a belt test, where a draw counts", 3, a => seatsOf(a)[40], a => { const b = belts[2]; a._beltTest = { beltId: b.id, names: b.pool[a._giMode].slice(), maxMoves: b.test.maxMoves, pointsWin: b.test.pointsWinDominance }; a.maxMoves = b.test.maxMoves; }],
+];
+const handsOf = frame => frame === "nogi" ? [...HANDS, ...ONCE] : HANDS;
+// A chance of exactly 0, by name: the moments are those of the players of the big comparison that hold them (seeds 3 and 1)
+const ZEROS = { nogi: [[3, "Positions/Kimura-Trap/Bottom", "bottom"]], gi: [[1, "Positions/Collar-Sleeve-Guard/Bottom", "bottom"], [1, "Positions/Mount/Mounted-Triangle", "top"]] };
+const zeros = (win, loss) => ({ win, loss, threat: 0 });
+const RANGES = {
+  nogi: { "the last move": zeros(2, 2), "a chance of 0: Positions/Kimura-Trap/Bottom": zeros(0, 1) },
+  gi: { "the last move": zeros(1, 1), "a chance of 0: Positions/Collar-Sleeve-Guard/Bottom": zeros(1, 1), "a chance of 0: Positions/Mount/Mounted-Triangle": zeros(1, 1) },
+};
 
 for (const frame of FRAMES) test(`every number and every order is the solver's, ${frame}`, () => {
-  const a = apps[frame], t = tally(), places = [seatsOf(a), finishSeats(a, true), finishSeats(a, false)];
-  const seats = places.flat(), called = seats.map(x => a.nodes[x.idx].id + " " + x.role);
-  for (const seed of new Set([...MOMENTS[frame], ...Object.keys(NAMED[frame]).map(Number)])) {
-    const rnd = draws(seed * 7919 + (frame === "gi" ? 1 : 0)), some = (list, n) => ALL ? list : Array.from({ length: n }, () => list[rnd() * list.length | 0]);
-    standAt(a, rnd, seed > 0, places[0][0], belts);
-    const hands = !MOMENTS[frame].includes(seed) ? [] : [...some(places[0], 14), ...(seed ? [...some(places[1], 5), ...some(places[2], 3)] : [])], at = (seat, i) => ({ stand: () => sit(a, seat, draws(seed * 100003 + i)) });
-    const named = (ALL && hands.length ? [] : NAMED[frame][seed] || []).map(name => called.indexOf(name)); assert.ok(!named.includes(-1), `the hands by name are there, seed ${seed}`);
-    judgeAll(a, solver(frame), boards[frame], [...hands.map(at), ...named.map(i => at(seats[i], i))], t, `seed ${seed}`);
+  const a = apps[frame], t = tally(), seats = [seatsOf(a), finishSeats(a, true), finishSeats(a, false)].flat();
+  for (const [what, left, place, like] of handsOf(frame)) {
+    const seat = place(a); standAt(a, draws(1), false, seat, belts); like(a, seat); if (left) a.moveCount = a.maxMoves - left;
+    sit(a, seat, draws(9)); judge(a, solver(frame), boards[frame], t, what);
+  }
+  for (const [seed, id, role] of ZEROS[frame]) {
+    const seat = seatAt(id, role)(a), i = seats.findIndex(x => x.idx === seat.idx && x.role === role); assert.ok(i >= 0, id);
+    standAt(a, draws(seed * 7919 + (frame === "gi" ? 1 : 0)), true, seats[0], belts); sit(a, seats[i], draws(seed * 100003 + i)); judge(a, solver(frame), boards[frame], t, `a chance of 0: ${id}`);
   }
   const say = JSON.stringify({ ...t, examples: t.examples.slice(0, 4) });
-  assert.deepEqual(t.differ, { printed: 0, order: 0, threatOrder: 0, dealt: 0, lossPrinted: 0 }, say);
-  assert.deepEqual(t.ranges, RANGES[frame], "figures for which the solver gives a range: your win chances, losing chances, the opponent's cards, and hands it does not rank for one");
+  assert.deepEqual(t.differ, { printed: 0, order: 0, threatOrder: 0, dealt: 0, lossPrinted: 0, margin: 0 }, say);
+  assert.deepEqual(t.zeros, RANGES[frame], "hands with a figure for which the solver gives a range: how many win chances, losing chances and cards of the opponent");
   for (const [what, off] of Object.entries(t.worst)) assert.ok(off < 1e-9, `${what}: ${off}`);
   // what was compared, so that an empty comparison cannot pass
-  for (const [what, least] of Object.entries({ hands: 40, cards: 200, threats: 150, entries: 20, caught: 8, finishing: 5, practised: 20, recent: 5, played: 1000 })) assert.ok(t[what] >= least, `${what}: ${t[what]} of ${least}`);
+  for (const [what, least] of Object.entries({ hands: handsOf(frame).length + ZEROS[frame].length, cards: 30, threats: 20, entries: 5, caught: 2, finishing: 2, practised: 5, recent: 5, belts: frame === "nogi" ? 1 : 0, lastMove: 1 })) assert.ok(t[what] >= least, `${what}: ${t[what]} of ${least}`);
 });
 
 // The numbers above say which card wins most. This asks about hands where two or more share the best win chance: the solver chose the
@@ -81,7 +103,7 @@ for (const frame of FRAMES) test(`every number and every order is the solver's, 
 test("where cards tie, the card called Suggested is the solver's own choice, and the hand is laid as the app laid it", () => {
   const asked = { loss: 0, equal: 0 }, other = []; let sameWay = 0, lifted = 0;
   for (const frame of FRAMES) {
-    const a = apps[frame], seats = [seatsOf(a), finishSeats(a, true), finishSeats(a, false)].flat(), near = (x, y) => Math.abs(x - y) < 1e-12, most = ALL ? 60 : 6;
+    const a = apps[frame], seats = [seatsOf(a), finishSeats(a, true), finishSeats(a, false)].flat(), near = (x, y) => Math.abs(x - y) < 1e-12, most = 5;
     standAt(a, draws(3 * 7919 + (frame === "gi" ? 1 : 0)), true, seats[0], belts); a.moveCount = a.maxMoves - 1; a._sharp = {};
     // as the app asks (`ngHandOdds`), for somebody who has played none of the moves (that one breaks ties, tests/hand_odds_app.test.mjs)
     const lent = { _gameValueGraph: { status: "verified", hash: "g" }, flowCounts: () => ({}), flashcards: a.flashcards || { decks: {} } }, had = Object.fromEntries(Object.keys(lent).filter(k => Object.hasOwn(a, k)).map(k => [k, a[k]]));
@@ -100,7 +122,7 @@ test("where cards tie, the card called Suggested is the solver's own choice, and
     for (const k in lent) if (k in had) a[k] = had[k]; else delete a[k];
   }
   console.log(`# where cards tie: ${JSON.stringify(asked)}, two ways into one place ${sameWay}, lifted by the app ${lifted}`);
-  assert.deepEqual(other, []); assert.ok(asked.loss + asked.equal >= (ALL ? 100 : 12) && asked.equal >= 8, `${JSON.stringify(asked)} hands were asked, ${sameWay} of them two ways into one place, ${lifted} lifted`);
+  assert.deepEqual(other, []); assert.ok(asked.loss + asked.equal === 2 * 5 && asked.equal >= 6, `${JSON.stringify(asked)} hands were asked, ${sameWay} of them two ways into one place, ${lifted} lifted`);
 });
 
 test("the last move: every play taken collects what it promises, also in a belt test and in the middle of a roll", () => {
@@ -116,7 +138,7 @@ test("the last move: every play taken collects what it promises, also in a belt 
 
 test("one sum serves the roll: read some arrivals later it says what a new sum says there", () => {
   let cards = 0; const reached = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
-  for (const frame of FRAMES) for (const seed of [5, 6, 8]) {
+  for (const [frame, seed] of [["nogi", 5], ["nogi", 8], ["gi", 6]]) {
     const a = apps[frame], rnd = draws(seed), seats = seatsOf(a); standAt(a, rnd, true, seats[7 * seed], belts);
     a._beltTest = null; a.moveCount = 0; a.maxMoves = 12;
     // with recent answers (they fade with every arrival, and the sum follows the roll from its place), and once without

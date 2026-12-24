@@ -197,8 +197,13 @@ export function step(a, rnd) {
 
 export const tally = () => ({ hands: 0, cards: 0, threats: 0, entries: 0, belts: 0, caught: 0, finishing: 0, practised: 0, recent: 0, lastMove: 0, exact: 0, tiedRanks: 0,
   played: 0, worst: { honest: 0, win: 0, lands: 0, misses: 0, works: 0, threat: 0, lossAbove: 0, lossBelow: 0, lossBelowBelt: 0, threatLossAbove: 0 },
-  differ: { printed: 0, order: 0, threatOrder: 0, dealt: 0, lossPrinted: 0 }, ranges: { win: 0, loss: 0, threat: 0, hands: 0 }, examples: [] });
+  differ: { printed: 0, order: 0, threatOrder: 0, dealt: 0, lossPrinted: 0, margin: 0 }, zeros: {}, ranges: { win: 0, loss: 0, threat: 0, hands: 0 }, examples: [] });
 
+/** the hand the app stands at, asked by itself (small: under 400 MB for a first hand), into the tally `t` */
+export function judge(a, graph, board, t, say = "") {
+  const { own, threats, caught } = dealt(a); t.recent += recent(a);
+  return compare(a, own, threats, caught, finish(board.roll())(own, threats), solved(a, graph, own, threats), t, say);
+}
 /** many hands of one player at one moment: one run of the solver, and one of the sum, or one per hand when the player has just
  *  answered something: then the sum follows the roll from the place it stands at */
 export const recent = a => Object.keys(a._sharp).length > 0;
@@ -228,28 +233,34 @@ function compare(a, own, threats, caught, s, r, t, say) {
   if (r.own.some(x => !x) || r.threats.some(x => !x || !x.outcomes)) { example("missing"); t.differ.dealt++; return t; }
   // WHERE THE SOLVER HAS NO ONE FIGURE. It carries a margin around every figure, and prints a range where the margin's two ends print
   // differently: a win chance of exactly 0 with a margin of a rounding is "0–1%" there, and such a hand it does not rank. Only there the
-  // question is another one: does the sum's number lie inside the margin. These are counted apart (`ranges`) and the test names how
-  // many. Everywhere else: equal to the digit.
+  // question is another one: does the sum's number lie inside the margin. These are counted apart (`ranges`) and the test names the
+  // hands they are in. Such a margin is a rounding around an exact 0 and nothing wider (`ZERO`). Everywhere else: equal to the digit.
+  const ZERO = 1e-14, rangeOf = (kind, value, m) => {
+    if (!ranged(m)) return false;
+    t.ranges[kind]++; (t.zeros[say] ||= { win: 0, loss: 0, threat: 0 })[kind]++;
+    if (!(Math.abs(value) <= ZERO && m[0] <= 0 && m[1] <= ZERO)) { t.differ.margin++; example("margin", kind, value, m); }
+    return true;
+  };
   const ranged = m => !!m && percent(m[0]) !== percent(m[1]), inside = (y, m) => y >= m[0] && y <= m[1], winMargin = x => x.outcomeBounds?.win ?? x.winBounds;
   own.forEach((o, i) => {
-    const x = r.own[i], y = s.own[i], w = t.worst, say = [o.node.id, a.nodes[o.res]?.id];
+    const x = r.own[i], y = s.own[i], w = t.worst, card = [o.node.id, a.nodes[o.res]?.id];
     w.win = Math.max(w.win, far(x.outcomes.win, y.win));
     w.lands = Math.max(w.lands, far(x.split.lands, y.lands), far(x.split.winIfLands, y.winIfLands)); w.misses = Math.max(w.misses, far(x.split.winIfMisses, y.winIfMisses));
     if (x.followUp || y.works != null) { t.entries++; w.works = Math.max(w.works, x.followUp && y.works != null ? far(x.followUp.chance, y.works) : 1); }
     const loss = y.loss - x.outcomes.loss;
     w.lossAbove = Math.max(w.lossAbove, loss); w.lossBelow = Math.max(w.lossBelow, -loss); if (a._beltTest) w.lossBelowBelt = Math.max(w.lossBelowBelt, -loss);
-    const wins = winMargin(x), losses = x.outcomeBounds?.loss, open = ranged(wins); t.ranges.win += open; t.ranges.loss += ranged(losses);
-    if (ranged(losses) ? !inside(y.loss, losses) : percent(x.outcomes.loss, losses) !== percent(y.loss)) { t.differ.lossPrinted++; example("loss", ...say, x.outcomes.loss, y.loss, losses); }
+    const wins = winMargin(x), losses = x.outcomeBounds?.loss, open = rangeOf("win", x.outcomes.win, wins);
+    if (rangeOf("loss", x.outcomes.loss, losses) ? !inside(y.loss, losses) : percent(x.outcomes.loss, losses) !== percent(y.loss)) { t.differ.lossPrinted++; example("loss", ...card, x.outcomes.loss, y.loss, losses); }
     const print = (p, landed, missed, works) => [percent(p), landed == null ? "" : landed === 1 ? "you win" : landed === 0 ? "nothing" : percent(landed),
       missed == null ? "" : missed === 0 ? "nothing" : percent(missed), works == null ? "" : percent(works)].join(" ");
     const theirs = print(x.split.lands, x.split.winIfLands, x.split.winIfMisses, x.followUp?.chance);
     const mine = print(y.lands, y.winIfLands, y.winIfMisses, y.works);
-    if (theirs !== mine || (open ? !inside(y.win, wins) : percent(x.outcomes.win, wins) !== percent(y.win))) { t.differ.printed++; example("printed", ...say, theirs, mine, x.outcomes.win, y.win, wins); }
+    if (theirs !== mine || (open ? !inside(y.win, wins) : percent(x.outcomes.win, wins) !== percent(y.win))) { t.differ.printed++; example("printed", ...card, theirs, mine, x.outcomes.win, y.win, wins); }
   });
   threats.forEach((o, i) => {
     const x = r.threats[i], y = s.threats[i];
     t.worst.threat = Math.max(t.worst.threat, far(x.outcomes.win, y.win)); t.worst.threatLossAbove = Math.max(t.worst.threatLossAbove, y.loss - x.outcomes.loss);
-    const wins = winMargin(x), open = ranged(wins); t.ranges.threat += open;
+    const wins = winMargin(x), open = rangeOf("threat", x.outcomes.win, wins);
     if (open ? !inside(y.win, wins) : percent(x.outcomes.win, wins) !== percent(y.win)) { t.differ.printed++; example("threat", o.node.id, x.outcomes.win, y.win, wins); }
   });
   // THE ORDER of the numbers: the app's old sort on both sets, with one card called Suggested for both, so what differs is a number.
