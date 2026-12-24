@@ -502,12 +502,12 @@
       },
       {
         "question": "Gift Wrap armbar, can't pull your free arm back: last-resort defense?",
-        "answer": "Rotate your forearm so your thumb points toward the ceiling, which strengthens the elbow joint's resistance to hyperextension. Simultaneously grip your own wrist with whatever reach your trapped Gift Wrap arm allows, or clasp your hands together if possible. Bridge your hips toward the attacker to stack them and compromise their finishing angle. If extension continues, tap before feeling a pop - preserving your elbow is more important than the round.",
-        "answer_line": "Thumb up, clasp hands, bridge",
+        "answer": "Grip your own wrist with whatever reach your trapped Gift Wrap arm allows, or clasp your hands together if possible. Bridge your hips toward the attacker to stack them and compromise their finishing angle. If they pull the arm straight and you cannot bend it again at once, tap - preserving your elbow is more important than the round.",
+        "answer_line": "Clasp hands, bridge toward them",
         "distractors": {
           "plausible": [
             "Pull arm back to your chest",
-            "Rotate palm down to resist"
+            "Lie flat and hold your breath"
           ],
           "trap": [
             "Push back with straight arm"
@@ -594,7 +594,7 @@
     },
     {
       "variant_name": "Armbar to triangle transition",
-      "description": "If armbar finish is defended, transition to triangle by bringing leg across throat and locking figure-four. Uses same arm isolation with different finishing mechanic.",
+      "description": "If armbar finish is defended, transition to triangle by bringing the leg under their neck and locking the figure-four. Uses same arm isolation with different finishing mechanic.",
       "when_to_use": "When opponent pulls arm free but head position allows triangle entry"
     }
   ],

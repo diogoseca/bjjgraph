@@ -176,7 +176,7 @@
       {
         "counter": "Opponent bends trapped arm and grips own collar or lapel to prevent extension",
         "effectiveness": "High",
-        "your_response": "Break the grip by prying fingers from collar one at a time, or wedge your forearm under their wrist to lever the grip open. If grip is unbreakable, transition to mounted triangle by threading your leg under their chin.",
+        "your_response": "Break the grip by prying fingers from collar one at a time, or wedge your forearm under their wrist to lever the grip open. If grip is unbreakable, transition to mounted triangle by threading your leg under their neck.",
         "targets_outcome": "S Mount/Top"
       },
       {
@@ -275,7 +275,7 @@
       },
       {
         "question": "S-Mount Armbar, they grab their collar: what do you do?",
-        "answer": "Address the collar grip before continuing the transition. Use both hands to pry their fingers off the collar one at a time, or wedge your forearm under their wrist to lever the grip open. If the grip is too strong to break, switch to a mounted triangle by threading your leg under their chin, as the bent arm creates the necessary opening for the triangle configuration.",
+        "answer": "Address the collar grip before continuing the transition. Use both hands to pry their fingers off the collar one at a time, or wedge your forearm under their wrist to lever the grip open. If the grip is too strong to break, switch to a mounted triangle by threading your leg under their neck, as the bent arm creates the necessary opening for the triangle configuration.",
         "answer_line": "Pry grip off or switch triangle",
         "distractors": {
           "plausible": [

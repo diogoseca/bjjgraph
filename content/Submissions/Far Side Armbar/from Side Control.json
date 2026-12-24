@@ -690,7 +690,7 @@
         "question": "Hitchhiker Escape: how do you rotate your trapped arm?",
         "answer": "The hitchhiker escape works by rotating the trapped arm so that your thumb points toward your head rather than your feet, which realigns the elbow joint relative to the attacker's hip pressure and relieves the hyperextension angle. You then spin your body in the direction of your thumb, rolling to your knees and extracting your arm. The primary limitation is that skilled attackers control thumb direction by ensuring it points toward your feet, which blocks the rotation needed for the escape. It also requires the attacker to have slightly loose leg control, and attempting it too late when significant pressure is already applied risks self-inflicted injury during the rotation.",
         "safety_critical": false,
-        "answer_line": "Turn thumb up toward your head",
+        "answer_line": "Turn the thumb toward your own head",
         "distractors": {
           "plausible": [
             "Turn the palm down and pull",

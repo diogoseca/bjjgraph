@@ -473,7 +473,7 @@
       {
         "error": "Trying to pull the isolated arm free with pure strength rather than technique",
         "consequence": "Burns energy rapidly without improving position. The attacker has full-body leverage against your single-arm strength, making this a losing battle that accelerates exhaustion.",
-        "correction": "Use rotational escapes like the hitchhiker rather than straight pulls. Bend the arm, rotate thumb toward ceiling, and combine with hip movement to create an escape angle."
+        "correction": "Use rotational escapes like the hitchhiker rather than straight pulls. Bend the arm, rotate your thumb toward your own head, and combine with hip movement to create an escape angle."
       },
       {
         "error": "Ignoring the leg crossing the face and focusing only on the trapped arm",
@@ -554,8 +554,8 @@
       },
       {
         "question": "Armbar, they pivot with your arm isolated: what sequence do you use?",
-        "answer": "First, bend your trapped elbow aggressively and rotate your forearm so your thumb points toward the ceiling, creating the strongest anatomical position against extension. Second, use your free hand to grip the attacker's leg that is about to cross your face and push it toward their body. Third, bridge your hips upward and toward the attacker's head while simultaneously turning your body toward the trapped arm side. This three-action combination addresses the arm extension, leg control, and positional angle simultaneously.",
-        "answer_line": "Thumb up, block leg, bridge in",
+        "answer": "First, bend your trapped elbow aggressively, so that there is no straight arm to extend. Second, use your free hand to grip the attacker's leg that is about to cross your face and push it toward their body. Third, bridge your hips upward and toward the attacker's head while simultaneously turning your body toward the trapped arm side. This three-action combination addresses the arm extension, leg control, and positional angle simultaneously.",
+        "answer_line": "Bend arm, block leg, bridge in",
         "distractors": {
           "plausible": [
             "Pull arm straight back first",

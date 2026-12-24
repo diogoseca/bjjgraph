@@ -182,7 +182,7 @@
       {
         "counter": "Opponent attacks armbar by extending hips against your shoulder as your arm straightens during extraction",
         "effectiveness": "High",
-        "your_response": "Immediately bend your elbow and rotate thumb upward for armbar defense. Do not continue extraction if your arm begins to straighten — retract toward your body and re-establish posture before attempting a different extraction angle.",
+        "your_response": "Immediately bend your elbow and hold the bend with your free hand. Do not continue extraction if your arm begins to straighten — retract toward your body and re-establish posture before attempting a different extraction angle.",
         "targets_outcome": "Armbar Control/Bottom"
       },
       {
@@ -302,8 +302,8 @@
       },
       {
         "question": "You feel their hips elevate into your shoulder mid-extraction. What is happening and what do you do?",
-        "answer": "The hip elevation indicates the opponent is loading an armbar. Your extraction motion has likely straightened your arm enough to create the extension angle they need for the finish. Immediately abandon the extraction attempt, bend your elbow aggressively, and rotate your thumb toward the ceiling for armbar defense. Pull your elbow toward your own ribcage and re-establish posture before reattempting. Never fight through an armbar load — reset completely and address the angle that created the threat before trying again.",
-        "answer_line": "Bend elbow, thumb up, defend",
+        "answer": "The hip elevation indicates the opponent is loading an armbar. Your extraction motion has likely straightened your arm enough to create the extension angle they need for the finish. Immediately abandon the extraction attempt and bend your elbow aggressively. If your arm is already straight and you cannot bend it again at once, tap. Pull your elbow toward your own ribcage and re-establish posture before reattempting. Never fight through an armbar load — reset completely and address the angle that created the threat before trying again.",
+        "answer_line": "Stop, bend elbow, reset posture",
         "distractors": {
           "plausible": [
             "Push through, finish extraction",

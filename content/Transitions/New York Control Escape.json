@@ -182,7 +182,7 @@
       {
         "counter": "Bottom player uses hip bump or overhook leverage to sweep during lateral angle creation",
         "effectiveness": "Medium",
-        "your_response": "Post your free hand wide to the mat on the opposite side of the sweep direction while driving your hip weight downward. If the sweep begins to succeed, immediately abandon the escape attempt and focus on base recovery. Consider a controlled transition to half guard rather than being fully swept to mount.",
+        "your_response": "Post your free hand wide to the mat on the side you are being swept toward while driving your hip weight downward. If the sweep begins to succeed, immediately abandon the escape attempt and focus on base recovery. Consider a controlled transition to half guard rather than being fully swept to mount.",
         "targets_outcome": "Half Guard/Bottom"
       },
       {
@@ -324,8 +324,8 @@
       },
       {
         "question": "How do you prevent being swept during the lateral weight shift phase of the escape?",
-        "answer": "Maintain a wide base with knees spread beyond shoulder width and hips heavy on the mat throughout the lateral shift. Your free hand should be prepared to post on the mat opposite to the shift direction if you feel sweep pressure. Move your weight laterally in small increments rather than committing large positional changes that compromise balance. If sweep momentum develops despite your base, immediately abandon the escape attempt and prioritize base recovery before the sweep completes, potentially accepting half guard rather than a full sweep to mount.",
-        "answer_line": "Wide base, post hand opposite",
+        "answer": "Maintain a wide base with knees spread beyond shoulder width and hips heavy on the mat throughout the lateral shift. Your free hand should be prepared to post on the mat on the side you are being swept toward if you feel sweep pressure. Move your weight laterally in small increments rather than committing large positional changes that compromise balance. If sweep momentum develops despite your base, immediately abandon the escape attempt and prioritize base recovery before the sweep completes, potentially accepting half guard rather than a full sweep to mount.",
+        "answer_line": "Wide base, post on the sweep side",
         "distractors": {
           "plausible": [
             "Commit to one big weight shift",

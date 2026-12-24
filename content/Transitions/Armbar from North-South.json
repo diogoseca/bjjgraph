@@ -409,7 +409,7 @@
         "risk": "Mistiming the bridge allows the attacker to complete the rotation with your knee trapped awkwardly, potentially worsening your position"
       },
       {
-        "action": "Bend the attacked arm forcefully, rotate thumb toward the ceiling, and use your free hand to grip the attacker's leg across your face and push it away",
+        "action": "Bend the attacked arm forcefully and use your free hand to grip the attacker's leg across your face and push it away",
         "when_to_use": "When the attacker has completed their rotation and you are in the armbar position but the arm is not yet fully extended—this is your last-resort defense",
         "targets_outcome": "North-South/Top",
         "if_successful": "Creating space between the attacker's legs and controlling their leg allows you to turn into the attacker and recover to a scramble or return to North-South bottom",
@@ -452,7 +452,7 @@
       {
         "error": "Panicking and using explosive muscular effort to rip the arm free without technical setup",
         "consequence": "Rapid energy depletion without meaningful progress, and the explosive pull often straightens the arm into the exact finishing angle the attacker wants",
-        "correction": "Stay calm, bend the arm first, establish thumb-up position, control the leg, then execute a technical escape sequence rather than raw power extraction"
+        "correction": "Stay calm, bend the arm first, control the leg, then execute a technical escape sequence rather than raw power extraction"
       },
       {
         "error": "Waiting too long to react to the initial arm isolation before the rotation begins",
@@ -491,8 +491,8 @@
       },
       {
         "question": "Your arm is isolated from north-south and they are mid-rotation — immediate defensive priority?",
-        "answer": "Immediately bend the attacked arm as hard as possible and rotate your thumb toward the ceiling to strengthen the elbow joint structure. Simultaneously bridge your hips toward the attacker to disrupt their rotation and try to insert your near-side knee between your bodies. The bent arm buys time and the knee insertion can convert the situation to half guard.",
-        "answer_line": "Bend arm, thumb up, bridge hips",
+        "answer": "Immediately bend the attacked arm as hard as possible. Simultaneously bridge your hips toward the attacker to disrupt their rotation and try to insert your near-side knee between your bodies. The bent arm buys time and the knee insertion can convert the situation to half guard.",
+        "answer_line": "Bend the arm, bridge toward them",
         "distractors": {
           "plausible": [
             "Pull arm straight to resist",
@@ -555,7 +555,7 @@
       {
         "phase": "Week 3-4",
         "focus": "Escape mechanics",
-        "description": "Partner establishes the armbar position at varying depths of control. Practice each escape individually: arm bending with thumb-up rotation, leg control and push-off, hitchhiker escape, and bridge-to-knee-insertion. Partner provides 50% resistance and resets when escape succeeds."
+        "description": "Partner establishes the armbar position at varying depths of control. Practice each escape individually: arm bending, leg control and push-off, hitchhiker escape, and bridge-to-knee-insertion. Partner provides 50% resistance and resets when escape succeeds."
       },
       {
         "phase": "Week 5-6",
