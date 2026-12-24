@@ -33,7 +33,7 @@ function ngGameplanEqual(a, b) { return JSON.stringify(ngGameplanCanonical(a)) =
 // A provider must explicitly certify learning opportunity, its profile/context,
 // exposure, headroom and assumptions. An action's max-Q is never study value.
 // The score is only an ordering key. It is never summed or displayed as win gain.
-// `met` (v1.422.0): the order's own test of what the player has met (practice-queue.src.js); of decks within a tenth of the best
+// `met` (v1.423.0): the order's own test of what the player has met (practice-queue.src.js); of decks within a tenth of the best
 // score left, one of those comes first, as among the day's new cards.
 export function ngGameplanRecommendations(provider, stamp, decks, met) {
   const fallback = { status: "unavailable", rows: [], assumptions: [], missing: [] };
@@ -262,7 +262,7 @@ function ngGameplanOrder(input) {
   // is rebuilt on every roll exchange (its ledger), and a value rebuilt per exchange would cost a solve a move while nothing the
   // player answered changed; the personal policy it carries refreshes at the next answer (`revision`) or a new kernel
   const key = [input.srs, input.stage, input.game, input.seats, input.day, input.goal, input.revision, exact, input.live,
-    // what the player has met (v1.422.0): the ledger's counts are a new object after every exchange, the places a Set that only grows
+    // what the player has met (v1.423.0): the ledger's counts are a new object after every exchange, the places a Set that only grows
     input.rolled, input.stood?.size,
     input.moves, input.moveSeats, input.movesRev, input.flow ? input.flow.kernel : input.flow, input.lam, ngPracticeValueGen(), input.lazy, !!input.more];
   const c = ngGameplanOrderAt;
@@ -273,7 +273,7 @@ function ngGameplanOrder(input) {
 }
 
 // "MORE NEW CARDS" BY VALUE (PLAN2): every deck the weak spots' own gate lets in (allowed, cards to ask, headroom left), worth
-// more than nothing from the plan's start, best first (what the player has met first within a tenth, v1.422.0), a tie by name. EVERY ROW SAYS WHY IT IS HERE, THE VALUE'S OWN SENTENCE
+// more than nothing from the plan's start, best first (what the player has met first within a tenth, v1.423.0), a tie by name. EVERY ROW SAYS WHY IT IS HERE, THE VALUE'S OWN SENTENCE
 // (round 2, the reader's M3): a weak spots row's tier sentence ("Worth polishing once the bigger leaks are closed") under a
 // button that says best first from standing was false. tests/plan_blend.test.mjs pins it. THE RANKING IS THE ORDER'S: every deck priced and sorted once per order (`ngGameplanWorthRank`; the order is
 // memoised above, and its price never changes), and only the gate is read again per plan, since a deck's cards land later.
@@ -282,7 +282,7 @@ function ngGameplanOrder(input) {
 // 46 ms against 5 to 6 ms here, about 0.6 MB of rows; measured with the real wire, reports/planner.md, PLAN2) for rows past the
 // tenth press. The weak spots offered 60 to 97
 export const NG_GAMEPLAN_MORE_ROWS = 100;
-// a new card's reason, by value: today's and More new cards'; and three phrases the summaries share (one copy each, v1.422.0)
+// a new card's reason, by value: today's and More new cards'; and three phrases the summaries share (one copy each, v1.423.0)
 const NG_GAMEPLAN_NEW = "New cards, picked for how much they help you win and how often they come up in rolls.";
 const NG_GAMEPLAN_MOST = "what comes up most in your rolls and what you are closest to forgetting";
 const NG_GAMEPLAN_RANKED = "New techniques are ranked by your study comparison", NG_GAMEPLAN_KEPT = NG_GAMEPLAN_RANKED + ", then your weakest spots.";
@@ -294,7 +294,7 @@ function ngGameplanWorthPool(decks, order) {
     const priced = [];
     for (const key of Object.keys(decks)) { const v = order.deckValue(key); if (v > 0) priced.push([key, v]); }
     priced.sort((a, b) => b[1] - a[1] || ngGameplanCompare(a[0], b[0]));
-    // what the player has met first within a tenth, as today's new cards are (v1.422.0)
+    // what the player has met first within a tenth, as today's new cards are (v1.423.0)
     ngGameplanWorthRank.set(order, (rank = ngPqMetFirst(priced, (x) => x[1], order.met && ((x) => order.met({ deck: x[0] }))).map((x) => x[0])));
   }
   const out = [];
@@ -393,7 +393,7 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     // winning" became false (a win-only order raises it more for some players: PR #532's reader, M1), so both say the rule as it
     // is: first what most improves a roll from standing, more wins and fewer losses (4 bytes shorter each: the deferred bundle sits
     // at its ceiling).
-    // v1.422.0 (THE DEEPER PLAN, practice-queue.src.js): new cards come by what they add to winning AND how often they come up, and
+    // v1.423.0 (THE DEEPER PLAN, practice-queue.src.js): new cards come by what they add to winning AND how often they come up, and
     // of near equals what the player has met: the six sentences that said winning alone say both, none longer than it was
     why: "Master the game asks the cards that are due first, position by position, starting where it is worth most: " + NG_GAMEPLAN_MOST +
       ". It asks about six at a position at a time, and a position comes round again " +

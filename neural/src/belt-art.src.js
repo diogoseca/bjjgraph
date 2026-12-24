@@ -89,7 +89,7 @@ export function ngBeltNextStep(row, ids) {
 /** HOW FAST THE PACE FOLLOWS HIM: a day moves the average this share of the way to that day's answers. A fifth (v1.419.0; a seventh
  *  until then): half of a change is taken in 3.1 days, the last seven days carry 79% of it, and the days the store no longer keeps
  *  (31 and older) 0.1%. One day of 100 after three weeks of 20 reads 36 a day that evening, and after two more weeks of 20 the pace
- *  is the goal's again. On v1.422.0's order the line reads 28 days that morning, 1 that evening and 8 the next morning, when what he
+ *  is the goal's again. On v1.423.0's order the line reads 28 days that morning, 1 that evening and 8 the next morning, when what he
  *  practised at one go has begun to fade; the 1 is too good. `_forecast_measure.mjs --big 100` prints these. */
 export const NG_BELT_PACE_SHARE = 0.2;
 /** THE COMPLETED DAYS IT IS READ OVER: as many as the progress blob's `days` keeps. */
@@ -98,7 +98,7 @@ export const NG_BELT_PACE_WINDOW = 30;
  *  days over a first session, on the old rule), and 20 things is the end of a first goal. */
 export const NG_BELT_MIN_THINGS = 20;
 /** WHAT A NEW THING COSTS: this many are needed for the points one held thing brings, so a new thing counts half a held one.
- *  MEASURED, not chosen, and again for v1.422.0's order (the plan goes deeper, so a new thing is worth more; 3 until then), on
+ *  MEASURED, not chosen, and again for v1.423.0's order (the plan goes deeper, so a new thing is worth more; 3 until then), on
  *  sixteen simulated roads to the first stripe (eight at 20 answers a day, four at 50, four at 100). ONE NUMBER CANNOT FIT EVERY
  *  PLAYER: the line does not know how often he is wrong (a miss is not stored). At 20 a day, the days the line shows over the days
  *  truly left, at the middle morning: 1.17 (gi) and 1.26 (no-gi) with every answer right, 0.75 to 0.95 (six roads) with nine in ten

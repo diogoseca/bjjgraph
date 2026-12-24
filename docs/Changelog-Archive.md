@@ -29161,7 +29161,7 @@ Four parts. Nothing about what is graded, when, or how often moves, and no store
 
 **Payload.** First download 400,669 → 401,156 B gzip (+487; the line is 404,000). Before the first hand one small file more is asked for, the film's; the reader, its styles and the article still come after it.
 
-## v1.422.0 — A plan that goes deeper, and what you have met comes first (DEEPER PLAN; the orchestrator's brief, 23 Dec 2026)
+## v1.423.0 — A plan that goes deeper, and what you have met comes first (DEEPER PLAN; the orchestrator's brief, 23 Dec 2026)
 
 **What a player sees.** The first stripe comes sooner, because new cards now go deeper into the places that come up most in rolls. Of two new cards worth nearly the same, the one from a move he has played in a roll, or from a position he has stood in, comes first. What is due still comes before anything new. The six sentences that said new cards come by win chance say both reasons now, none longer than it was. A brand-new player in the gi now starts at side control from below, with standing second; until now it was the other way round (no-gi still starts standing). So the line under "Rolls that start standing" in Settings names side control with the takedowns and guard pulls.
 

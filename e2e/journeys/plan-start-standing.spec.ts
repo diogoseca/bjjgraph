@@ -13,7 +13,7 @@ import { barTakes, journey, masterListSeam } from "../dsl";
  *  1. DAY ONE: a player with no answer at all opens Practice on the value order from standing, a win +1 and a loss -1 (the
  *     plan's `value`: start standing-position, weight 1 since v1.402.0, LOSS4; 0, win chance only, until then), with no fallback
  *     named. Its places are, in order, the ones the units freeze for a new player (tests/artifacts/plan_value_first20.json, "gi
- *     fresh"), standing among the first two: under v1.422.0's price (winning plus half the share of the game) side control from
+ *     fresh"), standing among the first two: under v1.423.0's price (winning plus half the share of the game) side control from
  *     below comes just before standing in the gi, and standing first in no-gi; until then standing was first in both. Until v1.398.0 this player got the weak spots (`orderStatus` "empty", order "oldest"): VISION1's one gap.
  *     A FAST TAPPER TOO (round 2, PR #523's reader, M1): the planner's chunk is held past the press (the warm-up lives in it, so
  *     the press lands before any price, by construction) and then let through. The plan the session opens with is the traffic

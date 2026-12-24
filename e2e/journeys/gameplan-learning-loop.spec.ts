@@ -206,7 +206,7 @@ test("dashboard and opened plan share counts, target overrun and keyboard-access
   // value order. Mutant W2 (the words back): red here and in tests/plan_blend.test.mjs
   // v1.402.0 (the reader's M1): the clause says the rule, "first what most improves a roll from standing, the way you play: more
   // wins, fewer losses"; until then "the ones that most raise your chance of winning a roll from standing first", false at a win +1
-  // and a loss -1. v1.422.0 (the deeper plan): how often it comes up counts too, and what the player has met goes first
+  // and a loss -1. v1.423.0 (the deeper plan): how often it comes up counts too, and what the player has met goes first
   await expect(reasons, "no loss weight named; the rule said as it is").toContainText("first what helps you win and comes up most, and of two close ones the one you have met; a card due");
   // v1.248.0: the owner's plain copy (item 9) ends on what the ranking is NOT. A compaction once cut it
   // while the sentence above was the only pin, so the caveat carries its own. Mutant: drop that sentence.
@@ -532,7 +532,7 @@ test("D1, PLAN2: a new player with no comparison still gets a plan, its new rows
   expect(got.status, "no comparison: the ranking the plan holds is the weak spots").toBe("weak-spots");
   expect([got.order, got.value], "its new things by value, from standing").toEqual(["worth", ["ok", "standing-position"]]);
   expect(got.fresh.length, "a new player is dealt new techniques").toBeGreaterThan(0);
-  // first of all until v1.422.0; now a place as good to win from, and more often met, can come just before it (plan-start-standing.spec.ts
+  // first of all until v1.423.0; now a place as good to win from, and more often met, can come just before it (plan-start-standing.spec.ts
   // pins the whole order)
   expect(got.first, "standing among the first two places").toContainEqual(expect.stringMatching(/^Standing Position\|/));
   await expect(page.locator("[data-plan-more]"), "More new cards, by the same rule").toHaveText("More new cards \u00b7 for rolls that start standing");
