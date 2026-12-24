@@ -693,6 +693,25 @@ def detect_transition_template_type(json_file, data=None):
     return 'SINGLE'
 
 
+# MADE ONCE A RUN, not once a file (v1.425.1): compiling the 13 templates again for each of 4,527 pages, and checking the
+# 10 schemas again for each of 1,665 files, was nearly all the time a full run took. Kept by TEXT, never by name: a template
+# or schema that changes, or one that `schema_for_reviewed_content` alters for one file, is another text and is made anew.
+_TEMPLATES = {}
+_VALIDATORS = {}
+
+
+def _validate(instance, schema):
+    """`jsonschema.validate`, with the schema's validator kept: the same best match is raised."""
+    key = json.dumps(schema)
+    if key not in _VALIDATORS:
+        cls = jsonschema.validators.validator_for(schema)
+        cls.check_schema(schema)
+        _VALIDATORS[key] = cls(schema)
+    error = jsonschema.exceptions.best_match(_VALIDATORS[key].iter_errors(instance))
+    if error is not None:
+        raise error
+
+
 def load_template(category, template_name):
     """Load Jinja2 template from templates/ using the shared environment.
 
@@ -715,7 +734,10 @@ def load_template(category, template_name):
 
     try:
         with open(template_path, 'r', encoding='utf-8') as f:
-            return _JINJA_ENV.from_string(f.read())
+            source = f.read()
+        if source not in _TEMPLATES:
+            _TEMPLATES[source] = _JINJA_ENV.from_string(source)
+        return _TEMPLATES[source]
     except Exception as e:
         raise Exception(f"Failed to load template {template_path}: {e}")
 
@@ -1021,7 +1043,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
     schema = load_schema(category, json_path, raw)
     schema = schema_for_reviewed_content(json_path, raw, schema, category)
     try:
-        jsonschema.validate(instance=raw, schema=schema)
+        _validate(raw, schema)
     except jsonschema.ValidationError as e:
         raise ValueError(
             f"Schema validation failed for {json_path}: {e.message} "

@@ -231,8 +231,8 @@ byte ratchet at once; `--set-floors --reason` moves one, `--update` never touche
 `validate:build-shape` the committed build census + bundle hashes + the distinct-value collapse
 detector (PR only, via `e2e-full.yml`: a content edit legitimately moves it, so re-seed in the same
 PR with `validate:build-shape:update`) · `validate:seo`
-crawlable-surface ratchet · `validate:sitemap-dates` the built sitemap's `<lastmod>`: none after the
-built commit or the clock, ≥5 UTC days, ≥99% dated; and `sitemap-index.xml`'s files, one per family
+crawlable-surface ratchet · `validate:sitemap-dates` the built sitemap's `<lastmod>`: its
+source's date in Git, none after HEAD or the clock, ≥99% dated; and `sitemap-index.xml`'s files, one per family
 (`regenerate:sitemaps`), add up to `sitemap.xml` (both deploys, e2e-full) ·
 `validate:internal-links` every link and JSON-LD address of the built site reaches its page, 0 dead
 (both deploys, e2e-full) ·

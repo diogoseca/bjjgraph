@@ -42,8 +42,9 @@ drops side branches by comparing what the pathspec selects, so a narrower one ca
 another commit. This file does not know whether that reading is the best one; it knows that
 every page follows it.
 
-NOT COVERED: the wording of the date on the page ("Last updated"), the sitemap's <lastmod>
-(scripts/check_sitemap_dates.py), and a history rewritten without a shallow marker.
+NOT COVERED: the wording of the date on the page ("Last updated"), and a history rewritten
+without a shallow marker. The sitemap's <lastmod> is held to the same source_dates() by
+scripts/check_sitemap_dates.py, which imports from this file; nothing here imports from there.
 
 Use the existing emit parser, never a second HTML interpretation. --captured-dates
 accepts its saved per-page date maps for reproducible controls against an actual prior
@@ -63,7 +64,7 @@ import subprocess
 import sys
 import time
 
-from check_sitemap_dates import quartz_slug
+from _slug import quartz_page_path
 from emit_fingerprint import classify, fingerprint_html, walk as walk_tree
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -169,6 +170,13 @@ def authored_date(text: str, path: str) -> tuple[str, str] | None:
                 raise HistoryError(f"{path} carries {key}: {value!r}; write YYYY-MM-DD or a full time with its zone")
             return key, printed(value)
     return None
+
+
+def quartz_slug(rel: str) -> str:
+    """slugifyFilePath for a Markdown path relative to the content root ("Learning/A b.md" ->
+    "Learning/A-b"): the shared page-path rule, and a final "_index" segment read as "index"."""
+    slug = quartz_page_path(rel.removesuffix(".md"))
+    return slug[: -len("_index")] + "index" if slug == "_index" or slug.endswith("/_index") else slug
 
 
 def source_dates(repo: Path, commit: str) -> dict:
