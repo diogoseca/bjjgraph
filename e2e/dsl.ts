@@ -1243,10 +1243,10 @@ export class Journey {
 
   /**
    * THE OPEN PLAN SETTLED (PLAN2 round 2, PR #523's reader, M1). A session opened while the value was still pricing (lazy, after
-   * the frame: a brand-new player's first 0.4 s, or any open right after a new answer or a known move) is the traffic order,
-   * said, and when the value lands a session the player has not touched (no card answered, shown or skipped) takes the priced
-   * plan, the card card first had opened drawn again at its first place (app.src.jsx `_practiceValueLanded`): the list's rows
-   * and the open card or moves change under a journey that acts in that window. More new cards' price lands the same way, once
+   * the frame: a brand-new player's first 0.4 s, or any open right after a new answer or a known move) waits under its empty frame
+   * for the first price (3 s at most), and when the rest lands a session the player has not touched (no card answered, shown or
+   * skipped) takes the whole priced plan behind the card it shows (app.src.jsx `_practiceValueLanded`, v1.424.4): the list's rows
+   * change, and the open card is drawn again, the same card, under a journey that acts in that window. More new cards' price lands the same way, once
    * its button is first in view (`_practiceMoreLanded`), and redraws the rows. `startMaster` and `masterList` ask this first,
    * and a journey that acts on the page some other way right after opening asks it itself. Settled: no warm-up in flight (the
    * value's or More's), and the plan needs no value, or its value is in, or the session keeps its plan (touched, or not on
@@ -1257,7 +1257,7 @@ export class Journey {
     await expect.poll(() => this.page.evaluate(() => {
       const a = (window as W).__neural, s = a && a._session, v = s && s.plan && s.plan.value, rt = a && a._gameplanRuntime
       const idle = !rt || !rt.ngPracticeCounts || !rt.ngPracticeCounts().pending   // no runtime yet: nothing can be warming
-      if (!v || v.status !== "pending") return idle && !(s && s.morePending)
+      if (!v || !a._priceDue(s.plan)) return idle && !(s && s.morePending)
       return idle && !!rt && (a._practiceTouched(s) || !a._sessionInline())
     }), { timeout: 90_000, message: "the open plan is settled (no warm-up in flight; its value in, none needed, or kept by a touched session)" }).toBe(true)
     await this.page.evaluate(() => new Promise((r) => setTimeout(() => requestAnimationFrame(() => setTimeout(r, 0)), 0)))

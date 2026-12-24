@@ -478,7 +478,7 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
   // does not hold is the traffic order NOW, said ("pending"), and the solves run later, one a task after the frame
   // (`ngPqWarm`), never inside the call that asked; `ready` is called when they are in. Not lazy (units, research): solved
   // here. GREEDY: priced again after every position's new things, as if they were learned. `value.status`: "ok", "unused"
-  // (nothing new today), "pending", or why not ("no-flow", "no-start").
+  // (nothing new today), "pending", "first" (the first price in, the rest on its way), or why not ("no-flow", "no-start").
   const byId = new Map(built.items.map((it) => [it.id, it])), record = (status, counts = null) => ({ status, lam, start, counts });
   const goal0 = Math.max(0, goal), plain = () => ngPracticeVisits({ items: built.items, day, goal: goal0 });
   let law = null, value = record("unused"), base = null, met = null, canPrice = false, morePending = false;
@@ -505,12 +505,16 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
         if (!memo || memo.whole !== (met ? met.n : 0)) ngPqWarm(job);
       }
     }
-    let asked = false;
+    // THE FIRST PRICE DEALS THE DAY (v1.424.4): the walk asks a price before any new thing (the memo's ""), and the day's first new
+    // place hangs on that one alone; each later place on one more. With "" in and the rest still being priced, the later places
+    // come by "" too, said (`value.status` "first"), and the warm-up goes on. So the page's first card is the whole price's first card
+    // after one solve of about five (tests/plan_first_price.test.mjs), and nobody sees traffic's first card replaced
+    let asked = false, rough = false;
     const fromMemo = (askedIds) => {
       asked = true;
       const k = askedIds.join("\n"), g = memo?.solves.get(k);
       if (g) return g;
-      if (lazy) throw NG_PQ_MISS;
+      if (lazy) { const p0 = memo?.solves.get(""); if (!p0) throw NG_PQ_MISS; rough = true; return p0; }
       const v = ngPqSolve(job, askedIds);
       if (v.status !== "ok") throw NG_PQ_MISS;
       memo.solves.set(k, v.price);
@@ -522,7 +526,8 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
         if (asked) {
           const c = { valued: 0, zero: 0, negative: 0, unmatched: 0 }, p0 = memo.solves.get(""), seen = new Set();
           for (const it of built.items) if (it.row == null && !seen.has(it.id)) { seen.add(it.id); p0(it, c); }
-          value = { ...record("ok", c), solves: memo.solves.size };
+          value = { ...record(rough ? "first" : "ok", c), solves: memo.solves.size };
+          if (rough) ngPqWarm(job);
           // ONE NEW CARD OF A DECK, AT THE SAME PRICE (PLAN2): what a card of any deck adds to the value of a roll from the same
           // start (win − λ·loss, `NG_PQ_LOSS`), from the solve before today's new things (no solve of its own). "More new cards" reads it
           // (gameplan.src.js, `ngGameplanWorth`), so the decks it adds prepare for the same roll as today's
@@ -662,6 +667,7 @@ function* ngPqWarmSteps(job) {
         const v = yield* ngPqSolveSteps(job, r.value[1]);
         if (v.status !== "ok") return false;   // a solve that prices nothing ends the job: a later plan may start one again
         memo.solves.set(k, (reply = v.price));
+        if (!k) job.first = true;   // the first price is in: `ready` is called for it too, the walk goes on
       }
     } else yield 0;
     r = law.next(reply);
@@ -671,9 +677,11 @@ function* ngPqWarmSteps(job) {
 }
 function ngPqWarm(job) {
   const J = ngPqJob;
-  // one walk per mastery and things: a full warm-up holds More's "" first, so a `more` job waits on it; a full one replaces a
-  // `more` job (it prices that and the rest)
-  if (J?.items === job.items && J.mk === job.mk && J.K === job.K && J.lam === job.lam && J.start === job.start && (!J.more || job.more)) { J.ready = job.ready || J.ready; return; }
+  // one walk per mastery: a full warm-up holds More's "" first, so a `more` job waits on it; a full one replaces a `more` job (it
+  // prices that and the rest). A WALK UNDER WAY IS NEVER STARTED AGAIN for the same mastery (v1.424.4): every plan lists the things
+  // anew, so each one (the press on Practice too) threw away the solve in hand, the one the first card waits for. A plan whose
+  // things, goal or day the walk did not have finds a price missing when it ends, and starts the next one
+  if (J && J.mk === job.mk && J.K === job.K && J.lam === job.lam && J.start === job.start && (!J.more || job.more)) { J.ready = job.ready || J.ready; return; }
   ngPqJob = job;
   const steps = job.more ? ngPqMoreSteps(job) : ngPqWarmSteps(job);
   // a slice is timed whole: its steps and, in the last, `ready` (the app's repaint runs inside the task it times)
@@ -683,6 +691,7 @@ function ngPqWarm(job) {
     let r;
     try { do r = steps.next(); while (!r.done && ngPqNow() - t0 < NG_PQ_SLICE); }
     catch (e) { ngPqJob = null; if (job.more) ngPqMoreFailed(job, true); throw e; }
+    if (job.first) { job.first = false; if (!r.done) { ngPqGen++; if (typeof job.ready === "function") job.ready(); } }
     if (!r.done) setTimeout(slice, 0);   // the next slice: a task of its own, input and the page's frames between; not a frame each
     else {
       ngPqJob = null;

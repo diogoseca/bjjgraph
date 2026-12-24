@@ -167,7 +167,7 @@ function app(frame, rec = {}) {
 // after (setTimeout here: no frames in node). `settled` asks again until they are in, as the page's `ready` does.
 async function settled(a) {
   let p = a.planSummary();
-  for (let i = 0; i < 2000 && p && p.value && p.value.status === "pending"; i++) {
+  for (let i = 0; i < 2000 && p && p.value && (p.value.status === "pending" || p.value.status === "first"); i++) {
     await new Promise((r) => setTimeout(r, 0));
     if (!gameplanRuntime.ngPracticeCounts().pending) p = a.planSummary();
   }

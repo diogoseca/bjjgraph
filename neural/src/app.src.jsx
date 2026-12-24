@@ -4554,7 +4554,8 @@ class Component extends DCLogic {
   _unframe(s) {
     if (!s.frame || this._session !== s) return;
     s.frame = false;
-    if (s.cta) { this._masterMode(s); if (!s.list) this._ownFocus(s); }   // the 3 s lifted it onto a card whose deck is still on its way
+    // the 3 s lifted it onto a card whose deck is still on its way, or a day still waiting for its first price: traffic's card, and it stays
+    if (s.cta) { this._masterMode(s); if (!s.list) this._ownFocus(s); else if (s.plan) this._masterPaint(s); }
   }
   /**
    * THE KEYS OF A CARD THE PAGE OPENS BY ITSELF (v1.424.1). Space and the arrows follow the focus, which a pressed control keeps:
@@ -7370,7 +7371,7 @@ class Component extends DCLogic {
           // BEFORE "still empty" too (v1.400.0): a day of moves alone holds no deck of cards (`keys` empty) and its plan is a worth
           // plan, which the empty branch's plan only adds to (`_practiceAppend`, a session in progress): the untouched session
           // kept the traffic order and its value "pending" for good (plan-start-standing.spec.ts, "a day of moves alone")
-          if (s.plan && s.plan.value && s.plan.value.status === "pending" && !s.morePending && !this._practiceTouched(s)) this._practiceValueLanded(s);
+          if (this._priceDue(s.plan) && !s.morePending && !this._practiceTouched(s)) this._practiceValueLanded(s);
           else if (!s.keys.length) this._refreshGameplanUI();
           else if (s.morePending || (s.moreSeen && s.plan && s.plan.morePrice)) this._practiceMoreLanded(s);
         }, 0),
@@ -7942,7 +7943,7 @@ class Component extends DCLogic {
       if (s.goal) this._paintGameplanProgress(s);
     }
     // a plan mounted while its value is pending: the open card as it was, for `_practiceTouched` (round 2's M1)
-    if (s.plan.value && s.plan.value.status === "pending") s.valueFace ??= this._practiceFace(s);
+    if (this._priceDue(s.plan)) s.valueFace ??= this._practiceFace(s);
     // a plan that becomes worth here asks whether its guard is whole: mounted, or today's order turning worth (a slow first
     // visit, where the curriculum lands after the tap: R409-R1, the reader's finding 2)
     if (!old || old.order !== "worth") this._practiceGuard(s);
@@ -8019,40 +8020,32 @@ class Component extends DCLogic {
     for (const c of s.cz ? s.cz.values() : []) if (c.showN || c.done) return true;
     return false;
   }
-  // DAY ONE IS FROM STANDING FOR A FAST TAPPER TOO (round 2, the reader's M1; the orchestrator's ruling, 9 Dec 2026). A session
-  // opened while the value was still pricing (a brand-new player's first 0.4 s, 1.4 to 1.6 s on a 4x-slowed phone) took the
-  // traffic order, said, and kept it: its first place Side Control, not standing. Now, when the value lands, a session NOBODY
-  // HAS TOUCHED (`_practiceTouched`) takes the priced plan whole, after any press in flight, as `_practiceGuard` takes a plan
-  // again when the live set lands, and opens on its first place, as the cold queue's rule has it (STAGE3-R1: the open deck is
-  // kept only if the PLAYER moved to it; here the open card was the traffic order's, opened by the page itself). What card first
-  // opened goes with it, and the page opens again on the priced plan's first place. A touched session keeps its rows. Pinned by e2e/journeys/plan-start-standing.spec.ts ("a press before the
-  // value is priced…"; mutant M1R)
-  // IN A TASK OF ITS OWN (setTimeout 0), never inside `ready`: `ready` runs in the warm-up's last slice, and a plan built there is
+  // the plan's order still waits on a price: none is in ("pending": traffic's order), or only the first ("first": the first place
+  // is the whole price's, the later ones by the first price; practice-queue.src.js)
+  _priceDue(p) { return !!(p && p.order === "worth" && p.value && (p.value.status === "pending" || p.value.status === "first")); }
+  // NO CARD COMES YET: a day of new things alone with no price in. Its first card would be traffic's, and the price would want
+  // another (a new player's: 16 of 16, replaced after 0.7 s here and 2 to 4 s on a slow phone). The empty frame waits for the
+  // first price instead, one solve, 3 s at most (`_unframe`). What is due comes first at any price, so a day that owes waits for nothing
+  _practiceWaits(s) { const p = s.plan; return !!s.frame && this._priceDue(p) && p.value.status === "pending" && !p.due.length && !(p.moves || []).some((m) => m.owed); }
+  // THE PRICE LANDS (called for the first price and again for the whole; v1.424.4, what has been shown stays). A session nobody has
+  // touched (`_practiceTouched`) takes the priced plan, after any press in flight. NOTHING SHOWN YET (the frame, or the list): the
+  // plan whole, and the page opens its first place. A CARD SHOWN: it stays, its place first, and the priced places come after it
+  // (`ngGameplanKeep`), as `_practiceGuard` takes a plan again. Until v1.424.4 the price's first place replaced the open card
+  // (v1.398.0, round 2's M1): a new player read a question and it went away. A touched session keeps its rows. Pinned by
+  // e2e/journeys/plan-start-standing.spec.ts and practice-card-frame.spec.ts.
+  // IN A TASK OF ITS OWN (setTimeout 0), never inside `ready`: `ready` runs in a slice of the warm-up, and a plan built there is
   // the long task fix-plan-warmup took out (the press before the price measured 327 to 370 ms in that slice at 4x CPU, round 2)
   _practiceValueLanded(s) {
     setTimeout(() => this._afterPress(() => {
       const p = s.plan, R = this._gameplanRuntime;
-      if (this._session !== s || !this._sessionInline() || !p || p.order !== "worth" || !p.value || p.value.status !== "pending" || this._practiceTouched(s)) return;
-      const next = this.planSummary();
-      if (next.order !== "worth" || !next.value || next.value.status !== "ok") return;
-      // the card card first opened is drawn again at the priced plan's first place, in place (`_practiceAppend` → `_practiceRefill`:
-      // the page's controls stay, PLAN3), its moves first (L2: plan-start-standing.spec.ts reads "moves at Standing Position")
-      if (s.czOpen != null && R && R.ngClozeClose) R.ngClozeClose(this, s);
-      s.cz = null; s.valueFace = null; s.guardFace = undefined;
-      s.own = true;   // the page's own doing, both opens below: no focus taken from the player (`_ownFocus`)
-      try {
-      s.plan = null; this._practiceAppend(s, next);
-      // ...ON ITS FIRST PLACE, AS THE BUTTON OPENS IT (`_masterStart`, the card-first open; v1.400.0). The redraw above opens the
-      // place of the plan's first deck of CARDS (`_practiceReopen`), so a first place that asks only moves (moves due there, no
-      // card) was passed over, its cloze closed under the player and the next place's opened, and a day of moves alone (no deck)
-      // opened nothing. A value priced before the press opens that first place; the late swap now opens the same one (CI run
-      // 49243864412 met the two sides disagreeing). Pinned by plan-start-standing.spec.ts ("moves due at the first place…",
-      // "a day of moves alone…") and practice-list-route.spec.ts (G8, either side)
-      if (this._session !== s || s.list) return;
-      this._masterPaint(s);
-      const f = s.first, at = s.czOpen != null ? s.czOpen : s.keys.length ? this._masterSeatOf(s, s.keys[s.idx]) : null;
-      if (f && at !== (f.seat || "")) this._masterStart(s);
-      } finally { s.own = false; }
+      if (this._session !== s || !this._sessionInline() || !this._priceDue(p) || this._practiceTouched(s)) return;
+      const next = this.planSummary(), shown = !s.list, at = s.czOpen ?? this._masterSeatOf(s, s.keys[s.idx]);
+      if (shown && at !== p.visits[0]?.seat) return;   // (another place is open: its plan stays whole)
+      if (next.order !== "worth" || !next.value || (next.value.status !== "ok" && next.value.status !== "first")) return;
+      if (s.cz) for (const k of [...s.cz.keys()]) if (k !== s.czOpen) s.cz.delete(k);
+      s.valueFace = null; s.guardFace = undefined;
+      s.own = true; s.keepOpen = this._noCardIn = shown;   // the page's own doing: no focus taken from the player (`_ownFocus`), and no second fade
+      try { s.plan = null; this._practiceAppend(s, shown ? R.ngGameplanKeep(p, next) : next); } finally { s.own = s.keepOpen = this._noCardIn = false; }
     }), 0);
   }
   // MORE NEW CARDS, PRICED AFTER THE FRAME (round 2, the reader's M2; the orchestrator's ruling: the 1 Dec rule stands, no plan

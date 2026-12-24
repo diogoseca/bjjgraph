@@ -318,11 +318,12 @@ function ngGameplanRelate(rows, ranking, decks) {
 // `owed` lists those cards; any new card of the same deck rides along), a row of new cards only is a new row. "Keep practising
 // · more new cards" keeps the comparison's ranking when the player ran one, and otherwise, since PLAN2, the value order's own
 // price (`ngGameplanWorthPool`); until then the weak spots'.
+const ngByValue = (p) => p.value?.status === "ok" || p.value?.status === "first";   // new things by value, all of it in or the first price alone
 function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, reviewed, ranking, comparison, order, movesToday = 0 }) {
   const card = (n) => n + (n === 1 ? " card" : " cards");
   // THE VALUE ORDER (v1.340.0): when new things came by value, the words say so; when it could not be priced (FLOW cold), the
   // order was traffic and the words are the ones before
-  const byValue = order.value?.status === "ok";
+  const byValue = ngByValue(order);
   const rows = order.rows.map((r) => ({ ...r, kind: r.owed.length ? "due" : "new",
     reason: !r.owed.length ? (byValue ? NG_GAMEPLAN_NEW
       : "New cards, picked for how often this comes up in your rolls.") : r.count > r.owed.length
@@ -426,7 +427,7 @@ export function ngGameplanLines(plan, live, key) {
   const fresh = plan.newCards - extra - path;
   return { heading: !row ? "Master the game" : placed(row) ? name(row.seat) + " \u00b7 position " + (row.visit + 1) + " of " + n : lesson(row) ? "Belt lessons" : place(row) ? name(row.seat || row.key) + (row.owed?.length ? "" : " \u00b7 free review") : "More new cards",
     count: n + (n === 1 ? " position" : " positions") + ": " + (live.dueCards ? cards(live.dueCards) + " to review \u00b7 " : "") +
-      (fresh ? fresh + (plan.value?.status === "ok" ? " new, by how much and how often " + (fresh === 1 ? "it helps" : "they help") : " new, by how often they come up in your rolls")
+      (fresh ? fresh + (ngByValue(plan) ? " new, by how much and how often " + (fresh === 1 ? "it helps" : "they help") : " new, by how often they come up in your rolls")
         : "new cards come when nothing is due") +
       // (PLAN2: rows "More new cards" added by value say so, as its button does; "weakest first" there was false from v1.398.0)
       (extra ? "; " + extra + " more new, " + ((plan.moreFrom === "worth" && plan.moreText) || (plan.status === "weak-spots" ? "weakest first" : "ranked by your study comparison")) : "") +
@@ -435,6 +436,25 @@ export function ngGameplanLines(plan, live, key) {
       // how many, and where they are, in the words the polite line uses for content that is not available
       (outside ? "; " + outside + (outside === 1 ? " due card isn't in this game; it stays due in " : " due cards aren't in this game; they stay due in ") +
         "\u201cEverything owed, oldest first\u201d" : "") };
+}
+
+// WHAT HAS BEEN SHOWN STAYS (v1.424.4): the plan `next`, its price in, behind the place the page is already showing (`plan`'s
+// first visit, its rows and moves as they stand). The other places come in `next`'s order: without a question or move the shown
+// place holds, without that place again unless something is owed there, until the day asks as much as `next` did. The price
+// usually puts the shown place first itself (practice-queue.src.js, "first"), and then only the places after it change
+export function ngGameplanKeep(plan, next) {
+  const own = (r) => r.visit === 0, R = plan.due.concat(plan.fresh).filter(own), M = (plan.moves || []).filter(own), visits = [plan.visits[0]];
+  const held = new Set([...R.flatMap((r) => [r.key, ...r.questions]), ...M.map((m) => m.id)]);
+  const asked = (rows, moves) => rows.reduce((n, r) => n + r.count, 0) + moves.length, most = asked(next.due.concat(next.fresh), next.moves || []);
+  const rest = next.due.concat(next.fresh).filter((r) => !held.has(r.key)).map((r) => { const questions = r.questions.filter((q) => !held.has(q)); return { ...r, questions, count: questions.length + r.pending }; });
+  for (const [i, v] of next.visits.entries()) {
+    const at = (r) => r.visit === i, rows = rest.filter((r) => at(r) && r.count), moves = (next.moves || []).filter((m) => at(m) && !held.has(m.id));
+    const owes = rows.some((r) => r.owed.length) || moves.some((m) => m.owed);
+    if (!(rows.length + moves.length) || (!owes && (v.seat === visits[0].seat || asked(R, M) >= most))) continue;
+    const visit = visits.push({ ...v, keys: rows.map((r) => r.key), ...(v.moves ? { moves: moves.map((m) => m.id) } : {}) }) - 1;
+    R.push(...rows.map((r) => ({ ...r, visit }))); M.push(...moves.map((m) => ({ ...m, visit })));
+  }
+  return { ...next, visits, queue: R.map((r) => r.key), due: R.filter((r) => r.kind === "due"), fresh: R.filter((r) => r.kind !== "due"), ...(next.moves ? { moves: M } : {}) };
 }
 
 // Hydration binds unknown question identities without reranking the plan. Known
@@ -513,7 +533,7 @@ export function ngGameplanSummary(plan) {
   // spots", the partial status keeping its second sentence. A plan with no kept deck reads as it always did.
   const from = plan.status === "weak-spots" ? "comparison" : plan.newFrom;
   const source = plan.order === "worth" ? "Positions come in order of what is worth most: " + NG_GAMEPLAN_MOST +
-    (plan.value?.status === "ok" ? "; new ones by how much they help you win and how often they come up." : ".") : {
+    (ngByValue(plan) ? "; new ones by how much they help you win and how often they come up." : ".") : {
     "weak-spots": "New techniques are your weakest spots first.",
     ready: NG_GAMEPLAN_RANKED + ".",
     partial: NG_GAMEPLAN_RANKED + "." + NG_GAMEPLAN_PART,

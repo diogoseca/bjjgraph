@@ -289,8 +289,9 @@ export function ngMasterPaint(app, s) {
   // THE EMPTY CARD FRAME (U266 a, app.src.jsx `_paintFrame`, `_unframe`) is lifted here when no card will open by itself:
   // the plan is in and this paint did not queue the open, or the queued open was given up (the list is the page then)
   if (s.list && !s.auto && !s.beltsOpen && !folds() && v && s.plan && first && !w.met) {
+    if (app._practiceWaits(s)) return { w, open: true };   // no price is in yet: the frame waits for the right first card
     s.auto = 1;
-    const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { s.own = true; app._masterStart(s); s.own = false; app.fx("master_card_first", { seat: first.seat || "" }); } else if (s.list) app._unframe(s); };
+    const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { s.own = true; try { app._masterStart(s); } finally { s.own = false; } app.fx("master_card_first", { seat: first.seat || "" }); } else if (s.list) app._unframe(s); };
     Promise.resolve().then(() => { if (app._panePress) (app._paneOwed || (app._paneOwed = [])).push(go); else go(); });
   } else if (s.list && !s.auto && v && s.plan) app._unframe(s);
   return { w, open: !!first || !!w.keep || (!v && s.keys.length > 0) };
