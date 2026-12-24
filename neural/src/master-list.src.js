@@ -108,9 +108,12 @@ export function ngMasterStart({ done = 0, goal = 20, first = null, newPlayer = f
 // the rows need the plan, so they never paint before this bundle is in anyway. The app keeps the skeleton, the press, the
 // navigation and `openMasterAt` (app.src.jsx, `_masterSkeleton` and below), and calls this from `_masterPaint`.
 
-// the plan's visits as the list shows them: one row a place, in the order the session holds them (the plan's own), with what
-// is still to answer there today (an answer given today, here or anywhere, is no longer due)
-function ngMasterPlanOf(app, s) {
+// the plan's visits as the list shows them: one row a place, IN THE PLAN'S OWN ORDER (v1.424.4), with what is still to answer
+// there today (an answer given today, here or anywhere, is no longer due). So what is due comes first, and the page opens there.
+// Until v1.424.4 the places asked for their moves stood before all others, since the loop below adds them first: a day with cards
+// due opened on new moves, and the due cards came after everything new. A place the plan did not number keeps its turn after the
+// rest. Pinned by tests/plan_first_price.test.mjs
+export function ngMasterPlanOf(app, s) {
   const seen = new Set(ngGameplanReviewed(app.srs, app._epochDay())), out = new Map();
   const rows = s.plan ? s.plan.due.concat(s.plan.fresh) : s.review ? s.review.rows : [];
   const put = (seat) => out.get(seat) || out.set(seat, { seat, due: 0, fresh: 0, newMoves: 0 }).get(seat);
@@ -134,7 +137,8 @@ function ngMasterPlanOf(app, s) {
     v.due += owed.filter((q) => !seen.has(q)).length;
     v.fresh += r.questions.filter((q) => !owed.includes(q) && !seen.has(q)).length + (r.pending || 0);
   }
-  return [...out.values()].map((v) => ({ ...v, seat: v.seat || null }));
+  const at = (v) => { const i = s.plan && s.plan.order === "worth" ? s.plan.visits.findIndex((x) => (x.seat || "") === v.seat) : -1; return i < 0 ? 1e9 : i; };
+  return [...out.values()].sort((a, b) => at(a) - at(b)).map((v) => ({ ...v, seat: v.seat || null }));
 }
 function ngMasterResolveIn(app, k) {
   const i = app.nodeForKey(k); if (i < 0) return null;

@@ -8023,16 +8023,14 @@ class Component extends DCLogic {
   // the plan's order still waits on a price: none is in ("pending": traffic's order), or only the first ("first": the first place
   // is the whole price's, the later ones by the first price; practice-queue.src.js)
   _priceDue(p) { return !!(p && p.order === "worth" && p.value && (p.value.status === "pending" || p.value.status === "first")); }
-  // NO CARD COMES YET: the place the page would open (`seat`, the list's first row) is not settled by the prices that are in, so
-  // the price could want another (a new player's first card was replaced on every visit, 0.7 s after it came here, 2 to 4 s on a
-  // slow phone). Settled: before the day's first place with something new, at any price (what is due comes first); that place, by the
-  // first price; a later one (the list puts a place asked for its moves first), by the whole. The empty frame waits, 3 s at
-  // most (`_unframe`), and for a new player that is one solve of about five
+  // NO CARD COMES YET: no price is in, and the place the page would open (`seat`, the list's first row) holds new things alone, so the
+  // price could want another (a new player's first card was replaced on every visit, 0.7 s after it came here, 2 to 4 s on a slow
+  // phone). The first price settles it, one solve of about five, and the empty frame waits, 3 s at most (`_unframe`). A place that
+  // OWES something waits for none: what is due comes first, in an order no price changes
   _practiceWaits(s, seat) {
-    const p = s.plan; if (!s.frame || !this._priceDue(p)) return false;
-    const isNew = (v, i) => p.due.concat(p.fresh).some((r) => r.visit === i && r.count > r.owed.length) || (p.moves || []).some((m) => m.visit === i && !m.owed);
-    const n = p.visits.findIndex(isNew), at = p.visits.findIndex((v) => v.seat === seat);
-    return n >= 0 && (p.value.status === "first" ? at > n : at >= n);
+    const p = s.plan; if (!s.frame || !p || !p.value || p.value.status !== "pending") return false;
+    const at = p.visits.findIndex((v) => (v.seat || "") === (seat || "")), here = (x) => x.visit === at;
+    return at >= 0 && !p.due.concat(p.fresh).some((r) => here(r) && r.owed.length) && !(p.moves || []).some((m) => here(m) && m.owed);
   }
   // THE PRICE LANDS (called for the first price and again for the whole; v1.424.4, what has been shown stays). A session nobody has
   // touched (`_practiceTouched`) takes the priced plan, after any press in flight. NOTHING SHOWN YET (the frame, or the list): the
