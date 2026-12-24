@@ -89,6 +89,7 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
     await press(page, `[data-land-mc-opt="${right ? m.correct : (m.correct + 1) % m.n}"]`)
   }
   await title(page, T[3]); await onScreen(page, "4")
+  expect(await page.evaluate(() => { const a = (window as W).__neural, o = a._optList.find((q: any) => !q.threat); return a._optionCards.find((c: any) => c.opt === o).card.querySelector(".ngodds").textContent }), "the number the words speak of is there").toMatch(/\d/)
   if (g === "map") expect(await page.evaluate(() => [...document.querySelectorAll<HTMLElement>(".ngm-tag span")].map((s) => { const r = document.createRange(); r.selectNodeContents(s); return [s.textContent, Math.round(s.getBoundingClientRect().width - r.getBoundingClientRect().width)] }).filter((q) => +q[1] < 16)), "every name tag has room for its name and number").toEqual([])
   await expect.poll(() => page.evaluate(() => { const e = [...document.querySelectorAll(".ng-landcard,.ng-landstack,[data-land-nav]")].filter((x) => x.getClientRects().length); return [e.length > 0, e.filter((x) => getComputedStyle(x).clipPath === "none").map((x) => x.className)] }), { message: "nothing of the answered card is left under the words" }).toEqual([true, []])
   await press(page, g === "map" ? ".ngm-tag span" : ".ng-opttray [data-tech], [data-tech]")

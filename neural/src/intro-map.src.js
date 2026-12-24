@@ -42,12 +42,11 @@ export function tell(T) {
   /** The thing the words speak of is the button: a ring round it. */
   const hit = async (n, r, w) => { const e = T.el("button", "ngm-hit", "<i></i>"); e.type = "button"; e.setAttribute("aria-label", w.go); e.style.width = e.style.height = 2 * r + "px"; const it = pin(e, n, -r, -r); await T.press(e); items.delete(it); e.remove(); leave(); };
   const side = (up, low) => (phone ? [20 - W * 0.5, low] : [-W * 0.62 + 70, up]);   // the words' place when the camera has the dot at `spot`
-  const works = (o) => (a._optionCards || []).find((c) => c.opt === o)?.card.querySelector(".ngodds")?.textContent.replace("\u2026", "") || "";
   /** A move as a name tag at `n`, with the very number its card prints; pressing it plays the card. */
   const tag = (o, n, dx, dy, w0) => {
     const k = a._mapColor(a.nodes[o.idx]), name = label(o), b = T.el("button", "ngm-tag ngi-in", `<span>${a.escHTML(name)}<b></b></span>`), X = -dx - w0 / 2, Y = -dy - 22; b.type = "button"; b.style.width = w0 + "px"; b.style.setProperty("--c", `rgb(${k.r | 0},${k.g | 0},${k.b | 0})`);
     if (n.idx === o.idx && (Math.abs(dy + 22) > 4 || Math.abs(X) > w0 / 2 - 8)) b.insertAdjacentHTML("afterbegin", `<i style="width:${Math.hypot(X, Y).toFixed(0)}px;transform:rotate(${Math.atan2(Y, X).toFixed(4)}rad)"></i>`);   // stepped aside from its dot: a thin line keeps them together
-    const read = () => { const p = works(o); b.querySelector("b").textContent = p && p + "%"; b.setAttribute("aria-label", name + (/\d/.test(p) ? ", works " + p + " percent" : "")); if (b.isConnected) T.nap(400, true).then(read); };
+    const read = () => { const p = T.works(o); b.querySelector("b").textContent = p && p + "%"; b.setAttribute("aria-label", name + (/\d/.test(p) ? ", works " + p + " percent" : "")); if (b.isConnected) T.nap(400, true).then(read); };
     b.onclick = () => { const f = a._optPick; if (f) { a._handTouched = true; a.setPaused(false); f(o); } };
     pin(b, n, dx, dy, { tag: true }); read();
   };
@@ -80,7 +79,7 @@ export function tell(T) {
       if (n === 2) { write(w, c, ...side(-110, 78)); await hit(c, phone ? 46 : 64, w); }
       if (n === 3) { T.onto(c, phone ? [W * 0.5, H * 0.3] : [W * 0.62, H * 0.4], near); await T.nap(900); await T.press(write(w, c, ...side(-110, 70), [w.go]).e.querySelector("button")); leave(); T.home(); T.show("hand", "land"); await T.nap(500); }
       if (n === 4) {
-        T.hush("hand"); T.bare = true; const at = phone ? [W * 0.5, H * 0.52] : [W * 0.62, H * 0.5]; for (let i = 0; i < 40 && !/\d/.test(works(a._optList.find((o) => !o.threat))); i++) await T.nap(200, true);   // the numbers can come late
+        T.hush("hand"); T.bare = true; const at = phone ? [W * 0.5, H * 0.52] : [W * 0.62, H * 0.5];
         const { best, vw } = choose(c, at); T.onto(c, at, vw); await T.nap(500); await T.rest(); write(w, c, (phone ? 0 : 50) - at[0], (phone ? 44 : 120) - at[1]); for (const q of best) tag(...q); root.querySelector(".ngm-tag")?.focus({ preventScroll: true });   // the cards are away, and their digits with them: Tab goes on from here
       }
       if (n === 5) { const q = a.nodes[a._sweep.idx], R = phone ? 84 : 112; T.onto(q, phone ? [W / 2, H * 0.34] : [W * 0.66, H * 0.47], a.W * 22 / R); await T.nap(700); await T.rest(); write(w, q, phone ? 14 - W / 2 : -W * 0.66 + 60, phone ? R + 34 : -120); await hit(q, R + 22, w); }

@@ -138,7 +138,8 @@ export class Intro {
     const a = this.app, t = this.teller;
     this.n = 4; this.show("hand"); this.stand(true); this.queue.length = 0;
     const cards = (a._optionCards || []).map((c) => [c.opt.idx, a.choiceLabel(c.opt)]), picked = this.beat("commit"); this.hold = true;
-    await this.rest(); this.free = PARTS.hand; await t.say(4); await picked;
+    await this.rest(); for (let i = 0; i < 40 && !/\d/.test(this.works((a._optList || []).find((o) => !o.threat))); i++) await this.nap(200, true);   // the words speak of a number, and it can come late
+    this.free = PARTS.hand; await t.say(4); await picked;
     this.taken = (cards.find((c) => c[0] === a._execution?.idx)?.[1] || "").replace(/^Attack /, "");
     this.free = ""; this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.show("news");
     let b = await this.beat("intro_needle", "land", "roll_end");
@@ -261,6 +262,8 @@ export class Intro {
   async question() { for (let i = 0; i < 40; i++) { if (this.app._landQ && this.app._landEl) return true; await this.nap(200, true); } return false; }
 
   // ───── what is shown ─────
+  /** The number a move's own card prints, "" while it is worked out. */
+  works(o) { return (this.app._optionCards || []).find((c) => c.opt === o)?.card.querySelector(".ngodds")?.textContent.replace("\u2026", "") || ""; }
   parts(...names) { return [...document.querySelectorAll(names.map((k) => PARTS[k]).join())]; }
   hush(...names) { for (const k of names) this.hid.add(k); this.paint(); }
   show(...names) {
