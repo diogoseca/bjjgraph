@@ -394,6 +394,9 @@ test("13. the page closed while a Save waits: the class is there at the next loa
     assert.deepEqual([two.app._progressOwner.kind, two.lists()], [kind, []], what + ", premise: not kept yet"); const c = await closed(two);
     assert.deepEqual([c.lists(), c.app.prep["Mount|Top"]], [[CLASS], 3], what + ": kept, once"); assert.equal(two.host.owed.size, 0, what + ": and owed no more, should the page come back as it was");
   }
+  // the page only put aside (back and forward): kept as it goes, alive again when it comes back, and the sign-in answers then. Once
+  fresh(); known(); const b = tab(link); await b.boot(); b.path = GONE; shared.session = P; b.silent = true; b.app._saveClass(); await pause(); b.app._on = () => {}; b.app._csArmHide(); b.app._onPageHide();
+  b.silent = false; for (const x of b.waits) x(); assert.ok(await settled(() => b.app._pulled), "premise: back, and signed in after all"); await pause(); assert.deepEqual([b.app._progressOwner.kind, b.lists(), b.said], ["account", [CLASS], ["Saved"]], "put aside and back: once, in the account, and said once");
   // KNOWN: in the moment after the change-over with no graph yet a list can take no technique, so nothing is made of it (an empty list neither); the link offers the class again
   fresh(); known(); const e = tab(link); await e.boot(); shared.session = P; e.graphLate = 5000; e.app._saveClass(); assert.ok(await settled(() => e.app._progressOwner.kind === "account"), "premise: changed over, no graph");
   assert.deepEqual((await closed(e)).lists(), [], "no graph yet: no empty list is left");
