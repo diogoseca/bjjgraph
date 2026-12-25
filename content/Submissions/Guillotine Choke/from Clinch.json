@@ -425,22 +425,7 @@
       },
       {
         "question": "How does the arm-in standing guillotine differ mechanically from no-arm, and when use each?",
-        "answer": "This actually helps your finish significantly. When the opponent wraps your waist, they pull their own body tighter into the choke, eliminating the space they need to escape. Their arms around your waist also prevents them from hand-fighting your grip, which is the primary defensive tool against the guillotine. The body lock gives them the ability to drive forward or attempt a takedown, but if you maintain your base and hip position, their forward drive actually increases the pressure on their neck against your forearm. The correct attacker response is to widen your base slightly to absorb the drive, maintain the choking grip, and increase the finishing pressure. Their body lock commitment means they have abandoned their best defensive options.",
-        "safety_critical": false,
-        "answer_line": "Helps you, widen base and finish",
-        "distractors": {
-          "plausible": [
-            "Hurts you, they can lift you",
-            "Neutral, switch to a takedown"
-          ],
-          "trap": [
-            "Strip their lock, drop the choke"
-          ]
-        }
-      },
-      {
-        "question": "They body lock your waist during your standing guillotine — does that help or hurt the finish?",
-        "answer": "The arm-in variation traps the opponent's near arm inside the choke alongside their neck, which adds a compression element—the trapped arm presses against the carotid artery on one side while your forearm compresses the other side. This creates a tighter choke with less space for the opponent to breathe or create defensive angles. The no-arm version relies purely on bilateral carotid compression from your forearm and bicep and finishes faster when the grip is deep. Choose the arm-in variation when the opponent has an arm extended inside your chest space during the clinch or when they reach forward for a takedown—the arm is already in position to be trapped. Choose the standard no-arm version when you achieve clean access to the bare neck with no obstructing limbs, as it offers a cleaner and faster blood choke finish.",
+        "answer": "The arm-in variation traps the opponent's near arm inside the choke alongside their neck, which adds a compression element—the trapped arm presses against the carotid artery on one side while your forearm compresses the other side. This creates a tighter choke that leaves less room for defensive angles. The no-arm version relies purely on bilateral carotid compression from your forearm and bicep and finishes faster when the grip is deep. Choose the arm-in variation when the opponent has an arm extended inside your chest space during the clinch or when they reach forward for a takedown—the arm is already in position to be trapped. Choose the standard no-arm version when you achieve clean access to the bare neck with no obstructing limbs, as it offers a cleaner and faster blood choke finish.",
         "safety_critical": false,
         "answer_line": "Arm-in adds compression, tighter",
         "distractors": {
@@ -450,6 +435,21 @@
           ],
           "trap": [
             "Open the seal to feed their arm"
+          ]
+        }
+      },
+      {
+        "question": "They body lock your waist during your standing guillotine — does that help or hurt the finish?",
+        "answer": "This actually helps your finish significantly. When the opponent wraps your waist, they pull their own body tighter into the choke, eliminating the space they need to escape. Their arms around your waist also prevent them from hand-fighting your grip, which is the primary defensive tool against the guillotine. The body lock gives them the ability to drive forward or attempt a takedown, and their forward drive presses their own neck against your forearm: so ease the squeeze while they drive. Widen your base slightly to absorb the drive, keep the grip, and close the choke slowly once you both stand still. Their body lock commitment means they have abandoned their best defensive options.",
+        "safety_critical": false,
+        "answer_line": "Helps you: widen base, then finish",
+        "distractors": {
+          "plausible": [
+            "Hurts you, they can lift you",
+            "Neutral, switch to a takedown"
+          ],
+          "trap": [
+            "Strip their lock, drop the choke"
           ]
         }
       }

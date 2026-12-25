@@ -403,7 +403,7 @@
       },
       {
         "question": "What does the kneebar primarily target, and what warning signs show you are near the breaking point?",
-        "answer": "The primary anatomical targets are the posterior cruciate ligament (PCL), the patellar tendon, and the surrounding ligaments of the knee joint. The kneebar attacks the knee through hyperextension. Warning signs approaching the breaking point include: (1) Visible straightening or hyperextension of the leg beyond normal range; (2) Partner beginning to panic or show distress before tapping; (3) Feeling the leg become increasingly rigid as ligaments reach their limit; (4) Any popping or clicking sounds during application. Stop before all of them: when the leg is straight, or gives no more before that, hold and wait for the tap. A sound of distress is a tap, and a pop or click means it is already too late: let go at once.",
+        "answer": "The primary anatomical targets are the posterior cruciate ligament (PCL), the patellar tendon, and the surrounding ligaments of the knee joint. The kneebar attacks the knee through hyperextension. Warning signs approaching the breaking point include: (1) The leg is straight, or nearly; (2) Partner beginning to panic or show distress before tapping; (3) Feeling the leg become increasingly rigid as ligaments reach their limit; (4) Any popping or clicking sounds during application. Stop before all of them: when the leg is straight, or gives no more before that, hold and wait for the tap. A sound of distress is a tap, and a pop or click means it is already too late: let go at once.",
         "safety_critical": true,
         "answer_line": "Knee ligaments; stop at rigidity",
         "distractors": {

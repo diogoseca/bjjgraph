@@ -593,7 +593,7 @@
     "flashcards": [
       {
         "question": "Kneebar, defending: what single action best kills it?",
-        "answer": "Maximally bending the attacked knee (curling heel toward buttocks) is the single most important defensive action because the kneebar requires a straightened or near-straightened leg to generate hyperextension force. The submission mechanism works by using a fulcrum just above the kneecap combined with hip extension to push the knee joint past its natural range of motion. When the knee is maximally bent, the attacker's hip extension simply pushes against the hamstring's resistance without creating hyperextension angles. This bent-knee position eliminates the leveraged geometry the kneebar depends on, buying critical time for additional escape mechanics including leg extraction and positional recovery.",
+        "answer": "Maximally bending the attacked knee (curling heel toward buttocks) is the single most important defensive action because the kneebar requires a straightened or near-straightened leg to generate hyperextension force. The submission mechanism works by using a fulcrum just above the kneecap combined with hip extension to straighten the knee and, if nobody stops, to bend it backward. When the knee is maximally bent, the attacker's hip extension simply pushes against the hamstring's resistance without creating hyperextension angles. This bent-knee position eliminates the leveraged geometry the kneebar depends on, buying critical time for additional escape mechanics including leg extraction and positional recovery.",
         "safety_critical": true,
         "answer_line": "Bend knee, heel to butt",
         "distractors": {

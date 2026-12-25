@@ -400,7 +400,7 @@
       },
       {
         "question": "What anatomical structures does the kneebar primarily attack, and what is the mechanism of injury?",
-        "answer": "The kneebar primarily attacks the posterior cruciate ligament through hyperextension of the knee joint beyond its natural range of motion. The mechanism involves positioning the fulcrum point (your hip or lower abdomen) just above the patella while controlling the heel as the distal anchor, then extending your hips to create a lever that forces the knee into hyperextension. Secondary structures at risk include the medial and lateral collateral ligaments, which resist valgus and varus stress respectively, and the menisci, which can tear under compressive or rotational forces. If the heel rotates during application, the ACL also becomes vulnerable to torsional damage.",
+        "answer": "The kneebar primarily attacks the posterior cruciate ligament by straightening the knee to its end; past that, the ligament tears. The mechanism involves positioning the fulcrum point (your hip or lower abdomen) just above the patella while controlling the heel as the distal anchor, then extending your hips slowly, until the leg is straight or gives no more. Secondary structures at risk include the medial and lateral collateral ligaments, which resist valgus and varus stress respectively, and the menisci, which can tear under compressive or rotational forces. If the heel rotates during application, the ACL also becomes vulnerable to torsional damage.",
         "safety_critical": true,
         "answer_line": "PCL hyperextension is primary",
         "distractors": {

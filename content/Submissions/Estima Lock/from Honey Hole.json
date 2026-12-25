@@ -283,7 +283,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Estima Lock from Honey Hole primarily attack?",
-        "answer": "The Estima Lock attacks the ankle joint and foot through forced dorsiflexion. The primary targets are the deltoid ligament complex on the medial ankle, the talofibular ligaments laterally, and the tarsometatarsal (Lisfranc) joint ligaments. The forearm fulcrum against the front of the ankle creates bending force that stresses these structures beyond their normal range of motion.",
+        "answer": "The Estima Lock attacks the ankle joint and foot through forced dorsiflexion. The primary targets are the deltoid ligament complex on the medial ankle, the talofibular ligaments laterally, and the tarsometatarsal (Lisfranc) joint ligaments. The forearm fulcrum against the front of the ankle bends the foot to the end of its range; past that, these structures tear.",
         "safety_critical": false,
         "answer_line": "Ankle ligaments via dorsiflexion",
         "distractors": {

@@ -602,7 +602,7 @@
       },
       {
         "question": "Which signs tell you the toe hold is near the breaking point and they should tap?",
-        "answer": "Several indicators suggest imminent submission: (1) the opponent's foot begins rotating past its natural range of motion and you feel ligament resistance as a 'firm endpoint', (2) their knee begins elevating or twisting as the body tries to relieve MCL pressure, (3) you feel a sudden change in resistance as structures reach their elastic limit, (4) opponent's breathing changes dramatically or they begin vocalizing distress, (5) their body stiffens globally as they brace against the pain. Do not wait for these signs: stop at the first resistance, hold and wait for the tap, in competition too. A sound of distress is a tap: let go at once.",
+        "answer": "Several indicators suggest imminent submission: (1) the opponent's foot is at the end of its turn and you feel ligament resistance as a 'firm endpoint', (2) their knee begins elevating or twisting as the body tries to relieve MCL pressure, (3) you feel a sudden change in resistance as structures reach their elastic limit, (4) opponent's breathing changes dramatically or they begin vocalizing distress, (5) their body stiffens globally as they brace against the pain. Do not wait for these signs: stop at the first resistance, hold and wait for the tap, in competition too. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Firm endpoint, knee twists, tension",
         "distractors": {

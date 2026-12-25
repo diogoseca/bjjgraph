@@ -344,7 +344,7 @@
       },
       {
         "question": "What structures does the kneebar target, and what damage occurs when it is completed?",
-        "answer": "The kneebar targets the knee joint through hyperextension, primarily stressing the posterior structures. The ACL (anterior cruciate ligament) and PCL (posterior cruciate ligament) resist this hyperextension and are at greatest risk of rupture. The MCL and LCL (medial and lateral collateral ligaments) provide secondary stability and can tear under rotational stress. The meniscus can also be damaged. When the submission is fully applied, the knee is forced to bend backward beyond its natural range, causing ligament tearing, cartilage damage, or complete joint destruction.",
+        "answer": "The kneebar targets the knee joint through hyperextension, primarily stressing the posterior structures. The ACL (anterior cruciate ligament) and PCL (posterior cruciate ligament) resist this hyperextension and are at greatest risk of rupture. The MCL and LCL (medial and lateral collateral ligaments) provide secondary stability and can tear under rotational stress. The meniscus can also be damaged. The lock ends when the leg is straight. Pushed on past that, the knee bends backward: ligaments and cartilage tear, and the joint can be destroyed.",
         "safety_critical": true,
         "answer_line": "ACL/PCL via hyperextension",
         "distractors": {

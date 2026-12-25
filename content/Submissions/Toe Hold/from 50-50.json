@@ -592,7 +592,7 @@
       },
       {
         "question": "What are the key indicators that the toe hold is close to the breaking point?",
-        "answer": "Indicators include the opponent's foot beginning to rotate inward (medially) beyond its natural range, visible tension in the Achilles tendon and ankle structures, the opponent's body stiffening or bridging involuntarily, and audible distress or sharp intake of breath. Do not wait for any of these indicators: stop when the slack is gone, hold, and wait for the tap. A sound of distress is a tap: let go at once. The gap between discomfort and structural failure is very small with toe holds.",
+        "answer": "Indicators include the opponent's foot turned inward (medially) with no slack left, visible tension in the Achilles tendon and ankle structures, the opponent's body stiffening or bridging involuntarily, and audible distress or sharp intake of breath. Do not wait for any of these indicators: stop when the slack is gone, hold, and wait for the tap. A sound of distress is a tap: let go at once. The gap between discomfort and structural failure is very small with toe holds.",
         "safety_critical": true,
         "answer_line": "Body stiffens, ankle goes tight",
         "distractors": {

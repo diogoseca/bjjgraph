@@ -322,7 +322,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the heel hook from Inside Sankaku primarily attack?",
-        "answer": "The heel hook primarily attacks the knee's ligamentous structure through rotational force on the tibia relative to the femur. The ACL (anterior cruciate ligament) is the most vulnerable structure, followed by the MCL (medial collateral ligament) and LCL (lateral collateral ligament). Secondary damage can occur to the meniscus cartilage and the ankle ligaments. The mechanism is tibial rotation that exceeds the knee's natural rotational range, stressing these structures simultaneously.",
+        "answer": "The heel hook primarily attacks the knee's ligamentous structure through rotational force on the tibia relative to the femur. The ACL (anterior cruciate ligament) is the most vulnerable structure, followed by the MCL (medial collateral ligament) and LCL (lateral collateral ligament). Secondary damage can occur to the meniscus cartilage and the ankle ligaments. The mechanism is a turn of the shin against the thigh. A knee allows very little of it, and past that little these structures tear together.",
         "safety_critical": true,
         "answer_line": "Knee ligaments via rotation",
         "distractors": {

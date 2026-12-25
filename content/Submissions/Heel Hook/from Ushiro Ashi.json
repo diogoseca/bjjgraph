@@ -319,7 +319,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the heel hook from ushiro ashi-garami primarily attack?",
-        "answer": "The heel hook attacks the knee ligaments through rotational force transmitted via the heel and ankle complex. The primary targets are the medial collateral ligament (MCL) and lateral collateral ligament (LCL), with secondary risk to the meniscus and anterior cruciate ligament (ACL). The rotational mechanism twists the tibia relative to the femur, stressing these structures beyond their normal range of motion. This is particularly dangerous because these ligaments provide minimal pain warning before catastrophic failure.",
+        "answer": "The heel hook attacks the knee ligaments through rotational force transmitted via the heel and ankle complex. The primary targets are the medial collateral ligament (MCL) and lateral collateral ligament (LCL), with secondary risk to the meniscus and anterior cruciate ligament (ACL). The rotational mechanism twists the tibia relative to the femur, and past the little turn that a knee allows, these structures tear. This is particularly dangerous because these ligaments provide minimal pain warning before catastrophic failure.",
         "safety_critical": true,
         "answer_line": "MCL/LCL via tibial rotation",
         "distractors": {

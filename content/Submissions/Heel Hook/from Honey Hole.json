@@ -211,7 +211,7 @@
       {
         "counter": "Hip rotation escape — opponent explosively rotates their hips toward you to align their knee with the rotational force and extract their leg from the triangle",
         "effectiveness": "High",
-        "your_response": "Drive your outside leg deeper across their hip before they initiate rotation. Follow their rotation with your hips, maintaining perpendicular alignment. If they commit heavily, immediately tighten the triangle and accelerate your grip sequence on the heel.",
+        "your_response": "Drive your outside leg deeper across their hip before they initiate rotation. Follow their rotation with your hips, maintaining perpendicular alignment. If they commit heavily, tighten the triangle and leave the heel until they lie still: their own turn would load a held knee.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -310,7 +310,7 @@
       },
       {
         "question": "They rotate their hips toward you as you set the Honey Hole cup grip—what prevents escape?",
-        "answer": "Immediately drive your outside leg deeper across their hip to pin them flat, and follow their rotation with your own hips to maintain perpendicular alignment. Do not release the triangle to chase the rotation — instead, tighten the triangle and accelerate your grip sequence. If they commit heavily to rotation, the heel is momentarily more exposed, so capitalize by securing the cup grip during their movement rather than after they settle.",
+        "answer": "Immediately drive your outside leg deeper across their hip to pin them flat, and follow their rotation with your own hips to maintain perpendicular alignment. Do not release the triangle to chase the rotation — instead, tighten the triangle. If they commit heavily to rotation, the heel is momentarily more exposed, but leave it until they lie still: their own turn would load a held knee. Then set the cup grip.",
         "safety_critical": false,
         "answer_line": "Follow hips, tighten triangle",
         "distractors": {
