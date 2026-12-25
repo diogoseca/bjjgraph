@@ -44,7 +44,7 @@
     "nogi": 40
   },
   "summary": "The Heel Hook Defense Escape is an emergency survival sequence from a bottom leg entanglement where you protect the exposed heel, strip grips, and rotate into the heel hook's direction to extract your trapped leg and recover open guard.",
-  "overview": "The Heel Hook Defense Escape is one of the most critical survival techniques in modern no-gi Brazilian Jiu-Jitsu. When caught in the Honey Hole position with an opponent threatening an inside heel hook, the window for successful escape is extremely narrow, typically measured in seconds before the submission becomes inescapable. This transition encompasses the complete defensive sequence from initial recognition through grip fighting, rotational mechanics, leg extraction, and guard recovery.\n\nThe escape relies fundamentally on rotational mechanics rather than linear pulling. The Honey Hole's inside leg triangle creates a mechanical trap that prevents direct leg withdrawal, requiring the defender to rotate their entire body in the direction of the heel hook pressure to relieve torque on the knee while simultaneously stripping the opponent's grip and creating space for leg extraction. The timing must be immediate and the commitment total, as half-measures fail and burn precious energy while the opponent tightens control.\n\nStrategically, this escape ranks among the highest-priority defensive skills for any practitioner training in leg lock systems. The asymmetric danger of Honey Hole means that defensive competence must match or exceed offensive understanding, as a single failed defense can result in catastrophic knee injury. Training this escape requires progressive resistance drilling with absolute commitment to tapping when escape fails, building realistic timing and recognition while preserving long-term training capability.",
+  "overview": "The Heel Hook Defense Escape is one of the most critical survival techniques in modern no-gi Brazilian Jiu-Jitsu. When caught in the Honey Hole position with an opponent threatening an inside heel hook, the window for successful escape is extremely narrow, typically measured in seconds before the submission becomes inescapable. This transition encompasses the complete defensive sequence from initial recognition through grip fighting, rotational mechanics, leg extraction, and guard recovery.\n\nThe escape relies fundamentally on rotational mechanics rather than linear pulling. The Honey Hole's inside leg triangle creates a mechanical trap that prevents direct leg withdrawal, requiring the defender to rotate their entire body in the direction the grip wants to turn the heel, before it turns, while simultaneously stripping the opponent's grip and creating space for leg extraction. The timing must be immediate and the commitment total, as half-measures fail and burn precious energy while the opponent tightens control.\n\nStrategically, this escape ranks among the highest-priority defensive skills for any practitioner training in leg lock systems. The asymmetric danger of Honey Hole means that defensive competence must match or exceed offensive understanding, as a single failed defense can result in catastrophic knee injury. Training this escape requires progressive resistance drilling with absolute commitment to tapping when escape fails, building realistic timing and recognition while preserving long-term training capability.",
   "conditions": [
     "Opponent has established Honey Hole position with inside leg triangle around your thigh",
     "Your heel is exposed or opponent is actively working to expose it for heel hook",
@@ -55,7 +55,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "Rotational Boot Scoot Escape",
-      "description": "The primary escape method where you rotate your entire body in the direction of the heel hook pressure while boot scooting your hips away from the opponent. The rotation relieves knee torque while the hip movement creates extraction space. This is the highest-percentage escape from fully established Honey Hole.",
+      "description": "The primary escape method where you rotate your entire body in the direction the grip wants to turn the heel, before it turns, while boot scooting your hips away from the opponent. The rotation relieves knee torque while the hip movement creates extraction space. This is the highest-percentage escape from fully established Honey Hole.",
       "when_to_use": "When opponent has the triangle locked but you still have hip mobility and have not been fully flattened. Best executed in the first 2-3 seconds of position establishment."
     },
     {
@@ -123,7 +123,7 @@
     "key_principles": [
       "React immediately when feeling the inside leg triangle form — every second increases submission danger exponentially",
       "Protect the heel before anything else — boot defense by curling toes buys critical time for the escape sequence",
-      "Rotate INTO the heel hook direction to relieve knee torque during escape rather than fighting against the rotation",
+      "Rotate INTO the heel hook direction before the heel turns, rather than against it",
       "Commit fully to the escape attempt — half-measures fail and waste the narrow window of opportunity",
       "Use your free leg actively as a posting and framing tool throughout the entire escape sequence",
       "Chain grip fighting with rotational movement as one continuous action rather than treating them as separate phases",
@@ -194,7 +194,7 @@
       {
         "counter": "Opponent transitions to kneebar as your leg extends during extraction",
         "effectiveness": "Medium",
-        "your_response": "Immediately bend your knee and pull it to your chest to prevent full extension. If kneebar is established, transition to kneebar defense protocols — boot defense and rotational escape from kneebar control.",
+        "your_response": "Immediately bend your knee and pull it to your chest to prevent full extension. If the kneebar is established and you cannot bend the leg again at once, do not twist and do not wait: tap.",
         "targets_outcome": "Kneebar Control/Bottom"
       },
       {
@@ -218,7 +218,7 @@
       {
         "error": "Rotating away from the heel hook direction instead of into it",
         "consequence": "Rotating against the heel hook direction increases rotational torque on the knee, accelerating ligament damage and making the heel hook tighter rather than relieving pressure",
-        "correction": "Always rotate in the same direction the heel hook is twisting your foot — this counterintuitive movement relieves knee pressure and creates the extraction angle needed for escape"
+        "correction": "Always rotate in the direction the grip wants to twist your foot, before it does — this counterintuitive movement relieves knee pressure and creates the extraction angle needed for escape"
       },
       {
         "error": "Making half-committed escape attempts that use partial effort",
@@ -236,7 +236,7 @@
         "correction": "Keep the free leg actively posted on opponent's hip throughout the escape — it provides the pushing force that drives rotation and prevents the opponent from advancing their hip pressure"
       },
       {
-        "error": "Continuing to fight the escape after opponent has established full heel hook breaking pressure",
+        "error": "Continuing to fight the escape after the heel has begun to turn",
         "consequence": "Catastrophic knee injury including ACL, MCL, and meniscus tears requiring surgical reconstruction and 6-12 months of rehabilitation, potentially ending competitive career",
         "correction": "Tap as soon as the heel begins to turn — there is no escape from a locked heel hook, and the injury timeline is measured in fractions of a second"
       }
@@ -397,7 +397,7 @@
       },
       {
         "question": "At what point during the escape attempt should you abandon the escape and tap?",
-        "answer": "Tap immediately once the heel begins to turn — do not wait for a feeling in the knee. If the opponent has a full heel hook grip with breaking mechanics engaged and you cannot strip the grip in your first explosive attempt, tap before the second attempt. The timeline from grip to catastrophic knee injury can be under two seconds. There is no escape worth risking surgical reconstruction and career-ending injury.",
+        "answer": "Tap immediately once the heel begins to turn — do not wait for a feeling in the knee. If the opponent has a full heel hook grip that does not turn yet and your one try does not open it, tap; there is no second try. The timeline from grip to catastrophic knee injury can be under two seconds. There is no escape worth risking surgical reconstruction and career-ending injury.",
         "distractors": {
           "plausible": [
             "After the second failed attempt",
@@ -446,7 +446,7 @@
     "defensive_options": [
       {
         "action": "Tighten triangle and immediately re-grip heel with cup configuration",
-        "when_to_use": "At the first sign of escape attempt — when opponent begins rotating or grip fighting before they build momentum",
+        "when_to_use": "At the first sign of an escape attempt, when the opponent fights your grip or posts the foot. Once the body turns, hold with your legs and leave the heel alone",
         "targets_outcome": "Honey Hole/Bottom",
         "if_successful": "Opponent remains trapped with heel re-exposed, enabling continuation of heel hook finishing sequence",
         "risk": "If re-grip is slow, opponent may complete rotation during the transition and escape to open guard"
@@ -480,12 +480,12 @@
       },
       {
         "outcome": "Kneebar Control/Bottom",
-        "how": "When opponent's rotational escape creates leg extension during extraction, immediately transition your control from triangle to kneebar by securing their extended leg with your arms and driving your hips forward over their knee line. This capitalizes on the space created by their escape attempt."
+        "how": "When opponent's rotational escape creates leg extension during extraction, immediately transition your control from triangle to kneebar by securing their extended leg with your arms and bringing your hips close, above the knee. Extend slowly, and only once both of you are still. This capitalizes on the space created by their escape attempt."
       }
     ],
     "common_errors": [
       {
-        "error": "Loosening the triangle configuration when transitioning to apply heel hook breaking pressure",
+        "error": "Loosening the triangle configuration when transitioning to apply the heel hook",
         "consequence": "The loose triangle creates exactly the space the opponent needs for rotational escape, converting a dominant position into an escape opportunity",
         "correction": "Maintain constant triangle tightness throughout the entire submission sequence — squeeze with your legs while applying heel hook pressure with your hands, never sacrificing positional control for submission speed"
       },
@@ -591,7 +591,7 @@
       {
         "phase": "Phase 3: Submission Transition Chaining",
         "focus": "Switching between heel hook and kneebar based on escape type",
-        "description": "Partner alternates between different escape methods while you practice transitioning from heel hook to kneebar and back based on which submission opportunity their escape creates. Build fluidity between submission paths during dynamic defense."
+        "description": "Partner alternates between different escape methods while you practice transitioning from heel hook to kneebar and back based on which submission opportunity their escape creates. Take the grip only, and add no pressure while your partner moves."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",

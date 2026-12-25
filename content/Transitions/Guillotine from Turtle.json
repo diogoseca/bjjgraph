@@ -131,7 +131,7 @@
       {
         "step_number": 2,
         "action": "Secure guillotine grip",
-        "description": "Thread your choking arm deeper until your wrist reaches the opposite side of their neck. With your free hand, grab your choking wrist using either a palm-to-palm grip (high elbow style) or a gable grip (arm-in variation). Your shoulder should be pressing down on the back of their neck, creating immediate discomfort."
+        "description": "Thread your choking arm deeper until your wrist reaches the opposite side of their neck. With your free hand, grab your choking wrist using either a palm-to-palm grip (high elbow style) or a gable grip (arm-in variation). Your shoulder should be pressing down on the back of their neck, so that they cannot lift the head."
       },
       {
         "step_number": 3,
@@ -141,7 +141,7 @@
       {
         "step_number": 4,
         "action": "Make finishing position decision",
-        "description": "Assess opponent's reaction: if they remain flattened and stationary, consider standing finish with hip thrust. If they attempt to roll or stand, prepare to pull guard. If they turn into you, be ready to transition to high elbow guillotine from closed guard. Your decision point is when you feel their weight shift."
+        "description": "Assess opponent's reaction: if they remain flattened and stationary, consider the standing finish with your hips in. If they attempt to roll or stand, prepare to pull guard. If they turn into you, be ready to transition to high elbow guillotine from closed guard. Your decision point is when you feel their weight shift."
       },
       {
         "step_number": 5,
@@ -220,7 +220,7 @@
       {
         "error": "Applying too much arm strength without using full body mechanics",
         "consequence": "Choke is weak and opponent survives through toughness, your arms fatigue quickly",
-        "correction": "Use hip thrust, shoulder pressure, and core contraction in addition to arm squeeze. Guillotine is a full-body submission, not just an arm choke."
+        "correction": "Use your hips, shoulder pressure, and core contraction in addition to arm squeeze. Guillotine is a full-body submission, not just an arm choke."
       }
     ],
     "training_progressions": [
@@ -421,7 +421,7 @@
   "defender": {
     "name": "Guillotine from Turtle Defender",
     "description": "Turtle leaves your neck open to the Guillotine from Turtle. Tuck your chin, pull their choking wrist with both hands, or sit through or roll to guard.",
-    "overview": "Defending the guillotine from turtle is one of the most critical survival skills for any grappler who uses turtle as a recovery position. The danger of this attack stems from the fact that turtle defense naturally focuses on preventing back takes and hook insertion, which leaves the front of the neck exposed to front headlock entries. The defender must develop the ability to recognize the early stages of guillotine setup before the grip is fully locked, because defensive options decrease dramatically once a deep grip is secured. Prevention is far more effective than escape with this technique.\n\nThe defensive framework operates on a timeline: early recognition allows posture-based prevention, mid-stage recognition requires active grip fighting and rotation, and late-stage defense demands explosive movement to create space or reverse position. The defender's primary weapons are chin protection, shoulder rotation toward the choking arm, active hand fighting to prevent grip consolidation, and explosive movement to change the positional dynamic before the attacker can settle into a finishing configuration. Understanding this timeline and drilling responses at each stage transforms the guillotine from a high-percentage threat into a manageable position with clear escape pathways.",
+    "overview": "Defending the guillotine from turtle is one of the most critical survival skills for any grappler who uses turtle as a recovery position. The danger of this attack stems from the fact that turtle defense naturally focuses on preventing back takes and hook insertion, which leaves the front of the neck exposed to front headlock entries. The defender must develop the ability to recognize the early stages of guillotine setup before the grip is fully locked, because defensive options decrease dramatically once a deep grip is secured. Prevention is far more effective than escape with this technique.\n\nThe defensive framework operates on a timeline: early recognition allows posture-based prevention, mid-stage recognition requires active grip fighting and rotation, and late-stage defense means one try at the grip with both hands, and then the tap. The defender's primary weapons are chin protection, shoulder rotation toward the choking arm, active hand fighting to prevent grip consolidation, and quick movement before the grip is locked. Understanding this timeline and drilling responses at each stage transforms the guillotine from a high-percentage threat into a manageable position with clear escape pathways.",
     "key_principles": [
       "Tuck chin aggressively to chest the moment you feel any pressure near your neck, eliminating the primary choking angle before grip is established",
       "Rotate your shoulders toward the choking arm side to close the space the attacker needs to thread their arm deep around your neck",
@@ -454,7 +454,7 @@
       },
       {
         "action": "Explosive granby roll away from the choking arm to invert and recover guard position",
-        "when_to_use": "When attacker's weight is committed forward and high on your back during the base-breaking phase. Their forward commitment makes it difficult to follow your roll, and their grip may loosen during the inversion.",
+        "when_to_use": "When attacker's weight is committed forward and high on your back during the base-breaking phase and their grip is not locked. Their forward commitment makes it difficult to follow your roll, and their grip may loosen during the inversion.",
         "targets_outcome": "Turtle/Bottom",
         "if_successful": "You escape the guillotine grip entirely and recover to closed guard or half guard, reversing the positional dynamic and potentially catching the attacker in your guard",
         "risk": "If attacker follows the roll while maintaining grip, they end up in top guillotine control with superior finishing position. Poorly timed granby rolls can accelerate the choke."
@@ -474,7 +474,7 @@
       },
       {
         "outcome": "Turtle/Bottom",
-        "how": "Execute a well-timed granby roll when attacker commits weight forward for the base-breaking phase. Use their forward momentum against them by inverting away from the choking arm, clearing your head through the gap as you rotate. Land in guard recovery position facing the attacker. This requires precise timing and commitment to the roll."
+        "how": "Execute a well-timed granby roll when attacker commits weight forward for the base-breaking phase and the grip is not locked. Use their forward momentum against them by inverting away from the choking arm, clearing your head through the gap as you rotate. Land in guard recovery position facing the attacker. This requires precise timing and commitment to the roll."
       }
     ],
     "common_errors": [
@@ -544,12 +544,12 @@
       },
       {
         "question": "When is a granby roll right against the turtle guillotine, and when is it dangerous?",
-        "answer": "The granby roll is appropriate when the attacker's weight is committed forward and high on your back during the base-breaking phase, because their forward commitment prevents them from following your rotation. It becomes dangerous when the attacker has a deep, consolidated grip and is not committed forward, because rolling while a tight grip is locked feeds your neck directly into the choke. The test is whether you feel their weight driving forward or whether they are sitting back and squeezing. Forward weight means roll; sitting back means hand fight the grip instead.",
-        "answer_line": "Roll only if their weight is forward",
+        "answer": "The granby roll is appropriate when the attacker's weight is committed forward and high on your back during the base-breaking phase, because their forward commitment prevents them from following your rotation. It becomes dangerous when the attacker has a deep, consolidated grip and is not committed forward, because rolling while a tight grip is locked feeds your neck directly into the choke. The test is whether you feel their weight driving forward or whether they are sitting back and squeezing. Forward weight and a loose grip mean roll; a locked grip or sitting back means hand fight, and tap if the grip does not open.",
+        "answer_line": "Weight forward and the grip loose",
         "distractors": {
           "plausible": [
             "Roll whenever grip feels tight",
-            "Roll only if grip is shallow"
+            "Roll once the grip is locked"
           ],
           "trap": [
             "Roll when they sit back and squeeze"
@@ -585,7 +585,7 @@
       {
         "phase": "Phase 3: Escape Chaining (Weeks 5-8)",
         "focus": "Combining defensive options into fluid escape sequences against increasing resistance",
-        "description": "Partner attacks guillotine from turtle at 70-80% intensity, using different setups and timing. Defender chains together chin tuck, grip strip, granby roll, and standup based on what the attacker presents. If first defense fails, immediately flow to second option. Partner varies their responses to build the defender's ability to read and react in real time. Track success rates across different defensive options."
+        "description": "Partner attacks guillotine from turtle at 70-80% intensity, using different setups and timing. Defender chains together chin tuck, grip strip, granby roll, and standup based on what the attacker presents. If first defense fails, immediately flow to second option; a locked choke ends the round with a tap. Partner varies their responses to build the defender's ability to read and react in real time. Track success rates across different defensive options."
       },
       {
         "phase": "Phase 4: Live Positional Sparring (Weeks 9+)",

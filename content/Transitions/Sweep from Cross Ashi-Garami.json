@@ -49,7 +49,7 @@
     "Bottom player has at least one free hand to control opponent's upper body",
     "Top player's base is narrow or compromised due to grip transitions or positional adjustments",
     "Bottom player's free leg can post on the mat or hook the opponent's body for leverage",
-    "Top player is not actively applying a heel hook with full rotation"
+    "Top player is not turning your heel"
   ],
   "variants_and_adaptations": [
     {
@@ -199,7 +199,7 @@
       {
         "error": "Initiating the sweep while the opponent is actively applying a heel hook with rotation",
         "consequence": "The sweep motion amplifies rotational force on the trapped knee, dramatically increasing injury risk and potentially causing serious ligament damage",
-        "correction": "Never attempt the sweep during active heel hook application. First neutralize the submission threat by fighting grips and aligning your body, then look for the sweep opportunity once the immediate danger has passed."
+        "correction": "Never attempt the sweep during active heel hook application. Once the heel turns, tap. If a hand only holds the heel, strip it with one try first, and look for the sweep when the heel is free."
       },
       {
         "error": "Half-committing to the sweep and stalling midway through the rotation",
@@ -398,7 +398,7 @@
         "when_to_use": "When the opponent reaches for upper body control or plants the foot and your base is still stable; once they bridge and turn, do not tighten the grip",
         "targets_outcome": "Saddle/Bottom",
         "if_successful": "The heel hook threat forces the opponent to abandon the sweep and address the submission",
-        "risk": "If the heel hook attempt fails, the commitment to finishing may compromise your base further and accelerate the sweep"
+        "risk": "If you still hold the heel when they bridge, their own turn loads the knee, and your base is gone"
       },
       {
         "action": "Thread legs into Saddle configuration during the opponent's upward motion, capitalizing on the hip elevation to advance the entanglement",
@@ -506,7 +506,7 @@
       },
       {
         "question": "In cross ashi-garami, when do you post for base versus attack the heel hook during their sweep?",
-        "answer": "Post for base when the sweep has already generated significant momentum and your balance is genuinely compromised—losing the position entirely is worse than temporarily reducing submission pressure. Attack the heel hook when you detect the sweep setup early (opponent reaching for upper body control, planting foot) and your base is still stable enough that the submission threat will force them to abandon the sweep before it develops. The earlier you recognize the sweep attempt, the more likely you can punish it with a submission rather than needing to defend reactively.",
+        "answer": "Post for base when the sweep has already generated significant momentum and your balance is genuinely compromised—losing the position entirely is worse than temporarily reducing submission pressure. Attack the heel hook when you detect the sweep setup early (opponent reaching for upper body control, planting foot) and your base is still stable enough that the submission threat will force them to abandon the sweep before it develops. Once their hips move, add no pressure to the heel in either case. The earlier you recognize the sweep attempt, the more likely you can punish it with a submission rather than needing to defend reactively.",
         "answer_line": "Post late, attack heel hook early",
         "distractors": {
           "plausible": [
