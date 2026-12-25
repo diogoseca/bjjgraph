@@ -187,7 +187,7 @@
       {
         "counter": "Opponent grips the choking leg ankle and attempts to peel it away from the neck to break the figure-four",
         "effectiveness": "High",
-        "your_response": "Immediately squeeze knees tighter and extend hips to increase pressure before they create separation. Use your free hand to strip their grip from the ankle. If they commit both hands to the leg, transition to armbar on the now-undefended free arm.",
+        "your_response": "Close your knees at once so that they create no separation, without a hard squeeze on the neck. Use your free hand to strip their grip from the ankle. If they commit both hands to the leg, transition to armbar on the now-undefended free arm.",
         "targets_outcome": "Rear Triangle/Top"
       },
       {
@@ -316,9 +316,9 @@
       },
       {
         "question": "Your opponent starts pulling the trapped arm free from your rear triangle: what is your adjustment?",
-        "answer": "Immediately squeeze your knees together more tightly to collapse the space around the arm. Use your free hand to control their wrist and push the arm back into the triangle. Simultaneously angle your hips more aggressively toward the trapped arm side, which pins the arm between your inner thigh and their neck. If they continue the extraction attempt, consider switching to an armbar on the now-extended arm—their extraction effort actually sets up the armbar transition.",
+        "answer": "Close your knees around the arm at once, without a hard squeeze on the neck. Use your free hand to control their wrist and push the arm back into the triangle. Simultaneously angle your hips more aggressively toward the trapped arm side, which pins the arm between your inner thigh and their neck. If they continue the extraction attempt, consider switching to an armbar on the now-extended arm—their extraction effort actually sets up the armbar transition.",
         "safety_critical": false,
-        "answer_line": "Squeeze knees, control the wrist",
+        "answer_line": "Close knees, control the wrist",
         "distractors": {
           "plausible": [
             "Let arm go, finish choke anyway",

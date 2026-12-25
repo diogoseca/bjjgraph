@@ -153,11 +153,11 @@
   "attacker": {
     "name": "Loop Choke from Turtle Attacker",
     "description": "The Loop Choke from Turtle sets the grip before any roll. Hold their head with your free hand, move to the grip side and roll forward with the collar taut.",
-    "overview": "The loop choke from turtle leverages the attacker's positional advantage over a turtled opponent to establish a devastating collar choke using a rolling finish. From turtle top, the attacker positions in front of or to the side of the turtled opponent, threading a deep cross-collar grip into the far lapel while controlling the head. The choke's power comes from the rolling motion that converts the attacker's body rotation into collar tension around both carotid arteries simultaneously. Unlike static collar chokes, the rolling loop choke creates a self-tightening mechanism where the opponent's resistance to the roll actually increases the choking pressure. The technique demands precise grip timing before committing to the roll, excellent head control to prevent the defender from pulling away, and a fluid rolling motion that maintains collar tension throughout the rotation. This submission is particularly effective because the turtle position already compromises the defender's ability to frame, making the collar grip entry easier than from most other positions. The attacker must read the defender's base structure and weight distribution to choose between a forward roll over the opponent or a sprawl-based finish from the side.",
+    "overview": "The loop choke from turtle leverages the attacker's positional advantage over a turtled opponent to establish a devastating collar choke using a rolling finish. From turtle top, the attacker positions in front of or to the side of the turtled opponent, threading a deep cross-collar grip into the far lapel while controlling the head. The choke's power comes from the rolling motion that converts the attacker's body rotation into collar tension around both carotid arteries simultaneously. Unlike static collar chokes, the rolling loop choke creates a self-tightening mechanism where the opponent's resistance to the roll actually increases the choking pressure. The technique demands precise grip timing before committing to the roll, excellent head control to prevent the defender from pulling away, and a fluid rolling motion that keeps the grip deep throughout the rotation. This submission is particularly effective because the turtle position already compromises the defender's ability to frame, making the collar grip entry easier than from most other positions. The attacker must read the defender's base structure and weight distribution to choose between a forward roll over the opponent or a sprawl-based finish from the side.",
     "key_principles": [
       "Establish the deep cross-collar grip before committing to any rolling motion - grip depth determines choke effectiveness",
       "Control the opponent's head with your free hand to prevent them from pulling away or sitting out during setup",
-      "The rolling motion must maintain constant collar tension - any slack during the roll allows escape",
+      "Keep the grip deep and closed through the roll without pulling on the collar - the roll takes up the slack by itself",
       "Use the opponent's own turtle base against them by attacking from the angle that most limits their defensive movement",
       "Weight commitment during the roll must be total and decisive - half-committed rolls lose both the choke and position",
       "The collar loop tightens through rotation, not through pulling - let the rolling mechanics do the work",
@@ -225,7 +225,7 @@
       {
         "counter": "Sits out explosively when the attacker commits weight forward for the rolling motion, escaping to guard recovery",
         "effectiveness": "Medium",
-        "your_response": "If you feel them beginning to sit out, abort the roll and follow their hips with your weight, using the existing collar grip to drag them back to turtle or transition to a front headlock. If they complete the sit-out, maintain the deep collar grip and look to finish the loop choke from the new angle or convert to a standard collar choke.",
+        "your_response": "If you feel them beginning to sit out, abort the roll, follow their hips with your weight and bring them back to turtle with it, never by the collar, or transition to a front headlock. If they complete the sit-out, maintain the deep collar grip and look to finish the loop choke from the new angle or convert to a standard collar choke.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -237,7 +237,7 @@
       {
         "counter": "Rolls with the attacker's motion but continues rotating to escape the choke and recover guard",
         "effectiveness": "Medium",
-        "your_response": "If they roll through with you, maintain constant collar tension and use your legs to prevent their continued rotation. Hook their body with your legs as you complete the roll to anchor them in the choke position. If they do escape through continued rolling, the collar grip often remains intact and you can re-attack from the new position.",
+        "your_response": "If they roll through with you, keep the grip closed without pulling on the collar and use your legs to prevent their continued rotation. Hook their body with your legs as you complete the roll to anchor them in the choke position. If they do escape through continued rolling, the collar grip often remains intact and you can re-attack from the new position.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -374,9 +374,9 @@
       },
       {
         "question": "What common finishing errors make the loop choke from turtle fail despite a good-looking grip?",
-        "answer": "The most common finishing errors are: allowing slack in the collar during the rolling motion, which lets the opponent's neck slip partially free of the loop; releasing head control during the roll, allowing the opponent to withdraw their head from the tightening collar; executing a half-committed roll that stalls without completing the full rotation, resulting in no finishing pressure; and pulling the collar grip toward the ceiling after the roll rather than toward the hip, which opens the loop instead of tightening it. Each of these errors breaks the mechanical chain that converts body rotation into collar tension and results in a choke that feels tight to the attacker but has insufficient bilateral carotid compression to force the tap.",
+        "answer": "The most common finishing errors are: letting the grip slip shallow during the rolling motion, which lets the opponent's neck slip partially free of the loop; releasing head control during the roll, allowing the opponent to withdraw their head from the tightening collar; executing a half-committed roll that stalls without completing the full rotation, resulting in no finishing pressure; and pulling the collar grip toward the ceiling after the roll rather than toward the hip, which opens the loop instead of tightening it. Each of these errors breaks the mechanical chain that converts body rotation into collar tension and results in a choke that feels tight to the attacker but has insufficient bilateral carotid compression to force the tap.",
         "safety_critical": false,
-        "answer_line": "Slack in the collar mid-roll",
+        "answer_line": "Grip slips shallow mid-roll",
         "distractors": {
           "plausible": [
             "Rolling too fast to steer",
