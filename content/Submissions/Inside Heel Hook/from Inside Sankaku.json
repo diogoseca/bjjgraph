@@ -446,10 +446,10 @@
         "question": "They roll to escape while your heel grip is only partial: keep the grip or release?",
         "answer": "If your grip is secure with wrist blade on the Achilles and foot trapped in the armpit, keep the grip still and follow the roll without turning the heel - their own roll already puts force on the knee, so let go if you cannot keep up with it. If your grip is only partial without the foot secured in the armpit, release the grip and focus on maintaining the Inside Sankaku entanglement through the roll. A partial grip during a dynamic rolling scramble creates unpredictable forces that risk uncontrolled knee damage to both the opponent and yourself. Positional control can always be reestablished; knee ligaments cannot be reattached in training.",
         "safety_critical": true,
-        "answer_line": "Secure grip: follow the roll",
+        "answer_line": "Partial grip: let go, keep the legs",
         "distractors": {
           "plausible": [
-            "Always release and reset",
+            "Follow the roll and turn the heel",
             "Partial grip: keep rotating"
           ],
           "trap": [

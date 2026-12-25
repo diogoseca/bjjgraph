@@ -391,11 +391,11 @@
         "answer_line": "Stop, unwind slowly, then release",
         "distractors": {
           "plausible": [
-            "Let go of grip instantly, walk off",
+            "Open your guard, keep the lock on",
             "Hold position and ask if okay"
           ],
           "trap": [
-            "Let the arm spring back fast"
+            "Turn a little more, then let go"
           ]
         }
       },

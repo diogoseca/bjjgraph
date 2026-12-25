@@ -356,12 +356,12 @@
       },
       {
         "question": "How should you release the Kimura from Crucifix after your partner taps?",
-        "answer": "Upon feeling or hearing the tap, immediately stop all rotational pressure. Do not simply let go—return the arm toward neutral position by slowly externally rotating the wrist back to the starting position. Then release the figure-four grip completely and allow your partner to self-assess their shoulder mobility before continuing. Never release suddenly, as the arm springing back forcefully can cause secondary strain. Maintain a controlled, deliberate release that reverses the submission path safely.",
+        "answer": "Upon feeling or hearing the tap, immediately stop all rotational pressure. The pressure ends at once; then return the arm toward neutral position by slowly externally rotating the wrist back to the starting position. Then release the figure-four grip completely and allow your partner to self-assess their shoulder mobility before continuing. Never release suddenly, as the arm springing back forcefully can cause secondary strain. Maintain a controlled, deliberate release that reverses the submission path safely.",
         "safety_critical": true,
         "answer_line": "Slowly reverse rotation, release",
         "distractors": {
           "plausible": [
-            "Let the arm spring back by itself",
+            "Wait for a second tap, then ease off",
             "Hold position until they nod"
           ],
           "trap": [

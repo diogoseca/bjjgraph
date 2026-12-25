@@ -424,7 +424,7 @@
         "distractors": {
           "plausible": [
             "Hold position, confirm tap again",
-            "Let the arm spring back by itself"
+            "Ease the turn off over some seconds"
           ],
           "trap": [
             "Keep pressure, finish the tap"

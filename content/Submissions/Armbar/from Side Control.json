@@ -388,12 +388,12 @@
       },
       {
         "question": "Armbar, your training partner taps: what are your release steps?",
-        "answer": "Immediately stop all extension pressure, release hip pressure by lowering your hips, open your legs to allow the arm to bend naturally, maintain light control while removing all finishing pressure, and verbally check with your partner before resuming training. The release must be as controlled as the application—never just let go suddenly as this can also cause injury from the rapid change in forces on the joint.",
+        "answer": "Immediately stop all extension pressure, release hip pressure by lowering your hips, open your legs to allow the arm to bend naturally, maintain light control while removing all finishing pressure, and verbally check with your partner before resuming training. The pressure ends at once; only the rest of the release is calm.",
         "safety_critical": true,
         "answer_line": "Stop, lower hips, open legs",
         "distractors": {
           "plausible": [
-            "Release grip and stand up",
+            "Open the legs first, hips stay up",
             "Slide out fast and reset"
           ],
           "trap": [

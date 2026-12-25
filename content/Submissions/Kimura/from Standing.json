@@ -373,11 +373,11 @@
         "answer_line": "Guide down, release wrist first",
         "distractors": {
           "plausible": [
-            "Let go immediately, no guide",
+            "Take them down first, then stop",
             "Release shoulder before wrist"
           ],
           "trap": [
-            "Yank arm free the instant they tap"
+            "Turn a little more, then let go"
           ]
         }
       },
