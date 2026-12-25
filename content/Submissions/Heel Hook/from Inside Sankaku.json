@@ -156,8 +156,8 @@
     },
     {
       "variation_name": "Twisting Body Heel Hook",
-      "description": "A variation where the attacker rotates their entire body away from the opponent while maintaining the grip, generating additional rotational force through hip and shoulder rotation rather than isolated arm strength. Particularly effective against flexible opponents who can absorb standard pressure.",
-      "when_to_use": "When the standard grip pressure is insufficient due to opponent's flexibility or when you need additional leverage against a strong defensive boot."
+      "description": "A variation where the attacker rotates their entire body away from the opponent while maintaining the grip, generating additional rotational force through hip and shoulder rotation rather than isolated arm strength. The whole body is behind the turn, so turn even more slowly, stop as soon as the slack is gone, and hold there.",
+      "when_to_use": "When your arms alone cannot take up the slack. If the heel already resists, turn no further: hold and wait for the tap."
     },
     {
       "variation_name": "Heel Hook to Toe Hold Chain",
@@ -168,7 +168,7 @@
   "attacker": {
     "name": "from Inside Sankaku Attacker",
     "description": "The Inside Sankaku Heel Hook is built in layers: lock the legs, close the hips, own the knee, then free the heel. Grip your own wrist to finish.",
-    "overview": "Attacking the heel hook from Inside Sankaku demands systematic positional development before committing to the finish. The attacker must establish the figure-four leg entanglement, secure hip-to-hip connection, dominate the knee line to prevent defensive rotation, and isolate heel exposure before applying the finishing grip. This layered approach creates a near-inescapable submission when properly executed because each control layer removes one of the defender's escape options. The mechanical advantage of the Inside Sankaku configuration means that patient positional establishment followed by decisive finishing produces the highest percentage outcomes, while premature attacks before all layers are secured create windows for skilled opponents to escape or initiate counter leg attacks that neutralize the position.",
+    "overview": "Attacking the heel hook from Inside Sankaku demands systematic positional development before committing to the finish. The attacker must establish the figure-four leg entanglement, secure hip-to-hip connection, dominate the knee line to prevent defensive rotation, and isolate heel exposure before applying the finishing grip. This layered approach creates a near-inescapable submission when properly executed because each control layer removes one of the defender's escape options. The mechanical advantage of the Inside Sankaku configuration means that patient positional establishment followed by a slow finish produces the highest percentage outcomes, while premature attacks before all layers are secured create windows for skilled opponents to escape or initiate counter leg attacks that neutralize the position.",
     "key_principles": [
       "Establish all four control layers sequentially before attacking: entanglement structure, hip connection, knee line dominance, and heel exposure",
       "Position the blade of your wrist directly against the Achilles tendon where it meets the heel bone for maximum rotational leverage on the knee",
@@ -367,7 +367,7 @@
       },
       {
         "question": "What shows escape is no longer possible when finishing the heel hook from Inside Sankaku?",
-        "answer": "No escape remains when the blade grip is locked on the Achilles, the foot is clamped in your armpit, and torso rotation has begun. All three conditions must be met simultaneously: the blade grip has two-on-one reinforcement, the elbows are tight to your body with the foot clamped in the armpit, and your torso has started its rotational arc. At this point the defender cannot strip the grip, cannot rotate their leg to relieve pressure, and the mechanical advantage is entirely with the attacker. This is exactly when controlled pressure must be applied most carefully in training.",
+        "answer": "No escape remains when the blade grip is locked on the Achilles, the foot is clamped in your armpit, and torso rotation has begun. All three conditions must be met simultaneously: the blade grip has two-on-one reinforcement, the elbows are tight to your body with the foot clamped in the armpit, and your torso has started its rotational arc. At this point the defender cannot strip the grip, cannot rotate their leg to relieve pressure, and the mechanical advantage is entirely with the attacker. This is exactly when you turn most slowly, and stop as soon as the slack is gone.",
         "safety_critical": true,
         "distractors": {
           "plausible": [

@@ -203,8 +203,8 @@
       {
         "step_number": 7,
         "action": "Complete the finish with progressive pressure",
-        "description": "Continue the rotational pressure progressively, never jerking or accelerating suddenly. In training, apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. When the slack is gone, hold there and wait for the tap, in competition too, while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration.",
-        "timing": "5-7 seconds minimum in training"
+        "description": "Continue the rotational pressure progressively, never jerking or accelerating suddenly. Apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. When the slack is gone, hold there and wait for the tap, in competition too, while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration.",
+        "timing": "At least 5-7 seconds, until the slack is gone"
       }
     ],
     "common_counters": [
@@ -268,7 +268,7 @@
       {
         "error": "Applying the heel hook with sudden explosive force in training",
         "consequence": "Catastrophic knee injury to training partner including ACL, MCL, or LCL tears that may require surgery and months of recovery",
-        "correction": "Always apply rotational pressure progressively over 5-7 seconds minimum, pausing at increments to allow tap. Never jerk or accelerate force."
+        "correction": "Always apply rotational pressure progressively over 5-7 seconds minimum, pausing at increments to allow the tap, and stop when the slack is gone. Never jerk or accelerate force."
       },
       {
         "error": "Overcommitting to the heel hook when the defender has already freed their heel",
@@ -396,7 +396,7 @@
       },
       {
         "question": "What is the correct application speed for heel hooks in training and why is this critical?",
-        "answer": "In training, rotational force must be applied over a minimum of 5-7 seconds from initial pressure to maximum engagement, with pauses at each increment to allow your partner to assess and tap. This is critical because heel hooks damage knee ligaments before significant pain is felt by the defender. Heel hook damage can occur catastrophically and suddenly. Slow application gives both partners time to assess the position safely.",
+        "answer": "Rotational force must be applied over a minimum of 5-7 seconds, in competition too, with pauses at each increment to allow your partner to assess and tap. When the slack is gone, stop there and hold. This is critical because heel hooks damage knee ligaments before significant pain is felt by the defender. Heel hook damage can occur catastrophically and suddenly. Slow application gives both partners time to assess the position safely.",
         "safety_critical": true,
         "answer_line": "Slow, 5-7 sec, pausing to check",
         "distractors": {
@@ -602,7 +602,7 @@
       },
       {
         "question": "What defensive options are available against the heel hook from Cross Ashi-Garami?",
-        "answer": "Primary defenses include boot defense (flexing the knee to hide the heel), aggressive hand fighting to prevent grip consolidation, counter-entanglement entries when the attacker's inside leg is exposed, and spinning escapes when the cross configuration loosens. The most effective overall strategy combines boot defense with hand fighting to prevent the grip, while watching for escape windows during the attacker's positional adjustments.",
+        "answer": "Primary defenses include boot defense (flexing the knee to hide the heel), aggressive hand fighting to prevent grip consolidation, counter-entanglement entries when the attacker's inside leg is exposed, and spinning escapes when the cross configuration loosens. All of them belong before the heel turns: once it turns, tap. The most effective overall strategy combines boot defense with hand fighting to prevent the grip, while watching for escape windows during the attacker's positional adjustments.",
         "safety_critical": false,
         "answer_line": "Boot defense plus hand fighting",
         "distractors": {

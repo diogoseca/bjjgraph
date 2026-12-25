@@ -152,7 +152,7 @@
       "Maintain inside leg triangle integrity throughout the entire finishing sequence — any looseness in the triangle allows rotational escape",
       "Control the knee line by keeping your hips tight against the trapped leg, preventing the opponent from aligning their knee with the rotational force",
       "Expose the heel before gripping — strip the foot free from any hiding position by prying with your near-side hand before committing to the cup grip",
-      "Apply rotational force toward the opponent's little toe using your entire body, not just arm strength — hip bridge and torso rotation amplify breaking pressure",
+      "Apply rotational force toward the opponent's little toe using your entire body, not just arm strength — hip bridge and torso rotation multiply the force, so move slowly and stop at the first resistance",
       "Establish upper body control before attacking the heel — gripping their far leg, shorts, or wrist prevents the rotation that defeats most heel hook attempts",
       "Progress pressure gradually in training — the knee has no pain warning before structural failure, making controlled application essential for partner safety"
     ],
@@ -242,7 +242,7 @@
       {
         "error": "Using only arm strength for rotational breaking force instead of engaging the full posterior chain",
         "consequence": "Insufficient breaking force allows the opponent to resist and grip-fight their way free, while your arms fatigue rapidly and lose grip integrity",
-        "correction": "Drive rotation through hip bridge and torso turning, treating your arms as rigid connectors between the heel and your core. The lats, back, and hip extensors provide sustainable force that overwhelms grip-fighting defense."
+        "correction": "Drive rotation through hip bridge and torso turning, treating your arms as rigid connectors between the heel and your core. The lats, back, and hip extensors tire far later than the arms, so the turn stays slow and even until the slack is gone, and there you hold."
       },
       {
         "error": "Shallow cup grip where fingers only reach the mid-foot rather than wrapping fully over the heel bone",
@@ -257,7 +257,7 @@
       {
         "error": "Applying explosive rotational force in training rather than slow progressive pressure",
         "consequence": "Catastrophic knee injury to training partner — ACL, MCL, and meniscus damage can occur in under one second with explosive force, potentially ending their training career",
-        "correction": "Apply pressure over a minimum of 5-7 seconds in training, increasing gradually and pausing to allow your partner time to tap. The knee provides no pain warning before structural failure, making slow application a non-negotiable safety requirement."
+        "correction": "Apply pressure over a minimum of 5-7 seconds, in competition too, pausing to allow your partner time to tap, and stop when the slack is gone. The knee provides no pain warning before structural failure, making slow application a non-negotiable safety requirement."
       },
       {
         "error": "Neglecting upper body control and allowing opponent to sit up and rotate their torso toward you",
@@ -284,12 +284,12 @@
       {
         "phase": "Live Application — Positional Sparring",
         "focus": "Finishing against realistic defense and counter-strategies",
-        "description": "Positional sparring from established Honey Hole with partner defending at 70-90% resistance. Practice finishing against grip fighting, boot hiding, rotation attempts, and counter-entanglement. Rounds of 2 minutes — attacker must finish or maintain position, defender escapes or survives. Rotate partners to experience different body types and defensive styles."
+        "description": "Positional sparring from established Honey Hole with partner defending at 70-90% resistance. Practice finishing against grip fighting, boot hiding, rotation attempts, and counter-entanglement. Rounds of 2 minutes — attacker must finish or maintain position, defender escapes or survives. Rotate partners to experience different body types and defensive styles. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       },
       {
         "phase": "Competition Preparation — Chain Attacks",
         "focus": "Submission chains and transitional finishing under full resistance",
-        "description": "Live rounds starting from leg entanglement entries (X-guard, single leg X, ashi garami) flowing into Honey Hole and finishing the heel hook. Practice transitioning to kneebar, toe hold, or calf slicer when the heel hook is defended. Full resistance with experienced training partners. 5-minute rounds with emphasis on reading defensive reactions and selecting the correct chain."
+        "description": "Live rounds starting from leg entanglement entries (X-guard, single leg X, ashi garami) flowing into Honey Hole and finishing the heel hook. Practice transitioning to kneebar, toe hold, or calf slicer when the heel hook is defended. Full resistance with experienced training partners. 5-minute rounds with emphasis on reading defensive reactions and selecting the correct chain. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -430,7 +430,7 @@
       },
       {
         "question": "They hide the heel deep against their own body in Honey Hole—what submission chain follows?",
-        "answer": "Transition to the kneebar by extending their trapped leg and driving downward pressure on the knee joint. The boot-hiding defense actually straightens the leg and exposes the knee for kneebar finish. If they bend the knee to defend the kneebar, the heel re-emerges for the heel hook. This creates a binary dilemma: straighten the leg to hide the heel and expose the knee, or bend the knee to protect it and expose the heel. Alternate between threats based on their defensive choice.",
+        "answer": "Transition to the kneebar by clamping their trapped leg to your chest. The leg is straight or nearly so by then, so press only slowly, and not at all if it is straight: hold there and wait for the tap. The boot-hiding defense actually straightens the leg and exposes the knee for kneebar finish. If they bend the knee to defend the kneebar, the heel re-emerges for the heel hook. This creates a binary dilemma: straighten the leg to hide the heel and expose the knee, or bend the knee to protect it and expose the heel. Alternate between threats based on their defensive choice.",
         "safety_critical": false,
         "answer_line": "Kneebar, then back to heel hook",
         "distractors": {
@@ -593,7 +593,7 @@
       },
       {
         "question": "What is the highest-percentage defense when you first feel the Honey Hole triangle forming?",
-        "answer": "Explosive hip rotation toward the opponent's legs to enter 50-50 guard is the highest-percentage escape. This must be executed within 1-2 seconds of feeling the triangle form, before the opponent secures your heel. The rotation neutralizes their inside position advantage by creating symmetrical entanglement. Commit fully with maximum force — partial rotation fails and worsens your position. This escape becomes dramatically less effective once the opponent has upper body control or heel access.",
+        "answer": "Explosive hip rotation toward the opponent's legs to enter 50-50 guard is the highest-percentage escape. This must be executed within 1-2 seconds of feeling the triangle form, before the opponent secures your heel. The rotation neutralizes their inside position advantage by creating symmetrical entanglement. Commit fully with maximum force — partial rotation fails and worsens your position. Once a hand holds your heel, do not try it any more.",
         "safety_critical": false,
         "answer_line": "Rotate hips into 50-50 fast",
         "distractors": {

@@ -516,7 +516,7 @@
       },
       {
         "action": "Initiate counter leg entanglement by attacking the attacker's far leg to create a bilateral threat",
-        "when_to_use": "When the attacker has committed both hands to the toe hold grip and their legs are exposed, typically in 50-50 or neutral entanglement configurations",
+        "when_to_use": "When the attacker is still reaching for your toes and their legs are exposed, typically in 50-50 or neutral entanglement configurations. Once both hands are locked on your foot, do not race them: free the foot or tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "The attacker must abandon the toe hold to address your counter-attack, and the ensuing scramble can result in a sweep or guard recovery",
         "risk": "If the attacker's toe hold is already deep, your counter-entanglement may not develop fast enough to force a release before you need to tap"
@@ -524,7 +524,7 @@
     ],
     "escape_paths": [
       "Strip the figure-four grip at the wrist connection and immediately retract your foot by pulling your knee to your chest",
-      "Extend the captured leg fully to neutralize rotational leverage, then use the straight leg to push off and disengage the entanglement",
+      "Before the figure-four closes, extend the captured leg fully and use the straight leg to push off and disengage the entanglement",
       "Initiate counter leg entanglement on the attacker's exposed leg to force them to abandon the toe hold and address the bilateral threat"
     ],
     "favorable_outcomes": [
@@ -651,7 +651,7 @@
       {
         "phase": "Phase 4: Counter-Attack Development",
         "focus": "Using toe hold defense to create offensive opportunities",
-        "description": "Full resistance positional sparring where the defender practices using the attacker's toe hold commitment as an opportunity for counter-entanglement, sweeps, or guard recovery. Build the ability to turn defensive situations into transitions that improve your position rather than simply surviving."
+        "description": "Full resistance positional sparring where the defender practices using the attacker's toe hold commitment as an opportunity for counter-entanglement, sweeps, or guard recovery, always before the figure-four closes. Build the ability to turn defensive situations into transitions that improve your position rather than simply surviving."
       }
     ],
     "clips": [

@@ -45,7 +45,7 @@
         "recovery_time": "4-8 weeks with rest and rehabilitation"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive. The inside heel hook is the most dangerous submission in BJJ because the knee provides almost zero pain warning before catastrophic ligament failure. Apply rotational pressure incrementally over 2-3 seconds minimum, pausing at each stage to allow the defender time to perceive the threat and tap. Never jerk, spike, or explosively crank under any circumstances—including competition.",
+    "application_speed": "EXTREMELY SLOW and progressive. The inside heel hook is the most dangerous submission in BJJ because the knee provides almost zero pain warning before catastrophic ligament failure. Apply rotational pressure incrementally over at least 5-7 seconds, pausing at each stage to allow the defender time to perceive the threat and tap. Never jerk, spike, or explosively crank under any circumstances—including competition.",
     "tap_signals": [
       "Verbal tap (saying 'tap' or any distress signal)",
       "Physical hand tap on partner, their body, or the mat",
@@ -149,12 +149,12 @@
     },
     {
       "variation_name": "Belly-Down Inside Heel Hook",
-      "description": "Rolling finish where you rotate over your shoulder while maintaining heel grip, ending belly-down with opponent's leg trapped under your body. Creates enormous rotational torque by using your entire body weight as the lever arm.",
+      "description": "Rolling finish where you rotate over your shoulder with the heel held still, ending belly-down with opponent's leg trapped under your body: do not turn the heel while you roll. Belly down, your whole weight stands behind the turn, so a very small and slow movement reaches the end; stop at the first resistance.",
       "when_to_use": "When opponent attempts to rotate away or sit up during your standard finishing sequence, making the belly-down transition a natural follow"
     },
     {
       "variation_name": "Standing Opponent Heel Hook",
-      "description": "Applied when opponent attempts to stand from Honey Hole. Maintain leg triangle while elevating your hips to follow their standup, then pull them back down using heel grip as a lever. The standing attempt often exposes the heel more than floor defense.",
+      "description": "Applied when opponent attempts to stand from Honey Hole. Maintain leg triangle while elevating your hips to follow their standup, then bring them down slowly with your legs and hips, the heel held still. Never pull on the heel: they stand on that leg, so the pull turns the knee under their own weight. The standing attempt often exposes the heel more than floor defense.",
       "when_to_use": "When opponent commits to standing escape and you maintain tight leg triangle configuration throughout their elevation"
     }
   ],
@@ -256,7 +256,7 @@
       {
         "error": "Jerking or spiking the rotational pressure instead of gradual controlled application",
         "consequence": "Catastrophic knee injury to training partner including ACL, MCL, and meniscus tears requiring surgery. Explosive application bypasses the defender's ability to tap before damage occurs.",
-        "correction": "Apply rotation slowly over 2-3 seconds minimum, driving elbows toward your chest in a smooth arc. In training, always give your partner time to perceive the pressure and tap safely."
+        "correction": "Apply rotation slowly over at least 5-7 seconds, driving elbows toward your chest in a smooth arc. Stop when the slack is gone, hold there and wait for the tap, in training and in competition."
       },
       {
         "error": "Losing hip pressure while reaching forward for the heel grip",
@@ -324,7 +324,7 @@
         "answer_line": "The slack is gone, the heel resists",
         "distractors": {
           "plausible": [
-            "Opponent grimaces or yells",
+            "Your forearms start to burn",
             "Your grip slips on the ankle"
           ],
           "trap": [

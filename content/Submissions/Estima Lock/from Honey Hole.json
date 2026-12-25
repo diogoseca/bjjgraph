@@ -205,7 +205,7 @@
       {
         "counter": "Active toe curling and plantar flexion to resist dorsiflexion and prevent forearm placement",
         "effectiveness": "Medium",
-        "your_response": "Use your body weight through the forearm rather than arm strength alone to overcome resistance. Reposition forearm slightly higher on the ankle where plantar flexion provides less protection",
+        "your_response": "Do not press through the resistance: when the toes give way, the whole weight lands on the ankle. Reposition the forearm slightly higher on the ankle where plantar flexion provides less protection, and go on slowly from there",
         "targets_outcome": "Honey Hole/Top"
       },
       {
@@ -485,7 +485,7 @@
       {
         "error": "Attempting to pull foot straight back against the inside leg triangle after the lock is secured",
         "consequence": "Linear pulling against the triangle is mechanically impossible and wastes critical energy while the attacker settles the lock deeper and begins applying pressure",
-        "correction": "Use rotational movement rather than linear extraction. Rotate your hips to change the angle of your trapped leg relative to the triangle, creating slack for extraction"
+        "correction": "Once the lock is secured, do not pull and do not turn: tap. Before that, use rotational movement rather than linear extraction: rotate your hips to change the angle of your trapped leg relative to the triangle, creating slack for extraction"
       },
       {
         "error": "Delaying the tap when dorsiflexion pressure is applied hoping to escape",
@@ -594,7 +594,7 @@
       {
         "phase": "Phase 4: Live Defense Sparring",
         "focus": "Full resistance positional sparring from Honey Hole bottom",
-        "description": "Start in Honey Hole bottom with partner at 80% resistance using full submission chain including heel hooks, kneebars, and Estima Lock. Defender must survive 30 seconds or escape. Focus on maintaining defensive awareness across multiple threats simultaneously and tapping appropriately when caught. 5-minute rounds."
+        "description": "Start in Honey Hole bottom with partner at 80% resistance using full submission chain including heel hooks, kneebars, and Estima Lock. The attacker turns no heel and presses no lock further than the first resistance. Defender works to escape and taps as soon as a lock is closed: a tap in time counts as a good round, not as a loss. 5-minute rounds."
       }
     ],
     "clips": []

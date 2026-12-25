@@ -202,7 +202,7 @@
       {
         "step_number": 6,
         "action": "Apply progressive rotational torque",
-        "description": "Slowly extend your hips forward while rotating the heel laterally using your figure-four grip. The torque should travel through the ankle into the knee joint, attacking the lateral ligament complex. Apply pressure over a minimum of five seconds in training, only until the slack is gone, then hold there and wait for the tap. Your legs maintain squeeze pressure throughout to prevent any escape during the finish.",
+        "description": "Slowly extend your hips forward while rotating the heel laterally using your figure-four grip. The torque should travel through the ankle into the knee joint, attacking the lateral ligament complex. Apply pressure over a minimum of five seconds, in competition too, only until the slack is gone, then hold there and wait for the tap. Your legs maintain squeeze pressure throughout to prevent any escape during the finish.",
         "timing": "3-7 seconds (slow and controlled)"
       },
       {
@@ -252,7 +252,7 @@
       {
         "error": "Applying rotational force suddenly or explosively instead of progressively",
         "consequence": "Causes serious knee injury before the defender can tap—potential ACL or MCL tear with career-ending consequences",
-        "correction": "Always apply rotation over a minimum of five seconds in training, increasing pressure gradually and pausing at any resistance to allow the tap"
+        "correction": "Always apply rotation over a minimum of five seconds, in competition too, and stop at the first resistance: hold there for the tap"
       },
       {
         "error": "Neglecting free leg control during the finishing sequence",
@@ -340,7 +340,7 @@
       },
       {
         "question": "What is the minimum application speed for the outside heel hook during training and why?",
-        "answer": "The minimum application time is 5-7 seconds of progressive pressure in training, with absolutely no sudden rotation at any point. This is critical because the knee's lateral ligaments can tear before the defender perceives pain. Rapid application can cause CRITICAL injury (ACL/MCL tear requiring 6-12 months recovery with surgery) before the defender has time to tap. Always apply pressure incrementally and pause at any resistance.",
+        "answer": "The minimum application time is 5-7 seconds of progressive pressure in training, with absolutely no sudden rotation at any point. This is critical because the knee's lateral ligaments can tear before the defender perceives pain. Rapid application can cause CRITICAL injury (ACL/MCL tear requiring 6-12 months recovery with surgery) before the defender has time to tap. Stop at the first resistance, hold there and wait for the tap.",
         "safety_critical": true,
         "answer_line": "5-7 sec, no sudden rotation",
         "distractors": {

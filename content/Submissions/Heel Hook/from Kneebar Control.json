@@ -292,7 +292,7 @@
       {
         "phase": "Phase 4: Live Integration and Competition Simulation",
         "focus": "Integrating the chain into full leg lock exchanges under realistic conditions",
-        "description": "Full positional sparring from various leg entanglements with all submissions available. Practitioner must find kneebar control organically and execute the heel hook redirect against full resistance. Maintain strict safety protocols. Review and analyze decision-making after each round."
+        "description": "Full positional sparring from various leg entanglements with all submissions available. Practitioner must find kneebar control organically and execute the heel hook redirect against full resistance. Maintain strict safety protocols. Review and analyze decision-making after each round. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -388,7 +388,7 @@
       },
       {
         "question": "What makes the heel hook from kneebar control more dangerous than the kneebar itself?",
-        "answer": "The kneebar attacks through extension, mainly the posterior cruciate ligament and the joint capsule, and it too can do damage before pain comes. The heel hook attacks through rotation, which loads the ACL, MCL, and LCL at once with minimal pain warning. Defenders often do not perceive significant pain until structural damage has already occurred. This makes the heel hook substantially more dangerous, demanding extremely slow application in training and immediate release on any tap signal.",
+        "answer": "The kneebar attacks through extension, mainly the posterior cruciate ligament and the joint capsule, and it too can do damage before pain comes. The heel hook attacks through rotation, which loads the ACL, MCL, and LCL at once with minimal pain warning. Defenders often do not perceive significant pain until structural damage has already occurred. This makes the heel hook substantially more dangerous, demanding extremely slow application, in competition too, and immediate release on any tap signal.",
         "safety_critical": true,
         "answer_line": "Rotation tears ligaments silently",
         "distractors": {

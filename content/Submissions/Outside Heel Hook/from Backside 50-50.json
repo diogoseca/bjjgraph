@@ -55,7 +55,7 @@
         "recovery_time": "2-6 weeks depending on severity"
       }
     ],
-    "application_speed": "SLOW and progressive. Apply rotation gradually over 2-3 seconds minimum. Never jerk, spike, or explosively rotate the heel. The knee ligaments targeted provide almost no pain warning before structural failure, making controlled application speed the single most important safety practice.",
+    "application_speed": "SLOW and progressive. Apply rotation gradually over at least 5-7 seconds. Never jerk, spike, or explosively rotate the heel. The knee ligaments targeted provide almost no pain warning before structural failure, making controlled application speed the single most important safety practice.",
     "tap_signals": [
       "Verbal tap (saying 'tap' or any distress signal)",
       "Physical hand tap on partner, your body, or the mat (single or repeated)",
@@ -225,14 +225,14 @@
       {
         "step_number": 6,
         "action": "Apply controlled lateral rotation",
-        "description": "Begin applying steady lateral rotation by turning the opponent's heel outward, away from their centerline, while your elbow anchors against their inner thigh as the fulcrum. The rotation must be progressive and controlled, never explosive. Increase rotational pressure gradually over two to three seconds minimum, providing your training partner adequate time to recognize the submission building and tap before structural damage occurs.",
-        "timing": "2-3 seconds of progressive, controlled rotation"
+        "description": "Begin applying steady lateral rotation by turning the opponent's heel outward, away from their centerline, while your elbow anchors against their inner thigh as the fulcrum. The rotation must be progressive and controlled, never explosive. Turn slowly over at least five to seven seconds, and only until the slack is gone: the knee can be damaged before it hurts.",
+        "timing": "At least 5-7 seconds, until the slack is gone"
       },
       {
         "step_number": 7,
         "action": "Extend hips to amplify finishing pressure",
-        "description": "While maintaining lateral heel rotation, drive your hips forward in a posterior extension movement. This hip drive amplifies the rotational torque on the knee by adding a secondary force vector perpendicular to the rotation. The combination of lateral rotation and hip extension creates compound pressure on the lateral knee structures that becomes extremely difficult to defend once fully established.",
-        "timing": "Simultaneous with final rotation phase, 1-2 seconds"
+        "description": "Your hips are only for slack that is still left: bring them forward slowly while the heel stays where it is. Rotation and hip extension together multiply the force on the knee, so stop at the first resistance. If the heel already resists, do not use the hips at all.",
+        "timing": "Slowly, and only while there is slack"
       },
       {
         "step_number": 8,
@@ -276,7 +276,7 @@
       {
         "error": "Applying explosive rotational force rather than controlled progressive rotation",
         "consequence": "Dramatically increases injury risk to training partner's knee ligaments, which provide almost no pain signal before structural failure. Also reduces finish percentage as explosive movement often breaks grip structure.",
-        "correction": "Rotate the heel steadily over 2-3 seconds minimum. Think of wringing a towel slowly rather than snapping a stick. In training, always apply at a speed that allows your partner to tap before damage occurs."
+        "correction": "Turn the heel steadily over at least 5-7 seconds, in competition too. Stop as soon as the slack is gone, hold there and wait for the tap."
       },
       {
         "error": "Gripping the toes or forefoot instead of cupping the heel bone properly",
@@ -323,7 +323,7 @@
       {
         "phase": "Phase 5: Live Positional Sparring",
         "focus": "Full-speed application against resisting opponents",
-        "description": "Positional sparring starting from backside 50-50 with full resistance. Attacker works to finish the heel hook or transition to alternative attacks. Defender works to escape or reverse. Both partners must respect tap protocols. 3-minute rounds with alternating roles. Assess finish rate and identify areas for improvement."
+        "description": "Positional sparring starting from backside 50-50 with full resistance. Attacker works to finish the heel hook or transition to alternative attacks. Defender works to escape or reverse. Both partners must respect tap protocols. 3-minute rounds with alternating roles. Assess finish rate and identify areas for improvement. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -478,8 +478,8 @@
       "Grip prevention over grip breaking: Invest energy in preventing the attacker from establishing the initial heel cup grip rather than trying to break an already-established reinforced grip configuration",
       "Hip mobility maintenance: Constant hip movement prevents the attacker from settling into optimal finishing position and creates opportunities for rotation or extraction escapes",
       "Early recognition saves ligaments: Detect the heel hook setup during the attacker's grip establishment phase when defense is still viable, not during the rotation phase when structural damage may already be occurring",
-      "Tap early and protect your training career: Heel hooks provide minimal proprioceptive warning before ligament failure, making early tapping in training essential for long-term joint health",
-      "Rotate toward the attack direction: Turn your body toward the attacker to neutralize rotational pressure on the knee rather than turning away, which amplifies the rotational force"
+      "Tap early and protect your training career: Heel hooks provide minimal proprioceptive warning before ligament failure, so tap as soon as the heel turns, in training and in competition alike",
+      "Rotate toward the attack direction: As the grip closes, before the heel turns, turn your body toward the attacker and never away, which adds to the force; once the heel turns, tap"
     ],
     "recognition_cues": [
       "Attacker's near hand releases upper-body positional control and reaches toward your foot, ankle, or heel area",
@@ -521,7 +521,7 @@
     "escape_paths": [
       "Rotate entire body toward the attacker during the grip establishment phase, converting the asymmetric backside 50-50 to standard 50-50 where defensive options are significantly better and the positional hierarchy is more neutral",
       "Extract trapped leg through internal hip rotation combined with explosive bridging and framing against attacker's hips, recovering to open guard or standing when attacker's knee-line control is momentarily reduced",
-      "Counter-attack the attacker's own heel when they overcommit both hands to your heel, creating a mutual threat that forces them to release your heel to defend their own knee"
+      "Counter-attack the attacker's own heel only while yours is still hidden and they reach for it with both hands, creating a mutual threat; once they hold your heel, do not race them"
     ],
     "favorable_outcomes": [
       {
@@ -542,12 +542,12 @@
       {
         "error": "Turning away from the attacker during the heel hook attempt, rotating the body in the direction that amplifies rotational force",
         "consequence": "Turning away from the attacker adds your own rotational movement to their heel hook rotation, dramatically accelerating the torque on your knee ligaments. This is the single most dangerous defensive error as it can cause instant ligament damage.",
-        "correction": "Always rotate toward the attacker, not away. Turning toward them reduces the rotational differential between your body and your trapped heel. If you must move, turn into the direction of the attack to neutralize rotational pressure rather than amplify it."
+        "correction": "Always rotate toward the attacker, not away. Turning toward them reduces the rotational differential between your body and your trapped heel. All of this belongs before the heel turns; once it turns, do not move: tap."
       },
       {
         "error": "Waiting too long to tap, attempting to tough out the pressure or escape during active rotation",
         "consequence": "Heel hooks damage knee ligaments before significant pain signals are generated. By the time you feel sharp pain, structural damage to the LCL, ACL, or meniscus may have already occurred, potentially requiring months of rehabilitation or surgical reconstruction.",
-        "correction": "Tap immediately upon feeling rotational pressure on your knee joint during training. There is no benefit to enduring heel hook pressure in practice. In competition, the decision to continue defending is personal, but understand the risk of catastrophic and potentially career-ending knee injury."
+        "correction": "Tap immediately upon feeling rotational pressure on your knee joint, in training and in competition alike. The knee tears before it hurts, and no match is worth that."
       },
       {
         "error": "Using both hands for grip fighting without maintaining any frame against the attacker's body",
@@ -573,7 +573,7 @@
       },
       {
         "question": "Why is turning away from the attacker during a heel hook attempt the most dangerous defensive error?",
-        "answer": "Turning away from the attacker adds your own body's rotational momentum to the attacker's heel hook rotation. This compounds the rotational force on your knee ligaments, potentially doubling or tripling the torque applied. Because knee ligaments fail without adequate pain warning, this amplified force can cause instant structural damage. Always rotate toward the attacker to reduce the rotational differential, or remain stationary while working grip defense.",
+        "answer": "Turning away from the attacker adds your own body's rotational momentum to the attacker's heel hook rotation. This compounds the rotational force on your knee ligaments, potentially doubling or tripling the torque applied. Because knee ligaments fail without adequate pain warning, this amplified force can cause instant structural damage. Before the heel turns, rotate toward the attacker or stay still and work on the grips; once it turns, do not move, tap.",
         "safety_critical": true,
         "answer_line": "Adds your rotation to theirs",
         "distractors": {
@@ -588,7 +588,7 @@
       },
       {
         "question": "At what point should you tap to an Outside Heel Hook in training?",
-        "answer": "Tap immediately upon feeling any rotational pressure on your knee joint during training. Do not wait for pain, as heel hooks can cause ligament tears before pain signals reach your brain. The moment you feel your knee being twisted against its natural range of motion, or the moment you recognize that the attacker has a secured reinforced grip with their elbow inside your thigh and rotation has begun, you should tap. Protecting your knees for decades of training is more valuable than any single training exchange.",
+        "answer": "Tap immediately upon feeling any rotational pressure on your knee joint, in competition too. Do not wait for pain, as heel hooks can cause ligament tears before pain signals reach your brain. The moment you feel your knee being twisted against its natural range of motion, or the moment you recognize that the attacker has a secured reinforced grip with their elbow inside your thigh and rotation has begun, you should tap. Protecting your knees for decades of training is more valuable than any single training exchange.",
         "safety_critical": true,
         "answer_line": "Tap at first rotational pressure",
         "distractors": {
@@ -618,7 +618,7 @@
       },
       {
         "question": "When is it appropriate to attempt a counter heel hook on the attacker's leg as a defensive strategy?",
-        "answer": "Counter-attacking the attacker's heel is appropriate only when they have committed both hands heavily to your heel and their own legs become exposed within your entanglement. This typically happens when they are so focused on finishing your heel that they neglect their own leg defense. However, this is a high-risk strategy—if you reach for their heel while yours is exposed, you may get finished first. Only attempt the counter when your own heel is hidden and the attacker's heel is clearly accessible.",
+        "answer": "Counter-attacking the attacker's heel is appropriate only while your own heel is hidden and their hands do not hold it, and their legs are exposed within your entanglement. This typically happens when they are so focused on reaching for your heel that they neglect their own leg defense. However, this is a high-risk strategy: once their hands hold your heel, do not race them, defend it first, and tap as soon as it turns.",
         "safety_critical": false,
         "answer_line": "Only once your own heel is hid",
         "distractors": {

@@ -211,7 +211,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotation",
-        "description": "Turn your entire torso away from the opponent while keeping your elbows pinched and the foot secured in your armpit. The rotation should come from your core and hips, not your arms. Move in millimeters, applying slow progressive pressure along the rotational axis of the opponent's knee. In training, this is catch-and-release only - never apply full rotational force.",
+        "description": "Turn your entire torso away from the opponent while keeping your elbows pinched and the foot secured in your armpit. The rotation should come from your core and hips, not your arms. Move in millimeters, applying slow progressive pressure along the rotational axis of the opponent's knee. This is catch-and-release only - never apply full rotational force, in competition either.",
         "timing": "2-5 seconds"
       },
       {
@@ -271,7 +271,7 @@
       {
         "error": "Applying explosive or jerking rotational force",
         "consequence": "Catastrophic knee ligament damage to training partner including MCL tear, ACL tear, or meniscus damage requiring surgery and months of rehabilitation",
-        "correction": "Apply rotation in millimeters with progressive slow pressure. In training, always catch and release. The inside heel hook provides zero pain warning before ligament failure - there is no margin for explosive application."
+        "correction": "Apply rotation in millimeters with progressive slow pressure. Always catch and release, in competition too. The inside heel hook provides zero pain warning before ligament failure - there is no margin for explosive application."
       },
       {
         "error": "Crossing ankles incorrectly in the figure-four, weakening entanglement structure",
@@ -429,7 +429,7 @@
       },
       {
         "question": "What does hip extension add to the heel hook finish, and when should you apply it?",
-        "answer": "Hip extension adds a secondary force vector that combines with rotation to dramatically increase pressure on the knee ligaments. It works by driving your hips forward while maintaining the rotational alignment, creating both twisting and hyperextension forces simultaneously. Use it only to take up the last slack, while the heel still turns freely. If there is resistance and no tap comes, add nothing: hold and wait, or let go. In training, hip extension should be applied with extreme caution and minimal force because it represents the highest-risk phase of the submission where ligament failure occurs most rapidly.",
+        "answer": "Hip extension adds a secondary force vector that combines with rotation to dramatically increase pressure on the knee ligaments. It works by driving your hips forward while maintaining the rotational alignment, creating both twisting and hyperextension forces simultaneously. Use it only to take up the last slack, while the heel still turns freely. If there is resistance and no tap comes, add nothing: hold and wait, or let go. In competition too, hip extension should be applied with extreme caution and minimal force because it represents the highest-risk phase of the submission where ligament failure occurs most rapidly.",
         "safety_critical": true,
         "answer_line": "Adds hyperextension after rotation",
         "distractors": {

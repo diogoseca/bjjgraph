@@ -264,7 +264,7 @@
       {
         "error": "Applying rotational force too quickly during training without giving partner time to tap",
         "consequence": "Severe knee ligament injury that can require surgical reconstruction and months of rehabilitation, potentially ending a training partner's ability to train permanently",
-        "correction": "Apply all rotational force over a minimum of 5-7 seconds in training. Pause at each increment of pressure to verify your partner's response. Treat every training rep as if your partner's knee health depends on your control, because it does."
+        "correction": "Apply all rotational force over a minimum of 5-7 seconds, in competition too. Pause at each increment of pressure to verify your partner's response, and stop when the slack is gone. Treat every training rep as if your partner's knee health depends on your control, because it does."
       }
     ],
     "training_progressions": [
@@ -586,7 +586,7 @@
       },
       {
         "question": "Why is explosively yanking your leg out dangerous once they have heel control?",
-        "answer": "Explosive leg retraction creates kinetic energy that adds to the rotational force already being applied to your knee by the attacker's grip. Instead of helping you escape, the pulling motion accelerates the very mechanics that cause ligament damage. The correct response is to move your body toward the attacker to reduce extension and rotational stress, then systematically address their grips before attempting any leg movement.",
+        "answer": "Explosive leg retraction creates kinetic energy that adds to the rotational force already being applied to your knee by the attacker's grip. Instead of helping you escape, the pulling motion accelerates the very mechanics that cause ligament damage. Before the heel turns, move your body toward the attacker and address their grips before attempting any leg movement. Once it turns, do not move: tap at once.",
         "safety_critical": true,
         "answer_line": "Move toward attacker, don't pull",
         "distractors": {

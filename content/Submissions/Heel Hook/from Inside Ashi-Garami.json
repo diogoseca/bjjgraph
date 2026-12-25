@@ -209,7 +209,7 @@
         "step_number": 5,
         "action": "Generate controlled rotational torque",
         "description": "Begin turning the captured heel toward your centerline by rotating your forearms as a unit while simultaneously extending your hips away from the opponent. The combination of heel rotation and hip extension creates compound rotational force on the knee. Apply this force slowly and progressively, never jerking or explosively twisting.",
-        "timing": "3-5 seconds of progressive pressure increase in training"
+        "timing": "At least 5-7 seconds, until the slack is gone"
       },
       {
         "step_number": 6,
@@ -496,7 +496,7 @@
       },
       {
         "question": "Inside Heel Hook: when can they no longer escape safely?",
-        "answer": "The point of no escape occurs once the figure-four finishing grip is established (Kimura grip on your own wrist) with the heel tucked into the armpit AND rotational tension has begun. At this stage, the mechanical advantage is overwhelming and any explosive escape attempt by the defender risks catastrophic knee damage because the rotational force is already loaded through the joint. The defender's only safe option is to tap immediately. As the attacker, recognizing this threshold means you must apply the remaining pressure with extreme control because your partner's safety depends entirely on your discipline.",
+        "answer": "The point of no escape occurs once the figure-four finishing grip is established (Kimura grip on your own wrist) with the heel tucked into the armpit AND rotational tension has begun. At this stage, the mechanical advantage is overwhelming and any explosive escape attempt by the defender risks catastrophic knee damage because the rotational force is already loaded through the joint. The defender's only safe option is to tap immediately. As the attacker, recognizing this threshold means you add nothing once the slack is gone, because your partner's safety depends entirely on your discipline.",
         "safety_critical": true,
         "answer_line": "Figure-four locked, tension on",
         "distractors": {
@@ -543,7 +543,7 @@
       },
       {
         "question": "Why apply the inside heel hook slowly in training, and what injuries does fast application cause?",
-        "answer": "The inside heel hook must always be applied slowly because the knee joint has virtually no proprioceptive feedback for rotational stress—the defender often cannot feel it tighten until the damage is done. Fast application causes complete MCL and ACL tears, meniscus destruction, and potential LCL damage in under one second. These injuries require surgical reconstruction (ACL replacement using hamstring or patellar tendon graft) and 9-12 months of rehabilitation. A single explosive crank in training can end a partner's competitive career permanently. There is zero justification for fast application in any training context.",
+        "answer": "The inside heel hook must always be applied slowly because the knee joint has virtually no proprioceptive feedback for rotational stress—the defender often cannot feel it tighten until the damage is done. Fast application causes complete MCL and ACL tears, meniscus destruction, and potential LCL damage in under one second. These injuries require surgical reconstruction (ACL replacement using hamstring or patellar tendon graft) and 9-12 months of rehabilitation. A single explosive crank in training can end a partner's competitive career permanently. There is no justification for a fast turn, in competition either.",
         "safety_critical": true,
         "answer_line": "Knee cannot sense rotation loading",
         "distractors": {
@@ -686,7 +686,7 @@
       {
         "error": "Explosively yanking the trapped leg free while rotational pressure is being applied to the knee",
         "consequence": "The sudden extraction under rotational torque can tear the same ligaments the heel hook targets, essentially submitting yourself through your own escape attempt",
-        "correction": "First neutralize the rotational pressure by turning your knee toward the attacker, then methodically work to strip the grip and extract the leg with controlled movement. Never force extraction against active rotational torque."
+        "correction": "Once there is rotational pressure on the knee, tap: no way out is safe any more. The escape belongs before that: as they take the heel, turn your knee toward the attacker, then strip the grip and draw the leg out with controlled movement."
       },
       {
         "error": "Reaching down with both hands to fight the heel grip while leaving your upper body unsupported and flat on your back",

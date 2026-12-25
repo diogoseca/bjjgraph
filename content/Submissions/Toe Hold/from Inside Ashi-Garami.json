@@ -228,7 +228,7 @@
       {
         "counter": "Rolling with the rotation to relieve pressure and escape the entanglement",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll by adjusting your body angle to maintain the rotational vector. If they roll toward you, switch to the reverse toe hold grip. If they roll away, tighten your ashi-garami control and re-establish the rotation from the new angle.",
+        "your_response": "Follow their roll by adjusting your body angle to maintain the rotational vector. If they roll toward you, the rotation grows by itself: take the pressure off at once. If they roll away, follow with your ashi-garami control without turning the foot any further, and start slowly again once you both lie still.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -268,7 +268,7 @@
       {
         "error": "Applying pressure too quickly in training",
         "consequence": "Ankle ligaments and foot structures can fail without significant warning, causing sprains, tears, or fractures before the training partner has time to tap",
-        "correction": "Apply all rotational pressure over 5-7 seconds minimum. Pause at each increment of pressure to allow the training partner time to assess and tap. Never snap or jerk the toe hold in any training context"
+        "correction": "Apply all rotational pressure over 5-7 seconds minimum. Stop at the first firm resistance and wait there for the tap. Never snap or jerk the toe hold, in training or in competition"
       },
       {
         "error": "Elbow positioned too high on the shin instead of against the outside of the ankle",
@@ -285,7 +285,7 @@
       {
         "phase": "Phase 2: Controlled Finishing",
         "focus": "Applying gradual rotational pressure with safety awareness",
-        "description": "With a cooperative partner, practice applying the toe hold with extremely slow and controlled pressure. Partner provides verbal feedback at each level of pressure and taps at 30-40% of their actual limit. Focus on body mechanics for generating rotation, elbow positioning, and immediate release on tap. 10 repetitions per session with full safety protocols."
+        "description": "With a cooperative partner, practice applying the toe hold with extremely slow and controlled pressure. Partner provides verbal feedback at each level of pressure and taps at the first resistance, long before anything hurts. Focus on body mechanics for generating rotation, elbow positioning, and immediate release on tap. 10 repetitions per session with full safety protocols."
       },
       {
         "phase": "Phase 3: Chain Attacks",
@@ -882,7 +882,7 @@
       },
       {
         "question": "Toe Hold, your free-leg hip post keeps getting cleared: what now?",
-        "answer": "When single-leg posting fails, switch to a cycling strategy where you immediately re-post after each push-off. If the attacker is controlling your free leg, use your hands to push their controlling hand off your free leg before re-posting. Alternatively, angle your free leg post to their shoulder or bicep rather than hip, which is harder to push away. If posting continues to fail, shift to grip fighting on the figure-four itself using both hands to strip their secondary grip (the wrist-controlling hand). As a last resort, sit up to threaten their upper body, which forces them to choose between maintaining the toe hold and defending the counter-threat. Never remain passive - cycle between these options rapidly.",
+        "answer": "When single-leg posting fails, switch to a cycling strategy where you immediately re-post after each push-off. If the attacker is controlling your free leg, use your hands to push their controlling hand off your free leg before re-posting. Alternatively, angle your free leg post to their shoulder or bicep rather than hip, which is harder to push away. If posting continues to fail, shift to grip fighting on the figure-four itself using both hands to strip their secondary grip (the wrist-controlling hand). As a last resort, sit up to threaten their upper body, which forces them to choose between maintaining the toe hold and defending the counter-threat. All of this belongs before the foot turns: once it turns, tap at once.",
         "safety_critical": false,
         "answer_line": "Cycle re-posts, target shoulder",
         "distractors": {
