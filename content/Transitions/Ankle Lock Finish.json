@@ -128,8 +128,8 @@
       },
       {
         "step_number": 5,
-        "action": "Apply breaking pressure",
-        "description": "Simultaneously arch your back strongly, extend your hips upward, and pull the heel toward your shoulder. The pressure comes from your entire body coordination, not arm strength alone. It forces the foot straight, toes away from their shin."
+        "action": "Straighten the foot slowly",
+        "description": "Slowly arch your back, extend your hips upward, and pull the heel toward your shoulder, all at the same time. The pressure comes from your entire body coordination, not arm strength alone. It brings the foot straight, toes away from their shin. Stop when the slack is gone: hold, wait for the tap, and let go at once."
       },
       {
         "step_number": 6,
@@ -274,7 +274,7 @@
       },
       {
         "question": "What breaking mechanics generate effective pressure for the finish?",
-        "answer": "The break comes from arching your back and extending your hips while pulling the heel tight to your chest — not from arm strength alone. Coordinate the full body: arch strongly as you pull the heel to your chest and extend your hips upward to drive downward pressure into the ankle, so that the foot is forced straight, toes away from their shin. Hip extension and back arch working together produce the finishing force.",
+        "answer": "The break comes from arching your back and extending your hips while pulling the heel tight to your chest — not from arm strength alone. Coordinate the full body: arch slowly as you pull the heel to your chest and extend your hips upward, so that the foot is brought straight, toes away from their shin. Stop when the slack is gone. Hip extension and back arch working together produce the finishing force.",
         "distractors": {
           "plausible": [
             "Squeeze knees and hold still",
