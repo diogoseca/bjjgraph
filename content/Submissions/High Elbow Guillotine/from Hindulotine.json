@@ -138,12 +138,12 @@
       {
         "step_number": 5,
         "action": "Close the enclosure",
-        "description": "Adjust body position and elbow connection gradually rather than cranking the neck upward."
+        "description": "Adjust body position and elbow connection gradually rather than cranking the neck upward. When both sides of the neck are closed, keep the elbow at that height and wait."
       },
       {
         "step_number": 6,
         "action": "Release the grip",
-        "description": "Open the hands and remove all neck pressure on the first stop signal."
+        "description": "Open the hands and remove all neck pressure at the first stop signal, or if they go limp or quiet."
       }
     ],
     "common_counters": [

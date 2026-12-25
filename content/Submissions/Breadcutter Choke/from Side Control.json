@@ -207,7 +207,7 @@
         "step_number": 7,
         "action": "Maintain Pressure and Monitor",
         "description": "Hold the finishing position with your hips sprawled. Once the choke is closed, hold it and do not add to it. Monitor continuously for tap signals including verbal taps, physical taps, and body going limp. Release immediately upon any tap signal. The choke should produce a tap within three to five seconds of full application.",
-        "timing": "3-5 seconds maximum to finish"
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
