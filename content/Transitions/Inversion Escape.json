@@ -179,7 +179,7 @@
       {
         "counter": "Opponent transitions to kneebar as you invert, changing attack angle",
         "effectiveness": "Medium",
-        "your_response": "Complete inversion faster and pull knee tight to chest; the kneebar requires extension which your curled position denies",
+        "your_response": "Pull the knee tight to your chest first, then complete the inversion; the kneebar requires extension which your curled position denies. If the leg is already held straight, stop and tap",
         "targets_outcome": "Honey Hole/Bottom"
       }
     ],
@@ -187,7 +187,7 @@
       {
         "error": "Attempting inversion after opponent has secured heel hook grip",
         "consequence": "Inverting with heel grip allows opponent to finish submission during your rotation, causing severe knee injury from rotational force combined with their breaking mechanics",
-        "correction": "Only attempt inversion when heel is not yet captured. If heel is gripped, switch to grip fighting defense and prepare to tap if breaking pressure begins"
+        "correction": "Only attempt inversion when heel is not yet captured. If heel is gripped, switch to grip fighting defense, and tap as soon as the heel begins to turn"
       },
       {
         "error": "Half-committed inversion without full explosive rotation",
@@ -403,13 +403,13 @@
   "defender": {
     "name": "Inversion Escape Defender",
     "description": "Against the Inversion Escape, you take the heel hook grip early, drive your hips forward to deny them space and follow the roll or switch to a kneebar.",
-    "overview": "As the defender against the Inversion Escape, you are the Honey Hole top player whose opponent is attempting to invert and extract their trapped leg from your inside leg triangle. Your primary objectives are to recognize the escape attempt early, maintain your entanglement control through the rotation, and either prevent the extraction entirely or capitalize on the movement to secure a submission finish. The inversion creates a brief period of chaotic movement where your opponent's knee is particularly vulnerable - understanding this dynamic allows you to make critical decisions about whether to follow the rotation, secure the heel during movement, or transition to alternative attacks like kneebar.\n\nDefense against the Inversion Escape requires reading your opponent's preparatory movements - particularly the free leg posting and grip adjustments that telegraph the explosive rotation. The most effective counter-strategy is preventing the escape entirely by securing your heel hook grip before they can initiate, but if they begin inverting, you must decide instantly whether to follow their rotation with hip pressure or capitalize on the rotational exposure to finish a submission. Hesitation in either direction results in the escape succeeding.",
+    "overview": "As the defender against the Inversion Escape, you are the Honey Hole top player whose opponent is attempting to invert and extract their trapped leg from your inside leg triangle. Your primary objectives are to recognize the escape attempt early, maintain your entanglement control through the rotation, and either prevent the extraction entirely or capitalize on the movement to secure a submission finish. The inversion creates a brief period of chaotic movement where your opponent's knee is particularly vulnerable - so tighten nothing while they turn: follow the rotation with your hips, and go to the heel or to an alternative attack like the kneebar once they are still.\n\nDefense against the Inversion Escape requires reading your opponent's preparatory movements - particularly the free leg posting and grip adjustments that telegraph the explosive rotation. The most effective counter-strategy is preventing the escape entirely by securing your heel hook grip before they can initiate, but if they begin inverting, you must decide instantly whether to follow their rotation with hip pressure or wait for the end of the turn and take the leg again. Hesitation in either direction results in the escape succeeding.",
     "key_principles": [
       "Secure heel hook grip as rapidly as possible after establishing the triangle - eliminating the escape window entirely is the best defense",
       "Read opponent's free leg posting and grip changes as early indicators of imminent inversion attempt",
       "Drive hips forward and maintain heavy pressure to deny the space needed for explosive rotation",
       "Follow opponent's rotation with your own hip movement rather than remaining static when they begin inverting",
-      "If opponent initiates inversion before you grip the heel, immediately transition to kneebar or secure the heel during their rotation when it becomes momentarily exposed",
+      "If opponent initiates inversion before you grip the heel, follow with your hips and take the kneebar or the heel only when the rotation has stopped",
       "Control opponent's far knee or pants grip to limit their ability to generate rotational force from their posted leg"
     ],
     "recognition_cues": [
@@ -423,7 +423,7 @@
         "action": "Immediately secure heel hook grip with four-fingers-over, thumb-under configuration before opponent can initiate inversion",
         "when_to_use": "The moment you feel your inside leg triangle lock into place - do not wait to settle or adjust position before gripping the heel",
         "targets_outcome": "Open Guard/Bottom",
-        "if_successful": "Opponent cannot safely invert with heel gripped. Apply controlled breaking pressure for submission finish or they tap recognizing the trapped position",
+        "if_successful": "Opponent cannot safely invert with heel gripped. Take up the slack slowly, only until it is gone, or they tap recognizing the trapped position",
         "risk": "If you rush the grip and get only a partial hold, opponent may strip it during their inversion attempt and escape with momentum"
       },
       {
@@ -434,10 +434,10 @@
         "risk": "If you over-commit forward and opponent redirects to 50-50 counter-entanglement, you may end up in symmetrical position losing your inside advantage"
       },
       {
-        "action": "Transition to kneebar attack as opponent's leg extends during the inversion rotation, targeting the hyperextension angle created by their movement",
+        "action": "Transition to kneebar control as opponent's leg extends during the inversion rotation, and extend slowly only once both of you are still",
         "when_to_use": "When opponent commits to inversion and their trapped leg straightens during the rotation - the extension creates kneebar opportunity",
         "targets_outcome": "Open Guard/Bottom",
-        "if_successful": "The kneebar catches opponent in mid-rotation when they cannot easily curl their leg back, and the momentum of their own inversion drives into the hyperextension",
+        "if_successful": "You hold the leg above the knee when they cannot easily curl it back. Add no hip pressure while they rotate: their own turn already loads the knee",
         "risk": "If opponent completes the inversion faster than you can secure the kneebar, they extract their leg and you lose the entanglement entirely"
       },
       {
@@ -451,7 +451,7 @@
     "favorable_outcomes": [
       {
         "outcome": "50-50 Guard/Bottom",
-        "how": "Secure heel hook grip before opponent initiates inversion, or catch the heel during their rotation when it becomes momentarily exposed due to the angle change. Apply controlled breaking pressure once grip is established. Alternatively, transition to kneebar when their leg extends during the inversion attempt, using their own rotational momentum to drive the hyperextension."
+        "how": "Secure heel hook grip before opponent initiates inversion, or take it again when their rotation has stopped. Take up the slack slowly once grip is established, only until it is gone. Alternatively, transition to kneebar control when their leg extends during the inversion attempt, and extend slowly once both of you are still."
       },
       {
         "outcome": "Honey Hole/Bottom",
@@ -497,8 +497,8 @@
       },
       {
         "question": "They post the free foot and load for an explosive inversion from honey hole: what do you do?",
-        "answer": "You have two immediate options depending on whether you have heel grip. If you have heel grip, tighten it and apply controlled breaking pressure - they cannot safely invert. If you do not have heel grip, drive your hips forward aggressively while simultaneously reaching for either their heel (if accessible) or their free leg (to eliminate their drive source). Do not remain static. Every fraction of a second you hesitate allows their posted leg to generate more rotational force.",
-        "answer_line": "Tighten grip or attack their leg",
+        "answer": "You have two immediate options depending on whether you have heel grip. If you have heel grip, hold it and take up the slack slowly - they cannot safely invert. If they start to turn all the same, open the grip: a held heel and a turning body injure the knee. If you do not have heel grip, drive your hips forward aggressively while simultaneously reaching for either their heel (if accessible) or their free leg (to eliminate their drive source). Do not remain static. Every fraction of a second you hesitate allows their posted leg to generate more rotational force.",
+        "answer_line": "Hold the grip or block their leg",
         "distractors": {
           "plausible": [
             "Wait to see their direction",
@@ -525,7 +525,7 @@
       },
       {
         "question": "Their trapped leg straightens as they invert out of honey hole: what does that open up?",
-        "answer": "The straightened leg during inversion creates an immediate kneebar opportunity. As they rotate, their knee extends past the normal curled defensive position, and you can secure above-knee control with your legs while applying hyperextension pressure with your hips. Their own rotational momentum drives their leg into the extension. This is a high-percentage counter because the opponent cannot simultaneously complete their inversion and defend the kneebar - they must choose one or the other.",
+        "answer": "The straightened leg during inversion creates an immediate kneebar opportunity. As they rotate, their knee extends past the normal curled defensive position, and you can secure above-knee control with your legs while they rotate. Add no hip pressure during the turn, because their own movement already loads the knee; extend slowly once both of you are still. This is a high-percentage counter because the opponent cannot simultaneously complete their inversion and defend the kneebar - they must choose one or the other.",
         "answer_line": "Attack the extended kneebar",
         "distractors": {
           "plausible": [

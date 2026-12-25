@@ -43,7 +43,7 @@
     "nogi": 50
   },
   "summary": "The Forward Roll from Saddle is an explosive inversion escape in which the bottom player rolls diagonally over the trapped-side shoulder to spiral their leg out of the figure-four, usually surfacing in turtle at the cost of temporary back exposure.",
-  "overview": "Sitting at the explosive end of the saddle escape spectrum, the forward roll abandons the patient grip-fighting approach in favor of rotational momentum to rapidly extract the trapped leg from the opponent's figure-four configuration. The escape leverages the principle that rolling forward disrupts the perpendicular alignment that gives the saddle its mechanical advantage, creating a brief window where the leg can be pulled free.\n\nThis escape carries significant tactical risk. While the rolling motion can effectively break the leg configuration, it simultaneously exposes the back to the opponent. A successful forward roll typically lands the practitioner in turtle position—an improvement over saddle bottom but still requiring immediate action to prevent the opponent from transitioning to back control. The technique is best reserved for situations where incremental escapes have stalled or the opponent is actively advancing toward a heel hook finish, making the calculated risk of back exposure preferable to continued exposure to devastating knee ligament attacks.\n\nThe forward roll demands precise timing and full commitment. Hesitation during execution allows the saddle player to adjust their hip pressure and tighten the entanglement, making subsequent escape attempts harder. Practitioners must identify the optimal moment—typically when the opponent shifts weight to adjust grips or begin a submission finish—and commit entirely to the rolling motion. Half-measures result in a tighter saddle with diminished defensive options and wasted energy.",
+  "overview": "Sitting at the explosive end of the saddle escape spectrum, the forward roll abandons the patient grip-fighting approach in favor of rotational momentum to rapidly extract the trapped leg from the opponent's figure-four configuration. The escape leverages the principle that rolling forward disrupts the perpendicular alignment that gives the saddle its mechanical advantage, creating a brief window where the leg can be pulled free.\n\nThis escape carries significant tactical risk. While the rolling motion can effectively break the leg configuration, it simultaneously exposes the back to the opponent. A successful forward roll typically lands the practitioner in turtle position—an improvement over saddle bottom but still requiring immediate action to prevent the opponent from transitioning to back control. The technique is best reserved for situations where incremental escapes have stalled and the heel is still protected, so that the calculated risk of back exposure is preferable to staying in the saddle. Once a hand holds the heel, do not roll: tap.\n\nThe forward roll demands precise timing and full commitment. Hesitation during execution allows the saddle player to adjust their hip pressure and tighten the entanglement, making subsequent escape attempts harder. Practitioners must identify the optimal moment—typically when the opponent shifts weight to adjust grips and no hand is on the heel—and commit entirely to the rolling motion. Half-measures result in a tighter saddle with diminished defensive options and wasted energy.",
   "conditions": [
     "Opponent has not yet secured figure-four finishing grip on your heel with rotation applied",
     "At least one hand is free to post on the mat for the rolling motion",
@@ -68,7 +68,7 @@
       "when_to_use": "When you anticipate the opponent will follow the roll aggressively and you have sufficient scrambling ability to avoid giving up back control."
     }
   ],
-  "position_integration": "The Forward Roll from Saddle occupies a critical role as a last-resort escape within the leg lock defense hierarchy. While systematic approaches prioritizing heel protection, grip fighting, and incremental hip clearing remain the primary defensive methodology, the forward roll provides an explosive bail-out option when those methods fail or when the opponent is advancing rapidly toward a finish. This technique connects the saddle escape ecosystem to the turtle recovery system, requiring practitioners to be proficient in both leg lock defense and back defense to use it effectively. The forward roll also integrates with broader scramble-based escapes from various ashi garami positions, sharing mechanical principles with inversions used in guard retention and berimbolo-style movements. Understanding when to deploy this escape versus more conservative options is a critical decision-making skill for advanced leg lock defense.",
+  "position_integration": "The Forward Roll from Saddle is one of several escapes within the leg lock defense hierarchy, for the time before the heel is caught. While systematic approaches prioritizing heel protection, grip fighting, and incremental hip clearing remain the primary defensive methodology, the forward roll is an option when those methods stall and the heel is still protected. This technique connects the saddle escape ecosystem to the turtle recovery system, requiring practitioners to be proficient in both leg lock defense and back defense to use it effectively. The forward roll also integrates with broader scramble-based escapes from various ashi garami positions, sharing mechanical principles with inversions used in guard retention and berimbolo-style movements. Understanding when to deploy this escape versus more conservative options is a critical decision-making skill for advanced leg lock defense.",
   "related_content": [
     {
       "name": "Saddle",
@@ -189,7 +189,7 @@
       {
         "counter": "Opponent grabs the heel during the roll to maintain leg control through the rotation",
         "effectiveness": "Medium",
-        "your_response": "Accelerate the roll speed and point toes aggressively to reduce foot cross-section. Use free hand to strip the heel grip during the rotation. If they maintain heel control through the full roll, you may end up in a modified ashi garami rather than clean turtle.",
+        "your_response": "If the hand only touches the heel, point your toes, strip it with your free hand and finish the roll. If the grip closes, stop rolling and tap: your own body would turn the knee. If they keep only the leg, you may end up in a modified ashi garami rather than clean turtle.",
         "targets_outcome": "Saddle/Bottom"
       },
       {
@@ -317,11 +317,11 @@
       },
       {
         "question": "What grip management is required before and during the forward roll execution?",
-        "answer": "Before the roll, use one hand to protect your heel by controlling your own shin or ankle, and place the other hand on the mat as the posting pivot. During the roll itself, release heel protection to use both arms for momentum and base during the rotation. As you complete the roll, point your toes hard to reduce the cross-section of your foot passing through the entanglement. Post-roll, immediately establish defensive turtle grips with forearms framing against any opponent contact points.",
-        "answer_line": "Protect heel, then release to post",
+        "answer": "Before the roll, use one hand to protect your heel by controlling your own shin or ankle, and place the other hand on the mat as the posting pivot. During the roll itself, that hand stays on the heel until the foot is out; only then use both arms for base. As you complete the roll, point your toes hard to reduce the cross-section of your foot passing through the entanglement. Post-roll, immediately establish defensive turtle grips with forearms framing against any opponent contact points.",
+        "answer_line": "One hand on the heel, one posts",
         "distractors": {
           "plausible": [
-            "Keep heel grip the whole roll",
+            "Let the heel go as the roll begins",
             "Post both hands, skip heel guard"
           ],
           "trap": [
@@ -378,12 +378,12 @@
   "defender": {
     "name": "Forward Roll from Saddle Defender",
     "description": "Holding the Saddle, you stop the Forward Roll from Saddle by blocking their posting hand, or else ride the spin in your leg lock or follow to the back.",
-    "overview": "Defending against the forward roll escape requires the saddle top player to recognize early indicators of the roll attempt and respond with appropriate counter-measures before momentum is established. The primary defensive strategy centers on maintaining hip pressure and perpendicular alignment that prevents the trapped person from generating the forward momentum needed to initiate the roll. When the roll does begin, the defender faces a critical decision point: tighten the entanglement to prevent leg extraction, or release and follow the roll to transition to back control. This decision hinges on grip security—if the heel is controlled with a secure figure-four, riding the roll while maintaining the entanglement is preferred. If grips are loose, abandoning the leg attack and converting to a back take offers the highest positional return.",
+    "overview": "Defending against the forward roll escape requires the saddle top player to recognize early indicators of the roll attempt and respond with appropriate counter-measures before momentum is established. The primary defensive strategy centers on maintaining hip pressure and perpendicular alignment that prevents the trapped person from generating the forward momentum needed to initiate the roll. When the roll does begin, the defender faces a critical decision point: tighten the entanglement to prevent leg extraction, or release and follow the roll to transition to back control. This decision hinges on how tight your legs are—if they hold, let go of the heel and ride the roll with your legs alone. If grips are loose, abandoning the leg attack and converting to a back take offers the highest positional return.",
     "key_principles": [
       "Maintain constant hip pressure into the trapped leg to eliminate the space needed for roll initiation",
       "Recognize the forward weight shift and chin tuck that signal an impending roll attempt before it gains momentum",
       "Choose decisively between tightening the entanglement or following to back control—hesitation loses both options",
-      "If grips on the heel are secure, ride the roll while maintaining leg control to re-enter saddle after failed extraction",
+      "If your legs hold tight, let go of the heel as the roll begins and ride it with your legs alone to re-enter saddle after failed extraction",
       "If grips are loose, abandon the entanglement immediately and follow the roll to establish back control",
       "Use your free arm to control the opponent's posting hand or wrist, removing the pivot point needed for the roll"
     ],
@@ -414,7 +414,7 @@
         "when_to_use": "When you have a secure figure-four on the trapped leg and can maintain structural control through the rolling motion",
         "targets_outcome": "Saddle/Bottom",
         "if_successful": "Opponent rolls but remains trapped in saddle with potentially worse positioning and less energy for subsequent escape attempts",
-        "risk": "Rotational forces during the roll can inadvertently apply heel hook mechanics if you maintain tight grip—be prepared to release to prevent training partner injury"
+        "risk": "A roll against a held heel turns the knee like a heel hook—let go of the heel before the roll begins"
       }
     ],
     "favorable_outcomes": [
@@ -466,7 +466,7 @@
       },
       {
         "question": "When should you follow the roll to back control versus tighten the entanglement to maintain saddle?",
-        "answer": "Follow the roll when your grips on the heel are loose or you have lost the figure-four finishing position—maintaining saddle is already compromised, so converting to back control offers the best outcome. Tighten the entanglement when you have secure heel control and can maintain structural integrity through the rotation. Critical safety note: if maintaining the grip generates rotational force on the knee during the roll, release immediately to prevent injuring your training partner.",
+        "answer": "Follow the roll when your grips on the heel are loose or you have lost the figure-four finishing position—maintaining saddle is already compromised, so converting to back control offers the best outcome. Tighten the entanglement when your legs still hold the thigh and can stay closed through the rotation. Critical safety note: use your legs alone and let go of the heel as the roll begins, because a held heel and a turning body injure the knee.",
         "answer_line": "Roll when heel or figure-four slips",
         "distractors": {
           "plausible": [
@@ -521,7 +521,7 @@
       {
         "phase": "Phase 3: Live Positional Sparring",
         "focus": "Full speed defense against all escape types",
-        "description": "Start in saddle top with partner allowed to attempt any escape including forward roll. Maintain control or successfully convert escapes into advantageous positions. Develop the ability to shut down roll attempts while maintaining submission pressure and seamlessly convert to back control when rolls succeed."
+        "description": "Start in saddle top with partner allowed to attempt any escape including forward roll. Maintain control or successfully convert escapes into advantageous positions. Develop the ability to shut down roll attempts with hips and legs and seamlessly convert to back control when rolls succeed."
       },
       {
         "phase": "Phase 4: Saddle to Back Control Conversion",

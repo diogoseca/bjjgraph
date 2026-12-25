@@ -164,7 +164,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure",
-        "description": "To finish the choke, perform a crunching motion by bringing your elbows together while lifting your wrist bone into the underside of their chin. Simultaneously extend your hips forward (if in guard) or arch your back (if standing) to create maximum pressure. Pull their head down while lifting up with your arms in a scissoring action. Your shoulder should drive into the side of their neck while your forearm compresses the opposite side. Maintain this pressure until they tap or you transition to another position; if they go limp, let go at once."
+        "description": "To finish the choke, perform a crunching motion by bringing your elbows together while lifting your wrist bone into the underside of their chin. Simultaneously extend your hips forward (if in guard) or stand tall with your hips in (if standing), and close the choke slowly. Pull their head down while lifting up with your arms in a scissoring action. Your shoulder should drive into the side of their neck while your forearm compresses the opposite side. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp."
       }
     ],
     "common_counters": [
@@ -183,7 +183,7 @@
       {
         "counter": "Opponent turns into you and secures an underhook, beginning to pass to half guard or side control",
         "effectiveness": "Medium",
-        "your_response": "If they start to turn in, you must decide quickly whether to abandon the guillotine and transition to a darce choke, or commit fully by jumping to closed guard and pulling them into you before they can complete the turn. The darce is often the higher percentage option when they turn in early. Alternatively, use their turning momentum to roll them over for a guillotine from top position.",
+        "your_response": "If they start to turn in, you must decide quickly whether to abandon the guillotine and transition to a darce choke, or commit fully by jumping to closed guard and pulling them into you before they can complete the turn. The darce is often the higher percentage option when they turn in early. Alternatively, follow their turn to the top with a loose grip, and close the guillotine only when you have arrived there.",
         "targets_outcome": "Front Headlock/Bottom"
       },
       {
@@ -283,7 +283,7 @@
       },
       {
         "question": "From what three positions can you finish a guillotine, and what does each offer?",
-        "answer": "The three primary guillotine finishing positions are closed guard, standing with legs wrapped, and standing with feet on the ground. Closed guard provides excellent control of the opponent's hips and posture, prevents them from standing or creating distance, and lets you use hip extension to add pressure. Standing with legs wrapped maximizes pressure by hanging your full body weight on their neck, but requires good conditioning and can be defended by an opponent with a very strong base. Standing with feet on the ground maintains mobility and allows quick transitions to other positions — useful in self-defense or MMA contexts where going to guard is risky — but provides less overall control. The choice depends on the situation, your physical attributes, and the opponent's defensive tendencies.",
+        "answer": "The three primary guillotine finishing positions are closed guard, standing with legs wrapped, and standing with feet on the ground. Closed guard provides excellent control of the opponent's hips and posture, prevents them from standing or creating distance, and lets you use hip extension to add pressure. Standing with legs wrapped adds the pull of your legs, which carry your weight so that it does not hang on their neck, but requires good conditioning and can be defended by an opponent with a very strong base. Standing with feet on the ground maintains mobility and allows quick transitions to other positions — useful in self-defense or MMA contexts where going to guard is risky — but provides less overall control. The choice depends on the situation, your physical attributes, and the opponent's defensive tendencies.",
         "distractors": {
           "plausible": [
             "Mount, back control, side control",
@@ -381,7 +381,7 @@
       },
       {
         "question": "How does the finishing force differ for the guillotine in closed guard versus standing?",
-        "answer": "From closed guard you crunch upward and inward with hips extending forward; from standing you apply downward, rotational body-weight traction. From guard, you lift your wrist bone into the chin while pulling your elbows toward each other and extending your hips forward into the opponent's chest — the force vectors create a scissors effect, with your arms pulling up and in while your hips push forward and up, compressing the neck between two opposing forces. From standing, your body weight hangs on their neck creating downward traction while you torque your upper body to drive your choking-side shoulder into one side of the neck and your forearm blade into the other; this finish relies more on gravity and body weight than muscular effort. In both cases, the choking arm should drive toward your opposite hip pocket rather than straight up, as this diagonal angle maximizes arterial compression.",
+        "answer": "From closed guard you crunch upward and inward with hips extending forward; from standing you bring your hips in, stand tall and close the choke slowly. From guard, you lift your wrist bone into the chin while pulling your elbows toward each other and extending your hips forward into the opponent's chest — the force vectors create a scissors effect, with your arms pulling up and in while your hips push forward and up, compressing the neck between two opposing forces. From standing, your feet carry your weight and your hips come under their chest, while your choking-side shoulder closes one side of the neck and your forearm the other; do not hang on the neck and do not twist it. In both cases, the choking arm should drive toward your opposite hip pocket rather than straight up, as this diagonal angle maximizes arterial compression.",
         "distractors": {
           "plausible": [
             "Same force vector both positions",
@@ -391,7 +391,7 @@
             "Push straight down in guard"
           ]
         },
-        "answer_line": "Guard: crunch in; stand: bodyweight"
+        "answer_line": "Guard: crunch in; stand: hips in"
       }
     ],
     "safety_considerations": "When practicing the Front Headlock to Guillotine transition, both partners must maintain clear communication and respect tap signals immediately. The guillotine choke can cause loss of consciousness within 4-6 seconds when properly applied, so practitioners should tap early rather than risk injury. When drilling, apply pressure gradually and progressively, never jerking or slamming the choke on suddenly. Partners should be especially careful during the transition phase when the practitioner is adjusting their grip, as this is when the opponent's neck is most vulnerable to awkward pressure or cranking. Beginners should practice with very light pressure, focusing on positioning and mechanics rather than finishing the choke. When the choking partner feels a tap, they should release immediately and create space. The person being choked should tap on their partner's body, the mat, or verbally if their arms are controlled. Never attempt this technique with full force on training partners who are significantly smaller or less experienced, and always err on the side of caution when practicing. In competition scenarios, recognize that your opponent may not tap until unconsciousness is imminent, so hold without adding force, and let go at once if they go limp or the referee steps in. Avoid practicing this technique when fatigued, as tired athletes are more likely to apply dangerous pressure or fail to recognize a tap in time.",
@@ -637,7 +637,7 @@
     },
     {
       "variant_name": "Standing Guillotine",
-      "description": "Maintain the front headlock standing position rather than pulling guard. Jump up and wrap legs around opponent's waist while keeping their head controlled, or maintain feet on ground with hips thrust forward under their chest. This variation provides excellent leverage due to your body weight hanging on their neck and creates a very difficult position for opponent to defend.",
+      "description": "Maintain the front headlock standing position rather than pulling guard. Jump up and wrap legs around opponent's waist while keeping their head controlled, or maintain feet on ground with hips thrust forward under their chest. This variation gives strong leverage from your hips. Your legs or your feet carry your weight, never their neck.",
       "when_to_use": "Ideal when opponent has very strong base and you suspect they'll defend the closed guard version effectively. Also useful in MMA or self-defense where going to guard may be disadvantageous. Works particularly well against smaller opponents or when you have significant strength advantage."
     },
     {

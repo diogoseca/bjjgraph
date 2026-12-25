@@ -578,7 +578,7 @@
       {
         "error": "Attempting to finish outside heel hook without proper hip angle or leg configuration",
         "consequence": "Submission lacks leverage and power, risks opponent escaping or countering, can injure opponent accidentally with improper mechanics",
-        "correction": "Ensure tight figure-4 first, establish perpendicular hip angle, secure heel grip properly, rotate smoothly rather than explosively, tap early in training"
+        "correction": "Ensure tight figure-4 first, establish perpendicular hip angle, secure heel grip properly, rotate slowly and only until the slack is gone, let go at once at the tap"
       },
       {
         "error": "Ignoring opponent's free leg and allowing them to establish base",
@@ -771,7 +771,7 @@
       },
       {
         "question": "Outside Ashi, they rotate the knee out to escape: what do you do?",
-        "answer": "Immediately increase pressure with your knee/thigh grip to block the external rotation. Simultaneously tighten your leg triangle by pulling your inside foot closer to your buttocks. This external rotation attempt is also an opportunity - if you cannot stop it, flow with their rotation into an inside ashi entry or use the rotational momentum to finish an outside heel hook before they complete the escape.",
+        "answer": "Immediately increase pressure with your knee/thigh grip to block the external rotation. Simultaneously tighten your leg triangle by pulling your inside foot closer to your buttocks. This external rotation attempt is also an opportunity - if you cannot stop it, flow with their rotation into an inside ashi entry. Let go of the heel while they turn: a held heel and a turning body injure the knee.",
         "answer_line": "Block rotation, cinch triangle",
         "distractors": {
           "plausible": [

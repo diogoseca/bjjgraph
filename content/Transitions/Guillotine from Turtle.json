@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Guillotine from Turtle Attacker",
-    "description": "Guillotine from Turtle drives your chest into their upper back, threads the arm under their neck and breaks their base before you stand or jump guard.",
+    "description": "Guillotine from Turtle drives your chest into their upper back, threads the arm under their neck and breaks their base before you stand or pull guard.",
     "overview": "The Guillotine from Turtle is a high-percentage submission setup that capitalizes on the opponent's defensive turtle position. When an opponent turtles to avoid back exposure, they inadvertently expose their neck to front headlock attacks. This transition exploits the fundamental weakness of turtle position: the head and neck are accessible while the opponent focuses on protecting their back. The technique requires precise timing, proper grip mechanics, and understanding of when to finish from standing versus when to pull guard. The guillotine from turtle represents a critical junction in modern grappling where the top player must decide between back attacks and front headlock submissions. Understanding this transition is essential for anyone developing a complete top game, as it creates a dilemma for the bottom player: defend the back or defend the neck. The technique's success rate increases dramatically with proper setup and grip configuration, making it one of the most reliable submissions from turtle position.",
     "key_principles": [
       "Establish front headlock control before attempting the choke",
@@ -146,12 +146,12 @@
       {
         "step_number": 5,
         "action": "Execute standing finish (Option A)",
-        "description": "If opponent remains stationary, stand up while maintaining grip and shoulder pressure. Lift opponent's head and shoulders off the mat by extending your legs and driving your hips forward. Your choking arm pulls up while your shoulder drives down, creating scissoring pressure on the neck. Finish by arching back and squeezing your elbows together."
+        "description": "If opponent remains stationary, stand up while maintaining grip and shoulder pressure. Extend your legs and bring your hips forward under their chest, so that they come up with you and do not hang by the neck. Your choking arm and your shoulder close the two sides of the neck. Finish by standing tall and closing your elbows slowly; once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp."
       },
       {
         "step_number": 6,
         "action": "Pull guard finish (Option B)",
-        "description": "If opponent attempts to roll or stand, jump your legs around their waist or pull to closed guard. As you fall to your back, maintain grip tension and use your guard to prevent them from posturing. Angle your body 45 degrees away from your choking arm side, crunch your abs, and finish with hip lift and arm squeeze. Your legs should be active, pulling opponent's hips close to eliminate space."
+        "description": "If opponent attempts to roll or stand, sit down and pull to closed guard. Go to your back slowly, with the choke still open, and use your guard to prevent them from posturing. Angle your body 45 degrees away from your choking arm side, crunch your abs, and close the choke slowly with your hips and your arms; once it is closed, hold it and do not add to it. Let go at once at the tap or if they go limp. Your legs should be active, pulling opponent's hips close to eliminate space."
       }
     ],
     "common_counters": [
@@ -170,13 +170,13 @@
       {
         "counter": "Opponent rolls forward (granby roll escape)",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll while maintaining grip, ending in top position with guillotine locked. Use their momentum to improve your finishing angle. Don't resist the roll, flow with it.",
+        "your_response": "Follow their roll with your whole body and keep the grip so loose that the neck turns freely; close the choke only when you have arrived on top. If you fall behind, open the grip: the roll would pull on the neck.",
         "targets_outcome": "Turtle/Bottom"
       },
       {
         "counter": "Opponent stands to their feet explosively",
         "effectiveness": "Low",
-        "your_response": "Jump to closed guard or maintain standing guillotine position. Their standing actually improves your finishing mechanics if you react quickly and maintain tight connection.",
+        "your_response": "Stand up with them and stay in the standing guillotine, or sit to closed guard. Do not hang on the neck while they rise; keep your hips close and close the choke slowly once both of you are stable.",
         "targets_outcome": "Turtle/Top"
       },
       {
@@ -286,7 +286,7 @@
       },
       {
         "question": "What are the two main finishing options for guillotine from turtle and when should you choose each?",
-        "answer": "Standing finish should be used when opponent remains stationary and flat in turtle, allowing you to stand and finish with hip thrust and arching pressure. Guard pull finish should be used when opponent attempts to roll, stand, or create movement that threatens your standing base. The decision is made based on opponent's reaction within 2-3 seconds of securing the grip.",
+        "answer": "Standing finish should be used when opponent remains stationary and flat in turtle, allowing you to stand and finish slowly, with your hips in and your back tall. Guard pull finish should be used when opponent attempts to roll, stand, or create movement that threatens your standing base. The decision is made based on opponent's reaction within 2-3 seconds of securing the grip.",
         "answer_line": "Stand if still, pull guard if moving",
         "distractors": {
           "plausible": [
@@ -356,7 +356,7 @@
       },
       {
         "question": "What determines your grip choice among palm-to-palm, gable, and ten-finger for this guillotine?",
-        "answer": "Palm-to-palm grip suits high elbow variation when opponent tucks chin, providing the wrist angle to attack behind the jaw. Gable grip provides maximum squeeze power for standard guillotine when you have deep placement across the throat. Ten-finger interlace offers the strongest grip security against hand fighters and works best when transitioning to guard pull finish. Choose based on arm depth, opponent's primary defense, and your intended finishing position.",
+        "answer": "Palm-to-palm grip suits high elbow variation when opponent tucks chin, providing the wrist angle to attack behind the jaw. Gable grip provides maximum squeeze power for standard guillotine when you have deep placement under the chin. Ten-finger interlace offers the strongest grip security against hand fighters and works best when transitioning to guard pull finish. Choose based on arm depth, opponent's primary defense, and your intended finishing position.",
         "answer_line": "Match grip to depth and defense",
         "distractors": {
           "plausible": [
@@ -496,7 +496,7 @@
       {
         "error": "Attempting to stand up when the attacker already has a deep, locked guillotine grip",
         "consequence": "Standing with a locked guillotine dramatically increases the choking pressure because your body weight works against you. Many guillotine finishes occur when defenders stand into a locked choke.",
-        "correction": "Only attempt standup in the early phase before grip is consolidated. If grip is already locked, prioritize hand fighting to break the grip or granby roll to create scramble rather than standing into the choke."
+        "correction": "Only attempt standup in the early phase before grip is consolidated. If grip is already locked, fight the hands to break the grip. Do not stand up into the choke and do not roll against a tight grip; if it does not open, tap."
       }
     ],
     "flashcards": [
@@ -619,7 +619,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "High Elbow Guillotine from Turtle",
-      "description": "Instead of traditional grip, use high elbow configuration with palm-to-palm or four-finger grip. Your elbow points toward ceiling while choking forearm drives across throat. More effective against opponents who tuck chin and turn into you.",
+      "description": "Instead of traditional grip, use high elbow configuration with palm-to-palm or four-finger grip. Your elbow points toward ceiling while the choking forearm goes under the chin to the far side of the neck. More effective against opponents who tuck chin and turn into you.",
       "when_to_use": "When opponent has strong chin tuck defense or you have longer arms that benefit from high elbow mechanics"
     },
     {
@@ -629,8 +629,8 @@
     },
     {
       "variant_name": "Standing Guillotine with Hip Throw",
-      "description": "From standing guillotine position, execute hip throw while maintaining grip. The throw adds momentum to the choke and often finishes during the throwing motion. Common in no-gi and submission grappling competition.",
-      "when_to_use": "When opponent stands with you or you need to finish quickly in competition with time running out"
+      "description": "From standing guillotine position, open the choking grip first, take an overhook or an arm around the back, and then hip throw. Never throw while you hold the neck: the whole body then hangs on it. You land on top and can go back to the front headlock. Common in no-gi and submission grappling competition.",
+      "when_to_use": "When opponent stands with you and the choke is not there"
     },
     {
       "variant_name": "Guillotine to Back Transition",

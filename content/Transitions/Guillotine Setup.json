@@ -101,7 +101,7 @@
     "key_principles": [
       "Secure deep arm placement around opponent's neck before attempting to finish—depth determines choking power",
       "Maintain head control throughout the transition to prevent opponent from posturing or escaping",
-      "Position your choking arm's wrist bone against opponent's trachea for focused pressure",
+      "Take your choking arm's wrist bone past opponent's windpipe to the far side of the neck, so that the pressure is on the sides",
       "Control opponent's posture by keeping their head low and preventing them from standing upright",
       "Create proper angle by stepping to 45 degrees rather than staying square to opponent",
       "Lock your grip tightly before committing to the finishing position",
@@ -124,7 +124,7 @@
       {
         "step_number": 2,
         "action": "Thread choking arm deep",
-        "description": "Release your controlling arm and immediately thread it deep under the opponent's chin, driving your forearm across their throat. The goal is to get your wrist bone positioned directly against their trachea rather than having the soft part of your forearm against their neck. Push your shoulder forward as you thread to maximize depth and prevent them from tucking their chin."
+        "description": "Release your controlling arm and immediately thread it deep under the opponent's chin, until your wrist is past their windpipe. The goal is to get your wrist bone to the far side of the neck, under the jaw, so that your arm presses on the two sides of the neck and not on the windpipe. Push your shoulder forward as you thread to maximize depth and prevent them from tucking their chin."
       },
       {
         "step_number": 3,
@@ -144,19 +144,19 @@
       {
         "step_number": 6,
         "action": "Lock elbow position",
-        "description": "Bring your choking-side elbow tight to your ribcage, creating a compact, powerful frame. Your forearm should be nearly vertical, with your wrist bone driving into their throat. The tighter your elbow is to your body, the more power you can generate and the less space exists for them to escape. Your non-choking arm reinforces by pulling your choking hand toward your chest."
+        "description": "Bring your choking-side elbow tight to your ribcage, creating a compact, powerful frame. Your forearm should be nearly vertical, with your wrist bone under the jaw on the far side of the neck. The tighter your elbow is to your body, the more power you can generate and the less space exists for them to escape. Your non-choking arm reinforces by pulling your choking hand toward your chest."
       },
       {
         "step_number": 7,
         "action": "Transition to finishing position",
-        "description": "From the established guillotine setup, transition to your chosen finishing position: pull guard and close your legs around their waist for a closed guard guillotine, jump to guard with legs high on their back for a high guard guillotine, or remain standing and drop your weight for a standing guillotine. The choice depends on your opponent's posture, your grip depth, and positional context."
+        "description": "From the established guillotine setup, transition to your chosen finishing position: pull guard and close your legs around their waist for a closed guard guillotine, jump to guard with legs high on their back for a high guard guillotine, or remain standing with your hips in for a standing guillotine. Close the choke slowly; once it is closed, hold it and do not add to it. Let go at once at the tap or if they go limp. The choice depends on your opponent's posture, your grip depth, and positional context."
       }
     ],
     "common_counters": [
       {
         "counter": "Opponent drives forward aggressively to stack you",
         "effectiveness": "High",
-        "your_response": "Pull guard immediately and use your legs to break their posture while maintaining the choke. Alternatively, step back and use their forward momentum to finish the standing guillotine by dropping your weight.",
+        "your_response": "Pull guard immediately and use your legs to break their posture while maintaining the choke. Alternatively, step back with them and stay in the standing guillotine with your hips in; loosen the choke while they drive, so that their push does not go into the neck.",
         "targets_outcome": "Front Headlock/Bottom"
       },
       {
@@ -174,7 +174,7 @@
       {
         "counter": "Opponent grabs your leg to prevent guard pull",
         "effectiveness": "Low",
-        "your_response": "This often indicates they are worried about the choke, confirming your setup is solid. Finish from standing position by dropping your weight and arching back, or use their leg grab against them by transitioning to a knee tap takedown while maintaining the choke.",
+        "your_response": "This often indicates they are worried about the choke, confirming your setup is solid. Finish from standing position with your hips in, closing the choke slowly, or open the choke and use their leg grab against them with a knee tap takedown.",
         "targets_outcome": "Guillotine Control/Top"
       }
     ],
@@ -182,7 +182,7 @@
       {
         "error": "Threading the choking arm too shallow under the chin",
         "consequence": "Opponent easily tucks chin and creates defensive space, making the choke ineffective and easily escapable",
-        "correction": "Drive your shoulder forward as you thread the arm, aiming to get your wrist bone—not your forearm—across their throat. Think about reaching for their far shoulder as you penetrate."
+        "correction": "Drive your shoulder forward as you thread the arm, aiming to get your wrist bone past their windpipe to the far side of the neck. Think about reaching for their far shoulder as you penetrate."
       },
       {
         "error": "Staying square to opponent instead of stepping to angle",
@@ -214,7 +214,7 @@
       {
         "phase": "Week 1-2: Foundation and Mechanics",
         "focus": "Basic arm threading and grip establishment from static front headlock",
-        "description": "Partner starts in turtle position while you establish front headlock. Practice threading your arm deep under their chin and securing various grip configurations (gable, S-grip, interlaced fingers). Focus on proper wrist placement against the throat and tight elbow positioning. Repeat 20-30 times per training session with no resistance."
+        "description": "Partner starts in turtle position while you establish front headlock. Practice threading your arm deep under their chin and securing various grip configurations (gable, S-grip, interlaced fingers). Focus on proper wrist placement past the windpipe and tight elbow positioning. Repeat 20-30 times per training session with no resistance."
       },
       {
         "phase": "Week 3-4: Dominant Angles and Head Position",
@@ -240,7 +240,7 @@
     "flashcards": [
       {
         "question": "Threading your choking arm under their chin, what anatomical landmark do you aim for?",
-        "answer": "You should aim your wrist bone—the bony prominence on the thumb side—directly against the opponent's trachea, not the soft forearm. Placing this hard point on the throat, rather than the soft, muscular part of your forearm, creates focused pressure on the most vulnerable part of the neck and prevents them from creating space by tucking their chin. Properly positioned, the wrist bone acts as a hard point of pressure that is extremely difficult to defend against.",
+        "answer": "You should aim for the far side of the neck, under the jaw: the wrist bone—the bony prominence on the thumb side—goes past the opponent's windpipe and does not stop on it. There your forearm presses on one side of the neck and your shoulder or upper arm on the other, which closes the choke without crushing the windpipe. A deep wrist also prevents them from creating space by tucking their chin.",
         "distractors": {
           "plausible": [
             "Forearm pressed on throat",
@@ -250,7 +250,7 @@
             "Loosen head control to reach deep"
           ]
         },
-        "answer_line": "Wrist bone into the throat"
+        "answer_line": "Past the windpipe, to the far side"
       },
       {
         "question": "Why step to 45 degrees for the guillotine, and what happens if you stay square?",
@@ -338,7 +338,7 @@
       },
       {
         "question": "How does finishing a guillotine standing differ from in guard, and how do you choose?",
-        "answer": "Standing finishes use gravity and weight drop through a deep grip, while guard finishes add your legs as a second fulcrum at the hips. From standing, you arch back and pull down on the head while your body weight creates compression against the grip—best when your grip is very deep and the opponent is already compromised. The guard finish uses your legs to control posture and generate pressure from two directions. Choose the standing finish when your grip is deep and their base is unstable, or in MMA contexts. Choose the guard pull when the opponent is strong enough to resist the standing finish, when you need your legs to prevent escape, or when you want guard as a secure backup if the choke fails.",
+        "answer": "Standing finishes use your hips and a tall posture with a deep grip, while guard finishes add your legs as a second fulcrum at the hips. From standing, you bring your hips in, stand tall and close the choke slowly, with your weight on your own feet and never on their neck—best when your grip is very deep. The guard finish uses your legs to control posture and generate pressure from two directions. Choose the standing finish when your grip is deep and their base is unstable, or in MMA contexts. Choose the guard pull when the opponent is strong enough to resist the standing finish, when you need your legs to prevent escape, or when you want guard as a secure backup if the choke fails.",
         "distractors": {
           "plausible": [
             "Standing is always safer",
@@ -348,7 +348,7 @@
             "Pull guard with a shallow grip"
           ]
         },
-        "answer_line": "Weight drop vs legs as fulcrum"
+        "answer_line": "Hips in and tall vs legs as fulcrum"
       },
       {
         "question": "They shoot a double and you sprawl: how do you convert that into a guillotine setup?",
@@ -609,7 +609,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "High Elbow Guillotine Setup",
-      "description": "Instead of keeping the elbow tight to the ribs, the choking arm's elbow is raised higher, with the forearm driving at an upward angle against the throat. This variation is particularly effective when the opponent has successfully tucked their chin.",
+      "description": "Instead of keeping the elbow tight to the ribs, the choking arm's elbow is raised higher, with the forearm at an upward angle under the chin, against the side of the neck. This variation is particularly effective when the opponent has successfully tucked their chin.",
       "when_to_use": "Use when opponent tucks chin defensively or when you have long arms that create gaps with traditional positioning. Also highly effective in no-gi situations where clothing cannot be used for additional leverage."
     },
     {
@@ -619,7 +619,7 @@
     },
     {
       "variant_name": "Standing Guillotine Setup",
-      "description": "The entire setup is completed while both practitioners remain standing, with the finish executed by dropping weight downward and arching the back while maintaining vertical posture. No guard pull is involved.",
+      "description": "The entire setup is completed while both practitioners remain standing, with the finish executed by bringing the hips in, standing tall and closing the choke slowly. No guard pull is involved.",
       "when_to_use": "Use in MMA contexts, submission-only competition where guard pulls may be penalized or strategically disadvantageous, or when your opponent is particularly dangerous from top positions and you want to avoid pulling them into your guard."
     },
     {

@@ -194,7 +194,7 @@
       {
         "counter": "Opponent attacks the heel during the moment of inversion when the rotational motion temporarily exposes the joint",
         "effectiveness": "High",
-        "your_response": "This is the most dangerous counter. If you feel heel exposure during the roll, you must either accelerate through the inversion to clear the grip before rotation is applied, or immediately stop all movement and tap if rotational pressure is felt on the knee. Never fight through active heel hook pressure during an inversion.",
+        "your_response": "This is the most dangerous counter. If a hand only touches the heel, pull the heel to you and finish the roll. As soon as the grip closes on the heel, stop all movement and tap: a roll against a held heel turns your own knee. Never fight through active heel hook pressure during an inversion.",
         "targets_outcome": "Saddle/Bottom"
       }
     ],
@@ -249,7 +249,7 @@
       {
         "phase": "Phase 4: Counter Recognition and Adaptation",
         "focus": "Responding to opponent's counter-techniques",
-        "description": "Partner actively counters the inversion using the common responses: following the roll, tightening grips, and backstopping to saddle. Practice recognizing each counter and adapting - switching to alternative escapes when the inversion is blocked, or accelerating through when the opponent follows. Build decision-making under pressure."
+        "description": "Partner actively counters the inversion using the common responses: following the roll, tightening grips, and backstopping to saddle. Practice recognizing each counter and adapting - switching to alternative escapes when the inversion is blocked, or turning the roll into a scramble when the opponent follows. Build decision-making under pressure."
       },
       {
         "phase": "Phase 5: Live Positional Sparring Integration",
@@ -416,11 +416,11 @@
         "risk": "If the backstep is too slow or mistimed, the opponent completes the escape and you lose the entanglement entirely"
       },
       {
-        "action": "Attack the heel during the moment of inversion when the rotational motion temporarily exposes the joint",
-        "when_to_use": "When the opponent initiates the inversion and their heel becomes momentarily accessible during the transition - this is an advanced timing-dependent option",
+        "action": "Take the heel once the inversion slows down or stops and leaves it open",
+        "when_to_use": "When the inversion stalls and the heel stays open - never while the body is still turning, because a held heel then turns the knee",
         "targets_outcome": "Saddle/Bottom",
-        "if_successful": "You secure the heel grip during the opponent's escape attempt and transition directly to a finishing position with deep control",
-        "risk": "Attacking during dynamic movement requires precise timing - if mistimed, you lose positional control with no grip established"
+        "if_successful": "You secure the heel grip after the opponent's escape attempt and keep the entanglement with deep control",
+        "risk": "If they start to turn again, open the grip at once, even if you lose positional control"
       }
     ],
     "favorable_outcomes": [
@@ -514,8 +514,8 @@
       },
       {
         "question": "What's the risk of hunting the heel during their inversion, and when is it worth it?",
-        "answer": "Attacking the heel during an active inversion carries the risk of losing all positional control if the grip is missed, as you release structural retention to reach for a dynamic target. It is worth attempting only when you have strong positional control with your legs, the heel is clearly exposed during the rotation, and you can secure the grip without compromising your leg configuration. Against opponents with powerful granby rolls, heel hunting during the inversion is usually lower percentage than following the roll and attacking after re-establishing control. It is highest percentage when the opponent's inversion is slow or hesitant, giving you time to secure the grip before they generate full rotational momentum.",
-        "answer_line": "Only grab heel with control intact",
+        "answer": "Attacking the heel during an active inversion carries the risk of losing all positional control if the grip is missed, as you release structural retention to reach for a dynamic target. It also carries a danger for them: a heel that is held while the body turns can injure the knee before anybody taps. It is worth it only when the roll has stopped, you have strong positional control with your legs, and the heel is clearly open. Against opponents with powerful granby rolls, heel hunting during the inversion is usually lower percentage than following the roll and attacking after re-establishing control. It works best when the opponent's inversion stalls; if they start to turn again, open the grip.",
+        "answer_line": "Only when the roll has stopped",
         "distractors": {
           "plausible": [
             "Always chase the heel mid-roll",
