@@ -54,6 +54,7 @@
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
   },
+  "counts_set_by_hand": "v1.428.0: census.files, census.static_files, by_class.js and by_dir.static are NOT from the capture named here. They are what GitHub Actions run 51784031420 (job \"Build tested site\", commit 87d134cc9cfe3083f873820bf222ff7263748d17) printed as measured on its own build, each one more than the capture had: the one new file is static/neural/app/edge-line.js, whose row is in app_assets. Everything else is the capture's, output_identity too. The next capture (--update) replaces this line with its own.",
   "format": 5
  },
  "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved, and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
@@ -156,7 +157,7 @@
   "css": 5,
   "gzip": 1,
   "html": 6121,
-  "js": 16,
+  "js": 17,
   "json_opaque": 4990,
   "json_semantic": 5,
   "text_opaque": 4604,
@@ -173,13 +174,13 @@
   "Systems": 84,
   "Transitions": 4045,
   "markdown": 4537,
-  "static": 5090,
+  "static": 5091,
   "tags": 73
  },
  "census": {
   "article_headings": 89823,
   "article_links": 198973,
-  "files": 15780,
+  "files": 15781,
   "gzip_files": 1,
   "head_links": 73524,
   "html_pages": 6121,
@@ -195,7 +196,7 @@
   "semantic_json": 5,
   "semantic_text": 7,
   "semantic_xml": 13,
-  "static_files": 5090
+  "static_files": 5091
  },
  "distinct_values": {
   "name=description": 4542,
