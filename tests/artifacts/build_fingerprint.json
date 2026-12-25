@@ -1,26 +1,15 @@
 {
  "_meta": {
-  "app_provenance": {
-   "command": "npm run regenerate:neural",
-   "esbuild": "0.27.0",
-   "git_head": "1cc295224e7d1ad394f34ef4fefb9a086a228020",
-   "inputs": {
-    "tree": "6836b1918fbb4a4575aa371a48a761805563486d"
-   },
-   "package_version": "1.427.2",
-   "rows_from": "neural/dist",
-   "schema": "app-assets-rebuild-v2"
-  },
-  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-texts2-6bfd2f101/pr-texts2-6bfd2f101",
+  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-texts3-d3af227c8/pr-texts3-d3af227c8",
   "content_provenance": {
-   "capture_git_head": "6bfd2f1014024e3753cd5e637eacf311e0104c52",
-   "capture_id": "9e93edaff0dd4f07bfb4109f5349fb0c",
+   "capture_git_head": "d3af227c84de6e6907ff805db9083c3f7f10c4d5",
+   "capture_id": "6b4142c5905b497caa4048fab680acc7",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6321,
    "content_md": 4539,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "a79d40654557fde1b9c79b2cb01dd7a95977e622",
+   "content_tree": "f3f492c58583d214c2b9998f89234dde909e3d0f",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -45,11 +34,11 @@
    },
    "output_identity": {
     "files": 16345,
-    "sha256": "4adc29559d3fc749290bfa0161235250210982cbb668ffc68bb92ce1395416d7"
+    "sha256": "99213be025ef280b67c8976bf6b1aed337d1528de45b0d043abb9b54b4e6d4d0"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-texts2/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-texts2-6bfd2f101/pr-texts2-6bfd2f101"
+    "/home/user/bjj-orchestrator/qz/cap-texts3/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-texts3-d3af227c8/pr-texts3-d3af227c8"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -70,21 +59,21 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "9a6938f4818a9ecb432e8a9f1944c19114d44ce606be26d541b46b7b8a8ae70d"
+    "sha256": "9a4d1f680595913368e5adf5a57707981ddd601ec53dbafef3332671e4c6a9b1"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78851,
-    "sha256": "d11689d2db4e9ca74ff835aeb96e21cf360fe835b06d71b26b4995e7a94d5823",
+    "sha256": "1c443016ddfa3c6ca5b15e68c75dc097d0d4513f6bf6462287c490862d8c0b4c",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "01c666f22b978c9ce7ef65a87479ba0aeb6ac464d642667857e943d0c45bff6e",
+    "sha256": "9a967ab871ace50ff251d983aa14dc4a9cc0dbeccaadce5900ed3ec50b2794d3",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 27361,
-    "sha256": "b52059106f939c2d508b6be71e81593945f5655d97d2b5b84e4918b78d68ce12",
+    "sha256": "7ab8270abf6fbb56a0897dcf9295d8ba1b810679e6a036aac651d5a1bbe97ad4",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-fa661ec35444bd4255ef2cd861b7d617a6bca256f9ef7701e30d870ac7341b4e.js": {
