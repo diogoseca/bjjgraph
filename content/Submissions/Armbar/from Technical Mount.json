@@ -301,7 +301,7 @@
       {
         "phase": "Phase 5: Live Application",
         "focus": "Executing against full resistance",
-        "description": "Positional sparring starting from Technical Mount with arm isolated against progressively increasing resistance. Attacker works to finish the armbar; defender works to escape or survive. Track success rate across rounds and identify which phase of the attack needs improvement."
+        "description": "Positional sparring starting from Technical Mount with arm isolated against progressively increasing resistance. Attacker works to finish the armbar; defender works to escape, and taps when the arm is straight. Track success rate across rounds and identify which phase of the attack needs improvement."
       }
     ],
     "flashcards": [
@@ -666,8 +666,8 @@
       },
       {
         "phase": "Phase 4: Live Defense",
-        "focus": "Full resistance survival and escape",
-        "description": "Positional sparring from Technical Mount bottom against full-resistance armbar attacks. Goal is either escape or survival for a specified time period. Partner attacks with competition intensity while you apply all defensive skills. Track success rate over multiple rounds and identify which defensive phase needs improvement."
+        "focus": "Full resistance defense and escape",
+        "description": "Positional sparring from Technical Mount bottom against full-resistance armbar attacks. Goal is to escape before the arm is straight; once it is, tap at once and begin again. Partner attacks with competition intensity while you apply all defensive skills. Track success rate over multiple rounds and identify which defensive phase needs improvement."
       }
     ],
     "clips": [

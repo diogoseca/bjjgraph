@@ -231,13 +231,13 @@
       {
         "counter": "Opponent performs hitchhiker escape by rotating toward the trapped arm and spinning out",
         "effectiveness": "Medium",
-        "your_response": "Follow the rotation by switching your hips and maintaining leg pressure on the head. The gift wrap trap on the opposite arm significantly limits their ability to complete the hitchhiker compared to a standard armbar because they cannot post or frame with the trapped arm. Keep squeezing knees and adjust angle to match their rotation.",
+        "your_response": "Follow the rotation by switching your hips and maintaining leg pressure on the head. The gift wrap trap on the opposite arm significantly limits their ability to complete the hitchhiker compared to a standard armbar because they cannot post or frame with the trapped arm. Keep your knees closed, adjust your angle to match their rotation, and do not lift your hips while they turn.",
         "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent explosively bridges and rolls toward the armbar side to escape",
         "effectiveness": "Low",
-        "your_response": "Ride the bridge by maintaining tight leg clamp and following the rotation. The gift wrap prevents them from using the trapped arm to complete a full reversal. If they do roll, transition to a mounted armbar or belly-down armbar position to maintain the submission threat through the scramble.",
+        "your_response": "Ride the bridge with the leg clamp closed and follow the rotation without lifting your hips. The gift wrap prevents them from using the trapped arm to complete a full reversal. If they do roll, transition to a mounted armbar or belly-down armbar position, and straighten the arm slowly only once you both lie still.",
         "targets_outcome": "Closed Guard/Top"
       }
     ],
@@ -844,7 +844,7 @@
       {
         "phase": "Phase 4: Live Defense",
         "focus": "Survival and escape under full resistance",
-        "description": "Start from established gift wrap with partner attacking at full intensity. Defender's goal is to prevent submission and recover guard or better position within 60 seconds. Develops composure, timing, and defensive decision-making under realistic pressure."
+        "description": "Start from established gift wrap with partner attacking at full intensity. Defender's goal is to prevent submission and recover guard or better position within 60 seconds. Tap as soon as the arm is straight. Develops composure, timing, and defensive decision-making under realistic pressure."
       }
     ],
     "clips": []

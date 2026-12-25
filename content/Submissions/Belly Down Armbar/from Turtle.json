@@ -203,7 +203,7 @@
       {
         "step_number": 7,
         "action": "Execute controlled extension finish",
-        "description": "Arch your back slowly while simultaneously pulling the wrist toward your chest, generating progressive hyperextension pressure across the opponent's elbow joint. Your body weight pressing down through the arm combines with the arch to create overwhelming force with minimal muscular effort. Apply it gradually over several seconds, and when the arm is straight or gives no more before that, hold there and wait for the tap.",
+        "description": "Arch your back slowly while simultaneously pulling the wrist toward your chest, generating progressive hyperextension pressure across the opponent's elbow joint. Keep your weight on your knees and toes: the arch alone creates all the force you need. Apply it gradually over several seconds, and when the arm is straight or gives no more before that, hold there and wait for the tap.",
         "timing": "2-4 seconds (progressive application)"
       }
     ],
@@ -211,7 +211,7 @@
       {
         "counter": "Granby rolling during the step-over transition to escape arm isolation and recover turtle or guard",
         "effectiveness": "High",
-        "your_response": "The granby roll is most effective during the step-over when your weight momentarily lifts off their back. Counter by maintaining heavy chest pressure until the last moment before stepping, and completing the step-over quickly. If they initiate a granby, follow their roll while maintaining wrist control and look to establish belly-down from the new angle. If grip is lost, disengage and return to turtle top control.",
+        "your_response": "The granby roll is most effective during the step-over when your weight momentarily lifts off their back. Counter by maintaining heavy chest pressure until the last moment before stepping, and completing the step-over quickly. If they initiate a granby, follow their roll with wrist control, let the arm bend, and look to establish belly-down from the new angle. If grip is lost, disengage and return to turtle top control.",
         "targets_outcome": "Turtle/Top"
       },
       {
@@ -223,7 +223,7 @@
       {
         "counter": "Clasping hands together in gable grip or S-grip to prevent arm extension once belly-down is established",
         "effectiveness": "Medium",
-        "your_response": "Walk your hips closer to their elbow to shorten the lever arm and increase breaking pressure on the grip. Use your legs to pry at their clasped hands by inserting a foot between their arms. Alternatively, rotate their wrist to attack the grip at its weakest angle, or threaten a wristlock on the gripping hand to force release.",
+        "your_response": "Walk your hips closer to their elbow to shorten the lever arm and increase breaking pressure on the grip. Use your legs to pry at their clasped hands by inserting a foot between their arms. Alternatively, rotate their wrist to attack the grip at its weakest angle, or threaten a wristlock on the gripping hand to force release. The moment the grip opens, stop: the arm must not shoot straight.",
         "targets_outcome": "Turtle/Top"
       },
       {
@@ -262,7 +262,7 @@
       {
         "error": "Using explosive jerking motions to finish rather than controlled body-weight mechanics",
         "consequence": "High injury risk to training partner from unpredictable force, rapid fatigue without sufficient finishing pressure, and compromised knee pinch as explosive movement destabilizes your prone base",
-        "correction": "Use controlled back arching as the primary force generator while hands maintain wrist position against your chest. The finish comes from body weight and spinal extension, not arm strength. Apply progressively over several seconds."
+        "correction": "Use controlled back arching as the primary force generator while hands maintain wrist position against your chest. The finish comes from the slow arch of your back, not from arm strength and not from your weight on the arm. Apply progressively over several seconds."
       }
     ],
     "training_progressions": [
@@ -279,7 +279,7 @@
       {
         "phase": "Phase 3: Finishing Mechanics",
         "focus": "Prone body positioning and controlled extension from belly-down",
-        "description": "From an already-established belly-down position, practice the finishing mechanics: knee pinch, hip-to-elbow proximity, wrist-to-chest pull, and controlled back arch. Partner taps early. Focus on generating maximum pressure with minimum effort through correct body alignment. Perform 15 repetitions per side with emphasis on progressive application speed."
+        "description": "From an already-established belly-down position, practice the finishing mechanics: knee pinch, hip-to-elbow proximity, wrist-to-chest pull, and controlled back arch. Partner taps early. Focus on correct body alignment, and stop the moment the arm is straight. Perform 15 repetitions per side with emphasis on progressive application speed."
       },
       {
         "phase": "Phase 4: Full Sequence with Graduated Resistance",
@@ -355,7 +355,7 @@
       },
       {
         "question": "Your opponent granby rolls during your step-over from turtle—what is the correct response?",
-        "answer": "If you have secure wrist control, follow the roll while maintaining your grip and adjust your step-over to match their new angle. Their rotation often actually facilitates completing the belly-down position from the new orientation. If the granby begins before your wrist control is secure, immediately abort the step-over attempt, drive your chest weight back down onto their shoulders to halt the roll, and return to standard turtle top control. Never chase a granby with a loose grip — you will lose both the arm and the position.",
+        "answer": "If you have secure wrist control, follow the roll with your grip closed, let the arm bend, and adjust your step-over to match their new angle. Their rotation often actually facilitates completing the belly-down position from the new orientation. If the granby begins before your wrist control is secure, immediately abort the step-over attempt, drive your chest weight back down onto their shoulders to halt the roll, and return to standard turtle top control. Never chase a granby with a loose grip — you will lose both the arm and the position.",
         "safety_critical": false,
         "answer_line": "If grip secure, follow the roll",
         "distractors": {

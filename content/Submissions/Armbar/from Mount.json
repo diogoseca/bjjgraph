@@ -219,7 +219,7 @@
       {
         "counter": "Pulling arm free before leg swing",
         "effectiveness": "High",
-        "your_response": "Maintain two-on-one wrist control with maximum grip strength. Keep their elbow pinched to your chest and shift your weight onto the trapped arm. If they begin to escape, abandon the armbar and return to mount rather than losing position completely. Alternatively, chain to triangle or Americana attacks.",
+        "your_response": "Maintain two-on-one wrist control with maximum grip strength. Keep their elbow pinched to your chest and keep your weight on their body. If they begin to escape, abandon the armbar and return to mount rather than losing position completely. Alternatively, chain to triangle or Americana attacks.",
         "targets_outcome": "Mount/Top"
       },
       {
@@ -243,7 +243,7 @@
       {
         "counter": "Grabbing your gi pants or belt during transition",
         "effectiveness": "Low",
-        "your_response": "Once in full armbar position with both legs secured, opponent's grip becomes largely irrelevant. Focus on proper hip extension rather than trying to break their defensive grip. The submission force comes from your hips, not from pulling their arm. If needed, adjust your angle slightly to increase pressure despite the grip.",
+        "your_response": "Once in full armbar position with both legs secured, opponent's grip becomes largely irrelevant. Focus on proper hip extension rather than trying to break their defensive grip. The submission force comes from your hips, not from pulling their arm. Raise your hips slowly and stop the moment the grip opens.",
         "targets_outcome": "game-over"
       }
     ],
