@@ -118,15 +118,18 @@ test.describe("a hand dealt anew under the cover", () => {
   test.describe("on a computer", () => {
     test.use({ viewport: { width: 1280, height: 800 } })
     test("a move landed under a box: the box gone, the cards of its place are what is lit", async ({ page }) => {
-      // (the press is on the card's name: a sorted hand's first card has a film, and its Play stands in the card's middle)
+      // (one card by its name, never the first: which is first hangs on whether the hand has sorted itself, and most passes land in Side Control,
+      // which deals all it lists: there a map that lights the whole list is right. The press is on the card's name, clear of a film's Play)
       await boot(page, "/Positions/Half-Guard/Top"); await watchLines(page); await handTakes(page); const from = (await lines(page)).here
-      await page.locator("[data-tech] .ng-choice-title-button").first().click(); await page.waitForFunction(() => !!(window as unknown as W).__neural.activeMove, null, { timeout: 15_000 })
+      await page.locator('[data-tech="Half Guard to Quarter Guard"] .ng-choice-title-button').click(); await page.waitForFunction(() => !!(window as unknown as W).__neural.activeMove, null, { timeout: 15_000 })
       await page.evaluate(() => (window as unknown as W).__neural.openLegal("contact"))
       await page.waitForFunction((from) => { const a = (window as unknown as W).__neural; return !a.activeMove && a.currentPos !== from && document.querySelector('[data-choice-group="you"] [data-tech]') }, from, { timeout: 30_000 }); await settled(page)
       const under = await lines(page); expect(under.at, "premise: the picture under the box is of the place before").toBe(from); expect(under.here, "premise: the move has landed").not.toBe(from)
       expect(await uncover(page, "a.closeModal()"), "AT ONCE").toBeGreaterThan(0)
       await page.waitForFunction(() => { const w = window as unknown as W; return w.__lit.at === w.__neural.currentPos }, null, { timeout: 15_000 }); const now = await lines(page)
-      expect(now.cards.length, "premise: a hand on the page").toBeGreaterThan(0); expect(now.lit, "LIT: the lines lit are the cards of the new hand").toEqual(now.cards); expect(now.out, "LIT: ...and so are the ways its lights run out on").toEqual(now.cards)
+      const listed = await page.evaluate(() => { const a = (window as unknown as W).__neural, i = a.currentPos; return a.adj[i].filter((h: number) => a._edgeW.get(i * a.nodes.length + h)).length })
+      expect(now.cards.length, "premise: a hand on the page").toBeGreaterThan(0); expect(listed, "premise: the place lists moves its hand does not deal, or the whole list lit would pass").toBeGreaterThan(now.cards.length)
+      expect(now.lit, "LIT: the lines lit are the cards of the new hand").toEqual(now.cards); expect(now.out, "LIT: ...and so are the ways its lights run out on").toEqual(now.cards)
     })
   })
 })
