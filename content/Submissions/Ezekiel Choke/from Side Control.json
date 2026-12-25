@@ -1,6 +1,6 @@
 {
   "name": "Ezekiel Choke from Side Control",
-  "description": "From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, lay the free forearm on the throat and squeeze.",
+  "description": "From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, slide the free forearm under the chin and squeeze.",
   "summary": "The Ezekiel Choke from Side Control is a gi-dependent blood choke in which the top player threads a sleeve grip behind the opponent's neck and scissors both forearms across the carotid arteries to force a tap.",
   "tags": [
     "bjj",
@@ -46,7 +46,7 @@
         "recovery_time": "1-2 weeks"
       }
     ],
-    "application_speed": "SLOW and progressive - 3-5 seconds minimum. Blood chokes should never be spiked or jerked. Apply steady, increasing pressure and release immediately upon tap.",
+    "application_speed": "SLOW and progressive - 3-5 seconds minimum. Blood chokes should never be spiked or jerked. Apply steady pressure, hold it once the choke is closed, and release immediately upon tap.",
     "tap_signals": [
       "Verbal tap (saying 'tap' or any distress vocalization)",
       "Physical hand tap on partner or mat (multiple rapid taps)",
@@ -131,7 +131,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Standard Crossface Sleeve Entry",
-      "description": "From established side control with a crossface, thread the crossface arm's hand deep into the opposite gi sleeve cuff while maintaining head control pressure. The blade forearm then crosses the exposed throat from the near side. This is the fundamental entry that leverages the crossface position already in place during normal side control maintenance.",
+      "description": "From established side control with a crossface, thread the crossface arm's hand deep into the opposite gi sleeve cuff while maintaining head control pressure. The blade forearm then goes under the chin from the near side. This is the fundamental entry that leverages the crossface position already in place during normal side control maintenance.",
       "when_to_use": "Default setup when the opponent is focused on framing for hip escapes rather than monitoring your hand positioning near their neck"
     },
     {
@@ -147,7 +147,7 @@
   ],
   "attacker": {
     "name": "from Side Control Attacker",
-    "description": "An Ezekiel Choke from Side Control uses your crossface arm, already beside their neck. Thread the sleeve behind it and drop your chest into the choke.",
+    "description": "An Ezekiel Choke from Side Control uses your crossface arm, already beside their neck. Thread the sleeve behind it and lower your chest into the choke.",
     "overview": "Attacking with the Ezekiel Choke from side control exploits the perpendicular body positioning that naturally places your crossface arm adjacent to the opponent's neck. Unlike the mount-based Ezekiel where gravity assists the finish, the side control variant relies on precise lateral pressure mechanics and the element of surprise from an unexpected choking angle. Your crossface arm doubles as both a positional control tool and the sleeve grip anchor, meaning the setup can be completely disguised within normal side control maintenance adjustments. The critical advantage of this variant is its low-risk profile: a failed Ezekiel from side control leaves you in the same dominant position with no loss of control, allowing multiple attempts or seamless transitions to alternative attacks. The perpendicular angle requires committed weight distribution through the choking structure and proper forearm alignment to generate sufficient bilateral carotid compression, making body mechanics rather than arm strength the primary finishing force.",
     "key_principles": [
       "Disguise the sleeve grip entry within normal crossface adjustments so the setup appears identical to routine side control pressure changes",
@@ -162,7 +162,7 @@
       "Heavy hip-to-hip pressure with your hips low against the opponent's hips to limit their mobility for hip escape counters during grip transitions",
       "Opponent's hands occupied with framing against your shoulder or hip rather than monitoring your hand position near their neck",
       "Secure four-finger sleeve grip threaded deep into the opposite gi cuff with fingers past the inner seam for maximum grip security",
-      "Clear path for the blade forearm to cross the opponent's throat without obstruction from their chin tuck or active hand defense"
+      "Clear path for the blade forearm to pass under the opponent's chin without obstruction from their chin tuck or active hand defense"
     ],
     "execution_steps": [
       {
@@ -185,26 +185,26 @@
       },
       {
         "step_number": 4,
-        "action": "Position the blade forearm across the throat",
-        "description": "Slide the knife edge of your free forearm across the opponent's throat, threading it underneath their chin from the near side. The bony radius bone should contact the carotid artery on the far side of the neck. Use the perpendicular angle of side control to approach from the lateral side rather than directly over the chin. If the opponent chin tucks, use your sleeve-grip hand to momentarily lift the jaw to create the opening.",
+        "action": "Slide the blade forearm under the chin",
+        "description": "Slide the knife edge of your free forearm underneath the opponent's chin from the near side, past the windpipe. The bony radius bone should contact the carotid artery on the far side of the neck. Use the perpendicular angle of side control to approach from the lateral side rather than directly over the chin. If the opponent chin tucks, use your sleeve-grip hand to momentarily lift the jaw to create the opening.",
         "timing": "1-2 seconds"
       },
       {
         "step_number": 5,
         "action": "Close the choking loop and eliminate slack",
-        "description": "Drive the blade forearm through while pulling with the sleeve grip to create a closed circuit around the opponent's neck. Both forearms form a scissors-like structure with the throat trapped between them. Pull your elbows tight to your body while maintaining forward chest pressure to eliminate all slack in the loop. The circuit should feel snug against both carotid arteries with no space for the chin to re-enter the protected zone.",
+        "description": "Drive the blade forearm through while pulling with the sleeve grip to create a closed circuit around the opponent's neck. Both forearms form a scissors-like structure with the neck between them. Pull your elbows tight to your body while maintaining forward chest pressure to eliminate all slack in the loop. The circuit should feel snug against both carotid arteries with no space for the chin to re-enter the protected zone.",
         "timing": "1 second"
       },
       {
         "step_number": 6,
         "action": "Commit weight through the choking structure",
-        "description": "Drop your chest weight forward and downward through the choking structure, using your entire upper body as a unified pressure mechanism. Drive your head down beside the opponent's head on the choking side to act as a wedge preventing them from turning their face toward you. This transforms the choke from an arm-strength squeeze into a full-body compression that is far more powerful, sustainable, and difficult to defend than isolated forearm pressure.",
+        "description": "Let your chest weight settle slowly forward and downward through the choking structure, using your entire upper body as a unified pressure mechanism. Lower your head beside the opponent's head on the choking side to act as a wedge preventing them from turning their face toward you. This transforms the choke from an arm-strength squeeze into a full-body compression that is far more powerful, sustainable, and difficult to defend than isolated forearm pressure.",
         "timing": "1 second"
       },
       {
         "step_number": 7,
         "action": "Apply progressive finishing pressure",
-        "description": "Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while maintaining chest weight through the structure. The choke should tighten gradually over three to five seconds. Never spike or jerk the pressure. The perpendicular side control angle means you may need slightly more closing force than from mount, so focus on driving your body weight through the forearms rather than squeezing harder with your arms.",
+        "description": "Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while maintaining chest weight through the structure. The choke should tighten gradually over three to five seconds. Never spike or jerk the pressure. The perpendicular side control angle closes less directly than mount, so correct the forearm rather than squeezing harder. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.",
         "timing": "3-5 seconds"
       },
       {
@@ -236,7 +236,7 @@
       {
         "counter": "Turning into attacker to relieve choking angle and close space",
         "effectiveness": "Medium",
-        "your_response": "When the opponent turns toward you, the choking angle actually becomes more direct as their throat faces your forearm path. Redirect the blade forearm to follow their turn. If they turn far enough to establish an underhook, abandon the choke immediately and focus on maintaining side control by sprawling your hips back and re-establishing the crossface to prevent further turning.",
+        "your_response": "When the opponent turns toward you, their windpipe turns toward your forearm. Ease off, and bring the blade forearm back to the side of the neck as you follow their turn. If they turn far enough to establish an underhook, abandon the choke immediately and focus on maintaining side control by sprawling your hips back and re-establishing the crossface to prevent further turning.",
         "targets_outcome": "Side Control/Top"
       }
     ],
@@ -249,7 +249,7 @@
       {
         "error": "Attempting to finish with arm squeeze alone without committing upper body weight through the choking structure",
         "consequence": "Forearm squeeze alone from the perpendicular side control angle lacks sufficient force to compress both carotid arteries simultaneously, producing a painful but ineffective neck crank the opponent can endure while working escape sequences",
-        "correction": "Drop your chest and head into the choking structure, driving your entire upper body weight forward through the forearms. The choke finishes through body weight mechanics amplified by the scissoring forearm frame, not through an arm squeeze that fatigues quickly from the side angle."
+        "correction": "Lower your chest and head behind the choking structure slowly, and let your upper body weight settle through the forearms. The choke finishes through body weight mechanics amplified by the scissoring forearm frame, not through an arm squeeze that fatigues quickly from the side angle."
       },
       {
         "error": "Lifting hips off the opponent during the choke attempt to generate more upper body pressure",
@@ -267,9 +267,9 @@
         "correction": "Recognize when the setup window has closed and seamlessly transition to an alternative attack. Switch to an americana on the near arm that is now exposed, or re-consolidate crossface pressure and wait for another opening. The ability to abandon cleanly and attack again is more valuable than forcing a defended choke."
       },
       {
-        "error": "Placing the blade forearm across the chin or jawline instead of beneath it on the throat",
+        "error": "Placing the blade forearm across the chin or jawline instead of beneath it at the side of the neck",
         "consequence": "Creates a jaw crush rather than a blood choke, which is painful but does not produce the rapid bilateral carotid compression needed for a clean submission. The opponent can often endure jaw pressure long enough to work defensive frames and hip escapes.",
-        "correction": "Angle the wrist so the bony knife edge of the forearm slides beneath the chin to contact the soft tissue of the throat directly. Use the lateral approach angle that side control provides to enter from the side of the neck rather than over the top of the chin."
+        "correction": "Angle the wrist so the bony knife edge of the forearm slides beneath the chin to the side of the neck, past the windpipe. Use the lateral approach angle that side control provides to enter from the side of the neck rather than over the top of the chin."
       }
     ],
     "training_progressions": [
@@ -345,7 +345,7 @@
       },
       {
         "question": "Ezekiel from side control: what shows there is no escape left?",
-        "answer": "The choke is fully locked when both forearms form a closed circuit around the neck with the blade forearm beneath the chin on the throat, no slack exists in the loop, and your chest weight is committed forward through the structure. The point of no escape is reached when your head drops beside theirs as a wedge preventing face turning, both elbows are tight to your body, and the opponent's attempts to push the forearm away with framing hands cannot overcome the combined body weight and scissoring tension in the structure.",
+        "answer": "The choke is fully locked when both forearms form a closed circuit around the neck with the blade forearm beneath the chin at the side of the neck, no slack exists in the loop, and your chest weight is committed forward through the structure. The point of no escape is reached when your head drops beside theirs as a wedge preventing face turning, both elbows are tight to your body, and the opponent's attempts to push the forearm away with framing hands cannot overcome the combined body weight and scissoring tension in the structure.",
         "safety_critical": false,
         "answer_line": "No slack, head wedged, chest driving",
         "distractors": {
@@ -361,7 +361,7 @@
       },
       {
         "question": "Ezekiel from side control: what error turns it into just a hold?",
-        "answer": "The most common error is attempting to finish with forearm squeeze alone without driving upper body weight through the choking structure. From the perpendicular side control angle, arm strength alone cannot generate sufficient bilateral closing force to compress both carotid arteries simultaneously. The correction is to drop the head and chest into the structure, using the entire upper body as a unified pressure mechanism. Think of the forearms as the frame and your body weight as the force that closes it.",
+        "answer": "The most common error is attempting to finish with forearm squeeze alone without driving upper body weight through the choking structure. From the perpendicular side control angle, arm strength alone cannot generate sufficient bilateral closing force to compress both carotid arteries simultaneously. The correction is to lower the head and chest slowly behind the structure, using the entire upper body as a unified pressure mechanism. Think of the forearms as the frame and your body weight as the force that closes it.",
         "safety_critical": false,
         "answer_line": "Squeezing arms without body weight",
         "distractors": {
@@ -425,7 +425,7 @@
       },
       {
         "question": "Ezekiel from side control, they tuck the chin: how do you beat it?",
-        "answer": "From the side control angle, approach the throat laterally rather than attempting to drive over the chin. Use the sleeve-grip hand to momentarily push the jaw upward, creating a brief opening for the blade forearm to slide underneath to the carotid. If the chin tuck remains impenetrable, the choke can still apply effective pressure across the jaw because the mandible transmits compressive force to the underlying carotid structures. You can also switch to an arm triangle setup since the opponent's chin tuck often involves bringing their arms close to their neck, creating the arm-trapped configuration needed for that choke.",
+        "answer": "From the side control angle, approach the neck laterally rather than attempting to drive over the chin. Use the sleeve-grip hand to momentarily push the jaw upward, creating a brief opening for the blade forearm to slide underneath to the carotid. If the chin tuck remains impenetrable, the choke can still apply effective pressure across the jaw because the mandible transmits compressive force to the underlying carotid structures. You can also switch to an arm triangle setup since the opponent's chin tuck often involves bringing their arms close to their neck, creating the arm-trapped configuration needed for that choke.",
         "safety_critical": false,
         "answer_line": "Push jaw up, thread blade under",
         "distractors": {

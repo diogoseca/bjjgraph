@@ -1,7 +1,7 @@
 {
   "name": "Breadcutter Choke from Side Control",
-  "description": "The Breadcutter Choke from Side Control uses the gi collar. One grip goes deep behind the neck, the other forearm crosses the throat as the hips sprawl.",
-  "summary": "The Breadcutter Choke from Side Control is a gi blood choke where the top player feeds a collar deep behind the opponent's neck and drives the forearm across the throat, scissoring both carotid arteries to force a rapid tap.",
+  "description": "The Breadcutter Choke from Side Control uses the gi collar. One grip goes deep behind the neck, the other forearm goes under the chin as the hips sprawl.",
+  "summary": "The Breadcutter Choke from Side Control is a gi blood choke where the top player feeds a collar deep behind the opponent's neck and brings the forearm under the chin, closing slowly on both carotid arteries.",
   "tags": [
     "bjj",
     "submission",
@@ -22,7 +22,7 @@
     "gi": 58,
     "nogi": 58
   },
-  "overview": "The Breadcutter Choke from Side Control is a devastating gi-based blood choke that leverages the perpendicular alignment of standard side control to establish deep collar grips behind the opponent's neck. This submission exploits a mechanical advantage unique to side control: the attacker's body weight can be driven directly through the choking forearm while the collar grip creates a fixed fulcrum against the far-side carotid artery. The result is a scissors-like compression of both carotid arteries that produces rapid unconsciousness if not defended.\n\nThe setup rewards patience and positional dominance. From established side control, the attacker feeds the far-side lapel deep behind the opponent's neck with the cross-side hand, threading the fabric under the neck and securing a four-finger grip on the far collar as deep as possible. The finishing hand then reaches across the opponent's throat to grip the near-side lapel, creating the characteristic cross-collar configuration. The choke is completed by sprawling the hips away while driving the forearm across the neck and pulling the behind-the-neck grip upward.\n\nThis choke is particularly effective because opponents under side control typically prioritize defending arm attacks and preventing mount transitions, leaving the collar relatively accessible. The breadcutter can be set up incrementally during normal pressure maintenance, with the critical behind-the-neck grip established over several seconds before the opponent recognizes the threat. When combined with strong crossface pressure and hip control, the choke becomes extremely difficult to defend once both grips are secured.",
+  "overview": "The Breadcutter Choke from Side Control is a devastating gi-based blood choke that leverages the perpendicular alignment of standard side control to establish deep collar grips behind the opponent's neck. This submission exploits a mechanical advantage unique to side control: the attacker's chest weight can settle slowly behind the choking forearm while the collar grip creates a fixed fulcrum against the far-side carotid artery. The result is a scissors-like compression of both carotid arteries that produces rapid unconsciousness if not defended.\n\nThe setup rewards patience and positional dominance. From established side control, the attacker feeds the far-side lapel deep behind the opponent's neck with the cross-side hand, threading the fabric under the neck and securing a four-finger grip on the far collar as deep as possible. The finishing hand then reaches under the opponent's chin to grip the near-side lapel, creating the characteristic cross-collar configuration. The choke is completed by sprawling the hips away while bringing the forearm slowly against the side of the neck and pulling the behind-the-neck grip upward.\n\nThis choke is particularly effective because opponents under side control typically prioritize defending arm attacks and preventing mount transitions, leaving the collar relatively accessible. The breadcutter can be set up incrementally during normal pressure maintenance, with the critical behind-the-neck grip established over several seconds before the opponent recognizes the threat. When combined with strong crossface pressure and hip control, the choke becomes extremely difficult to defend once both grips are secured.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -46,7 +46,7 @@
         "recovery_time": "2-4 weeks"
       }
     ],
-    "application_speed": "SLOW and progressive - 3-5 seconds minimum in training, never spike or jerk",
+    "application_speed": "SLOW and progressive - 3-5 seconds minimum, never spike or jerk",
     "tap_signals": [
       "Verbal tap (saying 'tap' or any distress vocalization)",
       "Physical hand tap on opponent's body",
@@ -138,7 +138,7 @@
     },
     {
       "variation_name": "Paper Cutter Variation with Near Lapel",
-      "description": "Instead of feeding the far lapel, grip the near-side lapel first and thread it across the opponent's throat before establishing the behind-the-neck grip. This variation disguises the choke setup as normal collar control.",
+      "description": "Instead of feeding the far lapel, grip the near-side lapel first and thread it under the opponent's chin before establishing the behind-the-neck grip. This variation disguises the choke setup as normal collar control.",
       "when_to_use": "When the opponent is protecting their far collar or when you want to disguise the choke within normal grip fighting"
     },
     {
@@ -150,12 +150,12 @@
   "attacker": {
     "name": "from Side Control Attacker",
     "description": "The Breadcutter Choke from Side Control starts by passing the far lapel behind the neck in small steps. Then cross grip, move toward the head and sprawl.",
-    "overview": "The Breadcutter Choke from Side Control rewards methodical grip establishment and heavy pressure. As the attacker, your primary objective is to thread the far-side lapel behind the opponent's neck without telegraphing the choke setup. This requires maintaining dominant side control throughout the grip-fighting sequence, using crossface pressure to keep the opponent flat while your hands work incrementally toward the collar. The finish combines a sprawl with a forearm drive across the neck, amplified by body weight dropping through the choking arm. Patience is essential because rushing the grip setup alerts the defender and allows them to strip your grips before the choke is locked.",
+    "overview": "The Breadcutter Choke from Side Control rewards methodical grip establishment and heavy pressure. As the attacker, your primary objective is to thread the far-side lapel behind the opponent's neck without telegraphing the choke setup. This requires maintaining dominant side control throughout the grip-fighting sequence, using crossface pressure to keep the opponent flat while your hands work incrementally toward the collar. The finish combines a sprawl with the forearm against the side of the neck, with your chest weight settling slowly behind the choking arm. Patience is essential because rushing the grip setup alerts the defender and allows them to strip your grips before the choke is locked.",
     "key_principles": [
       "Maintain heavy crossface pressure throughout the entire setup to prevent the opponent from turning into you or creating defensive frames",
       "Feed the lapel incrementally behind the neck rather than making one obvious reaching motion that telegraphs the attack",
       "Establish the behind-the-neck grip as deep as possible before attempting the cross grip, as depth determines finishing power",
-      "Use body weight through the forearm rather than arm strength alone to generate choking pressure during the finish",
+      "Let your chest weight settle slowly behind the forearm rather than squeezing with arm strength alone during the finish",
       "Keep hips sprawled and heavy during the finishing sequence to prevent the opponent from bridging or creating space",
       "Treat the collar setup as part of normal side control maintenance to disguise the attack until both grips are secured"
     ],
@@ -188,25 +188,25 @@
       {
         "step_number": 4,
         "action": "Establish the Cross Grip",
-        "description": "With the behind-the-neck grip locked, your top hand now reaches across the opponent's throat to grip the near-side lapel at approximately collarbone level. Use a four-finger-in grip with your forearm blade positioned directly across the throat or jawline. This creates the cross-collar scissors configuration.",
+        "description": "With the behind-the-neck grip locked, your top hand now reaches under the opponent's chin to grip the near-side lapel at approximately collarbone level. Use a four-finger-in grip with your forearm blade under the chin and against the side of the neck, not on the windpipe. This creates the cross-collar scissors configuration.",
         "timing": "1-2 seconds for grip placement"
       },
       {
         "step_number": 5,
         "action": "Position for the Finish",
-        "description": "Shift your weight slightly toward the opponent's head and begin sprawling your hips back and away. Your choking forearm should be positioned so the blade of the forearm contacts the opponent's throat. Keep your head low and chest heavy to prevent the opponent from sitting up or bridging.",
+        "description": "Shift your weight slightly toward the opponent's head and begin sprawling your hips back and away. Your choking forearm should be positioned so the blade of the forearm lies against the side of the opponent's neck. Keep your head low and chest heavy to prevent the opponent from sitting up or bridging.",
         "timing": "1-2 seconds to set sprawl position"
       },
       {
         "step_number": 6,
         "action": "Execute the Choke",
-        "description": "Sprawl your hips fully away from the opponent while simultaneously pulling upward with the behind-the-neck grip and driving downward and across with the cross-collar forearm. Drop your chest weight through the choking arm to maximize bilateral carotid compression. The opposing forces create a scissors action.",
+        "description": "Sprawl your hips fully away from the opponent while simultaneously pulling upward with the behind-the-neck grip and bringing the cross-collar forearm slowly downward and across. Let your chest weight settle behind the choking arm, without dropping it. The opposing forces create a scissors action.",
         "timing": "2-3 seconds of progressive pressure"
       },
       {
         "step_number": 7,
         "action": "Maintain Pressure and Monitor",
-        "description": "Hold the finishing position with steady increasing pressure, keeping your hips sprawled and weight committed through the forearm. Monitor continuously for tap signals including verbal taps, physical taps, and body going limp. Release immediately upon any tap signal. The choke should produce a tap within three to five seconds of full application.",
+        "description": "Hold the finishing position with your hips sprawled. Once the choke is closed, hold it and do not add to it. Monitor continuously for tap signals including verbal taps, physical taps, and body going limp. Release immediately upon any tap signal. The choke should produce a tap within three to five seconds of full application.",
         "timing": "3-5 seconds maximum to finish"
       }
     ],
@@ -232,7 +232,7 @@
       {
         "counter": "Opponent tucks chin and blocks forearm from crossing the throat",
         "effectiveness": "Low",
-        "your_response": "Drive the forearm across the jawline instead. The jaw acts as a lever to expose the neck. Alternatively, use the crossface hand to push their chin up before sliding the forearm into position across the throat.",
+        "your_response": "Drive the forearm across the jawline instead. The jaw acts as a lever to expose the neck. Alternatively, use the crossface hand to push their chin up before sliding the forearm into position under it.",
         "targets_outcome": "Side Control/Top"
       }
     ],
@@ -260,7 +260,7 @@
       {
         "error": "Relying on arm strength to squeeze the choke rather than body weight and sprawl mechanics",
         "consequence": "Arms fatigue quickly and the choke pressure is insufficient against larger or stronger opponents, burning grip endurance for no finish",
-        "correction": "Drive body weight through the forearm by sprawling and dropping chest. The arms maintain grip while the body generates the choking force"
+        "correction": "Let your chest weight settle slowly behind the forearm as you sprawl. The arms maintain grip while the body generates the choking force"
       },
       {
         "error": "Releasing crossface pressure prematurely while transitioning to collar grips",
@@ -277,7 +277,7 @@
       {
         "phase": "Phase 2: Finishing Mechanics",
         "focus": "Sprawl and forearm drive",
-        "description": "With grips pre-established, drill the finishing sequence focusing on sprawl direction, forearm blade placement across the neck, and body weight commitment through the choking arm. Partner provides light resistance and taps early to build timing awareness."
+        "description": "With grips pre-established, drill the finishing sequence focusing on sprawl direction, forearm blade placement across the neck, and letting the chest weight settle slowly behind the choking arm. Partner provides light resistance and taps early to build timing awareness."
       },
       {
         "phase": "Phase 3: Full Sequence with Moderate Resistance",
@@ -293,7 +293,7 @@
     "flashcards": [
       {
         "question": "Breadcutter Choke: what does it mainly attack?",
-        "answer": "The Breadcutter Choke primarily compresses both carotid arteries using a scissors-like action between the behind-the-neck collar grip and the cross-collar forearm. The collar pulls against one carotid while the forearm drives across the other, creating bilateral vascular compression that restricts blood flow to the brain.",
+        "answer": "The Breadcutter Choke primarily compresses both carotid arteries using a scissors-like action between the behind-the-neck collar grip and the cross-collar forearm. The collar pulls against one carotid while the forearm closes on the other, creating bilateral vascular compression that restricts blood flow to the brain.",
         "safety_critical": false,
         "answer_line": "Both carotid arteries",
         "distractors": {
@@ -357,7 +357,7 @@
       },
       {
         "question": "Breadcutter Choke, grips set, they bridge into your sprawl: what now?",
-        "answer": "If the grips are fully secured, maintain the sprawl and ride the bridge by keeping chest weight committed through the forearm. The bridge actually helps close the choke if your position is correct. If the grips are not fully set, the bridge may create enough space for them to turn in and recover guard, so you must abandon the choke and secure side control.",
+        "answer": "If the grips are fully secured, maintain the sprawl and ride the bridge with your hips and a wide base. Do not add to the choke while they bridge: the bridge already closes it. If the grips are not fully set, the bridge may create enough space for them to turn in and recover guard, so you must abandon the choke and secure side control.",
         "safety_critical": false,
         "answer_line": "Maintain sprawl, ride the bridge",
         "distractors": {

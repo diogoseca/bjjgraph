@@ -101,7 +101,7 @@
       "Position head on opponent's back to drive weight through shoulder",
       "Lock hands in specific configuration (gable or palm-to-palm) before rolling",
       "Maintain tight connection throughout roll to prevent escape windows",
-      "Use hip pressure and body weight rather than pure arm strength to finish"
+      "Close the choke slowly with hips and chest rather than pure arm strength, and hold it once it is closed"
     ],
     "setup_requirements": [
       "Front headlock position established with opponent in turtle or standing bent over",
@@ -121,7 +121,7 @@
       {
         "step_number": 2,
         "action": "Thread choking arm deep",
-        "description": "Release your headlock grip and immediately thread your right arm deep under opponent's neck from their left side. Your palm should face up with elbow pointing down toward the mat. Drive the arm as deep as possible—your bicep should be against the side of their neck and your forearm across their throat. This depth is critical for choking leverage."
+        "description": "Release your headlock grip and immediately thread your right arm deep under opponent's neck from their left side. Your palm should face up with elbow pointing down toward the mat. Drive the arm as deep as possible—your bicep should be against the side of their neck and your forearm past the windpipe on the other side. This depth is critical for choking leverage."
       },
       {
         "step_number": 3,
@@ -136,12 +136,12 @@
       {
         "step_number": 5,
         "action": "Initiate controlled roll to side",
-        "description": "Step your left leg (far leg) over opponent's back and begin rolling to your right side, pulling opponent with you. Use your body weight rather than arm strength to force the roll. Keep your grips extremely tight and maintain head pressure on their back throughout. Roll through your shoulder, not flat onto your back, to maintain control and leverage."
+        "description": "Step your left leg (far leg) over opponent's back and begin rolling to your right side, pulling opponent with you. Use your body weight rather than arm strength to start the roll. Keep your grip closed without squeezing the neck, and maintain head pressure on their back throughout. Roll through your shoulder, not flat onto your back, to maintain control and leverage."
       },
       {
         "step_number": 6,
         "action": "Establish finishing position",
-        "description": "Complete the roll so you land on your right side with opponent on their back above you. Your right arm should still be threaded deep under their neck, your hands locked at your chest level, and your head driving their shoulder downward. Extend your hips forward and arch slightly to increase choking pressure. Your top leg (left) can hook over opponent's body for additional control. From here, squeeze your elbows together and drive with your head to finish the choke."
+        "description": "Complete the roll so you land on your right side with opponent on their back above you. Your right arm should still be threaded deep under their neck, your hands locked at your chest level, and your head driving their shoulder downward. Bring your hips forward slowly. Your top leg (left) can hook over opponent's body for additional control. From here, bring your elbows together slowly to finish the choke. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp."
       }
     ],
     "common_counters": [
@@ -166,7 +166,7 @@
       {
         "counter": "Opponent sprawls backward to create distance",
         "effectiveness": "Medium",
-        "your_response": "Follow their movement by maintaining tight connection, use their backward energy to accelerate your roll, or switch to anaconda choke if arm positioning allows",
+        "your_response": "Follow their movement without pulling on the neck, start the roll only if your arm is still deep, or switch to anaconda choke if arm positioning allows",
         "targets_outcome": "Turtle/Bottom"
       },
       {
@@ -212,7 +212,7 @@
       {
         "phase": "Phase 1: Static Positioning (Week 1-2)",
         "focus": "Master proper arm threading depth and hand locks",
-        "description": "Partner starts in turtle. Practice threading arm under neck and locking hands correctly without rolling. Focus on getting bicep against neck and forearm across throat. Drill hand lock variations (gable, S-grip) to find preference. Partner remains stationary."
+        "description": "Partner starts in turtle. Practice threading arm under neck and locking hands correctly without rolling. Focus on getting bicep against neck and forearm past the windpipe. Drill hand lock variations (gable, S-grip) to find preference. Partner remains stationary."
       },
       {
         "phase": "Phase 2: Controlled Roll (Week 2-3)",
@@ -271,7 +271,7 @@
       },
       {
         "question": "How deep should the choking arm be threaded, and what anatomical landmark indicates proper depth?",
-        "answer": "The choking arm must be threaded extremely deep so your bicep contacts the side of opponent's neck and your forearm crosses their throat. Your elbow should point straight down toward the mat. This depth ensures the choking surface (forearm and bicep) properly compresses the carotid arteries. Shallow threading results in a neck crank rather than blood choke and is easily defended.",
+        "answer": "The choking arm must be threaded extremely deep so your bicep contacts the side of opponent's neck and your forearm passes the windpipe to the other side. Your elbow should point straight down toward the mat. This depth ensures the choking surface (forearm and bicep) properly compresses the carotid arteries. Shallow threading results in a neck crank rather than blood choke and is easily defended.",
         "answer_line": "Bicep to neck, elbow pointing down",
         "distractors": {
           "plausible": [

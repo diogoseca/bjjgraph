@@ -109,7 +109,7 @@
       "Establish deep head control with shoulder driving opponent's head down and to the side",
       "Thread choking arm deeply across opponent's neck, ensuring elbow passes beyond far shoulder",
       "Secure figure-four grip before initiating roll, with palm-to-palm or Gable grip configuration",
-      "Roll toward your choking arm side, using hip explosion to generate momentum and tighten choke",
+      "Roll toward your choking arm side, turning smoothly from the hips, with the loop closed but not squeezed until the roll is over",
       "Maintain shoulder pressure throughout transition to prevent opponent from creating defensive space",
       "Control opponent's near arm by trapping it with your choking arm or pinning it with your body",
       "Adjust body angle post-roll to maximize pressure and cut off escape routes"
@@ -131,7 +131,7 @@
       {
         "step_number": 2,
         "action": "Thread choking arm across neck",
-        "description": "Release your headlock grip and immediately thread your choking-side arm (same side as their trapped head) deep across their neck. Your forearm should cross their throat with your elbow traveling past their far shoulder. Drive your shoulder forward to help your arm slide deeper, ensuring maximum depth of penetration. Your bicep should be on one side of their neck and your forearm on the other, creating the choking mechanism."
+        "description": "Release your headlock grip and immediately thread your choking-side arm (same side as their trapped head) deep across their neck. Your forearm should pass under their chin and past the windpipe, with your elbow traveling past their far shoulder. Drive your shoulder forward to help your arm slide deeper, ensuring maximum depth of penetration. Your bicep should be on one side of their neck and your forearm on the other, creating the choking mechanism."
       },
       {
         "step_number": 3,
@@ -146,17 +146,17 @@
       {
         "step_number": 5,
         "action": "Initiate rolling motion",
-        "description": "Step your leg over opponent's back (the leg on your choking-arm side) and begin rolling toward your choking arm. Drive off your non-choking-side leg to generate explosive rotational momentum. As you roll, pull opponent with you using your locked arms while tucking your chin and looking toward your hip. The roll should be smooth and controlled, bringing opponent's body on top of yours while your arms maintain constant squeezing pressure."
+        "description": "Step your leg over opponent's back (the leg on your choking-arm side) and begin rolling toward your choking arm. Drive off your non-choking-side leg to start the roll. As you roll, take opponent with you by their trapped arm and shoulder, not by the neck, while tucking your chin and looking toward your hip. The roll should be smooth and controlled, bringing opponent's body on top of yours while your arms hold the loop without squeezing."
       },
       {
         "step_number": 6,
         "action": "Establish bottom position and adjust pressure",
-        "description": "Complete the roll so you are on your back with opponent on top, their trapped arm and neck still enclosed in your figure-four grip. Immediately make micro-adjustments: pull your elbows tighter together, drive your choking-side shoulder toward their opposite hip to create angle, and arch your back slightly to apply maximum pressure. Your legs can grapevine their legs or hook their hips for additional control. Focus on eliminating any space between your arms and their neck."
+        "description": "Complete the roll so you are on your back with opponent on top, their trapped arm and neck still enclosed in your figure-four grip. Immediately make micro-adjustments: bring your elbows together and your choking-side shoulder toward their opposite hip to create angle. Your legs can grapevine their legs or hook their hips for additional control. Focus on eliminating any space between your arms and their neck."
       },
       {
         "step_number": 7,
         "action": "Finish the choke",
-        "description": "Apply the finish by simultaneously squeezing your elbows together, driving your choking-side shoulder forward and down, and expanding your chest. The pressure should come from your entire upper body, not just your arms. The choke works by compressing both the carotid artery on one side and creating intense shoulder pressure that rotates their head, cutting off blood flow. Maintain control until opponent taps, being prepared to release immediately upon submission signal or if they go limp."
+        "description": "Apply the finish slowly by bringing your elbows together, your choking-side shoulder forward and down, and expanding your chest. The pressure should come from your entire upper body, not just your arms. The choke works by compressing one side of the neck with your arm and the other with their own trapped shoulder; it does not turn the head. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp."
       }
     ],
     "common_counters": [
@@ -181,7 +181,7 @@
       {
         "counter": "Opponent rolls through with you and escapes to top position, reversing the exchange",
         "effectiveness": "Medium",
-        "your_response": "Prevent by securing figure-four grip completely before rolling. If they begin counter-rolling, tighten your grip and use your legs to control their hips and prevent their rotation. Maintain back arch to keep pressure on the choke.",
+        "your_response": "Prevent by securing figure-four grip completely before rolling. If they begin counter-rolling, keep the grip without squeezing and use your legs to control their hips and prevent their rotation. Close the choke only once both of you are still.",
         "targets_outcome": "Front Headlock/Bottom"
       },
       {
@@ -305,8 +305,8 @@
       },
       {
         "question": "What makes the anaconda work mechanically, and how does the roll enhance those principles?",
-        "answer": "The anaconda's effectiveness comes from several biomechanical principles: (1) The figure-four arm configuration creates an enclosed loop around the neck that tightens when elbows are squeezed together, (2) The trapped arm forces the opponent's shoulder into their own neck, adding pressure, (3) The rolling motion uses momentum and body weight to eliminate space and spiral the choke tighter, (4) The bottom position post-roll allows use of back arch and chest expansion to maximize pressure. The roll itself transforms a control position into a submission by dramatically reducing the space within the choke loop while simultaneously using rotational force to overcome defensive resistance. The spiral effect created by rolling makes it nearly impossible to defend once properly executed.",
-        "answer_line": "Rolling spirals the loop tighter",
+        "answer": "The anaconda's effectiveness comes from several biomechanical principles: (1) The figure-four arm configuration creates an enclosed loop around the neck that tightens when elbows are squeezed together, (2) The trapped arm forces the opponent's shoulder into their own neck, adding pressure, (3) The rolling motion takes the space out of the loop and brings your body to the finishing angle, (4) The bottom position post-roll lets your chest close the choke slowly. The roll itself transforms a control position into a submission by reducing the space within the choke loop. Do not squeeze while both of you turn: their weight is moving on their neck. Close the choke slowly after the roll.",
+        "answer_line": "Roll takes out space, then squeeze",
         "distractors": {
           "plausible": [
             "Squeezing elbows alone finishes it",
@@ -417,7 +417,7 @@
       },
       {
         "question": "How does force direction differ between the anaconda setup phase and the finish?",
-        "answer": "During setup, the primary force direction is downward and lateral—your shoulder drives opponent's head down while your threading arm travels horizontally across their neck. The force is about collapsing their structure and creating the enclosed loop. During the finishing phase post-roll, the force direction shifts to inward compression and rotational torque. Your elbows squeeze together (inward force), your chest expands against their shoulder (outward force creating the squeeze), and your choking-side shoulder drives forward and down to rotate their head (rotational force). The finish uses your entire torso as a compression mechanism rather than just your arms. This shift from structural breakdown to compression finishing is why many practitioners who set up well still fail to finish—they continue applying setup-phase forces instead of transitioning to finishing mechanics.",
+        "answer": "During setup, the primary force direction is downward and lateral—your shoulder drives opponent's head down while your threading arm travels horizontally across their neck. The force is about collapsing their structure and creating the enclosed loop. During the finishing phase post-roll, the force direction shifts to inward compression. Your elbows squeeze together (inward force), your chest expands against their shoulder (outward force creating the squeeze), and your choking-side shoulder drives forward and down into the side of their neck. The finish uses your entire torso as a compression mechanism rather than just your arms. This shift from structural breakdown to compression finishing is why many practitioners who set up well still fail to finish—they continue applying setup-phase forces instead of transitioning to finishing mechanics.",
         "answer_line": "Setup collapses, finish compresses",
         "distractors": {
           "plausible": [
@@ -430,7 +430,7 @@
         }
       }
     ],
-    "safety_considerations": "⚠️ CRITICAL SAFETY NOTICE: The anaconda choke is a blood choke that can cause unconsciousness in 3-8 seconds if applied with full force. During training, apply pressure gradually over 3-5 seconds minimum to allow partner adequate time to recognize the submission and tap. Monitor partner continuously throughout application and release IMMEDIATELY upon any tap signal (hand, foot, verbal, or loss of resistance). Before rolling, ensure adequate mat space in all directions to avoid rolling partner into obstacles, walls, or off the mat. The rolling motion can disorient both practitioners—maintain awareness of surroundings throughout execution. When practicing as the person being choked, tap early and clearly at the first sign of pressure or discomfort. Do not attempt to 'tough it out' or test your limits with chokes—this serves no training purpose and risks injury. If applying choke causes partner's face to rapidly change color or they make unusual sounds, release immediately even without a tap. Both partners share responsibility for safe training: the person applying must control pressure and release quickly, while the person receiving must tap appropriately and communicate any concerns. Never hold a choke after resistance stops. In competition, judges and referees monitor choke safety, but in training you are your partner's primary safety monitor.",
+    "safety_considerations": "⚠️ CRITICAL SAFETY NOTICE: The anaconda choke is a blood choke that can cause unconsciousness in 3-8 seconds if applied with full force. Apply pressure gradually over 3-5 seconds minimum to allow partner adequate time to recognize the submission and tap. Monitor partner continuously throughout application and release IMMEDIATELY upon any tap signal (hand, foot, verbal, or loss of resistance). Before rolling, ensure adequate mat space in all directions to avoid rolling partner into obstacles, walls, or off the mat. The rolling motion can disorient both practitioners—maintain awareness of surroundings throughout execution. When practicing as the person being choked, tap early and clearly at the first sign of pressure or discomfort. Do not attempt to 'tough it out' or test your limits with chokes—this serves no training purpose and risks injury. If applying choke causes partner's face to rapidly change color or they make unusual sounds, release immediately even without a tap. Both partners share responsibility for safe training: the person applying must control pressure and release quickly, while the person receiving must tap appropriately and communicate any concerns. Never hold a choke after resistance stops. In competition, judges and referees monitor choke safety, but in training you are your partner's primary safety monitor.",
     "clips": [
       {
         "id": "RbkOnRb2lvA",

@@ -44,7 +44,7 @@
     "gi": 60,
     "nogi": 60
   },
-  "overview": "The Darce choke from turtle position is one of the most high-percentage submission setups in modern Brazilian Jiu-Jitsu, particularly in no-gi competition. This technique capitalizes on the opponent's defensive turtle posture by attacking the exposed neck and far-side arm, threading your arm across the throat to establish a powerful figure-four choke configuration that targets both carotid arteries simultaneously. The Darce from turtle is especially effective because opponents often feel safe in the turtle position, focusing their defensive attention on preventing back takes rather than neck attacks.\n\nThe technique requires precise arm positioning, sustained chest-to-back pressure, and an understanding of how to create the necessary angle to thread your choking arm deep enough for a viable finish. The threading depth is the single most important variable - your hand must emerge near opponent's far-side lat muscle before you lock any grip. Premature grip locking on a shallow thread is the most common reason this technique fails at every level.\n\nThis submission setup has become a staple in the arsenals of high-level competitors due to its effectiveness against various turtle defensive strategies and its ability to chain seamlessly with anaconda choke, guillotine, and back take options from the same initial front headlock control. The shared entry point creates genuine submission dilemmas for the defender, who must choose which attack to prioritize defending while the attacker reads their reactions and flows between threats.",
+  "overview": "The Darce choke from turtle position is one of the most high-percentage submission setups in modern Brazilian Jiu-Jitsu, particularly in no-gi competition. This technique capitalizes on the opponent's defensive turtle posture by attacking the exposed neck and far-side arm, threading your arm under the neck to establish a powerful figure-four choke configuration that targets both carotid arteries simultaneously. The Darce from turtle is especially effective because opponents often feel safe in the turtle position, focusing their defensive attention on preventing back takes rather than neck attacks.\n\nThe technique requires precise arm positioning, sustained chest-to-back pressure, and an understanding of how to create the necessary angle to thread your choking arm deep enough for a viable finish. The threading depth is the single most important variable - your hand must emerge near opponent's far-side lat muscle before you lock any grip. Premature grip locking on a shallow thread is the most common reason this technique fails at every level.\n\nThis submission setup has become a staple in the arsenals of high-level competitors due to its effectiveness against various turtle defensive strategies and its ability to chain seamlessly with anaconda choke, guillotine, and back take options from the same initial front headlock control. The shared entry point creates genuine submission dilemmas for the defender, who must choose which attack to prioritize defending while the attacker reads their reactions and flows between threats.",
   "conditions": [
     "Opponent is in defensive turtle position with back exposed",
     "You have established front headlock or chest-to-back control from turtle top",
@@ -92,7 +92,7 @@
   "attacker": {
     "name": "Darce from Turtle Attacker",
     "description": "Darce from Turtle starts on top. Thread your arm under their near armpit and across the neck, then lock a figure-four grip to settle into Darce Control.",
-    "overview": "The Darce choke from turtle position is one of the most high-percentage submission setups in modern no-gi BJJ. This technique capitalizes on the opponent's defensive turtle posture by attacking the exposed neck and far-side arm, creating a powerful blood choke configuration that targets both carotid arteries. The Darce from turtle is especially effective because opponents often feel safe in turtle, directing their defensive energy toward preventing back takes rather than neck attacks. The technique requires precise arm threading across the opponent's throat, sustained chest-to-back pressure to prevent escape, and disciplined patience to achieve proper depth before locking any grip. When the arm is threaded deep enough and the figure-four grip is secured with proper body angle, the resulting compression is extremely difficult to defend and can produce a tap within seconds.",
+    "overview": "The Darce choke from turtle position is one of the most high-percentage submission setups in modern no-gi BJJ. This technique capitalizes on the opponent's defensive turtle posture by attacking the exposed neck and far-side arm, creating a powerful blood choke configuration that targets both carotid arteries. The Darce from turtle is especially effective because opponents often feel safe in turtle, directing their defensive energy toward preventing back takes rather than neck attacks. The technique requires precise arm threading under the opponent's neck, past the windpipe, sustained chest-to-back pressure to prevent escape, and disciplined patience to achieve proper depth before locking any grip. When the arm is threaded deep enough and the figure-four grip is secured with proper body angle, the resulting compression is extremely difficult to defend and can produce a tap within seconds.",
     "key_principles": [
       "Control opponent's far shoulder to prevent escape and create threading angle",
       "Maintain chest-to-back pressure throughout the setup to flatten opponent and prevent sit-throughs",
@@ -119,7 +119,7 @@
       {
         "step_number": 2,
         "action": "Swim your choking arm across the neck",
-        "description": "Begin threading your choking arm across opponent's throat and toward their far-side armpit. Your forearm should slide across the front of their neck with your bicep on one side and your forearm on the other. Keep your elbow tight and pointed downward as you swim through. The key is achieving maximum depth - your hand should emerge near their opposite lat muscle. Do not rush this step; depth determines whether the choke will finish."
+        "description": "Begin threading your choking arm under opponent's neck and toward their far-side armpit. Your forearm should slide past the windpipe, so that your bicep lies on one side of the neck and your forearm on the other. Keep your elbow tight and pointed downward as you swim through. The key is achieving maximum depth - your hand should emerge near their opposite lat muscle. Do not rush this step; depth determines whether the choke will finish."
       },
       {
         "step_number": 3,
@@ -139,7 +139,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure",
-        "description": "To finish the choke, drive your choking-side shoulder forward and down into opponent's neck while simultaneously pulling your grips toward your own chest. Your forearm creates pressure on the near-side carotid while their own trapped shoulder compresses the far-side carotid. Pull your elbows tight together to maximize compression. Expand your chest and arch your back slightly to increase pressure. Apply progressively over 2-3 seconds - never spike pressure explosively."
+        "description": "To finish the choke, bring your choking-side shoulder slowly forward and down into the side of opponent's neck while simultaneously pulling your grips toward your own chest. Your forearm creates pressure on the near-side carotid while their own trapped shoulder compresses the far-side carotid. Pull your elbows together and expand your chest over 3-5 seconds - never spike pressure explosively. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp."
       }
     ],
     "common_counters": [
@@ -606,8 +606,8 @@
     },
     {
       "variant_name": "Standing Darce from Turtle",
-      "description": "After locking the Darce grip while opponent is in turtle, stand up and lift them off the ground while maintaining the choke. This removes their ability to base and creates additional submission pressure through their body weight hanging on the choke.",
-      "when_to_use": "Against stubborn defenders who turtle very tightly, or in competition when you want to demonstrate control while finishing"
+      "description": "After locking the Darce grip while opponent is in turtle, come up to your feet with your hips low and their knees still on the mat. This lets you walk around to a better angle before you close the choke. Never lift them: their body weight would hang on the neck.",
+      "when_to_use": "Against stubborn defenders who turtle very tightly"
     },
     {
       "variant_name": "Crucifix to Darce Transition",
