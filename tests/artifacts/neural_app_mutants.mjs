@@ -111,6 +111,10 @@ export const controls = [
     [['&&!Q.some(Be=>Ce>Be.l&&Ce<Be.r&&Ae>Be.t&&Ae<Be.b)&&', '&&']], 'pixels of a light on a name'],
   ['lights-while-travelling', 'map-lights.spec.ts', '390x691: while a move travels',
     [['B===this.focusIdx&&!this.activeMove&&', 'B===this.focusIdx&&']], 'a light or an arrowhead while the move travels'],
+  // WHAT YOU CAN PLAY FROM HERE IS WHAT IS LIT (v1.427.1, `_plays`): every listed move lit again, dealt or not. (Seven more of the source,
+  // on every half: the header of tests/lit_moves.test.mjs.)
+  ['lit-the-whole-list', 'lit-moves.spec.ts', '390x631 Triangle Escape Position, bottom: the lines lit',
+    [['a=this._dealt(t,this.nodes[t].role)', 'a=this.adj[t].filter(h=>this._edgeW.get(t*this.nodes.length+h))']], 'the lines lit and the cards in the hand are the same moves'],
   // D10-N1: a genuinely held deck manifest lands while Watch is open. Suppress only that backfill;
   // the new question-presence claim must fail, rather than passing on an already-mounted card.
   // VID1 (v1.283.0): Watch is the theater, so the suppression keys on `_filmTheater` (WAS `_choiceWatch`, a field VID1
@@ -955,6 +959,32 @@ export const controls = [
     [['if(e(),this._reducedMotion())return;', 'e();']], 'nothing slides'],
   ['sort-slide-starts-half-way', 'sort-slide.spec.ts', 'each card starts where it stood',
     [['{translate:i[r]+"px"}', '{translate:i[r]/2+"px"}']], 'starts where it stood'],
+  // A COVERED MAP IS NOT DRAWN (map-covered.spec.ts)
+  ['covered-map-drawn', 'map-covered.spec.ts', 'under a box over the whole page is not drawn',
+    [['this._bare||!this._mapCovered()?(', '1?(']], 'STILL: pictures drawn under the cover'],
+  ['covered-box-forgotten', 'map-covered.spec.ts', 'under a box over the whole page is not drawn',
+    [['this.modalRef?.current?.style.display==="flex"||!!this._playConfirmClose', '!!this._playConfirmClose']], 'STILL: pictures drawn under the cover'],
+  ['covered-sheet-forgotten', 'map-covered.spec.ts', 'under the sheet before a place is played is not drawn',
+    [['==="flex"||!!this._playConfirmClose}', '==="flex"}']], 'STILL: pictures drawn under the cover'],
+  ['covered-panel-beside', 'map-covered.spec.ts', 'a computer.s open panel covers nothing',
+    [['||!!this._playConfirmClose}resize()', '||!!this._playConfirmClose||!!this.deckShown}resize()']], 'BESIDE'],
+  ['covered-lights-run', 'map-covered.spec.ts', 'under a box over the whole page is not drawn',
+    [['&&!this._mapCovered()&&(this._wayRaf=', '&&(this._wayRaf=']], 'STILL: pictures of the lights under the cover'],
+  ['covered-drawn-for-ever', 'map-covered.spec.ts', 'under a box over the whole page is not drawn',
+    [['(this._bare=!1,this.draw()', '(this.draw()']], 'STILL: pictures drawn under the cover'],
+  ['covered-size-left-blank', 'map-covered.spec.ts', 'under a box over the whole page a canvas made blank',
+    [['this._bare=!0,this.requestFrame("resize")', 'this.requestFrame("resize")']], 'PAINTED: a new size'],
+  ['covered-context-left-blank', 'map-covered.spec.ts', 'under a box over the whole page a canvas made blank',
+    [['{this._bare=!0,this.requestFrame("context")}', '{this.requestFrame("context")}']], 'PAINTED: a context that came back'],
+  ['covered-arrival-fades-in', 'map-covered.spec.ts', 'a page that opens with its box',
+    [['this.alpha=this._mapCovered()?1:Math.min(', 'this.alpha=Math.min(']], 'STILL: pictures behind the box'],
+  ['covered-arrival-flies-in', 'map-covered.spec.ts', 'a page that opens with its box',
+    [['this._legalHold?this.graphW*2.3:s<1.6?', 's<1.6?']], 'PAINTED: the map behind the box'],
+  ['covered-lift-stale', 'map-covered.spec.ts', 'the opening.s flight ends where it would have',
+    [['this._paintMapYield()):this._liftNow()', 'this._paintMapYield()):0']], 'ALL THE SAME: the lift of a pair'],
+  // WHAT IS LIT, AND THE MAP COVERED WHILE THE HAND CHANGES (`_plays` with `_mapCovered`)
+  ['lit-the-whole-list-after-a-box', 'map-covered.spec.ts', 'a move landed under a box',
+    [['a=this._dealt(t,this.nodes[t].role)', 'a=this.adj[t].filter(h=>this._edgeW.get(t*this.nodes.length+h))']], 'LIT: the lines lit are the cards of the new hand'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).

@@ -145,6 +145,7 @@ const NG_LIGHT_IN_MS = 250, NG_LIGHT_OUT_MS = 400;
 //            the place he is left in, at the exchange's quick pace, so it is there when the hand can be pressed (0.6 s later)
 //   settle   OPP1-R1 (the ruling): a reward notice held through his turn shows this long after the hand, or after his next
 //            exchange if he presses first
+const NG_SWEPT = 0.45;   // how long a roll's verdict stays on its gauge, in seconds
 const NG_CHAIN = { in: 0.25, out: 0.6, leg: 1.0, calm: [34, 38, 34, 37], dim: 0.22, back: 0.45, settle: 1.2 };
 const NG_MAP_MARKS = { gold: { r: 240, g: 192, b: 90 }, goldA: 0.95, borderA: 0.87, line: 1, borderK: 0.32, borderMin: 1.2, borderMax: 2.2, inFrom: 2.4, inFull: 3.2 };
 // The videos row's fade, in units of the ONE token it is sized from: the card's side padding, measured
@@ -366,6 +367,11 @@ function ngBezier(p, x) {
 /** The opening's zoom progress in [0, 1] at u in [0, 1]: z'(u) = (1-u)(v0 + b u + c u^2), integral 1,
  *  peak at `up`. `v0` is the normalised start speed; `up` stays in [1/3, 2/3], outside which the
  *  velocity polynomial dips below zero (from v0 = 0). */
+/** A spring from 0 to 1, released at rest: `d` its duration in seconds, `b` its bounce (0 none; 0.22 passes 1 by 2%, 0.35 by 7%). */
+const ngSpring = (t, d, b) => {
+  const w = 2 * Math.PI / d, z = (1 - b) * w, q = Math.sqrt(w * w - z * z);
+  return t <= 0 ? 0 : 1 - Math.exp(-z * t) * (Math.cos(q * t) + z / q * Math.sin(q * t));
+};
 function ngOpenZoom(u, v0, up) {
   u = Math.max(0, Math.min(1, u));
   up = Math.max(0.34, Math.min(0.66, up));
@@ -1200,6 +1206,15 @@ class Component extends DCLogic {
     this._czWayM = { f, v };
     return v;
   }
+  /** The lift at the camera's zoom now, published for the camera, the reader and the presses: every frame's, drawn or not (`_mapCovered`) */
+  _liftNow() {
+    const nodeK = Math.max(0.4, Math.min(1, this.cam.vw / (this.graphW * 0.5)));
+    const kRaw = (this.W / this.cam.vw - 1.15) / (2.20 - 1.15);          // px per world unit: MERGE 1.15, SPLIT 2.20
+    const kLOD = kRaw <= 0 ? 0 : kRaw >= 1 ? 1 : kRaw * kRaw * (3 - 2 * kRaw);   // smoothstep
+    this._lodK = kLOD; this._nodeK = nodeK;   // published, as the lift is: a spec reads a node's drawn width through `_nodeHalfW`
+    const lift = nodeK * kLOD;
+    return this._LY = (n) => (n.z ? n.y + n.z * n.h * (1 - lift) : n.y);   // ONE definition — `pairMid` reads the same lift the frame draws with
+  }
   _drawLight(ctx, F) {
     const n = this._lightOf(), wall = performance.now(), game = (this.now || 0) * 1000, look = this._czLookOn();
     // A CLOZE'S LOOK'S WAY BACK (S3): the pill is shown exactly while the look is on, seated at the foot of the visible map
@@ -1327,7 +1342,7 @@ class Component extends DCLogic {
     this._decision = null; this._optPick = null; this._optList = null;
     this._pendingIntent = null;   // the aim of a move cut short: the next journey's first line in Last rolls named it (v1.425.4)
     this._defendSub = null; this._panicKey = null; this._stagedDefense = null;
-    this._sweep = null; this._hitStop = null; this._shake = null;
+    this._sweep = this._swept = null; this._hitStop = null; this._shake = null;
     this.killVignette(false);
   }
 
@@ -18518,17 +18533,13 @@ class Component extends DCLogic {
     this._syncEdgeFade(el);
     this.refreshChoiceValues();
   }
-  optionsFor(posIdx, role) {
-    role = role || this.playerRole;
-    posIdx = this.canonicalState(posIdx, role);
-    if (this.nodes[posIdx].ty === "submissions") return this.submissionOptions(this.nodes[posIdx], role);
-    const seen = new Set(); const out = [];
-    const hereId = this.nodes[posIdx].posId || null;
-    // the EDGE table for THIS state and THIS side, resolved once. Stamped onto each opt below so
-    // every later reader (the card, the sheet, the odds refresh) values the move against the state
-    // it was dealt from, not against wherever the roll has since moved to.
-    const evOf = this._evRowsFor(posIdx, role);
-    const rsOk = this._rulesetMask();
+  /**
+   * WHICH LISTED MOVES A PLACE DEALS TO A SIDE, as node indexes in the list's order: the hand's own filters and nothing else (no chance,
+   * no order, nothing about where the roll stands). The one place that decides it: `optionsFor` makes the hand from it, and the map
+   * lights by it (`_plays`).
+   */
+  _dealt(posIdx, role) {
+    const seen = new Set(), out = [], hereId = this.nodes[posIdx].posId || null, rsOk = this._rulesetMask();
     for (const k of this.adj[posIdx]) {
       const n = this.nodes[k];
       if (n.ty === "positions") continue;
@@ -18556,6 +18567,23 @@ class Component extends DCLogic {
       // `alsoFrom`, and is not dealt. build_hand already drops it; mirrored by _mdp_mechanics.options
       // and semantics/app_game.py.
       if (n.absentAt && hereId && (n.absentAt[this._giMode] || []).includes(hereId)) continue;
+      out.push(k);
+    }
+    return out;
+  }
+  optionsFor(posIdx, role) {
+    role = role || this.playerRole;
+    posIdx = this.canonicalState(posIdx, role);
+    if (this.nodes[posIdx].ty === "submissions") return this.submissionOptions(this.nodes[posIdx], role);
+    const seen = new Set(); const out = [];
+    const hereId = this.nodes[posIdx].posId || null;
+    // the EDGE table for THIS state and THIS side, resolved once. Stamped onto each opt below so
+    // every later reader (the card, the sheet, the odds refresh) values the move against the state
+    // it was dealt from, not against wherever the roll has since moved to.
+    const evOf = this._evRowsFor(posIdx, role);
+    const rsOk = this._rulesetMask();
+    for (const k of this._dealt(posIdx, role)) {
+      const n = this.nodes[k];
       // THE MOVE AS PLAYED FROM HERE (v1.214.0). `_at` is the node itself unless this listing carries
       // its own table, so every other card is dealt exactly as before.
       const node = this._at(n, hereId);
@@ -22990,16 +23018,18 @@ class Component extends DCLogic {
     this.after(kick + this.NG_ARRIVE_NAME + this.NG_ARRIVE_HANDOFF, end);
   }
 
+  // THE WAYS OUT LIGHT UP AS ONE (v1.427.0). The lights leave 0.04 s apart, all of them within 0.2 s however big the hand, and each
+  // takes 0.5 s: every move of a hand is lit 0.7 s after the landing (31 moves took 5.4 s when each light waited 0.13 s for the one
+  // before it). THE ARROWHEADS THAT SHOW DIRECTION FOLLOW, they do not run along: from 0.6 s on (`_wayT`), and on a line whose own light
+  // is still under way from its arrival, they come in over 0.3 s (the end of `draw()`). So a line never carries two kinds of light at
+  // once, and which way each leads can be read within 1 s of the landing. Reduced motion: nothing travels and nothing waits, the
+  // moves' orbs light at once and fade as every flare does.
   startLandRipple(centerIdx, neighborIdxs) {
-    const c = this.nodes[centerIdx]; if (!c) return;
-    this.ripples = [];
-    let i = 0;
-    for (const nb of neighborIdxs) {
-      const n = this.nodes[nb]; if (!n) continue;
-      const len = Math.hypot(n.x - c.x, n.y - c.y);
-      this.ripples.push({ a: centerIdx, b: nb, t0: this.now + i * 0.13, dur: 0.95 + len / 850, done: false });
-      i++;
-    }
+    if (!this.nodes[centerIdx]) return;
+    const to = neighborIdxs.filter((i) => this.nodes[i]), still = this._reducedMotion();
+    this.ripples = still ? [] : to.map((b, i) => ({ a: centerIdx, b, t0: this.now + i * Math.min(0.04, 0.2 / (to.length - 1)), dur: 0.5, done: false }));
+    if (still) for (const i of to) this.flare(i, 0, 1);
+    else this._wayT = this.now + 0.6;
   }
   updateRipples() {
     if (!this.ripples || !this.ripples.length) return;
@@ -24055,9 +24085,10 @@ class Component extends DCLogic {
     sweep.timer = this.after(1.08, () => {
       if (this._sweep !== sweep) return;
       this._sweep = null;
+      this._swept = { ...sweep, hit: success, end: this.now + NG_SWEPT };
       this.fx("sweep_land", { inBand: success, roll: Math.round(roll * 100) });
       if (success) { this.fx("detonation", { technique: act.t }); this.flare(opt.idx); }
-      else { this.fx("hit_stop", { technique: act.t }); this._hitStop = this.now; this._shake = { idx: opt.idx, t0: this.now }; }
+      else { this.fx("hit_stop", { technique: act.t }); this._hitStop = this.now; if (!this._reducedMotion()) this._shake = { idx: opt.idx, t0: this.now }; }
       this.resolve(opt, success);
     });
   }
@@ -24301,7 +24332,13 @@ class Component extends DCLogic {
     this._chainBackTo = { idx, until: this.now + 1.5 };
   }
 
-  /** THE CHAIN'S PATH (OPP1, S2): each leg a line from orb rim to orb rim ending in an arrowhead at its destination; his
+  /** DRAWN IN ORDER (v1.427.0): an arrow's tip is where the move is right now. A leg a running pulse is on grows at its head; his
+   *  failed attempt, which no pulse runs, is drawn out in 0.3 s; a cross is stamped once its leg is whole, from 2.2 times its size
+   *  (a spring). `L.g` is how far the leg has got, 0 to 1, and never goes back: the next pulse may pass the same two places.
+   *  A turn that is left (`ended`, its pulse gone) grows no further, or the arrow he never came to would stand there whole as it
+   *  fades. A leg a pulse is on asks for no frame: the pulse does while it runs, and under a pause the map may sleep.
+   *  Reduced motion: every leg whole at once, as before.
+   *  THE CHAIN'S PATH (OPP1, S2): each leg a line from orb rim to orb rim ending in an arrowhead at its destination; his
    *  own failed leg dashed in his colour and dimmed, crossed at its middle; the opponent's solid in the opponent's colour.
    *  A leg too short for its line still shows its arrowhead at the destination's rim (the orchestrator's guard for the
    *  widest framing: "a leg under 24 px on screen still shows its arrowhead"). Published: `_lastChain`, what this frame drew
@@ -24311,25 +24348,30 @@ class Component extends DCLogic {
     const ch = this._chain; if (!ch || !ch.legs.length) return;
     const k = this._chainK(false);
     if (k <= 0) { if (ch.ended && !this._replay) this._chain = null; return; }
-    const { scale, nodeK, kLOD, LY, ox, oy, dpr } = F, drawn = [];
+    const { scale, nodeK, kLOD, LY, ox, oy, dpr } = F, drawn = [], p = this.pulse, calm = this._reducedMotion();
     ctx.save(); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.lineCap = "round";
     for (const L of ch.legs) {
       const a = this.nodes[L.a], b = this.nodes[L.b]; if (!a || !b) continue;
       const ax = a.x * scale + ox, ay = LY(a) * scale + oy, bx = b.x * scale + ox, by = LY(b) * scale + oy;
       const d = Math.hypot(bx - ax, by - ay); if (d < 1) continue;
       const ux = (bx - ax) / d, uy = (by - ay) / d;
+      const i = p && !p.done ? p.path.findIndex((n, j) => n === L.a && p.path[j + 1] === L.b) : -1;   // (his own travel to the move is over by the miss, and still stands in `pulse`)
+      const g = L.g = Math.max(L.g || 0, calm ? 1 : ch.ended ? 0 : i >= 0 ? (p.seg > i ? 1 : p.seg < i ? 0 : this.ease(p.t)) : L === ch.legs[0] && L.who === "you" ? Math.min(1, (this.now - ch.t0) / 0.3) : 1);
+      if (g === 1) L.at ??= this.now; else if (i < 0) this._live("chain");
+      if (!g) continue;
       const rb = this._nodeHalfW(b, scale, nodeK, kLOD, true) + 3, ra = Math.min(this._nodeHalfW(a, scale, nodeK, kLOD, true) + 3, Math.max(0, d - rb));
       const you = L.who === "you", col = you ? { r: 94, g: 149, b: 255 } : { r: 255, g: 140, b: 100 }, al = (you ? 0.55 : 0.95) * k;
       const h = you ? 7 : 10, w = h * 0.55;
-      const ex = bx - ux * rb, ey = by - uy * rb, sx = ax + ux * ra, sy = ay + uy * ra;
+      const tip = Math.max(ra, Math.min(d - rb, d * g)), ex = ax + ux * tip, ey = ay + uy * tip, sx = ax + ux * ra, sy = ay + uy * ra;
       ctx.strokeStyle = this.rgba(col, al); ctx.fillStyle = this.rgba(col, al);
       if (Math.hypot(ex - sx, ey - sy) > h) {
         ctx.lineWidth = you ? 1.6 : 2.4; ctx.setLineDash(you ? [5, 4] : []);
         ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(ex - ux * h * 0.6, ey - uy * h * 0.6); ctx.stroke(); ctx.setLineDash([]);
       }
       ctx.beginPath(); ctx.moveTo(ex, ey); ctx.lineTo(ex - ux * h - uy * w, ey - uy * h + ux * w); ctx.lineTo(ex - ux * h + uy * w, ey - uy * h - ux * w); ctx.closePath(); ctx.fill();
-      if (you && L.res) {
-        const mx = (sx + ex) / 2, my = (sy + ey) / 2, q = 3.5;
+      if (you && L.res && g === 1) {
+        const s = calm ? 1 : ngSpring(this.now - L.at, 0.24, 0.35), mx = (sx + ex) / 2, my = (sy + ey) / 2, q = 3.5 * (2.2 - 1.2 * s);
+        if (this.now - L.at < 0.6) this._live("chain");
         ctx.strokeStyle = this.rgba({ r: 255, g: 110, b: 110 }, 0.9 * k); ctx.lineWidth = 1.8;
         ctx.beginPath(); ctx.moveTo(mx - q, my - q); ctx.lineTo(mx + q, my + q); ctx.moveTo(mx + q, my - q); ctx.lineTo(mx - q, my + q); ctx.stroke();
       }
@@ -25074,7 +25116,7 @@ class Component extends DCLogic {
   /** The map comes up in 1.3 s, and the page's outline leaves under it: by the clock, `s` being what the frame lasted, where all else that
    *  moves counts 0.05 s of a frame at most. At 5 frames a second the fade took 5.2 s so, the zoom 2.4 (it counts up to 0.25, below), and the
    *  outline's dots stood as pale discs over a map come close (v1.425.0). */
-  _mapComesUp(s) { if (this.alpha < 1) this.alpha = Math.min(1, this.alpha + Math.max(0, Math.min(0.25, s)) / 1.3); }
+  _mapComesUp(s) { if (this.alpha < 1) { this._bare = true; this.alpha = this._mapCovered() ? 1 : Math.min(1, this.alpha + Math.max(0, Math.min(0.25, s)) / 1.3); } }
   /** The directed arrival's PANE-FREE pose {x, y, w} for this frame (see NG_CAM_OPEN_*),
    *  or null once it has landed. Closed-form in `now`, so the frame pump and a live 144 Hz screen
    *  draw the same curve; `_camStep` only records it. Everything the board and the heading need
@@ -25385,7 +25427,7 @@ class Component extends DCLogic {
     const stagedIdle = this._staged != null && !this._played && this.paused && !this._replay
       && this._stagedCamFree !== false;
     if (!this.introDone) {
-      tgt = { cx: this.gcx, cy: this.gcy, vw: el < 1.6 ? this.graphW * 2.3 - this.graphW * 0.3 * (el / 1.6) : this.graphW };
+      tgt = { cx: this.gcx, cy: this.gcy, vw: this._legalHold ? this.graphW * 2.3 : el < 1.6 ? this.graphW * 2.3 - this.graphW * 0.3 * (el / 1.6) : this.graphW };   // (behind a legal page's box the map waits where the page's outline of it stood, `_mapCovered`)
       // LEGAL3: while a legal page's box is up on arrival the intro does not hand over (nothing is dealt); closing it lets this run.
       // A boot that minted an opening hands over on ITS clock, whether or not a pause or a drag has since ended it: on the first frame
       // that holds the curriculum its draw leans on (the weak spots' start waits for all it ranks), at NG_CAM_OPEN_PICK without it.
@@ -25930,7 +25972,7 @@ class Component extends DCLogic {
     this._on(window, "blur", (e) => { if (e.target === window) { this._winBlur = true; wake(); } });
     this._on(window, "focus", (e) => { if (e.target === window) { this._winBlur = false; wake(); } });
     // a 2D canvas whose context the GPU lost is blank when it comes back, until a frame draws it (the reader of PR #518)
-    if (this.canvas) this._on(this.canvas, "contextrestored", () => this.requestFrame("context"));
+    if (this.canvas) this._on(this.canvas, "contextrestored", () => { this._bare = true; this.requestFrame("context"); });
     this._on(document, "visibilitychange", () => this.requestFrame("shown"));
     try {
       // A WRITE OF THE VALUE ALREADY THERE IS NO CHANGE, and the browser records it all the same (`setAttribute`, `hidden`, a
@@ -25998,13 +26040,32 @@ class Component extends DCLogic {
         this.trail = this.trail.filter((e) => this.now - e.time < 2.8);
         if (this.trail.length) this._live("trail");
         if (this.now - (this._litT ?? -99) < 3.2) this._live("flare");   // a lit node's bloom (1.9 s) and its name (3.2 s) fade
-        if (!this._noDraw) { this.draw(); this._paintMapYield(); }
+        if (this._noDraw) return;
+        if (this._bare || !this._mapCovered()) { this._bare = false; this.draw(); this._paintMapYield(); }
+        else this._liftNow();   // (what a drawn frame says besides its picture)
       }
     }
   }
 
+  /**
+   * IS THE MAP COVERED? Then a frame does all it does but draw (`_tick`), and the picture that was there stays. A box over the whole page
+   * (`openModal`, a legal page's too, and the sheet of `confirmPlayFrom`) lies on a ground that dims the map. WHY: seen from far out (a panel
+   * opened during the first flight stops it there) a picture under such a box took the browser 0.7 to 1.8 s on a machine without a graphics
+   * card, its own work and not a script's: the page stood still for 6.5 s and the box came after 4.9 s.
+   * NOT A PHONE'S OPEN PANEL, though it leaves the map 12 % of the width: a drawn frame does more there than its picture. It hides a look's way
+   * back (`_drawLight`), which stands over the panel, and rings the open card's place (`_lastSessionRings`); undrawn, both were left behind.
+   * The camera, the roll and its clock go on, so the first frame after the cover draws the map as it stands; whatever takes the cover away
+   * changes the page, which wakes a sleeping map ("dom").
+   * `_bare`: the canvas holds no whole picture (a new size, a context that came back, the map still coming up), so one is owed, covered or not,
+   * and one only: the map comes up whole in it (`_mapComesUp`). Behind a legal page's box the camera waits in the start view (`_legalHold`, in
+   * `updateCamera`): the picture stands where the page's outline of the map stood, and the box gone the way in is flown as on the front page.
+   * What a drawn frame says besides its picture is said by a covered one too (`_liftNow`); the lights on the ways stand (`_wayRaf`).
+   * Pinned by e2e/journeys/map-covered.spec.ts.
+   */
+  _mapCovered() { return this.modalRef?.current?.style.display === "flex" || !!this._playConfirmClose; }
+
   resize() {
-    this.requestFrame("resize");   // (SLEEP1) a canvas given a new size is blank until a frame draws it
+    this._bare = true; this.requestFrame("resize");   // (SLEEP1) a canvas given a new size is blank until a frame draws it
     const el = this.wrapRef.current; if (!el) return;
     if (!el.clientWidth || !el.clientHeight) return;   // mid-mount: never seed a 0-size viewport
     const phone = this.isMobile();
@@ -26193,16 +26254,41 @@ class Component extends DCLogic {
   // where a press selects (`s`): a press or an Esc that leaves a roll shows the bare map unlit (ESC2), and the mouse's next
   // move lights it. It never selects, stages, opens the article, moves the camera or the address, and sends nothing.
   // THE WAY THE HOVER'S PULSE TRAVELS (HOVER3): from the main node `f` to the hovered `h`, along the map's own DIRECTED
-  // likelihoods (`_edgeW`: a position's moves, a move's landings), so it runs in the direction of play: one edge, or one move
+  // likelihoods (`_way`: the moves a place deals, a move's landings), so it runs in the direction of play: one edge, or one move
   // between (the likeliest), never through the pair's own tie; null when there is no such way (no pulse).
   _hoverPath(f, h) {
-    const W = this._edgeW, NN = this.nodes.length, n = this.nodes[f];
-    if (!W || !n || h === n.pi || !this.rsAllowsIdx(h)) return null;
-    if (W.get(f * NN + h) > 0) return [f, h];
+    const n = this.nodes[f];
+    if (!n || h === n.pi || !this.rsAllowsIdx(h)) return null;
+    if (this._way(f, h) > 0) return [f, h];
     let best = null, bw = 0;
-    for (const t of this.adj[f] || []) { const w = (W.get(f * NN + t) || 0) * (W.get(t * NN + h) || 0); if (w > bw && this.rsAllowsIdx(t)) { bw = w; best = [f, t, h]; } }
+    for (const t of this.adj[f] || []) { const w = this._way(f, t) * this._way(t, h); if (w > bw && this.rsAllowsIdx(t)) { bw = w; best = [f, t, h]; } }
     return best;
   }
+  /**
+   * WHAT YOU CAN PLAY FROM HERE IS WHAT IS LIT (v1.427.1). A place's page lists every move people try from it; the hand deals the ones
+   * that start there (origin, side, ruleset). The map lit the whole list by share, so on about a third of the halves the
+   * brightest line led to a move with no card (Triangle Escape Position, bottom: five lit, one card, and that one the faintest).
+   * ONE QUESTION, ONE ANSWER: the hand's own (`_dealt`), asked once a place and ruleset (the answer hangs on the ruleset's mask, which is
+   * built anew with either). `top`: the likeliest of them, against which each is as bright as its share. A listed move that is not
+   * dealt keeps its line, as faint as the place's other connections, and nothing runs along it. No share is changed. The wire has one
+   * table of shares, no-gi's, and a move of the gi alone has none in it (91 of the 1,350 dealt): it is lit as the least likely of its
+   * hand, and a hand of such moves only (the lapel guards, six halves) alike. So the lines lit are the cards, everywhere. For every place
+   * that is lit, with a hand up or without (selected, or under a resting mouse); a move's landings are as they were.
+   * Pinned by tests/lit_moves.test.mjs (every half, both rulesets) and e2e/journeys/lit-moves.spec.ts.
+   */
+  _plays(i) {
+    const rs = this._rulesetMask(), kept = rs.plays || (rs.plays = new Map());
+    let s = kept.get(i);
+    if (!s) {
+      const W = this._edgeW, NN = this.nodes.length, ks = this._dealt(i, this.nodes[i].role);
+      const w = ks.map((k) => W && W.get(i * NN + k) || 0), low = Math.min(...w.filter(Boolean));
+      kept.set(i, s = new Map(ks.map((k, j) => [k, w[j] || (low < 1 ? low : 1 / ks.length)])));
+      s.top = Math.max(0, ...s.values());
+    }
+    return s;
+  }
+  // the likelihood of the way from `a` to `b`: of the moves a place deals, or of a move's landings (`_edgeW`)
+  _way(a, b) { return (this.nodes[a].ty === "positions" ? this._plays(a).get(b) : this._edgeW && this._edgeW.get(a * this.nodes.length + b)) || 0; }
   _hoverLit(f, LY, sc) {
     const h = this._hover, n = h && h.m && h.s && this.nodes[h.idx];
     if (!n || h.idx === f || !this._rulesetMask()[h.idx] || !this._pressSelects(h.idx)) return -1;   // (HOVER6 L2a: a node the ruleset no longer draws)
@@ -26854,13 +26940,7 @@ class Component extends DCLogic {
     //
     // `n.z` is 0 for singles and for the entire production payload, so LY() is the identity there
     // and this whole mechanism costs one comparison per node off `?dual`.
-    const nodeK = Math.max(0.4, Math.min(1, this.cam.vw / (this.graphW * 0.5)));
-    const kRaw = (scale - 1.15) / (2.20 - 1.15);          // px per world unit: MERGE 1.15, SPLIT 2.20
-    const kLOD = kRaw <= 0 ? 0 : kRaw >= 1 ? 1 : kRaw * kRaw * (3 - 2 * kRaw);   // smoothstep
-    this._lodK = kLOD; this._nodeK = nodeK;   // published, as the lift is: a spec reads a node's drawn width through `_nodeHalfW`
-    const lift = nodeK * kLOD;
-    const LY = (n) => (n.z ? n.y + n.z * n.h * (1 - lift) : n.y);
-    this._LY = LY;   // ONE definition — `pairMid` reads the same lift the frame just drew with
+    const LY = this._liftNow(), nodeK = this._nodeK, kLOD = this._lodK;
     const hv = this._lastHoverLit = this._hoverLit(drawFocus, LY, scale);   // the node a resting mouse lights (HOVER2), published
     // ONE ruleset mask for the whole frame, hoisted out of six enumerations below. Reading it per
     // pass rather than per node is the difference between a filter and a stutter at ~1500 nodes.
@@ -26993,41 +27073,45 @@ class Component extends DCLogic {
     ctx.stroke();
 
     ctx.globalCompositeOperation = "lighter";
-    // tension sweep: a needle arcs the committed node toward its landing angle vs a band
-    // sized to the move's success chance — where it stops IS the verdict (same rng draw).
-    if (this._sweep && !this._replay) {
-      const sw = this._sweep, sn = this.nodes[sw.idx], sa2 = this.sweepElapsed(sw);
-      if (sw.timer && sw.timer.id != null) this._live("sweep");   // its needle runs on its timer (a held one stands)
-      if (sn) {
-        const R0 = 22, a0 = -Math.PI / 2;
-        ctx.lineWidth = 5 / scale; ctx.strokeStyle = "rgba(126,224,168,.55)";
-        ctx.beginPath(); ctx.arc(sn.x, LY(sn), R0, a0, a0 + sw.band * Math.PI * 2); ctx.stroke();
-        const prog = Math.max(0, Math.min(1, (sa2 - sw.hold) / sw.dur));
-        const ease = 1 - Math.pow(1 - prog, 3);
-        const ang = a0 + sw.roll * Math.PI * 2 * ease;
-        const pulse = prog <= 0 ? 1 + 0.25 * Math.sin(sa2 * 18) : 1;
-        ctx.lineWidth = 2.5 / scale; ctx.strokeStyle = "rgba(255,255,255,.92)";
-        ctx.beginPath();
-        ctx.moveTo(sn.x + Math.cos(ang) * (R0 - 8) * pulse, LY(sn) + Math.sin(ang) * (R0 - 8) * pulse);
-        ctx.lineTo(sn.x + Math.cos(ang) * (R0 + 8) * pulse, LY(sn) + Math.sin(ang) * (R0 + 8) * pulse);
-        ctx.stroke();
-      }
+    // THE ROLL'S NEEDLE (v1.427.0): where it stops against the band, the move's own chance, IS the verdict (one rng draw, `tensionSweep`,
+    // whose timer owns the clock and the dice: read here, never written). Thrown, then it settles: drawn back 14 degrees while the
+    // move waits, then a spring that passes the roll by 3 or 4 degrees and comes back, eased onto it over the last 60 ms, so at the
+    // verdict it stands exactly on the roll. The verdict stays on the gauge for NG_SWEPT, paint over a game that goes on: in the band
+    // the band brightens and a ring leaves it, outside it band and needle turn red. The ring is 22 map units, at most 72 px (at
+    // 1280x800 it was 192 px, and its top stood above the window). REDUCED MOTION: no throw. The band fades in, the needle fades in
+    // on the roll itself before the verdict; nothing leaves the band and the map does not shake.
+    if (this._swept && !this._before(this._swept.end)) this._swept = null;
+    const sw = this._sweep || this._swept, sn = sw && !this._replay && this.nodes[sw.idx];
+    if (sn) {
+      const t = sw.end ? sw.hold + sw.dur : this.sweepElapsed(sw), v = sw.end ? 1 - (sw.end - this.now) / NG_SWEPT : 0;
+      if (sw.end || sw.timer && sw.timer.id != null) this._live("sweep");   // its needle runs on its timer (a held one stands)
+      const calm = this._reducedMotion(), u = t - sw.hold, in1 = (x) => Math.max(0, Math.min(1, x)), back = 14 / 360;
+      const k = Math.min(1, 72 / 22 / scale), R = 22 * k, y = LY(sn), a0 = -Math.PI / 2, x = ngSpring(u, 0.42, 0.22);
+      const at = a0 + 2 * Math.PI * (calm ? sw.roll : u < 0 ? back * (Math.pow(u / sw.hold, 2) - 1) : (sw.roll + back) * (x + (1 - x) * in1(1 + (u - sw.dur) / 0.06)) - back);
+      const out = in1((1 - v) / 0.3), red = sw.end && !sw.hit;   // (the last third of the verdict's stay is its way out)
+      const arc = (r, to, w, col, al) => { ctx.globalAlpha = al * out; ctx.lineWidth = w / scale; ctx.strokeStyle = col; ctx.beginPath(); ctx.arc(sn.x, y, r, a0, to); ctx.stroke(); };
+      arc(R, a0 + sw.band * Math.PI * 2, 5, red ? "rgba(255,110,110,.8)" : sw.end ? "rgba(126,224,168,.95)" : "rgba(126,224,168,.55)", calm ? in1(t / 0.2) : 1);
+      if (sw.end && sw.hit && !calm) arc(R * (1 + 0.35 * (1 - Math.pow(1 - v, 3))), a0 + Math.PI * 2, 2, "rgba(126,224,168,.8)", 1 - v);
+      ctx.globalAlpha = (calm ? in1((u - sw.dur) / 0.22 + 1) : 1) * out;
+      ctx.lineWidth = 2.5 / scale; ctx.strokeStyle = red ? "rgba(255,110,110,.95)" : "rgba(255,255,255,.92)";
+      ctx.beginPath(); ctx.moveTo(sn.x + Math.cos(at) * (R - 8 * k), y + Math.sin(at) * (R - 8 * k)); ctx.lineTo(sn.x + Math.cos(at) * (R + 8 * k), y + Math.sin(at) * (R + 8 * k)); ctx.stroke();
+      ctx.globalAlpha = 1;
     }
     // active edges: the selected node's connections take the destination's color, with width and
     // brightness scaled by the PRECOMPUTED likelihood of actually taking that edge (occurrence% ×
     // success% for a position's moves; outcome% for a technique's landings) relative to the
     // node's strongest edge — the probable paths read instantly, the unlikely ones stay whisper-faint.
+    // A place lights the moves its hand deals (`_plays`, v1.427.1); its other lines are drawn at the faintest.
     const ways = this._ways = [];   // the ways out of the place you stand on and into it, for the lights (the end of this pass)
     if (this.adj && this.alpha > 0.05) {
-      const NN = this.nodes.length;
       const lit = [];
       for (const fi of [drawFocus, hv]) if (fi >= 0) lit.push(fi);   // ...and a resting mouse's node, the same pass (HOVER2)
       for (const li of lit) {
         const cn = this.nodes[li]; if (!cn || !this.adj[li]) continue;
-        const mw = (this._maxW && this._maxW[li]) || 0, cy = LY(cn);   // both ends at the frame's lift, as the orbs are (§6.2, its sixth instance)
+        const mw = (cn.ty === "positions" ? this._plays(li).top : this._maxW && this._maxW[li]) || 0, cy = LY(cn);   // both ends at the frame's lift, as the orbs are (§6.2, its sixth instance)
         for (const k2 of this.adj[li]) {
           const o = this.nodes[k2]; if (!o || !rsOk[k2]) continue;
-          const w = (this._edgeW && this._edgeW.get(li * NN + k2)) || 0;
+          const w = this._way(li, k2);
           const rel = mw > 0 ? w / mw : 0, oy = LY(o);
           // THE WAYS OUT AND THE WAYS IN (MAPL1, v1.417.0): read off the edges' own direction in the graph's data for the member
           // stood on, never off the drawing, among the lines drawn this frame (so what the ruleset hides has none). A line that is
@@ -27037,7 +27121,7 @@ class Component extends DCLogic {
           // `k`: 1 out, -1 in. `r`, how busy, 0 to 1: a way out by its share against the likeliest one (as the lines' own
           // strength); a way in by how often the move that leads here does lead here, a ninth of it, because a place can have over
           // two hundred of them (Side Control Top: 24 out, 211 in)
-          const q = (this._edgeW && this._edgeW.get(k2 * NN + li)) || 0, out = w > 0 && (cn.ty === "positions" || !q);
+          const q = this._way(k2, li), out = w > 0 && (cn.ty === "positions" || !q);
           if (li === this.focusIdx && !this.activeMove && w + q > 0) ways.push({ n: o, k: out ? 1 : -1, r: out ? Math.sqrt(rel) : q / 9 });
           ctx.lineWidth = (0.8 + 1.4 * rel) / scale;
           const g2 = ctx.createLinearGradient(cn.x, cy, o.x, oy);
@@ -28092,14 +28176,16 @@ class Component extends DCLogic {
           const x = c.x * scale + ox, y = LY(c) * scale + oy, a = c.r * nodeK * scale, taken = [...nb.blocks, ...this._lastNameBoxes]; let foot = H;
           still = this._reducedMotion() || this._winBlur || this.now - (this._touchT || 0) > 45;
           for (const b of nb.blocks) if (b.l < x && b.r > x && b.b > y) if (b.t > y) foot = Math.min(foot, b.t); else still = true;   // (over the place itself: the page is scrolled over the map)
+          const op = this._camOpen, wait = op?.rip && !op.landed && !op.cancelled;   // (a first opening's own lights leave as its camera lands)
           for (const { n, k, r } of ways) {
             const dx = n.x * scale + ox - x, dy = LY(n) * scale + oy - y, L = Math.hypot(dx, dy), own = Math.sin(n.idx),
               len = L * Math.min(1, ((dx < 0 ? nb.l : W) - x) / dx, ((dy < 0 ? 0 : foot) - y) / dy) - a, put = (u) => {   // one arrowhead `u` px along the stretch, in the line's own axes; it grows from nothing at the stretch's ends
                 const h = k * Math.min(still ? 2 : 1.2, u / 5, (len - u) / 5), v = u + a, px = x + dx / L * v, py = y + dy / L * v;
                 return h * k > still && !taken.some((b) => px > b.l && px < b.r && py > b.t && py < b.b) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
               };
+            const up = still ? 1 : wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples?.find((q) => q.b === n.idx)?.t0 || 0) + 0.5)) / 0.3));   // (after the landing's own light on this line: `startLandRipple`)
             g.save(); g.translate(x, y); g.rotate(Math.atan2(dy, dx));
-            g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow);   // (a lit page fades them with the rest of the map)
+            g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow * up);   // (a lit page fades them with the rest of the map)
             g.beginPath();
             if (still) for (let d = 0, u = len * (0.5 + 0.3 * own); d < len && !put(u + d) && !put(u - d); d += 4);
             else for (let gap = 1 << Math.max(3, Math.log2(len / (2.5 + 12 * r))), from = k * this.now * (26 + 6 * own), m = (-from / gap | 0) - 1, u; (u = from + (m + Math.sin(m) / 6) * gap) < len; m++) put(u);
@@ -28107,7 +28193,7 @@ class Component extends DCLogic {
           }
         }
       }
-      if (!still && this._fr) this._wayRaf = requestAnimationFrame(paint);
+      if (!still && this._fr && !this._mapCovered()) this._wayRaf = requestAnimationFrame(paint);   // (covered, they stand with the map)
     };
     if (g) { cancelAnimationFrame(this._wayRaf); paint(performance.now()); }
   }

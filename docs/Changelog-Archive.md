@@ -29650,3 +29650,63 @@ Corrections to authored text, one commit per group. Every old text had to stand 
 **The limit.** The schemas asked for 140 to 160 characters and enforced 180, at the root of a page only: a role had no limit, and Systems and position hubs had none at all. Every schema says 160 now, in all 19 places, and `validate_json.py` blocks a longer description on any side of any page (`DESCRIPTION_MAX`). `tests/description_length_test.py` (4 cases, in `test:units` through its wrapper) plants a line one character too long on each of 13 sides, compares the schemas with that number and reads every live description; two mutants are red on a named case. The minimum of 140 stays where it was, on the root of a page.
 
 **The empty form of a new move** gave its attacker and defender a finished sentence, "How to execute X in BJJ", so no check ever asked for a real one: that is where the formula came from. Both scripts that write such a form (`regenerate_content_json.py`, `explode_graph_connections.py`) now write a TODO there, as they do everywhere else in it.
+
+## v1.427.0 — Three motions of a roll: the needle, the landing, the opponent's turn (24 Dec 2026)
+
+Paint only. The dice, the clocks, what a press does and when, and the sounds are as they were: one `resolve` draw, a verdict 1.08 s after the throw, the same beats in the same order.
+
+**The needle is thrown, then settles.** While the move waits (0.38 s) the needle is drawn back 14°, slowing. Then it is let go as a spring: past the roll by a fiftieth of its way (1° for a low roll, 7° for the highest), back, and eased exactly onto it over the last 60 ms, so where it stands at the verdict is still where the draw says. It used to run to its place on one smooth curve, and at the verdict the whole gauge was gone in that frame, so nobody could read by how much a move had worked or missed. The verdict stays on the gauge for 0.45 s now, as paint over a game that goes on: in the band, the band brightens and a ring leaves it; outside, band and needle turn red. The ring is 22 map units and at most 72 px out: at 1280x800 it was 192 px and its top stood above the window.
+
+**A landing's moves light up as one.** Each light waited 0.13 s for the one before it and took 0.95 s, so the last of 31 moves was lit 5.4 s after the landing, long after the hand could be played. They leave 0.04 s apart now, all within 0.2 s however big the hand, and take 0.5 s each: every move is lit 0.7 s after the landing at most. The small arrowheads that show which way a line goes (v1.417.0) started in the same instant on the same lines; they follow now: from 0.6 s on, and on a line whose own light is still under way from its arrival, they come in over 0.3 s. So a line never carries two kinds of light at once, and which way each leads can be read within 1 s of the landing. (While the map stands still, with the window behind another or after 45 s without a touch, the arrowheads are whole from the first frame, and a landing's lights still travel over them.) On a first opening they wait for the camera to land, since the lights leave then.
+
+**The opponent's turn is drawn in the order it happens.** The whole path, every arrow and the cross on your failed move, stood there from the first frame of his turn, so it gave the end away. An arrow's tip is now where the move is: your failed attempt is drawn out in 0.3 s, then the cross is stamped on it; each of his arrows grows at the pulse that runs it, and what has been drawn stays. Leave in the middle of his turn, by a restart, a place of Last rolls or a link, and the path fades as it stood; the arrow he never came to is not shown. While the game is paused under one of his arrows the map sleeps, as it did. The camera's framing, the names and the light are unchanged.
+
+**Reduced motion** keeps fades and loses the travel: the needle is never anywhere but on the roll and fades in before the verdict, no ring leaves, the map does not shake on a miss (it did until now); a landing's moves light at once with the still arrowheads beside them; the opponent's path is whole at once, as before.
+
+**Tests.** `tests/roll_motions.test.mjs` (12) runs the app's own `draw()`, `tensionSweep`, `startLandRipple` and `_drawChain` on a recording context, over the real wire. `tests/artifacts/roll_motions_mutants.mjs` holds 32 mutants, each red at the claim it breaks after a green control. `e2e/journeys/roll-motions.spec.ts` presses a move while the lights still travel, by mouse at 1280x800 and by touch at 390x631, and restarts with the verdict still on the gauge. It leaves in the middle of the opponent's turn, three ways, and reads every frame of the fade. It also plays a real miss and the opponent's turn, and reads how much of each arrow every frame draws: your own travel to the move is over by then but still stands in `pulse`, and taken for the failed arrow's it had the arrow and its cross there at once, which a test that began without a pulse did not see.
+
+**Payload.** 705 B gzip more in `neural.js` (279,806 → 280,511 with `neural.css`), 1,400 B under the first download's line of 404,000.
+
+## v1.427.1 — What lights up on the map is what you can play (24 Dec 2026)
+
+A place's page lists every move people try from it, also those that start somewhere else. The hand deals the ones that start there. The map lit the whole list, each line by its share: a move with no card was lit on 204 of 242 halves in gi and 185 of 218 in no-gi, and on 80 and 64 of them it was the brightest line of all. The worst: Triangle Escape Position, bottom, five lines lit and one card, and the card's line the faintest of the five.
+
+Now the lines lit are the cards in the hand, on every half and in both rulesets, each as strong as its share against the likeliest of the hand. A listed move with no card keeps its line, as faint as any other connection of the place, and no light runs along it. No line is gone, and no share, list or outcome is changed. Listed and not dealt: 911 lines in gi, 789 in no-gi.
+
+**One question, one place.** The filter of the hand (side, origin, ruleset) left `optionsFor` as `_dealt`; the hand is made from it as before, and the map asks it once a place and ruleset (`_plays`, `_way`, `neural/src/app.src.jsx`). The map cannot ask `optionsFor` itself: that also ranks the hand by chances measured from where the roll stands, and on the bare map there is no roll. The same answer serves the lights and arrowheads that run along the lines and the way a hover's pulse takes, and it holds with a hand up or without: a place selected on the bare map lit its whole list too.
+
+**A move with no share.** The wire has one table of shares, no-gi's. 91 of the 1,350 moves dealt in gi are of the gi alone and have none. 64 of them stand in a hand with others and are lit as the least likely of it. The other 27 are the whole hands of six halves (the bottoms of Lapel, Piranha, Worm and Inverted Lasso Guard, both sides of Demi Guard): they are lit alike. Before, three of the six lit nothing and three only moves with no card.
+
+**Tests.** `tests/lit_moves.test.mjs` (every half of the real wire in both rulesets, on the strokes `draw()` makes; seven mutants in its header), `e2e/journeys/lit-moves.spec.ts` (the cards on the page against the lines, at 390x631 and 1440x900). `tests/map_lights.test.mjs` judges the ways out by where a move starts on the wire.
+
+## v1.427.2 — A map under a box is not drawn (COVERED, 24 Dec 2026)
+
+**What a player sees.** A box opened over the page (Contact, a legal page, the settings, the sheet that asks before a place is played) comes at once, also when the side panel was opened while the map was still far out. On a machine without a graphics card it came after 3 seconds, and the page stood still for 4. The map behind the box stays as it was, and shows where things stand as soon as the box goes.
+
+**Why it was slow.** The box lies on a ground that dims and blurs what is under it. Opening the panel during the first flight stops the camera in the start view, the whole map in sight, and there one picture under that ground took the browser 0.85 s, its own work and no script's. The map drew picture after picture behind the box, and the box waited in the same line.
+
+**How.** One place asks whether the map is covered (`_mapCovered`): a box over the whole page, or the sheet of `confirmPlayFrom`. Then a frame does all it does but draw: the camera, the roll and its clock go on, so the first frame after the cover shows the map as it stands. An open panel covers nothing, on a computer or a phone.
+
+**One picture is owed (`_bare`)** where the canvas holds none that is whole: a new size, a context that came back, a map still coming up. It then comes up whole in that one picture. Behind a legal page's own box the camera used to go in from 2.3 map widths to 1.0 while no one saw it. It now waits in the start view, where the page's outline of the map stands, and flies in once the box is gone, as on the front page.
+
+**What a drawn frame did besides its picture** had to go on without one:
+- the lift of a pair at the camera's zoom, which the camera, the reader and a press ask (`_liftNow`): a flight that ended under a box left them the lift of the start view, 8.5 in place of 5.1;
+- the lights on the ways have a loop of their own, and ran on at 12 to 30 pictures a second over a map that stood still.
+
+**Measured**, one build with the change put back and in, in turn, three rounds, a new browser each time, 4 cores and no graphics card; middle values:
+
+| | the box comes after | the page stands still | pictures of the map in 4 s |
+|---|---|---|---|
+| computer, panel opened in the first flight | 3,173 → 13 ms | 4,183 → 0 ms | 6 → 0 |
+| computer, no panel | 126 → 29 ms | 627 → 0 ms | 69 → 0 |
+| /privacy opened by its address, 8 s | 376 → 343 ms | 0 → 0 ms | 72 → 1 |
+
+**Tests.** `e2e/journeys/map-covered.spec.ts`, in production mode, for both covers: 40 frames run, the camera goes, no picture of the map and none of its lights; the next frame after the cover draws; a new size and a returned context get one picture each. A move played and the opening's flight under a box end where they would have. `/privacy` gets one picture, where the outline stood, then flies in. 11 broken versions, the rows `covered-*` of `neural_app_mutants.mjs`.
+
+**A hand dealt anew while the map is covered.** What is lit (v1.427.1) is read as a picture is drawn, so the picture under a cover may show the hand before. One test of the same file asks what stands there once the cover is gone, on the pictures the app draws by itself, after a move that lands under a box: in the first picture of the new place the lines lit and the ways the lights run out on are the cards on the page. Its broken version lights the whole list again (eight lines too many at Quarter Guard). The lit moves kept over a change of the ruleset: `tests/lit_moves.test.mjs`.
+
+**A phone's open panel was a cover too, and is none.** It leaves the map 12 % of the width, but a drawn frame does more there than its picture: it hides the button that leads back from a look at a place, which stands over the panel, and it rings the open card's place. The whole browser suite had three reds on the rings (`practice-rings.spec.ts` twice, `practice-page.spec.ts`), and those tests stand as they were. For a later change of its own, which has to answer the button, the rings and the strip: a box opened over a phone's open panel came after 17 ms in place of 39, with no picture of the map in 4 s in place of 99, and the page stood still in neither. The panel alone was not measured.
+
+**What is lost, on purpose.** The map one could guess at behind a box stands still.
+
+**Price.** About 60 B gzip on the first download.
