@@ -45,13 +45,13 @@ description: "The Triangle Choke from Mounted Triangle starts with a leg over th
     {
       "@type": "HowToStep",
       "name": "Settle Weight and Apply Progressive Squeeze",
-      "text": "Lower your hips toward the mat while maintaining the triangle lock, using your body weight to drive downward pressure through the choking configuration. Begin squeezing your knees together progressively. The combination of gravity, adductor squeeze, and proper angle should create bilateral carotid compression. Increase pressure gradually over three to five seconds.",
+      "text": "Lower your hips toward the mat while maintaining the triangle lock, with your weight on their chest and your base leg, not on their neck. Begin squeezing your knees together progressively. The slow squeeze and the proper angle should create bilateral carotid compression. Increase pressure gradually over three to five seconds.",
       "position": 5
     },
     {
       "@type": "HowToStep",
-      "name": "Tighten and Grab Shin for Maximum Pressure",
-      "text": "Reach down with your free hand and grab your own shin on the choking leg, pulling it toward you to close any remaining slack in the triangle. Simultaneously curl your heels toward your glutes and squeeze your thighs together. This final tightening creates maximum compression. Monitor your partner's tap signals throughout — release immediately upon any indication of submission.",
+      "name": "Take Out the Slack and Grab Shin",
+      "text": "Reach down with your free hand and grab your own shin on the choking leg, pulling it toward you to close any remaining slack in the triangle. Simultaneously curl your heels toward your glutes and squeeze your thighs together. If this closes both sides of the neck, hold there and add nothing. Monitor your partner's tap signals throughout — release immediately upon any indication of submission.",
       "position": 6
     },
     {
@@ -109,7 +109,7 @@ description: "The Triangle Choke from Mounted Triangle starts with a leg over th
       "name": "At what point during the mounted triangle sequence is the defender past the point of no escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when the attacker has achieved proper perpendicular angle, locked the figure-four behind the knee, broken the defender's posture flat, and begun settling weight into the squeeze with the shin grab engaged. At this stage, the defender's framing options are eliminated, their bridge leverage is neutralized by the attacker's weight distribution, and the trapped arm cannot be extracted without extending it into an armbar. Before this point, determined defense through bridging, framing, or arm extraction can still create escape opportunities."
+        "text": "The point of no escape occurs when the attacker has achieved proper perpendicular angle, locked the figure-four behind the knee, broken the defender's posture flat, and begun the slow squeeze with the shin grab engaged. At this stage, the defender's framing options are eliminated, their bridge leverage is neutralized by the attacker's weight distribution, and the trapped arm cannot be extracted without extending it into an armbar. Before this point, determined defense through bridging, framing, or arm extraction can still create escape opportunities."
       }
     },
     {
@@ -277,7 +277,7 @@ Finishing the triangle choke from mounted triangle demands precise angle control
 
 <p class="section-subtitle">What are the key principles for executing Triangle Choke from Mounted Triangle?</p>
 
-- Use gravity as your primary finishing tool by settling weight through the triangle structure rather than relying solely on leg squeeze
+- Use gravity to hold the position, with your weight on their chest and your base leg; the choke itself comes from slowly closing the legs
 - Establish proper perpendicular angle before attempting the finish — the choke requires your legs to cross the neck at approximately 90 degrees to the spine
 - Control the defender's head with your free hand, pulling it toward the trapped shoulder to close remaining space in the triangle
 - Maintain base awareness throughout — your bottom leg positioning determines whether you retain mount if the finish fails
@@ -314,8 +314,8 @@ Finishing the triangle choke from mounted triangle demands precise angle control
 2. **Establish Perpendicular Angle**: Rotate your hips so your legs cross the opponent's neck at approximately 90 degrees to their spine. Your choking leg should press across one carotid while the trapped arm compresses the other. Hip-walk or shimmy to fine-tune the angle rather than muscling into position, which burns energy and creates escape opportunities. (Timing: 2-4 seconds)
 3. **Break Posture and Control Head**: Use your free hand to cup behind the opponent's skull and pull their head toward the trapped arm side, closing any remaining gap between your thigh and their neck. Their chin should be driven toward their own chest. This head control eliminates the space defenders use to breathe and creates the seal needed for blood flow restriction. (Timing: 1-3 seconds)
 4. **Manage the Trapped Arm**: Ensure the opponent's trapped arm is driven across your centerline so their shoulder acts as a compression point against the opposite carotid. If their arm drifts outward, use your free hand to re-pin it or transition to a wrist control that keeps the shoulder wedged into position. The trapped arm is half your choking mechanism — its placement is critical. (Timing: 1-2 seconds)
-5. **Settle Weight and Apply Progressive Squeeze**: Lower your hips toward the mat while maintaining the triangle lock, using your body weight to drive downward pressure through the choking configuration. Begin squeezing your knees together progressively. The combination of gravity, adductor squeeze, and proper angle should create bilateral carotid compression. Increase pressure gradually over three to five seconds. (Timing: 3-5 seconds)
-6. **Tighten and Grab Shin for Maximum Pressure**: Reach down with your free hand and grab your own shin on the choking leg, pulling it toward you to close any remaining slack in the triangle. Simultaneously curl your heels toward your glutes and squeeze your thighs together. This final tightening creates maximum compression. Monitor your partner's tap signals throughout — release immediately upon any indication of submission. (Timing: 2-4 seconds)
+5. **Settle Weight and Apply Progressive Squeeze**: Lower your hips toward the mat while maintaining the triangle lock, with your weight on their chest and your base leg, not on their neck. Begin squeezing your knees together progressively. The slow squeeze and the proper angle should create bilateral carotid compression. Increase pressure gradually over three to five seconds. (Timing: 3-5 seconds)
+6. **Take Out the Slack and Grab Shin**: Reach down with your free hand and grab your own shin on the choking leg, pulling it toward you to close any remaining slack in the triangle. Simultaneously curl your heels toward your glutes and squeeze your thighs together. If this closes both sides of the neck, hold there and add nothing. Monitor your partner's tap signals throughout — release immediately upon any indication of submission. (Timing: 2-4 seconds)
 7. **Monitor Response and Maintain or Transition**: Hold the fully locked position while monitoring for tap signals, including verbal taps, hand taps on your body or the mat, foot taps, or any loss of resistance. If the opponent defends successfully by creating space, assess whether to re-tighten, transition to armbar by controlling their trapped arm, or take the back if they turn. Add nothing while you hold. If they go limp, quiet or weak, let go at once, without waiting for a tap. (Timing: Ongoing until tap or transition)
 
 
@@ -341,7 +341,7 @@ Finishing the triangle choke from mounted triangle demands precise angle control
 <p class="section-subtitle">How might your opponent defend against Triangle Choke from Mounted Triangle?</p>
 
 - **Posture recovery and defensive framing against hip** (Effectiveness: High) - Your Response: Immediately re-break posture by pulling the head down with your free hand. If they establish strong frames, transition to armbar on the trapped arm while their defensive focus is on posture recovery. → Leads to [[Positions/Mount/Mounted Triangle]]
-- **Explosive bridge and roll to sweep the top player** (Effectiveness: Medium) - Your Response: Post your base leg wide on the side they bridge toward to absorb momentum. If the bridge is powerful enough to threaten your balance, release the triangle and recover to high mount or S mount to restart the sequence. → Leads to [[Positions/Closed Guard]]
+- **Explosive bridge and roll to sweep the top player** (Effectiveness: Medium) - Your Response: Post your base leg wide on the side they bridge toward to absorb momentum, and do not squeeze while they bridge. If the bridge is powerful enough to threaten your balance, release the triangle and recover to high mount or S mount to restart the sequence. → Leads to [[Positions/Closed Guard]]
 - **Trapped arm extraction by gripping own collar and pulling elbow free** (Effectiveness: Medium) - Your Response: Control their wrist or elbow before they fully extract. If the arm is partially free, immediately transition to armbar since the extraction motion extends the arm. Their escape attempt becomes your armbar entry. → Leads to [[Positions/Mount/Mounted Triangle]]
 - **Turning into the attacker and shrimping to relieve neck pressure** (Effectiveness: Low) - Your Response: Recognize the turn as a back take opportunity. Release the triangle, establish seat belt grip over-under on their torso, and hook their hip as they give their back during the escape attempt. → Leads to [[Positions/Mount/Mounted Triangle]]
 
@@ -372,7 +372,7 @@ Finishing the triangle choke from mounted triangle demands precise angle control
 ### 4. Committing all body weight forward into the choke and abandoning base
 
 - **Consequence**: Defender bridges and rolls to sweep, converting the position into closed guard or even top position
-- **Correction**: Keep your base leg posted wide and low on the opponent's hip or the mat. Distribute approximately 60% of weight into the choke and retain 40% in your base for stability.
+- **Correction**: Keep your base leg posted wide and low on the opponent's hip or the mat. Keep your weight on their chest and in your base, not on their neck.
 
 ### 5. Ignoring the armbar transition when the defender tucks their chin effectively
 
@@ -382,7 +382,7 @@ Finishing the triangle choke from mounted triangle demands precise angle control
 ### 6. Squeezing with maximum force from the start rather than progressive tightening
 
 - **Consequence**: Rapid energy depletion in the legs, giving the defender time to outlast the squeeze and escape once the attacker fatigues
-- **Correction**: Apply pressure in stages: establish angle first, then settle weight, then begin moderate adductor squeeze, then add shin pull for final compression. Progressive pressure is sustainable and more effective.
+- **Correction**: Apply pressure in stages: establish angle first, then settle weight, then begin moderate adductor squeeze, then take out the last slack with the shin pull. Once both sides of the neck are closed, hold. Progressive pressure is sustainable and more effective.
 
 
 
@@ -398,13 +398,13 @@ Finishing the triangle choke from mounted triangle demands precise angle control
 Partner holds still in mounted triangle bottom. Practice securing the figure-four, adjusting perpendicular angle, and placing head control. No resistance. Focus on body positioning and lock quality. 10 repetitions per side.
 
 **Phase 2: Finishing Sequence** - Progressive pressure application
-From established mounted triangle, practice the full finishing sequence against a cooperative partner: angle, head control, weight settling, shin grab, progressive squeeze. Partner taps at moderate pressure. Focus on smooth sequencing and controlled application speed.
+From established mounted triangle, practice the full finishing sequence against a cooperative partner: angle, head control, weight settling, shin grab, progressive squeeze. Partner taps at moderate pressure. Focus on smooth sequencing and slow closing; partner taps as soon as both sides of the neck are pressed.
 
 **Phase 3: Defensive Reaction Drilling** - Reading and countering defenses
-Partner performs specific defensive reactions (posture recovery, bridge attempt, arm extraction, turning escape) one at a time. Practice identifying each reaction and executing the appropriate counter: re-break posture, base out, catch armbar, or take back. Build pattern recognition.
+Partner performs specific defensive reactions (posture recovery, bridge attempt, arm extraction, turning escape) one at a time. Keep the legs closed but not squeezed while they move. Practice identifying each reaction and executing the appropriate counter: re-break posture, base out, catch armbar, or take back. Build pattern recognition.
 
 **Phase 4: Progressive Resistance** - Live finishing under resistance
-Partner defends with increasing intensity from 50% to 100%. Start from established mounted triangle and work to finish or transition within 60 seconds. Develops timing, pressure management, and decision-making under resistance. Track finishing rate across sessions.
+Partner defends with increasing intensity from 50% to 100%. Start from established mounted triangle and work up to the closed lock or transition within 60 seconds; the squeeze itself is never hurried. Develops timing, pressure management, and decision-making under resistance. Track finishing rate across sessions.
 
 **Phase 5: Full Sequence Integration** - Entry to finish flow
 Begin from standard mount and work through the full progression: high mount entry, arm isolation, triangle threading, angle adjustment, and finish. Partner provides realistic resistance throughout. Develops ability to link the mounted triangle finish into your overall mount attack system.

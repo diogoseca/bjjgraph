@@ -96,7 +96,7 @@ The North-South Choke from Side Control is a powerful blood choke that combines 
 
 The key mechanical advantage of entering from side control is that the crossface already controls the opponent's head position, making it straightforward to slide the choking arm into place as you walk your body toward the north-south angle. The finishing pressure comes from a combination of the choking arm compressing one carotid artery while the shoulder and chest weight compress the other side, creating bilateral carotid occlusion that produces unconsciousness within seconds when applied correctly. The attacker's sprawled legs and chest-to-chest contact prevent the defender from creating the space needed to relieve pressure.
 
-This submission is particularly effective against opponents who defend side control by keeping their elbows tight and chin tucked, as the transition bypasses those defensive structures entirely. The choke does not require a gi, making it equally effective in no-gi competition, and the slow, grinding nature of the setup makes it difficult for referees to identify the danger early — a significant tactical advantage in competition settings where opponents may not realize the severity of the choke until it is too late to escape.
+This submission is particularly effective against opponents who defend side control by keeping their elbows tight and chin tucked, as the transition bypasses those defensive structures entirely. The choke does not require a gi, making it equally effective in no-gi competition, and the slow, grinding nature of the setup makes it hard to see early, for the opponent and for the referee: close it slowly and watch the partner yourself.
 
 **Starting Position**: [[Positions/Side Control]] · **From**: [[Positions/Side Control]] (Top)
 
@@ -162,7 +162,7 @@ This submission is particularly effective against opponents who defend side cont
 
 - Use the crossface hand to control the opponent's far-side head and jaw, preventing them from turning toward you during the transition
 
-- Sprawl your legs wide and drive your hips to the mat once in position, anchoring your body weight through the shoulder into the neck
+- Sprawl your legs wide and drive your hips to the mat once in position, with your shoulder resting at the side of the neck
 
 - Squeeze the choking arm elbow tight to your own body to close the gap between your bicep and forearm around the neck
 
@@ -182,9 +182,9 @@ This submission is particularly effective against opponents who defend side cont
 
 - **Begin walking toward north-south**: With the choking arm threaded, start walking your body toward the north-south position by stepping y...
 
-- **Lock the choking position**: Once your body reaches approximately a 45-degree angle relative to the opponent's body, drop your sh...
+- **Lock the choking position**: Once your body reaches approximately a 45-degree angle relative to the opponent's body, lower your s...
 
-- **Apply finishing pressure**: With everything locked in position, apply the finish by simultaneously dropping your shoulder weight...
+- **Apply finishing pressure**: With everything locked in position, apply the finish by slowly lowering your shoulder weight, closin...
 
 - **Adjust if choke is not tight**: If the opponent has not tapped after 5 seconds and still fights, micro-adjust by walking your hips s...
 
@@ -202,7 +202,7 @@ This submission is particularly effective against opponents who defend side cont
 
 - **Rushing the transition by jumping to north-south in one motion**
   - Consequence: Loses chest contact and pressure during the jump, giving the opponent a window to escape, insert frames, or recover guard
-  - Correction: Walk to north-south in small controlled steps, maintaining constant chest pressure. Each step should increase the choke tightness, not create space.
+  - Correction: Walk to north-south in small controlled steps, maintaining constant chest pressure. No step should open space, and none should squeeze: the choke closes at the end.
 
 
 </section>

@@ -71,7 +71,7 @@ description: "Your knee pressure sets up the Kimura from Knee on Belly. Thread y
       "name": "What anatomical structures does the Kimura from Knee on Belly primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation past the anatomical barrier creates torsional stress on these structures. Secondary stress affects the labrum and bicep tendon. The mechanism of injury is forced internal rotation beyond the shoulder's normal range of motion."
+        "text": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation loads these structures at the end of their range. Secondary stress affects the labrum and bicep tendon. The mechanism of injury is forced internal rotation beyond the shoulder's normal range of motion."
       }
     },
     {
@@ -87,7 +87,7 @@ description: "Your knee pressure sets up the Kimura from Knee on Belly. Thread y
       "name": "Your opponent grabs their own belt to anchor their arm against the Kimura — what are your options?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three primary responses exist. First, peel the grip by driving your knee across their forearm, using skeletal pressure to break their fingers' grip on the belt. Second, maintain the figure-four and step off to north-south where the angle change weakens their grip anchor. Third, redirect the attack to an Americana by reversing the rotational direction, which the belt grip does not defend against. The worst response is to fight the grip directly with arm strength."
+        "text": "Three primary responses exist. First, peel the grip by driving your knee across their forearm, with the figure-four still, and stop the moment their fingers leave the belt. Second, maintain the figure-four and step off to north-south where the angle change weakens their grip anchor. Third, redirect the attack to an Americana by reversing the rotational direction, which the belt grip does not defend against. The worst response is to fight the grip directly with arm strength."
       }
     },
     {

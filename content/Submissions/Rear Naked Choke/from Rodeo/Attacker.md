@@ -117,7 +117,7 @@ description: "The Rear Naked Choke from Rodeo keeps your lopsided ride while you
       "name": "RNC from Rodeo Ride: how do you adjust your hips if they start rolling laterally?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow the roll by keeping your chest glued to the opponent's back and adjusting your leg position to stay on top throughout the rotation. Shift your hips in the direction of the roll to maintain the angle of pressure. If the opponent rolls toward your posted leg, use that leg to post and prevent being rolled over. If they roll away from your posted leg, follow and end up in a potentially improved back control position. The critical error is allowing chest separation during the roll, which breaks the choke. Maintain the grip and connection above all else during positional changes."
+        "text": "Follow the roll by keeping your chest glued to the opponent's back and adjusting your leg position to stay on top throughout the rotation. Shift your hips in the direction of the roll to maintain the angle of pressure. If the opponent rolls toward your posted leg, use that leg to post and prevent being rolled over. If they roll away from your posted leg, follow and end up in a potentially improved back control position. The critical error is allowing chest separation during the roll, which breaks the choke. Keep the grip closed without squeezing during the roll, and go on slowly once you both lie still."
       }
     }
   ]
@@ -241,7 +241,7 @@ Executing the Rear Naked Choke from Rodeo Ride requires integrating positional c
 
 - Maintain chest-to-back pressure throughout the entire choking sequence to prevent the opponent from creating escape space or changing angle
 - Control the near arm before threading the choking arm to eliminate the opponent's primary defensive and posting tool
-- Position the choking forearm across the throat at the chin line, targeting the carotid arteries on both sides rather than the windpipe
+- Bring the choking forearm under the chin with the elbow crook in the middle, targeting the carotid arteries on both sides rather than the windpipe
 - Use the supporting arm to lock the figure-four grip behind the opponent's head, creating a closed mechanical loop that distributes squeezing force evenly
 - Finish through chest expansion and elbow retraction rather than arm squeezing alone to generate sustainable, mechanically efficient pressure
 - Time the choke entry during moments when the opponent's base is compromised through your pressure cycling and grip fighting
@@ -305,9 +305,9 @@ Executing the Rear Naked Choke from Rodeo Ride requires integrating positional c
 <p class="section-subtitle">How might your opponent defend against Rear Naked Choke from Rodeo?</p>
 
 - **Opponent tucks chin aggressively and uses both hands to protect neck, preventing arm threading** (Effectiveness: High) - Your Response: Use your choking hand knuckles to work over the chin line, applying pressure to the jaw to create entry. Alternatively, switch to a short choke grip over the chin or transition to attacking the near arm for a crucifix entry that removes their defensive hands. → Leads to [[Positions/Rodeo Ride]]
-- **Opponent explosively posts and stands to feet, using the lack of hooks to create separation** (Effectiveness: Medium) - Your Response: Follow the stand-up by maintaining chest connection and harness control. Transition to standing back control and either complete the choke standing or execute a mat return to grounded back control where you can establish hooks before reattempting. → Leads to [[Positions/Turtle]]
+- **Opponent explosively posts and stands to feet, using the lack of hooks to create separation** (Effectiveness: Medium) - Your Response: Follow the stand-up by maintaining chest connection and harness control. Transition to standing back control and return them to the mat by the body, where you can establish hooks before reattempting. Never lift or drop them by the neck: take the arm off the neck for the mat return. → Leads to [[Positions/Turtle]]
 - **Opponent strips the choking arm with a two-on-one grip, peeling it away from the neck** (Effectiveness: High) - Your Response: Immediately re-establish seat belt control with the freed arm on the over-shoulder side. Use the momentary two-on-one commitment of their hands to attack with the other arm or transition to a calf slicer or back take while their hands are occupied fighting your arm rather than defending position. → Leads to [[Positions/Rodeo Ride]]
-- **Opponent rolls laterally to create a scramble and break the chest connection** (Effectiveness: Medium) - Your Response: Follow the roll by maintaining your chest glued to their back and adjusting your leg position to stay on top throughout the rotation. If you maintain connection, the roll often improves your position by transitioning toward full back control. If separation occurs, immediately re-engage to prevent guard recovery. → Leads to [[Positions/Turtle]]
+- **Opponent rolls laterally to create a scramble and break the chest connection** (Effectiveness: Medium) - Your Response: Follow the roll by maintaining your chest glued to their back and adjusting your leg position to stay on top throughout the rotation; do not squeeze while they roll. If you maintain connection, the roll often improves your position by transitioning toward full back control. If separation occurs, immediately re-engage to prevent guard recovery. → Leads to [[Positions/Turtle]]
 
 
 </section>

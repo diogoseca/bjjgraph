@@ -161,7 +161,7 @@
   ],
   "attacker": {
     "name": "Mir Lock Attacker",
-    "description": "The Mir Lock from Side Control holds the near wrist in a figure four. Walk your hips toward their head, raise the elbow and press down with your body weight.",
+    "description": "The Mir Lock from Side Control holds the near wrist in a figure four. Walk your hips toward their head, raise the elbow and lower your weight slowly.",
     "overview": "The Mir Lock is a powerful shoulder lock submission that targets the glenohumeral joint through hyperextension and rotation. Named after UFC Hall of Famer Frank Mir, who famously used this technique to break an opponent's arm at UFC 48, this submission represents a devastating variation of the traditional Americana position. The mechanics involve isolating the opponent's arm while applying rotational pressure that combines external rotation with backward leverage against the shoulder's natural range of motion. Unlike the standard Americana which emphasizes figure-four control and lateral rotation, the Mir Lock utilizes a straight-arm position with the attacker's body weight driving the shoulder into dangerous hyperextension. This submission is most commonly applied from top control positions like side control, north-south, or modified mount, where the attacker has superior positioning and can effectively isolate one of the opponent's arms. The technique requires precise understanding of shoulder anatomy and careful application due to its potential for catastrophic injury. The Mir Lock exemplifies the principle that submissions should control the position first, establish the grip structure second, and only then apply finishing pressure with proper safety awareness.",
     "key_principles": [
       "Isolate the arm completely before attempting any rotational pressure on the shoulder",
@@ -209,13 +209,13 @@
       {
         "step_number": 5,
         "action": "Elevate the elbow while maintaining wrist control",
-        "description": "Using your figure-four grip, lift the opponent's elbow upward and slightly away from the mat while keeping their wrist controlled and driving it toward the mat. This creates the hyperextension angle at the shoulder joint. The elevation should be progressive and controlled - imagine lifting their elbow 2-3 inches off the mat rather than yanking it upward violently.",
+        "description": "Using your figure-four grip, lift the opponent's elbow upward and slightly away from the mat while keeping their wrist controlled and driving it toward the mat. This creates the hyperextension angle at the shoulder joint. If the shoulder resists firmly here, stop and hold. The elevation should be progressive and controlled - imagine lifting their elbow 2-3 inches off the mat rather than yanking it upward violently.",
         "timing": "3-4 seconds progressive elevation"
       },
       {
         "step_number": 6,
         "action": "Apply finishing pressure through body weight",
-        "description": "While maintaining the elbow elevation, drive your chest weight downward through the opponent's shoulder while simultaneously pulling their wrist toward their hip. The pressure creates external rotation combined with hyperextension at the glenohumeral joint. Apply this pressure SLOWLY over 5-7 seconds in training, monitoring for the tap continuously. At the first firm resistance in the shoulder stop, hold there and wait for the tap: from there to damage is a very short way.",
+        "description": "While maintaining the elbow elevation, drive your chest weight downward through the opponent's shoulder while simultaneously pulling their wrist toward their hip. The pressure creates external rotation combined with hyperextension at the glenohumeral joint. Apply this pressure SLOWLY over 5-7 seconds, monitoring for the tap continuously. At the first firm resistance in the shoulder stop, hold there and wait for the tap: from there to damage is a very short way.",
         "timing": "5-7 seconds minimum, slowly, then hold"
       },
       {
@@ -235,7 +235,7 @@
       {
         "counter": "Rolling toward you to relieve shoulder pressure",
         "effectiveness": "Medium",
-        "your_response": "Anticipate the roll by posting your far leg and driving your hips backward while maintaining the figure-four grip, following their momentum to back control or remount rather than losing the submission entirely",
+        "your_response": "Anticipate the roll by posting your far leg and driving your hips backward with the figure-four grip closed but without adding pressure, following their momentum to back control or remount rather than losing the submission entirely",
         "targets_outcome": "Half Guard/Bottom"
       },
       {
@@ -253,7 +253,7 @@
       {
         "counter": "Turning face-down toward trapped arm",
         "effectiveness": "Low",
-        "your_response": "Allow the turn while maintaining grip control, transition to modified mount or back control position, and continue applying the Mir Lock from the new angle with potentially even greater effectiveness",
+        "your_response": "Allow the turn with the grip closed but without pressure, because the turn itself loads the shoulder. Move to modified mount or back control, and go on slowly only once they lie still",
         "targets_outcome": "game-over"
       }
     ],
@@ -266,7 +266,7 @@
       {
         "error": "Applying rotational pressure too quickly or explosively",
         "consequence": "Catastrophic shoulder injury including rotator cuff tears, labral damage, or complete dislocation",
-        "correction": "ALWAYS apply progressive pressure over minimum 5-7 seconds in training, monitoring constantly for tap signals and stopping at first indication of discomfort"
+        "correction": "ALWAYS apply progressive pressure over minimum 5-7 seconds, monitoring constantly for tap signals and stopping at first indication of discomfort"
       },
       {
         "error": "Failing to elevate the elbow sufficiently before applying rotation",
@@ -319,7 +319,7 @@
     "flashcards": [
       {
         "question": "How slowly must the Mir Lock be applied in training, and with what pressure progression?",
-        "answer": "The Mir Lock must be applied over a minimum of 5-7 seconds with progressive pressure in training environments. The pressure should start light and gradually increase while constantly monitoring for tap signals, and stop at the first firm resistance. This slow application allows the training partner to recognize the submission and tap before any structural damage occurs to the shoulder joint. In competition the pace and the end are the same.",
+        "answer": "The Mir Lock must be applied over a minimum of 5-7 seconds with progressive pressure. The pressure should start light and gradually increase while constantly monitoring for tap signals, and stop at the first firm resistance. This slow application allows the training partner to recognize the submission and tap before any structural damage occurs to the shoulder joint. In competition the pace and the end are the same.",
         "safety_critical": true,
         "answer_line": "5-7 sec, progressive pressure",
         "distractors": {
@@ -439,7 +439,7 @@
       },
       {
         "question": "Which signs show the Mir Lock is nearing the breaking point and a tap is coming?",
-        "answer": "Key indicators include: the opponent's face showing visible strain or pain, their body tensing significantly, audible grunting or sharp breathing, cessation of defensive movement as they focus on the joint pressure, and subtle attempts to relieve pressure by turning the shoulder or adjusting their body. The arm may also begin to rotate more freely as the muscles fail to protect the joint. Crucially, in training you should never reach the actual breaking point - at these early indicators stop adding pressure, hold and wait for the tap. A sound of distress is a tap: let go at once.",
+        "answer": "Key indicators include: the opponent's face showing visible strain or pain, their body tensing significantly, audible grunting or sharp breathing, cessation of defensive movement as they focus on the joint pressure, and subtle attempts to relieve pressure by turning the shoulder or adjusting their body. If the arm suddenly turns more freely, the muscles no longer protect the joint: let go at once. Crucially, you should never reach the actual breaking point - at these early indicators stop adding pressure, hold and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Strain, tensing, grunt, stops moving",
         "distractors": {
@@ -454,9 +454,9 @@
       },
       {
         "question": "How do grip adjustments during the finish affect the Mir Lock's effectiveness?",
-        "answer": "The figure-four grip must be maintained with the controlling forearm perpendicular to the opponent's arm and your elbow pointing toward their head. As you apply finishing pressure, avoid the temptation to slide your grip toward the opponent's wrist for more leverage - this reduces control and allows escape. Instead, maintain the grip position and generate pressure through body weight placement. If the opponent begins escaping, readjust by tightening the figure-four before continuing rather than trying to rush the finish with compromised grips. Proper grip maintenance throughout the finish is what distinguishes a controlled submission from a scramble.",
+        "answer": "The figure-four grip must be maintained with the controlling forearm perpendicular to the opponent's arm and your elbow pointing toward their head. As you apply finishing pressure, avoid the temptation to slide your grip toward the opponent's wrist for more leverage - this reduces control and allows escape. Instead, maintain the grip position and generate pressure by lowering your chest slowly. If the opponent begins escaping, readjust by tightening the figure-four before continuing rather than trying to rush the finish with compromised grips. Proper grip maintenance throughout the finish is what distinguishes a controlled submission from a scramble.",
         "safety_critical": false,
-        "answer_line": "Hold figure-four, drive body weight",
+        "answer_line": "Hold figure-four, lower the chest",
         "distractors": {
           "plausible": [
             "Walk the hands toward the wrist",
@@ -528,7 +528,7 @@
       "Keep elbows tight to your torso at all times when under side control to prevent arm isolation",
       "Recognize the arm capture and figure-four grip setup early before the submission is locked",
       "Fight the grip before the elbow elevation - once the elbow is lifted, defensive options narrow dramatically",
-      "Use explosive bridging timed with the attacker's weight shift to create escape angles",
+      "Before the elbow is lifted, use explosive bridging timed with the attacker's weight shift to create escape angles",
       "Turn your body toward the trapped arm to reduce the hyperextension angle on the shoulder",
       "Tap early and decisively - the Mir Lock can cause catastrophic injury with minimal warning once the breaking angle is achieved",
       "Chain defensive responses together rather than relying on a single escape attempt"
@@ -571,7 +571,7 @@
       }
     ],
     "escape_paths": [
-      "Bridge and turn into the attacker to close the shoulder angle, then fight the grip to free your arm and recover half guard with an immediate knee shield",
+      "Before the elbow is lifted, bridge and turn into the attacker to close the shoulder angle, then fight the grip to free your arm and recover half guard with an immediate knee shield",
       "Grip your own clothing to anchor the arm, then use hip escape movement to create distance and extract the arm once the attacker adjusts their grip",
       "Before the elbow is lifted: roll toward the trapped arm to come to turtle or top position if the attacker releases the grip during the scramble"
     ],
@@ -703,12 +703,12 @@
       {
         "phase": "Phase 2: Grips and Early Escape",
         "focus": "Breaking the figure-four grip and escaping before the lock is applied",
-        "description": "Partner establishes the figure-four grip at moderate resistance while you practice breaking the grip through a combination of arm rotation, elbow retraction, and bridging. Drill the defensive grip anchor (grabbing your own clothing) and the hip escape sequence to create distance. Focus on the timing window between grip establishment and elbow elevation where defense is most effective."
+        "description": "Partner establishes the figure-four grip at moderate resistance while you practice breaking the grip through a combination of arm rotation, elbow retraction, and bridging. Drill the defensive grip anchor (grabbing your own clothing) and the hip escape sequence to create distance. Focus on the timing window between grip establishment and elbow elevation where defense is most effective. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 3: Emergency Defense Under Pressure",
         "focus": "Late-stage defense when the submission is partially applied",
-        "description": "Partner applies the Mir Lock with progressive pressure while you practice the bridge-and-turn escape, rolling toward the trapped arm, and the emergency tap protocol. Build confidence in your ability to recognize when escape is still possible versus when tapping is the correct decision. Partner should vary pressure speed to simulate different levels of urgency and build your decision-making under stress."
+        "description": "Partner sets up the Mir Lock without lifting your elbow while you practice the bridge-and-turn escape, rolling toward the trapped arm, and the emergency tap protocol. Build confidence in your ability to recognize when escape is still possible versus when tapping is the correct decision. Then the partner lifts slowly, always slowly, and stops at the first firm resistance; tap as soon as you cannot keep your elbow down."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring Integration",
@@ -731,7 +731,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Mir Lock from North-South Position",
-      "description": "Apply the same shoulder lock mechanics from north-south control by capturing the near arm, establishing figure-four grip, and driving your chest weight downward through the shoulder while lifting the elbow. This variation provides excellent control as the opponent has limited escape options from this angle.",
+      "description": "Apply the same shoulder lock mechanics from north-south control by capturing the near arm, establishing figure-four grip, and lowering your chest weight slowly onto the shoulder while lifting the elbow, up to the first firm resistance. This variation provides excellent control as the opponent has limited escape options from this angle.",
       "when_to_use": "When you achieve north-south position and the opponent extends their arm defensively or attempts to frame against your chest"
     },
     {
@@ -746,7 +746,7 @@
     },
     {
       "variation_name": "Standing Mir Lock from Turtle Position",
-      "description": "When opponent is in turtle and posts their arm to the side for base, capture the wrist with both hands and drive your hips forward while lifting the elbow and pulling the wrist backward. This standing variation creates tremendous leverage but requires careful application due to the difficulty of controlling the opponent's body position.",
+      "description": "When opponent is in turtle and posts their arm to the side for base, capture the wrist with both hands and drive your hips forward while lifting the elbow and pulling the wrist backward. This standing variation creates tremendous leverage but requires careful application due to the difficulty of controlling the opponent's body position. Move slowly and stop at the first firm resistance.",
       "when_to_use": "When attacking turtle position and opponent makes the mistake of posting their arm wide for base rather than keeping elbows tight"
     }
   ]

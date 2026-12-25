@@ -369,7 +369,7 @@ From established Honey Hole with figure-four grip already set, practice applying
 Partner alternates between hiding heel and exposing it. Practice reading their defense and transitioning between heel hook and toe hold seamlessly. 50% resistance, focusing on the attack chain rather than finishing. 3-minute rounds.
 
 **Live Application** - Positional sparring from Honey Hole with full submission chain
-Positional sparring starting from Honey Hole. Attacker works heel hook and toe hold chain. Defender works all escapes. 70-80% intensity. Focus on applying training-speed toe holds when the opening presents itself. Reset after submission or escape.
+Positional sparring starting from Honey Hole. Attacker works heel hook and toe hold chain. Defender works all escapes. 70-80% intensity. Focus on applying training-speed toe holds when the opening presents itself. Reset after submission or escape. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

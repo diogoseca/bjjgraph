@@ -75,7 +75,7 @@ description: "Against the Americana from 3-4 Mount, pull your near elbow to your
       "name": "At what stage of the Americana should you tap, and what happens if you tap too late?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel significant rotational pressure on your shoulder that you cannot escape through technique. Do not wait for pain—the transition from discomfort to rotator cuff tear happens within 1-2 seconds once the joint reaches end-range under the figure-four's leverage. Late tapping can result in rotator cuff tears requiring 3-6 months of recovery and potential surgery, glenohumeral joint capsule damage causing chronic shoulder instability, and AC joint injuries that limit training for weeks. In training, tap early and often—you can always rework the escape from the earlier phases. No training session is worth a torn rotator cuff."
+        "text": "Tap as soon as you feel significant rotational pressure on your shoulder that you cannot escape through technique. Do not wait for pain—the transition from discomfort to rotator cuff tear happens within 1-2 seconds once the joint reaches end-range under the figure-four's leverage. Late tapping can result in rotator cuff tears requiring 3-6 months of recovery and potential surgery, glenohumeral joint capsule damage causing chronic shoulder instability, and AC joint injuries that limit training for weeks. Tap early and often—you can always rework the escape from the earlier phases. No training session is worth a torn rotator cuff."
       }
     },
     {
@@ -391,7 +391,7 @@ Partner goes through the Americana setup slowly at 25% speed while you practice 
 Partner attempts the Americana setup at 50% speed and resistance. Practice elbow retraction, grip anchoring, and arm positioning to prevent the figure-four from locking. Focus on reacting during the wrist pin phase, not after the grip establishes. Track prevention success rate.
 
 **Phase 3: Escape Under Pressure** - Escaping with figure-four partially or fully established
-Partner applies the Americana with progressive resistance from 50% to 80%. Practice bridging toward the attacking side, hip escaping during setup, and arm extraction after figure-four locks. Build timing between the attacker's weight shifts and your escape movements.
+Partner applies the Americana with progressive resistance from 50% to 80%. Practice bridging toward the attacking side, hip escaping during setup, and arm extraction after figure-four locks. Build timing between the attacker's weight shifts and your escape movements. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Phase 4: Counter-Positioning** - Combining defense with positional improvement
 Full-speed defensive drilling where successful defense must lead to immediate positional improvement—recover half guard, insert knee shield, or begin hip escape sequence. Never defend and stay flat. Every successful defense transitions into an escape attempt. Track which defensive responses create the best positional outcomes.

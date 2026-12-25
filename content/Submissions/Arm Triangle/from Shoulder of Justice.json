@@ -207,7 +207,7 @@
         "step_number": 7,
         "action": "Drop hip, seal position, and apply progressive squeeze",
         "description": "Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent. Place your head on the mat on the far side of their head to seal the space. Expand your chest while pulling your elbows toward your own centerline. The opponent's trapped shoulder compresses one carotid while your forearm compresses the other. Apply slow, steady, progressive pressure until their shoulder and your forearm close both sides, then add nothing and wait for the tap. With your head on the mat you do not see their face, so feel for their free hand and their breathing: open the grip at once at the tap, or if they go limp or quiet.",
-        "timing": "3-8 seconds to finish"
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -220,7 +220,7 @@
       {
         "counter": "Opponent bridges toward the choking arm side to disrupt the finishing angle",
         "effectiveness": "Medium",
-        "your_response": "Post your far-side hand and widen your base on the rolling side to absorb the bridge. If rolled, maintain the head-and-arm grip and finish from bottom using guard arm triangle configuration. A failed bridge wastes the opponent's energy and creates a tighter choke when they settle.",
+        "your_response": "Post your far-side hand and widen your base on the rolling side to absorb the bridge. If rolled, keep the head-and-arm grip without squeezing and finish slowly from bottom using guard arm triangle configuration. A failed bridge wastes the opponent's energy; do not add to the choke while they move.",
         "targets_outcome": "Shoulder of Justice/Top"
       },
       {
@@ -249,7 +249,7 @@
       },
       {
         "error": "Leaving space between your chest and the opponent's trapped shoulder",
-        "consequence": "The opponent can breathe through the choke, relieve carotid pressure, and create incremental space to extract their arm or build defensive frames",
+        "consequence": "The choke does not close: the opponent can relieve carotid pressure and create incremental space to extract their arm or build defensive frames",
         "correction": "Drop your weight directly onto the opponent's face and trapped shoulder. Your chest must be flush against their body with zero gap. Think about melting your weight through them rather than hovering above."
       },
       {
@@ -413,7 +413,7 @@
       },
       {
         "question": "Your opponent bridges toward the choke side after you lock the grip - how do you maintain control?",
-        "answer": "Post your far-side hand on the mat and widen your base on the rolling side to absorb the bridge. Keep your head low and your grip locked tight. If the bridge is strong enough to roll you, maintain the head-and-arm grip throughout and finish from bottom in a guard arm triangle configuration. A failed bridge actually helps you because it exhausts the opponent's energy and often results in a tighter choke when they return to the mat.",
+        "answer": "Post your far-side hand on the mat and widen your base on the rolling side to absorb the bridge. Keep your head low and your grip locked tight. If the bridge is strong enough to roll you, keep the head-and-arm grip throughout without squeezing and finish slowly from bottom in a guard arm triangle configuration. A failed bridge often leaves the choke tighter by itself, so add nothing while they move and look for the tap.",
         "safety_critical": false,
         "answer_line": "Widen base, keep grip locked",
         "distractors": {
@@ -614,7 +614,7 @@
       },
       {
         "question": "Head-and-arm locked from Shoulder of Justice, angle not yet walked — what escapes remain?",
-        "answer": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge toward the trapped-arm side and pull them into closed guard to disrupt the angle.",
+        "answer": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge toward the trapped-arm side and pull them into closed guard to disrupt the angle. If both sides of your neck are already pressed, tap instead.",
         "safety_critical": false,
         "answer_line": "Turn in, frame hips, get to knees",
         "distractors": {
@@ -652,12 +652,12 @@
       {
         "phase": "Phase 2: Early defense timing",
         "focus": "Retracting the far arm during the transition window",
-        "description": "Partner attempts the grip switch at 50% speed from Shoulder of Justice. Practice retracting your far arm the moment you feel the cross-face grip release. Alternate between successful retractions and intentional failures where partner locks the arm triangle to build escape pattern recognition from the locked position. 3-minute rounds."
+        "description": "Partner attempts the grip switch at 50% speed from Shoulder of Justice. Practice retracting your far arm the moment you feel the cross-face grip release. Alternate between successful retractions and intentional failures where partner closes the arm triangle grip without squeezing, to build escape pattern recognition from the locked position. 3-minute rounds."
       },
       {
         "phase": "Phase 3: Escape from locked position",
         "focus": "Turning into the attacker and disrupting the finishing angle when caught",
-        "description": "Start with the arm triangle already locked from side control but not finished. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips, and working to recover guard or get to knees. Build the timing for when to bridge versus when to turn in. 3-minute rounds."
+        "description": "Start with the arm triangle grip already closed from side control, but not squeezed, and tap as soon as both sides of your neck are pressed. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips, and working to recover guard or get to knees. Build the timing for when to bridge versus when to turn in. 3-minute rounds."
       },
       {
         "phase": "Phase 4: Live defensive sparring",

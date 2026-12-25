@@ -4,7 +4,7 @@
 
 ---
 title: "Paper Cutter Choke from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "The Paper Cutter Choke from Kuzure Kesa Gatame passes the far lapel behind the neck into your near hand, then the bony forearm cuts down across the throat."
+description: "The Paper Cutter Choke from Kuzure Kesa Gatame passes the far lapel behind the neck into your near hand, then your forearm closes the near side of it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Paper Cutter Choke from Kuzure Kesa Gatame passes the far lape
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Paper Cutter Choke from Kuzure Kesa Gatame",
-  "description": "The Paper Cutter Choke from Kuzure Kesa Gatame passes the far lapel behind the neck into your near hand, then the bony forearm cuts down across the throat.",
+  "description": "The Paper Cutter Choke from Kuzure Kesa Gatame passes the far lapel behind the neck into your near hand, then your forearm closes the near side of it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -225,7 +225,7 @@ Strategically, this choke pairs exceptionally well with the americana and armbar
 
 - Finish with shoulder drive and body rotation rather than arm strength alone
 
-- Progressive tightening allows your partner time to tap safely in training
+- Progressive tightening allows your partner time to tap safely
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -239,11 +239,11 @@ Strategically, this choke pairs exceptionally well with the americana and armbar
 
 - **Transfer the lapel grip to your choking hand**: Pass the fed lapel to your near-side hand. Grip the lapel with four fingers inside at the deepest po...
 
-- **Position your forearm blade across the throat**: Rotate your forearm so the bony ulnar edge faces the opponent's neck. Slide this forearm across the ...
+- **Position your forearm blade at the side of the neck**: Rotate your forearm so the bony ulnar edge faces the opponent's neck. Slide this forearm to the near...
 
 - **Lock the choking structure and remove slack**: Tighten your lapel grip by pulling the fabric toward your own hip while simultaneously pressing your...
 
-- **Finish with shoulder drive and rotation**: Drop your shoulder weight forward and rotate your torso slightly toward the opponent's head. This dr...
+- **Finish with shoulder drive and rotation**: Lower your shoulder slowly forward and rotate your torso slightly toward the opponent's head. This p...
 
 - **Monitor for tap and release immediately**: Watch and feel for tap signals throughout the finishing sequence. Blood chokes can produce unconscio...
 

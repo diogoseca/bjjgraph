@@ -218,7 +218,7 @@
       {
         "counter": "Opponent clasps hands together in gable grip or grips own collar to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Use a figure-four grip break by rotating their wrist toward the thumb side to peel hands apart. Alternatively, drive hips forward while stacking their gripped hands toward their face to create separation angle. If the grip remains unbreakable, consider switching to mounted triangle by threading your leg under their neck.",
+        "your_response": "Use a figure-four grip break by rotating their wrist toward the thumb side to peel hands apart. Alternatively, drive hips forward while stacking their gripped hands toward their face to create separation angle. The moment the grip opens, stop: the arm must not shoot straight. If the grip remains unbreakable, consider switching to mounted triangle by threading your leg under their neck.",
         "targets_outcome": "Technical Mount/Top"
       },
       {
@@ -301,7 +301,7 @@
       {
         "phase": "Phase 5: Live Application",
         "focus": "Executing against full resistance",
-        "description": "Positional sparring starting from Technical Mount with arm isolated against progressively increasing resistance. Attacker works to finish the armbar; defender works to escape or survive. Track success rate across rounds and identify which phase of the attack needs improvement."
+        "description": "Positional sparring starting from Technical Mount with arm isolated against progressively increasing resistance. Attacker works to finish the armbar; defender works to escape, and taps when the arm is straight. Track success rate across rounds and identify which phase of the attack needs improvement."
       }
     ],
     "flashcards": [
@@ -394,7 +394,7 @@
       },
       {
         "question": "Your opponent forms a gable grip against your technical mount armbar — what is your response?",
-        "answer": "Against a gable grip, use a figure-four grip break by securing their wrist with both hands and rotating toward the thumb side, which attacks the weakest point of the grip. Alternatively, drive your hips forward while stacking their gripped hands toward their face to create an angle that makes grip maintenance impossible. You can also peel individual fingers starting with the pinky side for grip separation. If the grip remains unbreakable after 10-15 seconds, consider switching to a mounted triangle by threading your leg under their neck while they commit both hands to grip defense, or return to Technical Mount control and reattempt when a better opening presents itself.",
+        "answer": "Against a gable grip, use a figure-four grip break by securing their wrist with both hands and rotating toward the thumb side, which attacks the weakest point of the grip. Alternatively, drive your hips forward while stacking their gripped hands toward their face to create an angle that makes grip maintenance impossible. You can also peel individual fingers starting with the pinky side for grip separation. The moment the grip opens, stop: the arm must not shoot straight. If the grip remains unbreakable after 10-15 seconds, consider switching to a mounted triangle by threading your leg under their neck while they commit both hands to grip defense, or return to Technical Mount control and reattempt when a better opening presents itself.",
         "answer_line": "Figure-four wrist, rotate to thumb",
         "distractors": {
           "plausible": [
@@ -662,12 +662,12 @@
       {
         "phase": "Phase 3: Escape Timing",
         "focus": "Capitalizing on transition windows for escape",
-        "description": "Partner performs the full armbar sequence from Technical Mount at controlled speed. Practice bridging during the swing-over, stacking during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing and develop sensitivity to the correct moments for each escape path."
+        "description": "Partner performs the full armbar sequence from Technical Mount at controlled speed. Practice bridging during the swing-over, stacking during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing and develop sensitivity to the correct moments for each escape path. Partner stops the moment the arm is straight; then tap."
       },
       {
         "phase": "Phase 4: Live Defense",
-        "focus": "Full resistance survival and escape",
-        "description": "Positional sparring from Technical Mount bottom against full-resistance armbar attacks. Goal is either escape or survival for a specified time period. Partner attacks with competition intensity while you apply all defensive skills. Track success rate over multiple rounds and identify which defensive phase needs improvement."
+        "focus": "Full resistance defense and escape",
+        "description": "Positional sparring from Technical Mount bottom against full-resistance armbar attacks. Goal is to escape before the arm is straight; once it is, tap at once and begin again. Partner attacks with competition intensity while you apply all defensive skills. Track success rate over multiple rounds and identify which defensive phase needs improvement."
       }
     ],
     "clips": [

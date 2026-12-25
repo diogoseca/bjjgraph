@@ -161,7 +161,7 @@ This submission represents a high-level integration of positional control and fi
 
 - Control the near arm before threading the choking arm to eliminate the opponent's primary defensive and posting tool
 
-- Position the choking forearm across the throat at the chin line, targeting the carotid arteries on both sides rather than the windpipe
+- Bring the choking forearm under the chin with the elbow crook in the middle, targeting the carotid arteries on both sides rather than the windpipe
 
 - Use the supporting arm to lock the figure-four grip behind the opponent's head, creating a closed mechanical loop that distributes squeezing force evenly
 
@@ -267,7 +267,7 @@ This submission represents a high-level integration of positional control and fi
 **Standard Figure-Four RNC Entry**: Thread the choking arm under the opponent's chin from the over-shoulder position, then connect the supporting hand to the choking arm's bicep to form the classic figure-four lock. The supporting hand palm presses behind the opponent's head to close the mechanical loop. (When to use: When you have clean access to the opponent's chin line and sufficient time to establish the full grip configuration before they can mount a defense.)
 
 
-**Short Choke Palm-to-Palm Variation**: When the full figure-four grip cannot be established due to opponent's hand fighting, clasp hands together in a palm-to-palm or gable grip with the choking forearm across the throat. Finish by squeezing elbows together and driving chest forward into the opponent's back. (When to use: When the opponent is actively stripping your supporting hand and you cannot secure the bicep grip, or when speed of application is more important than grip perfection.)
+**Short Choke Palm-to-Palm Variation**: When the full figure-four grip cannot be established due to opponent's hand fighting, clasp hands together in a palm-to-palm or gable grip with the choking forearm under the chin and the windpipe free in the crook of the elbow. Finish by squeezing elbows together and driving chest forward into the opponent's back. (When to use: When the opponent is actively stripping your supporting hand and you cannot secure the bicep grip, or when speed of application is more important than grip perfection.)
 
 
 **Seat Belt to RNC Transition**: Establish the seat belt grip first from Rodeo Ride to secure upper body control, then use hand fighting and grip transitions to walk the choking arm from the over-shoulder seat belt position into the choking position under the chin. The seat belt provides a stable intermediate control point. (When to use: Against opponents with strong initial neck defense who prevent direct arm threading. The seat belt provides sustained control while you systematically break down their defensive grips before entering the choke.)

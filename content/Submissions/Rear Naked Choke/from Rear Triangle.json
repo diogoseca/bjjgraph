@@ -139,7 +139,7 @@
     "key_principles": [
       "Use the triangle legs for all positional control so both arms can focus exclusively on establishing the choke",
       "Thread the choking arm deep under the chin before attempting to close the grip—depth determines finishing power",
-      "Squeeze the triangle tighter when the opponent defends the RNC to create a compounding pressure dilemma",
+      "Close the triangle slowly when the opponent defends the RNC, so that they have two chokes to answer",
       "Keep your chest glued to the opponent's back throughout the finishing sequence to prevent rotation escapes",
       "Control the opponent's free arm with your non-choking hand until the moment you lock the figure-four grip",
       "Apply the choke by expanding your chest and pulling elbows together rather than cranking with arm strength"
@@ -167,7 +167,7 @@
       {
         "step_number": 3,
         "action": "Thread Choking Arm Under Chin",
-        "description": "Slide your choking forearm under the opponent's chin from the trapped-arm side. Drive your wrist bone across the throat line until your elbow is centered directly under their chin. The deeper you thread, the tighter the finish. Use a swimming motion if they tuck their chin—work the hand along the jawline until the forearm passes underneath.",
+        "description": "Slide your choking forearm under the opponent's chin from the trapped-arm side. Take your wrist under the chin and past the windpipe until your elbow is centered directly under their chin. The deeper you thread, the tighter the finish. Use a swimming motion if they tuck their chin—work the hand along the jawline until the forearm passes underneath.",
         "timing": "2-4 seconds"
       },
       {
@@ -185,7 +185,7 @@
       {
         "step_number": 6,
         "action": "Apply Progressive Pressure",
-        "description": "Finish the choke by driving your chest into their back while pulling elbows toward each other. Breathe out and expand your torso to increase pressure. Simultaneously tighten the triangle squeeze. The dual compression from arms and legs creates overwhelming pressure on both carotid arteries. Apply slowly in training. Because the arms and the legs press together, the neck closes early: from then on tighten neither, and wait for the tap. Open your arms and then your legs at once when it comes, or if they go limp or quiet.",
+        "description": "Finish the choke by driving your chest into their back while pulling elbows toward each other. Breathe out and expand your torso to increase pressure. Simultaneously tighten the triangle squeeze. The dual compression from arms and legs creates overwhelming pressure on both carotid arteries. Apply slowly. Because the arms and the legs press together, the neck closes early: from then on tighten neither, and wait for the tap. Open your arms and then your legs at once when it comes, or if they go limp or quiet.",
         "timing": "3-5 seconds"
       }
     ],
@@ -193,7 +193,7 @@
       {
         "counter": "Opponent tucks chin tightly to block forearm from threading under",
         "effectiveness": "Medium",
-        "your_response": "Use a swimming motion along the jawline to work past the chin tuck. Alternatively, squeeze the triangle legs harder to create discomfort that forces them to address the leg choke, momentarily opening the chin defense.",
+        "your_response": "Use a swimming motion along the jawline to work past the chin tuck. Alternatively, close the triangle slowly: they have to address the leg choke, which opens the chin defense for a moment.",
         "targets_outcome": "Rear Triangle/Top"
       },
       {
@@ -205,13 +205,13 @@
       {
         "counter": "Opponent turns their body toward the choking arm side to relieve pressure and create space",
         "effectiveness": "Medium",
-        "your_response": "Follow the rotation with your hips and tighten the triangle squeeze to prevent further turning. Use the rotation to your advantage by extending your hips to finish the triangle choke directly rather than continuing the RNC.",
+        "your_response": "Follow the rotation with your hips and keep the triangle closed, without squeezing while they turn: their head is between your legs. Once they lie still, finish the triangle choke slowly rather than continuing the RNC.",
         "targets_outcome": "Rear Triangle/Top"
       },
       {
         "counter": "Opponent bridges and attempts to roll over the non-choking shoulder to escape entirely",
         "effectiveness": "Low",
-        "your_response": "Post with your free hand on the mat to maintain your base. Keep chest pressure on their back and ride the bridge. The triangle lock prevents meaningful positional change from a bridge because their arm and head are trapped in the leg structure.",
+        "your_response": "Post with your free hand on the mat to maintain your base. Keep chest pressure on their back and ride the bridge. Their arm and head are trapped in your legs, so do not squeeze while they bridge, and if they go over, go with them.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -302,9 +302,9 @@
       },
       {
         "question": "Their chin tuck blocks your forearm from rear triangle — what are your two best options?",
-        "answer": "First, use a swimming motion where you work your hand along the jawline from one side, using your fingers to walk past the chin before turning the wrist to seat the forearm. Second, squeeze the triangle legs harder to create a compounding leg choke that forces the opponent to address the leg threat, which typically lifts the chin enough to thread the forearm underneath. Alternate between these approaches to create a rhythm that overwhelms the chin defense.",
+        "answer": "First, use a swimming motion where you work your hand along the jawline from one side, using your fingers to walk past the chin before turning the wrist to seat the forearm. Second, close the triangle legs slowly: the opponent has to address the leg choke, which typically lifts the chin enough to thread the forearm underneath. Alternate between these approaches to create a rhythm that overwhelms the chin defense.",
         "safety_critical": false,
-        "answer_line": "Swim jaw, squeeze legs",
+        "answer_line": "Swim along the jaw or close the legs",
         "distractors": {
           "plausible": [
             "Yank forearm through force",
@@ -332,7 +332,7 @@
       },
       {
         "question": "From rear triangle, their free hand grip-fights your choking wrist — how do you break through?",
-        "answer": "Use your non-choking hand to strip their grip by peeling fingers or redirecting their wrist away from the defensive position. Once cleared, immediately re-thread the choking arm before they re-establish the grip. If the grip fight is persistent, use the triangle leg squeeze to create pain and urgency that distracts from the grip defense. You can also switch to attacking the free arm itself with a kimura threat, which forces them to release your choking wrist to defend the shoulder lock.",
+        "answer": "Use your non-choking hand to strip their grip by peeling fingers or redirecting their wrist away from the defensive position. Once cleared, immediately re-thread the choking arm before they re-establish the grip. If the grip fight is persistent, close the triangle slowly: that is a choke of its own, and they need the hand there. You can also switch to attacking the free arm itself with a kimura threat, which forces them to release your choking wrist to defend the shoulder lock.",
         "safety_critical": false,
         "answer_line": "Strip grip, rethread fast",
         "distractors": {
@@ -407,13 +407,13 @@
       },
       {
         "question": "What is the proper speed and progression for applying this choke in training versus competition?",
-        "answer": "In training, apply the choke slowly over 3-5 seconds minimum, allowing your partner to feel the pressure build and tap before any risk of unconsciousness. Never snap or jerk into the finish. In competition, the choke can be applied more quickly once the grip is locked, but the initial arm threading should still be controlled to ensure proper carotid placement. The rear triangle variant finishes faster than standard RNC due to compounding pressure, so extra caution in training is warranted because the margin between a secured choke and unconsciousness is shorter.",
+        "answer": "The same in both: apply the choke slowly over 3-5 seconds minimum, allowing your partner to feel the pressure build and tap before any risk of unconsciousness. Never snap or jerk into the finish. In competition only the way to the grip may be quicker, and even then the arm must land with its two halves on the sides of the neck. The rear triangle variant finishes faster than standard RNC due to compounding pressure, so extra caution is warranted because the margin between a secured choke and unconsciousness is shorter.",
         "safety_critical": true,
-        "answer_line": "Slow, controlled build in training",
+        "answer_line": "Slow squeeze in both, 3-5 seconds",
         "distractors": {
           "plausible": [
-            "Same speed in comp and drilling",
-            "Rush the grip in competition"
+            "Full squeeze from the first second",
+            "Slow at home, fast in competition"
           ],
           "trap": [
             "Snap into the finish"
@@ -472,21 +472,21 @@
         "when_to_use": "When you feel the opponent's hand approaching your neck and you cannot establish a grip on their wrist in time",
         "targets_outcome": "Rear Triangle/Top",
         "if_successful": "Prevents the choke from being set and forces the opponent to use swimming or jawline pressure to bypass your defense",
-        "risk": "A determined attacker can eventually work past the chin tuck, especially with the triangle adding compounding pressure"
+        "risk": "A determined attacker can eventually work past the chin tuck, especially with the triangle adding compounding pressure; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Rotate body toward the non-choking arm side while fighting the triangle legs to disrupt the finishing angle",
         "when_to_use": "When the opponent has begun threading the choking arm but has not yet locked the figure-four grip",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Disrupts the RNC angle and may create enough space to begin escaping the rear triangle entirely",
-        "risk": "Rotation can expose your back further if not combined with active hand fighting, and the opponent may follow the rotation"
+        "risk": "Rotation can expose your back further if not combined with active hand fighting, and the opponent may follow the rotation; if the figure-four locks, tap"
       },
       {
         "action": "Extract the trapped arm from inside the triangle to restore full defensive capability",
         "when_to_use": "Whenever you can create any space in the triangle—ideally before the opponent begins the RNC attack but viable throughout",
         "targets_outcome": "Rear Triangle/Top",
         "if_successful": "Restores both hands for grip fighting and significantly reduces the choking pressure from the triangle legs",
-        "risk": "The extraction attempt may temporarily reduce your neck defense as you redirect focus to the arm"
+        "risk": "The extraction attempt may temporarily reduce your neck defense as you redirect focus to the arm; if both sides of your neck are pressed, tap"
       }
     ],
     "escape_paths": [
@@ -508,7 +508,7 @@
       {
         "error": "Focusing entirely on fighting the choking arm while ignoring the triangle leg pressure compounding the choke",
         "consequence": "Even if you successfully fight the RNC arm, the triangle legs continue compressing the carotid arteries, and you may lose consciousness from the leg choke alone",
-        "correction": "Address both threats simultaneously—fight the choking arm with your free hand while using your trapped arm and body positioning to relieve triangle leg pressure"
+        "correction": "Address both threats simultaneously—fight the choking arm with your free hand while using your trapped arm and body positioning to relieve triangle leg pressure. If the legs alone press both sides of your neck, tap"
       },
       {
         "error": "Pulling the choking arm away from the neck rather than pinning it close to prevent further threading",
@@ -518,7 +518,7 @@
       {
         "error": "Panicking and making explosive escape attempts that burn energy without technical purpose",
         "consequence": "Rapid exhaustion under restricted blood flow leads to faster loss of consciousness and eliminates the window for a methodical escape",
-        "correction": "Stay calm, breathe through the nose, and execute small deliberate movements—each defensive action should have a specific technical goal"
+        "correction": "Stay calm, breathe through the nose, and execute small deliberate movements—each defensive action should have a specific technical goal. If the neck is closed, tap"
       },
       {
         "error": "Waiting too long to tap when the choke is fully locked and escape is no longer viable",
@@ -544,7 +544,7 @@
       },
       {
         "question": "When should you tap to the Rear Naked Choke from Rear Triangle to avoid injury?",
-        "answer": "Tap immediately when you feel the figure-four grip lock behind your head with the forearm properly seated under your chin across the carotid arteries. From this position with the triangle adding compression, you have approximately 3-5 seconds before loss of consciousness. Do not wait to feel dizzy or see spots—these are signs that unconsciousness is imminent. Tap early and often in training. There is no benefit to holding out once the choke is structurally complete.",
+        "answer": "Tap immediately when you feel the figure-four grip lock behind your head with the forearm properly seated under your chin across the carotid arteries. From this position with the triangle adding compression, you have approximately 3-5 seconds before loss of consciousness. Do not wait to feel dizzy or see spots—these are signs that unconsciousness is imminent. Tap early and often. There is no benefit to holding out once the choke is structurally complete.",
         "safety_critical": true,
         "answer_line": "Tap when figure-four locks",
         "distractors": {
@@ -574,7 +574,7 @@
       },
       {
         "question": "They squeeze the rear triangle harder while setting up the RNC — how do you adjust?",
-        "answer": "When the triangle squeeze intensifies, immediately grip the opponent's top leg at the ankle or behind the knee with your free hand to resist further tightening. Turn your chin toward the non-choking side and press your trapped arm's elbow against the inner thigh of the bottom triangle leg to create a wedge. Use short controlled breaths through your nose to stay calm; breathing does not undo a blood choke. These combined actions prevent the triangle from finishing on its own and maintain enough defensive structure to fight the incoming RNC.",
+        "answer": "When the triangle squeeze intensifies, immediately grip the opponent's top leg at the ankle or behind the knee with your free hand to resist further tightening. Turn your chin toward the non-choking side and press your trapped arm's elbow against the inner thigh of the bottom triangle leg to create a wedge. Use short controlled breaths through your nose to stay calm; breathing does not undo a blood choke. These combined actions slow the triangle and leave you enough structure to fight the incoming RNC. If the legs press both sides of your neck, tap.",
         "safety_critical": false,
         "answer_line": "Grip leg, wedge elbow, breathe",
         "distractors": {
@@ -602,12 +602,12 @@
       {
         "phase": "Phase 3: Escape Integration",
         "focus": "Combining RNC defense with rear triangle escape sequences",
-        "description": "Partner applies RNC from rear triangle at 60-70% intensity. Defender must defend the choke while simultaneously working arm extraction and positional escape. Practice transitioning from grip defense to active escape without abandoning neck protection during the transition."
+        "description": "Partner goes for the RNC from rear triangle at 60-70% speed and closes neither the arms nor the legs hard. Defender must defend the choke while simultaneously working arm extraction and positional escape. Practice transitioning from grip defense to active escape without abandoning neck protection during the transition."
       },
       {
         "phase": "Phase 4: Full Resistance Survival",
         "focus": "Defending and escaping under competition-level pressure",
-        "description": "Positional sparring starting in rear triangle bottom with partner attacking the RNC at full intensity. Defender earns points for preventing the choke for 60 seconds, additional points for escaping the position entirely. Build the composure and technical precision needed for real defensive scenarios."
+        "description": "Positional sparring starting in rear triangle bottom with partner attacking the RNC at full speed up to the grip and closing it slowly. Defender earns a point for keeping the arm out from under the chin, and more for escaping the position entirely. Tap when the figure-four locks: that costs no points. Build the composure and technical precision needed for real defensive scenarios."
       }
     ],
     "clips": []

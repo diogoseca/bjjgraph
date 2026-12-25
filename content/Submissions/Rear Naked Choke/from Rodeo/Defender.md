@@ -217,7 +217,7 @@ Defending the Rear Naked Choke from Rodeo Ride requires immediate recognition of
 - **When to use**: When the opponent commits weight forward for the choke and their posted leg base is compromised, or before the figure-four grip is established
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: Break free from Rodeo Ride control entirely, transition to standing position or force opponent to chase from standing back control
-- **Risk**: If the choke is partially locked, standing can tighten the grip through gravity—only attempt when the choke grip is not yet consolidated
+- **Risk**: If the choke is partially locked, standing can tighten the grip through gravity—only attempt when the choke grip is not yet consolidated; if both sides of your neck are pressed, tap
 
 ### 3. Granby roll escape: invert toward the free side using shoulder roll mechanics to face the opponent and recover guard position
 
@@ -307,7 +307,7 @@ Partner establishes Rodeo Ride and slowly initiates RNC attempts. Practice recog
 Practice each escape pathway in isolation with cooperative resistance: two-on-one strip to turtle, explosive stand, granby roll to guard, and turn-in escape. Focus on proper body mechanics and sequencing for each escape. Partner provides 25-50% resistance to allow technical execution while developing timing.
 
 **Phase 3: Live Defense Rounds** - Defending under realistic pressure and resistance
-Specific sparring rounds starting from Rodeo Ride where the attacker works to finish the RNC and the defender works all available defensive tools. Full resistance from both sides. Track survival rate and escape success rate to measure improvement and identify defensive weaknesses.
+Specific sparring rounds starting from Rodeo Ride where the attacker works to finish the RNC and the defender works all available defensive tools. Full resistance from both sides. Track your escape success rate to measure improvement and identify defensive weaknesses.
 
 **Phase 4: Competition Pressure Simulation** - Defending under fatigue and match conditions
 Simulate competition scenarios where you arrive at Rodeo Ride bottom after extended sparring, replicating the fatigue and decision-making pressure of real matches. Practice making correct defensive choices when tired and under psychological pressure. Develop the composure to follow the defensive hierarchy even when exhausted.

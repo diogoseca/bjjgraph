@@ -44,7 +44,7 @@
     "gi": 58,
     "nogi": 58
   },
-  "overview": "The Anaconda from Turtle is a dynamic submission setup that transitions from turtle top position to anaconda control through a committed rolling motion. This technique is mechanically related to the Darce choke but distinguished by trapping the near arm instead of the far arm, and it requires rolling to your side or back rather than finishing from top position. The anaconda exploits the opponent's defensive turtle posture by threading your arm under their neck while trapping their near arm, then using a figure-four grip and rolling motion to secure the optimal choking angle.\n\nThe execution demands precise sequencing: thread the choking arm deep with palm-down orientation, verify the near arm is trapped between your choking arm and their neck, lock the figure-four grip with maximum tightness, and commit to the roll before the opponent can establish a defensive base. Your bicep compresses one carotid artery while their own trapped arm and shoulder compress the other, creating bilateral vascular pressure. The rolling momentum is not merely a finishing detail but the essential mechanism for creating the proper choking angle.\n\nThis technique has become a staple of modern no-gi grappling, particularly effective because the dynamic roll is unexpected and frequently secures the finish before opponents can mount a proper defense. It represents sophisticated understanding of front headlock mechanics combined with dynamic movement principles. The anaconda integrates naturally with other turtle top attacks, creating a branching decision tree where defending one threat exposes another.",
+  "overview": "The Anaconda from Turtle is a dynamic submission setup that transitions from turtle top position to anaconda control through a committed rolling motion. This technique is mechanically related to the Darce choke but distinguished by trapping the near arm instead of the far arm, and it requires rolling to your side or back rather than finishing from top position. The anaconda exploits the opponent's defensive turtle posture by threading your arm under their neck while trapping their near arm, then using a figure-four grip and rolling motion to secure the optimal choking angle.\n\nThe execution demands precise sequencing: thread the choking arm deep with palm-down orientation, verify the near arm is trapped between your choking arm and their neck, close the figure-four grip without squeezing the neck, and commit to the roll before the opponent can establish a defensive base. Your bicep compresses one carotid artery while their own trapped arm and shoulder compress the other, creating bilateral vascular pressure. The roll is not merely a finishing detail: it brings both of you to the proper choking angle, and the squeeze comes after it.\n\nThis technique has become a staple of modern no-gi grappling, particularly effective because the dynamic roll is unexpected and frequently secures the finish before opponents can mount a proper defense. It represents sophisticated understanding of front headlock mechanics combined with dynamic movement principles. The anaconda integrates naturally with other turtle top attacks, creating a branching decision tree where defending one threat exposes another.",
   "conditions": [
     "Turtle top position established with chest pressure on opponent's back",
     "Opponent's near-side arm is accessible and not fully retracted to knees",
@@ -104,7 +104,7 @@
       "Commit immediately to the roll once grip is locked, as hesitation of even one second allows defensive base establishment",
       "Roll decisively to the side that brings opponent over their trapped arm for optimal compression angle",
       "Squeeze with bicep while engaging lat muscles and expanding chest for maximum bilateral compression",
-      "Rolling momentum creates the choking angle itself - the technique cannot finish without proper roll execution"
+      "The roll brings both of you to the choking angle and does not tighten the choke - the technique cannot finish without proper roll execution"
     ],
     "setup_requirements": [
       "Turtle top position established with chest pressure on opponent's back",
@@ -134,22 +134,22 @@
       {
         "step_number": 4,
         "action": "Lock Figure-Four Grip",
-        "description": "Secure figure-four grip by grabbing your own bicep with your opposite hand while your choking hand grabs your free arm's wrist or forearm. Pull your elbows together forcefully to eliminate all space in the lock and maximize structural compression. The grip must be extremely tight before initiating the roll to prevent any escape during the transition. This is the commitment point - once locked, you must execute the roll."
+        "description": "Secure figure-four grip by grabbing your own bicep with your opposite hand while your choking hand grabs your free arm's wrist or forearm. Pull your elbows together to eliminate the space in the lock, without squeezing the neck yet. The grip must be closed before initiating the roll to prevent any escape during the transition. This is the commitment point - once locked, you must execute the roll."
       },
       {
         "step_number": 5,
         "action": "Initiate Decisive Roll",
-        "description": "Roll decisively to your side or onto your back, bringing the opponent with you using explosive momentum generated through your legs and hip rotation. Roll toward the side that brings opponent over their trapped arm for optimal pressure angle. Step your far leg over their back to generate torque and commit fully without hesitation. The roll must happen within one second of grip lock to prevent defensive posting."
+        "description": "Roll decisively to your side or onto your back, bringing the opponent with you through your legs and hip rotation, not by the neck. Roll toward the side that brings opponent over their trapped arm for optimal pressure angle. Step your far leg over their back to start the turn and commit fully, with the grip closed but not squeezed while both of you turn. The roll must happen within one second of grip lock to prevent defensive posting."
       },
       {
         "step_number": 6,
         "action": "Apply Bilateral Compression",
-        "description": "After completing the roll, squeeze with your bicep while engaging lat muscles and expanding your chest to create anaconda choke compression. Your bicep compresses one carotid artery while their trapped arm and shoulder compress the other side, creating bilateral vascular pressure. Pull your elbows together and drive your chest outward to maximize the constricting force through the loop. Maintain a steady squeeze until the tap; if they go limp, let go at once."
+        "description": "After completing the roll, squeeze slowly with your bicep while engaging lat muscles and expanding your chest to create anaconda choke compression. Your bicep compresses one carotid artery while their trapped arm and shoulder compress the other side, creating bilateral vascular pressure. Pull your elbows together and drive your chest outward to maximize the constricting force through the loop. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp."
       },
       {
         "step_number": 7,
         "action": "Adjust Finishing Angle",
-        "description": "If initial pressure is insufficient after the roll, adjust your body angle by walking your hips away from opponent's head to increase the stretch on their neck, or shift your chest position to change the compression vector. Small positional adjustments of even a few inches can dramatically increase choking effectiveness. Maintain absolute grip integrity throughout all adjustments and never loosen to reposition."
+        "description": "If initial pressure is insufficient after the roll, ease the squeeze and adjust your body angle by walking your hips a little to either side, or shift your chest position to change the compression vector. Small positional adjustments of even a few inches can dramatically increase choking effectiveness. Keep the grip closed throughout all adjustments, never stretch or turn the neck, and close the choke slowly again from the new angle."
       }
     ],
     "common_counters": [
@@ -168,7 +168,7 @@
       {
         "counter": "Counter Roll - opponent rolls in opposite direction to escape the choking angle",
         "effectiveness": "Medium",
-        "your_response": "Maintain grip and use their momentum to adjust to the new angle by following their roll while keeping the figure-four locked, or release and scramble for dominant turtle top position if grip integrity is compromised during their rotation",
+        "your_response": "Follow their roll with the figure-four closed but not squeezed and adjust to the new angle, or release and scramble for dominant turtle top position if grip integrity is compromised during their rotation",
         "targets_outcome": "Turtle/Bottom"
       },
       {
@@ -198,7 +198,7 @@
       {
         "error": "Rolling in wrong direction or with insufficient momentum",
         "consequence": "Incorrect angle prevents proper bilateral carotid compression, technique feels weak despite having proper arm trap and grip, and opponent may escape during the botched transition",
-        "correction": "Roll decisively to the side that brings opponent over their trapped arm. Step your far leg over their back to generate torque. Commit fully to the rolling motion using your legs for explosive rotation power."
+        "correction": "Roll decisively to the side that brings opponent over their trapped arm. Step your far leg over their back to start the turn. Commit fully to the rolling motion with your legs, smoothly and without squeezing the neck."
       },
       {
         "error": "Loosening grip during rolling transition",
@@ -225,7 +225,7 @@
       {
         "phase": "Cooperative Drilling (Week 3-4)",
         "focus": "Timing development with compliant partner",
-        "description": "Partner allows trap and roll so you can develop smooth timing between grip lock and roll initiation as a single explosive sequence. Focus on feeling proper depth and tight grip before rolling. Practice identifying which arm is the near arm from various turtle approach angles. Build confidence in committing fully to the roll."
+        "description": "Partner allows trap and roll so you can develop smooth timing between grip lock and roll initiation as one smooth sequence. Focus on feeling proper depth and a closed grip, without squeezing, before rolling. Practice identifying which arm is the near arm from various turtle approach angles. Build confidence in committing fully to the roll."
       },
       {
         "phase": "Light Resistance (Week 5-8)",
@@ -363,7 +363,7 @@
       },
       {
         "question": "What is the critical hip movement pattern during the anaconda roll?",
-        "answer": "Your hips should drive in a circular arc that brings your body perpendicular to your opponent's spine as you complete the roll. Initiate by stepping your far leg over their back to generate rotational torque, then use hip rotation to pull them into the finishing position where you land on your side or back with them curled into the choke. The hip movement creates the torque that tightens the choke during the roll itself - without proper hip engagement, the roll becomes a disconnected tumble rather than a submission-finishing motion with continuous compression.",
+        "answer": "Your hips should drive in a circular arc that brings your body perpendicular to your opponent's spine as you complete the roll. Initiate by stepping your far leg over their back to start the turn, then use hip rotation to pull them into the finishing position where you land on your side or back with them curled into the choke. The hip movement brings both of you to the finishing angle - without proper hip engagement, the roll becomes a disconnected tumble. Tighten the choke slowly after the roll, not during it.",
         "answer_line": "Arc hips perpendicular to spine",
         "distractors": {
           "plausible": [
@@ -391,7 +391,7 @@
       },
       {
         "question": "Opponent begins standing up while you have the anaconda grip locked - what is your response?",
-        "answer": "Follow them up while maintaining the locked grip and drive your chest into their shoulder to slow their rise. From standing, you have two options: commit to a standing anaconda finish by stepping behind them and using gravity-assisted downward pressure to complete the choke, or if they create too much space during the standup that loosens the grip, quickly transition to a standing guillotine by releasing the figure-four and securing a chin strap grip under their neck. The standing position actually favors you because their hands are occupied with standing rather than defending the choke.",
+        "answer": "Follow them up while maintaining the locked grip and drive your chest into their shoulder to slow their rise. From standing, you have two options: finish the anaconda standing by stepping beside them and closing the choke slowly, with your weight on your own feet and never hanging on their neck, or if they create too much space during the standup that loosens the grip, quickly transition to a standing guillotine by releasing the figure-four and securing a chin strap grip under their neck. The standing position actually favors you because their hands are occupied with standing rather than defending the choke.",
         "answer_line": "Follow up, finish standing",
         "distractors": {
           "plausible": [
@@ -418,7 +418,7 @@
         }
       }
     ],
-    "safety_considerations": "When practicing the anaconda from turtle, execute the rolling motion smoothly and controlled to prevent partner from landing awkwardly on their neck or being thrown with excessive force. Apply choking pressure gradually in training, never explosively or with full force, as bilateral chokes can cause unconsciousness within seconds once properly locked. Monitor partner's response carefully and release immediately upon tap signal - never hold chokes after submission. Ensure partner is prepared for the rolling motion before initiating and communicate during initial drilling phases. Be particularly mindful of neck safety during the roll transition, supporting partner's head and neck during the movement. In drilling, use progressive resistance to build coordination before attempting at full speed. Partners should communicate clearly about comfort level with rolling techniques and inversion. Never practice this technique on untrained partners who do not understand tap protocols. Be aware that bilateral blood chokes produce rapid unconsciousness - maintain constant awareness of partner's consciousness state and look for signs of distress beyond verbal tapping such as body going limp.",
+    "safety_considerations": "When practicing the anaconda from turtle, execute the rolling motion smoothly and controlled to prevent partner from landing awkwardly on their neck or being thrown with excessive force. Apply choking pressure gradually, never explosively or with full force, as bilateral chokes can cause unconsciousness within seconds once properly locked. Monitor partner's response carefully and release immediately upon tap signal - never hold chokes after submission. Ensure partner is prepared for the rolling motion before initiating and communicate during initial drilling phases. Be particularly mindful of neck safety during the roll transition, supporting partner's head and neck during the movement. In drilling, use progressive resistance to build coordination before attempting at full speed. Partners should communicate clearly about comfort level with rolling techniques and inversion. Never practice this technique on untrained partners who do not understand tap protocols. Be aware that bilateral blood chokes produce rapid unconsciousness - maintain constant awareness of partner's consciousness state and look for signs of distress beyond verbal tapping such as body going limp.",
     "clips": [
       {
         "id": "Euk9ztoKs-k",
@@ -433,7 +433,7 @@
   "defender": {
     "name": "Anaconda from Turtle Defender",
     "description": "Defending the Anaconda from Turtle, tuck your elbow to your knee before the arm is caught. Stand up before the roll, or roll with it and fight the grip.",
-    "overview": "Defending the Anaconda from Turtle requires understanding that this technique operates on a tight timeline - once the grip is locked and the roll initiated, escape becomes exponentially more difficult with each passing second. The defender's primary advantage is the setup window before the grip is fully secured, where recognition and immediate action can prevent the technique from developing. The defensive hierarchy prioritizes prevention over escape: first deny the arm threading, then fight the grip lock, then prevent the roll, and only as a last resort escape after the roll has completed.\n\nThe critical defensive insight is that the anaconda requires three sequential elements - arm trap, deep threading, and grip lock - before the roll can succeed. Disrupting any single element in this chain prevents the finish. Your near arm is the primary target, so protecting it by keeping your elbow tight to your knee eliminates the trap opportunity. If the arm is already trapped, fighting the grip before it locks is far more energy-efficient than escaping after. If caught in a locked anaconda mid-roll, your survival depends on creating space at the choking arm's elbow joint while moving your hips away from the attacker's chest pressure to reduce bilateral compression. Time awareness is critical - tap early rather than risking unconsciousness from a fully locked bilateral blood choke.",
+    "overview": "Defending the Anaconda from Turtle requires understanding that this technique operates on a tight timeline - once the grip is locked and the roll initiated, escape becomes exponentially more difficult with each passing second. The defender's primary advantage is the setup window before the grip is fully secured, where recognition and immediate action can prevent the technique from developing. The defensive hierarchy prioritizes prevention over escape: first deny the arm threading, then fight the grip lock, then prevent the roll, and only as a last resort escape after the roll has completed.\n\nThe critical defensive insight is that the anaconda requires three sequential elements - arm trap, deep threading, and grip lock - before the roll can succeed. Disrupting any single element in this chain prevents the finish. Your near arm is the primary target, so protecting it by keeping your elbow tight to your knee eliminates the trap opportunity. If the arm is already trapped, fighting the grip before it locks is far more energy-efficient than escaping after. If caught mid-roll with the loop still loose, create space at the choking arm's elbow joint while moving your hips away from the attacker's chest pressure to reduce bilateral compression. Time awareness is critical - tap early rather than risking unconsciousness from a fully locked bilateral blood choke.",
     "key_principles": [
       "Prevention is vastly easier than escape - deny the arm trap before it develops by keeping elbows locked to knees",
       "Address the choking arm with your free hand immediately upon feeling neck pressure, before attempting positional escape",
@@ -463,14 +463,14 @@
         "when_to_use": "When you feel the grip being established but before the roll has been initiated - the attacker's commitment to the grip limits their ability to follow a fast standup",
         "targets_outcome": "Turtle/Top",
         "if_successful": "Creates standing position where anaconda roll is much more difficult to execute and you can begin hand fighting to break the grip",
-        "risk": "If grip is already locked tight, standing may not create enough space and attacker can transition to standing anaconda finish"
+        "risk": "If grip is already locked tight, standing may not create enough space and attacker can transition to standing anaconda finish; if the choke is closed on both sides of your neck, tap"
       },
       {
         "action": "Roll with opponent's momentum while fighting grip at the elbow joint, then immediately scramble to re-establish turtle or recover guard",
         "when_to_use": "When the roll has already been initiated and cannot be stopped - going with the roll rather than resisting reduces choking pressure during transition",
         "targets_outcome": "Turtle/Bottom",
         "if_successful": "Survive the roll transition and create enough space during the scramble to escape to turtle position facing your opponent or recover half guard",
-        "risk": "If grip remains fully locked after the roll, you end up in completed anaconda control with limited escape options and immediate submission threat"
+        "risk": "If grip remains fully locked after the roll, you end up in completed anaconda control with limited escape options: once both sides of your neck are pressed, tap"
       },
       {
         "action": "Circle away from choking arm side while hand fighting to strip the grip before figure-four is secured",
@@ -514,7 +514,7 @@
       {
         "error": "Staying too long in a compromised position without tapping when the choke is fully locked",
         "consequence": "Bilateral blood chokes cause unconsciousness within seconds once fully applied. Fighting a fully locked anaconda risks going unconscious, which is dangerous and provides no training benefit",
-        "correction": "Recognize when a defense has failed and tap promptly. If your grip fighting has not created space within five to eight seconds of a locked choke, the position is likely too deep to escape. Tap, reset, and drill the earlier defensive windows."
+        "correction": "Recognize when a defense has failed and tap promptly. You have one quick try at the grip. If the choke is closed on both sides of your neck, tap at once: a few seconds of a closed choke are enough to go out. Reset, and drill the earlier defensive windows."
       }
     ],
     "flashcards": [
@@ -534,7 +534,7 @@
       },
       {
         "question": "Your opponent has locked the figure-four grip but has not yet rolled - what should you do?",
-        "answer": "With the grip locked but no roll initiated, you are in the last viable escape window. Immediately post both hands on the mat and drive explosively to standing, as the attacker's commitment to maintaining the tight grip limits their ability to follow rapid vertical movement. Simultaneously, use your free hand to attack the grip at the elbow joint, pulling their choking elbow away from your neck. If standing fails, begin circling away from their choking arm side to disrupt their rolling angle before they can commit to the roll.",
+        "answer": "With the grip locked but no roll initiated, you are in the last viable escape window. Immediately post both hands on the mat and drive explosively to standing, as the attacker's commitment to maintaining the tight grip limits their ability to follow rapid vertical movement. Simultaneously, use your free hand to attack the grip at the elbow joint, pulling their choking elbow away from your neck. If standing fails, begin circling away from their choking arm side to disrupt their rolling angle before they can commit to the roll. If the choke closes on both sides of your neck, tap at once.",
         "answer_line": "Post hands, explode to stand",
         "distractors": {
           "plausible": [
@@ -548,7 +548,7 @@
       },
       {
         "question": "How should you manage your breathing when caught in anaconda control?",
-        "answer": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep panicked breaths expand your chest and neck musculature, which paradoxically tightens the choking mechanism. Stay as calm as possible and breathe shallowly while working your defensive hand fighting. Relaxing muscles not directly involved in escape reduces oxygen consumption. However, recognize that a properly locked anaconda is a blood choke - breathing management delays but does not prevent unconsciousness if the choke remains locked.",
+        "answer": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep panicked breaths expand your chest and neck musculature, which paradoxically tightens the choking mechanism. Stay as calm as possible and breathe shallowly while working your defensive hand fighting. Relaxing muscles not directly involved in escape reduces oxygen consumption. However, recognize that a properly locked anaconda is a blood choke - breathing does not help against it. Tap as soon as both sides of your neck are pressed.",
         "answer_line": "Short calm breaths through nose",
         "distractors": {
           "plausible": [
@@ -562,7 +562,7 @@
       },
       {
         "question": "You feel the roll beginning and cannot stop it - what is the best survival strategy?",
-        "answer": "Go with the opponent's rolling momentum rather than resisting it, as resistance against a committed roll only tightens the choke. During the roll, aggressively attack the grip at the elbow joint with your free hand to create any space possible. As you land after the roll, immediately begin scrambling by shrimping your hips away from their chest and working to re-establish turtle or recover half guard. The momentary chaos of the landing is your best escape opportunity because the attacker must re-establish pressure from the new position.",
+        "answer": "Go with the opponent's rolling momentum rather than resisting it, as resistance against a committed roll only tightens the choke. During the roll, aggressively attack the grip at the elbow joint with your free hand to create any space possible. As you land after the roll, immediately begin scrambling by shrimping your hips away from their chest and working to re-establish turtle or recover half guard. The momentary chaos of the landing is your best escape opportunity because the attacker must re-establish pressure from the new position. If the choke is closed when you land, tap at once.",
         "answer_line": "Go with it, then scramble up",
         "distractors": {
           "plausible": [
@@ -603,12 +603,12 @@
       {
         "phase": "Escape Drilling (Week 5-8)",
         "focus": "Defending from progressively deeper stages of the anaconda setup",
-        "description": "Start from each stage of the anaconda: arm threaded but not trapped, arm trapped but grip loose, grip locked but no roll, roll in progress. Practice appropriate defense for each stage with increasing resistance. Develop decision-making about which defense to use based on how deep the technique has progressed."
+        "description": "Start from each stage of the anaconda: arm threaded but not trapped, arm trapped but grip loose, grip locked but no roll, roll in progress. Practice appropriate defense for each stage with increasing resistance, but without squeezing the neck. Develop decision-making about which defense to use based on how deep the technique has progressed."
       },
       {
         "phase": "Live Positional Sparring (Week 9+)",
         "focus": "Applying defense under full resistance with integrated escape chains",
-        "description": "Partner attacks anaconda from turtle with full intent. Defend using the complete hierarchy: prevent trap, fight grip, block roll, survive and escape after roll. Integrate anaconda defense with overall turtle escape system. Develop the ability to flow between anaconda defense and guard recovery or standup attempts."
+        "description": "Partner attacks anaconda from turtle with full intent. Defend using the complete hierarchy: prevent trap, fight grip, block roll, escape after roll, and tap once the choke is closed. Integrate anaconda defense with overall turtle escape system. Develop the ability to flow between anaconda defense and guard recovery or standup attempts."
       }
     ],
     "clips": [
@@ -657,8 +657,8 @@
     },
     {
       "variant_name": "Gator Roll Variation",
-      "description": "More aggressive rolling motion with multiple continuous rotations to disorient opponent and secure finish. Continuous rolling prevents defensive adjustments between rotations and increases submission rate.",
-      "when_to_use": "Against extremely defensive opponents who survive the initial roll, or to increase finishing momentum when single roll is insufficient"
+      "description": "Several smooth rolls in a row to reach the finishing angle. Keep the grip closed without squeezing while both of you turn, and close the choke slowly only when you lie still.",
+      "when_to_use": "Against extremely defensive opponents who survive the initial roll, or when a single roll does not reach the finishing angle"
     },
     {
       "variant_name": "High Elbow Anaconda",

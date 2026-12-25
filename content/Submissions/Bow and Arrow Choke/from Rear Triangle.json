@@ -209,7 +209,7 @@
       {
         "counter": "Rolling toward the collar grip side to relieve extension pressure and invert",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll by maintaining collar tension and adjusting your body angle. If they complete the roll, you may end up in a top position with the collar grip still intact. Use the pants grip to prevent full rotation and redirect the extension angle.",
+        "your_response": "Follow the roll with your body and let the collar go slack while they turn: the roll itself tightens it. If they complete the roll, you may end up in a top position with the collar grip still intact. Use the pants grip to prevent full rotation and redirect the extension angle.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -411,7 +411,7 @@
       },
       {
         "question": "During the extension they roll toward your collar grip side — how do you adjust?",
-        "answer": "Follow the roll by maintaining collar tension and adjusting your body angle to stay behind them. Use the pants grip to resist their rotation and redirect the extension vector. If they complete a partial roll, you may end in a top finishing position with the collar grip intact, which can actually improve your leverage. If they fully invert, be prepared to transition to a modified finishing angle or release and re-establish the rear triangle before they can recover guard position.",
+        "answer": "Follow the roll with your body to stay behind them, and do not pull the collar while they turn: the roll itself tightens it. Stretch again only when both of you are still. If they complete a partial roll, you may end in a top finishing position with the collar grip intact, which can actually improve your leverage. If they fully invert, be prepared to transition to a modified finishing angle or release and re-establish the rear triangle before they can recover guard position.",
         "safety_critical": false,
         "answer_line": "Follow roll, stay angled behind",
         "distractors": {
@@ -543,7 +543,7 @@
       },
       {
         "question": "When should you tap to the Bow and Arrow Choke from Rear Triangle and what signals should you use?",
-        "answer": "Tap immediately when you feel the collar grip is deep on your neck and the extension begins with both grips established. Use any available tap signal: verbal tap, physical hand tap on the attacker's body or the mat, or foot tap on the mat. Lightheadedness, vision changes or tingling mean you are already late: tap at once. In training, always err on the side of tapping early since this blood choke can produce unconsciousness in seconds.",
+        "answer": "Tap immediately when you feel the collar grip is deep on your neck and the extension begins with both grips established. Use any available tap signal: verbal tap, physical hand tap on the attacker's body or the mat, or foot tap on the mat. Lightheadedness, vision changes or tingling mean you are already late: tap at once. Always err on the side of tapping early since this blood choke can produce unconsciousness in seconds.",
         "safety_critical": true,
         "answer_line": "Tap as soon as the collar seats",
         "distractors": {
@@ -611,7 +611,7 @@
       {
         "phase": "Phase 2: Escape Sequences Under Controlled Pressure",
         "focus": "Rolling escapes and guard recovery mechanics",
-        "description": "Partner applies the bow and arrow at 50-60% intensity with the collar grip established. Practice the rolling escape toward the collar grip side and guard recovery sequence. Focus on timing the roll during the extension phase and maintaining wrist control throughout. Partner allows the escape if technique is correct but maintains pressure if form breaks down."
+        "description": "Partner holds the collar grip without pulling it and has not taken the leg yet. Practice the rolling escape toward the collar grip side and guard recovery sequence. Roll before the extension begins and keep wrist control throughout. If the collar tightens on both sides of your neck, tap."
       },
       {
         "phase": "Phase 3: Live Positional Defense",

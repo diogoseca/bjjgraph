@@ -199,7 +199,7 @@
         "step_number": 6,
         "action": "Initiate controlled shoulder rotation",
         "description": "Begin rotating the opponent's shoulder by driving their wrist toward their far hip while keeping their elbow pinned against their body. Use your body weight and hip drive rather than arm strength alone to generate smooth torque through the shoulder joint.",
-        "timing": "Slow and progressive, minimum 3-5 seconds in training"
+        "timing": "Slow and progressive, minimum 3-5 seconds"
       },
       {
         "step_number": 7,
@@ -256,7 +256,7 @@
         "correction": "Keep your chest glued to their upper back throughout the entire sequence; the grip change happens beneath your maintained body pressure without lifting"
       },
       {
-        "error": "Rotating the shoulder too quickly in training",
+        "error": "Rotating the shoulder too quickly",
         "consequence": "Risk of serious shoulder injury to training partner including rotator cuff tears and labral damage before they can recognize danger and tap",
         "correction": "Apply rotation gradually over a minimum of 3-5 seconds, monitoring partner's reactions and maintaining sensitivity to any tap signals throughout the finish"
       },
@@ -296,7 +296,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from front headlock primarily target?",
-        "answer": "The Kimura targets the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation behind the back stresses these structures beyond their normal range of motion. The labrum is also at risk, particularly when rotation is combined with abduction. The submission works by exceeding the shoulder's rotational capacity while the opponent's bent-forward posture limits their available range of motion.",
+        "answer": "The Kimura targets the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation behind the back takes these structures to the end of their range of motion. The labrum is also at risk, particularly when rotation is combined with abduction. The submission works because the shoulder soon reaches the end of its turn while the opponent's bent-forward posture limits their available range of motion.",
         "safety_critical": false,
         "answer_line": "Shoulder joint: cuff and capsule",
         "distractors": {
@@ -356,7 +356,7 @@
       },
       {
         "question": "What indicators show the shoulder is nearing its rotational limit during the Kimura?",
-        "answer": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. In training, stop at the first firm resistance, before the shoulder reaches its anatomical limit. Hold there and wait for the tap. A sound of distress is a tap: let go at once.",
+        "answer": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. Stop at the first firm resistance, before the shoulder reaches its anatomical limit. Hold there and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": false,
         "answer_line": "Firm resistance, body twisting",
         "distractors": {
@@ -386,7 +386,7 @@
       },
       {
         "question": "What is the proper speed and release protocol for applying the Kimura rotation in training?",
-        "answer": "Apply shoulder rotation gradually over a minimum of three to five seconds, never jerking or spiking the movement. When your partner taps verbally, with their hand, or with their foot, immediately stop all rotational pressure, then slowly return their arm toward a neutral position by externally rotating it back. Release the figure-four grip completely and allow your partner to self-assess their shoulder mobility before continuing. Never release suddenly, as the arm springing back can itself cause injury. Always err on the side of slower application in training environments.",
+        "answer": "Apply shoulder rotation gradually over a minimum of three to five seconds, never jerking or spiking the movement. When your partner taps verbally, with their hand, or with their foot, immediately stop all rotational pressure, then slowly return their arm toward a neutral position by externally rotating it back. Release the figure-four grip completely and allow your partner to self-assess their shoulder mobility before continuing. Never release suddenly, as the arm springing back can itself cause injury. Always err on the side of slower application.",
         "safety_critical": true,
         "answer_line": "Rotate over 3-5 sec, ease arm back",
         "distractors": {
@@ -518,7 +518,7 @@
     "escape_paths": [
       "Straighten the attacked arm and circle away from the grip side to disengage the figure-four, then recover guard or stand",
       "Drive forward and sit through while opponent holds the Kimura grip, reversing position to end in their closed guard on top",
-      "Roll toward the Kimura side to relieve rotational pressure while working to extract the trapped arm and recover turtle or guard"
+      "Before the arm is being turned, roll toward the Kimura side while working to extract the trapped arm and recover turtle or guard; once it turns, tap"
     ],
     "favorable_outcomes": [
       {
@@ -639,7 +639,7 @@
       {
         "phase": "Phase 3: Escape from Locked Figure-Four",
         "focus": "Defensive grip fighting and positional escape",
-        "description": "Start with partner having the figure-four fully locked. Practice clasping defense, turning in, and driving elbow to hip. Progress to combining grip defense with positional escapes like sitting through or standing up. Include tap timing awareness to build safe training habits."
+        "description": "Start with partner having the figure-four fully locked. Practice clasping defense, turning in, and driving elbow to hip. Progress to combining grip defense with positional escapes like sitting through or standing up. Include tap timing awareness to build safe training habits. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 4: Live Defensive Integration",

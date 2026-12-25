@@ -134,7 +134,7 @@
     },
     {
       "variation_name": "Hip Elevation Finish",
-      "description": "Walk shoulders back on the mat to create distance, then drive hips upward toward the ceiling using a bridging motion. This creates a powerful downward pressure vector through the triangle, compressing the neck between the thigh and shin with bodyweight-assisted force.",
+      "description": "Walk shoulders back on the mat to create distance, then lift the hips slowly toward the ceiling. This creates a powerful downward pressure vector through the triangle, compressing the neck between the thigh and shin with bodyweight-assisted force.",
       "when_to_use": "When opponent is defending by tucking chin or when your leg squeeze alone is insufficient to complete the choke"
     },
     {
@@ -190,19 +190,19 @@
       {
         "step_number": 5,
         "action": "Elevate hips for downward pressure",
-        "description": "Bridge your hips upward off the mat, using your upper back and shoulders as a base point. This hip elevation creates a powerful downward pressure vector through the triangle, driving your thigh and calf into both sides of the neck simultaneously. Keep your core engaged to maintain the elevated position.",
+        "description": "Lift your hips slowly off the mat, using your upper back and shoulders as a base point. This hip elevation creates a powerful downward pressure vector through the triangle, driving your thigh and calf into both sides of the neck simultaneously. Keep your core engaged to maintain the elevated position.",
         "timing": "1-2 seconds"
       },
       {
         "step_number": 6,
         "action": "Squeeze and sustain compression",
         "description": "With angle, arm position, head control, and hip elevation all established, squeeze your knees together with sustained progressive pressure. Pull down on the head while driving hips up to create opposing forces across the neck. Once both sides of the neck are closed, maintain this compression steadily without squeezing harder—the tap typically comes within 3-6 seconds of full arterial occlusion.",
-        "timing": "3-6 seconds for finish"
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       },
       {
         "step_number": 7,
         "action": "Monitor and adjust",
-        "description": "Read the opponent's defensive reactions throughout the finish. If they begin posturing, increase head pull-down force and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they tap, go limp or go quiet, release immediately following the safety release protocol.",
+        "description": "Read the opponent's defensive reactions throughout the finish. If they begin posturing, hold the head where it is and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they tap, go limp or go quiet, release immediately following the safety release protocol.",
         "timing": "Continuous throughout"
       }
     ],
@@ -210,7 +210,7 @@
       {
         "counter": "Posture recovery—opponent drives upward to create vertical space and relieve neck pressure",
         "effectiveness": "High",
-        "your_response": "Immediately increase head pull-down force with both hands on the back of the head. If they achieve partial posture, transition to armbar by swinging the leg over their face while controlling the isolated arm.",
+        "your_response": "Immediately hold the head down with both hands on the back of the head, without jerking. If they achieve partial posture, transition to armbar by swinging the leg over their face while controlling the isolated arm.",
         "targets_outcome": "Triangle Control/Bottom"
       },
       {
@@ -251,7 +251,7 @@
       {
         "error": "Keeping hips flat on the mat without elevating to create a downward pressure vector",
         "consequence": "Reduces choking effectiveness by approximately 40% because the compression comes only from horizontal squeeze rather than the more powerful combination of squeeze plus downward hip-driven force",
-        "correction": "Bridge hips upward off the mat using upper back as a base, creating opposing forces—hips pushing up while hands pull head down—to maximize compression on the carotid arteries"
+        "correction": "Bridge hips upward off the mat using upper back as a base, creating opposing forces—hips pushing up while hands pull head down, slowly, until both sides of the neck are pressed"
       },
       {
         "error": "Neglecting to pull the trapped arm across the opponent's own neck",
@@ -273,12 +273,12 @@
       {
         "phase": "Phase 2: Finishing Sequence Integration",
         "focus": "Combining all finishing elements",
-        "description": "Drill the complete seven-step finishing sequence from locked triangle through sustained squeeze. Partner provides no resistance. Focus on smooth transitions between angle cut, arm pull, head control, hip elevation, and squeeze without releasing any control point. 10 complete reps each side."
+        "description": "Drill the complete seven-step finishing sequence from locked triangle through sustained squeeze. Partner provides no resistance. Focus on smooth transitions between angle cut, arm pull, head control, hip elevation, and squeeze without releasing any control point. Close the squeeze slowly; partner taps as soon as both sides of the neck are pressed. 10 complete reps each side."
       },
       {
         "phase": "Phase 3: Progressive Resistance",
         "focus": "Finishing against defense",
-        "description": "Partner applies progressive resistance at 50%, then 75%, then 100% while you work the finishing sequence. Partner uses specific defenses—posture recovery, stacking, arm extraction—in isolation first, then combined. Learn to read defensive reactions and adjust finishing mechanics accordingly."
+        "description": "Partner applies progressive resistance at 50%, then 75%, then 100% while you work the finishing sequence. Keep the legs closed but not squeezed while they move, and close slowly once they are still. Partner uses specific defenses—posture recovery, stacking, arm extraction—in isolation first, then combined. Learn to read defensive reactions and adjust finishing mechanics accordingly."
       },
       {
         "phase": "Phase 4: Submission Chain Flow",
@@ -288,7 +288,7 @@
       {
         "phase": "Phase 5: Live Positional Sparring",
         "focus": "Competition-realistic finishing",
-        "description": "Begin rounds from locked triangle control. Bottom player works to finish or transition; top player works to escape. Three-minute rounds with full resistance. Track finishing percentage and identify which defensive reactions are causing the most difficulty to develop targeted responses."
+        "description": "Begin rounds from locked triangle control. Bottom player works to finish or transition; top player works to escape. Three-minute rounds with full resistance; the legs always close slowly, and a tap ends the round at once. Track finishing percentage and identify which defensive reactions are causing the most difficulty to develop targeted responses."
       }
     ],
     "flashcards": [
@@ -326,7 +326,7 @@
       },
       {
         "question": "Locked Triangle, they posture up: how do you stop the escape?",
-        "answer": "Immediately increase downward pulling force on the back of their head with both hands while simultaneously elevating your hips to maintain the compression angle. If they achieve partial posture despite this, transition to the armbar by controlling their isolated arm and swinging your leg over their face. The posture recovery actually exposes the arm for the armbar, turning their defense into your next attack opportunity.",
+        "answer": "Immediately hold the back of their head down with both hands, without jerking, while elevating your hips to maintain the compression angle. If they achieve partial posture despite this, transition to the armbar by controlling their isolated arm and swinging your leg over their face. The posture recovery actually exposes the arm for the armbar, turning their defense into your next attack opportunity.",
         "safety_critical": false,
         "answer_line": "Pull head down, hips up",
         "distractors": {
@@ -468,13 +468,13 @@
   "defender": {
     "name": "from Triangle Control Defender",
     "description": "Essential guide to defending and escaping the triangle choke from triangle control. Learn posture recovery, stack defense, and systematic escape sequences.",
-    "overview": "Defending the triangle choke finish from triangle control is one of the most urgent defensive situations in Brazilian Jiu-Jitsu. Once the triangle is locked and the attacker begins optimizing their angle and squeeze, the window for escape narrows rapidly—a fully locked triangle with correct mechanics can produce unconsciousness in under 8 seconds. The defender must prioritize posture recovery above all else, as the choke relies on the head being pulled forward into the compression zone between the attacker's thigh and shin. Understanding the attacker's finishing mechanics is essential because each element they establish—angle, arm position, head control, hip elevation—makes the escape progressively more difficult.\n\nSystematic defense requires addressing multiple threats simultaneously rather than fighting any single element in isolation. The defender must work to square up against the attacker's angle to reduce choking efficiency, prevent the trapped arm from being pulled across the neck, and recover upright posture to create space. Every second counts in this position, and the defender must balance urgency with technical precision—panicked, explosive movements typically worsen the position by creating space that the attacker uses to tighten the lock further.",
+    "overview": "Defending the triangle choke finish from triangle control is one of the most urgent defensive situations in Brazilian Jiu-Jitsu. Once the triangle is locked and the attacker begins optimizing their angle and squeeze, the window for escape narrows rapidly—a fully locked triangle with correct mechanics can produce unconsciousness in under 8 seconds. So make one try, and if the pressure on both sides of your neck does not ease at once, tap. The defender must prioritize posture recovery above all else, as the choke relies on the head being pulled forward into the compression zone between the attacker's thigh and shin. Understanding the attacker's finishing mechanics is essential because each element they establish—angle, arm position, head control, hip elevation—makes the escape progressively more difficult.\n\nSystematic defense requires addressing multiple threats simultaneously rather than fighting any single element in isolation. The defender must work to square up against the attacker's angle to reduce choking efficiency, prevent the trapped arm from being pulled across the neck, and recover upright posture to create space. Every second counts in this position, and the defender must balance urgency with technical precision—panicked, explosive movements typically worsen the position by creating space that the attacker uses to tighten the lock further.",
     "key_principles": [
       "Address posture first—stand upright or drive the spine vertical to create space between your neck and the attacker's compressing leg before attempting any other defensive action",
       "Keep the trapped arm's elbow tight to your ribcage to prevent the attacker from pulling it across your neck where it amplifies the choking pressure",
       "Square your shoulders to the attacker's hips to reduce their choking angle—the triangle is weakest when your centerline aligns with theirs",
       "Control the attacker's hips with your free hand to prevent them from achieving full hip elevation and the downward pressure vector that completes the finish",
-      "Tuck your chin toward your trapped shoulder to reduce the compression space around your neck and buy time for escape mechanics",
+      "Tuck your chin toward your trapped shoulder to reduce the compression space around your neck before the choke closes; once both sides are pressed, tap",
       "Maintain controlled breathing and composure—panic accelerates oxygen consumption and leads to poor technical decisions under pressure"
     ],
     "recognition_cues": [
@@ -490,21 +490,21 @@
         "when_to_use": "As soon as the triangle is recognized, before the attacker establishes the angle and head control. This is the highest-priority defense.",
         "targets_outcome": "Triangle Control/Bottom",
         "if_successful": "Relieves immediate choking pressure and creates space to begin systematic escape sequence or force the attacker to reset their finishing position",
-        "risk": "If done without proper hand position, the attacker can transition to armbar as posturing exposes the trapped arm"
+        "risk": "If done without proper hand position, the attacker can transition to armbar as posturing exposes the trapped arm. If both sides of your neck stay pressed, tap"
       },
       {
         "action": "Stack and pass—drive forward with your weight, stacking the attacker's hips over their shoulders while walking around to the side to clear the legs",
         "when_to_use": "When posture recovery alone is insufficient and you need to use forward pressure to collapse the triangle angle. Effective against lighter or flexible attackers.",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Collapses the attacker's angle, relieves choking pressure, and can lead to passing the legs entirely to achieve side control",
-        "risk": "The attacker can transition to omoplata if your weight commits too far forward without controlling their hips"
+        "risk": "The attacker can transition to omoplata if your weight commits too far forward without controlling their hips. If both sides of your neck stay pressed, tap"
       },
       {
         "action": "Trapped arm extraction—fight to remove the trapped arm from inside the triangle while maintaining posture to reduce the arm-as-wedge effect",
         "when_to_use": "When you have partial posture and the attacker has not yet secured a grip on your trapped wrist. Must be combined with posture maintenance.",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Removes the internal wedge that amplifies the choke, dramatically reducing compression even if the triangle remains locked",
-        "risk": "Pulling the arm out can create space that allows the attacker to tighten the triangle lock or transition to back take"
+        "risk": "Pulling the arm out can create space that allows the attacker to tighten the triangle lock or transition to back take. If both sides of your neck are pressed, tap"
       }
     ],
     "escape_paths": [
@@ -536,7 +536,7 @@
       {
         "error": "Panicking and making explosive, uncontrolled movements when the choke begins to tighten",
         "consequence": "Wastes energy rapidly, accelerates oxygen consumption under restricted blood flow, and creates openings the attacker exploits to deepen the angle or transition to armbar or omoplata",
-        "correction": "Practice controlled breathing even under pressure. Execute systematic escape steps in sequence—posture, square up, hand position, stack or extract—rather than thrashing with uncoordinated movements."
+        "correction": "Practice controlled breathing even under pressure. Execute systematic escape steps in sequence—posture, square up, hand position, stack or extract—rather than thrashing with uncoordinated movements. If the first step does not ease the pressure on both sides of your neck, tap."
       },
       {
         "error": "Allowing the attacker to pull the trapped arm across the neck without fighting the wrist grip",
@@ -563,7 +563,7 @@
       },
       {
         "question": "Triangle Choke: when should you tap instead of continuing to defend?",
-        "answer": "Tap immediately whenever you feel bilateral neck pressure that you cannot relieve through posture or positioning, or when you recognize that the attacker has achieved full angle, arm control, and hip elevation with your posture completely broken. Do not wait until your vision darkens or you feel lightheaded: then you are already late. In training, tapping early preserves your safety and allows you to reset and practice the escape from an earlier defensive window. There is no tactical value in losing consciousness.",
+        "answer": "Tap immediately whenever you feel bilateral neck pressure that you cannot relieve through posture or positioning, or when you recognize that the attacker has achieved full angle, arm control, and hip elevation with your posture completely broken. Do not wait until your vision darkens or you feel lightheaded: then you are already late. Tapping early preserves your safety and allows you to reset and practice the escape from an earlier defensive window. There is no tactical value in losing consciousness.",
         "safety_critical": true,
         "answer_line": "As soon as pressure won't clear",
         "distractors": {
@@ -579,7 +579,7 @@
       },
       {
         "question": "Triangle Choke: what does squaring your shoulders to their hips do?",
-        "answer": "The triangle choke is most effective when the attacker achieves a 30-45 degree angle off your centerline, which aligns their thigh and shin with both carotid arteries. By squaring your shoulders to their hips, you eliminate this angle and force the compression onto the front of the throat (trachea) rather than the sides of the neck (carotid arteries). This dramatically reduces the blood choke efficiency and buys significant time for escape mechanics.",
+        "answer": "The triangle choke is most effective when the attacker achieves a 30-45 degree angle off your centerline, which aligns their thigh and shin with both carotid arteries. By squaring your shoulders to their hips, you eliminate this angle and force the compression onto the front of the throat (trachea) rather than the sides of the neck (carotid arteries). This weakens the blood choke, but do not hold out there: pressure on the windpipe can injure the throat. Go on with the escape at once, or tap.",
         "safety_critical": false,
         "answer_line": "Kills the angle, saves carotids",
         "distractors": {
@@ -611,7 +611,7 @@
       },
       {
         "question": "Triangle Choke stack: what do you do, and what is the main risk?",
-        "answer": "The stack defense involves driving your weight forward over the attacker, lifting their hips onto their shoulders to compress their body and collapse the choking angle. This forward pressure reduces the space available for the attacker to extend their hips and squeeze. The main risk is that committing your weight forward exposes you to the omoplata transition—the attacker can release the triangle, swing their hips through, and attack your shoulder. To mitigate this, control the attacker's far hip with your free hand while stacking.",
+        "answer": "The stack defense involves driving your weight forward over the attacker, lifting their hips onto their shoulders to compress their body and collapse the choking angle. This forward pressure reduces the space available for the attacker to extend their hips and squeeze. The main risk is that committing your weight forward exposes you to the omoplata transition—the attacker can release the triangle, swing their hips through, and attack your shoulder. To mitigate this, control the attacker's far hip with your free hand while stacking. If both sides of your neck stay pressed, tap.",
         "safety_critical": false,
         "answer_line": "Drive weight in; omoplata risk",
         "distractors": {
@@ -630,12 +630,12 @@
       {
         "phase": "Phase 1: Recognition and Posture",
         "focus": "Identifying the triangle and recovering posture",
-        "description": "Partner locks triangle at 50% tightness. Practice recognizing the position, immediately tucking chin, and recovering upright posture against light resistance. Focus on the mechanical sequence: chin tuck, hands on hips, spine vertical, weight over base. 20 reps each side."
+        "description": "Partner closes the triangle without squeezing. Practice recognizing the position, immediately tucking chin, and recovering upright posture against light resistance. Focus on the mechanical sequence: chin tuck, hands on hips, spine vertical, weight over base. 20 reps each side."
       },
       {
         "phase": "Phase 2: Specific Escape Sequences",
         "focus": "Executing complete escape techniques",
-        "description": "Drill the stack-and-pass and arm-extraction escapes as complete sequences against cooperative then progressive resistance. Partner increases resistance from 50% to 75% over multiple rounds. Focus on proper hand placement, directional movement, and timing of each escape step."
+        "description": "Drill the stack-and-pass and arm-extraction escapes as complete sequences against cooperative then progressive resistance. Partner keeps the legs closed without squeezing and increases resistance to the escape from 50% to 75% over multiple rounds. Focus on proper hand placement, directional movement, and timing of each escape step."
       },
       {
         "phase": "Phase 3: Defense Against Submission Chains",
@@ -645,7 +645,7 @@
       {
         "phase": "Phase 4: Live Positional Defense",
         "focus": "Escaping under full resistance",
-        "description": "Start rounds locked in triangle control against fully resisting partner. Three-minute rounds with the goal of escaping or surviving. Track escape success rate and identify which finishing mechanics are causing the most difficulty. Develop composure and systematic decision-making under real choking pressure."
+        "description": "Start rounds locked in triangle control against fully resisting partner. Three-minute rounds with the goal of escaping; tap as soon as both sides of your neck are pressed, and start again. Track escape success rate and identify which finishing mechanics are causing the most difficulty. Develop composure and systematic decision-making against real resistance."
       }
     ],
     "clips": [

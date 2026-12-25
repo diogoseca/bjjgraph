@@ -214,8 +214,8 @@
       },
       {
         "step_number": 7,
-        "action": "Apply Progressive Breaking Pressure",
-        "description": "Extend your hips away from the opponent while keeping the ankle pinned tightly against your chest with the figure-four grip. The breaking force comes from hip extension, not arm strength. Apply pressure slowly and progressively, allowing your training partner adequate time to recognize the submission. When the foot gives no more, hold your hips there and wait for the tap. Maintain control of their hip with your legs throughout the entire finishing sequence.",
+        "action": "Apply Slow Finishing Pressure",
+        "description": "Extend your hips away from the opponent while keeping the ankle pinned tightly against your chest with the figure-four grip. The force comes from hip extension, not arm strength. Apply pressure slowly and progressively, allowing your training partner adequate time to recognize the submission. When the foot gives no more, hold your hips there and wait for the tap. Maintain control of their hip with your legs throughout the entire finishing sequence.",
         "timing": "2-4 seconds — slow progressive extension"
       },
       {
@@ -247,7 +247,7 @@
       {
         "counter": "Opponent sits down and engages counter leg entanglement, threatening their own leg attacks to force you to release the ankle",
         "effectiveness": "Low",
-        "your_response": "Maintain the ankle grip while reconfiguring your legs into a dominant Ashi Garami position — their sitting movement often improves your finishing angle by bringing their hip closer to your control",
+        "your_response": "If they hold your heel or foot, do not race them: let the ankle go and free your own leg first. As long as they do not, keep the ankle grip while reconfiguring your legs into a dominant Ashi Garami position — their sitting movement often brings their hip closer to your control",
         "targets_outcome": "Ashi Garami/Bottom"
       }
     ],
@@ -260,7 +260,7 @@
       {
         "error": "Generating finishing pressure with arm strength instead of hip extension",
         "consequence": "Rapid arm fatigue, inconsistent pressure that the defender can weather, and significantly reduced mechanical advantage compared to hip-driven finishing",
-        "correction": "Pin the ankle to your chest with the figure-four grip and generate all breaking force by extending your hips away from the opponent. Your arms hold position while your hips do the work."
+        "correction": "Pin the ankle to your chest with the figure-four grip and take up the slack by extending your hips slowly away from the opponent. Your arms hold position while your hips do the work."
       },
       {
         "error": "Failing to control the opponent's free leg, leaving it unaddressed throughout the submission attempt",
@@ -302,7 +302,7 @@
       {
         "phase": "Phase 4: Positional Sparring",
         "focus": "Live application from X-Guard with full chain attacks",
-        "description": "Positional sparring starting from X-Guard with the attacker pursuing ankle locks and chain attacks. Both players at 75-100% intensity with full defensive and offensive options. Track success rates across rounds to identify areas for improvement. Include transitions to Ashi Garami, toe holds, and kneebars when the ankle lock is defended."
+        "description": "Positional sparring starting from X-Guard with the attacker pursuing ankle locks and chain attacks. Both players at 75-100% intensity with full defensive and offensive options. Track success rates across rounds to identify areas for improvement. Include transitions to Ashi Garami, toe holds, and kneebars when the ankle lock is defended. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -368,7 +368,7 @@
       },
       {
         "question": "What is the most common finishing error with the X-guard ankle lock, and why does it fail?",
-        "answer": "The most common error is relying on arm strength to crank the ankle rather than using hip extension for the breaking force. When practitioners squeeze exclusively with their arms, they fatigue rapidly, the pressure becomes inconsistent, and the mechanical advantage is reduced dramatically compared to proper hip extension. The correction is to pin the ankle against the chest with the figure-four grip locked and generate all breaking force by driving the hips away from the opponent. Arms maintain grip position while hip extension provides the force vector that finishes the submission.",
+        "answer": "The most common error is relying on arm strength to crank the ankle rather than using a slow hip extension. When practitioners squeeze exclusively with their arms, they fatigue rapidly, the pressure becomes inconsistent, and the mechanical advantage is reduced dramatically compared to proper hip extension. The correction is to pin the ankle against the chest with the figure-four grip locked and take up the slack by moving the hips slowly away from the opponent. Arms maintain grip position while hip extension provides the force vector that finishes the submission.",
         "safety_critical": false,
         "answer_line": "Cranking with arms not hips",
         "distractors": {
@@ -414,7 +414,7 @@
       },
       {
         "question": "Your opponent stalls in your X-guard late in a match — how do you open up the ankle lock?",
-        "answer": "Create urgency by threatening strong sweep attacks that force the opponent to commit their weight forward for base. When they post to resist a specific sweep, their trapped ankle becomes momentarily available as their defensive attention shifts to base maintenance. Transition immediately to the ankle grip during this defensive reaction. In competition, apply the lock with controlled but deliberate pressure. If the first attempt is defended, transition immediately to Ashi Garami and chain into heel hooks or toe holds rather than returning to X-Guard and resetting the exchange.",
+        "answer": "Create urgency by threatening strong sweep attacks that force the opponent to commit their weight forward for base. When they post to resist a specific sweep, their trapped ankle becomes momentarily available as their defensive attention shifts to base maintenance. Transition immediately to the ankle grip during this defensive reaction. Only the entry is quick: the lock itself goes on as slowly as in training. If the first attempt is defended, transition immediately to Ashi Garami and chain into heel hooks or toe holds rather than returning to X-Guard and resetting the exchange.",
         "safety_critical": false,
         "answer_line": "Threaten a sweep, take the foot",
         "distractors": {
@@ -513,14 +513,14 @@
       },
       {
         "action": "Step over with free leg to initiate guard pass while ankle is controlled",
-        "when_to_use": "When the attacker has committed both arms to the ankle grip, leaving no hands available to control your free leg or address your upper body movement",
+        "when_to_use": "As the attacker reaches for the ankle with both arms, before their hips extend. Once the ankle is stretched, do not step over: tap",
         "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You escape the ankle lock and begin advancing to a passing or top position, potentially forcing the attacker to release the grip entirely",
         "risk": "If the ankle grip is deep and the Ashi Garami legs are controlling your hip, stepping over can be difficult and may expose the knee to heel hook entries during the transition"
       },
       {
         "action": "Sit down and engage counter leg entanglement to neutralize the submission while establishing your own offensive position",
-        "when_to_use": "When foot extraction is not immediately possible and the attacker has strong grip and leg control that prevents simple escape",
+        "when_to_use": "While their grip and their legs are still loose. Once the ankle is held tight and stretched, do not sit down into it: tap",
         "targets_outcome": "Ashi Garami/Bottom",
         "if_successful": "You neutralize the ankle lock threat by changing the positional dynamics and establish your own leg attack opportunities",
         "risk": "Entering a leg entanglement exchange requires strong offensive and defensive leg lock knowledge — without it, you may trade one bad position for a worse one"
@@ -538,7 +538,7 @@
       },
       {
         "outcome": "X-Guard/Bottom",
-        "how": "Successfully strip the figure-four grip through persistent hand fighting combined with boot defense, forcing the attacker to abandon the submission and return to sweep-based guard play"
+        "how": "Before their hips extend, strip the figure-four grip with your hands combined with boot defense, forcing the attacker to abandon the submission and return to sweep-based guard play"
       }
     ],
     "common_errors": [
@@ -639,7 +639,7 @@
       {
         "phase": "Phase 3: Late Defense",
         "focus": "Escaping established ankle locks through boot defense, grip stripping, and positional counters",
-        "description": "Partner establishes the full ankle lock grip and Ashi Garami leg position before defender begins escape attempts. Practice the complete defensive sequence: boot defense, grip strip, step over, and counter entanglement. Partner applies progressive pressure to create realistic urgency while maintaining training safety. Include tap protocol practice."
+        "description": "Partner establishes the full ankle lock grip and Ashi Garami leg position before defender begins escape attempts. Practice the complete defensive sequence: boot defense, grip strip, step over, and counter entanglement. Partner presses slowly and stops at the first resistance. Make one try, and tap if it does not free the foot at once."
       },
       {
         "phase": "Phase 4: Live Integration",

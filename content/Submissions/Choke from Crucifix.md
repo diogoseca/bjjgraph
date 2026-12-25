@@ -236,7 +236,7 @@ This technique is commonly seen in high-level competition and represents excelle
 
 - **Crushing the trachea instead of targeting carotid arteries**
   - Consequence: Causes unnecessary pain, potential trachea injury, and is less effective for finish
-  - Correction: The blade of your forearm should be across the throat at an angle, with bicep on one side of neck and forearm on the other - creating a V-shape that compresses carotid arteries. They can still breathe, and the throat does not hurt. Pain means wrong target.
+  - Correction: The crook of your elbow belongs in front of the windpipe, with bicep on one side of neck and forearm on the other - creating a V-shape that compresses carotid arteries. They can still breathe, and the throat does not hurt. Pain means wrong target.
 
 - **Using only arm strength to squeeze without body mechanics**
   - Consequence: Ineffective choke that fatigues you rapidly and alerts opponent to danger
@@ -262,7 +262,7 @@ This technique is commonly seen in high-level competition and represents excelle
 
 - Use hip movement and angle changes rather than direct arm pulling to create extraction opportunities
 
-- Maintain controlled breathing and avoid panic - energy conservation determines survival duration
+- Stay calm and save your energy for one good escape - once the choke is closed, tap with a foot or say it: your hands are trapped
 
 - Accept incremental position improvements rather than gambling on single explosive escape attempts
 

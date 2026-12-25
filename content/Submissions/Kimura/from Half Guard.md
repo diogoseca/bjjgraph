@@ -177,7 +177,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 
 - **Elbow isolation** - Keep opponent's elbow tight to their body and away from mat to prevent posting
 
-- **Progressive rotation** - Apply shoulder rotation gradually in training, allowing partner time to recognize danger
+- **Progressive rotation** - Apply shoulder rotation gradually, allowing partner time to recognize danger
 
 - **Multiple threat integration** - Use Kimura as entry point for sweeps, back takes, and submission chains
 

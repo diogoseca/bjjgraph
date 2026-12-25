@@ -183,7 +183,7 @@ The Japanese Necktie is a sophisticated blood choke that attacks from front head
 
 - Control opponent's head position to prevent them from turning into you
 
-- Finish with legs extended and hips driving forward for maximum pressure
+- Finish with legs extended and hips moving slowly forward, until both sides of the neck are closed
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -199,11 +199,11 @@ The Japanese Necktie is a sophisticated blood choke that attacks from front head
 
 - **Position Your Shoulder as Choking Surface**: Adjust your body so your near shoulder (the one on the same side as your choking arm) is pressed fir...
 
-- **Extend Hips and Arch Back**: With grips secured and shoulder positioned, begin extending your hips forward while simultaneously a...
+- **Extend Hips and Arch Back**: With grips secured and shoulder positioned, begin extending your hips forward slowly while arching y...
 
-- **Maintain Position Through Tap**: Continue driving your hips forward and shoulder into their neck while keeping their arm trapped. The...
+- **Maintain Position Through Tap**: Bring your hips forward slowly while keeping their arm trapped. Once both sides of the neck are clos...
 
-- **Alternative Finish - Rolling Variation**: If the standard finish doesn't produce immediate pressure, you can enhance the choke by rolling over...
+- **Alternative Finish - Rolling Variation**: If the standard finish does not close, you can roll over your far shoulder to your back or side. Loo...
 
 
 ### Common Mistakes
@@ -276,7 +276,7 @@ The Japanese Necktie is a sophisticated blood choke that attacks from front head
 ## Variations
 
 
-**Rolling Japanese Necktie**: After securing the initial position, instead of finishing with hip extension from the side, you roll over your far shoulder into an inverted position. This rolling motion often dramatically tightens the choke by changing the pressure angle on the carotid arteries. The inversion also uses gravity to load opponent's bodyweight into the choke, making it extremely effective against larger opponents with good base. (When to use: When opponent has excellent base and won't allow you to extend your hips effectively, or when the standard finish isn't generating sufficient pressure. Also effective when opponent is attempting to stand up from turtle position.)
+**Rolling Japanese Necktie**: After securing the initial position, instead of finishing with hip extension from the side, you roll over your far shoulder into an inverted position. Loosen the squeeze before you roll: the roll puts their weight on their own neck. Close the choke slowly only when you both lie still. It helps against larger opponents with a good base. (When to use: When opponent has excellent base and won't allow you to extend your hips effectively, or when the standard finish isn't generating sufficient pressure. Also effective when opponent is attempting to stand up from turtle position.)
 
 
 **Standing Japanese Necktie**: Applied from a standing front headlock position rather than with opponent in turtle. After securing the arm trap and choking grip while both competitors are standing, you can finish by sitting to your hip or dropping to your knees while maintaining the perpendicular angle. This variation is excellent for catching opponents during scrambles or failed shot attempts. (When to use: During scrambles when opponent is bent over but not in turtle position, after defending a takedown attempt, or when transitioning from standing clinch work. Particularly effective in no-gi where front headlock opportunities are abundant.)

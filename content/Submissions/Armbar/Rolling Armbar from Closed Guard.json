@@ -253,7 +253,7 @@
       {
         "counter": "Opponent hitchhikes (rotates thumb away) to relieve elbow pressure during the finish",
         "effectiveness": "Medium",
-        "your_response": "Immediately after completing the roll, forcefully rotate their arm back to thumb-up position using both hands. Pinch your knees tighter together and pull their wrist down past your chest to prevent the rotation. If they persist, transition to belly-down armbar.",
+        "your_response": "Immediately after completing the roll, stop the extension and turn their arm slowly back to thumb-up position with both hands. Pinch your knees tighter together and keep their wrist at your chest. If they persist, let the arm bend and transition to belly-down armbar.",
         "targets_outcome": "game-over"
       },
       {
@@ -445,7 +445,7 @@
       },
       {
         "question": "They hitchhike as you finish the rolling armbar — what grip adjustment stops the escape?",
-        "answer": "When the opponent hitchhikes, immediately clamp your knees together tightly to prevent further rotation of their forearm. Simultaneously, use both hands to grip their wrist and forcefully rotate their arm back to the thumb-up position. Pull their wrist down toward your hip rather than straight to your chest - this creates a mechanical disadvantage for their hitchhike attempt. If their rotation continues despite these adjustments, transition to a belly-down armbar by rolling onto your stomach while maintaining the arm, which reverses the hitchhike direction and reapplies pressure to the elbow joint.",
+        "answer": "When the opponent hitchhikes, immediately clamp your knees together tightly to prevent further rotation of their forearm. Simultaneously, stop the extension, grip their wrist with both hands and turn the arm slowly back to the thumb-up position. Pull their wrist down toward your hip rather than straight to your chest - this creates a mechanical disadvantage for their hitchhike attempt. If their rotation continues despite these adjustments, let the arm bend and transition to a belly-down armbar by rolling onto your stomach with it; close slowly only once you lie still.",
         "safety_critical": false,
         "answer_line": "Knees clamp, rotate wrist back down",
         "distractors": {
@@ -480,7 +480,7 @@
         "answer_line": "Keep grip, post leg, switch attack",
         "distractors": {
           "plausible": [
-            "Release the arm and reset guard",
+            "Pull on the arm to drag them along",
             "Roll to your knees and stand up"
           ],
           "trap": [
@@ -560,11 +560,11 @@
         "when_to_use": "When the roll is complete and the attacker has established the finishing position but has not yet fully extended your arm",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Relieves elbow pressure and allows you to extract your arm, recovering to top position or neutral scramble",
-        "risk": "High risk if arm is already near full extension - the rotation must happen before the breaking point is reached or serious injury results"
+        "risk": "High risk if the arm is already near full extension - turn only while the elbow is still bent; once it is straight, tap"
       }
     ],
     "escape_paths": [
-      "Hitchhiker escape: rotate thumb away from your body, turn belly-down, and step your leg over the attacker's head to relieve elbow pressure and extract the arm",
+      "Hitchhiker escape, while the elbow is still bent: rotate thumb away from your body, turn belly-down, and step your leg over the attacker's head to relieve elbow pressure and extract the arm",
       "Stack and drive: pin the attacker's shoulders to the mat with heavy forward pressure to kill rotational momentum, then work to free your arm while maintaining top pressure",
       "Follow the roll: turn your entire body in the direction of the attacker's rotation, keeping your elbow bent and arm tight, ending up in top position as the roll completes"
     ],
@@ -635,7 +635,7 @@
       },
       {
         "question": "Rolling Armbar, roll done: what do you do with your arm?",
-        "answer": "Keep your elbow bent at maximum flexion and pull your hand toward your own chest or shoulder, creating a defensive frame that resists extension. Simultaneously, turn your body toward the attacker and attempt to get your trapped elbow to the mat on the attacker's hip side, which removes the angle needed for hyperextension. Pinch your knees together toward the attacker and attempt to stack forward to compress their finishing structure. The combination of bent arm, body rotation toward attacker, and forward pressure can neutralize the finishing mechanics long enough to work an escape.",
+        "answer": "Keep your elbow bent at maximum flexion and pull your hand toward your own chest or shoulder, creating a defensive frame that resists extension. Simultaneously, turn your body toward the attacker and attempt to get your trapped elbow to the mat on the attacker's hip side, which removes the angle needed for hyperextension. Pinch your knees together toward the attacker and attempt to stack forward to compress their finishing structure. The combination of bent arm, body rotation toward attacker, and forward pressure can neutralize the finishing mechanics long enough to work an escape. If the arm is pulled straight and you cannot bend it again at once, tap.",
         "safety_critical": false,
         "answer_line": "Bend elbow tight, hand to chest",
         "distractors": {
@@ -667,7 +667,7 @@
       },
       {
         "question": "Rolling Armbar, defending: what do you do during the roll itself?",
-        "answer": "During the rolling phase, your primary defense is following the rotation by turning your body with the roll while keeping your arm bent and tight, which can land you in top position as the roll completes. After the roll is completed and the attacker has established the finishing position with legs crossed and hips against your shoulder, the defensive options narrow significantly to hitchhiker escape, stacking, or clasping your hands together to prevent extension. The rolling phase offers higher-percentage defensive options with better positional outcomes, while post-roll defenses are last-resort measures with higher injury risk if timed incorrectly.",
+        "answer": "During the rolling phase, your primary defense is following the rotation by turning your body with the roll while keeping your arm bent and tight, which can land you in top position as the roll completes. After the roll is completed and the attacker has established the finishing position with legs crossed and hips against your shoulder, the defensive options narrow significantly to hitchhiker escape, stacking, or clasping your hands together to prevent extension. The rolling phase offers higher-percentage defensive options with better positional outcomes, while post-roll defenses are one last try and only work with a bent arm. If the arm is already straight, tap.",
         "safety_critical": false,
         "answer_line": "Roll phase: turn with it, arm bent",
         "distractors": {
@@ -696,7 +696,7 @@
       {
         "phase": "Phase 3: Post-Roll Escape Mechanics",
         "focus": "Drilling hitchhiker escape and hand-clasping defense from the finishing position",
-        "description": "Start in the rolling armbar finishing position with the attacker's legs crossed and hips against your shoulder but with no extension applied. Practice the hitchhiker escape by rotating your thumb, turning belly-down, and stepping over the head. Perform 15 repetitions per side. Partner progressively adds light extension pressure as your timing improves, never exceeding safe levels."
+        "description": "Start in the rolling armbar finishing position with the attacker's legs crossed and hips against your shoulder but with no extension applied. While your arm is still bent, practice the hitchhiker escape by rotating your thumb, turning belly-down, and stepping over the head. Perform 15 repetitions per side. Partner adds light pressure as your timing improves and stops the moment the arm is straight; then tap."
       },
       {
         "phase": "Phase 4: Live Defense Integration",

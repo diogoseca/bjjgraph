@@ -271,7 +271,7 @@ This submission integrates naturally into front headlock attack systems. When yo
 
 - Drive forward and sit through while opponent holds the Kimura grip, reversing position to end in their closed guard on top
 
-- Roll toward the Kimura side to relieve rotational pressure while working to extract the trapped arm and recover turtle or guard
+- Before the arm is being turned, roll toward the Kimura side while working to extract the trapped arm and recover turtle or guard; once it turns, tap
 
 
 </section>

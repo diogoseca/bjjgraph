@@ -174,14 +174,14 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure",
-        "description": "Drop your elbows toward the mat while expanding your chest outward and driving your weight forward over their face. The cross-grip configuration creates a scissoring action across both carotid arteries. Maintain steady increasing pressure without jerking or sudden force application.",
+        "description": "Drop your elbows toward the mat while expanding your chest outward and bringing your weight slowly forward, not onto their face. The cross-grip configuration creates a scissoring action across both carotid arteries. Maintain steady increasing pressure without jerking or sudden force application.",
         "timing": "3-5 seconds of progressive squeeze"
       },
       {
         "step_number": 7,
         "action": "Maintain pressure through completion",
-        "description": "Keep your hips heavy and your head low as the choke sets in. If the opponent bridges, ride with the movement while keeping collar tension constant. The posted leg drives into the mat to resist any late escape attempts. Hold steady pressure until the tap or verbal signal; if they go limp, let go at once.",
-        "timing": "2-5 seconds until tap"
+        "description": "Keep your hips heavy and your head low as the choke sets in. If the opponent bridges, ride with the movement without pulling on the collar, and close it slowly again when they lie flat. The posted leg drives into the mat to resist any late escape attempts. Hold steady pressure until the tap or verbal signal; if they go limp, let go at once.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -194,7 +194,7 @@
       {
         "counter": "Bridge toward posted leg during second grip insertion when both attacker hands are committed",
         "effectiveness": "Medium",
-        "your_response": "Post your free hand momentarily and ride the bridge while maintaining first collar grip tension; use the post-bridge settling moment to immediately reinsert the second grip as they return flat",
+        "your_response": "Post your free hand momentarily and ride the bridge with the first collar grip closed and no pull on it; use the post-bridge settling moment to immediately reinsert the second grip as they return flat",
         "targets_outcome": "3-4 Mount/Top"
       },
       {
@@ -541,7 +541,7 @@
       },
       {
         "question": "What is the safest approach to tapping when caught in a cross collar choke from 3-4 mount?",
-        "answer": "Tap immediately and clearly as soon as you feel choking pressure compressing your carotid arteries or when you recognize that both grips are set deep and you cannot strip them. Use a firm, repeated hand tap on the attacker's body or the mat, combined with a verbal tap saying 'tap.' Blood chokes can cause unconsciousness within 5-10 seconds of full application, so there is no benefit to enduring a fully locked choke. Tap early in training to protect long-term brain health.",
+        "answer": "Tap immediately and clearly as soon as you feel choking pressure compressing your carotid arteries or when you recognize that both grips are set deep and you cannot strip them. Use a firm, repeated hand tap on the attacker's body or the mat, combined with a verbal tap saying 'tap.' Blood chokes can cause unconsciousness within 5-10 seconds of full application, so there is no benefit to enduring a fully locked choke. Tap early to protect long-term brain health.",
         "safety_critical": true,
         "answer_line": "Tap early, firmly, and say tap",
         "distractors": {

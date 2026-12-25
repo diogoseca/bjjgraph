@@ -52,7 +52,7 @@
         "recovery_time": "4-6 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. This is NOT a technique to 'snap on' in training.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. This is NOT a technique to 'snap on'.",
     "tap_signals": [
       "Verbal tap (say 'tap' loudly)",
       "Physical hand tap on partner or mat (multiple taps)",
@@ -226,7 +226,7 @@
       {
         "counter": "Hip escape explosively backward to extract the trapped leg from Inside Sankaku entirely and recover to guard",
         "effectiveness": "High",
-        "your_response": "Drive hips forward immediately to follow their retreat and maintain hip connection. If they create significant distance, prioritize maintaining the toe hold grip - the entanglement may loosen but the submission can still finish if the grip holds.",
+        "your_response": "Drive hips forward immediately to follow their retreat and maintain hip connection. If they create significant distance or pull hard, let the foot go and rebuild the position: their own pull already twists the ankle.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -271,7 +271,7 @@
       {
         "phase": "Controlled Application",
         "focus": "Pressure calibration and safety awareness",
-        "description": "With an established grip on a cooperative partner, practice extremely slow pressure application. Partner taps at first sign of discomfort. Develop feel for the submission mechanics, safe application speed, and the rotational range before structural damage."
+        "description": "With an established grip on a cooperative partner, practice extremely slow pressure application. Partner taps at first sign of discomfort. Develop feel for the submission mechanics, safe application speed, and the point where the slack ends, where you always stop."
       },
       {
         "phase": "Chain Drilling",
@@ -352,7 +352,7 @@
         "answer_line": "Stop, release slowly, check in",
         "distractors": {
           "plausible": [
-            "Let go abruptly and stand up",
+            "Open the legs, keep the foot turned",
             "Wait for a second tap first"
           ],
           "trap": [
@@ -464,10 +464,10 @@
     "key_principles": [
       "Deny the figure-four grip by curling your toes and pulling the foot up toward your shin before the opponent can wrap your forefoot",
       "Address the grip early - stripping hands during initial contact is far easier than breaking a locked figure-four",
-      "Rotate your body in the direction of the toe hold pressure to neutralize rotational force on the ankle",
+      "Rotate your body in the direction of the toe hold as the grip closes: one try, before the foot turns. Once it turns, tap at once",
       "Maintain awareness of both heel hook and toe hold threats simultaneously to avoid defending one and exposing the other",
-      "Prioritize grip fighting over positional escape when the toe hold is being applied to prevent ankle damage",
-      "Tap early when rotational pressure reaches your ankle in training - toe holds cause rapid multi-joint damage with minimal warning"
+      "Prioritize grip fighting over positional escape as soon as a hand takes your foot, and tap once the foot turns",
+      "Tap early when rotational pressure reaches your ankle - toe holds cause rapid multi-joint damage with minimal warning"
     ],
     "recognition_cues": [
       "Opponent releases their heel hook grip positioning and reaches toward your toes with their near hand",
@@ -491,7 +491,7 @@
         "risk": "Rotation may expose your heel to the inside heel hook as your foot position changes during the turn"
       },
       {
-        "action": "Explosive leg extraction by pushing opponent's hips away with free leg while their hands are committed to the toe hold grip",
+        "action": "Explosive leg extraction by pushing opponent's hips away with free leg as their hands reach for the toe hold grip",
         "when_to_use": "When opponent reaches for the toe hold and has relaxed their Inside Sankaku leg control; once the figure-four is locked on your foot, do not kick",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Full escape from the leg entanglement into guard recovery where you can establish closed guard",
@@ -528,7 +528,7 @@
       {
         "error": "Tapping too late after first feeling rotational pressure on the ankle",
         "consequence": "Toe holds attack multiple small joints simultaneously and damage can occur within milliseconds after initial pressure sensation",
-        "correction": "Tap as soon as you feel rotational pressure on your ankle in training - always err on the side of caution with foot locks"
+        "correction": "Tap as soon as you feel rotational pressure on your ankle, in training and in competition - always err on the side of caution with foot locks"
       }
     ],
     "flashcards": [
@@ -564,7 +564,7 @@
       },
       {
         "question": "What defensive options are available against the toe hold from Inside Sankaku?",
-        "answer": "Three primary defenses exist: early grip stripping before the figure-four locks using both hands to pry the opponent's fingers off your toes, body rotation in the direction of the twisting pressure to neutralize the rotational force on your ankle, and leg extraction by pushing the opponent's hips away with your free leg to break the Inside Sankaku entanglement while their hands are committed to the toe hold grip rather than leg control.",
+        "answer": "Three primary defenses exist: early grip stripping before the figure-four locks using both hands to pry the opponent's fingers off your toes, body rotation in the direction of the twist as the grip closes, before the foot turns, and leg extraction by pushing the opponent's hips away with your free leg to break the Inside Sankaku entanglement as their hands leave your leg to reach for the toe hold grip. Once the foot turns, none of the three is left: tap.",
         "safety_critical": false,
         "answer_line": "Strip grip, rotate, extract leg",
         "distractors": {

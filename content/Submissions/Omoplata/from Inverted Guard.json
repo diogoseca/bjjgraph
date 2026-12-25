@@ -178,13 +178,13 @@
       {
         "step_number": 5,
         "action": "Consolidate seated position",
-        "description": "Sit up fully with your weight heavy on the trapped arm. Your legs should pinch together with the trapped arm locked between your thigh and calf. Scoot your hips close to the opponent's shoulder so there is no space between your body and theirs. Walk your hips slightly toward their head to increase the angle.",
+        "description": "Sit up fully without dropping your weight on the trapped arm. Your legs should pinch together with the trapped arm locked between your thigh and calf. Scoot your hips close to the opponent's shoulder so there is no space between your body and theirs. Walk your hips slightly toward their head to increase the angle.",
         "timing": "2-3 seconds"
       },
       {
         "step_number": 6,
         "action": "Apply finishing pressure",
-        "description": "Lean your torso forward over the trapped arm while maintaining hip control. This drives the opponent's shoulder into internal rotation. Apply pressure slowly over four to six seconds, and at firm resistance hold there and wait for the tap. The breaking mechanics come from your upper body weight driving the arm toward the mat.",
+        "description": "Lean your torso forward over the trapped arm while maintaining hip control. This drives the opponent's shoulder into internal rotation. Apply pressure slowly over four to six seconds, and at firm resistance hold there and wait for the tap. The pressure comes from leaning your upper body forward slowly.",
         "timing": "3-5 seconds, slow and controlled"
       },
       {
@@ -277,7 +277,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the omoplata from inverted guard primarily attack?",
-        "answer": "The omoplata attacks the shoulder joint complex, specifically targeting the rotator cuff muscles and tendons through forced internal rotation and extension beyond the joint's natural range. The primary stress falls on the supraspinatus, infraspinatus, and subscapularis tendons, with secondary pressure on the AC joint and shoulder capsule. The lever created by your legs against the opponent's upper arm forces the humeral head into a compromised position within the glenoid fossa.",
+        "answer": "The omoplata attacks the shoulder joint complex, specifically targeting the rotator cuff muscles and tendons through forced internal rotation and extension to the end of the joint's range. The primary stress falls on the supraspinatus, infraspinatus, and subscapularis tendons, with secondary pressure on the AC joint and shoulder capsule. The lever created by your legs against the opponent's upper arm forces the humeral head into a compromised position within the glenoid fossa.",
         "safety_critical": false,
         "answer_line": "Shoulder rotator cuff",
         "distractors": {
@@ -307,7 +307,7 @@
       },
       {
         "question": "What is the point of no escape for the opponent during the omoplata from inverted guard?",
-        "answer": "The point of no escape occurs when you have achieved perpendicular positioning with hip control established and your hips scooted tight against the opponent's shoulder. Once the hip control grip prevents their forward roll and your body weight is loaded onto the trapped arm with no space between your hips and their shoulder, the only remaining option is to tap. Before this point, they can still roll forward, posture, or strip grips to escape.",
+        "answer": "The point of no escape occurs when you have achieved perpendicular positioning with hip control established and your hips scooted tight against the opponent's shoulder. Once the hip control grip prevents their forward roll and there is no space between your hips and their shoulder, the only remaining option is to tap. Before this point, they can still roll forward, posture, or strip grips to escape.",
         "safety_critical": false,
         "answer_line": "Hip control blocks forward roll",
         "distractors": {
@@ -510,12 +510,12 @@
       {
         "error": "Attempting the forward roll escape after the attacker has established hip control",
         "consequence": "Roll is blocked by the hip grip, wasting energy and leaving you in a worse position with the submission fully locked",
-        "correction": "Only attempt the forward roll in the window before hip control is established. If hip control is already secured, focus on posturing and creating space instead."
+        "correction": "Only attempt the forward roll in the window before hip control is established. If hip control is already secured, focus on posturing and creating space instead. Once your shoulder is under pressure and it does not go at once, tap."
       },
       {
         "error": "Panicking and pulling the trapped arm outward instead of turning into the attacker",
         "consequence": "Outward pulling increases the rotational torque on the shoulder and accelerates the submission",
-        "correction": "Turn your body toward the attacker and drive your shoulder forward to reduce the angle. Pulling away makes the omoplata tighter, not looser."
+        "correction": "Turn your body toward the attacker and drive your shoulder forward to reduce the angle. Pulling away makes the omoplata tighter, not looser. If the pressure does not go at once, tap."
       },
       {
         "error": "Dropping to knees when feeling the leg thread instead of maintaining base and posture",
@@ -614,7 +614,7 @@
       {
         "phase": "Phase 3 - Escape drilling with resistance",
         "focus": "Forward roll and stack escapes against progressive resistance",
-        "description": "Drill the forward roll escape and stack pass defense from progressively later stages of the omoplata entry. Partner increases resistance and adds hip control. Learn to assess which escape is available based on the stage and commit fully to the chosen defense."
+        "description": "Drill the forward roll escape and stack pass defense from progressively later stages of the omoplata entry. Partner increases resistance and adds hip control. Learn to assess which escape is available based on the stage and commit fully to the chosen defense. Once hip control is on and your shoulder is under pressure, do not roll: tap."
       },
       {
         "phase": "Phase 4 - Live positional sparring",

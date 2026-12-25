@@ -262,7 +262,7 @@ Attacking with the kneebar from straight ankle lock control requires reading def
 - Maintain constant leg-to-leg contact throughout the transition to prevent the opponent from retracting their leg
 - Position the opponent's knee directly over your hip bone before applying any extension pressure
 - Triangle your legs tightly around the opponent's thigh to prevent them from pulling free or rotating out
-- Finish with hip extension and back arch, not arm pulling - your hips generate the breaking force
+- Finish with hip extension and back arch, not arm pulling - your hips generate the force
 - Control the foot to prevent the opponent from rotating their knee out of the hyperextension line
 
 
@@ -296,7 +296,7 @@ Attacking with the kneebar from straight ankle lock control requires reading def
 3. **Reposition hips under the knee**: Scoot your hips so the opponent's knee cap sits directly on top of your hip bone. Your hip acts as the fulcrum for the hyperextension lever. If the knee is too far above or below your hip line, the submission loses mechanical efficiency. Use your free leg to push off the mat and drive your hips into position. (Timing: Simultaneous with step 2, 1-2 seconds)
 4. **Establish leg triangle around the thigh**: Cross your legs over the opponent's trapped thigh, creating a figure-four or triangle configuration that pins their leg against your body. Your inside leg hooks behind their thigh while your outside leg crosses over your inside ankle. This prevents them from pulling their leg free or rotating their knee out of the submission line. (Timing: 1-2 seconds after hip positioning)
 5. **Secure the foot and prevent rotation**: Trap the opponent's foot under your armpit or pin it against your shoulder. The foot must be controlled to prevent the opponent from rotating their knee medially or laterally, which would allow them to escape the hyperextension angle. Squeeze your elbow tight against your ribs to lock the foot position in place. (Timing: 0.5-1 second, immediate after leg triangle)
-6. **Apply progressive hip extension**: Bridge your hips upward while pulling the thigh tight to your chest and arching your back. The force comes from hip extension driving the knee over your hip bone while your arms prevent the thigh from sliding away. Apply pressure slowly; when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap. (Timing: 2-4 seconds of progressive pressure application)
+6. **Apply progressive hip extension**: Bridge your hips upward while pulling the thigh tight to your chest and arching your back. The force comes from hip extension driving the knee over your hip bone while your arms prevent the thigh from sliding away. Apply pressure slowly; when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap. (Timing: 3-5 seconds of progressive pressure, then hold)
 7. **Adjust finishing angle if needed**: If the opponent resists initial pressure by tightening their hamstring or attempting to bend the knee, micro-adjust your hip angle by turning slightly toward their centerline. This changes the vector of force and overcomes muscular resistance. Keep the pressure where it is while you adjust, and never push harder against a knee that gives no more. (Timing: Ongoing adjustments during finishing pressure)
 
 
@@ -321,8 +321,8 @@ Attacking with the kneebar from straight ankle lock control requires reading def
 
 <p class="section-subtitle">How might your opponent defend against Kneebar from Straight Ankle Lock Control?</p>
 
-- **Opponent bends knee aggressively and pulls heel toward their glute to prevent extension** (Effectiveness: High) - Your Response: Maintain thigh control and wait for the leg to fatigue, or switch back to ankle lock attacks on the now-bent leg. You can also insert your forearm behind their knee to prevent full flexion. → Leads to [[Positions/Straight Ankle Lock Control]]
-- **Opponent rotates their body toward you and attempts to come on top to pass your legs** (Effectiveness: Medium) - Your Response: Use your leg triangle to control their rotation speed and adjust your hip angle to maintain the knee over your hip line. Their rotation often tightens the kneebar if you maintain proper thigh control. → Leads to [[Positions/Straight Ankle Lock Control]]
+- **Opponent bends knee aggressively and pulls heel toward their glute to prevent extension** (Effectiveness: High) - Your Response: Maintain thigh control with your hips still, or switch back to ankle lock attacks on the now-bent leg. You can also insert your forearm behind their knee to prevent full flexion. → Leads to [[Positions/Straight Ankle Lock Control]]
+- **Opponent rotates their body toward you and attempts to come on top to pass your legs** (Effectiveness: Medium) - Your Response: Use your leg triangle to control their rotation speed and adjust your hip angle to maintain the knee over your hip line. Press nothing while they turn, because their own rotation can tighten the kneebar. Go on slowly once they lie still. → Leads to [[Positions/Straight Ankle Lock Control]]
 - **Opponent pushes your hips away with their free leg to create distance and extract the trapped leg** (Effectiveness: Medium) - Your Response: Pinch your knees together tightly and pull their thigh into your chest to counteract the pushing force. If they create significant distance, follow their movement by scooting your hips to maintain alignment. → Leads to [[Positions/Straight Ankle Lock Control]]
 - **Opponent stands up explosively and attempts to stack or slam to break the control** (Effectiveness: Low) - Your Response: Do not hang your weight from the leg: when they stand, the knee straightens under you both. Keep the thigh grip and your knees closed without pushing your hips, and bring them down slowly. If they lift you or start to stack or slam, let the leg go. → Leads to [[Positions/Closed Guard]]
 
@@ -379,13 +379,13 @@ Attacking with the kneebar from straight ankle lock control requires reading def
 Practice the ankle-to-thigh grip transition in isolation with a compliant partner. Focus on maintaining leg contact throughout, correct hip positioning under the knee, and establishing the leg triangle. No finishing pressure. 50+ repetitions per session until the movement is automatic.
 
 **Phase 2: Chain Drilling** - Ankle lock to kneebar flow
-Start from established straight ankle lock control, apply moderate ankle lock pressure, and have your partner perform each defensive trigger (leg straighten, stand up, rotate). Practice recognizing each trigger and flowing into the kneebar entry. Alternate triggers randomly.
+Start from established straight ankle lock control, hold the ankle lock without pressing, and have your partner perform each defensive trigger (leg straighten, stand up, rotate). Practice recognizing each trigger and flowing into the kneebar entry. Alternate triggers randomly.
 
 **Phase 3: Positional Sparring** - Live entries against progressive resistance
 Begin from straight ankle lock control with your partner defending at 50-70% intensity. Work the full chain from ankle lock threat through kneebar transition and controlled finish. Partner provides realistic defensive reactions while allowing you to practice reading and responding.
 
 **Phase 4: Full Integration** - Competition application in live rolling
-Incorporate the ankle lock to kneebar chain into live rolling. Focus on creating the straight ankle lock control entries and executing the full sequence against fully resisting opponents. Track success rate and identify which defensive triggers you exploit most effectively.
+Incorporate the ankle lock to kneebar chain into live rolling. Focus on creating the straight ankle lock control entries and executing the full sequence against fully resisting opponents. Track success rate and identify which defensive triggers you exploit most effectively. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

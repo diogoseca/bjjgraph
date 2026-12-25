@@ -164,7 +164,7 @@ Success depends on patience and systematic control breakdown rather than explosi
 
 - Keep elbows pinched tight to your torso throughout the finishing sequence to prevent the opponent from inserting defensive frames between your arms and body
 
-- Apply pressure progressively in training - millimeters of rotation, never inches - because knee ligaments provide zero pain warning before catastrophic failure
+- Apply pressure progressively - millimeters of rotation, never inches - because knee ligaments provide zero pain warning before catastrophic failure
 
 - Maintain the figure-four leg configuration throughout the finish to prevent last-second knee line clearance that would neutralize the rotational attack
 

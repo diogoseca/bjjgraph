@@ -65,7 +65,7 @@ description: "The Omoplata from Spider Guard pushes and pulls with your feet on 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Omoplata from Spider Guard",
-  "description": "The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to crank the trapped arm's shoulder joint.",
+  "description": "The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to turn the trapped arm's shoulder joint slowly.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -75,7 +75,7 @@ description: "The Omoplata from Spider Guard pushes and pulls with your feet on 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to crank the trapped arm's shoulder joint.**
+**The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to turn the trapped arm's shoulder joint slowly.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -253,7 +253,7 @@ Strategically, the omoplata from spider guard creates a powerful dilemma: oppone
 
 - Posture and arm extraction: Drive hips forward, straighten your spine, and work the trapped arm back through the opponent's legs by circling your elbow toward their hip
 
-- Back step and spin: Step your far leg behind you and spin your body in the direction that unwinds the shoulder lock, creating space to extract the arm
+- Back step and spin: Step your far leg behind you and spin your body in the direction that unwinds the shoulder lock, creating space to extract the arm; only before the shoulder is loaded, after that tap
 
 - Clasped hands to sweep defense: Clasp hands together to prevent arm extension, then use your base to drive into the opponent and create a scramble
 

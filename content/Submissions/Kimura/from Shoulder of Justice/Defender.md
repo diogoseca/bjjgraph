@@ -61,7 +61,7 @@ description: "The Kimura from Shoulder of Justice needs your near arm to reach o
       "name": "Your opponent has secured a figure-four grip on your arm—what is your primary defensive action?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately clasp both hands together as tightly as possible with your fingers interlocked, and pull your elbow forcefully against your ribs. This two-pronged defense prevents the arm from being isolated and limits the rotational arc. Simultaneously, bridge toward the attacker to disrupt their base. If you can turn your body toward them, you further reduce the rotation angle available. Do not attempt to simply pull your arm free—the figure-four provides too much mechanical advantage for that to work."
+        "text": "Immediately clasp both hands together as tightly as possible with your fingers interlocked, and pull your elbow forcefully against your ribs. This two-pronged defense prevents the arm from being isolated and limits the rotational arc. Simultaneously, bridge toward the attacker to disrupt their base. If you can turn your body toward them, you further reduce the rotation angle available. Do not attempt to simply pull your arm free—the figure-four provides too much mechanical advantage for that to work. If the arm is already turning and you cannot stop it at once, tap."
       }
     },
     {
@@ -333,7 +333,7 @@ Successfully clasp hands and maintain grip defense until the attacker abandons t
 ### 3. Attempting explosive scramble movements after the figure-four grip is fully secured
 
 - **Consequence**: Wastes energy against a mechanically superior position and can cause self-inflicted shoulder injury through uncontrolled movements against the locked grip
-- **Correction**: If the grip is fully locked, focus on clasping hands, pulling elbow tight, and waiting for a transition moment rather than wild scrambling
+- **Correction**: If the grip is fully locked, focus on clasping hands, pulling elbow tight, rather than wild scrambling; once the arm turns and you cannot stop it, tap
 
 ### 4. Turning away from the attacker to relieve shoulder pressure during the kimura setup
 
@@ -359,13 +359,13 @@ Successfully clasp hands and maintain grip defense until the attacker abandons t
 Partner establishes Shoulder of Justice and alternates between maintaining pressure and initiating kimura setups. Defender practices recognizing the transition from pressure to submission and responding with immediate hand clasping and elbow protection. No escape attempts—pure recognition training with 20+ repetitions per round.
 
 **Phase 2: Grip Defense Mechanics** - Hand clasping technique, elbow positioning, and turning into the attacker
-Partner secures the figure-four grip at various stages of completion. Defender practices clasping hands, pulling elbow tight, turning toward attacker, and bridging to disrupt base. Focus on the mechanical details of each defensive action in isolation before combining them into fluid defensive sequences.
+Partner secures the figure-four grip at various stages of completion. Defender practices clasping hands, pulling elbow tight, turning toward attacker, and bridging to disrupt base. Focus on the mechanical details of each defensive action in isolation before combining them into fluid defensive sequences. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Escape Timing and Guard Recovery** - Recognizing escape windows and converting defense into guard recovery
-Partner applies kimura with progressive resistance. Defender works on timing bridges and hip escapes to the moments when attacker transitions their weight for the finish. Practice converting successful kimura defense into half guard recovery using the space created during the scramble.
+Partner applies kimura with progressive resistance. Defender works on timing bridges and hip escapes to the moments when the attacker moves their weight, before the arm turns; once it turns and you cannot stop it, tap. Practice converting successful kimura defense into half guard recovery using the space created during the scramble.
 
 **Phase 4: Live Defensive Sparring** - Full-resistance positional sparring from Shoulder of Justice bottom
-Positional rounds starting from Shoulder of Justice bottom against unrestricted top player. Defender must survive all submission attempts including but not limited to the kimura. Track success rate of prevention versus late-stage escapes and work to increase the ratio of early prevention through arm discipline.
+Positional rounds starting from Shoulder of Justice bottom against unrestricted top player. Defender defends all submission attempts, not only the kimura, and taps as soon as a turn cannot be stopped. Track success rate of prevention versus late-stage escapes and work to increase the ratio of early prevention through arm discipline.
 
 
 

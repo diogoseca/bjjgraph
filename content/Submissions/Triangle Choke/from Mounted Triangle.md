@@ -114,7 +114,7 @@ description: "With the Triangle Choke from Mounted Triangle, gravity helps you. 
 
 <section id="overview" class="content-section">
 
-The triangle choke from mounted triangle combines the positional dominance of mount with devastating blood choke mechanics, creating one of the highest-percentage submission finishes in Brazilian Jiu-Jitsu. Unlike standard triangles from guard where the attacker works against gravity, the mounted variation uses gravity as an ally, allowing the top player to settle weight into the choke while maintaining superior positioning throughout the finishing sequence.
+The triangle choke from mounted triangle combines the positional dominance of mount with devastating blood choke mechanics, creating one of the highest-percentage submission finishes in Brazilian Jiu-Jitsu. Unlike standard triangles from guard where the attacker works against gravity, the mounted variation uses gravity as an ally, allowing the top player to stay heavy on the chest while maintaining superior positioning throughout the finishing sequence.
 
 The biomechanics center on compressing both carotid arteries using the legs and the defender's own trapped shoulder. From mounted triangle, the attacker has exceptional angle control and can use downward pressure to amplify the choke. The position rewards patient practitioners who establish proper structure before committing to the squeeze rather than rushing the finish.
 
@@ -180,7 +180,7 @@ Strategically, this submission represents the culmination of a mount attack sequ
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute and finish | Escape and survive |
-| **Key Principles** | Use gravity as your primary finishing tool by settling weigh... | Chin tuck is your first and most urgent priority — drive you... |
+| **Key Principles** | Use gravity to hold the position, with your weight on their ... | Chin tuck is your first and most urgent priority — drive you... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -194,7 +194,7 @@ Strategically, this submission represents the culmination of a mount attack sequ
 ### Key Principles
 
 
-- Use gravity as your primary finishing tool by settling weight through the triangle structure rather than relying solely on leg squeeze
+- Use gravity to hold the position, with your weight on their chest and your base leg; the choke itself comes from slowly closing the legs
 
 - Establish proper perpendicular angle before attempting the finish — the choke requires your legs to cross the neck at approximately 90 degrees to the spine
 
@@ -220,9 +220,9 @@ Strategically, this submission represents the culmination of a mount attack sequ
 
 - **Manage the Trapped Arm**: Ensure the opponent's trapped arm is driven across your centerline so their shoulder acts as a compr...
 
-- **Settle Weight and Apply Progressive Squeeze**: Lower your hips toward the mat while maintaining the triangle lock, using your body weight to drive ...
+- **Settle Weight and Apply Progressive Squeeze**: Lower your hips toward the mat while maintaining the triangle lock, with your weight on their chest ...
 
-- **Tighten and Grab Shin for Maximum Pressure**: Reach down with your free hand and grab your own shin on the choking leg, pulling it toward you to c...
+- **Take Out the Slack and Grab Shin**: Reach down with your free hand and grab your own shin on the choking leg, pulling it toward you to c...
 
 - **Monitor Response and Maintain or Transition**: Hold the fully locked position while monitoring for tap signals, including verbal taps, hand taps on...
 

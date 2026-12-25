@@ -87,7 +87,7 @@ description: "The Armbar from Knee on Belly punishes a push on your knee: catch 
       "name": "They clasp their hands against your knee-on-belly armbar — what are your two main responses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The first response is a grip attack: wedge your forearm under their clasped hands while controlling the wrist, then pry the hands apart using your entire body rather than just finger strength. The second and often more effective response is transitioning to a belly-down armbar by rotating face-down while maintaining the arm. The belly-down position dramatically increases your breaking leverage against clasped hands because your entire body weight rotates into the grip break. The moment the hands come apart, stop: the arm must not shoot straight under your weight. Choose belly-down when the standard grip attack fails after two attempts."
+        "text": "The first response is a grip attack: wedge your forearm under their clasped hands while controlling the wrist, then pry the hands apart slowly, with your hips still. The second response, when the grip still holds after two attempts, is to let go of the armbar and settle back into knee on belly or side control. Do not turn belly-down onto clasped hands: when they open, the arm shoots straight under your whole weight."
       }
     },
     {
@@ -314,7 +314,7 @@ Attacking the armbar from knee on belly requires converting the opponent's natur
 
 <p class="section-subtitle">How might your opponent defend against Armbar from Knee on Belly?</p>
 
-- **Opponent clasps hands together forming a defensive grip to prevent arm extension** (Effectiveness: High) - Your Response: Attack the grip by prying with your near hand on their wrist while wedging your forearm under their clasped hands. Alternatively, switch to a belly-down armbar rotation by turning face-down, which opens clasped hands with your body weight. Stop the moment they come apart, then straighten the arm slowly. → Leads to [[Positions/Knee on Belly]]
+- **Opponent clasps hands together forming a defensive grip to prevent arm extension** (Effectiveness: High) - Your Response: Attack the grip by prying with your near hand on their wrist while wedging your forearm under their clasped hands. If the grip holds, go back to knee on belly or side control: do not turn face-down onto clasped hands, because the arm shoots straight under your weight when they open. → Leads to [[Positions/Knee on Belly]]
 - **Opponent turns into you and sits up during the leg swing, preventing you from securing the armbar position** (Effectiveness: High) - Your Response: If they sit up early, abandon the armbar and transition back to knee on belly or side control. Use their forward momentum to set up a guillotine or arm triangle if they come forward aggressively. → Leads to [[Positions/Knee on Belly]]
 - **Opponent bridges and rolls toward you during the finishing phase to stack and create space for escape** (Effectiveness: Medium) - Your Response: Keep your near leg heavy across their torso to prevent the roll. If they begin turning, angle your body slightly away from the roll direction and tighten knee squeeze. If they complete the roll, transition to a belly-down armbar finish. → Leads to [[Positions/Closed Guard]]
 - **Opponent retracts arm quickly before wrist capture is secured and recovers guard position** (Effectiveness: Medium) - Your Response: If you lose the arm before committing to the leg swing, do not chase it. Return to knee on belly pressure and wait for the next push reaction. Attempting the armbar without wrist control leads to scrambles and guard recovery. → Leads to [[Positions/Closed Guard]]
@@ -380,7 +380,7 @@ Drill the two-on-one wrist capture and leg swing as isolated movements from stat
 Practice the full sequence from establishing KOB pressure through provoking the push reaction to completing the leg swing. Partner provides the push reaction at realistic timing. Develop the feel for when the arm is committed enough to attack.
 
 **Phase 3: Finishing Mechanics** - Hip elevation and controlled extension
-Focus specifically on the finishing phase: knee squeeze, arm positioning with thumb up, and progressive hip elevation. Partner provides moderate grip defense to develop breaking pressure. Emphasize controlled application speed.
+Focus specifically on the finishing phase: knee squeeze, arm positioning with thumb up, and progressive hip elevation. Partner provides moderate grip defense and lets the grip open slowly, so that the arm never shoots straight. Emphasize controlled application speed.
 
 **Phase 4: Counter Integration** - Responding to defensive reactions during the submission
 Partner defends with realistic counters including clasped hands, bridging, and turning in. Practice grip breaks, belly-down transitions, and knowing when to abandon the armbar and return to positional control.

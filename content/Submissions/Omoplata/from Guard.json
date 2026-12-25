@@ -222,7 +222,7 @@
       {
         "step_number": 7,
         "action": "Control far arm and prevent escape adjustments",
-        "description": "Throughout the finish, use your free hand to control their far arm at the wrist or grabbing their belt/pants at the far hip. This prevents them from posting or rolling forward to escape. If they attempt to roll, you can ride the roll to sweep to mount or take their back. Maintain constant connection between your hips and their back.",
+        "description": "Throughout the finish, use your free hand to control their far arm at the wrist or grabbing their belt/pants at the far hip. This prevents them from posting or rolling forward to escape. If they attempt to roll, stop pushing your hips and ride the roll to sweep to mount or take their back. Maintain constant connection between your hips and their back.",
         "timing": "Continuous throughout finish"
       }
     ],
@@ -230,7 +230,7 @@
       {
         "counter": "Rolling forward over their trapped shoulder to relieve pressure",
         "effectiveness": "High",
-        "your_response": "Recognize the roll early and ride with them while maintaining leg triangle and hip connection. As they roll, immediately take mount position or transition to their back. The roll attempt is actually a sweep opportunity - use your momentum to secure top position.",
+        "your_response": "Recognize the roll early and ride with them with the leg triangle closed but without pushing your hips. As they roll, immediately take mount position or transition to their back. The roll attempt is actually a sweep opportunity - use your momentum to secure top position.",
         "targets_outcome": "Closed Guard/Top"
       },
       {
@@ -285,7 +285,7 @@
         "correction": "Your leg should swing over the meat of their shoulder with your calf across their upper back, not over their head. The contact point is their shoulder, not their neck. This lower position gives you better leverage and control."
       },
       {
-        "error": "Applying explosive or jerking motion during the finish in training",
+        "error": "Applying explosive or jerking motion during the finish",
         "consequence": "SEVERE RISK: Immediate rotator cuff tear, shoulder dislocation, or labrum damage without warning",
         "correction": "CRITICAL SAFETY: Apply pressure slowly over 3-5 seconds minimum. Extend hips in smooth, controlled motion and stop immediately at first resistance. In training, apply only enough pressure for partner to recognize the position - never finish fully. In competition too, build it slowly and hold at the first resistance."
       },
@@ -370,7 +370,7 @@
       },
       {
         "question": "How is the omoplata both submission and sweep, and which defensive reactions create the sweep?",
-        "answer": "The Omoplata creates mechanical pressure that forces opponent into predictable reactions. When they feel shoulder pressure, most opponents will either roll forward over their trapped shoulder or turn away toward the trapped arm. The forward roll can be ridden to sweep to mount position while maintaining the leg triangle. The turning motion exposes their back for a back take. This dual-threat nature makes the Omoplata valuable even when the submission finish is low percentage - the position forces movement that creates scoring opportunities.",
+        "answer": "The Omoplata creates mechanical pressure that forces opponent into predictable reactions. When they feel shoulder pressure, most opponents will either roll forward over their trapped shoulder or turn away toward the trapped arm. The forward roll can be ridden to sweep to mount position with the leg triangle closed but without pushing your hips. The turning motion exposes their back for a back take. This dual-threat nature makes the Omoplata valuable even when the submission finish is low percentage - the position forces movement that creates scoring opportunities.",
         "safety_critical": false,
         "answer_line": "Roll gives sweep, turn gives back",
         "distractors": {
@@ -475,7 +475,7 @@
       },
       {
         "question": "What defines the omoplata's point of no escape, and how do you recognize your opponent passed it?",
-        "answer": "The point of no escape occurs when your leg triangle is fully secured with hips flush against their back, their trapped arm is bent at approximately 90 degrees with elbow past their hip line, and their far arm is controlled preventing the posting escape. Visual indicators include: opponent's face is turned toward the mat (not toward you), their trapped shoulder is already in internal rotation, and their body weight has shifted forward onto their trapped side. At this point, even minimal hip extension creates submission pressure. In training, this is actually where you should stop - recognizing the submission is secured without needing to finish with pressure.",
+        "answer": "The point of no escape occurs when your leg triangle is fully secured with hips flush against their back, their trapped arm is bent at approximately 90 degrees with elbow past their hip line, and their far arm is controlled preventing the posting escape. Visual indicators include: opponent's face is turned toward the mat (not toward you), their trapped shoulder is already in internal rotation, and their body weight has shifted forward onto their trapped side. At this point, even minimal hip extension creates submission pressure. This is where you should stop - recognizing the submission is secured without needing to finish with pressure.",
         "safety_critical": false,
         "answer_line": "Legs locked, hips flush, face down",
         "distractors": {
@@ -540,7 +540,7 @@
       "Opponent breaks your posture and begins shifting their hips to an angle while controlling your sleeve or wrist with an overhook - this is the initial setup phase indicating Omoplata entry",
       "You feel opponent's leg swinging upward and over your shoulder while their opposite leg hooks under your torso - this is the leg insertion phase and your last high-percentage escape window",
       "Opponent begins sitting up perpendicular to you while their legs squeeze your trapped arm against their hip - this signals they are establishing the finishing position and escape difficulty increases dramatically",
-      "Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap or execute emergency escape immediately",
+      "Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap immediately",
       "Opponent releases their closed guard and creates a significant hip angle while maintaining overhook control on one of your arms - pre-entry warning sign"
     ],
     "defensive_options": [
@@ -593,7 +593,7 @@
       {
         "error": "Attempting to pull the arm out after the leg triangle is fully secured",
         "consequence": "The leg triangle creates a mechanical lock that makes arm extraction nearly impossible. Pulling aggressively against this lock can self-inflict shoulder strain and wastes energy while opponent establishes finishing position.",
-        "correction": "If the leg triangle is locked, stop attempting arm extraction and immediately commit to a forward roll escape or stack defense. The arm extraction window closes once legs are triangled - recognize this and switch to appropriate escape."
+        "correction": "If the leg triangle is locked, stop attempting arm extraction and immediately commit to a forward roll escape or stack defense, while your shoulder is not under pressure yet; once it is, tap. The arm extraction window closes once legs are triangled - recognize this and switch to appropriate escape."
       },
       {
         "error": "Rolling forward without commitment or proper timing",
@@ -619,7 +619,7 @@
     "flashcards": [
       {
         "question": "What are the three defensive windows against the omoplata, and which offers the best escape odds?",
-        "answer": "The three windows are: (1) Before the leg swings over the shoulder - highest percentage, where posture maintenance and arm extraction prevent the position entirely; (2) During the transition before the attacker sits up - moderate difficulty, where forward roll and stack defenses are available; (3) Once the attacker establishes full finishing position with hip connection - lowest percentage, where options narrow to emergency roll or tap. Window one is exponentially easier because you are preventing the position rather than escaping it. Each subsequent window requires more effort, carries more injury risk, and has lower success probability.",
+        "answer": "The three windows are: (1) Before the leg swings over the shoulder - highest percentage, where posture maintenance and arm extraction prevent the position entirely; (2) During the transition before the attacker sits up - moderate difficulty, where forward roll and stack defenses are available; (3) Once the attacker establishes full finishing position with hip connection - lowest percentage, where only the tap is left. Window one is exponentially easier because you are preventing the position rather than escaping it. Each subsequent window requires more effort, carries more injury risk, and has lower success probability.",
         "safety_critical": false,
         "answer_line": "Before leg swings over is easiest",
         "distractors": {
@@ -782,7 +782,7 @@
     },
     {
       "variation_name": "Omoplata Sweep to Mount",
-      "description": "When opponent begins to roll forward to escape the shoulder pressure, maintain your leg triangle and ride their roll. As they complete the forward roll, you end up in mount position with excellent control.",
+      "description": "When opponent begins to roll forward to escape the shoulder pressure, keep your leg triangle closed, stop pushing your hips and ride their roll. As they complete the forward roll, you end up in mount position with excellent control.",
       "when_to_use": "Deploy when opponent attempts the forward roll defense, which is their most common escape. Instead of preventing the roll, encourage it and follow through to secure mount. This sweep is often higher percentage than the submission finish."
     }
   ]

@@ -17,7 +17,7 @@
     "gi": 40,
     "nogi": 40
   },
-  "summary": "Flying Armbar from Closed Guard is a high-risk aerial submission where you trap the standing opponent's arm, swing your hips upward, and rotate into an armbar mid-flight to hyperextend their elbow as you land.",
+  "summary": "Flying Armbar from Closed Guard is a high-risk aerial submission where you trap the standing opponent's arm, swing your hips upward, rotate into the armbar position mid-flight, land softly, and only then straighten their elbow slowly.",
   "overview": "The Flying Armbar is an explosive aerial submission that combines dynamic movement with precise timing to attack the elbow joint. This high-risk, high-reward technique involves jumping into armbar position from standing, typically when the opponent is standing in or attempting to pass your guard. The technique requires exceptional coordination, timing, and spatial awareness to execute safely and effectively.\n\nHistorically popularized in mixed martial arts and sport jiu-jitsu competition, the Flying Armbar represents a commitment to offensive action that can catch opponents off-guard. The submission works by using your entire body weight and momentum to break down the opponent's posture while simultaneously securing their arm in an extended position. The aerial entry creates tremendous leverage that makes it difficult for opponents to defend once the technique is properly initiated.\n\nWhile spectacular when successful, the Flying Armbar carries significant risks in both training and competition. Mistiming the entry can result in failed attempts that leave you vulnerable to passes or counterattacks. More critically, the dynamic nature of the technique presents injury risks to both practitioners when executed without proper control. This submission should only be attempted by advanced practitioners who have mastered fundamental armbar mechanics and developed the athletic ability required for safe execution.",
   "safety_considerations": {
     "injury_risks": [
@@ -165,11 +165,11 @@
     "key_principles": [
       "Timing and opponent reaction: Success depends on reading opponent's base and timing your jump when they're extended or off-balance",
       "Arm isolation before flight: Secure sleeve and wrist control before initiating the jumping motion to ensure proper arm capture",
-      "Hip placement is critical: Your hips must land across opponent's chest/shoulder line to create proper breaking angle",
+      "Hip placement is critical: Your hips must land across opponent's chest/shoulder line to create the right angle for the finish",
       "Leg configuration controls posture: Top leg over face, bottom leg under armpit creates the frame that prevents opponent escape",
       "Commitment to the technique: Half-committed attempts fail and create dangerous positions - once initiated, follow through completely",
       "Falling mechanics protect both practitioners: Proper breakfall technique prevents injury to yourself and allows controlled descent",
-      "Immediate arm extension: Once airborne, pull the arm across your centerline and extend hips to create finishing pressure"
+      "Arm held, not extended: Once airborne, hold the arm across your centerline with the elbow bent; raise your hips slowly only after you have both landed"
     ],
     "setup_requirements": [
       "Strong sleeve and wrist control (preferably two-on-one grip) to prevent opponent pulling arm free during jump",
@@ -209,8 +209,8 @@
       {
         "step_number": 5,
         "action": "Control the landing",
-        "description": "Land on your back/shoulders with proper breakfall technique, distributing impact across your shoulder blades rather than your spine. Your hips should land across opponent's chest/shoulder line. As you land, immediately squeeze your knees together and pull the controlled arm tight to your chest. Your training partner should be allowed to base with their free hand and lower themselves in a controlled manner - never pull them down violently.",
-        "timing": "Controlled landing over 1-2 seconds in training"
+        "description": "Land on your back/shoulders with proper breakfall technique, distributing impact across your shoulder blades rather than your spine. Your hips should land across opponent's chest/shoulder line. Neither the fall nor your hips may straighten the arm: keep their elbow bent until you both lie still. Then squeeze your knees together and hold the controlled arm to your chest. Your training partner should be allowed to base with their free hand and lower themselves in a controlled manner - never pull them down violently.",
+        "timing": "Controlled landing over 1-2 seconds"
       },
       {
         "step_number": 6,
@@ -220,9 +220,9 @@
       },
       {
         "step_number": 7,
-        "action": "Apply finishing pressure (SLOWLY in training)",
-        "description": "With position secured, lift your hips while pulling opponent's wrist down toward your chest. Your hip bones are the fulcrum behind the elbow joint. In training, apply this pressure extremely slowly over 3-5 seconds minimum, giving partner ample time to tap. In competition too the pressure is applied slowly. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap; let go immediately when it comes.",
-        "timing": "5-7 seconds minimum application in training"
+        "action": "Apply finishing pressure slowly",
+        "description": "With position secured, lift your hips while pulling opponent's wrist down toward your chest. Your hip bones are the fulcrum behind the elbow joint. Apply this pressure extremely slowly over 3-5 seconds minimum, in training and in competition, giving partner ample time to tap. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap; let go immediately when it comes.",
+        "timing": "5-7 seconds minimum"
       }
     ],
     "common_counters": [
@@ -266,7 +266,7 @@
       {
         "error": "Landing with excessive force or spiking onto opponent's arm",
         "consequence": "Immediate elbow injury to training partner, catastrophic joint damage possible",
-        "correction": "In training, control your descent and allow partner to base with free hand. Think 'land gently' not 'slam down'. This is absolute priority over securing the submission."
+        "correction": "Control your descent and allow partner to base with free hand. Think 'land gently' not 'slam down'. This is absolute priority over securing the submission."
       },
       {
         "error": "Poor breakfall technique resulting in neck/spine compression",
@@ -334,7 +334,7 @@
       },
       {
         "question": "What does the flying armbar attack, and what signs show the breaking point is being reached?",
-        "answer": "The flying armbar attacks the elbow joint, specifically hyperextending the elbow by applying force against the natural bending direction. The breaking point indicators include: the opponent's arm becoming fully extended with no remaining slack, feeling increasing tension in the ligaments as you apply hip pressure, the opponent's body beginning to rise off the mat as they try to relieve pressure, and visible straightening of the arm beyond its natural range. Do not wait for the later signs: stop when the arm is straight or gives no more before that, hold and wait for the tap.",
+        "answer": "The flying armbar attacks the elbow joint, specifically hyperextending the elbow by applying force against the natural bending direction. The breaking point indicators include: the opponent's arm becoming fully extended with no remaining slack, feeling increasing tension in the ligaments as you apply hip pressure, the opponent's body beginning to rise off the mat as they try to relieve pressure, and visible straightening of the arm. Do not wait for the later signs: stop when the arm is straight or gives no more before that, hold and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Arm straightens, no more slack",
         "distractors": {
@@ -439,7 +439,7 @@
       },
       {
         "question": "What hip and wrist mechanics create the actual breaking pressure in the flying armbar finish?",
-        "answer": "The breaking pressure is created through coordinated hip elevation and wrist control. Your hips drive upward like a bridge, creating a fulcrum point across the opponent's elbow joint using your hip bones or lower pelvis. Simultaneously, you pull their wrist down toward your chest, creating opposing forces that hyperextend the elbow. The arm must be positioned with the thumb pointing upward (internal rotation) so the elbow bends against your hip line. Control their wrist close to your sternum rather than letting it drift toward your shoulder, as this maintains optimal breaking angle and prevents them from rotating to relieve pressure.",
+        "answer": "The finishing pressure is created through coordinated hip elevation and wrist control. Your hips drive upward like a bridge, creating a fulcrum point across the opponent's elbow joint using your hip bones or lower pelvis. Simultaneously, you pull their wrist down toward your chest, creating opposing forces that hyperextend the elbow. The arm must be positioned with the thumb pointing upward (internal rotation) so the elbow bends against your hip line. Control their wrist close to your sternum rather than letting it drift toward your shoulder, as this keeps the angle and prevents them from rotating to relieve pressure. Raise the hips slowly and stop when the arm is straight.",
         "safety_critical": false,
         "answer_line": "Hips up, pull wrist to chest",
         "distractors": {
@@ -469,7 +469,7 @@
       },
       {
         "question": "What finishing errors let an opponent escape an otherwise secured flying armbar?",
-        "answer": "The most common finishing errors include: allowing their elbow to drift off-center from your hips which reduces breaking leverage, letting their thumb rotate outward which allows them to stack and relieve pressure, relaxing knee squeeze which creates space for arm extraction, positioning hips too high on their arm near the shoulder which reduces mechanical advantage, and rushing the finish before position is fully secured which telegraphs the submission and allows defensive reactions. Additionally, pulling their wrist toward your shoulder instead of your chest changes the breaking angle and makes escape easier through rotation.",
+        "answer": "The most common finishing errors include: allowing their elbow to drift off-center from your hips which reduces leverage, letting their thumb rotate outward which allows them to stack and relieve pressure, relaxing knee squeeze which creates space for arm extraction, positioning hips too high on their arm near the shoulder which reduces mechanical advantage, and rushing the finish before position is fully secured which telegraphs the submission and allows defensive reactions. Additionally, pulling their wrist toward your shoulder instead of your chest changes the angle and makes escape easier through rotation.",
         "safety_critical": false,
         "answer_line": "Elbow drifts off your hip line",
         "distractors": {
@@ -499,7 +499,7 @@
       },
       {
         "question": "What anatomical structure does the Flying Armbar attack, and in which direction does it fail?",
-        "answer": "The Flying Armbar attacks the elbow joint, hyperextending it past its natural range. The joint is loaded in its weakest plane when the defender's thumb points up and pinky toward your chest, so your hips have it at its end as soon as the arm is straight: hold there.",
+        "answer": "The Flying Armbar attacks the elbow joint, straightening it to the end of its range. The joint is loaded in its weakest plane when the defender's thumb points up and pinky toward your chest, so your hips have it at its end as soon as the arm is straight: hold there.",
         "safety_critical": false,
         "answer_line": "Elbow, hyperextended backward",
         "distractors": {
@@ -937,7 +937,7 @@
       {
         "phase": "Phase 3: Post-Landing Escape Drilling",
         "focus": "Escaping established armbar positions from aerial entries",
-        "description": "Partner lands in armbar position (placed gently, not from actual jump) and you practice the hitchhiker escape, stack escape, and grip defense from the specific angles created by flying armbar landings. Focus on the clasp-and-turn defense first as it is the most immediately applicable. Drill each escape path 20-30 times per side with progressive resistance from 30% to 70%."
+        "description": "Partner lands in armbar position (placed gently, not from actual jump) and you practice the hitchhiker escape, stack escape, and grip defense from the specific angles created by flying armbar landings. Focus on the clasp-and-turn defense first as it is the most immediately applicable. Drill each escape path 20-30 times per side with progressive resistance from 30% to 70%. Work only while the elbow is bent. Partner stops the moment the arm is straight; then tap."
       },
       {
         "phase": "Phase 4: Full Sequence Defense with Live Resistance",

@@ -290,7 +290,7 @@ Defending the Armbar from Side Control requires understanding the attack's seque
 - Turn into the attacker during the step-over phase to prevent them from completing the perpendicular position
 - Clasp hands together as an emergency defense to buy time, but immediately work to recover position rather than stalling
 - Control the attacker's leg crossing your face—if you can prevent the leg from settling, the armbar cannot be finished
-- Stack the attacker by driving your weight forward if caught in the finished position, closing the angle needed for hip extension
+- Stack the attacker by driving your weight forward if caught in the finished position with your elbow still bent, closing the angle needed for hip extension
 - Never allow both your arm to be isolated and your head to be controlled simultaneously—defend one to prevent the other
 
 
@@ -343,7 +343,7 @@ Defending the Armbar from Side Control requires understanding the attack's seque
 <p class="section-subtitle">How do you escape Armbar from Side Control?</p>
 
 - Turn into the attacker during the step-over transition to prevent perpendicular positioning and recover to side control bottom or half guard
-- Stack forward and drive weight over the attacker to close the extension angle, then extract the arm and recover top position
+- While your elbow is still bent, stack forward and drive weight over the attacker to close the extension angle, then extract the arm and recover top position
 - Bridge explosively as the attacker commits to the step-over, using their transitional instability to create a scramble
 - Extract the arm by rotating the elbow toward the mat when knees are loose, then immediately recover guard or posture
 
@@ -419,7 +419,7 @@ Partner pauses at three stages: arm isolation, step-over, and finished position.
 Partner executes the full armbar sequence at 50% speed and increasing to 80%. Defender must identify the attack and execute the correct defensive response in real time. Partner gives realistic reactions to defense attempts. Develop the ability to chain defensive options when the first choice is countered.
 
 **Phase 4: Live Positional Rounds** - Integrating armbar defense into full side control escape game
-Full resistance positional rounds starting from side control bottom. Attacker can attempt armbar along with all other submissions and transitions. Defender must survive all threats while working standard escapes, integrating armbar defense into their overall defensive framework rather than treating it as an isolated scenario.
+Full resistance positional rounds starting from side control bottom. Attacker can attempt armbar along with all other submissions and transitions. Defender works standard escapes against all threats and taps as soon as a lock is closed, integrating armbar defense into their overall defensive framework rather than treating it as an isolated scenario.
 
 
 

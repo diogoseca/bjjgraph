@@ -324,7 +324,7 @@ Attacking the toe hold from Inside Sankaku requires maintaining your leg entangl
 - **Straighten and boot the trapped leg to create distance and relieve rotational pressure on the ankle** (Effectiveness: High) - Your Response: Tighten Inside Sankaku leg configuration by squeezing knees together and driving hips forward to prevent extension. Use your outside leg to press down on their thigh above the knee. → Leads to [[Positions/Inside Sankaku]]
 - **Rotate entire body in the direction of the toe hold twist to neutralize the torque on the ankle joint** (Effectiveness: Medium) - Your Response: Follow their rotation with your body and hold the foot without turning it any further: their own turn already loads the ankle. If they rotate far enough, transition to the inside heel hook as their heel becomes exposed from the rotation. → Leads to [[Positions/Inside Sankaku]]
 - **Use both hands to strip the figure-four grip by prying fingers off the toes and breaking the wrist connection** (Effectiveness: Medium) - Your Response: Pinch elbows tighter to your ribcage and bury the foot deeper against your chest. If they commit both hands to grip fighting, their upper body defense is compromised for potential position changes. → Leads to [[Positions/Inside Sankaku]]
-- **Hip escape explosively backward to extract the trapped leg from Inside Sankaku entirely and recover to guard** (Effectiveness: High) - Your Response: Drive hips forward immediately to follow their retreat and maintain hip connection. If they create significant distance, prioritize maintaining the toe hold grip - the entanglement may loosen but the submission can still finish if the grip holds. → Leads to [[Positions/Closed Guard]]
+- **Hip escape explosively backward to extract the trapped leg from Inside Sankaku entirely and recover to guard** (Effectiveness: High) - Your Response: Drive hips forward immediately to follow their retreat and maintain hip connection. If they create significant distance or pull hard, let the foot go and rebuild the position: their own pull already twists the ankle. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -379,7 +379,7 @@ Attacking the toe hold from Inside Sankaku requires maintaining your leg entangl
 Practice securing the toe hold grip on a stationary partner's foot. Focus on hand placement across the metatarsals, wrist blade positioning, and figure-four lock mechanics. No pressure application during this phase - build grip muscle memory only.
 
 **Controlled Application** - Pressure calibration and safety awareness
-With an established grip on a cooperative partner, practice extremely slow pressure application. Partner taps at first sign of discomfort. Develop feel for the submission mechanics, safe application speed, and the rotational range before structural damage.
+With an established grip on a cooperative partner, practice extremely slow pressure application. Partner taps at first sign of discomfort. Develop feel for the submission mechanics, safe application speed, and the point where the slack ends, where you always stop.
 
 **Chain Drilling** - Heel hook to toe hold transition flow
 Flow drill alternating between inside heel hook and toe hold based on partner's defensive reactions. When partner hides heel, transition to toe hold. When partner defends toes, return to heel hook. Build pattern recognition for when to switch attacks.

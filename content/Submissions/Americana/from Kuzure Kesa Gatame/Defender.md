@@ -359,13 +359,13 @@ Deny the americana through early recognition and arm positioning - keep elbow be
 Partner slowly walks through the americana setup while you practice identifying each phase: wrist reach, wrist pin, figure-four threading. Focus on establishing and maintaining the defensive 90-degree arm position. No resistance from partner - purely developing recognition timing and defensive posture habits.
 
 **Phase 2: Grip Defense and Stalling** - Last-line defensive grips and stalling techniques
-Partner establishes the figure-four at 50% resistance. Practice grabbing your own wrist, belt, or shorts to resist the paint. Work on combining grip defense with breathing control and maintaining composure under pressure. Develop awareness of how long each grip defense can sustain before needing to transition to positional escape.
+Partner establishes the figure-four at 50% resistance. Practice grabbing your own wrist, belt, or shorts to resist the paint. Work on combining grip defense with breathing control and maintaining composure under pressure. Develop awareness of how long each grip defense can sustain before needing to transition to positional escape. Partner holds the lock still; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Timed Escape Integration** - Combining submission defense with bridge and hip escape timing
 Partner attacks the americana at 60-70% effort with realistic grip transitions. Practice timing bridges to coincide with their grip changes, and hip escapes during their figure-four threading. Develop the ability to combine grip stalling with active escape sequences rather than treating them as separate defensive phases.
 
 **Phase 4: Full Resistance Survival** - Defending and escaping under competitive pressure
-Two-minute rounds starting in Kuzure Kesa Gatame bottom against 80-100% resistance. Goal is to defend all submission attempts and escape to guard or standing within the time limit. Track success rate across rounds to measure defensive improvement. Builds the composure, timing, and technical precision needed for real training and competition scenarios.
+Two-minute rounds starting in Kuzure Kesa Gatame bottom against 80-100% resistance. Goal is to defend all submission attempts and escape to guard or standing within the time limit. Tap as soon as you cannot stop the turn; that is part of the drill. Track success rate across rounds to measure defensive improvement. Builds the composure, timing, and technical precision needed for real training and competition scenarios.
 
 
 

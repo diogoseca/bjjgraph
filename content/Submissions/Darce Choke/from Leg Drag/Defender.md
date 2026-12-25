@@ -75,7 +75,7 @@ description: "When you turn in against a leg drag, the Darce Choke from Leg Drag
       "name": "At what point should you prioritize tapping rather than continuing to defend the Darce?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel bilateral carotid compression that you cannot relieve through any available technical escape. Signs that the choke is locked are pressure building in your face and a trapped arm you cannot move; tunnel vision means you are already late. Blood chokes produce unconsciousness within 4-8 seconds of full compression—there is no safe window to tough it out. Tapping early preserves your consciousness and prevents potential injury. In training, tap when you recognize the choke is locked rather than testing your tolerance, as unconsciousness can occur suddenly without warning."
+        "text": "You should tap immediately when you feel bilateral carotid compression that you cannot relieve through any available technical escape. Signs that the choke is locked are pressure building in your face and a trapped arm you cannot move; tunnel vision means you are already late. Blood chokes produce unconsciousness within 4-8 seconds of full compression—there is no safe window to tough it out. Tapping early preserves your consciousness and prevents potential injury. Tap when you recognize the choke is locked rather than testing your tolerance, as unconsciousness can occur suddenly without warning."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "When you turn in against a leg drag, the Darce Choke from Leg Drag
       "name": "The Darce is partly locked but their hips haven't sprawled — what escape remains?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the hip sprawl, you still have space to work. Your best option is to explosively posture upward while simultaneously pulling your trapped arm toward your hip to extract it from inside the choke. The opponent's grip is at its weakest before they add hip pressure. You can also try driving forward into the opponent to stack your weight on them, which compresses their arms and reduces their ability to squeeze. The key is acting immediately—once the hips sprawl, the mechanical advantage shifts decisively to the attacker and these escapes become nearly impossible."
+        "text": "Before the hip sprawl, you still have space to work. Your best option is to explosively posture upward while simultaneously pulling your trapped arm toward your hip to extract it from inside the choke. The opponent's grip is at its weakest before they add hip pressure. You can also try driving forward into the opponent to stack your weight on them, which compresses their arms and reduces their ability to squeeze. The key is acting immediately—once the hips sprawl, the mechanical advantage shifts decisively to the attacker and these escapes come too late: then tap."
       }
     }
   ]
@@ -223,7 +223,7 @@ Defending the Darce choke from leg drag requires understanding that your defensi
 - Prevention is paramount—defend the arm thread before it reaches through the far armpit, not after the grip locks
 - Keep your chin tucked and shoulder shrugged to close the neck-armpit channel whenever you turn toward the passer
 - Maintain active frames against the opponent's threading shoulder to prevent them from driving the arm deep
-- If the choke begins to lock, immediately address the trapped arm—extracting it converts the Darce into a loose headlock
+- While the choke is still open, address the trapped arm—extracting it converts the Darce into a loose headlock; once both sides of your neck are pressed, tap
 - Turn into the opponent rather than away once you feel the threading arm, as turning away opens the channel further
 - Manage your breathing and remain calm—panicking accelerates oxygen consumption and reduces the time you have to escape
 
@@ -330,7 +330,7 @@ Use the space created during a failed Darce attempt to recover guard. As the opp
 ### 5. Flattening out on your back when the choke pressure increases
 
 - **Consequence**: Flat positioning gives the opponent optimal angle for bilateral carotid compression and removes your ability to create defensive angles
-- **Correction**: Stay on your side or turn into the opponent. Maintaining an angle reduces the effectiveness of the choke and preserves your ability to frame and create space for escape.
+- **Correction**: Stay on your side or turn into the opponent. Maintaining an angle reduces the effectiveness of the choke and preserves your ability to frame and create space for escape. Once both sides of your neck are pressed, tap.
 
 
 
@@ -349,7 +349,7 @@ Partner establishes leg drag control and randomly attempts Darce entries. Defend
 Partner attempts Darce from leg drag with moderate speed. Defender practices the chin tuck and shoulder shrug combination with frames against the threading shoulder. Goal is to prevent the arm from advancing past the chin line. Reset if the arm threads through. Light resistance only.
 
 **Phase 3: Escape Under Pressure** - Technical escapes when the grip is partially or fully locked
-Partner locks the Darce grip at various stages of completion (partial thread, full thread without hips, full lock with hips). Defender practices arm extraction, posture, and rolling escapes from each stage. Progressive resistance to build timing and technique under realistic pressure.
+Partner stops at various stages (partial thread, full thread without hips, grip closed with hips) and does not squeeze at any of them. Defender practices arm extraction, posture, and rolling escapes from each stage. Progressive resistance to build timing and technique under realistic pressure.
 
 **Phase 4: Live Defensive Integration** - Applying Darce defense within live leg drag escape sequences
 Positional sparring from leg drag bottom. Defender works normal leg drag escapes while maintaining awareness of Darce threats. Partner can attack Darce at any point. Builds the ability to defend submissions while working positional escapes simultaneously.

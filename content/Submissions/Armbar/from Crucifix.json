@@ -228,7 +228,7 @@
       {
         "counter": "Trying to turn into you or roll to escape the crucifix",
         "effectiveness": "Low",
-        "your_response": "Use your chest pressure and leg control to prevent rotation. Your top leg across their face and bottom leg hooking their armpit should make turning impossible. If they attempt to roll, follow their movement while maintaining the arm isolation and finish the armbar as they complete the roll.",
+        "your_response": "Use your chest pressure and leg control to prevent rotation. Your top leg across their face and bottom leg hooking their armpit should make turning impossible. If they attempt to roll, follow their movement with the arm isolated but not extended, and finish slowly once you both lie still.",
         "targets_outcome": "Crucifix/Top"
       },
       {
@@ -548,12 +548,12 @@
       },
       {
         "question": "They clasp their hands as you isolate the arm from crucifix — how do you beat that grip?",
-        "answer": "Use a grip break by wedging your forearm between their clasped hands, applying a peeling motion to separate the fingers. Alternatively, use a two-on-one wrist pull to overcome the grip strength. If the grip is too strong to break directly, transition back to threatening the choke—the opponent must release the clasp to defend the neck, which recreates the armbar opportunity. The most effective approach is cycling between threats rather than fighting the grip directly.",
+        "answer": "Use a grip break by wedging your forearm between their clasped hands, applying a peeling motion to separate the fingers. Alternatively, use a slow two-on-one wrist pull. Stop the moment the grip opens. If the grip is too strong to break directly, transition back to threatening the choke—the opponent must release the clasp to defend the neck, which recreates the armbar opportunity. The most effective approach is cycling between threats rather than fighting the grip directly.",
         "answer_line": "Cycle back to the choke threat",
         "distractors": {
           "plausible": [
-            "Wedge forearm, peel the grip",
-            "Two-on-one pull on the wrist"
+            "Lift the hips against the grip",
+            "Let the arm go and start again"
           ],
           "trap": [
             "Yank the arm straight through"
@@ -702,12 +702,12 @@
       },
       {
         "question": "They defend your armbar extension with a tight Gable grip — what are your options?",
-        "answer": "Three primary options: First, wedge your forearm between their wrists and lever the grip apart using your body weight rather than hand strength. Second, attack individual fingers with a two-on-one peel, stripping their weakest grip point. Third, maintain your position with gradual hip pressure and wait — the sustained isometric effort of holding a Gable grip under armbar pressure fatigues grip muscles rapidly, typically within 15-30 seconds at competition intensity. A fourth option is to keep the armbar threat active while switching to a wrist lock on the gripping hand, creating a secondary submission threat that forces them to release.",
+        "answer": "Three primary options: First, wedge your forearm between their wrists and lever the grip apart slowly, with your hips still, so that the arm does not shoot straight. Second, attack individual fingers with a two-on-one peel, stripping their weakest grip point. Third, keep the position with your hips still and wait — holding a Gable grip tires the grip muscles rapidly, typically within 15-30 seconds at competition intensity. When it opens, stop: the arm must not shoot straight. A fourth option is to keep the armbar threat active while switching to a wrist lock on the gripping hand, creating a secondary submission threat that forces them to release.",
         "answer_line": "Wedge forearm and pry apart",
         "distractors": {
           "plausible": [
-            "Wait for their grip to fatigue",
-            "Peel one finger at a time"
+            "Let the wrist go and grip again",
+            "Open your legs to sit up higher"
           ],
           "trap": [
             "Grip and pull with raw strength"
@@ -730,7 +730,7 @@
       },
       {
         "question": "Your opponent begins stacking into you during the armbar attempt — how do you adjust?",
-        "answer": "When the opponent stacks forward, angle your hips away from the stacking direction to maintain extension leverage. If the stack progresses significantly, transition to a belly-down armbar by rolling to your stomach while maintaining firm wrist control. The belly-down position makes stacking physically impossible because you drive their arm toward the mat rather than away from it. Throughout the transition, keep knees squeezed tight and wrist pulled to your chest — losing either of these during the scramble will release the arm. If you cannot maintain the armbar through either variation, accept the positional reset to mounted crucifix rather than losing position entirely.",
+        "answer": "When the opponent stacks forward, angle your hips away from the stacking direction to maintain extension leverage. If the stack progresses significantly, transition to a belly-down armbar by rolling to your stomach while maintaining firm wrist control. The belly-down position makes stacking physically impossible because you drive their arm toward the mat rather than away from it. Throughout the transition, let the arm bend, but keep your knees closed and the wrist held — losing either of these during the scramble will release the arm. If you cannot maintain the armbar through either variation, accept the positional reset to mounted crucifix rather than losing position entirely.",
         "answer_line": "Angle hips away, go belly-down",
         "distractors": {
           "plausible": [
@@ -1032,7 +1032,7 @@
       },
       {
         "question": "The attacker has your wrist and is straightening the arm from crucifix — what is your priority?",
-        "answer": "Your immediate priority is preventing full arm extension by bending the elbow against the attacker's grip. Use your shoulder and bicep to curl the arm in while simultaneously grip fighting on the wrist to strip or rotate the attacker's hold. Combine this with hip movement to change the angle. If you cannot prevent extension, clasp your own hands together for additional resistance. If the arm becomes fully extended with the attacker's legs clamped, the position is nearly finished—prioritize disrupting the position through bridging before the hip drive completes the hyperextension.",
+        "answer": "Your immediate priority is preventing full arm extension by bending the elbow against the attacker's grip. Use your shoulder and bicep to curl the arm in while simultaneously grip fighting on the wrist to strip or rotate the attacker's hold. Combine this with hip movement to change the angle. If you cannot prevent extension, clasp your own hands together for additional resistance. If the arm is pulled straight and the attacker's legs are clamped, do not bridge: tap.",
         "answer_line": "Bend elbow, grip fight the wrist",
         "distractors": {
           "plausible": [
@@ -1129,7 +1129,7 @@
       {
         "phase": "Phase 3: Last-Resort Defenses",
         "focus": "Hitchhiker escape and emergency bridge under pressure",
-        "description": "Starting from a position where the armbar is nearly locked, practice the hitchhiker thumb rotation with simultaneous body turn. Partner applies controlled pressure (50-75%) while you execute the escape. Emphasize recognizing when to tap versus when the escape is viable. Practice the explosive bridge timing as a secondary option. Safety emphasis: partner must release immediately on tap, and both partners discuss comfort levels before each round."
+        "description": "Starting from a position where the armbar is nearly locked, practice the hitchhiker thumb rotation with simultaneous body turn. Turn while the elbow is still bent. Partner straightens the arm slowly and stops the moment it is straight. Emphasize recognizing when to tap versus when the escape is viable. Practice the explosive bridge timing as a secondary option. Safety emphasis: partner must release immediately on tap, and both partners discuss comfort levels before each round."
       },
       {
         "phase": "Phase 4: Full Defensive Flow Under Resistance",

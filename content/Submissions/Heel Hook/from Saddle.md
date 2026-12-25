@@ -257,7 +257,7 @@ Strategically, the heel hook from saddle functions as the terminal threat within
 
 - **Applying rotational force explosively rather than progressively**
   - Consequence: Catastrophic knee injury to training partner due to the knee's ligaments providing minimal pain warning before structural failure
-  - Correction: Always apply heel hook rotation slowly and progressively, pausing at each increment to allow time for the tap. In training, treat every heel hook as if your partner's career depends on your control
+  - Correction: Always apply heel hook rotation slowly, stop as soon as the slack is gone, hold there and wait for the tap. Treat every heel hook as if your partner's career depends on your control
 
 - **Finishing with arm strength alone rather than using the whole body as a lever**
   - Consequence: Insufficient rotational force against strong defense, rapid grip fatigue, and loss of positional control as arms disengage from their control function
@@ -285,7 +285,7 @@ Strategically, the heel hook from saddle functions as the terminal threat within
 
 - Use the free leg to frame on the attacker's hip, preventing them from tightening control during your defensive sequence
 
-- Move your body toward the attacker rather than pulling your leg away to reduce torsional stress on the knee
+- Before the heel turns, move your body toward the attacker rather than pulling your leg away; once it turns, do not move, tap
 
 - Recognize the difference between a defensible position and a locked submission—the distinction determines whether you escape or tap
 
@@ -311,7 +311,7 @@ Strategically, the heel hook from saddle functions as the terminal threat within
 
 - Only once their hands are off your heel: counter-entangle to 50-50 guard by hooking the attacker's far leg with your free leg and explosively rotating your hips to create symmetrical entanglement
 
-- Systematic grip strip followed by hip escape: break the heel grip with two-on-one control, frame on attacker's hip with free leg, move body toward attacker to reduce tension, extract leg through the space created
+- Systematic grip strip followed by hip escape, only before the heel turns: break the heel grip with two-on-one control, frame on attacker's hip with free leg, move body toward attacker to reduce tension, extract leg through the space created
 
 
 </section>

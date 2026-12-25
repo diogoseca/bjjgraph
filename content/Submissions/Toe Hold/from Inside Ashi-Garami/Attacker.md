@@ -261,7 +261,7 @@ Attacking the toe hold from Inside Ashi-Garami requires establishing secure leg 
 - Secure heel and foot control before committing to the figure-four grip - premature grip attempts without positional control lead to easy escapes
 - Generate rotational force through body mechanics and elbow positioning rather than arm strength - the torque comes from driving the elbow down while pulling toes to the chest
 - Maintain tight Inside Ashi-Garami leg control throughout the submission attempt - losing the leg entanglement eliminates all finishing leverage
-- Apply pressure gradually and progressively in training - the ankle gives minimal warning before structural failure
+- Apply pressure gradually and progressively - the ankle gives minimal warning before structural failure
 - Chain the toe hold with other leg attacks to create defensive dilemmas - straight ankle lock defense often exposes the foot for the toe hold grip
 - Control the opponent's knee line with your outside leg hook to prevent them from rotating their knee away from the rotational force
 
@@ -322,7 +322,7 @@ Attacking the toe hold from Inside Ashi-Garami requires establishing secure leg 
 <p class="section-subtitle">How might your opponent defend against Toe Hold from Inside Ashi-Garami?</p>
 
 - **Toe curling and foot flexion to prevent figure-four grip establishment** (Effectiveness: High) - Your Response: Maintain heel control and wait for the opponent to relax their foot, or use your fingers to pry across the ball of the foot rather than individual toes. Threatening the straight ankle lock first often forces them to uncurl momentarily. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
-- **Rolling with the rotation to relieve pressure and escape the entanglement** (Effectiveness: Medium) - Your Response: Follow their roll by adjusting your body angle to maintain the rotational vector. If they roll toward you, switch to the reverse toe hold grip. If they roll away, tighten your ashi-garami control and re-establish the rotation from the new angle. → Leads to [[Positions/Closed Guard]]
+- **Rolling with the rotation to relieve pressure and escape the entanglement** (Effectiveness: Medium) - Your Response: Follow their roll by adjusting your body angle. If they roll toward you, the rotation grows by itself: take the pressure off at once. If they roll away, follow with your ashi-garami control without turning the foot any further, and start slowly again once you both lie still. → Leads to [[Positions/Closed Guard]]
 - **Kicking through with the free leg to straighten the trapped leg and strip the grip** (Effectiveness: Medium) - Your Response: Use your outside leg hook behind their knee to prevent full leg extension. If they begin straightening, immediately transition to a kneebar, which becomes available when the leg extends. Their escape attempt opens different attacks. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
 - **Grip fighting with both hands to strip the figure-four before rotation begins** (Effectiveness: High) - Your Response: Once the figure-four is locked, squeeze elbows together and pin the grip to your chest to make it extremely difficult to strip. If they strip the grip before it is locked, immediately return to positional control and threaten the straight ankle lock to reset the attacking sequence. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
 
@@ -358,7 +358,7 @@ Attacking the toe hold from Inside Ashi-Garami requires establishing secure leg 
 ### 5. Applying pressure too quickly in training
 
 - **Consequence**: Ankle ligaments and foot structures can fail without significant warning, causing sprains, tears, or fractures before the training partner has time to tap
-- **Correction**: Apply all rotational pressure over 5-7 seconds minimum. Pause at each increment of pressure to allow the training partner time to assess and tap. Never snap or jerk the toe hold in any training context
+- **Correction**: Apply all rotational pressure over 5-7 seconds minimum. Stop at the first firm resistance and wait there for the tap. Never snap or jerk the toe hold, in training or in competition
 
 ### 6. Elbow positioned too high on the shin instead of against the outside of the ankle
 
@@ -379,7 +379,7 @@ Attacking the toe hold from Inside Ashi-Garami requires establishing secure leg 
 Practice the figure-four grip on a compliant partner's foot from established Inside Ashi-Garami with zero resistance. Focus on proper hand placement across the ball of the foot, threading the arm correctly, and understanding the rotational vector. No finishing pressure applied - only grip establishment and release. 20 repetitions per session for 2-3 weeks.
 
 **Phase 2: Controlled Finishing** - Applying gradual rotational pressure with safety awareness
-With a cooperative partner, practice applying the toe hold with extremely slow and controlled pressure. Partner provides verbal feedback at each level of pressure and taps at 30-40% of their actual limit. Focus on body mechanics for generating rotation, elbow positioning, and immediate release on tap. 10 repetitions per session with full safety protocols.
+With a cooperative partner, practice applying the toe hold with extremely slow and controlled pressure. Partner provides verbal feedback at each level of pressure and taps at the first resistance, long before anything hurts. Focus on body mechanics for generating rotation, elbow positioning, and immediate release on tap. 10 repetitions per session with full safety protocols.
 
 **Phase 3: Chain Attacks** - Linking the toe hold with straight ankle lock and positional transitions
 Practice the full attacking sequence from Inside Ashi-Garami: threaten straight ankle lock, recognize toe hold opening, transition to figure-four grip, apply controlled pressure. Partner provides 50% resistance and defends the ankle lock to create the toe hold opportunity. Include transitions to heel hook and kneebar when toe hold is defended.

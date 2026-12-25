@@ -164,7 +164,7 @@ This submission carries extreme injury risk due to the knee's limited rotational
 
 - Maintain inside leg pressure across opponent's hip throughout the entire finishing sequence - this blocks their primary escape of turning toward you to relieve rotational stress
 
-- Apply submission pressure slowly and progressively in training - heel hooks attack ligaments with delayed pain response, meaning damage occurs before the defender feels it
+- Apply submission pressure slowly and progressively - heel hooks attack ligaments with delayed pain response, meaning damage occurs before the defender feels it
 
 - Keep chest connected to the trapped leg to prevent space creation - any gap between your torso and their leg allows defensive movement and grip stripping
 

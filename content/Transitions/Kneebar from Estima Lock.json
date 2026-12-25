@@ -54,7 +54,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "Rolling Kneebar Entry",
-      "description": "When the opponent creates significant distance during their Estima Lock defense, the attacker rolls through while maintaining leg control, using momentum to clear the opponent's defensive frames and land in kneebar position on the far side. The roll maintains continuous leg contact and arrives at a belly-down kneebar finish position.",
+      "description": "When the opponent creates significant distance during their Estima Lock defense, the attacker rolls through while maintaining leg control, using momentum to clear the opponent's defensive frames and land in kneebar position on the far side. The roll maintains continuous leg contact and arrives at a belly-down kneebar position. Keep your hips off the knee during the roll; extend slowly only after you have arrived.",
       "when_to_use": "When the opponent pushes hard with their free leg creating space that makes a static hip switch difficult, or when the opponent begins sitting up aggressively and the attacker needs to use momentum to overcome their defensive frames."
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "variant_name": "Calf Slicer Combination",
-      "description": "During the transition from Estima Lock to kneebar, if the opponent bends their knee sharply to prevent hyperextension, the attacker threads their shin behind the opponent's calf and triangles their legs to create a calf slicer threat. This forces the opponent to either straighten the leg (allowing the kneebar) or accept the calf compression.",
+      "description": "During the transition from Estima Lock to kneebar, if the opponent bends their knee sharply to prevent hyperextension, the attacker threads their shin behind the opponent's calf and triangles their legs to create a calf slicer threat. This forces the opponent to either straighten the leg (allowing the kneebar) or accept the calf compression. Press slowly, only until the slack is gone, and hold there for the tap.",
       "when_to_use": "When the opponent successfully defends the kneebar by bending their knee deeply, creating a secondary submission threat that forces them back into kneebar vulnerability."
     }
   ],
@@ -169,7 +169,7 @@
       {
         "step_number": 7,
         "action": "Apply controlled hyperextension pressure",
-        "description": "With full kneebar control established, bridge your hips forward into the opponent's knee while simultaneously pulling their foot and ankle toward your chest. Apply pressure gradually and steadily rather than explosively—the knee joint is vulnerable to catastrophic injury from sudden force. Maintain tight leg clamp throughout to prevent the opponent from rotating out or bending their knee to relieve pressure."
+        "description": "With full kneebar control established, bridge your hips forward into the opponent's knee while simultaneously pulling their foot and ankle toward your chest. Apply pressure gradually and steadily rather than explosively—the knee joint is vulnerable to catastrophic injury from sudden force. Stop when the leg is straight or gives no more, hold there, wait for the tap and let go at once. Maintain tight leg clamp throughout to prevent the opponent from rotating out or bending their knee to relieve pressure."
       }
     ],
     "common_counters": [
@@ -194,7 +194,7 @@
       {
         "counter": "Opponent rolls toward you during the transition to alleviate kneebar angle",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll and maintain leg control throughout, using their rotational momentum to arrive in a belly-down kneebar position which is actually stronger than the standard position. Keep your grip locked on the thigh regardless of the rolling direction.",
+        "your_response": "Follow their roll with the thigh hugged and no pressure on the knee, and arrive in a belly-down kneebar position which is actually stronger than the standard position. Extend slowly only once both of you are still; if you cannot turn as fast as they do, let go.",
         "targets_outcome": "Kneebar Control/Top"
       }
     ],
@@ -321,7 +321,7 @@
       },
       {
         "question": "They push your hips with their free leg during the hip switch; what adjustment saves it?",
-        "answer": "If the free leg push catches you mid-transition, you have two primary options depending on the push direction. If they push your hips directly away, switch to a rolling kneebar entry that uses the momentum of their push to roll through to the far side while maintaining thigh control—their push actually assists the roll. If they push laterally, underhook their free leg with your nearside arm to pin it before re-attempting the hip switch. The fundamental lesson is that the free leg must be addressed before committing to the transition; if you are already mid-switch when the push lands, convert to the rolling variant rather than fighting the push statically.",
+        "answer": "If the free leg push catches you mid-transition, you have two primary options depending on the push direction. If they push your hips directly away, switch to a rolling kneebar entry that uses the momentum of their push to roll through to the far side while maintaining thigh control and without pressure on the knee—their push actually assists the roll. If they push laterally, underhook their free leg with your nearside arm to pin it before re-attempting the hip switch. The fundamental lesson is that the free leg must be addressed before committing to the transition; if you are already mid-switch when the push lands, convert to the rolling variant rather than fighting the push statically.",
         "answer_line": "Roll with push or underhook leg",
         "distractors": {
           "plausible": [
@@ -419,7 +419,7 @@
         "when_to_use": "When the attacker has established kneebar position but their leg clamp is not yet fully consolidated",
         "targets_outcome": "Open Guard/Top",
         "if_successful": "Breaking the leg clamp removes the primary control mechanism and allows you to extract your leg from the kneebar position entirely",
-        "risk": "Focusing on the leg clamp while the attacker bridges may result in taking hyperextension pressure before completing the escape"
+        "risk": "Focusing on the leg clamp while the attacker bridges may let them pull your leg straight before you complete the escape; if it will not bend again at once, tap"
       },
       {
         "action": "Sit up and establish grips on the attacker's body during the transition window",

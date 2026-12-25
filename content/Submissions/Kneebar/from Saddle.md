@@ -96,7 +96,7 @@ The kneebar from Saddle exploits one of the most mechanically advantageous leg e
 
 The technical pathway from Saddle to kneebar involves repositioning the trapped leg so the knee joint sits above the attacker's hip line as a fulcrum point. This transition is particularly effective as part of a submission dilemma system. When the opponent defends heel hook attacks by hiding their heel and rotating their knee inward, they inadvertently expose the knee to hyperextension pressure. The kneebar thus serves as a secondary finishing option that punishes common heel hook defenses, making the overall Saddle attacking system significantly more difficult to defend. This creates the kind of lose-lose scenario that characterizes elite leg lock systems where every defensive action opens a new vulnerability.
 
-Safety awareness is paramount when training this technique. The combination of the Saddle's structural control and the kneebar's hyperextension mechanics creates an extremely dangerous finishing position where the margin between controlled pressure and catastrophic ligament damage is razor-thin. The knee has minimal tolerance for hyperextension compared to other joints, and the Saddle's control means the opponent cannot easily relieve pressure through positional movement. Progressive pressure application over a minimum of 5-7 seconds is mandatory in training, and both partners must understand the tap-and-release protocol specific to knee joint attacks.
+Safety awareness is paramount when training this technique. The combination of the Saddle's structural control and the kneebar's hyperextension mechanics creates an extremely dangerous finishing position where the margin between controlled pressure and catastrophic ligament damage is razor-thin. The knee has minimal tolerance for hyperextension compared to other joints, and the Saddle's control means the opponent cannot easily relieve pressure through positional movement. Progressive pressure application over a minimum of 5-7 seconds is mandatory, and both partners must understand the tap-and-release protocol specific to knee joint attacks.
 
 **Starting Position**: [[Positions/Ashi Garami/Saddle]] · **From**: [[Positions/Ashi Garami/Saddle]] (Top)
 
@@ -168,7 +168,7 @@ Safety awareness is paramount when training this technique. The combination of t
 
 - Maintain your Saddle leg configuration during the kneebar transition to prevent the opponent from extracting their leg during the grip change
 
-- Apply finishing pressure over a minimum of 5-7 seconds in training - the knee has minimal tolerance between safe pressure and catastrophic injury
+- Apply finishing pressure over a minimum of 5-7 seconds - the knee has minimal tolerance between safe pressure and catastrophic injury
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)

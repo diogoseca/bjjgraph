@@ -39,7 +39,7 @@ description: "The Cross Collar Choke from Closed Guard begins with their posture
     {
       "@type": "HowToStep",
       "name": "Thread the second collar grip",
-      "text": "Bring your free hand over the opponent's same-side arm and insert four fingers inside the collar on the opposite side from your first grip, palm facing upward. Drive this hand deep enough that your wrist contacts the side of their neck. The two hands should now create an X-shape across the front of their throat with forearms crossing.",
+      "text": "Bring your free hand over the opponent's same-side arm and insert four fingers inside the collar on the opposite side from your first grip, palm facing upward. Drive this hand deep enough that your wrist contacts the side of their neck. The two hands should now create an X-shape under their chin with forearms crossing and the pressure at the two sides of the neck.",
       "position": 4
     },
     {
@@ -51,7 +51,7 @@ description: "The Cross Collar Choke from Closed Guard begins with their posture
     {
       "@type": "HowToStep",
       "name": "Finish with chest expansion and pull",
-      "text": "Expand your chest forward and upward while simultaneously pulling the opponent's head down with your grip pressure. Squeeze your shoulder blades together behind you to drive your forearms deeper into the arteries. Maintain leg pressure pulling them into the choke. Apply pressure progressively in training, allowing your partner adequate time to tap.",
+      "text": "Expand your chest forward and upward while simultaneously pulling the opponent's head down with your grip pressure. Squeeze your shoulder blades together behind you to drive your forearms deeper into the arteries. Maintain leg pressure pulling them into the choke. Apply pressure progressively. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.",
       "position": 6
     },
     {
@@ -93,7 +93,7 @@ description: "The Cross Collar Choke from Closed Guard begins with their posture
       "name": "Cross Collar Choke: what shows it's on the arteries, not the windpipe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A properly positioned blood choke produces a sensation of pressure on the sides of the neck without significant pain or choking on the windpipe. The recipient will feel lightheadedness and visual narrowing within 5-8 seconds rather than the gagging and coughing associated with tracheal pressure. For the attacker, the forearms should feel resistance against the muscular sides of the neck rather than compressing the softer front of the throat. If the opponent coughs or makes gagging sounds, reposition your grips more laterally to shift pressure from the trachea to the arteries."
+        "text": "A properly positioned blood choke produces a sensation of pressure on the sides of the neck without significant pain or choking on the windpipe. The recipient does not gag or cough, as they would with pressure on the windpipe. Do not wait until they feel dizzy: that comes just before they pass out. For the attacker, the forearms should feel resistance against the muscular sides of the neck rather than compressing the softer front of the throat. If the opponent coughs or makes gagging sounds, reposition your grips more laterally to shift pressure from the trachea to the arteries."
       }
     },
     {
@@ -312,9 +312,9 @@ Executing the cross collar choke from closed guard requires establishing a deep 
 1. **Break posture with collar drag**: Grab the opponent's collar behind their neck or at the back of their head with one hand while pulling your heels into their lower back. Simultaneously pull with the arm and squeeze with your legs to drag their head and chest down toward your chest, collapsing their spinal alignment and preventing them from sitting upright. (Timing: 2-4 seconds of sustained pressure until posture is fully broken)
 2. **Insert first cross grip deep**: With posture broken, release the collar drag and immediately feed your dominant hand across to the opposite collar, inserting your thumb inside the fabric at approximately the four o'clock position. Drive your hand as deep as possible so your knuckles seat against the lateral side of their neck, creating the first blade of the choke. (Timing: 1-2 seconds; must be fast while posture remains broken)
 3. **Secure posture control with legs**: Once the first grip is deep, clamp your knees tightly together against the opponent's ribcage and drive your heels downward into their lower back. Angle your hips slightly to the side of your first grip hand to improve access to the far collar. Your legs must maintain constant pulling pressure to prevent any posture recovery attempt. (Timing: Continuous; maintain throughout remaining steps)
-4. **Thread the second collar grip**: Bring your free hand over the opponent's same-side arm and insert four fingers inside the collar on the opposite side from your first grip, palm facing upward. Drive this hand deep enough that your wrist contacts the side of their neck. The two hands should now create an X-shape across the front of their throat with forearms crossing. (Timing: 1-3 seconds; thread decisively once angle is established)
+4. **Thread the second collar grip**: Bring your free hand over the opponent's same-side arm and insert four fingers inside the collar on the opposite side from your first grip, palm facing upward. Drive this hand deep enough that your wrist contacts the side of their neck. The two hands should now create an X-shape under their chin with forearms crossing and the pressure at the two sides of the neck. (Timing: 1-3 seconds; thread decisively once angle is established)
 5. **Set the choking structure**: Drop both elbows toward the mat and rotate your wrists so that the bony edge of each forearm presses firmly against the carotid artery on each side of the neck. Pull your elbows tight to your own ribcage, eliminating any space between your forearms and their neck. The choking pressure comes from the scissoring action of both forearms, not from squeezing with your hands. (Timing: 1-2 seconds to set position before applying finishing pressure)
-6. **Finish with chest expansion and pull**: Expand your chest forward and upward while simultaneously pulling the opponent's head down with your grip pressure. Squeeze your shoulder blades together behind you to drive your forearms deeper into the arteries. Maintain leg pressure pulling them into the choke. Apply pressure progressively in training, allowing your partner adequate time to tap. (Timing: 3-5 seconds progressive application; tap typically comes within 3-8 seconds)
+6. **Finish with chest expansion and pull**: Expand your chest forward and upward while simultaneously pulling the opponent's head down with your grip pressure. Squeeze your shoulder blades together behind you to drive your forearms deeper into the arteries. Maintain leg pressure pulling them into the choke. Apply pressure progressively. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp. (Timing: 3-5 seconds progressive application; tap typically comes within 3-8 seconds)
 7. **Adjust angle if choke stalls**: If the opponent is defending by tucking their chin or turning their head, shift your hips further to one side to change the angle of pressure on the neck. You can also uncross your ankles momentarily and re-engage with a higher guard position, pulling your knees toward your chest to increase the downward pull on their posture and tighten the choke. (Timing: 2-3 seconds; reassess grip depth if finish does not come within 8 seconds)
 
 
@@ -340,9 +340,9 @@ Executing the cross collar choke from closed guard requires establishing a deep 
 <p class="section-subtitle">How might your opponent defend against Cross Collar Choke from Closed Guard?</p>
 
 - **Opponent postures up explosively to strip grips and create distance before second hand is established** (Effectiveness: High) - Your Response: Maintain active leg pressure pulling heels into lower back throughout the grip fight. If they begin to posture, immediately re-engage the collar drag with your free hand while clamping legs tighter. Transition to hip bump sweep if they fully commit to posturing. → Leads to [[Positions/Closed Guard]]
-- **Opponent tucks chin and turns head to block forearm access to the carotid arteries** (Effectiveness: Medium) - Your Response: Angle your hips to create an off-axis line of pressure that bypasses the chin defense. Alternatively, pull their head to the opposite side using your collar grips, or transition the attack to a loop choke angle where the chin tuck actually assists the choke. → Leads to [[Positions/Closed Guard]]
+- **Opponent tucks chin and turns head to block forearm access to the carotid arteries** (Effectiveness: Medium) - Your Response: Angle your hips to create an off-axis line of pressure that bypasses the chin defense. Alternatively, transition the attack to a loop choke angle where the chin tuck actually assists the choke. → Leads to [[Positions/Closed Guard]]
 - **Opponent uses both hands to strip your first collar grip before the second is established** (Effectiveness: High) - Your Response: Immediately attack the exposed arm with a kimura or armbar, as using both hands on grip stripping removes their ability to post or defend sweeps. The two-on-one grip fight opens hip bump sweep and triangle entries. → Leads to [[Positions/Closed Guard]]
-- **Opponent stands up and attempts to open your guard to disengage from the choke entirely** (Effectiveness: Medium) - Your Response: If the first grip is deep, maintain it and follow their posture upward with your hips, using a high guard to keep them within choking range. If they fully stand, transition to pendulum sweep or armbar from the elevated angle rather than abandoning the choke for a weaker position. → Leads to [[Positions/Closed Guard]]
+- **Opponent stands up and attempts to open your guard to disengage from the choke entirely** (Effectiveness: Medium) - Your Response: If the first grip is deep, keep it closed without hanging on it, and stay with them on your legs in a high guard. If they fully stand, let go of the collar and transition to pendulum sweep or armbar: your weight must not hang on their neck. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -356,7 +356,7 @@ Executing the cross collar choke from closed guard requires establishing a deep 
 ### 1. Inserting first grip too shallow, with hand only reaching the near side of the collar rather than crossing past the midline
 
 - **Consequence**: Shallow first grip cannot generate sufficient lateral pressure on the carotid artery, resulting in an uncomfortable neck crank rather than a blood choke. Opponent can defend easily by simply pulling their chin down.
-- **Correction**: Feed the first hand deep across the collar until your knuckles contact the far side of the opponent's neck. The web between your thumb and index finger should rest against their trachea with the knuckle line running along the carotid.
+- **Correction**: Feed the first hand deep across the collar until your knuckles contact the far side of the opponent's neck. The knuckle line should run along the carotid at the side of the neck, and the hand should stay off the windpipe.
 
 ### 2. Attempting the second grip before fully breaking the opponent's posture
 
@@ -400,7 +400,7 @@ Partner kneels in your closed guard with no resistance. Practice inserting the f
 Partner provides 30-40% resistance to posture breaks. Practice the full sequence: break posture with collar drag, insert first grip, maintain broken posture with legs, thread second grip. Partner resists posture break but allows grips once posture is broken. Focus on timing the grip transitions while legs maintain constant downward pull.
 
 **Finishing Mechanics with Progressive Pressure** - Applying choking pressure correctly using body mechanics rather than arm strength
-With both grips established, practice the finishing sequence with slowly increasing pressure. Focus on chest expansion, elbow retraction, and shoulder blade squeeze. Partner taps at the first sign of carotid compression. Drill 10 slow finishes followed by 10 at moderate speed. Partner provides feedback on whether pressure is arterial or tracheal.
+With both grips established, practice the finishing sequence with slowly increasing pressure. Focus on chest expansion, elbow retraction, and shoulder blade squeeze. Partner taps at the first sign of carotid compression. Drill 20 finishes, all of them slow. Partner provides feedback on whether pressure is arterial or tracheal.
 
 **Counter-Defense Chain Drilling** - Maintaining choke threat while responding to defensive reactions
 Partner cycles through common defenses: posturing up, tucking chin, stripping grips, standing up. Attacker must adapt each time while maintaining offensive pressure. If the choke is fully defended, transition to hip bump sweep, triangle setup, or kimura. Build the decision tree for reading which chain attack to use based on the specific defense encountered.

@@ -46,7 +46,7 @@
         "recovery_time": "2-4 weeks, rare cases require emergency surgery"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum in training, never spike or jerk",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum, never spike or jerk",
     "tap_signals": [
       "Verbal tap (encouraged due to leg entanglement limiting hand access)",
       "Physical hand tap on partner or mat",
@@ -143,13 +143,13 @@
     },
     {
       "variation_name": "Hip Drive Power Finish",
-      "description": "After securing the foot fold, drive your hips slowly forward and slightly upward to build compression across the shin fulcrum. This variation uses hip extension as the primary force generator rather than relying on arm strength to fold the foot.",
+      "description": "After securing the foot fold, drive your hips slowly forward and slightly upward to build compression across the shin fulcrum. This variation uses hip extension as the primary force generator rather than relying on arm strength to fold the foot. Stop at the first firm resistance and hold.",
       "when_to_use": "When opponent has strong leg straightening defense and arm-based folding alone is insufficient to complete the compression"
     },
     {
       "variation_name": "Triangle Squeeze Assist",
-      "description": "Tighten the inside leg triangle gradually while folding the foot. The combined triangle compression and foot fold creates dual pressure points on the calf and behind the knee, overwhelming the opponent's ability to resist on a single axis.",
-      "when_to_use": "Against larger or stronger opponents where single-axis compression is insufficient for the finish"
+      "description": "Tighten the inside leg triangle gradually while folding the foot. The combined triangle compression and foot fold presses on the calf and behind the knee at once, so go even more slowly, stop at the first firm resistance, and hold there.",
+      "when_to_use": "Against larger or stronger opponents, when the fold alone does not take up the slack"
     }
   ],
   "attacker": {
@@ -200,13 +200,13 @@
         "step_number": 5,
         "action": "Drive hips forward for compression",
         "description": "Extend your hips forward and slightly upward, driving your shin deeper across the back of their knee while maintaining the foot fold. This hip extension is the primary force generator for the finish, creating a lever that multiplies the compression force across the calf. Your body weight transfers through your hips into the fulcrum point.",
-        "timing": "3-5 seconds of progressive pressure in training"
+        "timing": "3-5 seconds of progressive pressure, in competition too"
       },
       {
         "step_number": 6,
         "action": "Apply progressive finishing pressure",
         "description": "Go on folding the foot slowly while driving your hips forward; at firm resistance add nothing, hold there and wait for the tap. The finish comes from the combined pressure of the shin fulcrum compressing the calf muscle while the bent knee stretches the gastrocnemius and loads the Achilles tendon. Let go immediately at the tap, as tissue damage onset is sudden.",
-        "timing": "5-7 seconds minimum in training, never rush"
+        "timing": "5-7 seconds minimum, in competition too, never rush"
       }
     ],
     "common_counters": [
@@ -219,7 +219,7 @@
       {
         "counter": "Hip rotation toward attacker to reduce compression angle",
         "effectiveness": "Medium",
-        "your_response": "Follow their rotation with your hips, maintaining perpendicular alignment. If they rotate significantly, consider transitioning back to heel hook since rotation may expose the heel. Use your outside leg across their hip to resist rotation.",
+        "your_response": "Follow their rotation with your hips, and press nothing while they turn: a turn on the folded knee loads it by itself. If they rotate significantly, consider transitioning back to heel hook since rotation may expose the heel. Use your outside leg across their hip to resist rotation.",
         "targets_outcome": "Honey Hole/Top"
       },
       {
@@ -254,7 +254,7 @@
       {
         "error": "Applying compression too quickly or explosively in training",
         "consequence": "Calf muscle tears and Achilles tendon damage occur before the opponent can tap, causing serious injury requiring weeks or months of recovery",
-        "correction": "Apply compression over 5-7 seconds minimum in training. The calf slicer causes tissue damage very quickly once the compression reaches threshold, and your partner needs time to recognize the pain and tap before injury occurs."
+        "correction": "Apply compression over 5-7 seconds minimum, in competition too, and stop at the first firm resistance: hold there and wait for the tap. The calf can tear before it hurts, so do not count on pain to warn your partner."
       },
       {
         "error": "Losing perpendicular body alignment during the finishing sequence",
@@ -276,7 +276,7 @@
       {
         "phase": "Phase 2: Controlled Finishing",
         "focus": "Hip drive and progressive compression",
-        "description": "With a cooperative partner, practice the complete finishing sequence from established Honey Hole. Focus on using hip extension as the primary force generator. Partner provides verbal feedback on pressure location and intensity. Never finish past the point of mild discomfort in this phase."
+        "description": "With a cooperative partner, practice the complete finishing sequence from established Honey Hole. Focus on using hip extension as the primary force generator. Partner provides verbal feedback on pressure location and intensity. Stop at the first firm resistance, before anything hurts."
       },
       {
         "phase": "Phase 3: Transition Chaining",
@@ -342,7 +342,7 @@
         "answer_line": "Release grip, unwind slowly",
         "distractors": {
           "plausible": [
-            "Release grip, reset quickly",
+            "Ask if it hurts, then let go",
             "Unwrap legs, then release grip"
           ],
           "trap": [
@@ -382,7 +382,7 @@
       },
       {
         "question": "They grip-fight your half-completed calf slicer fold — how do you maximize compression?",
-        "answer": "Bury the foot deeper against your chest or armpit where their hands cannot effectively reach to strip your grip. Use your far hand to control their near wrist, preventing their grip fighting. Then prioritize hip drive over arm pulling, as hip extension generates far more force than they can overcome with grip fighting alone. If their grip fighting is preventing the fold from deepening, tighten your triangle squeeze to increase fulcrum pressure at the current fold depth rather than fighting for additional fold angle.",
+        "answer": "Bury the foot deeper against your chest or armpit where their hands cannot effectively reach to strip your grip. Use your far hand to control their near wrist, preventing their grip fighting. Then prioritize hip drive over arm pulling, slowly, because their grip can give all at once: stop at the first firm resistance. If their grip fighting is preventing the fold from deepening, tighten your triangle squeeze to increase fulcrum pressure at the current fold depth rather than fighting for additional fold angle.",
         "safety_critical": false,
         "answer_line": "Bury foot, drive hips not arms",
         "distractors": {
@@ -397,7 +397,7 @@
       },
       {
         "question": "How does the timing of damage in a calf slicer differ from a heel hook?",
-        "answer": "The heel hook causes ligament damage through rotational force, and the damage onset is extremely sudden with minimal warning pain before catastrophic failure. The calf slicer causes progressive tissue compression damage that builds gradually, but the critical distinction is that significant calf muscle tearing can occur before maximum pain is perceived by the defender. The heel hook has a sharper failure point while the calf slicer has a broader damage zone. Both require immediate respect and early tapping, but the calf slicer's deceptive pain curve makes slow application in training absolutely essential.",
+        "answer": "The heel hook causes ligament damage through rotational force, and the damage onset is extremely sudden with minimal warning pain before catastrophic failure. The calf slicer causes progressive tissue compression damage that builds gradually, but the critical distinction is that significant calf muscle tearing can occur before maximum pain is perceived by the defender. The heel hook has a sharper failure point while the calf slicer has a broader damage zone. Both require immediate respect and early tapping, but the calf slicer's deceptive pain curve makes slow application absolutely essential, in competition too.",
         "safety_critical": true,
         "answer_line": "Muscle tears before peak pain",
         "distractors": {
@@ -442,7 +442,7 @@
   "defender": {
     "name": "from Honey Hole Defender",
     "description": "Defending the Calf Slicer from Honey Hole starts when their hands leave your heel for your foot. Straighten the trapped leg at once, before the fold is set.",
-    "overview": "Defending the calf slicer from Honey Hole requires immediate recognition of the grip transition from heel hook to foot control. When the attacker shifts from hunting your heel to folding your foot, you have a brief window to straighten your leg and resist the compression before full mechanical advantage is established. The primary danger lies in the rapid onset of tissue damage once the fold reaches critical depth, making early recognition and explosive response essential. If the fold progresses past the midpoint with the attacker's hips engaged, tapping immediately is the safest response to prevent serious calf muscle tears or Achilles tendon damage. Your defensive strategy must prioritize prevention over late-stage escape, because once the compression is locked, escape attempts risk accelerating the injury.",
+    "overview": "Defending the calf slicer from Honey Hole requires immediate recognition of the grip transition from heel hook to foot control. When the attacker shifts from hunting your heel to folding your foot, you have a brief window to straighten your leg and resist the compression before full mechanical advantage is established. The primary danger lies in the rapid onset of tissue damage once the fold reaches critical depth, making early recognition and a quick response essential. If you cannot straighten the leg at once, tapping immediately is the safest response to prevent serious calf muscle tears or Achilles tendon damage. Your defensive strategy must prioritize prevention over late-stage escape, because once the compression is locked, escape attempts risk accelerating the injury.",
     "key_principles": [
       "Recognize the grip transition from heel hook to foot control as the earliest warning of the calf slicer setup",
       "Straighten your trapped leg explosively the moment you feel the attacker release your heel and grab your foot",
@@ -468,9 +468,9 @@
       },
       {
         "action": "Hip rotation toward attacker to reduce compression angle",
-        "when_to_use": "When the fold has partially progressed but attacker has not yet engaged full hip drive",
+        "when_to_use": "As their hands change to your foot, before it is folded. Once the foot is folded, do not turn on the bent knee: tap",
         "targets_outcome": "Honey Hole/Top",
-        "if_successful": "Changes the angle of the shin fulcrum reducing compression effectiveness, buying time for further defense",
+        "if_successful": "Changes the angle of the shin fulcrum reducing compression effectiveness, so that you can straighten the leg",
         "risk": "Rotation may tighten the triangle on your thigh and can worsen position if attacker follows your movement"
       },
       {
@@ -550,7 +550,7 @@
       },
       {
         "question": "What defensive options are available against the calf slicer from Honey Hole?",
-        "answer": "The primary defense is explosive leg straightening the instant you recognize the grip transition from heel to foot. This prevents the fold that creates the compression. Secondary defense is hip rotation toward the attacker to reduce the compression angle of the shin fulcrum. If these fail, attempt full leg extraction during the grip transition window to recover guard. If the fold progresses past midpoint with hip drive engaged, all mechanical defenses are effectively exhausted and tapping immediately is the appropriate response.",
+        "answer": "The primary defense is explosive leg straightening the instant you recognize the grip transition from heel to foot. This prevents the fold that creates the compression. Before the foot is folded you can also rotate your hips toward the attacker, or pull the whole leg out while their hands change grip. Once the foot is folded, make one try at most to straighten the leg, and tap if the fold does not open at once.",
         "safety_critical": false,
         "answer_line": "Straighten leg as grip switches",
         "distractors": {

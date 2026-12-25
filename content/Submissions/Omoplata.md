@@ -137,7 +137,7 @@ description: "The Omoplata traps an arm with your legs and turns the shoulder as
 </aside>
 <section id="overview" class="content-section">
 
-The Omoplata is a sophisticated shoulder lock that attacks the opponent's shoulder joint through controlled rotation and leverage. This technique involves trapping the opponent's arm with your legs while controlling their posture, then rotating their shoulder beyond its natural range of motion. The Omoplata is unique among submissions because it functions as both a finishing technique and a powerful positional control system, offering numerous sweep and transition opportunities even when the submission itself is defended.
+The Omoplata is a sophisticated shoulder lock that attacks the opponent's shoulder joint through controlled rotation and leverage. This technique involves trapping the opponent's arm with your legs while controlling their posture, then rotating their shoulder to the end of its range of motion. The Omoplata is unique among submissions because it functions as both a finishing technique and a powerful positional control system, offering numerous sweep and transition opportunities even when the submission itself is defended.
 
 The technique is particularly effective from guard positions, where the bottom player can use their legs to control distance and angle while isolating the opponent's arm. The finishing mechanics rely on sitting up tall, establishing a perpendicular angle to the opponent's body, and progressively driving your chest forward over their trapped shoulder to create internal rotation. Far-side control of the opponent's hip or collar prevents the two primary escapes: posturing up and rolling forward.
 

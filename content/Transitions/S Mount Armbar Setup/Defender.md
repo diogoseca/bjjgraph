@@ -283,7 +283,7 @@ Defending the S Mount Armbar Setup requires recognizing the transition from posi
 - **When to use**: The moment the attacker begins leaning backward and their weight shifts off your torso
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: You create enough space to extract your arm and recover to half guard or open guard position
-- **Risk**: If poorly timed, the bridge may extend your arm and accelerate the armbar finish
+- **Risk**: If poorly timed, the bridge may extend your arm and accelerate the armbar finish; bridge only while the elbow is bent
 
 ### 3. Frame against attacker's hips with free arm to prevent them from falling back fully
 

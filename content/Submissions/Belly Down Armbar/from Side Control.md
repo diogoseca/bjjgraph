@@ -204,7 +204,7 @@ This technique is particularly effective in competition because opponents defend
 
 - Apply extension by arching your hips into the mat and pulling the wrist toward your chest simultaneously, using your entire body as a unified lever
 
-- Keep hips heavy on the opponent's arm throughout the finish, never allowing space between your pelvis and their triceps
+- Keep hips in contact with the opponent's arm throughout the finish, without dropping your weight on it, never allowing space between your pelvis and their triceps
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -222,7 +222,7 @@ This technique is particularly effective in competition because opponents defend
 
 - **Rotate to belly down position**: Pivot on your knees to face the mat, rotating your body so that your chest faces downward with the o...
 
-- **Secure the prone control**: Settle your weight onto the trapped arm with your hips heavy and your chest flat toward the mat. The...
+- **Secure the prone control**: Settle with your hips against the trapped arm, your weight on your knees and feet, and your chest lo...
 
 - **Apply controlled extension for the finish**: Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat...
 
@@ -288,7 +288,7 @@ This technique is particularly effective in competition because opponents defend
 
 - Grip fight to break the two-on-one wrist control and retract the isolated arm back to your body before the rotation completes
 
-- If the attacker has achieved belly down but has not yet secured knee squeeze, rotate the trapped arm by turning the thumb toward the mat and pulling the elbow free laterally
+- If the attacker has achieved belly down but has not yet secured knee squeeze, and your elbow is still bent, rotate the trapped arm by turning the thumb toward the mat and pulling the elbow free laterally
 
 
 </section>

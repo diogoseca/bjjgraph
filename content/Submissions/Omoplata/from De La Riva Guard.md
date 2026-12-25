@@ -285,7 +285,7 @@ The finishing sequence follows standard omoplata mechanics once the leg clears t
 
 - When trapped in the omoplata, protect the shoulder by turning the elbow inward and stacking weight toward the attacker
 
-- Tap early in training - the omoplata attacks a vulnerable joint with limited range and injuries happen quickly
+- Tap early - the omoplata attacks a vulnerable joint with limited range and injuries happen quickly
 
 
 ### Recognition Cues

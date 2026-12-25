@@ -162,7 +162,7 @@ The belly down armbar from turtle exploits arm exposure that naturally occurs wh
 
 - Pinch knees together in belly-down position to create a vice that prevents arm extraction even against strong retraction attempts
 
-- Finish with controlled back arching and wrist pull rather than explosive jerking — body weight provides the primary force vector
+- Finish with controlled back arching and wrist pull rather than explosive jerking — the arch gives all the force you need, not your weight on the arm
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -178,7 +178,7 @@ The belly down armbar from turtle exploits arm exposure that naturally occurs wh
 
 - **Execute the step-over transition**: Step your far leg (the one farthest from the trapped arm) up and over the opponent's back to the opp...
 
-- **Settle into belly-down position**: As both legs clear the opponent's body, flatten your chest toward the mat and settle your entire bod...
+- **Settle into belly-down position**: As both legs clear the opponent's body, flatten your chest toward the mat and carry your weight on y...
 
 - **Confirm finishing alignment**: Pull the opponent's wrist tight to your chest centerline with both hands, elbows tucked close to you...
 

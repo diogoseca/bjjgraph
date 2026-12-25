@@ -250,13 +250,13 @@
       {
         "counter": "Rolling through to escape (forward roll)",
         "effectiveness": "Medium",
-        "your_response": "Immediately post your outside hand on the mat and distribute your weight to block their forward momentum. Follow their roll by adjusting your leg position and maintaining hip pressure on the shoulder. Transition to back control if they complete the roll.",
+        "your_response": "Immediately post your outside hand on the mat and distribute your weight to block their forward momentum. Follow their roll by adjusting your leg position, without hip pressure on the shoulder. Transition to back control if they complete the roll.",
         "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Grabbing their own belt or gi pants to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Use your leg across their head to break their posture and prevent them from maintaining the defensive grip. Alternatively, transition to a triangle choke or switch to back-take as they defend. Apply pressure with your hips to make the defensive position uncomfortable.",
+        "your_response": "Use your leg across their head to break their posture and prevent them from maintaining the defensive grip. Alternatively, transition to a triangle choke or switch to back-take as they defend. Keep your hips still while they hold the grip, and go on slowly only once it is open.",
         "targets_outcome": "Open Guard/Bottom"
       },
       {
@@ -307,7 +307,7 @@
       {
         "error": "Applying the submission with cranking or jerking motions",
         "consequence": "Sudden shoulder dislocation, rotator cuff tear, or other severe injuries requiring medical intervention",
-        "correction": "Always apply pressure gradually through hip extension, never through jerking or explosive movements. In training, aim for 4-6 seconds of progressive pressure application. Develop sensitivity to feel resistance and stop immediately if partner shows distress."
+        "correction": "Always apply pressure gradually through hip extension, never through jerking or explosive movements. Aim for 4-6 seconds of progressive pressure application. Develop sensitivity to feel resistance and stop immediately if partner shows distress."
       },
       {
         "error": "Attempting the technique without sufficient hip mobility",
@@ -620,7 +620,7 @@
       {
         "error": "Remaining flat on your stomach after the attacker completes the roll instead of immediately working an escape",
         "consequence": "Allows the attacker to achieve the perpendicular angle, lock their legs, and begin applying finishing pressure with maximum leverage on your shoulder",
-        "correction": "The moment you feel the roll complete and legs positioning around your shoulder, immediately begin your escape sequence - either turning in, rolling forward, or posturing up. Static defense from a flat position is the worst-case scenario against this submission."
+        "correction": "The moment you feel the roll complete and legs positioning around your shoulder, immediately begin your escape sequence - either turning in, rolling forward, or posturing up. Once your shoulder is under pressure and it does not go at once, tap. Static defense from a flat position is the worst-case scenario against this submission."
       },
       {
         "error": "Attempting to roll forward without controlling the direction or timing of the roll",
@@ -719,7 +719,7 @@
       {
         "phase": "Phase 3: Late-Stage Escape Drilling",
         "focus": "Escaping from completed rolling omoplata positions",
-        "description": "Start from the position where the attacker has completed the roll and positioned their legs around your shoulder. Practice forward roll escapes, turn-in escapes, and grip defense (grabbing your own belt or pants). Partner applies progressive resistance from 30% to 70%. Emphasize safe escape mechanics that protect the shoulder joint during the escape attempt."
+        "description": "Start from the position where the attacker has completed the roll and positioned their legs around your shoulder. Practice forward roll escapes, turn-in escapes, and grip defense (grabbing your own belt or pants). Partner applies progressive resistance from 30% to 70%. Emphasize safe escape mechanics that protect the shoulder joint during the escape attempt. Roll only before your shoulder is under pressure; once it is, tap."
       },
       {
         "phase": "Phase 4: Live Defensive Integration",

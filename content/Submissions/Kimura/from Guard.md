@@ -202,7 +202,7 @@ The position operates on the principle that the figure-four grip isolates the sh
 
 - **Jerking or spiking the submission with explosive, sudden force**
   - Consequence: Catastrophic shoulder injury including rotator cuff tears, dislocations, or spiral humerus fractures
-  - Correction: ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum. Never use sudden jerking motions, especially in training.
+  - Correction: ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum. Never use sudden jerking motions, in competition either.
 
 
 </section>
@@ -254,7 +254,7 @@ The position operates on the principle that the figure-four grip isolates the sh
 
 - Grab your own thigh or belt with the trapped hand to create a defensive anchor, then drive your weight forward stacking the opponent flat while working to peel their grip using your free hand and body pressure
 
-- Execute a forward roll over the trapped shoulder to relieve rotational pressure, then immediately scramble to establish top position before opponent can secure back control
+- Before the arm turns, execute a forward roll over the trapped shoulder to relieve rotational pressure, then immediately scramble to establish top position before opponent can secure back control
 
 - Stand up in base while maintaining defensive grip on your own body, using the elevation change to disrupt the angle and create conditions for grip breaking
 
@@ -273,7 +273,7 @@ The position operates on the principle that the figure-four grip isolates the sh
 **Butterfly Guard Kimura**: From butterfly guard with underhook control, transition to Kimura grip when opponent attempts to defend the underhook. Use butterfly hooks to elevate and off-balance while applying the shoulder lock. This variation maintains more dynamic control than closed guard version. (When to use: In open guard situations where closed guard is not available, or when transitioning from butterfly sweeps that have been defended.)
 
 
-**Kimura Trap to Back Take**: When opponent defends the Kimura finish by rolling forward or turning into it, maintain the figure-four grip and follow their movement to take their back. This creates a high-percentage back take opportunity from a defended submission attempt. (When to use: Against experienced opponents who know how to defend the basic Kimura by rolling or turning. The trap concept turns their defense into your offense.)
+**Kimura Trap to Back Take**: When opponent defends the Kimura finish by rolling forward or turning into it, keep the figure-four grip closed without turning the arm and follow their movement to take their back. This creates a high-percentage back take opportunity from a defended submission attempt. (When to use: Against experienced opponents who know how to defend the basic Kimura by rolling or turning. The trap concept turns their defense into your offense.)
 
 
 **Triangle to Kimura Transition**: When opponent defends triangle choke by straightening their trapped arm, release the triangle and immediately transition to Kimura on the extended arm. The extended arm position makes it extremely difficult for them to defend the shoulder lock. (When to use: When triangle choke is defended with arm extension. The transition is seamless and capitalizes on their defensive posture.)

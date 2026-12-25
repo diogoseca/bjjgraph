@@ -219,7 +219,7 @@
       {
         "counter": "Pulling arm free before leg swing",
         "effectiveness": "High",
-        "your_response": "Maintain two-on-one wrist control with maximum grip strength. Keep their elbow pinched to your chest and shift your weight onto the trapped arm. If they begin to escape, abandon the armbar and return to mount rather than losing position completely. Alternatively, chain to triangle or Americana attacks.",
+        "your_response": "Maintain two-on-one wrist control with maximum grip strength. Keep their elbow pinched to your chest and keep your weight on their body. If they begin to escape, abandon the armbar and return to mount rather than losing position completely. Alternatively, chain to triangle or Americana attacks.",
         "targets_outcome": "Mount/Top"
       },
       {
@@ -243,7 +243,7 @@
       {
         "counter": "Grabbing your gi pants or belt during transition",
         "effectiveness": "Low",
-        "your_response": "Once in full armbar position with both legs secured, opponent's grip becomes largely irrelevant. Focus on proper hip extension rather than trying to break their defensive grip. The submission force comes from your hips, not from pulling their arm. If needed, adjust your angle slightly to increase pressure despite the grip.",
+        "your_response": "Once in full armbar position with both legs secured, this grip only delays the finish. Keep your hips still and peel it open first: if it breaks under your hips, the arm shoots straight. Only then raise your hips slowly. The force comes from your hips, not from pulling their arm.",
         "targets_outcome": "game-over"
       }
     ],
@@ -271,7 +271,7 @@
       {
         "error": "Jerking or spiking the armbar suddenly",
         "consequence": "CRITICAL INJURY RISK - Can cause immediate elbow dislocation or ligament rupture requiring surgery",
-        "correction": "ALWAYS apply progressive pressure over 3-5 seconds minimum in training. Extend hips smoothly and steadily. In competition too the extension stays smooth and slow; in training a sudden one is the most common cause of serious elbow injuries. Respect your training partners' safety."
+        "correction": "ALWAYS apply progressive pressure over 3-5 seconds minimum. Extend hips smoothly and steadily. In competition too the extension stays smooth and slow; in training a sudden one is the most common cause of serious elbow injuries. Respect your training partners' safety."
       },
       {
         "error": "Failing to control opponent's head with knees",
@@ -402,7 +402,7 @@
       },
       {
         "question": "Armbar: what does it attack, and how does it break it?",
-        "answer": "The armbar attacks the elbow joint by hyperextending it beyond its natural range of motion. The elbow is a hinge joint that normally bends from approximately 0 degrees (straight) to about 150 degrees of flexion. By positioning the elbow directly over your hips with the thumb pointing up and extending your hips while pulling the wrist toward your chest, you bring the joint to its end, at 0 degrees or a little before: stop there. Past it the elbow is hyperextended, which stretches and damages the ulnar collateral ligament (UCL), medial collateral ligament (MCL), and can ultimately dislocate the joint if pressure continues.",
+        "answer": "The armbar attacks the elbow joint by straightening it to the end of its range of motion. The elbow is a hinge joint that normally bends from approximately 0 degrees (straight) to about 150 degrees of flexion. By positioning the elbow directly over your hips with the thumb pointing up and extending your hips while pulling the wrist toward your chest, you bring the joint to its end, at 0 degrees or a little before: stop there. Past it the elbow is hyperextended, which stretches and damages the ulnar collateral ligament (UCL), medial collateral ligament (MCL), and can ultimately dislocate the joint if pressure continues.",
         "safety_critical": false,
         "answer_line": "Hyperextends elbow past straight",
         "distractors": {

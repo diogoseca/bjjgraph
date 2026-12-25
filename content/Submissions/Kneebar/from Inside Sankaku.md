@@ -183,7 +183,7 @@ The kneebar from Inside Sankaku represents an essential component of a complete 
 
 - Squeeze knees together around the opponent's thigh above the knee to prevent bending and leg extraction
 
-- Apply progressive hip extension rather than explosive jerking to allow safe tapping in training
+- Apply progressive hip extension rather than explosive jerking to allow safe tapping, in competition too
 
 - Use the kneebar threat to force heel exposure, creating a submission dilemma that increases overall finishing rate
 
@@ -203,7 +203,7 @@ The kneebar from Inside Sankaku represents an essential component of a complete 
 
 - **Begin controlled hip extension**: Drive your hips forward progressively into the front of the leg, just above the kneecap, while pulli...
 
-- **Complete the finish with full extension**: Extend the hips slowly until the leg is straight or gives no more before that, then hold with a tigh...
+- **Finish slowly and stop when the leg is straight**: Extend the hips slowly until the leg is straight or gives no more before that, then hold with a tigh...
 
 
 ### Common Mistakes
@@ -284,7 +284,7 @@ The kneebar from Inside Sankaku represents an essential component of a complete 
 **Direct Kneebar Entry**: Skip the heel hook entirely and go directly to kneebar position from initial Inside Sankaku establishment. Trap the ankle immediately upon entering the entanglement and establish hip alignment for knee hyperextension. Catches opponents who are prepared only for heel hook threats. (When to use: Against strong heel hook defenders or when competition rules restrict heel hooks but allow kneebars)
 
 
-**Toe Hold to Kneebar Chain**: Begin with a toe hold attempt that forces the opponent to address rotational foot pressure. When they defend by pulling their foot back, redirect to the kneebar by switching from rotational grip to ankle control and hip extension against the newly exposed knee angle. (When to use: When the opponent reacts predictably to toe hold threats, creating the kneebar opening through their defensive movement)
+**Toe Hold to Kneebar Chain**: Begin with a toe hold, turned slowly and never past the first resistance, that makes the opponent address the foot. When they defend by pulling their foot back, redirect to the kneebar by switching from rotational grip to ankle control and hip extension against the newly exposed knee angle. (When to use: When the opponent reacts predictably to toe hold threats, creating the kneebar opening through their defensive movement)
 
 
 

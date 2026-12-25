@@ -117,7 +117,7 @@ description: "The Toe Hold from Saddle is a second threat behind the Heel Hook. 
       "name": "At what point during the toe hold application does escape become nearly impossible for the defender?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Escape becomes extremely difficult once the figure-four grip is fully locked with the foot pulled tight against the attacker's chest and rotational pressure has begun. At this point, the defender's options are limited to tapping or attempting an emergency hip clear. The critical window for defensive action is before the figure-four locks—once both hands connect and the foot is secured against the chest, the mechanical advantage overwhelmingly favors the attacker and the ankle is in immediate danger."
+        "text": "Escape becomes extremely difficult once the figure-four grip is fully locked with the foot pulled tight against the attacker's chest and rotational pressure has begun. At this point, the defender's options are limited to tapping. The critical window for defensive action is before the figure-four locks—once both hands connect and the foot is secured against the chest, the mechanical advantage overwhelmingly favors the attacker and the ankle is in immediate danger."
       }
     }
   ]
@@ -343,7 +343,7 @@ Attacking with the toe hold from saddle requires understanding its role as a sec
 ### 2. Applying rotational pressure explosively rather than gradually
 
 - **Consequence**: Can cause serious ankle ligament damage before the opponent has time to recognize danger and tap, creating a dangerous training environment
-- **Correction**: Build pressure over 5-7 seconds minimum from initial grip to any meaningful force, allowing your training partner to assess the threat and signal if needed
+- **Correction**: Build pressure over 5-7 seconds minimum, stop at the first resistance and wait there for the tap
 
 ### 3. Releasing hip pressure on the trapped leg to focus on establishing the foot grip
 
@@ -385,7 +385,7 @@ From established saddle position, practice the grip transition while maintaining
 Partner alternates between hiding heel and hiding foot. Practice recognizing which target is exposed and transitioning seamlessly between heel hook and toe hold attacks without releasing saddle control.
 
 **Live Finishing Under Resistance** - Completing the toe hold against full defensive resistance
-Full positional sparring from saddle with partner attempting all available defenses including grip fighting, leg straightening, rolling, and leg extraction. Practice maintaining control hierarchy while applying graduated finishing pressure.
+Full positional sparring from saddle with partner attempting all available defenses including grip fighting, leg straightening, rolling, and leg extraction. Practice maintaining control hierarchy while applying graduated finishing pressure. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

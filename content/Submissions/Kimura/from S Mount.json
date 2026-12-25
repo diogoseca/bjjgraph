@@ -141,7 +141,7 @@
     },
     {
       "variation_name": "Belly-Down Kimura Transition",
-      "description": "Stepping over to belly-down position while maintaining figure-four grip to finish with gravity-assisted rotation when standard S Mount finish stalls",
+      "description": "Stepping over to belly-down position while maintaining figure-four grip and turning slowly from there when the standard S Mount finish stalls, with your weight on your knees and not on the arm",
       "when_to_use": "When opponent is strong enough to resist rotation from standard S Mount angle and you need additional leverage"
     }
   ],
@@ -155,7 +155,7 @@
       "Maintain heavy hip pressure on opponent's shoulder throughout the entire submission sequence to prevent rolling escapes",
       "Pin opponent's elbow to the mat before initiating rotation to create the fulcrum point for maximum leverage",
       "Treat the Kimura and armbar as a linked pair - threaten one to open the other based on defensive response",
-      "Control the pace of rotation progressively in training, never jerking or spiking the shoulder joint"
+      "Control the pace of rotation progressively, never jerking or spiking the shoulder joint"
     ],
     "setup_requirements": [
       "Established S Mount with perpendicular body alignment, near leg over head, far leg across torso",
@@ -199,7 +199,7 @@
         "step_number": 6,
         "action": "Apply Rotational Pressure",
         "description": "Move their hand in a controlled paint-brush arc toward their lower back, generating force through hip rotation and torso engagement rather than arm strength alone. Keep your chest low and elbows tight to your body. The rotation should feel like turning a steering wheel with your whole body, not pulling with your biceps.",
-        "timing": "3-5 seconds of progressive rotation in training"
+        "timing": "3-5 seconds of progressive rotation"
       },
       {
         "step_number": 7,
@@ -230,7 +230,7 @@
       {
         "counter": "Rolling toward the attacker to relieve rotational pressure on the shoulder",
         "effectiveness": "Low",
-        "your_response": "Follow the roll with your hips, maintaining the figure-four grip and hip pressure. The S Mount leg configuration makes rolling extremely difficult, and following with your weight keeps the submission active.",
+        "your_response": "Follow the roll with your hips, with the figure-four grip closed but without turning the arm. The S Mount leg configuration makes rolling extremely difficult, and you go on slowly only once you both lie still.",
         "targets_outcome": "S Mount/Top"
       }
     ],
@@ -516,7 +516,7 @@
     ],
     "escape_paths": [
       "Hip escape toward opponent's legs during grip transition to recover closed guard position",
-      "Bridge and turn to disrupt S Mount angle, then extract trapped arm and recover to half guard or mount bottom",
+      "Before the rotation begins, bridge and turn to disrupt the S Mount angle, then extract trapped arm and recover to half guard or mount bottom",
       "Pull trapped arm back aggressively during opponent's grip change and immediately frame to create distance"
     ],
     "favorable_outcomes": [

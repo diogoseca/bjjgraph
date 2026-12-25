@@ -244,7 +244,7 @@ Executing the belly down armbar from Mission Control requires precise arm isolat
 - Commit fully to the belly down rotation once initiated - half-rotations leave you in a worse position than where you started
 - Hip positioning determines finishing power - your hip line must sit directly below the opponent's elbow joint before applying any extension
 - Knee squeeze controls the upper arm and prevents extraction during the rotation phase where your legs are transitioning between positions
-- The belly down finish uses bodyweight and hip extension, not arm pulling - let gravity and structure do the work rather than muscular effort
+- The belly down finish uses a slow hip extension, not arm pulling - carry your weight on your knees and feet, never on the arm
 
 
 </section>

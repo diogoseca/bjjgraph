@@ -319,7 +319,7 @@
     "flashcards": [
       {
         "question": "What does the Americana from technical mount attack, and what force produces the tap?",
-        "answer": "The Americana primarily attacks the glenohumeral (shoulder) joint by forcing external rotation and abduction beyond the joint's natural range of motion. The figure-four grip creates a lever system that torques the rotator cuff complex—specifically the supraspinatus, infraspinatus, and teres minor—while the pinned elbow serves as the fixed fulcrum. Secondary stress affects the shoulder capsule and AC joint. The tap results from progressive rotational pressure on these structures, not compression or choking force.",
+        "answer": "The Americana primarily attacks the glenohumeral (shoulder) joint by external rotation and abduction to the end of the joint's range of motion. The figure-four grip creates a lever system that torques the rotator cuff complex—specifically the supraspinatus, infraspinatus, and teres minor—while the pinned elbow serves as the fixed fulcrum. Secondary stress affects the shoulder capsule and AC joint. The tap results from progressive rotational pressure on these structures, not compression or choking force.",
         "safety_critical": true,
         "answer_line": "Shoulder joint, rotational torque",
         "distractors": {
@@ -559,7 +559,7 @@
         "when_to_use": "When the attacker lifts their hips slightly before the arm turns, creating a momentary gap between their weight and your body; once it turns and you cannot stop it, tap",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Complete escape with guard recovery, removing the immediate submission threat entirely",
-        "risk": "Requires precise timing and the attacker may follow the hip escape to maintain position"
+        "risk": "Requires precise timing and the attacker may follow the hip escape to maintain position; if the arm is already turning and you cannot stop it at once, tap"
       }
     ],
     "escape_paths": [
@@ -647,7 +647,7 @@
       },
       {
         "question": "What is the optimal timing to attempt a bridge escape during the Americana from Technical Mount?",
-        "answer": "The optimal timing is during the attacker's grip transitions—specifically when they thread the underhook for the figure-four or when they adjust their hip position to begin the finishing rotation. These moments require the attacker to shift weight and attention to their hands, creating brief windows where their base is compromised. Bridge explosively toward the posted leg side during these transitions. Avoid bridging when the attacker is settled and static with full hip pressure, as this wastes energy against their strongest base configuration.",
+        "answer": "The optimal timing is during the attacker's grip transition—when they thread the underhook for the figure-four, before the lock is closed. Once it is closed and the arm turns, do not bridge: tap. While they thread the underhook, the attacker shifts weight and attention to their hands, and their base is weak for a short time. Bridge explosively toward the posted leg side then. Avoid bridging when the attacker is settled and static with full hip pressure, as this wastes energy against their strongest base configuration.",
         "safety_critical": false,
         "answer_line": "During attacker's grip transition",
         "distractors": {
@@ -690,7 +690,7 @@
       {
         "phase": "Phase 3: Late-Stage Escape",
         "focus": "Escaping when the figure-four is partially or fully established",
-        "description": "Partner establishes a light figure-four grip and you practice grip fighting, bridging, and hip escaping from the locked position. Work at progressive resistance from 25% to 75%. Identify which escapes work best for your body type and flexibility. Include tapping practice when escape is not possible."
+        "description": "Partner establishes a light figure-four grip, turns nothing, and you practice grip fighting, bridging, and hip escaping from the locked position. Work at progressive resistance from 25% to 75%. Identify which escapes work best for your body type and flexibility. Include tapping practice when escape is not possible."
       },
       {
         "phase": "Phase 4: Live Defense Integration",

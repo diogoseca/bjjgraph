@@ -61,7 +61,7 @@ description: "Defend against the Kimura from Armbar Control in BJJ. Recognition 
       "name": "Kimura from Armbar Control: when do you tap to protect your shoulder?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel the internal rotation of your shoulder reaching the limit of your comfortable range of motion. Do not wait for pain, as shoulder damage often occurs before significant pain registers. If the figure-four is locked, the elbow is pinned, and the rotation has begun, the mechanical advantage is overwhelmingly in the attacker's favor. Tapping early in training preserves your shoulder health and allows you to train the next day."
+        "text": "Tap as soon as you feel the internal rotation of your shoulder reaching the limit of your comfortable range of motion. Do not wait for pain, as shoulder damage often occurs before significant pain registers. If the figure-four is locked, the elbow is pinned, and the rotation has begun, the mechanical advantage is overwhelmingly in the attacker's favor. Tapping early preserves your shoulder health and allows you to train the next day."
       }
     },
     {
@@ -330,7 +330,7 @@ Successfully bridge and roll to disrupt the attacker's positional control, extra
 Partner slowly transitions from armbar to kimura grip. Defender focuses on recognizing the grip change moment and using their free hand to prevent the figure-four from connecting. No live resistance yet. 20 repetitions per side focusing on feel and timing of the grip prevention window.
 
 **Phase 2: Escape Mechanics** - Bridge and roll technique with proper direction
-Partner secures the kimura grip at 50% pressure. Defender practices bridging toward the kimura side, pulling the elbow tight, and extracting the arm to recover guard. Focus on correct directional bridging and combining defensive elements. 3-minute rounds alternating roles.
+Partner secures the kimura grip loosely, turns nothing, and lets go if your shoulder begins to turn. Defender practices bridging toward the kimura side, pulling the elbow tight, and extracting the arm to recover guard. Focus on correct directional bridging and combining defensive elements. 3-minute rounds alternating roles.
 
 **Phase 3: Dilemma Navigation** - Switching between armbar and kimura defenses
 Partner alternates between armbar extension and kimura rotation attacks. Defender must read the attack and apply the correct defense in real time, bending for armbar defense and straightening for kimura defense. Progressive resistance from 50% to full. 5-minute rounds with reset after submission or escape.

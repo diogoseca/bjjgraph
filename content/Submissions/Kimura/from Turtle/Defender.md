@@ -27,7 +27,7 @@ description: "In Turtle, hold your own wrist, lapel or belt to block the Kimura.
     {
       "@type": "HowToStep",
       "name": "Roll toward the trapped arm side, tucking chin and pulling the attacker over you",
-      "text": "When the figure-four is locked but the attacker has not yet sealed chest-to-shoulder contact or broken your base completely If successful: You end up in guard or half guard with the attacker on top, neutralizing the Kimura angle and recovering a defensive guard position",
+      "text": "When the figure-four is locked but not turning, and the attacker has not yet sealed chest-to-shoulder contact or broken your base; once the arm turns and you cannot stop it, tap If successful: You end up in guard or half guard with the attacker on top, neutralizing the Kimura angle and recovering a defensive guard position",
       "position": 2
     },
     {
@@ -83,7 +83,7 @@ description: "In Turtle, hold your own wrist, lapel or belt to block the Kimura.
       "name": "They have the Kimura grip from turtle but your base is intact. What is the best escape sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With the grip established but your base still intact, execute this sequence: (1) Immediately clamp your trapped elbow to your ribcage and grab your own wrist or belt with the trapped hand; (2) Begin moving your hips toward the trapped arm side, lowering your hip to the mat on that side; (3) Continue the rotation by sitting through toward the trapped arm, pulling the attacker's weight over you; (4) As you rotate, insert your near-side knee as a guard hook between you and the attacker; (5) Complete the turn to establish half guard or closed guard facing the attacker. Throughout this sequence, maintain your defensive grip on the trapped arm and keep the elbow pinned. The attacker's inability to prevent your rotation when they haven't broken your base makes this a high-percentage escape."
+        "text": "With the grip established but your base still intact, execute this sequence: (1) Immediately clamp your trapped elbow to your ribcage and grab your own wrist or belt with the trapped hand; (2) Begin moving your hips toward the trapped arm side, lowering your hip to the mat on that side; (3) Continue the rotation by sitting through toward the trapped arm, pulling the attacker's weight over you; (4) As you rotate, insert your near-side knee as a guard hook between you and the attacker; (5) Complete the turn to establish half guard or closed guard facing the attacker. Throughout this sequence, maintain your defensive grip on the trapped arm and keep the elbow pinned. The attacker's inability to prevent your rotation when they haven't broken your base makes this a high-percentage escape. Do it before the arm turns; once it turns and you cannot stop it, tap."
       }
     },
     {
@@ -256,7 +256,7 @@ Defending the Kimura from turtle requires immediate recognition and decisive act
 
 ### 2. Roll toward the trapped arm side, tucking chin and pulling the attacker over you
 
-- **When to use**: When the figure-four is locked but the attacker has not yet sealed chest-to-shoulder contact or broken your base completely
+- **When to use**: When the figure-four is locked but not turning, and the attacker has not yet sealed chest-to-shoulder contact or broken your base; once the arm turns and you cannot stop it, tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: You end up in guard or half guard with the attacker on top, neutralizing the Kimura angle and recovering a defensive guard position
 - **Risk**: If the attacker follows the roll while maintaining the grip, they may finish the Kimura from mount or side control, or use the grip to establish dominant top position
@@ -285,7 +285,7 @@ Defending the Kimura from turtle requires immediate recognition and decisive act
 
 <p class="section-subtitle">How do you escape Kimura from Turtle?</p>
 
-- Roll toward the trapped arm side to invert the position, pulling the attacker over and recovering guard or half guard beneath them while their Kimura angle is disrupted
+- Before the arm turns, roll toward the trapped arm side to invert the position, pulling the attacker over and recovering guard or half guard beneath them while their Kimura angle is disrupted
 - Sit back into the attacker while turning to face them, inserting butterfly hooks or recovering closed guard to neutralize the shoulder lock angle
 - Explosively stand while clamping the elbow tight, using the elevation change to break the attacker's chest connection and transition to a standing grappling position
 - Granby roll toward the trapped arm side, chin tucked, before the arm turns, and recover a defensive guard position
@@ -356,10 +356,10 @@ Roll toward the trapped arm side or sit back into the attacker to transition fro
 Partner drills Kimura entries from top turtle at slow speed while you practice keeping elbows tight and recognizing the early tactile cues of the attack. Focus on retracting the arm immediately when you feel wrist control or arm threading. No submission pressure applied - purely recognition and prevention drilling with emphasis on maintaining tight defensive shell.
 
 **Phase 2: Grip Defense and Stabilization** - Defensive grip establishment and shoulder protection when caught
-Partner establishes the figure-four grip and holds position while you practice grabbing your own wrist, belt, or lapel with the trapped hand and clamping the elbow tight. Drill the defensive grip from various angles and levels of attacker control. Partner provides light rotational pressure so you learn to feel when the defense is effective versus when it needs adjustment.
+Partner establishes the figure-four grip and holds position while you practice grabbing your own wrist, belt, or lapel with the trapped hand and clamping the elbow tight. Drill the defensive grip from various angles and levels of attacker control. Partner turns very lightly so that you learn to feel when the defense holds; tap as soon as your shoulder begins to turn.
 
 **Phase 3: Escape Mechanics Under Controlled Pressure** - Rolling escapes, sit-back to guard, and standing escapes
-With partner holding established Kimura grip at moderate pressure, practice each escape path individually: roll toward trapped arm to half guard, sit back to butterfly guard, and explosive standup. Partner provides controlled resistance, allowing the escape to succeed but requiring proper technique. Drill 10 repetitions of each escape per side before progressing.
+With the partner holding the Kimura grip loosely and turning nothing, practice each escape path individually: roll toward trapped arm to half guard, sit back to butterfly guard, and explosive standup. Partner provides controlled resistance, allowing the escape to succeed but requiring proper technique. Drill 10 repetitions of each escape per side before progressing.
 
 **Phase 4: Live Defensive Positional Sparring** - Full-resistance defense integration with chained escape attempts
 Positional sparring starting from top turtle where partner attacks the Kimura at full resistance. Practice chaining defensive responses - if the initial prevention fails, transition to grip defense, then chain into the most appropriate escape based on the attacker's adjustments. Develop the ability to read the attacker's positioning in real-time and select the highest-percentage escape path under pressure.

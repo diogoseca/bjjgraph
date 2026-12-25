@@ -272,7 +272,7 @@ Defending the Kimura from New York Control requires recognizing the transition f
 
 - Extract arm by straightening and pulling back while recovering posture, returning to standard New York Control top defense
 - Stack and circle toward the trapped arm to collapse the finishing angle, then drive forward to pass guard
-- Roll toward the Kimura direction to relieve shoulder pressure and scramble to a neutral position
+- Before the arm is being turned, roll toward the Kimura direction and scramble to a neutral position; once it turns, tap
 
 
 </section>
@@ -331,7 +331,7 @@ Successfully stack the attacker and collapse their hip escape angle by driving f
 Partner slowly initiates the Kimura from New York Control while you practice recognizing the grip conversion cues and responding with arm straightening or elbow retraction. No resistance on the Kimura finish. Focus on reaction speed to the wrist grip.
 
 **Phase 2: Grip Defense and Posture Recovery** - Clasping defense combined with systematic posture recovery
-Partner establishes the figure-four grip while you practice clasping hands and immediately working posture recovery through stacking and circling. Partner applies moderate rotational pressure. Success measured by ability to recover posture before grip breaks.
+Partner establishes the figure-four grip while you practice clasping hands and immediately working posture recovery through stacking and circling. Partner applies moderate rotational pressure. Success measured by ability to recover posture before grip breaks. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Live Defensive Sparring** - Full resistance defense from New York Control
 Begin in New York Control with the bottom player actively hunting the Kimura and chain submissions. Defend with full resistance, implementing recognition, grip defense, and posture recovery under pressure. Track escape rate and identify which defensive stage breaks down most frequently.

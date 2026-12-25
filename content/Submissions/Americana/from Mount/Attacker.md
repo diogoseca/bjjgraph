@@ -71,7 +71,7 @@ description: "The Americana from Mount waits for a hand on your chest or hip. Ta
       "name": "Training americana: what is the minimum time for finishing pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should take a minimum of 3-5 seconds to apply finishing pressure on an americana in training. This slow, controlled application allows your training partner time to recognize the danger, assess whether to defend or tap, and signal submission before injury occurs. The shoulder joint is particularly vulnerable to rotator cuff tears, and sudden or jerking movements can cause serious injuries that require months of recovery or even surgery. Training is about learning and improvement, not injuring partners."
+        "text": "You should take a minimum of 3-5 seconds to apply finishing pressure on an americana. This slow, controlled application allows your training partner time to recognize the danger, assess whether to defend or tap, and signal submission before injury occurs. The shoulder joint is particularly vulnerable to rotator cuff tears, and sudden or jerking movements can cause serious injuries that require months of recovery or even surgery. Training is about learning and improvement, not injuring partners."
       }
     },
     {
@@ -79,7 +79,7 @@ description: "The Americana from Mount waits for a hand on your chest or hip. Ta
       "name": "Americana: which joint does it attack, and by what motion?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The americana attacks the shoulder joint complex, finishing through forced external rotation while the shoulder blade is pinned to the mat. Specifically, it targets the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the shoulder capsule itself. Rotating the shoulder beyond its natural range while the scapula is trapped creates extreme stress on the rotator cuff tendons and the anterior shoulder capsule. The elbow joint and bicep tendon are also placed under secondary stress during the technique."
+        "text": "The americana attacks the shoulder joint complex, finishing through forced external rotation while the shoulder blade is pinned to the mat. Specifically, it targets the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the shoulder capsule itself. Rotating the shoulder to the end of its range while the scapula is trapped creates extreme stress on the rotator cuff tendons and the anterior shoulder capsule. The elbow joint and bicep tendon are also placed under secondary stress during the technique."
       }
     },
     {

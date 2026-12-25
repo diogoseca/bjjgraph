@@ -243,7 +243,7 @@ The Kimura from Side Control is one of the most fundamental and high-percentage 
 
 - Time your explosive escape attempts during the attacker's transitions between control phases, when their weight distribution shifts
 
-- Never allow both elevation and rotation to be applied simultaneously - block one vector and the submission cannot finish
+- Never allow both elevation and rotation to be applied simultaneously - block one of them early, and tap when the shoulder is loaded and you cannot stop it
 
 - Accept the loss of side control position if necessary to save the arm - guard recovery is always preferable to shoulder injury
 
@@ -283,7 +283,7 @@ The Kimura from Side Control is one of the most fundamental and high-percentage 
 **Far-Side Kimura from Side Control**: Attack the opponent's far arm (the arm away from you) by using an underhook or controlling their far wrist, then establishing the figure-four grip across their body. This variation works well when opponent is defending their near arm strongly. (When to use: When opponent is protecting their near arm by keeping elbow tight to body, or when transitioning from north-south position)
 
 
-**Rolling Kimura Finish**: If opponent successfully turns into you to defend, maintain the figure-four grip and perform a forward roll over your shoulder while keeping the grip tight. This transitions to a different angle where you finish the Kimura from top with your body weight driving their arm. (When to use: When opponent commits to turning into you as their primary defense, or when you want to transition to a more secure finishing position)
+**Rolling Kimura Finish**: If opponent successfully turns into you to defend, keep the figure-four grip closed and perform a forward roll over your shoulder without turning their arm: the roll itself loads the shoulder. This brings you to a different angle, where you finish the Kimura slowly from top. (When to use: When opponent commits to turning into you as their primary defense, or when you want to transition to a more secure finishing position)
 
 
 **Kimura to Back Take Transition**: Use the Kimura grip as a handle to control the opponent while they defend. As they turn to defend the shoulder lock, follow their movement and establish hooks for back control, maintaining the Kimura grip as a control position. (When to use: When opponent is effectively defending the submission but creating back exposure, or when pursuing positional dominance over immediate submission)

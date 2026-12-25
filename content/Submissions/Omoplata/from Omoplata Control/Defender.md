@@ -331,10 +331,10 @@ Practice the forward roll, posture escape, and arm extraction individually with 
 Partner slowly transitions through the finishing sequence while defender practices recognizing which phase they are in and selecting the appropriate escape. 50% speed with verbal cues initially, progressing to reading body position only.
 
 **Phase 3: Progressive Resistance Escapes** - Executing escapes against increasing resistance
-Partner applies the omoplata finish at 50-75% intensity while defender attempts escapes. Track success rate for each escape type. 5-minute rounds with reset after each successful escape or submission. Identify which defensive reactions need the most work.
+Partner closes the omoplata at 50-75% speed and holds still before the shoulder is loaded, while defender attempts escapes. When the partner then leans slowly forward, tap as soon as the shoulder begins to turn. Track success rate for each escape type. 5-minute rounds with reset after each successful escape or submission. Identify which defensive reactions need the most work.
 
 **Phase 4: Full Resistance Positional Sparring** - Defending under competition conditions
-Full-resistance positional sparring starting from omoplata control. Defender must escape or survive for 60 seconds. Track escape rate and common failure points. Debrief after each round to analyze what defensive option was appropriate at each moment.
+Full-resistance positional sparring starting from omoplata control. Defender has 60 seconds to escape and taps as soon as the shoulder is loaded; that tap counts as the right answer. Track escape rate and common failure points. Debrief after each round to analyze what defensive option was appropriate at each moment.
 
 
 

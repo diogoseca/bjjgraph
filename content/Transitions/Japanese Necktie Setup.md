@@ -162,7 +162,7 @@ Strategically, the Japanese Necktie functions as a high-value option within the 
 
 - Maintain tight connection throughout roll to prevent escape windows
 
-- Use hip pressure and body weight rather than pure arm strength to finish
+- Close the choke slowly with hips and chest rather than pure arm strength, and hold it once it is closed
 
 
 ### Execution Steps

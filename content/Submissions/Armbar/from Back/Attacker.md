@@ -79,7 +79,7 @@ description: "The Armbar from Back grows out of choke defense. Take the arm they
       "name": "What is the minimum time you should take to apply an armbar from back in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should take a minimum of 3-5 seconds to apply the armbar progressively in training. This slow, controlled application allows your training partner sufficient time to recognize the submission, feel the pressure building, and tap safely before injury occurs. Explosive armbars dramatically increase injury risk: in competition you may extend sooner, but steadily and never with a jerk."
+        "text": "You should take a minimum of 3-5 seconds to apply the armbar progressively, in training and in competition. This slow, controlled application allows your training partner sufficient time to recognize the submission, feel the pressure building, and tap safely before injury occurs. Explosive armbars dramatically increase injury risk."
       }
     },
     {
@@ -339,7 +339,7 @@ The Armbar from Back Control represents one of the most devastating finishing se
 - **Opponent tucks chin and hides both arms defensively** (Effectiveness: Low) - Your Response: Increase back control pressure and threaten bow and arrow choke or collar chokes. As they defend these attacks, their arms will extend, creating armbar opportunities. Be patient and cycle through submission threats. → Leads to [[Positions/Back Control]]
 - **Opponent tries to roll forward to escape as you swing leg over** (Effectiveness: High) - Your Response: Keep your bottom hook in and hip connection tight to opponent's back. Don't commit fully to the armbar until you feel you have complete control. If they start rolling, abandon the armbar and retake the back or transition to mount. → Leads to [[Positions/Closed Guard]]
 - **Opponent bends their arm and tries to pull elbow to chest** (Effectiveness: Medium) - Your Response: Use both hands to control their wrist and prevent elbow flexion. Pinch knees tighter together and ensure proper thumb-up alignment. Adjust angle of your hips to be more perpendicular to their arm, making it mechanically impossible for them to maintain the bend. → Leads to [[Positions/Back Control]]
-- **Opponent grabs their own collar or gi to create a frame** (Effectiveness: Low) - Your Response: This defense actually helps you by keeping their arm extended. Simply control the wrist and proceed with the armbar. Their grip on the collar won't prevent the elbow from hyperextending once you establish proper position. → Leads to [[game-over]]
+- **Opponent grabs their own collar or gi to create a frame** (Effectiveness: Low) - Your Response: This defense often keeps their arm half extended for you. Control the wrist, keep your hips still and peel the grip first: if it breaks under your hips, the arm shoots straight. Then extend slowly, until the arm is straight or gives no more. → Leads to [[game-over]]
 
 
 </section>

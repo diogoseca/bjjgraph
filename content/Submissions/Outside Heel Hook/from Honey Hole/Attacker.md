@@ -51,7 +51,7 @@ description: "The Outside Heel Hook from Honey Hole keeps your inside triangle t
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Rotational Finish",
-      "text": "Drive the heel laterally away from the opponent's centerline by rotating your entire torso with elbows pinched to your chest. Simultaneously extend your hips into their trapped leg to prevent space creation. Turn slowly over at least 5-7 seconds in training, only until the slack is gone, watching for tap signals throughout.",
+      "text": "Drive the heel laterally away from the opponent's centerline by rotating your entire torso with elbows pinched to your chest. Simultaneously extend your hips into their trapped leg to prevent space creation. Turn slowly over at least 5-7 seconds, in competition too, only until the slack is gone, watching for tap signals throughout.",
       "position": 6
     },
     {
@@ -109,7 +109,7 @@ description: "The Outside Heel Hook from Honey Hole keeps your inside triangle t
       "name": "What is the most common finishing error that allows opponents to escape the outside heel hook?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common finishing error is using only arm strength to apply rotation instead of engaging the entire torso. Arms alone cannot generate sufficient torque against a resisting opponent and fatigue rapidly. The correct technique uses core rotation with elbows pinched to the chest, letting the turning of the shoulders and trunk generate breaking force while the arms maintain the grip configuration and transfer that torque to the heel."
+        "text": "The most common finishing error is using only arm strength to apply rotation instead of engaging the entire torso. Arms alone cannot generate sufficient torque against a resisting opponent and fatigue rapidly. The correct technique uses core rotation with elbows pinched to the chest, letting the turning of the shoulders and trunk take up the slack slowly while the arms maintain the grip configuration and carry that turn to the heel."
       }
     },
     {
@@ -244,7 +244,7 @@ Attacking with the outside heel hook from Honey Hole requires mastery of grip tr
 - Drive rotational force by turning your entire torso with elbows pinched to chest, not by pulling with arm strength alone
 - Use the inside heel hook threat as the primary setup and switch to outside only when the opponent commits to inside defense
 - Keep hips tight against the opponent's trapped leg throughout the transition to prevent any space creation
-- Apply progressive pressure over 5-7 seconds minimum in training, monitoring continuously for tap signals
+- Apply progressive pressure over 5-7 seconds minimum, monitoring continuously for tap signals
 
 
 </section>
@@ -277,7 +277,7 @@ Attacking with the outside heel hook from Honey Hole requires mastery of grip tr
 3. **Read Defensive Reaction**: Observe how your opponent defends the inside heel hook threat. Watch for knee rotation inward, heel hiding by curling toes toward their shin, or grip fighting focused on the inside angle. These defensive commitments expose the outside of the foot for your transition. (Timing: Immediate read during opponent's reaction)
 4. **Transition to Outside Grip**: Withdraw your inside grip hand and reposition your forearm to cross laterally over the outside of their foot. Your forearm travels across the top of the foot from the outside with your hand reaching underneath to cup the heel bone. Maintain leg triangle squeeze throughout this transition. (Timing: 1-2 seconds transition, must be smooth)
 5. **Secure the Heel Cup and Figure-Four**: Lock your figure-four grip with the cupping hand secured under the heel and your other hand controlling your own wrist or forearm. Pinch your elbows together and draw them tight against your chest to eliminate all slack in the grip configuration before applying any rotational pressure. (Timing: 1-2 seconds to lock grip)
-6. **Apply Progressive Rotational Finish**: Drive the heel laterally away from the opponent's centerline by rotating your entire torso with elbows pinched to your chest. Simultaneously extend your hips into their trapped leg to prevent space creation. Turn slowly over at least 5-7 seconds in training, only until the slack is gone, watching for tap signals throughout. (Timing: 5-7 seconds minimum progressive pressure in training)
+6. **Apply Progressive Rotational Finish**: Drive the heel laterally away from the opponent's centerline by rotating your entire torso with elbows pinched to your chest. Simultaneously extend your hips into their trapped leg to prevent space creation. Turn slowly over at least 5-7 seconds, in competition too, only until the slack is gone, watching for tap signals throughout. (Timing: At least 5-7 seconds, until the slack is gone)
 7. **Complete Submission and Release**: Once the slack is gone, add nothing: hold there and wait for any tap signal, verbal, physical, or a sound of distress. Upon receiving a tap, immediately release all rotational pressure first, then release the figure-four grip, and finally remove hip pressure to allow your partner to straighten their leg safely. (Timing: Immediate release upon tap)
 
 
@@ -302,10 +302,10 @@ Attacking with the outside heel hook from Honey Hole requires mastery of grip tr
 
 <p class="section-subtitle">How might your opponent defend against Outside Heel Hook from Honey Hole?</p>
 
-- **Boot defense - hiding heel by curling toes toward shin and rotating knee inward to deny outside grip access** (Effectiveness: High) - Your Response: Use your free hand to strip their toe grip and pry the heel out, or redirect to a kneebar attack targeting the extended leg they create while defending → Leads to [[Positions/Ashi Garami/Honey Hole]]
+- **Boot defense - hiding heel by curling toes toward shin and rotating knee inward to deny outside grip access** (Effectiveness: High) - Your Response: Use your free hand to strip their toe grip and pry the heel out, or redirect to a kneebar, without pushing if the leg is straight already → Leads to [[Positions/Ashi Garami/Honey Hole]]
 - **Explosive hip rotation into 50-50 entanglement during the grip transition window** (Effectiveness: Medium) - Your Response: Maintain hip pressure and tighten leg triangle before switching grips to minimize the transition window, follow their rotation with your hips to maintain perpendicular alignment → Leads to [[Positions/Closed Guard]]
 - **Two-handed grip fighting to strip the heel cup before rotational pressure begins** (Effectiveness: Medium) - Your Response: Secure two-on-one wrist control before establishing the heel cup, or abandon outside attempt and re-threaten inside heel hook to reset the defensive cycle → Leads to [[Positions/Ashi Garami/Honey Hole]]
-- **Straightening the trapped leg fully to reduce rotational leverage on the knee** (Effectiveness: Low) - Your Response: Drive your hips into the back of their knee to prevent full extension and use leg triangle to maintain knee bend, or transition to kneebar on the now-extended leg → Leads to [[Positions/Ashi Garami/Honey Hole]]
+- **Straightening the trapped leg fully to reduce rotational leverage on the knee** (Effectiveness: Low) - Your Response: Drive your hips into the back of their knee to prevent full extension and use leg triangle to maintain knee bend, or transition to a kneebar without pushing: the leg is straight already, so hold there and wait for the tap → Leads to [[Positions/Ashi Garami/Honey Hole]]
 
 
 </section>
@@ -324,7 +324,7 @@ Attacking with the outside heel hook from Honey Hole requires mastery of grip tr
 ### 2. Applying sudden rotational force instead of progressive pressure
 
 - **Consequence**: Catastrophic knee injury to training partner including potential ACL and LCL tears requiring months of surgical recovery
-- **Correction**: Always apply rotation slowly over 5-7 seconds minimum in training, giving your partner adequate time to recognize and tap to the submission
+- **Correction**: Always apply rotation slowly over 5-7 seconds minimum, in competition too, stop when the slack is gone, and hold there for the tap
 
 ### 3. Gripping the toes or forefoot instead of cupping the heel bone properly
 
@@ -334,7 +334,7 @@ Attacking with the outside heel hook from Honey Hole requires mastery of grip tr
 ### 4. Using only arm strength to rotate instead of engaging the entire torso
 
 - **Consequence**: Insufficient torque to finish against a resisting opponent, rapid arm fatigue, and telegraphed application direction
-- **Correction**: Drive the rotation by turning your shoulders and torso while pinching elbows to chest, letting core rotation generate the breaking force rather than arm pulling
+- **Correction**: Drive the rotation by turning your shoulders and torso while pinching elbows to chest, letting your core turn slowly and hold where the slack ends, rather than pulling with your arms
 
 ### 5. Telegraphing the grip switch by pausing or looking at the foot before transitioning
 
@@ -366,7 +366,7 @@ From established Honey Hole, practice switching between inside and outside heel 
 Partner defends at 50% resistance using boot defense, grip fighting, and rotation attempts. Practice reading defensive reactions and choosing the correct moment to transition to outside grip. Apply finishing pressure slowly and progressively, always respecting tap signals.
 
 **Phase 4: Live Positional Sparring** - Competition-speed application
-Start from Honey Hole with full resistance. Integrate the outside heel hook into your submission chain alongside inside heel hook, kneebar, and toe hold threats. Focus on timing the grip transition during natural defensive reactions rather than forcing the switch.
+Start from Honey Hole with full resistance. Integrate the outside heel hook into your submission chain alongside inside heel hook, kneebar, and toe hold threats. Focus on timing the grip transition during natural defensive reactions rather than forcing the switch. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 **Phase 5: Dual-Threat System Integration** - Inside-outside chain attacks
 Positional sparring starting from various entries to Honey Hole. Practice threatening inside heel hook then switching to outside based on defensive reaction. Develop fluid alternation between both rotational directions to create an unpredictable attack system.

@@ -351,7 +351,7 @@ Partner slowly performs each phase of the transition from Kuzure Kesa Gatame to 
 Partner initiates the transition at 50% speed. Defender practices arm retraction during the grip switch and turn-in during the step-over. Reset after each successful defense. Gradually increase partner's speed and commitment until defensive reactions are automatic at realistic pace.
 
 **Phase 3: Late Phase Grip Defense and Escape** - Clasped-hand defense and hitchhiker escape
-Start with belly down already established. Practice Gable grip defense under progressive extension pressure, then work the hitchhiker escape with thumb rotation and body spin. Partner applies slow, controlled pressure. Focus on tap awareness - practice tapping at appropriate thresholds before attempting escape at higher resistance levels.
+Start with belly down already established. Practice Gable grip defense while the partner extends slowly, then the hitchhiker escape with thumb rotation and body spin, only while the elbow is bent. Partner stops the moment the arm is straight. Partner applies slow, controlled pressure. Focus on tap awareness - practice tapping at appropriate thresholds before attempting escape at higher resistance levels.
 
 **Phase 4: Full Sequence Live Defense** - Integrated defense against full-resistance attacks
 Start in Kuzure Kesa Gatame bottom against full-resistance attacks. Defender must read the cues and select appropriate defensive response for each phase. 3-minute rounds with reset on escape or submission. Track which phase the defense succeeds or fails at to identify training priorities.

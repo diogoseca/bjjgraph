@@ -201,7 +201,7 @@ Building directly on spider guard's distance control and posture breaking, this 
 
 - **Lock arm across body**: Grab opponent's trapped arm (the one inside the triangle) and pull it across their body toward your ...
 
-- **Squeeze and lift hips**: With everything locked in position, squeeze your knees together forcefully while simultaneously lift...
+- **Squeeze and lift hips**: With everything locked in position, squeeze your knees together slowly while simultaneously lifting ...
 
 - **Maintain and finish**: Hold with your knees squeezed, hips lifted and their head pulled down, and wait for the tap. If they...
 
@@ -265,7 +265,7 @@ Building directly on spider guard's distance control and posture breaking, this 
 ### Escape Paths
 
 
-- Posture up forcefully while gripping opponent's pants at the hips, then straighten your trapped arm and drive it into their hip as a frame. Walk your knees back to square your body with theirs, eliminating the choking angle. Once squared, stand with wide base and work to pry the triangle open by pushing their top leg off your neck.
+- Posture up forcefully while gripping opponent's pants at the hips, then straighten your trapped arm and drive it into their hip as a frame. Walk your knees back to square your body with theirs, eliminating the choking angle. Once squared and the pressure is off, stand up under control with wide base and push their top leg off your neck. If both sides of your neck stay pressed, tap.
 
 - When stacking is available (before full angle), drive your weight forward through your shoulder into their face and chest. Pin their hips flat to the mat with your pressure, then use your free hand to control their top leg and push it over your head. As the triangle opens, immediately pass to side control before they can recover guard.
 

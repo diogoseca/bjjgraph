@@ -67,7 +67,7 @@ description: "Defend against the Americana shoulder lock from North-South. Recog
       "name": "What is the safest way to tap when caught in the Americana from North-South?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap clearly and repeatedly using any available method. Your free hand should tap firmly on the attacker's body or the mat with at least two distinct taps. If your hands are trapped, use verbal tapping by clearly saying tap, or tap with your feet on the mat. Do not wait until the pain becomes severe to tap because the shoulder joint can sustain permanent damage very quickly once the rotational force is established. Tap early and tap often in training."
+        "text": "Tap clearly and repeatedly using any available method. Your free hand should tap firmly on the attacker's body or the mat with at least two distinct taps. If your hands are trapped, use verbal tapping by clearly saying tap, or tap with your feet on the mat. Do not wait for pain before you tap, because the shoulder joint can sustain permanent damage very quickly once the rotational force is established. Tap early and tap often."
       }
     },
     {

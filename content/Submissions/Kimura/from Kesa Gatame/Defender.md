@@ -326,7 +326,7 @@ Partner initiates Kimura setup from Kesa Gatame at slow speed. Defender practice
 Partner releases head control for the grip change. Defender practices bridging into opponent during this window and recovering guard. Start cooperative with 15 reps, then add progressive resistance. Focus on timing the bridge to the exact moment of head release.
 
 **Phase 3: Full Defense Flow Under Resistance** - Chaining defensive responses against full-speed Kimura attacks from Kesa Gatame
-Live positional sparring starting from Kesa Gatame. Defender works through the full defensive sequence: prevent arm isolation, establish defensive grip, time escape bridge, and recover guard. 3-minute rounds with emphasis on recognizing when defense has failed and tapping early.
+Live positional sparring starting from Kesa Gatame. Defender works through the full defensive sequence: prevent arm isolation, establish defensive grip, time escape bridge, and recover guard. 3-minute rounds with emphasis on recognizing when defense has failed and tapping early. The partner closes and turns slowly in every round.
 
 
 

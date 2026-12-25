@@ -96,7 +96,7 @@ description: "Outside Ashi-Garami Bottom controls one leg from your back or side
       "name": "What happens if you attempting to finish outside heel hook without proper hip angle or leg configuration?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Submission lacks leverage and power, risks opponent escaping or countering, can injure opponent accidentally with improper mechanics The correct approach is: Ensure tight figure-4 first, establish perpendicular hip angle, secure heel grip properly, rotate smoothly rather than explosively, tap early in training"
+        "text": "Submission lacks leverage and power, risks opponent escaping or countering, can injure opponent accidentally with improper mechanics The correct approach is: Ensure tight figure-4 first, establish perpendicular hip angle, secure heel grip properly, rotate slowly and only until the slack is gone, let go at once at the tap"
       }
     }
   ]
@@ -331,7 +331,7 @@ From this position, the practitioner has access to outside heel hooks, straight 
 ### 5. Attempting to finish outside heel hook without proper hip angle or leg configuration
 
 - ❌ **Consequence**: Submission lacks leverage and power, risks opponent escaping or countering, can injure opponent accidentally with improper mechanics
-- ✅ **Correction**: Ensure tight figure-4 first, establish perpendicular hip angle, secure heel grip properly, rotate smoothly rather than explosively, tap early in training
+- ✅ **Correction**: Ensure tight figure-4 first, establish perpendicular hip angle, secure heel grip properly, rotate slowly and only until the slack is gone, let go at once at the tap
 
 ### 6. Ignoring opponent's free leg and allowing them to establish base
 

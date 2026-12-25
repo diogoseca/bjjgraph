@@ -246,7 +246,7 @@ Defending the Bicep Slicer requires early recognition and decisive action, as th
 
 - Arm straightening escape: Drive the elbow toward full extension before the fulcrum locks, then use the extended arm to frame and escape the underlying dominant position through hip escape or bridging
 - Shin displacement escape: Use the free hand to push the attacker's shin out of the crook of your elbow while simultaneously shrimping the hips to create space, then work to recover guard or turtle position
-- Rolling escape: When the attacker's base is compromised during the submission attempt, roll toward them to disrupt both the bicep slicer and the dominant position, fighting to turtle or half guard during the scramble
+- Rolling escape: Only before the compression begins, and only when the attacker's base is broken, roll toward them to disrupt both the bicep slicer and the dominant position, fighting to turtle or half guard during the scramble
 
 
 </section>

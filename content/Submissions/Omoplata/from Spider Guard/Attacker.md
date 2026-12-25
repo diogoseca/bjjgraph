@@ -101,7 +101,7 @@ description: "The Omoplata from Spider Guard takes one foot off their bicep so t
       "name": "Your opponent begins rolling forward during the omoplata - what adjustment prevents this escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately grab the opponent's far hip, belt, or pants with your reaching hand to block the rolling direction. Lean your torso forward over their back to drive their chest flat against the mat, removing the space they need to initiate the roll. If the roll has already begun, follow them by maintaining leg control and hip pressure, rotating with their movement to re-establish the omoplata from the new angle or transition to a mounted position."
+        "text": "Immediately grab the opponent's far hip, belt, or pants with your reaching hand to block the rolling direction. Lean your torso forward over their back to drive their chest flat against the mat, removing the space they need to initiate the roll. If the roll has already begun, follow them with your legs closed but without hip pressure, rotating with their movement to re-establish the omoplata from the new angle or transition to a mounted position."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "The Omoplata from Spider Guard takes one foot off their bicep so t
       "name": "Spider guard omoplata: they clasp their hands to defend — what grip adjustments do you make?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First, wedge your free hand between their clasped hands and apply a prying grip break by pushing one wrist while pulling the other. If this fails, attack the top hand with a wrist lock by bending it toward the pinky side without adding omoplata pressure; when the hands come apart, stop. Alternatively, maintain the omoplata pressure while transitioning to sweep them forward by shifting your weight and using the trapped arm as a lever, which often breaks the grip as they need their hands to post during the sweep."
+        "text": "First, wedge your free hand between their clasped hands and apply a prying grip break by pushing one wrist while pulling the other. If this fails, attack the top hand with a wrist lock by bending it toward the pinky side without adding omoplata pressure; when the hands come apart, stop. Alternatively, hold the omoplata still, without pressure, and sweep them forward by shifting your weight against their hips, not against the arm; they often open the grip themselves because they need their hands to post."
       }
     },
     {
@@ -303,9 +303,9 @@ Attacking the Omoplata from Spider Guard requires converting your bilateral slee
 
 <p class="section-subtitle">How might your opponent defend against Omoplata from Spider Guard?</p>
 
-- **Forward roll to escape the shoulder lock before it is fully secured** (Effectiveness: High) - Your Response: Grab the opponent's far hip or belt immediately when sitting up to block the roll. If they begin rolling, follow them and transition to a mounted position or re-establish omoplata control from the other side. → Leads to [[Positions/Side Control]]
+- **Forward roll to escape the shoulder lock before it is fully secured** (Effectiveness: High) - Your Response: Grab the opponent's far hip or belt immediately when sitting up to block the roll. If they begin rolling, follow them without leaning on the shoulder and transition to a mounted position or re-establish omoplata control from the other side. → Leads to [[Positions/Side Control]]
 - **Posturing up and pulling the trapped arm free before the leg clears the shoulder** (Effectiveness: High) - Your Response: Maintain death grip on the sleeve and use your non-attacking foot on their bicep or hip to prevent posture recovery. If they begin to posture, abort the omoplata and retain spider guard or transition to triangle entry. → Leads to [[Positions/Spider Guard]]
-- **Clasping hands together to prevent arm isolation and shoulder lock extension** (Effectiveness: Medium) - Your Response: Use your free hand to attack the clasped grip by wedging your fingers between their hands or applying wrist control to separate them. Alternatively, maintain pressure and transition to a wrist lock on the clasped hand or sweep to mount. → Leads to [[Positions/Omoplata Control]]
+- **Clasping hands together to prevent arm isolation and shoulder lock extension** (Effectiveness: Medium) - Your Response: Use your free hand to attack the clasped grip by wedging your fingers between their hands or applying wrist control to separate them. Stop the moment they come apart. Alternatively, hold the omoplata still, without pressure, and transition to a wrist lock on the clasped hand or sweep to mount. → Leads to [[Positions/Omoplata Control]]
 - **Stacking pressure by driving weight forward to compress the guard player's position** (Effectiveness: Medium) - Your Response: Use the non-attacking leg to frame on their hip and create space. If stacking is severe, transition to a triangle by bringing the framing leg across their neck, or abandon and recover to full spider guard. → Leads to [[Positions/Spider Guard]]
 
 

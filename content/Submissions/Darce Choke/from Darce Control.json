@@ -151,8 +151,8 @@
     },
     {
       "variation_name": "Gable Grip Variation",
-      "description": "Instead of the traditional figure-four (RNC-style) grip, lock a palm-to-palm gable grip behind opponent's far shoulder. Provides stronger initial squeezing power and is faster to secure, though it offers less of a ratcheting effect than the figure-four.",
-      "when_to_use": "When opponent is actively defending the figure-four lock or when your arms are fatigued and you need maximum grip strength for a quick finish"
+      "description": "Instead of the traditional figure-four (RNC-style) grip, lock a palm-to-palm gable grip behind opponent's far shoulder. It is faster to secure, though it offers less of a ratcheting effect than the figure-four.",
+      "when_to_use": "When opponent is actively defending the figure-four lock or when your arms are fatigued and you need a grip that is quicker to close; the squeeze stays slow"
     }
   ],
   "attacker": {
@@ -228,7 +228,7 @@
       {
         "counter": "Rolling through—opponent barrel rolls toward the choking arm side to relieve pressure and scramble",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll and maintain the grip. A roll toward the choking side often tightens the choke if you stay connected. If they complete the roll to guard, be prepared to finish from inside their guard or transition to mount by posting and stepping over.",
+        "your_response": "Follow the roll and keep the grip without squeezing: a roll toward the choking side tightens the choke by itself. Go on slowly only when both of you are still. If they complete the roll to guard, be prepared to finish from inside their guard or transition to mount by posting and stepping over.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -290,12 +290,12 @@
       {
         "phase": "Phase 3: Defensive Reactions",
         "focus": "Maintaining the finish against progressive resistance and common escapes",
-        "description": "Partner offers 50-75% resistance using the primary counters: arm extraction, rolling through, and turning in. Attacker adjusts in real time—deepening grip, following rolls, or transitioning to alternatives. 3-minute rounds, reset after each finish or escape."
+        "description": "Partner offers 50-75% resistance using the primary counters: arm extraction, rolling through, and turning in. Attacker adjusts in real time—deepening grip, following rolls without squeezing, or transitioning to alternatives. 3-minute rounds, reset after each finish or escape."
       },
       {
         "phase": "Phase 4: Live Application",
         "focus": "Finishing under competition conditions from various entry points",
-        "description": "Positional sparring starting from front headlock or turtle. Attacker must establish Darce Control and finish within 60 seconds against full resistance. Track completion rate and identify which defensive reactions cause the most difficulty. Increase to open rolling once completion rate exceeds 40%."
+        "description": "Positional sparring starting from front headlock or turtle. Attacker has 60 seconds to establish Darce Control against full resistance, and then closes the choke slowly. Track completion rate and identify which defensive reactions cause the most difficulty. Increase to open rolling once completion rate exceeds 40%."
       }
     ],
     "flashcards": [
@@ -471,7 +471,7 @@
         "when_to_use": "When opponent commits to the hip walk and their head is low, creating space for your leg to clear. Effective when arm extraction has been blocked.",
         "targets_outcome": "Darce Control/Top",
         "if_successful": "Scramble position where you can recover to guard or potentially reverse to top position",
-        "risk": "Mistiming the step-over can expose your back and tighten the choke if opponent follows the roll"
+        "risk": "Mistiming the step-over can expose your back and tighten the choke if opponent follows the roll; only before both sides of your neck are pressed, after that tap"
       },
       {
         "action": "Granby roll to guard—invert toward the choking arm and roll through to establish closed or half guard",
@@ -544,7 +544,7 @@
       },
       {
         "question": "When should you tap to the Darce Choke to ensure safety in training?",
-        "answer": "Tap immediately when you feel pressure on both sides of your neck that you cannot relieve at once, even in the middle of an escape. Specifically, if the attacker has completed the hip drop, locked the figure-four, and begun body extension while your arm remains trapped and you have no frame established, tap without hesitation. Blood chokes can cause unconsciousness in 4-6 seconds from full lock. In training, tap early and tap often—there is no training benefit to losing consciousness, and the positional learning comes from the escape attempts, not from enduring the finish.",
+        "answer": "Tap immediately when you feel pressure on both sides of your neck that you cannot relieve at once, even in the middle of an escape. Specifically, if the attacker has completed the hip drop, locked the figure-four, and begun body extension while your arm remains trapped and you have no frame established, tap without hesitation. Blood chokes can cause unconsciousness in 4-6 seconds from full lock. Tap early and tap often—there is no benefit to losing consciousness, and the positional learning comes from the escape attempts, not from enduring the finish.",
         "safety_critical": true,
         "answer_line": "Tap at full lock with no frame",
         "distractors": {
@@ -559,7 +559,7 @@
       },
       {
         "question": "Darce Control, you feel the grip tighten: what is your best defense?",
-        "answer": "Arm extraction is the highest-percentage defense because it removes the structural element that makes the Darce choke functional. Use your free hand to grip your trapped arm at the wrist or forearm and pull it toward your centerline while simultaneously turning your body into the attacker. The turn reduces compression angle while the pull works to slide the arm out of the choke loop. This must be initiated before the hip drop—once the attacker's hip hits the mat, the compression makes arm extraction extremely difficult.",
+        "answer": "Arm extraction is the highest-percentage defense because it removes the structural element that makes the Darce choke functional. Use your free hand to grip your trapped arm at the wrist or forearm and pull it toward your centerline while simultaneously turning your body into the attacker. The turn reduces compression angle while the pull works to slide the arm out of the choke loop. This must be initiated before the hip drop—once the attacker's hip hits the mat, the arm hardly comes out any more: if both sides of your neck are pressed, tap.",
         "safety_critical": false,
         "answer_line": "Extract arm before hip drop",
         "distractors": {
@@ -599,17 +599,17 @@
       {
         "phase": "Phase 2: Escape Mechanics",
         "focus": "Drilling each escape path against cooperative resistance",
-        "description": "Practice arm extraction, step-over, and granby roll individually against 30% resistance. Partner holds the position and allows escape attempts, providing feedback on timing and mechanics. 10 reps each escape per side, focusing on correct body movement direction and arm extraction technique."
+        "description": "Practice arm extraction, step-over, and granby roll individually against 30% resistance. Partner keeps the grip closed without squeezing and allows escape attempts, providing feedback on timing and mechanics. 10 reps each escape per side, focusing on correct body movement direction and arm extraction technique."
       },
       {
         "phase": "Phase 3: Timed Escape Sparring",
         "focus": "Executing escapes under progressive resistance with time pressure",
-        "description": "Partner applies the Darce finish at 50-75% intensity. Defender must escape or tap within 10 seconds. Track escape rate and identify which finishing variations cause the most difficulty. Increase resistance as escape rate improves above 40%. Emphasize tapping early when caught clean."
+        "description": "Partner closes the Darce slowly. Defender makes one escape try, and taps as soon as both sides of the neck are pressed. Track escape rate and identify which finishing variations cause the most difficulty. Increase resistance as escape rate improves above 40%. Emphasize tapping early when caught clean."
       },
       {
         "phase": "Phase 4: Live Positional Rounds",
         "focus": "Full resistance defense starting from established Darce Control",
-        "description": "Positional sparring where attacker starts in locked Darce Control and works to finish while defender works to escape. Full resistance with safety emphasis. 2-minute rounds, reset after each finish or escape. Goal is recognizing defensive windows in real time and selecting the appropriate escape path based on attacker's positioning."
+        "description": "Positional sparring where attacker starts in Darce Control with the grip closed but not squeezed, and works to finish slowly while defender works to escape. Full resistance with safety emphasis. 2-minute rounds, reset after each finish or escape. Goal is recognizing defensive windows in real time and selecting the appropriate escape path based on attacker's positioning."
       }
     ],
     "clips": [

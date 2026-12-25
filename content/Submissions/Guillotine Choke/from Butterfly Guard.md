@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Butterfly Guard | BJJ Submission | BJJ Graph"
-description: "From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, fall back and lift with your hooks to stretch their body."
+description: "From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, sit back and carry their weight on your hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "From Butterfly Guard, the Guillotine Choke snaps their head down w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Butterfly Guard",
-  "description": "From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, fall back and lift with your hooks to stretch their body.",
+  "description": "From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, sit back and carry their weight on your hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -65,7 +65,7 @@ description: "From Butterfly Guard, the Guillotine Choke snaps their head down w
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Guillotine Choke from Butterfly Guard",
-  "description": "The Guillotine Choke from Butterfly Guard is a front-headlock blood choke launched from seated bottom, where active butterfly hooks drive the opponent's head down and elevate their hips to stretch the torso while the choking arm compresses both carotid arteries.",
+  "description": "The Guillotine Choke from Butterfly Guard is a front-headlock blood choke launched from seated bottom, where active butterfly hooks bring the opponent forward and carry their weight while the choking arm slowly compresses both carotid arteries.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -75,7 +75,7 @@ description: "From Butterfly Guard, the Guillotine Choke snaps their head down w
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Guillotine Choke from Butterfly Guard is a front-headlock blood choke launched from seated bottom, where active butterfly hooks drive the opponent's head down and elevate their hips to stretch the torso while the choking arm compresses both carotid arteries.**
+**The Guillotine Choke from Butterfly Guard is a front-headlock blood choke launched from seated bottom, where active butterfly hooks bring the opponent forward and carry their weight while the choking arm slowly compresses both carotid arteries.**
 <div class="principle-meta">
 <span class="meta-chip">Choke</span>
 <span class="meta-chip">Blood Choke</span>
@@ -94,7 +94,7 @@ description: "From Butterfly Guard, the Guillotine Choke snaps their head down w
 
 The Guillotine Choke from Butterfly Guard is one of the highest-percentage submission entries in modern grappling. The butterfly guard provides a unique platform for the guillotine because the hooks create immediate elevation threat, forcing the opponent to choose between defending the sweep and defending the choke. When an opponent drives forward to neutralize butterfly hooks or shoots for a takedown, they create the exact head-down posture that exposes the neck for guillotine entries. This natural offensive pairing makes the butterfly-guillotine combination a foundational attack chain.
 
-What distinguishes this variant from standing or closed guard guillotines is the role of the butterfly hooks in both setup and finish. During the setup phase, the hooks provide constant upward pressure that prevents the opponent from posturing out or driving through. During the finishing phase, the bottom player uses hook elevation combined with a hip-back motion to stretch the opponent's body while tightening the choke, creating a powerful two-directional force that makes defense extremely difficult. The seated posture also allows for rapid grip acquisition and adjustment that flat-on-back positions cannot match.
+What distinguishes this variant from standing or closed guard guillotines is the role of the butterfly hooks in both setup and finish. During the setup phase, the hooks provide constant upward pressure that prevents the opponent from posturing out or driving through. During the finishing phase, the bottom player uses hook elevation to carry the opponent's weight while the choke closes slowly, which makes defense extremely difficult. The hooks lift the hips; they do not stretch the neck against the grip. The seated posture also allows for rapid grip acquisition and adjustment that flat-on-back positions cannot match.
 
 Strategically, the butterfly guillotine serves as a critical deterrent against aggressive passing. Opponents who lean forward into butterfly guard or attempt to flatten the guard player expose themselves to snap-down entries and front headlock transitions that lead directly to the choke. This creates a dilemma where the passer must respect the guillotine threat, which in turn opens up sweeping opportunities. Elite grapplers use this dynamic interplay between sweep and submission to control the pace of engagement from butterfly guard bottom.
 
@@ -160,7 +160,7 @@ Strategically, the butterfly guillotine serves as a critical deterrent against a
 
 - Secure the choking grip fully before committing to the fall-back finish to avoid losing position on a failed attempt
 
-- Coordinate hook elevation with hip withdrawal to create opposing forces that stretch the spine and tighten the choke
+- Use hook elevation to carry their weight while the choke closes, and never stretch the spine between your hooks and your grip
 
 - Maintain control of the far arm or shoulder to prevent the opponent from circling to the safe side and escaping
 
@@ -176,15 +176,15 @@ Strategically, the butterfly guillotine serves as a critical deterrent against a
 
 - **Snap down and secure the head**: From seated butterfly guard with active hooks, use a collar tie or two-on-one grip to snap your oppo...
 
-- **Thread the choking arm**: Slide your choking arm under the opponent's chin, threading the wrist blade against the near-side ca...
+- **Thread the choking arm**: Slide your choking arm under the opponent's chin until the wrist is past the windpipe. Your forearm ...
 
 - **Lock the grip configuration**: Secure your hands together over the choking wrist using a Gable grip, S-grip, or palm-to-palm config...
 
 - **Control the far side**: Clamp your non-choking elbow against the opponent's far shoulder or trap their far arm with an overh...
 
-- **Fall back with hook elevation**: Begin falling backward while simultaneously driving your butterfly hooks upward into the opponent's ...
+- **Fall back with hook elevation**: Sit backward while simultaneously lifting your butterfly hooks into the opponent's inner thighs. The...
 
-- **Arch and finish the choke**: Once on your back with hooks fully elevated, arch your hips upward and squeeze your elbows toward yo...
+- **Arch and finish the choke**: Once on your back with hooks fully elevated, bring your hips up and your elbows toward your sternum,...
 
 
 ### Common Mistakes
@@ -199,8 +199,8 @@ Strategically, the butterfly guillotine serves as a critical deterrent against a
   - Correction: Complete the full grip lock sequence (thread arm, connect hands, pinch elbows) before initiating the fall-back; patience here prevents position loss
 
 - **Crossing ankles behind the opponent's back instead of maintaining independent butterfly hooks**
-  - Consequence: Loss of all elevation capability removes the stretching force needed to finish the choke and allows opponent to stack and pass freely
-  - Correction: Keep hooks independent with feet under the opponent's inner thighs; use active hook elevation throughout the finish to maintain opposing forces
+  - Consequence: Loss of all elevation capability leaves their weight on you and on their neck, and allows opponent to stack and pass freely
+  - Correction: Keep hooks independent with feet under the opponent's inner thighs; use active hook elevation throughout the finish to carry their weight
 
 
 </section>
@@ -262,7 +262,7 @@ Strategically, the butterfly guillotine serves as a critical deterrent against a
 **Arm-In Guillotine from Butterfly**: Trap the opponent's arm inside the choke alongside their neck. The trapped arm blocks their ability to hand-fight or frame, and the extra limb compressed against the neck increases choking pressure on the far-side carotid artery. (When to use: When the opponent reaches across your body or posts a hand on the mat during a pass attempt, trapping the arm naturally)
 
 
-**High Elbow Marcelotine Finish**: After securing the chin strap grip, rotate the choking elbow high above the opponent's spine while pulling the wrist deep across the throat. This creates a tighter channel around the neck and targets both carotid arteries more precisely than a standard squeeze. (When to use: When you have a deep grip and the opponent is defending by tucking the chin, as the high elbow angle bypasses chin defense)
+**High Elbow Marcelotine Finish**: After securing the chin strap grip, rotate the choking elbow high above the opponent's spine while bringing the wrist deep under the chin, past the windpipe. This creates a tighter channel around the neck and targets both carotid arteries more precisely than a standard squeeze. (When to use: When you have a deep grip and the opponent is defending by tucking the chin, as the high elbow angle bypasses chin defense)
 
 
 **Snap-Down Entry to Guillotine**: Use an aggressive two-on-one or collar tie snap-down to force the opponent's head below your shoulder line, then immediately thread the choking arm under the chin. The snap-down momentum makes the opponent's posture recovery much slower than their descent. (When to use: Against opponents with strong upright posture who are not leaning forward enough to naturally expose the neck)

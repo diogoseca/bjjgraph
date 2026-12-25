@@ -69,7 +69,7 @@ description: "The Banana Split from Truck stretches your groin. Square your hips
       "name": "The split is on and groin pressure is rising — should you try the forward roll escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only attempt the forward roll if you have enough mobility remaining in your legs to execute it without rolling directly against the splitting force. If the split is deeply loaded, the rolling motion can actually increase tearing force on the groin momentarily during the escape. If groin pressure is already significant, the safest option is to tap immediately and reset rather than risk a muscle tear attempting a late escape. Save the forward roll for situations where the split is partially loaded but not yet at dangerous pressure levels."
+        "text": "Only attempt the forward roll if you have enough mobility remaining in your legs to execute it without rolling directly against the splitting force. If the split is deeply loaded, the rolling motion can actually increase tearing force on the groin momentarily during the escape. If your groin is already stretched, tap immediately and reset rather than risk a muscle tear attempting a late escape. The forward roll belongs before the split stretches your legs."
       }
     },
     {
@@ -359,7 +359,7 @@ Partner establishes the banana split slowly from the truck. Focus on recognizing
 Partner attempts to establish the banana split with moderate resistance. Practice the three primary defenses: denying far leg isolation by posting wide, stripping the twister hook off your shin, and squaring your hips back to collapse the wedge angle. Focus on executing each defense before the split is loaded.
 
 **Phase 3: Late Escape Mechanics** - Forward roll/granby escape and hip squaring under pressure
-Partner establishes a partially loaded banana split from the truck. Practice the forward roll and granby escapes with controlled intensity, learning to time the escape when the split has engaged but before dangerous pressure levels. Develop the ability to square your hips back to close the splitting angle. Partner controls pressure carefully throughout.
+Partner holds the truck and reaches for your far leg, without stretching it. Practice the forward roll and granby escapes with controlled intensity, learning to go before the split loads. Once your legs are stretched, do not roll: tap. Develop the ability to square your hips back to close the splitting angle. Partner controls pressure carefully throughout.
 
 **Phase 4: Live Positional Defense** - Full resistance defense from the truck
 Positional sparring starting caught in the truck where the banana split threat exists. Defend against the full truck attacking system including the banana split, calf slicer, spine lock, and twister threats. Develop the ability to read which submission is being loaded and apply the correct defense in real time.

@@ -117,7 +117,7 @@ description: "The Calf Slicer from Rodeo Ride slides your shin behind a turtled 
       "name": "Rodeo ride calf slicer: they start straightening the trapped leg—how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the leg begins to straighten, immediately increase downward pressure on the foot by pulling it more firmly toward their glute, using both hands if necessary. Simultaneously, tighten the figure-four by squeezing your knees together and driving your hips lower toward the mat to reduce the space available for leg extension. If the foot is slipping from your grip, switch to an armpit trap by tucking their foot under your armpit and clamping your elbow down. If the leg continues to straighten despite these adjustments, the submission is lost—release the figure-four and immediately transition back to rodeo ride or turtle top control before the opponent can capitalize."
+        "text": "If the leg begins to straighten, hold the foot where it is, using both hands if necessary, without folding it further. Simultaneously, tighten the figure-four by squeezing your knees together and driving your hips lower toward the mat to reduce the space available for leg extension. If the foot is slipping from your grip, switch to an armpit trap by tucking their foot under your armpit and clamping your elbow down. If the leg continues to straighten despite these adjustments, the submission is lost—release the figure-four and immediately transition back to rodeo ride or turtle top control before the opponent can capitalize."
       }
     }
   ]
@@ -323,8 +323,8 @@ Executing the Calf Slicer from Rodeo Ride requires precise leg threading from th
 <p class="section-subtitle">How might your opponent defend against Calf Slicer from Rodeo Ride?</p>
 
 - **Opponent straightens their trapped leg before the figure-four is locked, denying the compression angle** (Effectiveness: High) - Your Response: If the leg straightens before you lock the figure-four, abandon the calf slicer immediately and return to rodeo ride control. Use the straightened leg as an opportunity to insert a hook for back control instead, since the straight leg creates space between their hips and the mat. → Leads to [[Positions/Rodeo Ride]]
-- **Opponent rolls toward you aggressively to relieve compression and disrupt your base** (Effectiveness: Medium) - Your Response: Follow the roll while maintaining your figure-four lock and chest connection. The roll may actually improve your finishing angle if you stay connected. If you lose the lock during the roll, immediately re-establish rodeo ride or turtle top control before they can recover guard. → Leads to [[Positions/Turtle]]
-- **Opponent grabs your attacking foot or ankle and attempts to pry it from behind their knee** (Effectiveness: Medium) - Your Response: Deepen the figure-four lock and increase hip pressure to make the grip fight difficult. If they commit both hands to fighting your leg, their upper body is completely undefended—immediately transition to a choke attack or back take since their hands are occupied below. → Leads to [[Positions/Rodeo Ride]]
+- **Opponent rolls toward you aggressively to relieve compression and disrupt your base** (Effectiveness: Medium) - Your Response: Follow the roll with your figure-four lock and chest connection held still, and add no pressure while they turn: a turn on the folded knee can tear it. Go on slowly once you both lie still. If you lose the lock during the roll, immediately re-establish rodeo ride or turtle top control before they can recover guard. → Leads to [[Positions/Turtle]]
+- **Opponent grabs your attacking foot or ankle and attempts to pry it from behind their knee** (Effectiveness: Medium) - Your Response: Deepen the figure-four lock, but do not press while they pull: when their grip gives, the whole force lands on the calf. If they commit both hands to fighting your leg, their upper body is completely undefended—immediately transition to a choke attack or back take since their hands are occupied below. → Leads to [[Positions/Rodeo Ride]]
 - **Opponent sits through explosively to recover half guard, using the moment of transition to escape** (Effectiveness: Medium) - Your Response: If you feel the sit-through beginning, release the leg and consolidate top half guard control. Do not lock the figure-four tighter and ride along: a turn on the folded knee can tear it. → Leads to [[Positions/Half Guard]]
 
 
@@ -354,7 +354,7 @@ Executing the Calf Slicer from Rodeo Ride requires precise leg threading from th
 ### 4. Applying explosive or jerking pressure rather than progressive compression
 
 - **Consequence**: Risk of serious knee injury to training partner, and the explosive motion often causes you to lose control of the position if the submission fails
-- **Correction**: Build pressure gradually through steady hip extension. The calf slicer is a progressive compression—the pain builds incrementally and the tap comes without needing explosive force.
+- **Correction**: Build pressure gradually through steady hip extension. When the calf is fully compressed, hold there and wait for the tap. Do not count on pain: the knee and the calf can be damaged before it hurts.
 
 ### 5. Overcommitting to the calf slicer when the entry is not clean, abandoning positional control for a low-percentage finish
 
@@ -394,7 +394,7 @@ Partner provides moderate resistance and attempts specific counters: straighteni
 Practice flowing between back take, choke threats, and calf slicer entries from rodeo ride. Use the calf slicer as one option in a chain where each attack creates the opening for the next. Partner provides realistic resistance at 70-80% intensity.
 
 **Phase 5: Live Application** - Full resistance positional sparring
-Start from rodeo ride with full resistance. Both practitioners work at competition intensity—top works to finish the calf slicer or advance position, bottom works to escape. Review after each round to identify timing windows and missed opportunities.
+Start from rodeo ride with full resistance. Both practitioners work at competition intensity—top works to finish the calf slicer or advance position, bottom works to escape. Review after each round to identify timing windows and missed opportunities. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

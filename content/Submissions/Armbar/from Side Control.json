@@ -324,7 +324,7 @@
       },
       {
         "question": "Armbar from Side Control: what does the finish do to their arm?",
-        "answer": "The armbar attacks the elbow joint, specifically hyperextending it beyond its natural range of motion. The humerus (upper arm bone) is fixed against your hips while the radius and ulna (forearm bones) are controlled at the wrist. Your hip elevation creates a fulcrum that forces the elbow joint open against its natural hinge direction, applying pressure to the ligaments and joint capsule: stop when the arm is straight, hold and wait for the tap.",
+        "answer": "The armbar attacks the elbow joint, straightening it to the end of its range of motion. The humerus (upper arm bone) is fixed against your hips while the radius and ulna (forearm bones) are controlled at the wrist. Your hip elevation creates a fulcrum that forces the elbow joint open against its natural hinge direction, applying pressure to the ligaments and joint capsule: stop when the arm is straight, hold and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Hyperextend the elbow joint",
         "distractors": {
@@ -356,7 +356,7 @@
       },
       {
         "question": "Side Control Armbar, they stack you: how do you keep the submission?",
-        "answer": "When stacked, immediately angle your body away from the stack direction while maintaining arm control. Use your leg across their face to prevent them from fully closing distance. If the stack is severe, transition to a belly-down armbar by rotating your hips and extending while on your stomach. The key is keeping their arm controlled and your hips as the fulcrum point regardless of your body angle.",
+        "answer": "When stacked, immediately angle your body away from the stack direction while maintaining arm control. Use your leg across their face to prevent them from fully closing distance. If the stack is severe, let the arm bend, turn onto your stomach with it, and extend slowly only once you both lie still. The key is keeping their arm controlled and your hips as the fulcrum point regardless of your body angle.",
         "safety_critical": false,
         "answer_line": "Angle away, leg across face",
         "distractors": {
@@ -388,12 +388,12 @@
       },
       {
         "question": "Armbar, your training partner taps: what are your release steps?",
-        "answer": "Immediately stop all extension pressure, release hip pressure by lowering your hips, open your legs to allow the arm to bend naturally, maintain light control while removing all finishing pressure, and verbally check with your partner before resuming training. The release must be as controlled as the application—never just let go suddenly as this can also cause injury from the rapid change in forces on the joint.",
+        "answer": "Immediately stop all extension pressure, release hip pressure by lowering your hips, open your legs to allow the arm to bend naturally, maintain light control while removing all finishing pressure, and verbally check with your partner before resuming training. The pressure ends at once; only the rest of the release is calm.",
         "safety_critical": true,
         "answer_line": "Stop, lower hips, open legs",
         "distractors": {
           "plausible": [
-            "Release grip and stand up",
+            "Open the legs first, hips stay up",
             "Slide out fast and reset"
           ],
           "trap": [
@@ -404,7 +404,7 @@
       },
       {
         "question": "Side Control Armbar, they grab their wrist or belt: best grip break?",
-        "answer": "Use a combination of chest pressure and isolation mechanics. First, drive your chest weight down onto their grip hand to weaken it. Then use your hips to create an angle that places their defending arm at a mechanical disadvantage. If the grip persists, consider transitioning to a kimura grip on their defending arm, or insert your near hand behind their elbow and pry while lifting with hip pressure. Breaking their defensive grip is essential before attempting the finish.",
+        "answer": "Use a combination of chest pressure and isolation mechanics. First, drive your chest weight down onto their grip hand to weaken it. Then use your hips to create an angle that places their defending arm at a mechanical disadvantage. If the grip persists, consider transitioning to a kimura grip on their defending arm, or insert your near hand behind their elbow and pry slowly, with your hips still. Breaking their defensive grip is essential before attempting the finish.",
         "safety_critical": false,
         "answer_line": "Chest pressure, then isolate",
         "distractors": {
@@ -521,7 +521,7 @@
       "Turn into the attacker during the step-over phase to prevent them from completing the perpendicular position",
       "Clasp hands together as an emergency defense to buy time, but immediately work to recover position rather than stalling",
       "Control the attacker's leg crossing your face—if you can prevent the leg from settling, the armbar cannot be finished",
-      "Stack the attacker by driving your weight forward if caught in the finished position, closing the angle needed for hip extension",
+      "Stack the attacker by driving your weight forward if caught in the finished position with your elbow still bent, closing the angle needed for hip extension",
       "Never allow both your arm to be isolated and your head to be controlled simultaneously—defend one to prevent the other"
     ],
     "recognition_cues": [
@@ -563,7 +563,7 @@
     ],
     "escape_paths": [
       "Turn into the attacker during the step-over transition to prevent perpendicular positioning and recover to side control bottom or half guard",
-      "Stack forward and drive weight over the attacker to close the extension angle, then extract the arm and recover top position",
+      "While your elbow is still bent, stack forward and drive weight over the attacker to close the extension angle, then extract the arm and recover top position",
       "Bridge explosively as the attacker commits to the step-over, using their transitional instability to create a scramble",
       "Extract the arm by rotating the elbow toward the mat when knees are loose, then immediately recover guard or posture"
     ],
@@ -705,7 +705,7 @@
       {
         "phase": "Phase 4: Live Positional Rounds",
         "focus": "Integrating armbar defense into full side control escape game",
-        "description": "Full resistance positional rounds starting from side control bottom. Attacker can attempt armbar along with all other submissions and transitions. Defender must survive all threats while working standard escapes, integrating armbar defense into their overall defensive framework rather than treating it as an isolated scenario."
+        "description": "Full resistance positional rounds starting from side control bottom. Attacker can attempt armbar along with all other submissions and transitions. Defender works standard escapes against all threats and taps as soon as a lock is closed, integrating armbar defense into their overall defensive framework rather than treating it as an isolated scenario."
       }
     ],
     "clips": [

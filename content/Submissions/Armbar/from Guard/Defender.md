@@ -91,7 +91,7 @@ description: "Stop the Armbar from Guard at the earliest step: keep your back up
       "name": "Hitchhiker Escape: what are the key arm and body movements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The hitchhiker escape exploits the fact that the armbar attacks the elbow in one specific plane of hyperextension—with the thumb pointing up. By rotating your trapped arm so the thumb points toward the mat, you move the elbow joint out of the hyperextension plane, redirecting pressure to the shoulder rather than the elbow. You then walk your body in a circular path toward the attacker's head, using their own leg as a pivot point. This is most effective when the attacker has committed to the finish but has slight looseness in their knee squeeze, allowing the rotation. It becomes ineffective once they clamp knees tightly or transition to belly-down control."
+        "text": "The hitchhiker escape exploits the fact that the armbar attacks the elbow in one specific plane of hyperextension—with the thumb pointing up. By rotating your trapped arm so the thumb points toward the mat, you move the elbow joint out of the hyperextension plane, redirecting pressure to the shoulder rather than the elbow. You then walk your body in a circular path toward the attacker's head, using their own leg as a pivot point. This is most effective when the attacker has committed to the finish but has slight looseness in their knee squeeze, allowing the rotation. It becomes ineffective once they clamp knees tightly or transition to belly-down control. Turn only while your elbow is still bent; once the arm is straight, tap."
       }
     }
   ]
@@ -376,7 +376,7 @@ Partner works armbar setups from closed guard at 30-40% speed while you focus ex
 Partner attempts armbar at 50% resistance while you practice posture recovery through grip stripping and chest elevation. Focus on keeping elbows tucked and recovering posture before the angle is created. Success is measured by how early in the sequence you shut down the attack—ideal defense stops the armbar at the posture break stage.
 
 **Phase 3: Mid and Late Stage Escapes** - Stack defense and hitchhiker escape from established armbar positions
-Start from progressively worse positions: first from angle-created stage, then from legs-positioned stage, then from full armbar with grip defense only. Practice stacking at 60-70% resistance and hitchhiker escapes at controlled speed. Develop sensitivity for which escape is available based on the tightness of the attacker's position.
+Start from progressively worse positions: first from angle-created stage, then from legs-positioned stage, then from full armbar with grip defense only. Practice stacking at 60-70% resistance and hitchhiker escapes at controlled speed. Develop sensitivity for which escape is available based on the tightness of the attacker's position. Partner stops the moment the arm is straight; then tap.
 
 
 

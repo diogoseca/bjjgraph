@@ -322,12 +322,12 @@ Allow the attacker to maintain the guillotine grip while passing their guard to 
 ### 2. Attempting to posture up when the choke is already fully locked with the elbow at ceiling height
 
 - **Consequence**: Posturing drives your neck harder into the forearm blade, actually tightening the choke and accelerating the blood flow restriction
-- **Correction**: If the choke is fully locked, prioritize turning into the arm to reduce bilateral compression rather than posturing. Alternatively, tap immediately if escape is not available—the window to unconsciousness is very short.
+- **Correction**: Turn into the arm while the elbow is still rising. Once the choke is fully locked, neither posture nor turn: tap immediately, because the window to unconsciousness is very short.
 
 ### 3. Fighting the choke with one hand while posting the other hand on the mat
 
 - **Consequence**: Single-hand defense lacks the strength to strip the grip against a fully committed two-arm choke. The posting hand provides no defensive value against neck compression.
-- **Correction**: Commit both hands to the choking wrist for maximum stripping power. Accept temporary positional disadvantage to survive the submission—you cannot be passed if you are unconscious.
+- **Correction**: Commit both hands to the choking wrist for maximum stripping power. Accept a temporary positional disadvantage. If the grip does not open at once, tap.
 
 ### 4. Waiting too long to tap when the choke is locked
 
@@ -348,10 +348,10 @@ Allow the attacker to maintain the guillotine grip while passing their guard to 
 Partner slowly transitions from standard guillotine to high elbow at 30% speed. Practice identifying the grip change, immediately committing both hands to the choking wrist, and beginning posture recovery. Focus on reaction time and correct hand placement. 15-20 repetitions per side.
 
 **Escape Drilling Under Moderate Pressure** - Executing full escape sequences against progressive resistance
-Partner applies the high elbow guillotine at 50-70% intensity. Practice the complete defensive sequence: wrist fight, posture recovery, head extraction. Include the turning escape and Von Flue counter as alternative paths. Partner resets grip if escape succeeds. 3-minute positional rounds with role switching.
+Partner closes the high elbow guillotine without squeezing. Practice the complete defensive sequence: wrist fight, posture recovery, head extraction. Include the turning escape and Von Flue counter as alternative paths. Partner resets grip if escape succeeds. 3-minute positional rounds with role switching.
 
 **Live Survival Sparring** - Realistic defense with full resistance and tap awareness
-Start in guillotine control with partner applying full-intensity high elbow guillotine. Defender must escape or survive for the round duration. Emphasize tap discipline—tap early when escape is not available rather than risking unconsciousness. Develops honest assessment of defensive capabilities under pressure. 90-second rounds, 5-8 rounds.
+Start in guillotine control with partner working at full speed to the grip and closing the choke slowly. Defender escapes or taps. Emphasize tap discipline—tap as soon as both sides of your neck are pressed. Develops honest assessment of defensive capabilities under pressure. 90-second rounds, 5-8 rounds.
 
 
 

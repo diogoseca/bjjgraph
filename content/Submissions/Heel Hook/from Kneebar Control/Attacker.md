@@ -281,7 +281,7 @@ Attacking the heel hook from kneebar control requires reading your opponent's de
 - Maintain leg entanglement control throughout the grip transition — never release legs to adjust hands
 - Overlap the attacks during transition by securing the heel before fully releasing kneebar pressure
 - Control the opponent's hip rotation to prevent them from spinning with the heel hook torque and relieving pressure
-- Apply rotational force progressively and slowly — the heel hook finishes with minimal visible movement but devastating structural force
+- Apply rotational force progressively and slowly — a heel hook needs almost no movement, and stops when the slack is gone
 - Use the constant kneebar threat to dictate the opponent's defensive posture and keep them reactive
 
 
@@ -362,7 +362,7 @@ Attacking the heel hook from kneebar control requires reading your opponent's de
 ### 2. Applying explosive rotational force instead of slow progressive pressure
 
 - **Consequence**: Causes ligament damage before the opponent can tap, potentially causing career-ending ACL or MCL tears that could have been prevented
-- **Correction**: Apply rotation over 3-5 seconds minimum. The finish requires less force than most practitioners expect — slow, steady torque is both safer and more mechanically efficient
+- **Correction**: Apply rotation over 3-5 seconds minimum and stop when the slack is gone. The finish requires less force than most practitioners expect — slow, steady torque is both safer and more mechanically efficient
 
 ### 3. Cupping the toes or ball of the foot instead of securing the heel bone
 
@@ -399,7 +399,7 @@ Partner alternates between straightening leg (requiring kneebar pressure) and be
 Start in kneebar control. Attacker works the kneebar-to-heel-hook chain against an actively defending partner. Heel hook is applied at 50% speed maximum with immediate release on tap. Defender provides increasing resistance over sessions. Focus on timing and reading real defensive reactions.
 
 **Phase 4: Live Integration and Competition Simulation** - Integrating the chain into full leg lock exchanges under realistic conditions
-Full positional sparring from various leg entanglements with all submissions available. Practitioner must find kneebar control organically and execute the heel hook redirect against full resistance. Maintain strict safety protocols. Review and analyze decision-making after each round.
+Full positional sparring from various leg entanglements with all submissions available. Practitioner must find kneebar control organically and execute the heel hook redirect against full resistance. Maintain strict safety protocols. Review and analyze decision-making after each round. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

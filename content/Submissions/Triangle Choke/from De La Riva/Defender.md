@@ -38,8 +38,8 @@ description: "Defending the Triangle Choke from De La Riva begins before the leg
     },
     {
       "@type": "HowToStep",
-      "name": "Stand up explosively and use height to remove attacker's angle and hip connection",
-      "text": "Any stage before full angle and head control are established - particularly effective when attacker's grips behind your head are not yet secure If successful: Standing removes the attacker's ability to create perpendicular angle and can lead to slam-pass or stack-pass opportunities to escape",
+      "name": "Stand up early and under control, and use height to remove attacker's angle and hip connection",
+      "text": "Any stage before full angle and head control are established - particularly effective when attacker's grips behind your head are not yet secure If successful: Standing removes the attacker's ability to create perpendicular angle and can lead to a stack pass to escape",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defending the Triangle Choke from De La Riva begins before the leg
       "name": "Why is standing up one of the most effective defensive responses once caught in a triangle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Standing removes the attacker's ability to create the perpendicular angle needed for effective choking pressure. It changes the mechanical relationship by using gravity and your height advantage to stretch their leg configuration. Standing also gives you structural base through your legs rather than relying on upper body strength alone. However, you must be aware of competition rules regarding lifting and slamming, and the attacker may still finish if you fall back down with the triangle locked."
+        "text": "Standing removes the attacker's ability to create the perpendicular angle needed for effective choking pressure. It changes the mechanical relationship by using gravity and your height advantage to stretch their leg configuration. Standing also gives you structural base through your legs rather than relying on upper body strength alone. Stand up early and under control, and never lift and drop them: a slam lands on their neck. The attacker may still finish; once both sides of your neck are pressed, tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defending the Triangle Choke from De La Riva begins before the leg
       "name": "What makes the stack pass escape effective and what is the primary risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The stack pass works by driving your weight forward and to one side, compressing the attacker's body and preventing them from maintaining the perpendicular angle needed for the choke. Walking around their body while maintaining forward pressure breaks the triangle's geometry. The primary risk is that if you stack straight forward without lateral movement, a skilled attacker can still maintain their angle underneath the stack and finish the choke while you carry their weight. Always stack to the side, never straight forward."
+        "text": "The stack pass works by driving your weight forward and to one side, compressing the attacker's body and preventing them from maintaining the perpendicular angle needed for the choke. Walking around their body while maintaining forward pressure breaks the triangle's geometry. The primary risk is that if you stack straight forward without lateral movement, a skilled attacker can still maintain their angle underneath the stack and finish the choke while you carry their weight. Always stack to the side, never straight forward. Once both sides of your neck are pressed, tap."
       }
     }
   ]
@@ -259,21 +259,21 @@ Defending the Triangle from De La Riva requires understanding the attack's progr
 - **When to use**: Mid-stage - when the triangle is partially locked but attacker has not yet achieved perpendicular angle or full arm control
 - **Targets**: [[Positions/Open Guard]]
 - **If successful**: Break free of the triangle by stacking and passing to side control or at minimum resetting to open guard top
-- **Risk**: Medium risk - if stacking fails and you remain bent forward, attacker can adjust angle and finish from underneath your stack
+- **Risk**: Medium risk - if stacking fails and you remain bent forward, attacker can adjust angle and finish from underneath your stack; once both sides of your neck are pressed, tap
 
 ### 3. Extract trapped arm while maintaining strong posture to deny the cross-neck choke mechanism
 
 - **When to use**: Post-lock stage - when triangle is locked but you still have posture and the arm is not yet fully pulled across your centerline
 - **Targets**: [[Positions/De La Riva Guard]]
 - **If successful**: Denying the arm-across-neck position eliminates the primary choking mechanism and forces attacker to readjust or abandon
-- **Risk**: Medium risk - attempting to extract arm while posture is broken accelerates the choke rather than defending it
+- **Risk**: Medium risk - attempting to extract arm while posture is broken accelerates the choke rather than defending it; once both sides of your neck are pressed, tap
 
-### 4. Stand up explosively and use height to remove attacker's angle and hip connection
+### 4. Stand up early and under control, and use height to remove attacker's angle and hip connection
 
 - **When to use**: Any stage before full angle and head control are established - particularly effective when attacker's grips behind your head are not yet secure
 - **Targets**: [[Positions/Open Guard]]
-- **If successful**: Standing removes the attacker's ability to create perpendicular angle and can lead to slam-pass or stack-pass opportunities to escape
-- **Risk**: High risk in competition if attacker maintains locked triangle during standing - potential slam penalties and gravity assists the choke if you fall
+- **If successful**: Standing removes the attacker's ability to create perpendicular angle and can lead to a stack pass to escape
+- **Risk**: High risk if attacker keeps the triangle locked: they hang on you and can fall on their neck, and a fall tightens the choke. Stand up under control, never lift or drop them; once both sides of your neck are pressed, tap
 
 
 
@@ -329,7 +329,7 @@ If the triangle is on but the angle is not cut yet, stand up under control and s
 ### 3. Trying to muscle out of a fully locked triangle by pulling straight backward
 
 - **Consequence**: Pulling backward against a locked figure-four triangle actually tightens the choke mechanism and burns enormous energy with zero defensive benefit
-- **Correction**: Once locked, work laterally - either stack to the side, extract the trapped arm, or use the hitchhiker escape by turning away. Never pull straight back against the lock.
+- **Correction**: Once locked, work laterally - either stack to the side, extract the trapped arm, or use the hitchhiker escape by turning away. Never pull straight back against the lock. Once both sides of your neck are pressed, tap.
 
 ### 4. Neglecting to address the trapped arm position while focusing only on posture
 

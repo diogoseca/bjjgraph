@@ -75,7 +75,7 @@ description: "Defending the Japanese Necktie Setup, you tuck your chin and keep 
       "name": "They've threaded the arm and are stepping the far leg over your back — last-resort defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At this late stage, your best option is an explosive sit-through toward the side opposite the attacker's stepping leg. Drive your hips hard through the space underneath and turn to face them. This disrupts the rolling path and may extract your head from the threading arm during the directional change. If the sit-through fails, immediately tuck your chin as hard as possible, grab the choking arm with both hands, and attempt to walk your body laterally to break the rolling angle before the choke locks in fully."
+        "text": "At this late stage, your best option is an explosive sit-through toward the side opposite the attacker's stepping leg. Drive your hips hard through the space underneath and turn to face them. This disrupts the rolling path and may extract your head from the threading arm during the directional change. If the sit-through fails, immediately tuck your chin as hard as possible, grab the choking arm with both hands, and attempt to walk your body laterally to break the rolling angle before the choke locks in. When it closes on both sides of your neck, tap at once."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defending the Japanese Necktie Setup, you tuck your chin and keep 
       "name": "How does the defensive strategy differ between early-stage and late-stage Japanese Necktie defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Early-stage defense focuses on prevention: stripping the threading arm at the wrist, keeping elbows tight to deny access, and maintaining standard turtle defensive posture. The goal is to stop the setup before it starts. Late-stage defense shifts to disruption: posting to block the roll, creating angular displacement to break the attacker's body alignment, or explosive positional changes like sit-throughs. Early defense uses precision hand fighting; late defense requires committed explosive movement to escape a nearly completed submission setup."
+        "text": "Early-stage defense focuses on prevention: stripping the threading arm at the wrist, keeping elbows tight to deny access, and maintaining standard turtle defensive posture. The goal is to stop the setup before it starts. Late-stage defense shifts to disruption: posting to block the roll, creating angular displacement to break the attacker's body alignment, or explosive positional changes like sit-throughs. Early defense uses precision hand fighting; late defense requires committed explosive movement before the choke closes, and the tap once it has closed."
       }
     },
     {
@@ -186,7 +186,7 @@ description: "Defending the Japanese Necktie Setup, you tuck your chin and keep 
 
 <section id="overview" class="content-section">
 
-Defending the Japanese Necktie Setup requires immediate recognition and decisive action from the moment the attacker begins threading their arm under your neck. This is a time-critical defensive situation because once the arm is deep and hands are locked, the subsequent roll and choke finish become extremely difficult to stop. Your primary defensive window exists during the arm-threading phase and before the attacker captures your far arm—once both controls are established, escape probability drops dramatically.
+Defending the Japanese Necktie Setup requires immediate recognition and decisive action from the moment the attacker begins threading their arm under your neck. This is a time-critical defensive situation because once the arm is deep and hands are locked, the subsequent roll and choke finish become extremely difficult to stop. Your primary defensive window exists during the arm-threading phase and before the attacker captures your far arm—once both controls are established, escape probability drops dramatically. When the choke closes on both sides of your neck, tap at once.
 
 The defender's strategic priority follows a clear hierarchy: first, prevent the arm from threading deep under the neck by keeping elbows tight and chin tucked; second, fight to keep the far arm free so you can post and block the roll; third, if the setup is partially established, create angles and movement to disrupt the attacker's body alignment before they can initiate the roll. Understanding that the Japanese Necktie requires a very specific body configuration to finish means that disrupting any single element—arm depth, far arm control, or rolling angle—can neutralize the entire attack.
 
@@ -279,7 +279,7 @@ The defender's strategic priority follows a clear hierarchy: first, prevent the 
 - **When to use**: When attacker commits weight forward for the setup and their base becomes narrow, creating space underneath
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: Escape front headlock entirely and recover to half guard or closed guard, completely neutralizing the submission threat
-- **Risk**: If timing is wrong and attacker maintains connection during sit-through, you may end up in a worse position with partial choke still engaged
+- **Risk**: If timing is wrong and attacker maintains connection during sit-through, you may end up in a worse position with the choke closing: tap once both sides of your neck are pressed
 
 
 
@@ -353,8 +353,8 @@ Partner slowly attempts Japanese Necktie setup at 30% speed. Defender practices 
 **Phase 3: Active Escape Drilling (Week 3-5)** - Executing defensive options against partially established setups
 Partner establishes partial Japanese Necktie setup (arm threaded but hands not locked) at 50% resistance. Defender practices each escape option: posting to block roll, angular displacement, sit-through to guard. Work each option 10 repetitions before rotating to next. Partner provides feedback on timing and effectiveness.
 
-**Phase 4: Late-Stage Defense (Week 5-7)** - Surviving and escaping from locked-grip positions
-Partner establishes full Japanese Necktie setup with hands locked and weight loaded. Defender works explosive escapes at 60-70% resistance. Practice chin tuck survival, lateral walking to break angle, and last-resort sit-throughs. Develop composure under realistic pressure with emphasis on not panicking when choke is partially engaged.
+**Phase 4: Late-Stage Defense (Week 5-7)** - Escaping from locked-grip positions and tapping in time
+Partner establishes full Japanese Necktie setup with hands locked and weight loaded. Partner holds without squeezing the neck. Practice chin tuck, lateral walking to break angle, and last-resort sit-throughs. Then partner closes the choke slowly, and you practice tapping as soon as both sides of your neck are pressed.
 
 **Phase 5: Situational Sparring (Week 7+)** - Integrating defense into live front headlock exchanges
 Start from front headlock position. Attacker attempts any front headlock attack including Japanese Necktie at 80-90% intensity. Defender must recognize which attack is coming and apply appropriate defense. 3-minute rounds with reset after escape or submission. Track which setups are hardest to defend and drill those specifically.

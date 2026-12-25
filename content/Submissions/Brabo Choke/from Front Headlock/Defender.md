@@ -39,7 +39,7 @@ description: "Against the Brabo Choke, keep your elbows tight so no arm can thre
     {
       "@type": "HowToStep",
       "name": "Roll through toward the choking arm side, inverting your body to disrupt the attacker's chest-to-back connection and land in guard",
-      "text": "When the choke is partially locked but the attacker's hips are high - use their forward commitment against them by rolling underneath If successful: You end up in guard or half guard with the choke disrupted due to loss of perpendicular angle and chest connection",
+      "text": "Before the bicep grip is locked, when the attacker's hips are high - use their forward commitment against them by rolling underneath If successful: You end up in guard or half guard with the choke disrupted due to loss of perpendicular angle and chest connection",
       "position": 4
     }
   ],
@@ -91,7 +91,7 @@ description: "Against the Brabo Choke, keep your elbows tight so no arm can thre
       "name": "How does your trapped arm affect the Brabo, and what should you do with it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your trapped arm is being used as part of the choking mechanism - the attacker's forearm presses your own shoulder into your far-side carotid artery. Pulling your trapped arm away from the attacker actually worsens the choke because it tightens the loop. Instead, swim your trapped arm toward the attacker's body and try to extract it by circling it forward and underneath their control. If you can free the trapped arm, the choke loses its primary compression surface and becomes significantly less effective. The arm extraction combined with circling away from the choke side is the highest-percentage late-stage escape."
+        "text": "Your trapped arm is being used as part of the choking mechanism - the attacker's forearm presses your own shoulder into your far-side carotid artery. Pulling your trapped arm away from the attacker actually worsens the choke because it tightens the loop. Instead, swim your trapped arm toward the attacker's body and try to extract it by circling it forward and underneath their control. If you can free the trapped arm, the choke loses its primary compression surface and becomes significantly less effective. The arm extraction combined with circling away from the choke side is the best escape while the grip is still loose. If both sides of your neck are pressed, tap."
       }
     }
   ]
@@ -270,10 +270,10 @@ Defending the Brabo Choke requires early recognition and immediate action, as th
 
 ### 4. Roll through toward the choking arm side, inverting your body to disrupt the attacker's chest-to-back connection and land in guard
 
-- **When to use**: When the choke is partially locked but the attacker's hips are high - use their forward commitment against them by rolling underneath
+- **When to use**: Before the bicep grip is locked, when the attacker's hips are high - use their forward commitment against them by rolling underneath
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: You end up in guard or half guard with the choke disrupted due to loss of perpendicular angle and chest connection
-- **Risk**: If attacker follows the roll well, you may end up in a tighter choke in a worse position
+- **Risk**: If attacker follows the roll well, you may end up in a tighter choke in a worse position; if both sides of your neck are pressed, tap
 
 
 
@@ -324,7 +324,7 @@ Circle away from the choking arm while sitting through to recover half guard, us
 ### 2. Flattening to the mat and going still when you feel the choke tightening
 
 - **Consequence**: Removes all escape options and gives attacker a stable platform to finish. Static defense in Brabo choke is submission acceptance.
-- **Correction**: Stay mobile on your knees with hips elevated. Even under heavy pressure, maintain the ability to circle, sit through, or posture up. Movement is survival.
+- **Correction**: Stay mobile on your knees with hips elevated. While the choke is still open, circle, sit through, or posture up. Once both sides of your neck are pressed, tap. Movement is survival.
 
 ### 3. Circling toward the choking arm side instead of away from it
 
@@ -358,10 +358,10 @@ Partner establishes front headlock and slowly begins the Brabo threading motion.
 Partner threads the arm at moderate depth and holds position without applying finishing pressure. Practice the three primary escapes: posturing up, circling away from the choke, and sitting through to guard. Partner provides light resistance to develop proper mechanics and directional awareness. Focus on circling the correct direction every repetition.
 
 **Phase 3: Escape Under Moderate Pressure** - Executing defenses with progressive resistance and time pressure
-Partner applies the Brabo at 50-60% intensity with graduated resistance on your escape attempts. Practice recognizing which escape is available based on the attacker's angle, grip depth, and weight distribution. Develop the habit of tapping early when escape fails rather than enduring pressure. Chain defensive options when first escape is blocked.
+Partner closes the Brabo slowly, with graduated resistance on your escape attempts. Practice recognizing which escape is available based on the attacker's angle, grip depth, and weight distribution. Develop the habit of tapping early when escape fails rather than enduring pressure. Chain defensive options when first escape is blocked.
 
 **Phase 4: Live Positional Defense Sparring** - Full-speed defense integration from front headlock and turtle positions
-Positional sparring starting from front headlock or turtle where partner actively hunts the Brabo. Defend with full technique while partner applies at 70-80% intensity. Develop automatic recognition and response patterns. Practice both prevention and escape equally. Reinforce early tapping as a trained response rather than a last resort.
+Positional sparring starting from front headlock or turtle where partner actively hunts the Brabo. Defend with full technique while partner closes the choke slowly. Develop automatic recognition and response patterns. Practice both prevention and escape equally. Reinforce early tapping as a trained response rather than a last resort.
 
 
 

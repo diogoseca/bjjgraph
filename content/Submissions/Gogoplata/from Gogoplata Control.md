@@ -247,7 +247,7 @@ While the Gogoplata has a reputation as a low-percentage submission due to its t
 
 - Create distance by driving hips backward rather than lifting head upward, as head lifting often feeds directly into the choke mechanism
 
-- If the shin is fully across your throat, prioritize turning your chin toward the attacker's knee to reduce tracheal pressure while working escape
+- As the shin comes across, turn your chin toward the attacker's knee; once it presses on your throat, tap
 
 - Tap immediately if the choke is locked and you cannot escape - tracheal injuries from the gogoplata can be permanent and career-ending
 
@@ -273,7 +273,7 @@ While the Gogoplata has a reputation as a low-percentage submission due to its t
 
 - Posture recovery to closed guard - fight head control grips, drive hips back, establish upright posture, and work to disengage from the rubber guard structure entirely by controlling attacker's hips
 
-- Stack and pass - drive weight forward and upward to collapse attacker's hip elevation, removing the mechanical leverage needed for the choke while advancing toward side control
+- Stack and pass, only before the shin lies across your throat - drive weight forward and upward to collapse attacker's hip elevation, removing the mechanical leverage needed for the choke while advancing toward side control
 
 - Head extraction to turtle - if the shin is partially across, forcefully turn your head toward the attacker's knee side while simultaneously driving laterally to extract your head from the choking leg, accepting turtle position temporarily to escape the tracheal threat
 

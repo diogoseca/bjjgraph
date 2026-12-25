@@ -187,7 +187,7 @@
         "step_number": 6,
         "action": "Execute Finishing Rotation",
         "description": "Begin the finishing rotation by pulling the opponent's wrist toward their hip while keeping their elbow clamped to your body. Drive the movement with your entire torso and hips rather than just your arms. The motion should feel like painting the mat with their hand, arcing it behind their back in a smooth progressive arc toward their opposite shoulder.",
-        "timing": "3-5 seconds of controlled progressive rotation in training"
+        "timing": "3-5 seconds of controlled progressive rotation"
       },
       {
         "step_number": 7,
@@ -309,7 +309,7 @@
       },
       {
         "question": "Your opponent clasps their hands together as you establish the figure-four—what are your options?",
-        "answer": "You have three primary options. First, use your knee or hip as a wedge between their hands to mechanically pry the grip apart, which works well when their grip is a loose S-grip. Second, transition to an Americana by reversing the rotational direction since their clasped hands actually facilitate the opposite rotation. Third, maintain the figure-four and wait—their grip will fatigue faster than your body position, and you can use small rotational pulses to incrementally break their connection.",
+        "answer": "You have three primary options. First, use your knee or hip as a wedge between their hands to mechanically pry the grip apart, which works well when their grip is a loose S-grip. Second, transition to an Americana by reversing the rotational direction since their clasped hands actually facilitate the opposite rotation. Third, maintain the figure-four and wait—their grip will fatigue faster than your body position, so hold it still, without pulses, and stop the moment the hands come apart.",
         "safety_critical": false,
         "answer_line": "Wedge knee or hip to pry hands",
         "distractors": {
@@ -384,7 +384,7 @@
       },
       {
         "question": "Your opponent straightens their arm to prevent the Kimura bend—how do you adjust your attack?",
-        "answer": "A straightened arm opens two high-percentage transitions. First, you can switch to an Americana by maintaining wrist control and reversing the rotation to push the arm toward the mat in external rotation, which works naturally with the straight arm angle. Second, you can transition to an armbar by shifting your hips over the straightened arm, using the extended elbow as the fulcrum. The key is recognizing the defense immediately and flowing to the counter rather than fighting to re-bend the arm.",
+        "answer": "A straightened arm opens two high-percentage transitions. First, you can switch to an Americana by maintaining wrist control and reversing the rotation to press the arm slowly toward the mat, only to the first firm resistance, because a straight arm loads elbow and shoulder at once. Second, you can transition to an armbar by bringing your hips close to the straightened arm slowly, without lifting them, because it is at its end already. The key is recognizing the defense immediately and flowing to the counter rather than fighting to re-bend the arm.",
         "safety_critical": false,
         "answer_line": "Switch to Americana or armbar",
         "distractors": {
@@ -601,7 +601,7 @@
       {
         "phase": "Phase 3: Full Defense Flow Under Resistance",
         "focus": "Chaining defensive responses against full-speed Kimura attacks from Kesa Gatame",
-        "description": "Live positional sparring starting from Kesa Gatame. Defender works through the full defensive sequence: prevent arm isolation, establish defensive grip, time escape bridge, and recover guard. 3-minute rounds with emphasis on recognizing when defense has failed and tapping early."
+        "description": "Live positional sparring starting from Kesa Gatame. Defender works through the full defensive sequence: prevent arm isolation, establish defensive grip, time escape bridge, and recover guard. 3-minute rounds with emphasis on recognizing when defense has failed and tapping early. The partner closes and turns slowly in every round."
       }
     ],
     "clips": [

@@ -201,7 +201,7 @@
       {
         "counter": "Forward roll escape as attacker sits up",
         "effectiveness": "High",
-        "your_response": "Secure far hip control immediately upon sitting up, clamping down on belt or pants before applying any finishing pressure. If they initiate the roll, follow them by maintaining leg position and transitioning to the rolling omoplata to reestablish control on the other side.",
+        "your_response": "Secure far hip control immediately upon sitting up, clamping down on belt or pants before applying any finishing pressure. If they initiate the roll, follow them without leaning on the shoulder, keeping leg position and transitioning to the rolling omoplata to reestablish control on the other side.",
         "targets_outcome": "Russian Leg Lasso/Bottom"
       },
       {
@@ -219,7 +219,7 @@
       {
         "counter": "Clasp hands together to prevent shoulder rotation during finish",
         "effectiveness": "Low",
-        "your_response": "Walk hips toward their head to increase the angle, making the clasped hands position unsustainable. Use your near hand to attack the grip by prying fingers or wrist-controlling to break the clasp. Apply steady incremental pressure rather than trying to force through the defense.",
+        "your_response": "Walk your hips slowly toward their head to a better angle and hold there. Use your near hand to open the clasp by prying the fingers or controlling the wrist. Never force it with the lock: stop the moment it opens, and go on slowly after that.",
         "targets_outcome": "Russian Leg Lasso/Bottom"
       }
     ],
@@ -285,7 +285,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the omoplata from Russian Leg Lasso primarily attack?",
-        "answer": "The omoplata primarily attacks the shoulder joint complex, specifically targeting the rotator cuff muscles and tendons, the glenohumeral capsule, and the AC (acromioclavicular) joint. The submission works by internally rotating the humerus past its natural range of motion while the shoulder is pinned in place by the attacker's legs and bodyweight. Secondary stress is placed on the labrum, the cartilage ring that stabilizes the shoulder socket.",
+        "answer": "The omoplata primarily attacks the shoulder joint complex, specifically targeting the rotator cuff muscles and tendons, the glenohumeral capsule, and the AC (acromioclavicular) joint. The submission works by internally rotating the humerus to the end of its range of motion while the shoulder is pinned in place by the attacker's legs and bodyweight. Secondary stress is placed on the labrum, the cartilage ring that stabilizes the shoulder socket.",
         "safety_critical": false,
         "answer_line": "Shoulder joint & rotator cuff",
         "distractors": {
@@ -405,7 +405,7 @@
       },
       {
         "question": "They clasp their hands to block the omoplata rotation — what adjustment secures the finish?",
-        "answer": "Walk your hips incrementally toward the opponent's head to increase the rotation angle, which makes the clasped hands position progressively harder to maintain as the leverage increases. Simultaneously use your near hand to attack the grip by prying at their wrist or fingers to break the clasp. You can also use a wrist-control technique by gripping their clasping hand and pulling it away while maintaining forward body pressure. Apply steady incremental pressure rather than trying to force through the defense, as the angle increase alone often makes the clasped grip unsustainable.",
+        "answer": "Walk your hips slowly toward the opponent's head to a better angle and hold there. Then use your near hand to attack the grip by prying at their wrist or fingers to break the clasp. You can also use a wrist-control technique by gripping their clasping hand and pulling it away while the lock stays still. Never force it with the lock: the moment the clasp opens, stop, and lean forward slowly only after that.",
         "safety_critical": false,
         "answer_line": "Walk hips up, break the clasp",
         "distractors": {
@@ -420,7 +420,7 @@
       },
       {
         "question": "Your opponent forward rolls as you finish the omoplata — how do you keep the submission?",
-        "answer": "If hip control was properly established, the forward roll should be blocked entirely. If they initiate the roll despite your control, maintain your leg position across their back and follow their rolling motion by transitioning to the rolling omoplata: stay attached to their arm with your legs, roll with them, and reestablish the seated omoplata position on the other side. The key is never releasing the leg position across their back during the roll. If you lose leg position during the roll, immediately transition to a scramble and work to reestablish guard rather than chasing a compromised omoplata.",
+        "answer": "If hip control was properly established, the forward roll should be blocked entirely. If they initiate the roll despite your control, maintain your leg position across their back and follow their rolling motion by transitioning to the rolling omoplata: stay attached to their arm with your legs, roll with them without leaning on the shoulder, and reestablish the seated omoplata position on the other side. The key is never releasing the leg position across their back during the roll. If you lose leg position during the roll, immediately transition to a scramble and work to reestablish guard rather than chasing a compromised omoplata.",
         "safety_critical": false,
         "answer_line": "Keep hip control, roll with them",
         "distractors": {
@@ -648,7 +648,7 @@
       {
         "phase": "Phase 3: Full Defense with Progressive Resistance",
         "focus": "Complete defensive sequence from recognition through escape",
-        "description": "Partner works the full omoplata from Russian Leg Lasso sequence with 50-75% resistance. Defender must choose and execute appropriate defense based on which stage they recognize the attack. Three-minute positional rounds with resets. Develops real-time decision-making about which defensive option to deploy based on how far the attack has progressed."
+        "description": "Partner works the full omoplata from Russian Leg Lasso sequence with 50-75% resistance. Defender must choose and execute appropriate defense based on which stage they recognize the attack. Three-minute positional rounds with resets. Develops real-time decision-making about which defensive option to deploy based on how far the attack has progressed. Roll only before your shoulder is under pressure; once it is, tap."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",

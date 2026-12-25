@@ -197,7 +197,7 @@
         "step_number": 5,
         "action": "Extend the Twister-Hook Leg and Increase Split",
         "description": "Straighten and extend your twister-hook leg while rotating your hips, driving the trapped leg away as your hands pull the far leg in the opposite direction. This opposing extension creates the additional splitting pressure, using your torso as a wedge between their thighs. The pressure should be applied progressively, not explosively. Monitor partner for tap signals as groin pressure increases rapidly once the split angle opens past their flexibility threshold.",
-        "timing": "2-3 seconds"
+        "timing": "Slowly, no faster than step 6"
       },
       {
         "step_number": 6,
@@ -273,7 +273,7 @@
       {
         "phase": "Phase 2: Controlled Splitting With Communication",
         "focus": "Progressive pressure application and partner communication",
-        "description": "Apply light splitting pressure while maintaining constant verbal communication with your training partner about their comfort level and flexibility limits. Practice the 5-7 second progressive pressure application and immediate release on tap. Develop sensitivity for recognizing breaking point indicators. Partner provides feedback on pressure quality."
+        "description": "Apply light splitting pressure while maintaining constant verbal communication with your training partner about their comfort level and flexibility limits. Practice the 5-7 second progressive pressure application and immediate release on tap. Learn to feel the first firm resistance, and stop there. Partner provides feedback on pressure quality."
       },
       {
         "phase": "Phase 3: Counter Recognition and Chains",
@@ -283,7 +283,7 @@
       {
         "phase": "Phase 4: Live Positional Sparring",
         "focus": "Competition-realistic application and timing",
-        "description": "Positional sparring starting from the truck. Work to establish and finish the banana split against full resistance while maintaining safety awareness. Practice recognizing when to commit to the finish versus when to transition to alternative truck attacks. Develop timing for isolating the far leg during live exchanges."
+        "description": "Positional sparring starting from the truck. Work to establish and finish the banana split against full resistance while maintaining safety awareness. Practice recognizing when to commit to the finish versus when to transition to alternative truck attacks. Develop timing for isolating the far leg during live exchanges. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -304,7 +304,7 @@
       },
       {
         "question": "What are the primary anatomical structures affected by the banana split submission?",
-        "answer": "The banana split primarily targets the hip adductors, groin complex, and lower back through forced leg splitting and spinal extension. The groin complex includes the gracilis and the adductor longus, brevis, and magnus. It creates compression and overstretching of these muscle groups rather than attacking specific joints, working by exceeding the opponent's flexibility limits in hip abduction, which vary significantly between individuals.",
+        "answer": "The banana split primarily targets the hip adductors, groin complex, and lower back through forced leg splitting and spinal extension. The groin complex includes the gracilis and the adductor longus, brevis, and magnus. It creates compression and overstretching of these muscle groups rather than attacking specific joints, working up to the opponent's flexibility limit in hip abduction, which varies significantly between individuals.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -439,7 +439,7 @@
       },
       {
         "question": "How does the banana split's pressure mechanism differ from a joint lock like the armbar?",
-        "answer": "The banana split attacks muscular flexibility and compression rather than joint articulation. Traditional joint locks like the armbar hyperextend a joint past its natural range of motion, attacking ligaments and the joint capsule with a clear structural limit that both attacker and defender can feel approaching. The banana split overstretches muscle groups (adductors, groin, hip flexors) that have no clear structural limit - they simply tear when exceeded. This makes the banana split more dangerous because there is no obvious stopping point before injury occurs, requiring the attacker to rely on progressive application and partner communication.",
+        "answer": "The banana split attacks muscular flexibility and compression rather than joint articulation. Traditional joint locks like the armbar take a joint to the end of its range of motion, loading ligaments and the joint capsule with a clear structural limit that both attacker and defender can feel approaching. The banana split overstretches muscle groups (adductors, groin, hip flexors) that have no clear structural limit - they simply tear when exceeded. This makes the banana split more dangerous because there is no obvious stopping point before injury occurs, requiring the attacker to rely on progressive application and partner communication.",
         "safety_critical": true,
         "answer_line": "Muscle stretch, no clear limit",
         "distractors": {
@@ -608,7 +608,7 @@
       },
       {
         "question": "The split is on and groin pressure is rising — should you try the forward roll escape?",
-        "answer": "Only attempt the forward roll if you have enough mobility remaining in your legs to execute it without rolling directly against the splitting force. If the split is deeply loaded, the rolling motion can actually increase tearing force on the groin momentarily during the escape. If groin pressure is already significant, the safest option is to tap immediately and reset rather than risk a muscle tear attempting a late escape. Save the forward roll for situations where the split is partially loaded but not yet at dangerous pressure levels.",
+        "answer": "Only attempt the forward roll if you have enough mobility remaining in your legs to execute it without rolling directly against the splitting force. If the split is deeply loaded, the rolling motion can actually increase tearing force on the groin momentarily during the escape. If your groin is already stretched, tap immediately and reset rather than risk a muscle tear attempting a late escape. The forward roll belongs before the split stretches your legs.",
         "safety_critical": true,
         "answer_line": "Only if your legs still move",
         "distractors": {
@@ -666,7 +666,7 @@
       {
         "phase": "Phase 3: Late Escape Mechanics",
         "focus": "Forward roll/granby escape and hip squaring under pressure",
-        "description": "Partner establishes a partially loaded banana split from the truck. Practice the forward roll and granby escapes with controlled intensity, learning to time the escape when the split has engaged but before dangerous pressure levels. Develop the ability to square your hips back to close the splitting angle. Partner controls pressure carefully throughout."
+        "description": "Partner holds the truck and reaches for your far leg, without stretching it. Practice the forward roll and granby escapes with controlled intensity, learning to go before the split loads. Once your legs are stretched, do not roll: tap. Develop the ability to square your hips back to close the splitting angle. Partner controls pressure carefully throughout."
       },
       {
         "phase": "Phase 4: Live Positional Defense",

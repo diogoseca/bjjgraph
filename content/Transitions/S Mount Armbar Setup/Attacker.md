@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount Armbar Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The S Mount Armbar Setup begins with the arm trapped between your thighs. Pin their free arm with your knee, seal your hips to their shoulder and fall back."
+description: "The S Mount Armbar Setup begins with the arm trapped between your thighs. Pin their free arm with your knee, seal your hips to their shoulder and lean back."
 ---
 
 
@@ -21,7 +21,7 @@ description: "The S Mount Armbar Setup begins with the arm trapped between your 
     {
       "@type": "HowToStep",
       "name": "Confirm arm isolation and wrist control",
-      "text": "Verify that the trapped arm is securely between your legs with both hands maintaining firm wrist control. The arm should be extended or semi-extended across your body with your hip bone pressing directly into the opponent's shoulder joint to prevent retraction.",
+      "text": "Verify that the trapped arm is securely between your legs with both hands maintaining firm wrist control. The arm should lie across your body, still bent at the elbow, with your hip bone pressing directly into the opponent's shoulder joint to prevent retraction.",
       "position": 1
     },
     {
@@ -45,7 +45,7 @@ description: "The S Mount Armbar Setup begins with the arm trapped between your 
     {
       "@type": "HowToStep",
       "name": "Initiate controlled lean-back",
-      "text": "Begin shifting your weight posteriorly while maintaining hip-to-shoulder contact. Lead with your hips rather than your shoulders to keep constant pressure on the trapped arm. The descent should be controlled and deliberate, not a sudden collapse.",
+      "text": "Begin shifting your weight posteriorly while maintaining hip-to-shoulder contact. Lead with your hips rather than your shoulders to stay sealed to the shoulder, and do not pull the arm straight on the way. The descent should be controlled and deliberate, not a sudden collapse.",
       "position": 5
     },
     {
@@ -57,13 +57,13 @@ description: "The S Mount Armbar Setup begins with the arm trapped between your 
     {
       "@type": "HowToStep",
       "name": "Complete the transition to supine position",
-      "text": "Fall into the supine armbar control position with the trapped arm extended across your hips, both legs controlling the opponent's upper body, and your hips positioned as the fulcrum against their shoulder joint. Maintain constant arm tension throughout.",
+      "text": "Fall into the supine armbar control position with the trapped arm across your hips and still bent, both legs controlling the opponent's upper body, and your hips positioned as the fulcrum against their shoulder joint. Hold the wrist throughout without pulling the arm straight.",
       "position": 7
     },
     {
       "@type": "HowToStep",
       "name": "Establish armbar control finishing position",
-      "text": "Pull the trapped wrist to your chest centerline while squeezing your knees together and elevating your hips slightly. Confirm all five control points: two hands on the arm, one leg across the face, one leg across the chest, and hips sealed against the shoulder.",
+      "text": "Bring the trapped wrist to your chest centerline while squeezing your knees together, with your hips still down. Confirm all five control points: two hands on the arm, one leg across the face, one leg across the chest, and hips sealed against the shoulder. Only then straighten the arm slowly, until it is straight or gives no more; hold there, wait for the tap and let go at once.",
       "position": 8
     }
   ],
@@ -107,7 +107,7 @@ description: "The S Mount Armbar Setup begins with the arm trapped between your 
       "name": "S Mount armbar, they bridge and create space: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately assess whether you can complete the armbar from the adjusted position. If wrist control is intact and the arm remains between your legs, follow their movement and finish from the new angle. If space is too great and control is compromised, abandon the armbar attempt and recover mount position before the opponent can fully escape. Remaining in a compromised half-committed position is the worst option."
+        "text": "Immediately assess whether you can complete the armbar from the adjusted position. If wrist control is intact and the arm remains between your legs, follow their movement without pulling on the arm and finish slowly from the new angle. If space is too great and control is compromised, abandon the armbar attempt and recover mount position before the opponent can fully escape. Remaining in a compromised half-committed position is the worst option."
       }
     },
     {
@@ -136,7 +136,7 @@ description: "The S Mount Armbar Setup begins with the arm trapped between your 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount Armbar Setup Attacker",
-  "description": "The S Mount Armbar Setup begins with the arm trapped between your thighs. Pin their free arm with your knee, seal your hips to their shoulder and fall back.",
+  "description": "The S Mount Armbar Setup begins with the arm trapped between your thighs. Pin their free arm with your knee, seal your hips to their shoulder and lean back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -268,7 +268,7 @@ The S Mount Armbar Setup from the attacker's perspective is about converting sup
 - Pinch knees together before committing to the lean-back to secure the arm between your thighs
 - Control or neutralize the opponent's free arm before committing to the fall-back
 - Commit fully once the transition begins - partial commitment creates defensive windows
-- Use gravitational body weight during the fall-back rather than arm pulling strength
+- Lower yourself with your hips during the lean-back rather than pulling on the arm
 - Keep the trapped arm angled across your centerline throughout the entire setup sequence
 
 
@@ -295,14 +295,14 @@ The S Mount Armbar Setup from the attacker's perspective is about converting sup
 
 <p class="section-subtitle">How do you execute S Mount Armbar Setup step by step?</p>
 
-1. **Confirm arm isolation and wrist control**: Verify that the trapped arm is securely between your legs with both hands maintaining firm wrist control. The arm should be extended or semi-extended across your body with your hip bone pressing directly into the opponent's shoulder joint to prevent retraction.
+1. **Confirm arm isolation and wrist control**: Verify that the trapped arm is securely between your legs with both hands maintaining firm wrist control. The arm should lie across your body, still bent at the elbow, with your hip bone pressing directly into the opponent's shoulder joint to prevent retraction.
 2. **Pin the free arm with knee pressure**: Drive your near knee into the opponent's free arm or chest, limiting their ability to reach across and grip the trapped arm for defense. This removes their primary tool for preventing the armbar setup and simplifies the transition.
 3. **Adjust hip position tight against shoulder**: Scoot your hips fractionally tighter against the opponent's shoulder, eliminating any remaining gap. Your weight should flow directly through your hip bone into their shoulder joint, creating a seal that prevents arm movement during transition.
 4. **Pinch knees together to secure the arm**: Squeeze both knees inward to compress the trapped arm between your thighs. This creates a vice-like grip that holds the arm in place independent of your hand grips, providing redundant control during the fall-back transition.
-5. **Initiate controlled lean-back**: Begin shifting your weight posteriorly while maintaining hip-to-shoulder contact. Lead with your hips rather than your shoulders to keep constant pressure on the trapped arm. The descent should be controlled and deliberate, not a sudden collapse.
+5. **Initiate controlled lean-back**: Begin shifting your weight posteriorly while maintaining hip-to-shoulder contact. Lead with your hips rather than your shoulders to stay sealed to the shoulder, and do not pull the arm straight on the way. The descent should be controlled and deliberate, not a sudden collapse.
 6. **Secure leg tight across opponent's face**: As you lean back, ensure your leg across the opponent's face drops tight against their cheek and neck with your hamstring pressing down. This leg prevents them from sitting up and provides the upper body control necessary for the armbar finish.
-7. **Complete the transition to supine position**: Fall into the supine armbar control position with the trapped arm extended across your hips, both legs controlling the opponent's upper body, and your hips positioned as the fulcrum against their shoulder joint. Maintain constant arm tension throughout.
-8. **Establish armbar control finishing position**: Pull the trapped wrist to your chest centerline while squeezing your knees together and elevating your hips slightly. Confirm all five control points: two hands on the arm, one leg across the face, one leg across the chest, and hips sealed against the shoulder.
+7. **Complete the transition to supine position**: Fall into the supine armbar control position with the trapped arm across your hips and still bent, both legs controlling the opponent's upper body, and your hips positioned as the fulcrum against their shoulder joint. Hold the wrist throughout without pulling the arm straight.
+8. **Establish armbar control finishing position**: Bring the trapped wrist to your chest centerline while squeezing your knees together, with your hips still down. Confirm all five control points: two hands on the arm, one leg across the face, one leg across the chest, and hips sealed against the shoulder. Only then straighten the arm slowly, until it is straight or gives no more; hold there, wait for the tap and let go at once.
 
 
 </section>

@@ -79,6 +79,9 @@ const KEPT = [
   ["Toe Hold from Kneebar Control", "Straighten leg explosively", "Straighten the leg briefly, then bend it again"],   // v1.426.0: no burst out of a lock that is closing
   ["Estima Lock from Estima Lock Control", "Counter-rotate ankle", "Establish frames on attacker's hips"],   // v1.427.3: the frames, not the ankle turned against the lock
   ["Outside Heel Hook from Saddle", "Counter-rotate your body in the opposite direction of the…", "Turn your body the same way the heel is turned"],   // v1.427.3: the turn goes with the twist, never against it
+  ["Spine Lock from Truck", "Forward roll through the compression", "Early forward roll"],   // v1.427.4: the roll is over before the weight presses, never through it
+  ["Triangle Choke from De La Riva", "Stand up explosively", "Stand up early"],   // v1.427.4: no burst upwards with the neck held: it ends in a fall or a slam
+  ["Von Flue Choke from Side Control", "Turn your body", "Turn in with the guillotine released"],   // v1.427.4: the guillotine held is half of the choke
 ];
 
 test("every escape's key: each escape the app deals from the real wire files under \"e\" + its label's hash, but for the ones that keep an old key", () => {

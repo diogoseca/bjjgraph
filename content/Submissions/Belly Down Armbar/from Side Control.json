@@ -153,7 +153,7 @@
       "Step over the head with purpose and weight, pinning the opponent's face to the mat to prevent them from following your rotation",
       "Squeeze knees together tightly around the upper arm once belly down, creating a vice that prevents the opponent from extracting the elbow",
       "Apply extension by arching your hips into the mat and pulling the wrist toward your chest simultaneously, using your entire body as a unified lever",
-      "Keep hips heavy on the opponent's arm throughout the finish, never allowing space between your pelvis and their triceps"
+      "Keep hips in contact with the opponent's arm throughout the finish, without dropping your weight on it, never allowing space between your pelvis and their triceps"
     ],
     "setup_requirements": [
       "Established side control with heavy chest pressure and crossface control preventing the opponent from turning",
@@ -196,7 +196,7 @@
       {
         "step_number": 6,
         "action": "Secure the prone control",
-        "description": "Settle your weight onto the trapped arm with your hips heavy and your chest flat toward the mat. The opponent's thumb should point toward the ceiling with the elbow crease facing your hips. Adjust your knee squeeze and hip position until the arm is completely immobilized with no slack in any direction.",
+        "description": "Settle with your hips against the trapped arm, your weight on your knees and feet, and your chest low toward the mat. The opponent's thumb should point toward the ceiling with the elbow crease facing your hips. Adjust your knee squeeze and hip position until the arm is completely immobilized with no slack in any direction.",
         "timing": "1-2 seconds"
       },
       {
@@ -261,7 +261,7 @@
       {
         "error": "Lifting hips off the trapped arm during the finish to generate more force",
         "consequence": "Creates space for the opponent to extract the elbow or rotate the arm, losing the submission and potentially the position entirely",
-        "correction": "Keep hips heavy and in constant contact with the trapped arm throughout the finish. The force comes from pulling the wrist while pressing hips down, not from lifting and dropping."
+        "correction": "Keep hips in constant contact with the trapped arm throughout the finish. The force comes from pulling the wrist while pressing hips down, not from lifting and dropping."
       }
     ],
     "training_progressions": [
@@ -390,7 +390,7 @@
       },
       {
         "question": "Belly Down Armbar, they clasp their hands: how do you break the clasp?",
-        "answer": "Attack the grip connection directly using a kimura grip to pry the hands apart, drive your knee into the gap between their clasped hands as a wedge, or switch your attack to the other arm which is now less defended because both hands are committed to the clasp. You can also threaten a different submission like an americana to force them to release the clasp defensively.",
+        "answer": "Attack the grip connection directly using a kimura grip to pry the hands apart, drive your knee into the gap between their clasped hands as a wedge, or switch your attack to the other arm which is now less defended because both hands are committed to the clasp. You can also threaten a different submission like an americana to force them to release the clasp defensively. The moment the hands come apart, stop: the arm must not shoot straight.",
         "safety_critical": false,
         "answer_line": "Kimura grip or knee wedge",
         "distractors": {
@@ -556,7 +556,7 @@
     "escape_paths": [
       "Turn into the attacker during the step-over phase by bridging toward them and inserting a knee to recover half guard or closed guard",
       "Grip fight to break the two-on-one wrist control and retract the isolated arm back to your body before the rotation completes",
-      "If the attacker has achieved belly down but has not yet secured knee squeeze, rotate the trapped arm by turning the thumb toward the mat and pulling the elbow free laterally"
+      "If the attacker has achieved belly down but has not yet secured knee squeeze, and your elbow is still bent, rotate the trapped arm by turning the thumb toward the mat and pulling the elbow free laterally"
     ],
     "favorable_outcomes": [
       {

@@ -57,7 +57,7 @@ description: "With the Estima Lock already held in Estima Lock Control, check yo
     {
       "@type": "HowToStep",
       "name": "Monitor for tap and release",
-      "text": "Throughout steps 5 and 6, actively monitor for any tap signal including verbal, physical hand tap, foot tap, or distress sounds. The moment any tap signal is detected, immediately release the grip and allow the foot to return to neutral position. Never apply additional pressure after a tap under any circumstances. In training, err on the side of releasing early.",
+      "text": "Throughout steps 5 and 6, actively monitor for any tap signal including verbal, physical hand tap, foot tap, or distress sounds. The moment any tap signal is detected, immediately release the grip and allow the foot to return to neutral position. Never apply additional pressure after a tap under any circumstances. Err on the side of releasing early.",
       "position": 7
     }
   ],
@@ -109,7 +109,7 @@ description: "With the Estima Lock already held in Estima Lock Control, check yo
       "name": "Why must finishing pressure be applied progressively over 3-5 seconds rather than with a quick jerk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The ankle joint and surrounding ligaments have a very narrow window between the onset of significant discomfort and the point of structural damage. Quick jerking motions bypass the defender's ability to recognize pain and signal a tap, creating serious risk of ligament tears, ankle sprains, or even fracture. Progressive application over 3-5 seconds minimum gives the defender multiple opportunities to tap while the attacker feels the graduated resistance that indicates mechanical completion. In training, controlled application preserves training partners and builds more precise finishing sensitivity."
+        "text": "The ankle joint and surrounding ligaments have a very narrow window between the onset of significant discomfort and the point of structural damage. A quick jerk is over before the defender can tap, creating serious risk of ligament tears, ankle sprains, or even fracture. Progressive application over 3-5 seconds minimum gives the defender multiple opportunities to tap while the attacker feels the graduated resistance that indicates mechanical completion. In competition too, build it slowly, stop at the first firm resistance, hold there and wait for the tap."
       }
     },
     {
@@ -278,7 +278,7 @@ Finishing the Estima Lock from an already-established control position provides 
 4. **Drive hips forward into calf fulcrum**: Initiate the finish by driving your hips forward and slightly downward into the opponent's calf. This hip drive serves as the primary power source for the submission by creating the fulcrum point that converts your grip tension into upward dorsiflexion force on the ankle joint. The hip pressure prevents the opponent from retracting their leg. (Timing: 1-2 seconds)
 5. **Apply progressive dorsiflexion pressure**: With the fulcrum established, begin driving the forefoot upward toward the opponent's shin by tightening the figure-four grip while maintaining hip drive. The dorsiflexion should be gradual and controlled, increasing by small increments rather than jerking. Feel for the resistance point where the ankle ligaments engage and pressure becomes mechanically significant. (Timing: 3-5 seconds)
 6. **Coordinate final dorsiflexion**: At the resistance point, stop both the hip drive and the grip, hold the foot there and wait for the tap. The upward forefoot drive and the fulcrum together create the distinctive Estima Lock dorsiflexion on the talocrural joint. Keep this pressure where it is rather than pulsing—holding still is more effective and safer than repeated spikes of pressure. (Timing: 2-3 seconds)
-7. **Monitor for tap and release**: Throughout steps 5 and 6, actively monitor for any tap signal including verbal, physical hand tap, foot tap, or distress sounds. The moment any tap signal is detected, immediately release the grip and allow the foot to return to neutral position. Never apply additional pressure after a tap under any circumstances. In training, err on the side of releasing early. (Timing: Continuous throughout finish)
+7. **Monitor for tap and release**: Throughout steps 5 and 6, actively monitor for any tap signal including verbal, physical hand tap, foot tap, or distress sounds. The moment any tap signal is detected, immediately release the grip and allow the foot to return to neutral position. Never apply additional pressure after a tap under any circumstances. Err on the side of releasing early. (Timing: Continuous throughout finish)
 
 
 </section>
@@ -304,7 +304,7 @@ Finishing the Estima Lock from an already-established control position provides 
 
 - **Counter-rotating the ankle to neutralize the inverted lock angle** (Effectiveness: High) - Your Response: Seat your forearm again and keep your hip close, without lifting the foot while they turn: their own turn already loads the ankle. If they successfully neutralize the angle, transition to a toe hold by adjusting your grip to attack the now-exposed toe line. → Leads to [[Positions/Estima Lock Control]]
 - **Pushing your hips away with the free leg to break the fulcrum connection** (Effectiveness: Medium) - Your Response: Trap or redirect the free leg before it can establish a frame on your hips. Use your own legs to pin theirs, or scoot your hips forward to maintain contact against their calf despite the push. If they create significant distance, re-establish the fulcrum before continuing. → Leads to [[Positions/Estima Lock Control]]
-- **Rolling toward the trapped leg to relieve dorsiflexion pressure and recover guard** (Effectiveness: Low) - Your Response: Follow the roll while maintaining your grip and hip pressure. Their rolling motion often exposes the foot to deeper grip penetration. If they complete the roll to guard, maintain the grip and transition to a standing Estima Lock finish with gravity assistance. → Leads to [[Positions/Closed Guard]]
+- **Rolling toward the trapped leg to relieve dorsiflexion pressure and recover guard** (Effectiveness: Low) - Your Response: Follow the roll with the grip still and your hips off the lock: their roll already loads the ankle. Their rolling motion often exposes the foot to deeper grip penetration. If they complete the roll to guard, keep the grip without pressure until you both lie still, and go on slowly from there, or let the foot go. Never stand up with the foot in the lock: your weight would land on it at once. → Leads to [[Positions/Closed Guard]]
 - **Grip fighting on the figure-four to strip the heel control hand** (Effectiveness: Medium) - Your Response: Squeeze your elbows tight to your body to protect the grip structure. Use your chest and shoulder to shield the grip from their hand fighting. If they break the heel control, immediately re-grip before the foot can retract, or transition to ashi garami to maintain leg control. → Leads to [[Positions/Estima Lock Control]]
 
 

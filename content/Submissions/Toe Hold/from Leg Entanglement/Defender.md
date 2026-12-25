@@ -33,7 +33,7 @@ description: "In Leg Entanglement, hands moving to your toes mean a Toe Hold. Fl
     {
       "@type": "HowToStep",
       "name": "Initiate counter leg entanglement by attacking the attacker's far leg to create a bilateral threat",
-      "text": "When the attacker has committed both hands to the toe hold grip and their legs are exposed, typically in 50-50 or neutral entanglement configurations If successful: The attacker must abandon the toe hold to address your counter-attack, and the ensuing scramble can result in a sweep or guard recovery",
+      "text": "When the attacker is still reaching for your toes and their legs are exposed, typically in 50-50 or neutral entanglement configurations. Once both hands are locked on your foot, do not race them: free the foot or tap If successful: The attacker must abandon the toe hold to address your counter-attack, and the ensuing scramble can result in a sweep or guard recovery",
       "position": 3
     }
   ],
@@ -69,7 +69,7 @@ description: "In Leg Entanglement, hands moving to your toes mean a Toe Hold. Fl
       "name": "What toe hold defenses are available at each stage of the attack from leg entanglement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the early grip phase (attacker reaching for toes), you have maximum options: strip the grip, retract the foot, extend the leg, or counter-attack their legs. During the figure-four consolidation phase, effective defenses narrow to grip stripping at the wrist connection and leg extension to remove rotational angle. Once the full figure-four is locked with hips close and elbows cinched, your primary option is to extend the leg powerfully or initiate a counter-entanglement. Once rotation begins with all control elements locked, the only safe option is to tap immediately."
+        "text": "During the early grip phase (attacker reaching for toes), you have maximum options: strip the grip, retract the foot, extend the leg, or counter-attack their legs. During the figure-four consolidation phase, effective defenses narrow to grip stripping at the wrist connection and leg extension to remove rotational angle. Once the full figure-four is locked with hips close and elbows cinched, your primary option, as long as the foot does not turn, is to extend the leg or initiate a counter-entanglement. Once rotation begins with all control elements locked, the only safe option is to tap immediately."
       }
     },
     {
@@ -256,7 +256,7 @@ Defending the toe hold from leg entanglement begins with early recognition of th
 
 ### 3. Initiate counter leg entanglement by attacking the attacker's far leg to create a bilateral threat
 
-- **When to use**: When the attacker has committed both hands to the toe hold grip and their legs are exposed, typically in 50-50 or neutral entanglement configurations
+- **When to use**: When the attacker is still reaching for your toes and their legs are exposed, typically in 50-50 or neutral entanglement configurations. Once both hands are locked on your foot, do not race them: free the foot or tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: The attacker must abandon the toe hold to address your counter-attack, and the ensuing scramble can result in a sweep or guard recovery
 - **Risk**: If the attacker's toe hold is already deep, your counter-entanglement may not develop fast enough to force a release before you need to tap
@@ -272,7 +272,7 @@ Defending the toe hold from leg entanglement begins with early recognition of th
 <p class="section-subtitle">How do you escape Toe Hold from Leg Entanglement?</p>
 
 - Strip the figure-four grip at the wrist connection and immediately retract your foot by pulling your knee to your chest
-- Extend the captured leg fully to neutralize rotational leverage, then use the straight leg to push off and disengage the entanglement
+- Before the figure-four closes, extend the captured leg fully and use the straight leg to push off and disengage the entanglement
 - Initiate counter leg entanglement on the attacker's exposed leg to force them to abandon the toe hold and address the bilateral threat
 
 
@@ -338,7 +338,7 @@ Partner attempts the toe hold at moderate speed. Defender practices stripping th
 Partner attempts the toe hold with progressive resistance. Defender chains grip stripping with knee line clearing and entanglement escape sequences. Practice the full defensive flow: recognize, defend the grip, escape the entanglement, and recover guard. Positional sparring rounds from ashi garami with the defender's goal being full escape.
 
 **Phase 4: Counter-Attack Development** - Using toe hold defense to create offensive opportunities
-Full resistance positional sparring where the defender practices using the attacker's toe hold commitment as an opportunity for counter-entanglement, sweeps, or guard recovery. Build the ability to turn defensive situations into transitions that improve your position rather than simply surviving.
+Full resistance positional sparring where the defender practices using the attacker's toe hold commitment as an opportunity for counter-entanglement, sweeps, or guard recovery, always before the figure-four closes. Build the ability to turn defensive situations into transitions that improve your position rather than simply surviving.
 
 
 

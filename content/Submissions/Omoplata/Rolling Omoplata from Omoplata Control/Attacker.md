@@ -317,8 +317,8 @@ The Rolling Omoplata is a dynamic shoulder lock submission that capitalizes on m
 
 <p class="section-subtitle">How might your opponent defend against Rolling Omoplata from Omoplata Control?</p>
 
-- **Rolling through to escape (forward roll)** (Effectiveness: Medium) - Your Response: Immediately post your outside hand on the mat and distribute your weight to block their forward momentum. Follow their roll by adjusting your leg position and maintaining hip pressure on the shoulder. Transition to back control if they complete the roll. → Leads to [[Positions/Open Guard]]
-- **Grabbing their own belt or gi pants to prevent arm extension** (Effectiveness: High) - Your Response: Use your leg across their head to break their posture and prevent them from maintaining the defensive grip. Alternatively, transition to a triangle choke or switch to back-take as they defend. Apply pressure with your hips to make the defensive position uncomfortable. → Leads to [[Positions/Open Guard]]
+- **Rolling through to escape (forward roll)** (Effectiveness: Medium) - Your Response: Immediately post your outside hand on the mat and distribute your weight to block their forward momentum. Follow their roll by adjusting your leg position, without hip pressure on the shoulder. Transition to back control if they complete the roll. → Leads to [[Positions/Open Guard]]
+- **Grabbing their own belt or gi pants to prevent arm extension** (Effectiveness: High) - Your Response: Use your leg across their head to break their posture and prevent them from maintaining the defensive grip. Alternatively, transition to a triangle choke or switch to back-take as they defend. Keep your hips still while they hold the grip, and go on slowly only once it is open. → Leads to [[Positions/Open Guard]]
 - **Pulling arm back toward their body** (Effectiveness: High) - Your Response: Anticipate this defense during the setup phase. Secure wrist control before initiating the roll, or use your legs to hook their arm and prevent retraction. If they succeed in pulling the arm back, immediately transition to triangle control or back-take opportunities. → Leads to [[Positions/Open Guard]]
 - **Stacking and driving forward pressure** (Effectiveness: Low) - Your Response: Your inverted position and rolling momentum naturally counter stacking pressure. As they drive forward, use their momentum to complete the roll more easily. Once inverted with legs positioned, stacking becomes ineffective as you're already past their pressure line. → Leads to [[game-over]]
 - **Turning into the submission (internal rotation)** (Effectiveness: Medium) - Your Response: Use your leg across their head to control their ability to turn. If they begin turning in, adjust your hip angle to maintain perpendicular pressure on the shoulder. Alternatively, transition to a triangle choke as they turn their body toward you. → Leads to [[Positions/Closed Guard]]
@@ -360,7 +360,7 @@ The Rolling Omoplata is a dynamic shoulder lock submission that capitalizes on m
 ### 6. Applying the submission with cranking or jerking motions
 
 - **Consequence**: Sudden shoulder dislocation, rotator cuff tear, or other severe injuries requiring medical intervention
-- **Correction**: Always apply pressure gradually through hip extension, never through jerking or explosive movements. In training, aim for 4-6 seconds of progressive pressure application. Develop sensitivity to feel resistance and stop immediately if partner shows distress.
+- **Correction**: Always apply pressure gradually through hip extension, never through jerking or explosive movements. Aim for 4-6 seconds of progressive pressure application. Develop sensitivity to feel resistance and stop immediately if partner shows distress.
 
 ### 7. Attempting the technique without sufficient hip mobility
 

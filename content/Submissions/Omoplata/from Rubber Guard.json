@@ -239,7 +239,7 @@
       {
         "counter": "Grab own belt or pants to prevent arm extension and block the shoulder rotation",
         "effectiveness": "Medium",
-        "your_response": "Use both hands to pry the defensive grip open by attacking the fingers or wrist. Alternatively, apply a wrist lock threat on the gripping hand to force the release, then immediately re-establish finishing pressure.",
+        "your_response": "Use both hands to pry the defensive grip open by attacking the fingers or wrist. Alternatively, apply a wrist lock threat on the gripping hand to force the release. Stop when the grip opens, then go on slowly.",
         "targets_outcome": "Rubber Guard/Bottom"
       }
     ],
@@ -508,7 +508,7 @@
       },
       {
         "action": "Limp arm defense to reduce rotation angle",
-        "when_to_use": "Last resort when omoplata is nearly locked—relax the trapped shoulder completely and circle your body toward the opponent",
+        "when_to_use": "Last resort when omoplata is nearly locked—one try: relax the trapped shoulder and circle your body toward the opponent; once your shoulder is turned, tap",
         "targets_outcome": "Rubber Guard/Bottom",
         "if_successful": "Reduce the shoulder rotation angle enough to create space for arm extraction or guard recovery",
         "risk": "Low success rate against experienced attackers who maintain tight perpendicular alignment and waist control"
@@ -539,7 +539,7 @@
       {
         "error": "Rolling forward without first breaking the opponent's waist grip",
         "consequence": "Opponent follows the roll maintaining wrist control and transitions to mount while keeping the shoulder lock threat active",
-        "correction": "Address the waist grip before rolling by posting with your free hand and hip switching to create separation, then execute the forward roll with your arm protected"
+        "correction": "Address the waist grip before rolling by posting with your free hand and hip switching to create separation, then execute the forward roll with your arm protected; only before your shoulder is loaded, after that tap"
       },
       {
         "error": "Panicking and jerking the trapped arm forcefully to escape",
@@ -623,7 +623,7 @@
       {
         "phase": "Escape Mechanics",
         "focus": "Forward roll timing, limp arm defense, and grip breaking",
-        "description": "Start in established omoplata position with varying levels of waist control. Defender works on grip breaking sequences, forward roll timing and direction, and limp arm body rotation technique against progressively increasing resistance."
+        "description": "Start in established omoplata position with varying levels of waist control; the partner holds it still and does not lean forward. Defender works on grip breaking sequences, forward roll timing and direction, and limp arm body rotation technique against progressively increasing resistance. Tap as soon as your shoulder is loaded."
       },
       {
         "phase": "Full Defensive Sparring",

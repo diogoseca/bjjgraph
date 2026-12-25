@@ -45,13 +45,13 @@ description: "Hindulotine starts you underneath with a leg-in guillotine. For th
     {
       "@type": "HowToStep",
       "name": "Adjust the body angle",
-      "text": "Remove space around the shoulder through a small positional adjustment rather than a forceful squeeze.",
+      "text": "Remove space around the shoulder through a small positional adjustment rather than a forceful squeeze. Once both sides of the neck are closed, stay in that position and wait for the tap.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Release at the first signal",
-      "text": "Open the arm loop and take pressure off the trapped shoulder immediately.",
+      "text": "Open the arm loop and take pressure off the trapped shoulder immediately. Do the same if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -315,8 +315,8 @@ For a separately established top-side finish, chest pressure helps keep the trap
 2. **Wrap the head**: Place the attacking upper arm beside one side of the neck without levering the head backward.
 3. **Keep the shoulder enclosed**: Prevent the trapped arm from returning between the bodies while keeping the elbow comfortable.
 4. **Connect the support hand**: Close the arm loop without changing the neck into a twisting position.
-5. **Adjust the body angle**: Remove space around the shoulder through a small positional adjustment rather than a forceful squeeze.
-6. **Release at the first signal**: Open the arm loop and take pressure off the trapped shoulder immediately.
+5. **Adjust the body angle**: Remove space around the shoulder through a small positional adjustment rather than a forceful squeeze. Once both sides of the neck are closed, stay in that position and wait for the tap.
+6. **Release at the first signal**: Open the arm loop and take pressure off the trapped shoulder immediately. Do the same if they go limp or quiet.
 
 
 </section>

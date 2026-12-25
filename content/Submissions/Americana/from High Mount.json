@@ -408,9 +408,9 @@
       },
       {
         "question": "Your opponent grabs their own belt to resist the arm rotation - how do you break this grip?",
-        "answer": "Several options exist for breaking the belt grip. First, insert your fingers under their grip hand and peel it away while maintaining your figure-four on the wrist—strip the weakest fingers first (pinky and ring finger). Second, drive their elbow toward the mat with increased downward pressure through your figure-four, which stretches their arm and makes maintaining the grip progressively harder. Third, if the grip proves difficult to break, switch targets—attack the other arm or transition to a cross-collar choke while both their hands are occupied below their waist.",
+        "answer": "Several options exist for breaking the belt grip. First, insert your fingers under their grip hand and peel it away while maintaining your figure-four on the wrist—strip the weakest fingers first (pinky and ring finger). Second, hold the figure-four still, keep your weight on their chest and let their grip tire; stop the moment it opens. Third, if the grip proves difficult to break, switch targets—attack the other arm or transition to a cross-collar choke while both their hands are occupied below their waist.",
         "safety_critical": false,
-        "answer_line": "Strip pinky/ring, drive elbow down",
+        "answer_line": "Strip pinky/ring, lock stays still",
         "distractors": {
           "plausible": [
             "Yank the wrist away hard",
@@ -462,7 +462,7 @@
             "Loosen grip, keep mount pressure"
           ],
           "trap": [
-            "Let go and drop the arm"
+            "Press down once more, then let go"
           ]
         }
       }
@@ -606,7 +606,7 @@
       },
       {
         "question": "What defensive options are available against the Americana from High Mount?",
-        "answer": "The primary defensive options in order of preference are: (1) keep elbows tight and hands clasped to prevent wrist isolation entirely, (2) fight the wrist pin aggressively during the initial grip phase, (3) bridge toward the attacked arm when the attacker shifts weight for the grip transition, (4) straighten the arm as a last resort to prevent figure-four establishment while accepting armbar risk, and (5) turn toward the attacked arm to reduce rotational range if the lock is already established. The key is defending early—each progressive stage offers fewer options.",
+        "answer": "The primary defensive options in order of preference are: (1) keep elbows tight and hands clasped to prevent wrist isolation entirely, (2) fight the wrist pin aggressively during the initial grip phase, (3) bridge toward the attacked arm when the attacker shifts weight for the grip transition, (4) straighten the arm as a last resort to prevent figure-four establishment while accepting armbar risk, and (5) turn toward the attacked arm to reduce rotational range as the lock is being closed; once it is closed and the arm turns, tap. The key is defending early—each progressive stage offers fewer options.",
         "safety_critical": false,
         "answer_line": "Elbows tight, hands clasped",
         "distractors": {
@@ -664,7 +664,7 @@
       {
         "phase": "Phase 3: Late Defense and Escape",
         "focus": "Escaping after the figure-four is locked",
-        "description": "Start with the figure-four already established (partner holds position without applying the paint stroke). Practice turning toward the attacked arm, bridging under the locked grip, and timing escapes during the attacker's adjustment moments. Accept that success rate will be low—the goal is developing options for worst-case scenarios. Always practice tapping at appropriate thresholds."
+        "description": "Start with the figure-four already established (partner holds it loosely, turns nothing, and lets go if your shoulder begins to turn). Practice turning toward the attacked arm, bridging under the locked grip, and timing escapes during the attacker's adjustment moments. Accept that success rate will be low—the goal is developing options for worst-case scenarios. Always practice tapping at appropriate thresholds."
       },
       {
         "phase": "Phase 4: Live Positional Defense",

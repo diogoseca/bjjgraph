@@ -26,7 +26,7 @@
     "nogi": 50
   },
   "summary": "The Kimura from Shoulder of Justice is a figure-four shoulder lock attacked from high-pressure side control when crushing jaw pressure provokes the opponent to extend their near arm, exposing it to forced internal rotation.",
-  "overview": "The Kimura from Shoulder of Justice exploits the positional dilemma inherent in this crushing side control variation. When the top player drives intense shoulder pressure into the opponent's jaw, the natural defensive reaction is to extend the near arm to push away the source of discomfort. This arm extension creates the opening for a figure-four grip that attacks the shoulder joint through forced internal rotation, making the Kimura one of the highest-percentage submissions from this position because the setup flows directly from the opponent's instinctive defensive response.\n\nThe biomechanical advantage is significant. The Shoulder of Justice pins the opponent flat, limits their hip mobility through connected hips, and drives their head away from the attack—all of which compromise the defensive posture needed to prevent the kimura. The figure-four grip creates a two-on-one mechanical advantage against the shoulder's rotational limits, and the top player can drive the rotation using their entire body weight while the pinned opponent has minimal leverage to resist. The finish can be applied by rotating the arm behind the opponent's back in the traditional paint-brush motion, or by stepping over the head into a belly-down position for greater leverage when the opponent clasps their hands defensively.\n\nStrategically, this submission creates a powerful dilemma: the opponent must choose between enduring unbearable jaw pressure or extending an arm that will be immediately attacked. This lose-lose dynamic makes the Kimura from Shoulder of Justice a cornerstone technique for pressure-based top control practitioners who systematically funnel defensive reactions into submission opportunities.",
+  "overview": "The Kimura from Shoulder of Justice exploits the positional dilemma inherent in this crushing side control variation. When the top player drives intense shoulder pressure into the opponent's jaw, the natural defensive reaction is to extend the near arm to push away the source of discomfort. This arm extension creates the opening for a figure-four grip that attacks the shoulder joint through forced internal rotation, making the Kimura one of the highest-percentage submissions from this position because the setup flows directly from the opponent's instinctive defensive response.\n\nThe biomechanical advantage is significant. The Shoulder of Justice pins the opponent flat, limits their hip mobility through connected hips, and drives their head away from the attack—all of which compromise the defensive posture needed to prevent the kimura. The figure-four grip creates a two-on-one mechanical advantage against the shoulder's rotational limits, and the top player can turn the arm slowly with the whole upper body while the pinned opponent has minimal leverage to resist. The finish can be applied by rotating the arm behind the opponent's back in the traditional paint-brush motion, or by stepping over the head into a belly-down position for greater leverage when the opponent clasps their hands defensively.\n\nStrategically, this submission creates a powerful dilemma: the opponent must choose between enduring unbearable jaw pressure or extending an arm that will be immediately attacked. This lose-lose dynamic makes the Kimura from Shoulder of Justice a cornerstone technique for pressure-based top control practitioners who systematically funnel defensive reactions into submission opportunities.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -297,7 +297,7 @@
       {
         "phase": "Phase 3: Finishing Mechanics and Variations",
         "focus": "Traditional and belly-down finishing pathways with controlled rotational pressure",
-        "description": "Practice both finishing positions with progressive resistance. Drill the transition from traditional to belly-down when partner clasps hands. Develop sensitivity to the shoulder's rotational limit and practice stopping at the tap. Include catch-and-release rounds where you secure the position but do not apply full finishing pressure."
+        "description": "Practice both finishing positions with progressive resistance. Drill the transition from traditional to belly-down when partner clasps hands. Learn to feel the first firm resistance in the shoulder; stop there, hold, and wait for the tap. Include catch-and-release rounds where you secure the position but do not apply full finishing pressure."
       },
       {
         "phase": "Phase 4: Counter Recognition and Chain Attacks",
@@ -313,7 +313,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the Kimura from Shoulder of Justice primarily attack?",
-        "answer": "The kimura primarily attacks the glenohumeral (shoulder) joint through forced internal rotation. The figure-four grip creates a lever that rotates the humerus beyond the shoulder capsule's natural range of motion, placing extreme stress on the rotator cuff muscles, the labrum, and the joint capsule itself. Secondary stress occurs at the elbow joint when the arm is trapped at certain angles during the rotation.",
+        "answer": "The kimura primarily attacks the glenohumeral (shoulder) joint through forced internal rotation. The figure-four grip creates a lever that rotates the humerus to the end of the shoulder capsule's range of motion, placing extreme stress on the rotator cuff muscles, the labrum, and the joint capsule itself. Secondary stress occurs at the elbow joint when the arm is trapped at certain angles during the rotation.",
         "safety_critical": true,
         "answer_line": "Shoulder via internal rotation",
         "distractors": {
@@ -328,12 +328,12 @@
       },
       {
         "question": "Your opponent clasps their hands together to defend the kimura grip—what is your primary response?",
-        "answer": "Step your far leg over their head and transition to a belly-down kimura finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater rotational leverage against their clasped grip. The belly-down position uses your hip extension and full body weight to break even the strongest defensive grip, whereas the side position relies primarily on upper body torque which is insufficient against a determined clasp. Go slowly, and stop the moment the hands come apart: otherwise the arm shoots into the lock.",
+        "answer": "Step your far leg over their head and transition to a belly-down kimura finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater rotational leverage against their clasped grip. The belly-down position opens even a strong grip with a slow hip extension, whereas the side position relies primarily on the strength of your arms. Go slowly, and stop the moment the hands come apart: otherwise the arm shoots into the lock.",
         "safety_critical": false,
         "answer_line": "Step over, finish belly-down",
         "distractors": {
           "plausible": [
-            "Pry their clasped hands apart",
+            "Rip their clasped hands apart",
             "Crank harder from the side"
           ],
           "trap": [
@@ -463,7 +463,7 @@
       },
       {
         "question": "What signs show their shoulder is nearing its breaking point during the kimura rotation?",
-        "answer": "Several indicators signal you are approaching the shoulder's structural limit: the opponent's body begins involuntarily lifting or arching as their torso tries to follow the arm rotation to relieve joint stress, their breathing becomes rapid and audible, you feel a progressive increase in resistance followed by a sudden softening as the rotator cuff muscles fatigue and the joint capsule stretches, and the forearm approaches or passes perpendicular to the mat surface. At any of these signs, stop adding rotation, hold, and wait for the tap; if the shoulder suddenly softens, let go. Never push through these warning signs in training.",
+        "answer": "Several indicators signal you are approaching the shoulder's structural limit: the opponent's body begins involuntarily lifting or arching as their torso tries to follow the arm rotation to relieve joint stress, their breathing becomes rapid and audible, you feel a progressive increase in resistance followed by a sudden softening as the rotator cuff muscles fatigue and the joint capsule stretches, and the forearm approaches or passes perpendicular to the mat surface. At any of these signs, stop adding rotation, hold, and wait for the tap; if the shoulder suddenly softens, let go. Never push through these warning signs.",
         "safety_critical": true,
         "answer_line": "Body arches, breathing spikes",
         "distractors": {
@@ -591,7 +591,7 @@
       {
         "error": "Attempting explosive scramble movements after the figure-four grip is fully secured",
         "consequence": "Wastes energy against a mechanically superior position and can cause self-inflicted shoulder injury through uncontrolled movements against the locked grip",
-        "correction": "If the grip is fully locked, focus on clasping hands, pulling elbow tight, and waiting for a transition moment rather than wild scrambling"
+        "correction": "If the grip is fully locked, focus on clasping hands, pulling elbow tight, rather than wild scrambling; once the arm turns and you cannot stop it, tap"
       },
       {
         "error": "Turning away from the attacker to relieve shoulder pressure during the kimura setup",
@@ -622,7 +622,7 @@
       },
       {
         "question": "Your opponent has secured a figure-four grip on your arm—what is your primary defensive action?",
-        "answer": "Immediately clasp both hands together as tightly as possible with your fingers interlocked, and pull your elbow forcefully against your ribs. This two-pronged defense prevents the arm from being isolated and limits the rotational arc. Simultaneously, bridge toward the attacker to disrupt their base. If you can turn your body toward them, you further reduce the rotation angle available. Do not attempt to simply pull your arm free—the figure-four provides too much mechanical advantage for that to work.",
+        "answer": "Immediately clasp both hands together as tightly as possible with your fingers interlocked, and pull your elbow forcefully against your ribs. This two-pronged defense prevents the arm from being isolated and limits the rotational arc. Simultaneously, bridge toward the attacker to disrupt their base. If you can turn your body toward them, you further reduce the rotation angle available. Do not attempt to simply pull your arm free—the figure-four provides too much mechanical advantage for that to work. If the arm is already turning and you cannot stop it at once, tap.",
         "safety_critical": false,
         "answer_line": "Clasp hands, elbow to ribs",
         "distractors": {
@@ -690,17 +690,17 @@
       {
         "phase": "Phase 2: Grip Defense Mechanics",
         "focus": "Hand clasping technique, elbow positioning, and turning into the attacker",
-        "description": "Partner secures the figure-four grip at various stages of completion. Defender practices clasping hands, pulling elbow tight, turning toward attacker, and bridging to disrupt base. Focus on the mechanical details of each defensive action in isolation before combining them into fluid defensive sequences."
+        "description": "Partner secures the figure-four grip at various stages of completion. Defender practices clasping hands, pulling elbow tight, turning toward attacker, and bridging to disrupt base. Focus on the mechanical details of each defensive action in isolation before combining them into fluid defensive sequences. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 3: Escape Timing and Guard Recovery",
         "focus": "Recognizing escape windows and converting defense into guard recovery",
-        "description": "Partner applies kimura with progressive resistance. Defender works on timing bridges and hip escapes to the moments when attacker transitions their weight for the finish. Practice converting successful kimura defense into half guard recovery using the space created during the scramble."
+        "description": "Partner applies kimura with progressive resistance. Defender works on timing bridges and hip escapes to the moments when the attacker moves their weight, before the arm turns; once it turns and you cannot stop it, tap. Practice converting successful kimura defense into half guard recovery using the space created during the scramble."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Full-resistance positional sparring from Shoulder of Justice bottom",
-        "description": "Positional rounds starting from Shoulder of Justice bottom against unrestricted top player. Defender must survive all submission attempts including but not limited to the kimura. Track success rate of prevention versus late-stage escapes and work to increase the ratio of early prevention through arm discipline."
+        "description": "Positional rounds starting from Shoulder of Justice bottom against unrestricted top player. Defender defends all submission attempts, not only the kimura, and taps as soon as a turn cannot be stopped. Track success rate of prevention versus late-stage escapes and work to increase the ratio of early prevention through arm discipline."
       }
     ],
     "clips": [

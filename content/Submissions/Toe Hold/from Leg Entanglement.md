@@ -284,7 +284,7 @@ What makes the toe hold particularly effective from leg entanglement is the inhe
 
 - Strip the figure-four grip at the wrist connection and immediately retract your foot by pulling your knee to your chest
 
-- Extend the captured leg fully to neutralize rotational leverage, then use the straight leg to push off and disengage the entanglement
+- Before the figure-four closes, extend the captured leg fully and use the straight leg to push off and disengage the entanglement
 
 - Initiate counter leg entanglement on the attacker's exposed leg to force them to abandon the toe hold and address the bilateral threat
 

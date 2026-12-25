@@ -240,7 +240,7 @@ The finishing mechanics require threading your shin behind the opponent's knee c
 
 - **Applying the folding compression rapidly with sudden jerking or spiking movements**
   - Consequence: Serious risk of calf muscle tear, Achilles tendon rupture, or knee ligament damage to training partner with minimal warning before injury
-  - Correction: Always fold the leg gradually over five to seven seconds minimum, maintaining constant awareness of your partner's verbal and physical response
+  - Correction: Always fold the leg gradually over five to seven seconds minimum, in competition too, stop at the first firm resistance, and hold there for the tap
 
 
 </section>
@@ -260,7 +260,7 @@ The finishing mechanics require threading your shin behind the opponent's knee c
 
 - Work to extract your leg from the overall twister entanglement before the calf slicer position deepens
 
-- Maintain composure despite the discomfort of the twisted position to execute precise technical escapes
+- Stay calm in the twisted position, but do not sit out discomfort in the back or the calf: tap
 
 - Recognize when the calf slicer is fully locked and tap early to prevent serious muscle or tendon injury
 

@@ -289,7 +289,7 @@ Strategically, the heel hook from outside Ashi serves a dual purpose. As a direc
 
 - Two-hand grip strip on the attacker's wrist followed by leg straightening and systematic extraction through hip escape and connection point clearing
 
-- Boot defense to neutralize immediate rotation, then backstep to clear the inside hook and recover standing base position
+- Boot defense before the heel turns, then backstep to clear the inside hook and recover standing base position
 
 - Before the heel turns, roll in the direction they will turn it to relieve ligament pressure, then scramble to standing while stripping the remaining entanglement grips
 

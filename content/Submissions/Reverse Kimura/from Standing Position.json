@@ -160,7 +160,7 @@
     },
     {
       "variation_name": "Reverse Kimura to Back Take Transition",
-      "description": "As opponent defends by turning into the lock to relieve shoulder pressure, maintain your grip and follow their rotation to take the back. The reverse Kimura naturally creates back exposure during defensive movements. Use the grip to control their rotation and establish hooks as you transition.",
+      "description": "As opponent defends by turning into the lock to relieve shoulder pressure, keep your grip closed without turning the arm and follow their rotation to take the back. The reverse Kimura naturally creates back exposure during defensive movements. Use the grip to control their rotation and establish hooks as you transition.",
       "when_to_use": "When opponent successfully defends the submission by rotating toward you"
     },
     {
@@ -244,13 +244,13 @@
       {
         "counter": "Turning into the lock to relieve shoulder pressure",
         "effectiveness": "High",
-        "your_response": "Follow their rotation and transition to back take. The reverse Kimura naturally leads to back exposure when opponents rotate to defend. Maintain your grip and use it to control their movement as you establish hooks or body lock.",
+        "your_response": "Follow their rotation and transition to back take. The reverse Kimura naturally leads to back exposure when opponents rotate to defend. Keep your grip closed without turning the arm while you establish hooks or body lock.",
         "targets_outcome": "Front Headlock/Bottom"
       },
       {
         "counter": "Grabbing their own gi, belt, or body to create a defensive frame",
         "effectiveness": "Medium",
-        "your_response": "In no-gi this defense is less effective. In gi, you may need to break the grip by increasing rotational pressure or by using your free hand to strip their defensive grip. Alternatively, use the control to transition to other positions.",
+        "your_response": "In no-gi this defense is less effective. In gi, hold the lock still and strip their defensive grip with your free hand; do not turn the arm harder against it, because the arm shoots into the lock when the grip opens. Alternatively, use the control to transition to other positions.",
         "targets_outcome": "Standing Position/Top"
       },
       {
@@ -262,7 +262,7 @@
       {
         "counter": "Rolling forward or granby rolling to escape",
         "effectiveness": "Low",
-        "your_response": "The reverse Kimura grip prevents most rolling escapes if maintained properly. Stay heavy on their upper body and use the grip to control their movement. If they do manage to roll, you often end up in superior position with back access or mounted position.",
+        "your_response": "The reverse Kimura grip prevents most rolling escapes if maintained properly. Stay heavy on their upper body and hold the grip without turning the arm: a roll turns the shoulder by itself. If they do manage to roll, you often end up in superior position with back access or mounted position.",
         "targets_outcome": "Front Headlock/Bottom"
       }
     ],
@@ -270,7 +270,7 @@
       {
         "error": "Applying rotational pressure too quickly or explosively",
         "consequence": "Immediate shoulder injury, torn rotator cuff, or dislocation",
-        "correction": "Always apply pressure slowly and progressively over 4-6 seconds minimum in training. Feel for increasing resistance and stop well before the breaking point. In competition too, turn steadily and never with a jerk."
+        "correction": "Always apply pressure slowly and progressively over 4-6 seconds minimum. Feel for increasing resistance and stop well before the breaking point. In competition too, turn steadily and never with a jerk."
       },
       {
         "error": "Shallow or incomplete reverse grip allowing slippage",
@@ -288,9 +288,9 @@
         "correction": "Your free hand must always maintain control. From standing, control the head with your free arm. From ground positions, use body weight and positioning to prevent movement. Never focus solely on the arm lock."
       },
       {
-        "error": "Continuing rotation past 90 degrees in training",
+        "error": "Continuing the rotation after the first firm resistance",
         "consequence": "Serious injury even if partner cannot tap in time due to rapid progression",
-        "correction": "In training, stop rotation at approximately 45-60 degrees and wait for tap. The submission can complete very suddenly with the reverse grip angle, so conservative stopping points are essential for safety."
+        "correction": "Stop the rotation at the first firm resistance, often at 45-60 degrees, and wait for the tap. The submission can complete very suddenly with the reverse grip angle, so conservative stopping points are essential for safety."
       },
       {
         "error": "Failing to maintain base when applying from standing",
@@ -328,7 +328,7 @@
     "flashcards": [
       {
         "question": "What is the minimum application time for the Reverse Kimura in training, and why is it dangerous?",
-        "answer": "Minimum 4-6 seconds with progressive pressure and constant communication. The Reverse Kimura is particularly dangerous because the reversed grip angle can cause the submission to complete more suddenly than standard Kimura, potentially injuring the opponent before they can tap. The internal rotation of the shoulder happens rapidly once the joint reaches its limit, creating high injury risk if applied too quickly. Always stop well before the finish point in training.",
+        "answer": "Minimum 4-6 seconds with progressive pressure and constant communication. The Reverse Kimura is particularly dangerous because the reversed grip angle can cause the submission to complete more suddenly than standard Kimura, potentially injuring the opponent before they can tap. The internal rotation of the shoulder happens rapidly once the joint reaches its limit, creating high injury risk if applied too quickly. Always stop at the first firm resistance, well before the joint's limit.",
         "safety_critical": true,
         "answer_line": "4-6 sec, progressive pressure",
         "distractors": {
@@ -373,7 +373,7 @@
       },
       {
         "question": "Your opponent turns into your Reverse Kimura from front headlock: what adjustment do you make?",
-        "answer": "When the opponent turns into the lock, this is your best opportunity for a back take rather than forcing the finish. Maintain your reverse Kimura grip and follow their rotation, using the grip as a steering mechanism. As they turn, their back becomes exposed - step over with your near leg and begin inserting hooks while keeping the grip. If they stop turning mid-rotation, they are now in an even worse position with their shoulder compromised and their back partially exposed. The critical error would be trying to resist their turn and force the finish from the original angle, which often results in losing the grip entirely. Flow with their movement and convert their defensive rotation into positional advancement to back control.",
+        "answer": "When the opponent turns into the lock, this is your best opportunity for a back take rather than forcing the finish. Keep your reverse Kimura grip closed but do not turn the arm, and follow their rotation with your feet. As they turn, their back becomes exposed - step over with your near leg and begin inserting hooks while keeping the grip. If they stop turning mid-rotation, they are now in an even worse position with their shoulder compromised and their back partially exposed. The critical error would be trying to resist their turn and force the finish from the original angle, which often results in losing the grip entirely. Flow with their movement and convert their defensive rotation into positional advancement to back control.",
         "safety_critical": false,
         "answer_line": "Follow rotation, take the back",
         "distractors": {
@@ -388,7 +388,7 @@
       },
       {
         "question": "What determines that a standing Reverse Kimura has passed the defender's point of no escape?",
-        "answer": "The point of no escape for the Reverse Kimura occurs when three conditions converge: the reverse figure-four grip is fully locked with deep wrist-on-wrist connection, the shoulder has been rotated past approximately 70-80 degrees of internal rotation where muscular resistance alone cannot overcome the mechanical advantage, and your body position prevents the defender from turning into or away from the lock. At this point, the only options for the defender are to tap or sustain injury. In training, you should never reach this point - stop at 45-60 degrees and wait for the tap. The defender's flexibility and grip strength may extend this window slightly in competition, but once all three conditions are met, the submission is mechanically inevitable.",
+        "answer": "The point of no escape for the Reverse Kimura occurs when three conditions converge: the reverse figure-four grip is fully locked with deep wrist-on-wrist connection, the shoulder has been rotated past approximately 70-80 degrees of internal rotation where muscular resistance alone cannot overcome the mechanical advantage, and your body position prevents the defender from turning into or away from the lock. At this point, the only options for the defender are to tap or sustain injury. You should never reach this point - stop at the first firm resistance, often at 45-60 degrees, and wait for the tap. The defender's flexibility and grip strength may move this window slightly, but once all three conditions are met, the submission is mechanically inevitable.",
         "safety_critical": true,
         "answer_line": "Locked grip, 70-80 deg, no turn",
         "distractors": {
@@ -448,7 +448,7 @@
       },
       {
         "question": "Reverse Kimura: what does a resistance spike at 45° mean, and your response in training vs a match?",
-        "answer": "The sudden spike in resistance at approximately 45 degrees indicates you are approaching the shoulder's end range of motion for internal rotation. The joint capsule and surrounding ligaments are now bearing load, and further rotation will begin damaging tissue. In training, this is your absolute stopping point - hold position and wait for the tap, giving your partner time to recognize the submission and respond. Do not apply any additional force past this point. In competition too, hold there and add nothing: the step from controlled rotation to tissue failure can be instantaneous at this range. The key tactile cue is the feeling shifting from smooth muscular resistance to a sudden structural wall. Training yourself to recognize this distinction through thousands of controlled repetitions is essential for applying shoulder locks safely.",
+        "answer": "The sudden spike in resistance at approximately 45 degrees indicates you are approaching the shoulder's end range of motion for internal rotation. The joint capsule and surrounding ligaments are now bearing load, and further rotation will begin damaging tissue. This is your absolute stopping point - hold position and wait for the tap, giving your partner time to recognize the submission and respond. Do not apply any additional force past this point. In competition too, hold there and add nothing: the step from controlled rotation to tissue failure can be instantaneous at this range. The key tactile cue is the feeling shifting from smooth muscular resistance to a sudden structural wall. Training yourself to recognize this distinction through thousands of controlled repetitions is essential for applying shoulder locks safely.",
         "safety_critical": true,
         "answer_line": "Stop, hold, wait for the tap",
         "distractors": {
@@ -493,13 +493,13 @@
       },
       {
         "question": "In competition your opponent grabs their shorts to defend the Reverse Kimura: how do you break it?",
-        "answer": "When the opponent anchors by grabbing their shorts, you have several strategic options. First, use your free hand in a two-on-one peel at their wrist junction to strip the grip - attack where their fingers wrap rather than pulling against the full grip. Second, change the angle of your rotational force slightly by adding a lifting component, which shifts the force vector and makes their grip alignment less effective. Third, increase overall body pressure to fatigue their grip - maintaining a defensive grip under heavy pressure is exhausting. Fourth, if their grip proves unbreakable, transition to positional advancement instead. Their commitment to the grip defense often leaves their back exposed, and back control points in competition may be more valuable than forcing a locked-up submission. The key competition principle is never to waste time forcing through a strong defensive grip when transitions to equally valuable positions are available.",
+        "answer": "When the opponent anchors by grabbing their shorts, you have several strategic options. First, use your free hand in a two-on-one peel at their wrist junction to strip the grip - attack where their fingers wrap rather than pulling against the full grip. Second, step to another angle with the lock still, so that their grip sits less well. Third, hold the lock still and put your weight on their back, not on the arm, to tire their grip; stop the moment it opens. Fourth, if their grip proves unbreakable, transition to positional advancement instead. Their commitment to the grip defense often leaves their back exposed, and back control points in competition may be more valuable than forcing a locked-up submission. The key competition principle is never to waste time forcing through a strong defensive grip when transitions to equally valuable positions are available.",
         "safety_critical": false,
         "answer_line": "Peel wrist grip, shift the angle",
         "distractors": {
           "plausible": [
             "Pull straight against the grip",
-            "Wait for their grip to fatigue"
+            "Let go and restart on the other arm"
           ],
           "trap": [
             "Crank hard to snap it free"

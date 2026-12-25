@@ -1,6 +1,6 @@
 {
   "name": "North-South Choke from North-South",
-  "summary": "The North-South Choke from North-South is a bilateral blood choke applied from the top pin, threading one arm under the opponent's neck while driving the shoulder into the near carotid to compress both arteries and force a rapid tap.",
+  "summary": "The North-South Choke from North-South is a bilateral blood choke applied from the top pin, threading one arm under the opponent's neck while lowering the shoulder onto the near carotid to compress both arteries and force a rapid tap.",
   "description": "The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips.",
   "tags": [
     "bjj",
@@ -23,7 +23,7 @@
     "gi": 58,
     "nogi": 58
   },
-  "overview": "The North-South Choke executed from standard North-South position is one of Brazilian Jiu-Jitsu's most effective blood chokes, combining the crushing pressure of the pin with precise arm and shoulder placement to compress both carotid arteries simultaneously. This submission capitalizes on the control advantages inherent to North-South, where the opponent is already pinned under heavy chest pressure with limited defensive options. The choking mechanism relies on threading one arm under the opponent's neck while driving the shoulder into the near-side carotid artery, with the bicep and forearm compressing the far-side carotid to create bilateral blood flow restriction.\n\nThe finish involves dropping the hips away from the opponent and rotating the body to tighten the squeeze, using the entire torso as a choking mechanism rather than relying solely on arm strength. Once properly locked, this choke can render an opponent unconscious within seconds due to the efficient bilateral carotid compression. The position-specific advantage of executing this choke from standard North-South is that the opponent is already dealing with restricted breathing and limited arm mobility, making early detection and defense significantly harder.\n\nStrategically, the North-South Choke creates a powerful dilemma when combined with arm attacks available from the same position. Opponents defending the kimura by keeping their elbows pinched expose their neck to the choke, while those protecting their neck open their arms for shoulder locks. This attack-chain dynamic makes the North-South Choke a cornerstone technique for any practitioner who regularly works from North-South control.",
+  "overview": "The North-South Choke executed from standard North-South position is one of Brazilian Jiu-Jitsu's most effective blood chokes, combining the crushing pressure of the pin with precise arm and shoulder placement to compress both carotid arteries simultaneously. This submission capitalizes on the control advantages inherent to North-South, where the opponent is already pinned under heavy chest pressure with limited defensive options. The choking mechanism relies on threading one arm under the opponent's neck while lowering the shoulder onto the near-side carotid artery, with the bicep and forearm compressing the far-side carotid to create bilateral blood flow restriction.\n\nThe finish involves dropping the hips away from the opponent and rotating the body to tighten the squeeze, using the entire torso as a choking mechanism rather than relying solely on arm strength. Once properly locked, this choke can render an opponent unconscious within seconds due to the efficient bilateral carotid compression. The position-specific advantage of executing this choke from standard North-South is that the opponent is already dealing with restricted breathing and limited arm mobility, making early detection and defense significantly harder.\n\nStrategically, the North-South Choke creates a powerful dilemma when combined with arm attacks available from the same position. Opponents defending the kimura by keeping their elbows pinched expose their neck to the choke, while those protecting their neck open their arms for shoulder locks. This attack-chain dynamic makes the North-South Choke a cornerstone technique for any practitioner who regularly works from North-South control.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -150,11 +150,11 @@
   "attacker": {
     "name": "from North-South Attacker",
     "description": "The North-South Choke from North-South hides its setup under chest pressure. Walk toward the choking side, thread your arm deep and turn your hips down.",
-    "overview": "Attacking with the North-South Choke from the standard North-South position leverages the crushing chest pressure already established in this pin to mask the choke setup. Your opponent is already dealing with restricted breathing and limited arm mobility before you begin threading the choking arm, making early detection and defense significantly harder than choke entries from less dominant positions. The key mechanical principle is using your entire body as the choking mechanism through coordinated shoulder drive, arm placement, and hip rotation rather than squeezing with arm strength alone. Success requires patience in establishing control first, precise arm threading under the neck, and a decisive hip drop with body rotation to complete the bilateral carotid compression.",
+    "overview": "Attacking with the North-South Choke from the standard North-South position leverages the crushing chest pressure already established in this pin to mask the choke setup. Your opponent is already dealing with restricted breathing and limited arm mobility before you begin threading the choking arm, making early detection and defense significantly harder than choke entries from less dominant positions. The key mechanical principle is using your entire body as the choking mechanism through coordinated shoulder drive, arm placement, and hip rotation rather than squeezing with arm strength alone. Success requires patience in establishing control first, precise arm threading under the neck, and a slow lowering of the hips with body rotation to complete the bilateral carotid compression.",
     "key_principles": [
       "Establish heavy North-South chest pressure and arm control before initiating the choke setup",
       "Thread the choking arm deep under the opponent's neck with palm facing upward to maximize contact surface on the far-side carotid",
-      "Drive your shoulder into the near-side carotid artery as the primary compression point",
+      "Lower your shoulder slowly onto the near side of the neck; it closes one side, your arm the other",
       "Use hip drop and body rotation away from the opponent to tighten the choke rather than squeezing with arm strength",
       "Control the opponent's near-side arm throughout the setup to prevent framing and early escape",
       "Maintain chest-to-chest connection during the transition to prevent space creation",
@@ -189,7 +189,7 @@
       {
         "step_number": 4,
         "action": "Drive Shoulder Pressure",
-        "description": "Simultaneously drive your shoulder on the choking side directly into the near-side carotid artery, creating the bilateral compression needed for a blood choke. Your shoulder acts as one jaw of the vise while your threading arm acts as the other. Maintain heavy downward pressure through your chest to prevent the opponent from creating any rotational escape.",
+        "description": "At the same time lower your shoulder on the choking side slowly onto the near side of the neck, creating the bilateral compression needed for a blood choke. Your shoulder acts as one jaw of the vise while your threading arm acts as the other. Maintain heavy downward pressure through your chest to prevent the opponent from creating any rotational escape.",
         "timing": "1-2 seconds"
       },
       {
@@ -201,14 +201,14 @@
       {
         "step_number": 6,
         "action": "Drop Hips and Rotate",
-        "description": "Drop your hips toward the mat on the side away from the opponent while rotating your upper body to face away from them. This rotation tightens the choking arm against the far carotid while your shoulder drives deeper into the near carotid. The hip drop removes space and eliminates any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength.",
+        "description": "Lower your hips slowly toward the mat on the side away from the opponent while rotating your upper body to face away from them. This tightens the choking arm on the far side of the neck while your shoulder closes the near side. The low hips remove space and any remaining slack in the choke. The squeeze should come from body structure and rotation, not arm strength.",
         "timing": "2-3 seconds"
       },
       {
         "step_number": 7,
         "action": "Apply Progressive Squeeze",
-        "description": "Increase the bilateral compression gradually by continuing the body rotation and hip drop. Monitor your opponent's response for tap signals at all times. The choke should feel like a tightening vise with pressure coming from your entire body position rather than muscular effort. Hold the position steady once maximum compression is achieved and wait for the tap.",
-        "timing": "3-5 seconds to tap"
+        "description": "Increase the bilateral compression gradually by continuing the body rotation and hip drop. Monitor your opponent's response for tap signals at all times. The choke should feel like a tightening vise with pressure coming from your entire body position rather than muscular effort. Once both sides of the neck are closed, turn and drop no further: hold and wait for the tap. Let go at once when it comes, or if they go limp or quiet.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -389,7 +389,7 @@
       },
       {
         "question": "What are the critical safety considerations when applying the North-South Choke in training?",
-        "answer": "Apply pressure slowly and progressively over 3-5 seconds minimum to give your training partner time to recognize the choke and tap. Always ensure your partner has at least one hand free to tap. Monitor for signs of unconsciousness including going limp, body convulsions, or cessation of resistance. Release immediately upon any tap signal. Never apply competition-speed squeeze in training. Be especially careful with the choke depth to target the carotids rather than the trachea, which causes pain and potential windpipe injury.",
+        "answer": "Apply pressure slowly and progressively over 3-5 seconds minimum to give your training partner time to recognize the choke and tap. Always ensure your partner has at least one hand free to tap. Monitor for signs of unconsciousness including going limp, body convulsions, or cessation of resistance. Release immediately upon any tap signal. Never squeeze fast, in training or in competition. Be especially careful with the choke depth to target the carotids rather than the trachea, which causes pain and potential windpipe injury.",
         "safety_critical": true,
         "answer_line": "Ease in slow; keep a hand free",
         "distractors": {

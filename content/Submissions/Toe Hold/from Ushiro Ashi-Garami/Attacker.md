@@ -357,7 +357,7 @@ Executing the toe hold from ushiro ashi-garami requires precise grip placement o
 ### 5. Rushing the application speed in competition or training
 
 - **Consequence**: The ankle joint can sustain catastrophic damage before the opponent has time to recognize and signal the tap, leading to serious training injuries
-- **Correction**: Apply all rotational pressure over a minimum of 5-7 seconds, pausing briefly at each increment to allow the opponent to assess and tap if needed
+- **Correction**: Apply all rotational pressure over a minimum of 5-7 seconds, pausing briefly at each increment, and stop at the first resistance: hold there for the tap
 
 ### 6. Neglecting to control the opponent's free leg with your outside leg during the finish
 

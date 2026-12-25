@@ -1,7 +1,7 @@
 {
   "name": "Triangle to Armbar",
   "summary": "Triangle to Armbar is a guard submission chain where the attacker, holding a triangle that traps one arm and the head, isolates that trapped arm and pivots perpendicular to finish an armbar when the opponent defends the choke by posturing.",
-  "description": "Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and fall back.",
+  "description": "Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and lean back.",
   "tags": [
     "bjj",
     "transition",
@@ -46,7 +46,7 @@
     "gi": 55,
     "nogi": 55
   },
-  "overview": "The Triangle to Armbar transition represents one of the most fundamental and high-percentage submission chains in Brazilian Jiu-Jitsu. When an opponent defends the triangle choke by maintaining proper posture or hand positioning, the armbar becomes immediately available because the defending arm is already isolated inside the triangle configuration. This transition capitalizes on the opponent's defensive response, creating a classic two-attack system where defending one submission opens the path to another.\n\nThe technical execution requires precise angle adjustment, hip mobility, and control of the defending arm. Unlike standalone armbars, this variation benefits from the leg control already established during the triangle attempt, making escape significantly more difficult for the opponent. The practitioner pivots their hips perpendicular to the opponent's torso while maintaining the overhook on the trapped arm, then falls back into standard armbar finishing position with legs controlling the opponent's upper body.\n\nThe triangle-to-armbar system exemplifies the principle of submission chains, where multiple attacks flow seamlessly based on the opponent's reactions, maximizing offensive pressure while minimizing energy expenditure. When combined with the omoplata as a third option, this creates a triangular dilemma system where every defensive reaction the opponent makes exposes a different submission vulnerability. Understanding this connection is essential for developing a complete guard game at purple belt and above.",
+  "overview": "The Triangle to Armbar transition represents one of the most fundamental and high-percentage submission chains in Brazilian Jiu-Jitsu. When an opponent defends the triangle choke by maintaining proper posture or hand positioning, the armbar becomes immediately available because the defending arm is already isolated inside the triangle configuration. This transition capitalizes on the opponent's defensive response, creating a classic two-attack system where defending one submission opens the path to another.\n\nThe technical execution requires precise angle adjustment, hip mobility, and control of the defending arm. Unlike standalone armbars, this variation benefits from the leg control already established during the triangle attempt, making escape significantly more difficult for the opponent. The practitioner pivots their hips perpendicular to the opponent's torso while maintaining the overhook on the trapped arm, then leans back, with the arm still bent, into standard armbar finishing position with legs controlling the opponent's upper body.\n\nThe triangle-to-armbar system exemplifies the principle of submission chains, where multiple attacks flow seamlessly based on the opponent's reactions, maximizing offensive pressure while minimizing energy expenditure. When combined with the omoplata as a third option, this creates a triangular dilemma system where every defensive reaction the opponent makes exposes a different submission vulnerability. Understanding this connection is essential for developing a complete guard game at purple belt and above.",
   "related_content": [
     {
       "name": "Triangle Control",
@@ -110,7 +110,7 @@
   ],
   "attacker": {
     "name": "Triangle to Armbar Attacker",
-    "description": "Triangle to Armbar turns a defended choke into an arm attack. Take a deep overhook, pivot your hips out, swing a leg over the face and extend as you fall back.",
+    "description": "Triangle to Armbar turns a defended choke into an arm attack. Take a deep overhook, pivot your hips out, swing a leg over the face, lean back, extend slowly.",
     "overview": "The Triangle to Armbar transition represents one of the most fundamental and high-percentage submission chains in Brazilian Jiu-Jitsu. When an opponent defends the triangle choke by maintaining proper posture or hand positioning, the armbar becomes immediately available because the trapped arm is already isolated. This transition capitalizes on the opponent's defensive response, creating a two-attack system where defending one submission opens the path to another. The technical execution requires precise angle adjustment, hip mobility, and control of the defending arm. Unlike standalone armbars, this variation benefits from the leg control already established during the triangle attempt, making escape significantly more difficult. The triangle-to-armbar system exemplifies the principle of submission chains where multiple attacks flow seamlessly based on the opponent's reactions, maximizing offensive pressure while minimizing energy expenditure.",
     "key_principles": [
       "Maintain triangle leg configuration throughout the transition to preserve control and prevent posture recovery",
@@ -162,8 +162,8 @@
       },
       {
         "step_number": 7,
-        "action": "Fall back and extend hips for the finish",
-        "description": "Drop your weight back toward the mat while simultaneously pinching your knees together and lifting your hips upward into the opponent's elbow joint. Pull both hands toward your chest centerline while the leg across their face drives downward, preventing them from rolling forward. The hip elevation combined with the wrist pull creates the hyperextension force that generates the tap."
+        "action": "Lean back, then straighten the arm slowly",
+        "description": "Lean back toward the mat with the arm still bent and your knees pinched together. Then bring both hands toward your chest centerline and lift your hips slowly, until the arm is straight or gives no more, while the leg across their face drives downward, preventing them from rolling forward. Hold there, wait for the tap and let go at once."
       }
     ],
     "common_counters": [
@@ -176,13 +176,13 @@
       {
         "counter": "Opponent pulls their arm back and attempts to posture up explosively",
         "effectiveness": "High",
-        "your_response": "Tighten triangle squeeze immediately and break posture down with head control grips, then wait for their next defensive attempt before re-initiating the transition with better arm isolation",
+        "your_response": "Close your triangle again immediately and break posture down with head control grips, then wait for their next defensive attempt before re-initiating the transition with better arm isolation",
         "targets_outcome": "Triangle Control/Bottom"
       },
       {
         "counter": "Opponent rolls through the armbar attempting to escape or reverse",
         "effectiveness": "Low",
-        "your_response": "Maintain grip on the arm and follow the roll, either finishing the belly-down armbar in the new position or transitioning to back control as they expose their back during the roll",
+        "your_response": "Follow the roll holding the arm without straightening it, either finishing the belly-down armbar slowly once both of you are still or transitioning to back control as they expose their back during the roll",
         "targets_outcome": "Armbar Control/Top"
       },
       {
@@ -194,7 +194,7 @@
       {
         "counter": "Opponent stands up to create distance and break the triangle configuration",
         "effectiveness": "High",
-        "your_response": "Maintain triangle lock, hang your weight to break posture back down, or transition to mounted triangle if they elevate significantly, using gravity and body weight as your primary tools",
+        "your_response": "Underhook a leg so that they cannot lift you and break posture back down, or open the triangle and return to closed guard if they lift you off the mat",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -496,7 +496,7 @@
         "when_to_use": "When the opponent has completed the pivot and is attempting to fall back for the finish, as a last-resort delay tactic",
         "targets_outcome": "Triangle Control/Bottom",
         "if_successful": "Buys time to work a systematic escape by preventing immediate hyperextension while you address posture and position",
-        "risk": "This is a temporary defense only; the opponent can break the grip with hip elevation and wrist control, and you remain in danger"
+        "risk": "This is a temporary defense only; the opponent can break the grip with hip elevation and wrist control, and you remain in danger. If the arm is pulled straight and will not bend again at once, tap"
       }
     ],
     "favorable_outcomes": [
@@ -569,7 +569,7 @@
       },
       {
         "question": "Armbar, their pivot is done, both hands on your wrist: what first?",
-        "answer": "At this late stage, your immediate priority is preventing full arm extension by bending the elbow aggressively and clasping your hands together if possible. Simultaneously, use your hips and legs to drive forward into a stacking position to compress their finishing space. This buys time to work a hitchhiker escape by rotating the elbow across your body while turning to turtle, or to strip one of their hands from your wrist to begin systematic arm extraction.",
+        "answer": "At this late stage, your immediate priority is preventing full arm extension by bending the elbow aggressively and clasping your hands together if possible. Simultaneously, use your hips and legs to drive forward into a stacking position to compress their finishing space. This buys time to work a hitchhiker escape by rotating the elbow across your body while turning to turtle, or to strip one of their hands from your wrist to begin systematic arm extraction, all while the elbow is bent. If the arm is pulled straight and will not bend again at once, tap.",
         "answer_line": "Bend elbow, clasp hands, stack",
         "distractors": {
           "plausible": [
@@ -627,7 +627,7 @@
       {
         "phase": "Phase 3: Late-Stage Defense and Escape",
         "focus": "Defending when the transition is already advanced",
-        "description": "Partner completes the pivot and establishes armbar control at various levels of tightness. Practice the late-stage defenses: hand clasp, thumb rotation, stacking, and hitchhiker escape. Build the ability to remain calm and methodical even when the armbar is partially locked. Partner provides progressive resistance from 50% to 80%."
+        "description": "Partner completes the pivot and establishes armbar control at various levels of tightness, without straightening your arm. Practice the late-stage defenses: hand clasp, thumb rotation, stacking, and hitchhiker escape. Partner holds more firmly from round to round. Then they pull the arm straight slowly, and you tap as soon as it will not bend again."
       },
       {
         "phase": "Phase 4: Full Resistance Integration",
@@ -650,7 +650,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "Belly-Down Armbar from Triangle",
-      "description": "Instead of falling back for the traditional armbar, rotate completely over the top of the trapped arm and secure belly-down armbar control. This variation eliminates the opponent's ability to stack and provides superior finishing leverage because your body weight pins their arm against the mat.",
+      "description": "Instead of falling back for the traditional armbar, rotate completely over the top of the trapped arm and secure belly-down armbar control. This variation eliminates the opponent's ability to stack and provides superior control. Turn with the arm still bent, then lower your hips slowly; never drop your weight onto the arm.",
       "when_to_use": "When the opponent has a strong base and is difficult to break down, or when they are actively stacking during the transition and back-fall finishing is not viable"
     },
     {

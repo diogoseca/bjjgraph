@@ -91,7 +91,7 @@ description: "Defend the toe hold from ushiro ashi-garami with early recognition
       "name": "When should you prioritize tapping rather than continuing to fight the toe hold defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately whenever you feel rotational pressure on the outside of your ankle that you cannot relieve at once, when the figure-four is fully locked with elbows compressed and you cannot strip the grip, when you hear or feel any popping sensation in the ankle or foot regardless of pain level, or when your defensive options are exhausted and continued resistance would only delay the inevitable while increasing injury risk. In training, always err on the side of tapping early."
+        "text": "Tap immediately whenever you feel rotational pressure on the outside of your ankle that you cannot relieve at once, when the figure-four is fully locked with elbows compressed and you cannot strip the grip, when you hear or feel any popping sensation in the ankle or foot regardless of pain level, or when your defensive options are exhausted and continued resistance would only delay the inevitable while increasing injury risk. Always err on the side of tapping early."
       }
     }
   ]
@@ -156,7 +156,7 @@ description: "Defend the toe hold from ushiro ashi-garami with early recognition
 
 <section id="overview" class="content-section">
 
-Defending the toe hold from ushiro ashi-garami presents unique challenges because the reversed hip orientation limits your ability to use standard toe hold defenses that rely on hip rotation to relieve pressure. The inverted position means your foot is exposed from an unusual angle, making early recognition and grip prevention far more important than in standard entanglements. The defender must focus on controlling the attacker's wrists before the figure-four grip can be fully established, while simultaneously working to clear the leg entanglement. If the figure-four grip is already locked, you have one try, at once: straighten the foot and extract the leg, or counter-entangle the attacker's own legs. Once the foot begins to turn, tap at once.
+Defending the toe hold from ushiro ashi-garami presents unique challenges because the reversed hip orientation limits your ability to use standard toe hold defenses that rely on hip rotation to relieve pressure. The inverted position means your foot is exposed from an unusual angle, making early recognition and grip prevention far more important than in standard entanglements. The defender must focus on controlling the attacker's wrists before the figure-four grip can be fully established, while simultaneously working to clear the leg entanglement. If the figure-four grip is already locked, you have one try, at once: pull your toes toward your shin and draw the foot back to your own body. Do not straighten the foot, and do not start a counter-attack any more. Once the foot begins to turn, tap at once.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
@@ -192,7 +192,7 @@ Defending the toe hold from ushiro ashi-garami presents unique challenges becaus
 - Maintain dorsiflexion by pulling your toes toward your shin to reduce the available rotation angle the attacker can exploit
 - Use your hands to control the attacker's wrists before they can transition from entanglement control to foot grip
 - Monitor the attacker's elbow position as the primary indicator of how close they are to finishing the submission
-- Create counter-entanglement threats on the attacker's free leg to force them to choose between offense and defense
+- Create counter-entanglement threats on the attacker's free leg while their hands are still changing grips; once the figure-four is closed, do not race them
 - Tap early and clearly when the rotation engages your ankle ligaments, as the ushiro angle makes this submission escalate rapidly
 
 

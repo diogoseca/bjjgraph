@@ -407,10 +407,10 @@ Partner transitions from mount to S Mount repeatedly while you practice recogniz
 Partner establishes S Mount and works to break your collar grip using progressive resistance. Practice maintaining the bent-arm position against figure-four breaks, stacking, and wrist manipulation. Build grip endurance and learn which grip variations are strongest against different breaking methods.
 
 **Phase 3: Escape Timing** - Capitalizing on transition windows
-Partner attacks armbar from S Mount at 70% intensity. Practice timing bridges during lean-back phase and hip escapes during grip transitions. Develop sensitivity to weight shifts that signal escape windows. Track successful escapes to identify which timing patterns yield highest success rates.
+Partner attacks armbar from S Mount at 70% intensity and stops the moment the arm is straight; then tap. Practice timing bridges during lean-back phase and hip escapes during grip transitions. Develop sensitivity to weight shifts that signal escape windows. Track successful escapes to identify which timing patterns yield highest success rates.
 
-**Phase 4: Live Defense** - Full resistance survival and escape
-Start in S Mount bottom against full-resistance armbar attacks. Goal is either escape or survival for specified time period. Partner attacks with competition intensity while you apply all defensive skills. Build mental toughness and automatic defensive responses under maximum pressure.
+**Phase 4: Live Defense** - Full resistance defense and escape
+Start in S Mount bottom against full-resistance armbar attacks. Goal is to escape before the arm is straight; once it is, tap at once and begin again. Partner attacks with competition intensity while you apply all defensive skills. Build automatic defensive responses; holding out in a closed armbar is not part of the drill.
 
 
 

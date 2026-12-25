@@ -75,7 +75,7 @@ description: "Facing a Darce from Turtle, tuck your chin and turn into the choki
       "name": "Darce from Turtle, locked, hips walking: which escape do you pick?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the grip is already locked, your best option is to move with their hip walk in the same direction while working to extract your trapped arm. Use your free hand to grip your own wrist and pull the trapped arm toward your centerline. As they walk around, the movement can create momentary looseness in the grip that aids extraction. If extraction fails, attempt a granby roll in the direction of their hip movement to create a scramble before they settle into finishing position. Time is critical - every second they adjust brings you closer to submission."
+        "text": "When the grip is already locked, your best option is to move with their hip walk in the same direction while working to extract your trapped arm. Use your free hand to grip your own wrist and pull the trapped arm toward your centerline. As they walk around, the movement can create momentary looseness in the grip that aids extraction. You have one quick try. If the pressure on both sides of your neck does not ease at once, tap: do not roll with a closed choke."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Facing a Darce from Turtle, tuck your chin and turn into the choki
       "name": "Darce from Turtle, partly locked: how do you breathe while defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Breathe slowly and deliberately through your nose in controlled cycles to conserve oxygen and maintain mental composure. Avoid mouth breathing which accelerates panic and oxygen depletion. Take controlled inhales during moments when the compression slightly lessens, such as when opponent adjusts position. Never hold your breath as this depletes oxygen faster and triggers a panic response. Calm breathing allows you to think clearly and execute systematic escape sequences rather than explosive movements that waste energy and may tighten the choke."
+        "text": "Breathe slowly and deliberately through your nose in controlled cycles to conserve oxygen and maintain mental composure. Avoid mouth breathing which accelerates panic and oxygen depletion. Breathing does not help once both sides of your neck are pressed: then tap. Never hold your breath as this depletes oxygen faster and triggers a panic response. Calm breathing allows you to think clearly and execute systematic escape sequences rather than explosive movements that waste energy and may tighten the choke."
       }
     },
     {
@@ -191,7 +191,7 @@ description: "Facing a Darce from Turtle, tuck your chin and turn into the choki
 
 Defending the Darce choke from turtle position requires immediate recognition, disciplined composure, and precise mechanical responses executed under significant time pressure. The defender is in turtle bottom when the opponent begins threading their arm across the neck from the front headlock position, and the window for effective defense narrows rapidly as the choking arm deepens. The single most important defensive principle is addressing the threat early - before the grip is locked. Once the figure-four grip is secured with proper depth, escape probability drops dramatically.
 
-The defender must understand that the Darce works by trapping their own far-side arm against their neck, creating compression on both carotid arteries. This means the primary defensive objective is preventing the arm from being trapped, and if trapped, extracting it as quickly as possible. Every second the arm remains trapped while the grip tightens moves the situation closer to a forced tap. Effective defense combines chin tuck to block deep threading, active arm extraction using the free hand, and directional movement toward the choke rather than away from it, which counter-intuitively reduces the choking pressure and creates escape angles.
+The defender must understand that the Darce works by trapping their own far-side arm against their neck, creating compression on both carotid arteries. This means the primary defensive objective is preventing the arm from being trapped, and if trapped, extracting it as quickly as possible. Every second the arm remains trapped while the grip tightens moves the situation closer to the tap: once the choke is closed on both sides of your neck, tap at once. Effective defense combines chin tuck to block deep threading, active arm extraction using the free hand, and directional movement toward the choke rather than away from it, which counter-intuitively reduces the choking pressure and creates escape angles.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
@@ -290,7 +290,7 @@ The defender must understand that the Darce works by trapping their own far-side
 - **When to use**: When opponent has locked the grip but has not yet adjusted their body angle for the finish - turning in reduces compression and creates scramble opportunities
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: Facing opponent eliminates the choking angle and allows you to work inside control, potentially recovering guard or creating a scramble
-- **Risk**: If opponent has already achieved proper depth and body angle, turning in may not relieve enough pressure and you lose escape time
+- **Risk**: If opponent has already achieved proper depth and body angle, turning in may not relieve enough pressure: if your neck does not ease at once, tap
 
 
 
@@ -333,7 +333,7 @@ Execute a sit-through or granby roll before opponent locks their grip, using the
 ### 3. Panicking and making explosive uncontrolled movements in random directions
 
 - **Consequence**: Wastes energy rapidly, may inadvertently tighten the choke by moving in the wrong direction, and prevents systematic execution of proven escape sequences
-- **Correction**: Stay composed, breathe through the nose, and execute deliberate defensive techniques with proper timing - recognize which stage the Darce is in and apply the appropriate defense for that stage
+- **Correction**: Stay composed, breathe through the nose, and execute deliberate defensive techniques with proper timing - recognize which stage the Darce is in and apply the appropriate defense for that stage; once the choke is closed, that is the tap
 
 ### 4. Allowing opponent to flatten you completely to your side or back
 
@@ -359,13 +359,13 @@ Execute a sit-through or granby roll before opponent locks their grip, using the
 Partner slowly works the Darce entry from turtle top at 25% speed while you practice recognizing each stage of the setup. Focus on chin tuck timing, elbow tightness, and learning to feel when the arm begins threading. Partner pauses at each stage so you can identify the threat level. Practice the sit-through escape and arm extraction individually as isolated movements before combining them.
 
 **Week 3-5: Escape Mechanics Under Moderate Pressure** - Executing arm extraction and directional escapes with resistance
-Partner establishes Darce grip at varying depths (shallow, medium, deep) with 50% resistance. Practice each escape option systematically: arm extraction with free hand assist, sit-through before grip locks, granby roll when weight is forward, turning into opponent. Partner provides feedback on timing and effectiveness. Build muscle memory for the counter-intuitive movement toward the choke.
+Partner establishes Darce grip at varying depths (shallow, medium, deep), holding you without squeezing the neck. Practice each escape option systematically: arm extraction with free hand assist, sit-through before grip locks, granby roll when weight is forward, turning into opponent. Partner provides feedback on timing and effectiveness. Build muscle memory for the counter-intuitive movement toward the choke.
 
 **Week 6-8: Defensive Sequencing and Chaining** - Linking multiple defensive options when first choice fails
-Partner attempts to complete the Darce at 75% resistance and speed. Practice chaining defensive options: if arm extraction fails, immediately transition to sit-through; if sit-through is blocked, attempt granby roll. Develop the ability to flow between defensive options without pausing or panicking. Partner varies their finishing angles to require different escape sequences. 10-15 escape attempts per session.
+Partner works for the Darce grip at 75% resistance and speed, but closes the choke only slowly, and you tap once both sides of your neck are pressed. Practice chaining defensive options: if arm extraction fails, immediately transition to sit-through; if sit-through is blocked, attempt granby roll. Develop the ability to flow between defensive options without pausing or panicking. Partner varies their finishing angles to require different escape sequences. 10-15 escape attempts per session.
 
 **Week 9+: Live Application and Prevention** - Applying defenses in live rolling and preventing the setup entirely
-Incorporate Darce defense into positional sparring starting from turtle bottom. Focus on preventing the setup through proactive hand fighting and movement before it begins. When caught, apply trained escape sequences under full resistance. Track success rate and identify which stage you most commonly get caught to refine earlier recognition. Target 60-70% escape rate against training partners of similar skill.
+Incorporate Darce defense into positional sparring starting from turtle bottom. Focus on preventing the setup through proactive hand fighting and movement before it begins. When caught, apply trained escape sequences, and tap once the choke is closed. Track success rate and identify which stage you most commonly get caught to refine earlier recognition. Target 60-70% escape rate against training partners of similar skill.
 
 
 

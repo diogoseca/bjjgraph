@@ -23,7 +23,7 @@
     "gi": 40,
     "nogi": 40
   },
-  "overview": "Reaching this finish depends entirely on first establishing twister side control, a lateral pin that trades the chest-to-chest stability of orthodox side control for immediate spinal-attack proximity. Unlike twister entries from the truck where the attacker works from behind, the twister side control variant provides a perpendicular angle that creates distinct mechanical advantages for driving the near shoulder to the mat and controlling the opponent's defensive turning. The lateral base of twister side control allows the attacker to maintain stability while progressively threading the arm under the opponent's head to establish the finishing grip.\n\nExecution from twister side control follows a precise sequence: consolidate the leg entanglement to anchor the hips, drive the near shoulder flat, thread the far arm under the head, secure a clasping grip connecting to the far wrist, and then create opposing rotational forces between the fixed lower body and the cranked upper torso. The submission finishes when the separation between the anchored hips and the rotated head and shoulders generates sufficient pressure on the spinal column. This mechanic makes the twister one of the most biomechanically powerful submissions in grappling, targeting structures that have very low tolerance for rotational force.\n\nThe twister carries extreme injury risk to the spine and neck, demanding exceptionally slow and controlled application in training. Practitioners must develop acute sensitivity to their partner's tap signals, as the submission can cause permanent damage if applied recklessly. In competition, the twister from twister side control remains a feared finisher among 10th Planet practitioners, though its setup requirements and the specialized positional knowledge needed to reach twister side control limit its frequency compared to more common submissions.",
+  "overview": "Reaching this finish depends entirely on first establishing twister side control, a lateral pin that trades the chest-to-chest stability of orthodox side control for immediate spinal-attack proximity. Unlike twister entries from the truck where the attacker works from behind, the twister side control variant provides a perpendicular angle that creates distinct mechanical advantages for driving the near shoulder to the mat and controlling the opponent's defensive turning. The lateral base of twister side control allows the attacker to maintain stability while progressively threading the arm under the opponent's head to establish the finishing grip.\n\nExecution from twister side control follows a precise sequence: consolidate the leg entanglement to anchor the hips, drive the near shoulder flat, thread the far arm under the head, secure a clasping grip connecting to the far wrist, and then create opposing rotational forces between the fixed lower body and the cranked upper torso. The submission finishes when the separation between the anchored hips and the rotated head and shoulders generates sufficient pressure on the spinal column. This mechanic makes the twister one of the most biomechanically powerful submissions in grappling, targeting structures that have very low tolerance for rotational force.\n\nThe twister carries extreme injury risk to the spine and neck, demanding exceptionally slow and controlled application. Practitioners must develop acute sensitivity to their partner's tap signals, as the submission can cause permanent damage if applied recklessly. In competition, the twister from twister side control remains a feared finisher among 10th Planet practitioners, though its setup requirements and the specialized positional knowledge needed to reach twister side control limit its frequency compared to more common submissions.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -139,7 +139,7 @@
       "Achieve full shoulder-to-mat contact on the near side before attempting to thread the arm under the head",
       "Apply progressive rotational pressure through structural positioning rather than explosive muscular force",
       "Control the far arm to prevent the opponent from framing against the head rotation or blocking the grip connection",
-      "Use hip positioning to amplify torque on the thoracic spine by creating maximum distance between anchored hips and rotated shoulders",
+      "Use hip positioning so that the turn reaches the thoracic spine and not the neck, by creating distance between anchored hips and rotated shoulders",
       "Maintain base with the outside leg posted wide to prevent bridge-and-roll reversals during the finishing sequence"
     ],
     "setup_requirements": [
@@ -228,7 +228,7 @@
       {
         "error": "Applying explosive or jerking force to the spinal rotation instead of progressive pressure",
         "consequence": "Extreme risk of permanent cervical spine injury to training partner, and in competition may result in disqualification for dangerous technique application",
-        "correction": "Always apply rotation over 5-7 seconds minimum. The structural mechanics provide sufficient force—explosive application adds injury risk without improving effectiveness."
+        "correction": "Always apply rotation over 5-7 seconds minimum, and stop where the trunk first resists. The structural mechanics provide sufficient force—explosive application adds injury risk without improving effectiveness."
       },
       {
         "error": "Neglecting the leg entanglement while focused on upper body grip work",
@@ -260,7 +260,7 @@
       {
         "phase": "Phase 2: Controlled Finishing",
         "focus": "Progressive pressure application with cooperative partner",
-        "description": "Partner remains still while you practice the complete finishing sequence at 30% speed. Emphasis on gradual spinal rotation, maintaining leg entanglement throughout, and monitoring for tap signals. Partner provides verbal feedback on pressure levels. Build sensitivity to the submission's effect before adding any resistance."
+        "description": "Partner remains still while you practice the complete finishing sequence at 30% speed. Emphasis on gradual spinal rotation, maintaining leg entanglement throughout, and monitoring for tap signals. Stop where the trunk first resists, hold there, and let go at the tap. Do this cleanly before adding any resistance."
       },
       {
         "phase": "Phase 3: Defensive Response Integration",
@@ -270,7 +270,7 @@
       {
         "phase": "Phase 4: Live Positional Sparring",
         "focus": "Full sequence from entry to finish against progressive resistance",
-        "description": "Start from truck or twister side control with partner at 50-70% resistance. Practice the full chain: establish position, attempt twister, handle defenses, finish or transition. Track success rate and identify which defensive responses give you the most trouble. Never exceed 50% finishing speed even under full positional resistance."
+        "description": "Start from truck or twister side control with partner at 50-70% resistance. Practice the full chain: establish position, attempt twister, handle defenses, finish or transition. Track success rate and identify which defensive responses give you the most trouble. Turn slowly every time, stop where the trunk first resists, and let go at once when they bridge or scramble."
       }
     ],
     "flashcards": [
@@ -412,7 +412,7 @@
     "description": "Defend the Twister spinal lock from Twister Side Control with recognition cues, escape timing, and systematic defensive strategies to protect the spine.",
     "overview": "Defending the Twister from Twister Side Control demands immediate attention to spinal protection above all other defensive priorities. The defender faces a narrow window to prevent the arm from being threaded under the head, which represents the critical inflection point of the submission. Once the clasping grip connects behind the head with the far arm trapped, defensive options narrow dramatically and the risk of spinal injury escalates. Successful defense requires systematic problem-solving: protect the spine first, block the arm thread, create upper body frames, and then work to extract the legs from entanglement. Explosive escape attempts from this position typically worsen things by deepening the spinal rotation or depleting energy reserves needed for the methodical escape sequence.",
     "key_principles": [
-      "Protect spinal alignment as the highest and most urgent priority the moment you feel rotational torque beginning",
+      "Protect spinal alignment as the highest and most urgent priority before any turn begins; once you feel it begin, tap",
       "Block the arm thread under the head by tucking the chin and framing with both hands against the threading forearm",
       "Never turn away from the attacker—turning away deepens spinal rotation and accelerates the twister mechanics",
       "Create structural frames with bent elbows connected to the hip rather than extended pushing frames that expose the arms",
@@ -421,7 +421,7 @@
     ],
     "recognition_cues": [
       "Opponent's arm begins reaching under your head from the far side while maintaining lateral pressure on your shoulder",
-      "Increasing rotational torque felt in the thoracic and cervical spine as the opponent drives your shoulder flat while your hips remain fixed",
+      "Increasing rotational torque felt in the thoracic and cervical spine as the opponent drives your shoulder flat while your hips remain fixed: this is a late sign, and with your head held it means tap",
       "Opponent controlling or hunting for your far wrist while their legs maintain active entanglement on your near leg",
       "Feeling of your shoulder being pinned to the mat with perpendicular pressure while your hips are elevated by the leg hook"
     ],
@@ -513,7 +513,7 @@
       },
       {
         "question": "Why is the arm thread the critical defensive window and what happens if you fail to block it?",
-        "answer": "The arm thread is the critical window because once the attacker's arm passes under your head and connects to your far wrist in a clasping grip, you lose the ability to block the spinal rotation. Your defensive arm is now trapped within the grip mechanism itself, your shoulder is already pinned, and the only remaining action is the rotational force application. Before the grip connects, you can use both hands to block the arm, tuck your chin, and frame against the forearm. After the grip connects, defensive options shrink to bridging and hoping the attacker's base fails.",
+        "answer": "The arm thread is the critical window because once the attacker's arm passes under your head and connects to your far wrist in a clasping grip, you lose the ability to block the spinal rotation. Your defensive arm is now trapped within the grip mechanism itself, your shoulder is already pinned, and the only remaining action is the rotational force application. Before the grip connects, you can use both hands to block the arm, tuck your chin, and frame against the forearm. After the grip connects, one try is left, a bridge before they begin to turn. Once the turn begins, do not bridge: tap.",
         "safety_critical": false,
         "answer_line": "Grip connects, defense options end",
         "distractors": {
@@ -561,7 +561,7 @@
       {
         "phase": "Phase 1: Recognition and Tap Training",
         "focus": "Identifying the twister setup and practicing appropriate tap timing",
-        "description": "Partner slowly establishes twister side control and moves through the finishing sequence at 20% speed. Defender practices identifying each stage of the setup and tapping at appropriate moments. Build familiarity with the position's feel and the sensation of spinal torque. Establish the habit of early tapping before introducing any defensive technique."
+        "description": "Partner slowly establishes twister side control and moves through the finishing sequence at 20% speed. Defender practices identifying each stage of the setup and tapping as soon as the grip closes behind the head. Partner stops there and does not turn you. Establish the habit of early tapping before introducing any defensive technique."
       },
       {
         "phase": "Phase 2: Arm Thread Defense",
@@ -576,7 +576,7 @@
       {
         "phase": "Phase 4: Live Positional Defense",
         "focus": "Defending all submission threats from twister side control bottom under realistic pressure",
-        "description": "Full positional sparring starting from twister side control bottom. Partner uses full resistance and pursues any available submission. Defender must manage multiple threats while working systematic escape. Track escape rate, tap frequency, and time spent in the position across training sessions."
+        "description": "Full positional sparring starting from twister side control bottom. Partner uses full resistance and pursues any available submission. Defender must manage multiple threats while working systematic escape, and taps as soon as the grip has closed behind the head and the turn begins. Track escape rate, tap frequency, and time spent in the position across training sessions."
       }
     ],
     "clips": [

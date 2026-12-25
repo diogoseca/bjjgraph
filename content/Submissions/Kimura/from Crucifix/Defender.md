@@ -314,7 +314,7 @@ From crucifix with partner actively attempting to secure Kimura grip, practice s
 Full defensive scenario starting from crucifix. Partner attacks with chokes and transitions to Kimura. Practice combining grip defense with hip escape and bridge movements to simultaneously defend the submission and escape the crucifix position under full resistance with safety awareness.
 
 **Phase 4: Tap Recognition and Safety** - Safe training habits and injury prevention
-Partner applies controlled Kimura from crucifix at various depths. Practice recognizing the point of no return and tapping appropriately. Develop body awareness for when the shoulder reaches its rotational limit. Emphasize early tapping habits and clear verbal communication with training partners.
+Partner applies controlled Kimura from crucifix at various depths. Practice recognizing the point of no return and tapping appropriately. Partner turns slowly and stops at the first firm resistance; tap before that, as soon as you cannot stop the turn. Emphasize early tapping habits and clear verbal communication with training partners.
 
 
 

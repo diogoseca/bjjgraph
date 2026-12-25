@@ -357,7 +357,7 @@ Partner from turtle top attempts to isolate your arm through various methods: pr
 Partner isolates the arm and attempts the step-over at 40-60% speed. Defender practices the two primary disruption techniques: blocking the stepping leg with the free hand and explosive arm retraction during the transition window. Partner provides feedback on timing. Perform 10 repetitions of each disruption technique per side.
 
 **Phase 3: Established Position Escapes** - Escaping after belly-down position is already established
-Partner establishes belly-down position without finishing. Defender practices turning toward the trapped arm, bridging into the attacker, and scrambling to guard recovery. Partner applies progressive finishing pressure at 30-70% to create urgency. Perform 8 escape attempts per side with increasing resistance.
+Partner establishes belly-down position without finishing. Defender practices turning toward the trapped arm, bridging into the attacker, and scrambling to guard recovery. Work only while the elbow is bent. Partner adds light pressure and stops the moment the arm is straight; then tap. Perform 8 escape attempts per side.
 
 **Phase 4: Live Positional Sparring** - Integrating all defensive layers against full-resistance turtle attacks
 Three-minute positional rounds starting from turtle. Attacker can attempt any turtle top attack including belly-down armbar. Defender must apply appropriate defense based on the specific attack. Full resistance from both partners. Alternate roles each round to develop both perspectives.

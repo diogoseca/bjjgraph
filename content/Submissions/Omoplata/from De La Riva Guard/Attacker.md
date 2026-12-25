@@ -83,7 +83,7 @@ description: "The Omoplata from De La Riva Guard uses your cross grip to hold th
       "name": "What anatomical structures does the omoplata attack when applied from De La Riva Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The omoplata primarily attacks the shoulder joint by forcing internal rotation beyond its normal range. The structures at risk include the rotator cuff muscles and tendons, the glenohumeral joint capsule, the AC joint, and the labrum. The lever created by the leg across the shoulder blade generates torque that rotates the humerus relative to the scapula, stressing the entire shoulder girdle."
+        "text": "The omoplata primarily attacks the shoulder joint by internal rotation to the end of its range. The structures at risk include the rotator cuff muscles and tendons, the glenohumeral joint capsule, the AC joint, and the labrum. The lever created by the leg across the shoulder blade generates torque that rotates the humerus relative to the scapula, stressing the entire shoulder girdle."
       }
     },
     {
@@ -366,7 +366,7 @@ Attacking the omoplata from De La Riva Guard requires reading the opponent's wei
 
 <p class="section-subtitle">How might your opponent defend against Omoplata from De La Riva Guard?</p>
 
-- **Forward roll escape before hip control is established** (Effectiveness: High) - Your Response: Follow the roll by maintaining leg contact on the shoulder and immediately taking the back as they complete the roll. Alternatively, block the roll preemptively by gripping the far hip the moment your leg clears the shoulder. → Leads to [[Positions/De La Riva Guard]]
+- **Forward roll escape before hip control is established** (Effectiveness: High) - Your Response: Follow the roll by keeping leg contact, without weight on the shoulder, and immediately taking the back as they complete the roll. Alternatively, block the roll preemptively by gripping the far hip the moment your leg clears the shoulder. → Leads to [[Positions/De La Riva Guard]]
 - **Posture up and extract the trapped arm by pulling elbow inward** (Effectiveness: Medium) - Your Response: Tighten the leg across the shoulder and pull the wrist outward to prevent elbow retraction. If the arm begins to slip, transition to a triangle by swinging the free leg across the neck while the arm is partially extracted. → Leads to [[Positions/De La Riva Guard]]
 - **Stack and drive forward to pass the guard during the hip switch** (Effectiveness: Medium) - Your Response: Use the stacking momentum to invert underneath and complete the omoplata from the inverted angle, or release the omoplata attempt and recover to closed guard or DLR using the stacking energy to reset your hip position. → Leads to [[Positions/Closed Guard]]
 - **Limp arm and withdraw before the leg clears the shoulder** (Effectiveness: High) - Your Response: If the arm is extracted before the leg clears, immediately re-establish the DLR hook and cross grip to reset. Use the opponent's retraction motion to off-balance them for a sweep or re-attempt when they extend again. → Leads to [[Positions/De La Riva Guard]]

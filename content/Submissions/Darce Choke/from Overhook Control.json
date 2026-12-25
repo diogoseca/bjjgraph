@@ -136,7 +136,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Standing Overhook to Darce",
-      "description": "From standing clinch with overhook established, snap opponent downward while threading the choking arm beneath their chin as they drop. Finish by sprawling backward from standing or following them to the mat with the grip locked.",
+      "description": "From standing clinch with overhook established, snap opponent downward while threading the choking arm beneath their chin as they drop. Follow them to the mat with the grip closed but not squeezed, and finish there by sprawling backward slowly.",
       "when_to_use": "When opponent drops their head during clinch exchanges or after a successful snap down from standing overhook position"
     },
     {
@@ -197,7 +197,7 @@
       {
         "step_number": 5,
         "action": "Adjust Body Angle and Sprawl",
-        "description": "Once the figure-four is locked, begin sprawling your hips backward and away from the opponent to create the extension that tightens the choke. Your chest should remain heavy on their shoulder and upper back. Walk your feet backward to flatten your body against the mat, which drives your shoulder weight into the choke and prevents them from rolling or posturing out.",
+        "description": "Once the figure-four is locked, begin sprawling your hips backward and away from the opponent to create the extension that tightens the choke. Your chest should remain heavy on their shoulder and upper back. Walk your feet backward to flatten your body against the mat, which keeps them from rolling or posturing out; the weight stays on their shoulder and upper back, not on the neck.",
         "timing": "2-3 seconds of progressive sprawl"
       },
       {
@@ -274,7 +274,7 @@
       {
         "phase": "Phase 2: Positional Finishing",
         "focus": "Body mechanics for the choke finish",
-        "description": "With the figure-four already locked, practice the sprawl, hip positioning, and shoulder pressure that create compression. Partner provides light resistance. Focus on generating pressure through body position rather than arm strength. Identify the angle that produces the fastest tap."
+        "description": "With the figure-four already locked, practice the sprawl, hip positioning, and shoulder pressure that create compression. Partner provides light resistance. Focus on generating pressure through body position rather than arm strength. Find the angle that presses both sides of the neck with the least squeeze."
       },
       {
         "phase": "Phase 3: Live Entry with Resistance",
@@ -511,7 +511,7 @@
         "when_to_use": "When attacker has established the grip but has not yet sprawled hips away - pulling guard removes the extension force needed to finish",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Attacker cannot generate the hip sprawl extension needed to finish, creating a stalling position where you can work to break the grip",
-        "risk": "If attacker adjusts to finish from inside guard, you have limited additional defensive options"
+        "risk": "If attacker adjusts to finish from inside guard, you have no further defense: if both sides of your neck are pressed, tap"
       }
     ],
     "escape_paths": [
@@ -584,7 +584,7 @@
       },
       {
         "question": "What defensive options are available against the Darce Choke from Overhook Control?",
-        "answer": "The primary defensive options depend on the attack phase. Before the arm threads: posture up and create distance to deny neck access. During the arm thread: hand fight to prevent the figure-four connection and keep chin tucked. After partial lock: turn into the attacker toward your trapped arm side to reduce compression angle. After full lock: pull guard to deny the sprawl extension, or attempt to extract your head by pushing off the mat. The earlier you respond, the higher your escape probability.",
+        "answer": "The primary defensive options depend on the attack phase. Before the arm threads: posture up and create distance to deny neck access. During the arm thread: hand fight to prevent the figure-four connection and keep chin tucked. After partial lock: turn into the attacker toward your trapped arm side to reduce compression angle. As the lock closes: one try to pull guard before they sprawl. Once both sides of your neck are pressed: tap. The earlier you respond, the higher your escape probability.",
         "safety_critical": false,
         "answer_line": "Match defense to attack phase",
         "distractors": {
@@ -647,7 +647,7 @@
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Full resistance defense from overhook positions",
-        "description": "Positional sparring starting from overhook control with partner actively pursuing the Darce. Defender uses full repertoire of prevention, early escape, and late escape techniques. Focus on chaining defensive responses when initial defense fails. Build confidence in survival under realistic attacking pressure."
+        "description": "Positional sparring starting from overhook control with partner actively pursuing the Darce. Defender uses full repertoire of prevention, early escape, and late escape techniques. Focus on chaining defensive responses when initial defense fails. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

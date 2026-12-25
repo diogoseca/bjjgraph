@@ -24,7 +24,7 @@
     "gi": 45,
     "nogi": 45
   },
-  "overview": "The heel hook from kneebar control exploits a fundamental defensive dilemma in the leg lock game. When an attacker establishes kneebar control and threatens knee hyperextension, the defender's natural response is to bend the knee strongly, preventing the straight-line extension that powers the kneebar. This bent-knee defense, while effective against the kneebar, directly exposes the heel for a rotational attack — creating a catch-22 where defending one submission opens vulnerability to another.\n\nThis transition represents a core concept in systematic leg lock play: submissions exist in chains rather than isolation. The attacker reads defensive reactions and redirects to whichever attack the defense creates. From kneebar control, the grip change is mechanically straightforward — shifting from arms hugging the leg across the torso to hands cupping the heel with rotational control — but the attacking vector changes dramatically from linear extension to rotational torsion against the knee's ligamentous structures.\n\nThe danger level escalates significantly with this transition. A kneebar can already injure the knee before pain comes. A heel hook adds rotation, which loads the ACL, MCL, and LCL at once, and the damage often occurs before the defender perceives pain. This makes the heel hook from kneebar control one of the most dangerous transitions in grappling, demanding strict adherence to safety protocols during training.",
+  "overview": "The heel hook from kneebar control exploits a fundamental defensive dilemma in the leg lock game. When an attacker establishes kneebar control and threatens knee hyperextension, the defender's natural response is to bend the knee strongly, preventing the straight-line extension that powers the kneebar. This bent-knee defense, while effective against the kneebar, directly exposes the heel for a rotational attack — creating a catch-22 where defending one submission opens vulnerability to another.\n\nThis transition represents a core concept in systematic leg lock play: submissions exist in chains rather than isolation. The attacker reads defensive reactions and redirects to whichever attack the defense creates. From kneebar control, the grip change is mechanically straightforward — shifting from arms hugging the leg across the torso to hands cupping the heel with rotational control — but the attacking vector changes dramatically from linear extension to rotational torsion against the knee's ligamentous structures.\n\nThe danger level escalates significantly with this transition. A kneebar can already injure the knee before pain comes. A heel hook adds rotation, which loads the ACL, MCL, and LCL at once, and the damage often occurs before the defender perceives pain. This makes the heel hook from kneebar control one of the most dangerous transitions in grappling, demanding strict adherence to safety protocols.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -53,7 +53,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force.",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to the point where the slack is gone. NEVER apply sudden rotational force.",
     "tap_signals": [
       "Verbal tap (primary signal)",
       "Physical hand tap on opponent or mat",
@@ -166,7 +166,7 @@
       "Maintain leg entanglement control throughout the grip transition — never release legs to adjust hands",
       "Overlap the attacks during transition by securing the heel before fully releasing kneebar pressure",
       "Control the opponent's hip rotation to prevent them from spinning with the heel hook torque and relieving pressure",
-      "Apply rotational force progressively and slowly — the heel hook finishes with minimal visible movement but devastating structural force",
+      "Apply rotational force progressively and slowly — a heel hook needs almost no movement, and stops when the slack is gone",
       "Use the constant kneebar threat to dictate the opponent's defensive posture and keep them reactive"
     ],
     "setup_requirements": [
@@ -255,7 +255,7 @@
       {
         "error": "Applying explosive rotational force instead of slow progressive pressure",
         "consequence": "Causes ligament damage before the opponent can tap, potentially causing career-ending ACL or MCL tears that could have been prevented",
-        "correction": "Apply rotation over 3-5 seconds minimum. The finish requires less force than most practitioners expect — slow, steady torque is both safer and more mechanically efficient"
+        "correction": "Apply rotation over 3-5 seconds minimum and stop when the slack is gone. The finish requires less force than most practitioners expect — slow, steady torque is both safer and more mechanically efficient"
       },
       {
         "error": "Cupping the toes or ball of the foot instead of securing the heel bone",
@@ -292,7 +292,7 @@
       {
         "phase": "Phase 4: Live Integration and Competition Simulation",
         "focus": "Integrating the chain into full leg lock exchanges under realistic conditions",
-        "description": "Full positional sparring from various leg entanglements with all submissions available. Practitioner must find kneebar control organically and execute the heel hook redirect against full resistance. Maintain strict safety protocols. Review and analyze decision-making after each round."
+        "description": "Full positional sparring from various leg entanglements with all submissions available. Practitioner must find kneebar control organically and execute the heel hook redirect against full resistance. Maintain strict safety protocols. Review and analyze decision-making after each round. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -318,7 +318,7 @@
         "answer_line": "Slack gone, the heel resists",
         "distractors": {
           "plausible": [
-            "Loud pain response from partner",
+            "Your own grip begins to tire",
             "Foot goes numb in the grip"
           ],
           "trap": [
@@ -388,7 +388,7 @@
       },
       {
         "question": "What makes the heel hook from kneebar control more dangerous than the kneebar itself?",
-        "answer": "The kneebar attacks through extension, mainly the posterior cruciate ligament and the joint capsule, and it too can do damage before pain comes. The heel hook attacks through rotation, which loads the ACL, MCL, and LCL at once with minimal pain warning. Defenders often do not perceive significant pain until structural damage has already occurred. This makes the heel hook substantially more dangerous, demanding extremely slow application in training and immediate release on any tap signal.",
+        "answer": "The kneebar attacks through extension, mainly the posterior cruciate ligament and the joint capsule, and it too can do damage before pain comes. The heel hook attacks through rotation, which loads the ACL, MCL, and LCL at once with minimal pain warning. Defenders often do not perceive significant pain until structural damage has already occurred. This makes the heel hook substantially more dangerous, demanding extremely slow application, in competition too, and immediate release on any tap signal.",
         "safety_critical": true,
         "answer_line": "Rotation tears ligaments silently",
         "distractors": {

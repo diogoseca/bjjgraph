@@ -54,7 +54,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force. The knee ligaments provide almost no proprioceptive warning before catastrophic failure.",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to the point where the slack is gone. NEVER apply sudden rotational force. The knee ligaments provide almost no proprioceptive warning before catastrophic failure.",
     "tap_signals": [
       "Verbal tap saying 'tap' clearly",
       "Physical hand tap on opponent or mat (repeated)",
@@ -156,8 +156,8 @@
     },
     {
       "variation_name": "Twisting Body Heel Hook",
-      "description": "A variation where the attacker rotates their entire body away from the opponent while maintaining the grip, generating additional rotational force through hip and shoulder rotation rather than isolated arm strength. Particularly effective against flexible opponents who can absorb standard pressure.",
-      "when_to_use": "When the standard grip pressure is insufficient due to opponent's flexibility or when you need additional leverage against a strong defensive boot."
+      "description": "A variation where the attacker rotates their entire body away from the opponent while maintaining the grip, generating additional rotational force through hip and shoulder rotation rather than isolated arm strength. The whole body is behind the turn, so turn even more slowly, stop as soon as the slack is gone, and hold there.",
+      "when_to_use": "When your arms alone cannot take up the slack. If the heel already resists, turn no further: hold and wait for the tap."
     },
     {
       "variation_name": "Heel Hook to Toe Hold Chain",
@@ -168,7 +168,7 @@
   "attacker": {
     "name": "from Inside Sankaku Attacker",
     "description": "The Inside Sankaku Heel Hook is built in layers: lock the legs, close the hips, own the knee, then free the heel. Grip your own wrist to finish.",
-    "overview": "Attacking the heel hook from Inside Sankaku demands systematic positional development before committing to the finish. The attacker must establish the figure-four leg entanglement, secure hip-to-hip connection, dominate the knee line to prevent defensive rotation, and isolate heel exposure before applying the finishing grip. This layered approach creates a near-inescapable submission when properly executed because each control layer removes one of the defender's escape options. The mechanical advantage of the Inside Sankaku configuration means that patient positional establishment followed by decisive finishing produces the highest percentage outcomes, while premature attacks before all layers are secured create windows for skilled opponents to escape or initiate counter leg attacks that neutralize the position.",
+    "overview": "Attacking the heel hook from Inside Sankaku demands systematic positional development before committing to the finish. The attacker must establish the figure-four leg entanglement, secure hip-to-hip connection, dominate the knee line to prevent defensive rotation, and isolate heel exposure before applying the finishing grip. This layered approach creates a near-inescapable submission when properly executed because each control layer removes one of the defender's escape options. The mechanical advantage of the Inside Sankaku configuration means that patient positional establishment followed by a slow finish produces the highest percentage outcomes, while premature attacks before all layers are secured create windows for skilled opponents to escape or initiate counter leg attacks that neutralize the position.",
     "key_principles": [
       "Establish all four control layers sequentially before attacking: entanglement structure, hip connection, knee line dominance, and heel exposure",
       "Position the blade of your wrist directly against the Achilles tendon where it meets the heel bone for maximum rotational leverage on the knee",
@@ -230,7 +230,7 @@
       {
         "step_number": 8,
         "action": "Complete the finish with controlled pressure",
-        "description": "Turn your torso slowly until the slack is gone, then hold there and wait for the tap, with your legs locked as they are. The breaking mechanism attacks the ACL and collateral ligaments through rotation of the tibia relative to the femur. In training, apply pressure progressively and pause at each increment to allow your partner time to tap. Never accelerate through the finish.",
+        "description": "Turn your torso slowly until the slack is gone, then hold there and wait for the tap, with your legs locked as they are. The breaking mechanism attacks the ACL and collateral ligaments through rotation of the tibia relative to the femur. Apply pressure progressively and pause at each increment to allow your partner time to tap. Never accelerate through the finish.",
         "timing": "3-5 seconds until the slack is gone, then hold"
       }
     ],
@@ -322,7 +322,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the heel hook from Inside Sankaku primarily attack?",
-        "answer": "The heel hook primarily attacks the knee's ligamentous structure through rotational force on the tibia relative to the femur. The ACL (anterior cruciate ligament) is the most vulnerable structure, followed by the MCL (medial collateral ligament) and LCL (lateral collateral ligament). Secondary damage can occur to the meniscus cartilage and the ankle ligaments. The mechanism is tibial rotation that exceeds the knee's natural rotational range, stressing these structures simultaneously.",
+        "answer": "The heel hook primarily attacks the knee's ligamentous structure through rotational force on the tibia relative to the femur. The ACL (anterior cruciate ligament) is the most vulnerable structure, followed by the MCL (medial collateral ligament) and LCL (lateral collateral ligament). Secondary damage can occur to the meniscus cartilage and the ankle ligaments. The mechanism is a turn of the shin against the thigh. A knee allows very little of it, and past that little these structures tear together.",
         "safety_critical": true,
         "answer_line": "Knee ligaments via rotation",
         "distractors": {
@@ -367,7 +367,7 @@
       },
       {
         "question": "What shows escape is no longer possible when finishing the heel hook from Inside Sankaku?",
-        "answer": "No escape remains when the blade grip is locked on the Achilles, the foot is clamped in your armpit, and torso rotation has begun. All three conditions must be met simultaneously: the blade grip has two-on-one reinforcement, the elbows are tight to your body with the foot clamped in the armpit, and your torso has started its rotational arc. At this point the defender cannot strip the grip, cannot rotate their leg to relieve pressure, and the mechanical advantage is entirely with the attacker. This is exactly when controlled pressure must be applied most carefully in training.",
+        "answer": "No escape remains when the blade grip is locked on the Achilles, the foot is clamped in your armpit, and torso rotation has begun. All three conditions must be met simultaneously: the blade grip has two-on-one reinforcement, the elbows are tight to your body with the foot clamped in the armpit, and your torso has started its rotational arc. At this point the defender cannot strip the grip, cannot rotate their leg to relieve pressure, and the mechanical advantage is entirely with the attacker. This is exactly when you turn most slowly, and stop as soon as the slack is gone.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -432,7 +432,7 @@
         "answer_line": "Stop rotation, unwrap slowly",
         "distractors": {
           "plausible": [
-            "Let go of everything at once",
+            "Ask first, then stop the turn",
             "Wait for partner to pull free"
           ],
           "trap": [

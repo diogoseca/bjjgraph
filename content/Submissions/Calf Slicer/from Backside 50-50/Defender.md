@@ -85,7 +85,7 @@ description: "Defend the calf slicer from backside 50-50 with early recognition 
       "name": "What is the primary escape if the calf slicer is partially locked but not yet fully compressed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Strip the opponent's foot grip with both hands as your first priority, since without foot control they cannot prevent you from straightening your leg. Simultaneously bridge your hips to create space and reduce the attacker's compression leverage. If the figure-four is locked but your foot is free, kick your leg straight with controlled force. Work to create any slack in the system and extract your leg before the attacker can readjust their position."
+        "text": "Strip the opponent's foot grip with both hands as your first priority, since without foot control they cannot prevent you from straightening your leg. Simultaneously bridge your hips to create space and reduce the attacker's compression leverage. If the figure-four is locked but your foot is free, kick your leg straight with controlled force. Do it once, at once. If the leg does not come free, tap: do not wait for the compression to build."
       }
     }
   ]
@@ -338,7 +338,7 @@ Partner slowly sets up the calf slicer from backside 50-50 while you practice re
 Partner attempts the calf slicer at moderate speed while you practice straightening your leg before the figure-four locks and stripping foot grips. Reset each time the compression is fully locked to reinforce the early defense window.
 
 **Phase 3: Tap Awareness and Late Defense** - Recognizing when to tap versus when escape is still possible
-Partner locks the calf slicer at various depths of control. Practice determining when escape is still viable versus when tapping is the correct decision. Build awareness of compression intensity and develop honest assessment of your escape window.
+Partner sets the calf slicer at various depths and holds it there without pressing. Practice telling when one try is still possible and when tapping is the correct decision: once the figure-four is locked and the foot is held, tap.
 
 **Phase 4: Integrated Defense in Live Rolling** - Managing calf slicer threat within complete backside 50-50 defense
 Full resistance positional sparring from backside 50-50 bottom. Balance heel hook defense with calf slicer awareness. Practice transitioning between defensive postures without becoming predictable against the complete top attack system.

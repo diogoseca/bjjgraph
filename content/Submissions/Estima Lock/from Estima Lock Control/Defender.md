@@ -67,7 +67,7 @@ description: "Caught in the Estima Lock from Estima Lock Control, turn your ankl
       "name": "Estima Lock, defending: when do you tap instead of defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when the grip is closed and you feel the ankle being loaded, also when your free leg could still push. Do not wait for sharp pain. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury."
+        "text": "Tap immediately when the grip is closed and you feel the ankle being loaded, also when your free leg could still push. Do not wait for sharp pain. Tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no submission is worth an ankle injury."
       }
     },
     {
@@ -350,7 +350,7 @@ Partner establishes Estima Lock control and applies very light finishing pressur
 Partner holds Estima Lock at 40% pressure while defender practices each escape component in isolation: counter-rotating the ankle, pushing hips with the free leg, creating frames, and extracting the trapped leg. Then combine components into the full escape sequence. Partner allows escapes when proper technique is applied.
 
 **Phase 3: Live Defensive Sparring** - Executing escapes against full resistance
-Begin from established Estima Lock control position. Attacker works to finish at full intensity while defender applies trained escape sequences. Three-minute rounds with reset after each finish or escape. Track escape rate and identify which defensive component breaks down most frequently under pressure for targeted improvement.
+Begin from established Estima Lock control position. Attacker fights for the grip at full intensity but turns every lock slowly and stops at the first resistance, while defender applies trained escape sequences and taps once the foot is loaded. Three-minute rounds with reset after each finish or escape. Track escape rate and identify which defensive component breaks down most frequently under pressure for targeted improvement.
 
 **Phase 4: Transition Integration** - Defending within full leg lock exchanges
 Integrate Estima Lock defense into broader leg entanglement sparring. Start from 50-50 or open guard and work through the full positional chain including Estima Lock attempts and defenses. Develop the ability to recognize and defend the lock within the flow of dynamic grappling rather than only from static starting positions.

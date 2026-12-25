@@ -50,7 +50,7 @@
         "recovery_time": "1-3 weeks for minor strains"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum extension; compression submissions require gradual intensity increase",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure until the slack is gone; compression submissions require gradual intensity increase",
     "tap_signals": [
       "Verbal tap or verbal distress signal",
       "Physical hand tap on partner or mat",
@@ -219,7 +219,7 @@
       {
         "step_number": 5,
         "action": "Add rotational torque",
-        "description": "While maintaining hip extension, increase your spinal rotation by continuing to turn your shoulders away from opponent. This rotation adds significant torque to their knee joint and hip flexors. Your chest should be facing away from opponent while your lockdown maintains control of their leg. The combination of extension and rotation creates the characteristic Electric Chair pressure that attacks multiple anatomical structures simultaneously.",
+        "description": "While maintaining hip extension, increase your spinal rotation by continuing to turn your shoulders away from opponent. This rotation adds significant torque to their knee joint and hip flexors. Your chest should be facing away from opponent while your lockdown maintains control of their leg. The combination of extension and rotation creates the characteristic Electric Chair pressure that attacks multiple anatomical structures simultaneously. Turn slowly, because the turn loads the knee: if the knee or the hip resists already, stop here, hold and wait for the tap.",
         "timing": "2-3 seconds to add rotational component"
       },
       {
@@ -245,7 +245,7 @@
       {
         "counter": "Pulling trapped leg back toward centerline to reduce extension",
         "effectiveness": "Medium",
-        "your_response": "Increase lockdown squeeze and focus on rotational pressure rather than pure extension; use their backward pull to facilitate sweep completion",
+        "your_response": "Hold the lockdown and add no rotation while they pull; use their backward pull to facilitate sweep completion",
         "targets_outcome": "Lockdown/Top"
       },
       {
@@ -286,7 +286,7 @@
       {
         "error": "Insufficient rotation of shoulders and spine",
         "consequence": "Reduced submission pressure; opponent can defend more easily",
-        "correction": "Focus on turning chest and shoulders away from opponent while maintaining hip extension; rotational torque is essential component of finish"
+        "correction": "Focus on turning chest and shoulders away from opponent while maintaining hip extension; rotate slowly, because it loads the knee, and stop at the first firm resistance"
       },
       {
         "error": "Losing underhook control during submission attempt",
@@ -323,7 +323,7 @@
       {
         "phase": "Phase 3: Controlled Finish Integration",
         "focus": "Combining hip extension with rotation for submission pressure",
-        "description": "Integrate the full finishing sequence at controlled speed with a cooperative partner. Practice progressive hip extension combined with spinal rotation while maintaining lockdown integrity. Emphasize the 5-7 second minimum application timeline. Partner taps at moderate pressure to build tap recognition and immediate release habits. Include safe release protocol practice after every repetition."
+        "description": "Integrate the full finishing sequence at controlled speed with a cooperative partner. Practice progressive hip extension combined with spinal rotation while maintaining lockdown integrity. Emphasize the 5-7 second minimum application timeline. Partner taps as soon as the stretch begins, to build tap recognition and immediate release habits. Include safe release protocol practice after every repetition."
       },
       {
         "phase": "Phase 4: Live Application with Resistance",
@@ -339,7 +339,7 @@
     "flashcards": [
       {
         "question": "What is the minimum safe application time for Electric Chair compression in training environments?",
-        "answer": "The minimum safe application time is 5-7 seconds from initial pressure to maximum extension. Compression submissions like Electric Chair require extremely slow, progressive pressure application to allow training partners adequate time to recognize the submission and tap safely. This extended timeframe is essential because the submission attacks multiple anatomical structures simultaneously and can cause injury if applied explosively.",
+        "answer": "The minimum safe application time is 5-7 seconds from initial pressure to the first firm resistance, and there you stop, hold and wait for the tap. Compression submissions like Electric Chair require extremely slow, progressive pressure application to allow training partners adequate time to recognize the submission and tap safely. This extended timeframe is essential because the submission attacks multiple anatomical structures simultaneously and can cause injury if applied explosively.",
         "safety_critical": true,
         "answer_line": "5-7 seconds, slow buildup",
         "distractors": {
@@ -399,7 +399,7 @@
       },
       {
         "question": "When does the Electric Chair reach the point of no escape for your opponent?",
-        "answer": "The point of no escape occurs when you have established full inversion with maximum hip extension and rotational torque while maintaining tight lockdown control. At this stage, opponent's trapped leg is hyperextended, their hip is being torqued by your spinal rotation, and they have no remaining leverage to extract their leg or counter the pressure. The combination of extension and rotation creates a mechanical lock where any defensive movement actually increases pressure. Once this configuration is achieved with proper angle, the opponent cannot escape without tapping or risking injury.",
+        "answer": "The point of no escape occurs when you have established full inversion with maximum hip extension and rotational torque while maintaining tight lockdown control. At this stage, opponent's trapped leg is hyperextended, their hip is being torqued by your spinal rotation, and they have no remaining leverage to extract their leg or counter the pressure. The combination of extension and rotation creates a mechanical lock where any defensive movement actually increases pressure. You never need to go that far: stop at the first firm resistance, hold there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Full inversion, extension, torque",
         "distractors": {
@@ -489,7 +489,7 @@
       },
       {
         "question": "With good setup and control, what finishing error still makes the Electric Chair fail?",
-        "answer": "The most common finishing error is focusing exclusively on hip extension without adequate spinal rotation. While hip extension creates the primary compression force, rotation is what transforms pressure from uncomfortable to submission-inducing. Without rotation, opponent can often absorb the extension pressure and wait for opportunity to escape. The fix is to consciously turn your chest and shoulders away from opponent while extending, creating the synergistic combination of extension and rotational torque that attacks the knee, hip, and IT band simultaneously. Think of 'extending away' rather than just 'extending up.'",
+        "answer": "The most common finishing error is focusing exclusively on hip extension without adequate spinal rotation. While hip extension creates the primary compression force, rotation is what transforms pressure from uncomfortable to submission-inducing. Turn slowly, because the rotation loads the knee, and stop at the first firm resistance. The fix is to consciously turn your chest and shoulders away from opponent while extending, creating the synergistic combination of extension and rotational torque that attacks the knee, hip, and IT band simultaneously. Think of 'extending away' rather than just 'extending up.'",
         "safety_critical": false,
         "answer_line": "No rotation with the extension",
         "distractors": {
@@ -533,7 +533,7 @@
   "defender": {
     "name": "Electric Chair Defender",
     "description": "Stopping the Electric Chair from Deep Half Guard means acting early. Post your far hand wide, fight the underhook and draw your trapped leg back in.",
-    "overview": "Defending the Electric Chair requires early recognition and immediate action before the attacker establishes full inversion and hip extension. The Electric Chair is a compression submission that attacks the knee, hip flexors, and IT band simultaneously, making late-stage defense extremely difficult once the attacker achieves proper angle and extension. The defender's primary advantage is that the submission requires multiple sequential steps from the attacker - lockdown establishment, underhook control, inversion, and progressive extension - providing several intervention windows where effective defense can prevent the finish.\n\nThe most critical defensive principle is preventing the attacker from completing their inversion while maintaining your posture and base. Once the attacker inverts and begins hip extension with rotational torque, escape options narrow dramatically. Effective defense therefore focuses on disrupting the submission chain as early as possible: fighting the underhook, maintaining upright posture, controlling the attacker's free hand to preserve your posting ability, and working systematically to extract your trapped leg from the lockdown. Understanding the attacker's progression allows you to identify which defensive window you are in and apply the appropriate counter for that stage.\n\nWhen defense fails to prevent the submission entry, the defender must recognize the difference between manageable pressure and the breaking point threshold. Tapping early and safely is always preferable to sustaining knee or hip injury. The compression nature of the Electric Chair means damage accumulates progressively across multiple structures, and the submission can cause injury before the defender fully registers the severity of the pressure.",
+    "overview": "Defending the Electric Chair requires early recognition and immediate action before the attacker establishes full inversion and hip extension. The Electric Chair is a compression submission that attacks the knee, hip flexors, and IT band simultaneously, making late-stage defense extremely difficult once the attacker achieves proper angle and extension. The defender's primary advantage is that the submission requires multiple sequential steps from the attacker - lockdown establishment, underhook control, inversion, and progressive extension - providing several intervention windows where effective defense can prevent the finish.\n\nThe most critical defensive principle is preventing the attacker from completing their inversion while maintaining your posture and base. Once the attacker inverts and begins hip extension with rotational torque, escape options narrow dramatically. Effective defense therefore focuses on disrupting the submission chain as early as possible: fighting the underhook, maintaining upright posture, controlling the attacker's free hand to preserve your posting ability, and working systematically to extract your trapped leg from the lockdown. Understanding the attacker's progression allows you to identify which defensive window you are in and apply the appropriate counter for that stage.\n\nWhen defense fails to prevent the submission entry, do not weigh how much pressure you can stand: make one try at once, and tap if the stretch does not stop. The compression nature of the Electric Chair means damage accumulates progressively across multiple structures, and the submission can cause injury before the defender fully registers the severity of the pressure.",
     "key_principles": [
       "Prevent the attacker's inversion by maintaining strong posture and posting your far hand wide on the mat to create base the attacker cannot overcome",
       "Fight aggressively to deny the underhook - without upper body control, the attacker cannot generate sufficient leverage for the finish",
@@ -574,7 +574,7 @@
       },
       {
         "action": "Turn into opponent and drive crossface pressure to flatten their rotation",
-        "when_to_use": "When opponent is mid-inversion and you still have upper body mobility - turning into them disrupts the rotational torque component",
+        "when_to_use": "When opponent is mid-inversion, before their hips extend, and you still have upper body mobility - turning into them disrupts the rotational torque component",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "Neutralizes the rotation that amplifies submission pressure; may allow you to scramble to a more neutral position",
         "risk": "If opponent maintains tight lockdown during your turn, they may transition to back take as you expose your back"
@@ -583,7 +583,7 @@
     "escape_paths": [
       "Extract trapped leg from lockdown by using circular hip pressure (hip in, knee up, leg out) combined with heavy shoulder pressure on opponent to prevent them from maintaining tight lockdown configuration",
       "Drive forward aggressively to compress opponent's space and prevent hip extension, then work to strip underhook and flatten them back to standard half guard position",
-      "Turn into opponent's rotation to neutralize the rotational torque component, then work to re-establish half guard top position with crossface control",
+      "Before their hips extend, turn into opponent's rotation to neutralize the rotational torque component, then work to re-establish half guard top position with crossface control",
       "If inversion is complete but the extension has only begun, bridge once toward the opponent, without a jerk, while you pull your leg back to create slack; if that does not free the leg, tap"
     ],
     "favorable_outcomes": [
@@ -656,9 +656,9 @@
       },
       {
         "question": "They have fully inverted and are extending the Electric Chair — what is your last option?",
-        "answer": "At this late stage, your best option is one bridge toward the attacker, without a jerk, combined with pulling your leg back to create momentary slack in the lockdown. This must be timed precisely during a brief gap in their extension pressure. If you can create enough slack, immediately use circular hip motion to begin leg extraction. However, if the attacker has achieved full extension with rotational torque and tight lockdown, this window is extremely small. Recognize when the position is fully locked and tap safely rather than risking knee or hip injury attempting a low-percentage escape.",
+        "answer": "At this late stage, your best option is one bridge toward the attacker, without a jerk, combined with pulling your leg back to create momentary slack in the lockdown. This must be timed precisely during a brief gap in their extension pressure. If you can create enough slack, immediately use circular hip motion to begin leg extraction. However, if the attacker has achieved full extension with rotational torque and tight lockdown, this window is extremely small. If that one try gives no slack at once, tap. Do not go on working under the stretch.",
         "safety_critical": true,
-        "answer_line": "Bridge in, pull leg for slack",
+        "answer_line": "One bridge in for slack, then tap",
         "distractors": {
           "plausible": [
             "Push their hips away hard",
@@ -671,7 +671,7 @@
       },
       {
         "question": "How does turning into the attacker during their inversion affect the submission mechanics?",
-        "answer": "Turning into the attacker directly counters the rotational torque component of the Electric Chair. The submission's finishing power comes from combining hip extension with spinal rotation that torques the knee and hip. By turning toward the attacker, you reduce the rotational angle between your bodies, significantly diminishing the torque on your knee and hip. This can convert a nearly-finished submission into a manageable scramble position. However, turning in exposes your back, so you must be prepared to defend the back take that commonly follows.",
+        "answer": "Turning into the attacker directly counters the rotational torque component of the Electric Chair. The submission's finishing power comes from combining hip extension with spinal rotation that torques the knee and hip. By turning toward the attacker, you reduce the rotational angle between your bodies, significantly diminishing the torque on your knee and hip. Do it before their hips extend: turning a knee that is already stretched loads it. Once it is stretched, tap. However, turning in exposes your back, so you must be prepared to defend the back take that commonly follows.",
         "safety_critical": false,
         "answer_line": "Kills the rotational torque",
         "distractors": {
@@ -714,7 +714,7 @@
       {
         "phase": "Phase 3: Late-Stage Defense and Safe Tapping",
         "focus": "Recognizing when defense has failed and developing safe tap timing",
-        "description": "Partner applies Electric Chair at controlled training pace with gradually increasing pressure. Defender practices reading the breaking point threshold and tapping at appropriate timing before injury risk. Include scenarios where the defender attempts late-stage bridge escape to build understanding of when escape is viable versus when tapping is the correct response. Emphasize that recognizing the tap threshold is a skill that protects training longevity."
+        "description": "Partner sets the Electric Chair up without extending the hips. Defender makes one bridge toward the attacker from there. Then the partner extends slowly, and the defender taps as soon as the stretch begins, before anything hurts. Nobody looks for the breaking point."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
@@ -737,7 +737,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Electric Chair from Old School Position",
-      "description": "Instead of full inversion, achieve Electric Chair finish while sitting up with opponent's leg trapped across your body. Sit up into Old School position, establish underhook, and create compression by driving your hips forward while pulling opponent's upper body toward you. This variation provides more control over finishing angle and integrates seamlessly with Old School sweep.",
+      "description": "Instead of full inversion, achieve Electric Chair finish while sitting up with opponent's leg trapped across your body. Sit up into Old School position, establish underhook, and create compression by driving your hips forward while pulling opponent's upper body toward you. Press slowly and stop at the first firm resistance. This variation provides more control over finishing angle and integrates seamlessly with Old School sweep.",
       "when_to_use": "When opponent successfully prevents your full inversion but you maintain lockdown control; effective against opponents who defend well against inverted attacks"
     },
     {
@@ -752,7 +752,7 @@
     },
     {
       "variation_name": "Electric Chair with Calf Slicer Combination",
-      "description": "As opponent defends Electric Chair by attempting to unlock your lockdown, transition your bottom leg to create calf slicer pressure across their calf muscle while maintaining hip extension. Creates double attack that punishes lockdown break attempts.",
+      "description": "As opponent defends Electric Chair by attempting to unlock your lockdown, transition your bottom leg to create calf slicer pressure across their calf muscle while maintaining hip extension. Two parts of the leg are loaded at once here, so stop the hip extension while you fold the calf, go slowly, and hold at the first firm resistance.",
       "when_to_use": "When opponent attempts to pry your feet apart or attacks your lockdown configuration; effective counter to common defensive strategy"
     },
     {

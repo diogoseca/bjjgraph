@@ -196,8 +196,8 @@
       {
         "step_number": 6,
         "action": "Finish with coordinated squeeze",
-        "description": "Pull both hands toward your own chest while expanding your chest away from the opponent's back, creating a scissoring action across the carotid arteries. Simultaneously squeeze the body triangle to restrict breathing and prevent any last-second escape attempt. Apply pressure progressively over three to five seconds in training, monitoring for the tap signal throughout the finish. When the lapel lies tight on both sides of the neck, hold your hands there and squeeze the legs no harder. Let go of the lapel at once at the tap, or if they go limp or quiet.",
-        "timing": "3-5 seconds progressive squeeze in training"
+        "description": "Pull both hands toward your own chest while expanding your chest away from the opponent's back, creating a scissoring action across the carotid arteries. Simultaneously squeeze the body triangle to restrict breathing and prevent any last-second escape attempt. Apply pressure progressively over three to five seconds, monitoring for the tap signal throughout the finish. When the lapel lies tight on both sides of the neck, hold your hands there and squeeze the legs no harder. Let go of the lapel at once at the tap, or if they go limp or quiet.",
+        "timing": "3-5 seconds progressive squeeze"
       }
     ],
     "common_counters": [
@@ -216,7 +216,7 @@
       {
         "counter": "Turning into the attacker to face them and relieve collar pressure",
         "effectiveness": "Medium",
-        "your_response": "The body triangle should prevent significant rotation, but if they begin turning, follow their movement with hip adjustment and consider transitioning to a bow and arrow choke or armbar as their turn exposes new attack angles. Use the seatbelt to pull them back square if the turn is minimal.",
+        "your_response": "The body triangle should prevent significant rotation, but if they begin turning, follow their movement with hip adjustment, without pulling on the lapel while they turn, and consider transitioning to a bow and arrow choke or armbar as their turn exposes new attack angles. Use the seatbelt to pull them back square if the turn is minimal.",
         "targets_outcome": "Closed Guard/Top"
       },
       {
@@ -250,7 +250,7 @@
       {
         "error": "Rushing the choke finish with a sudden jerk rather than progressive pressure",
         "consequence": "Risks injury to training partner's neck and cervical structures, can misalign the lapel position causing the choke to slip off, and in competition may result in a less secure finish",
-        "correction": "Apply pressure progressively over three to five seconds in training, monitoring for the tap throughout. Even in competition, a controlled progressive squeeze is more effective than a sudden jerk because it maintains proper lapel alignment"
+        "correction": "Apply pressure progressively over three to five seconds, monitoring for the tap throughout. Even in competition, a controlled progressive squeeze is more effective than a sudden jerk because it maintains proper lapel alignment"
       },
       {
         "error": "Failing to squeeze the body triangle during the finishing phase of the choke",
@@ -476,7 +476,7 @@
         "when_to_use": "When the lapel has partially crossed your neck but the cross-grip is not yet secured—you have a narrow window to strip the fabric before the choke locks in",
         "targets_outcome": "Body Triangle/Bottom",
         "if_successful": "Removes the lapel from your neck and forces the opponent to restart the entire feeding sequence, buying significant time",
-        "risk": "Both hands committed to grip stripping leaves your neck momentarily unprotected if the opponent releases and switches to a rear naked choke"
+        "risk": "Both hands committed to grip stripping leaves your neck momentarily unprotected if the opponent releases and switches to a rear naked choke; if the strip fails once the pull starts, tap"
       },
       {
         "action": "Turn into the attacker with frame and hip escape",
@@ -507,7 +507,7 @@
       {
         "error": "Panicking from the combined breathing restriction and choke threat, leading to wild scrambling that wastes energy",
         "consequence": "Rapid oxygen depletion under already restricted breathing conditions, creating a downward spiral where each failed escape attempt leaves you with less energy and less time before the choke finishes",
-        "correction": "Accept the discomfort and work methodically through defensive priorities: protect neck first, manage breathing second, address body triangle third. Controlled technique conserves oxygen far better than explosive effort"
+        "correction": "Stay calm and work methodically through defensive priorities: protect neck first, manage breathing second, address body triangle third. Controlled technique conserves oxygen far better than explosive effort"
       },
       {
         "error": "Using both hands to fight the lapel while leaving the chin elevated and neck exposed",
@@ -611,17 +611,17 @@
       {
         "phase": "Phase 2: Grip Stripping Under Pressure",
         "focus": "Breaking established grips while maintaining neck safety",
-        "description": "Partner completes the lapel feed and secures the cross-grip at moderate resistance. Practice stripping the grip with one hand while the other protects the neck, then with two-hand strips when the window allows. Include recovery sequences after successful strips to prevent immediate re-establishment."
+        "description": "Partner completes the lapel feed and secures the cross-grip, without pulling it tight. Practice stripping the grip with one hand while the other protects the neck, then with two-hand strips when the window allows. Include recovery sequences after successful strips to prevent immediate re-establishment."
       },
       {
         "phase": "Phase 3: Full Escape Integration",
         "focus": "Combining choke defense with body triangle escape",
-        "description": "Partner attacks with the short choke at increasing intensity while maintaining the body triangle. Practice the complete defensive sequence: defend the choke, create a window to address the body triangle, clear the leg lock, and escape to a recoverable position. Build up to full resistance over multiple sessions."
+        "description": "Partner attacks with the short choke at increasing speed, closing it slowly, while maintaining the body triangle. Practice the complete defensive sequence: defend the choke, create a window to address the body triangle, clear the leg lock, and escape to a recoverable position. Build up to full resistance over multiple sessions."
       },
       {
         "phase": "Phase 4: Live Survival Rounds",
         "focus": "Defending under full competition pressure",
-        "description": "Start in body triangle with the partner using full offensive pressure including choke attempts and attack chains. Survive for timed rounds, practicing all defensive tools in combination. Focus on composure, breathing management, and making correct decisions under genuine physical and psychological pressure."
+        "description": "Start in body triangle with the partner using full offensive pressure including choke attempts and attack chains. Work in timed rounds, practicing all defensive tools in combination, and tap as soon as the lapel is closed on both sides of your neck. Focus on composure, breathing management, and making correct decisions under genuine physical and psychological pressure."
       }
     ],
     "clips": [

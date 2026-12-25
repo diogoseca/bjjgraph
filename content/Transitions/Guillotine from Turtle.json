@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Guillotine from Turtle Attacker",
-    "description": "Guillotine from Turtle drives your chest into their upper back, threads the arm under their neck and breaks their base before you stand or jump guard.",
+    "description": "Guillotine from Turtle drives your chest into their upper back, threads the arm under their neck and breaks their base before you stand or pull guard.",
     "overview": "The Guillotine from Turtle is a high-percentage submission setup that capitalizes on the opponent's defensive turtle position. When an opponent turtles to avoid back exposure, they inadvertently expose their neck to front headlock attacks. This transition exploits the fundamental weakness of turtle position: the head and neck are accessible while the opponent focuses on protecting their back. The technique requires precise timing, proper grip mechanics, and understanding of when to finish from standing versus when to pull guard. The guillotine from turtle represents a critical junction in modern grappling where the top player must decide between back attacks and front headlock submissions. Understanding this transition is essential for anyone developing a complete top game, as it creates a dilemma for the bottom player: defend the back or defend the neck. The technique's success rate increases dramatically with proper setup and grip configuration, making it one of the most reliable submissions from turtle position.",
     "key_principles": [
       "Establish front headlock control before attempting the choke",
@@ -131,7 +131,7 @@
       {
         "step_number": 2,
         "action": "Secure guillotine grip",
-        "description": "Thread your choking arm deeper until your wrist reaches the opposite side of their neck. With your free hand, grab your choking wrist using either a palm-to-palm grip (high elbow style) or a gable grip (arm-in variation). Your shoulder should be pressing down on the back of their neck, creating immediate discomfort."
+        "description": "Thread your choking arm deeper until your wrist reaches the opposite side of their neck. With your free hand, grab your choking wrist using either a palm-to-palm grip (high elbow style) or a gable grip (arm-in variation). Your shoulder should be pressing down on the back of their neck, so that they cannot lift the head."
       },
       {
         "step_number": 3,
@@ -141,17 +141,17 @@
       {
         "step_number": 4,
         "action": "Make finishing position decision",
-        "description": "Assess opponent's reaction: if they remain flattened and stationary, consider standing finish with hip thrust. If they attempt to roll or stand, prepare to pull guard. If they turn into you, be ready to transition to high elbow guillotine from closed guard. Your decision point is when you feel their weight shift."
+        "description": "Assess opponent's reaction: if they remain flattened and stationary, consider the standing finish with your hips in. If they attempt to roll or stand, prepare to pull guard. If they turn into you, be ready to transition to high elbow guillotine from closed guard. Your decision point is when you feel their weight shift."
       },
       {
         "step_number": 5,
         "action": "Execute standing finish (Option A)",
-        "description": "If opponent remains stationary, stand up while maintaining grip and shoulder pressure. Lift opponent's head and shoulders off the mat by extending your legs and driving your hips forward. Your choking arm pulls up while your shoulder drives down, creating scissoring pressure on the neck. Finish by arching back and squeezing your elbows together."
+        "description": "If opponent remains stationary, stand up while maintaining grip and shoulder pressure. Extend your legs and bring your hips forward under their chest, so that they come up with you and do not hang by the neck. Your choking arm and your shoulder close the two sides of the neck. Finish by standing tall and closing your elbows slowly; once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp."
       },
       {
         "step_number": 6,
         "action": "Pull guard finish (Option B)",
-        "description": "If opponent attempts to roll or stand, jump your legs around their waist or pull to closed guard. As you fall to your back, maintain grip tension and use your guard to prevent them from posturing. Angle your body 45 degrees away from your choking arm side, crunch your abs, and finish with hip lift and arm squeeze. Your legs should be active, pulling opponent's hips close to eliminate space."
+        "description": "If opponent attempts to roll or stand, sit down and pull to closed guard. Go to your back slowly, with the choke still open, and use your guard to prevent them from posturing. Angle your body 45 degrees away from your choking arm side, crunch your abs, and close the choke slowly with your hips and your arms; once it is closed, hold it and do not add to it. Let go at once at the tap or if they go limp. Your legs should be active, pulling opponent's hips close to eliminate space."
       }
     ],
     "common_counters": [
@@ -170,13 +170,13 @@
       {
         "counter": "Opponent rolls forward (granby roll escape)",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll while maintaining grip, ending in top position with guillotine locked. Use their momentum to improve your finishing angle. Don't resist the roll, flow with it.",
+        "your_response": "Follow their roll with your whole body and keep the grip so loose that the neck turns freely; close the choke only when you have arrived on top. If you fall behind, open the grip: the roll would pull on the neck.",
         "targets_outcome": "Turtle/Bottom"
       },
       {
         "counter": "Opponent stands to their feet explosively",
         "effectiveness": "Low",
-        "your_response": "Jump to closed guard or maintain standing guillotine position. Their standing actually improves your finishing mechanics if you react quickly and maintain tight connection.",
+        "your_response": "Stand up with them and stay in the standing guillotine, or sit to closed guard. Do not hang on the neck while they rise; keep your hips close and close the choke slowly once both of you are stable.",
         "targets_outcome": "Turtle/Top"
       },
       {
@@ -220,7 +220,7 @@
       {
         "error": "Applying too much arm strength without using full body mechanics",
         "consequence": "Choke is weak and opponent survives through toughness, your arms fatigue quickly",
-        "correction": "Use hip thrust, shoulder pressure, and core contraction in addition to arm squeeze. Guillotine is a full-body submission, not just an arm choke."
+        "correction": "Use your hips, shoulder pressure, and core contraction in addition to arm squeeze. Guillotine is a full-body submission, not just an arm choke."
       }
     ],
     "training_progressions": [
@@ -286,7 +286,7 @@
       },
       {
         "question": "What are the two main finishing options for guillotine from turtle and when should you choose each?",
-        "answer": "Standing finish should be used when opponent remains stationary and flat in turtle, allowing you to stand and finish with hip thrust and arching pressure. Guard pull finish should be used when opponent attempts to roll, stand, or create movement that threatens your standing base. The decision is made based on opponent's reaction within 2-3 seconds of securing the grip.",
+        "answer": "Standing finish should be used when opponent remains stationary and flat in turtle, allowing you to stand and finish slowly, with your hips in and your back tall. Guard pull finish should be used when opponent attempts to roll, stand, or create movement that threatens your standing base. The decision is made based on opponent's reaction within 2-3 seconds of securing the grip.",
         "answer_line": "Stand if still, pull guard if moving",
         "distractors": {
           "plausible": [
@@ -356,7 +356,7 @@
       },
       {
         "question": "What determines your grip choice among palm-to-palm, gable, and ten-finger for this guillotine?",
-        "answer": "Palm-to-palm grip suits high elbow variation when opponent tucks chin, providing the wrist angle to attack behind the jaw. Gable grip provides maximum squeeze power for standard guillotine when you have deep placement across the throat. Ten-finger interlace offers the strongest grip security against hand fighters and works best when transitioning to guard pull finish. Choose based on arm depth, opponent's primary defense, and your intended finishing position.",
+        "answer": "Palm-to-palm grip suits high elbow variation when opponent tucks chin, providing the wrist angle to attack behind the jaw. Gable grip provides maximum squeeze power for standard guillotine when you have deep placement under the chin. Ten-finger interlace offers the strongest grip security against hand fighters and works best when transitioning to guard pull finish. Choose based on arm depth, opponent's primary defense, and your intended finishing position.",
         "answer_line": "Match grip to depth and defense",
         "distractors": {
           "plausible": [
@@ -421,7 +421,7 @@
   "defender": {
     "name": "Guillotine from Turtle Defender",
     "description": "Turtle leaves your neck open to the Guillotine from Turtle. Tuck your chin, pull their choking wrist with both hands, or sit through or roll to guard.",
-    "overview": "Defending the guillotine from turtle is one of the most critical survival skills for any grappler who uses turtle as a recovery position. The danger of this attack stems from the fact that turtle defense naturally focuses on preventing back takes and hook insertion, which leaves the front of the neck exposed to front headlock entries. The defender must develop the ability to recognize the early stages of guillotine setup before the grip is fully locked, because defensive options decrease dramatically once a deep grip is secured. Prevention is far more effective than escape with this technique.\n\nThe defensive framework operates on a timeline: early recognition allows posture-based prevention, mid-stage recognition requires active grip fighting and rotation, and late-stage defense demands explosive movement to create space or reverse position. The defender's primary weapons are chin protection, shoulder rotation toward the choking arm, active hand fighting to prevent grip consolidation, and explosive movement to change the positional dynamic before the attacker can settle into a finishing configuration. Understanding this timeline and drilling responses at each stage transforms the guillotine from a high-percentage threat into a manageable position with clear escape pathways.",
+    "overview": "Defending the guillotine from turtle is one of the most critical survival skills for any grappler who uses turtle as a recovery position. The danger of this attack stems from the fact that turtle defense naturally focuses on preventing back takes and hook insertion, which leaves the front of the neck exposed to front headlock entries. The defender must develop the ability to recognize the early stages of guillotine setup before the grip is fully locked, because defensive options decrease dramatically once a deep grip is secured. Prevention is far more effective than escape with this technique.\n\nThe defensive framework operates on a timeline: early recognition allows posture-based prevention, mid-stage recognition requires active grip fighting and rotation, and late-stage defense means one try at the grip with both hands, and then the tap. The defender's primary weapons are chin protection, shoulder rotation toward the choking arm, active hand fighting to prevent grip consolidation, and quick movement before the grip is locked. Understanding this timeline and drilling responses at each stage transforms the guillotine from a high-percentage threat into a manageable position with clear escape pathways.",
     "key_principles": [
       "Tuck chin aggressively to chest the moment you feel any pressure near your neck, eliminating the primary choking angle before grip is established",
       "Rotate your shoulders toward the choking arm side to close the space the attacker needs to thread their arm deep around your neck",
@@ -454,7 +454,7 @@
       },
       {
         "action": "Explosive granby roll away from the choking arm to invert and recover guard position",
-        "when_to_use": "When attacker's weight is committed forward and high on your back during the base-breaking phase. Their forward commitment makes it difficult to follow your roll, and their grip may loosen during the inversion.",
+        "when_to_use": "When attacker's weight is committed forward and high on your back during the base-breaking phase and their grip is not locked. Their forward commitment makes it difficult to follow your roll, and their grip may loosen during the inversion.",
         "targets_outcome": "Turtle/Bottom",
         "if_successful": "You escape the guillotine grip entirely and recover to closed guard or half guard, reversing the positional dynamic and potentially catching the attacker in your guard",
         "risk": "If attacker follows the roll while maintaining grip, they end up in top guillotine control with superior finishing position. Poorly timed granby rolls can accelerate the choke."
@@ -474,7 +474,7 @@
       },
       {
         "outcome": "Turtle/Bottom",
-        "how": "Execute a well-timed granby roll when attacker commits weight forward for the base-breaking phase. Use their forward momentum against them by inverting away from the choking arm, clearing your head through the gap as you rotate. Land in guard recovery position facing the attacker. This requires precise timing and commitment to the roll."
+        "how": "Execute a well-timed granby roll when attacker commits weight forward for the base-breaking phase and the grip is not locked. Use their forward momentum against them by inverting away from the choking arm, clearing your head through the gap as you rotate. Land in guard recovery position facing the attacker. This requires precise timing and commitment to the roll."
       }
     ],
     "common_errors": [
@@ -496,7 +496,7 @@
       {
         "error": "Attempting to stand up when the attacker already has a deep, locked guillotine grip",
         "consequence": "Standing with a locked guillotine dramatically increases the choking pressure because your body weight works against you. Many guillotine finishes occur when defenders stand into a locked choke.",
-        "correction": "Only attempt standup in the early phase before grip is consolidated. If grip is already locked, prioritize hand fighting to break the grip or granby roll to create scramble rather than standing into the choke."
+        "correction": "Only attempt standup in the early phase before grip is consolidated. If grip is already locked, fight the hands to break the grip. Do not stand up into the choke and do not roll against a tight grip; if it does not open, tap."
       }
     ],
     "flashcards": [
@@ -544,12 +544,12 @@
       },
       {
         "question": "When is a granby roll right against the turtle guillotine, and when is it dangerous?",
-        "answer": "The granby roll is appropriate when the attacker's weight is committed forward and high on your back during the base-breaking phase, because their forward commitment prevents them from following your rotation. It becomes dangerous when the attacker has a deep, consolidated grip and is not committed forward, because rolling while a tight grip is locked feeds your neck directly into the choke. The test is whether you feel their weight driving forward or whether they are sitting back and squeezing. Forward weight means roll; sitting back means hand fight the grip instead.",
-        "answer_line": "Roll only if their weight is forward",
+        "answer": "The granby roll is appropriate when the attacker's weight is committed forward and high on your back during the base-breaking phase, because their forward commitment prevents them from following your rotation. It becomes dangerous when the attacker has a deep, consolidated grip and is not committed forward, because rolling while a tight grip is locked feeds your neck directly into the choke. The test is whether you feel their weight driving forward or whether they are sitting back and squeezing. Forward weight and a loose grip mean roll; a locked grip or sitting back means hand fight, and tap if the grip does not open.",
+        "answer_line": "Weight forward and the grip loose",
         "distractors": {
           "plausible": [
             "Roll whenever grip feels tight",
-            "Roll only if grip is shallow"
+            "Roll once the grip is locked"
           ],
           "trap": [
             "Roll when they sit back and squeeze"
@@ -585,7 +585,7 @@
       {
         "phase": "Phase 3: Escape Chaining (Weeks 5-8)",
         "focus": "Combining defensive options into fluid escape sequences against increasing resistance",
-        "description": "Partner attacks guillotine from turtle at 70-80% intensity, using different setups and timing. Defender chains together chin tuck, grip strip, granby roll, and standup based on what the attacker presents. If first defense fails, immediately flow to second option. Partner varies their responses to build the defender's ability to read and react in real time. Track success rates across different defensive options."
+        "description": "Partner attacks guillotine from turtle at 70-80% intensity, using different setups and timing. Defender chains together chin tuck, grip strip, granby roll, and standup based on what the attacker presents. If first defense fails, immediately flow to second option; a locked choke ends the round with a tap. Partner varies their responses to build the defender's ability to read and react in real time. Track success rates across different defensive options."
       },
       {
         "phase": "Phase 4: Live Positional Sparring (Weeks 9+)",
@@ -619,7 +619,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "High Elbow Guillotine from Turtle",
-      "description": "Instead of traditional grip, use high elbow configuration with palm-to-palm or four-finger grip. Your elbow points toward ceiling while choking forearm drives across throat. More effective against opponents who tuck chin and turn into you.",
+      "description": "Instead of traditional grip, use high elbow configuration with palm-to-palm or four-finger grip. Your elbow points toward ceiling while the choking forearm goes under the chin to the far side of the neck. More effective against opponents who tuck chin and turn into you.",
       "when_to_use": "When opponent has strong chin tuck defense or you have longer arms that benefit from high elbow mechanics"
     },
     {
@@ -629,8 +629,8 @@
     },
     {
       "variant_name": "Standing Guillotine with Hip Throw",
-      "description": "From standing guillotine position, execute hip throw while maintaining grip. The throw adds momentum to the choke and often finishes during the throwing motion. Common in no-gi and submission grappling competition.",
-      "when_to_use": "When opponent stands with you or you need to finish quickly in competition with time running out"
+      "description": "From standing guillotine position, open the choking grip first, take an overhook or an arm around the back, and then hip throw. Never throw while you hold the neck: the whole body then hangs on it. You land on top and can go back to the front headlock. Common in no-gi and submission grappling competition.",
+      "when_to_use": "When opponent stands with you and the choke is not there"
     },
     {
       "variant_name": "Guillotine to Back Transition",

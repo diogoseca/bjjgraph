@@ -95,7 +95,7 @@ description: "The Toe Hold from Estima Lock changes grip without losing the leg.
       "name": "What is the minimum toe hold application time, and why is that safety-critical?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The toe hold must be applied over a minimum of five to seven seconds from initial grip establishment to the first firm resistance, where you stop and hold. The small joints of the foot and ankle have very low injury thresholds compared to larger joints like the knee or shoulder. Rapid application can cause ligament tears, toe fractures, or Lisfranc injuries before the defender has time to recognize the danger and tap. In training, always err on the side of slower application."
+        "text": "The toe hold must be applied over a minimum of five to seven seconds from initial grip establishment to the first firm resistance, where you stop and hold. The small joints of the foot and ankle have very low injury thresholds compared to larger joints like the knee or shoulder. Rapid application can cause ligament tears, toe fractures, or Lisfranc injuries before the defender has time to recognize the danger and tap. Always err on the side of slower application."
       }
     },
     {
@@ -349,7 +349,7 @@ Practice the grip transition from Estima Lock to toe hold without resistance. Pa
 Partner performs specific Estima Lock defenses (counter-rotation, foot adjustment, knee retraction) at 30% resistance. Practice recognizing each defensive pattern and initiating the toe hold transition at the correct moment. Focus on maintaining complete control throughout the grip change.
 
 **Phase 3: Controlled Application** - Safe pressure application and submission completion
-Full transition from Estima Lock to toe hold finish at 50% resistance. Partner provides realistic defense and taps when pressure reaches submission threshold. Focus on gradual pressure application speed, monitoring partner comfort through verbal check-ins, and proper release protocol after every tap.
+Full transition from Estima Lock to toe hold finish at 50% resistance. Partner provides realistic defense and taps at the first turn of the foot. Focus on gradual pressure application speed, monitoring partner comfort through verbal check-ins, and proper release protocol after every tap.
 
 **Phase 4: Live Integration** - Applying the Estima Lock to toe hold chain in sparring
 Positional sparring starting from Estima Lock top position at full resistance. Integrate the toe hold as part of your submission chain, flowing between Estima Lock and toe hold based on opponent's defensive reactions. Practice recognizing which attack is available based on foot position and defensive posture.

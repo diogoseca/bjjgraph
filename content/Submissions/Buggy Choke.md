@@ -306,7 +306,7 @@ For the purple-to-brown belt grappler, the value of the Buggy Choke is less abou
 **Buggy Choke to Electric Chair Combination**: If opponent defends the choke by freeing their trapped arm, immediately transition to the electric chair position by controlling their far leg and extending your lockdown. This creates a devastating submission chain. (When to use: When opponent successfully defends the initial choke attempt but remains in your half guard)
 
 
-**Rolling Buggy Choke**: If opponent attempts to roll away from the pressure, maintain all your grips and follow them through the roll. Often the submission actually tightens during the roll, or you can take the back if they complete the rotation. (When to use: Against explosive opponents who try to scramble out of bad positions)
+**Rolling Buggy Choke**: If opponent attempts to roll away from the pressure, keep your grips closed without squeezing and follow them through the roll: it tightens the choke by itself. Close it slowly when you both lie still, or take the back if they complete the rotation. (When to use: Against explosive opponents who try to scramble out of bad positions)
 
 
 

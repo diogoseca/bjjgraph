@@ -61,7 +61,7 @@ description: "Watch the crossface hand: the Ezekiel Choke from Side Control star
       "name": "Ezekiel Choke, defending: when should you stop fighting and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if the blade forearm has crossed your throat, both of the attacker's arms are locked in the closed choking structure with their head wedged beside yours, and your attempts to push the forearm away with both hands are failing to create space. Blood chokes can cause unconsciousness in as little as four to six seconds once both carotid arteries are fully compressed. In training, there is no benefit to fighting a fully locked Ezekiel. Tap early, analyze how you missed the setup, and focus on earlier recognition next time."
+        "text": "Tap immediately if the blade forearm has crossed your throat, both of the attacker's arms are locked in the closed choking structure with their head wedged beside yours, and your attempts to push the forearm away with both hands are failing to create space. Blood chokes can cause unconsciousness in as little as four to six seconds once both carotid arteries are fully compressed. There is no benefit to fighting a fully locked Ezekiel. Tap early, analyze how you missed the setup, and focus on earlier recognition next time."
       }
     },
     {
@@ -306,7 +306,7 @@ Execute a hip escape during the attacker's grip transition phase when their cros
 ### 2. Attempting to push the blade forearm away with only one hand after the choke is partially established
 
 - **Consequence**: One arm lacks sufficient strength to overcome the combined sleeve grip tension and body weight pressure behind the forearm, wasting energy while the choke tightens progressively toward unconsciousness
-- **Correction**: Always use both hands in a two-on-one configuration to address the blade forearm. Push with both palms against the forearm while simultaneously turning your head away from the pressure side to create space between the forearm and your carotid artery. Coordinate the push with a hip escape to address both the choke and the positional control simultaneously.
+- **Correction**: Always use both hands in a two-on-one configuration to address the blade forearm. Push with both palms against the forearm while simultaneously turning your head away from the pressure side to create space between the forearm and your carotid artery. Coordinate the push with a hip escape. If that does not open it at once, tap.
 
 ### 3. Extending arms fully to push the attacker away, creating distance
 
@@ -335,7 +335,7 @@ Partner slowly sets up the Ezekiel from side control top while you practice iden
 Practice the chin tuck and two-on-one forearm block against the blade forearm at 30-50% speed. Then drill the hip escape timed to the crossface-to-sleeve grip transition window. Partner applies the choke setup at increasing speed while you develop the ability to switch between forearm defense and hip escape depending on the timing of your recognition.
 
 **Phase 3: Counter-Offense Integration** - Combining Ezekiel defense with side control escape sequences
-Combine defensive recognition with immediate escape transitions. After blocking the blade forearm, immediately chain into hip escape to half guard recovery. Partner attempts the Ezekiel at increasing speed and intensity while you defend and transition. Progress from isolated drilling to positional sparring rounds starting in side control with the Ezekiel as the attacker's primary goal.
+Combine defensive recognition with immediate escape transitions. After blocking the blade forearm, immediately chain into hip escape to half guard recovery. Partner attempts the Ezekiel at increasing speed up to the grip and closes it slowly, while you defend and transition. Progress from isolated drilling to positional sparring rounds starting in side control with the Ezekiel as the attacker's primary goal. Tap as soon as both sides of your neck are pressed.
 
 
 

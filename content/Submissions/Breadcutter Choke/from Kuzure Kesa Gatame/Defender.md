@@ -61,7 +61,7 @@ description: "Defend against the Breadcutter Choke from Kuzure Kesa Gatame with 
       "name": "Breadcutter Choke from Kuzure Kesa Gatame: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel the forearm blade set against your neck and the attacker begin their sprawl. Do not attempt to endure the choke once the grip is deep and the finishing pressure has begun, as unconsciousness from bilateral carotid compression occurs within seconds and without warning. In training, tap early to signal your partner before full pressure is applied. Use verbal, hand, or foot taps, whichever is accessible."
+        "text": "Tap as soon as you feel the forearm blade set against your neck and the attacker begin their sprawl. Do not attempt to endure the choke once the grip is deep and the finishing pressure has begun, as unconsciousness from bilateral carotid compression occurs within seconds and without warning. Tap early to signal your partner before full pressure is applied. Use verbal, hand, or foot taps, whichever is accessible."
       }
     },
     {
@@ -245,7 +245,7 @@ Defending the Breadcutter Choke from Kuzure Kesa Gatame demands early recognitio
 - Track the attacker's hip-side hand at all times, as its release from near-side control signals the collar hunt is beginning
 - Bridge timing must coincide with the attacker's weight transition during the grip change, not during established heavy pressure
 - Turning toward the attacker paradoxically reduces choke effectiveness by changing the angle of the forearm across the neck
-- Tap early in training when the grip is set and the sprawl begins rather than trying to endure arterial compression
+- Tap early, when the grip is set and the sprawl begins rather than trying to endure arterial compression
 
 
 </section>
@@ -329,7 +329,7 @@ Exploit the attacker's reduced hip control during the collar grip transition by 
 ### 3. Panicking and bridging straight up when the forearm contacts the neck
 
 - **Consequence**: An upward bridge against a sprawled attacker creates no positional change and wastes explosive energy that could be used for a properly angled escape
-- **Correction**: Bridge at an angle toward the attacker's posting leg to attack their base structure, or turn into the attacker to change the forearm angle across the neck
+- **Correction**: Bridge at an angle toward the attacker's posting leg to attack their base structure, or turn into the attacker to change the forearm angle across the neck. If both sides of your neck are already pressed, tap
 
 ### 4. Ignoring the collar threat to focus entirely on recovering the trapped arm
 

@@ -311,7 +311,7 @@ Defending the heel hook from Ashi Garami demands early recognition and immediate
 <p class="section-subtitle">How do you escape Heel Hook from Ashi Garami?</p>
 
 - Two-hand grip strip on the attacker's wrist followed by leg straightening and systematic extraction through hip escape and connection point clearing
-- Boot defense to neutralize immediate rotation, then backstep to clear the inside hook and recover standing base position
+- Boot defense before the heel turns, then backstep to clear the inside hook and recover standing base position
 - Before the heel turns, roll in the direction they will turn it to relieve ligament pressure, then scramble to standing while stripping the remaining entanglement grips
 
 
@@ -378,7 +378,7 @@ Partner walks through the heel hook sequence at slow speed while you practice id
 Partner attacks the heel hook at moderate speed with increasing grip tenacity. Practice the two-hand grip strip on their wrist, focusing on timing the strip during the brief transition window between single-hand heel capture and completed figure-four configuration. Develop sensitivity to the moment where the grip is most vulnerable to stripping.
 
 **Phase 3: Integrated Escape Sequences** - Chaining defensive responses with systematic leg extraction
-Partner attacks with full technique at controlled intensity. Practice chaining defensive responses in sequence: boot defense to neutralize immediate rotation, grip strip to break heel control, then systematic leg extraction through hip escape and connection point clearing. Build fluid multi-step defensive sequences rather than isolated individual techniques.
+Partner attacks with full technique at controlled intensity. Practice chaining defensive responses in sequence: boot defense before the heel turns, grip strip to break heel control, then systematic leg extraction through hip escape and connection point clearing. Build fluid multi-step defensive sequences rather than isolated individual techniques.
 
 **Phase 4: Live Defensive Sparring** - Defending heel hooks in dynamic competitive exchanges
 Positional sparring starting in Ashi Garami with the partner attacking heel hooks at increasing intensity levels. Practice maintaining composure under pressure, reading attack timing, selecting appropriate defensive responses based on the attack stage, and escaping to safe positions. Include scenarios where tapping is the correct and intelligent defensive choice to reinforce safety-first awareness.

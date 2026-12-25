@@ -243,7 +243,7 @@ Strategically, the Twister requires patience and precise sequencing rather than 
 
 - Stay calm, and do not sit out discomfort in the spine: tap. Panicked explosive movements increase spinal torque and accelerate submission
 
-- Recognize when escape is no longer possible and tap early to protect cervical spine from permanent damage
+- Tap as soon as the chin strap is tight and your trunk no longer turns freely, before anything hurts
 
 - Work to reduce spinal rotation through systematic hip and shoulder alignment before attempting full escapes
 

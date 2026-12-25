@@ -91,7 +91,7 @@ description: "Armbar from Back Control hits when you are already in a bad spot. 
       "name": "Armbar from Back, defending: when do you tap instead of fighting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel your arm approaching full extension and you cannot maintain the bend despite maximum effort, when the attacker's hips begin to rise and you feel increasing pressure on your elbow joint, or when you are in a compromised position where continued resistance would require your arm to straighten. In training, tap early and tap often. The elbow joint has no gradual failure point - it goes from resistance to catastrophic injury very quickly. There is no shame in tapping to a well-executed armbar, but there is significant consequence in refusing to tap and suffering a preventable injury."
+        "text": "You should tap immediately when you feel your arm approaching full extension and you cannot maintain the bend despite maximum effort, when the attacker's hips begin to rise and you feel increasing pressure on your elbow joint, or when you are in a compromised position where continued resistance would require your arm to straighten. Tap early and tap often. The elbow joint has no gradual failure point - it goes from resistance to catastrophic injury very quickly. There is no shame in tapping to a well-executed armbar, but there is significant consequence in refusing to tap and suffering a preventable injury."
       }
     }
   ]
@@ -397,7 +397,7 @@ Partner establishes back control and slowly initiates the armbar transition at 2
 Partner performs the armbar transition at moderate speed. Defender practices the forward drive and turn-in escape specifically during the leg-over-head moment. Partner provides enough resistance to require proper timing but allows successful escapes when technique is correct. Focus on explosive commitment during the transition window. Reset and repeat 15-20 times per side.
 
 **Phase 3: Bent Arm Defense and Extraction** - Maintaining bent arm defense when isolation occurs and working arm extraction
-Partner achieves full armbar position with leg over head. Defender practices maintaining maximum elbow bend, turning toward attacker, stacking hips, and extracting the arm. Partner applies progressive finishing pressure (30-60% intensity), allowing defender to work the escape under realistic but controlled conditions. Emphasize knowing when to tap versus when to continue fighting.
+Partner achieves full armbar position with leg over head. Defender practices maintaining maximum elbow bend, turning toward attacker, stacking hips, and extracting the arm. Partner straightens the arm slowly and stops the moment it is straight. Tap as soon as you cannot bend it again; until then work the escape.
 
 **Phase 4: Live Positional Defense** - Full-speed defense against all back attack chains including armbar
 Start in back control with full resistance. Attacker uses complete back attack system including choke threats, armbar transitions, and follow-up submissions. Defender applies all defensive tools: prevention of isolation, turn-in during transition, bent arm defense, and emergency escapes. Five-minute rounds with full resistance. Emphasis on chaining defensive responses and maintaining composure under sustained attack pressure.

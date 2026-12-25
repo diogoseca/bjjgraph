@@ -151,12 +151,12 @@
       {
         "step_number": 5,
         "action": "Adjust the body angle",
-        "description": "Remove space around the shoulder through a small positional adjustment rather than a forceful squeeze."
+        "description": "Remove space around the shoulder through a small positional adjustment rather than a forceful squeeze. Once both sides of the neck are closed, stay in that position and wait for the tap."
       },
       {
         "step_number": 6,
         "action": "Release at the first signal",
-        "description": "Open the arm loop and take pressure off the trapped shoulder immediately."
+        "description": "Open the arm loop and take pressure off the trapped shoulder immediately. Do the same if they go limp or quiet."
       }
     ],
     "common_counters": [

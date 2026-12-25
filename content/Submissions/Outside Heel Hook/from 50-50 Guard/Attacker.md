@@ -93,7 +93,7 @@ description: "The Outside Heel Hook from 50-50 Guard depends on showing the heel
       "name": "They hide the heel with a boot defense in 50-50 — what is the correct tactical response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First attempt two-on-one grip fighting to control the foot and forcibly rotate it outward to re-expose the heel. If the boot defense is well-established after three to five seconds of effort, abandon the heel hook and transition to an alternative attack. The kneebar is available by controlling above the knee, the transition to outside ashi-garami provides a better finishing angle, or a back take capitalizes on the space created during leg extraction attempts."
+        "text": "First attempt two-on-one grip fighting to control the foot and turn it outward slowly, without force, to re-expose the heel. If the boot defense is well-established after three to five seconds of effort, abandon the heel hook and transition to an alternative attack. The kneebar is available by controlling above the knee, the transition to outside ashi-garami provides a better finishing angle, or a back take capitalizes on the space created during leg extraction attempts."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "The Outside Heel Hook from 50-50 Guard depends on showing the heel
       "name": "Why must the outside heel hook be applied slowly rather than with explosive rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Heel hooks cause ligament damage before pain signals reach the brain, meaning the defender cannot feel the injury happening in time to tap. Explosive application can tear the ACL and MCL within fractions of a second, causing career-ending injuries. Slow progressive pressure over five or more seconds gives the defender time to recognize the positional danger and tap before structural damage occurs. This is a non-negotiable safety requirement in training."
+        "text": "Heel hooks cause ligament damage before pain signals reach the brain, meaning the defender cannot feel the injury happening in time to tap. Explosive application can tear the ACL and MCL within fractions of a second, causing career-ending injuries. Slow progressive pressure over five or more seconds gives the defender time to recognize the positional danger and tap before structural damage occurs. This is a non-negotiable safety requirement."
       }
     },
     {
@@ -302,10 +302,10 @@ Attacking with the outside heel hook from 50-50 guard requires establishing insi
 
 <p class="section-subtitle">How might your opponent defend against Outside Heel Hook from 50-50 Guard?</p>
 
-- **Boot defense by rotating knee inward to hide the heel** (Effectiveness: High) - Your Response: Use two-on-one grip fighting to control the foot and forcibly rotate it outward to re-expose the heel. If boot defense is well-established, abandon the heel hook and transition to kneebar by controlling above the knee, or transition to outside ashi-garami for a better finishing angle. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
+- **Boot defense by rotating knee inward to hide the heel** (Effectiveness: High) - Your Response: Use two-on-one grip fighting to control the foot and turn it outward slowly, without force, to re-expose the heel. If boot defense is well-established, abandon the heel hook and transition to kneebar by controlling above the knee, or transition to outside ashi-garami for a better finishing angle. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
 - **Spinning toward the rotation direction to relieve knee torque** (Effectiveness: Medium) - Your Response: Follow the spin with your own hips, without turning the heel any further: their own spin already loads the knee. Tighten knee line control by squeezing knees harder together to restrict their spinning range. If they complete the spin, immediately re-establish the heel hook from the new angle before they can reset. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
 - **Sitting up and posturing to create distance and disengage** (Effectiveness: Medium) - Your Response: Drive hips forward aggressively and extend to break their posture back down flat. Use your inside leg control to pull them back into the entanglement. If they achieve full upright posture, transition to a back take as they create space by trying to extract. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
-- **Counter-attacking with their own heel hook on your exposed leg** (Effectiveness: Low) - Your Response: Maintain grip priority and focus on finishing your attack before theirs develops. Your established figure-four grip and advanced position in the finishing sequence gives you the advantage in a mutual heel hook exchange. Tuck your own heel defensively with knee rotation while continuing your attack. → Leads to [[Positions/Closed Guard]]
+- **Counter-attacking with their own heel hook on your exposed leg** (Effectiveness: Low) - Your Response: Do not race them, and never turn the heel faster to finish first. If a hand closes on your own heel, let theirs go and free your foot first. Tuck your own heel defensively with knee rotation while continuing your attack. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -319,7 +319,7 @@ Attacking with the outside heel hook from 50-50 guard requires establishing insi
 ### 1. Cranking the heel explosively instead of applying progressive rotation
 
 - **Consequence**: Causes serious knee ligament damage to training partner including ACL and MCL tears. Results in immediate disqualification in competition and potential lifetime training ban.
-- **Correction**: Always apply slow, progressive rotational force over a minimum of five seconds. Increase pressure incrementally and pause at each level to allow time for the tap. Treat every training partner's knee as if it were your own.
+- **Correction**: Always apply slow, progressive rotational force over a minimum of five seconds. Pause at each level to allow time for the tap, and stop when the slack is gone. Treat every training partner's knee as if it were your own.
 
 ### 2. Neglecting inside leg position before initiating the heel hook attack
 

@@ -1,7 +1,7 @@
 {
   "name": "Ezekiel Choke from Closed Guard",
-  "summary": "The Ezekiel Choke from Closed Guard is a surprise gi choke the top player applies from inside the opponent's closed guard, threading one hand into the opposite sleeve and dragging the forearm blade across the throat to compress the carotid arteries.",
-  "description": "From Closed Guard top, the Ezekiel Choke attacks from inside their legs. Thread one hand into the other sleeve and slide your free forearm on the throat.",
+  "summary": "The Ezekiel Choke from Closed Guard is a surprise gi choke the top player applies from inside the opponent's closed guard, threading one hand into the opposite sleeve and sliding the forearm blade under the chin to compress the carotid arteries.",
+  "description": "From Closed Guard top, the Ezekiel Choke attacks from inside their legs. Thread one hand into the other sleeve and slide your free forearm under the chin.",
   "tags": [
     "bjj",
     "submission",
@@ -22,7 +22,7 @@
     "gi": 40,
     "nogi": 40
   },
-  "overview": "The Ezekiel Choke from closed guard represents one of the most audacious attacks in Brazilian Jiu-Jitsu, executed by the top player from inside the opponent's closed guard. While conventional wisdom dictates that closed guard top is a defensive position requiring systematic guard opening, the Ezekiel exploits the close proximity to launch a surprise gi choke that catches defenders off guard. The attacker threads one hand deep into their opposite gi sleeve to create a fulcrum, then slides the blade of their free forearm across the opponent's throat, finishing with a scissors-like compression of the carotid arteries.\n\nWhat makes this variant uniquely effective is the element of surprise combined with structural mechanics that favor the attacker once grips are established. The bottom player's closed guard actually assists the choke by maintaining the tight distance needed for the sleeve grip and forearm placement. Defenders are typically focused on their own offensive grips and sweeps, leaving the neck exposed to an attack they rarely anticipate from this position. Once the complete choking structure is locked, the combination of sleeve tension and forearm pressure creates a choke that is extremely difficult to disassemble.\n\nThe trade-off is significant positional risk. Setting up the Ezekiel requires deliberately compromising top posture, the very thing that keeps you safe in closed guard. A failed attempt leaves you broken down with no posture, vulnerable to hip bump sweeps, triangles, armbars, and guillotines. This high-risk, high-reward dynamic demands precise timing, commitment, and the discipline to abandon the attempt and recover posture when the setup is recognized early.",
+  "overview": "The Ezekiel Choke from closed guard represents one of the most audacious attacks in Brazilian Jiu-Jitsu, executed by the top player from inside the opponent's closed guard. While conventional wisdom dictates that closed guard top is a defensive position requiring systematic guard opening, the Ezekiel exploits the close proximity to launch a surprise gi choke that catches defenders off guard. The attacker threads one hand deep into their opposite gi sleeve to create a fulcrum, then slides the blade of their free forearm underneath the opponent's chin, finishing with a scissors-like compression of the carotid arteries.\n\nWhat makes this variant uniquely effective is the element of surprise combined with structural mechanics that favor the attacker once grips are established. The bottom player's closed guard actually assists the choke by maintaining the tight distance needed for the sleeve grip and forearm placement. Defenders are typically focused on their own offensive grips and sweeps, leaving the neck exposed to an attack they rarely anticipate from this position. Once the complete choking structure is locked, the combination of sleeve tension and forearm pressure creates a choke that is extremely difficult to disassemble.\n\nThe trade-off is significant positional risk. Setting up the Ezekiel requires deliberately compromising top posture, the very thing that keeps you safe in closed guard. A failed attempt leaves you broken down with no posture, vulnerable to hip bump sweeps, triangles, armbars, and guillotines. This high-risk, high-reward dynamic demands precise timing, commitment, and the discipline to abandon the attempt and recover posture when the setup is recognized early.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -46,7 +46,7 @@
         "recovery_time": "1-2 weeks"
       }
     ],
-    "application_speed": "SLOW and progressive - 3-5 seconds minimum. Blood chokes should never be spiked or jerked. Apply steady, increasing pressure and release immediately upon tap.",
+    "application_speed": "SLOW and progressive - 3-5 seconds minimum. Blood chokes should never be spiked or jerked. Apply steady pressure, hold it once the choke is closed, and release immediately upon tap.",
     "tap_signals": [
       "Verbal tap (saying 'tap' or any distress vocalization)",
       "Physical hand tap on partner or mat (multiple rapid taps)",
@@ -131,7 +131,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Standard Sleeve Grip Entry",
-      "description": "Thread four fingers of the dominant hand into the opposite sleeve cuff while settling weight onto the opponent. The blade hand crosses the throat from the open side. This is the fundamental entry that all other variations build upon.",
+      "description": "Thread four fingers of the dominant hand into the opposite sleeve cuff while settling weight onto the opponent. The blade hand goes under the chin from the open side. This is the fundamental entry that all other variations build upon.",
       "when_to_use": "Default setup when the opponent is focused on breaking posture or establishing their own offensive grips"
     },
     {
@@ -162,7 +162,7 @@
       "Opponent's hands occupied with their own offensive grips rather than monitoring your hand position near their neck",
       "Sufficient weight settled onto the opponent's chest to limit their hip mobility for sweep counters",
       "Wide knee base established to maintain balance during the posture compromise required for the choke setup",
-      "Clear path for the blade forearm to cross the opponent's throat without obstruction from their chin or hands"
+      "Clear path for the blade forearm to pass under the opponent's chin without obstruction from their chin or hands"
     ],
     "execution_steps": [
       {
@@ -180,31 +180,31 @@
       {
         "step_number": 3,
         "action": "Position the blade forearm",
-        "description": "Slide the knife edge of your free forearm across the opponent's throat, threading it underneath their chin from the side of the neck. Angle your wrist so the bony radius bone contacts the carotid artery on the near side. If the opponent tucks their chin, use your sleeve-grip hand to momentarily lift their jaw and create the opening for the blade hand to pass underneath.",
+        "description": "Slide the knife edge of your free forearm underneath the opponent's chin from the side of the neck, past the windpipe. Angle your wrist so the bony radius bone contacts the carotid artery on the near side. If the opponent tucks their chin, use your sleeve-grip hand to momentarily lift their jaw and create the opening for the blade hand to pass underneath.",
         "timing": "1-2 seconds"
       },
       {
         "step_number": 4,
         "action": "Close the choking loop",
-        "description": "Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around the opponent's neck. Both forearms form a scissors-like structure with the throat trapped between them. Eliminate all slack by pulling your elbows tight to your body while maintaining forward chest pressure. The loop should feel snug against both carotid arteries with no room for the chin to re-enter.",
+        "description": "Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around the opponent's neck. Both forearms form a scissors-like structure with the neck between them. Eliminate all slack by pulling your elbows tight to your body while maintaining forward chest pressure. The loop should feel snug against both carotid arteries with no room for the chin to re-enter.",
         "timing": "1 second"
       },
       {
         "step_number": 5,
-        "action": "Drop head and commit body weight",
-        "description": "Drop your head to the mat beside the opponent's head on the choking side, using your skull as a wedge to prevent them from turning their face toward you to relieve pressure. Commit your entire upper body weight forward and downward through the choking structure. This transforms the choke from an arm-strength squeeze into a full-body pressure mechanism that is far more powerful and sustainable.",
+        "action": "Lower your head and let your weight settle",
+        "description": "Lower your head to the mat beside the opponent's head on the choking side, using your skull as a wedge to prevent them from turning their face toward you to relieve pressure. Let your upper body weight settle slowly forward and downward through the choking structure. This transforms the choke from an arm-strength squeeze into a full-body pressure mechanism that is far more powerful and sustainable.",
         "timing": "1 second"
       },
       {
         "step_number": 6,
         "action": "Finish with progressive squeeze",
-        "description": "Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while maintaining chest weight through the structure. The choke should tighten gradually over three to five seconds. Never spike or jerk the pressure. Monitor the opponent continuously for tap signals including hand taps, foot taps, verbal taps, or sudden loss of resistance throughout the finishing sequence.",
+        "description": "Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while maintaining chest weight through the structure. The choke should tighten gradually over three to five seconds. Never spike or jerk the pressure. Once the choke is closed, hold it and do not add to it. Monitor the opponent continuously for tap signals including hand taps, foot taps, verbal taps, or sudden loss of resistance throughout the finishing sequence.",
         "timing": "3-5 seconds"
       },
       {
         "step_number": 7,
         "action": "Monitor response and release safely",
-        "description": "Throughout the finishing sequence, maintain awareness of all tap signals. Upon any indication of submission or distress, immediately release the blade forearm and sleeve grip and withdraw all pressure from the neck. Maintain your top position briefly to confirm the opponent is conscious and oriented. Verify verbally that they are okay before continuing training or resetting positions.",
+        "description": "Throughout the finishing sequence, maintain awareness of all tap signals. At any sign of submission or distress, or if they go limp or quiet, immediately release the blade forearm and sleeve grip and withdraw all pressure from the neck. Maintain your top position briefly to confirm the opponent is conscious and oriented. Verify verbally that they are okay before continuing training or resetting positions.",
         "timing": "Immediate upon tap"
       }
     ],
@@ -224,7 +224,7 @@
       {
         "counter": "Hip bump sweep exploiting compromised posture",
         "effectiveness": "High",
-        "your_response": "Keep knees wide and hips heavy when lowering for the choke to maintain a stable base. If you feel the opponent loading the hip bump, either abandon the choke and recover posture immediately, or accelerate the finish before the sweep develops. Never try to fight through a fully initiated hip bump while maintaining the choke grip.",
+        "your_response": "Keep knees wide and hips heavy when lowering for the choke to maintain a stable base. If you feel the opponent loading the hip bump, abandon the choke and recover posture immediately instead of hurrying the finish. Never try to fight through a fully initiated hip bump while maintaining the choke grip.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -243,7 +243,7 @@
       {
         "error": "Attempting to finish with arm strength alone without committing chest weight and head position",
         "consequence": "Forearm squeeze alone lacks sufficient force to compress both carotid arteries, resulting in a painful but ineffective neck crank that the opponent can endure while working defensive counters",
-        "correction": "Drop your head beside the opponent's head and commit your entire upper body weight forward through the choking structure. The choke finishes through body weight mechanics, not arm squeeze. Think of your arms as the frame and your body weight as the force."
+        "correction": "Lower your head beside the opponent's head and let your upper body weight settle slowly through the choking structure. The choke finishes through body weight mechanics, not arm squeeze. Think of your arms as the frame and your body weight as the force."
       },
       {
         "error": "Rushing the setup before securing a deep, stable sleeve grip",
@@ -261,9 +261,9 @@
         "correction": "Develop the discipline to recognize when the setup window has closed and immediately recover posture. Pull your arms back, drive your forehead into their sternum, and re-establish upright posture. A fresh attempt later will be more effective than forcing a recognized one."
       },
       {
-        "error": "Placing the blade forearm across the chin or jawline instead of the throat",
+        "error": "Placing the blade forearm across the chin or jawline instead of under the chin at the side of the neck",
         "consequence": "Creates a jaw crush rather than a blood choke, which is painful but does not produce the rapid arterial compression needed for a clean finish. The opponent can often endure jaw pressure long enough to work a defensive escape.",
-        "correction": "Angle the wrist so the bony knife edge of the forearm slides beneath the chin to contact the soft tissue of the throat directly. Use the sleeve-grip hand to push the jaw up if needed to create the pathway for proper forearm placement on the neck."
+        "correction": "Angle the wrist so the bony knife edge of the forearm slides beneath the chin to the side of the neck, past the windpipe. Use the sleeve-grip hand to push the jaw up if needed to create the pathway for proper forearm placement on the neck."
       }
     ],
     "training_progressions": [
@@ -355,7 +355,7 @@
       },
       {
         "question": "Ezekiel, Closed Guard: what is the most common finishing mistake?",
-        "answer": "The most common error is attempting to finish with arm strength alone rather than incorporating chest weight and head position. Without dropping the head beside the opponent's head and committing chest pressure forward through the choking structure, the forearms lack sufficient closing force to compress both carotids simultaneously. The correction is to use the entire upper body as a unified mechanism, driving weight through the choke rather than relying on an arm squeeze that fatigues quickly.",
+        "answer": "The most common error is attempting to finish with arm strength alone rather than incorporating chest weight and head position. Without dropping the head beside the opponent's head and committing chest pressure forward through the choking structure, the forearms lack sufficient closing force to compress both carotids simultaneously. The correction is to use the entire upper body as a unified mechanism, letting its weight settle slowly rather than relying on an arm squeeze that fatigues quickly.",
         "safety_critical": false,
         "answer_line": "Using arms only, no body weight",
         "distractors": {
@@ -371,7 +371,7 @@
       },
       {
         "question": "Ezekiel, Closed Guard: how do you adjust when they tuck the chin?",
-        "answer": "When the opponent tucks their chin, angle the blade hand entry from the side of the neck rather than attempting to drive directly over the chin. Use your sleeve-grip hand to momentarily push their jaw upward, creating a brief opening for the blade forearm to slide underneath to the throat. In some cases, the choke still applies effective pressure across the chin because the jaw transmits compressive force to the underlying carotid structures, though this is less clean than direct throat contact.",
+        "answer": "When the opponent tucks their chin, angle the blade hand entry from the side of the neck rather than attempting to drive directly over the chin. Use your sleeve-grip hand to momentarily push their jaw upward, creating a brief opening for the blade forearm to slide underneath to the side of the neck. In some cases, the choke still applies effective pressure across the chin because the jaw transmits compressive force to the underlying carotid structures, though this is less clean than contact at the side of the neck.",
         "safety_critical": false,
         "answer_line": "Angle blade from the side",
         "distractors": {
@@ -508,7 +508,7 @@
         "when_to_use": "When the attacker commits chest weight forward and their base is loaded toward you, ideally before the choking loop is fully closed",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Reverses position completely, landing you in mount or top closed guard with significant momentum advantage",
-        "risk": "If the attacker has a wide enough knee base, the hip bump may fail and you expend energy without addressing the choke directly"
+        "risk": "If the attacker has a wide enough knee base, the hip bump may fail and you expend energy without addressing the choke directly; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Open guard to triangle attack since the attacker's sleeve-grip arm is functionally trapped",
@@ -542,7 +542,7 @@
       {
         "error": "Attempting to push the forearm away with only one hand after the choke is partially locked",
         "consequence": "One arm lacks sufficient strength to overcome the combined sleeve grip tension and forearm pressure, wasting energy while the choke tightens progressively toward unconsciousness",
-        "correction": "Always use both hands in a two-on-one configuration to address the choking forearm. Push with both palms against the forearm while simultaneously bridging and turning your head away from the pressure side to create space between the forearm and your carotid."
+        "correction": "Always use both hands in a two-on-one configuration to address the choking forearm. Push with both palms against the forearm while simultaneously bridging and turning your head away from the pressure side to create space between the forearm and your carotid. If that does not open it at once, tap."
       },
       {
         "error": "Panicking and opening guard to scramble away when the choke is partially set",
@@ -574,7 +574,7 @@
       },
       {
         "question": "Ezekiel Choke, defending: when should you stop fighting and tap?",
-        "answer": "Tap immediately if the blade forearm has crossed your throat, both of the attacker's arms are locked in the closed choking structure, and your attempts to push the forearm away with both hands are failing to create space. Blood chokes can cause unconsciousness in as little as four to six seconds once fully applied. In training, there is no benefit to fighting a fully locked Ezekiel. Tap early, analyze how you missed the setup cues, and focus on earlier prevention next time.",
+        "answer": "Tap immediately if the blade forearm has crossed your throat, both of the attacker's arms are locked in the closed choking structure, and your attempts to push the forearm away with both hands are failing to create space. Blood chokes can cause unconsciousness in as little as four to six seconds once fully applied. There is no benefit to fighting a fully locked Ezekiel. Tap early, analyze how you missed the setup cues, and focus on earlier prevention next time.",
         "safety_critical": true,
         "answer_line": "Blade on throat, strip failing",
         "distractors": {
@@ -646,12 +646,12 @@
       {
         "phase": "Phase 2: Defensive Mechanics",
         "focus": "Chin defense and two-on-one grip stripping technique",
-        "description": "Practice the chin tuck and two-on-one forearm strip against the sleeve grip and blade forearm. Partner applies the choke at 30-50% speed and pressure while you work defensive responses at the earliest possible intervention point. Focus on timing the defense to the sleeve grip entry rather than waiting for the forearm to reach the throat."
+        "description": "Practice the chin tuck and two-on-one forearm strip against the sleeve grip and blade forearm. Partner applies the choke at 30-50% speed and stops before it closes, while you work defensive responses at the earliest possible intervention point. Focus on timing the defense to the sleeve grip entry rather than waiting for the forearm to reach the throat."
       },
       {
         "phase": "Phase 3: Counter-Offense Integration",
         "focus": "Combining defense with sweeps and submission counters",
-        "description": "Combine defensive recognition with counter-attacks including hip bump sweeps and triangle setups. Partner attempts the Ezekiel at increasing speed and intensity while you defend and immediately transition to counter-offense. Progress from isolated drilling to positional sparring rounds starting in closed guard with the Ezekiel as the attacker's primary goal."
+        "description": "Combine defensive recognition with counter-attacks including hip bump sweeps and triangle setups. Partner attempts the Ezekiel at increasing speed up to the grip and closes it slowly, while you defend and immediately transition to counter-offense. Progress from isolated drilling to positional sparring rounds starting in closed guard with the Ezekiel as the attacker's primary goal. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

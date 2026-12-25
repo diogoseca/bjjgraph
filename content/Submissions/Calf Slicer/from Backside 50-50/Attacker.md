@@ -282,7 +282,7 @@ Attacking the calf slicer from backside 50-50 requires threading your shin behin
 - Control the opponent's foot by gripping the toes or ankle to prevent them from rotating or extracting their leg from the compression
 - Use hip extension and bridge mechanics to generate finishing pressure rather than pulling with your arms, which fatigues quickly and generates less force
 - Recognize the calf slicer opportunity when opponents bend their knee defensively against heel hook threats - their defense creates your attack
-- Apply compression gradually in training, allowing time for your partner to tap before tissue damage occurs
+- Apply compression gradually, in training and in competition, and stop when the calf is firmly pressed: hold there for the tap
 
 
 </section>
@@ -341,7 +341,7 @@ Attacking the calf slicer from backside 50-50 requires threading your shin behin
 <p class="section-subtitle">How might your opponent defend against Calf Slicer from Backside 50-50?</p>
 
 - **Straighten the trapped leg before figure-four locks** (Effectiveness: High) - Your Response: Immediately transition to heel hook on the now-exposed straight leg, as their heel becomes accessible when they extend → Leads to [[Positions/Ashi Garami/Backside 50-50]]
-- **Roll toward the attacker to change the compression angle** (Effectiveness: Medium) - Your Response: Follow their roll and maintain knee-line control, adjusting your shin position to keep compression effective as you settle into the new angle → Leads to [[Positions/Ashi Garami/Backside 50-50]]
+- **Roll toward the attacker to change the compression angle** (Effectiveness: Medium) - Your Response: Follow their roll with the knee line and the figure-four held still, and add no pressure while they turn. Go on slowly once you both lie still → Leads to [[Positions/Ashi Garami/Backside 50-50]]
 - **Bridge and rotate to face the attacker, breaking the backside angle entirely** (Effectiveness: Medium) - Your Response: If they turn before the figure-four is locked, abandon the calf slicer and transition to the heel hook or back take opportunity their rotation creates → Leads to [[Positions/Closed Guard]]
 - **Pull knee to chest to create slack and extract the trapped leg** (Effectiveness: Low) - Your Response: Tighten your figure-four grip and drive hips forward to absorb the slack, then hold still while they move: their own movement already presses the calf → Leads to [[Positions/Ashi Garami/Backside 50-50]]
 
@@ -382,7 +382,7 @@ Attacking the calf slicer from backside 50-50 requires threading your shin behin
 ### 6. Spiking or jerking the compression to force a quick tap
 
 - **Consequence**: Risk of serious calf muscle tear, Achilles tendon rupture, or nerve damage to your training partner, potentially ending their training for months
-- **Correction**: Apply compression gradually with steady hip extension, giving your partner adequate time to recognize and signal the tap before tissue damage occurs
+- **Correction**: Apply compression gradually with steady hip extension, stop when the calf is firmly pressed, hold there and wait for the tap
 
 
 
@@ -404,7 +404,7 @@ From the locked calf slicer position, practice generating finishing pressure thr
 Start in backside 50-50 and work the transition from heel hook threat to calf slicer when your partner bends their knee defensively. Light to moderate resistance. Practice the timing of recognizing the bent knee and threading the shin smoothly.
 
 **Phase 4: Chain Attacks Integration** - Integrating calf slicer into complete backside 50-50 attack system
-Flow between heel hook, toe hold, and calf slicer based on opponent's defensive reactions during full resistance positional sparring starting from backside 50-50. Develop the ability to read defensive posture and select the highest-percentage attack in real time.
+Flow between heel hook, toe hold, and calf slicer based on opponent's defensive reactions during full resistance positional sparring starting from backside 50-50. Develop the ability to read defensive posture and select the highest-percentage attack in real time. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

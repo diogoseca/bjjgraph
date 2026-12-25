@@ -178,7 +178,7 @@
       {
         "step_number": 1,
         "action": "Verify choking arm depth",
-        "description": "Confirm your choking arm is threaded deep enough that the blade of your wrist crosses the front of the opponent's throat, sitting against the near-side carotid artery. If the grip is shallow across the chin or jaw, re-swim the arm deeper before proceeding.",
+        "description": "Confirm your choking arm is threaded deep enough that the blade of your wrist goes under the chin and past the windpipe, sitting against the carotid artery at the side of the neck. If the grip is shallow across the chin or jaw, re-swim the arm deeper before proceeding.",
         "timing": "1-2 seconds"
       },
       {
@@ -202,7 +202,7 @@
       {
         "step_number": 5,
         "action": "Extend hips and arch",
-        "description": "Push your hips forward and slightly arch your back to create separation between your chest and the opponent's trapped head. This shearing force amplifies the choke by pulling the neck into the forearm blade while your body structure compresses from the opposite side.",
+        "description": "Push your hips forward slowly and arch your back slightly, with the head still held against your chest. Do not pull the head away from the body: the choke comes from the forearm and the chest, not from a stretched neck.",
         "timing": "1-2 seconds"
       },
       {
@@ -234,7 +234,7 @@
       {
         "counter": "Von Flue counter—opponent allows the guillotine while passing guard and applies shoulder pressure to the neck",
         "effectiveness": "Medium",
-        "your_response": "Never hold the guillotine with open guard or while your opponent passes to side control. If they begin advancing past your guard, either finish immediately or release the grip and re-establish guard before they consolidate the Von Flue position.",
+        "your_response": "Never hold the guillotine with open guard or while your opponent passes to side control. If they begin advancing past your guard, either finish, as slowly as always, if the choke is already closed, or release the grip and re-establish guard before they consolidate the Von Flue position.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -248,7 +248,7 @@
       {
         "error": "Elevating the elbow before securing sufficient depth around the neck",
         "consequence": "The forearm slides across the chin or jaw rather than compressing the carotid arteries, producing pain but no choking effect and burning grip endurance",
-        "correction": "Verify the wrist blade is across the front of the throat before initiating the elbow climb. If depth is insufficient, re-swim the arm deeper first."
+        "correction": "Check that the wrist has gone past the windpipe to the side of the neck before initiating the elbow climb. If depth is insufficient, re-swim the arm deeper first."
       },
       {
         "error": "Squeezing with arms only while neglecting hip extension",
@@ -295,7 +295,7 @@
       {
         "phase": "Live Positional Sparring",
         "focus": "Full application from guillotine control against progressive resistance",
-        "description": "Start in guillotine control with partner defending at full intensity. Attacker wins by submission or positional advancement using the choke threat. Partner wins by escaping guillotine control entirely. Reset after each resolution. Develops realistic timing and decision-making under pressure. 2-minute rounds, 5-8 rounds."
+        "description": "Start in guillotine control with partner defending at full intensity; the choke itself always closes slowly. Attacker wins by submission or positional advancement using the choke threat. Partner wins by escaping guillotine control entirely. Reset after each resolution. Develops realistic timing and decision-making under pressure. 2-minute rounds, 5-8 rounds."
       }
     ],
     "flashcards": [
@@ -376,7 +376,7 @@
       },
       {
         "question": "How do you coordinate hip extension with arm contraction to generate maximum finishing pressure?",
-        "answer": "The hips and arms create opposing forces that amplify compression on the neck. Push your hips forward and slightly arch your back to drive the opponent's trapped neck into the forearm blade, while simultaneously contracting your arms to pull their head into your chest. The key timing is to initiate hip extension first to set the angle, then add the arm squeeze progressively. This coordination lets skeletal structure and body weight do the work rather than relying on grip strength alone.",
+        "answer": "The hips and arms work together. Push your hips forward slowly and slightly arch your back to bring the opponent's neck against the forearm blade, while simultaneously contracting your arms to pull their head into your chest. The key timing is to initiate hip extension first to set the angle, then add the arm squeeze progressively. This coordination lets skeletal structure and body weight do the work rather than relying on grip strength alone.",
         "safety_critical": false,
         "answer_line": "Extend hips, then contract arms",
         "distractors": {
@@ -393,7 +393,7 @@
         "question": "They start passing while you hold the guillotine grip: what do you do and why?",
         "answer": "You must either finish the submission immediately before they consolidate the pass, or release the grip and address the guard pass with standard retention. Holding the guillotine grip while the opponent passes to side control exposes you to the Von Flue choke, where their shoulder pressure on your neck reverses the submission. The decision depends on how deep and tight your choke is—if the elbow is fully elevated and compression is bilateral, you can finish through the pass, as slowly as always; if the grip is compromised, release immediately.",
         "safety_critical": false,
-        "answer_line": "Finish fast or let the grip go",
+        "answer_line": "Closed: finish slowly; else let go",
         "distractors": {
           "plausible": [
             "Hunt a different submission",
@@ -504,12 +504,12 @@
       {
         "error": "Attempting to posture up when the choke is already fully locked with the elbow at ceiling height",
         "consequence": "Posturing drives your neck harder into the forearm blade, actually tightening the choke and accelerating the blood flow restriction",
-        "correction": "If the choke is fully locked, prioritize turning into the arm to reduce bilateral compression rather than posturing. Alternatively, tap immediately if escape is not available—the window to unconsciousness is very short."
+        "correction": "Turn into the arm while the elbow is still rising. Once the choke is fully locked, neither posture nor turn: tap immediately, because the window to unconsciousness is very short."
       },
       {
         "error": "Fighting the choke with one hand while posting the other hand on the mat",
         "consequence": "Single-hand defense lacks the strength to strip the grip against a fully committed two-arm choke. The posting hand provides no defensive value against neck compression.",
-        "correction": "Commit both hands to the choking wrist for maximum stripping power. Accept temporary positional disadvantage to survive the submission—you cannot be passed if you are unconscious."
+        "correction": "Commit both hands to the choking wrist for maximum stripping power. Accept a temporary positional disadvantage. If the grip does not open at once, tap."
       },
       {
         "error": "Waiting too long to tap when the choke is locked",
@@ -603,12 +603,12 @@
       {
         "phase": "Escape Drilling Under Moderate Pressure",
         "focus": "Executing full escape sequences against progressive resistance",
-        "description": "Partner applies the high elbow guillotine at 50-70% intensity. Practice the complete defensive sequence: wrist fight, posture recovery, head extraction. Include the turning escape and Von Flue counter as alternative paths. Partner resets grip if escape succeeds. 3-minute positional rounds with role switching."
+        "description": "Partner closes the high elbow guillotine without squeezing. Practice the complete defensive sequence: wrist fight, posture recovery, head extraction. Include the turning escape and Von Flue counter as alternative paths. Partner resets grip if escape succeeds. 3-minute positional rounds with role switching."
       },
       {
         "phase": "Live Survival Sparring",
         "focus": "Realistic defense with full resistance and tap awareness",
-        "description": "Start in guillotine control with partner applying full-intensity high elbow guillotine. Defender must escape or survive for the round duration. Emphasize tap discipline—tap early when escape is not available rather than risking unconsciousness. Develops honest assessment of defensive capabilities under pressure. 90-second rounds, 5-8 rounds."
+        "description": "Start in guillotine control with partner working at full speed to the grip and closing the choke slowly. Defender escapes or taps. Emphasize tap discipline—tap as soon as both sides of your neck are pressed. Develops honest assessment of defensive capabilities under pressure. 90-second rounds, 5-8 rounds."
       }
     ],
     "clips": [

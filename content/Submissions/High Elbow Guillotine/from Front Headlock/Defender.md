@@ -345,10 +345,10 @@ Partner establishes front headlock, pulls guard, and slowly transitions to high 
 Partner attempts the high elbow transition at 50% speed from front headlock entry. Practice posture recovery before the elbow rises and near-side framing during the transition. Focus on timing your defense to the specific moment the attacker reinforces their grip—this is your cue to act. 3-minute rounds with role switches.
 
 **Phase 3: Counter Integration** - Von Flue counter and guard passing under pressure
-Partner applies the high elbow from front headlock with increasing resistance. Practice the Von Flue shoulder drive, lateral guard passing, and frame-to-extraction sequences against progressive resistance. Partner provides feedback on which defenses are working and when your timing is off. 5-minute rounds at 60-80% resistance.
+Partner sets the high elbow from front headlock, closed but not squeezed, with increasing resistance to your escapes. Practice the Von Flue shoulder drive, lateral guard passing, and frame-to-extraction sequences against progressive resistance. Partner provides feedback on which defenses are working and when your timing is off. 5-minute rounds; tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Live Defensive Sparring** - Full-speed defense from front headlock entries
-Start in front headlock with the attacker given freedom to attempt any finish including the high elbow guillotine. Defend with full resistance, implementing the complete defensive decision tree. Track which defenses succeed and which require further drilling. 6-minute rounds from starting position with reset on escape or submission.
+Start in front headlock with the attacker given freedom to attempt any finish including the high elbow guillotine. The attacker closes the choke slowly. Defend with full resistance, implementing the complete defensive decision tree. Track which defenses succeed and which require further drilling. 6-minute rounds from starting position with reset on escape or submission.
 
 
 

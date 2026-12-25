@@ -46,7 +46,7 @@
         "recovery_time": "4-8 months depending on severity grade"
       }
     ],
-    "application_speed": "Extremely fast onset. Heel hooks can cause structural ligament damage within fractions of a second after the breaking mechanism engages, often before pain signals reach the brain. Always apply pressure progressively in training and pause when the mechanism locks to allow your partner time to tap.",
+    "application_speed": "Extremely fast onset. Heel hooks can cause structural ligament damage within fractions of a second after the breaking mechanism engages, often before pain signals reach the brain. Always apply pressure progressively and pause when the mechanism locks to allow your partner time to tap.",
     "tap_signals": [
       "Verbal tap - clearly say 'tap' or 'stop' loud enough for partner to hear",
       "Physical tap - tap partner's body, legs, or the mat at least twice with hand or foot",
@@ -168,7 +168,7 @@
   "attacker": {
     "name": "from Backside 50-50 Attacker",
     "description": "Backside 50-50 bottom leaves you turned away, so your Heel Hook is a timed counter. Grab the heel fast, or drop the attempt and recover at once.",
-    "overview": "Attacking the heel hook from Backside 50-50 bottom demands a fundamentally different mindset than attacking from dominant leg entanglement positions. You are operating from a positional deficit where you are turned away from the opponent behind your trapped leg, your frames are your primary survival tool, and committing to the heel hook means temporarily abandoning those frames. The attack succeeds through precise timing and rapid execution rather than sustained pressure. Your goal is to recognize the narrow window when the opponent's heel becomes accessible, commit decisively to the grip, apply finishing mechanics with urgency, and either finish or disengage before the top player can capitalize on your frame abandonment. This is a sniper's attack, not a grinding positional tool.",
+    "overview": "Attacking the heel hook from Backside 50-50 bottom demands a fundamentally different mindset than attacking from dominant leg entanglement positions. You are operating from a positional deficit where you are turned away from the opponent behind your trapped leg, your frames are your primary survival tool, and committing to the heel hook means temporarily abandoning those frames. The attack succeeds through precise timing and a quick grip; the turn itself is always slow. Your goal is to recognize the narrow window when the opponent's heel becomes accessible, commit decisively to the grip, turn slowly until the slack is gone, and let go before the top player can capitalize on your frame abandonment. This is a sniper's attack, not a grinding positional tool.",
     "key_principles": [
       "Opportunistic timing over forced entries - only commit when opponent creates the opening through their own offensive actions or weight shifts",
       "Rapid grip acquisition on the heel - speed is essential because every second committed to the attack compromises your back defense and frame structure",
@@ -213,7 +213,7 @@
         "step_number": 5,
         "action": "Apply Controlled Rotational Force",
         "description": "With grips secured and body properly aligned, begin applying rotational force to the heel by arching your back slightly and rotating the heel toward the outside of the opponent's knee for an inside heel hook. The force must come from your entire posterior chain and core, not isolated arm strength. Turn slowly, never explosively, so that you feel when the slack is gone: that first resistance is where you stop.",
-        "timing": "Progressive application over 2-3 seconds in training"
+        "timing": "At least 5-7 seconds, until the slack is gone"
       },
       {
         "step_number": 6,
@@ -300,7 +300,7 @@
       {
         "phase": "Phase 3: Finishing Mechanics Under Pressure",
         "focus": "Body rotation and breaking mechanics with partner resistance",
-        "description": "Start with heel grip already secured in backside 50-50 bottom. Partner provides progressive resistance to the finishing mechanics. Focus on proper body angle, knee squeeze, and rotational force generation from full body not arms. Partner increases resistance gradually across rounds. 3-minute rounds, 4 rounds each side."
+        "description": "Start with heel grip already secured in backside 50-50 bottom. Partner resists with hands and hips, never by holding out against a turning heel, and taps at the first pressure. Focus on proper body angle, knee squeeze, and a slow turn of the whole body that stops when the slack is gone. 3-minute rounds, 4 rounds each side."
       },
       {
         "phase": "Phase 4: Full Sequence Integration",
@@ -504,8 +504,8 @@
       "Heel awareness maintenance - always know where your heel is relative to opponent's hands even while executing your own offensive actions",
       "Proactive heel hiding - keep ankle dorsiflexed and toes pointed toward shin as default positioning to deny easy grip access",
       "Grip fighting priority - break their initial heel contact before they establish the figure-four because the window for effective grip stripping closes rapidly",
-      "Capitalize on commitment - when opponent commits both hands to heel hook their frames disappear creating ideal conditions to advance to back control",
-      "Rotational defense - if caught in finishing position rotate in the direction of the heel hook to relieve pressure on knee ligaments while working to free the heel",
+      "Use the moment of the grip change - when their hands leave your hips to reach for the heel, their frames disappear and you can advance to back control; once a hand holds your heel, free it first",
+      "Rotational defense - as the grip closes, before the heel turns, rotate in the direction of the heel hook while working to free the heel; once the heel turns, tap",
       "Frame disruption - prevent opponent from establishing the perpendicular body angle needed for effective finishing mechanics by driving pressure and collapsing their structure"
     ],
     "recognition_cues": [
@@ -531,8 +531,8 @@
         "risk": "Committing both hands to grip stripping temporarily reduces your own offensive pressure and may open alternative attacks if opponent adjusts"
       },
       {
-        "action": "Abandon leg entanglement and advance to back control while opponent has both hands committed to heel grip instead of framing",
-        "when_to_use": "When opponent has committed both hands to the heel hook leaving no defensive frames available against back control advancement",
+        "action": "Abandon leg entanglement and advance to back control as opponent's hands leave your hips to reach for the heel",
+        "when_to_use": "When opponent's hands leave your hips to reach for the heel, before they hold it. Once the heel is held, free it first; once it turns, tap at once",
         "targets_outcome": "Back Control/Bottom",
         "if_successful": "You escape the leg entanglement entirely and secure back control with seat belt grip, gaining four points and dominant submission position",
         "risk": "If you fail to fully clear the leg entanglement during the transition, opponent may retain the heel grip while you are in a compromised transitional position"
@@ -630,7 +630,7 @@
       },
       {
         "question": "When is it appropriate to tap to a heel hook from Backside 50-50 rather than continue defending?",
-        "answer": "Tap immediately if you feel the rotational mechanism lock in with proper body angle and grip configuration. Heel hooks provide minimal warning pain before causing structural knee damage to the MCL, LCL, and meniscus. In training, tap when the grip is locked and body angle is configured for finishing even before full force is applied. In competition too: once the heel turns, tap at once. There is no benefit to defending a fully locked heel hook past the point where the mechanism has engaged. Protecting your knee for long-term training is more valuable than any single round or match outcome.",
+        "answer": "Tap immediately if you feel the rotational mechanism lock in with proper body angle and grip configuration. Heel hooks provide minimal warning pain before causing structural knee damage to the MCL, LCL, and meniscus. Tap when the grip is locked and body angle is configured for finishing even before full force is applied. In competition too: once the heel turns, tap at once. There is no benefit to defending a fully locked heel hook past the point where the mechanism has engaged. Protecting your knee for long-term training is more valuable than any single round or match outcome.",
         "safety_critical": true,
         "answer_line": "Tap the instant the hook locks in",
         "distractors": {

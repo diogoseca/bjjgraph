@@ -67,7 +67,7 @@ description: "Facing a Flying Kneebar from Standing Position, pull the lead leg 
       "name": "Caught in a flying kneebar, why turn toward the trapped leg rather than away from it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Turning toward the trapped leg (into the attacker) collapses the kneebar angle by bringing your knee joint out of the hyperextension plane. This rotation moves your knee into flexion rather than extension, directly counteracting the submission mechanics. Turning away from the trapped leg has the opposite effect - it opens the kneebar angle and can add dangerous rotational torque to the knee, potentially tearing the MCL or meniscus. Additionally, turning into the attacker positions you to face them and begin driving forward for top position recovery, while turning away leaves you in a worse positional situation."
+        "text": "While the knee is still bent, turning toward the trapped leg (into the attacker) collapses the kneebar angle by bringing your knee joint out of the hyperextension plane. This rotation moves your knee into flexion rather than extension, directly counteracting the submission mechanics. Turning away from the trapped leg has the opposite effect - it opens the kneebar angle and can add dangerous rotational torque to the knee, potentially tearing the MCL or meniscus. Additionally, turning into the attacker positions you to face them and begin driving forward for top position recovery, while turning away leaves you in a worse positional situation."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Facing a Flying Kneebar from Standing Position, pull the lead leg 
       "name": "At what point should you abandon escape attempts and tap to a flying kneebar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when these conditions are present: the attacker's hip is fully wedged against the front of your knee with no gap, your ankle is pinned to their chest with plantarflexion control, their legs are squeezed together preventing rotation, and you cannot create meaningful knee bend despite active effort. If you cannot bend the knee again at once, tap without hesitation. The flying kneebar attacks PCL, MCL, and LCL simultaneously, and damage occurs rapidly once hyperextension begins. No competitive outcome justifies a 6-12 month surgical reconstruction and rehabilitation period."
+        "text": "You should tap immediately when these conditions are present: the attacker's hip is fully wedged against the front of your knee with no gap, your ankle is pinned to their chest with plantarflexion control, their legs are squeezed together preventing rotation, and you cannot bend the knee again at once. Then tap without hesitation. The flying kneebar attacks PCL, MCL, and LCL simultaneously, and damage occurs rapidly once hyperextension begins. No competitive outcome justifies a 6-12 month surgical reconstruction and rehabilitation period."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Facing a Flying Kneebar from Standing Position, pull the lead leg 
       "name": "Flying kneebar: hip on your knee, legs not locked: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In this 1-2 second window before full consolidation, immediately perform three actions simultaneously: (1) bend your trapped knee maximally by pulling your heel toward your buttock, (2) clasp both hands behind your own hamstring to create a structural barrier against extension, and (3) begin turning your body toward your trapped leg. The combination of knee bend and rotation collapses the kneebar angle while their loose leg configuration gives you freedom to turn. Continue rotating until you can face the attacker, then drive forward with your free leg to establish top pressure and begin extracting your trapped leg."
+        "text": "In this 1-2 second window before full consolidation, immediately perform three actions simultaneously: (1) bend your trapped knee maximally by pulling your heel toward your buttock, (2) clasp both hands behind your own hamstring to create a structural barrier against extension, and (3) begin turning your body toward your trapped leg. The combination of knee bend and rotation collapses the kneebar angle while their loose leg configuration gives you freedom to turn. Continue rotating until you can face the attacker, then drive forward with your free leg to establish top pressure and begin extracting your trapped leg. If the leg comes straight before that, stop turning and tap."
       }
     },
     {
@@ -250,7 +250,7 @@ Defending the Flying Kneebar requires a two-phase approach: pre-contact recognit
 - Never straighten your trapped leg once caught - maintain maximum knee bend by actively pulling your heel toward your buttock to deny the hyperextension angle
 - Turn into the attacker (rotate toward your trapped leg) to alleviate kneebar pressure and create heel hook exposure which is easier to defend than a locked kneebar
 - Establish defensive grips immediately - clasp hands around your own knee or grab behind your trapped leg's hamstring to create a structural barrier against extension
-- Prioritize tapping early over heroic escape attempts - the flying entry's momentum can produce sudden pressure spikes that damage ligaments before you feel significant pain
+- Prioritize tapping early over heroic escape attempts - the flying entry's momentum can produce sudden pressure spikes that damage ligaments before you feel any pain
 - Control the attacker's outside leg (the one over your torso) by pushing it toward your feet, which disrupts their finishing angle and creates space to extract your trapped leg
 
 
@@ -321,7 +321,7 @@ Recognize the setup early and pull your targeted leg back before the attacker co
 
 ### → [[Positions/Standing Guard]]
 
-After being caught, turn into the kneebar and use the rotation to face the attacker, then drive forward to establish top position as they attempt to retain guard from their back
+While the knee is still bent, turn into the kneebar and use the rotation to face the attacker, then drive forward to establish top position as they attempt to retain guard from their back
 
 
 
@@ -370,7 +370,7 @@ Partner simulates flying kneebar setups at slow speed (30-50%) including the ang
 Start from the position where attacker has landed in kneebar configuration but has not yet locked legs or established finishing pressure. Practice the three primary escapes: turning into the kneebar with knee bend, stacking forward with grip fighting, and outside leg removal. Attacker provides 30-50% resistance and does not apply finishing pressure. Focus on immediate knee bend as first response and correct rotation direction (toward trapped leg, never away). Build to 20-30 escape reps per session with increasing resistance.
 
 **Phase 3: Integrated Defense with Tap Awareness** - Full sequence defense from setup recognition through escape or tap decision, building safe training instincts
-Full positional sparring where attacker attempts flying kneebar from standing against active defender. Start at 60% intensity and build to 80%. Defender practices the complete defensive sequence: recognition, stance change, and if caught, immediate escape attempts with correct rotation and knee bend. Critically, practice recognizing when escape has failed and tapping early - drill the tap decision as a positive defensive skill rather than a failure. Track recognition rate, escape rate, and appropriate tap timing across sessions.
+Full positional sparring where attacker attempts flying kneebar from standing against active defender. Start at 60% intensity and build to 80%. Defender practices the complete defensive sequence: recognition, stance change, and if caught, immediate escape attempts with correct rotation and knee bend. Critically, make one try and tap as soon as the leg comes straight - drill the tap decision as a positive defensive skill rather than a failure. Track recognition rate, escape rate, and appropriate tap timing across sessions.
 
 
 

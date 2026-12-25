@@ -308,7 +308,7 @@ Partner drills the Kimura entry sequence at slow speed while you practice recogn
 Partner secures various stages of the Kimura grip while you practice defensive responses: straightening the arm during wrist capture, clasping hands after figure-four entry, and breaking established grips through leverage and body movement. Drill at 50% resistance to develop timing.
 
 **Phase 3: Escape Execution** - Bridge timing and hip escape execution
-Partner completes the Kimura setup and begins finishing at controlled speed. Practice timing your bridge to coincide with their lateral weight shift, and drill hip escapes when their knee lifts during the Kimura angle. Build to 75% resistance with focus on explosive timing rather than sustained effort.
+Partner completes the Kimura setup and begins finishing at controlled speed. Practice timing your bridge to coincide with their lateral weight shift, before the arm turns, and drill hip escapes when their knee lifts during the Kimura angle. Focus on timing rather than sustained effort. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Phase 4: Live Defensive Sparring** - Full resistance Kimura defense from High Mount
 Begin positional sparring rounds starting with partner in high mount. Partner attacks Kimura and all mount submissions while you defend and attempt escapes against full resistance. Track which defensive stage you most commonly fail at and drill that specific phase in isolation.

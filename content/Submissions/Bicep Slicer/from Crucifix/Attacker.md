@@ -77,7 +77,7 @@ description: "The Bicep Slicer from Crucifix crushes the biceps against the bone
       "name": "What are the bicep slicer's main injury risks, and how slowly should you apply it in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary safety concerns are bicep muscle tears and elbow hyperextension injuries. In training, the bicep slicer must be applied EXTREMELY SLOWLY over a minimum of 5-7 seconds with constant communication. The submission attacks both the bicep muscle (compression) and elbow joint (hyperextension), making it capable of causing severe injury if applied suddenly or explosively. Training partners must be experienced enough to recognize the submission early and tap immediately."
+        "text": "The primary safety concerns are bicep muscle tears and elbow hyperextension injuries. The bicep slicer must be applied EXTREMELY SLOWLY over a minimum of 5-7 seconds with constant communication. The submission attacks both the bicep muscle (compression) and elbow joint (hyperextension), making it capable of causing severe injury if applied suddenly or explosively. Training partners must be experienced enough to recognize the submission early and tap immediately."
       }
     },
     {
@@ -242,7 +242,7 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 - Create maximum leverage by using your shin as a wedge in the crook of the opponent's bent elbow
 - Control the wrist to prevent the opponent from straightening their arm and escaping
 - Maintain tight connection between your body and opponent's trapped arm to prevent space creation
-- Apply pressure progressively in training, never suddenly or explosively
+- Apply pressure progressively, in training and in competition, never suddenly or explosively
 - Position your shin perpendicular to the opponent's arm for maximum compression
 - Use your bodyweight and hip pressure to increase the submission force, not just arm strength
 - Secure dominant position control before attempting the submission to prevent counters
@@ -306,10 +306,10 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 <p class="section-subtitle">How might your opponent defend against Bicep Slicer from Crucifix?</p>
 
 - **Straightening the trapped arm forcefully** (Effectiveness: High) - Your Response: Anticipate this defense by securing wrist control early and pulling the wrist toward your chest continuously. If they begin to straighten, change to an armbar or kimura position; the arm is nearly straight by then, so lift only slowly, or not at all. → Leads to [[Positions/Half Guard]]
-- **Rolling toward the trapped arm side** (Effectiveness: Medium) - Your Response: Maintain your body position and follow their roll while keeping your shin locked in the crook of their elbow. Use your free leg as a hook to control their hip and prevent the full roll. You may end up in a different position but can often maintain the submission throughout the movement. → Leads to [[Positions/Crucifix]]
+- **Rolling toward the trapped arm side** (Effectiveness: Medium) - Your Response: Maintain your body position and follow their roll while keeping your shin locked in the crook of their elbow. Use your free leg as a hook to control their hip and prevent the full roll. Hold the arm still and add no pressure while they roll: the roll itself tightens the slicer. Go on slowly once you both lie still. → Leads to [[Positions/Crucifix]]
 - **Using free hand to push your shin away** (Effectiveness: Medium) - Your Response: Ensure you have dominant position control before attempting the submission. If they have a free hand attacking your shin, you may need to abandon the bicep slicer and transition to controlling their free arm, potentially setting up a crucifix or different submission. → Leads to [[Positions/Crucifix]]
 - **Creating space by bridging or shrimping** (Effectiveness: Low) - Your Response: Maintain tight connection with your upper body weight on their torso. Use your free hand to post on the mat or control their body, preventing effective bridging. Your weight distribution should make space creation nearly impossible. → Leads to [[Positions/Crucifix]]
-- **Grabbing their own gi or body to create a frame** (Effectiveness: Low) - Your Response: In gi, be aware of grip fighting. Strip their defensive grips before fully committing to the submission. In no-gi, if they grab their own wrist or body, increase the angle of your shin pressure and pull their wrist more forcefully to break their grip. → Leads to [[game-over]]
+- **Grabbing their own gi or body to create a frame** (Effectiveness: Low) - Your Response: In gi, be aware of grip fighting. Strip their defensive grips before fully committing to the submission. In no-gi, if they grab their own wrist or body, do not pull harder: when the grip gives, the whole force lands on the elbow. Hold the shin still, peel the fingers off, and only then go on slowly. → Leads to [[game-over]]
 
 
 </section>
@@ -323,7 +323,7 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 ### 1. Applying the submission too quickly or explosively in training
 
 - **Consequence**: High risk of serious bicep tear or elbow injury to your training partner
-- **Correction**: Always apply bicep slicers slowly and progressively, taking a minimum of 5-7 seconds to reach full pressure. Maintain constant verbal communication with your partner and release immediately upon tap.
+- **Correction**: Always apply bicep slicers slowly and progressively, taking a minimum of 5-7 seconds until the arm resists firmly, and stop there. Maintain constant verbal communication with your partner and release immediately upon tap.
 
 ### 2. Positioning the shin across the forearm instead of in the crook of the elbow
 
@@ -343,12 +343,12 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 ### 5. Using only arm strength instead of bodyweight and hip pressure
 
 - **Consequence**: Ineffective submission that requires excessive force and causes premature fatigue
-- **Correction**: Leverage your entire body by leaning into the submission and using hip pressure. Your arms should control positioning while your body creates the crushing force through proper angles and weight distribution.
+- **Correction**: Leverage your entire body by leaning into the submission and using hip pressure. Your arms should control positioning while your body creates the force through proper angles and weight distribution. Lean in slowly, and stop at the first firm resistance.
 
 ### 6. Continuing to apply pressure after the tap
 
 - **Consequence**: Serious injury to training partner and loss of trust in the training environment
-- **Correction**: Develop the habit of releasing immediately when you feel or hear a tap. In training, prioritize your partner's safety over finishing the submission. Practice the release protocol until it becomes automatic.
+- **Correction**: Develop the habit of releasing immediately when you feel or hear a tap. Put your partner's safety before the finish. Practice the release protocol until it becomes automatic.
 
 ### 7. Allowing too much space between your chest and opponent's body
 
@@ -372,10 +372,10 @@ Practice the core mechanic in isolation with a compliant partner. Focus exclusiv
 With shin placement consistent, begin applying light compression while maintaining verbal communication with your partner throughout. Practice the full sequence from position establishment through gradual pressure application, stopping well before submission threshold. Emphasize the 5-7 second minimum application timeline and immediate release on tap. Introduce entries from truck and modified mount positions.
 
 **Phase 3: Defensive Recognition and Transition Chains** - Reading defensive reactions and chaining attacks
-Partner provides specific defensive reactions—arm straightening, rolling, bridging, hand fighting. Practice recognizing each defense and transitioning to the appropriate alternative attack: armbar when they straighten, maintain through rolls, abandon to crucifix control when shin is displaced. Build the decision tree through repetitive scenario drilling at moderate resistance.
+Partner provides specific defensive reactions—arm straightening, rolling, bridging, hand fighting. Practice recognizing each defense and transitioning to the appropriate alternative attack: armbar when they straighten, hold still without pressing through rolls, abandon to crucifix control when shin is displaced. Build the decision tree through repetitive scenario drilling at moderate resistance.
 
 **Phase 4: Live Application and Competition Timing** - Integrating bicep slicer into live rolling from dominant positions
-Apply the bicep slicer during positional sparring starting from crucifix, truck, and mount positions. Partner provides full resistance. Focus on identifying windows of opportunity, committing to the submission at the right moment, and smoothly transitioning when defenses succeed. Develop the timing sense for when the position is available versus when alternative attacks are higher percentage.
+Apply the bicep slicer during positional sparring starting from crucifix, truck, and mount positions. Partner provides full resistance. Focus on identifying windows of opportunity, committing to the submission at the right moment, and smoothly transitioning when defenses succeed. Develop the timing sense for when the position is available versus when alternative attacks are higher percentage. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

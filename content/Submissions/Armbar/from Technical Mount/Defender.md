@@ -395,10 +395,10 @@ Partner slowly demonstrates the armbar setup sequence from Technical Mount while
 Partner establishes Technical Mount and works to isolate and extend your arm at progressive resistance levels. Practice maintaining the bent-arm position through collar grip or hand clasp against figure-four breaks, stacking, and wrist manipulation. Build grip endurance and learn which grip variations resist specific breaking methods most effectively.
 
 **Phase 3: Escape Timing** - Capitalizing on transition windows for escape
-Partner performs the full armbar sequence from Technical Mount at controlled speed. Practice bridging during the swing-over, stacking during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing and develop sensitivity to the correct moments for each escape path.
+Partner performs the full armbar sequence from Technical Mount at controlled speed. Practice bridging during the swing-over, stacking during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing and develop sensitivity to the correct moments for each escape path. Partner stops the moment the arm is straight; then tap.
 
-**Phase 4: Live Defense** - Full resistance survival and escape
-Positional sparring from Technical Mount bottom against full-resistance armbar attacks. Goal is either escape or survival for a specified time period. Partner attacks with competition intensity while you apply all defensive skills. Track success rate over multiple rounds and identify which defensive phase needs improvement.
+**Phase 4: Live Defense** - Full resistance defense and escape
+Positional sparring from Technical Mount bottom against full-resistance armbar attacks. Goal is to escape before the arm is straight; once it is, tap at once and begin again. Partner attacks with competition intensity while you apply all defensive skills. Track success rate over multiple rounds and identify which defensive phase needs improvement.
 
 
 

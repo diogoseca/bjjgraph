@@ -77,7 +77,7 @@ description: "The Williams Shoulder Lock from Williams Guard rotates the shoulde
       "name": "What anatomical structure does the Williams Shoulder Lock primarily attack and why is it vulnerable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced internal rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that exceed its normal internal rotation capacity, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint."
+        "text": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced internal rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that take it to the end of its internal rotation, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint."
       }
     },
     {

@@ -246,7 +246,7 @@
       {
         "counter": "Opponent locks their hands together in defensive grip",
         "effectiveness": "Low",
-        "your_response": "Apply progressive hip pressure to break the grip—most grips will break under sustained pressure. Can also peel the defensive hand away by attacking the thumb, or transition to triangle while they focus on grip defense.",
+        "your_response": "Peel the defensive hand away by attacking the thumb, with your hips still. If you use hip pressure, keep it slow and stop the moment the grip opens, or transition to triangle while they focus on grip defense.",
         "targets_outcome": "game-over"
       }
     ],
@@ -301,7 +301,7 @@
       {
         "phase": "Phase 3: Live Finishing Under Resistance",
         "focus": "Finishing against active defensive responses",
-        "description": "Begin from established armbar position with partner defending at 70-80% using hitchhiker escape, hand clasping, stacking, and arm extraction. Focus on reading their specific defense and selecting the correct counter: knee squeeze for rotation, hip pressure for grip breaks, angle adjustment for stacking. Develop finishing sensitivity to apply progressive pressure safely under realistic conditions."
+        "description": "Begin from established armbar position with partner defending at 70-80% using hitchhiker escape, hand clasping, stacking, and arm extraction. Focus on reading their specific defense and selecting the correct counter: knee squeeze for rotation, peeling with the hips still for grip breaks, angle adjustment for stacking. Develop finishing sensitivity to apply progressive pressure safely under realistic conditions."
       },
       {
         "phase": "Phase 4: Full Positional Sparring",
@@ -679,7 +679,7 @@
       },
       {
         "question": "Hitchhiker Escape: what are the key arm and body movements?",
-        "answer": "The hitchhiker escape exploits the fact that the armbar attacks the elbow in one specific plane of hyperextension—with the thumb pointing up. By rotating your trapped arm so the thumb points toward the mat, you move the elbow joint out of the hyperextension plane, redirecting pressure to the shoulder rather than the elbow. You then walk your body in a circular path toward the attacker's head, using their own leg as a pivot point. This is most effective when the attacker has committed to the finish but has slight looseness in their knee squeeze, allowing the rotation. It becomes ineffective once they clamp knees tightly or transition to belly-down control.",
+        "answer": "The hitchhiker escape exploits the fact that the armbar attacks the elbow in one specific plane of hyperextension—with the thumb pointing up. By rotating your trapped arm so the thumb points toward the mat, you move the elbow joint out of the hyperextension plane, redirecting pressure to the shoulder rather than the elbow. You then walk your body in a circular path toward the attacker's head, using their own leg as a pivot point. This is most effective when the attacker has committed to the finish but has slight looseness in their knee squeeze, allowing the rotation. It becomes ineffective once they clamp knees tightly or transition to belly-down control. Turn only while your elbow is still bent; once the arm is straight, tap.",
         "safety_critical": false,
         "answer_line": "Rotate thumb down, walk in",
         "distractors": {
@@ -708,7 +708,7 @@
       {
         "phase": "Phase 3: Mid and Late Stage Escapes",
         "focus": "Stack defense and hitchhiker escape from established armbar positions",
-        "description": "Start from progressively worse positions: first from angle-created stage, then from legs-positioned stage, then from full armbar with grip defense only. Practice stacking at 60-70% resistance and hitchhiker escapes at controlled speed. Develop sensitivity for which escape is available based on the tightness of the attacker's position."
+        "description": "Start from progressively worse positions: first from angle-created stage, then from legs-positioned stage, then from full armbar with grip defense only. Practice stacking at 60-70% resistance and hitchhiker escapes at controlled speed. Develop sensitivity for which escape is available based on the tightness of the attacker's position. Partner stops the moment the arm is straight; then tap."
       }
     ],
     "clips": [

@@ -168,7 +168,7 @@
       "Create maximum leverage by using your shin as a wedge in the crook of the opponent's bent elbow",
       "Control the wrist to prevent the opponent from straightening their arm and escaping",
       "Maintain tight connection between your body and opponent's trapped arm to prevent space creation",
-      "Apply pressure progressively in training, never suddenly or explosively",
+      "Apply pressure progressively, in training and in competition, never suddenly or explosively",
       "Position your shin perpendicular to the opponent's arm for maximum compression",
       "Use your bodyweight and hip pressure to increase the submission force, not just arm strength",
       "Secure dominant position control before attempting the submission to prevent counters"
@@ -236,7 +236,7 @@
       {
         "counter": "Rolling toward the trapped arm side",
         "effectiveness": "Medium",
-        "your_response": "Maintain your body position and follow their roll while keeping your shin locked in the crook of their elbow. Use your free leg as a hook to control their hip and prevent the full roll. You may end up in a different position but can often maintain the submission throughout the movement.",
+        "your_response": "Maintain your body position and follow their roll while keeping your shin locked in the crook of their elbow. Use your free leg as a hook to control their hip and prevent the full roll. Hold the arm still and add no pressure while they roll: the roll itself tightens the slicer. Go on slowly once you both lie still.",
         "targets_outcome": "Crucifix/Top"
       },
       {
@@ -254,7 +254,7 @@
       {
         "counter": "Grabbing their own gi or body to create a frame",
         "effectiveness": "Low",
-        "your_response": "In gi, be aware of grip fighting. Strip their defensive grips before fully committing to the submission. In no-gi, if they grab their own wrist or body, increase the angle of your shin pressure and pull their wrist more forcefully to break their grip.",
+        "your_response": "In gi, be aware of grip fighting. Strip their defensive grips before fully committing to the submission. In no-gi, if they grab their own wrist or body, do not pull harder: when the grip gives, the whole force lands on the elbow. Hold the shin still, peel the fingers off, and only then go on slowly.",
         "targets_outcome": "game-over"
       }
     ],
@@ -262,7 +262,7 @@
       {
         "error": "Applying the submission too quickly or explosively in training",
         "consequence": "High risk of serious bicep tear or elbow injury to your training partner",
-        "correction": "Always apply bicep slicers slowly and progressively, taking a minimum of 5-7 seconds to reach full pressure. Maintain constant verbal communication with your partner and release immediately upon tap."
+        "correction": "Always apply bicep slicers slowly and progressively, taking a minimum of 5-7 seconds until the arm resists firmly, and stop there. Maintain constant verbal communication with your partner and release immediately upon tap."
       },
       {
         "error": "Positioning the shin across the forearm instead of in the crook of the elbow",
@@ -282,12 +282,12 @@
       {
         "error": "Using only arm strength instead of bodyweight and hip pressure",
         "consequence": "Ineffective submission that requires excessive force and causes premature fatigue",
-        "correction": "Leverage your entire body by leaning into the submission and using hip pressure. Your arms should control positioning while your body creates the crushing force through proper angles and weight distribution."
+        "correction": "Leverage your entire body by leaning into the submission and using hip pressure. Your arms should control positioning while your body creates the force through proper angles and weight distribution. Lean in slowly, and stop at the first firm resistance."
       },
       {
         "error": "Continuing to apply pressure after the tap",
         "consequence": "Serious injury to training partner and loss of trust in the training environment",
-        "correction": "Develop the habit of releasing immediately when you feel or hear a tap. In training, prioritize your partner's safety over finishing the submission. Practice the release protocol until it becomes automatic."
+        "correction": "Develop the habit of releasing immediately when you feel or hear a tap. Put your partner's safety before the finish. Practice the release protocol until it becomes automatic."
       },
       {
         "error": "Allowing too much space between your chest and opponent's body",
@@ -309,18 +309,18 @@
       {
         "phase": "Phase 3: Defensive Recognition and Transition Chains",
         "focus": "Reading defensive reactions and chaining attacks",
-        "description": "Partner provides specific defensive reactions—arm straightening, rolling, bridging, hand fighting. Practice recognizing each defense and transitioning to the appropriate alternative attack: armbar when they straighten, maintain through rolls, abandon to crucifix control when shin is displaced. Build the decision tree through repetitive scenario drilling at moderate resistance."
+        "description": "Partner provides specific defensive reactions—arm straightening, rolling, bridging, hand fighting. Practice recognizing each defense and transitioning to the appropriate alternative attack: armbar when they straighten, hold still without pressing through rolls, abandon to crucifix control when shin is displaced. Build the decision tree through repetitive scenario drilling at moderate resistance."
       },
       {
         "phase": "Phase 4: Live Application and Competition Timing",
         "focus": "Integrating bicep slicer into live rolling from dominant positions",
-        "description": "Apply the bicep slicer during positional sparring starting from crucifix, truck, and mount positions. Partner provides full resistance. Focus on identifying windows of opportunity, committing to the submission at the right moment, and smoothly transitioning when defenses succeed. Develop the timing sense for when the position is available versus when alternative attacks are higher percentage."
+        "description": "Apply the bicep slicer during positional sparring starting from crucifix, truck, and mount positions. Partner provides full resistance. Focus on identifying windows of opportunity, committing to the submission at the right moment, and smoothly transitioning when defenses succeed. Develop the timing sense for when the position is available versus when alternative attacks are higher percentage. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
       {
         "question": "What are the bicep slicer's main injury risks, and how slowly should you apply it in training?",
-        "answer": "The primary safety concerns are bicep muscle tears and elbow hyperextension injuries. In training, the bicep slicer must be applied EXTREMELY SLOWLY over a minimum of 5-7 seconds with constant communication. The submission attacks both the bicep muscle (compression) and elbow joint (hyperextension), making it capable of causing severe injury if applied suddenly or explosively. Training partners must be experienced enough to recognize the submission early and tap immediately.",
+        "answer": "The primary safety concerns are bicep muscle tears and elbow hyperextension injuries. The bicep slicer must be applied EXTREMELY SLOWLY over a minimum of 5-7 seconds with constant communication. The submission attacks both the bicep muscle (compression) and elbow joint (hyperextension), making it capable of causing severe injury if applied suddenly or explosively. Training partners must be experienced enough to recognize the submission early and tap immediately.",
         "safety_critical": true,
         "answer_line": "Tears/hyperextension, 5-7s slow",
         "distractors": {
@@ -425,7 +425,7 @@
       },
       {
         "question": "Your opponent rolls toward the trapped arm mid bicep slicer—how do you keep the submission?",
-        "answer": "When the opponent rolls toward the trapped arm, maintain your body position and follow their roll while keeping your shin locked in the crook of their elbow. Use your free leg as a hook to control their hip and prevent the full roll completion. Your weight should stay connected to their body throughout the movement. You may end up in a different position (such as transitioning from crucifix to a mounted variation), but can often maintain the submission throughout the movement by keeping the shin-elbow-wrist connection intact.",
+        "answer": "When the opponent rolls toward the trapped arm, maintain your body position and follow their roll while keeping your shin locked in the crook of their elbow. Use your free leg as a hook to control their hip and prevent the full roll completion. Your weight should stay connected to their body throughout the movement. You may end up in a different position (such as transitioning from crucifix to a mounted variation), but can often keep the shin, elbow and wrist connected. Add no pressure while they roll: the roll itself tightens the slicer. Go on slowly once you both lie still.",
         "safety_critical": false,
         "answer_line": "Follow roll, hook hip, keep shin",
         "distractors": {
@@ -455,9 +455,9 @@
       },
       {
         "question": "What is the point of no escape in the bicep slicer, and how do you recognize when you've reached it?",
-        "answer": "The point of no escape occurs when your shin is fully seated in the crook of the elbow, wrist control is secured with the arm bent past 90 degrees, and your chest or hip pressure closes the distance. At this point, the opponent cannot straighten their arm due to the fulcrum position, and any resistance only increases compression on the bicep. You recognize this point when you feel their arm locked into position with no remaining slack in the system—the scissoring mechanism is fully engaged and finishing pressure requires only bodyweight commitment.",
+        "answer": "The point of no escape occurs when your shin is fully seated in the crook of the elbow, wrist control is secured with the arm bent past 90 degrees, and your chest or hip pressure closes the distance. At this point, the opponent cannot straighten their arm due to the fulcrum position, and any resistance only increases compression on the bicep. You recognize this point when you feel their arm locked into position with no remaining slack in the system—the scissoring mechanism is fully engaged. With the slack gone you are at the end too: add no weight, hold there and wait for the tap.",
         "safety_critical": false,
-        "answer_line": "Shin seated, wrist bent past 90",
+        "answer_line": "Shin seated, arm bent past 90",
         "distractors": {
           "plausible": [
             "When opponent stops moving",
@@ -563,7 +563,7 @@
     "escape_paths": [
       "Arm straightening escape: Drive the elbow toward full extension before the fulcrum locks, then use the extended arm to frame and escape the underlying dominant position through hip escape or bridging",
       "Shin displacement escape: Use the free hand to push the attacker's shin out of the crook of your elbow while simultaneously shrimping the hips to create space, then work to recover guard or turtle position",
-      "Rolling escape: When the attacker's base is compromised during the submission attempt, roll toward them to disrupt both the bicep slicer and the dominant position, fighting to turtle or half guard during the scramble"
+      "Rolling escape: Only before the compression begins, and only when the attacker's base is broken, roll toward them to disrupt both the bicep slicer and the dominant position, fighting to turtle or half guard during the scramble"
     ],
     "favorable_outcomes": [
       {

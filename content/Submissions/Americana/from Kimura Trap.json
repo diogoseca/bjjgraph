@@ -248,7 +248,7 @@
       {
         "counter": "Gripping their own belt or pants with the trapped hand to create a fixed anchor point",
         "effectiveness": "Low",
-        "your_response": "Grip anchoring delays the finish but does not escape the position. Maintain steady pressure and break the grip by turning your torso further and pulling their base with the entangled leg. Their grip will fatigue before your structure does. Alternatively, peel the grip by driving your free forearm across it.",
+        "your_response": "Grip anchoring delays the finish but does not escape the position. Hold the figure-four still, with your torso turned into them, and pull their base with the entangled leg. Stop the moment the grip opens. Their grip will fatigue before your structure does. Alternatively, peel the grip by driving your free forearm across it.",
         "targets_outcome": "Kimura Trap/Bottom"
       }
     ],
@@ -399,13 +399,13 @@
       },
       {
         "question": "They grab their own belt to anchor against your Americana from Kimura Trap — what do you do?",
-        "answer": "Grip anchoring is a delay tactic, not an escape. Maintain steady Americana pressure and turn your torso further into them while the entangled leg pulls their base — their grip endurance cannot match a structure built out of your whole body. You can also peel the grip by driving your free forearm across it or by changing the angle of wrist pressure. Stay patient and keep the position rather than trying to rip through the grip with strength.",
+        "answer": "Grip anchoring is a delay tactic, not an escape. Hold the figure-four still, with your torso turned into them, while the entangled leg pulls their base — their grip tires before a structure built out of your whole body. You can also peel the grip by driving your free forearm across it or by changing the angle of wrist pressure. Be ready to stop the moment the grip opens. Stay patient and keep the position rather than trying to rip through the grip with strength.",
         "safety_critical": false,
         "answer_line": "Outlast grip, walk feet to head",
         "distractors": {
           "plausible": [
             "Switch immediately to armbar",
-            "Wait without adding pressure"
+            "Turn the arm harder against it"
           ],
           "trap": [
             "Yank the wrist hard to break it"
@@ -539,7 +539,7 @@
       {
         "error": "Waiting too long to tap when the shoulder rotation approaches its limit",
         "consequence": "The shoulder joint can suffer serious injury including rotator cuff tears, labral damage, or dislocation before maximum pain is felt, especially during the fast Kimura-to-Americana redirect",
-        "correction": "Tap as soon as you feel meaningful rotational pressure on the shoulder that you cannot escape. In training, tap early and reset rather than risking a career-altering shoulder injury. There is no ego benefit worth a torn rotator cuff."
+        "correction": "Tap as soon as the shoulder begins to turn and you cannot get out at once. In training, tap early and reset rather than risking a career-altering shoulder injury. There is no ego benefit worth a torn rotator cuff."
       },
       {
         "error": "Bridging away from the attacker instead of into them during the escape attempt",
@@ -638,12 +638,12 @@
       {
         "phase": "Phase 3: Reactive Defense with Progressive Resistance",
         "focus": "Choosing the correct defense based on attack timing and position",
-        "description": "Partner applies the Kimura-to-Americana sequence at 60-80% resistance. Defender must read the attack stage and select the appropriate defense: straighten arm early, bridge mid-stage, or tap late. Partner varies timing and intensity. Track escape success rate and aim for 50%+ before advancing to live sparring."
+        "description": "Partner applies the Kimura-to-Americana sequence at 60-80% resistance. Defender must read the attack stage and select the appropriate defense: straighten arm early, bridge mid-stage, and tap at once when the elbow is pinned and the arm turns. Partner varies timing and intensity. Track escape success rate and aim for 50%+ before advancing to live sparring."
       },
       {
         "phase": "Phase 4: Positional Sparring from Kimura Trap",
         "focus": "Defending the full Kimura Trap submission system under live conditions",
-        "description": "Full resistance positional sparring starting from Kimura Trap Top vs Bottom. Defender must survive both Kimura and Americana threats while working to escape or recover guard. 3-minute rounds with role switching. Track which submission catches you and adjust defensive priorities accordingly."
+        "description": "Full resistance positional sparring starting from Kimura Trap Top vs Bottom. Defender works against both Kimura and Americana threats to escape or recover guard, and taps as soon as a turn cannot be stopped. 3-minute rounds with role switching. Track which submission catches you and adjust defensive priorities accordingly."
       }
     ],
     "clips": [

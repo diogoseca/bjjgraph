@@ -50,8 +50,8 @@ description: "The Armbar from North-South punishes an arm that leaves their body
     },
     {
       "@type": "HowToStep",
-      "name": "Apply breaking pressure",
-      "text": "Elevate your hips while pulling their wrist toward your chest and driving heels downward. The extension should be controlled and progressive, allowing time for the tap.",
+      "name": "Straighten the arm slowly",
+      "text": "Elevate your hips while pulling their wrist toward your chest and driving heels downward. Extend slowly, and stop when the arm is straight or gives no more before that: hold, wait for the tap, and let go at once.",
       "position": 6
     }
   ],
@@ -271,7 +271,7 @@ Mechanically, you anchor the wrist with a pistol grip, underhook the elbow to yo
 3. **Begin hip rotation**: Pivot your hips explosively toward their arm, swinging your far-side leg over their face. Your hip bone should move toward their shoulder as you rotate perpendicular to their body.
 4. **Position legs for control**: Land with your near-side leg across their chest below the armpit and far-side leg over their face. Pinch knees together tightly to clamp their shoulder and prevent sitting up.
 5. **Secure arm position**: Pull their wrist to your chest with their thumb pointing up toward the ceiling. Their elbow should rest on your hip bone or lower abdomen, creating the fulcrum for hyperextension.
-6. **Apply breaking pressure**: Elevate your hips while pulling their wrist toward your chest and driving heels downward. The extension should be controlled and progressive, allowing time for the tap.
+6. **Straighten the arm slowly**: Elevate your hips while pulling their wrist toward your chest and driving heels downward. Extend slowly, and stop when the arm is straight or gives no more before that: hold, wait for the tap, and let go at once.
 
 
 </section>

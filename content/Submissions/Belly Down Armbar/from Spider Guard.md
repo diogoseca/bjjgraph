@@ -107,7 +107,7 @@ The belly down armbar finish from Spider Guard exploits the inherent arm isolati
 
 What distinguishes this entry from other armbar setups is the seamless conversion from pushing frames to rotational hip movement. The spider guard grip structure means the opponent's arm is already extended and isolated before the armbar rotation begins, eliminating the common problem of arm retraction during setup. The feet-on-biceps control acts as a launching platform for the hip pivot that initiates the armbar sequence.
 
-Once the initial armbar position is secured, the attacker rotates to belly-down by turning toward the trapped arm. This prone finishing position removes the hitchhiker escape, eliminates stacking defense, and generates tremendous breaking pressure through hip extension against the pinned elbow. The attacker's entire body weight drives the extension rather than just hip elevation, making this finish particularly effective against larger or stronger opponents who might otherwise power out of a traditional supine armbar.
+Once the initial armbar position is secured, the attacker rotates to belly-down by turning toward the trapped arm. This prone finishing position removes the hitchhiker escape, eliminates stacking defense, and generates great pressure through a slow hip extension against the pinned elbow, making this finish particularly effective against larger or stronger opponents who might otherwise power out of a traditional supine armbar.
 
 **Starting Position**: [[Positions/Spider Guard]] · **From**: [[Positions/Spider Guard]] (Bottom)
 

@@ -139,7 +139,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Belly-down armbar finish",
-      "description": "When the opponent rolls to turtle during the finish attempt, follow the roll and end face-down with their arm extended between your legs. The belly-down position often provides stronger finishing mechanics because gravity assists your hip pressure and the opponent cannot stack.",
+      "description": "When the opponent rolls to turtle during the finish attempt, follow the roll and end face-down with their arm extended between your legs. The opponent cannot stack you there. Let the arm bend while you turn, carry your weight on your knees, and lower the hips slowly only once you both lie still.",
       "when_to_use": "When the opponent attempts a bridge-and-roll escape or turns to turtle during the standard armbar finish"
     },
     {
@@ -232,7 +232,7 @@
       {
         "counter": "Grip fighting: opponent clasps hands together (palm-to-palm or S-grip) to prevent arm extension",
         "effectiveness": "Medium",
-        "your_response": "Attack the grip with figure-four wrist control, peel fingers with one hand while maintaining hip pressure, or apply progressive hip bridge to exhaust their grip strength. Alternatively, switch to a bicep slicer by driving your wrist into their forearm crease.",
+        "your_response": "Attack the grip with figure-four wrist control, peel fingers with one hand, or wait with your hips still until their grip tires, and stop the moment it opens. Alternatively, switch to a bicep slicer by driving your wrist into their forearm crease.",
         "targets_outcome": "Armbar Control/Top"
       },
       {
@@ -244,7 +244,7 @@
       {
         "counter": "Bridge and roll: opponent bridges explosively toward the trapped arm side to roll through and land in top position",
         "effectiveness": "Low",
-        "your_response": "Maintain knee pinch and follow the roll without releasing grip. You end up in belly-down armbar position which is often a stronger finishing configuration. Continue the submission from the new angle.",
+        "your_response": "Keep the grip and the knee pinch, follow the roll and let the arm bend while you both turn. You end up in belly-down armbar position. Straighten the arm slowly again only once you both lie still.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -277,7 +277,7 @@
       {
         "error": "Rushing the finish with an explosive jerk rather than progressive pressure",
         "consequence": "Creates injury risk to the opponent's elbow, often triggers a panic defense that is harder to overcome than steady pressure, and may result in losing the grip entirely",
-        "correction": "Apply finishing pressure gradually over 2-3 seconds. Progressive loading fatigues the opponent's defensive grip and gives them time to tap safely while still being mechanically inescapable."
+        "correction": "Apply finishing pressure gradually over 2-3 seconds. That gives them time to tap safely while still being mechanically inescapable. If they still hold a grip, open it first."
       }
     ],
     "training_progressions": [
@@ -320,8 +320,8 @@
       },
       {
         "question": "Armbar Control, they S-grip: what do you use first to break it?",
-        "answer": "Attack the grip systematically: first, maintain hip bridge pressure to fatigue their grip over 5-10 seconds. If that fails, use one hand to peel their top hand's fingers while the other hand maintains wrist control. You can also wedge your wrist into the crease of their elbow to create a bicep slicer threat that forces them to release. A fourth option is switching to figure-four grip control and using rotational torque rather than linear extension to break the clasp.",
-        "answer_line": "Bridge pressure to fatigue grip",
+        "answer": "Attack the grip systematically: first, keep your hips still under the elbow and let their grip tire for 5-10 seconds. If that fails, use one hand to peel their top hand's fingers while the other hand maintains wrist control. You can also wedge your wrist into the crease of their elbow to create a bicep slicer threat that forces them to release. A fourth option is a figure-four grip on their wrist: turn it slowly toward their thumb side to open the clasp. The moment the grip opens, stop: the arm must not shoot straight.",
+        "answer_line": "Hips still, let their grip tire",
         "distractors": {
           "plausible": [
             "Sit up and punch the grip apart",
@@ -350,7 +350,7 @@
       },
       {
         "question": "Armbar control, they start the hitchhiker escape: what do you do?",
-        "answer": "Immediately clamp your top leg (the one crossing their face) tighter against their neck to block the rotational escape. If they continue turning, you have two options: follow their rotation by transitioning to a belly-down armbar position while maintaining grip, or abandon the armbar and swing your chest-side leg over their head to enter triangle control, which their turning motion actually facilitates. Do not try to force the standard finish against an active hitchhiker escape.",
+        "answer": "Immediately clamp your top leg (the one crossing their face) tighter against the side of their head to block the rotational escape. If they continue turning, you have two options: follow their rotation to a belly-down armbar position, keeping the grip but letting the arm bend, or abandon the armbar and swing your chest-side leg over their head to enter triangle control, which their turning motion actually facilitates. Do not try to force the standard finish against an active hitchhiker escape.",
         "answer_line": "Clamp face-leg, block rotation",
         "distractors": {
           "plausible": [
@@ -495,7 +495,7 @@
   "defender": {
     "name": "from Armbar Control Defender",
     "description": "Caught in Armbar Control, keep the arm bent and hold your own hand or lapel. The hitchhiker turns your thumb toward your head; stacking folds their hips.",
-    "overview": "Defending the Armbar Finish is one of the most time-critical defensive situations in Brazilian Jiu-Jitsu. Once the attacker has established Armbar Control and begins the finishing sequence, the defender operates within a rapidly closing window where every second of inaction brings the elbow closer to hyperextension. The defender's primary objective is preventing full arm extension while simultaneously working to dismantle the attacker's control system—specifically their hip proximity, knee pinch, leg control, and wrist grip.\n\nThe key defensive insight is that the armbar finish requires all five of the attacker's control checkpoints functioning simultaneously. Removing even one checkpoint—creating a hip gap, rotating the arm, clearing the leg from your face, breaking the wrist grip, or opening the knee pinch—degrades the finish enough to create an escape window. Effective defense layers multiple checkpoint disruptions rather than relying on a single explosive movement. The defender who bends the arm, clasps the hands, stacks the hips, and controls the face-side leg has addressed the entire finishing system.\n\nStrategically, the defender must recognize the difference between early-phase defense (attacker still tightening control) and late-phase defense (attacker actively bridging for the finish). Early defense permits grip fighting, positional adjustments, and systematic escape work. Late defense demands immediate action—either a committed hitchhiker escape, an explosive stack, or a tap. Attempting methodical defense against an actively loaded armbar is how elbows get injured. The defender's training must emphasize recognizing which phase they are in and selecting the appropriate defensive intensity.",
+    "overview": "Defending the Armbar Finish is one of the most time-critical defensive situations in Brazilian Jiu-Jitsu. Once the attacker has established Armbar Control and begins the finishing sequence, the defender operates within a rapidly closing window where every second of inaction brings the elbow closer to hyperextension. The defender's primary objective is preventing full arm extension while simultaneously working to dismantle the attacker's control system—specifically their hip proximity, knee pinch, leg control, and wrist grip.\n\nThe key defensive insight is that the armbar finish requires all five of the attacker's control checkpoints functioning simultaneously. Removing even one checkpoint—creating a hip gap, rotating the arm, clearing the leg from your face, breaking the wrist grip, or opening the knee pinch—degrades the finish enough to create an escape window. Effective defense layers multiple checkpoint disruptions rather than relying on a single explosive movement. The defender who bends the arm, clasps the hands, stacks the hips, and controls the face-side leg has addressed the entire finishing system.\n\nStrategically, the defender must recognize the difference between early-phase defense (attacker still tightening control) and late-phase defense (attacker actively bridging for the finish). Early defense permits grip fighting, positional adjustments, and systematic escape work. Late defense leaves one try, at once, and only while the arm is still bent. If the arm is straight, tap: fighting on in a loaded armbar is how elbows get injured. The defender's training must emphasize recognizing which phase they are in and selecting the appropriate defensive intensity.",
     "key_principles": [
       "Bend the trapped arm immediately and maintain flexion at all costs—a straight arm is a finished arm regardless of other defensive actions",
       "Clasp your hands or grip your own wrist to hold the bend; a thumb turned to the ceiling does not protect the elbow",
@@ -692,7 +692,7 @@
       {
         "phase": "Week 5-6",
         "focus": "Escape selection under progressive pressure",
-        "description": "Partner applies armbar finish with gradually increasing pressure (50-75%). Defender must read the attacker's control quality and select the appropriate escape: hitchhiker when legs are loose, stack when hips are accessible, grip defense when extension is imminent. Partner varies their finishing approach each repetition. Medium resistance with realistic timing but controlled force on the elbow."
+        "description": "Partner closes the armbar slowly and stops the moment the arm is straight; then tap. Defender must read the attacker's control quality and select the appropriate escape: hitchhiker when legs are loose, stack when hips are accessible, grip defense when extension is imminent. Partner varies their finishing approach each repetition. Medium resistance with realistic timing but controlled force on the elbow."
       },
       {
         "phase": "Week 7-8",

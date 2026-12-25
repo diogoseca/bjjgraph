@@ -228,7 +228,7 @@ From a systems perspective, the Gift Wrap RNC sits at the apex of the back attac
 
 - If the choking arm clears your chin, immediately grip fight the forearm before it seats fully
 
-- Tap early in training—the choke can produce unconsciousness in seconds once locked
+- Tap early—the choke can produce unconsciousness in seconds once locked
 
 
 ### Recognition Cues

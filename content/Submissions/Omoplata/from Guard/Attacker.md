@@ -57,7 +57,7 @@ description: "The Omoplata from Guard wraps their arm in a deep overhook, then m
     {
       "@type": "HowToStep",
       "name": "Control far arm and prevent escape adjustments",
-      "text": "Throughout the finish, use your free hand to control their far arm at the wrist or grabbing their belt/pants at the far hip. This prevents them from posting or rolling forward to escape. If they attempt to roll, you can ride the roll to sweep to mount or take their back. Maintain constant connection between your hips and their back.",
+      "text": "Throughout the finish, use your free hand to control their far arm at the wrist or grabbing their belt/pants at the far hip. This prevents them from posting or rolling forward to escape. If they attempt to roll, stop pushing your hips and ride the roll to sweep to mount or take their back. Maintain constant connection between your hips and their back.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "The Omoplata from Guard wraps their arm in a deep overhook, then m
       "name": "How is the omoplata both submission and sweep, and which defensive reactions create the sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Omoplata creates mechanical pressure that forces opponent into predictable reactions. When they feel shoulder pressure, most opponents will either roll forward over their trapped shoulder or turn away toward the trapped arm. The forward roll can be ridden to sweep to mount position while maintaining the leg triangle. The turning motion exposes their back for a back take. This dual-threat nature makes the Omoplata valuable even when the submission finish is low percentage - the position forces movement that creates scoring opportunities."
+        "text": "The Omoplata creates mechanical pressure that forces opponent into predictable reactions. When they feel shoulder pressure, most opponents will either roll forward over their trapped shoulder or turn away toward the trapped arm. The forward roll can be ridden to sweep to mount position with the leg triangle closed but without pushing your hips. The turning motion exposes their back for a back take. This dual-threat nature makes the Omoplata valuable even when the submission finish is low percentage - the position forces movement that creates scoring opportunities."
       }
     },
     {
@@ -300,7 +300,7 @@ The Omoplata from Guard is a versatile shoulder lock that attacks the opponent's
 4. **Establish leg triangle and hip connection**: Bring your opposite leg (right leg for their right arm) up and triangle your legs by placing your left ankle behind your right knee or by crossing your feet. Simultaneously, ensure your hips are tight to their back with no space. This connection prevents them from rolling forward to escape and creates the control frame for finishing. (Timing: 2-3 seconds to secure triangle)
 5. **Adjust base and sit up for finishing position**: Post your far hand on the mat for base and sit up perpendicular to your opponent. Walk your hips closer to their back if needed. Your leg over their shoulder should maintain downward pressure while your hips stay glued to their back. Break their opposite arm grip on the mat if they're posting, or control their far hip to prevent rolling. (Timing: 3-4 seconds to establish stable position)
 6. **Extend hips forward to apply shoulder lock**: With your base established and hips connected to their back, slowly extend your hips forward (not upward) while maintaining the leg triangle. This creates internal rotation and extension pressure on their shoulder joint. The finish is progressive - extend only until you feel resistance, then pause for the tap. Keep their arm trapped with your leg controlling above the elbow. (Timing: 3-5 seconds SLOW progressive pressure)
-7. **Control far arm and prevent escape adjustments**: Throughout the finish, use your free hand to control their far arm at the wrist or grabbing their belt/pants at the far hip. This prevents them from posting or rolling forward to escape. If they attempt to roll, you can ride the roll to sweep to mount or take their back. Maintain constant connection between your hips and their back. (Timing: Continuous throughout finish)
+7. **Control far arm and prevent escape adjustments**: Throughout the finish, use your free hand to control their far arm at the wrist or grabbing their belt/pants at the far hip. This prevents them from posting or rolling forward to escape. If they attempt to roll, stop pushing your hips and ride the roll to sweep to mount or take their back. Maintain constant connection between your hips and their back. (Timing: Continuous throughout finish)
 
 
 </section>
@@ -324,7 +324,7 @@ The Omoplata from Guard is a versatile shoulder lock that attacks the opponent's
 
 <p class="section-subtitle">How might your opponent defend against Omoplata from Guard?</p>
 
-- **Rolling forward over their trapped shoulder to relieve pressure** (Effectiveness: High) - Your Response: Recognize the roll early and ride with them while maintaining leg triangle and hip connection. As they roll, immediately take mount position or transition to their back. The roll attempt is actually a sweep opportunity - use your momentum to secure top position. → Leads to [[Positions/Closed Guard]]
+- **Rolling forward over their trapped shoulder to relieve pressure** (Effectiveness: High) - Your Response: Recognize the roll early and ride with them with the leg triangle closed but without pushing your hips. As they roll, immediately take mount position or transition to their back. The roll attempt is actually a sweep opportunity - use your momentum to secure top position. → Leads to [[Positions/Closed Guard]]
 - **Stacking you by driving weight forward and up before you establish position** (Effectiveness: High) - Your Response: Before they can stack, immediately shift your hips further to the side and use your bottom leg to push their hip away, creating space. Alternatively, switch to Triangle Choke by bringing your top leg across to their opposite shoulder, or transition to Armbar by extending their arm. → Leads to [[Positions/Closed Guard]]
 - **Extracting the trapped arm by pulling elbow back before leg triangle is secured** (Effectiveness: Medium) - Your Response: Tighten your overhook grip immediately and use your leg swing to trap their arm before they can extract. If they begin extracting, quickly transition to Triangle by adjusting your leg position, or pursue a back take as they turn away from the pressure. → Leads to [[Positions/Closed Guard]]
 - **Posting the far hand on mat for base and preventing the finish** (Effectiveness: Medium) - Your Response: Use your free hand to strip their posted grip by attacking their wrist or fingers. Alternatively, control their far hip with your hand, pulling them toward you to break their base. You can also use this as a Kimura opportunity on their posted arm. → Leads to [[game-over]]
@@ -364,7 +364,7 @@ The Omoplata from Guard is a versatile shoulder lock that attacks the opponent's
 - **Consequence**: You lose balance, cannot establish proper angle, and your leg position is too high to create effective shoulder pressure
 - **Correction**: Your leg should swing over the meat of their shoulder with your calf across their upper back, not over their head. The contact point is their shoulder, not their neck. This lower position gives you better leverage and control.
 
-### 6. Applying explosive or jerking motion during the finish in training
+### 6. Applying explosive or jerking motion during the finish
 
 - **Consequence**: SEVERE RISK: Immediate rotator cuff tear, shoulder dislocation, or labrum damage without warning
 - **Correction**: CRITICAL SAFETY: Apply pressure slowly over 3-5 seconds minimum. Extend hips in smooth, controlled motion and stop immediately at first resistance. In training, apply only enough pressure for partner to recognize the position - never finish fully. In competition too, build it slowly and hold at the first resistance.

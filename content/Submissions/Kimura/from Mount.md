@@ -289,7 +289,7 @@ The Kimura from Mount represents one of the highest-percentage shoulder lock att
 **Technical Mount Kimura**: From technical mount (one arm trapped under opponent's head), feed your hand under their near arm and establish figure-four grip. Use the head control to prevent rolling escapes while applying standard Kimura mechanics. This variation combines head and arm control for maximum submission security. (When to use: When opponent is defending on their side and you have established technical mount position)
 
 
-**Kimura to Back Take Transition**: When opponent defends the Kimura by rolling toward the trapped arm, maintain your figure-four grip and follow the roll. As they complete the roll to their stomach, release the bottom leg and take the back with seat belt control, keeping the Kimura grip active. This creates immediate submission opportunities from back control. (When to use: When opponent commits to rolling defense - use their momentum for positional advancement)
+**Kimura to Back Take Transition**: When opponent defends the Kimura by rolling toward the trapped arm, keep your figure-four grip closed without turning the arm and follow the roll. As they complete the roll to their stomach, release the bottom leg and take the back with seat belt control, keeping the Kimura grip active. This creates immediate submission opportunities from back control. (When to use: When opponent commits to rolling defense - use their momentum for positional advancement)
 
 
 

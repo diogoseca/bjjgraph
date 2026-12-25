@@ -286,7 +286,7 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 ## Variations
 
 
-**Belly-down armbar finish**: When the opponent rolls to turtle during the finish attempt, follow the roll and end face-down with their arm extended between your legs. The belly-down position often provides stronger finishing mechanics because gravity assists your hip pressure and the opponent cannot stack. (When to use: When the opponent attempts a bridge-and-roll escape or turns to turtle during the standard armbar finish)
+**Belly-down armbar finish**: When the opponent rolls to turtle during the finish attempt, follow the roll and end face-down with their arm extended between your legs. The opponent cannot stack you there. Let the arm bend while you turn, carry your weight on your knees, and lower the hips slowly only once you both lie still. (When to use: When the opponent attempts a bridge-and-roll escape or turns to turtle during the standard armbar finish)
 
 
 **Figure-four grip finish**: Secure a figure-four (kimura-style) grip on the opponent's wrist when standard two-hand wrist control is insufficient. Thread your outside arm under their forearm and grip your own wrist, creating a locked configuration that is significantly harder to break than a standard wrist grip. (When to use: When the opponent has strong grip-fighting defense or sweaty/slippery conditions make standard wrist control unreliable)

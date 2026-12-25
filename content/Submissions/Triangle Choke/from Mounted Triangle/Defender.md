@@ -67,7 +67,7 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
       "name": "Mounted triangle choke: what is the safest way to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap clearly and repeatedly using whatever limb has the most freedom of movement. Your free arm should tap the attacker's body, leg, or the mat with firm, unmistakable multiple taps. If both hands are trapped, tap with your feet on the mat or verbally say 'tap' loudly and clearly. Do not wait until you feel lightheaded to tap — blood chokes can cause unconsciousness within seconds of full bilateral compression. Tap as soon as you recognize you cannot escape and the choke is tightening. There is no advantage to waiting in training; early tapping protects your brain and builds trust with training partners."
+        "text": "Tap clearly and repeatedly using whatever limb has the most freedom of movement. Your free arm should tap the attacker's body, leg, or the mat with firm, unmistakable multiple taps. If both hands are trapped, tap with your feet on the mat or verbally say 'tap' loudly and clearly. Do not wait until you feel lightheaded to tap — blood chokes can cause unconsciousness within seconds of full bilateral compression. Tap as soon as you recognize you cannot escape and the choke is tightening. There is no advantage to waiting; early tapping protects your brain and builds trust with training partners."
       }
     },
     {
@@ -288,7 +288,7 @@ Defending the triangle choke from mounted triangle is among the most challenging
 - **When to use**: As soon as you feel the triangle configuration forming, before the attacker establishes the full lock and angle
 - **Targets**: [[Positions/Mount/Mounted Triangle]]
 - **If successful**: Prevents the attacker from establishing the finishing angle, buying time and potentially opening space for further escape
-- **Risk**: If the frame is weak or poorly placed, the attacker can re-settle and tighten. Energy expenditure is moderate.
+- **Risk**: If the frame is weak or poorly placed, the attacker can re-settle and tighten; if both sides of your neck are pressed, tap. Energy expenditure is moderate.
 
 ### 2. Explosive bridge toward the triangle lock side to sweep the attacker
 
@@ -360,7 +360,7 @@ Bridge once, when the attacker commits weight forward to close the lock and befo
 ### 3. Attempting to posture up or bench press the attacker off from bottom position
 
 - **Consequence**: Plays directly into the attacker's gravity advantage, wastes energy on an ineffective vertical escape, and may tighten the triangle by driving your shoulder deeper into your own neck
-- **Correction**: Focus on lateral movement through hip escapes and shrimping. You cannot out-muscle gravity from this position — space creation comes from hip movement, not vertical lifting.
+- **Correction**: Focus on lateral movement through hip escapes and shrimping. You cannot out-muscle gravity from this position — space creation comes from hip movement, not vertical lifting. Once both sides of your neck are pressed, tap.
 
 ### 4. Forgetting chin tuck and allowing head to drift into the optimal choking angle
 
@@ -386,7 +386,7 @@ Bridge once, when the attacker commits weight forward to close the lock and befo
 Partner establishes mounted triangle with no finishing pressure. Practice the defensive posture sequence: chin tuck, trapped arm protection, free arm frame placement. Hold for 30 seconds and reset. Builds comfort and automatic defensive responses in the position without submission threat.
 
 **Phase 2: Escape Technique Drilling** - Individual escape mechanics
-Drill each escape technique separately against light resistance: bridge and roll at 45 degrees, frame-and-shrimp lateral escape, and arm extraction with elbow-tight technique. Partner provides enough resistance to require correct mechanics but allows successful escapes. 8 repetitions per escape per side.
+Drill each escape technique separately, with the legs around your neck closed only loosely and never squeezed while you bridge: bridge and roll at 45 degrees, frame-and-shrimp lateral escape, and arm extraction with elbow-tight technique. Partner provides enough resistance to require correct mechanics but allows successful escapes. 8 repetitions per escape per side.
 
 **Phase 3: Reaction-Based Defense** - Reading attacker's movements and choosing correct defense
 Partner varies between finishing the triangle, transitioning to armbar, and adjusting angle. Defender practices reading these movements and selecting the appropriate defensive response in real time. Moderate resistance. Develops the decision-making skills needed for live defense.

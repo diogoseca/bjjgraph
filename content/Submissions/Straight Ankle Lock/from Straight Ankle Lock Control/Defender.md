@@ -341,7 +341,7 @@ Partner establishes straight ankle lock control at slow speed while you practice
 Practice boot defense, two-on-one grip fighting, hip rotation, and knee extraction as isolated techniques with a partner providing 30-50% resistance. Focus on proper mechanics of each defensive tool before combining them. Repeat each technique 15-20 times per session until the movement pattern becomes automatic.
 
 **Integrated Defense Phase** - Combining defensive tools into complete escape sequences under full resistance
-Positional sparring starting from established straight ankle lock control with full resistance. Practice chaining boot defense into grip fighting into hip rotation escape as a continuous sequence. Track escape success rate and average time to escape to measure improvement and identify which defensive stage needs the most development.
+Positional sparring starting from established straight ankle lock control with full resistance. Practice chaining boot defense into grip fighting into hip rotation escape as a continuous sequence. Track escape success rate and average time to escape to measure improvement and identify which defensive stage needs the most development. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses.
 
 
 

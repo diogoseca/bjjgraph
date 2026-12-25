@@ -53,7 +53,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force.",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to the point where the slack is gone. NEVER apply sudden rotational force.",
     "tap_signals": [
       "Verbal tap (primary signal)",
       "Physical hand tap on opponent or mat",
@@ -210,8 +210,8 @@
       {
         "step_number": 6,
         "action": "Initiate progressive hip rotation",
-        "description": "Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum in training, generating twisting force through the tibia into the knee ligaments.",
-        "timing": "5-7 seconds minimum in training"
+        "description": "Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum, in competition too, generating twisting force through the tibia into the knee ligaments.",
+        "timing": "At least 5-7 seconds, until the slack is gone"
       },
       {
         "step_number": 7,
@@ -428,7 +428,7 @@
       },
       {
         "question": "What training restrictions apply to heel hook practice and what belt level considerations exist?",
-        "answer": "Heel hooks should only be trained with explicit partner agreement and under instructor supervision during initial learning phases. Most traditional academies restrict heel hooks to brown belt and above in gi training, though no-gi competition rulesets vary by organization. Never apply sudden or explosive rotational force in training. Always use progressive pressure with a minimum of five to seven seconds from initial contact to maximum force. Only train with partners experienced in heel hook defense who understand proper tap timing and positional danger recognition.",
+        "answer": "Heel hooks should only be trained with explicit partner agreement and under instructor supervision during initial learning phases. Most traditional academies restrict heel hooks to brown belt and above in gi training, though no-gi competition rulesets vary by organization. Never apply sudden or explosive rotational force. Always use progressive pressure with a minimum of five to seven seconds from initial contact to the point where the slack is gone. Only train with partners experienced in heel hook defense who understand proper tap timing and positional danger recognition.",
         "safety_critical": true,
         "answer_line": "Consent, supervision, slow pressure",
         "distractors": {
@@ -535,7 +535,7 @@
     ],
     "escape_paths": [
       "Two-hand grip strip on the attacker's wrist followed by leg straightening and systematic extraction through hip escape and connection point clearing",
-      "Boot defense to neutralize immediate rotation, then backstep to clear the inside hook and recover standing base position",
+      "Boot defense before the heel turns, then backstep to clear the inside hook and recover standing base position",
       "Before the heel turns, roll in the direction they will turn it to relieve ligament pressure, then scramble to standing while stripping the remaining entanglement grips"
     ],
     "favorable_outcomes": [
@@ -661,7 +661,7 @@
       {
         "phase": "Phase 3: Integrated Escape Sequences",
         "focus": "Chaining defensive responses with systematic leg extraction",
-        "description": "Partner attacks with full technique at controlled intensity. Practice chaining defensive responses in sequence: boot defense to neutralize immediate rotation, grip strip to break heel control, then systematic leg extraction through hip escape and connection point clearing. Build fluid multi-step defensive sequences rather than isolated individual techniques."
+        "description": "Partner attacks with full technique at controlled intensity. Practice chaining defensive responses in sequence: boot defense before the heel turns, grip strip to break heel control, then systematic leg extraction through hip escape and connection point clearing. Build fluid multi-step defensive sequences rather than isolated individual techniques."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",

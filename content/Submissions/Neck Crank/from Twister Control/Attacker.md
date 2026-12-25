@@ -21,7 +21,7 @@ description: "The Neck Crank from Twister Control loads a spine the position has
     {
       "@type": "HowToStep",
       "name": "Confirm leg control and body rotation",
-      "text": "Before attempting the neck crank, verify that your leg hook is deep and secure on the opponent's trapped leg. Their spine should already be significantly rotated with hips and shoulders misaligned. If the rotation is insufficient, increase it by pulling the trapped leg further across your body before proceeding to head control.",
+      "text": "Before attempting the neck crank, verify that your leg hook is deep and secure on the opponent's trapped leg. Their spine should already be significantly rotated with hips and shoulders misaligned. If the rotation is insufficient, increase it slowly by pulling the trapped leg further across your body before proceeding to head control.",
       "position": 1
     },
     {
@@ -310,7 +310,7 @@ Attacking with the neck crank from Twister Control requires understanding that t
 
 <p class="section-subtitle">How do you execute Neck Crank from Twister Control step by step?</p>
 
-1. **Confirm leg control and body rotation**: Before attempting the neck crank, verify that your leg hook is deep and secure on the opponent's trapped leg. Their spine should already be significantly rotated with hips and shoulders misaligned. If the rotation is insufficient, increase it by pulling the trapped leg further across your body before proceeding to head control. (Timing: 0-3 seconds)
+1. **Confirm leg control and body rotation**: Before attempting the neck crank, verify that your leg hook is deep and secure on the opponent's trapped leg. Their spine should already be significantly rotated with hips and shoulders misaligned. If the rotation is insufficient, increase it slowly by pulling the trapped leg further across your body before proceeding to head control. (Timing: 0-3 seconds)
 2. **Establish chest-to-back pressure**: Drive your chest firmly into the opponent's upper back to eliminate any space between your bodies. This pressure serves two purposes: it prevents the opponent from turning to reduce rotation, and it creates a stable platform from which to attack the head. Your weight should feel oppressive against their shoulder blades. (Timing: 1-2 seconds)
 3. **Clear the opponent's defending arms**: The opponent will attempt to frame against your head control with their arms. Use your free hand to swim inside their frames, strip grips, or pin one arm against their body. You may also use your head and shoulder to pin their near arm while your hands work toward the head. Patience here prevents the grip from being shallow or compromised. (Timing: 3-8 seconds)
 4. **Secure primary grip on the head**: Thread your arm under the opponent's chin for the chin strap, across their face for the crossface, or behind their head depending on which opening they present. Lock a figure-four, gable grip, or clasped hands to create a mechanically strong connection. The grip must be deep enough that the opponent cannot simply pull your hand away. (Timing: 2-4 seconds)
@@ -342,7 +342,7 @@ Attacking with the neck crank from Twister Control requires understanding that t
 
 - **Hand fighting and grip stripping to prevent head control establishment** (Effectiveness: High) - Your Response: Be patient and use multiple grip attempts from different angles. Pin one defending arm with your shoulder or head while your hands work toward the chin. If hand fighting is too effective, consider transitioning to the classic Twister finish or calf slicer instead. → Leads to [[Positions/Twister Control]]
 - **Deep chin tuck pressing jaw to chest to deny chin strap access** (Effectiveness: Medium) - Your Response: Switch from chin strap to crossface variation, driving the forearm bone across the jaw line. Alternatively, use the behind-the-head pull which bypasses chin defense entirely. The chin tuck itself creates neck flexion that can be exploited by changing the angle of attack. → Leads to [[Positions/Twister Control]]
-- **Explosive roll or scramble sacrificing position to escape rotation** (Effectiveness: Medium) - Your Response: If the opponent rolls through, follow the roll maintaining your hooks and body connection. Be prepared to transition to back control or guillotine control if they expose their neck during the scramble. Prioritize maintaining leg control over finishing the crank. → Leads to [[Positions/Closed Guard]]
+- **Explosive roll or scramble sacrificing position to escape rotation** (Effectiveness: Medium) - Your Response: If the opponent rolls through, let go of the head at once and follow the roll with your hooks and body connection only. Be prepared to transition to back control or guillotine control if they expose their neck during the scramble. Prioritize maintaining leg control over finishing the crank. → Leads to [[Positions/Closed Guard]]
 - **Extracting the trapped leg to reduce overall body control** (Effectiveness: High) - Your Response: Immediately reinforce leg control by deepening your hook or transitioning to a different leg entanglement. If the leg is fully extracted, abandon the neck crank and transition to back control or a guillotine before the opponent can fully recover their posture and alignment. → Leads to [[Positions/Closed Guard]]
 
 
@@ -392,14 +392,14 @@ Attacking with the neck crank from Twister Control requires understanding that t
 **Phase 1: Grip Mechanics Isolation** - Developing each grip variation with proper hand placement and mechanical advantage
 Practice each grip variation (chin strap, crossface, behind-the-head) on a cooperative partner from established Twister Control. Focus purely on grip placement, depth, and lock quality without applying finishing pressure. Partner provides verbal feedback on grip tightness and placement accuracy. 10 repetitions per variation per side.
 
-**Phase 2: Progressive Pressure** - Learning to apply finishing force gradually and read the opponent's tolerance threshold
-From established Twister Control with grip secured, practice applying slowly increasing pressure while partner communicates comfort level in real time. Learn to feel the difference between muscle resistance and structural failure approaching. Partner taps at 50% of their actual threshold to build the habit of controlled progressive application.
+**Phase 2: Progressive Pressure** - Learning to move slowly and to stop at the first resistance of the neck
+From established Twister Control with grip secured, practice moving the head slowly until the neck first resists. Stop there, hold, and let go at the tap. Learn to feel that first resistance, and nothing beyond it. Partner taps as soon as the head begins to move, to build the habit on both sides.
 
 **Phase 3: Grip Transition Flow** - Flowing between grip variations based on defensive reactions
 Partner defends each grip variation in sequence—tucking chin, hand fighting, framing. Practice reading each defense and transitioning to the appropriate alternative grip without losing body control. Start at 30% speed and increase to 70% as transitions become fluid. Never exceed training intensity on the finish.
 
 **Phase 4: Live Situational Sparring** - Applying the complete neck crank system under resistance from established Twister Control
-Begin rounds from established Twister Control with partner defending at increasing intensity. Attacker must choose the correct grip variation, maintain body control, and finish with progressive pressure. Partner provides full defensive resistance including scramble attempts. Reset after each submission or escape. Strict safety protocols enforced by instructor supervision.
+Begin rounds from established Twister Control with partner defending at increasing intensity. Attacker must choose the correct grip variation, maintain body control, move slowly and stop at the first resistance of the neck. Partner provides full defensive resistance, and attacker lets go of the head whenever they scramble. Reset after each submission or escape. Strict safety protocols enforced by instructor supervision.
 
 
 

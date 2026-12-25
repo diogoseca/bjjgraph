@@ -33,31 +33,31 @@ description: "With the Ezekiel Choke from Closed Guard, you give up posture to a
     {
       "@type": "HowToStep",
       "name": "Position the blade forearm",
-      "text": "Slide the knife edge of your free forearm across the opponent's throat, threading it underneath their chin from the side of the neck. Angle your wrist so the bony radius bone contacts the carotid artery on the near side. If the opponent tucks their chin, use your sleeve-grip hand to momentarily lift their jaw and create the opening for the blade hand to pass underneath.",
+      "text": "Slide the knife edge of your free forearm underneath the opponent's chin from the side of the neck, past the windpipe. Angle your wrist so the bony radius bone contacts the carotid artery on the near side. If the opponent tucks their chin, use your sleeve-grip hand to momentarily lift their jaw and create the opening for the blade hand to pass underneath.",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Close the choking loop",
-      "text": "Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around the opponent's neck. Both forearms form a scissors-like structure with the throat trapped between them. Eliminate all slack by pulling your elbows tight to your body while maintaining forward chest pressure. The loop should feel snug against both carotid arteries with no room for the chin to re-enter.",
+      "text": "Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around the opponent's neck. Both forearms form a scissors-like structure with the neck between them. Eliminate all slack by pulling your elbows tight to your body while maintaining forward chest pressure. The loop should feel snug against both carotid arteries with no room for the chin to re-enter.",
       "position": 4
     },
     {
       "@type": "HowToStep",
-      "name": "Drop head and commit body weight",
-      "text": "Drop your head to the mat beside the opponent's head on the choking side, using your skull as a wedge to prevent them from turning their face toward you to relieve pressure. Commit your entire upper body weight forward and downward through the choking structure. This transforms the choke from an arm-strength squeeze into a full-body pressure mechanism that is far more powerful and sustainable.",
+      "name": "Lower your head and let your weight settle",
+      "text": "Lower your head to the mat beside the opponent's head on the choking side, using your skull as a wedge to prevent them from turning their face toward you to relieve pressure. Let your upper body weight settle slowly forward and downward through the choking structure. This transforms the choke from an arm-strength squeeze into a full-body pressure mechanism that is far more powerful and sustainable.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Finish with progressive squeeze",
-      "text": "Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while maintaining chest weight through the structure. The choke should tighten gradually over three to five seconds. Never spike or jerk the pressure. Monitor the opponent continuously for tap signals including hand taps, foot taps, verbal taps, or sudden loss of resistance throughout the finishing sequence.",
+      "text": "Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while maintaining chest weight through the structure. The choke should tighten gradually over three to five seconds. Never spike or jerk the pressure. Once the choke is closed, hold it and do not add to it. Monitor the opponent continuously for tap signals including hand taps, foot taps, verbal taps, or sudden loss of resistance throughout the finishing sequence.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Monitor response and release safely",
-      "text": "Throughout the finishing sequence, maintain awareness of all tap signals. Upon any indication of submission or distress, immediately release the blade forearm and sleeve grip and withdraw all pressure from the neck. Maintain your top position briefly to confirm the opponent is conscious and oriented. Verify verbally that they are okay before continuing training or resetting positions.",
+      "text": "Throughout the finishing sequence, maintain awareness of all tap signals. At any sign of submission or distress, or if they go limp or quiet, immediately release the blade forearm and sleeve grip and withdraw all pressure from the neck. Maintain your top position briefly to confirm the opponent is conscious and oriented. Verify verbally that they are okay before continuing training or resetting positions.",
       "position": 7
     }
   ],
@@ -109,7 +109,7 @@ description: "With the Ezekiel Choke from Closed Guard, you give up posture to a
       "name": "Ezekiel, Closed Guard: what is the most common finishing mistake?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common error is attempting to finish with arm strength alone rather than incorporating chest weight and head position. Without dropping the head beside the opponent's head and committing chest pressure forward through the choking structure, the forearms lack sufficient closing force to compress both carotids simultaneously. The correction is to use the entire upper body as a unified mechanism, driving weight through the choke rather than relying on an arm squeeze that fatigues quickly."
+        "text": "The most common error is attempting to finish with arm strength alone rather than incorporating chest weight and head position. Without dropping the head beside the opponent's head and committing chest pressure forward through the choking structure, the forearms lack sufficient closing force to compress both carotids simultaneously. The correction is to use the entire upper body as a unified mechanism, letting its weight settle slowly rather than relying on an arm squeeze that fatigues quickly."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "With the Ezekiel Choke from Closed Guard, you give up posture to a
       "name": "Ezekiel, Closed Guard: how do you adjust when they tuck the chin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the opponent tucks their chin, angle the blade hand entry from the side of the neck rather than attempting to drive directly over the chin. Use your sleeve-grip hand to momentarily push their jaw upward, creating a brief opening for the blade forearm to slide underneath to the throat. In some cases, the choke still applies effective pressure across the chin because the jaw transmits compressive force to the underlying carotid structures, though this is less clean than direct throat contact."
+        "text": "When the opponent tucks their chin, angle the blade hand entry from the side of the neck rather than attempting to drive directly over the chin. Use your sleeve-grip hand to momentarily push their jaw upward, creating a brief opening for the blade forearm to slide underneath to the side of the neck. In some cases, the choke still applies effective pressure across the chin because the jaw transmits compressive force to the underlying carotid structures, though this is less clean than contact at the side of the neck."
       }
     }
   ]
@@ -297,7 +297,7 @@ Attacking with the Ezekiel Choke from inside closed guard requires precise timin
 - Opponent's hands occupied with their own offensive grips rather than monitoring your hand position near their neck
 - Sufficient weight settled onto the opponent's chest to limit their hip mobility for sweep counters
 - Wide knee base established to maintain balance during the posture compromise required for the choke setup
-- Clear path for the blade forearm to cross the opponent's throat without obstruction from their chin or hands
+- Clear path for the blade forearm to pass under the opponent's chin without obstruction from their chin or hands
 
 
 </section>
@@ -312,11 +312,11 @@ Attacking with the Ezekiel Choke from inside closed guard requires precise timin
 
 1. **Establish the sleeve grip**: While inside the opponent's closed guard, thread your dominant hand four fingers deep into the cuff of your opposite sleeve. Disguise this motion as a gi adjustment to avoid alerting the defender. The grip must be secure with fingers curled around the inner seam of the cuff so it cannot be easily stripped by two-on-one grip fighting. (Timing: 1-3 seconds)
 2. **Settle chest weight forward**: Lower your chest onto the opponent's torso gradually, driving your hips forward to flatten their lower back against the mat. This reduces their hip mobility for sweep counters and brings your forearms within range of their neck. Keep your knees wide for base. Make this feel like a pressure adjustment rather than an attack commitment to maintain the element of surprise. (Timing: 2-4 seconds)
-3. **Position the blade forearm**: Slide the knife edge of your free forearm across the opponent's throat, threading it underneath their chin from the side of the neck. Angle your wrist so the bony radius bone contacts the carotid artery on the near side. If the opponent tucks their chin, use your sleeve-grip hand to momentarily lift their jaw and create the opening for the blade hand to pass underneath. (Timing: 1-2 seconds)
-4. **Close the choking loop**: Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around the opponent's neck. Both forearms form a scissors-like structure with the throat trapped between them. Eliminate all slack by pulling your elbows tight to your body while maintaining forward chest pressure. The loop should feel snug against both carotid arteries with no room for the chin to re-enter. (Timing: 1 second)
-5. **Drop head and commit body weight**: Drop your head to the mat beside the opponent's head on the choking side, using your skull as a wedge to prevent them from turning their face toward you to relieve pressure. Commit your entire upper body weight forward and downward through the choking structure. This transforms the choke from an arm-strength squeeze into a full-body pressure mechanism that is far more powerful and sustainable. (Timing: 1 second)
-6. **Finish with progressive squeeze**: Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while maintaining chest weight through the structure. The choke should tighten gradually over three to five seconds. Never spike or jerk the pressure. Monitor the opponent continuously for tap signals including hand taps, foot taps, verbal taps, or sudden loss of resistance throughout the finishing sequence. (Timing: 3-5 seconds)
-7. **Monitor response and release safely**: Throughout the finishing sequence, maintain awareness of all tap signals. Upon any indication of submission or distress, immediately release the blade forearm and sleeve grip and withdraw all pressure from the neck. Maintain your top position briefly to confirm the opponent is conscious and oriented. Verify verbally that they are okay before continuing training or resetting positions. (Timing: Immediate upon tap)
+3. **Position the blade forearm**: Slide the knife edge of your free forearm underneath the opponent's chin from the side of the neck, past the windpipe. Angle your wrist so the bony radius bone contacts the carotid artery on the near side. If the opponent tucks their chin, use your sleeve-grip hand to momentarily lift their jaw and create the opening for the blade hand to pass underneath. (Timing: 1-2 seconds)
+4. **Close the choking loop**: Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around the opponent's neck. Both forearms form a scissors-like structure with the neck between them. Eliminate all slack by pulling your elbows tight to your body while maintaining forward chest pressure. The loop should feel snug against both carotid arteries with no room for the chin to re-enter. (Timing: 1 second)
+5. **Lower your head and let your weight settle**: Lower your head to the mat beside the opponent's head on the choking side, using your skull as a wedge to prevent them from turning their face toward you to relieve pressure. Let your upper body weight settle slowly forward and downward through the choking structure. This transforms the choke from an arm-strength squeeze into a full-body pressure mechanism that is far more powerful and sustainable. (Timing: 1 second)
+6. **Finish with progressive squeeze**: Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while maintaining chest weight through the structure. The choke should tighten gradually over three to five seconds. Never spike or jerk the pressure. Once the choke is closed, hold it and do not add to it. Monitor the opponent continuously for tap signals including hand taps, foot taps, verbal taps, or sudden loss of resistance throughout the finishing sequence. (Timing: 3-5 seconds)
+7. **Monitor response and release safely**: Throughout the finishing sequence, maintain awareness of all tap signals. At any sign of submission or distress, or if they go limp or quiet, immediately release the blade forearm and sleeve grip and withdraw all pressure from the neck. Maintain your top position briefly to confirm the opponent is conscious and oriented. Verify verbally that they are okay before continuing training or resetting positions. (Timing: Immediate upon tap)
 
 
 </section>
@@ -342,7 +342,7 @@ Attacking with the Ezekiel Choke from inside closed guard requires precise timin
 
 - **Chin tuck to block forearm from crossing throat** (Effectiveness: High) - Your Response: Angle the blade hand entry from the side of the neck rather than over the chin. Use the sleeve-grip hand to push their jaw up momentarily to create the opening. If the chin tuck is established before you get the forearm across, consider abandoning and switching to a cross collar choke setup instead. → Leads to [[Positions/Closed Guard]]
 - **Two-on-one grip fighting to strip the sleeve grip** (Effectiveness: Medium) - Your Response: Thread the sleeve grip deeper with four fingers past the seam so it resists stripping. When they commit both hands to your sleeve, their neck is completely undefended for the blade hand entry. Their grip fighting actually creates the opening for the choke by removing both hands from the danger zone. → Leads to [[Positions/Closed Guard]]
-- **Hip bump sweep exploiting compromised posture** (Effectiveness: High) - Your Response: Keep knees wide and hips heavy when lowering for the choke to maintain a stable base. If you feel the opponent loading the hip bump, either abandon the choke and recover posture immediately, or accelerate the finish before the sweep develops. Never try to fight through a fully initiated hip bump while maintaining the choke grip. → Leads to [[Positions/Closed Guard]]
+- **Hip bump sweep exploiting compromised posture** (Effectiveness: High) - Your Response: Keep knees wide and hips heavy when lowering for the choke to maintain a stable base. If you feel the opponent loading the hip bump, abandon the choke and recover posture immediately instead of hurrying the finish. Never try to fight through a fully initiated hip bump while maintaining the choke grip. → Leads to [[Positions/Closed Guard]]
 - **Opening guard to attack with triangle or armbar** (Effectiveness: Medium) - Your Response: Once their guard opens, your sleeve-grip arm is effectively removed from the triangle equation. If you sense the guard opening, you can choose to abandon the Ezekiel and immediately transition to a guard pass since the guard is now open. Use the opening to your advantage rather than stubbornly pursuing the choke from a changing position. → Leads to [[Positions/Closed Guard]]
 
 
@@ -362,7 +362,7 @@ Attacking with the Ezekiel Choke from inside closed guard requires precise timin
 ### 2. Attempting to finish with arm strength alone without committing chest weight and head position
 
 - **Consequence**: Forearm squeeze alone lacks sufficient force to compress both carotid arteries, resulting in a painful but ineffective neck crank that the opponent can endure while working defensive counters
-- **Correction**: Drop your head beside the opponent's head and commit your entire upper body weight forward through the choking structure. The choke finishes through body weight mechanics, not arm squeeze. Think of your arms as the frame and your body weight as the force.
+- **Correction**: Lower your head beside the opponent's head and let your upper body weight settle slowly through the choking structure. The choke finishes through body weight mechanics, not arm squeeze. Think of your arms as the frame and your body weight as the force.
 
 ### 3. Rushing the setup before securing a deep, stable sleeve grip
 
@@ -379,10 +379,10 @@ Attacking with the Ezekiel Choke from inside closed guard requires precise timin
 - **Consequence**: Persisting with a recognized and defended Ezekiel burns time and energy while keeping you in a compromised posture. The opponent builds confidence in their defense and begins planning counter-attacks from the advantageous position your broken posture provides.
 - **Correction**: Develop the discipline to recognize when the setup window has closed and immediately recover posture. Pull your arms back, drive your forehead into their sternum, and re-establish upright posture. A fresh attempt later will be more effective than forcing a recognized one.
 
-### 6. Placing the blade forearm across the chin or jawline instead of the throat
+### 6. Placing the blade forearm across the chin or jawline instead of under the chin at the side of the neck
 
 - **Consequence**: Creates a jaw crush rather than a blood choke, which is painful but does not produce the rapid arterial compression needed for a clean finish. The opponent can often endure jaw pressure long enough to work a defensive escape.
-- **Correction**: Angle the wrist so the bony knife edge of the forearm slides beneath the chin to contact the soft tissue of the throat directly. Use the sleeve-grip hand to push the jaw up if needed to create the pathway for proper forearm placement on the neck.
+- **Correction**: Angle the wrist so the bony knife edge of the forearm slides beneath the chin to the side of the neck, past the windpipe. Use the sleeve-grip hand to push the jaw up if needed to create the pathway for proper forearm placement on the neck.
 
 
 

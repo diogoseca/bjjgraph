@@ -316,11 +316,11 @@ The Armbar from Mount represents one of the most fundamental and high-percentage
 
 <p class="section-subtitle">How might your opponent defend against Armbar from Mount?</p>
 
-- **Pulling arm free before leg swing** (Effectiveness: High) - Your Response: Maintain two-on-one wrist control with maximum grip strength. Keep their elbow pinched to your chest and shift your weight onto the trapped arm. If they begin to escape, abandon the armbar and return to mount rather than losing position completely. Alternatively, chain to triangle or Americana attacks. → Leads to [[Positions/Mount]]
+- **Pulling arm free before leg swing** (Effectiveness: High) - Your Response: Maintain two-on-one wrist control with maximum grip strength. Keep their elbow pinched to your chest and keep your weight on their body. If they begin to escape, abandon the armbar and return to mount rather than losing position completely. Alternatively, chain to triangle or Americana attacks. → Leads to [[Positions/Mount]]
 - **Stacking and driving forward during transition** (Effectiveness: High) - Your Response: As opponent stacks, maintain wrist control and use their forward momentum to pivot underneath them, often resulting in a sweep to mounted armbar position. Alternatively, release one leg and use the underhook to take the back as they drive forward. Never try to force the armbar against a successful stack. → Leads to [[Positions/Mount]]
 - **Tucking elbow and making fist to prevent extension** (Effectiveness: Medium) - Your Response: First ensure knees are squeezed tightly together to control their head. Then use both hands to peel their grip open - one hand controlling the wrist, the other hand prying fingers away from the palm. Alternatively, adjust angle by walking your shoulders toward their head to change the leverage point and break the grip. If defense persists, transition to omoplata or triangle. → Leads to [[Positions/Mount]]
 - **Turning into you to release pressure** (Effectiveness: Medium) - Your Response: Squeeze knees together more tightly to prevent head movement. If they manage to turn slightly, slide your bottom leg under their head deeper and consider transitioning to triangle position. Maintain wrist control throughout. You can also walk your hips closer to their shoulder to cut off the turning angle. → Leads to [[Positions/Closed Guard]]
-- **Grabbing your gi pants or belt during transition** (Effectiveness: Low) - Your Response: Once in full armbar position with both legs secured, opponent's grip becomes largely irrelevant. Focus on proper hip extension rather than trying to break their defensive grip. The submission force comes from your hips, not from pulling their arm. If needed, adjust your angle slightly to increase pressure despite the grip. → Leads to [[game-over]]
+- **Grabbing your gi pants or belt during transition** (Effectiveness: Low) - Your Response: Once in full armbar position with both legs secured, this grip only delays the finish. Keep your hips still and peel it open first: if it breaks under your hips, the arm shoots straight. Only then raise your hips slowly. The force comes from your hips, not from pulling their arm. → Leads to [[game-over]]
 
 
 </section>
@@ -354,7 +354,7 @@ The Armbar from Mount represents one of the most fundamental and high-percentage
 ### 5. Jerking or spiking the armbar suddenly
 
 - **Consequence**: CRITICAL INJURY RISK - Can cause immediate elbow dislocation or ligament rupture requiring surgery
-- **Correction**: ALWAYS apply progressive pressure over 3-5 seconds minimum in training. Extend hips smoothly and steadily. In competition too the extension stays smooth and slow; in training a sudden one is the most common cause of serious elbow injuries. Respect your training partners' safety.
+- **Correction**: ALWAYS apply progressive pressure over 3-5 seconds minimum. Extend hips smoothly and steadily. In competition too the extension stays smooth and slow; in training a sudden one is the most common cause of serious elbow injuries. Respect your training partners' safety.
 
 ### 6. Failing to control opponent's head with knees
 

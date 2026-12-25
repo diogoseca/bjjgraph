@@ -52,7 +52,7 @@
         "recovery_time": "4-6 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. This is NOT a technique to 'snap on' in training.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. This is NOT a technique to 'snap on'.",
     "tap_signals": [
       "Verbal tap (say 'tap' loudly)",
       "Physical hand tap on partner or mat (multiple taps)",
@@ -344,7 +344,7 @@
         "distractors": {
           "plausible": [
             "Release knee first, then toe",
-            "Release everything at once fast"
+            "Ease the turn off over some seconds"
           ],
           "trap": [
             "Keep torque on until they relax"
@@ -632,7 +632,7 @@
       {
         "phase": "Phase 3 - Escape Under Pressure",
         "focus": "Executing escape sequences against moderate resistance with correct tap timing",
-        "description": "Partner applies the toe hold at moderate speed with graduated rotational pressure. Practice the full defensive sequence: recognition, prevention attempt, grip strip attempt, leg straightening escape, and rolling escape. Critically, practice tapping at the correct moment when pressure reaches the ankle rather than fighting past the safe threshold."
+        "description": "Partner closes the grip slowly and does not turn the foot while you escape. Practice the full defensive sequence: recognition, prevention attempt, grip strip attempt, leg straightening escape, and rolling escape. Then partner starts to turn the foot very slowly, and you tap at once: every escape belongs before the foot turns."
       },
       {
         "phase": "Phase 4 - Integrated Defense in Live Training",

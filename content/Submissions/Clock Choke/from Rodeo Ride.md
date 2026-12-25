@@ -286,7 +286,7 @@ This submission is most effective when chained with other Rodeo Ride attacks—t
 
 - Sit-back to closed guard by dropping hips to the mat and threading legs between you and the attacker, collapsing the turtle structure that the choke requires
 
-- Granby roll away from the choking side to invert and face the opponent, disrupting the walking arc angle and creating guard recovery opportunity
+- Granby roll away from the choking side, only while the collar is still loose, to invert and face the opponent, disrupting the walking arc angle and creating guard recovery opportunity
 
 - Explosive technical stand-up by posting the far-side hand, stripping the collar grip, and driving to standing position while the attacker's base is transitioning
 

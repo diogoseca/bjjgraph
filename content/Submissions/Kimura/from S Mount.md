@@ -185,7 +185,7 @@ This submission chains naturally with the armbar from S Mount, creating a powerf
 
 - Treat the Kimura and armbar as a linked pair - threaten one to open the other based on defensive response
 
-- Control the pace of rotation progressively in training, never jerking or spiking the shoulder joint
+- Control the pace of rotation progressively, never jerking or spiking the shoulder joint
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -267,7 +267,7 @@ This submission chains naturally with the armbar from S Mount, creating a powerf
 
 - Hip escape toward opponent's legs during grip transition to recover closed guard position
 
-- Bridge and turn to disrupt S Mount angle, then extract trapped arm and recover to half guard or mount bottom
+- Before the rotation begins, bridge and turn to disrupt the S Mount angle, then extract trapped arm and recover to half guard or mount bottom
 
 - Pull trapped arm back aggressively during opponent's grip change and immediately frame to create distance
 
@@ -286,7 +286,7 @@ This submission chains naturally with the armbar from S Mount, creating a powerf
 **Kimura to Armbar Chain**: Using the Kimura grip threat to force opponent to straighten their arm, then immediately transitioning to armbar finish as they extend (When to use: When opponent has strong rotational defense and begins extending arm to relieve Kimura pressure)
 
 
-**Belly-Down Kimura Transition**: Stepping over to belly-down position while maintaining figure-four grip to finish with gravity-assisted rotation when standard S Mount finish stalls (When to use: When opponent is strong enough to resist rotation from standard S Mount angle and you need additional leverage)
+**Belly-Down Kimura Transition**: Stepping over to belly-down position while maintaining figure-four grip and turning slowly from there when the standard S Mount finish stalls, with your weight on your knees and not on the arm (When to use: When opponent is strong enough to resist rotation from standard S Mount angle and you need additional leverage)
 
 
 

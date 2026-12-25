@@ -179,7 +179,7 @@
       {
         "step_number": 5,
         "action": "Break defensive grip connections",
-        "description": "If the opponent clasps their hands together or grabs their own body, use combined leg pressure and hip driving to peel their defensive grip apart. Push your knee into their arm while pulling the figure-four toward your hip to separate their hands and expose the shoulder.",
+        "description": "If the opponent clasps their hands together or grabs their own body, use your legs to peel their defensive grip apart. Push your knee into their arm while the figure-four stays still, and stop the moment their hands come apart.",
         "timing": "3-8 seconds"
       },
       {
@@ -205,7 +205,7 @@
       {
         "counter": "Clasping hands together in a defensive grip to prevent rotation",
         "effectiveness": "Medium",
-        "your_response": "Hip escape deeper to increase mechanical advantage, then use knee pressure against their top arm while pulling the figure-four toward your hip. Alternatively, switch to attacking the grip connection point with your legs.",
+        "your_response": "Hip escape deeper to increase mechanical advantage, then use knee pressure against their top arm while the figure-four stays still, and stop the moment the hands come apart. Alternatively, switch to attacking the grip connection point with your legs.",
         "targets_outcome": "New York Control/Bottom"
       },
       {
@@ -217,7 +217,7 @@
       {
         "counter": "Rolling toward the Kimura side to relieve shoulder pressure",
         "effectiveness": "Low",
-        "your_response": "Follow the roll by maintaining the figure-four grip and transitioning to top position. Their roll gives you a sweep opportunity where you end up in a mounted Kimura position with the grip already established.",
+        "your_response": "Follow the roll with the figure-four grip closed but without turning the arm, and come to top position. Their roll gives you a sweep opportunity where you end up in a mounted Kimura position with the grip already established.",
         "targets_outcome": "New York Control/Bottom"
       }
     ],
@@ -374,10 +374,10 @@
         "distractors": {
           "plausible": [
             "Ease the pressure off gradually",
-            "Unlock grip the moment they tap"
+            "Wait for a second tap, then unlock"
           ],
           "trap": [
-            "Let the arm spring back freely"
+            "Turn a little more, then let go"
           ]
         }
       },
@@ -501,7 +501,7 @@
     "escape_paths": [
       "Extract arm by straightening and pulling back while recovering posture, returning to standard New York Control top defense",
       "Stack and circle toward the trapped arm to collapse the finishing angle, then drive forward to pass guard",
-      "Roll toward the Kimura direction to relieve shoulder pressure and scramble to a neutral position"
+      "Before the arm is being turned, roll toward the Kimura direction and scramble to a neutral position; once it turns, tap"
     ],
     "favorable_outcomes": [
       {
@@ -617,7 +617,7 @@
       {
         "phase": "Phase 2: Grip Defense and Posture Recovery",
         "focus": "Clasping defense combined with systematic posture recovery",
-        "description": "Partner establishes the figure-four grip while you practice clasping hands and immediately working posture recovery through stacking and circling. Partner applies moderate rotational pressure. Success measured by ability to recover posture before grip breaks."
+        "description": "Partner establishes the figure-four grip while you practice clasping hands and immediately working posture recovery through stacking and circling. Partner applies moderate rotational pressure. Success measured by ability to recover posture before grip breaks. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 3: Live Defensive Sparring",

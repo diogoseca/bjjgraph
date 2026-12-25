@@ -218,7 +218,7 @@ Finishing mechanics require precise bilateral compression of both carotid arteri
 
 - **Control opponent's defending hands**: Use the under-arm hand to strip or pin the opponent's near-side defending hand away from their neck....
 
-- **Thread choking forearm under the chin**: Drive the forearm blade diagonally across the anterior neck, sliding under the chin from the choking...
+- **Thread choking forearm under the chin**: Slide the forearm blade under the chin from the choking side, past the windpipe to the far side of t...
 
 - **Sink forearm blade to proper depth**: Continue threading the choking arm until the crook of your elbow is centered directly under the oppo...
 
@@ -311,7 +311,7 @@ Finishing mechanics require precise bilateral compression of both carotid arteri
 **Short Choke with Gable Grip**: A direct finish where the choking arm threads under the chin and the hands clasp in a gable grip against the side of the opponent's neck rather than threading behind the head. Generates pressure through squeezing the grip tight against the neck while expanding the chest. (When to use: When the opponent defends the hand going behind their head by tucking their chin to their chest or trapping your locking arm. The short choke bypasses the need for head access entirely.)
 
 
-**Palm-to-Palm Pressure Variation**: Both hands clasp directly in front of the opponent's throat in a palm-to-palm or S-grip without completing the full figure-four. Used as transitional pressure that forces the opponent to address the choking threat, often opening the pathway to establish the full figure-four. (When to use: As an intermediate step when the opponent is actively defending but you have partial arm depth under the chin. Apply pressure to force a reaction, then upgrade to the full figure-four when their hands move to address the squeeze.)
+**Palm-to-Palm Pressure Variation**: Both hands clasp beside the opponent's neck in a palm-to-palm or S-grip, with the elbow crook under the chin and nothing on the windpipe, without completing the full figure-four. It holds the place until the way to the full figure-four opens. (When to use: As an intermediate step when the opponent is actively defending but you have partial arm depth under the chin. Hold it without squeezing, then upgrade to the full figure-four when their hands move to address the squeeze.)
 
 
 

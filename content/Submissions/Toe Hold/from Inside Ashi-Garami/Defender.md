@@ -67,7 +67,7 @@ description: "Defend against the toe hold from Inside Ashi-Garami with recogniti
       "name": "Toe Hold, fully locked and rotating: what is the safest response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately using any available signal - verbal tap, hand tap on the attacker or mat, or foot tap with the free leg. The toe hold attacks ankle ligaments that provide minimal warning before structural failure. There is no safe way to power through a locked toe hold with rotational pressure already being applied. Tapping early is always the correct decision in training. You can work on earlier defenses - toe curling and grip fighting - to prevent the situation from reaching this point in future training."
+        "text": "Tap immediately using any available signal - verbal tap, hand tap on the attacker or mat, or foot tap with the free leg. The toe hold attacks ankle ligaments that provide minimal warning before structural failure. There is no safe way to power through a locked toe hold with rotational pressure already being applied. Tapping early is always the correct decision. You can work on earlier defenses - toe curling and grip fighting - to prevent the situation from reaching this point in future training."
       }
     },
     {

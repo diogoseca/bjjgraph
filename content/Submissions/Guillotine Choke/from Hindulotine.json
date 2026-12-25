@@ -151,12 +151,12 @@
       {
         "step_number": 5,
         "action": "Close space gradually",
-        "description": "Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank."
+        "description": "Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank. When the space is gone on both sides of the neck, hold still and wait for the tap."
       },
       {
         "step_number": 6,
         "action": "Release the neck",
-        "description": "Open both hands and remove body pressure immediately on a tap."
+        "description": "Open both hands and remove body pressure immediately at a tap, or if they go limp or quiet."
       }
     ],
     "common_counters": [

@@ -250,11 +250,11 @@ From a biomechanical standpoint, the spinning armbar exploits the principle that
 ### Escape Paths
 
 
-- Stack and drive forward to compress the attacker's hips flat to the mat, eliminating the hip elevation needed for extension, then walk your body around toward their head to extract the arm
+- While your arm is still bent, stack and drive forward to compress the attacker's hips flat to the mat, eliminating the hip elevation needed for extension, then walk your body around toward their head to extract the arm
 
 - Clasp your hands together in a defensive grip (gable grip or S-grip) to prevent arm extension, then use the connected grip to create time while you posture up and drive into the attacker to collapse their leg control
 
-- Hitchhiker escape by rotating your thumb toward the mat and turning your body to face the attacker, sliding your elbow free as you spin toward them and immediately establishing top pressure
+- While your elbow is still bent, hitchhiker escape by rotating your thumb toward the mat and turning your body to face the attacker, sliding your elbow free as you spin toward them and immediately establishing top pressure
 
 - Step over the attacker's head with your far leg, using the leg-over motion to create the angle needed to extract your arm while transitioning to side control
 
@@ -273,7 +273,7 @@ From a biomechanical standpoint, the spinning armbar exploits the principle that
 **Spinning Armbar from Mount**: From mount, isolate one of opponent's arms by controlling the wrist and driving your knee up near their head on that side. Step over their head with your far leg and spin your body toward their legs while keeping their arm trapped. Complete the rotation by sitting back into armbar position. Often set up by threatening the Americana or transitioning from high mount. (When to use: When opponent defends traditional mount armbars by keeping elbows tight or when you need a dynamic finish from a controlling position. Excellent against defensive guard players who are good at defending static mount attacks.)
 
 
-**Spinning Armbar from Standing**: From standing position, secure a grip on opponent's arm with both hands (common in clinch situations or after grip fighting). Pull their arm extended while stepping in close, then drop your weight and spin underneath their arm as you fall. Your rotation brings you to your back with their arm trapped for the finish. Requires excellent timing and commitment. (When to use: In scramble situations, during takedown attempts, or when both competitors are standing and grip fighting. Particularly effective as a counter to certain takedown entries or when opponent overextends with a reaching grip.)
+**Spinning Armbar from Standing**: From standing position, secure a grip on opponent's arm with both hands (common in clinch situations or after grip fighting). Pull the arm to your chest while stepping in close and keep it bent, then sit down under them and spin; put no pressure on the arm until you lie still. Your rotation brings you to your back with their arm trapped for the finish. Requires excellent timing and commitment. (When to use: In scramble situations, during takedown attempts, or when both competitors are standing and grip fighting. Particularly effective as a counter to certain takedown entries or when opponent overextends with a reaching grip.)
 
 
 **Rolling Spinning Armbar from Turtle**: When opponent is in turtle position, control their far arm and thread your legs underneath their body. Roll forward over your own shoulder while maintaining arm control, using the momentum to complete the spin and land in armbar position. This variation combines a forward roll with the spinning mechanics. (When to use: When attacking turtle position and opponent is defending by keeping their arms tight. The rolling motion creates unexpected attack angles and can catch defensive turtles by surprise.)

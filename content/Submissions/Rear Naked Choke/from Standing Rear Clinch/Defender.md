@@ -259,7 +259,7 @@ Defending the Standing RNC from Rear Clinch demands immediate recognition of the
 - Fight the choking arm grip during the transition phase before the figure-four locks, when the arm is most vulnerable to stripping and the choke mechanics are incomplete
 - Create angles through deliberate hip movement and direction changes to exploit the inherent instability of standing back control and change the choking arm angle
 - Use two-on-one grip control on the choking arm wrist as the primary defensive hand position, committing both hands to preventing the most dangerous threat
-- Consider controlled descent to turtle or seated position when standing defense is failing, to access ground-based defensive tools with better leverage and stability
+- Consider controlled descent to turtle or seated position when standing defense is failing and the figure-four is not locked yet, to access ground-based defensive tools with better leverage and stability
 - Maintain composure under pressure—panic accelerates the finish by causing inefficient energy expenditure and predictable defensive movements the attacker can anticipate
 - Address threats in order of immediacy: protect neck first, strip choking grips second, address hooks or body control third, attempt positional escape fourth
 
@@ -356,7 +356,7 @@ Execute successful hip escape and shoulder rotation to face the opponent while b
 ### 3. Fighting the choke by pulling straight down on the opponent's forearm with one hand
 
 - **Consequence**: One hand cannot overcome the mechanical advantage of the opponent's locked figure-four and chest expansion, resulting in wasted energy and a false sense of defensive security while the choke tightens
-- **Correction**: Always use two-on-one grip control on the choking arm wrist, committing both hands to the most dangerous threat. The combined force of both arms on the weakest point of their grip chain (the wrist) is the highest-percentage defense
+- **Correction**: Always use two-on-one grip control on the choking arm wrist, committing both hands to the most dangerous threat. The combined force of both arms on the weakest point of their grip chain (the wrist) is the highest-percentage defense, until the figure-four locks: then tap
 
 ### 4. Ignoring hooks and body control while focusing exclusively on the choking arm
 

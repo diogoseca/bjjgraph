@@ -179,7 +179,7 @@ Strategically, this submission creates a cascading dilemma: defending the triang
 
 - Thread the choking arm deep under the chin before attempting to close the grip—depth determines finishing power
 
-- Squeeze the triangle tighter when the opponent defends the RNC to create a compounding pressure dilemma
+- Close the triangle slowly when the opponent defends the RNC, so that they have two chokes to answer
 
 - Keep your chest glued to the opponent's back throughout the finishing sequence to prevent rotation escapes
 
@@ -197,7 +197,7 @@ Strategically, this submission creates a cascading dilemma: defending the triang
 
 - **Control the Free Arm**: Use your non-choking hand to grab your opponent's free wrist or bicep. Pin it to their body or push ...
 
-- **Thread Choking Arm Under Chin**: Slide your choking forearm under the opponent's chin from the trapped-arm side. Drive your wrist bon...
+- **Thread Choking Arm Under Chin**: Slide your choking forearm under the opponent's chin from the trapped-arm side. Take your wrist unde...
 
 - **Establish Figure-Four Grip**: Release the free-arm control and immediately place that hand on the back of the opponent's head or y...
 

@@ -87,7 +87,7 @@ description: "The Banana Split pulls the legs apart from the truck or the lockdo
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Banana Split",
-  "description": "The Banana Split is a compression submission that pries an opponent's legs apart from the truck or lockdown, over-stretching the hip adductors and groin beyond their range until the splitting pressure forces a tap.",
+  "description": "The Banana Split is a compression submission that pries an opponent's legs apart from the truck or lockdown, stretching the hip adductors and groin slowly to the end of their range, where the attacker holds and waits for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -100,7 +100,7 @@ description: "The Banana Split pulls the legs apart from the truck or the lockdo
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "What is the Banana Split?", "acceptedAnswer": { "@type": "Answer", "text": "The Banana Split is a compression submission that pries an opponent\u0027s legs apart from the truck or lockdown, over-stretching the hip adductors and groin beyond their range until the splitting pressure forces a tap." } },
+    { "@type": "Question", "name": "What is the Banana Split?", "acceptedAnswer": { "@type": "Answer", "text": "The Banana Split is a compression submission that pries an opponent\u0027s legs apart from the truck or lockdown, stretching the hip adductors and groin slowly to the end of their range, where the attacker holds and waits for the tap." } },
     { "@type": "Question", "name": "What positions can you finish the Banana Split from?", "acceptedAnswer": { "@type": "Answer", "text": "You can finish the Banana Split from Truck." } },
     { "@type": "Question", "name": "Is the Banana Split dangerous?", "acceptedAnswer": { "@type": "Answer", "text": "Banana Split targets the Hip adductors, groin, and lower back. Primary risk: Groin muscle tear or strain. Tap early and release immediately on the tap." } }
   ]
@@ -112,7 +112,7 @@ description: "The Banana Split pulls the legs apart from the truck or the lockdo
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Banana Split is a compression submission that pries an opponent's legs apart from the truck or lockdown, over-stretching the hip adductors and groin beyond their range until the splitting pressure forces a tap.**
+**The Banana Split is a compression submission that pries an opponent's legs apart from the truck or lockdown, stretching the hip adductors and groin slowly to the end of their range, where the attacker holds and waits for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Compression</span>
 <span class="meta-chip">Groin Stretch</span>

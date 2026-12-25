@@ -196,13 +196,13 @@
       {
         "step_number": 6,
         "action": "Rotate to belly down position",
-        "description": "Roll toward the opponent's legs while maintaining wrist control and knee squeeze. Your chest should rotate to face the mat as your body weight transfers onto the opponent's back and trapped arm. Keep the wrist pulled tight against your chest throughout the rotation to prevent any slack in the arm.",
+        "description": "Roll toward the opponent's legs while maintaining wrist control and knee squeeze. Your chest should rotate to face the mat as your weight moves onto your knees and feet, not onto the trapped arm. Keep the wrist pulled tight against your chest throughout the rotation to prevent any slack in the arm.",
         "timing": "1-3 seconds"
       },
       {
         "step_number": 7,
         "action": "Settle weight and establish base",
-        "description": "Once belly down, spread your legs slightly for base and press your hips down to pin the opponent flat. Your body weight should be centered over the trapped arm. Ensure the elbow joint remains aligned against your hip crease and the opponent cannot create any rotational movement.",
+        "description": "Once belly down, spread your legs slightly for base and keep your weight on your knees and feet. Your hips touch the trapped arm and do not press yet. Ensure the elbow joint remains aligned against your hip crease and the opponent cannot create any rotational movement.",
         "timing": "1-2 seconds"
       },
       {
@@ -234,7 +234,7 @@
       {
         "counter": "Opponent clasps hands together or grabs own wrist to prevent arm extension once in belly down position",
         "effectiveness": "Low",
-        "your_response": "Press your hips down slowly to load the grip, and peel it. Alternatively, switch to a two-on-one wrist peel or transition to a triangle by releasing one leg and threading it under the defending arm",
+        "your_response": "Keep your hips still and peel the grip finger by finger. Alternatively, switch to a two-on-one wrist peel or transition to a triangle by releasing one leg and threading it under the defending arm",
         "targets_outcome": "Closed Guard/Top"
       }
     ],
@@ -376,7 +376,7 @@
         "distractors": {
           "plausible": [
             "Release knees before the wrist",
-            "Let go of everything at once"
+            "Ease the wrist off little by little"
           ],
           "trap": [
             "Hold briefly to confirm tap"
@@ -385,7 +385,7 @@
       },
       {
         "question": "They try a hitchhiker escape during your belly down armbar finish — how do you keep control?",
-        "answer": "Follow their rotation by adjusting your hip position to maintain perpendicular pressure on the elbow joint. Keep your knees pinched tightly and walk your hips toward their head to close any gap they create during the roll. The belly down position naturally resists hitchhiker escapes better than the supine armbar, but you must actively track their rotational movement to stay aligned with the elbow.",
+        "answer": "Follow their rotation by adjusting your hip position, and do not press on the elbow while they turn. Keep your knees pinched tightly and walk your hips toward their head to close any gap they create during the roll. The belly down position naturally resists hitchhiker escapes better than the supine armbar, but you must actively track their rotational movement to stay aligned with the elbow. Press again, slowly, only once you both lie still.",
         "safety_critical": false,
         "answer_line": "Track rotation, stay perpendicular",
         "distractors": {
@@ -415,9 +415,9 @@
       },
       {
         "question": "They grab their own wrist during your belly down armbar finish — what is the correct response?",
-        "answer": "Use a systematic grip-breaking approach. Press your hips down slowly to load the grip and create separation between their clasped hands. Apply a two-on-one peel by isolating the defending hand's fingers and peeling them off one side at a time. Alternatively, transition to a triangle threat by releasing one leg and threading it under the defending arm, which forces them to release the grip to defend the new submission.",
+        "answer": "Use a systematic grip-breaking approach. Keep your hips still, so that the arm does not shoot straight when the grip opens. Apply a two-on-one peel by isolating the defending hand's fingers and peeling them off one side at a time. Alternatively, transition to a triangle threat by releasing one leg and threading it under the defending arm, which forces them to release the grip to defend the new submission.",
         "safety_critical": false,
-        "answer_line": "Press hips down, peel the grip",
+        "answer_line": "Hips still, peel the fingers",
         "distractors": {
           "plausible": [
             "Pull straight back harder",

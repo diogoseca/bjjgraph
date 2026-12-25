@@ -61,7 +61,7 @@ description: "Defend against the Bow and Arrow Choke from Rear Triangle. Recogni
       "name": "When should you tap to the Bow and Arrow Choke from Rear Triangle and what signals should you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the collar grip is deep on your neck and the extension begins with both grips established. Use any available tap signal: verbal tap, physical hand tap on the attacker's body or the mat, or foot tap on the mat. Lightheadedness, vision changes or tingling mean you are already late: tap at once. In training, always err on the side of tapping early since this blood choke can produce unconsciousness in seconds."
+        "text": "Tap immediately when you feel the collar grip is deep on your neck and the extension begins with both grips established. Use any available tap signal: verbal tap, physical hand tap on the attacker's body or the mat, or foot tap on the mat. Lightheadedness, vision changes or tingling mean you are already late: tap at once. Always err on the side of tapping early since this blood choke can produce unconsciousness in seconds."
       }
     },
     {
@@ -355,7 +355,7 @@ Successfully strip the collar grip with two-on-one defense before the attacker c
 Partner establishes rear triangle and slowly initiates the collar feed at 30% speed. Practice recognizing the collar hand entry and responding with immediate two-on-one grip strips. Drill 20 repetitions focusing on reaction time between feeling the collar feed and engaging the defensive grip. Partner provides feedback on defensive timing.
 
 **Phase 2: Escape Sequences Under Controlled Pressure** - Rolling escapes and guard recovery mechanics
-Partner applies the bow and arrow at 50-60% intensity with the collar grip established. Practice the rolling escape toward the collar grip side and guard recovery sequence. Focus on timing the roll during the extension phase and maintaining wrist control throughout. Partner allows the escape if technique is correct but maintains pressure if form breaks down.
+Partner holds the collar grip without pulling it and has not taken the leg yet. Practice the rolling escape toward the collar grip side and guard recovery sequence. Roll before the extension begins and keep wrist control throughout. If the collar tightens on both sides of your neck, tap.
 
 **Phase 3: Live Positional Defense** - Full resistance defensive application and tap timing
 Start in rear triangle with partner working full-speed bow and arrow attempts. Defend using all available options including grip fighting, chin defense, and rolling escapes. Practice recognizing when to tap rather than continuing to defend a fully locked submission. 2-minute rounds with reset after finish or successful escape to guard. Track defensive success rate to measure improvement.

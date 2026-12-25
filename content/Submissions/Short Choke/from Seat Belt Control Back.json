@@ -192,14 +192,14 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure through body mechanics",
-        "description": "Expand your chest while pulling your elbows back toward your own ribs, creating a scissoring action with your forearms against the carotid arteries. Drive your hips forward into the opponent's lower back to prevent them from creating space. Maintain deep hook pressure throughout to prevent hip escape or turning.",
+        "description": "Expand your chest while pulling your elbows back toward your own ribs, creating a scissoring action with your forearms against the carotid arteries. Drive your hips forward into the opponent's lower back to prevent them from creating space. Maintain deep hook pressure throughout to prevent hip escape or turning. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet.",
         "timing": "2-4 seconds of steady squeeze until the tap; if limp, let go"
       },
       {
         "step_number": 7,
         "action": "Maintain alignment through the finish",
-        "description": "Keep your chest tight against the opponent's back throughout the finishing sequence. Resist the temptation to roll or shift position as this compromises choking angle. If the opponent bridges or twists, follow their movement with your hips and hooks while maintaining the collar pressure. The choke should tighten as they move.",
-        "timing": "Continuous until submission is achieved or position resets"
+        "description": "Keep your chest tight against the opponent's back throughout the finishing sequence. Resist the temptation to roll or shift position as this compromises choking angle. If the opponent bridges or twists, follow their movement with your hips and hooks, and add no pressure with the arms: their own movement can already tighten the choke.",
+        "timing": "Hold until the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -300,9 +300,9 @@
       },
       {
         "question": "How do you confirm the Short Choke is on the carotids and not crushing the windpipe?",
-        "answer": "A correctly positioned blood choke produces a distinct change in the opponent's complexion (reddening of the face) and causes them to feel lightheaded or experience tunnel vision without significant breathing difficulty. If the opponent is coughing, gagging, or making raspy breathing sounds, the pressure is on the trachea rather than the carotids. Adjust by pulling the lapel slightly lower and ensuring the forearm pressure is directed laterally against the sides of the neck, not centrally against the throat.",
+        "answer": "A correctly positioned blood choke produces a distinct change in the opponent's complexion (reddening of the face) and pressure on both sides of the neck, without coughing. Do not wait until they feel dizzy: that comes just before they pass out. If the opponent is coughing, gagging, or making raspy breathing sounds, the pressure is on the trachea rather than the carotids. Adjust by pulling the lapel slightly lower and ensuring the forearm pressure is directed laterally against the sides of the neck, not centrally against the throat.",
         "safety_critical": true,
-        "answer_line": "Reddening, lightheaded, no gagging",
+        "answer_line": "Pressure at both sides, no gagging",
         "distractors": {
           "plausible": [
             "Coughing means it's working",
@@ -375,7 +375,7 @@
       },
       {
         "question": "What are the key safety protocols when applying the Short Choke during training?",
-        "answer": "Apply pressure slowly and progressively over 3-5 seconds minimum in training. Monitor your partner for signs of unconsciousness including body going limp, arms dropping, or cessation of defensive movement. Release immediately upon any tap signal including verbal tap, hand tap on your body or mat, or foot tap. After release, remove all weight from the opponent's torso and check their consciousness. If unconsciousness occurs, elevate their legs, ensure airway is clear, and do not apply the choke again that session.",
+        "answer": "Apply pressure slowly and progressively over 3-5 seconds minimum. Monitor your partner for signs of unconsciousness including body going limp, arms dropping, or cessation of defensive movement. Release immediately upon any tap signal including verbal tap, hand tap on your body or mat, or foot tap. After release, remove all weight from the opponent's torso and check their consciousness. If unconsciousness occurs, elevate their legs, ensure airway is clear, and do not apply the choke again that session.",
         "safety_critical": true,
         "answer_line": "Apply slowly, release on any tap",
         "distractors": {

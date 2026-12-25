@@ -67,7 +67,7 @@ description: "Defending the Anaconda from Turtle, tuck your elbow to your knee b
       "name": "Your opponent has locked the figure-four grip but has not yet rolled - what should you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With the grip locked but no roll initiated, you are in the last viable escape window. Immediately post both hands on the mat and drive explosively to standing, as the attacker's commitment to maintaining the tight grip limits their ability to follow rapid vertical movement. Simultaneously, use your free hand to attack the grip at the elbow joint, pulling their choking elbow away from your neck. If standing fails, begin circling away from their choking arm side to disrupt their rolling angle before they can commit to the roll."
+        "text": "With the grip locked but no roll initiated, you are in the last viable escape window. Immediately post both hands on the mat and drive explosively to standing, as the attacker's commitment to maintaining the tight grip limits their ability to follow rapid vertical movement. Simultaneously, use your free hand to attack the grip at the elbow joint, pulling their choking elbow away from your neck. If standing fails, begin circling away from their choking arm side to disrupt their rolling angle before they can commit to the roll. If the choke closes on both sides of your neck, tap at once."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defending the Anaconda from Turtle, tuck your elbow to your knee b
       "name": "How should you manage your breathing when caught in anaconda control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep panicked breaths expand your chest and neck musculature, which paradoxically tightens the choking mechanism. Stay as calm as possible and breathe shallowly while working your defensive hand fighting. Relaxing muscles not directly involved in escape reduces oxygen consumption. However, recognize that a properly locked anaconda is a blood choke - breathing management delays but does not prevent unconsciousness if the choke remains locked."
+        "text": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep panicked breaths expand your chest and neck musculature, which paradoxically tightens the choking mechanism. Stay as calm as possible and breathe shallowly while working your defensive hand fighting. Relaxing muscles not directly involved in escape reduces oxygen consumption. However, recognize that a properly locked anaconda is a blood choke - breathing does not help against it. Tap as soon as both sides of your neck are pressed."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defending the Anaconda from Turtle, tuck your elbow to your knee b
       "name": "You feel the roll beginning and cannot stop it - what is the best survival strategy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Go with the opponent's rolling momentum rather than resisting it, as resistance against a committed roll only tightens the choke. During the roll, aggressively attack the grip at the elbow joint with your free hand to create any space possible. As you land after the roll, immediately begin scrambling by shrimping your hips away from their chest and working to re-establish turtle or recover half guard. The momentary chaos of the landing is your best escape opportunity because the attacker must re-establish pressure from the new position."
+        "text": "Go with the opponent's rolling momentum rather than resisting it, as resistance against a committed roll only tightens the choke. During the roll, aggressively attack the grip at the elbow joint with your free hand to create any space possible. As you land after the roll, immediately begin scrambling by shrimping your hips away from their chest and working to re-establish turtle or recover half guard. The momentary chaos of the landing is your best escape opportunity because the attacker must re-establish pressure from the new position. If the choke is closed when you land, tap at once."
       }
     },
     {
@@ -202,7 +202,7 @@ description: "Defending the Anaconda from Turtle, tuck your elbow to your knee b
 
 Defending the Anaconda from Turtle requires understanding that this technique operates on a tight timeline - once the grip is locked and the roll initiated, escape becomes exponentially more difficult with each passing second. The defender's primary advantage is the setup window before the grip is fully secured, where recognition and immediate action can prevent the technique from developing. The defensive hierarchy prioritizes prevention over escape: first deny the arm threading, then fight the grip lock, then prevent the roll, and only as a last resort escape after the roll has completed.
 
-The critical defensive insight is that the anaconda requires three sequential elements - arm trap, deep threading, and grip lock - before the roll can succeed. Disrupting any single element in this chain prevents the finish. Your near arm is the primary target, so protecting it by keeping your elbow tight to your knee eliminates the trap opportunity. If the arm is already trapped, fighting the grip before it locks is far more energy-efficient than escaping after. If caught in a locked anaconda mid-roll, your survival depends on creating space at the choking arm's elbow joint while moving your hips away from the attacker's chest pressure to reduce bilateral compression. Time awareness is critical - tap early rather than risking unconsciousness from a fully locked bilateral blood choke.
+The critical defensive insight is that the anaconda requires three sequential elements - arm trap, deep threading, and grip lock - before the roll can succeed. Disrupting any single element in this chain prevents the finish. Your near arm is the primary target, so protecting it by keeping your elbow tight to your knee eliminates the trap opportunity. If the arm is already trapped, fighting the grip before it locks is far more energy-efficient than escaping after. If caught mid-roll with the loop still loose, create space at the choking arm's elbow joint while moving your hips away from the attacker's chest pressure to reduce bilateral compression. Time awareness is critical - tap early rather than risking unconsciousness from a fully locked bilateral blood choke.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
@@ -296,14 +296,14 @@ The critical defensive insight is that the anaconda requires three sequential el
 - **When to use**: When you feel the grip being established but before the roll has been initiated - the attacker's commitment to the grip limits their ability to follow a fast standup
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: Creates standing position where anaconda roll is much more difficult to execute and you can begin hand fighting to break the grip
-- **Risk**: If grip is already locked tight, standing may not create enough space and attacker can transition to standing anaconda finish
+- **Risk**: If grip is already locked tight, standing may not create enough space and attacker can transition to standing anaconda finish; if the choke is closed on both sides of your neck, tap
 
 ### 3. Roll with opponent's momentum while fighting grip at the elbow joint, then immediately scramble to re-establish turtle or recover guard
 
 - **When to use**: When the roll has already been initiated and cannot be stopped - going with the roll rather than resisting reduces choking pressure during transition
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: Survive the roll transition and create enough space during the scramble to escape to turtle position facing your opponent or recover half guard
-- **Risk**: If grip remains fully locked after the roll, you end up in completed anaconda control with limited escape options and immediate submission threat
+- **Risk**: If grip remains fully locked after the roll, you end up in completed anaconda control with limited escape options: once both sides of your neck are pressed, tap
 
 ### 4. Circle away from choking arm side while hand fighting to strip the grip before figure-four is secured
 
@@ -363,7 +363,7 @@ If caught in the roll, go with the opponent's momentum while aggressively fighti
 ### 5. Staying too long in a compromised position without tapping when the choke is fully locked
 
 - **Consequence**: Bilateral blood chokes cause unconsciousness within seconds once fully applied. Fighting a fully locked anaconda risks going unconscious, which is dangerous and provides no training benefit
-- **Correction**: Recognize when a defense has failed and tap promptly. If your grip fighting has not created space within five to eight seconds of a locked choke, the position is likely too deep to escape. Tap, reset, and drill the earlier defensive windows.
+- **Correction**: Recognize when a defense has failed and tap promptly. You have one quick try at the grip. If the choke is closed on both sides of your neck, tap at once: a few seconds of a closed choke are enough to go out. Reset, and drill the earlier defensive windows.
 
 
 
@@ -382,10 +382,10 @@ Partner slowly executes anaconda setup from turtle while you practice recognizin
 Partner attempts anaconda setup while you focus exclusively on preventive defense: keeping elbows locked to knees, retracting near arm, and maintaining tight chin tuck. Partner increases pressure and speed gradually. Success measured by how many attempts you can shut down before the arm trap stage.
 
 **Escape Drilling (Week 5-8)** - Defending from progressively deeper stages of the anaconda setup
-Start from each stage of the anaconda: arm threaded but not trapped, arm trapped but grip loose, grip locked but no roll, roll in progress. Practice appropriate defense for each stage with increasing resistance. Develop decision-making about which defense to use based on how deep the technique has progressed.
+Start from each stage of the anaconda: arm threaded but not trapped, arm trapped but grip loose, grip locked but no roll, roll in progress. Practice appropriate defense for each stage with increasing resistance, but without squeezing the neck. Develop decision-making about which defense to use based on how deep the technique has progressed.
 
 **Live Positional Sparring (Week 9+)** - Applying defense under full resistance with integrated escape chains
-Partner attacks anaconda from turtle with full intent. Defend using the complete hierarchy: prevent trap, fight grip, block roll, survive and escape after roll. Integrate anaconda defense with overall turtle escape system. Develop the ability to flow between anaconda defense and guard recovery or standup attempts.
+Partner attacks anaconda from turtle with full intent. Defend using the complete hierarchy: prevent trap, fight grip, block roll, escape after roll, and tap once the choke is closed. Integrate anaconda defense with overall turtle escape system. Develop the ability to flow between anaconda defense and guard recovery or standup attempts.
 
 
 

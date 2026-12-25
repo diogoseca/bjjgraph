@@ -1,7 +1,7 @@
 {
   "name": "Omoplata from Spider Guard",
   "description": "The Omoplata from Spider Guard pushes and pulls with your feet on their biceps until one arm gives. Keep that sleeve, bring the leg over and sit up beside it.",
-  "summary": "The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to crank the trapped arm's shoulder joint.",
+  "summary": "The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to turn the trapped arm's shoulder joint slowly.",
   "tags": [
     "bjj",
     "submission",
@@ -217,7 +217,7 @@
       {
         "counter": "Forward roll to escape the shoulder lock before it is fully secured",
         "effectiveness": "High",
-        "your_response": "Grab the opponent's far hip or belt immediately when sitting up to block the roll. If they begin rolling, follow them and transition to a mounted position or re-establish omoplata control from the other side.",
+        "your_response": "Grab the opponent's far hip or belt immediately when sitting up to block the roll. If they begin rolling, follow them without leaning on the shoulder and transition to a mounted position or re-establish omoplata control from the other side.",
         "targets_outcome": "Side Control/Bottom"
       },
       {
@@ -229,7 +229,7 @@
       {
         "counter": "Clasping hands together to prevent arm isolation and shoulder lock extension",
         "effectiveness": "Medium",
-        "your_response": "Use your free hand to attack the clasped grip by wedging your fingers between their hands or applying wrist control to separate them. Alternatively, maintain pressure and transition to a wrist lock on the clasped hand or sweep to mount.",
+        "your_response": "Use your free hand to attack the clasped grip by wedging your fingers between their hands or applying wrist control to separate them. Stop the moment they come apart. Alternatively, hold the omoplata still, without pressure, and transition to a wrist lock on the clasped hand or sweep to mount.",
         "targets_outcome": "Omoplata Control/Top"
       },
       {
@@ -356,7 +356,7 @@
       },
       {
         "question": "Your opponent begins rolling forward during the omoplata - what adjustment prevents this escape?",
-        "answer": "Immediately grab the opponent's far hip, belt, or pants with your reaching hand to block the rolling direction. Lean your torso forward over their back to drive their chest flat against the mat, removing the space they need to initiate the roll. If the roll has already begun, follow them by maintaining leg control and hip pressure, rotating with their movement to re-establish the omoplata from the new angle or transition to a mounted position.",
+        "answer": "Immediately grab the opponent's far hip, belt, or pants with your reaching hand to block the rolling direction. Lean your torso forward over their back to drive their chest flat against the mat, removing the space they need to initiate the roll. If the roll has already begun, follow them with your legs closed but without hip pressure, rotating with their movement to re-establish the omoplata from the new angle or transition to a mounted position.",
         "safety_critical": false,
         "answer_line": "Grab far hip, flatten their chest",
         "distractors": {
@@ -371,7 +371,7 @@
       },
       {
         "question": "Spider guard omoplata: they clasp their hands to defend — what grip adjustments do you make?",
-        "answer": "First, wedge your free hand between their clasped hands and apply a prying grip break by pushing one wrist while pulling the other. If this fails, attack the top hand with a wrist lock by bending it toward the pinky side without adding omoplata pressure; when the hands come apart, stop. Alternatively, maintain the omoplata pressure while transitioning to sweep them forward by shifting your weight and using the trapped arm as a lever, which often breaks the grip as they need their hands to post during the sweep.",
+        "answer": "First, wedge your free hand between their clasped hands and apply a prying grip break by pushing one wrist while pulling the other. If this fails, attack the top hand with a wrist lock by bending it toward the pinky side without adding omoplata pressure; when the hands come apart, stop. Alternatively, hold the omoplata still, without pressure, and sweep them forward by shifting your weight against their hips, not against the arm; they often open the grip themselves because they need their hands to post.",
         "safety_critical": false,
         "answer_line": "Pry wrists or wristlock, or sweep",
         "distractors": {
@@ -509,7 +509,7 @@
       },
       {
         "action": "Stack and drive weight forward to compress the attacker and create space for arm extraction",
-        "when_to_use": "Mid to late stage - when the omoplata is partially established but the attacker has not yet flattened your torso completely",
+        "when_to_use": "Mid to late stage - when the omoplata is partially established but the attacker has not yet flattened your torso completely; once your shoulder is loaded, tap",
         "targets_outcome": "Spider Guard/Bottom",
         "if_successful": "Extract your arm from the omoplata and recover to guard top position",
         "risk": "Medium-high - if you cannot extract the arm, the stacking motion can actually accelerate the shoulder lock"
@@ -525,7 +525,7 @@
     "escape_paths": [
       "Forward roll escape: Tuck chin, base with free hand, and roll forward over the trapped shoulder before the attacker establishes full hip control and flattening pressure",
       "Posture and arm extraction: Drive hips forward, straighten your spine, and work the trapped arm back through the opponent's legs by circling your elbow toward their hip",
-      "Back step and spin: Step your far leg behind you and spin your body in the direction that unwinds the shoulder lock, creating space to extract the arm",
+      "Back step and spin: Step your far leg behind you and spin your body in the direction that unwinds the shoulder lock, creating space to extract the arm; only before the shoulder is loaded, after that tap",
       "Clasped hands to sweep defense: Clasp hands together to prevent arm extension, then use your base to drive into the opponent and create a scramble"
     ],
     "favorable_outcomes": [
@@ -639,9 +639,9 @@
         "description": "Partner completes the leg swing over the shoulder but does not yet secure hip control. Practice the forward roll escape with proper chin tuck, arm positioning, and base. Partner provides light resistance. Focus on speed of initiation and clean rolling mechanics."
       },
       {
-        "phase": "Phase 4: Late-Stage Survival and Safety Judgment",
-        "focus": "Surviving established omoplata and knowing when to tap",
-        "description": "Partner establishes full omoplata control with hip grip. Practice clasped hand defense, posture driving, and back step escape under increasing resistance. Develop sensitivity for when to tap versus when escape is still viable. This phase emphasizes survival awareness and safety judgment."
+        "phase": "Phase 4: Late-Stage Defense and Safety Judgment",
+        "focus": "Defending the established omoplata and knowing when to tap",
+        "description": "Partner establishes full omoplata control with hip grip, holds it still and does not lean forward. Practice clasped hand defense, posture driving, and back step escape under increasing resistance. Then the partner leans forward slowly: tap as soon as your shoulder is loaded. This phase trains the early tap, not holding out."
       }
     ],
     "clips": [

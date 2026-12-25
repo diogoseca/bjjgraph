@@ -163,7 +163,7 @@
     },
     {
       "variation_name": "Drop-to-Ground RNC",
-      "description": "Deliberately pulling the opponent to the ground during the choke application by sitting back and establishing hooks as you descend. Converts the standing attempt to a ground-based finish with added stability from hooks or body triangle.",
+      "description": "Deliberately going to the ground before the finish: ease the squeeze, sit down close behind them with the grip closed, and establish your hooks. Their weight must not hang on the neck on the way. Then finish slowly on the mat, with the stability of hooks or a body triangle.",
       "when_to_use": "When the choke is partially locked but opponent's standing movement makes finishing difficult, or when you want to consolidate before completing the squeeze"
     }
   ],
@@ -208,7 +208,7 @@
       {
         "step_number": 4,
         "action": "Clear the chin and seat the forearm",
-        "description": "Work the blade of your forearm (radial bone side) under the opponent's chin and across the front of their neck. If they tuck their chin, use your head to apply pressure to the side of their jaw, or walk them backward to force their chin up. The forearm must be positioned so the radial bone presses against both carotid arteries simultaneously, not across the trachea.",
+        "description": "Work the blade of your forearm (radial bone side) under the opponent's chin and past the windpipe, until the crook of your elbow is under the chin. If they tuck their chin, use your head to apply pressure to the side of their jaw, or walk them backward to force their chin up. The forearm must be positioned so the radial bone presses against both carotid arteries simultaneously, not across the trachea.",
         "timing": "1-3 seconds"
       },
       {
@@ -227,14 +227,14 @@
         "step_number": 7,
         "action": "Apply finishing pressure",
         "description": "Expand your chest into the opponent's back while squeezing your elbows together toward the centerline of their body. The finishing force comes primarily from chest expansion and shoulder blade retraction, not from arm squeezing alone. Maintain your wide standing base throughout, keeping hips heavy and forward. Apply pressure progressively over 2-3 seconds—never jerk or spike the choke. Monitor opponent for tap signals continuously. Once both sides of the neck are closed, hold and add nothing; at the first sagging, let go at once and guide them down.",
-        "timing": "2-5 seconds to finish"
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
       {
         "counter": "Opponent tucks chin tightly to chest, blocking forearm entry under the jaw",
         "effectiveness": "High",
-        "your_response": "Use your head to apply lateral pressure on opponent's jaw to pry chin up, or walk them backward to force posture extension. Alternatively, apply the choke over the chin as a jaw crush to force them to open, then slide under once they adjust.",
+        "your_response": "Use your head to apply lateral pressure on opponent's jaw to pry chin up, or walk them backward to force posture extension. Do not crush the jaw to open it: wait until they move, then slide under.",
         "targets_outcome": "Standing Rear Clinch/Top"
       },
       {
@@ -252,13 +252,13 @@
       {
         "counter": "Opponent drops level suddenly to turtle or kneeling position to change the choke angle",
         "effectiveness": "Medium",
-        "your_response": "Follow them to the ground immediately, maintaining the choking grip and transitioning to grounded back control with hooks. The descent often loosens their chin defense, creating a finishing opportunity during the transition.",
+        "your_response": "Follow them to the ground immediately with the grip closed but not squeezed, and take grounded back control with hooks. The descent often loosens their chin defense: seat the arm once you both are down, and finish there.",
         "targets_outcome": "Standing Rear Clinch/Top"
       },
       {
         "counter": "Opponent executes standing switch or hip reversal to escape behind the attacker",
         "effectiveness": "Low",
-        "your_response": "Prevent by maintaining heavy chest-to-back pressure with hips offset to one side. If they initiate the switch, use the choking arm to anchor their upper body and circle your hips to maintain position behind them.",
+        "your_response": "Prevent by maintaining heavy chest-to-back pressure with hips offset to one side. If they initiate the switch, use the arm around their body as the anchor, not the one at the neck, and circle your hips to maintain position behind them.",
         "targets_outcome": "Standing Position/Bottom"
       }
     ],
@@ -329,8 +329,8 @@
     "flashcards": [
       {
         "question": "Standing rear clinch: what beats a tight chin tuck as you slide the choking arm under?",
-        "answer": "Three primary options exist for defeating the chin tuck. First, use your head to apply lateral pressure on the side of their jaw, leveraging your skull against their mandible to pry the chin up and create space for the forearm. Second, walk the opponent backward to force postural extension that naturally lifts their chin as they fight to maintain balance. Third, apply the choke over the chin as a jaw crush—the discomfort forces them to lift their chin to relieve pressure on their mandible, at which point you slide the forearm under. The key is having multiple solutions and reading which one the opponent's body position makes most available.",
-        "answer_line": "Head pressure, walk back, or crush",
+        "answer": "Three primary options exist for defeating the chin tuck. First, use your head to apply lateral pressure on the side of their jaw, leveraging your skull against their mandible to pry the chin up and create space for the forearm. Second, walk the opponent backward to force postural extension that naturally lifts their chin as they fight to maintain balance. Third, stay ready with the hand at the jaw, without crushing it, and slide the forearm under at the moment they move to fight your hands. The key is having multiple solutions and reading which one the opponent's body position makes most available.",
+        "answer_line": "Head pressure, walk back, then slide",
         "distractors": {
           "plausible": [
             "Pry chin up with free hand",
@@ -372,9 +372,9 @@
       },
       {
         "question": "Where should the forearm blade sit on the neck for an effective and safe standing RNC?",
-        "answer": "The radial bone (thumb side) of the forearm should be positioned across the front of the neck with the bony edge pressing against both carotid arteries simultaneously. The crook of the elbow should be approximately centered on the opponent's chin or slightly below it. The wrist should be rotated slightly so the flat of the forearm does not compress the trachea. When properly positioned, the choking arm creates a V-shape around the neck where the forearm presses one carotid and the bicep presses the other, while the trachea sits in the open space of the V. This positioning is both more effective for finishing and significantly safer than tracheal compression.",
+        "answer": "The radial bone (thumb side) of the forearm should go under the chin and past the windpipe, so that forearm and bicep press the two carotid arteries. The crook of the elbow should be approximately centered on the opponent's chin or slightly below it. The wrist should be rotated slightly so the flat of the forearm does not compress the trachea. When properly positioned, the choking arm creates a V-shape around the neck where the forearm presses one carotid and the bicep presses the other, while the trachea sits in the open space of the V. This positioning is both more effective for finishing and significantly safer than tracheal compression.",
         "safety_critical": true,
-        "answer_line": "Radial bone across both carotids",
+        "answer_line": "Under the chin, past the windpipe",
         "distractors": {
           "plausible": [
             "Forearm centered on windpipe",
@@ -387,15 +387,15 @@
       },
       {
         "question": "Figure-four locked standing but they walk forward and break your base, what keeps the pressure?",
-        "answer": "Rather than fighting their forward momentum, use it against them by switching to a walk-back finishing strategy. Plant your feet and sit your weight backward, pulling their upper body toward you while maintaining the locked figure-four. Alternatively, step to one side and use angular pressure to redirect their forward drive into a circular path that compromises their base. If forward movement continues to threaten your stability, deliberately sit to the ground while maintaining the choke, pulling guard or establishing hooks as you descend. The transition to ground actually consolidates the submission because you gain the stability of hooks and mat pressure.",
-        "answer_line": "Sit back or angle, then ground",
+        "answer": "Do not pull them back by the neck. Ease the squeeze, keep the arms closed and your chest on their back, and walk with them until your feet are under you again. Then close the choke slowly. If their forward movement continues to threaten your stability, go to the ground: sit down close behind them without squeezing, so that their weight does not hang on the neck, and set your hooks. Finish there, with the stability of hooks and mat.",
+        "answer_line": "Ease, walk with them, then go down",
         "distractors": {
           "plausible": [
             "Fight forward pressure head-on",
-            "Loosen grip to regain base"
+            "Pull them back by the locked neck"
           ],
           "trap": [
-            "Release figure-four and reset"
+            "Drop to the mat with it squeezed"
           ]
         }
       },
@@ -416,7 +416,7 @@
       },
       {
         "question": "Standing RNC: they drop suddenly to their knees, do you follow down or release and reset?",
-        "answer": "Follow them down immediately while maintaining the choking grip. The descent to the ground is an opportunity, not a problem. As they drop, step your hips to one side and establish hooks inside their thighs or lock a body triangle during the transition. The change from standing to ground often loosens their chin tuck defense momentarily as they focus on controlling the descent, creating a window to improve forearm placement. Once on the ground with hooks established, you have the full stability of grounded back control with a partially locked submission. Never release a locked figure-four to reset standing—the ground position is superior for finishing.",
+        "answer": "Follow them down immediately with your arms closed, but do not squeeze on the way: the fall would land on their neck. As they drop, step your hips to one side and establish hooks inside their thighs or lock a body triangle during the transition. The change from standing to ground often loosens their chin tuck defense momentarily as they focus on controlling the descent, creating a window to improve forearm placement. Once on the ground with hooks established, you have the full stability of grounded back control with a partially locked submission. If you cannot keep up with the fall, open your arms.",
         "answer_line": "Follow down, establish hooks",
         "distractors": {
           "plausible": [
@@ -424,7 +424,7 @@
             "Pull them back up first"
           ],
           "trap": [
-            "Let go to avoid losing balance"
+            "Hold them up by the locked choke"
           ]
         }
       },
@@ -504,7 +504,7 @@
       "Fight the choking arm grip during the transition phase before the figure-four locks, when the arm is most vulnerable to stripping and the choke mechanics are incomplete",
       "Create angles through deliberate hip movement and direction changes to exploit the inherent instability of standing back control and change the choking arm angle",
       "Use two-on-one grip control on the choking arm wrist as the primary defensive hand position, committing both hands to preventing the most dangerous threat",
-      "Consider controlled descent to turtle or seated position when standing defense is failing, to access ground-based defensive tools with better leverage and stability",
+      "Consider controlled descent to turtle or seated position when standing defense is failing and the figure-four is not locked yet, to access ground-based defensive tools with better leverage and stability",
       "Maintain composure under pressure—panic accelerates the finish by causing inefficient energy expenditure and predictable defensive movements the attacker can anticipate",
       "Address threats in order of immediacy: protect neck first, strip choking grips second, address hooks or body control third, attempt positional escape fourth"
     ],
@@ -574,7 +574,7 @@
       {
         "error": "Fighting the choke by pulling straight down on the opponent's forearm with one hand",
         "consequence": "One hand cannot overcome the mechanical advantage of the opponent's locked figure-four and chest expansion, resulting in wasted energy and a false sense of defensive security while the choke tightens",
-        "correction": "Always use two-on-one grip control on the choking arm wrist, committing both hands to the most dangerous threat. The combined force of both arms on the weakest point of their grip chain (the wrist) is the highest-percentage defense"
+        "correction": "Always use two-on-one grip control on the choking arm wrist, committing both hands to the most dangerous threat. The combined force of both arms on the weakest point of their grip chain (the wrist) is the highest-percentage defense, until the figure-four locks: then tap"
       },
       {
         "error": "Ignoring hooks and body control while focusing exclusively on the choking arm",

@@ -349,7 +349,7 @@ Drive forward to stack and pass the butterfly hooks while the attacker is commit
 Partner attempts Kimura entries from butterfly guard at 50% speed. Focus exclusively on recognizing the wrist grab and practicing immediate arm retraction. No finishing allowed. Build the reflex to treat any wrist grab as a trigger for immediate arm retraction.
 
 **Phase 2: Grip Defense** - Stalling and breaking the figure-four grip
-Start with the attacker already holding the figure-four grip. Practice connecting your hands to block rotation, then systematically work grip breaks. Partner provides moderate resistance on the grip. Develop the habit of stopping rotation first, then working the escape.
+Start with the attacker already holding the figure-four grip. Practice connecting your hands to block rotation, then systematically work grip breaks. Partner provides moderate resistance on the grip. Develop the habit of stopping rotation first, then working the escape. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Escape Integration** - Complete defensive sequences under resistance
 Positional sparring where the attacker works Kimura attacks from butterfly guard and the defender practices the full defensive sequence: recognition, prevention, grip defense, and escape. Full resistance with emphasis on safe tapping when caught and controlled release protocol.

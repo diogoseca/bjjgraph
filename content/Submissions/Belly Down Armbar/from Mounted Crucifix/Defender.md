@@ -223,7 +223,7 @@ Defending the belly down armbar from mounted crucifix requires recognizing the a
 - Recognize the attack during the transition phase—once belly down is established, escape probability drops dramatically
 - Keep your elbow bent and tight to your body whenever you feel the attacker adjusting for arm isolation
 - Turn toward the attacker during the rotation to prevent them from completing the prone position
-- If caught belly down, address the grip first—clasping hands or gripping your own gi buys time
+- If caught belly down with your elbow still bent, clasp your hands or grip your own gi at once; when the arm is straight, tap
 - Never extend your arm to push away from mounted crucifix—extended arms are the primary target
 
 
@@ -346,7 +346,7 @@ Partner executes the belly down transition at 50% speed. Practice retracting the
 Partner varies their transition speed and angle, sometimes pausing to re-grip. Practice selecting the appropriate defense—retraction, turning in, or bridging—based on how the transition develops. Develop decision-making under pressure. 5-minute positional rounds.
 
 **Phase 4: Full Resistance Survival** - Defending against committed attacks
-Full resistance positional sparring starting from mounted crucifix with the attacker pursuing the belly down armbar. Practice surviving the transition and escaping to any safer position. Goal is extending survival time and increasing escape rate against progressively skilled attackers.
+Full resistance positional sparring starting from mounted crucifix with the attacker pursuing the belly down armbar. Practice escaping to any safer position before the arm is straight. When it is straight, tap at once; that is part of the drill.
 
 
 

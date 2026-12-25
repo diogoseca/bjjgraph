@@ -93,7 +93,7 @@ description: "The Belly Down Armbar from Kesa Gatame turns scarf hold into a fac
       "name": "Your opponent clasps their hands together during the transition—what adjustment prevents escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drive your hips forward into their clasped hands to create separation force on the grip. You can also wedge your knee between their forearms to pry the grip apart mechanically. If the grip remains locked, consider switching to a kimura attack on the top arm or controlling the clasped unit for an americana. Do not try to simply overpower a locked Gable grip with arm strength alone as this wastes energy."
+        "text": "Do not turn yet: wedge your knee between their forearms and pry the grip apart slowly. The moment it opens, stop: the arm must not shoot straight. If the grip remains locked, consider switching to a kimura attack on the top arm or controlling the clasped unit for an americana. Do not try to simply overpower a locked Gable grip with arm strength alone as this wastes energy."
       }
     },
     {
@@ -321,7 +321,7 @@ Attacking with the belly down armbar from Kesa Gatame requires precise sequencin
 
 <p class="section-subtitle">How might your opponent defend against Belly Down Armbar from Kesa Gatame?</p>
 
-- **Opponent clasps hands together in Gable grip or S-grip to prevent arm isolation during transition** (Effectiveness: High) - Your Response: Drive your hips into their clasped hands to create separation, or wedge your knee between their forearms to pry the grip apart. If the grip holds, switch to a kimura attack on the top arm or control the clasped unit for an americana variation. → Leads to [[Positions/Side Control/Kesa Gatame]]
+- **Opponent clasps hands together in Gable grip or S-grip to prevent arm isolation during transition** (Effectiveness: High) - Your Response: Before you turn, wedge your knee between their forearms and pry the grip apart slowly. The moment it opens, stop: the arm must not shoot straight. If the grip holds, switch to a kimura attack on the top arm or control the clasped unit for an americana variation. → Leads to [[Positions/Side Control/Kesa Gatame]]
 - **Opponent turns into you and follows the rotation direction to prevent arm isolation between thighs** (Effectiveness: Medium) - Your Response: If they turn into you during the step-over, redirect to mount by completing the rotation and settling into mounted position. Their turning motion assists your mount transition, converting their defense into positional advancement for you. → Leads to [[Positions/Side Control/Kesa Gatame]]
 - **Opponent bridges explosively during the step-over phase to disrupt base and create space for arm extraction** (Effectiveness: Medium) - Your Response: Stay heavy on their chest during the transition. If the bridge is strong, either re-establish Kesa Gatame or step over in time with their bridge and press the hips only once you lie still. → Leads to [[Positions/Closed Guard]]
 - **Opponent pulls elbow tight to body and rolls away toward turtle position to prevent isolation** (Effectiveness: Low) - Your Response: Follow them to turtle while maintaining wrist control. From the top turtle position, re-attack with the same belly-down armbar or transition to back take while keeping continuous arm control throughout the scramble. → Leads to [[Positions/Side Control/Kesa Gatame]]

@@ -61,7 +61,7 @@ description: "A trapped arm takes away many Guillotine defenses. Against the Arm
       "name": "Arm-In Guillotine on you: when should you tap to avoid injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. The sign to tap to is a choke that is locked with no space left to relieve the pressure. Darkening vision, ringing ears, or lightheadedness mean you are already late. In training, there is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout."
+        "text": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. The sign to tap to is a choke that is locked with no space left to relieve the pressure. Darkening vision, ringing ears, or lightheadedness mean you are already late. There is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout."
       }
     },
     {
@@ -69,7 +69,7 @@ description: "A trapped arm takes away many Guillotine defenses. Against the Arm
       "name": "Caught in an arm-in guillotine from front headlock, what is your highest-priority defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The highest priority is immediately tucking your chin toward the trapped arm side while simultaneously attempting to extract the trapped arm through body rotation. Chin tuck buys time by reducing carotid compression surface area, while arm extraction restores your full defensive capability. If extraction fails within the first 2-3 seconds, transition to posturing with your free arm or driving forward to stack the attacker before the choke fully locks."
+        "text": "The highest priority is immediately tucking your chin toward the trapped arm side while simultaneously attempting to extract the trapped arm through body rotation. Chin tuck buys time by reducing carotid compression surface area, while arm extraction restores your full defensive capability. If extraction fails within the first 2-3 seconds, transition to posturing with your free arm or driving forward to stack the attacker before the choke fully locks. If both sides of your neck are pressed, tap."
       }
     },
     {
@@ -355,13 +355,13 @@ Posture up with your free arm while extracting the trapped arm through turning a
 Partner secures arm-in guillotine at various depths and intensities. Practice recognizing the arm-in trap instantly and understanding when the choke is fully locked versus when escape windows remain open. Develop the habit of tapping early when no escape path exists. 15 repetitions with discussion after each.
 
 **Phase 2: Individual Escape Techniques** - Drilling each escape path in isolation with compliant partner
-Practice each escape path separately—posture up, arm extraction with rotation, forward drive and stack—with a partner applying 30-40% finishing pressure. Focus on the mechanical details of each technique: chin tuck angle, rotation direction, posting placement, driving angle. 10 repetitions per escape path per round.
+Practice each escape path separately—posture up, arm extraction with rotation, forward drive and stack—with a partner who keeps the grip closed but does not squeeze. Focus on the mechanical details of each technique: chin tuck angle, rotation direction, posting placement, driving angle. 10 repetitions per escape path per round.
 
 **Phase 3: Escape Selection Under Pressure** - Choosing the correct escape based on attacker's position and pressure
-Partner applies the arm-in guillotine at 50-70% intensity from different angles and positions. Practice reading the situation and selecting the appropriate escape path based on available space and attacker's body angle. Partner varies their finishing mechanics to require different defensive responses. 3-minute rounds with role switches.
+Partner closes the arm-in guillotine slowly from different angles and positions; tap as soon as both sides of your neck are pressed. Practice reading the situation and selecting the appropriate escape path based on available space and attacker's body angle. Partner varies their finishing mechanics to require different defensive responses. 3-minute rounds with role switches.
 
 **Phase 4: Live Defensive Sparring** - Full-speed defense with realistic attack pressure
-Begin rounds with partner establishing arm-in guillotine from front headlock at full competition intensity. Defender must escape to a neutral or favorable position. Track success rate and identify which escape paths work best against different attacker styles. 2-minute rounds, reset after each resolution.
+Begin rounds with partner establishing arm-in guillotine from front headlock at full speed on the entry, but closing the choke slowly. Tap as soon as both sides of your neck are pressed. Defender must escape to a neutral or favorable position. Track success rate and identify which escape paths work best against different attacker styles. 2-minute rounds, reset after each resolution.
 
 
 

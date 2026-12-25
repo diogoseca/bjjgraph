@@ -67,7 +67,7 @@ description: "Defend against the Kimura from Lockdown half guard in BJJ. Recogni
       "name": "What is the safest way to tap when caught in a Kimura from Lockdown?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately and clearly when you feel the shoulder lock engage and your defensive grips are failing. Use your free hand to tap multiple times on the opponent's body, leg, or the mat. If your hands are trapped, tap with your feet multiple times or verbally say tap loudly and clearly. Do not wait until pain is severe - tap when you recognize you cannot escape the rotation. The lockdown prevents normal escape routes, so the window between being caught and potential injury is shorter than a standard Kimura."
+        "text": "Tap immediately and clearly when you feel the shoulder lock engage and your defensive grips are failing. Use your free hand to tap multiple times on the opponent's body, leg, or the mat. If your hands are trapped, tap with your feet multiple times or verbally say tap loudly and clearly. Do not wait for pain - tap when you recognize you cannot escape the rotation. The lockdown prevents normal escape routes, so the window between being caught and potential injury is shorter than a standard Kimura."
       }
     },
     {
@@ -278,7 +278,7 @@ Defending the Kimura from Lockdown requires addressing both the shoulder lock th
 
 - Extract trapped leg from lockdown while defending the Kimura grip to return to standard half guard top position where posture and distance defeat the Kimura
 - Drive forward with heavy shoulder pressure to flatten opponent completely, then work to strip the figure-four grip by straightening your arm and pulling the elbow free
-- Roll toward the Kimura side to relieve rotational pressure, then use the scramble to recover posture and disengage from both the lockdown and the grip
+- Before the arm is being turned, roll toward the Kimura side, then use the scramble to recover posture and disengage from both the lockdown and the grip; once the arm turns, tap
 
 
 </section>
@@ -340,7 +340,7 @@ Partner attacks the Kimura from lockdown at slow speed. Practice recognizing the
 While defending the Kimura grip, practice driving forward with shoulder pressure and working to extract the trapped leg from the lockdown. Partner maintains moderate lockdown pressure and Kimura threat. Develop the ability to defend the submission while simultaneously addressing the lockdown control.
 
 **Phase 3: Escape Under Progressive Resistance** - Defending and escaping against increasing intensity
-Partner attacks the Kimura from lockdown with increasing speed and commitment. Practice the full defensive sequence: recognize, defend grip, recover posture, extract leg. Include rolling escapes and scramble recovery for situations where the Kimura is nearly locked. Build timing and composure under realistic pressure.
+Partner attacks the Kimura from lockdown with increasing speed and commitment. Practice the full defensive sequence: recognize, defend grip, recover posture, extract leg. Include rolling escapes and scramble recovery for situations where the Kimura is nearly locked. Build timing and composure under realistic pressure. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Phase 4: Live Positional Defense Sparring** - Defending the complete lockdown attack system including Kimura
 Full positional sparring starting in lockdown with partner attacking freely using sweeps, submissions, and back takes. Defend all attacks including the Kimura while working to pass. Develop the ability to distinguish between Kimura setups and sweep setups in real time and apply the appropriate defensive response.

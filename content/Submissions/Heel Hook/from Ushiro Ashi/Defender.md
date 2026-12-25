@@ -97,7 +97,7 @@ description: "The Heel Hook from Ushiro Ashi meets you halfway through an invers
       "name": "What counter-attack opens when they shift grips to set the heel hook from ushiro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the attacker releases their inside leg control or shifts both hands to establish heel grips, their own legs often become exposed for counter-entanglement. During this adjustment phase, the attacker's focus shifts from position maintenance to submission finishing, creating a window where you can enter your own outside ashi-garami on their free leg or establish 50-50 guard. This transforms the exchange from pure defense into a bilateral leg lock battle that favors whoever established superior position first."
+        "text": "When the attacker releases their inside leg control or shifts both hands to establish heel grips, their own legs often become exposed for counter-entanglement. During this adjustment phase, the attacker's focus shifts from position maintenance to submission finishing, creating a window where you can enter your own outside ashi-garami on their free leg or establish 50-50 guard. Do this only while your own heel is still free. Once they hold it, do not race them: free the heel first, and tap if it turns."
       }
     }
   ]
@@ -355,7 +355,7 @@ When attacker's free leg becomes accessible during their grip transition, hook u
 ### 2. Stopping the inversion movement halfway and stalling in the reversed position
 
 - **Consequence**: Creates the worst-case scenario where defender is inverted but still fully entangled, maximizing submission vulnerability while minimizing escape options
-- **Correction**: Commit to completing the rotation to turtle or standing once inversion begins, never pausing in the reversed entanglement where the attacker has maximum finishing leverage
+- **Correction**: Commit to completing the rotation to turtle or standing once inversion begins, never pausing in the reversed entanglement where the attacker has maximum finishing leverage. If a closed grip already turns your heel, stop and tap
 
 ### 3. Extending the trapped leg toward the attacker in an attempt to push away
 

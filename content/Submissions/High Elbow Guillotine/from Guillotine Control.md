@@ -174,7 +174,7 @@ Strategically, the high elbow variation is the primary answer to the chin tuck d
 ### Execution Steps
 
 
-- **Verify choking arm depth**: Confirm your choking arm is threaded deep enough that the blade of your wrist crosses the front of t...
+- **Verify choking arm depth**: Confirm your choking arm is threaded deep enough that the blade of your wrist goes under the chin an...
 
 - **Transition to high elbow grip**: Release your standard clasp and re-grip by cupping your choking hand over the back of your opposite ...
 
@@ -182,7 +182,7 @@ Strategically, the high elbow variation is the primary answer to the chin tuck d
 
 - **Elevate the choking elbow**: Drive your choking elbow toward the ceiling by rotating your shoulder forward and up. This motion ro...
 
-- **Extend hips and arch**: Push your hips forward and slightly arch your back to create separation between your chest and the o...
+- **Extend hips and arch**: Push your hips forward slowly and arch your back slightly, with the head still held against your che...
 
 - **Squeeze and contract**: With the elbow at maximum height, contract both arms and pull the opponent's head tightly into your ...
 
@@ -194,7 +194,7 @@ Strategically, the high elbow variation is the primary answer to the chin tuck d
 
 - **Elevating the elbow before securing sufficient depth around the neck**
   - Consequence: The forearm slides across the chin or jaw rather than compressing the carotid arteries, producing pain but no choking effect and burning grip endurance
-  - Correction: Verify the wrist blade is across the front of the throat before initiating the elbow climb. If depth is insufficient, re-swim the arm deeper first.
+  - Correction: Check that the wrist has gone past the windpipe to the side of the neck before initiating the elbow climb. If depth is insufficient, re-swim the arm deeper first.
 
 - **Squeezing with arms only while neglecting hip extension**
   - Consequence: Rapid forearm fatigue without sufficient compression to produce a finish. The opponent can outlast the squeeze and escape when grip strength fails.

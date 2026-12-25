@@ -317,7 +317,7 @@ Attacking with the Twister from Twister Control requires mastery of the sequenti
 
 - **Early hand fighting to prevent chin strap grip establishment** (Effectiveness: High) - Your Response: Control the far-side wrist first before attempting any head control. Pin their defensive hand against their body using chest pressure, then thread the chin strap with their primary defense neutralized. → Leads to [[Positions/Twister Control]]
 - **Turning into you to reduce spinal rotation and square hips** (Effectiveness: Medium) - Your Response: Keep your legs closed around theirs to stop the hip rotation, and pull nothing while they turn: their own turn already loads the spine. If they successfully reduce rotation, consider transitioning to a guillotine as their neck becomes exposed when they turn toward you. → Leads to [[Positions/Twister Control]]
-- **Chin tucking and jaw clamping to prevent forearm from seating under chin** (Effectiveness: Medium) - Your Response: Use your free hand to frame against their forehead and create separation between their chin and chest. Alternatively, switch to a neck crank variation targeting the side of the head rather than under the chin. → Leads to [[Positions/Twister Control]]
+- **Chin tucking and jaw clamping to prevent forearm from seating under chin** (Effectiveness: Medium) - Your Response: Do not push the head back to open the chin: wait with the forearm in place until the chin lifts by itself. Alternatively, switch to a neck crank variation targeting the side of the head rather than under the chin. → Leads to [[Positions/Twister Control]]
 - **Explosive bridge and roll attempting to invert the position entirely** (Effectiveness: Low) - Your Response: Stay heavy and ride the bridge maintaining all control points. The leg entanglement prevents effective bridging when properly established. Do not pull on the chin strap during the bridge; go on slowly once they are down again. → Leads to [[Positions/Closed Guard]]
 
 
@@ -376,13 +376,13 @@ Practice establishing and maintaining Twister Control with a cooperative partner
 Drill the complete sequential setup: wrist isolation, chin strap threading, and grip connection. Partner provides light defensive resistance to build technique under mild pressure. Emphasize the progressive nature of the arm threading and practice multiple grip configurations to find what works with your body proportions.
 
 **Phase 3: Controlled Finishing Application** - Applying finishing pressure safely with proper speed and control
-Practice the complete submission sequence from established Twister Control through to controlled finish. Emphasis on extremely slow application speed with constant verbal communication with partner. Partner taps early to build trust and proper release habits. Never apply more than 50% pressure in this phase.
+Practice the complete submission sequence from established Twister Control through to controlled finish. Emphasis on extremely slow application speed with constant verbal communication with partner. Partner taps early to build trust and proper release habits. Stop where the trunk first resists, hold there and let go at the tap.
 
 **Phase 4: Counter Recognition and Transitions** - Reading defensive reactions and chaining to alternative attacks
 Partner applies specific defensive responses while you practice reading each reaction and choosing the correct follow-up: complete the Twister, switch to calf slicer, attack banana split, or transition to back control. Build decision-making speed while maintaining positional control throughout transitions.
 
 **Phase 5: Live Integration** - Incorporating the Twister into live rolling with progressive resistance
-Begin integrating Twister attempts into positional sparring from Twister Control with gradually increasing resistance. Start with partners who understand the position well and can provide safe resistance. Focus on recognizing when the Twister is available versus when alternative attacks are higher percentage based on the opponent's defensive choices.
+Begin integrating Twister attempts into positional sparring from Twister Control with gradually increasing resistance. Start with partners who understand the position well and can provide safe resistance. Focus on recognizing when the Twister is available versus when alternative attacks are higher percentage based on the opponent's defensive choices. In live rounds too: move slowly, stop at the first resistance, let go at once when they bridge or scramble, and let go at the tap.
 
 
 

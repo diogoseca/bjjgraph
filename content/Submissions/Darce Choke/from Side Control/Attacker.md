@@ -51,7 +51,7 @@ description: "Thread and finish the D'Arce from Side Control, with a controlled 
     {
       "@type": "HowToStep",
       "name": "Apply and release progressively",
-      "text": "Close the elbows and add gradual pressure through the connected head-and-arm structure. Open the grip immediately on the partner's tap or distress.",
+      "text": "Close the elbows and add gradual pressure through the connected head-and-arm structure. Once the loop is closed on both sides of the neck, hold it and wait. Open the grip immediately at the tap, at any sound of distress, or if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -319,7 +319,7 @@ Contain the opponent's head and arm before committing to the finish. The choking
 3. **Connect the figure-four**: Reach your choking hand to your own opposite upper arm and place the supporting hand to keep the structure closed.
 4. **Contain the trapped shoulder**: Bring the opponent's shoulder toward the side of the neck while closing unnecessary space in the loop.
 5. **Choose the finishing angle**: Maintain the connection as you adjust your body angle. For Marce, move hip to hip and roll onto the shoulder without pulling the neck through the turn.
-6. **Apply and release progressively**: Close the elbows and add gradual pressure through the connected head-and-arm structure. Open the grip immediately on the partner's tap or distress.
+6. **Apply and release progressively**: Close the elbows and add gradual pressure through the connected head-and-arm structure. Once the loop is closed on both sides of the neck, hold it and wait. Open the grip immediately at the tap, at any sound of distress, or if they go limp or quiet.
 
 
 </section>

@@ -77,7 +77,7 @@ description: "Defend against the toe hold from saddle position with early recogn
       "name": "Toe hold, rotation started: what makes pulling your leg away risky?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pulling the leg away adds your own muscular force to the rotational stress the opponent is already applying to the ankle joint. This amplifies the torque on the ligaments and can cause the ankle to fail catastrophically before either you or your opponent can react. Instead, move your body toward the opponent to reduce the effective lever arm and decrease the rotational stress on the joint."
+        "text": "Pulling the leg away adds your own muscular force to the rotational stress the opponent is already applying to the ankle joint. This amplifies the torque on the ligaments and can cause the ankle to fail catastrophically before either you or your opponent can react. Instead, tap: the twist has already begun. Moving your body toward the opponent helps only before the foot turns."
       }
     },
     {
@@ -300,7 +300,7 @@ Exploit the grip transition moment when the attacker switches from positional gr
 ### 1. Panicking and explosively pulling the trapped leg away when rotational pressure begins
 
 - **Consequence**: Amplifies the rotational force on the ankle by adding your own pulling force to the attacker's twist, dramatically increasing the risk of ligament tears
-- **Correction**: Move your body toward the opponent to reduce joint stress and the effective lever arm. Never pull the trapped leg away from active rotational pressure.
+- **Correction**: Tap: the twist has already begun. Never pull the trapped leg away from active rotational pressure. Moving your body toward the opponent helps only before the foot turns.
 
 ### 2. Focusing exclusively on fighting the toe hold grip while ignoring the underlying saddle position
 
@@ -310,7 +310,7 @@ Exploit the grip transition moment when the attacker switches from positional gr
 ### 3. Waiting too long to tap when the figure-four is locked and rotational pressure is actively applied
 
 - **Consequence**: Severe ankle ligament tears, potential Lisfranc joint injury requiring surgery, and months of recovery that can permanently affect training
-- **Correction**: Once the figure-four is locked with rotational pressure applied to the ankle, the escape window is extremely small. Tap early and verbally to protect your training career.
+- **Correction**: Once the figure-four is locked with rotational pressure applied to the ankle, there is no safe escape left. Tap early and verbally to protect your training career.
 
 ### 4. Using the free leg to kick randomly at the opponent instead of framing purposefully on their hips
 
@@ -327,8 +327,8 @@ Exploit the grip transition moment when the attacker switches from positional gr
 
 <p class="section-subtitle">How do you train defense against Toe Hold from Saddle?</p>
 
-**Recognition and Tap Training** - Identifying toe hold grip changes and practicing timely taps at safe pressure levels
-Partner transitions between heel hook and toe hold grips at low intensity. Practice recognizing the specific grip change and tapping appropriately at graduated pressure levels to develop the instinct for early tap signals.
+**Recognition and Tap Training** - Identifying toe hold grip changes and tapping at the first turn of the foot
+Partner transitions between heel hook and toe hold grips at low intensity. Practice recognizing the specific grip change and tapping at the first turn of the foot, until the early tap is an instinct.
 
 **Grips Defense** - Preventing figure-four grip establishment through systematic hand fighting
 From saddle bottom, partner attempts to establish the toe hold grip. Practice two-on-one grip stripping, foot rotation, and leg straightening to prevent the figure-four lock from forming while maintaining composure under pressure.

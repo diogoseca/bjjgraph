@@ -72,7 +72,7 @@ description: "The Kesa Gatame Arm Crush from Kesa Gatame first frees your head a
 
 The Kesa Gatame Arm Crush is a compression-based submission executed from the scarf hold position that attacks the opponent's elbow joint through mechanical leverage and body pressure. From the traditional kesa gatame control, the attacker isolates the opponent's near arm and positions it across their torso, creating a fulcrum at the elbow using their hip and ribcage. By controlling the wrist and driving the hips forward while pulling the arm tight, the elbow is hyperextended against the attacker's body, generating tremendous pressure that forces the tap.
 
-This submission represents a natural evolution of kesa gatame offense, capitalizing on the arm control already inherent in the position. Unlike traditional armbars that require transitioning away from the pin, the arm crush maintains the crushing top pressure of scarf hold while simultaneously attacking the joint. This dual threat of positional pressure and joint destruction makes it particularly effective against opponents who prioritize surviving the pin rather than actively escaping. The technique punishes passivity under kesa gatame by converting the static defensive posture into a submission vulnerability.
+This submission represents a natural evolution of kesa gatame offense, capitalizing on the arm control already inherent in the position. Unlike traditional armbars that require transitioning away from the pin, the arm crush maintains the crushing top pressure of scarf hold while simultaneously attacking the joint. This dual threat of positional pressure and a joint lock makes it particularly effective against opponents who prioritize surviving the pin rather than actively escaping. The technique punishes passivity under kesa gatame by converting the static defensive posture into a submission vulnerability.
 
 The technique is especially valuable in no-gi contexts where maintaining traditional kesa gatame submissions like the americana can be difficult without sleeve grips. The arm crush relies purely on body mechanics and positioning, making it grip-independent and highly effective regardless of attire. Competition practitioners have increasingly adopted this submission as a high-percentage finish from an already dominant position, particularly when opponents become defensive and static under the crushing pressure of scarf hold. The arm crush also chains naturally with americana and kimura attempts, creating a submission flow that keeps the opponent guessing which joint attack is coming next.
 
@@ -120,7 +120,7 @@ The technique is especially valuable in no-gi contexts where maintaining traditi
 
 - Eliminate all slack from the trapped arm before applying hip pressure to the elbow, ensuring maximum force transfer through the fulcrum
 
-- Use skeletal alignment and body weight rather than muscular effort to generate crushing pressure, allowing sustained application without fatigue
+- Use skeletal alignment rather than muscular effort to build the pressure slowly, which lets you hold it without fatigue
 
 - Control the wrist with both hands when possible to prevent the opponent from rotating their forearm and relieving elbow pressure
 
@@ -184,7 +184,7 @@ The technique is especially valuable in no-gi contexts where maintaining traditi
 
 - Use your free arm to fight grip control rather than pushing against the attacker's body, which wastes energy
 
-- Bridge explosively when the attacker adjusts their hip position to seat the elbow, before the fulcrum is established
+- Bridge explosively when the attacker adjusts their hip position to seat the elbow, before the fulcrum is established and while your arm is still bent
 
 - If the arm is caught extended, rotate the forearm immediately to move the elbow off the hip fulcrum before pressure builds
 
@@ -208,7 +208,7 @@ The technique is especially valuable in no-gi contexts where maintaining traditi
 
 - Bridge explosively during the grip transition when attacker releases head control, then hip escape to recover half guard before they can re-establish control
 
-- Turn into the attacker by rotating your body toward them to close the angle on the elbow joint, then work to get to turtle position and escape from there
+- While your arm is still bent, turn into the attacker by rotating your body toward them to close the angle on the elbow joint, then work to get to turtle position and escape from there
 
 - Strip the wrist grip with your free hand and immediately retract the trapped arm to your body, returning to standard kesa gatame bottom defense
 

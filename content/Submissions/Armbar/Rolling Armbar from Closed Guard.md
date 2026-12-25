@@ -240,7 +240,7 @@ The Rolling Armbar represents one of the most dynamic and technically sophistica
 ### Escape Paths
 
 
-- Hitchhiker escape: rotate thumb away from your body, turn belly-down, and step your leg over the attacker's head to relieve elbow pressure and extract the arm
+- Hitchhiker escape, while the elbow is still bent: rotate thumb away from your body, turn belly-down, and step your leg over the attacker's head to relieve elbow pressure and extract the arm
 
 - Stack and drive: pin the attacker's shoulders to the mat with heavy forward pressure to kill rotational momentum, then work to free your arm while maintaining top pressure
 

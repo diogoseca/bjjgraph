@@ -52,7 +52,7 @@
         "recovery_time": "4-6 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. This is NOT a technique to 'snap on' in training.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. This is NOT a technique to 'snap on'.",
     "tap_signals": [
       "Verbal tap (say 'tap' loudly)",
       "Physical hand tap on partner or mat (multiple taps)",
@@ -240,7 +240,7 @@
       {
         "error": "Applying rotational pressure explosively rather than gradually",
         "consequence": "Can cause serious ankle ligament damage before the opponent has time to recognize danger and tap, creating a dangerous training environment",
-        "correction": "Build pressure over 5-7 seconds minimum from initial grip to any meaningful force, allowing your training partner to assess the threat and signal if needed"
+        "correction": "Build pressure over 5-7 seconds minimum, stop at the first resistance and wait there for the tap"
       },
       {
         "error": "Releasing hip pressure on the trapped leg to focus on establishing the foot grip",
@@ -282,7 +282,7 @@
       {
         "phase": "Live Finishing Under Resistance",
         "focus": "Completing the toe hold against full defensive resistance",
-        "description": "Full positional sparring from saddle with partner attempting all available defenses including grip fighting, leg straightening, rolling, and leg extraction. Practice maintaining control hierarchy while applying graduated finishing pressure."
+        "description": "Full positional sparring from saddle with partner attempting all available defenses including grip fighting, leg straightening, rolling, and leg extraction. Practice maintaining control hierarchy while applying graduated finishing pressure. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -363,7 +363,7 @@
       },
       {
         "question": "At what point during the toe hold application does escape become nearly impossible for the defender?",
-        "answer": "Escape becomes extremely difficult once the figure-four grip is fully locked with the foot pulled tight against the attacker's chest and rotational pressure has begun. At this point, the defender's options are limited to tapping or attempting an emergency hip clear. The critical window for defensive action is before the figure-four locks—once both hands connect and the foot is secured against the chest, the mechanical advantage overwhelmingly favors the attacker and the ankle is in immediate danger.",
+        "answer": "Escape becomes extremely difficult once the figure-four grip is fully locked with the foot pulled tight against the attacker's chest and rotational pressure has begun. At this point, the defender's options are limited to tapping. The critical window for defensive action is before the figure-four locks—once both hands connect and the foot is secured against the chest, the mechanical advantage overwhelmingly favors the attacker and the ankle is in immediate danger.",
         "safety_critical": false,
         "answer_line": "Figure-four locked, foot to chest",
         "distractors": {
@@ -482,7 +482,7 @@
       {
         "error": "Panicking and explosively pulling the trapped leg away when rotational pressure begins",
         "consequence": "Amplifies the rotational force on the ankle by adding your own pulling force to the attacker's twist, dramatically increasing the risk of ligament tears",
-        "correction": "Move your body toward the opponent to reduce joint stress and the effective lever arm. Never pull the trapped leg away from active rotational pressure."
+        "correction": "Tap: the twist has already begun. Never pull the trapped leg away from active rotational pressure. Moving your body toward the opponent helps only before the foot turns."
       },
       {
         "error": "Focusing exclusively on fighting the toe hold grip while ignoring the underlying saddle position",
@@ -492,7 +492,7 @@
       {
         "error": "Waiting too long to tap when the figure-four is locked and rotational pressure is actively applied",
         "consequence": "Severe ankle ligament tears, potential Lisfranc joint injury requiring surgery, and months of recovery that can permanently affect training",
-        "correction": "Once the figure-four is locked with rotational pressure applied to the ankle, the escape window is extremely small. Tap early and verbally to protect your training career."
+        "correction": "Once the figure-four is locked with rotational pressure applied to the ankle, there is no safe escape left. Tap early and verbally to protect your training career."
       },
       {
         "error": "Using the free leg to kick randomly at the opponent instead of framing purposefully on their hips",
@@ -550,7 +550,7 @@
       },
       {
         "question": "Toe hold, rotation started: what makes pulling your leg away risky?",
-        "answer": "Pulling the leg away adds your own muscular force to the rotational stress the opponent is already applying to the ankle joint. This amplifies the torque on the ligaments and can cause the ankle to fail catastrophically before either you or your opponent can react. Instead, move your body toward the opponent to reduce the effective lever arm and decrease the rotational stress on the joint.",
+        "answer": "Pulling the leg away adds your own muscular force to the rotational stress the opponent is already applying to the ankle joint. This amplifies the torque on the ligaments and can cause the ankle to fail catastrophically before either you or your opponent can react. Instead, tap: the twist has already begun. Moving your body toward the opponent helps only before the foot turns.",
         "safety_critical": true,
         "answer_line": "Adds torque, can snap the ankle",
         "distractors": {
@@ -583,8 +583,8 @@
     "training_progressions": [
       {
         "phase": "Recognition and Tap Training",
-        "focus": "Identifying toe hold grip changes and practicing timely taps at safe pressure levels",
-        "description": "Partner transitions between heel hook and toe hold grips at low intensity. Practice recognizing the specific grip change and tapping appropriately at graduated pressure levels to develop the instinct for early tap signals."
+        "focus": "Identifying toe hold grip changes and tapping at the first turn of the foot",
+        "description": "Partner transitions between heel hook and toe hold grips at low intensity. Practice recognizing the specific grip change and tapping at the first turn of the foot, until the early tap is an instinct."
       },
       {
         "phase": "Grips Defense",

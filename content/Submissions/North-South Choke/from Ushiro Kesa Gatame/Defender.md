@@ -266,7 +266,7 @@ Defending the North-South Choke from Ushiro Kesa Gatame Hold requires early reco
 - **When to use**: When the attacker begins walking their hips from reverse scarf toward north-south and their base is momentarily compromised by the movement
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Creates space to insert knee between bodies and recover half guard, completely disrupting the choke sequence
-- **Risk**: Medium risk - explosive bridge may fail if attacker maintains heavy pressure, spending energy without improvement
+- **Risk**: Medium risk - explosive bridge may fail if attacker maintains heavy pressure, spending energy without improvement; if the choke closes on both sides of your neck, tap
 
 ### 3. Frame against chest and hip escape to create distance before choke locks
 
@@ -357,10 +357,10 @@ Frame against the attacker's chest and hip escape to create sufficient distance 
 Partner slowly demonstrates the choke setup from reverse scarf hold while defender practices identifying each recognition cue: arm movement, hip shift, shoulder drop. Partner pauses at each stage so defender can verbalize what they feel and what defensive response is appropriate. Build pattern recognition before adding any defensive technique.
 
 **Phase 2: Defensive Technique Isolation** - Practicing specific defenses against each stage of the attack
-Isolate each defensive response: chin tuck and hand fighting against arm threading, bridging during hip transition, grip stripping against locked position. Partner provides 30% resistance and resets after each successful defense. Repeat each technique 15-20 times before progressing.
+Isolate each defensive response: chin tuck and hand fighting against arm threading, bridging during hip transition, grip stripping against the closed grip, which partner does not squeeze. Partner provides 30% resistance and resets after each successful defense. Repeat each technique 15-20 times before progressing.
 
 **Phase 3: Progressive Resistance Defense** - Connecting defensive techniques against increasing resistance
-Partner executes the full choke sequence at 50-70% speed and intensity while defender chains defensive responses together. If hand fighting fails, transition to bridge. If bridge fails, transition to grip strip. If grip strip fails, tap. Develop the ability to flow between defensive options based on what the attacker gives you.
+Partner executes the full choke sequence at 50-70% speed and closes it slowly, while defender chains defensive responses together. If hand fighting fails, transition to bridge. If bridge fails, transition to grip strip. If grip strip fails, tap. Develop the ability to flow between defensive options based on what the attacker gives you.
 
 **Phase 4: Live Positional Sparring** - Full resistance defense from reverse scarf hold
 Begin positional rounds from reverse scarf hold with attacker hunting the north-south choke at full resistance. Defender uses all available tools to prevent the choke and escape. Emphasize early recognition and early defensive action. Track success rates and identify which defensive stage needs the most improvement.

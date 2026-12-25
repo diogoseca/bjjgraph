@@ -248,7 +248,7 @@ Strategically, this Kimura variant functions as both a direct finishing tool and
 
 - Straighten the trapped arm and circle it toward your body to break the figure-four configuration, then immediately frame and shrimp to recover guard
 
-- Turn into the attacker during an explosive bridge to recover turtle position, then work standard turtle escapes to standing or guard
+- Before the figure-four is locked, turn into the attacker during an explosive bridge to recover turtle position, then work standard turtle escapes to standing or guard
 
 
 </section>

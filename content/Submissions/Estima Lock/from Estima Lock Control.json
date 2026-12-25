@@ -46,7 +46,7 @@
         "recovery_time": "6-12 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial pressure to maximum force. Allow partner multiple tap opportunities.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial pressure to the first firm resistance. Allow partner multiple tap opportunities.",
     "tap_signals": [
       "Verbal tap (shout 'TAP' or any verbal signal)",
       "Physical hand tap on partner's body or mat",
@@ -202,7 +202,7 @@
       {
         "step_number": 7,
         "action": "Monitor for tap and release",
-        "description": "Throughout steps 5 and 6, actively monitor for any tap signal including verbal, physical hand tap, foot tap, or distress sounds. The moment any tap signal is detected, immediately release the grip and allow the foot to return to neutral position. Never apply additional pressure after a tap under any circumstances. In training, err on the side of releasing early.",
+        "description": "Throughout steps 5 and 6, actively monitor for any tap signal including verbal, physical hand tap, foot tap, or distress sounds. The moment any tap signal is detected, immediately release the grip and allow the foot to return to neutral position. Never apply additional pressure after a tap under any circumstances. Err on the side of releasing early.",
         "timing": "Continuous throughout finish"
       }
     ],
@@ -222,7 +222,7 @@
       {
         "counter": "Rolling toward the trapped leg to relieve dorsiflexion pressure and recover guard",
         "effectiveness": "Low",
-        "your_response": "Follow the roll while maintaining your grip and hip pressure. Their rolling motion often exposes the foot to deeper grip penetration. If they complete the roll to guard, maintain the grip and transition to a standing Estima Lock finish with gravity assistance.",
+        "your_response": "Follow the roll with the grip still and your hips off the lock: their roll already loads the ankle. Their rolling motion often exposes the foot to deeper grip penetration. If they complete the roll to guard, keep the grip without pressure until you both lie still, and go on slowly from there, or let the foot go. Never stand up with the foot in the lock: your weight would land on it at once.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -354,9 +354,9 @@
       },
       {
         "question": "Why must finishing pressure be applied progressively over 3-5 seconds rather than with a quick jerk?",
-        "answer": "The ankle joint and surrounding ligaments have a very narrow window between the onset of significant discomfort and the point of structural damage. Quick jerking motions bypass the defender's ability to recognize pain and signal a tap, creating serious risk of ligament tears, ankle sprains, or even fracture. Progressive application over 3-5 seconds minimum gives the defender multiple opportunities to tap while the attacker feels the graduated resistance that indicates mechanical completion. In training, controlled application preserves training partners and builds more precise finishing sensitivity.",
+        "answer": "The ankle joint and surrounding ligaments have a very narrow window between the onset of significant discomfort and the point of structural damage. A quick jerk is over before the defender can tap, creating serious risk of ligament tears, ankle sprains, or even fracture. Progressive application over 3-5 seconds minimum gives the defender multiple opportunities to tap while the attacker feels the graduated resistance that indicates mechanical completion. In competition too, build it slowly, stop at the first firm resistance, hold there and wait for the tap.",
         "safety_critical": true,
-        "answer_line": "Gives time to feel pain and tap",
+        "answer_line": "Gives them the time to tap early",
         "distractors": {
           "plausible": [
             "Lets you re-adjust the figure-four",
@@ -531,7 +531,7 @@
       },
       {
         "question": "Estima Lock, defending: when do you tap instead of defending?",
-        "answer": "Tap immediately when the grip is closed and you feel the ankle being loaded, also when your free leg could still push. Do not wait for sharp pain. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury.",
+        "answer": "Tap immediately when the grip is closed and you feel the ankle being loaded, also when your free leg could still push. Do not wait for sharp pain. Tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no submission is worth an ankle injury.",
         "safety_critical": true,
         "answer_line": "Lock closed, ankle being loaded",
         "distractors": {
@@ -608,7 +608,7 @@
       {
         "phase": "Phase 3: Live Defensive Sparring",
         "focus": "Executing escapes against full resistance",
-        "description": "Begin from established Estima Lock control position. Attacker works to finish at full intensity while defender applies trained escape sequences. Three-minute rounds with reset after each finish or escape. Track escape rate and identify which defensive component breaks down most frequently under pressure for targeted improvement."
+        "description": "Begin from established Estima Lock control position. Attacker fights for the grip at full intensity but turns every lock slowly and stops at the first resistance, while defender applies trained escape sequences and taps once the foot is loaded. Three-minute rounds with reset after each finish or escape. Track escape rate and identify which defensive component breaks down most frequently under pressure for targeted improvement."
       },
       {
         "phase": "Phase 4: Transition Integration",

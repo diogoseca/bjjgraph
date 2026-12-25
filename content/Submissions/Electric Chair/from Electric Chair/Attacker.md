@@ -107,7 +107,7 @@ description: "Execute the Electric Chair from lockdown half guard. Step-by-step 
       "name": "When does the Electric Chair become effectively inescapable for the defender?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The submission becomes extremely difficult to escape once the attacker has achieved full perpendicular angle with all three control points locked in and the split has progressed past approximately 70% of the opponent's flexibility range. At this point, the defender lacks the leverage to squeeze their knees back together and the attacker's mechanical advantage is overwhelming. The critical escape window is during the angle creation phase before full splitting pressure is applied."
+        "text": "The submission becomes extremely difficult to escape once the attacker has achieved full perpendicular angle with all three control points locked in and the split has progressed past approximately 70% of the opponent's flexibility range. At this point, the defender lacks the leverage to squeeze their knees back together and the attacker's mechanical advantage is overwhelming. The critical escape window is during the angle creation phase before full splitting pressure is applied. The number says when they cannot escape any more, not how far to go: stop at the first firm resistance and hold."
       }
     },
     {
@@ -329,9 +329,9 @@ Executing the Electric Chair requires precise coordination of three control syst
 
 <p class="section-subtitle">How might your opponent defend against Electric Chair from Electric Chair?</p>
 
-- **Opponent squeezes knees together tightly to resist the splitting pressure** (Effectiveness: Medium) - Your Response: Redirect the angle of the split by adjusting your hip position further perpendicular. Pulsate pressure by briefly reducing and rapidly re-engaging the split to find gaps in their knee squeeze defense. → Leads to [[Positions/Half Guard/Electric Chair]]
+- **Opponent squeezes knees together tightly to resist the splitting pressure** (Effectiveness: Medium) - Your Response: Redirect the angle of the split by adjusting your hip position further perpendicular. Never pulse the split: when their knees give, a fast stretch tears the groin. Hold what you have, and go on slowly when they tire. → Leads to [[Positions/Half Guard/Electric Chair]]
 - **Opponent posts far hand and bridges toward you to collapse the splitting angle** (Effectiveness: High) - Your Response: Increase underhook depth and pull them back into position. If they create significant movement, immediately transition to Old School sweep using their bridging momentum against them. → Leads to [[Positions/Half Guard]]
-- **Opponent grabs your lockdown foot to pry apart the figure-four configuration** (Effectiveness: High) - Your Response: Re-tighten the lockdown by squeezing knees together and extending hips forcefully. If they succeed in breaking the lockdown, immediately transition to Truck entry or Deep Half Guard before they can fully disengage. → Leads to [[Positions/Half Guard]]
+- **Opponent grabs your lockdown foot to pry apart the figure-four configuration** (Effectiveness: High) - Your Response: Re-tighten the lockdown by squeezing knees together, and do not extend your hips while they work on it. If they succeed in breaking the lockdown, immediately transition to Truck entry or Deep Half Guard before they can fully disengage. → Leads to [[Positions/Half Guard]]
 - **Opponent turns and rolls into you to neutralize the perpendicular splitting angle** (Effectiveness: Medium) - Your Response: Use their rolling motion to transition to back control or Truck position. Their turn exposes the back and creates crab ride hook opportunities that lead to additional submission threats. → Leads to [[Positions/Half Guard/Electric Chair]]
 
 
@@ -356,7 +356,7 @@ Executing the Electric Chair requires precise coordination of three control syst
 ### 3. Applying explosive splitting force instead of progressive pressure
 
 - **Consequence**: Risk of serious groin or hip injury to training partner, and opponent may absorb the initial burst and scramble free during recovery
-- **Correction**: Apply pressure gradually over 3-5 seconds, increasing incrementally to allow safe defense while maintaining control
+- **Correction**: Apply pressure gradually over 5-7 seconds, in competition too, stop at the first firm resistance, and hold there for the tap
 
 ### 4. Splitting at wrong angle relative to opponent's body alignment
 
@@ -371,7 +371,7 @@ Executing the Electric Chair requires precise coordination of three control syst
 ### 6. Failing to adjust angle or pressure when opponent begins successfully defending the split
 
 - **Consequence**: Static attacks are easily defended as opponent adapts, burning energy without progress toward submission
-- **Correction**: Read opponent's defensive reactions and either change the splitting angle, increase specific control pressure, or transition to Old School sweep
+- **Correction**: Read opponent's defensive reactions and either change the splitting angle, tighten your control without more split, or transition to Old School sweep
 
 
 
@@ -390,13 +390,13 @@ Practice establishing tight lockdown with proper foot position and ankle crossin
 Practice the full grip sequence (lockdown, underhook, ankle capture) against light resistance. Develop the ability to maintain all three controls simultaneously. Drill position recovery when one control point is lost.
 
 **Phase 3: Splitting Mechanics** - Progressive pressure application and angle creation
-Practice the splitting action at reduced intensity with cooperative partners. Develop sensitivity to partner's flexibility limits. Learn to read resistance patterns and adjust angle for maximum effectiveness while maintaining safety.
+Practice the splitting action at reduced intensity with cooperative partners. Develop sensitivity to partner's flexibility limits. Learn to feel the first firm resistance, stop there and hold for the tap.
 
 **Phase 4: Chains and Transitions** - Integrating finish with sweeps and alternative attacks
 Practice chaining the Electric Chair with Old School sweep, Truck transitions, and Deep Half entries based on opponent's defensive reactions. Develop ability to flow between submission and sweep threats.
 
 **Phase 5: Live Application** - Timing, competition finishing, and energy management
-Apply the Electric Chair in positional sparring from lockdown starting position. Focus on recognizing optimal finishing windows, managing energy expenditure, and completing the submission under full resistance.
+Apply the Electric Chair in positional sparring from lockdown starting position. Focus on recognizing optimal finishing windows, managing energy expenditure, and completing the submission under full resistance. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

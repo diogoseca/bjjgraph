@@ -53,7 +53,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force.",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to the point where the slack is gone. NEVER apply sudden rotational force.",
     "tap_signals": [
       "Verbal tap (primary signal)",
       "Physical hand tap on opponent or mat",
@@ -291,7 +291,7 @@
       {
         "phase": "Controlled Finishing Mechanics",
         "focus": "Rotational application and proprioceptive sensitivity development",
-        "description": "From pre-established ashi garami position, practice applying and releasing rotational pressure with extreme control. Partner provides feedback on speed and pressure levels. Build the proprioceptive sensitivity to feel the submission approaching the tap threshold without overshooting into dangerous force levels."
+        "description": "From pre-established ashi garami position, practice applying and releasing rotational pressure with extreme control. Partner provides feedback on speed and pressure levels. Learn to feel the first firm resistance, and stop there every time."
       },
       {
         "phase": "Chain Attacks from Inverted",
@@ -301,7 +301,7 @@
       {
         "phase": "Live Positional Sparring",
         "focus": "Full resistance application and competition readiness",
-        "description": "Begin from inverted guard with partner defending at full competition intensity. Work to complete the heel hook or transition to secondary attacks based on defensive reactions. Review each round for timing decisions, grip quality, and attack chain effectiveness."
+        "description": "Begin from inverted guard with partner defending at full competition intensity. Work to complete the heel hook or transition to secondary attacks based on defensive reactions. Review each round for timing decisions, grip quality, and attack chain effectiveness. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       }
     ],
     "flashcards": [

@@ -260,9 +260,9 @@ This attack works best as a counter-attack rather than a proactive offense. When
 
 - Grip fighting priority - break their initial heel contact before they establish the figure-four because the window for effective grip stripping closes rapidly
 
-- Capitalize on commitment - when opponent commits both hands to heel hook their frames disappear creating ideal conditions to advance to back control
+- Use the moment of the grip change - when their hands leave your hips to reach for the heel, their frames disappear and you can advance to back control; once a hand holds your heel, free it first
 
-- Rotational defense - if caught in finishing position rotate in the direction of the heel hook to relieve pressure on knee ligaments while working to free the heel
+- Rotational defense - as the grip closes, before the heel turns, rotate in the direction of the heel hook while working to free the heel; once the heel turns, tap
 
 - Frame disruption - prevent opponent from establishing the perpendicular body angle needed for effective finishing mechanics by driving pressure and collapsing their structure
 

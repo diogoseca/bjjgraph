@@ -58,7 +58,7 @@
         "recovery_time": "4-8 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure in training, NEVER sudden rotation",
+    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure, NEVER sudden rotation",
     "tap_signals": [
       "Verbal tap (primary)",
       "Physical hand tap on partner or mat",
@@ -176,7 +176,7 @@
       "Drive rotational force by turning your entire torso with elbows pinched to chest, not by pulling with arm strength alone",
       "Use the inside heel hook threat as the primary setup and switch to outside only when the opponent commits to inside defense",
       "Keep hips tight against the opponent's trapped leg throughout the transition to prevent any space creation",
-      "Apply progressive pressure over 5-7 seconds minimum in training, monitoring continuously for tap signals"
+      "Apply progressive pressure over 5-7 seconds minimum, monitoring continuously for tap signals"
     ],
     "setup_requirements": [
       "Established Honey Hole position with inside leg triangle secured around opponent's thigh and outside leg crossing their hip",
@@ -219,8 +219,8 @@
       {
         "step_number": 6,
         "action": "Apply Progressive Rotational Finish",
-        "description": "Drive the heel laterally away from the opponent's centerline by rotating your entire torso with elbows pinched to your chest. Simultaneously extend your hips into their trapped leg to prevent space creation. Turn slowly over at least 5-7 seconds in training, only until the slack is gone, watching for tap signals throughout.",
-        "timing": "5-7 seconds minimum progressive pressure in training"
+        "description": "Drive the heel laterally away from the opponent's centerline by rotating your entire torso with elbows pinched to your chest. Simultaneously extend your hips into their trapped leg to prevent space creation. Turn slowly over at least 5-7 seconds, in competition too, only until the slack is gone, watching for tap signals throughout.",
+        "timing": "At least 5-7 seconds, until the slack is gone"
       },
       {
         "step_number": 7,
@@ -233,7 +233,7 @@
       {
         "counter": "Boot defense - hiding heel by curling toes toward shin and rotating knee inward to deny outside grip access",
         "effectiveness": "High",
-        "your_response": "Use your free hand to strip their toe grip and pry the heel out, or redirect to a kneebar attack targeting the extended leg they create while defending",
+        "your_response": "Use your free hand to strip their toe grip and pry the heel out, or redirect to a kneebar, without pushing if the leg is straight already",
         "targets_outcome": "Honey Hole/Top"
       },
       {
@@ -251,7 +251,7 @@
       {
         "counter": "Straightening the trapped leg fully to reduce rotational leverage on the knee",
         "effectiveness": "Low",
-        "your_response": "Drive your hips into the back of their knee to prevent full extension and use leg triangle to maintain knee bend, or transition to kneebar on the now-extended leg",
+        "your_response": "Drive your hips into the back of their knee to prevent full extension and use leg triangle to maintain knee bend, or transition to a kneebar without pushing: the leg is straight already, so hold there and wait for the tap",
         "targets_outcome": "Honey Hole/Top"
       }
     ],
@@ -264,7 +264,7 @@
       {
         "error": "Applying sudden rotational force instead of progressive pressure",
         "consequence": "Catastrophic knee injury to training partner including potential ACL and LCL tears requiring months of surgical recovery",
-        "correction": "Always apply rotation slowly over 5-7 seconds minimum in training, giving your partner adequate time to recognize and tap to the submission"
+        "correction": "Always apply rotation slowly over 5-7 seconds minimum, in competition too, stop when the slack is gone, and hold there for the tap"
       },
       {
         "error": "Gripping the toes or forefoot instead of cupping the heel bone properly",
@@ -274,7 +274,7 @@
       {
         "error": "Using only arm strength to rotate instead of engaging the entire torso",
         "consequence": "Insufficient torque to finish against a resisting opponent, rapid arm fatigue, and telegraphed application direction",
-        "correction": "Drive the rotation by turning your shoulders and torso while pinching elbows to chest, letting core rotation generate the breaking force rather than arm pulling"
+        "correction": "Drive the rotation by turning your shoulders and torso while pinching elbows to chest, letting your core turn slowly and hold where the slack ends, rather than pulling with your arms"
       },
       {
         "error": "Telegraphing the grip switch by pausing or looking at the foot before transitioning",
@@ -306,7 +306,7 @@
       {
         "phase": "Phase 4: Live Positional Sparring",
         "focus": "Competition-speed application",
-        "description": "Start from Honey Hole with full resistance. Integrate the outside heel hook into your submission chain alongside inside heel hook, kneebar, and toe hold threats. Focus on timing the grip transition during natural defensive reactions rather than forcing the switch."
+        "description": "Start from Honey Hole with full resistance. Integrate the outside heel hook into your submission chain alongside inside heel hook, kneebar, and toe hold threats. Focus on timing the grip transition during natural defensive reactions rather than forcing the switch. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       },
       {
         "phase": "Phase 5: Dual-Threat System Integration",
@@ -377,7 +377,7 @@
       },
       {
         "question": "What is the most common finishing error that allows opponents to escape the outside heel hook?",
-        "answer": "The most common finishing error is using only arm strength to apply rotation instead of engaging the entire torso. Arms alone cannot generate sufficient torque against a resisting opponent and fatigue rapidly. The correct technique uses core rotation with elbows pinched to the chest, letting the turning of the shoulders and trunk generate breaking force while the arms maintain the grip configuration and transfer that torque to the heel.",
+        "answer": "The most common finishing error is using only arm strength to apply rotation instead of engaging the entire torso. Arms alone cannot generate sufficient torque against a resisting opponent and fatigue rapidly. The correct technique uses core rotation with elbows pinched to the chest, letting the turning of the shoulders and trunk take up the slack slowly while the arms maintain the grip configuration and carry that turn to the heel.",
         "safety_critical": false,
         "answer_line": "Arms only, no torso rotation",
         "distractors": {
@@ -541,7 +541,7 @@
       {
         "error": "Rotating knee inward when suspecting outside heel hook setup",
         "consequence": "Inward knee rotation directly exposes the lateral angle that the outside heel hook targets, making the grip easier to secure and accelerating the finish",
-        "correction": "Keep your knee pointing toward the ceiling or rotate your entire body away from the attacker rather than isolating knee joint rotation"
+        "correction": "Keep your knee pointing toward the ceiling or turn your entire body toward the attacker's legs into 50-50 before the heel is held, rather than isolating knee joint rotation"
       },
       {
         "error": "Waiting to identify which heel hook direction before reacting defensively",
@@ -607,9 +607,9 @@
       },
       {
         "question": "They are rotating for the outside heel hook but lack the figure-four; what do you do?",
-        "answer": "Attack the cupping hand with both of your hands using a two-on-one grip strip, peeling their fingers off your heel while simultaneously initiating a hip rotation toward 50-50. This dual-action approach works because the grip is at its weakest before the figure-four locks it in place. If you successfully strip the grip, immediately commit to a full positional escape attempt before they can re-establish any heel hook grip.",
+        "answer": "If your heel already turns, tap, with or without the figure-four. While only their body turns, attack the cupping hand with both of your hands using a two-on-one grip strip, peeling their fingers off your heel while simultaneously initiating a hip rotation toward 50-50. This dual-action approach works because the grip is at its weakest before the figure-four locks it in place. If you successfully strip the grip, immediately commit to a full positional escape attempt before they can re-establish any heel hook grip.",
         "safety_critical": false,
-        "answer_line": "Two-on-one strip cupping hand",
+        "answer_line": "Strip the cup before the heel turns",
         "distractors": {
           "plausible": [
             "Hand-fight one grip at a time",

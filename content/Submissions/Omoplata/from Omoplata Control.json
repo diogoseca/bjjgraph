@@ -192,7 +192,7 @@
       {
         "counter": "Forward roll escape where opponent tucks chin and rolls through the omoplata to escape shoulder pressure",
         "effectiveness": "High",
-        "your_response": "Maintain belt or hip grip to control roll speed. Follow the roll and transition to back control by inserting hooks as they complete the rotation. Alternatively, use the grip to completely block the roll before it initiates by anchoring their hips to the mat.",
+        "your_response": "Maintain belt or hip grip to control roll speed. Follow the roll without leaning on the shoulder and transition to back control by inserting hooks as they complete the rotation. Alternatively, use the grip to completely block the roll before it initiates by anchoring their hips to the mat.",
         "targets_outcome": "Omoplata Control/Top"
       },
       {
@@ -265,7 +265,7 @@
       {
         "phase": "Phase 4: Competition Simulation",
         "focus": "Finishing under time pressure and full resistance",
-        "description": "Full-resistance positional sparring starting from omoplata control. Attacker must finish or transition to a dominant position within 60 seconds. Defender uses full defensive arsenal. Track finish rate and analyze which defensive reactions cause the most difficulty."
+        "description": "Full-resistance positional sparring starting from omoplata control. Attacker must finish or transition to a dominant position within 60 seconds; the finish itself stays slow and stops at the first firm resistance, whatever the clock says. Defender uses full defensive arsenal. Track finish rate and analyze which defensive reactions cause the most difficulty."
       }
     ],
     "flashcards": [
@@ -397,7 +397,7 @@
         "distractors": {
           "plausible": [
             "Switch to a quicker submission",
-            "Wait for a slower safe pace"
+            "Skip the belt grip to save time"
           ],
           "trap": [
             "Rip the shoulder with a hard jerk"
@@ -607,12 +607,12 @@
       {
         "phase": "Phase 3: Progressive Resistance Escapes",
         "focus": "Executing escapes against increasing resistance",
-        "description": "Partner applies the omoplata finish at 50-75% intensity while defender attempts escapes. Track success rate for each escape type. 5-minute rounds with reset after each successful escape or submission. Identify which defensive reactions need the most work."
+        "description": "Partner closes the omoplata at 50-75% speed and holds still before the shoulder is loaded, while defender attempts escapes. When the partner then leans slowly forward, tap as soon as the shoulder begins to turn. Track success rate for each escape type. 5-minute rounds with reset after each successful escape or submission. Identify which defensive reactions need the most work."
       },
       {
         "phase": "Phase 4: Full Resistance Positional Sparring",
         "focus": "Defending under competition conditions",
-        "description": "Full-resistance positional sparring starting from omoplata control. Defender must escape or survive for 60 seconds. Track escape rate and common failure points. Debrief after each round to analyze what defensive option was appropriate at each moment."
+        "description": "Full-resistance positional sparring starting from omoplata control. Defender has 60 seconds to escape and taps as soon as the shoulder is loaded; that tap counts as the right answer. Track escape rate and common failure points. Debrief after each round to analyze what defensive option was appropriate at each moment."
       }
     ],
     "clips": [

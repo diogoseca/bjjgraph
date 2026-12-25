@@ -200,7 +200,7 @@ From a competition perspective, the standing RNC appears most frequently in no-g
 
 - **Transition the choking arm**: While the control arm maintains its anchor around the opponent's torso, begin sliding the over-shoul...
 
-- **Clear the chin and seat the forearm**: Work the blade of your forearm (radial bone side) under the opponent's chin and across the front of ...
+- **Clear the chin and seat the forearm**: Work the blade of your forearm (radial bone side) under the opponent's chin and past the windpipe, u...
 
 - **Lock the figure-four**: Place your choking hand on the bicep of your supporting arm, then bring the supporting hand behind t...
 
@@ -244,7 +244,7 @@ From a competition perspective, the standing RNC appears most frequently in no-g
 
 - Use two-on-one grip control on the choking arm wrist as the primary defensive hand position, committing both hands to preventing the most dangerous threat
 
-- Consider controlled descent to turtle or seated position when standing defense is failing, to access ground-based defensive tools with better leverage and stability
+- Consider controlled descent to turtle or seated position when standing defense is failing and the figure-four is not locked yet, to access ground-based defensive tools with better leverage and stability
 
 - Maintain composure under pressure—panic accelerates the finish by causing inefficient energy expenditure and predictable defensive movements the attacker can anticipate
 
@@ -291,7 +291,7 @@ From a competition perspective, the standing RNC appears most frequently in no-g
 **Walk-Back RNC**: Walking the opponent backward while the choking arm goes in, using their compromised base to prevent defensive movement. The backward momentum breaks their posture and makes chin tuck defense less effective as they struggle to maintain balance. Stand still again before you squeeze: nobody should fall with the choke closed. (When to use: When opponent has strong base but is susceptible to being pulled off-balance backward through weight displacement)
 
 
-**Drop-to-Ground RNC**: Deliberately pulling the opponent to the ground during the choke application by sitting back and establishing hooks as you descend. Converts the standing attempt to a ground-based finish with added stability from hooks or body triangle. (When to use: When the choke is partially locked but opponent's standing movement makes finishing difficult, or when you want to consolidate before completing the squeeze)
+**Drop-to-Ground RNC**: Deliberately going to the ground before the finish: ease the squeeze, sit down close behind them with the grip closed, and establish your hooks. Their weight must not hang on the neck on the way. Then finish slowly on the mat, with the stability of hooks or a body triangle. (When to use: When the choke is partially locked but opponent's standing movement makes finishing difficult, or when you want to consolidate before completing the squeeze)
 
 
 

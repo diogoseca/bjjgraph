@@ -101,7 +101,7 @@ description: "The Toe Hold from 50-50 pins their hips with yours. Lock a figure 
       "name": "Describe the proper sequence of steps for establishing the toe hold from 50-50 bottom position?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The sequence is: (1) Establish solid 50-50 control with inside leg hooking behind opponent's knee and outside leg controlling their hip. (2) Access the foot by reaching with outside arm to grip the ball of foot and toes. (3) Establish figure-four by bringing inside arm underneath foot to grab your own wrist. (4) Adjust foot angle to perpendicular position relative to their leg. (5) Connect your chest to their foot by pulling foot to chest while driving chest to foot. (6) Apply controlled inward rotation slowly over 3-5 seconds minimum. (7) If necessary, extend hips slightly for final pressure. Each step must be completed before progressing to ensure proper control and safety."
+        "text": "The sequence is: (1) Establish solid 50-50 control with inside leg hooking behind opponent's knee and outside leg controlling their hip. (2) Access the foot by reaching with outside arm to grip the ball of foot and toes. (3) Establish figure-four by bringing inside arm underneath foot to grab your own wrist. (4) Adjust foot angle to perpendicular position relative to their leg. (5) Connect your chest to their foot by pulling foot to chest while driving chest to foot. (6) Apply controlled inward rotation slowly over 3-5 seconds minimum. (7) Only if there is still slack, extend your hips slightly, stop at the first resistance and wait for the tap. Each step must be completed before progressing to ensure proper control and safety."
       }
     },
     {
@@ -360,7 +360,7 @@ The toe hold from 50-50 has gained significant prominence in modern no-gi compet
 ### 4. Spiking or jerking the rotation instead of applying progressive pressure
 
 - **Consequence**: CRITICAL INJURY RISK. Sudden application can cause severe ligament tears, joint dislocation, or capsule rupture before partner can tap safely.
-- **Correction**: Apply rotation slowly and progressively over minimum 3-5 seconds. Feel for resistance and stop immediately at any tap signal. In training, never apply maximum pressure.
+- **Correction**: Apply rotation slowly and progressively over minimum 3-5 seconds. Stop at the first resistance and hold there, and let go immediately at any tap signal. Never apply maximum pressure, in competition either.
 
 ### 5. Neglecting hip and leg position maintenance during the finish
 
@@ -400,7 +400,7 @@ Apply slow rotational pressure with cooperative partner who taps at first sign o
 Apply the toe hold against a partner using full defensive technique: hand fighting, foot withdrawal, rotation, and counter-attacks. Work on chaining the toe hold with heel hook threats to create dilemmas. Practice recognizing when the toe hold is available versus when to transition to alternative attacks. Maintain safety-first application speed even under resistance. Include positional sparring rounds starting from 50-50 with toe hold as the primary objective.
 
 **Phase 5: Systematic Integration and Competition Simulation** - Chaining toe hold within complete leg lock system under time pressure
-Full positional sparring from 50-50 with all leg attacks and transitions available. Practice reading opponent reactions to determine whether toe hold, heel hook, kneebar, or positional advancement is the highest-percentage option. Simulate competition scenarios with time limits to develop decision-making under pressure. Maintain strict safety protocols despite increased intensity. Review and refine the complete attack chain.
+Full positional sparring from 50-50 with all leg attacks and transitions available. Practice reading opponent reactions to determine whether toe hold, heel hook, kneebar, or positional advancement is the highest-percentage option. Simulate competition scenarios with time limits to develop decision-making under pressure. Maintain strict safety protocols despite increased intensity. Review and refine the complete attack chain. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

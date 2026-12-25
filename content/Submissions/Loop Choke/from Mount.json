@@ -196,13 +196,13 @@
       {
         "step_number": 5,
         "action": "Create diagonal pulling vectors",
-        "description": "The finish involves pulling your deep collar grip toward your same-side hip while simultaneously pulling the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop around their neck. Think of it as making an 'X' with your forearms across their throat, with the collar acting as the strangling mechanism.",
+        "description": "The finish involves pulling your deep collar grip toward your same-side hip while simultaneously pulling the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop around their neck. Think of your forearms as an 'X' in front of their throat, without weight on it: the collar at the sides does the work.",
         "timing": "2-3 seconds"
       },
       {
         "step_number": 6,
         "action": "Apply controlled finishing pressure",
-        "description": "Gradually increase pressure by pulling your grips in opposite diagonal directions while lowering your chest weight onto their upper body. The choke should tighten progressively over 3-5 seconds. Monitor your partner closely for tap signals. The proper choke attacks the carotid arteries bilaterally and should create an immediate tapping response when applied correctly. If the choke doesn't work within 5-6 seconds, the setup is likely incorrect and you should reset rather than forcing it.",
+        "description": "Gradually increase pressure by pulling your grips in opposite diagonal directions while lowering your chest weight onto their upper body. The choke should tighten progressively over 3-5 seconds. When the collar has closed both sides of the neck, hold your hands where they are and wait for the tap. Open them at once when it comes, or if they go limp or quiet. If they still fight after 5-6 seconds, the setup is wrong: reset rather than forcing it.",
         "timing": "3-5 seconds"
       }
     ],
@@ -257,7 +257,7 @@
       {
         "error": "Applying sudden, jerking pressure to force a quick tap",
         "consequence": "Risk of injuring training partner's neck or trachea, creating a dangerous training environment",
-        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum in training. Competition speed is never appropriate for practice. Your training partner should have time to recognize the choke and tap safely."
+        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum, in training and in competition. Your training partner should have time to recognize the choke and tap safely."
       },
       {
         "error": "Neglecting to control opponent's near arm, allowing them to defend the collar effectively",
@@ -300,7 +300,7 @@
     "flashcards": [
       {
         "question": "How long should you take to reach full pressure on the loop choke from mount in training?",
-        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. Competition-speed application is never appropriate in training and significantly increases injury risk. The choke should tighten gradually, allowing your partner to feel the progression and tap at any point.",
+        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. A faster squeeze is never appropriate, in training or in competition, and significantly increases injury risk. The choke should tighten gradually, allowing your partner to feel the progression and tap at any point.",
         "safety_critical": true,
         "answer_line": "3-5 seconds, build gradually",
         "distractors": {
@@ -451,7 +451,7 @@
       },
       {
         "question": "They turn their chin toward your deep collar grip in mount: what grip adjustment do you make?",
-        "answer": "When they turn their chin toward your deep grip, it can actually help create a tighter choke if you adjust properly. Drive your choking elbow higher over their face, using their chin turn to deepen the collar penetration. Simultaneously, pull your lapel grip more aggressively across their neck in the opposite direction to maintain the diagonal vector. If they turn significantly, consider following their movement into technical mount where the angle naturally supports the loop configuration. Their defensive turning motion can become the mechanism that tightens the choke if you maintain proper grip depth.",
+        "answer": "When they turn their chin toward your deep grip, it can actually help create a tighter choke if you adjust properly. Drive your choking elbow higher over their face, using their chin turn to deepen the collar penetration. Simultaneously, pull your lapel grip slowly across their neck in the opposite direction to maintain the diagonal vector. If they turn significantly, consider following their movement into technical mount where the angle naturally supports the loop configuration. Their defensive turning motion can become the mechanism that tightens the choke if you maintain proper grip depth.",
         "safety_critical": false,
         "answer_line": "Drive elbow higher, follow the turn",
         "distractors": {
@@ -612,7 +612,7 @@
       },
       {
         "question": "Loop Choke, defending: at what point must you tap?",
-        "answer": "You should tap immediately when you feel bilateral compression on both carotid arteries with the attacker's weight committed to the finish and both grips fully established in the diagonal configuration. Once the loop is locked with proper vectors and the attacker's chest weight is driving the pressure, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early.",
+        "answer": "You should tap immediately when you feel bilateral compression on both carotid arteries with the attacker's weight committed to the finish and both grips fully established in the diagonal configuration. Once the loop is locked with proper vectors and the attacker's chest weight is driving the pressure, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. Always err on the side of tapping early.",
         "safety_critical": true,
         "answer_line": "Tap at bilateral neck pressure",
         "distractors": {
@@ -686,7 +686,7 @@
       {
         "phase": "Phase 3: Escape Timing Integration",
         "focus": "Combining bridge timing with grip defense against the full loop choke sequence",
-        "description": "Partner performs the complete loop choke setup at controlled speed. Practice timing explosive bridges to the moment they reach for the secondary grip. Alternate between bridge escapes and grip-stripping escapes based on the attacker's positioning. Partner applies light finishing pressure to create urgency without risk. Build the ability to choose the correct defensive response based on where the attacker is in their setup sequence."
+        "description": "Partner performs the complete loop choke setup at controlled speed. Practice timing explosive bridges to the moment they reach for the secondary grip. Alternate between bridge escapes and grip-stripping escapes based on the attacker's positioning. Partner applies light finishing pressure and lets go at once at the tap. Build the ability to choose the correct defensive response based on where the attacker is in their setup sequence."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",

@@ -286,7 +286,7 @@ Within the modern leg lock hierarchy, the toe hold from Toe Hold Control functio
 **Gable Grip Toe Hold**: Alternative finish using a palm-to-palm gable grip around the opponent's foot instead of the figure-four configuration. Provides stronger initial grip strength and is faster to establish, though it offers slightly less rotational control than the figure-four. (When to use: When transitioning quickly from another leg lock attempt and the figure-four cannot be established before the opponent begins defensive movement)
 
 
-**Chest Compression Toe Hold**: Variation emphasizing downward chest pressure on the opponent's shin as the primary finishing mechanism rather than pure wrist rotation. The chest weight pins the lower leg while relatively minimal wrist rotation creates the breaking angle on the ankle. (When to use: Against opponents with strong grip-fighting ability who can resist pure rotational finishes, or when your wrist rotation angle is compromised)
+**Chest Compression Toe Hold**: Variation emphasizing downward chest pressure on the opponent's shin as the primary finishing mechanism rather than pure wrist rotation. The chest weight pins the lower leg while relatively minimal wrist rotation takes up the slack in the ankle and stops there. (When to use: Against opponents with strong grip-fighting ability who can resist pure rotational finishes, or when your wrist rotation angle is compromised)
 
 
 

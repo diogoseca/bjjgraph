@@ -79,7 +79,7 @@ description: "The Armbar from Side Control starts by trapping the near arm. Step
       "name": "Armbar from Side Control: what does the finish do to their arm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The armbar attacks the elbow joint, specifically hyperextending it beyond its natural range of motion. The humerus (upper arm bone) is fixed against your hips while the radius and ulna (forearm bones) are controlled at the wrist. Your hip elevation creates a fulcrum that forces the elbow joint open against its natural hinge direction, applying pressure to the ligaments and joint capsule: stop when the arm is straight, hold and wait for the tap."
+        "text": "The armbar attacks the elbow joint, straightening it to the end of its range of motion. The humerus (upper arm bone) is fixed against your hips while the radius and ulna (forearm bones) are controlled at the wrist. Your hip elevation creates a fulcrum that forces the elbow joint open against its natural hinge direction, applying pressure to the ligaments and joint capsule: stop when the arm is straight, hold and wait for the tap."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "The Armbar from Side Control starts by trapping the near arm. Step
       "name": "Side Control Armbar, they stack you: how do you keep the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When stacked, immediately angle your body away from the stack direction while maintaining arm control. Use your leg across their face to prevent them from fully closing distance. If the stack is severe, transition to a belly-down armbar by rotating your hips and extending while on your stomach. The key is keeping their arm controlled and your hips as the fulcrum point regardless of your body angle."
+        "text": "When stacked, immediately angle your body away from the stack direction while maintaining arm control. Use your leg across their face to prevent them from fully closing distance. If the stack is severe, let the arm bend, turn onto your stomach with it, and extend slowly only once you both lie still. The key is keeping their arm controlled and your hips as the fulcrum point regardless of your body angle."
       }
     },
     {
@@ -111,7 +111,7 @@ description: "The Armbar from Side Control starts by trapping the near arm. Step
       "name": "Armbar, your training partner taps: what are your release steps?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately stop all extension pressure, release hip pressure by lowering your hips, open your legs to allow the arm to bend naturally, maintain light control while removing all finishing pressure, and verbally check with your partner before resuming training. The release must be as controlled as the application—never just let go suddenly as this can also cause injury from the rapid change in forces on the joint."
+        "text": "Immediately stop all extension pressure, release hip pressure by lowering your hips, open your legs to allow the arm to bend naturally, maintain light control while removing all finishing pressure, and verbally check with your partner before resuming training. The pressure ends at once; only the rest of the release is calm."
       }
     }
   ]

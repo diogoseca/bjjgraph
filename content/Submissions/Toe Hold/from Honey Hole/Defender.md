@@ -345,10 +345,10 @@ Extract your trapped leg during the grip transition window when opponent switche
 Partner alternates between heel hook grip and toe hold grip from Honey Hole at 25% speed. Call out each transition as you feel it. Build recognition of the grip change through tactile awareness. 30 repetitions per round, zero resistance.
 
 **Escape Timing** - Explosive escape during the grip transition window
-Partner transitions from heel hook to toe hold at 50% speed. Practice explosive hip rotation escape during the 1-2 second window. Focus on committing fully to the rotation rather than waiting to assess. Reset after each attempt. 15 repetitions per side.
+Partner transitions from heel hook to toe hold at 50% speed. Practice explosive hip rotation escape during the 1-2 second window. Focus on committing fully to the rotation rather than waiting to assess. Once the figure-four is closed, do not explode any more: tap when the foot turns. Reset after each attempt. 15 repetitions per side.
 
 **Grip Defense Integration** - Combining grip strips with positional escapes
-Partner establishes toe hold grip at 50% resistance. Practice two-on-one grip strips combined with hip rotation escapes. Learn to time the grip strip with the escape so both happen simultaneously. 3-minute rounds with resets.
+Partner establishes toe hold grip at 50% resistance, without turning the foot. Practice two-on-one grip strips combined with hip rotation escapes. Learn to time the grip strip with the escape so both happen simultaneously. 3-minute rounds with resets.
 
 **Live Defensive Sparring** - Full chain defense against heel hook and toe hold combination
 Positional sparring from Honey Hole bottom at 70% intensity. Opponent threatens both heel hook and toe hold. Practice reading which attack is coming and applying appropriate defense. Tap early and often when caught. 5-minute rounds with discussion between rounds.

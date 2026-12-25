@@ -83,7 +83,7 @@ description: "From 3-4 Mount, hold the near wrist with your same-side hand and s
       "name": "Which structures does the Americana attack, and how does the figure-four create the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Americana primarily attacks the shoulder joint through forced external rotation, stressing the rotator cuff complex (supraspinatus, infraspinatus, teres minor, subscapularis) and the glenohumeral joint capsule. The figure-four grip creates a lever system where the pinned wrist acts as a fulcrum and the elbow as the lever arm. As the wrist paints toward the hip and the elbow lifts, the shoulder is forced into external rotation beyond its natural range, creating increasing stress on the rotator cuff tendons and joint capsule until the opponent taps."
+        "text": "The Americana primarily attacks the shoulder joint through forced external rotation, stressing the rotator cuff complex (supraspinatus, infraspinatus, teres minor, subscapularis) and the glenohumeral joint capsule. The figure-four grip creates a lever system where the pinned wrist acts as a fulcrum and the elbow as the lever arm. As the wrist paints toward the hip and the elbow lifts, the shoulder is turned outward to the end of its range, creating increasing stress on the rotator cuff tendons and joint capsule until the opponent taps."
       }
     },
     {
@@ -115,7 +115,7 @@ description: "From 3-4 Mount, hold the near wrist with your same-side hand and s
       "name": "They straighten the arm as you secure the Americana figure-four from 3-4 Mount—what now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A straightened arm is a gift from the 3-4 Mount position. Immediately maintain your wrist control and transition to an armbar attack. The straight arm is perfectly positioned for the armbar from the asymmetric mount angle—your posted leg is already in position to swing over their face, and the arm extension provides the elbow hyperextension angle needed for the finish. Keep the wrist grip, shift your hips toward their head, swing the posted leg over their face, and sit back to complete the armbar. This Americana-to-armbar chain is one of the highest-percentage transitions in mount offense."
+        "text": "A straightened arm is a gift from the 3-4 Mount position. Immediately maintain your wrist control and transition to an armbar attack. The straight arm is perfectly positioned for the armbar from the asymmetric mount angle—your posted leg is already in position to swing over their face, and the arm extension provides the elbow hyperextension angle needed for the finish. Keep the wrist grip, shift your hips toward their head, swing the posted leg over their face, and sit back slowly without lifting your hips, because the arm is straight already. This Americana-to-armbar chain is one of the highest-percentage transitions in mount offense."
       }
     },
     {
@@ -311,8 +311,8 @@ The Americana from 3-4 Mount attacks the shoulder through forced external rotati
 <p class="section-subtitle">How might your opponent defend against Americana from 3-4 Mount?</p>
 
 - **Opponent straightens arm to prevent figure-four grip from locking** (Effectiveness: High) - Your Response: Immediately transition to armbar—the straight arm is perfectly positioned for armbar attack from the 3-4 Mount angle. Maintain wrist control and swing your leg over their face. → Leads to [[Positions/Mount]]
-- **Opponent bridges explosively toward the attacking side to disrupt grip angle** (Effectiveness: Medium) - Your Response: Absorb the bridge through your posted leg base—the 3-4 Mount configuration is specifically designed to resist this direction of force. Ride the bridge, resettle weight, and continue the finish. → Leads to [[Positions/Mount/3-4 Mount]]
-- **Opponent grabs own belt, lapel, or shorts to anchor against rotational pressure** (Effectiveness: High) - Your Response: Strip the grip by driving their elbow higher toward their head first, then peel their fingers using your threading hand while maintaining wrist control. Alternatively, switch to the high-elbow variation to bypass the anchor point. → Leads to [[Positions/Mount/3-4 Mount]]
+- **Opponent bridges explosively toward the attacking side to disrupt grip angle** (Effectiveness: Medium) - Your Response: Absorb the bridge through your posted leg base—the 3-4 Mount configuration is specifically designed to resist this direction of force. Ride the bridge without turning the arm, resettle weight, and go on slowly once they lie flat. → Leads to [[Positions/Mount/3-4 Mount]]
+- **Opponent grabs own belt, lapel, or shorts to anchor against rotational pressure** (Effectiveness: High) - Your Response: Strip the grip by driving their elbow higher toward their head first, then peel their fingers using your threading hand while maintaining wrist control. Stop the moment the grip opens. Alternatively, switch to the high-elbow variation to bypass the anchor point. → Leads to [[Positions/Mount/3-4 Mount]]
 - **Opponent hip escapes during the wrist pin phase before figure-four is established** (Effectiveness: Medium) - Your Response: Follow their hips and resettle mount pressure before reattempting. If they create significant space, transition to side control or knee on belly rather than forcing a compromised Americana. → Leads to [[Positions/Half Guard]]
 
 

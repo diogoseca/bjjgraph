@@ -52,7 +52,7 @@
         "recovery_time": "4-6 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. This is NOT a technique to 'snap on' in training.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. This is NOT a technique to 'snap on'.",
     "tap_signals": [
       "Verbal tap (say 'tap' loudly)",
       "Physical hand tap on partner or mat (multiple taps)",
@@ -249,7 +249,7 @@
       {
         "phase": "Phase 3: Controlled Application",
         "focus": "Safe pressure application and submission completion",
-        "description": "Full transition from Estima Lock to toe hold finish at 50% resistance. Partner provides realistic defense and taps when pressure reaches submission threshold. Focus on gradual pressure application speed, monitoring partner comfort through verbal check-ins, and proper release protocol after every tap."
+        "description": "Full transition from Estima Lock to toe hold finish at 50% resistance. Partner provides realistic defense and taps at the first turn of the foot. Focus on gradual pressure application speed, monitoring partner comfort through verbal check-ins, and proper release protocol after every tap."
       },
       {
         "phase": "Phase 4: Live Integration",
@@ -305,7 +305,7 @@
       },
       {
         "question": "What is the minimum toe hold application time, and why is that safety-critical?",
-        "answer": "The toe hold must be applied over a minimum of five to seven seconds from initial grip establishment to the first firm resistance, where you stop and hold. The small joints of the foot and ankle have very low injury thresholds compared to larger joints like the knee or shoulder. Rapid application can cause ligament tears, toe fractures, or Lisfranc injuries before the defender has time to recognize the danger and tap. In training, always err on the side of slower application.",
+        "answer": "The toe hold must be applied over a minimum of five to seven seconds from initial grip establishment to the first firm resistance, where you stop and hold. The small joints of the foot and ankle have very low injury thresholds compared to larger joints like the knee or shoulder. Rapid application can cause ligament tears, toe fractures, or Lisfranc injuries before the defender has time to recognize the danger and tap. Always err on the side of slower application.",
         "safety_critical": true,
         "answer_line": "5-7 seconds minimum, slow build",
         "distractors": {
@@ -340,7 +340,7 @@
         "answer_line": "Circle your hips for a new angle",
         "distractors": {
           "plausible": [
-            "Hold the grip and wait it out",
+            "Turn with your whole body weight",
             "Sit up to shorten the lever"
           ],
           "trap": [
@@ -624,7 +624,7 @@
       },
       {
         "question": "Why is pulling straight back against the toe hold a dangerous defensive error?",
-        "answer": "Pulling straight back creates a linear force that aligns directly with the rotational axis of the toe hold, which paradoxically increases the mechanical advantage of the submission rather than reducing it. The straight pull also tenses the ankle ligaments in the worst possible orientation for resisting rotational force. Instead, circular hip movement perpendicular to the submission direction reduces pressure while creating escape angles that the attacker's grip cannot easily follow.",
+        "answer": "Pulling straight back creates a linear force that aligns directly with the rotational axis of the toe hold, which paradoxically increases the mechanical advantage of the submission rather than reducing it. The straight pull also tenses the ankle ligaments in the worst possible orientation for resisting rotational force. Instead, before the foot turns, a circular hip movement across the direction of the lock creates escape angles that the attacker's grip cannot easily follow. Once the foot turns, do not move it: tap.",
         "safety_critical": true,
         "answer_line": "It aligns with the rotation axis",
         "distractors": {
@@ -766,9 +766,9 @@
         "description": "Partner performs the Estima Lock to toe hold transition at 30% speed while you practice the foot retraction, counter-rotation, and framing sequence. Focus on timing your escape to the grip transition moment. Progress to free leg activation drills where you practice pushing the attacker's hips while simultaneously counter-rotating your trapped foot."
       },
       {
-        "phase": "Phase 3: Pressure Tolerance and Tap Awareness",
-        "focus": "Understanding tap thresholds and safe defense under controlled pressure",
-        "description": "Partner applies the completed toe hold at gradually increasing pressure levels while you practice both escape attempts and tap recognition. Learn your personal tap threshold—the point where escape is no longer viable and tapping preserves joint health. This phase builds the judgment needed to make fast decisions under submission pressure in live training."
+        "phase": "Phase 3: Early Tap Awareness",
+        "focus": "Tapping before anything hurts",
+        "description": "Partner closes the complete toe hold and then turns the foot very slowly. Escape attempts belong before the foot turns: the moment it turns, you tap and partner lets go. Repeat until the tap comes before any discomfort. Never use this drill to find out how much pressure you can take."
       },
       {
         "phase": "Phase 4: Live Positional Defense",

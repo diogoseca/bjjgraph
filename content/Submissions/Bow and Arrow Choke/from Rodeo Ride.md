@@ -246,7 +246,7 @@ This variant is particularly effective in competition because it chains naturall
 
 - Sit-back to closed guard recovery during the attacker's grip transition phase when near-arm control is released
 
-- Granby roll away from the choking direction to invert and face the attacker, breaking the bow and arrow angle
+- Granby roll away from the choking direction to invert and face the attacker, only while the collar grip is still shallow; with a deep collar the roll tightens the choke
 
 - Two-on-one collar grip strip followed by immediate turtle re-establishment with improved defensive posture
 

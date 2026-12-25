@@ -209,7 +209,7 @@ Belonging to the Kimura family of shoulder locks, this reverse-grip variation ev
 
 - **Applying rotational pressure too quickly or explosively**
   - Consequence: Immediate shoulder injury, torn rotator cuff, or dislocation
-  - Correction: Always apply pressure slowly and progressively over 4-6 seconds minimum in training. Feel for increasing resistance and stop well before the breaking point. In competition too, turn steadily and never with a jerk.
+  - Correction: Always apply pressure slowly and progressively over 4-6 seconds minimum. Feel for increasing resistance and stop well before the breaking point. In competition too, turn steadily and never with a jerk.
 
 - **Shallow or incomplete reverse grip allowing slippage**
   - Consequence: Loss of control, submission escapes, and wasted energy re-establishing grip
@@ -281,7 +281,7 @@ Belonging to the Kimura family of shoulder locks, this reverse-grip variation ev
 **Reverse Kimura from Front Headlock**: When controlling opponent in turtle or front headlock position, isolate the far arm and establish reverse Kimura grip. Use your head pressure and body weight to prevent forward movement while rotating the shoulder. This setup is extremely common in wrestling-based grappling. (When to use: When opponent turtles or you establish front headlock control during scrambles)
 
 
-**Reverse Kimura to Back Take Transition**: As opponent defends by turning into the lock to relieve shoulder pressure, maintain your grip and follow their rotation to take the back. The reverse Kimura naturally creates back exposure during defensive movements. Use the grip to control their rotation and establish hooks as you transition. (When to use: When opponent successfully defends the submission by rotating toward you)
+**Reverse Kimura to Back Take Transition**: As opponent defends by turning into the lock to relieve shoulder pressure, keep your grip closed without turning the arm and follow their rotation to take the back. The reverse Kimura naturally creates back exposure during defensive movements. Use the grip to control their rotation and establish hooks as you transition. (When to use: When opponent successfully defends the submission by rotating toward you)
 
 
 **Standing Reverse Kimura from Overhook**: From standing clinch with overhook control, transition to reverse Kimura grip by threading your arm through and gripping your wrist. The overhook naturally sets up the arm position for reverse grip entry. Control their posture with your free hand on their head or collar. (When to use: During standing exchanges when you establish overhook control in clinch)

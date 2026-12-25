@@ -178,7 +178,7 @@ description: "Defending the Arm in Guillotine Variation, tuck your chin and turn
 
 <section id="overview" class="content-section">
 
-Defending the arm-in guillotine from bottom position requires immediate recognition that your arm is trapped and conventional guillotine defenses may not apply. The trapped arm eliminates your ability to hand fight effectively on that side or turn into the attacker for standard escape angles, so defensive strategy shifts toward creating space through hip movement, posture recovery, and specifically working to extract the trapped arm before the attacker can fully set the finishing mechanics. Time pressure is critical because the arm-in configuration tightens rapidly—the bilateral compression from the attacker's forearm on one side and your own trapped shoulder on the other can produce unconsciousness within seconds of full application. Early recognition and committed defensive action are essential; waiting to assess whether the choke is tight enough to finish usually means it already is.
+Defending the arm-in guillotine from bottom position requires immediate recognition that your arm is trapped and conventional guillotine defenses may not apply. The trapped arm eliminates your ability to hand fight effectively on that side or turn into the attacker for standard escape angles, so defensive strategy shifts toward creating space through hip movement, posture recovery, and specifically working to extract the trapped arm before the attacker can fully set the finishing mechanics. Time pressure is critical because the arm-in configuration tightens rapidly—the bilateral compression from the attacker's forearm on one side and your own trapped shoulder on the other can produce unconsciousness within seconds of full application. Early recognition and committed defensive action are essential; waiting to assess whether the choke is tight enough to finish usually means it already is. If your first try does not ease the neck at once, tap.
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
@@ -261,7 +261,7 @@ Defending the arm-in guillotine from bottom position requires immediate recognit
 - **When to use**: When the attacker has pulled guard with the arm-in guillotine, the choke is not yet tight and their legs are open or can be opened. Requires getting past the legs first.
 - **Targets**: [[Positions/Guillotine Control]]
 - **If successful**: The Von Flue pressure forces the attacker to release the guillotine to defend their own neck, leaving you in top position where you can disengage and recover.
-- **Risk**: If the attacker has the choke locked deep before you can generate sufficient Von Flue pressure, you may lose consciousness before the counter takes effect. Requires accurate assessment of choke depth.
+- **Risk**: If the attacker has the choke locked deep before you can generate sufficient Von Flue pressure, you may lose consciousness before the counter takes effect. If it is closed on both sides of your neck, tap instead.
 
 ### 4. Stack and drive forward aggressively while walking to the choking-arm side to break the attacker's body alignment and create guard passing angles
 
@@ -282,7 +282,7 @@ Defending the arm-in guillotine from bottom position requires immediate recognit
 
 ### → [[Positions/Closed Guard]]
 
-Survive the initial finishing attempt through chin tuck and posture recovery, then either break the grip through explosive posture or apply stacking pressure that forces the attacker to release and revert to closed guard where the immediate choke threat is neutralized.
+Answer the attempt before the choke is closed, with chin tuck and posture recovery, then either break the grip through explosive posture or apply stacking pressure that forces the attacker to release and revert to closed guard where the immediate choke threat is neutralized.
 
 ### → [[Positions/Guillotine Control]]
 
@@ -316,7 +316,7 @@ Extract the trapped arm through circling and angle changes, converting the arm-i
 ### 4. Neglecting chin protection while focusing exclusively on extracting the trapped arm
 
 - **Consequence**: The blood choke takes effect while you work on freeing your arm, potentially causing unconsciousness before the arm extraction is complete. The arm-in choke can render you unconscious in three to five seconds under full compression.
-- **Correction**: Tuck your chin tightly as the absolute first action, then work arm extraction. Chin protection buys the additional seconds needed to execute the escape sequence. Without chin protection, you may have an extremely narrow window before losing consciousness.
+- **Correction**: Tuck your chin tightly as the absolute first action, then work arm extraction. Chin protection buys the additional seconds needed to execute the escape sequence. Without chin protection, the choke can close within seconds; then tap.
 
 
 
@@ -335,10 +335,10 @@ Partner applies the arm-in guillotine at slow speed from various positions. Focu
 With partner holding a moderate arm-in guillotine grip, practice the arm extraction sequence: circle hips toward choking-arm side, rotate the trapped shoulder to create extraction angle, pull arm free while maintaining chin protection throughout. Drill from standing, from opponent's top position, and from their closed guard. Progressively increase grip tightness as extraction technique improves.
 
 **Phase 3: Counter-Attacks and Stacking Defense** - Von Flue counter-choke and pressure-based defensive sequences
-Train the pass from the opponent's guard to side control with the arm-in guillotine applied, and the Von Flue shoulder choke counter from there. Develop sensitivity for when Von Flue is available versus when stacking or arm extraction is the better option. Practice walking hips to the side away from the choking arm while driving shoulder pressure into the attacker's neck. Partner provides feedback on counter-pressure quality and timing.
+Train the pass from the opponent's guard to side control with the arm-in guillotine held but not squeezed, and the Von Flue shoulder choke counter from there. Develop sensitivity for when Von Flue is available versus when stacking or arm extraction is the better option. Practice walking hips to the side away from the choking arm while driving shoulder pressure into the attacker's neck. Partner provides feedback on counter-pressure quality and timing.
 
 **Phase 4: Live Defensive Sparring** - Full resistance defense and decision-making under choke pressure
-Positional sparring where partner starts with arm-in guillotine locked from various positions at full resistance. Defend by choosing between arm extraction, Von Flue counter, stacking, or tapping based on the depth and timing of the choke. Develop the decision tree for which defense applies in which scenario. Build the habit of tapping early when defenses fail rather than fighting through dangerous choke positions.
+Positional sparring where partner starts with the arm-in guillotine grip closed but not squeezed, from various positions. Defend by choosing between arm extraction, Von Flue counter, stacking, or tapping based on the depth and timing of the choke. Develop the decision tree for which defense applies in which scenario. Build the habit of tapping early when defenses fail rather than fighting through dangerous choke positions.
 
 
 

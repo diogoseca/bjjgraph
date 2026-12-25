@@ -51,13 +51,13 @@ description: "In Backside 50-50 you sit behind the trapped leg for the Outside H
     {
       "@type": "HowToStep",
       "name": "Apply controlled lateral rotation",
-      "text": "Begin applying steady lateral rotation by turning the opponent's heel outward, away from their centerline, while your elbow anchors against their inner thigh as the fulcrum. The rotation must be progressive and controlled, never explosive. Increase rotational pressure gradually over two to three seconds minimum, providing your training partner adequate time to recognize the submission building and tap before structural damage occurs.",
+      "text": "Begin applying steady lateral rotation by turning the opponent's heel outward, away from their centerline, while your elbow anchors against their inner thigh as the fulcrum. The rotation must be progressive and controlled, never explosive. Turn slowly over at least five to seven seconds, and only until the slack is gone: the knee can be damaged before it hurts.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Extend hips to amplify finishing pressure",
-      "text": "While maintaining lateral heel rotation, drive your hips forward in a posterior extension movement. This hip drive amplifies the rotational torque on the knee by adding a secondary force vector perpendicular to the rotation. The combination of lateral rotation and hip extension creates compound pressure on the lateral knee structures that becomes extremely difficult to defend once fully established.",
+      "text": "Your hips are only for slack that is still left: bring them forward slowly while the heel stays where it is. Rotation and hip extension together multiply the force on the knee, so stop at the first resistance. If the heel already resists, do not use the hips at all.",
       "position": 7
     },
     {
@@ -115,7 +115,7 @@ description: "In Backside 50-50 you sit behind the trapped leg for the Outside H
       "name": "What is the most common finishing error that reduces the success rate of the Outside Heel Hook?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common finishing error is applying rotation with the elbow positioned outside the opponent's thigh rather than inside. This means the rotational force dissipates into open space instead of loading directly onto the knee ligaments through the fulcrum created by the inner-thigh elbow position. The attacker feels like they are working hard but generating minimal actual breaking pressure. Threading the elbow inside the thigh before rotating is the single most important mechanical detail for finishing effectiveness."
+        "text": "The most common finishing error is applying rotation with the elbow positioned outside the opponent's thigh rather than inside. This means the rotational force dissipates into open space instead of loading directly onto the knee ligaments through the fulcrum created by the inner-thigh elbow position. The attacker feels like they are working hard but takes up hardly any slack. Threading the elbow inside the thigh before rotating is the single most important mechanical detail for finishing effectiveness."
       }
     },
     {
@@ -268,7 +268,7 @@ Executing the Outside Heel Hook from Backside 50-50 requires systematic control 
 - Two-stage grip establishment: Secure initial heel cup with near hand, then reinforce with figure-four or Gable grip before applying any rotation, as single-hand finishes have dramatically lower success rates
 - Elbow positioning inside the thigh line: Drive your controlling elbow to the inside of opponent's thigh to create optimal torque angle, converting lateral rotation into direct pressure on knee ligaments
 - Controlled rotation over explosive force: Apply steady, progressive lateral rotation rather than explosive jerking, which increases finish percentage and reduces injury risk to training partners
-- Hip extension as finishing amplifier: Combine heel rotation with posterior hip drive to amplify breaking pressure while maintaining control through the leg entanglement
+- Hip extension as finishing amplifier: Combine heel rotation with a slow posterior hip drive, only until the slack is gone, while maintaining control through the leg entanglement
 - Read defensive reactions before committing: If opponent hides heel effectively, transition to alternative attacks rather than forcing a well-defended heel hook
 
 
@@ -302,8 +302,8 @@ Executing the Outside Heel Hook from Backside 50-50 requires systematic control 
 3. **Secure initial heel cup grip**: With your near-side hand, cup the opponent's heel by wrapping your fingers around the Achilles tendon area with your palm pressing against the bottom of the heel bone. The grip should seat the heel deep in your palm like holding a ball. Avoid gripping the toes or forefoot, which provides insufficient leverage for rotational finishing mechanics. (Timing: 1-2 seconds for clean grip establishment without telegraphing)
 4. **Reinforce with secondary grip configuration**: Bring your far-side hand to meet your near-side hand, establishing either a figure-four grip with your forearm blade pressed against their shin, or a Gable grip locked behind the heel. This reinforced grip structure prevents the opponent from stripping your control through hand fighting and provides the mechanical framework needed for clean rotational force application during the finish. (Timing: 1-2 seconds to lock reinforcement grip securely)
 5. **Position elbow inside opponent's thigh**: Thread your primary controlling elbow to the inside of the opponent's thigh, positioning it tight against their inner thigh. This elbow placement creates the fulcrum for your rotational leverage. Without this inside positioning, the rotation dissipates into space rather than loading directly onto the knee ligaments. Your forearm should create a perpendicular angle against their shin line. (Timing: 1-2 seconds for elbow threading and final positioning)
-6. **Apply controlled lateral rotation**: Begin applying steady lateral rotation by turning the opponent's heel outward, away from their centerline, while your elbow anchors against their inner thigh as the fulcrum. The rotation must be progressive and controlled, never explosive. Increase rotational pressure gradually over two to three seconds minimum, providing your training partner adequate time to recognize the submission building and tap before structural damage occurs. (Timing: 2-3 seconds of progressive, controlled rotation)
-7. **Extend hips to amplify finishing pressure**: While maintaining lateral heel rotation, drive your hips forward in a posterior extension movement. This hip drive amplifies the rotational torque on the knee by adding a secondary force vector perpendicular to the rotation. The combination of lateral rotation and hip extension creates compound pressure on the lateral knee structures that becomes extremely difficult to defend once fully established. (Timing: Simultaneous with final rotation phase, 1-2 seconds)
+6. **Apply controlled lateral rotation**: Begin applying steady lateral rotation by turning the opponent's heel outward, away from their centerline, while your elbow anchors against their inner thigh as the fulcrum. The rotation must be progressive and controlled, never explosive. Turn slowly over at least five to seven seconds, and only until the slack is gone: the knee can be damaged before it hurts. (Timing: At least 5-7 seconds, until the slack is gone)
+7. **Extend hips to amplify finishing pressure**: Your hips are only for slack that is still left: bring them forward slowly while the heel stays where it is. Rotation and hip extension together multiply the force on the knee, so stop at the first resistance. If the heel already resists, do not use the hips at all. (Timing: Slowly, and only while there is slack)
 8. **Complete submission and release on tap**: When the slack is gone, add nothing: hold the position until your opponent taps verbally, physically, or shows any sign of distress. Do not release and re-apply the submission in a pumping motion, as this dramatically increases injury risk. Upon receiving any tap signal, immediately release all rotational pressure first, then disengage your heel grip, and finally separate from the leg entanglement in a controlled manner. (Timing: Immediate release upon tap signal, controlled separation over 2-3 seconds)
 
 
@@ -351,7 +351,7 @@ Executing the Outside Heel Hook from Backside 50-50 requires systematic control 
 ### 2. Applying explosive rotational force rather than controlled progressive rotation
 
 - **Consequence**: Dramatically increases injury risk to training partner's knee ligaments, which provide almost no pain signal before structural failure. Also reduces finish percentage as explosive movement often breaks grip structure.
-- **Correction**: Rotate the heel steadily over 2-3 seconds minimum. Think of wringing a towel slowly rather than snapping a stick. In training, always apply at a speed that allows your partner to tap before damage occurs.
+- **Correction**: Turn the heel steadily over at least 5-7 seconds, in competition too. Stop as soon as the slack is gone, hold there and wait for the tap.
 
 ### 3. Gripping the toes or forefoot instead of cupping the heel bone properly
 
@@ -360,7 +360,7 @@ Executing the Outside Heel Hook from Backside 50-50 requires systematic control 
 
 ### 4. Positioning elbow outside the opponent's thigh rather than threading it inside
 
-- **Consequence**: Rotational force dissipates into space instead of loading onto the knee ligaments. The submission feels strong to you but generates minimal actual breaking pressure on the knee structures.
+- **Consequence**: Rotational force dissipates into space instead of loading onto the knee ligaments. The submission feels strong to you but takes up hardly any slack.
 - **Correction**: Drive your controlling elbow to the inside of their thigh before applying any rotation. The elbow creates the fulcrum that converts your rotation into joint pressure. Without inside elbow positioning, the heel hook lacks a mechanical advantage.
 
 ### 5. Releasing knee-line control entirely during the grip establishment phase
@@ -396,7 +396,7 @@ Practice the complete sequence: establish backside 50-50 pressure, identify heel
 Partner is given specific defensive instructions (hide heel, strip grip, rotate to face, bridge to extract). Attacker must recognize the defense and choose the appropriate response: re-attack heel, transition to kneebar, take the back, or follow with toe hold. Develops the decision-making required for live application.
 
 **Phase 5: Live Positional Sparring** - Full-speed application against resisting opponents
-Positional sparring starting from backside 50-50 with full resistance. Attacker works to finish the heel hook or transition to alternative attacks. Defender works to escape or reverse. Both partners must respect tap protocols. 3-minute rounds with alternating roles. Assess finish rate and identify areas for improvement.
+Positional sparring starting from backside 50-50 with full resistance. Attacker works to finish the heel hook or transition to alternative attacks. Defender works to escape or reverse. Both partners must respect tap protocols. 3-minute rounds with alternating roles. Assess finish rate and identify areas for improvement. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

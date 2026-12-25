@@ -77,7 +77,7 @@ description: "Switching from the armpit trap to the wrist is the delicate part o
       "name": "What does the belly down armbar attack, and how does the prone position change the force?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The belly down armbar attacks the elbow joint by hyperextension: past straight it stresses the ulnar collateral ligament and the joint capsule. The prone position changes force application dramatically because hip extension drives the fulcrum forward against the back of the elbow while gravity assists the extension. Unlike a supine armbar where the attacker lifts their hips upward against gravity, the belly down position uses bodyweight and hip drive in the same direction as gravity, generating substantially more breaking force with less effort."
+        "text": "The belly down armbar attacks the elbow joint by hyperextension: past straight it stresses the ulnar collateral ligament and the joint capsule. The prone position changes force application dramatically because hip extension drives the fulcrum forward against the back of the elbow while gravity assists the extension. Unlike a supine armbar where the attacker lifts their hips upward against gravity, the belly down position uses bodyweight and hip drive in the same direction as gravity, generating substantially more pressure with less effort, so close it slowly."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Switching from the armpit trap to the wrist is the delicate part o
       "name": "How do you know enough breaking pressure is on the elbow in the belly down finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sufficient pressure indicators include feeling the opponent's arm reaching full extension with no remaining bend at the elbow, sensing the resistance transition from muscular tension to structural resistance of the ligaments, and the opponent showing clear distress signals such as tapping, vocalizing, or tensing their entire body. In training, you should never push to these structural limits. Apply pressure progressively until the arm is straight or gives no more before that, then hold and wait for the tap. A sound of distress is a tap: let go at once."
+        "text": "Sufficient pressure indicators include feeling the opponent's arm reaching full extension with no remaining bend at the elbow, sensing the resistance transition from muscular tension to structural resistance of the ligaments, and the opponent showing clear distress signals such as tapping, vocalizing, or tensing their entire body. Never push to these structural limits. Apply pressure progressively until the arm is straight or gives no more before that, then hold and wait for the tap. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -301,7 +301,7 @@ Attacking with the belly down armbar from Kuzure Kesa Gatame requires mastering 
 
 <p class="section-subtitle">How might your opponent defend against Belly Down Armbar from Kuzure Kesa Gatame?</p>
 
-- **Opponent clasps hands together in Gable grip or S-grip to prevent arm extension** (Effectiveness: High) - Your Response: Walk your grip down to their wrist rather than fighting the clasp directly. Use your knees to squeeze their upper arm while extending your hips to break the grip through leverage. Alternatively, peel the bottom hand by inserting your fingers under their grip and rotating it open. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
+- **Opponent clasps hands together in Gable grip or S-grip to prevent arm extension** (Effectiveness: High) - Your Response: Walk your grip down to their wrist rather than fighting the clasp directly. Keep their upper arm between your knees and your hips still, and peel the bottom hand by inserting your fingers under their grip and rotating it open. The moment it opens, stop: the arm must not shoot straight. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **Opponent turns into you during the rotation phase to prevent belly down establishment** (Effectiveness: Medium) - Your Response: If they turn before your leg clears their head, abort and return to Kuzure Kesa Gatame with improved arm control. If they turn after your leg crosses, go on with your rotation in time with their turn and lower yourself to belly down slowly; press the hips only once you lie still. Their turn actually helps complete the technique if your timing is correct. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **Opponent hitchhikes their thumb toward the floor and spins their body to follow the arm rotation** (Effectiveness: Medium) - Your Response: Maintain strong wrist control and pin their forearm to prevent the rotation that enables hitchhiker escape. If they begin the spin, follow them by scooting your hips to stay behind their elbow. You can also switch to a standard armbar finish if their hitchhiker creates enough space to insert your leg across their face. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **Opponent bridges explosively during the step-over phase to create a scramble** (Effectiveness: Low) - Your Response: The bridge is poorly timed if you have committed to the rotation - your weight is already transitioning over their head. Ride the bridge by continuing your rotation, and lower yourself to belly down slowly, never dropping onto the elbow. If the bridge disrupts your balance, maintain wrist control and settle into whatever top position is available. → Leads to [[Positions/Closed Guard]]
@@ -333,7 +333,7 @@ Attacking with the belly down armbar from Kuzure Kesa Gatame requires mastering 
 ### 4. Applying extension force through arm strength rather than hip drive
 
 - **Consequence**: Insufficient breaking pressure that the opponent can resist with bicep strength, leading to a stalemate and eventual position loss from fatigue
-- **Correction**: Drive your hips forward and into the mat as the primary force generator. Your arms hold the wrist in position while your entire body weight creates the extension through hip mechanics
+- **Correction**: Drive your hips forward and into the mat as the primary force generator. Your arms hold the wrist in position while your hips create the extension slowly, without your weight on the elbow
 
 ### 5. Allowing the opponent's thumb to rotate toward the floor during the finish
 

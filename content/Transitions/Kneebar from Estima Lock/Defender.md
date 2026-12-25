@@ -263,7 +263,7 @@ As the defender against the Kneebar from Estima Lock, you are already in a compr
 - **When to use**: When the attacker has established kneebar position but their leg clamp is not yet fully consolidated
 - **Targets**: [[Positions/Open Guard]]
 - **If successful**: Breaking the leg clamp removes the primary control mechanism and allows you to extract your leg from the kneebar position entirely
-- **Risk**: Focusing on the leg clamp while the attacker bridges may result in taking hyperextension pressure before completing the escape
+- **Risk**: Focusing on the leg clamp while the attacker bridges may let them pull your leg straight before you complete the escape; if it will not bend again at once, tap
 
 ### 4. Sit up and establish grips on the attacker's body during the transition window
 

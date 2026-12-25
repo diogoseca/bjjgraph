@@ -190,8 +190,8 @@
       {
         "step_number": 7,
         "action": "Apply finishing squeeze pressure",
-        "description": "Squeeze your knees together to compress both carotid arteries simultaneously while pulling the opponent's head down with overhook control on the back of their head or by gripping your own shin. Elevate your hips slightly to increase the compressive force against the neck. Apply steady, progressive pressure rather than explosive squeezing—the blood choke takes effect within 4-6 seconds of full bilateral compression on the carotids.",
-        "timing": "4-8 seconds of sustained progressive pressure for the tap"
+        "description": "Squeeze your knees together to compress both carotid arteries simultaneously while pulling the opponent's head down with overhook control on the back of their head or by gripping your own shin. Elevate your hips slightly to increase the compressive force against the neck. Apply steady, progressive pressure rather than explosive squeezing. Once both sides of the neck are closed, hold and add nothing: from there a few seconds are enough to pass out. Open your legs at once at the tap, or if they go limp or quiet.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -389,7 +389,7 @@
       },
       {
         "question": "Triangle, strong posture: which submissions can you chain to?",
-        "answer": "From the failed triangle attempt, several high-percentage transitions are available. First, the armbar: if one leg is already over the opponent's shoulder, swing the other leg over their face and extend their arm for an armbar. Second, the omoplata: pivot your hips and thread your leg over their shoulder to attack the shoulder joint. Third, the gogoplata: if you have very high guard with shin across their throat, flex your foot into their neck. Fourth, if they pull the arm out, you can transition to a triangle on the other side. Each defense they use opens a different submission path.",
+        "answer": "From the failed triangle attempt, several high-percentage transitions are available. First, the armbar: if one leg is already over the opponent's shoulder, swing the other leg over their face and extend their arm for an armbar. Second, the omoplata: pivot your hips and thread your leg over their shoulder to attack the shoulder joint. Third, the gogoplata: if you have very high guard with the shin under their chin, bring their head down slowly and stop as soon as it touches the throat. Fourth, if they pull the arm out, you can transition to a triangle on the other side. Each defense they use opens a different submission path.",
         "safety_critical": false,
         "answer_line": "Armbar, omoplata, or gogoplata",
         "distractors": {
@@ -607,7 +607,7 @@
       },
       {
         "question": "Triangle, you feel lightheaded in training: what do you do right away?",
-        "answer": "Tap immediately. Lightheadedness indicates the carotid arteries are being compressed and blood flow to your brain is restricted. Unconsciousness can follow within seconds. There is no benefit to toughing through a blood choke in training—the technique is working correctly and continuing to resist risks going unconscious, which carries risks of injury from uncontrolled falling and potential cumulative neurological effects. Tap early, analyze what allowed the triangle to lock, and work the defense in your next repetition with better awareness.",
+        "answer": "Tap immediately. Lightheadedness indicates the carotid arteries are being compressed and blood flow to your brain is restricted. Unconsciousness can follow within seconds. There is no benefit to toughing through a blood choke—the technique is working correctly and continuing to resist risks going unconscious, which carries risks of injury from uncontrolled falling and potential cumulative neurological effects. Tap early, analyze what allowed the triangle to lock, and work the defense in your next repetition with better awareness.",
         "safety_critical": true,
         "answer_line": "Tap immediately",
         "distractors": {

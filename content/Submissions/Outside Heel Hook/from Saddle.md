@@ -166,7 +166,7 @@ The combination of inside and outside heel hook threats from the Saddle creates 
 
 - Establish the heel cup grip before connecting the figure-four to avoid telegraphing your rotational direction
 
-- Apply rotational force progressively and slowly in training, allowing your partner time to tap before ligament damage occurs
+- Apply rotational force progressively and slowly, allowing your partner time to tap before ligament damage occurs
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -182,7 +182,7 @@ The combination of inside and outside heel hook threats from the Saddle creates 
 
 - **Establish Figure-Four Lock**: Thread your top arm under the opponent's Achilles tendon and connect to your own wrist or bicep in a...
 
-- **Apply Hip Extension**: Drive your hips forward into the opponent's trapped leg while simultaneously pulling the heel toward...
+- **Apply Hip Extension**: Slowly drive your hips forward into the opponent's trapped leg while simultaneously pulling the heel...
 
 - **Execute Lateral Heel Rotation**: With the figure-four locked and extension established, rotate the heel outward using a slow, control...
 

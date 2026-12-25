@@ -166,7 +166,7 @@ The strategic value of this technique lies in its complementary relationship wit
 
 - Keep hips tight against the opponent's trapped leg throughout the transition to prevent any space creation
 
-- Apply progressive pressure over 5-7 seconds minimum in training, monitoring continuously for tap signals
+- Apply progressive pressure over 5-7 seconds minimum, monitoring continuously for tap signals
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -198,7 +198,7 @@ The strategic value of this technique lies in its complementary relationship wit
 
 - **Applying sudden rotational force instead of progressive pressure**
   - Consequence: Catastrophic knee injury to training partner including potential ACL and LCL tears requiring months of surgical recovery
-  - Correction: Always apply rotation slowly over 5-7 seconds minimum in training, giving your partner adequate time to recognize and tap to the submission
+  - Correction: Always apply rotation slowly over 5-7 seconds minimum, in competition too, stop when the slack is gone, and hold there for the tap
 
 - **Gripping the toes or forefoot instead of cupping the heel bone properly**
   - Consequence: Insufficient leverage for the finish and opponent can strip the grip by flexing their foot or rotating their ankle

@@ -56,7 +56,7 @@ description: "The Mounted Crucifix Armbar starts with their arms already trapped
     },
     {
       "@type": "HowToStep",
-      "name": "Apply breaking pressure and finish",
+      "name": "Apply slow finishing pressure",
       "text": "Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pull toward your chest. Increase pressure gradually and steadily, and when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap: with both arms caught it may only be a word. Keep your heels pulled toward your glutes and knees squeezed to maintain the arm clamp throughout the finish.",
       "position": 7
     }
@@ -85,7 +85,7 @@ description: "The Mounted Crucifix Armbar starts with their arms already trapped
       "name": "Your opponent clasps their hands against the Mounted Crucifix Armbar—what are your options?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three primary responses exist. First, wedge your wrist between their clasped hands and pry the grip apart using a splitting motion. Second, maintain the armbar position patiently and apply sustained hip pressure to fatigue the grip over time—the defender is working against gravity and your entire body. Third, switch to a wrist lock on the gripping hand by rotating the trapped wrist against the grip, creating a secondary submission threat that forces them to release the clasp. The worst response is to release and restart, as re-establishing wrist control from scratch wastes the positional advantage."
+        "text": "Three primary responses exist. First, wedge your wrist between their clasped hands and pry the grip apart using a splitting motion. Second, stay in the armbar position with your hips still and peel their fingers one at a time; stop the moment the grip opens, so that the arm does not shoot straight. Third, switch to a wrist lock on the gripping hand by rotating the trapped wrist against the grip, creating a secondary submission threat that forces them to release the clasp. The worst response is to release and restart, as re-establishing wrist control from scratch wastes the positional advantage."
       }
     },
     {
@@ -281,8 +281,8 @@ Executing the Mounted Crucifix Armbar requires understanding how the crucifix's 
 - Secure wrist control on the target arm before initiating the hip pivot to prevent the defender from bending the elbow
 - Use the defender's neck defense as your armbar entry—when they protect the neck with their free hand, the trapped arm is undefended
 - Pivot hips toward the target arm incrementally rather than jumping into position, maintaining weight and control throughout
-- Apply extension pressure through hip elevation rather than pulling with arms, creating mechanically superior breaking force
-- Keep knees pinched tightly during the extension to prevent the defender from retracting the arm past the breaking line
+- Apply extension pressure through hip elevation rather than pulling with arms, slowly, until the arm is straight
+- Keep knees pinched tightly during the extension to prevent the defender from pulling the elbow back past your hips
 
 
 </section>
@@ -316,7 +316,7 @@ Executing the Mounted Crucifix Armbar requires understanding how the crucifix's 
 4. **Begin hip pivot toward the target arm**: Shift your hips incrementally toward the side of the target arm, creating the perpendicular angle necessary for the armbar while maintaining leg control over the trapped arm. Keep your weight heavy throughout the pivot—lifting your hips creates escape space. The pivot should feel like sliding your hips along the opponent's torso rather than jumping to a new position. (Timing: 2-4 seconds for controlled pivot)
 5. **Position legs for armbar control**: Adjust your leg positioning so that one leg crosses over the opponent's face or upper chest while the other secures behind their shoulder, creating the classic armbar clamp. Keep your knees pinched tightly together to form a seal that prevents the opponent from pulling the arm free or sitting up into your armbar. (Timing: 1-2 seconds for leg adjustment)
 6. **Extend the arm past the hip line**: With wrist control secured and legs positioned, straighten the opponent's arm by pulling the wrist toward your chest while pressing your hips forward. The arm should extend against your hip line with the elbow joint positioned directly over the center of your pelvis. The thumb should point toward the ceiling to ensure proper alignment for hyperextension. (Timing: 2-3 seconds for controlled extension)
-7. **Apply breaking pressure and finish**: Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pull toward your chest. Increase pressure gradually and steadily, and when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap: with both arms caught it may only be a word. Keep your heels pulled toward your glutes and knees squeezed to maintain the arm clamp throughout the finish. (Timing: Slow pressure until the arm is straight, then hold)
+7. **Apply slow finishing pressure**: Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pull toward your chest. Increase pressure gradually and steadily, and when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap: with both arms caught it may only be a word. Keep your heels pulled toward your glutes and knees squeezed to maintain the arm clamp throughout the finish. (Timing: Slow pressure until the arm is straight, then hold)
 
 
 </section>
@@ -340,7 +340,7 @@ Executing the Mounted Crucifix Armbar requires understanding how the crucifix's 
 
 <p class="section-subtitle">How might your opponent defend against Mounted Crucifix Armbar from Mounted Crucifix?</p>
 
-- **Defender clasps hands together to prevent arm extension** (Effectiveness: High) - Your Response: Attack the grip by wedging your wrist between their clasped hands and prying apart, or switch to a wrist lock on the gripping hand. Alternatively, maintain the armbar position patiently and use hip pressure to gradually break the grip over time. → Leads to [[Positions/Mount/Mounted Crucifix]]
+- **Defender clasps hands together to prevent arm extension** (Effectiveness: High) - Your Response: Attack the grip by wedging your wrist between their clasped hands and prying apart, or switch to a wrist lock on the gripping hand. Alternatively, stay in the armbar position with your hips still and peel their grip open finger by finger. The moment the grip opens, stop: the arm must not shoot straight. → Leads to [[Positions/Mount/Mounted Crucifix]]
 - **Defender bridges explosively during the hip pivot transition** (Effectiveness: Medium) - Your Response: Post with your free hand and ride the bridge while maintaining wrist control. As the bridge collapses, immediately resume the hip pivot. If the bridge disrupts your crucifix leg control, settle back to mounted crucifix before reattempting. → Leads to [[Positions/Mount]]
 - **Defender turns toward you and tucks the elbow to close the armbar angle** (Effectiveness: Medium) - Your Response: Use the turn to transition to a choke attack on the now-exposed neck, or re-angle your hip pivot to address the new elbow position. The turn often loosens the crucifix leg control, so verify your arm traps before continuing. → Leads to [[Positions/Mount/Mounted Crucifix]]
 - **Defender uses free arm to push your hip and create space during extension** (Effectiveness: Low) - Your Response: Capture the pushing arm with your free hand to create a secondary armbar threat, or use your leg to pin their free arm against their body. Their free arm leaving neck defense also opens immediate choke opportunities. → Leads to [[Positions/Mount]]

@@ -196,7 +196,7 @@
         "step_number": 5,
         "action": "Apply progressive rotational pressure",
         "description": "Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotation rather than arm strength alone. Drive through your hips and core to generate torque while maintaining the elbow-hip fulcrum. The shoulder comes to its end gradually: at the first firm resistance stop turning, hold there and wait for the tap.",
-        "timing": "3-5 seconds in training"
+        "timing": "3-5 seconds"
       },
       {
         "step_number": 6,
@@ -215,7 +215,7 @@
       {
         "counter": "Straightening the trapped arm to deny the figure-four configuration",
         "effectiveness": "Medium",
-        "your_response": "Switch immediately to an Americana attack by pressing the straightened arm toward the mat. The straight arm actually improves your Americana leverage. This creates the two-directional dilemma that makes the position so dangerous.",
+        "your_response": "Switch to an Americana attack: press the straightened arm slowly toward the mat, only to the first firm resistance, because a straight arm loads elbow and shoulder at once. The straight arm actually improves your Americana leverage. This creates the two-directional dilemma that makes the position so dangerous.",
         "targets_outcome": "Ushiro Kesa Gatame/Top"
       },
       {
@@ -227,7 +227,7 @@
       {
         "counter": "Grabbing own thigh or shorts to anchor the arm against rotation",
         "effectiveness": "Low",
-        "your_response": "Peel their grip by driving their elbow toward their head while lifting their wrist, changing the angle of force. Alternatively, use a stepover to north-south position to break the anchor grip with your body weight and repositional pressure.",
+        "your_response": "Peel their grip open with your fingers while the figure-four stays still. Alternatively, step over to north-south position and open the anchor grip from there; stop the moment it opens.",
         "targets_outcome": "Ushiro Kesa Gatame/Top"
       }
     ],
@@ -283,7 +283,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Ushiro Kesa Gatame primarily attack?",
-        "answer": "The Kimura targets the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. Internal rotation past the anatomical limit creates shearing force on the rotator cuff tendons and compressive force on the labrum. Secondary stress affects the bicep tendon at the shoulder attachment point.",
+        "answer": "The Kimura targets the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. At the end of internal rotation the rotator cuff tendons and the labrum take the whole load. Secondary stress affects the bicep tendon at the shoulder attachment point.",
         "safety_critical": false,
         "answer_line": "Shoulder joint and rotator cuff",
         "distractors": {
@@ -343,7 +343,7 @@
       },
       {
         "question": "Your opponent straightens their arm to prevent the figure-four—what adjustment do you make?",
-        "answer": "A straightened arm opens the Americana attack in the opposite rotational direction. Press their wrist toward the mat while maintaining elbow control, converting directly to an Americana. This creates a two-directional dilemma where the opponent must choose between defending the Kimura by straightening or the Americana by bending. Cycling between both attacks keeps them perpetually defensive and unable to address the positional pin.",
+        "answer": "A straightened arm opens the Americana attack in the opposite rotational direction. Press their wrist slowly toward the mat while maintaining elbow control, only to the first firm resistance: that is the Americana. This creates a two-directional dilemma where the opponent must choose between defending the Kimura by straightening or the Americana by bending. Cycling between both attacks keeps them perpetually defensive and unable to address the positional pin.",
         "safety_critical": false,
         "answer_line": "Switch to Americana attack",
         "distractors": {
@@ -358,7 +358,7 @@
       },
       {
         "question": "What is the proper speed for applying rotational pressure in training?",
-        "answer": "Apply rotation over 3-5 seconds minimum using slow progressive pressure that gives your training partner time to recognize the danger and tap. Never jerk or spike the rotation. The shoulder joint's anatomical limit approaches gradually, and sudden force can cause rotator cuff tears or shoulder dislocation before the partner can respond. Shoulder injuries from sudden Kimura application can require surgery and months of recovery.",
+        "answer": "Apply rotation over 3-5 seconds minimum, slowly and only to the first firm resistance, with pressure that gives your training partner time to recognize the danger and tap. Never jerk or spike the rotation. The shoulder joint's anatomical limit approaches gradually, and sudden force can cause rotator cuff tears or shoulder dislocation before the partner can respond. Shoulder injuries from sudden Kimura application can require surgery and months of recovery.",
         "safety_critical": true,
         "answer_line": "Slow, 3-5 seconds minimum",
         "distractors": {
@@ -424,7 +424,7 @@
         "distractors": {
           "plausible": [
             "Hold position, confirm tap again",
-            "Let the arm spring back by itself"
+            "Ease the turn off over some seconds"
           ],
           "trap": [
             "Keep pressure, finish the tap"
@@ -495,7 +495,7 @@
     "escape_paths": [
       "Bridge and hip escape during the attacker's grip transition to recover closed guard or half guard before the figure-four is established",
       "Straighten the trapped arm and circle it toward your body to break the figure-four configuration, then immediately frame and shrimp to recover guard",
-      "Turn into the attacker during an explosive bridge to recover turtle position, then work standard turtle escapes to standing or guard"
+      "Before the figure-four is locked, turn into the attacker during an explosive bridge to recover turtle position, then work standard turtle escapes to standing or guard"
     ],
     "favorable_outcomes": [
       {
@@ -543,7 +543,7 @@
       },
       {
         "question": "What is the safest way to tap when caught in this Kimura?",
-        "answer": "Tap early and clearly using multiple signals simultaneously. Tap physically with your free hand on the attacker's body, the mat, or your own body using multiple rapid taps. Verbalize 'tap' loudly at the same time. If your free hand is trapped, tap with your feet or verbalize clearly. The shoulder joint can be damaged rapidly once rotation begins past the anatomical limit, so never wait to see if you can escape once significant rotational pressure is applied.",
+        "answer": "Tap early and clearly using multiple signals simultaneously. Tap physically with your free hand on the attacker's body, the mat, or your own body using multiple rapid taps. Verbalize 'tap' loudly at the same time. If your free hand is trapped, tap with your feet or verbalize clearly. The shoulder joint can be damaged rapidly once rotation begins past the anatomical limit, so never wait to see if you can escape once the arm begins to turn.",
         "safety_critical": true,
         "answer_line": "Tap early, multiple signals",
         "distractors": {

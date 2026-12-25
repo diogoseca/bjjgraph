@@ -239,7 +239,7 @@
       {
         "counter": "Bridging and rolling to escape or reverse position",
         "effectiveness": "Low",
-        "your_response": "Widen your base by spreading your knees and dropping your hips lower. The bridge requires significant space and two arms to be most effective—with one arm trapped, bridging produces minimal movement. Follow their roll direction and maintain top position while keeping the choking grip locked throughout their attempt.",
+        "your_response": "Widen your base by spreading your knees and dropping your hips lower. The bridge requires significant space and two arms to be most effective—with one arm trapped, bridging produces minimal movement. Follow their roll direction and keep the grip without squeezing or lifting while they move. Go on slowly once you both lie still.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -563,7 +563,7 @@
       },
       {
         "question": "Arm-In Guillotine on you: when should you tap to avoid injury?",
-        "answer": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. The sign to tap to is a choke that is locked with no space left to relieve the pressure. Darkening vision, ringing ears, or lightheadedness mean you are already late. In training, there is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout.",
+        "answer": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. The sign to tap to is a choke that is locked with no space left to relieve the pressure. Darkening vision, ringing ears, or lightheadedness mean you are already late. There is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout.",
         "safety_critical": true,
         "answer_line": "Tap once locked with no escape",
         "distractors": {
@@ -579,7 +579,7 @@
       },
       {
         "question": "Caught in an arm-in guillotine from guillotine control, what is your highest-priority defense?",
-        "answer": "The highest priority is immediately tucking your chin toward the trapped arm side while simultaneously attempting to extract the trapped arm through body rotation. Chin tuck buys time by reducing carotid compression surface area, while arm extraction restores your full defensive capability. If extraction fails within the first 2-3 seconds, transition to posturing with your free arm or driving forward to stack the attacker before the choke fully locks.",
+        "answer": "The highest priority is immediately tucking your chin toward the trapped arm side while simultaneously attempting to extract the trapped arm through body rotation. Chin tuck buys time by reducing carotid compression surface area, while arm extraction restores your full defensive capability. If extraction fails within the first 2-3 seconds, transition to posturing with your free arm or driving forward to stack the attacker before the choke fully locks. If both sides of your neck are pressed, tap.",
         "safety_critical": false,
         "answer_line": "Tuck chin, extract trapped arm",
         "distractors": {
@@ -633,17 +633,17 @@
       {
         "phase": "Phase 2: Individual Escape Techniques",
         "focus": "Drilling each escape path in isolation with compliant partner",
-        "description": "Practice each escape path separately—posture up, arm extraction with rotation, forward drive and stack—with a partner applying 30-40% finishing pressure. Focus on the mechanical details of each technique: chin tuck angle, rotation direction, posting placement, driving angle. 10 repetitions per escape path per round."
+        "description": "Practice each escape path separately—posture up, arm extraction with rotation, forward drive and stack—with a partner who keeps the grip closed but does not squeeze. Focus on the mechanical details of each technique: chin tuck angle, rotation direction, posting placement, driving angle. 10 repetitions per escape path per round."
       },
       {
         "phase": "Phase 3: Escape Selection Under Pressure",
         "focus": "Choosing the correct escape based on attacker's position and pressure",
-        "description": "Partner applies the arm-in guillotine at 50-70% intensity from different angles and positions. Practice reading the situation and selecting the appropriate escape path based on available space and attacker's body angle. Partner varies their finishing mechanics to require different defensive responses. 3-minute rounds with role switches."
+        "description": "Partner closes the arm-in guillotine slowly from different angles and positions; tap as soon as both sides of your neck are pressed. Practice reading the situation and selecting the appropriate escape path based on available space and attacker's body angle. Partner varies their finishing mechanics to require different defensive responses. 3-minute rounds with role switches."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Full-speed defense with realistic attack pressure",
-        "description": "Begin rounds with partner establishing arm-in guillotine from guillotine control at full competition intensity. Defender must escape to a neutral or favorable position. Track success rate and identify which escape paths work best against different attacker styles. 2-minute rounds, reset after each resolution."
+        "description": "Begin rounds with partner establishing arm-in guillotine from guillotine control at full speed on the entry, but closing the choke slowly. Tap as soon as both sides of your neck are pressed. Defender must escape to a neutral or favorable position. Track success rate and identify which escape paths work best against different attacker styles. 2-minute rounds, reset after each resolution."
       }
     ],
     "clips": [

@@ -209,7 +209,7 @@
       {
         "step_number": 4,
         "action": "Land in armbar position",
-        "description": "Complete the rotation by landing with your back on the mat, the opponent's arm extended across your body, and their thumb pointing upward. Your legs should immediately swing into position with one leg across their chest and the other over their face or neck. Your hips should be elevated and positioned close to their shoulder, with their arm trapped between your thighs. Ensure your knees are pinched together to prevent arm withdrawal.",
+        "description": "Complete the rotation by landing with your back on the mat, the opponent's arm extended across your body, and their thumb pointing upward. Your legs should immediately swing into position with one leg across their chest and the other over their face or neck. Your hips should be close to their shoulder and stay down until the finish, with their arm trapped between your thighs. Ensure your knees are pinched together to prevent arm withdrawal.",
         "timing": "1 second to establish position"
       },
       {
@@ -229,13 +229,13 @@
       {
         "counter": "Opponent grabs their own gi or hand to create a defensive frame",
         "effectiveness": "High",
-        "your_response": "Break the grip by prying their fingers apart before initiating the spin, or use the spin itself to break their grip through rotational force. Alternatively, attack the opposite arm or switch to a different submission.",
+        "your_response": "Break the grip by prying their fingers apart before initiating the spin. Never spin against a closed grip: when it opens mid-spin, the arm shoots straight. Alternatively, attack the opposite arm or switch to a different submission.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Opponent follows your rotation by rolling with you",
         "effectiveness": "High",
-        "your_response": "Increase the speed of your spin to outpace their roll, or use your free leg to create a barrier against their body rotation. You can also transition to a triangle or omoplata if they overcommit to following your movement.",
+        "your_response": "Do not race them: two bodies turning around one arm twist the elbow. Use your free leg to create a barrier against their body rotation. You can also transition to a triangle or omoplata if they overcommit to following your movement.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -379,9 +379,9 @@
       },
       {
         "question": "How does rotational momentum make the spinning armbar work better than static armbar entries?",
-        "answer": "Rotational momentum creates several key advantages: it generates force that can overcome grip defenses and postural resistance that would stop static entries; it attacks from an unexpected angle that bypasses traditional armbar defenses focused on preventing hip movement; it allows you to transition from positions where static armbars are unavailable or defended; and it creates submission opportunities during dynamic exchanges and scrambles where positional control is not yet established. The continuous motion makes it difficult for opponents to time their defenses because the attack is constantly changing angles. However, this same momentum requires precise control to ensure safety - the dynamic nature means the practitioner must be highly aware of position and timing to avoid applying pressure during the rotation phase.",
+        "answer": "Rotational momentum creates several key advantages: it gets to the arm before the opponent has closed a grip or rebuilt posture; it attacks from an unexpected angle that bypasses traditional armbar defenses focused on preventing hip movement; it allows you to transition from positions where static armbars are unavailable or defended; and it creates submission opportunities during dynamic exchanges and scrambles where positional control is not yet established. The continuous motion makes it difficult for opponents to time their defenses because the attack is constantly changing angles. However, this same momentum requires precise control to ensure safety - the dynamic nature means the practitioner must be highly aware of position and timing to avoid applying pressure during the rotation phase.",
         "safety_critical": false,
-        "answer_line": "Beats grips, unexpected angle",
+        "answer_line": "Before they grip, unexpected angle",
         "distractors": {
           "plausible": [
             "Relies on raw arm strength",
@@ -394,9 +394,9 @@
       },
       {
         "question": "Your opponent follows your rotation during the spinning armbar: what adjustments do you make?",
-        "answer": "If the opponent follows your rotation, you have several adjustment options: increase the speed of your spin to outpace their ability to follow; use your free leg to create a barrier against their body that prevents them from rotating with you; redirect your momentum to complete a full 360-degree rotation and reset; or abandon the spinning armbar entirely and transition to alternative attacks like triangle, omoplata, or sweeps that capitalize on their compromised position while following your movement. The key is recognizing their counter-rotation early enough to make these adjustments before you land in an inferior position. This is why breaking posture before the spin is so important - properly broken posture makes following your rotation nearly impossible for the opponent.",
+        "answer": "If the opponent follows your rotation, do not race them: two bodies turning around one arm twist the elbow. You have several options: use your free leg to create a barrier against their body that prevents them from rotating with you; redirect your momentum to complete a full 360-degree rotation and reset; or abandon the spinning armbar entirely and transition to alternative attacks like triangle, omoplata, or sweeps that capitalize on their compromised position while following your movement. The key is recognizing their counter-rotation early enough to make these adjustments before you land in an inferior position. This is why breaking posture before the spin is so important - properly broken posture makes following your rotation nearly impossible for the opponent.",
         "safety_critical": false,
-        "answer_line": "Speed up, block leg, or switch",
+        "answer_line": "Leg as barrier, reset or switch",
         "distractors": {
           "plausible": [
             "Finish the extension regardless",
@@ -439,7 +439,7 @@
       },
       {
         "question": "What hip position adjustments maximize finishing pressure once you have landed from the spin?",
-        "answer": "After landing, your hips must be elevated and positioned as close as possible to the opponent's shoulder joint, not resting flat on the mat. Scoot your hips toward their head by bridging and walking your shoulders back on the mat. The higher and tighter your hips are to their armpit, the less range of motion they have to escape and the more mechanical advantage you have for the finish. Your hip crease should serve as the fulcrum point directly under their elbow. Additionally, angle your hips slightly toward their head rather than keeping them square - this prevents them from rolling toward you to relieve pressure and creates a more direct line of force for the hyperextension.",
+        "answer": "After landing, your hips must be elevated and positioned as close as possible to the opponent's shoulder joint, not resting flat on the mat. Scoot your hips toward their head by bridging and walking your shoulders back on the mat. The higher and tighter your hips are to their armpit, the less range of motion they have to escape and the more mechanical advantage you have for the finish. Your hip crease should serve as the fulcrum point directly under their elbow. Additionally, angle your hips slightly toward their head rather than keeping them square - this prevents them from rolling toward you to relieve pressure and creates a more direct line of force for the hyperextension. Lift them slowly and only while the arm still has a bend; when it is straight, hold there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Hips high and tight to shoulder",
         "distractors": {
@@ -454,7 +454,7 @@
       },
       {
         "question": "They bend the elbow and stack you in the spinning armbar: how do you keep control and finish?",
-        "answer": "When opponent bends their elbow to prevent extension, squeeze your knees together tightly and hook your feet (crossing ankles if possible) to create a closed system around their shoulder and arm. Pull their wrist to your chest with both hands using your lats rather than just arm strength. Elevate your hips higher to stretch their arm structure. If they begin stacking by driving forward, walk your shoulders away from them while maintaining the hip bridge - this creates distance that prevents the stack while keeping extension pressure on the arm. You can also switch to a belly-down armbar finish by rolling over their arm in the direction they're stacking, which converts their forward pressure into your finishing leverage.",
+        "answer": "When opponent bends their elbow to prevent extension, squeeze your knees together tightly and hook your feet (crossing ankles if possible) to create a closed system around their shoulder and arm. Pull their wrist to your chest with both hands using your lats rather than just arm strength. Elevate your hips higher to stretch their arm structure. If they begin stacking by driving forward, walk your shoulders away from them while maintaining the hip bridge - this creates distance that prevents the stack; add no pressure while they drive forward. You can also switch to a belly-down armbar finish by rolling in the direction they're stacking, without pulling on the arm; close slowly only once you both lie still.",
         "safety_critical": false,
         "answer_line": "Squeeze knees, pull wrist, hips up",
         "distractors": {
@@ -560,9 +560,9 @@
       }
     ],
     "escape_paths": [
-      "Stack and drive forward to compress the attacker's hips flat to the mat, eliminating the hip elevation needed for extension, then walk your body around toward their head to extract the arm",
+      "While your arm is still bent, stack and drive forward to compress the attacker's hips flat to the mat, eliminating the hip elevation needed for extension, then walk your body around toward their head to extract the arm",
       "Clasp your hands together in a defensive grip (gable grip or S-grip) to prevent arm extension, then use the connected grip to create time while you posture up and drive into the attacker to collapse their leg control",
-      "Hitchhiker escape by rotating your thumb toward the mat and turning your body to face the attacker, sliding your elbow free as you spin toward them and immediately establishing top pressure",
+      "While your elbow is still bent, hitchhiker escape by rotating your thumb toward the mat and turning your body to face the attacker, sliding your elbow free as you spin toward them and immediately establishing top pressure",
       "Step over the attacker's head with your far leg, using the leg-over motion to create the angle needed to extract your arm while transitioning to side control"
     ],
     "favorable_outcomes": [
@@ -589,7 +589,7 @@
       {
         "error": "Trying to pull your arm straight back against the attacker's two-handed grip using raw strength",
         "consequence": "Two hands gripping your arm with rotational momentum are nearly impossible to overcome with straight pulling force, resulting in wasted energy and a faster path to the submission",
-        "correction": "Instead of pulling straight back, rotate your arm by turning your elbow outward and your thumb toward the mat (hitchhiker principle). Combine arm rotation with full-body posture recovery to break free using angles rather than force."
+        "correction": "Instead of pulling straight back, rotate your arm by turning your elbow outward and your thumb toward the mat (hitchhiker principle). Combine arm rotation with full-body posture recovery to break free using angles rather than force. Only while your arm is still bent; once it is straight, tap."
       },
       {
         "error": "Turning away from the attacker after they land in armbar position, exposing your back",
@@ -693,17 +693,17 @@
       {
         "phase": "Phase 2: Defensive Technique Isolation",
         "focus": "Practicing each defensive option in isolation against cooperative partners",
-        "description": "Drill each defensive option separately: arm retraction and posture recovery, following the rotation, stacking defense after landing, and hitchhiker escape. Partner performs the spinning armbar at 30-40% speed while you practice one specific defense per round. 10-15 repetitions of each defense with focus on proper mechanics and timing."
+        "description": "Drill each defensive option separately: arm retraction and posture recovery, following the rotation, stacking defense after landing, and hitchhiker escape. Partner performs the spinning armbar at 30-40% speed while you practice one specific defense per round. 10-15 repetitions of each defense with focus on proper mechanics and timing. Partner stops the moment the arm is straight; then tap."
       },
       {
         "phase": "Phase 3: Defensive Decision-Making Under Pressure",
         "focus": "Selecting the correct defense based on timing and the stage of the spinning armbar attack",
-        "description": "Partner performs the spinning armbar at 50-70% speed from various positions. Defender must read the situation and select the appropriate defense based on which phase of the attack they are in. Practice transitioning between defensive options when the first choice fails. Build the ability to chain defensive responses rather than committing to a single defense."
+        "description": "Partner performs the spinning armbar at 50-70% speed from various positions. Defender must read the situation and select the appropriate defense based on which phase of the attack they are in. Practice transitioning between defensive options when the first choice fails. Build the ability to chain defensive responses rather than committing to a single defense. Partner stops the moment the arm is straight; then tap."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Defending spinning armbars during live rolling with full resistance",
-        "description": "Positional sparring starting from positions where spinning armbars are common (closed guard, mount attacks). Attacker works spinning armbars at full speed while defender applies trained defensive responses. Track which defenses succeed most frequently and which attack setups are hardest to defend. Refine recognition timing and defensive selection based on live results."
+        "description": "Positional sparring starting from positions where spinning armbars are common (closed guard, mount attacks). Attacker spins at full speed but extends slowly and stops when the arm is straight, while defender applies trained defensive responses. Track which defenses succeed most frequently and which attack setups are hardest to defend. Refine recognition timing and defensive selection based on live results."
       }
     ],
     "clips": [
@@ -749,7 +749,7 @@
     },
     {
       "variation_name": "Spinning Armbar from Standing",
-      "description": "From standing position, secure a grip on opponent's arm with both hands (common in clinch situations or after grip fighting). Pull their arm extended while stepping in close, then drop your weight and spin underneath their arm as you fall. Your rotation brings you to your back with their arm trapped for the finish. Requires excellent timing and commitment.",
+      "description": "From standing position, secure a grip on opponent's arm with both hands (common in clinch situations or after grip fighting). Pull the arm to your chest while stepping in close and keep it bent, then sit down under them and spin; put no pressure on the arm until you lie still. Your rotation brings you to your back with their arm trapped for the finish. Requires excellent timing and commitment.",
       "when_to_use": "In scramble situations, during takedown attempts, or when both competitors are standing and grip fighting. Particularly effective as a counter to certain takedown entries or when opponent overextends with a reaching grip."
     },
     {

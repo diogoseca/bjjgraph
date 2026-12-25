@@ -214,7 +214,7 @@
       {
         "counter": "Clasping hands together in gable grip defense after figure-four is established",
         "effectiveness": "Medium",
-        "your_response": "Drive the captured elbow toward the mat to stretch the gable grip while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is weakest. If the grip holds, transition to a sweep using the kimura control as an off-balancing handle.",
+        "your_response": "Drive the captured elbow toward the mat to stretch the gable grip while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is weakest. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip holds, transition to a sweep using the kimura control as an off-balancing handle.",
         "targets_outcome": "Knee Shield Half Guard/Bottom"
       },
       {
@@ -226,7 +226,7 @@
       {
         "counter": "Rolling toward the kimura direction to relieve shoulder pressure",
         "effectiveness": "Low",
-        "your_response": "Follow their roll by adjusting your hips and maintaining tight elbow-to-ribcage control. The forward roll frequently exposes the back—be ready to release the rotational finish and transition to back control while maintaining the kimura grip as a control handle.",
+        "your_response": "Follow their roll without turning the arm, by adjusting your hips and maintaining tight elbow-to-ribcage control. The forward roll frequently exposes the back—be ready to release the rotational finish and transition to back control while maintaining the kimura grip as a control handle.",
         "targets_outcome": "Knee Shield Half Guard/Bottom"
       }
     ],
@@ -287,7 +287,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Knee Shield Half Guard primarily attack?",
-        "answer": "The Kimura attacks the shoulder joint through forced internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The figure-four grip creates a lever system that amplifies rotational force well beyond the shoulder's natural range of motion, making it capable of causing serious structural damage.",
+        "answer": "The Kimura attacks the shoulder joint through forced internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The figure-four grip creates a lever system that multiplies the turning force, so the shoulder reaches the end of its range quickly and is seriously damaged if the turn goes on.",
         "safety_critical": false,
         "answer_line": "Shoulder joint, forced rotation",
         "distractors": {
@@ -332,7 +332,7 @@
       },
       {
         "question": "They clasp a gable grip to defend your knee shield Kimura: how do you break through?",
-        "answer": "Drive the captured elbow toward the mat to stretch the gable grip at its weakest point while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is lowest. You can also use your knee shield to push and off-balance them, disrupting their grip connection. If the grip will not break, transition to using the kimura control as a sweep handle rather than forcing the finish.",
+        "answer": "Drive the captured elbow toward the mat to stretch the gable grip at its weakest point while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is lowest. You can also use your knee shield to push and off-balance them, disrupting their grip connection. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip will not break, transition to using the kimura control as a sweep handle rather than forcing the finish.",
         "safety_critical": false,
         "answer_line": "Drive elbow down, walk to fingers",
         "distractors": {
@@ -378,7 +378,7 @@
       },
       {
         "question": "They roll toward your knee shield Kimura to relieve pressure: what adjustment stops the escape?",
-        "answer": "Follow their roll by maintaining tight elbow-to-ribcage control and adjusting your hips to stay perpendicular to their body as they rotate. Do not fight the roll—use it. Their forward roll frequently exposes the back, creating an opportunity to transition to back control while maintaining the kimura grip. Keep your bottom leg hook active to control their rotation speed and prevent them from completing a full escape roll.",
+        "answer": "Follow their roll without turning the arm, by maintaining tight elbow-to-ribcage control and adjusting your hips to stay perpendicular to their body as they rotate. Do not fight the roll—use it. Their forward roll frequently exposes the back, creating an opportunity to transition to back control while maintaining the kimura grip. Keep your bottom leg hook active to control their rotation speed and prevent them from completing a full escape roll.",
         "safety_critical": false,
         "answer_line": "Follow the roll and take the back",
         "distractors": {
@@ -486,7 +486,7 @@
     "escape_paths": [
       "Straighten the captured arm forcefully and retract elbow tight to the body before the figure-four grip is fully established",
       "Clasp hands in gable grip and drive forward with heavy pressure while walking toward the opponent's head to relieve rotation angle",
-      "Roll toward the kimura direction to relieve rotational shoulder pressure while working to separate the attacker's figure-four connection"
+      "Before the arm is being turned, roll toward the kimura direction while working to separate the attacker's figure-four connection; once it turns, tap"
     ],
     "favorable_outcomes": [
       {
@@ -591,12 +591,12 @@
       {
         "phase": "Phase 2: Grip Defense",
         "focus": "Preventing and breaking the figure-four grip",
-        "description": "Partner establishes the figure-four grip with progressively increasing resistance. Defender practices arm retraction, gable grip defense, and forward driving pressure to collapse space. Focus on the correct timing window for each defensive option and developing the grip strength to maintain gable grip under rotational pressure."
+        "description": "Partner establishes the figure-four grip with progressively increasing resistance. Defender practices arm retraction, gable grip defense, and forward driving pressure to collapse space. Focus on the correct timing window for each defensive option and developing the grip strength to hold the gable grip. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 3: Live Defense",
         "focus": "Full resistance defensive integration",
-        "description": "Positional sparring from knee shield half guard where the partner actively hunts the kimura. Defender works on arm discipline prevention, early-stage defense when the wrist is grabbed, mid-stage gable grip defense, and late-stage rolling escapes. Track which defensive stage you reach most often to identify where your prevention is breaking down."
+        "description": "Positional sparring from knee shield half guard where the partner actively hunts the kimura. Defender works on arm discipline prevention, early-stage defense when the wrist is grabbed, mid-stage gable grip defense, and rolling escapes before the arm turns. Tap as soon as you cannot stop the turn. Track which defensive stage you reach most often to identify where your prevention is breaking down."
       }
     ],
     "clips": [

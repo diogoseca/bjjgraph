@@ -67,7 +67,7 @@ description: "Escaping the Darce Choke from Darce Control is urgent. Turn into t
       "name": "When should you tap to the Darce Choke to ensure safety in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel pressure on both sides of your neck that you cannot relieve at once, even in the middle of an escape. Specifically, if the attacker has completed the hip drop, locked the figure-four, and begun body extension while your arm remains trapped and you have no frame established, tap without hesitation. Blood chokes can cause unconsciousness in 4-6 seconds from full lock. In training, tap early and tap often—there is no training benefit to losing consciousness, and the positional learning comes from the escape attempts, not from enduring the finish."
+        "text": "Tap immediately when you feel pressure on both sides of your neck that you cannot relieve at once, even in the middle of an escape. Specifically, if the attacker has completed the hip drop, locked the figure-four, and begun body extension while your arm remains trapped and you have no frame established, tap without hesitation. Blood chokes can cause unconsciousness in 4-6 seconds from full lock. Tap early and tap often—there is no benefit to losing consciousness, and the positional learning comes from the escape attempts, not from enduring the finish."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Escaping the Darce Choke from Darce Control is urgent. Turn into t
       "name": "Darce Control, you feel the grip tighten: what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Arm extraction is the highest-percentage defense because it removes the structural element that makes the Darce choke functional. Use your free hand to grip your trapped arm at the wrist or forearm and pull it toward your centerline while simultaneously turning your body into the attacker. The turn reduces compression angle while the pull works to slide the arm out of the choke loop. This must be initiated before the hip drop—once the attacker's hip hits the mat, the compression makes arm extraction extremely difficult."
+        "text": "Arm extraction is the highest-percentage defense because it removes the structural element that makes the Darce choke functional. Use your free hand to grip your trapped arm at the wrist or forearm and pull it toward your centerline while simultaneously turning your body into the attacker. The turn reduces compression angle while the pull works to slide the arm out of the choke loop. This must be initiated before the hip drop—once the attacker's hip hits the mat, the arm hardly comes out any more: if both sides of your neck are pressed, tap."
       }
     },
     {
@@ -287,7 +287,7 @@ Defending the Darce Choke from established Darce Control is one of the most urge
 - **When to use**: When opponent commits to the hip walk and their head is low, creating space for your leg to clear. Effective when arm extraction has been blocked.
 - **Targets**: [[Positions/Darce Control]]
 - **If successful**: Scramble position where you can recover to guard or potentially reverse to top position
-- **Risk**: Mistiming the step-over can expose your back and tighten the choke if opponent follows the roll
+- **Risk**: Mistiming the step-over can expose your back and tighten the choke if opponent follows the roll; only before both sides of your neck are pressed, after that tap
 
 ### 3. Granby roll to guard—invert toward the choking arm and roll through to establish closed or half guard
 
@@ -378,13 +378,13 @@ Extract the trapped arm before the hip drop by gripping your own wrist with your
 Partner establishes Darce Control and slowly initiates the finishing sequence. Defender calls out each cue as it occurs (hip walk, grip tighten, shoulder drop, hip drop). Build the habit of recognizing the sequence in order. No escape attempts yet—purely recognition and awareness training.
 
 **Phase 2: Escape Mechanics** - Drilling each escape path against cooperative resistance
-Practice arm extraction, step-over, and granby roll individually against 30% resistance. Partner holds the position and allows escape attempts, providing feedback on timing and mechanics. 10 reps each escape per side, focusing on correct body movement direction and arm extraction technique.
+Practice arm extraction, step-over, and granby roll individually against 30% resistance. Partner keeps the grip closed without squeezing and allows escape attempts, providing feedback on timing and mechanics. 10 reps each escape per side, focusing on correct body movement direction and arm extraction technique.
 
 **Phase 3: Timed Escape Sparring** - Executing escapes under progressive resistance with time pressure
-Partner applies the Darce finish at 50-75% intensity. Defender must escape or tap within 10 seconds. Track escape rate and identify which finishing variations cause the most difficulty. Increase resistance as escape rate improves above 40%. Emphasize tapping early when caught clean.
+Partner closes the Darce slowly. Defender makes one escape try, and taps as soon as both sides of the neck are pressed. Track escape rate and identify which finishing variations cause the most difficulty. Increase resistance as escape rate improves above 40%. Emphasize tapping early when caught clean.
 
 **Phase 4: Live Positional Rounds** - Full resistance defense starting from established Darce Control
-Positional sparring where attacker starts in locked Darce Control and works to finish while defender works to escape. Full resistance with safety emphasis. 2-minute rounds, reset after each finish or escape. Goal is recognizing defensive windows in real time and selecting the appropriate escape path based on attacker's positioning.
+Positional sparring where attacker starts in Darce Control with the grip closed but not squeezed, and works to finish slowly while defender works to escape. Full resistance with safety emphasis. 2-minute rounds, reset after each finish or escape. Goal is recognizing defensive windows in real time and selecting the appropriate escape path based on attacker's positioning.
 
 
 

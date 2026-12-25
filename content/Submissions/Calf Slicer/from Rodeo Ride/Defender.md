@@ -75,7 +75,7 @@ description: "If a shin slides behind your knee in turtle, the Calf Slicer from 
       "name": "What calf slicer injury risks make early tapping essential in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The calf slicer threatens MCL and LCL knee ligament tears from forced folding of the knee (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). The calf slicer can cause structural knee damage before the full pain signal registers. Tapping early in training is not weakness—it is necessary self-preservation for long-term training ability."
+        "text": "The calf slicer threatens MCL and LCL knee ligament tears from forced folding of the knee (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). The calf slicer can cause structural knee damage before the full pain signal registers. Tapping early is not weakness—it is necessary self-preservation for long-term training ability."
       }
     },
     {
@@ -170,7 +170,7 @@ description: "If a shin slides behind your knee in turtle, the Calf Slicer from 
 
 <section id="overview" class="content-section">
 
-Defending the Calf Slicer from Rodeo Ride requires immediate recognition of the leg threading attempt and rapid response to prevent the compression lock from being established. The defender's primary goal is to straighten the targeted leg before the attacker can secure the figure-four configuration, denying the mechanical advantage needed to finish the submission. When prevention fails, the defender must manage the compression by rolling toward the attacker to reduce pressure while working to extract the trapped leg. Understanding the progression from rodeo ride to calf slicer entry is critical—the earlier the defense begins in the attack sequence, the higher the probability of successful escape. The defense integrates with broader turtle defense principles: constant movement, grip fighting, and awareness of the attacker's weight distribution all contribute to preventing the calf slicer entry from developing.
+Defending the Calf Slicer from Rodeo Ride requires immediate recognition of the leg threading attempt and rapid response to prevent the compression lock from being established. The defender's primary goal is to straighten the targeted leg before the attacker can secure the figure-four configuration, denying the mechanical advantage needed to finish the submission. A roll toward the attacker belongs before the figure-four is locked too. Once it is locked and squeezes, do not roll: tap. Understanding the progression from rodeo ride to calf slicer entry is critical—the earlier the defense begins in the attack sequence, the higher the probability of successful escape. The defense integrates with broader turtle defense principles: constant movement, grip fighting, and awareness of the attacker's weight distribution all contribute to preventing the calf slicer entry from developing.
 
 **Opponent's Starting Position**: [[Positions/Rodeo Ride]] (Top)
 
@@ -349,8 +349,8 @@ Partner establishes rodeo ride and slowly begins threading shin behind knee. Def
 **Phase 2: Defensive Options Under Pressure** - Practicing multiple defensive responses against progressive entries
 Partner attempts the calf slicer with moderate speed and resistance. Defender practices all defensive options: leg straightening, rolling toward attacker, sit-through, and free leg pushing. Partner gives feedback on which defenses work and adjusts their entry to challenge different responses.
 
-**Phase 3: Escape from Locked Position** - Surviving and escaping when the figure-four is already established
-Partner establishes the full calf slicer position with figure-four locked but applies pressure slowly. Defender works on rolling toward attacker, extracting the trapped leg, and recognizing when tapping is the correct decision. Emphasis on understanding the tap threshold and developing safe training habits.
+**Phase 3: Escape from Locked Position** - Escaping just before the figure-four locks, and tapping once it does
+Partner sets the calf slicer up slowly and stops before the figure-four is locked. Defender works on rolling toward attacker and extracting the trapped leg from there. Then partner locks it without pressing, and defender taps at once: no rolling out of a locked figure-four.
 
 **Phase 4: Live Positional Defense** - Full resistance defense from rodeo ride against all attacks including calf slicer
 Positional sparring from rodeo ride bottom with full resistance. Attacker can attempt calf slicer, back take, chokes, or any other attack. Defender must integrate calf slicer defense into their overall rodeo ride escape system, recognizing the specific attack and applying the appropriate defense while managing all other threats simultaneously.

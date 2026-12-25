@@ -374,13 +374,13 @@ The Arm Crush is a powerful shoulder lock submission that combines crushing pres
 Partner places their arm in the trapped position cooperatively. Practice establishing the figure-four grip, positioning your chest, and walking your hips to the correct angle. Zero resistance. Focus entirely on body mechanics and understanding where the pressure originates. Drill the release protocol after every repetition.
 
 **Phase 2: Controlled Pressure** - Progressive pressure and tap recognition
-From the established grip position, practice applying crushing pressure at 30-50% intensity over 5-6 seconds. Partner taps at the first sensation of shoulder discomfort. Develop sensitivity to the breaking point by feeling how small changes in chest angle and hip position dramatically alter pressure. Practice reading tap signals including foot taps and verbal distress.
+From the established grip position, practice applying crushing pressure at 30-50% intensity over 5-6 seconds. Partner taps at the first sensation of shoulder discomfort. Learn to feel the first firm resistance and stop there, and feel how small changes in chest angle and hip position dramatically alter pressure. Practice reading tap signals including foot taps and verbal distress.
 
 **Phase 3: Entry and Setup Integration** - Transitioning from side control to submission
 Begin from standard side control with partner defending naturally. Practice recognizing when opponent's elbow is tight enough to initiate the Arm Crush, wedging your arm underneath, and establishing the grip while maintaining positional control. Partner provides moderate resistance to the arm trap but allows the submission to be set. Chain with Americana and Kimura when Arm Crush setup fails.
 
 **Phase 4: Live Positional Sparring** - Full resistance application and transition decisions
-Start from side control with partner using full defensive effort. Recognize when the Arm Crush is available versus when to pursue Americana, Kimura, or positional advancement instead. Practice abandoning the submission when the position deteriorates and transitioning to back take or north-south. Apply finishing pressure at competition-appropriate intensity while maintaining safety awareness.
+Start from side control with partner using full defensive effort. Recognize when the Arm Crush is available versus when to pursue Americana, Kimura, or positional advancement instead. Practice abandoning the submission when the position deteriorates and transitioning to back take or north-south. Apply finishing pressure slowly every time, stop at the first firm resistance and wait for the tap.
 
 
 

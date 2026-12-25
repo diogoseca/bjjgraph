@@ -83,7 +83,7 @@ description: "Defensive guide for surviving and escaping the paper cutter choke 
       "name": "Why is the grip transfer moment the best window for escape attempts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the grip transfer, the opponent must release their control hand to accept the lapel from the feeding hand. This creates a brief structural weakness where they have reduced arm control and compromised base due to the hand movement. An explosive bridge or turn timed to this exact moment catches them at their weakest point. Mistiming by even one second means escaping against a fully locked structure."
+        "text": "During the grip transfer, the opponent must release their control hand to accept the lapel from the feeding hand. This creates a brief structural weakness where they have reduced arm control and compromised base due to the hand movement. An explosive bridge or turn timed to this exact moment catches them at their weakest point. If you miss the moment and the choke closes, tap."
       }
     }
   ]
@@ -203,7 +203,7 @@ description: "Defensive guide for surviving and escaping the paper cutter choke 
 
 <section id="overview" class="content-section">
 
-Defending the paper cutter choke from kuzure kesa-gatame requires recognizing the threat early, before the lapel is fed deep behind your neck. Once the choke is fully locked with the forearm blade across your carotid and the lapel pulled tight, defensive options narrow drastically. Your defensive priority hierarchy is: first prevent the lapel feed, then strip the grip if it is established, and finally address the forearm placement as a last resort. Throughout your defense, you must simultaneously manage the kuzure kesa-gatame positional pressure, the trapped arm vulnerability, and the choking threat without over-committing to any single problem.
+Defending the paper cutter choke from kuzure kesa-gatame requires recognizing the threat early, before the lapel is fed deep behind your neck. Once the choke is fully locked with the forearm blade across your carotid and the lapel pulled tight, defensive options narrow drastically. Your defensive priority hierarchy is: first prevent the lapel feed, then strip the grip if it is established, and finally address the forearm placement, once. When both sides of your neck are pressed, tap. Throughout your defense, you must simultaneously manage the kuzure kesa-gatame positional pressure, the trapped arm vulnerability, and the choking threat without over-committing to any single problem.
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
@@ -315,14 +315,14 @@ Defending the paper cutter choke from kuzure kesa-gatame requires recognizing th
 - **When to use**: During the moment the opponent transfers the lapel from one hand to the other when structural control is weakest
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You create enough space to recover guard or disrupt the choke setup enough to force a positional reset
-- **Risk**: If mistimed, the bridge expends energy and the opponent resettles with the choke partially locked
+- **Risk**: If mistimed, the bridge expends energy and the opponent resettles with the choke partially locked; once both sides of your neck are pressed, tap
 
 ### 4. Turn aggressively into the opponent to reduce choking angle and work to recover guard
 
 - **When to use**: When the choke is partially set but not yet finished, as turning reduces the perpendicular forearm angle
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You escape the choke threat entirely by changing the body angle and recovering to closed or half guard
-- **Risk**: Turning into the opponent may expose your back if you over-rotate past them
+- **Risk**: Turning into the opponent may expose your back if you over-rotate past them. One try: once both sides of your neck are pressed, tap
 
 
 
@@ -402,10 +402,10 @@ Partner slowly demonstrates each stage of the paper cutter choke setup. Practice
 Partner attempts the choke at 30-50% speed. Practice blocking the initial lapel feed with your free hand on your own collar, and stripping grips during the transfer phase. Focus on hand placement accuracy and timing of the block.
 
 **Phase 3: Escape Timing Under Moderate Resistance** - Bridging and turning during grip transfer windows
-Partner attempts the choke at 60-80% resistance. Practice timing explosive bridges and turn-ins to the grip transfer moment. Track success rate and refine timing. Include guard recovery as part of the complete escape sequence.
+Partner attempts the choke at 60-80% speed and closes it slowly. Practice timing explosive bridges and turn-ins to the grip transfer moment. Track success rate and refine timing. Include guard recovery as part of the complete escape sequence.
 
 **Phase 4: Full Resistance Defense** - Complete defensive chain against committed attack
-Partner attacks with full intent and resistance. Combine recognition, early blocking, grip stripping, and timed escapes into a complete defensive chain. Emphasize knowing when to tap versus when to continue defending. Build realistic defensive confidence.
+Partner attacks with full intent and resistance. Combine recognition, early blocking, grip stripping, and timed escapes into a complete defensive chain. Tap as soon as both sides of your neck are pressed, and start again. Build realistic defensive confidence.
 
 
 

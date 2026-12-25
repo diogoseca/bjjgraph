@@ -39,19 +39,19 @@ description: "The North-South Choke from Side Control doubles as a move to North
     {
       "@type": "HowToStep",
       "name": "Begin walking toward north-south",
-      "text": "With the choking arm threaded, start walking your body toward the north-south position by stepping your far-side leg over the opponent's head while keeping your chest glued to their upper body. Your free hand posts on the mat for balance on the far side. Move in small controlled steps rather than one large leap — each step should increase the choking pressure as your shoulder rotates into the neck.",
+      "text": "With the choking arm threaded, start walking your body toward the north-south position by stepping your far-side leg over the opponent's head while keeping your chest glued to their upper body. Your free hand posts on the mat for balance on the far side. Move in small controlled steps rather than one large leap — do not squeeze while you walk: the choke closes only once you have arrived and lie still.",
       "position": 4
     },
     {
       "@type": "HowToStep",
       "name": "Lock the choking position",
-      "text": "Once your body reaches approximately a 45-degree angle relative to the opponent's body, drop your shoulder weight directly into the choke. Squeeze your choking arm tight by pulling your elbow toward your own ribs, closing the gap between your bicep and forearm around the neck. Your free hand grabs your own thigh or reaches under the opponent's far-side arm for additional leverage. Sprawl your legs wide behind you and drive your hips to the mat.",
+      "text": "Once your body reaches approximately a 45-degree angle relative to the opponent's body, lower your shoulder slowly onto the side of the neck. Close your choking arm by pulling your elbow toward your own ribs, closing the gap between your bicep and forearm around the neck. Your free hand grabs your own thigh or reaches under the opponent's far-side arm for additional leverage. Sprawl your legs wide behind you and drive your hips to the mat.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "With everything locked in position, apply the finish by simultaneously dropping your shoulder weight into the neck, squeezing the choking arm toward your ribs, and sprawling your hips flat to the mat. The bilateral compression comes from your bicep on one carotid and your shoulder and pectoral on the other. Hold steady progressive pressure — do not pulse or jerk. The opponent should feel the blood choke take effect within 3-5 seconds if the position is correct. Monitor for tap signals continuously.",
+      "text": "With everything locked in position, apply the finish by slowly lowering your shoulder weight, closing the choking arm toward your ribs, and sprawling your hips flat to the mat. The bilateral compression comes from your bicep on one carotid and your shoulder and pectoral on the other. Hold steady progressive pressure — do not pulse or jerk. The opponent should feel the blood choke take effect within 3-5 seconds if the position is correct. Monitor for tap signals continuously.",
       "position": 6
     },
     {
@@ -93,7 +93,7 @@ description: "The North-South Choke from Side Control doubles as a move to North
       "name": "North-south choke: what sets a clean choke apart from a neck crank?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A clean blood choke compresses both carotid arteries with the bicep and shoulder, without twisting anything. It gives little pain as a warning, so hold it still and let go at the tap, or at once if they go limp. A neck crank occurs when the arm is too shallow (elbow at the chin rather than past it) and twists the cervical spine instead of compressing arteries. Cranks cause significant pain, risk cervical injury, and are unreliable as finishes. In training, always ensure your elbow depth passes beyond the chin to the far side of the neck before applying pressure."
+        "text": "A clean blood choke compresses both carotid arteries with the bicep and shoulder, without twisting anything. It gives little pain as a warning, so hold it still and let go at the tap, or at once if they go limp. A neck crank occurs when the arm is too shallow (elbow at the chin rather than past it) and twists the cervical spine instead of compressing arteries. Cranks cause significant pain, risk cervical injury, and are unreliable as finishes. Always ensure your elbow depth passes beyond the chin to the far side of the neck before applying pressure."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "The North-South Choke from Side Control doubles as a move to North
       "name": "North-South Choke: why must your chest stay down while you walk over?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chest contact serves two purposes: it prevents the opponent from creating space to insert frames, turn in, or recover guard, and it maintains the pressure that keeps the choking arm threaded deep. If you lift your chest even briefly during the transition, the opponent can bridge to create space, get their near-side arm inside the choke, or shrimp their hips away to recover half guard. The transition and the pressure are inseparable — every step of the walk toward north-south should increase compression, not relieve it."
+        "text": "Chest contact serves two purposes: it prevents the opponent from creating space to insert frames, turn in, or recover guard, and it maintains the pressure that keeps the choking arm threaded deep. If you lift your chest even briefly during the transition, the opponent can bridge to create space, get their near-side arm inside the choke, or shrimp their hips away to recover half guard. The transition and the pressure are inseparable — no step of the walk toward north-south should open space, but none of them squeezes the neck either."
       }
     },
     {
@@ -242,7 +242,7 @@ Attacking with the North-South Choke from Side Control requires mastering a seam
 - Maintain constant chest-to-chest pressure throughout the entire transition from side control to the choking position, never allowing space for the opponent to insert frames
 - Thread the choking arm deep under the opponent's neck before committing to the north-south rotation — a shallow arm produces a crank, not a choke
 - Use the crossface hand to control the opponent's far-side head and jaw, preventing them from turning toward you during the transition
-- Sprawl your legs wide and drive your hips to the mat once in position, anchoring your body weight through the shoulder into the neck
+- Sprawl your legs wide and drive your hips to the mat once in position, with your shoulder resting at the side of the neck
 - Squeeze the choking arm elbow tight to your own body to close the gap between your bicep and forearm around the neck
 - Keep your head low and tight against the opponent's far-side hip to prevent them from creating rotational escape angles
 
@@ -274,9 +274,9 @@ Attacking with the North-South Choke from Side Control requires mastering a seam
 1. **Establish dominant side control**: Settle into a tight side control with your chest heavy on the opponent's chest, crossface driving their chin away from you, and near-side hand blocking their far hip. Ensure your hips are low and heavy against their hips with no space between your bodies. Confirm the opponent's near-side arm is not in a position to block your upcoming arm thread. (Timing: 5-10 seconds to settle and confirm control)
 2. **Clear the near-side arm**: Use your crossface hand or a quick push to move the opponent's near-side arm above their head or trap it against their body with your weight. If they are framing against your hip, swim your underhook deeper and use your shoulder pressure to collapse the frame. The near-side arm must be neutralized before you begin the transition or it will block the choking arm from threading under the neck. (Timing: 3-5 seconds)
 3. **Thread the choking arm under the neck**: Slide your crossface arm deeper so that your bicep and forearm wrap around the opponent's near-side neck from behind. Your palm should face the mat as you thread, and your elbow should pass under their chin toward the far side of their neck. Keep your chest heavy on their face and chest throughout this motion — if you lift up to create space for the thread, the opponent will turn in and recover guard. (Timing: 2-3 seconds — must be smooth, not rushed)
-4. **Begin walking toward north-south**: With the choking arm threaded, start walking your body toward the north-south position by stepping your far-side leg over the opponent's head while keeping your chest glued to their upper body. Your free hand posts on the mat for balance on the far side. Move in small controlled steps rather than one large leap — each step should increase the choking pressure as your shoulder rotates into the neck. (Timing: 3-5 seconds of controlled movement)
-5. **Lock the choking position**: Once your body reaches approximately a 45-degree angle relative to the opponent's body, drop your shoulder weight directly into the choke. Squeeze your choking arm tight by pulling your elbow toward your own ribs, closing the gap between your bicep and forearm around the neck. Your free hand grabs your own thigh or reaches under the opponent's far-side arm for additional leverage. Sprawl your legs wide behind you and drive your hips to the mat. (Timing: 1-2 seconds to lock position)
-6. **Apply finishing pressure**: With everything locked in position, apply the finish by simultaneously dropping your shoulder weight into the neck, squeezing the choking arm toward your ribs, and sprawling your hips flat to the mat. The bilateral compression comes from your bicep on one carotid and your shoulder and pectoral on the other. Hold steady progressive pressure — do not pulse or jerk. The opponent should feel the blood choke take effect within 3-5 seconds if the position is correct. Monitor for tap signals continuously. (Timing: 3-8 seconds for the tap, apply slowly and progressively)
+4. **Begin walking toward north-south**: With the choking arm threaded, start walking your body toward the north-south position by stepping your far-side leg over the opponent's head while keeping your chest glued to their upper body. Your free hand posts on the mat for balance on the far side. Move in small controlled steps rather than one large leap — do not squeeze while you walk: the choke closes only once you have arrived and lie still. (Timing: 3-5 seconds of controlled movement)
+5. **Lock the choking position**: Once your body reaches approximately a 45-degree angle relative to the opponent's body, lower your shoulder slowly onto the side of the neck. Close your choking arm by pulling your elbow toward your own ribs, closing the gap between your bicep and forearm around the neck. Your free hand grabs your own thigh or reaches under the opponent's far-side arm for additional leverage. Sprawl your legs wide behind you and drive your hips to the mat. (Timing: 1-2 seconds to lock position)
+6. **Apply finishing pressure**: With everything locked in position, apply the finish by slowly lowering your shoulder weight, closing the choking arm toward your ribs, and sprawling your hips flat to the mat. The bilateral compression comes from your bicep on one carotid and your shoulder and pectoral on the other. Hold steady progressive pressure — do not pulse or jerk. The opponent should feel the blood choke take effect within 3-5 seconds if the position is correct. Monitor for tap signals continuously. (Timing: 3-8 seconds for the tap, apply slowly and progressively)
 7. **Adjust if choke is not tight**: If the opponent has not tapped after 5 seconds and still fights, micro-adjust by walking your hips slightly more toward north-south to change the shoulder angle, or re-grip your choking arm deeper under the neck. A common fix is turning your choking-side wrist so your palm faces the ceiling, which rotates the radius bone into the carotid more effectively. If the choke remains loose after adjustments, you may need to release and re-establish side control rather than holding a poor position. If they go limp or quiet, let go at once. (Timing: 2-5 seconds for adjustment, reassess)
 
 
@@ -328,12 +328,12 @@ Attacking with the North-South Choke from Side Control requires mastering a seam
 ### 3. Rushing the transition by jumping to north-south in one motion
 
 - **Consequence**: Loses chest contact and pressure during the jump, giving the opponent a window to escape, insert frames, or recover guard
-- **Correction**: Walk to north-south in small controlled steps, maintaining constant chest pressure. Each step should increase the choke tightness, not create space.
+- **Correction**: Walk to north-south in small controlled steps, maintaining constant chest pressure. No step should open space, and none should squeeze: the choke closes at the end.
 
 ### 4. Squeezing only with the arm and not incorporating shoulder and body weight
 
 - **Consequence**: Arm-only squeeze fatigues quickly and rarely produces enough compression to finish the choke against a resisting opponent
-- **Correction**: The finish comes from dropping shoulder weight into the neck while squeezing the arm. Sprawl your hips flat and let gravity and body weight do the majority of the compression work.
+- **Correction**: The finish comes from lowering the shoulder slowly while the arm closes. Sprawl your hips flat; once both sides of the neck are closed, add nothing.
 
 ### 5. Neglecting to control the opponent's near-side arm before initiating the transition
 

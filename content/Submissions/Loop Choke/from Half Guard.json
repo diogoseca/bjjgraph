@@ -199,7 +199,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled finishing pressure through the loop",
-        "description": "Apply finishing pressure gradually over 3-5 seconds by continuing the hip sprawl while pulling the collar grip toward your chest. The loop should compress both carotid arteries simultaneously through the collar fabric wrapping around the neck. Monitor your training partner closely for tap signals throughout the finish. If the choke does not produce a tapping response within 5-6 seconds of full pressure application, the collar positioning is likely incorrect—release and reset rather than forcing the technique with additional power.",
+        "description": "Apply finishing pressure gradually over 3-5 seconds by continuing the hip sprawl while pulling the collar grip toward your chest. The loop should compress both carotid arteries simultaneously through the collar fabric wrapping around the neck. When both sides are closed, stop moving your hips back, hold and wait for the tap. Let go at once when it comes, or if they go limp or quiet. If they still fight after 5-6 seconds, the collar lies wrong—release and reset rather than forcing the technique with additional power.",
         "timing": "3-5 seconds"
       }
     ],
@@ -258,7 +258,7 @@
       {
         "error": "Applying sudden jerking pressure to force a quick tap rather than progressive tightening",
         "consequence": "Risk of injuring training partner's neck or trachea, creating a dangerous and untrustworthy training environment",
-        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum in training. The sprawl should be controlled and steady, not explosive. Your training partner must have time to recognize the choke and tap safely before losing consciousness."
+        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum. The sprawl should be controlled and steady, not explosive. Your training partner must have time to recognize the choke and tap safely before losing consciousness."
       },
       {
         "error": "Continuing to apply pressure after partner taps or shows distress signals",
@@ -321,7 +321,7 @@
       },
       {
         "question": "How long should you take to reach full loop choke pressure in training from half guard top?",
-        "answer": "The minimum application time is 3-5 seconds from initial tightness to full finishing pressure. This progressive application through controlled sprawling is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. Competition-speed application with explosive sprawling is never appropriate in training and significantly increases injury risk. The sprawl should be steady and controlled, allowing the collar to tighten gradually so the partner can feel the compression building and respond with a tap at any point during the sequence.",
+        "answer": "The minimum application time is 3-5 seconds from initial tightness to full finishing pressure. This progressive application through controlled sprawling is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. An explosive sprawl is never appropriate, in training or in competition, and significantly increases injury risk. The sprawl should be steady and controlled, allowing the collar to tighten gradually so the partner can feel the compression building and respond with a tap at any point during the sequence.",
         "safety_critical": true,
         "answer_line": "3-5 seconds, gradual sprawl",
         "distractors": {
@@ -411,7 +411,7 @@
       },
       {
         "question": "They shrimp hard after you thread the collar under their chin: what adjustment finishes the choke?",
-        "answer": "When the opponent shrimps away, their movement actually assists the choke by creating the same distance that your sprawl would generate. Follow their shrimping motion by maintaining your collar grip and head control while allowing them to move away from you—their hip escape increases the tension on the collar loop around their neck. Instead of resisting their shrimp, use it by keeping your upper body anchored through the grips while your hips follow their movement at a slower rate. This speed differential between their escape and your pursuit creates the tightening effect. If they shrimp aggressively, you may need to use your free hand to maintain head control and prevent them from creating enough angle to slip their head free.",
+        "answer": "When the opponent shrimps away, their movement actually assists the choke by creating the same distance that your sprawl would generate. Follow their shrimping motion by maintaining your collar grip and head control while allowing them to move away from you—their hip escape increases the tension on the collar loop around their neck. Instead of resisting their shrimp, use it by keeping your upper body anchored through the grips while your hips follow their movement at a slower rate. Their own movement tightens the collar, so pull nothing on the way, and close it slowly once they are still. If they shrimp aggressively, you may need to use your free hand to maintain head control and prevent them from creating enough angle to slip their head free.",
         "safety_critical": false,
         "answer_line": "Follow the shrimp, keep grips",
         "distractors": {
@@ -563,7 +563,7 @@
       },
       {
         "question": "Loop Choke from Half Guard: when do you tap instead of keep escaping?",
-        "answer": "You should tap immediately when you feel bilateral compression on both carotid arteries with the collar loop fully established under your chin and the attacker committed to the sprawl finish. Once the loop is closed with the attacker's body weight creating tightening distance, unconsciousness can occur within 8-12 seconds. There is no safe escape window from a properly locked loop choke with full sprawl pressure. Continuing to resist risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early—every choke defense drill starts from prevention, not from escaping a fully locked submission.",
+        "answer": "You should tap immediately when you feel bilateral compression on both carotid arteries with the collar loop fully established under your chin and the attacker committed to the sprawl finish. Once the loop is closed with the attacker's body weight creating tightening distance, unconsciousness can occur within 8-12 seconds. There is no safe escape window from a properly locked loop choke with full sprawl pressure. Continuing to resist risks loss of consciousness, which is far more dangerous than tapping and resetting. Always err on the side of tapping early—every choke defense drill starts from prevention, not from escaping a fully locked submission.",
         "safety_critical": true,
         "answer_line": "Tap once loop locks and sprawls",
         "distractors": {

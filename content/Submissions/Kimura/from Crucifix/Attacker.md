@@ -77,7 +77,7 @@ description: "From the Crucifix, the Kimura meets little resistance. Your leg tr
       "name": "What anatomical structures does the Kimura from Crucifix primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura from Crucifix attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, the glenoid labrum, and the ligaments connecting the humerus to the scapula. The rotational force moves the humerus beyond its normal range of internal rotation, placing maximal stress on these structures. Secondary strain affects the bicep tendon and the acromioclavicular joint."
+        "text": "The Kimura from Crucifix attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, the glenoid labrum, and the ligaments connecting the humerus to the scapula. The rotational force moves the humerus to the end of its internal rotation, placing stress on these structures. Secondary strain affects the bicep tendon and the acromioclavicular joint."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "From the Crucifix, the Kimura meets little resistance. Your leg tr
       "name": "How should you release the Kimura from Crucifix after your partner taps?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Upon feeling or hearing the tap, immediately stop all rotational pressure. Do not simply let go—return the arm toward neutral position by slowly externally rotating the wrist back to the starting position. Then release the figure-four grip completely and allow your partner to self-assess their shoulder mobility before continuing. Never release suddenly, as the arm springing back forcefully can cause secondary strain. Maintain a controlled, deliberate release that reverses the submission path safely."
+        "text": "Upon feeling or hearing the tap, immediately stop all rotational pressure. The pressure ends at once; then return the arm toward neutral position by slowly externally rotating the wrist back to the starting position. Then release the figure-four grip completely and allow your partner to self-assess their shoulder mobility before continuing. Never release suddenly, as the arm springing back forcefully can cause secondary strain. Maintain a controlled, deliberate release that reverses the submission path safely."
       }
     },
     {

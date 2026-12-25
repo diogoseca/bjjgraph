@@ -67,7 +67,7 @@ description: "Under a Side Control Kimura, glue your near elbow to your ribs. Ho
       "name": "Kimura, you are caught: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap when you feel the combination of elbow elevation and rotational pressure beginning to stress the shoulder joint and you cannot stop it at once. The signals are rotation you cannot stop and an arm that is being pushed toward the end of its range. Do not wait for sharp pain. Never try to tough it out once genuine shoulder stress is present - the joint can dislocate suddenly without gradual warning. In training, always err on the side of tapping early."
+        "text": "You should tap when you feel the combination of elbow elevation and rotational pressure beginning to stress the shoulder joint and you cannot stop it at once. The signals are rotation you cannot stop and an arm that is being pushed toward the end of its range. Do not wait for sharp pain. Never try to tough it out once genuine shoulder stress is present - the joint can dislocate suddenly without gradual warning. Always err on the side of tapping early."
       }
     },
     {
@@ -189,7 +189,7 @@ description: "Under a Side Control Kimura, glue your near elbow to your ribs. Ho
 
 <section id="overview" class="content-section">
 
-Defending the Kimura from Side Control requires immediate recognition and proactive countermeasures, as the submission can be secured rapidly once the figure-four grip is established. The bottom player faces a compounding problem: the dominant side control position already restricts movement, and the Kimura grip adds a direct joint attack on top of positional disadvantage. Successful defense demands understanding the sequential stages of the attack, because each stage has different defensive priorities and escape windows. Early-stage defense focuses on preventing arm isolation and grip establishment through elbow connection and hand fighting. Mid-stage defense involves breaking the figure-four grip or preventing elevation through body positioning and grip defense. Late-stage defense requires emergency measures including turning into the attacker, rolling with the submission, or tapping before injury occurs. The defender must internalize that passive resistance leads to submission - active defense with systematic grip fighting and body movement is essential. The Kimura defense is also deeply connected to side control escape fundamentals, as many successful defenses transition directly into guard recovery or positional reversals.
+Defending the Kimura from Side Control requires immediate recognition and proactive countermeasures, as the submission can be secured rapidly once the figure-four grip is established. The bottom player faces a compounding problem: the dominant side control position already restricts movement, and the Kimura grip adds a direct joint attack on top of positional disadvantage. Successful defense demands understanding the sequential stages of the attack, because each stage has different defensive priorities and escape windows. Early-stage defense focuses on preventing arm isolation and grip establishment through elbow connection and hand fighting. Mid-stage defense involves breaking the figure-four grip or preventing elevation through body positioning and grip defense. Late-stage defense is one try, at once: turn into the attacker or roll with the submission. If the arm still turns, tap immediately. The defender must internalize that passive resistance leads to submission - active defense with systematic grip fighting and body movement is essential. The Kimura defense is also deeply connected to side control escape fundamentals, as many successful defenses transition directly into guard recovery or positional reversals.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
@@ -251,7 +251,7 @@ Defending the Kimura from Side Control requires immediate recognition and proact
 - Turn into the attacker (toward their legs) as your primary escape direction, reducing rotational pressure on the shoulder while creating back take opportunities
 - Maintain a strong connection between your trapped arm and your own body using belt grips, pants grips, or clasping your hands together
 - Time your explosive escape attempts during the attacker's transitions between control phases, when their weight distribution shifts
-- Never allow both elevation and rotation to be applied simultaneously - block one vector and the submission cannot finish
+- Never allow both elevation and rotation to be applied simultaneously - block one of them early, and tap when the shoulder is loaded and you cannot stop it
 - Accept the loss of side control position if necessary to save the arm - guard recovery is always preferable to shoulder injury
 
 
@@ -376,7 +376,7 @@ Partner establishes side control and slowly initiates the Kimura sequence. Defen
 Partner attempts to establish the Kimura grip at moderate resistance. Defender practices grip defense techniques including clasping hands, gripping belt/pants, and using the far hand to attack the figure-four structure. Drill the transition from grip defense to standard side control escape. Partner increases speed and commitment gradually over 4-minute rounds.
 
 **Phase 3: Escape Mechanics Under Pressure** - Executing turn-in escapes and bridge reversals against resistance
-Partner secures the Kimura grip and begins elevation at moderate resistance. Defender practices turn-in escapes, bridge and roll reversals, and arm straightening sequences. Focus on timing escapes with the attacker's weight shifts during the finishing sequence. Partner provides progressively increasing resistance over 3-minute rounds, allowing escapes when technique is correct.
+Partner secures the Kimura grip and begins elevation at moderate resistance. Defender practices turn-in escapes, bridge and roll reversals, and arm straightening sequences. Focus on timing escapes with the attacker's weight shifts during the finishing sequence. Partner provides progressively increasing resistance over 3-minute rounds, allowing escapes when technique is correct. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Phase 4: Live Defensive Sparring** - Full resistance defense with transitions to guard recovery
 Full resistance positional sparring starting from side control with the attacker specifically hunting the Kimura. Defender must combine prevention, grip fighting, escape mechanics, and guard recovery into a seamless defensive chain. Track success rates and identify which defensive techniques work best against different attacker body types and styles. 5-minute rounds with role switching.

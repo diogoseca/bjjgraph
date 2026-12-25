@@ -57,7 +57,7 @@ description: "With the Heel Hook from Cross Ashi-Garami, first check your inside
     {
       "@type": "HowToStep",
       "name": "Complete the finish with progressive pressure",
-      "text": "Continue the rotational pressure progressively, never jerking or accelerating suddenly. In training, apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. When the slack is gone, hold there and wait for the tap, in competition too, while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration.",
+      "text": "Continue the rotational pressure progressively, never jerking or accelerating suddenly. Apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. When the slack is gone, hold there and wait for the tap, in competition too, while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration.",
       "position": 7
     }
   ],
@@ -314,9 +314,9 @@ Attacking the heel hook from Cross Ashi-Garami requires precise control of the o
 2. **Win the hand fight for heel access**: Use your hands to strip the defender's grip fighting by attacking their wrists and breaking their hand position one hand at a time. Control their near-side wrist with your outside hand while your inside hand begins working toward the heel. This phase requires patience since rushing past active hand fighting leads to loose grips and failed finishes. (Timing: 3-8 seconds)
 3. **Expose and cup the heel**: Once hand fighting is neutralized, slide your primary hand (closest to the heel) underneath the Achilles tendon with your palm facing the heel. Your fingers should point toward the toes and your thumb wraps around the outside of the heel. Pull the heel snug against your chest to prevent any rotational clearance by the defender. (Timing: 1-2 seconds)
 4. **Lock the figure-four grip configuration**: Bring your second hand over the top to complete a figure-four or S-grip on the heel. Your wrist bone should sit directly across the Achilles tendon with the blade of your forearm creating a fulcrum point. Clamp your elbows tight to your ribs and pull your hands into your sternum to eliminate any slack in the grip before applying rotation. (Timing: 1-2 seconds)
-5. **Angle hips and generate rotational pressure**: Rotate your entire upper body and hips away from the opponent while simultaneously driving your hips forward into the back of their knee. The heel should turn toward the ceiling as your body rotates. Use your core and hip drive to generate torque rather than relying on arm strength alone, which creates more sustainable and powerful rotational force on the knee ligaments. (Timing: 2-4 seconds (SLOW in training))
+5. **Angle hips and generate rotational pressure**: Rotate your entire upper body and hips away from the opponent while simultaneously driving your hips forward into the back of their knee. The heel should turn toward the ceiling as your body rotates. Use your core and hip drive to generate torque rather than relying on arm strength alone, which creates more sustainable and powerful rotational force on the knee ligaments. (Timing: Slowly, and only while there is slack)
 6. **Control the foot angle throughout the finish**: Pin the opponent's toes and forefoot against your chest using your forearms to prevent them from spinning their heel free or rotating their foot to relieve pressure. The foot must remain in a fixed position relative to your body while your hip rotation creates the torque differential that attacks the knee. Maintain this toe control until the tap. (Timing: Continuous through finish)
-7. **Complete the finish with progressive pressure**: Continue the rotational pressure progressively, never jerking or accelerating suddenly. In training, apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. When the slack is gone, hold there and wait for the tap, in competition too, while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration. (Timing: 5-7 seconds minimum in training)
+7. **Complete the finish with progressive pressure**: Continue the rotational pressure progressively, never jerking or accelerating suddenly. Apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. When the slack is gone, hold there and wait for the tap, in competition too, while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration. (Timing: At least 5-7 seconds, until the slack is gone)
 
 
 </section>
@@ -383,7 +383,7 @@ Attacking the heel hook from Cross Ashi-Garami requires precise control of the o
 ### 6. Applying the heel hook with sudden explosive force in training
 
 - **Consequence**: Catastrophic knee injury to training partner including ACL, MCL, or LCL tears that may require surgery and months of recovery
-- **Correction**: Always apply rotational pressure progressively over 5-7 seconds minimum, pausing at increments to allow tap. Never jerk or accelerate force.
+- **Correction**: Always apply rotational pressure progressively over 5-7 seconds minimum, pausing at increments to allow the tap, and stop when the slack is gone. Never jerk or accelerate force.
 
 ### 7. Overcommitting to the heel hook when the defender has already freed their heel
 

@@ -71,7 +71,7 @@ description: "The Kimura from Lasso Guard takes the arm they are not using for t
       "name": "What anatomical structures does the Kimura from Lasso Guard primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The rotational force applied through the figure-four grip exceeds the shoulder's range of internal rotation, creating simultaneous pressure on all of these structures."
+        "text": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The rotational force applied through the figure-four grip takes the shoulder to the end of its internal rotation, creating simultaneous pressure on all of these structures."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "The Kimura from Lasso Guard takes the arm they are not using for t
       "name": "What is the proper speed for applying rotational pressure during the Kimura finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The rotation must be slow and progressive, taking a minimum of three to five seconds in training. This controlled application gives the opponent adequate time to recognize the danger and deliver a clear tap signal. Jerking or spiking the rotation risks catastrophic shoulder injury including rotator cuff tears and labral damage that may require surgical repair and months of recovery."
+        "text": "The rotation must be slow and progressive, taking a minimum of three to five seconds. This controlled application gives the opponent adequate time to recognize the danger and deliver a clear tap signal. Jerking or spiking the rotation risks catastrophic shoulder injury including rotator cuff tears and labral damage that may require surgical repair and months of recovery."
       }
     },
     {

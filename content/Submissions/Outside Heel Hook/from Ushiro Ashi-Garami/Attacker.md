@@ -51,7 +51,7 @@ description: "The Outside Heel Hook from Ushiro Ashi-Garami changes where your h
     {
       "@type": "HowToStep",
       "name": "Apply progressive rotational torque",
-      "text": "Slowly extend your hips forward while rotating the heel laterally using your figure-four grip. The torque should travel through the ankle into the knee joint, attacking the lateral ligament complex. Apply pressure over a minimum of five seconds in training, only until the slack is gone, then hold there and wait for the tap. Your legs maintain squeeze pressure throughout to prevent any escape during the finish.",
+      "text": "Slowly extend your hips forward while rotating the heel laterally using your figure-four grip. The torque should travel through the ankle into the knee joint, attacking the lateral ligament complex. Apply pressure over a minimum of five seconds, in competition too, only until the slack is gone, then hold there and wait for the tap. Your legs maintain squeeze pressure throughout to prevent any escape during the finish.",
       "position": 6
     },
     {
@@ -101,7 +101,7 @@ description: "The Outside Heel Hook from Ushiro Ashi-Garami changes where your h
       "name": "What is the minimum application speed for the outside heel hook during training and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum application time is 5-7 seconds of progressive pressure in training, with absolutely no sudden rotation at any point. This is critical because the knee's lateral ligaments can tear before the defender perceives pain. Rapid application can cause CRITICAL injury (ACL/MCL tear requiring 6-12 months recovery with surgery) before the defender has time to tap. Always apply pressure incrementally and pause at any resistance."
+        "text": "The minimum application time is 5-7 seconds of progressive pressure, with absolutely no sudden rotation at any point. This is critical because the knee's lateral ligaments can tear before the defender perceives pain. Rapid application can cause CRITICAL injury (ACL/MCL tear requiring 6-12 months recovery with surgery) before the defender has time to tap. Stop at the first resistance, hold there and wait for the tap."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "The Outside Heel Hook from Ushiro Ashi-Garami changes where your h
       "name": "What are the breaking point indicators that tell you the submission is close to producing a tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's body tensing with a sudden increase in grip-fighting desperation, their free leg beginning to push frantically against your hip, verbal sounds of discomfort or sharp breathing, and a sensation of the heel rotating past its normal range of motion with decreasing resistance. When you feel the ligaments beginning to load under tension (a slight 'give' in the structure), you are at the point where injury becomes imminent. Stop before that point: when the slack is gone, hold and wait for the tap. If the knee gives, or you hear any sound of distress, let go at once."
+        "text": "Key indicators include the opponent's body tensing with a sudden increase in grip-fighting desperation, their free leg beginning to push frantically against your hip, verbal sounds of discomfort or sharp breathing, and firm resistance in the heel once the slack is gone. If that resistance gives way, injury has begun. Stop before that point: when the slack is gone, hold and wait for the tap. If the knee gives, or you hear any sound of distress, let go at once."
       }
     }
   ]
@@ -237,7 +237,7 @@ Attacking the outside heel hook from ushiro ashi-garami requires adapting standa
 3. **Establish heel access**: Strip any boot defense by using your near hand to cup under the opponent's heel while your far hand controls their toes or forefoot. Work your fingers under their ankle to break dorsiflexion and expose the heel. If they maintain a tight boot, use a forearm wedge against their sole to pry the foot open. (Timing: 2-4 seconds)
 4. **Configure figure-four grip on heel**: Thread your far arm under the heel so their ankle rests in your elbow crease, then connect your hands in a figure-four or palm-to-palm grip. Adjust hand placement for the reversed angle—your grip should position the heel slightly closer to your hip line than in standard outside ashi to account for the inverted geometry. (Timing: 1-2 seconds)
 5. **Align hips for extension**: Angle your hips so they face along the line of the opponent's trapped leg rather than square to their body. This alignment creates the optimal vector for hip extension that will generate rotational torque through the knee. Pull the trapped foot tight to your chest so there is zero space between their heel and your sternum. (Timing: 1-2 seconds)
-6. **Apply progressive rotational torque**: Slowly extend your hips forward while rotating the heel laterally using your figure-four grip. The torque should travel through the ankle into the knee joint, attacking the lateral ligament complex. Apply pressure over a minimum of five seconds in training, only until the slack is gone, then hold there and wait for the tap. Your legs maintain squeeze pressure throughout to prevent any escape during the finish. (Timing: 3-7 seconds (slow and controlled))
+6. **Apply progressive rotational torque**: Slowly extend your hips forward while rotating the heel laterally using your figure-four grip. The torque should travel through the ankle into the knee joint, attacking the lateral ligament complex. Apply pressure over a minimum of five seconds, in competition too, only until the slack is gone, then hold there and wait for the tap. Your legs maintain squeeze pressure throughout to prevent any escape during the finish. (Timing: 3-7 seconds (slow and controlled))
 7. **Complete the finish with hip bridge**: The bridge is only for slack that is still left: raise your hips slowly, straight up rather than arching sideways, and stop at the first resistance. If the heel already resists and no tap comes, do not bridge: hold, or let go. Stop immediately at any tap signal and release in reverse order—rotation first, then extension, then grip. (Timing: 1-3 seconds, slowly, then hold)
 
 
@@ -289,7 +289,7 @@ Attacking the outside heel hook from ushiro ashi-garami requires adapting standa
 ### 3. Applying rotational force suddenly or explosively instead of progressively
 
 - **Consequence**: Causes serious knee injury before the defender can tap—potential ACL or MCL tear with career-ending consequences
-- **Correction**: Always apply rotation over a minimum of five seconds in training, increasing pressure gradually and pausing at any resistance to allow the tap
+- **Correction**: Always apply rotation over a minimum of five seconds, in competition too, and stop at the first resistance: hold there for the tap
 
 ### 4. Neglecting free leg control during the finishing sequence
 

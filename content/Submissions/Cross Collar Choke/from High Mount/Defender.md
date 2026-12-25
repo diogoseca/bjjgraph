@@ -33,7 +33,7 @@ description: "Against the Cross Collar Choke from High Mount, fight the first de
     {
       "@type": "HowToStep",
       "name": "Insert both hands between attacker's forearms and your neck as a barrier wedge",
-      "text": "When both grips are established but the choke has not yet been fully tightened—last-resort defensive posture If successful: Creates a physical barrier preventing the choking pressure from reaching your carotid arteries, buying time for escape",
+      "text": "When both grips are established but the choke has not yet been fully tightened—one try; if it does not open the choke at once, tap If successful: Creates a physical barrier preventing the choking pressure from reaching your carotid arteries, buying time for escape",
       "position": 3
     },
     {
@@ -271,7 +271,7 @@ Defending the Cross Collar Choke from High Mount requires early recognition, dis
 - Strip grips at the wrist, not the fingers—two-on-one wrist control is more effective than finger prying
 - Time your escape attempts during the attacker's grip transitions when their weight shifts and base is compromised
 - Bridge toward the side of the attacker's posting hand to exploit the momentary base weakness during grip work
-- If both grips are established deep, tuck your chin to the side and insert both hands between their forearms and your neck to create a barrier
+- If the second grip is just going in, tuck your chin to the side and insert both hands between their forearms and your neck to create a barrier; if both sides of your neck are pressed, tap
 
 
 </section>
@@ -300,7 +300,7 @@ Defending the Cross Collar Choke from High Mount requires early recognition, dis
 
 ### 3. Insert both hands between attacker's forearms and your neck as a barrier wedge
 
-- **When to use**: When both grips are established but the choke has not yet been fully tightened—last-resort defensive posture
+- **When to use**: When both grips are established but the choke has not yet been fully tightened—one try; if it does not open the choke at once, tap
 - **Targets**: [[Positions/Mount/High Mount]]
 - **If successful**: Creates a physical barrier preventing the choking pressure from reaching your carotid arteries, buying time for escape
 - **Risk**: Both arms are now committed to neck defense, leaving you vulnerable to the attacker switching to armbar
@@ -395,10 +395,10 @@ Partner establishes high mount and slowly works toward collar grips at 25% speed
 Partner establishes one deep collar grip from high mount and maintains it at 50-75% resistance. Practice stripping the established grip using proper wrist control technique while maintaining defensive posture. Build the muscle memory for effective grip removal without extending arms into armbar position.
 
 **Phase 3: Escape Timing and Integration** - Combining grip defense with positional escape
-Partner works full choke sequence from high mount at 75% intensity. Practice the complete defensive sequence: recognize setup, fight first grip, bridge during second grip insertion, and escape to guard. Develop timing for when to fight grips versus when to bridge and escape.
+Partner works the full grip sequence from high mount and closes the choke slowly; tap as soon as both sides of your neck are pressed. Practice the complete defensive sequence: recognize setup, fight first grip, bridge during second grip insertion, and escape to guard. Develop timing for when to fight grips versus when to bridge and escape.
 
-**Phase 4: Live Positional Defense** - Full resistance survival and escape
-Positional sparring starting in high mount with partner actively attacking cross collar choke at full resistance. Defend and escape using all available tools. Track success rate over multiple rounds and identify recurring defensive failures for targeted improvement.
+**Phase 4: Live Positional Defense** - Full resistance defense and escape
+Positional sparring starting in high mount with partner actively attacking with the cross collar choke, who closes every choke slowly. Defend and escape using all available tools, and tap as soon as both sides of your neck are pressed. Track success rate over multiple rounds and identify recurring defensive failures for targeted improvement.
 
 
 

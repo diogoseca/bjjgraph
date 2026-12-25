@@ -178,7 +178,7 @@
       {
         "step_number": 6,
         "action": "Apply progressive extension pressure",
-        "description": "Lift the wrist slowly upward toward the ceiling while driving your hips down into the elbow joint. Extend gradually; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Monitor continuously for any tap signal and release immediately upon recognition.",
+        "description": "Lift the wrist slowly upward toward the ceiling while pressing your hips down gently. Extend gradually; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Monitor continuously for any tap signal and release immediately upon recognition.",
         "timing": "3-5 seconds of progressive application"
       }
     ],
@@ -227,12 +227,12 @@
       {
         "error": "Failing to keep chest heavy on the mat once belly down",
         "consequence": "The defender bridges or rolls the attacker, creating space to extract the arm or reverse the position entirely",
-        "correction": "Once prone, drive your sternum into the mat and spread your base with toes posted wide. Your body weight should feel like dead weight anchoring the position."
+        "correction": "Once prone, drive your sternum into the mat and spread your base with toes posted wide. Let your knees and feet carry your weight, not the trapped arm."
       },
       {
         "error": "Jerking or spiking the arm extension rather than applying progressive pressure",
         "consequence": "Serious risk of elbow injury to training partner, potential ligament or joint damage before they can tap",
-        "correction": "Always apply extension slowly and steadily. Lift the wrist gradually while sinking hips. Allow 3-5 seconds of progressive pressure so the defender has time to recognize and signal the tap."
+        "correction": "Always apply extension slowly and steadily. Lift the wrist gradually while sinking hips. Stop when the arm is straight or gives no more, and hold there, so the defender has time to signal the tap."
       },
       {
         "error": "Leaving the thumb rotated downward instead of ensuring it points toward the ceiling",
@@ -295,9 +295,9 @@
       },
       {
         "question": "They clasp their hands once you are belly down from mounted triangle — how do you break it?",
-        "answer": "Wedge your forearm between their interlocked hands while maintaining constant hip pressure on the elbow. Push your forearm through the gap and peel their hands apart. Alternatively, apply slow progressive pressure through the locked grip by pressing your hips down while controlling the wrist. The sustained pressure typically opens the grip within several seconds. The moment the hands come apart, stop, so that the arm does not shoot straight under your weight.",
+        "answer": "Wedge your forearm between their interlocked hands while your hips stay still on the elbow. Push your forearm through the gap and peel their hands apart. Alternatively, hold the position with your hips still and the wrist controlled until their grip tires. The moment the hands come apart, stop, so that the arm does not shoot straight under your weight.",
         "safety_critical": false,
-        "answer_line": "Wedge forearm in, drive hip down",
+        "answer_line": "Wedge forearm between, push slowly",
         "distractors": {
           "plausible": [
             "Pry their top fingers loose",
@@ -325,7 +325,7 @@
       },
       {
         "question": "How should you apply extension pressure to allow adequate time for the defender to tap safely?",
-        "answer": "Extension must be applied progressively over 3-5 seconds. Lift the wrist slowly toward the ceiling while sinking your hips into the elbow joint. Never jerk, spike, or rapidly accelerate the extension. The belly-down position creates enormous mechanical advantage that can hyperextend the elbow faster than the defender can process and signal the tap if applied too quickly. Monitor for all tap signals continuously during application.",
+        "answer": "Extension must be applied progressively over 3-5 seconds. Lift the wrist slowly toward the ceiling while sinking your hips into the elbow joint. When the arm is straight or gives no more before that, stop and hold there for the tap. Never jerk, spike, or rapidly accelerate the extension. The belly-down position creates enormous mechanical advantage that can hyperextend the elbow faster than the defender can process and signal the tap if applied too quickly. Monitor for all tap signals continuously during application.",
         "safety_critical": true,
         "answer_line": "Slow, progressive over 3-5 sec",
         "distractors": {
@@ -402,7 +402,7 @@
     "overview": "Defending the belly down armbar from mounted triangle requires recognizing the transition attempt early and disrupting the rotation before the attacker reaches the prone finishing position. Once the attacker is fully belly down with proper hip placement, escape becomes extremely difficult due to the massive mechanical advantage of the prone armbar. The defender's primary window of opportunity is during the rotation phase, where the attacker's balance is compromised and the triangle leg control is transitioning from choking structure to arm isolation structure. Early recognition of wrist control and rotational intent allows the defender to implement preventive measures before the technique reaches its point of no return.",
     "key_principles": [
       "Recognize wrist control as the primary indicator that the belly down transition is imminent",
-      "Defend before the rotation completes - once belly down, escape probability drops dramatically",
+      "Defend before the rotation completes - once they are belly down with their hips on your elbow, tap",
       "Keep the trapped elbow bent and tight to your body to prevent the arm from straightening during rotation",
       "Use explosive bridging during the rotation phase when the attacker's base is most compromised",
       "Grip your own wrist or lapel with the trapped hand to create secondary defense against arm extension",
@@ -508,7 +508,7 @@
       },
       {
         "question": "What defenses remain during the rotation, before the attacker reaches belly down?",
-        "answer": "Three primary options exist during rotation: first, aggressively retract the elbow by bending the arm and pulling it tight to the ribcage; second, bridge explosively into the direction of the rotation to disrupt the attacker's base and prevent completion; third, turn your body into the attacker and follow their rotational momentum to prevent them from reaching prone position and scramble to recover guard. All three become ineffective once belly-down is established.",
+        "answer": "Three primary options exist during rotation: first, aggressively retract the elbow by bending the arm and pulling it tight to the ribcage; second, bridge explosively into the direction of the rotation to disrupt the attacker's base and prevent completion; third, turn your body into the attacker and follow their rotational momentum to prevent them from reaching prone position and scramble to recover guard. All three come too late once belly-down is established: then tap.",
         "safety_critical": false,
         "answer_line": "Retract elbow, bridge, or turn in",
         "distractors": {
@@ -566,7 +566,7 @@
       {
         "phase": "Phase 3: Escape Timing",
         "focus": "Explosive defensive responses during the rotation phase",
-        "description": "Partner attempts full-speed rotation while defender practices bridging into the rotation and turning into the attacker. Develop timing for when bridges are most effective during the transition. Practice both successful prevention and graceful tap recognition when prevention fails."
+        "description": "Partner rotates at a controlled speed and stops before the arm is straight, while the defender practices bridging into the rotation and turning into the attacker. Develop timing for when bridges are most effective during the transition. Practice both successful prevention and graceful tap recognition when prevention fails."
       },
       {
         "phase": "Phase 4: Live Situational Defense",

@@ -33,7 +33,7 @@ description: "Passing Open Guard with straight arms invites the Belly Down Armba
     {
       "@type": "HowToStep",
       "name": "Turn into the armbar rotation direction and come to your knees to relieve elbow pressure while working to pass",
-      "text": "During the belly-down rotation as the attacker turns — you must follow the same rotation direction they are turning If successful: Relieve the elbow extension pressure by following the rotation and work to extract the arm while advancing to a top position",
+      "text": "During the belly-down rotation as the attacker turns, while your elbow is still bent — you must follow the same rotation direction they are turning If successful: Relieve the elbow extension pressure by following the rotation and work to extract the arm while advancing to a top position",
       "position": 3
     }
   ],
@@ -266,7 +266,7 @@ Defending the belly down armbar finish from open guard requires recognizing the 
 
 ### 3. Turn into the armbar rotation direction and come to your knees to relieve elbow pressure while working to pass
 
-- **When to use**: During the belly-down rotation as the attacker turns — you must follow the same rotation direction they are turning
+- **When to use**: During the belly-down rotation as the attacker turns, while your elbow is still bent — you must follow the same rotation direction they are turning
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Relieve the elbow extension pressure by following the rotation and work to extract the arm while advancing to a top position
 - **Risk**: If the attacker clamps knees tighter and accelerates the turn, you may be unable to keep pace and get caught in a deeper prone finish

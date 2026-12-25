@@ -244,13 +244,13 @@
       {
         "counter": "Opponent bridges explosively toward the attacking side to disrupt grip angle",
         "effectiveness": "Medium",
-        "your_response": "Absorb the bridge through your posted leg base—the 3-4 Mount configuration is specifically designed to resist this direction of force. Ride the bridge, resettle weight, and continue the finish.",
+        "your_response": "Absorb the bridge through your posted leg base—the 3-4 Mount configuration is specifically designed to resist this direction of force. Ride the bridge without turning the arm, resettle weight, and go on slowly once they lie flat.",
         "targets_outcome": "3-4 Mount/Top"
       },
       {
         "counter": "Opponent grabs own belt, lapel, or shorts to anchor against rotational pressure",
         "effectiveness": "High",
-        "your_response": "Strip the grip by driving their elbow higher toward their head first, then peel their fingers using your threading hand while maintaining wrist control. Alternatively, switch to the high-elbow variation to bypass the anchor point.",
+        "your_response": "Strip the grip by driving their elbow higher toward their head first, then peel their fingers using your threading hand while maintaining wrist control. Stop the moment the grip opens. Alternatively, switch to the high-elbow variation to bypass the anchor point.",
         "targets_outcome": "3-4 Mount/Top"
       },
       {
@@ -322,7 +322,7 @@
     "flashcards": [
       {
         "question": "Which structures does the Americana attack, and how does the figure-four create the finish?",
-        "answer": "The Americana primarily attacks the shoulder joint through forced external rotation, stressing the rotator cuff complex (supraspinatus, infraspinatus, teres minor, subscapularis) and the glenohumeral joint capsule. The figure-four grip creates a lever system where the pinned wrist acts as a fulcrum and the elbow as the lever arm. As the wrist paints toward the hip and the elbow lifts, the shoulder is forced into external rotation beyond its natural range, creating increasing stress on the rotator cuff tendons and joint capsule until the opponent taps.",
+        "answer": "The Americana primarily attacks the shoulder joint through forced external rotation, stressing the rotator cuff complex (supraspinatus, infraspinatus, teres minor, subscapularis) and the glenohumeral joint capsule. The figure-four grip creates a lever system where the pinned wrist acts as a fulcrum and the elbow as the lever arm. As the wrist paints toward the hip and the elbow lifts, the shoulder is turned outward to the end of its range, creating increasing stress on the rotator cuff tendons and joint capsule until the opponent taps.",
         "safety_critical": false,
         "answer_line": "External rotation of the shoulder",
         "distractors": {
@@ -382,7 +382,7 @@
       },
       {
         "question": "They straighten the arm as you secure the Americana figure-four from 3-4 Mount—what now?",
-        "answer": "A straightened arm is a gift from the 3-4 Mount position. Immediately maintain your wrist control and transition to an armbar attack. The straight arm is perfectly positioned for the armbar from the asymmetric mount angle—your posted leg is already in position to swing over their face, and the arm extension provides the elbow hyperextension angle needed for the finish. Keep the wrist grip, shift your hips toward their head, swing the posted leg over their face, and sit back to complete the armbar. This Americana-to-armbar chain is one of the highest-percentage transitions in mount offense.",
+        "answer": "A straightened arm is a gift from the 3-4 Mount position. Immediately maintain your wrist control and transition to an armbar attack. The straight arm is perfectly positioned for the armbar from the asymmetric mount angle—your posted leg is already in position to swing over their face, and the arm extension provides the elbow hyperextension angle needed for the finish. Keep the wrist grip, shift your hips toward their head, swing the posted leg over their face, and sit back slowly without lifting your hips, because the arm is straight already. This Americana-to-armbar chain is one of the highest-percentage transitions in mount offense.",
         "safety_critical": false,
         "answer_line": "Abandon Americana, go to armbar",
         "distractors": {
@@ -427,7 +427,7 @@
       },
       {
         "question": "They grab their own belt to block your Americana rotation—how do you strip it and finish?",
-        "answer": "First, drive their elbow higher toward their head rather than continuing to paint toward the hip—this changes the angle and may break the grip by exceeding their reach to the belt. If that fails, use your threading hand to peel their fingers off the belt one at a time while maintaining your wrist control grip. You can also switch to the high-elbow Americana variation, positioning the elbow above their head rather than painting toward the hip, which attacks the shoulder from a different angle that the belt grip cannot protect. If the grip remains unbreakable, abandon the Americana and transition to an armbar or Kimura, using the arm extension created by their reaching as the entry point.",
+        "answer": "First, drive their elbow higher toward their head rather than continuing to paint toward the hip—this changes the angle and may open the grip by exceeding their reach to the belt. Go slowly and stop the moment it opens. If that fails, use your threading hand to peel their fingers off the belt one at a time while maintaining your wrist control grip. You can also switch to the high-elbow Americana variation, positioning the elbow above their head rather than painting toward the hip, which attacks the shoulder from a different angle that the belt grip cannot protect. If the grip remains unbreakable, abandon the Americana and transition to an armbar or Kimura, using the arm extension created by their reaching as the entry point.",
         "safety_critical": false,
         "answer_line": "Peel fingers or raise the elbow",
         "distractors": {
@@ -457,7 +457,7 @@
       },
       {
         "question": "They bridge toward your attacking side during the Americana from 3-4 Mount—how do you respond?",
-        "answer": "The bridge toward the attacking side is absorbed by the 3-4 Mount's posted leg—this is a fundamental advantage of the position. As they bridge, your posted leg drives into the mat and your body weight settles through the posted side, preventing the roll. Simultaneously, maintain your figure-four grip pressure and chest weight on their shoulder. Often the bridge actually assists the finish because the upward hip movement drives their shoulder deeper into the mat upon landing, increasing the shoulder pinning effect. If the bridge is exceptionally powerful, briefly ride it by shifting weight to the posted leg, then resettle and continue the rotation once they return to the mat.",
+        "answer": "The bridge toward the attacking side is absorbed by the 3-4 Mount's posted leg—this is a fundamental advantage of the position. As they bridge, your posted leg drives into the mat and your body weight settles through the posted side, preventing the roll. Simultaneously, keep the figure-four closed without turning it, and your chest weight on their shoulder. Often the bridge actually assists the finish because the upward hip movement drives their shoulder deeper into the mat upon landing, increasing the shoulder pinning effect. If the bridge is exceptionally powerful, briefly ride it by shifting weight to the posted leg, then resettle and continue the rotation once they return to the mat.",
         "safety_critical": false,
         "answer_line": "Posted leg absorbs the bridge",
         "distractors": {
@@ -602,7 +602,7 @@
       },
       {
         "question": "At what stage of the Americana should you tap, and what happens if you tap too late?",
-        "answer": "Tap as soon as you feel significant rotational pressure on your shoulder that you cannot escape through technique. Do not wait for pain—the transition from discomfort to rotator cuff tear happens within 1-2 seconds once the joint reaches end-range under the figure-four's leverage. Late tapping can result in rotator cuff tears requiring 3-6 months of recovery and potential surgery, glenohumeral joint capsule damage causing chronic shoulder instability, and AC joint injuries that limit training for weeks. In training, tap early and often—you can always rework the escape from the earlier phases. No training session is worth a torn rotator cuff.",
+        "answer": "Tap as soon as you feel significant rotational pressure on your shoulder that you cannot escape through technique. Do not wait for pain—the transition from discomfort to rotator cuff tear happens within 1-2 seconds once the joint reaches end-range under the figure-four's leverage. Late tapping can result in rotator cuff tears requiring 3-6 months of recovery and potential surgery, glenohumeral joint capsule damage causing chronic shoulder instability, and AC joint injuries that limit training for weeks. Tap early and often—you can always rework the escape from the earlier phases. No training session is worth a torn rotator cuff.",
         "safety_critical": true,
         "answer_line": "Tap at strong rotation, before pain",
         "distractors": {
@@ -660,7 +660,7 @@
       {
         "phase": "Phase 3: Escape Under Pressure",
         "focus": "Escaping with figure-four partially or fully established",
-        "description": "Partner applies the Americana with progressive resistance from 50% to 80%. Practice bridging toward the attacking side, hip escaping during setup, and arm extraction after figure-four locks. Build timing between the attacker's weight shifts and your escape movements."
+        "description": "Partner applies the Americana with progressive resistance from 50% to 80%. Practice bridging toward the attacking side, hip escaping during setup, and arm extraction after figure-four locks. Build timing between the attacker's weight shifts and your escape movements. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn."
       },
       {
         "phase": "Phase 4: Counter-Positioning",

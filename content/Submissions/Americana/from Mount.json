@@ -314,7 +314,7 @@
     "flashcards": [
       {
         "question": "Training americana: what is the minimum time for finishing pressure?",
-        "answer": "You should take a minimum of 3-5 seconds to apply finishing pressure on an americana in training. This slow, controlled application allows your training partner time to recognize the danger, assess whether to defend or tap, and signal submission before injury occurs. The shoulder joint is particularly vulnerable to rotator cuff tears, and sudden or jerking movements can cause serious injuries that require months of recovery or even surgery. Training is about learning and improvement, not injuring partners.",
+        "answer": "You should take a minimum of 3-5 seconds to apply finishing pressure on an americana. This slow, controlled application allows your training partner time to recognize the danger, assess whether to defend or tap, and signal submission before injury occurs. The shoulder joint is particularly vulnerable to rotator cuff tears, and sudden or jerking movements can cause serious injuries that require months of recovery or even surgery. Training is about learning and improvement, not injuring partners.",
         "safety_critical": true,
         "answer_line": "3-5 seconds so partner can tap",
         "distractors": {
@@ -330,7 +330,7 @@
       },
       {
         "question": "Americana: which joint does it attack, and by what motion?",
-        "answer": "The americana attacks the shoulder joint complex, finishing through forced external rotation while the shoulder blade is pinned to the mat. Specifically, it targets the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the shoulder capsule itself. Rotating the shoulder beyond its natural range while the scapula is trapped creates extreme stress on the rotator cuff tendons and the anterior shoulder capsule. The elbow joint and bicep tendon are also placed under secondary stress during the technique.",
+        "answer": "The americana attacks the shoulder joint complex, finishing through forced external rotation while the shoulder blade is pinned to the mat. Specifically, it targets the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the shoulder capsule itself. Rotating the shoulder to the end of its range while the scapula is trapped creates extreme stress on the rotator cuff tendons and the anterior shoulder capsule. The elbow joint and bicep tendon are also placed under secondary stress during the technique.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -442,7 +442,7 @@
       },
       {
         "question": "Americana from mount: what signs show a tap is coming?",
-        "answer": "Grunting, rigid tensing, a reaching free hand, and stopped escape attempts signal a coming tap - hold your pressure steady and never increase it. The full set of indicators: (1) audible grunting or vocalization that intensifies, (2) their body tensing rigidly rather than continuing to defend, (3) their free hand beginning to move toward a tapping position or reaching toward you, (4) facial expression showing significant discomfort, (5) cessation of active escape attempts and acceptance of the position. A cry or any other sound of distress is a tap: let go at once. At the other signs keep the pressure where it is, do NOT increase it, and wait for the tap. In training, these warning signs mean you've successfully achieved the submission - there is no benefit to applying additional pressure that could injure your partner.",
+        "answer": "Grunting, rigid tensing, a reaching free hand, and stopped escape attempts signal a coming tap - hold your pressure steady and never increase it. The full set of indicators: (1) audible grunting or vocalization that intensifies, (2) their body tensing rigidly rather than continuing to defend, (3) their free hand beginning to move toward a tapping position or reaching toward you, (4) facial expression showing significant discomfort, (5) cessation of active escape attempts and acceptance of the position. A cry or any other sound of distress is a tap: let go at once. At the other signs keep the pressure where it is, do NOT increase it, and wait for the tap. These warning signs mean you've successfully achieved the submission - there is no benefit to applying additional pressure that could injure your partner.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -714,7 +714,7 @@
       {
         "phase": "Phase 3: Late-Stage Escapes Under Pressure",
         "focus": "Bridging, arm straightening, and hip escape when the figure-four is locked",
-        "description": "Partner establishes the full americana grip at 50-75% resistance and slowly applies finishing pressure. Defender practices the emergency sequence: straighten arm, bridge toward trapped side, hip escape. Emphasize timing the bridge with the attacker's weight shift and using the bridge momentum to initiate hip escape. Partner provides realistic but controlled finishing pressure."
+        "description": "Partner establishes the full americana grip at 50-75% resistance and slowly applies finishing pressure. Defender practices the emergency sequence: straighten arm, bridge toward trapped side, hip escape. Emphasize timing the bridge with the attacker's weight shift and using the bridge momentum to initiate hip escape. Partner provides realistic but controlled finishing pressure. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn."
       },
       {
         "phase": "Phase 4: Live Defense and Counter-Attack Integration",

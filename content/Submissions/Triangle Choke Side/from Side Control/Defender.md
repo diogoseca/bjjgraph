@@ -67,7 +67,7 @@ description: "Defending the Triangle Choke Side from Side Control starts early: 
       "name": "Side Triangle locked and you feel lightheaded: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If you feel lightheadedness, this indicates the blood choke is compressing your carotid arteries and you have only seconds before potential unconsciousness. You must tap immediately, and next time earlier: when both sides of your neck are pressed and one try does not open it. Do not attempt a heroic last-second escape when blood flow to your brain is already compromised. Tap clearly with your free hand on the attacker's body or the mat, or tap with your feet, or verbally signal. There is no submission worth risking unconsciousness in training. Lightheadedness means the choke is working and your window for safe escape has likely closed. Continuing to fight after lightheadedness begins creates serious risk of going unconscious without warning."
+        "text": "If you feel lightheadedness, this indicates the blood choke is compressing your carotid arteries and you have only seconds before potential unconsciousness. You must tap immediately, and next time earlier: when both sides of your neck are pressed and one try does not open it. Do not attempt a heroic last-second escape when blood flow to your brain is already compromised. Tap clearly with your free hand on the attacker's body or the mat, or tap with your feet, or verbally signal. There is no submission worth risking unconsciousness. Lightheadedness means the choke is working and your window for safe escape has likely closed. Continuing to fight after lightheadedness begins creates serious risk of going unconscious without warning."
       }
     },
     {
@@ -160,7 +160,7 @@ Defending the side triangle requires early recognition and immediate action, as 
 
 The most critical defensive principle is preventing the arm from being trapped across your own neck in the first place. Once the arm crosses your centerline and the attacker begins swinging their leg over, your defensive options narrow dramatically with each passing second. Early defense focuses on arm retraction and posture, while late-stage defense shifts to creating space within the locked triangle and working systematic escape sequences. The defender must remain calm under pressure, as the combination of positional discomfort and blood restriction creates panic that leads to energy-wasting movements and accelerated submission.
 
-Successful defense combines proactive arm management with reactive escape mechanics. Keeping elbows tight, fighting for inside position on grips, and maintaining awareness of your arm placement relative to your own neck are the foundations. When the triangle does lock, the defender must immediately address the three control points the attacker needs - trapped arm position, perpendicular angle, and free arm control - by disrupting at least one of them to create escape opportunity.
+Successful defense combines proactive arm management with reactive escape mechanics. Keeping elbows tight, fighting for inside position on grips, and maintaining awareness of your arm placement relative to your own neck are the foundations. When the triangle does lock, the defender must immediately address the three control points the attacker needs - trapped arm position, perpendicular angle, and free arm control - by disrupting at least one of them. One try: once both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
@@ -193,7 +193,7 @@ Successful defense combines proactive arm management with reactive escape mechan
 
 - Arm position awareness - never allow your arm to cross your own centerline toward your neck while under side control, as this creates the primary choking mechanism for the attacker
 - Early intervention priority - the best defense occurs before the triangle locks; once the figure-four is established, escape difficulty increases exponentially with each second
-- Create space inside the triangle - if locked, immediately work to insert your free hand between your neck and the attacker's thigh to relieve carotid compression and buy time
+- Create space inside the triangle - if locked, immediately work to insert your free hand between your neck and the attacker's thigh to relieve carotid compression; if the pressure on both sides does not ease at once, tap
 - Address the perpendicular angle - turn your body toward the attacker, never away, to disrupt their 90-degree alignment, which weakens the choking pressure significantly
 - Protect the free arm at all costs - your free hand is your primary escape tool; if both arms are controlled, escape options become extremely limited and submission is imminent
 - Stay calm under pressure - blood chokes create urgency but panic burns oxygen faster; controlled breathing and systematic escape attempts are more effective than explosive scrambling, as long as the choke is not closed; then tap
@@ -221,7 +221,7 @@ Successful defense combines proactive arm management with reactive escape mechan
 - **When to use**: When the triangle has been locked but the attacker has not yet controlled your free arm - this must be done immediately upon feeling the figure-four close around your neck
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Prevents the choke from finishing and creates space to begin working your head out of the triangle, eventually returning to side control bottom
-- **Risk**: Medium risk - if the attacker strips your inserted hand, you lose your primary defensive tool and the choke tightens immediately
+- **Risk**: Medium risk - if the attacker strips your inserted hand, you lose your primary defensive tool and the choke tightens immediately: then tap
 
 ### 3. Bridge explosively and turn your body toward the attacker to disrupt the perpendicular angle, stack their hips, and work to pass over their legs to escape the triangle entirely
 
@@ -235,7 +235,7 @@ Successful defense combines proactive arm management with reactive escape mechan
 - **When to use**: When the triangle is locked but you have maintained free arm control and the attacker's squeeze is not yet at full compression - requires space to hip escape
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Creates enough distance to slip your head out of the triangle configuration, allowing guard recovery to half guard or open guard
-- **Risk**: Medium risk - shrimping away can temporarily tighten the choke if you move in the wrong direction before finding the extraction angle
+- **Risk**: Medium risk - shrimping away can temporarily tighten the choke if you move in the wrong direction; once both sides of your neck are pressed, tap
 
 
 
@@ -248,7 +248,7 @@ Successful defense combines proactive arm management with reactive escape mechan
 <p class="section-subtitle">How do you escape Triangle Choke Side from Side Control?</p>
 
 - Arm retraction to side control bottom: Pull trapped arm back past centerline before triangle locks, using elbow retraction and shoulder rotation to clear the arm from the choking position
-- Free hand insertion and head extraction: Insert free hand as a wedge into the triangle space, create separation between neck and thigh, then systematically work head out of the opening by turning and ducking
+- Free hand insertion and head extraction: Insert free hand as a wedge into the triangle space, create separation between neck and thigh, then work the head out of the opening by turning and ducking, as long as the choke is not closed
 - Bridge and angle disruption to guard recovery: Explosive bridge toward attacker to break perpendicular alignment, then turn into them and work legs between bodies to recover half guard or closed guard
 
 
@@ -301,7 +301,7 @@ Bridge and turn into the attacker to disrupt their perpendicular angle, then use
 ### 5. Attempting to muscle the triangle open by pushing the attacker's legs apart with raw strength
 
 - **Consequence**: Wastes enormous energy against the strongest muscles in the attacker's body (hip adductors and hamstrings). The figure-four lock provides massive mechanical advantage that cannot be overcome with arm strength alone.
-- **Correction**: Address the angle and arm position rather than trying to break the lock itself. Insert your free hand as a wedge to prevent compression, turn your body to disrupt the perpendicular angle, and work your head toward the opening rather than fighting the squeeze directly.
+- **Correction**: Address the angle and arm position rather than trying to break the lock itself. Insert your free hand as a wedge to prevent compression, turn your body to disrupt the perpendicular angle, and work your head toward the opening rather than fighting the squeeze directly. Once both sides of your neck are pressed, tap.
 
 
 
@@ -317,10 +317,10 @@ Bridge and turn into the attacker to disrupt their perpendicular angle, then use
 Partner slowly sets up the side triangle from side control, guiding your arm across your neck at 20-30% speed. Practice recognizing the setup cues (wrist control, shoulder pressure, hip shift) and immediately retracting your arm before the leg swings over. Repeat 20-30 times per side until the arm retraction response becomes instinctive. Partner gradually increases speed to 50% as recognition improves.
 
 **Phase 2: Wedge Insertion and Distance Control** - Defending from inside a locked triangle with free hand techniques
-Partner establishes a locked side triangle at 30-40% squeeze pressure. Practice inserting your free hand as a wedge into the triangle space, creating separation between your neck and their thigh. Work head extraction mechanics by ducking chin and pulling toward the opening. Partner holds position without increasing pressure while you drill the sequence. Build to 50-60% pressure as technique solidifies.
+Partner establishes a locked side triangle, legs closed but not squeezed. Practice inserting your free hand as a wedge into the triangle space, creating separation between your neck and their thigh. Work head extraction mechanics by ducking chin and pulling toward the opening. Partner holds position while you drill the sequence. Later partner closes slowly, and you tap as soon as both sides of your neck are pressed.
 
 **Phase 3: Angle Disruption and Guard Recovery Under Resistance** - Bridging, turning, and recovering guard from locked side triangle
-Partner establishes the side triangle with 50-70% resistance and active angle maintenance. Practice the full defensive sequence: wedge insertion, bridge toward attacker to disrupt perpendicular angle, turn body, and recover to half guard or closed guard. Partner responds with realistic adjustments (re-angling, tightening squeeze) while you work through the escape. Reset after each successful escape or tap.
+Partner establishes the side triangle with 50-70% resistance and active angle maintenance. Practice the full defensive sequence: wedge insertion, bridge toward attacker to disrupt perpendicular angle, turn body, and recover to half guard or closed guard. Partner re-angles, but does not squeeze while you bridge and turn: your neck is between their legs. Reset after each successful escape or tap.
 
 **Phase 4: Live Positional Sparring Defense** - Full resistance defense from side control against triangle attempts
 Start from side control bottom against a partner who is actively hunting the side triangle along with other submissions. Practice maintaining defensive arm position throughout all side control exchanges, recognizing and defending triangle setups in real time, and executing full escape sequences when caught. Track how often you get caught versus successfully defending at each stage (pre-lock, post-lock, finish). Integrate defense into your overall side control escape strategy.

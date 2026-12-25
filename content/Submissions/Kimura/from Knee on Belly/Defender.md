@@ -340,13 +340,13 @@ Prevent the grip capture entirely through early recognition and arm retraction. 
 Partner establishes KOB and telegraphs kimura setups at slow speed. Practice recognizing the grip release cue and immediately retracting arms while initiating hip escape movement. Build pattern recognition for the attacker's weight shifts.
 
 **Phase 2: Grip Escape Mechanics** - Extracting arm from figure-four grip
-Partner secures the figure-four at 30% control. Practice bridging toward the attacker, creating slack, and extracting the arm. Increase resistance progressively. Focus on the counterintuitive direction of movement — toward the attacker, not away.
+Partner secures the figure-four at 30% control. Practice bridging toward the attacker, creating slack, and extracting the arm. Increase resistance progressively. Focus on the counterintuitive direction of movement — toward the attacker, not away. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Integrated Defense and Escape** - Combining kimura defense with positional escape
 Partner attacks kimura from KOB at 70% intensity. Practice simultaneously defending the submission while executing guard recovery sequences. Every defensive action should advance your positional escape. Chain defense into guard recovery.
 
 **Phase 4: Live Situational Sparring** - Full resistance defense from KOB bottom
-Start from KOB bottom with partner attacking kimura at full competition pace. Develop automatic defensive reactions and escape timing under pressure. Focus on survival composure and technical execution under respiratory distress.
+Start from KOB bottom with partner attacking kimura at full competition pace. Develop automatic defensive reactions and escape timing under pressure. Focus on composure and clean technique. Tap as soon as you cannot stop the turn, or when you cannot breathe freely under the knee.
 
 
 

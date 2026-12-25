@@ -338,10 +338,10 @@ Partner slowly demonstrates the transition from heel hook to kneebar while you f
 Practice each defensive option in isolation against a cooperative partner. Drill boot escapes, active knee bending, and hip escape recoveries separately until each technique is smooth and automatic. Partner provides the kneebar setup but does not resist your escape attempts.
 
 **Phase 3: Progressive Resistance Defense** - Applying correct defenses against increasing pressure
-Partner increases resistance from light to moderate while you practice selecting and executing the appropriate defense based on timing and position. Learn to assess which defense is available at each phase of the kneebar development and when to tap instead of escape.
+Partner increases resistance from light to moderate while you practice selecting and executing the appropriate defense based on timing and position. Partner stops at each phase without pressing. Learn which defense is available there: once the ankle is trapped and you cannot bend the knee again at once, tap.
 
 **Phase 4: Live Positional Defense** - Full defensive application under realistic conditions
-Start in Inside Sankaku bottom with partner free to attack heel hooks and kneebars at full intensity. Practice recognizing which attack is developing, selecting the correct defensive response, and executing under pressure. Includes tap awareness training and energy management.
+Start in Inside Sankaku bottom with partner free to attack heel hooks and kneebars at full intensity. Practice recognizing which attack is developing, selecting the correct defensive response, and executing under pressure. Includes tap awareness training and energy management. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses.
 
 
 

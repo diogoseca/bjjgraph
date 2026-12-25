@@ -56,8 +56,8 @@ description: "The Body Triangle holds them so both your hands can work on the Bo
     },
     {
       "@type": "HowToStep",
-      "name": "Complete the finish with full extension",
-      "text": "Arch your back fully and extend into a straight body line, driving maximum pressure through the collar across both carotid arteries. The body triangle amplifies the finish by preventing any hip rotation or turning escape. Maintain steady pressure and wait for the tap—do not pulse or jerk the choke.",
+      "name": "Complete the finish with a slow extension",
+      "text": "Arch your back slowly and straighten your body until the collar has closed both sides of the neck, and no further. The body triangle amplifies the finish by preventing any hip rotation or turning escape. Maintain steady pressure and wait for the tap—do not pulse or jerk the choke. Let go of the collar at once at the tap, or if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -278,7 +278,7 @@ Executing the Bow and Arrow Choke from Body Triangle requires establishing a dee
 4. **Transfer control hand to far leg**: Release your underhook hand from the seatbelt position and reach across to grip the opponent's far-side pants at the knee or lower thigh. This grip serves as the second anchor point for the extension and prevents the opponent from rotating their hips to relieve choke pressure. (Timing: 1-2 seconds for the grip transfer)
 5. **Begin progressive body extension**: Start extending your body by straightening your spine and driving your hips forward while simultaneously pulling the collar grip toward your choking-side shoulder. The body triangle stays locked as your legs extend within the figure-four, creating additional torso compression that compounds the neck pressure. (Timing: 2-3 seconds for initial extension)
 6. **Establish diagonal tension line**: Pull the pants grip away from the collar grip, stretching the opponent diagonally across their body. Your collar hand pulls toward one shoulder while the pants hand pulls the knee in the opposite direction. This diagonal stretch prevents the opponent from curling inward to relieve the choking pressure. (Timing: 1-2 seconds to set the angle)
-7. **Complete the finish with full extension**: Arch your back fully and extend into a straight body line, driving maximum pressure through the collar across both carotid arteries. The body triangle amplifies the finish by preventing any hip rotation or turning escape. Maintain steady pressure and wait for the tap—do not pulse or jerk the choke. (Timing: 3-5 seconds of progressive pressure to allow tap)
+7. **Complete the finish with a slow extension**: Arch your back slowly and straighten your body until the collar has closed both sides of the neck, and no further. The body triangle amplifies the finish by preventing any hip rotation or turning escape. Maintain steady pressure and wait for the tap—do not pulse or jerk the choke. Let go of the collar at once at the tap, or if they go limp or quiet. (Timing: 3-5 seconds of progressive pressure to allow tap)
 
 
 </section>
@@ -360,7 +360,7 @@ Start in established body triangle. Walk through the full sequence: seatbelt to 
 **Controlled Resistance Drilling** - Executing against defensive reactions
 Partner provides specific defensive responses one at a time: chin tuck, two-on-one grip fighting, hip rotation attempts. Work through each counter individually, learning the timing windows and grip adjustments needed. Gradually combine multiple defenses as proficiency develops.
 
-**Live Application** - Competition-speed execution with safety awareness
+**Live Application** - Execution against full resistance, with a slow squeeze
 Start from back control and work to establish body triangle, then hunt for the bow and arrow finish against full resistance. Partner uses all available defenses and escapes. Focus on recognizing the right moment to commit to the choke versus maintaining position when the setup is not available.
 
 

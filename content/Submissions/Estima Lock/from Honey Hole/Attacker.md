@@ -77,7 +77,7 @@ description: "From Honey Hole, the Estima Lock is your answer to heel hook defen
       "name": "What anatomical structures does the Estima Lock from Honey Hole primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Estima Lock attacks the ankle joint and foot through forced dorsiflexion. The primary targets are the deltoid ligament complex on the medial ankle, the talofibular ligaments laterally, and the tarsometatarsal (Lisfranc) joint ligaments. The forearm fulcrum against the front of the ankle creates bending force that stresses these structures beyond their normal range of motion."
+        "text": "The Estima Lock attacks the ankle joint and foot through forced dorsiflexion. The primary targets are the deltoid ligament complex on the medial ankle, the talofibular ligaments laterally, and the tarsometatarsal (Lisfranc) joint ligaments. The forearm fulcrum against the front of the ankle bends the foot to the end of its range; past that, these structures tear."
       }
     },
     {
@@ -304,7 +304,7 @@ Attacking with the Estima Lock from Honey Hole requires recognizing when heel ho
 <p class="section-subtitle">How might your opponent defend against Estima Lock from Honey Hole?</p>
 
 - **Foot retraction before grip is secured — opponent pulls foot free during grip transition window** (Effectiveness: High) - Your Response: Minimize transition time between heel hook release and foot capture. If foot retracts, immediately return to heel hook attack since heel is now re-exposed → Leads to [[Positions/Ashi Garami/Honey Hole]]
-- **Active toe curling and plantar flexion to resist dorsiflexion and prevent forearm placement** (Effectiveness: Medium) - Your Response: Use your body weight through the forearm rather than arm strength alone to overcome resistance. Reposition forearm slightly higher on the ankle where plantar flexion provides less protection → Leads to [[Positions/Ashi Garami/Honey Hole]]
+- **Active toe curling and plantar flexion to resist dorsiflexion and prevent forearm placement** (Effectiveness: Medium) - Your Response: Do not press through the resistance: when the toes give way, the whole weight lands on the ankle. Reposition the forearm slightly higher on the ankle where plantar flexion provides less protection, and go on slowly from there → Leads to [[Positions/Ashi Garami/Honey Hole]]
 - **Two-handed grip fighting to strip forearm off the foot before lock is secured** (Effectiveness: High) - Your Response: Maintain leg triangle pressure to limit opponent's reach. If both hands are fighting your grip, their heel is unprotected — transition back to heel hook immediately → Leads to [[Positions/Ashi Garami/Honey Hole]]
 - **Explosive hip rotation and leg extraction while grips are transitioning** (Effectiveness: Medium) - Your Response: Follow rotation with your hips and tighten inside leg triangle. If they fully extract, retain whatever grip you have and transition to a guard passing sequence → Leads to [[Positions/Closed Guard]]
 
