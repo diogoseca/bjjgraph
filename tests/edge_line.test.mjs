@@ -4,7 +4,7 @@
 // ingest and the real `draw()`, on a recording context: what is held to the rule is what the frame DREW, at rest and in every frame of
 // a drag and of a zoom. In the page itself, under a real hand: e2e/journeys/edge-line.spec.ts.
 //
-// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 74 RED (the 74th on 25 Dec):
+// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 75 RED (two of them on 25 Dec, each the source as it was before its mend):
 //   where: the nearest edge wrong · the cards' top no edge · the drawer's edge taken as the screen's, or as the eased one · an edge kept under
 //     a page scrolled over the map · the index taken for a card · a control, a corner button or the place's name not kept clear, or the
 //     name on its usual side alone
@@ -14,7 +14,8 @@
 //   when: held while a move travels, over a film, or while the opening flies · at once under a hand · sliding under reduced motion, or by the
 //     frame · not packed again on the way, or in the order they are in · no frames asked for on the way, or for ever
 //   names and light: a move's name over a mark · a mark reported as a name · the numbers over the light · the light at the marks, or nothing
-//     lent after it · the lights on a way as many as before, under a control, dealt anew by a drag, out and in swapped, to the true place
+//     lent after it · the lights on a way as many as before, under a control, dealt anew by a drag, out and in swapped, to the true place ·
+//     a number's arrowheads after the light to its strongest dot alone
 //   the graph: places not given back, nor after a frame that threw, nor size and strength · the stand-in of a held dot left behind, or
 //     made with the dot as its prototype · the press picks at the true place
 //   the boxes over the map: kept until the next frame · measured twice a frame
