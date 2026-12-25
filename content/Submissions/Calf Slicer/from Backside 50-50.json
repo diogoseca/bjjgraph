@@ -201,7 +201,7 @@
       {
         "step_number": 7,
         "action": "Apply controlled finishing pressure",
-        "description": "Increase compression gradually by extending your hips further while maintaining foot control and figure-four lock. Monitor your partner's response for tap signals. The finish comes from steady folding pressure, never from jerking or spiking.",
+        "description": "Increase compression gradually by extending your hips a little further while maintaining foot control and figure-four lock, never jerking or spiking. When the calf is firmly pressed against your shin and the fold gives no more, hold there and wait for the tap.",
         "timing": "5-7 seconds, allowing time for tap recognition"
       }
     ],
@@ -227,7 +227,7 @@
       {
         "counter": "Pull knee to chest to create slack and extract the trapped leg",
         "effectiveness": "Low",
-        "your_response": "Tighten your figure-four grip and drive hips forward to absorb the slack, then increase compression to punish their movement",
+        "your_response": "Tighten your figure-four grip and drive hips forward to absorb the slack, then hold still while they move: their own movement already presses the calf",
         "targets_outcome": "Backside 50-50/Top"
       }
     ],
@@ -363,7 +363,7 @@
       },
       {
         "question": "What are the key indicators that the calf slicer is reaching dangerous levels of compression?",
-        "answer": "Watch for the opponent's body stiffening as pain increases, verbal distress signals or gasping, frantic hand movement searching for a tap surface, and their free leg kicking or pushing against you. The trapped calf will visibly deform against your shin bone. If the opponent's foot begins involuntarily pointing as compression deepens, significant force is being applied and tissue damage is imminent. Always give partners time to tap before these late-stage indicators appear.",
+        "answer": "Watch for the opponent's body stiffening as pain increases, verbal distress signals or gasping, frantic hand movement searching for a tap surface, and their free leg kicking or pushing against you. The trapped calf will visibly deform against your shin bone. If the opponent's foot begins involuntarily pointing as compression deepens, significant force is being applied and tissue damage is imminent. Do not wait for these signs: stop as soon as the calf is firmly pressed, hold, and wait for the tap. A gasp or a sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Body stiffens, gasps, hunts to tap",
         "distractors": {

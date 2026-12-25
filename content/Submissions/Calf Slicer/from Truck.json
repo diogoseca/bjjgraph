@@ -243,7 +243,7 @@
       {
         "counter": "Tucking their heel tight to their hamstring defensively",
         "effectiveness": "Low",
-        "your_response": "This actually helps your submission. If they tuck their own heel, they're doing part of your work. Simply maintain your shin wedge and add hip pressure - their defensive tuck often accelerates the tap as it increases compression.",
+        "your_response": "This actually helps your submission. If they tuck their own heel, they're doing part of your work. Keep your shin wedge and add nothing while they tuck - their own fold already increases the compression.",
         "targets_outcome": "game-over"
       },
       {
@@ -553,7 +553,7 @@
       },
       {
         "action": "Clear the boot (attacker's foot on your hip) to destabilize truck control",
-        "when_to_use": "When you have at least one hand free and the compression is not yet at tap-level intensity - this is a preventive defense that removes the positional foundation rather than fighting the submission directly",
+        "when_to_use": "When you have at least one hand free and the shin wedge is not yet locked in - this is a preventive defense that removes the positional foundation rather than fighting the submission directly",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "Removes the torque engine of the truck position; without boot pressure, attacker loses the ability to maintain hip twist and prevent your escape movements",
         "risk": "Reaching for the boot with your hand temporarily reduces your ability to defend upper body attacks and may expose your neck if attacker transitions to choke"
@@ -568,7 +568,7 @@
     ],
     "escape_paths": [
       "Before the shin wedge is locked in, straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle",
-      "Roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck",
+      "Before the shin wedge is locked in, roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck",
       "Clear the boot (attacker's foot on your hip) using your free hand, then use the resulting space to rotate your hips back to neutral alignment and extract your leg from the entanglement to recover half guard"
     ],
     "favorable_outcomes": [
@@ -578,7 +578,7 @@
       },
       {
         "outcome": "Half Guard/Bottom",
-        "how": "Successfully roll toward attacker or clear boot pressure to break the truck structure, then use the resulting scramble to recover half guard with your hips squared and knee shield established"
+        "how": "Before the shin wedge is locked in, roll toward attacker or clear boot pressure to break the truck structure, then use the resulting scramble to recover half guard with your hips squared and knee shield established"
       }
     ],
     "common_errors": [

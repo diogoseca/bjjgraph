@@ -231,7 +231,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure through progressive hip extension",
-        "description": "Slowly and progressively extend your hips upward while pulling their heel down toward your chest. The fulcrum point — your lower abdomen or hip flexor area — should be positioned just above their kneecap. Engage your glutes and drive your hips toward the ceiling in a controlled hip thrust motion. Do NOT arch your back excessively — the power source is hip extension, not spinal extension. In training, apply pressure over a minimum of 5-7 seconds. When the leg is straight, hold there and wait for the tap, and release at once when it comes. The submission pressure should feel like slowly increasing tension, never a sudden spike.",
+        "description": "Slowly and progressively extend your hips upward while pulling their heel down toward your chest. The fulcrum point — your lower abdomen or hip flexor area — should be positioned just above their kneecap. Engage your glutes and drive your hips toward the ceiling in a controlled hip thrust motion. Do NOT arch your back excessively — the power source is hip extension, not spinal extension. In training, apply pressure over a minimum of 5-7 seconds. When the leg is straight or gives no more before that, hold there and wait for the tap, and release at once when it comes. The submission pressure should feel like slowly increasing tension, never a sudden spike.",
         "timing": "5-7 seconds minimum in training — NEVER rush"
       }
     ],
@@ -263,7 +263,7 @@
       {
         "counter": "Rolling in the direction of the kneebar to relieve hyperextension pressure",
         "effectiveness": "Low",
-        "your_response": "Maintain tight heel control and follow their roll — this often lands you in an even stronger finishing position with their body weight now assisting the hyperextension. Be prepared to adjust your leg triangle and hip position as they rotate, keeping the perpendicular angle throughout the roll.",
+        "your_response": "Maintain tight heel control and follow their roll without pressing your hips — their body weight now loads the knee by itself. Be prepared to adjust your leg triangle and hip position as they rotate, keeping the perpendicular angle throughout the roll.",
         "targets_outcome": "game-over"
       }
     ],
@@ -359,7 +359,7 @@
       },
       {
         "question": "Which structures does the kneebar from SLX attack, and what is the injury mechanism?",
-        "answer": "The kneebar primarily attacks the posterior cruciate ligament (PCL) through hyperextension of the knee joint. The mechanism involves positioning the fulcrum point (your hip or lower abdomen) just above the patella while controlling the heel, then extending your hips to create a lever that forces the knee beyond its natural range of extension. Secondary structures at risk include the medial and lateral collateral ligaments, which resist valgus and varus stress respectively, and the menisci, which can tear under rotational or compressive forces if the heel is not properly controlled during application.",
+        "answer": "The kneebar primarily attacks the posterior cruciate ligament (PCL) through hyperextension of the knee joint. The mechanism involves positioning the fulcrum point (your hip or lower abdomen) just above the patella while controlling the heel, then extending your hips to create a lever that straightens the knee; past straight the knee is hyperextended. Secondary structures at risk include the medial and lateral collateral ligaments, which resist valgus and varus stress respectively, and the menisci, which can tear under rotational or compressive forces if the heel is not properly controlled during application.",
         "safety_critical": true,
         "answer_line": "PCL via knee hyperextension",
         "distractors": {

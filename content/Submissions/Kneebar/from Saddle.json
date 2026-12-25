@@ -1,6 +1,6 @@
 {
   "name": "Kneebar from Saddle",
-  "summary": "The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips to break the joint.",
+  "summary": "The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips slowly until the leg is straight or gives no more.",
   "description": "The Kneebar from Saddle lets go of the heel hook, sets their knee above your hip and locks a prayer grip at the ankle before your hips slowly extend.",
   "tags": [
     "bjj",
@@ -228,7 +228,7 @@
       {
         "step_number": 7,
         "action": "Apply progressive hip extension finishing pressure",
-        "description": "Slowly and progressively extend your hips upward by engaging your glutes and driving your hips toward the ceiling. The pressure point should be the opponent's knee joint against your hip crease fulcrum. Do NOT arch your back - the motion is a controlled hip thrust with an engaged core. Pull the ankle down toward your chest simultaneously as your hips rise, creating opposing forces that hyperextend the knee. In training, apply this pressure over a minimum of 5-7 seconds, increasing gradually and stopping immediately at any tap signal. The finish should feel like slowly tightening a vise, never a sudden explosive motion.",
+        "description": "Slowly and progressively extend your hips upward by engaging your glutes and driving your hips toward the ceiling. The pressure point should be the opponent's knee joint against your hip crease fulcrum. Do NOT arch your back - the motion is a controlled hip thrust with an engaged core. Pull the ankle down toward your chest simultaneously as your hips rise, creating opposing forces that hyperextend the knee. In training, apply this pressure over a minimum of 5-7 seconds, never with a sudden explosive motion. Once the leg is straight (if it already is, do not push at all) or gives no more before that, raise your hips no further: hold, wait for the tap, and let go immediately when it comes.",
         "timing": "5-7 seconds minimum in training - progressive pressure only"
       }
     ],
@@ -260,7 +260,7 @@
       {
         "counter": "Rolling with the kneebar direction to relieve hyperextension pressure",
         "effectiveness": "Low",
-        "your_response": "Maintain tight ankle control and follow their roll, adjusting your Saddle leg position as they rotate. Rolling often places them in an even more compromised position with less defensive structure. Be prepared to finish during or immediately after the roll when their orientation is disrupted.",
+        "your_response": "Maintain tight ankle control and follow their roll, adjusting your Saddle leg position as they rotate. The roll loads the knee by itself, so do not press while they turn. Finish slowly only once they lie still.",
         "targets_outcome": "game-over"
       }
     ],
@@ -331,7 +331,7 @@
     "flashcards": [
       {
         "question": "Which structures does the kneebar from Saddle attack, and by what mechanism of injury?",
-        "answer": "The kneebar primarily attacks the posterior cruciate ligament (PCL) through hyperextension of the knee joint. The mechanism involves positioning the opponent's knee above your hip crease as a fulcrum, then extending your hips upward while pulling the ankle downward, creating opposing forces that push the knee beyond its natural extension range. Secondary structures at risk include the medial and lateral collateral ligaments, which resist valgus and varus forces respectively, and the menisci, which can tear under compressive or rotational loading if the ankle is not properly controlled during application.",
+        "answer": "The kneebar primarily attacks the posterior cruciate ligament (PCL) through hyperextension of the knee joint. The mechanism involves positioning the opponent's knee above your hip crease as a fulcrum, then extending your hips upward while pulling the ankle downward, creating opposing forces that straighten the knee; past straight the knee is hyperextended. Secondary structures at risk include the medial and lateral collateral ligaments, which resist valgus and varus forces respectively, and the menisci, which can tear under compressive or rotational loading if the ankle is not properly controlled during application.",
         "safety_critical": true,
         "answer_line": "Hyperextends the knee joint",
         "distractors": {
