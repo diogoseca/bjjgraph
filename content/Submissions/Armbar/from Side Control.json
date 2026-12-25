@@ -21,7 +21,7 @@
     "nogi": 62
   },
   "summary": "The Armbar from Side Control is a top-position joint lock that isolates the opponent's near arm, steps a leg over their head, and hyperextends the elbow across your hips to force the tap.",
-  "overview": "As one of the most reliable joint locks available to the top player, this armbar converts the positional dominance and control established in side control directly into a fight-ending attack on the elbow joint. It works by isolating the opponent's arm, typically the near arm, and creating a fulcrum across your hips while extending their elbow beyond its natural range of motion.\n\nThe effectiveness of this armbar lies in the combination of positional control and precise technical execution. Unlike the armbar from mount or guard, the side control variation requires careful attention to maintaining weight distribution and preventing the opponent from turning into you or escaping their hips. The transitional phase—stepping your leg over the opponent's head while maintaining arm isolation—is the most vulnerable moment and demands methodical setup.\n\nThe submission can be entered from various side control variations including standard side control, kesa gatame, kuzure kesa-gatame, and knee on belly, making it a versatile finishing option from top position. Chain attacks to kimura, americana, and arm triangle create a comprehensive submission system where defending one threat opens another.",
+  "overview": "As one of the most reliable joint locks available to the top player, this armbar converts the positional dominance and control established in side control directly into a fight-ending attack on the elbow joint. It works by isolating the opponent's arm, typically the near arm, and creating a fulcrum across your hips while straightening their elbow slowly to the end of its range.\n\nThe effectiveness of this armbar lies in the combination of positional control and precise technical execution. Unlike the armbar from mount or guard, the side control variation requires careful attention to maintaining weight distribution and preventing the opponent from turning into you or escaping their hips. The transitional phase—stepping your leg over the opponent's head while maintaining arm isolation—is the most vulnerable moment and demands methodical setup.\n\nThe submission can be entered from various side control variations including standard side control, kesa gatame, kuzure kesa-gatame, and knee on belly, making it a versatile finishing option from top position. Chain attacks to kimura, americana, and arm triangle create a comprehensive submission system where defending one threat opens another.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -210,7 +210,7 @@
       {
         "step_number": 6,
         "action": "Extend hips for the finish",
-        "description": "With the arm secured and thumb pointing up, initiate the finish by lifting your hips smoothly upward while pulling their wrist toward your chest. The extension should come primarily from hip elevation, not from pulling with your arms. Apply pressure gradually and progressively, giving your training partner ample time to tap. Squeeze your knees together to prevent rolling or arm extraction. As the elbow straightens, slow down; when it is straight, hold there and wait for the tap, ready to release at once.",
+        "description": "With the arm secured and thumb pointing up, initiate the finish by lifting your hips smoothly upward while pulling their wrist toward your chest. The extension should come primarily from hip elevation, not from pulling with your arms. Apply pressure gradually and progressively, giving your training partner ample time to tap. Squeeze your knees together to prevent rolling or arm extraction. As the elbow straightens, slow down; when it is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap, ready to release at once.",
         "timing": "3-5 seconds of progressive pressure"
       }
     ],
@@ -242,7 +242,7 @@
       {
         "counter": "Rolling through to stack position",
         "effectiveness": "Low",
-        "your_response": "Keep your legs active and controlling. If they attempt to roll, use your leg across their face to prevent rotation. Extend the arm slightly to limit their mobility. Your bottom leg should hook their far side to prevent the roll from completing.",
+        "your_response": "Keep your legs active and controlling. If they attempt to roll, use your leg across their face to prevent rotation. Keep the arm where it is and straighten it no further while they roll. Your bottom leg should hook their far side to prevent the roll from completing.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -324,7 +324,7 @@
       },
       {
         "question": "Armbar from Side Control: what does the finish do to their arm?",
-        "answer": "The armbar attacks the elbow joint, specifically hyperextending it beyond its natural range of motion. The humerus (upper arm bone) is fixed against your hips while the radius and ulna (forearm bones) are controlled at the wrist. Your hip elevation creates a fulcrum that forces the elbow joint open against its natural hinge direction, applying pressure to the ligaments and joint capsule until submission or injury occurs.",
+        "answer": "The armbar attacks the elbow joint, specifically hyperextending it beyond its natural range of motion. The humerus (upper arm bone) is fixed against your hips while the radius and ulna (forearm bones) are controlled at the wrist. Your hip elevation creates a fulcrum that forces the elbow joint open against its natural hinge direction, applying pressure to the ligaments and joint capsule: stop when the arm is straight, hold and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Hyperextend the elbow joint",
         "distractors": {
@@ -548,7 +548,7 @@
       },
       {
         "action": "Stack and drive forward from the finished position",
-        "when_to_use": "As a last resort when caught in the completed armbar position with hips perpendicular and arm extended—drive your weight over them immediately",
+        "when_to_use": "When their legs and hips are in place but your elbow is still bent; once the arm is straight, do not drive into it: tap",
         "targets_outcome": "Side Control/Top",
         "if_successful": "You close the angle needed for hip extension, relieve pressure on the elbow, and can begin extracting your arm to recover top position",
         "risk": "If the attacker has strong leg control and tight knees, stacking may not relieve enough pressure and you remain in the submission"

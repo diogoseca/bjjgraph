@@ -221,7 +221,7 @@
       {
         "step_number": 6,
         "action": "Apply extension pressure",
-        "description": "With position secured, lift your hips toward the ceiling while pulling their wrist toward your chest. The extension should be smooth and progressive, applying pressure to the elbow joint in a controlled manner. Keep your knees pinched and your legs active to prevent escape attempts. When the arm is straight, hold there and wait for the tap, never jerking or spiking the submission. Monitor their body language for signs of resistance or submission throughout the process.",
+        "description": "With position secured, lift your hips toward the ceiling while pulling their wrist toward your chest. The extension should be smooth and progressive, applying pressure to the elbow joint in a controlled manner. Keep your knees pinched and your legs active to prevent escape attempts. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap, never jerking or spiking the submission. Monitor their body language for signs of resistance or submission throughout the process.",
         "timing": "2-4 seconds progressive pressure"
       }
     ],
@@ -424,7 +424,7 @@
       },
       {
         "question": "What structure does the spinning armbar target, and what shows you've reached breaking point?",
-        "answer": "The spinning armbar targets the elbow joint, specifically hyperextending the joint to stress the ulnar and radial collateral ligaments (UCL/MCL), the joint capsule, and the surrounding connective tissues. The breaking point indicators include: opponent's arm fully extended with no remaining bend at the elbow, their thumb pointing directly upward confirming proper rotational alignment, visible straightening of the arm against your hip crease fulcrum, and opponent's defensive reactions becoming increasingly urgent (verbal sounds, tapping, attempted bridges). Your hips should be elevated and tight against their shoulder, creating the fulcrum point. In training, you should feel significant resistance before reaching full extension - this is the point to stop and wait for the tap rather than forcing through.",
+        "answer": "The spinning armbar targets the elbow joint, specifically hyperextending the joint to stress the ulnar and radial collateral ligaments (UCL/MCL), the joint capsule, and the surrounding connective tissues. The breaking point indicators include: opponent's arm fully extended with no remaining bend at the elbow, their thumb pointing directly upward confirming proper rotational alignment, visible straightening of the arm against your hip crease fulcrum, and opponent's defensive reactions becoming increasingly urgent (verbal sounds, tapping, attempted bridges). Your hips should be elevated and tight against their shoulder, creating the fulcrum point. You may feel firm resistance before the arm is fully straight - that too is the point to stop and wait for the tap rather than forcing through.",
         "safety_critical": true,
         "answer_line": "Elbow ligaments; thumb points up",
         "distractors": {
@@ -469,12 +469,12 @@
       },
       {
         "question": "How should spinning armbar finishing speed differ between training and competition?",
-        "answer": "In competition, the spinning armbar can be finished rapidly once position is established because the goal is to secure the tap before opponent can escape. Competitors may apply extension pressure within 1-2 seconds of landing in position. In training, the finish must be applied over 4-6 seconds minimum with progressive, controlled pressure that allows your partner to tap safely at any point. The entry speed can be similar in both contexts, but the finishing pressure application must be dramatically slower in training. Additionally, in training you should feel for the resistance point and stop there, whereas competition finishing may go through that resistance point. Training partners must always be given tap access and time to signal, even during dynamic spinning entries where momentum is involved.",
+        "answer": "The entry may be faster in competition, the finish is the same in both: let the spin come to rest first. The finish is applied over 4-6 seconds minimum with progressive, controlled pressure that allows your partner to tap safely at any point. In both, stop when the arm is straight or gives no more before that, hold and wait for the tap or the referee. Going through that point injures the elbow. Training partners must always be given tap access and time to signal, even during dynamic spinning entries where momentum is involved.",
         "safety_critical": true,
-        "answer_line": "Training: slow, 4-6 sec controlled",
+        "answer_line": "Not at all: slow in both, then hold",
         "distractors": {
           "plausible": [
-            "Same speed in both contexts",
+            "Fast in competition, slow in class",
             "Training faster to avoid escape"
           ],
           "trap": [
@@ -594,12 +594,12 @@
       {
         "error": "Turning away from the attacker after they land in armbar position, exposing your back",
         "consequence": "Turning away gives the attacker additional leverage for the armbar finish and may also expose back take opportunities if they release the armbar",
-        "correction": "Always turn into the attacker when escaping a landed spinning armbar. Drive your shoulder toward their chest and walk around toward their head. Turning into them compresses their space and creates the angles you need for arm extraction."
+        "correction": "Always turn into the attacker when escaping a landed spinning armbar, and only while your arm is still bent; once it is straight, tap. Drive your shoulder toward their chest and walk around toward their head. Turning into them compresses their space and creates the angles you need for arm extraction."
       },
       {
         "error": "Panicking and attempting explosive jerky movements to free the arm during the spin",
         "consequence": "Uncontrolled movements during the spinning phase can cause self-inflicted elbow injury as your arm jerks against the attacker's grip at awkward angles, and wastes the energy needed for systematic defense",
-        "correction": "Stay calm and focus on keeping your arm bent and connected to your body. Use controlled, purposeful movements - follow the rotation, stack forward, or posture up. Save explosive movement for a single committed escape attempt once you have identified your defensive option."
+        "correction": "Stay calm and focus on keeping your arm bent and connected to your body. Use controlled, purposeful movements - follow the rotation, stack forward, or posture up. Make one committed escape attempt while the arm is still bent; once it is straight, tap."
       }
     ],
     "flashcards": [

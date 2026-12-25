@@ -1,6 +1,6 @@
 {
   "name": "Armbar from Mount",
-  "summary": "The Armbar from Mount is an elbow-hyperextension joint lock attacked from the dominant mount, isolating one of the opponent's arms and swinging a leg over their head to extend the trapped elbow against your hips until they tap.",
+  "summary": "The Armbar from Mount is an elbow-hyperextension joint lock attacked from the dominant mount, isolating one of the opponent's arms and swinging a leg over their head to straighten the trapped arm against your hips and hold it there for the tap.",
   "description": "The Armbar from Mount holds the pin while you isolate an arm. Take the wrist with both hands, shift your angle and swing a leg over the head.",
   "tags": [
     "bjj",
@@ -211,8 +211,8 @@
       {
         "step_number": 6,
         "action": "Final position adjustment and submission finish",
-        "description": "Pinch your knees tightly together to control opponent's head and prevent them from turning into you. Keep their arm tight to your chest with thumb pointing up. Scoot your hips close to their shoulder to eliminate space. Squeeze your heels together and point your toes. To finish, slowly and progressively extend your hips upward while pulling their wrist down slightly toward your chest. The elbow should be directly over your hips as you create the hyperextension.",
-        "timing": "3-5 seconds progressive pressure to submission"
+        "description": "Pinch your knees tightly together to control opponent's head and prevent them from turning into you. Keep their arm tight to your chest with thumb pointing up. Scoot your hips close to their shoulder to eliminate space. Squeeze your heels together and point your toes. The elbow should be directly over your hips. To finish, slowly and progressively raise your hips while pulling their wrist down slightly toward your chest. When the arm is straight, or the elbow gives firm resistance before that, stop your hips, hold and wait for the tap. The moment it comes, lower your hips first, then open your legs and let the wrist go.",
+        "timing": "3-5 seconds of progressive pressure until the elbow gives no more, then hold"
       }
     ],
     "common_counters": [
@@ -261,7 +261,7 @@
       {
         "error": "Laying flat on back instead of keeping hips elevated",
         "consequence": "Reduces pressure on elbow joint and allows opponent to stack or escape more easily",
-        "correction": "Keep your hips elevated off the mat throughout the finish. Your shoulder blades should touch the mat but your lower back should be arched. This creates maximum extension force through the hip thrust."
+        "correction": "Keep your hips elevated off the mat throughout the finish. Your shoulder blades should touch the mat but your lower back should be arched. Then the hips straighten the arm, slowly, and not your hands."
       },
       {
         "error": "Allowing space between opponent's arm and your chest",
@@ -271,7 +271,7 @@
       {
         "error": "Jerking or spiking the armbar suddenly",
         "consequence": "CRITICAL INJURY RISK - Can cause immediate elbow dislocation or ligament rupture requiring surgery",
-        "correction": "ALWAYS apply progressive pressure over 3-5 seconds minimum in training. Extend hips smoothly and steadily. In competition, faster application is acceptable, but in training this is the most common cause of serious elbow injuries. Respect your training partners' safety."
+        "correction": "ALWAYS apply progressive pressure over 3-5 seconds minimum in training. Extend hips smoothly and steadily. In competition too the extension stays smooth and slow; in training a sudden one is the most common cause of serious elbow injuries. Respect your training partners' safety."
       },
       {
         "error": "Failing to control opponent's head with knees",
@@ -372,7 +372,7 @@
       },
       {
         "question": "What is the correct hip position during the armbar finish and why?",
-        "answer": "Your hips should be elevated off the mat with your lower back arched, while only your shoulder blades touch the mat. This elevated hip position is crucial because the submission force comes from hip extension, not arm pulling. When hips are flat on the mat, you have minimal extension range and significantly reduced leverage. The elevated position allows you to thrust your hips upward into opponent's elbow joint while pulling their wrist toward your chest, creating maximum hyperextension force through proper biomechanical alignment.",
+        "answer": "Your hips should be elevated off the mat with your lower back arched, while only your shoulder blades touch the mat. This elevated hip position is crucial because the submission force comes from hip extension, not arm pulling. When hips are flat on the mat, you have minimal extension range and significantly reduced leverage. The elevated position lets you raise your hips slowly under the opponent's elbow while pulling their wrist toward your chest, until the arm is straight or the elbow gives no more. Hold there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Hips up, only shoulders on mat",
         "distractors": {
@@ -402,7 +402,7 @@
       },
       {
         "question": "Armbar: what does it attack, and how does it break it?",
-        "answer": "The armbar attacks the elbow joint by hyperextending it beyond its natural range of motion. The elbow is a hinge joint that normally bends from approximately 0 degrees (straight) to about 150 degrees of flexion. By positioning the elbow directly over your hips with the thumb pointing up and extending your hips while pulling the wrist toward your chest, you force the joint past 0 degrees into hyperextension. This stretches and damages the ulnar collateral ligament (UCL), medial collateral ligament (MCL), and can ultimately dislocate the joint if pressure continues.",
+        "answer": "The armbar attacks the elbow joint by hyperextending it beyond its natural range of motion. The elbow is a hinge joint that normally bends from approximately 0 degrees (straight) to about 150 degrees of flexion. By positioning the elbow directly over your hips with the thumb pointing up and extending your hips while pulling the wrist toward your chest, you bring the joint to its end, at 0 degrees or a little before: stop there. Past it the elbow is hyperextended, which stretches and damages the ulnar collateral ligament (UCL), medial collateral ligament (MCL), and can ultimately dislocate the joint if pressure continues.",
         "safety_critical": false,
         "answer_line": "Hyperextends elbow past straight",
         "distractors": {
@@ -418,7 +418,7 @@
       },
       {
         "question": "Mount armbar: what signs tell you to release or expect a tap?",
-        "answer": "The breaking point is signaled by full arm extension with no bend left, a tight joint with no give, distress sounds, or small pops in the elbow. Other indicators: the elbow sits directly centered over your hip crease with no space remaining, and the opponent begins to scream or show visible distress. In training, both partners should recognize these signs — the attacker to stop before damage, the defender to tap before injury. Any one of these indicators means the submission is complete or imminent.",
+        "answer": "The sign to act on is an elbow with no give left, whether or not the arm is quite straight. Stop your hips there, hold and expect the tap. At a sound of distress or a pop in the elbow let go at once, tap or no tap; never wait for the pop, because by then the joint may already be damaged. In training, both partners should know these signs: the attacker to stop before damage, the defender to tap before injury.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -429,7 +429,7 @@
             "Wait for a verbal tap only"
           ]
         },
-        "answer_line": "Full extension, no give, pops",
+        "answer_line": "Elbow gives no more: stop there",
         "id": "fb2b9d6d"
       },
       {
@@ -450,7 +450,7 @@
       },
       {
         "question": "What determines the point of no escape in an armbar finish?",
-        "answer": "Escape becomes impossible once your hips are directly under their elbow, the arm is fully extended thumb-up, and your knees squeeze their head. All three conditions must exist simultaneously: no space between your hip and their shoulder, no bend left in the arm, and no rotation available because the knees clamp the head. Once all three are met, the only options are tap or injury; before that threshold, various escapes remain viable. Recognizing this threshold tells you when to commit fully to the finish versus when to maintain position and wait for better control.",
+        "answer": "Escape becomes impossible once your hips are directly under their elbow, the arm is fully extended thumb-up, and your knees squeeze their head. All three conditions must exist simultaneously: no space between your hip and their shoulder, no bend left in the arm, and no rotation available because the knees clamp the head. Once all three are met, the only options are tap or injury; before that threshold, various escapes remain viable. Recognizing this threshold tells you when to stop your hips and hold for the tap, and before it, when to maintain position and wait for better control.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -546,10 +546,10 @@
       },
       {
         "action": "Hitchhiker escape by turning toward the trapped arm and rolling to knees",
-        "when_to_use": "When attacker has established the armbar position with both legs but has not eliminated the space between your arm and their chest. Requires timing and commitment.",
+        "when_to_use": "When attacker has established the armbar position with both legs but your elbow is still bent. Once the arm is straight, do not roll: tap.",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You rotate your body in the direction of your trapped thumb, extracting your elbow across their body and ending in a scramble or top position",
-        "risk": "If attacker has tight chest-to-arm contact and strong knee squeeze, the rotation is blocked and you exhaust energy without escaping"
+        "risk": "If attacker has tight chest-to-arm contact and strong knee squeeze, the rotation is blocked. If your arm is pulled straight by then, tap"
       },
       {
         "action": "Pull arm back to body before leg swing completes",
@@ -660,7 +660,7 @@
       },
       {
         "question": "Mount Armbar, both legs over, hands still clasped: how do you escape?",
-        "answer": "With hands clasped and both legs over, execute this sequence: (1) Keep your arms bent and hands locked together - this is your primary defense preventing extension; (2) Begin turning your entire body toward the trapped arm side, driving your shoulder toward the mat; (3) As you turn, start walking your feet toward the attacker's head to create stacking pressure; (4) Drive forward aggressively to collapse their hip extension by stacking your weight onto them; (5) As their hips flatten, extract your elbow by continuing the turn and pulling your arm to your chest; (6) Immediately recover to closed guard or establish top position. The entire sequence requires maintaining the hand clasp until your arm is free.",
+        "answer": "With hands clasped and both legs over, execute this sequence: (1) Keep your arms bent and hands locked together - this is your primary defense preventing extension; (2) Begin turning your entire body toward the trapped arm side, driving your shoulder toward the mat; (3) As you turn, start walking your feet toward the attacker's head to create stacking pressure; (4) Drive forward aggressively to collapse their hip extension by stacking your weight onto them; (5) As their hips flatten, extract your elbow by continuing the turn and pulling your arm to your chest; (6) Immediately recover to closed guard or establish top position. The entire sequence requires maintaining the hand clasp until your arm is free. If the clasp opens and your arm is pulled straight, tap.",
         "safety_critical": false,
         "answer_line": "Stack forward, turn to trapped arm",
         "distractors": {

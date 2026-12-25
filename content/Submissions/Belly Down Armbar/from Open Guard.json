@@ -185,7 +185,7 @@
       {
         "step_number": 7,
         "action": "Apply finishing pressure progressively",
-        "description": "With your body prone, press your hips down gradually into the back of the opponent's elbow while maintaining chest-to-wrist contact. Press in small increments, and when the arm is straight, hold there and wait for the tap. Monitor for the tap signal constantly — the mechanical advantage is extreme and minimal movement creates significant extension pressure on the elbow joint.",
+        "description": "With your body prone, press your hips down gradually into the back of the opponent's elbow while maintaining chest-to-wrist contact. Press in small increments, and when the arm is straight or gives no more before that, hold there and wait for the tap. Monitor for the tap signal constantly — the mechanical advantage is extreme and minimal movement creates significant extension pressure on the elbow joint.",
         "timing": "2-5 seconds, slow and progressive only"
       }
     ],
@@ -211,7 +211,7 @@
       {
         "counter": "Defender turns into the armbar during the belly-down rotation, following the rotation direction to relieve elbow pressure and work to pass",
         "effectiveness": "Medium",
-        "your_response": "Accelerate the rotation and clamp knees tighter — if they begin to come on top, transition to standard face-up armbar finish with your far heel across their chest and hips raised",
+        "your_response": "Complete the rotation without pressing on the elbow and clamp knees tighter — if they begin to come on top, transition to standard face-up armbar finish with your far heel across their chest and hips raised",
         "targets_outcome": "Closed Guard/Top"
       }
     ],
@@ -277,7 +277,7 @@
     "flashcards": [
       {
         "question": "Belly Down Armbar: what does the finish mainly attack?",
-        "answer": "The belly down armbar finish targets the elbow joint by hyperextending it beyond its natural range of motion. Specifically, it attacks the ulnar collateral ligament and the joint capsule of the elbow, applying pressure against the natural hinge direction. The belly-down position amplifies this force because hip pressure acts directly against the posterior aspect of the extended elbow, creating substantial mechanical advantage.",
+        "answer": "The belly down armbar finish targets the elbow joint by straightening it to its end; past straight it is hyperextended. Specifically, it attacks the ulnar collateral ligament and the joint capsule of the elbow, applying pressure against the natural hinge direction. The belly-down position amplifies this force because hip pressure acts directly against the posterior aspect of the extended elbow, creating substantial mechanical advantage.",
         "safety_critical": false,
         "answer_line": "Elbow joint via hyperextension",
         "distractors": {
@@ -368,9 +368,9 @@
       },
       {
         "question": "Your opponent turns into you during the belly-down rotation—what adjustment finishes it?",
-        "answer": "If the opponent follows your rotation, accelerate the turn and tighten the knee squeeze to prevent them from fully rotating with you. If they manage to come to their side, transition to a standard face-up armbar by placing your far heel across their chest and raising your hips. The key is recognizing whether to complete the belly-down finish or transition to the standard armbar based on how far the defender follows the rotation direction.",
+        "answer": "If the opponent follows your rotation, complete the turn without pressing on the elbow and tighten the knee squeeze to prevent them from fully rotating with you. If they manage to come to their side, transition to a standard face-up armbar by placing your far heel across their chest and raising your hips. The key is recognizing whether to complete the belly-down finish or transition to the standard armbar based on how far the defender follows the rotation direction.",
         "safety_critical": false,
-        "answer_line": "Accelerate turn, tighten knees",
+        "answer_line": "Complete the turn, tighten knees",
         "distractors": {
           "plausible": [
             "Hip out to rebuild the angle",
@@ -458,7 +458,7 @@
       }
     ],
     "escape_paths": [
-      "Hitchhiker escape — straighten the trapped arm and rotate your thumb toward the mat, turning your body in the same direction to slip the elbow past the attacker's hip line before the belly-down rotation completes",
+      "Hitchhiker escape — keep the elbow bent and rotate your thumb toward the mat, turning your body in the same direction to slip the elbow past the attacker's hip line before the belly-down rotation completes",
       "Stack and retract — drive your weight forward onto the guard player while bending the trapped elbow and pulling it toward your centerline, collapsing the space needed for the leg to clear your head",
       "Follow the rotation — turn your body in the same direction as the attacker's belly-down rotation, coming to your knees to relieve elbow pressure and working to extract the arm while establishing a top passing position"
     ],
@@ -523,7 +523,7 @@
       },
       {
         "question": "What defensive options are available before versus after the belly-down rotation completes?",
-        "answer": "Before the rotation, you can strip the 2-on-1 grip, stack the guard player forward, posture aggressively to prevent the leg from crossing your head, or retract the arm by bending the elbow toward your chest. After the rotation completes, options narrow dramatically to the hitchhiker escape and following the rotation to relieve pressure. The belly-down rotation is the critical threshold — defense before it is proactive and varied, defense after it is reactive and severely limited.",
+        "answer": "Before the rotation, you can strip the 2-on-1 grip, stack the guard player forward, posture aggressively to prevent the leg from crossing your head, or retract the arm by bending the elbow toward your chest. After the rotation completes, options narrow dramatically to the hitchhiker escape and following the rotation, both only while the elbow is still bent; once the arm straightens, tap. The belly-down rotation is the critical threshold — defense before it is proactive and varied, defense after it is reactive and severely limited.",
         "safety_critical": false,
         "answer_line": "More options before, fewer after",
         "distractors": {

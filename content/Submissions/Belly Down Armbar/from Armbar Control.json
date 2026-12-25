@@ -173,7 +173,7 @@
         "step_number": 3,
         "action": "Post far foot and initiate rotation",
         "description": "Plant your far foot firmly on the mat and begin swinging your near leg over the opponent's face and body in an arc. Simultaneously pull the controlled wrist tight to your chest while driving off your posted foot. Maintain constant tension on the arm throughout this movement to prevent retraction.",
-        "timing": "Explosive initiation, 1 second to begin the swing"
+        "timing": "Quick start, 1 second to begin the swing"
       },
       {
         "step_number": 4,
@@ -190,7 +190,7 @@
       {
         "step_number": 6,
         "action": "Apply gradual extension for the finish",
-        "description": "Arch your lower back gently while curling their wrist toward your chest, creating a slow lever action across the elbow joint. Apply pressure progressively and monitor for tap signals throughout. The mechanical advantage in this position is enormous, so minimal force generates significant joint stress.",
+        "description": "Arch your lower back gently while curling their wrist toward your chest, creating a slow lever action across the elbow joint. Apply pressure progressively and monitor for tap signals throughout. The mechanical advantage in this position is enormous, so minimal force generates significant joint stress. At the first firm resistance in the elbow, straight arm or not, stop the arch, keep still and wait for the tap. When it comes, come down out of the arch at once and let the wrist sink with it, then open your knees.",
         "timing": "Slow progressive application over 3-5 seconds, never jerking or spiking"
       },
       {
@@ -204,13 +204,13 @@
       {
         "counter": "Opponent clasps hands together during the rotation to prevent arm isolation",
         "effectiveness": "High",
-        "your_response": "Wedge your forearm between their clasped hands as a lever, or switch to attacking the top hand grip by peeling fingers. You can also complete the rotation and use the belly-down body weight to break the grip from prone.",
+        "your_response": "Wedge your forearm between their clasped hands as a lever, or switch to attacking the top hand grip by peeling fingers. You can also complete the rotation and use the belly-down body weight to open the grip from prone; stop the moment it opens.",
         "targets_outcome": "Armbar Control/Top"
       },
       {
         "counter": "Opponent turns into you and attempts to sit up during the transition",
         "effectiveness": "Medium",
-        "your_response": "Accelerate the rotation to complete the prone position before they can fully sit up. If they achieve a partial sit-up, use your leg across their face to push them back down while completing the transition.",
+        "your_response": "Complete the rotation to the prone position before they can fully sit up, without pressing on the elbow. If they achieve a partial sit-up, use your leg across their face to push them back down while completing the transition.",
         "targets_outcome": "Armbar Control/Top"
       },
       {
@@ -235,7 +235,7 @@
       {
         "error": "Rotating too slowly and allowing the opponent to follow and recover guard",
         "consequence": "The opponent tracks your rotation, hip escapes underneath, and recovers to closed guard, negating the armbar control position entirely",
-        "correction": "Commit to the rotation with decisive speed once initiated. The transition should be one fluid explosive movement, not a cautious incremental rotation that gives the defender time to react."
+        "correction": "Commit to the rotation with decisive speed once initiated. The transition should be one fluid, decisive movement, not a cautious incremental rotation that gives the defender time to react."
       },
       {
         "error": "Landing with hips too far from the opponent's shoulder in the prone position",
@@ -304,7 +304,7 @@
       },
       {
         "question": "Belly Down Armbar, they clasp hands as you rotate: how do you beat it?",
-        "answer": "Complete the rotation to prone position even with their hands clasped, because the belly-down body weight creates far more grip-breaking force than the supine position. Once prone, wedge your forearm between their clasped hands and lever them apart, or attack the top hand by peeling individual fingers. The gravity-assisted pressure of the prone position makes hand clasping a temporary delay rather than a permanent defense.",
+        "answer": "Complete the rotation to prone position even with their hands clasped, because the belly-down body weight creates far more grip-breaking force than the supine position. Once prone, wedge your forearm between their clasped hands and lever them apart, or attack the top hand by peeling individual fingers. The gravity-assisted pressure of the prone position makes hand clasping a temporary delay rather than a permanent defense. The moment the hands come apart, stop, so that the arm does not shoot straight under your weight; then arch slowly.",
         "safety_critical": false,
         "answer_line": "Finish rotation, pry hands apart",
         "distractors": {
@@ -400,9 +400,9 @@
       },
       {
         "question": "Belly Down Armbar, they tap: in what order do you release?",
-        "answer": "Release extension pressure immediately by lowering the wrist away from your chest, then release the knee squeeze around the arm, then disengage completely from the prone position. Do not wait for a second tap or verbal confirmation. Check your partner's elbow mobility and ask about any discomfort before continuing training. If there is any doubt about whether a tap occurred, release immediately since the position can be safely re-established.",
+        "answer": "Release extension pressure immediately: come down out of the arch and let the wrist sink with it, then release the knee squeeze around the arm, then disengage completely from the prone position. Do not wait for a second tap or verbal confirmation. Check your partner's elbow mobility and ask about any discomfort before continuing training. If there is any doubt about whether a tap occurred, release immediately since the position can be safely re-established.",
         "safety_critical": true,
-        "answer_line": "Free the wrist, then the knees",
+        "answer_line": "Out of the arch, then the knees",
         "distractors": {
           "plausible": [
             "Let the knees go before the wrist",
@@ -432,7 +432,7 @@
       },
       {
         "question": "Belly Down Armbar finish: what tells you the elbow is near breaking?",
-        "answer": "Key indicators include the arm reaching full extension against resistance, visible straightening of the elbow joint, the defender's body tensing or arching involuntarily, any vocalization or facial expression of distress, and feeling the arm become rigid against your hip pressure. When you feel the arm lock out against your extension pressure with no remaining flexion, the joint is at its structural limit. Ease pressure slightly and wait for the tap rather than continuing to apply force past this point.",
+        "answer": "Key indicators include the arm reaching full extension against resistance, visible straightening of the elbow joint, the defender's body tensing or arching involuntarily, any vocalization or facial expression of distress, and feeling the arm become rigid against your hip pressure. When you feel the arm lock out against your extension pressure with no remaining flexion, the joint is at its structural limit. Ease pressure slightly and wait for the tap rather than continuing to apply force past this point. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Arm locks out, no give left",
         "distractors": {

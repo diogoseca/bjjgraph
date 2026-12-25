@@ -221,7 +221,7 @@
       {
         "step_number": 7,
         "action": "Apply finishing pressure (SLOWLY in training)",
-        "description": "With position secured, lift your hips while pulling opponent's wrist down toward your chest. The elbow joint is bent backward over your hip bones. In training, apply this pressure extremely slowly over 3-5 seconds minimum, giving partner ample time to tap. In competition, pressure is applied more quickly but still controlled. Stop immediately upon feeling tap or any resistance that suggests joint stress.",
+        "description": "With position secured, lift your hips while pulling opponent's wrist down toward your chest. Your hip bones are the fulcrum behind the elbow joint. In training, apply this pressure extremely slowly over 3-5 seconds minimum, giving partner ample time to tap. In competition too the pressure is applied slowly. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap; let go immediately when it comes.",
         "timing": "5-7 seconds minimum application in training"
       }
     ],
@@ -334,7 +334,7 @@
       },
       {
         "question": "What does the flying armbar attack, and what signs show the breaking point is being reached?",
-        "answer": "The flying armbar attacks the elbow joint, specifically hyperextending the elbow by applying force against the natural bending direction. The breaking point indicators include: the opponent's arm becoming fully extended with no remaining slack, feeling increasing tension in the ligaments as you apply hip pressure, the opponent's body beginning to rise off the mat as they try to relieve pressure, and visible straightening of the arm beyond its natural range. In training, you must recognize these signs and apply pressure slowly enough that your partner can tap before injury occurs.",
+        "answer": "The flying armbar attacks the elbow joint, specifically hyperextending the elbow by applying force against the natural bending direction. The breaking point indicators include: the opponent's arm becoming fully extended with no remaining slack, feeling increasing tension in the ligaments as you apply hip pressure, the opponent's body beginning to rise off the mat as they try to relieve pressure, and visible straightening of the arm beyond its natural range. Do not wait for the later signs: stop when the arm is straight or gives no more before that, hold and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Arm straightens, no more slack",
         "distractors": {
@@ -484,12 +484,12 @@
       },
       {
         "question": "In competition, how does flying armbar pressure differ from training while keeping them safe?",
-        "answer": "In competition, you apply pressure more quickly once position is secured, but you must still recognize tap signals immediately and release without hesitation. Use a tighter wrist grip with your forearms rather than just hands, and elevate hips more decisively. However, never crank or jerk the submission - even in competition, controlled progressive pressure is both more effective and safer. The key difference is the time between establishing control and applying pressure, not the nature of the pressure itself. A controlled 2-3 second finish in competition is still fundamentally different from the dangerous jerking motion that causes injuries.",
+        "answer": "In competition, you secure the position more quickly, but the pressure itself is as slow as in training, and you must still recognize tap signals immediately and release without hesitation. Use a tighter wrist grip with your forearms rather than just hands. However, never crank or jerk the submission - even in competition, controlled progressive pressure is both more effective and safer. The key difference is the time between establishing control and applying pressure, not the nature of the pressure itself. When the arm is straight or gives no more before that, hold there and wait for the tap or the referee.",
         "safety_critical": true,
-        "answer_line": "Faster pressure, no cranking",
+        "answer_line": "Faster grip, same slow pressure",
         "distractors": {
           "plausible": [
-            "Same tempo as the training room",
+            "Press faster, the referee watches",
             "Loosen grip to bait a scramble"
           ],
           "trap": [
@@ -499,7 +499,7 @@
       },
       {
         "question": "What anatomical structure does the Flying Armbar attack, and in which direction does it fail?",
-        "answer": "The Flying Armbar attacks the elbow joint, hyperextending it past its natural range. The joint is loaded in its weakest plane when the defender's thumb points up and pinky toward your chest, so your elevated hips bend the elbow backward against the olecranon until it reaches the breaking point.",
+        "answer": "The Flying Armbar attacks the elbow joint, hyperextending it past its natural range. The joint is loaded in its weakest plane when the defender's thumb points up and pinky toward your chest, so your hips have it at its end as soon as the arm is straight: hold there.",
         "safety_critical": false,
         "answer_line": "Elbow, hyperextended backward",
         "distractors": {
@@ -514,7 +514,7 @@
       },
       {
         "question": "What sensations tell you the flying armbar elbow is at its limit and to stop adding pressure?",
-        "answer": "You feel the arm straighten fully with the thumb up, the opponent's shoulder pinned and unable to rotate, and tension building sharply at the elbow as your hips rise. At that point the joint is at its limit - the next increment is the tap or the injury, so you extend slowly and release the instant they signal.",
+        "answer": "You feel the arm straighten fully with the thumb up, the opponent's shoulder pinned and unable to rotate, and tension building sharply at the elbow as your hips rise. At that point the joint is at its limit - the next increment is the injury, so extend no further, hold, and release the instant they signal.",
         "safety_critical": true,
         "answer_line": "Full extension, shoulder pinned",
         "distractors": {
@@ -574,7 +574,7 @@
       },
       {
         "question": "Their thumb rotates downward as you finish the flying armbar — what grip adjustment keeps it?",
-        "answer": "Follow their rotation by turning your own body and the arm to chase the thumb back up, or belly-down in the same direction they are spinning while keeping the arm clamped to your chest. Re-pummel your grips so the elbow stays bent over your hips in its weak plane rather than letting them spin to a stronger structure.",
+        "answer": "Follow their rotation by turning your own body and the arm to chase the thumb back up, or belly-down in the same direction they are spinning while keeping the arm clamped to your chest and without lifting your hips meanwhile. Re-pummel your grips so the elbow stays bent over your hips in its weak plane rather than letting them spin to a stronger structure.",
         "safety_critical": false,
         "answer_line": "Chase the rotation, re-clamp arm",
         "distractors": {
@@ -731,7 +731,7 @@
     ],
     "escape_paths": [
       "Stack and drive forward: Once the attacker has landed, drive your weight forward onto their chest and shoulders while keeping your trapped arm bent. Walk your feet toward their head to increase stacking pressure. As they compress, extract your elbow by pulling it toward your own hip while maintaining forward pressure.",
-      "Hitchhiker escape: If the attacker has secured a strong armbar position, rotate your body by turning your thumb toward your own head and rolling over your trapped shoulder toward the attacker's legs. This rotation relieves the hyperextension pressure and allows you to extract your arm as you come to a kneeling position on the far side.",
+      "Hitchhiker escape: If the attacker has secured a strong armbar position but your elbow is still bent, rotate your body by turning your thumb toward your own head and rolling over your trapped shoulder toward the attacker's legs. This rotation relieves the hyperextension pressure and allows you to extract your arm as you come to a kneeling position on the far side. Once the arm is straight, do not roll: tap.",
       "Turn and stack to guard: Rotate your body 90 degrees toward the attacker while clasping your hands together. Drive your weight forward to stack them, then use the stacking pressure to free your elbow and drive it to the mat beside their hip. Once your arm clears their hip line, immediately pass to side control or re-establish guard top position."
     ],
     "favorable_outcomes": [
@@ -879,7 +879,7 @@
       },
       {
         "question": "Why should you spin toward the trapped arm rather than pull it straight out once the lock is on?",
-        "answer": "Pulling straight back works directly against the attacker's hip extension and speeds the elbow break, while spinning toward the trapped arm follows the direction of their rotation, relieves the lever, and turns your shoulder to a stronger structure from which you can extract the limb or recover guard.",
+        "answer": "Pulling straight back works directly against the attacker's hip extension and speeds the elbow break, while spinning toward the trapped arm follows the direction of their rotation, relieves the lever, and turns your shoulder to a stronger structure from which you can extract the limb or recover guard. Spin only while the elbow is still bent; once the arm is straight, tap.",
         "safety_critical": false,
         "answer_line": "Follow rotation to strong structure",
         "distractors": {

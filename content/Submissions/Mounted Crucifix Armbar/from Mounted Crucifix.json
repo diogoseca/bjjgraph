@@ -188,7 +188,7 @@
       {
         "step_number": 7,
         "action": "Apply breaking pressure and finish",
-        "description": "Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pull toward your chest. Increase pressure gradually and steadily, and when the arm is straight, hold there and wait for the tap: with both arms caught it may only be a word. Keep your heels pulled toward your glutes and knees squeezed to maintain the arm clamp throughout the finish.",
+        "description": "Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pull toward your chest. Increase pressure gradually and steadily, and when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap: with both arms caught it may only be a word. Keep your heels pulled toward your glutes and knees squeezed to maintain the arm clamp throughout the finish.",
         "timing": "Slow pressure until the arm is straight, then hold"
       }
     ],
@@ -345,7 +345,7 @@
       },
       {
         "question": "What tells you the Mounted Crucifix Armbar has passed the point where escape is no longer possible?",
-        "answer": "The point of no return occurs when three conditions are met simultaneously: the arm is fully extended past the hip line with the elbow joint positioned directly over the center of your pelvis, your knees are pinched tightly creating a complete seal preventing arm retraction, and your hips have begun upward elevation into the back of the elbow. Once the arm is straight and your legs are locked, the defender has no mechanical pathway to bend the elbow or extract the arm. At this point, the only variable is pressure application speed—controlled and progressive to allow the tap.",
+        "answer": "The point of no return occurs when three conditions are met simultaneously: the arm is fully extended past the hip line with the elbow joint positioned directly over the center of your pelvis, your knees are pinched tightly creating a complete seal preventing arm retraction, and your hips rest against the back of the elbow. Once the arm is straight and your legs are locked, the defender has no mechanical pathway to bend the elbow or extract the arm. At this point the elbow is at its end already: lift no further, hold and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Arm straight, knees sealed",
         "distractors": {
@@ -360,7 +360,7 @@
       },
       {
         "question": "Which cues show the crucifix armbar has reached the elbow's breaking point?",
-        "answer": "The breaking point is signaled when the arm is fully straight with the elbow stacked directly over the center of your pelvis, the defender's forearm rotation has stopped, and resistance suddenly firms as the joint reaches end range—often accompanied by a wince or verbal cue. From the mounted crucifix this point arrives sooner and with less range of motion than a standard armbar because the arm is already pre-extended by the leg trap. Apply hip pressure in small increments past this point, pausing at each one to give the defender time to tap before ligament damage occurs.",
+        "answer": "The breaking point is signaled when the arm is fully straight with the elbow stacked directly over the center of your pelvis, the defender's forearm rotation has stopped, and resistance suddenly firms as the joint reaches end range—often accompanied by a wince or verbal cue. From the mounted crucifix this point arrives sooner and with less range of motion than a standard armbar because the arm is already pre-extended by the leg trap. Stop there: no more hip pressure, hold and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Arm straight, resistance firms",
         "distractors": {

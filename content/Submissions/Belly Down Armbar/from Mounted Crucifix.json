@@ -191,7 +191,7 @@
       {
         "step_number": 6,
         "action": "Apply progressive extension",
-        "description": "Press your hips slowly down into the back of the elbow while keeping the wrist pinned to your body. This hip pressure drives the elbow past its natural extension range against your pelvic fulcrum. Apply pressure gradually and progressively—the mechanical advantage is enormous in this position. Listen and feel for the tap, maintaining control throughout the extension.",
+        "description": "Press your hips slowly down into the back of the elbow while keeping the wrist pinned to your body. This hip pressure straightens the elbow over your pelvic fulcrum. Apply pressure gradually—the mechanical advantage is enormous in this position. When the arm is straight (if it already is, do not press at all) or gives no more before that, hold there, and listen and feel for the tap.",
         "timing": "2-4 seconds, slow and controlled"
       },
       {
@@ -211,19 +211,19 @@
       {
         "counter": "Bridging to create space during hip slide",
         "effectiveness": "Medium",
-        "your_response": "Drop your weight and ride the bridge. Use the momentum of their bridge to accelerate your rotation—their hip extension actually helps you clear the shoulder line faster. Time the rotation to coincide with their bridge.",
+        "your_response": "Drop your weight and ride the bridge. Go on with your rotation in time with their bridge—their hip extension helps you clear the shoulder line—and press the hips only once you lie still.",
         "targets_outcome": "Mounted Crucifix/Top"
       },
       {
         "counter": "Rolling toward the attacker to invert the position",
         "effectiveness": "Medium",
-        "your_response": "If they roll into you as you go belly down, follow the roll and transition to a standard supine armbar. Their roll actually helps seat the arm deeper into your hip crease for the finish.",
+        "your_response": "If they roll into you as you go belly down, follow the roll and transition to a standard supine armbar. Do not press while they roll: the roll loads the elbow by itself. Finish slowly once you both lie still.",
         "targets_outcome": "game-over"
       },
       {
         "counter": "Grip fighting the wrist to prevent extension",
         "effectiveness": "Low",
-        "your_response": "From belly down with full hip pressure, their grip strength cannot overcome your hip extension force. Peel their grip by pulling toward their pinky finger side, or simply press your hips through the grip—the mechanical advantage overwhelms wrist grips.",
+        "your_response": "From belly down with full hip pressure, their grip strength cannot overcome your hip extension force. Peel their grip by pulling toward their pinky finger side, or keep a slow, steady pressure until it opens, and stop the moment it does.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -364,7 +364,7 @@
       },
       {
         "question": "What grip break beats clasped hands in the belly down armbar from mounted crucifix?",
-        "answer": "From belly down, grip break by peeling toward the pinky-finger side of their clasped hands while simultaneously driving your hips down. The hip extension force applied through your pelvic fulcrum far exceeds their grip strength, especially when directed against the weakest axis of their clasp. Alternatively, maintain position and apply slow, progressive pressure—their grip will fatigue before your hip drive does. Avoid jerking or explosive breaks, which risk sudden uncontrolled hyperextension once the grip fails.",
+        "answer": "From belly down, grip break by peeling toward the pinky-finger side of their clasped hands while simultaneously driving your hips down. The hip extension force applied through your pelvic fulcrum far exceeds their grip strength, especially when directed against the weakest axis of their clasp. Alternatively, maintain position and apply slow, progressive pressure—their grip will fatigue before your hip drive does. Avoid jerking or explosive breaks, which risk sudden uncontrolled hyperextension once the grip fails: the moment the hands come apart, stop pressing.",
         "safety_critical": false,
         "answer_line": "Peel pinky-side, drive hips down",
         "distractors": {
@@ -424,7 +424,7 @@
       },
       {
         "question": "In competition, what finishing strategy best lands the belly down armbar from mounted crucifix?",
-        "answer": "Set up the belly down armbar by first threatening chokes from the crucifix, forcing the opponent to extend their arms defensively. When the arm extends, immediately secure the wrist and begin the rotation. Execute the rotation at full speed since the opponent is already committed to choke defense. Once belly down, apply pressure progressively but without hesitation—competition opponents will attempt multiple escapes in rapid succession. Maintain wide base throughout and be prepared to transition to standard armbar if they roll into you, turning their escape into a second submission opportunity.",
+        "answer": "Set up the belly down armbar by first threatening chokes from the crucifix, forcing the opponent to extend their arms defensively. When the arm extends, immediately secure the wrist and begin the rotation. Rotate without delay since the opponent is already committed to choke defense, but never drop onto the elbow. Once belly down, press as slowly as in training and stop when the arm is straight. Maintain wide base throughout and be prepared to transition to standard armbar if they roll into you, turning their escape into a second submission opportunity.",
         "safety_critical": false,
         "answer_line": "Threaten choke, catch extended arm",
         "distractors": {
@@ -561,7 +561,7 @@
       },
       {
         "question": "What is the safest way to tap to the belly down armbar from mounted crucifix?",
-        "answer": "Tap early and clearly using multiple signals simultaneously. Verbal tap loudly saying 'tap' because your hands may be trapped or obscured in the prone position. Simultaneously tap with your free hand on the attacker, the mat, or your own body. Use foot taps on the mat with either leg as an additional signal. In the belly down position, the mechanical advantage is enormous and damage occurs quickly—tap at the first sign of significant extension pressure rather than attempting to tough it out. There is no shame in tapping to a fully locked submission.",
+        "answer": "Tap early and clearly using multiple signals simultaneously. Verbal tap loudly saying 'tap' because your hands may be trapped or obscured in the prone position. Simultaneously tap with your free hand on the attacker, the mat, or your own body. Use foot taps on the mat with either leg as an additional signal. In the belly down position, the mechanical advantage is enormous and damage occurs quickly—tap at the first sign of any extension pressure rather than attempting to tough it out. There is no shame in tapping to a fully locked submission.",
         "safety_critical": true,
         "answer_line": "Tap early with multiple signals",
         "distractors": {

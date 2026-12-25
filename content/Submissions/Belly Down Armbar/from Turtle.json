@@ -203,7 +203,7 @@
       {
         "step_number": 7,
         "action": "Execute controlled extension finish",
-        "description": "Arch your back slowly while simultaneously pulling the wrist toward your chest, generating progressive hyperextension pressure across the opponent's elbow joint. Your body weight pressing down through the arm combines with the arch to create overwhelming force with minimal muscular effort. Apply it gradually over several seconds, and when the arm is straight, hold there and wait for the tap.",
+        "description": "Arch your back slowly while simultaneously pulling the wrist toward your chest, generating progressive hyperextension pressure across the opponent's elbow joint. Your body weight pressing down through the arm combines with the arch to create overwhelming force with minimal muscular effort. Apply it gradually over several seconds, and when the arm is straight or gives no more before that, hold there and wait for the tap.",
         "timing": "2-4 seconds (progressive application)"
       }
     ],
@@ -491,7 +491,7 @@
       },
       {
         "action": "Turn toward the trapped arm and bridge explosively into the attacker to disrupt the prone base and create a scramble",
-        "when_to_use": "When the belly-down position is already established and prevention is no longer possible — this is the last-resort escape",
+        "when_to_use": "When the belly-down position is established but your elbow is still bent; once the arm is straight, do not turn or bridge: tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You disrupt the attacker's prone base and create enough space to retract the arm or recover to closed guard as they lose the finishing angle",
         "risk": "The turn can expose your arm to additional extension pressure if not executed with proper timing and commitment"
@@ -509,7 +509,7 @@
       },
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "If caught in the belly-down position, turn toward the trapped arm and bridge explosively into the attacker to disrupt their prone base, creating enough space to retract the arm and recover to closed guard"
+        "how": "If caught in the belly-down position with your elbow still bent, turn toward the trapped arm and bridge explosively into the attacker to disrupt their prone base, creating enough space to retract the arm and recover to closed guard"
       }
     ],
     "common_errors": [
@@ -597,7 +597,7 @@
       },
       {
         "question": "Why does stacking fail against the belly down armbar, and what should you do instead?",
-        "answer": "Stacking works against the standard supine armbar because it disrupts the attacker's hip bridge and finishing angle when they are face-up. In the belly-down position, the attacker's weight already drives downward with gravity, so driving forward into them actually increases compression on your trapped arm rather than relieving it. Instead, turn toward your trapped arm and bridge laterally or roll into the attacker to disrupt their prone alignment. The effective defensive movement is rotational, aimed at breaking the angle between their hips and your elbow, not linear forward pressure.",
+        "answer": "Stacking works against the standard supine armbar because it disrupts the attacker's hip bridge and finishing angle when they are face-up. In the belly-down position, the attacker's weight already drives downward with gravity, so driving forward into them actually increases compression on your trapped arm rather than relieving it. Instead, turn toward your trapped arm and bridge laterally or roll into the attacker to disrupt their prone alignment. This works only while your elbow is still bent. Once the arm is straight, do not turn or bridge against it: tap.",
         "safety_critical": false,
         "answer_line": "Turn and bridge toward the arm",
         "distractors": {
