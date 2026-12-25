@@ -212,8 +212,8 @@
       },
       {
         "step_number": 7,
-        "action": "Adjust angle and maintain pressure until tap",
-        "description": "If the initial squeeze does not produce a tap, micro-adjust by angling your body slightly to one side to increase unilateral carotid pressure. Pull the opponent's body tighter against yours by engaging your hooks and arching your back slightly. Monitor for tap signals constantly. If the opponent's defense creates space in the figure-four, re-tighten by pulling elbows closer together and re-expanding the chest. Release immediately upon any tap signal, and at once if they go limp.",
+        "action": "Adjust the angle, then hold for the tap",
+        "description": "If they are still fighting after the first squeeze, one side of the neck is not closed: micro-adjust by angling your body slightly to that side. Pull the opponent's body tighter against yours by engaging your hooks and arching your back slightly. Monitor for tap signals constantly. If the opponent's defense creates space in the figure-four, re-tighten by pulling elbows closer together and re-expanding the chest. Once both sides are closed, hold the squeeze and add nothing. Release immediately upon any tap signal, and at once if they go limp or quiet.",
         "timing": "Continuous until tap or release"
       }
     ],

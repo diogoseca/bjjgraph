@@ -207,13 +207,13 @@
       {
         "step_number": 6,
         "action": "Apply finishing squeeze with controlled arch",
-        "description": "Lift your choking forearm upward toward the ceiling while simultaneously pulling the opponent's head down with your clasped hands. Create a shearing force where your forearm drives into the near-side carotid while the trapped arm and shoulder compress the far side. Arch your back slightly to add your core and lat muscles to the compression chain.",
+        "description": "Lift your choking forearm upward toward the ceiling while simultaneously pulling the opponent's head down with your clasped hands. Create a shearing force where your forearm drives into the near-side carotid while the trapped arm and shoulder compress the far side. Arch your back slightly to add your core and lat muscles to the compression chain. When the neck is closed on both sides, do not lift or arch any further.",
         "timing": "3-5 seconds of progressive, controlled application"
       },
       {
         "step_number": 7,
         "action": "Maintain and monitor for tap",
-        "description": "Hold the finishing pressure steady without jerking or pulsing. Monitor your opponent constantly for tap signals including hand taps, foot taps, verbal submission, or going limp. The arm-in variation can produce unconsciousness rapidly due to bilateral carotid compression. Release immediately upon any signal and check your partner's responsiveness.",
+        "description": "Hold the finishing pressure steady without jerking, pulsing or adding to it. Monitor your opponent constantly for tap signals including hand taps, foot taps, verbal submission, going limp or going quiet. The arm-in variation can produce unconsciousness rapidly due to bilateral carotid compression. Release immediately upon any signal and check your partner's responsiveness.",
         "timing": "Ongoing until tap or release"
       }
     ],
@@ -233,7 +233,7 @@
       {
         "counter": "Hand fighting with free arm to peel grip or extract head",
         "effectiveness": "Medium",
-        "your_response": "Clasp your grip tighter and tuck your elbows closer to your body to protect the grip. If they target your locking hand, switch grip configurations from gable to S-grip or palm-to-palm to make peeling more difficult. Increase finishing pressure while they invest energy in hand fighting rather than positional escape.",
+        "your_response": "Clasp your grip tighter and tuck your elbows closer to your body to protect the grip. If they target your locking hand, switch grip configurations from gable to S-grip or palm-to-palm to make peeling more difficult. Go on closing the choke slowly while they invest energy in hand fighting rather than positional escape.",
         "targets_outcome": "Guillotine Control/Top"
       },
       {
@@ -252,7 +252,7 @@
       {
         "error": "Gripping too shallow with forearm across chin or face rather than deep against the neck",
         "consequence": "No vascular compression occurs, opponent experiences pain but not submission threat, extended stalling while opponent works escape",
-        "correction": "Ensure blade of forearm crosses directly over the trachea and near-side carotid. Re-enter the grip deeper if needed by momentarily adjusting hand position and sliding the wrist bone into the throat notch."
+        "correction": "Bring the blade of the forearm past the windpipe onto the side of the neck, over the near-side carotid. Re-enter the grip deeper if needed by momentarily adjusting hand position and sliding the wrist past the throat, never with the bone on the windpipe."
       },
       {
         "error": "Pulling straight backward on the head instead of using angular compression",
@@ -272,7 +272,7 @@
       {
         "error": "Neglecting to monitor for tap signals during the finish",
         "consequence": "Opponent loses consciousness because the arm-in variation compresses both carotids simultaneously, causing rapid blood flow restriction. Serious safety concern.",
-        "correction": "Maintain constant awareness of all tap signals. Apply pressure progressively and pause momentarily if you feel opponent go limp. The arm-in guillotine can render someone unconscious in under 5 seconds of full compression."
+        "correction": "Maintain constant awareness of all tap signals. Apply pressure progressively and release at once if you feel the opponent go limp. The arm-in guillotine can render someone unconscious in under 5 seconds of full compression."
       }
     ],
     "training_progressions": [
@@ -331,7 +331,7 @@
       },
       {
         "question": "Arm-In Guillotine: what physical signs show they are close to tapping?",
-        "answer": "Signs include rapid facial color change (reddening then potential purple discoloration), increased desperation in escape attempts, weakening of defensive hand fighting, audible breathing changes or gurgling sounds, and involuntary body tension followed by sudden relaxation. The most critical sign is the opponent going limp, which indicates loss of consciousness rather than a tap. Release immediately if you observe any sudden change in muscle tone or responsiveness.",
+        "answer": "The signs are a face that reddens and escape attempts that turn frantic: hold the pressure, add nothing and wait for the tap. Purple color, hand fighting that weakens, gurgling, or a body that tenses and then relaxes come later: they are passing out, so let go at once, without waiting for a tap. The most critical sign is the opponent going limp, which indicates loss of consciousness rather than a tap. Release immediately if you observe any sudden change in muscle tone or responsiveness.",
         "safety_critical": true,
         "answer_line": "Face reddening, frantic escapes",
         "distractors": {
@@ -377,7 +377,7 @@
       },
       {
         "question": "What is the most common error that prevents finishing the arm-in guillotine from guillotine control?",
-        "answer": "The most common error is gripping too shallow with the forearm positioned across the chin or jaw rather than deep against the neck structures. This produces pain and discomfort but no vascular compression, allowing the opponent to defend indefinitely. The correction is to ensure your wrist blade crosses directly over the trachea and near-side carotid artery by sliding the grip deeper before clasping your hands. If the grip is too shallow, momentarily adjust by releasing and re-entering deeper rather than forcing a finish from a poor position.",
+        "answer": "The most common error is gripping too shallow with the forearm positioned across the chin or jaw rather than deep against the neck structures. This produces pain and discomfort but no vascular compression, allowing the opponent to defend indefinitely. The correction is to ensure your wrist blade goes past the windpipe and lies on the near-side carotid artery, by sliding the grip deeper before clasping your hands. If the grip is too shallow, momentarily adjust by releasing and re-entering deeper rather than forcing a finish from a poor position.",
         "safety_critical": false,
         "answer_line": "Grip too shallow, on chin not neck",
         "distractors": {
@@ -392,7 +392,7 @@
       },
       {
         "question": "Arm-In Guillotine, finishing: when is their escape hardest?",
-        "answer": "Escape becomes extremely difficult once the attacker has closed all gaps between the choking arm and torso, established the body angle toward the choking side, and engaged hip pressure forward. At this point the defender has no arm to hand fight, limited posturing ability, and the compression is structural rather than muscular. The critical threshold is when the attacker's forearm blade seats fully against the carotid and the angle eliminates any slack in the choking loop—from this point, even small increases in pressure produce submission.",
+        "answer": "Escape becomes extremely difficult once the attacker has closed all gaps between the choking arm and torso, established the body angle toward the choking side, and engaged hip pressure forward. At this point the defender has no arm to hand fight, limited posturing ability, and the compression is structural rather than muscular. The critical threshold is when the attacker's forearm blade seats fully against the carotid and the angle eliminates any slack in the choking loop—from this point, a small, slow squeeze closes the choke; hold it there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Gaps closed, angle set, hips in",
         "distractors": {
@@ -440,7 +440,7 @@
       },
       {
         "question": "Their trapped arm starts sliding out of your arm-in guillotine from guillotine control—what now?",
-        "answer": "Immediately squeeze your choking elbow tighter against your ribs and close any gap that is allowing the arm to escape. If the arm is nearly free, you have two options: accelerate the finish with increased hip pressure and squeeze before they fully extract the arm, or allow the arm to exit and immediately transition to a standard guillotine or high elbow guillotine variation that may be higher percentage without the arm inside. Do not chase the trapped arm at the expense of losing your overall grip position.",
+        "answer": "Immediately squeeze your choking elbow tighter against your ribs and close any gap that is allowing the arm to escape. If the arm is nearly free, you have two options: finish only if both sides of the neck are closed already, with the same slow squeeze, or allow the arm to exit and immediately transition to a standard guillotine or high elbow guillotine variation that may be higher percentage without the arm inside. Do not chase the trapped arm at the expense of losing your overall grip position.",
         "safety_critical": false,
         "answer_line": "Squeeze choke elbow tight to ribs",
         "distractors": {
@@ -505,7 +505,7 @@
         "when_to_use": "When the attacker is attempting to finish and you cannot posture up or break the grip, as a last-resort defensive measure",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Stacking pressure relieves the choking angle, and the forward drive can lead to passing the attacker's guard or forcing them to release to avoid being flattened",
-        "risk": "If the attacker maintains top position and adjusts angle, the forward drive can increase choking pressure. Must be committed and explosive to succeed."
+        "risk": "If the attacker maintains top position and adjusts angle, the forward drive can increase choking pressure. One committed try: if the pressure does not ease at once, tap."
       }
     ],
     "escape_paths": [
@@ -516,7 +516,7 @@
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Drive forward explosively while turning toward the trapped arm side to relieve choke pressure. Stack the attacker and use the forward momentum to pass their legs and establish top position, forcing them to release the grip or end up in a compromised closed guard bottom."
+        "how": "Before the choke is sealed, drive forward while turning toward the trapped arm side. Stack the attacker and use the forward momentum to pass their legs and establish top position, forcing them to release the grip or end up in a compromised closed guard bottom."
       },
       {
         "outcome": "Guillotine Control/Top",
@@ -542,7 +542,7 @@
       {
         "error": "Failing to tuck chin toward the trapped arm side",
         "consequence": "Exposed neck provides maximum surface area for carotid compression, dramatically accelerating the effectiveness of the choke and reducing your available response time",
-        "correction": "Immediately tuck your chin firmly toward the shoulder of your trapped arm. This reduces the compression surface, buys additional seconds of consciousness, and makes it harder for the attacker to seat their wrist blade against the carotid."
+        "correction": "Immediately tuck your chin firmly toward the shoulder of your trapped arm. This reduces the compression surface, buys you time for one escape, and makes it harder for the attacker to seat their wrist blade against the carotid."
       }
     ],
     "flashcards": [
@@ -594,7 +594,7 @@
       },
       {
         "question": "Your arm is trapped in the guillotine from guillotine control and pressure builds—what now?",
-        "answer": "Immediately tuck your chin hard toward the trapped arm shoulder to reduce compression surface. Simultaneously post your free hand on the opponent's hip and drive upward to create posture while turning your entire body toward the trapped arm side. This rotational movement creates an angle where the trapped arm can begin sliding free along your neck. If posturing fails, commit to driving forward to stack the attacker and relieve the choking angle. Do not waste time on half-measures—choose your escape path and commit fully.",
+        "answer": "Immediately tuck your chin hard toward the trapped arm shoulder to reduce compression surface. Simultaneously post your free hand on the opponent's hip and drive upward to create posture while turning your entire body toward the trapped arm side. This rotational movement creates an angle where the trapped arm can begin sliding free along your neck. If posturing fails, commit to driving forward to stack the attacker and relieve the choking angle. Do not waste time on half-measures—choose your escape path and commit fully. If the pressure on both sides of your neck does not ease at once, tap.",
         "safety_critical": false,
         "answer_line": "Tuck chin, turn and post to escape",
         "distractors": {

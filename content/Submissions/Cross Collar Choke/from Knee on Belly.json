@@ -130,7 +130,7 @@
     },
     {
       "variation_name": "Drop-and-Finish Variation",
-      "description": "Set both collar grips from KOB with rapid sequencing, then immediately drop your full weight into low side control to finish. This explosive variation sacrifices the slow pressure build for speed and surprise, catching opponents who expect more time to mount their defense.",
+      "description": "Set both collar grips from KOB with rapid sequencing, then drop into low side control to finish. Only the grips are fast here, catching opponents who expect more time to mount their defense: land without pulling on the collar, then build the choke as slowly as always.",
       "when_to_use": "Against experienced defenders who are quick to strip grips—speed compensates for the shorter pressure window"
     }
   ],
@@ -194,7 +194,7 @@
         "step_number": 7,
         "action": "Maintain and Finish",
         "description": "Hold the choking position with consistent pressure while monitoring the opponent for tap signals. Keep your weight distributed across their chest to prevent bridging or rolling escapes. If the opponent attempts to turn away, follow their movement while maintaining grip tension. Remain vigilant for verbal taps, physical taps, or signs of unconsciousness and release immediately upon any submission signal.",
-        "timing": "Hold until tap—typically 3-8 seconds from full application"
+        "timing": "Typically 3-8 seconds from full application to the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -497,7 +497,7 @@
       },
       {
         "action": "Sit-up and close distance to deny choking leverage while pulling attacker into closed guard",
-        "when_to_use": "When both grips are already established and escape from the choke position is unlikely—closing distance prevents the drop finish",
+        "when_to_use": "As the second grip closes, before the choke is sealed: one try—closing distance prevents the drop finish. Once it presses on both sides of your neck, tap",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Pulls attacker into closed guard where cross collar choke finishing leverage is significantly reduced",
         "risk": "Requires significant core strength against KOB pressure and may expose you to the attacker using the grips to push you back down"

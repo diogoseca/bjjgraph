@@ -22,7 +22,7 @@
     "gi": 62,
     "nogi": 62
   },
-  "summary": "The Arm Triangle from Ushiro Kesa Gatame is a head-and-arm blood choke that exploits the reverse scarf hold's natural far-arm isolation, driving the opponent's trapped arm across their neck so their own shoulder and your forearm compress both carotid arteries until they tap.",
+  "summary": "The Arm Triangle from Ushiro Kesa Gatame is a head-and-arm blood choke that exploits the reverse scarf hold's natural far-arm isolation, driving the opponent's trapped arm across their neck so their own shoulder and your forearm close both sides of the neck.",
   "overview": "The Arm Triangle from Ushiro Kesa Gatame exploits the inherent arm-isolating properties of the reverse scarf hold to create one of the most natural and high-percentage arm triangle entries available. In Ushiro Kesa Gatame, the top player already controls the opponent's far arm under their armpit as a fundamental aspect of the position. This means the most difficult component of any arm triangle attack — trapping the opponent's arm against their own neck — is largely accomplished before the submission attempt even begins.\n\nThe finishing mechanics follow the classic arm triangle pattern: the opponent's trapped shoulder compresses one carotid artery while the attacker's forearm blade crosses behind the neck to compress the other. What distinguishes this entry is the smooth transition from pin control to submission threat. The attacker drives the already-isolated far arm across the opponent's neck, threads their choking arm behind the head, and locks a figure-four or gable grip. Walking to a perpendicular side control angle, combined with dropping the near hip and driving chest-to-chest compression, creates the bilateral carotid restriction that forces the tap.\n\nStrategically, this submission punishes opponents who remain passive under the Ushiro Kesa Gatame pin. Practitioners who focus exclusively on surviving chest pressure without addressing their far arm position become prime targets. The arm triangle from Ushiro Kesa Gatame is particularly effective in no-gi grappling where direct pressure and arm isolation mechanics are amplified. It chains naturally with Americana and Kimura attacks from the same position, creating a submission cycle that forces the opponent to defend multiple threats simultaneously.",
   "safety_considerations": {
     "injury_risks": [
@@ -206,7 +206,7 @@
       {
         "step_number": 7,
         "action": "Apply progressive squeeze",
-        "description": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other carotid from behind the neck. Apply slow, steady, progressive pressure over three to five seconds rather than explosive squeezing. Wait for the tap signal as the bilateral carotid compression restricts blood flow to the brain.",
+        "description": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other carotid from behind the neck. Apply slow, steady, progressive pressure over three to five seconds rather than explosive squeezing. Then hold the squeeze as it is: it already restricts the blood flow to the brain, and more is not needed. When the tap comes, or if they go limp or quiet before it, open your arms at once and take your weight off their shoulder.",
         "timing": "3-8 seconds to finish"
       }
     ],
@@ -373,7 +373,7 @@
       },
       {
         "question": "The arm triangle is locked but they won't tap—what is likely wrong with your finishing mechanics?",
-        "answer": "The most common issue is insufficient walking to the perpendicular angle, meaning your body is still partially in the Ushiro Kesa Gatame configuration rather than fully perpendicular. The second possibility is that your head is too high, creating a gap on the far side that allows the opponent to relieve pressure by turning their head. The third cause is squeezing with arms instead of using chest expansion and hip pressure. Check your angle first, drop your head to the mat, then focus on expanding your chest rather than clenching your arms harder.",
+        "answer": "If they have stopped fighting, let go at once and check that they respond. If they still fight, the most common issue is insufficient walking to the perpendicular angle, meaning your body is still partially in the Ushiro Kesa Gatame configuration rather than fully perpendicular. The second possibility is that your head is too high, creating a gap on the far side that allows the opponent to relieve pressure by turning their head. The third cause is squeezing with arms instead of using chest expansion and hip pressure. Check your angle first, drop your head to the mat, then focus on expanding your chest rather than clenching your arms harder.",
         "safety_critical": false,
         "answer_line": "Not perpendicular, head too high",
         "distractors": {
@@ -388,7 +388,7 @@
       },
       {
         "question": "What shows your opponent is past escaping the arm triangle from Ushiro Kesa Gatame?",
-        "answer": "The choke is past the escape threshold when: your hip is dropped to the mat with your head sealed on the far side, the opponent's trapped shoulder bone is pressing firmly into their carotid with zero space between your chest and their body, the opponent cannot create any frame with their free hand against your hips or shoulders, and their bridge attempts generate no meaningful movement. Their face will begin changing color as blood flow restricts, and their defensive movements become weaker and less coordinated within seconds.",
+        "answer": "The choke is past the escape threshold when: your hip is dropped to the mat with your head sealed on the far side, the opponent's trapped shoulder bone is pressing firmly into their carotid with zero space between your chest and their body, the opponent cannot create any frame with their free hand against your hips or shoulders, and their bridge attempts generate no meaningful movement. Their face will begin changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out.",
         "safety_critical": false,
         "answer_line": "Hip down, head sealed, no frames",
         "distractors": {
@@ -433,7 +433,7 @@
       },
       {
         "question": "With under 30 seconds left, how do you speed up the arm triangle from Ushiro Kesa Gatame?",
-        "answer": "Compress the setup phases by simultaneously driving the arm across the neck and threading behind the head in one fluid motion rather than sequential steps. Skip the deliberate walk-around and instead jump directly to the perpendicular angle while locking the grip. Drop your hip and head immediately upon gripping rather than settling incrementally. Apply maximum chest compression from the start rather than building progressively. Accept higher risk of losing position in exchange for a faster finish window. The key is pre-committing to the finish rather than maintaining the option to return to the pin.",
+        "answer": "Compress the setup phases by simultaneously driving the arm across the neck and threading behind the head in one fluid motion rather than sequential steps. Skip the deliberate walk-around and instead jump directly to the perpendicular angle while locking the grip. Drop your hip and head immediately upon gripping rather than settling incrementally. Only the setup gets faster: build the chest compression as slowly as ever, and hold it once the neck is closed. Accept higher risk of losing position in exchange for a faster finish window. The key is pre-committing to the finish rather than maintaining the option to return to the pin.",
         "safety_critical": false,
         "answer_line": "Fuse the steps, commit to angle",
         "distractors": {

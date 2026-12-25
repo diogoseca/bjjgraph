@@ -233,7 +233,7 @@
       {
         "error": "Extending explosively without progressive pressure application",
         "consequence": "Risk of neck injury to training partner and potential jaw or TMJ damage from rapid force application before the opponent can recognize and signal a tap",
-        "correction": "Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until you feel the opponent tap or the choke is clearly engaged."
+        "correction": "Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until both sides of the neck are closed; then hold there, add nothing and wait for the tap."
       },
       {
         "error": "Failing to secure the pants grip before beginning the extension",
@@ -291,9 +291,9 @@
       },
       {
         "question": "What physical indicators tell you the choke is properly applied and approaching the breaking point?",
-        "answer": "The opponent's defensive movements become less coordinated and their grip strength diminishes noticeably. You may feel their body relax incrementally as blood flow restriction takes effect. Their grip-fighting hands slow down or drop away from your collar grip. Skin color changes, particularly reddening of the face and ears, indicate carotid compression is effective. Any loss of resistance requires immediate release and consciousness check.",
+        "answer": "The collar lies tight on both sides of the neck with no slack left, and the face and ears redden. Hold there, add nothing and wait for the tap. If their grip weakens, their hands slow down or drop away, or their body relaxes, let go at once and check that they respond: they are passing out.",
         "safety_critical": true,
-        "answer_line": "Grip fades, face reddens",
+        "answer_line": "No slack left, face reddens",
         "distractors": {
           "plausible": [
             "Faster grip-fighting motions",
@@ -455,7 +455,7 @@
       "Tuck your chin tightly to your chest and turn your face toward the non-choking side to create a structural barrier against the collar feed",
       "Control the attacker's choking wrist or sleeve with your free hand using a two-on-one grip to prevent the collar from threading deeper",
       "Create rotation toward the collar grip side to reduce the extension angle and prevent the attacker from achieving full bow and arrow leverage",
-      "Manage breathing and stay calm despite restricted airway - panicked explosive movements accelerate oxygen depletion and expose you to the finish",
+      "Breathe and stay calm while the grips are not both set yet - panicked explosive movements tire you and expose you to the finish",
       "Recognize that the pants grip establishment is the final defensive window - once both grips are set, tap immediately rather than risk unconsciousness"
     ],
     "recognition_cues": [
@@ -482,7 +482,7 @@
       },
       {
         "action": "Roll toward the collar grip side to reduce extension leverage and work toward guard recovery",
-        "when_to_use": "When the collar grip is already established and the attacker begins the extension finish - this is a last-resort escape when grip fighting has failed",
+        "when_to_use": "When the collar grip is already in but the leg is not held yet - a last-resort escape when grip fighting has failed; once both grips are set, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Reduces the choking pressure by shortening the extension distance and may allow you to invert and recover to closed guard or half guard",
         "risk": "If the roll is incomplete, the attacker follows and may finish from an even more dominant angle with the collar grip still intact"
@@ -490,13 +490,13 @@
     ],
     "escape_paths": [
       "Strip the collar grip with two-on-one defense and return to rear triangle survival position with active hand fighting to prevent re-establishment",
-      "Roll toward the collar grip side during the extension phase while controlling the attacker's wrist to prevent re-gripping, working to recover closed guard",
+      "Roll toward the collar grip side before the extension begins, while controlling the attacker's wrist to prevent re-gripping, working to recover closed guard",
       "Extract the trapped arm from the triangle structure to eliminate both the positional control and the collar choke threat simultaneously"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Roll toward the collar grip side during the extension phase to reduce leverage, continue the rotation to invert under the attacker, and use the momentum to recover closed guard with your legs around their waist"
+        "how": "Roll toward the collar grip side before the extension begins, to reduce leverage, continue the rotation to invert under the attacker, and use the momentum to recover closed guard with your legs around their waist"
       },
       {
         "outcome": "Rear Triangle/Top",
@@ -573,7 +573,7 @@
       },
       {
         "question": "What escape from a partial bow and arrow gives the best chance of reaching closed guard?",
-        "answer": "Roll toward the collar grip side while controlling the attacker's collar wrist with your free hand to prevent them from maintaining tension. Use the rolling momentum to invert under the attacker and work your legs around their waist to establish closed guard. This must be timed during the extension phase when the attacker is committing their weight backward, making it harder for them to follow your rotation forward.",
+        "answer": "Roll toward the collar grip side while controlling the attacker's collar wrist with your free hand to prevent them from maintaining tension. Use the rolling momentum to invert under the attacker and work your legs around their waist to establish closed guard. Do it before the extension, while they are still reaching for the leg. Once both grips are set and they stretch you, tap: rolling then pulls the collar tighter.",
         "safety_critical": false,
         "answer_line": "Roll toward grip, invert to guard",
         "distractors": {

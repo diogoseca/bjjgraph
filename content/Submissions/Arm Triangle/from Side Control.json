@@ -210,7 +210,7 @@
       {
         "step_number": 7,
         "action": "Apply progressive chest compression",
-        "description": "Expand your chest outward while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. The choke should tighten incrementally with each breath you take. Wait for the tap signal as blood flow restricts. Maintain the position patiently without rushing.",
+        "description": "Expand your chest outward while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Let the choke tighten little by little with your breath only until both sides of the neck are closed. Then keep your chest at that depth and wait for the tap signal. Release at once when it comes, or if their body goes slack or they go quiet.",
         "timing": "3-8 seconds to achieve the tap"
       }
     ],
@@ -313,9 +313,9 @@
       },
       {
         "question": "Arm Triangle locked: what shows they are past the point of escape?",
-        "answer": "The choke is properly locked when the opponent's trapped shoulder bone is pressing firmly into their own neck with zero space between your chest and their body, your hip is dropped to the mat on the trapped-arm side, and your head is sealed to the mat on the far side. The opponent has passed the point of no escape when they cannot create any frame with their free hand, cannot generate an effective bridge, and their defensive movements become visibly weaker and less coordinated. Facial color changes indicate the blood restriction is taking effect.",
+        "answer": "The choke is properly locked when the opponent's trapped shoulder bone is pressing firmly into their own neck with zero space between your chest and their body, your hip is dropped to the mat on the trapped-arm side, and your head is sealed to the mat on the far side. The opponent has passed the point of no escape when they cannot create any frame with their free hand and cannot generate an effective bridge. If their movements become weak and uncoordinated, let go at once: they are passing out. Facial color changes indicate the blood restriction is taking effect.",
         "safety_critical": false,
-        "answer_line": "No frame, no bridge, fading fight",
+        "answer_line": "No frame, no bridge, no space left",
         "distractors": {
           "plausible": [
             "Loud breathing under pressure",
@@ -425,7 +425,7 @@
       },
       {
         "question": "Arm Triangle: what sets a true choke apart from a neck crank?",
-        "answer": "A proper arm triangle compresses both carotid arteries bilaterally, restricting blood flow to the brain. A neck crank applies twisting or bending force to the cervical spine without effective arterial compression. The key difference is the finishing angle: when the attacker is perpendicular to the opponent with chest directly over the face and the opponent's shoulder loaded against their own carotid, the choke compresses arteries. When the angle is off or the attacker squeezes from a parallel position, the force goes into the neck structure rather than the arteries. The test is whether the opponent feels lightheaded rather than neck pain.",
+        "answer": "A proper arm triangle compresses both carotid arteries bilaterally, restricting blood flow to the brain. A neck crank applies twisting or bending force to the cervical spine without effective arterial compression. The key difference is the finishing angle: when the attacker is perpendicular to the opponent with chest directly over the face and the opponent's shoulder loaded against their own carotid, the choke compresses arteries. When the angle is off or the attacker squeezes from a parallel position, the force goes into the neck structure rather than the arteries. The test is where they feel it: even pressure on both sides of the neck, no pain in the spine.",
         "safety_critical": true,
         "answer_line": "Compress both carotid arteries",
         "distractors": {

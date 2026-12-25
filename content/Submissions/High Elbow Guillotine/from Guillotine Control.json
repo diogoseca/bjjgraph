@@ -125,7 +125,7 @@
     },
     {
       "variation_name": "Standing high elbow guillotine drop",
-      "description": "From standing guillotine control, elevate the elbow to the ceiling position and sit back to closed guard, using the fall and hip extension to generate finishing pressure. The momentum of the sit-back amplifies the choke tightening.",
+      "description": "From standing guillotine control, elevate the elbow to the ceiling position and sit back to closed guard under control. Do not squeeze while you sit: their neck comes down with you and the choke tightens by itself. Finish slowly once you both lie still.",
       "when_to_use": "When you have the guillotine secured standing and the opponent is defending the standard finish by keeping their hips low and base wide"
     }
   ],
@@ -208,13 +208,13 @@
       {
         "step_number": 6,
         "action": "Squeeze and contract",
-        "description": "With the elbow at maximum height, contract both arms and pull the opponent's head tightly into your chest while maintaining hip extension. The finish should produce rapid bilateral carotid occlusion—watch for tap signals within three to five seconds of full application.",
+        "description": "With the elbow at maximum height, contract both arms and pull the opponent's head tightly into your chest while maintaining hip extension. The finish should produce rapid bilateral carotid occlusion—watch for tap signals within three to five seconds of full application. As soon as it is closed, keep your elbow at that height and pull no harder. Let go at once at the tap, or if they go limp or quiet.",
         "timing": "3-5 seconds progressive application"
       },
       {
         "step_number": 7,
         "action": "Micro-adjust angle if resisted",
-        "description": "If the opponent survives the initial squeeze, walk your hips slightly toward the choking side to increase the lever arm, or switch between marcelotine and standard high elbow grips. Small rotational adjustments of the forearm often find the artery when the initial angle is slightly off.",
+        "description": "If the opponent is still fighting after the first squeeze, the choke is not closed yet: walk your hips slightly toward the choking side to increase the lever arm, or switch between marcelotine and standard high elbow grips. Small rotational adjustments of the forearm often find the artery when the initial angle is slightly off. If they no longer move, adjust nothing: let go and check that they respond.",
         "timing": "2-3 seconds"
       }
     ],
@@ -346,9 +346,9 @@
       },
       {
         "question": "Which signs show the high elbow choke is set and escape is nearly impossible?",
-        "answer": "Key indicators include the opponent's hand fighting becoming weaker or less coordinated, a visible color change in the face (reddening or darkening), the opponent's breathing becoming labored or producing gurgling sounds, and the cessation of active escape attempts replaced by static tension. The point of no escape occurs when the elbow reaches full ceiling height with zero gap between forearm and neck—at this point even releasing one hand from the grip maintains enough compression to produce unconsciousness.",
+        "answer": "The sign is the position, not the partner. If their hand fighting weakens, they gurgle or they stop trying to escape, let go at once: they are passing out. The point of no escape occurs when the elbow reaches full ceiling height with zero gap between forearm and neck—at this point the choke holds with very little force, so add nothing and wait for the tap.",
         "safety_critical": true,
-        "answer_line": "Defense fades, face darkens",
+        "answer_line": "Elbow at full height, no gap left",
         "distractors": {
           "plausible": [
             "Loud gasping proves it's not on",
@@ -391,7 +391,7 @@
       },
       {
         "question": "They start passing while you hold the guillotine grip: what do you do and why?",
-        "answer": "You must either finish the submission immediately before they consolidate the pass, or release the grip and address the guard pass with standard retention. Holding the guillotine grip while the opponent passes to side control exposes you to the Von Flue choke, where their shoulder pressure on your neck reverses the submission. The decision depends on how deep and tight your choke is—if the elbow is fully elevated and compression is bilateral, you can finish through the pass; if the grip is compromised, release immediately.",
+        "answer": "You must either finish the submission immediately before they consolidate the pass, or release the grip and address the guard pass with standard retention. Holding the guillotine grip while the opponent passes to side control exposes you to the Von Flue choke, where their shoulder pressure on your neck reverses the submission. The decision depends on how deep and tight your choke is—if the elbow is fully elevated and compression is bilateral, you can finish through the pass, as slowly as always; if the grip is compromised, release immediately.",
         "safety_critical": false,
         "answer_line": "Finish fast or let the grip go",
         "distractors": {
@@ -467,10 +467,10 @@
       },
       {
         "action": "Turn into the choking arm and drive shoulder across to reduce bilateral compression",
-        "when_to_use": "When the elbow is already elevated and posture recovery is not immediately possible, as a survival tactic to buy time",
+        "when_to_use": "As soon as the elbow comes up and you cannot posture, before the choke is sealed: one try. Once it is sealed, tap",
         "targets_outcome": "Guillotine Control/Top",
         "if_successful": "Reduces dual carotid compression to single-side pressure, extending your survival window and potentially opening a path to extract the head",
-        "risk": "Turning into the choke exposes you to anaconda and darce transitions if the attacker reads the rotation and re-threads their arm"
+        "risk": "Turning into the choke exposes you to anaconda and darce transitions if the attacker reads the rotation and re-threads their arm. One try only: if the choke does not loosen at once, tap"
       },
       {
         "action": "Open attacker's guard and pass while defending the neck to threaten Von Flue counter",

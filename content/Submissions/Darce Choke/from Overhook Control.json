@@ -203,7 +203,7 @@
       {
         "step_number": 6,
         "action": "Apply Finishing Pressure",
-        "description": "Squeeze your elbows together while continuing to sprawl your hips away from the opponent. The compression comes from three simultaneous forces: your forearm blade on the near carotid, your bicep on the far carotid, and your shoulder driving downward on the trapped side. Apply pressure slowly and progressively over 3-5 seconds to allow time for tap recognition.",
+        "description": "Squeeze your elbows together while continuing to sprawl your hips away from the opponent. The compression comes from three simultaneous forces: your forearm blade on the near carotid, your bicep on the far carotid, and your shoulder driving downward on the trapped side. Apply pressure slowly and progressively over 3-5 seconds to allow time for tap recognition. When these three have closed the neck, stop moving your hips back and hold. Open the figure-four at once at the tap, or if they go limp or quiet.",
         "timing": "3-5 seconds progressive squeeze - monitor for tap"
       }
     ],
@@ -310,9 +310,9 @@
       },
       {
         "question": "What tells you your Darce is set as a blood choke, not a windpipe crush?",
-        "answer": "When positioned correctly as a blood choke, the forearm blade sits against the lateral neck over the sternocleidomastoid muscle rather than centered on the trachea. The opponent will not cough or gasp for air but instead will feel immediate lightheadedness and pressure behind their eyes. If you hear choking or gagging sounds, your forearm is too far forward on the throat and you need to adjust the angle laterally to target the carotid arteries instead.",
+        "answer": "When positioned correctly as a blood choke, the forearm blade sits against the lateral neck over the sternocleidomastoid muscle rather than centered on the trachea. The opponent will not cough or gasp for air, and the pressure sits on the two sides of the neck. Do not wait for them to feel lightheaded: that comes just before they pass out. If you hear choking or gagging sounds, your forearm is too far forward on the throat and you need to adjust the angle laterally to target the carotid arteries instead.",
         "safety_critical": true,
-        "answer_line": "No gagging, quick lightheadedness",
+        "answer_line": "No gagging, both sides pressed",
         "distractors": {
           "plausible": [
             "Loud coughing means it works",

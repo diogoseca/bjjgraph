@@ -202,7 +202,7 @@
       {
         "step_number": 6,
         "action": "Apply Controlled Squeeze and Finish",
-        "description": "Squeeze by retracting your shoulders and expanding your chest rather than flexing your bicep. Keep your head tight against the opponent's temple to prevent turning escape. In training, apply pressure progressively over 3-5 seconds. A properly positioned RNC from crucifix produces unconsciousness within 4-6 seconds at full compression, so controlled application is essential.",
+        "description": "Squeeze by retracting your shoulders and expanding your chest rather than flexing your bicep. Keep your head tight against the opponent's temple to prevent turning escape. In training, apply pressure progressively over 3-5 seconds. A properly positioned RNC from crucifix produces unconsciousness within 4-6 seconds at full compression, so controlled application is essential. Once the crook of your elbow closes both sides of the neck, keep your chest where it is and add nothing. Both their arms are caught, so the tap may only be a word or a foot: let go at once at any of them, and also if they go limp or quiet.",
         "timing": "3-5 seconds progressive application in training"
       }
     ],
@@ -255,7 +255,7 @@
       },
       {
         "error": "Squeezing with bicep flexion instead of shoulder retraction",
-        "consequence": "Rapid forearm fatigue without sufficient arterial compression—the choke feels tight but does not produce unconsciousness efficiently",
+        "consequence": "Rapid forearm fatigue without sufficient arterial compression—the choke feels tight but does not close the arteries",
         "correction": "Drive the squeeze by pulling your elbows together and expanding your chest. Think of squeezing shoulder blades together rather than curling your arm."
       },
       {
@@ -365,9 +365,9 @@
       },
       {
         "question": "What are the indicators that the choke is properly positioned and will produce a finish?",
-        "answer": "Key indicators include the opponent's face rapidly changing color, involuntary body tension followed by progressive relaxation, the opponent's movements becoming slower and less coordinated, and the feeling of arterial pulse against your forearm diminishing. In training, a properly locked choke typically produces a tap within 2-3 seconds. If you are squeezing hard but the opponent shows no distress after 5 seconds, your forearm placement is likely off-center and needs adjustment.",
+        "answer": "Key indicators are the crook of your elbow under the chin, forearm and biceps snug on the two sides of the neck, no pressure on the windpipe, and a face that begins to change color. In training, a properly locked choke typically produces a tap within 2-3 seconds. If their body relaxes or their movements fade before a tap, let go at once: they are passing out. If no tap comes within 5 seconds, do not squeeze harder: let go, check that they respond, and correct a forearm that sits off-center.",
         "safety_critical": true,
-        "answer_line": "Pulse fading, tap within seconds",
+        "answer_line": "Both sides snug, tap within seconds",
         "distractors": {
           "plausible": [
             "Loud gasping and coughing sounds",

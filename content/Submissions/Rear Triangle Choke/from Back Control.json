@@ -211,7 +211,7 @@
       {
         "step_number": 6,
         "action": "Secure grips and cut angle for finish",
-        "description": "With triangle locked, grab your own shin or foot to reinforce the lock. Use your free hand to grab opponent's trapped arm and pull it across their body, keeping it tight to their neck. Rotate your body further perpendicular to opponent (approaching 90 degrees), cutting the angle to their side. Squeeze your knees together while pulling down on their head/arm. The choke tightens as you cut the angle and compress.",
+        "description": "With triangle locked, grab your own shin or foot to reinforce the lock. Use your free hand to grab opponent's trapped arm and pull it across their body, keeping it tight to their neck. Rotate your body further perpendicular to opponent (approaching 90 degrees), cutting the angle to their side. Squeeze your knees together while pulling down on their head/arm. The choke tightens as you cut the angle and compress. Close it slowly; once both sides of the neck are pressed, hold, add nothing and wait for the tap. If they go limp, let go at once.",
         "timing": "Apply gradual pressure over 4-6 seconds minimum"
       }
     ],
@@ -231,7 +231,7 @@
       {
         "counter": "Opponent pulls their trapped arm free from the triangle",
         "effectiveness": "High",
-        "your_response": "If arm escapes, immediately transition to standard rear naked choke or switch to attacking the other arm. Alternatively, maintain triangle on the head only and look for neck crank or transition to taking the back fully again. Never force a lost position - flow to the next attack.",
+        "your_response": "If arm escapes, immediately transition to standard rear naked choke or switch to attacking the other arm. Or open the triangle and take the back fully again. Do not go on squeezing the head alone: without the arm inside, that is a neck crank. Never force a lost position - flow to the next attack.",
         "targets_outcome": "Back Control/Top"
       },
       {
@@ -468,7 +468,7 @@
       },
       {
         "question": "When is the rear triangle past the point of escape, and how do you recognize that moment?",
-        "answer": "The point of no escape occurs when three conditions are met simultaneously: (1) your legs are locked with ankle deep in knee pit, (2) you have achieved perpendicular angle with hips beside opponent's head, and (3) opponent's trapped arm is pulled tight across their neck with no space. At this point, even if opponent removes their arm, your thigh-to-shoulder compression remains sufficient to finish. You recognize this moment when opponent's defensive movements become increasingly frantic and less effective, their face shows blood choke effects (color change), and you feel their resistance weakening. Once past this point, the finish is inevitable within seconds regardless of opponent's remaining efforts.",
+        "answer": "The point of no escape occurs when three conditions are met simultaneously: (1) your legs are locked with ankle deep in knee pit, (2) you have achieved perpendicular angle with hips beside opponent's head, and (3) opponent's trapped arm is pulled tight across their neck with no space. At this point, even if opponent removes their arm, your thigh-to-shoulder compression remains sufficient to finish. You recognize this moment when opponent's defensive movements become increasingly frantic and less effective, and their face shows blood choke effects (color change). Hold there, add nothing and wait for the tap. If you feel their resistance weakening, let go at once: they are passing out.",
         "safety_critical": false,
         "answer_line": "Legs locked, 90° angle, arm tight",
         "distractors": {
@@ -546,7 +546,7 @@
       },
       {
         "action": "Stack and pressure walk to relieve choking angle",
-        "when_to_use": "When triangle is fully locked and the choke is beginning to set in - emergency defense when other options have been exhausted",
+        "when_to_use": "As the legs lock, before the choke sets in: one try. Once both sides of your neck are pressed, tap",
         "targets_outcome": "Back Control/Top",
         "if_successful": "Reduce the choke pressure by stacking your weight onto the attacker and denying them the perpendicular angle needed for bilateral carotid compression",
         "risk": "Requires significant energy expenditure and may not fully relieve the choke if attacker has excellent angle control"
@@ -588,7 +588,7 @@
       {
         "error": "Panicking and making explosive random movements once the triangle locks around your neck",
         "consequence": "Wastes energy rapidly while the blood choke is active, accelerating unconsciousness through elevated heart rate and oxygen consumption without addressing the choke mechanics",
-        "correction": "Stay calm and assess whether the choke is actually biting (you will feel blood pressure in your head). If the angle is not perfect, you have more time than you think. Work methodically on posture, arm extraction, or turning into the attacker."
+        "correction": "Stay calm. While the angle is not yet set, work methodically on posture, arm extraction, or turning into the attacker. Once both sides of your neck are pressed and one escape does not open it, tap at once."
       },
       {
         "error": "Ignoring the hip shift and only reacting once the leg is already over your shoulder",
@@ -644,7 +644,7 @@
       },
       {
         "question": "How does turning into the attacker help you escape a rear triangle, and what position results?",
-        "answer": "Turning into the attacker converts the rear triangle into a front-facing triangle, which is a significantly more escapable position. From the rear, the attacker has both the triangle and back control working together, giving you almost no leverage for escape. When you turn to face them, you gain the ability to posture (straighten your spine), stack your weight onto them, and apply standard triangle escape techniques that work from inside closed guard. The turn also disrupts the perpendicular angle the attacker needs for the choke to function. You typically end up in their closed guard with the triangle still locked, but now have access to the full defensive toolkit including posture, stack-and-pass sequences, and arm extraction methods.",
+        "answer": "Turning into the attacker converts the rear triangle into a front-facing triangle, which is a significantly more escapable position. From the rear, the attacker has both the triangle and back control working together, giving you almost no leverage for escape. When you turn to face them, you gain the ability to posture (straighten your spine), stack your weight onto them, and apply standard triangle escape techniques that work from inside closed guard. The turn also disrupts the perpendicular angle the attacker needs for the choke to function. You typically end up in their closed guard with the triangle still locked, but now have access to the full defensive toolkit including posture, stack-and-pass sequences, and arm extraction methods. Turn while the angle is not cut yet; once both sides of your neck are pressed, tap.",
         "safety_critical": false,
         "answer_line": "Face them, become front triangle",
         "distractors": {

@@ -194,7 +194,7 @@
       {
         "step_number": 7,
         "action": "Adjust if choke is not tight",
-        "description": "If the opponent is not tapping after 5 seconds, micro-adjust by walking your hips slightly more toward north-south to change the shoulder angle, or re-grip your choking arm deeper under the neck. A common fix is turning your choking-side wrist so your palm faces the ceiling, which rotates the radius bone into the carotid more effectively. If the choke remains loose after adjustments, you may need to release and re-establish side control rather than holding a poor position.",
+        "description": "If the opponent has not tapped after 5 seconds and still fights, micro-adjust by walking your hips slightly more toward north-south to change the shoulder angle, or re-grip your choking arm deeper under the neck. A common fix is turning your choking-side wrist so your palm faces the ceiling, which rotates the radius bone into the carotid more effectively. If the choke remains loose after adjustments, you may need to release and re-establish side control rather than holding a poor position. If they go limp or quiet, let go at once.",
         "timing": "2-5 seconds for adjustment, reassess"
       }
     ],
@@ -313,7 +313,7 @@
       },
       {
         "question": "North-south choke: what sets a clean choke apart from a neck crank?",
-        "answer": "A clean blood choke compresses both carotid arteries with the bicep and shoulder, producing unconsciousness safely with minimal pain. A neck crank occurs when the arm is too shallow (elbow at the chin rather than past it) and twists the cervical spine instead of compressing arteries. Cranks cause significant pain, risk cervical injury, and are unreliable as finishes. In training, always ensure your elbow depth passes beyond the chin to the far side of the neck before applying pressure.",
+        "answer": "A clean blood choke compresses both carotid arteries with the bicep and shoulder, without twisting anything. It gives little pain as a warning, so hold it still and let go at the tap, or at once if they go limp. A neck crank occurs when the arm is too shallow (elbow at the chin rather than past it) and twists the cervical spine instead of compressing arteries. Cranks cause significant pain, risk cervical injury, and are unreliable as finishes. In training, always ensure your elbow depth passes beyond the chin to the far side of the neck before applying pressure.",
         "safety_critical": true,
         "answer_line": "Elbow past chin = clean choke",
         "distractors": {

@@ -206,7 +206,7 @@
       {
         "step_number": 7,
         "action": "Complete the finish",
-        "description": "Continue tightening by shrinking the space between your elbows and your body. If the opponent attempts to posture, use your legs to break their posture back down. Maintain steady pressure until the tap, verbal submission, or referee stoppage; if they go limp, let go at once. Release immediately upon any submission signal.",
+        "description": "Tighten by shrinking the space between your elbows and your body until both sides of the neck are closed, and no further. If the opponent attempts to posture, use your legs to break their posture back down. Maintain steady pressure until the tap, verbal submission, or referee stoppage; if they go limp, let go at once. Release immediately upon any submission signal.",
         "timing": "Until tap or stoppage"
       }
     ],
@@ -232,7 +232,7 @@
       {
         "counter": "Opponent drives forward explosively to stack and compress the attacker, reducing choking leverage",
         "effectiveness": "Low",
-        "your_response": "Use the stacking pressure to tighten the guillotine by curling into a ball. Their forward drive actually compresses the choke further if your grip angle is correct. Angle your hips away from the stack to maintain finishing leverage.",
+        "your_response": "Curl into a ball and keep the grip as it is: their forward drive closes the choke by itself, so do not squeeze on top of it. Angle your hips away from the stack to maintain finishing leverage.",
         "targets_outcome": "game-over"
       }
     ],
@@ -298,7 +298,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the guillotine choke from Twister Control primarily attack?",
-        "answer": "The guillotine primarily compresses the bilateral carotid arteries to restrict blood flow to the brain, causing unconsciousness. Secondary pressure may affect the trachea and windpipe. The high-elbow variation targets the carotids more precisely by angling the blade of the wrist into the arterial groove on the side of the neck, reducing trachea contact.",
+        "answer": "The guillotine primarily compresses the bilateral carotid arteries to restrict blood flow to the brain, so the opponent has only a few seconds to tap. Secondary pressure may affect the trachea and windpipe. The high-elbow variation targets the carotids more precisely by angling the blade of the wrist into the arterial groove on the side of the neck, reducing trachea contact.",
         "safety_critical": true,
         "answer_line": "Bilateral carotid arteries",
         "distractors": {
@@ -479,7 +479,7 @@
       },
       {
         "action": "Spin through toward the choking arm side to relieve carotid pressure and scramble to top position",
-        "when_to_use": "When the guillotine is locked but the attacker has not established guard or maintained leg control",
+        "when_to_use": "As the grip closes, before the choke is sealed and while the attacker has no guard or leg control: one try. Once it is sealed, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You pass to a dominant position with the attacker on bottom, forcing them to finish from a weaker guard position or release the grip entirely",
         "risk": "The spin can tighten the choke momentarily before relieving it. If you stall mid-spin, the choke becomes worse than the starting position."
@@ -488,12 +488,12 @@
     "escape_paths": [
       "Strip the guillotine grip with two-on-one wrist control before the attacker clasps their hands, then return to defending Twister Control",
       "Posture aggressively by driving hips forward and extending the spine to create space, then pull your head free from the loosened grip",
-      "Spin through toward the choking arm side to pass the opponent's legs and relieve neck pressure while transitioning to top position"
+      "Before the choke is sealed, spin through toward the choking arm side to pass the opponent's legs and relieve neck pressure while transitioning to top position"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Spin through the guillotine toward the choking arm side, passing the opponent's legs and establishing top position inside their guard. The attacker ends up on bottom with a weakened guillotine grip that you can strip from the top."
+        "how": "Before the choke is sealed, spin through toward the choking arm side, passing the opponent's legs and establishing top position inside their guard. The attacker ends up on bottom with a weakened guillotine grip that you can strip from the top."
       },
       {
         "outcome": "Twister Control/Top",

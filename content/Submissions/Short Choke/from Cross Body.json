@@ -204,7 +204,7 @@
       {
         "step_number": 7,
         "action": "Monitor Response and Complete the Finish",
-        "description": "Maintain steady increasing pressure while monitoring the opponent for tap signals including hand taps, verbal taps, foot taps, or any distress vocalization. If the opponent goes limp or stops responding, release immediately and alert training partners or officials. Never maintain the choke after any tap signal regardless of competition context or perceived advantage.",
+        "description": "Once both sides of the neck are closed, hold the pressure as it is, adding nothing, while monitoring the opponent for tap signals including hand taps, verbal taps, foot taps, or any distress vocalization. If the opponent goes limp or stops responding, release immediately and alert training partners or officials. Never maintain the choke after any tap signal regardless of competition context or perceived advantage.",
         "timing": "Continuous monitoring throughout application until tap or release"
       }
     ],
@@ -311,9 +311,9 @@
       },
       {
         "question": "What indicators confirm that the choke is properly locked and approaching the finish?",
-        "answer": "Key indicators include the opponent's grip fighting becoming weaker and less coordinated, their body beginning to relax involuntarily, and a noticeable change in their breathing pattern becoming more labored or shallow. You should also feel the forearm seated deeply against the neck with no space between your wrist blade and their carotid arteries, and your grip should feel secure without requiring excessive muscular effort to maintain.",
+        "answer": "The key indicator is the structure. You should feel the forearm seated deeply against the neck with no space between your wrist blade and their carotid arteries, and your grip should feel secure without requiring excessive muscular effort to maintain. Hold there and wait for the tap. If the opponent's grip fighting becomes weak, their body relaxes or their breathing becomes labored or shallow, let go at once: they are passing out.",
         "safety_critical": false,
-        "answer_line": "Weaker grip fight, body relaxes",
+        "answer_line": "Wrist blade seated, no space left",
         "distractors": {
           "plausible": [
             "Breathing steadies and deepens",

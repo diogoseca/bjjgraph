@@ -72,7 +72,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Standing Ten Finger from Guillotine Control",
-      "description": "Applied while both practitioners are standing with the attacker having already secured guillotine control. The standing variation uses gravity and hip positioning to amplify choking pressure, with the attacker stepping back and dropping their weight to increase compression on the neck.",
+      "description": "Applied while both practitioners are standing with the attacker having already secured guillotine control. The standing variation is closed slowly with the arms while the attacker stands on a steady base. Do not drop your weight or let theirs hang from the neck.",
       "when_to_use": "When you have guillotine control in the clinch and opponent is too heavy to pull guard with, or when you want to finish before going to the ground"
     },
     {
@@ -173,7 +173,7 @@
       {
         "step_number": 1,
         "action": "Verify choking arm depth",
-        "description": "Before transitioning to the ten finger grip, confirm your choking arm is positioned deep around the opponent's neck with the blade of your forearm crossing the trachea and carotid arteries. Your armpit should be tight over the crown of their head. If the arm is shallow, use hip movement and shoulder pressure to walk it deeper before proceeding.",
+        "description": "Before transitioning to the ten finger grip, confirm your choking arm is positioned deep around the opponent's neck with your forearm closing on the two sides of the neck, not on the windpipe. Your armpit should be tight over the crown of their head. If the arm is shallow, use hip movement and shoulder pressure to walk it deeper before proceeding.",
         "timing": "2-3 seconds"
       },
       {
@@ -203,14 +203,14 @@
       {
         "step_number": 6,
         "action": "Arch back and expand chest",
-        "description": "Add final compression by arching your upper back and expanding your chest outward. This increases the distance between your shoulders and your interlocked hands, further tightening the noose. From guard, simultaneously elevate your hips and pull with your legs to create a two-directional compression. Maintain the squeeze progressively—do not jerk or spike—giving your partner time to tap.",
+        "description": "Add final compression by arching your upper back and expanding your chest outward. This increases the distance between your shoulders and your interlocked hands, further tightening the noose. From guard, simultaneously elevate your hips and pull with your legs to create a two-directional compression. Build the squeeze progressively, never with a jerk or a spike, and once both sides of the neck are closed hold it there and wait for the tap.",
         "timing": "2-4 seconds until tap"
       },
       {
         "step_number": 7,
         "action": "Follow opponent's movement and maintain pressure",
-        "description": "As the opponent begins to react to the choke—attempting to posture, turn, or hand fight—follow their movement with your hips and adjust your angle to maintain optimal compression. If they turn to one side, angle your body to keep the forearm centered. If they attempt to stand, close guard or hook a leg to prevent them from creating upward distance. Persistent, patient pressure is more effective than explosive squeezing.",
-        "timing": "Continuous until finish or transition"
+        "description": "As the opponent begins to react to the choke—attempting to posture, turn, or hand fight—follow their movement with your hips and adjust your angle to maintain optimal compression. If they turn to one side, angle your body to keep the forearm centered. If they attempt to stand, close guard or hook a leg to prevent them from creating upward distance. Do not squeeze harder: hold until the tap, and let go at once when they tap or go limp.",
+        "timing": "Until the tap; let go at once if they go limp"
       }
     ],
     "common_counters": [
@@ -229,7 +229,7 @@
       {
         "counter": "Opponent drives forward aggressively to stack and pass guard while ignoring choke",
         "effectiveness": "Medium",
-        "your_response": "Use their forward momentum for a hip bump sweep to mount while maintaining the choke grip. Alternatively, sprawl your hips back and redirect their drive to one side using your legs, keeping them off-balance and unable to establish passing pressure.",
+        "your_response": "Use their forward momentum for a hip bump sweep to mount while maintaining the choke grip, without squeezing while you both turn. Alternatively, sprawl your hips back and redirect their drive to one side using your legs, keeping them off-balance and unable to establish passing pressure.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -376,7 +376,7 @@
       },
       {
         "question": "Ten Finger Guillotine: what should mainly power your squeeze?",
-        "answer": "The latissimus dorsi muscles and shoulder structure should generate primary choking force through a shrug-and-pull motion, not the biceps and forearms. The lats are much larger muscles with greater endurance capacity, allowing sustained compression over 30+ seconds without fatigue. Bicep-driven squeezing fatigues within 10-15 seconds, causing grip failure. The correct motion is shrugging shoulders toward ears while pulling elbows down and back toward your hips.",
+        "answer": "The latissimus dorsi muscles and shoulder structure should generate primary choking force through a shrug-and-pull motion, not the biceps and forearms. The lats are much larger muscles with greater endurance capacity, so the squeeze stays even. A closed choke needs only a few seconds: if it takes longer, it is not closed. The correct motion is shrugging shoulders toward ears while pulling elbows down and back toward your hips.",
         "safety_critical": false,
         "answer_line": "Lats and shoulders, shrug-pull",
         "distractors": {
@@ -471,7 +471,7 @@
       },
       {
         "action": "Drive forward aggressively to stack and pass to side control",
-        "when_to_use": "When the attacker is on their back in guard and you still have enough posture to generate forward pressure through your legs",
+        "when_to_use": "When the attacker is on their back in guard and you still have enough posture to generate forward pressure through your legs, before the choke is sealed. Never ignore a sealed choke: tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You pass to side control and the choke angle becomes ineffective, potentially setting up Von Flue counter-choke",
         "risk": "Driving forward into a fully locked ten finger guillotine in closed guard amplifies the choke pressure—only commit if you can maintain posture throughout"

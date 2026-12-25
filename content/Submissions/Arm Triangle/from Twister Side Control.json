@@ -207,7 +207,7 @@
       {
         "step_number": 7,
         "action": "Apply progressive squeeze",
-        "description": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Wait for the tap.",
+        "description": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Once both sides of the neck are closed, add neither squeeze nor twist and wait for the tap. Let go of the arms first and the legs after, at once when they tap, go limp or go quiet.",
         "timing": "3-8 seconds to finish"
       }
     ],
@@ -369,9 +369,9 @@
       },
       {
         "question": "What tells you the arm triangle is locked and your opponent is past the point of no escape?",
-        "answer": "The choke is properly locked when you can feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. Their defensive movements become weaker and less coordinated. If they cannot create any frame with their free hand and cannot bridge effectively, they have passed the point of no escape.",
+        "answer": "The choke is properly locked when you can feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any frame with their free hand and cannot bridge effectively, they have passed the point of no escape.",
         "safety_critical": false,
-        "answer_line": "No gap, weakening resistance",
+        "answer_line": "No gap, and no frame or bridge left",
         "distractors": {
           "plausible": [
             "Their free hand still frames in",

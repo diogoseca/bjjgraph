@@ -146,12 +146,12 @@
   "attacker": {
     "name": "Short Choke from Body Triangle Attacker",
     "description": "The Short Choke from Body Triangle frees both hands for the gi. Pull slack from their lapel, run it along the jawline and finish as your chest expands.",
-    "overview": "Executing the short choke from body triangle requires patient lapel manipulation from the most mechanically secure back control variant in BJJ. The body triangle eliminates positional maintenance concerns entirely, freeing both hands for systematic grip work on the collar and lapel. Your tactical advantage is a dual pressure system where legs compress the ribcage while arms constrict the carotid arteries, forcing the defender into an unsolvable dilemma between breathing defense and choke defense. The lapel feed must be precise—work the material diagonally across the throat, seating it in the grooves alongside the trachea where the carotid arteries run closest to the surface. Timing the choke finish with a body triangle squeeze creates compounding pressure that dramatically shortens the window to unconsciousness, making this one of the most reliable gi finishes from back control.",
+    "overview": "Executing the short choke from body triangle requires patient lapel manipulation from the most mechanically secure back control variant in BJJ. The body triangle eliminates positional maintenance concerns entirely, freeing both hands for systematic grip work on the collar and lapel. Your tactical advantage is a dual pressure system where legs compress the ribcage while arms constrict the carotid arteries, forcing the defender into an unsolvable dilemma between breathing defense and choke defense. The lapel feed must be precise—work the material diagonally across the throat, seating it in the grooves alongside the trachea where the carotid arteries run closest to the surface. Timing the choke finish with a body triangle squeeze creates compounding pressure that dramatically shortens the time to the tap, so build it slowly; that makes this one of the most reliable gi finishes from back control.",
     "key_principles": [
       "Establish complete body triangle lock before initiating any collar work—the position must be settled and secure before you commit hands to the choke",
       "Feed the lapel along the jawline, not across the windpipe—proper diagonal placement targets both carotid arteries simultaneously for a clean blood choke",
       "Maintain chest-to-back connection throughout the entire grip sequence to prevent the defender from creating rotation space",
-      "Use the body triangle squeeze as a finishing amplifier—pulse leg pressure during the final tightening phase to compound arterial compression with breathing restriction",
+      "Use the body triangle squeeze as a finishing amplifier—close the legs evenly during the final tightening phase, without pulsing, and squeeze no harder once the neck is closed",
       "Keep elbows tight to your body during the choke finish to prevent grip stripping and maximize pulling leverage",
       "Be patient with the lapel feed rather than forcing it—rushed attempts telegraph your intention and give the defender time to tuck their chin"
     ],
@@ -196,7 +196,7 @@
       {
         "step_number": 6,
         "action": "Finish with coordinated squeeze",
-        "description": "Pull both hands toward your own chest while expanding your chest away from the opponent's back, creating a scissoring action across the carotid arteries. Simultaneously squeeze the body triangle to restrict breathing and prevent any last-second escape attempt. Apply pressure progressively over three to five seconds in training, monitoring for the tap signal throughout the finish.",
+        "description": "Pull both hands toward your own chest while expanding your chest away from the opponent's back, creating a scissoring action across the carotid arteries. Simultaneously squeeze the body triangle to restrict breathing and prevent any last-second escape attempt. Apply pressure progressively over three to five seconds in training, monitoring for the tap signal throughout the finish. When the lapel lies tight on both sides of the neck, hold your hands there and squeeze the legs no harder. Let go of the lapel at once at the tap, or if they go limp or quiet.",
         "timing": "3-5 seconds progressive squeeze in training"
       }
     ],
@@ -255,7 +255,7 @@
       {
         "error": "Failing to squeeze the body triangle during the finishing phase of the choke",
         "consequence": "Misses the compounding effect of dual pressure, gives the defender full breathing capacity to outlast the choke attempt, and allows them to focus entirely on stripping the collar grip",
-        "correction": "Coordinate the body triangle squeeze with the choke finish—as you tighten the lapel, pulse the leg pressure to restrict breathing simultaneously. The dual pressure forces the defender to split defensive resources between two threats"
+        "correction": "Coordinate the body triangle squeeze with the choke finish—as you tighten the lapel, close the legs evenly with it, without pulsing. The dual pressure forces the defender to split defensive resources between two threats"
       }
     ],
     "training_progressions": [
@@ -373,9 +373,9 @@
       },
       {
         "question": "How does coordinating the body triangle squeeze with the choke finish accelerate the submission?",
-        "answer": "The body triangle compresses the ribcage and diaphragm, restricting breathing and creating oxygen debt. When you pulse the leg squeeze simultaneously with the choking pressure, the defender faces arterial compression and breathing restriction at the same time. This dual pressure forces them to split their defensive resources between two threats and accelerates the onset of cerebral ischemia, shortening the time to tap significantly.",
+        "answer": "The body triangle compresses the ribcage and diaphragm, restricting breathing and creating oxygen debt. When you close the legs steadily together with the choking pressure, the defender faces arterial compression and breathing restriction at the same time. This dual pressure forces them to split their defensive resources between two threats and shortens the time to the tap, but also the time to passing out: build both slowly and stop once the neck is closed.",
         "safety_critical": false,
-        "answer_line": "Pulse both together",
+        "answer_line": "Steady squeeze, both together",
         "distractors": {
           "plausible": [
             "Finish triangle, then choke",

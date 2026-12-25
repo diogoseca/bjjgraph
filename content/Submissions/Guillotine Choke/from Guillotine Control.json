@@ -1,7 +1,7 @@
 {
   "name": "Guillotine Choke from Guillotine Control",
   "description": "From Guillotine Control, the Guillotine Choke finishes a neck you already hold. Clasp your hands, pin your elbows to your ribs and curl your wrist up.",
-  "summary": "The guillotine choke from Guillotine Control is the finishing sequence of a front-headlock blood choke, sealing a forearm-and-grip loop around an already-trapped neck to compress the carotid arteries until the opponent taps.",
+  "summary": "The guillotine choke from Guillotine Control is the finishing sequence of a front-headlock blood choke, sealing a forearm-and-grip loop around an already-trapped neck to close the carotid arteries slowly and hold for the tap.",
   "tags": [
     "bjj",
     "submission",
@@ -23,7 +23,7 @@
     "gi": 62,
     "nogi": 62
   },
-  "overview": "The guillotine choke from guillotine control represents the finishing phase of one of Brazilian Jiu-Jitsu's most versatile and high-percentage submissions. Unlike guillotine attempts initiated during scrambles where grip depth and positioning are uncertain, executing the finish from an already-established guillotine control position allows the attacker to focus entirely on tightening mechanics and pressure application. The choking arm is already wrapped around the opponent's neck with hands clasped, posture is already broken, and the only remaining task is systematic compression of the carotid arteries or trachea until the opponent submits.\n\nThe finish from established control creates a particularly dangerous scenario because the defender has already conceded the most critical defensive windows. The attacker's forearm blade sits across the front of the neck, and the closed-loop grip prevents any quick release of pressure. From top position, gravity and hip weight amplify the choke, while from bottom position, guard mechanics and hip angle generate the necessary compression. The ability to transition between standard, high-elbow, and arm-in finishing configurations based on defensive reactions makes this position extremely difficult to survive once fully established.\n\nStrategically, the guillotine finish from control forces a binary defensive dilemma: the opponent must choose between addressing the immediate choking threat through hand fighting and chin protection, or preventing positional deterioration that will make the choke even tighter. This decision paralysis, combined with the physical discomfort and panic response that neck compression creates, makes the guillotine from established control one of the highest-percentage finishes available at all levels of competition.",
+  "overview": "The guillotine choke from guillotine control represents the finishing phase of one of Brazilian Jiu-Jitsu's most versatile and high-percentage submissions. Unlike guillotine attempts initiated during scrambles where grip depth and positioning are uncertain, executing the finish from an already-established guillotine control position allows the attacker to focus entirely on tightening mechanics and pressure application. The choking arm is already wrapped around the opponent's neck with hands clasped, posture is already broken, and the only remaining task is a slow, steady compression of the carotid arteries, held for the tap.\n\nThe finish from established control creates a particularly dangerous scenario because the defender has already conceded the most critical defensive windows. The attacker's forearm blade sits across the front of the neck, and the closed-loop grip prevents any quick release of pressure. From top position, gravity and hip weight amplify the choke, while from bottom position, guard mechanics and hip angle generate the necessary compression. The ability to transition between standard, high-elbow, and arm-in finishing configurations based on defensive reactions makes this position extremely difficult to survive once fully established.\n\nStrategically, the guillotine finish from control forces a binary defensive dilemma: the opponent must choose between addressing the immediate choking threat through hand fighting and chin protection, or preventing positional deterioration that will make the choke even tighter. This decision paralysis, combined with the physical discomfort and panic response that neck compression creates, makes the guillotine from established control one of the highest-percentage finishes available at all levels of competition.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -132,7 +132,7 @@
     },
     {
       "variation_name": "Standing Guillotine Finish",
-      "description": "From standing guillotine control, drive hips forward while arching backward to create maximum extension on the opponent's neck. Use a sprawl base to prevent takedown defense while the opponent's weight hangs from the choke. The standing variation uses gravity as the primary compression mechanism.",
+      "description": "From standing guillotine control, bring your hips forward and close the choke slowly with your arms. Use a sprawl base to prevent takedown defense, and keep the opponent's feet or knees on the mat: their weight must never hang from the neck. If they sink, go down with them.",
       "when_to_use": "When you catch the guillotine during a takedown sprawl and the opponent remains standing or on their knees"
     },
     {
@@ -170,7 +170,7 @@
   "attacker": {
     "name": "from Guillotine Control Attacker",
     "description": "Finishing a Guillotine Choke from Guillotine Control means leaving no gap. Set the forearm blade across their neck and follow with your hips if they move.",
-    "overview": "Executing the guillotine choke from established guillotine control shifts the challenge from initial entry to precise finishing mechanics. With the grip already secured and posture broken, the attacker must systematically eliminate remaining defensive space, optimize forearm placement across the neck structures, and apply progressive tightening until the opponent submits. The key advantage of finishing from established control is that you can invest full attention in compression mechanics rather than splitting focus between grip acquisition and positioning. Success requires understanding how different grip configurations—standard, high-elbow, and arm-in—each attack the neck from different angles, allowing seamless transitions when the defender adjusts. The attacker must also remain alert to positional advancement opportunities, using the choke threat to open pathways to mount, back control, or side control when the direct finish stalls.",
+    "overview": "Executing the guillotine choke from established guillotine control shifts the challenge from initial entry to precise finishing mechanics. With the grip already secured and posture broken, the attacker must systematically eliminate remaining defensive space, optimize forearm placement across the neck structures, and tighten progressively until the choke is sealed, then hold it for the tap. The key advantage of finishing from established control is that you can invest full attention in compression mechanics rather than splitting focus between grip acquisition and positioning. Success requires understanding how different grip configurations—standard, high-elbow, and arm-in—each attack the neck from different angles, allowing seamless transitions when the defender adjusts. The attacker must also remain alert to positional advancement opportunities, using the choke threat to open pathways to mount, back control, or side control when the direct finish stalls.",
     "key_principles": [
       "Maintain zero space between your choking forearm and the opponent's neck—any gap eliminates compression entirely",
       "Use skeletal structure and body positioning rather than muscular effort to generate choking pressure, keeping elbows pinned to ribs",
@@ -191,7 +191,7 @@
       {
         "step_number": 1,
         "action": "Verify and optimize grip depth",
-        "description": "Confirm that the blade of your forearm sits directly across the front of the opponent's throat, not against the chin or jaw. The wrist bone should be positioned over the trachea with the forearm pressing both carotid arteries. If grip is shallow, use a quick circular adjustment to walk the arm deeper before committing to the finish.",
+        "description": "Confirm that the blade of your forearm goes under the chin, not against the chin or jaw. The wrist bone reaches past the windpipe to the side of the neck, so that the arm closes on the two carotid arteries and not on the throat. If grip is shallow, use a quick circular adjustment to walk the arm deeper before committing to the finish.",
         "timing": "1-2 seconds"
       },
       {
@@ -227,7 +227,7 @@
       {
         "step_number": 7,
         "action": "Maintain and follow through finish",
-        "description": "Hold steady pressure as the choke takes effect. Maintain the exact position and pressure that is working. Monitor for tap signals constantly and be prepared for immediate release. If the opponent attempts last-ditch escapes, follow their movement with your hips while keeping the choking structure locked.",
+        "description": "Hold steady pressure as the choke takes effect. Maintain the exact position and pressure that is working; more is not needed. Monitor for tap signals constantly and open your hands at once at the tap, or if they go limp, twitch, gurgle or go quiet. If the opponent attempts last-ditch escapes, follow their movement with your hips while keeping the choking structure locked.",
         "timing": "3-8 seconds until tap"
       }
     ],
@@ -336,7 +336,7 @@
         "distractors": {
           "plausible": [
             "Trachea is the primary target",
-            "Wrist bone off-center is fine"
+            "Where the forearm sits is no matter"
           ],
           "trap": [
             "Crank the neck to force a tap"
@@ -420,7 +420,7 @@
       },
       {
         "question": "How does a controlling guillotine squeeze differ from a finishing squeeze, and why care?",
-        "answer": "A controlling squeeze holds position with moderate sustained pressure, while a finishing squeeze applies progressive, increasing carotid compression. The distinction matters because applying finishing intensity too early causes rapid forearm fatigue—you can maintain a controlling squeeze for 60+ seconds, but maximum finishing effort drains grip strength in 15-20 seconds. Use controlling pressure while optimizing position, then transition to finishing pressure only when angle, depth, and body positioning are fully optimized.",
+        "answer": "A controlling squeeze holds position with moderate sustained pressure, while a finishing squeeze closes both sides of the neck slowly and then holds, without growing any more. The distinction matters because applying finishing intensity too early causes rapid forearm fatigue—you can maintain a controlling squeeze for 60+ seconds, but maximum finishing effort drains grip strength in 15-20 seconds. Use controlling pressure while optimizing position, then transition to finishing pressure only when angle, depth, and body positioning are fully optimized.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -573,7 +573,7 @@
       {
         "error": "Panicking and thrashing randomly instead of executing systematic defense",
         "consequence": "Rapid energy depletion without defensive progress, potential neck injury from uncontrolled movement, and accelerated blood flow restriction from increased heart rate",
-        "correction": "Stay calm and execute defensive steps in sequence: chin tuck first, assess grip tightness, choose appropriate escape based on position, and work systematically. Controlled breathing reduces the choke's effectiveness."
+        "correction": "Stay calm and execute defensive steps in sequence: chin tuck first, assess grip tightness, choose appropriate escape based on position, and work systematically. Controlled breathing keeps you calm, but it does not loosen a blood choke: if you cannot loosen the grip at once, tap."
       },
       {
         "error": "Failing to recognize the point of no return and not tapping in time",

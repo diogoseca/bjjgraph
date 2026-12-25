@@ -200,7 +200,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure progressively",
-        "description": "Slowly squeeze your choking arm while simultaneously expanding your chest and pulling your opponent's head back slightly with your secondary hand. The squeeze should come from your entire body structure, not just your arm muscles. Drive your hips forward slightly to add leverage. The pressure increases gradually over 3-5 seconds in training (faster in competition). Your forearm blade compresses both carotid arteries, cutting blood flow to the brain. Watch for the tap and release immediately. Never jerk or spike the choke - smooth, progressive pressure is both more effective and infinitely safer.",
+        "description": "Slowly squeeze your choking arm while simultaneously expanding your chest and pulling your opponent's head back slightly with your secondary hand. The squeeze should come from your entire body structure, not just your arm muscles. Drive your hips forward slightly to add leverage. The pressure increases gradually over 3-5 seconds in training (faster in competition). Your forearm blade compresses both carotid arteries, cutting blood flow to the brain. Once both sides are closed, hold that squeeze and add nothing. Your legs hold their arms, so watch their feet and listen for a word: release at once at any tap, and also if they go limp or quiet. Never jerk or spike the choke - smooth, progressive pressure is both more effective and infinitely safer.",
         "timing": "3-5 seconds progressive squeeze"
       }
     ],
@@ -239,7 +239,7 @@
       {
         "error": "Crushing the trachea instead of targeting carotid arteries",
         "consequence": "Causes unnecessary pain, potential trachea injury, and is less effective for finish",
-        "correction": "The blade of your forearm should be across the throat at an angle, with bicep on one side of neck and forearm on the other - creating a V-shape that compresses carotid arteries. If they can breathe but cannot think, your position is correct. Pain means wrong target."
+        "correction": "The blade of your forearm should be across the throat at an angle, with bicep on one side of neck and forearm on the other - creating a V-shape that compresses carotid arteries. They can still breathe, and the throat does not hurt. Pain means wrong target."
       },
       {
         "error": "Using only arm strength to squeeze without body mechanics",
@@ -302,7 +302,7 @@
       },
       {
         "question": "What is the correct target for the choke from crucifix, and the dangerous wrong target?",
-        "answer": "The correct target is bilateral compression of the carotid arteries on both sides of the neck using a V-shaped arm position - bicep on one carotid, forearm blade on the other. The dangerous incorrect target is crushing the trachea (windpipe) with flat forearm pressure. Trachea crushing causes unnecessary pain, potential serious injury to the throat, and is actually less effective for achieving the tap. Proper technique should restrict blood flow to the brain (opponent cannot think clearly) rather than air flow (opponent feels pain and panic).",
+        "answer": "The correct target is bilateral compression of the carotid arteries on both sides of the neck using a V-shaped arm position - bicep on one carotid, forearm blade on the other. The dangerous incorrect target is crushing the trachea (windpipe) with flat forearm pressure. Trachea crushing causes unnecessary pain, potential serious injury to the throat, and is actually less effective for achieving the tap. Proper technique presses on the two sides of the neck and never on the windpipe, where it hurts and makes them panic.",
         "safety_critical": true,
         "answer_line": "Carotids, not the windpipe",
         "distractors": {
@@ -377,7 +377,7 @@
       },
       {
         "question": "Your opponent rolls forward while you hold the crucifix - how do you adjust to finish the choke?",
-        "answer": "When the opponent attempts to roll forward, immediately widen your base by extending your legs further from your body and dropping your hips to the mat. This creates a heavy anchor that prevents them from completing the roll. Keep your chest pressure heavy on their upper back while maintaining the leg traps. If they commit hard to the roll and begin to turn, you can follow the roll and transition to mounted crucifix, which provides even better choking angles. Throughout this adjustment, never release your choking grip - the choke often finishes precisely as they run out of rolling momentum.",
+        "answer": "When the opponent attempts to roll forward, immediately widen your base by extending your legs further from your body and dropping your hips to the mat. This creates a heavy anchor that prevents them from completing the roll. Keep your chest pressure heavy on their upper back while maintaining the leg traps. If they commit hard to the roll and begin to turn, you can follow the roll and transition to mounted crucifix, which provides even better choking angles. Throughout this adjustment keep the choking grip without squeezing, and go on slowly once you have both settled. If they tap or go quiet in the roll, let go at once.",
         "safety_critical": false,
         "answer_line": "Widen base, drop hips, stay heavy",
         "distractors": {
@@ -392,9 +392,9 @@
       },
       {
         "question": "What tells you the crucifix choke is on the carotids rather than crushing the windpipe?",
-        "answer": "The key indicators are: (1) Your opponent can still breathe but becomes visibly disoriented or their resistance weakens rapidly, (2) Your forearm blade is angled across their neck in a V-shape rather than flat against their throat, (3) Your bicep is pressing against one side of the neck while your forearm presses the other side, (4) Your opponent is not gasping or making choking sounds - blood chokes are silent. If your opponent is coughing, gagging, or their face is turning red rather than pale, you are crushing the trachea and need to adjust your angle immediately.",
+        "answer": "The key indicators are: (1) Your opponent can still breathe and their throat does not hurt, (2) Your forearm blade is angled across their neck in a V-shape rather than flat against their throat, (3) Your bicep is pressing against one side of the neck while your forearm presses the other side, (4) Your opponent is not gasping or making choking sounds - blood chokes are silent. If your opponent is coughing, gagging, or their face is turning red rather than pale, you are crushing the trachea and need to adjust your angle immediately. If they seem disoriented or their resistance fades, let go at once: they are passing out.",
         "safety_critical": true,
-        "answer_line": "Disoriented, quiet, no gagging",
+        "answer_line": "V around the neck, no gagging",
         "distractors": {
           "plausible": [
             "Gasping means choke is working",
@@ -422,7 +422,7 @@
       },
       {
         "question": "How do you recognize when your opponent has reached the point of no escape in this choke?",
-        "answer": "The point of no escape occurs when: (1) Both arms remain fully trapped with no possibility of freeing either hand, (2) Your choking arm is seated deep under the chin with bicep and forearm positioned on both carotids, (3) Your grip structure is locked (bicep grip for RNC, collar grip for short choke), (4) Your body position is consolidated with chest tight to their back and hips driving forward. At this point, even minimal additional squeeze will produce the tap. The opponent's only remaining option is to tap - any attempt to escape requires either arm freedom or the ability to turn, both of which are eliminated by proper crucifix control.",
+        "answer": "The point of no escape occurs when: (1) Both arms remain fully trapped with no possibility of freeing either hand, (2) Your choking arm is seated deep under the chin with bicep and forearm positioned on both carotids, (3) Your grip structure is locked (bicep grip for RNC, collar grip for short choke), (4) Your body position is consolidated with chest tight to their back and hips driving forward. At this point, a small, slow squeeze closes the choke; hold it there and wait for the tap. The opponent's only remaining option is to tap - any attempt to escape requires either arm freedom or the ability to turn, both of which are eliminated by proper crucifix control.",
         "safety_critical": false,
         "answer_line": "Can't free a hand or turn away",
         "distractors": {
@@ -523,7 +523,7 @@
       },
       {
         "action": "Hip escape and rolling attempt to disrupt attacker's base and create arm extraction opportunity",
-        "when_to_use": "When attacker commits both hands to the choke and reduces leg pressure on your trapped arms during the finishing attempt. Time the explosive hip movement to the moment of their weight shift.",
+        "when_to_use": "When attacker commits both hands to the choke and reduces leg pressure on your trapped arms, before the choke is sealed. Once it is sealed, tap. Time the explosive hip movement to the moment of their weight shift.",
         "targets_outcome": "Back Control/Bottom",
         "if_successful": "Disrupts attacker's position enough to extract one or both arms, transitioning to standard back control defense where hands are available for grip fighting",
         "risk": "If poorly timed, can actually help attacker flatten you further and expose your neck more. Requires precise timing with attacker's weight commitment."
@@ -624,7 +624,7 @@
       },
       {
         "question": "You feel the crucifix choke dimming your vision - what should you do?",
-        "answer": "If you feel the choke taking effect - indicated by dimming vision, tunnel vision, warmth spreading through your face, or lightheadedness - you must tap immediately. Do not attempt to tough it out or wait for an escape opportunity. Blood chokes can produce unconsciousness within 4-8 seconds of full bilateral carotid compression. The window between feeling the effects and losing consciousness is extremely narrow and unreliable. Tap using whatever method is available: verbal tap, foot tap on mat, or any vocalization. Continuing to resist at this point risks unconsciousness and potential injury. In training, there is zero shame in tapping to a properly applied choke from crucifix.",
+        "answer": "Tap immediately: dimming vision, tunnel vision, warmth spreading through your face or lightheadedness mean that you are already late. The time to tap is earlier, when the choke is closed and you cannot open it. Do not attempt to tough it out or wait for an escape opportunity. Blood chokes can produce unconsciousness within 4-8 seconds of full bilateral carotid compression. The window between feeling the effects and losing consciousness is extremely narrow and unreliable. Tap using whatever method is available: verbal tap, foot tap on mat, or any vocalization. Continuing to resist at this point risks unconsciousness and potential injury. In training, there is zero shame in tapping to a properly applied choke from crucifix.",
         "safety_critical": true,
         "answer_line": "Tap immediately",
         "distractors": {

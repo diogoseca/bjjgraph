@@ -176,13 +176,13 @@
       {
         "step_number": 5,
         "action": "Begin the extension and angle change",
-        "description": "Start falling to your back while simultaneously extending your hooking leg and pulling the pant grip toward your hip. Your body should angle perpendicular to the opponent's spine, creating a cross-body stretch. The collar grip pulls their head and neck in one direction while the leg hook and pant grip pull their lower body in the opposite direction, compressing both carotid arteries.",
+        "description": "Lower yourself slowly to your back, without falling, while extending your hooking leg and pulling the pant grip toward your hip. Your body should angle perpendicular to the opponent's spine, creating a cross-body stretch. The collar grip pulls their head and neck in one direction while the leg hook and pant grip pull their lower body in the opposite direction, compressing both carotid arteries.",
         "timing": "2-3 seconds"
       },
       {
         "step_number": 6,
         "action": "Complete the bow-and-arrow stretch",
-        "description": "Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward your own hip. The opponent's body should form a bow shape with your grips as the string. Apply steady, progressive pressure rather than jerking. Squeeze your knees together to prevent the opponent from rotating out. Monitor for tap signals throughout the entire finishing sequence and release immediately upon any tap indication.",
+        "description": "Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward your own hip. The opponent's body should form a bow shape with your grips as the string. Apply steady, progressive pressure rather than jerking. Squeeze your knees together to prevent the opponent from rotating out. Monitor for tap signals throughout the entire finishing sequence and release immediately upon any tap indication, or if they go limp. Once both sides of the neck are closed, hold and add nothing.",
         "timing": "3-5 seconds to finish"
       }
     ],
@@ -299,7 +299,7 @@
       },
       {
         "question": "From Russian Cowboy, what shows this is a blood choke, not a windpipe crush or jaw crank?",
-        "answer": "A properly set blood choke shows these indicators: the collar grip sits behind the neck at the seam rather than on the front lapel, the forearm crosses diagonally across both sides of the neck without pressing directly on the Adam's apple, and the opponent's face reddens noticeably within seconds. If the opponent is coughing or their jaw is being forced sideways, the grip is too shallow or misaligned. The stretch should feel smooth and progressive, with the opponent's resistance fading steadily rather than them fighting through pain.",
+        "answer": "A properly set blood choke shows these indicators: the collar grip sits behind the neck at the seam rather than on the front lapel, the forearm crosses diagonally across both sides of the neck without pressing directly on the Adam's apple, and the opponent's face reddens noticeably within seconds. If the opponent is coughing or their jaw is being forced sideways, the grip is too shallow or misaligned. The stretch should feel smooth and progressive, without pain in the jaw or throat. If the opponent's resistance fades, let go at once: they are passing out.",
         "safety_critical": true,
         "answer_line": "Grip behind neck, face reddens",
         "distractors": {
@@ -424,7 +424,7 @@
       "Control the attacker's gripping wrist with two-on-one before they can eliminate collar slack and commit to the finish",
       "Use hip movement toward the attacker to collapse the stretch distance needed for the bow-and-arrow finish",
       "Address the collar grip and the leg hook as connected threats—solving one without the other allows the attacker to cycle back to the choke",
-      "Recognize the point of no return: once the pant grip is secured and the attacker begins the extension, survival requires immediate rotation rather than grip fighting"
+      "Recognize the point of no return: once the pant grip is secured and the attacker begins the extension, tap immediately; the rotation belongs before the pant grip"
     ],
     "recognition_cues": [
       "Attacker's top hand releases the seatbelt and reaches across your neck toward the far-side collar—this is the initial collar feed attempt",
@@ -446,11 +446,11 @@
         "when_to_use": "When the attacker has secured the collar grip but has not yet obtained the pant grip or begun the extension—the narrow mid-phase window",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Collapses the choking angle and recovers to closed guard where the Bow and Arrow cannot be finished",
-        "risk": "Turning in with the collar grip secured may tighten the choke temporarily during rotation—must be committed and explosive"
+        "risk": "Turning in with the collar grip secured may tighten the choke temporarily during rotation—one try, before the pant grip; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Strip the pant grip and shrimp hips into the attacker during the extension phase",
-        "when_to_use": "When the attacker has both grips but is in the process of falling to the finishing angle—last viable defensive window",
+        "when_to_use": "When the attacker has both grips but is only beginning to fall to the finishing angle, before the collar is tight—the last window. Once it is tight, tap",
         "targets_outcome": "Russian Cowboy/Top",
         "if_successful": "Prevents the full extension and collapses the stretch distance, buying time to address the collar grip",
         "risk": "If the collar grip is already deep and tight, closing distance may not relieve enough pressure to prevent the finish"
@@ -526,7 +526,7 @@
       },
       {
         "question": "What defensive options are available against the Bow and Arrow Choke from Russian Cowboy?",
-        "answer": "Three primary options exist depending on the phase: early-phase, use two-on-one grip control to strip the collar grip before it is fully seated behind the neck. Mid-phase, if the collar grip is secure but the pant grip has not been obtained, turn explosively into the attacker to collapse the choking angle and recover closed guard. Late-phase, if both grips are established, strip the pant grip and shrimp your hips toward the attacker to collapse stretch distance, then work to rotate and face them. Each option has a narrow window of effectiveness—recognizing which phase you are in determines which defense to deploy.",
+        "answer": "Three primary options exist depending on the phase: early-phase, use two-on-one grip control to strip the collar grip before it is fully seated behind the neck. Mid-phase, if the collar grip is secure but the pant grip has not been obtained, turn explosively into the attacker to collapse the choking angle and recover closed guard. Late-phase, when the pant grip has just been taken and the stretch has not begun, make one try: strip the pant grip and shrimp your hips toward the attacker to collapse the stretch distance. Once they stretch you, tap at once. Each option has a narrow window of effectiveness—recognizing which phase you are in determines which defense to deploy.",
         "safety_critical": false,
         "answer_line": "Strip grip, turn in, or shrimp",
         "distractors": {

@@ -207,7 +207,7 @@
       {
         "step_number": 7,
         "action": "Apply progressive chest compression",
-        "description": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. The choke tightens with each exhale the opponent makes. Wait patiently for the tap as blood restriction takes effect.",
+        "description": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Once their shoulder and your forearm have closed both sides, hold your chest still: do not follow each of their exhales with more weight. Wait there for the tap, and open your arms at once when it comes or when they go limp or quiet.",
         "timing": "3-8 seconds to finish"
       }
     ],
@@ -384,7 +384,7 @@
       },
       {
         "question": "What shows the arm triangle from high mount is locked and escape is nearly impossible?",
-        "answer": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face may begin changing color as blood flow restricts. Their defensive movements become weaker and less coordinated, and their free arm framing loses force. If they cannot create any meaningful frame with their free hand and cannot bridge effectively to disrupt your angle, they have passed the point of no escape and the finish is imminent.",
+        "answer": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face may begin changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any meaningful frame with their free hand and cannot bridge effectively to disrupt your angle, they have passed the point of no escape and the finish is imminent.",
         "safety_critical": false,
         "answer_line": "No space, weak frame, color change",
         "distractors": {

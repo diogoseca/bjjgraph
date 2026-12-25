@@ -158,7 +158,7 @@
     },
     {
       "variation_name": "Walk-Back RNC",
-      "description": "Walking the opponent backward while simultaneously applying the choke, using their compromised base to prevent defensive movement. The backward momentum breaks their posture and makes chin tuck defense less effective as they struggle to maintain balance.",
+      "description": "Walking the opponent backward while the choking arm goes in, using their compromised base to prevent defensive movement. The backward momentum breaks their posture and makes chin tuck defense less effective as they struggle to maintain balance. Stand still again before you squeeze: nobody should fall with the choke closed.",
       "when_to_use": "When opponent has strong base but is susceptible to being pulled off-balance backward through weight displacement"
     },
     {
@@ -226,7 +226,7 @@
       {
         "step_number": 7,
         "action": "Apply finishing pressure",
-        "description": "Expand your chest into the opponent's back while squeezing your elbows together toward the centerline of their body. The finishing force comes primarily from chest expansion and shoulder blade retraction, not from arm squeezing alone. Maintain your wide standing base throughout, keeping hips heavy and forward. Apply pressure progressively over 2-3 seconds—never jerk or spike the choke. Monitor opponent for tap signals continuously.",
+        "description": "Expand your chest into the opponent's back while squeezing your elbows together toward the centerline of their body. The finishing force comes primarily from chest expansion and shoulder blade retraction, not from arm squeezing alone. Maintain your wide standing base throughout, keeping hips heavy and forward. Apply pressure progressively over 2-3 seconds—never jerk or spike the choke. Monitor opponent for tap signals continuously. Once both sides of the neck are closed, hold and add nothing; at the first sagging, let go at once and guide them down.",
         "timing": "2-5 seconds to finish"
       }
     ],
@@ -401,7 +401,7 @@
       },
       {
         "question": "What signs show your standing RNC is compressing the carotids and unconsciousness is near?",
-        "answer": "Effective carotid compression produces several observable indicators: the opponent's resistance weakens progressively rather than suddenly, their grip fighting becomes slower and less coordinated, their body may sag or lean as muscle tone decreases, and their breathing pattern may change to shallow or irregular. The face and ears may become flushed or discolored from blood pressure changes. Critically, an effective blood choke often produces little to no coughing or gagging—those symptoms indicate tracheal compression, not carotid restriction. If the opponent suddenly stops all movement or their body goes completely limp, release immediately as unconsciousness has occurred.",
+        "answer": "Effective carotid compression produces several observable indicators: the opponent's resistance weakens progressively rather than suddenly, their grip fighting becomes slower and less coordinated, their body may sag or lean as muscle tone decreases, and their breathing pattern may change to shallow or irregular. The face and ears may become flushed or discolored from blood pressure changes. Critically, an effective blood choke often produces little to no coughing or gagging—those symptoms indicate tracheal compression, not carotid restriction. At the first weakening or sagging release immediately and guide them down, without waiting for a tap. An opponent who stops all movement or goes completely limp is already unconscious.",
         "safety_critical": true,
         "answer_line": "Weakening, sagging, no cough",
         "distractors": {
@@ -539,7 +539,7 @@
       },
       {
         "action": "Controlled drop to turtle with chin protection",
-        "when_to_use": "When standing defense is failing and the choke is partially locked, changing the angle and accessing ground-based defensive tools with better leverage",
+        "when_to_use": "When standing defense is failing and the figure-four is not locked yet, changing the angle and accessing ground-based defensive tools with better leverage",
         "targets_outcome": "Standing Rear Clinch/Top",
         "if_successful": "Changes the choke angle and body dynamics, often loosening the figure-four during the transition and providing mat-based leverage for grip fighting",
         "risk": "Opponent may follow to ground and consolidate grounded back control with hooks, trading the standing choke threat for a more stable controlling position"
@@ -618,9 +618,9 @@
       },
       {
         "question": "The figure-four is locked behind your head standing; what defensive options remain?",
-        "answer": "With a locked figure-four, options narrow significantly but are not zero. Pull down on the choking arm wrist with two-on-one grip to create any space between the forearm and your carotid arteries, buying time. Simultaneously, tuck your chin as deep as possible into the crook of their elbow to place your chin bone against their forearm, creating a bony barrier. Execute a controlled drop to the ground to change the angle and potentially loosen the lock during the transition. On the ground, work to turn toward the choking arm side to reduce the compression angle. If none of these work and the choke is fully sunk, tap immediately—there is no shame in tapping to a fully locked standing RNC, and the risk of injury or unconsciousness from a standing position makes late taps extremely dangerous.",
+        "answer": "With a locked figure-four you have one try, before the squeeze comes. Pull down on the choking arm wrist with two-on-one grip to create any space between the forearm and your carotid arteries, buying time. Simultaneously, tuck your chin as deep as possible into the crook of their elbow to place your chin bone against their forearm, creating a bony barrier. Do not drop to the ground now: your own weight would hang in the choke. If this does not ease the pressure at once, tap immediately—there is no shame in tapping to a fully locked standing RNC, and the risk of injury or unconsciousness from a standing position makes late taps extremely dangerous.",
         "safety_critical": true,
-        "answer_line": "Pull wrist, tuck chin, drop down",
+        "answer_line": "Pull wrist, tuck chin, else tap",
         "distractors": {
           "plausible": [
             "Push chest to create space",
@@ -648,7 +648,7 @@
       },
       {
         "question": "They pull you backward while choking from standing; how do you use that momentum defensively?",
-        "answer": "Rather than fighting against their backward pull, use the momentum to execute a controlled sit-through or roll. As they pull you backward, sit your hips down and to one side, transitioning to a seated or turtle position where you have better defensive leverage and the choke angle changes. Alternatively, drive backward explosively into them to disrupt their base and potentially cause them to stumble or release the choke to catch their balance. The backward pull actually creates an opportunity because the opponent is momentarily committed to one direction, making lateral movement or level changes more effective as counters.",
+        "answer": "Rather than fighting against their backward pull, use the momentum to execute a controlled sit-through or roll. As they pull you backward, sit your hips down and to one side, transitioning to a seated or turtle position where you have better defensive leverage and the choke angle changes. Alternatively, drive backward explosively into them to disrupt their base and potentially cause them to stumble or release the choke to catch their balance. The backward pull actually creates an opportunity because the opponent is momentarily committed to one direction, making lateral movement or level changes more effective as counters. All this belongs before the figure-four is locked. Once it is locked, do not drop or fall: your weight would hang in the choke. Tap.",
         "answer_line": "Sit through or drive back hard",
         "distractors": {
           "plausible": [
@@ -662,13 +662,13 @@
       },
       {
         "question": "As defender, how do you tell carotid compression from a tracheal crush, and why does it matter?",
-        "answer": "Carotid compression produces a feeling of pressure on the sides of the neck, progressive lightheadedness, narrowing of vision, and a sensation of the head filling with pressure—often with minimal pain initially. A tracheal crush produces sharp pain in the center of the throat, difficulty breathing, coughing, and gagging sensations. The distinction matters critically for defensive urgency: carotid compression can cause unconsciousness in 6-10 seconds with little warning, meaning you have a very narrow window to escape or tap. A tracheal choke is extremely uncomfortable but takes significantly longer to produce unconsciousness, giving you more time to work defensive escapes. If you feel the hallmarks of carotid compression—lightheadedness, vision changes, head pressure—your defensive timeline is measured in single-digit seconds.",
+        "answer": "Carotid compression produces a feeling of pressure on the sides of the neck, progressive lightheadedness, narrowing of vision, and a sensation of the head filling with pressure—often with minimal pain initially. A tracheal crush produces sharp pain in the center of the throat, difficulty breathing, coughing, and gagging sensations. Both need a tap, for different reasons. Carotid compression can put you out in 6-10 seconds with little warning, so tap at the pressure on both sides and do not wait to feel lightheaded. Pressure on the windpipe takes longer to put you out, but it can injure the throat before that, so do not use the time to hold out: if one try does not take it off, tap.",
         "safety_critical": true,
-        "answer_line": "Dizzy=carotid, fast; pain=trachea",
+        "answer_line": "Sides: blood choke. Front: windpipe",
         "distractors": {
           "plausible": [
             "Pain always means more danger",
-            "Coughing means seconds to tap"
+            "Only the blood choke needs a tap"
           ],
           "trap": [
             "Ignore dizziness, it passes"

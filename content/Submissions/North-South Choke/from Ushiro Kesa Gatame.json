@@ -219,7 +219,7 @@
       {
         "step_number": 8,
         "action": "Apply Bilateral Compression and Finish",
-        "description": "With the position locked, apply progressive pressure by continuing to drive your hips forward and squeezing your elbows together slightly. The bicep compresses one carotid artery while the shoulder and chest compress the opposite carotid. The choke should feel tight and produce a visible defensive reaction within seconds. Apply pressure gradually and wait for the tap.",
+        "description": "With the position locked, apply progressive pressure by continuing to drive your hips forward and squeezing your elbows together slightly. The bicep compresses one carotid artery while the shoulder and chest compress the opposite carotid. The choke should feel tight and produce a visible defensive reaction within seconds. Apply pressure gradually, hold once both sides of the neck are closed and wait for the tap; if they go limp, let go at once.",
         "timing": "3-8 seconds for tap once locked"
       }
     ],
@@ -371,9 +371,9 @@
       },
       {
         "question": "How do you tell a locked blood choke from an ineffective squeeze, and what shows it is working?",
-        "answer": "A correctly locked choke produces specific physical indicators: the opponent's face changes color (reddening from venous congestion), their resistance becomes progressively weaker over 4-8 seconds, and they may exhibit involuntary twitching or body tension changes. The attacker should feel their bicep and shoulder sinking into the soft tissue on both sides of the neck without significant bone contact. If you feel your forearm pressing against the chin, jaw, or trachea, the position needs adjustment. An ineffective squeeze produces pain but no progressive weakening.",
+        "answer": "A correctly locked choke shows in two places: the opponent's face changes color (reddening from venous congestion), and you feel your bicep and shoulder sinking into the soft tissue on both sides of the neck without significant bone contact. If their resistance weakens or their body twitches, let go at once: they are passing out. If you feel your forearm pressing against the chin, jaw, or trachea, the position needs adjustment. An ineffective squeeze hurts the jaw or the throat instead.",
         "safety_critical": true,
-        "answer_line": "Face reddens, resistance fades",
+        "answer_line": "Face reddens, soft tissue both sides",
         "distractors": {
           "plausible": [
             "Sharp pain and loud gasping",

@@ -224,7 +224,7 @@
         "step_number": 6,
         "action": "Maintain position and complete submission",
         "description": "Hold the compressed position while monitoring opponent for tap signals. Keep your hips low and chest heavy to prevent escape attempts. If opponent attempts to roll, follow their movement while maintaining the choke. Keep the grip until a clear tap signal, and let go at once if they stop resisting. Expect tap within 3-7 seconds of proper compression. In training, maintain slow, controlled pressure and release immediately upon tap. Watch for loss of resistance indicating unconsciousness and release immediately if detected.",
-        "timing": "Hold until tap - typically 3-7 seconds from full compression"
+        "timing": "Typically 3-7 seconds from full compression to the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -243,7 +243,7 @@
       {
         "counter": "Rolling toward you to relieve pressure and escape",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll while maintaining grip and chest pressure. Land in modified mount or side control position with choke still locked. Use the momentum of their roll to tighten the choke further.",
+        "your_response": "Follow the roll while maintaining grip and chest pressure. Land in modified mount or side control position with choke still locked. Do not squeeze while you both roll: the roll itself tightens the choke. Go on slowly when you both lie still.",
         "targets_outcome": "Half Guard/Bottom"
       },
       {
@@ -321,7 +321,7 @@
     "flashcards": [
       {
         "question": "Why must the Brabo arm be threaded deep, and how does a blood choke differ from an air choke?",
-        "answer": "A blood choke (properly executed Brabo) compresses the carotid arteries causing rapid unconsciousness within 5-10 seconds, then releases safely with immediate recovery. An air choke compresses the trachea causing panic and pain but takes much longer to be effective, and can cause serious tracheal damage. Deep arm insertion ensures your forearm crosses the front of the neck at the correct angle to compress carotids rather than crush the trachea. Shallow insertion results in painful but less effective air choke that risks injury.",
+        "answer": "A blood choke (properly executed Brabo) compresses the carotid arteries, and your partner can be out within 5-10 seconds, so hold it still and let go at the tap, or at once if they go limp. An air choke compresses the trachea causing panic and pain but takes much longer to be effective, and can cause serious tracheal damage. Deep arm insertion ensures your forearm crosses the front of the neck at the correct angle to compress carotids rather than crush the trachea. Shallow insertion results in painful but less effective air choke that risks injury.",
         "safety_critical": true,
         "answer_line": "Deep arm hits carotids not trachea",
         "distractors": {
@@ -456,9 +456,9 @@
       },
       {
         "question": "What tells you the Brabo will finish rather than needing to transition to another attack?",
-        "answer": "Signs the choke will finish include: opponent stops actively defending and focuses on survival breathing, their face changes color (indicating blood restriction), their body goes rigid then suddenly relaxes, or you feel no space in your grip circuit when you squeeze your elbows together. Signs to transition include: opponent creates significant space by turning their chin toward your armpit, they successfully extract their trapped arm, they stand up and break your angle, or they roll to a position where you cannot maintain chest-to-back connection. In competition, give a properly locked choke 5-8 seconds before considering transition - if not working by then, chain to Anaconda or guillotine.",
+        "answer": "Signs the choke will finish: you feel no space in your grip circuit when you bring your elbows together, their arm stays trapped, and their face changes color (indicating blood restriction). Hold there and wait for the tap. If they stop defending, or their body goes rigid and then relaxes, let go at once: they are passing out. Signs to transition include: opponent creates significant space by turning their chin toward your armpit, they successfully extract their trapped arm, they stand up and break your angle, or they roll to a position where you cannot maintain chest-to-back connection. If no tap comes within a few seconds and they still fight, the choke is not set: chain to Anaconda or guillotine instead of squeezing harder.",
         "safety_critical": false,
-        "answer_line": "Stops defending, rigid then limp",
+        "answer_line": "No space left, arm stays trapped",
         "distractors": {
           "plausible": [
             "Any tension means it's working",

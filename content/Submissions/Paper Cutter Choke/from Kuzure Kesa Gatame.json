@@ -186,7 +186,7 @@
       {
         "step_number": 7,
         "action": "Monitor for tap and release immediately",
-        "description": "Watch and feel for tap signals throughout the finishing sequence. Blood chokes can produce unconsciousness within 8-10 seconds of full bilateral compression. The moment you feel or hear a tap, release the lapel grip and remove your forearm from the neck completely. Check your partner's responsiveness before resetting.",
+        "description": "Watch and feel for tap signals throughout the finishing sequence. Blood chokes can produce unconsciousness within 8-10 seconds of full bilateral compression. Once both sides of the neck are closed, hold and add nothing. The moment you feel or hear a tap, or if they go limp, release the lapel grip and remove your forearm from the neck completely. Check your partner's responsiveness before resetting.",
         "timing": "Ongoing throughout finish"
       }
     ],
@@ -229,7 +229,7 @@
       },
       {
         "error": "Trying to finish the choke by squeezing the forearm into the neck with arm strength",
-        "consequence": "Rapid forearm fatigue and inability to sustain the choke for the 8-10 seconds needed, allowing the opponent to outlast the squeeze and escape",
+        "consequence": "Rapid forearm fatigue before the choke is closed, allowing the opponent to outlast the squeeze and escape",
         "correction": "Finish with shoulder drive and body rotation, using structural weight rather than muscular effort. Your torso rotation and forward pressure create the compression."
       },
       {
@@ -303,7 +303,7 @@
       },
       {
         "question": "Which indicators show the paper cutter choke is fully locked and must force a tap?",
-        "answer": "The choke is fully locked when the forearm blade is seated flush against the near-side neck with no gap, and the lapel behind the neck has zero slack. You will feel the opponent's pulse against your forearm weaken or disappear. Their defensive hand fighting becomes weaker and less coordinated. From full lock, unconsciousness can occur within 8-10 seconds of sustained bilateral compression.",
+        "answer": "The choke is fully locked when the forearm blade is seated flush against the near-side neck with no gap, and the lapel behind the neck has zero slack. Hold there, add nothing and wait for the tap. If their hand fighting becomes weak and uncoordinated, let go at once: they are passing out. From full lock, unconsciousness can occur within 8-10 seconds of sustained bilateral compression.",
         "safety_critical": true,
         "answer_line": "Forearm flush, lapel fully taut",
         "distractors": {
@@ -393,7 +393,7 @@
       },
       {
         "question": "In competition, what finishing strategies maximize your success rate with this choke?",
-        "answer": "In competition, disguise the lapel feed as a normal grip adjustment to avoid telegraphing the choke. Build pressure gradually rather than attempting a sudden finish, which allows the opponent to spike their defensive effort. Time the final commitment when the opponent is fatigued from defending arm isolation and hip pressure. Once locked, finish decisively with shoulder drive rather than squeezing, as structural pressure is sustainable and cannot be outlasted.",
+        "answer": "In competition, disguise the lapel feed as a normal grip adjustment to avoid telegraphing the choke. Build pressure gradually rather than attempting a sudden finish, which allows the opponent to spike their defensive effort. Time the final commitment when the opponent is fatigued from defending arm isolation and hip pressure. Once locked, finish decisively with shoulder drive rather than squeezing, as structural pressure does not tire you. Once both sides of the neck are closed, hold, add nothing, and let go at the tap or if they go limp.",
         "safety_critical": false,
         "answer_line": "Disguise feed, drive with shoulder",
         "distractors": {

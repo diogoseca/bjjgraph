@@ -138,7 +138,7 @@
       {
         "step_number": 5,
         "action": "Remove slack gradually",
-        "description": "Lift the connected elbows only enough to close space; stop immediately if the pressure becomes a neck twist."
+        "description": "Lift the connected elbows only enough to close space; stop immediately if the pressure becomes a neck twist. When the space is closed, keep the elbows at that height and wait for the tap."
       },
       {
         "step_number": 6,

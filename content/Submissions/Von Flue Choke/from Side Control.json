@@ -423,7 +423,7 @@
       },
       {
         "question": "Time expires with your Von Flue on and no tap or grip release — what is the correct response?",
-        "answer": "You must release the submission immediately when time expires, regardless of how close the finish seemed. In competition, the referee will stop the match and you cannot continue the submission after time. From a safety perspective, your opponent may have been about to go unconscious but time saved them. Never try to hold the submission hoping the referee doesn't notice time has expired. Additionally, this scenario demonstrates why competition finishing requires faster pressure application than training—in competition, you may need to apply firmer pressure within the rules to get the tap before time runs out, while always maintaining control to release instantly when required.",
+        "answer": "You must release the submission immediately when time expires, regardless of how close the finish seemed. In competition, the referee will stop the match and you cannot continue the submission after time. From a safety perspective, your opponent may have been about to go unconscious but time saved them. Never try to hold the submission hoping the referee doesn't notice time has expired. And do not press faster or harder because the clock runs out: the choke closes as slowly in competition as in training, so that you can release instantly.",
         "safety_critical": true,
         "answer_line": "Release the instant time expires",
         "distractors": {
@@ -528,7 +528,7 @@
       },
       {
         "question": "What signs tell you the Von Flue is cutting blood flow effectively?",
-        "answer": "You feel your shoulder bone seated firmly on the side of the neck, the opponent's guillotine grip begins to weaken, and they reach for a verbal or physical tap; flushing of the face also signals the carotid is being compressed.",
+        "answer": "You feel your shoulder bone seated firmly on the side of the neck, and their face flushes: the carotid is being compressed. Hold there, add nothing and wait for the tap. If the opponent's guillotine grip loosens without them letting go on purpose, release at once: they are passing out.",
         "safety_critical": false,
         "answer_line": "Shoulder seated, face flushing",
         "distractors": {
@@ -807,9 +807,9 @@
       },
       {
         "question": "Guillotine, they pass: what do you feel that warns of a Von Flue?",
-        "answer": "You feel the passing opponent drive their shoulder and jaw into the side of your neck that your own arm does not cover, with rising pressure on that carotid and sudden light-headedness — a sign your guillotine has become the seal on your own choke.",
+        "answer": "You feel the passing opponent drive their shoulder and jaw into the side of your neck that your own arm does not cover, with rising pressure on that carotid — a sign your guillotine has become the seal on your own choke. Let go of the grip at once; do not wait to feel light-headed.",
         "safety_critical": false,
-        "answer_line": "Shoulder pressure, light-headed",
+        "answer_line": "Their shoulder on your open side",
         "distractors": {
           "plausible": [
             "Sharp pain in your wrist",

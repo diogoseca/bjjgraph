@@ -213,14 +213,14 @@
       {
         "step_number": 6,
         "action": "Apply Progressive Squeeze",
-        "description": "Finish the choke by expanding your chest against the opponent's back while simultaneously drawing your elbows together and toward your own centerline. Generate pressure through controlled chest expansion and elbow retraction rather than arm squeezing alone. This produces sustainable mechanical pressure that increases progressively without burning out your arms or creating jerking force.",
+        "description": "Finish the choke by expanding your chest against the opponent's back while simultaneously drawing your elbows together and toward your own centerline. Generate pressure through controlled chest expansion and elbow retraction rather than arm squeezing alone. This produces sustainable mechanical pressure that increases progressively without burning out your arms or creating jerking force. When the arms are tight on both sides of the neck, keep your chest at that depth, even if you could squeeze further.",
         "timing": "3-8 seconds of steady pressure until the tap; if limp, let go"
       },
       {
         "step_number": 7,
         "action": "Maintain Control Through Finish",
-        "description": "Keep hip pressure and chest connection throughout the entire finishing sequence to prevent the opponent from creating space or initiating escape movements. If the opponent moves or adjusts during the squeeze, follow their movement while maintaining choke pressure. Do not release positional control to chase a tighter grip—the position enables the finish, not the other way around.",
-        "timing": "Continuous throughout squeeze until submission is achieved"
+        "description": "Keep hip pressure and chest connection throughout the entire finishing sequence to prevent the opponent from creating space or initiating escape movements. If the opponent moves or adjusts during the squeeze, follow their movement with the same choke pressure, not more. Open the choking arm at once at the tap, and also if they go limp or quiet under you. Do not release positional control to chase a tighter grip—the position enables the finish, not the other way around.",
+        "timing": "For as long as the squeeze is held"
       }
     ],
     "common_counters": [
@@ -326,9 +326,9 @@
       },
       {
         "question": "What tells you the choke is on the arteries rather than the windpipe?",
-        "answer": "When the choke is properly positioned on the carotid arteries, the opponent's face will flush red or purple quickly, they may go limp relatively fast, and the pressure feels like a squeeze around the sides of the neck rather than a crushing force on the front. If the opponent is coughing, gagging, or making choking sounds, the forearm is likely on the trachea rather than the arteries. The correction is to adjust by centering the elbow crook on the trachea so the fleshy forearm and bicep contact the lateral neck where the carotids run.",
+        "answer": "When the choke is properly positioned on the carotid arteries, the opponent's face will flush red or purple quickly, and the pressure feels like a squeeze around the sides of the neck rather than a crushing force on the front. If the opponent is coughing, gagging, or making choking sounds, the forearm is likely on the trachea rather than the arteries. The correction is to adjust by centering the elbow crook on the trachea so the fleshy forearm and bicep contact the lateral neck where the carotids run.",
         "safety_critical": true,
-        "answer_line": "Face flushes red, quick limpness",
+        "answer_line": "Face flushes, sides of neck squeezed",
         "distractors": {
           "plausible": [
             "Opponent taps quickly always",
@@ -370,7 +370,7 @@
       },
       {
         "question": "In the RNC, why does chest expansion beat arm squeezing mechanically?",
-        "answer": "Arm squeezing relies on the relatively small muscles of the forearms and biceps, which fatigue rapidly under sustained isometric contraction. Chest expansion uses the much larger muscles of the back and chest to drive your torso into the opponent's back while the arms maintain structural grip position. This produces greater sustained force with less energy expenditure. Practically, arm-squeeze finishes tend to burn out within 10-15 seconds if the opponent survives the initial attempt, while chest expansion finishes can be maintained indefinitely because the larger muscle groups resist fatigue far longer.",
+        "answer": "Arm squeezing relies on the relatively small muscles of the forearms and biceps, which fatigue rapidly under sustained isometric contraction. Chest expansion uses the much larger muscles of the back and chest to drive your torso into the opponent's back while the arms maintain structural grip position. This produces greater sustained force with less energy expenditure. Practically, an arm squeeze tires and begins to jerk, while the larger muscle groups keep the same even pressure without strain. That is no reason to hold on for long: if no tap comes within a few seconds, let go and check that they respond.",
         "answer_line": "Expand chest, not just arms",
         "distractors": {
           "plausible": [
@@ -597,7 +597,7 @@
       },
       {
         "question": "Defending in Rodeo Ride: how do you respond when the RNC grip is partly locked but not tight?",
-        "answer": "Immediately engage two-on-one grip control on the choking arm, pulling it away from your neck while turning your head toward the crook of the opponent's elbow to create space and prevent the squeeze from being effective. Simultaneously, work to create an angle change by moving your hips—since the opponent lacks hooks, you have the mobility to shift your body position. If you can prevent the figure-four from being completed, the choke cannot generate maximum pressure, giving you time to strip the grip entirely or transition to an escape.",
+        "answer": "Immediately engage two-on-one grip control on the choking arm, pulling it away from your neck while turning your head toward the crook of the opponent's elbow to create space and prevent the squeeze from being effective. Simultaneously, work to create an angle change by moving your hips—since the opponent lacks hooks, you have the mobility to shift your body position. If you can prevent the figure-four from being completed, the choke cannot generate maximum pressure, giving you time to strip the grip entirely or transition to an escape. If it closes behind your head and you cannot open it at once, tap; do not wait until you feel dizzy.",
         "safety_critical": false,
         "answer_line": "Two-on-one grip, turn into elbow",
         "distractors": {

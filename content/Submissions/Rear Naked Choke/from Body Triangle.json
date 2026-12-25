@@ -201,13 +201,13 @@
       {
         "step_number": 6,
         "action": "Finish the choke with coordinated squeeze",
-        "description": "Squeeze your elbows together while expanding your chest behind their head. Simultaneously pulse your body triangle squeeze to prevent any last-second escape attempts. The combined leg and arm pressure produces a tap within 3-5 seconds of the full lock being secured. Maintain steady progressive pressure without jerking or cranking.",
+        "description": "Squeeze your elbows together while expanding your chest behind their head. Simultaneously keep your body triangle closed to prevent any last-second escape attempts. The combined leg and arm pressure produces a tap within 3-5 seconds of the full lock being secured. Build the pressure without jerking or cranking, and once both sides of the neck are closed, keep arms and legs as they are.",
         "timing": "3-5 seconds to tap with proper lock"
       },
       {
         "step_number": 7,
         "action": "Release upon tap and ensure partner safety",
-        "description": "The instant you feel or hear a tap signal, immediately release your choking arm and open your body triangle. Guide your partner to a side-lying recovery position and monitor their consciousness and breathing for at least 30 seconds. Never hold the choke past the tap for any reason.",
+        "description": "The instant you feel or hear a tap signal, or feel them go limp or quiet, immediately release your choking arm and open your body triangle. Guide your partner to a side-lying recovery position and monitor their consciousness and breathing for at least 30 seconds. Never hold the choke past the tap for any reason.",
         "timing": "Immediate release — zero delay"
       }
     ],
@@ -399,7 +399,7 @@
       },
       {
         "question": "How do you coordinate body triangle squeezes with your choking arm advance to finish?",
-        "answer": "Use pulsing leg squeezes timed with arm advancement to split the defender's attention. When you strip a defensive grip, simultaneously pulse the triangle to prevent them from resetting their hands. During the final squeeze, coordinate leg and arm pressure together for maximum force multiplication. The defender cannot effectively address both breathing restriction and neck defense simultaneously, so alternating pressure between upper and lower body creates consistent advancement windows.",
+        "answer": "Use pulsing leg squeezes timed with arm advancement to split the defender's attention. When you strip a defensive grip, simultaneously pulse the triangle to prevent them from resetting their hands. During the final squeeze stop pulsing: keep the legs closed, and once both sides of the neck are closed keep arms and legs as they are. The defender cannot effectively address both breathing restriction and neck defense simultaneously, so alternating pressure between upper and lower body creates consistent advancement windows.",
         "safety_critical": false,
         "answer_line": "Pulse legs as arm advances",
         "distractors": {

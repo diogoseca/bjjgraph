@@ -215,7 +215,7 @@
         "step_number": 7,
         "action": "Maintain and finish",
         "description": "Hold with your knees squeezed, hips lifted and their head pulled down, and wait for the tap. If they attempt to posture up or stack you, bring your knees to your chest and pull their posture back down. Let go at the tap, and at once if they go limp: they can pass out before they tap. In training, release immediately upon tap following the safety protocol.",
-        "timing": "Hold until tap, typically 2-5 seconds of maximum pressure"
+        "timing": "Typically 2-5 seconds of steady pressure to the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -269,7 +269,7 @@
       {
         "error": "Locking ankles too loose or too far from body",
         "consequence": "Opponent creates space and escapes; no finishing pressure",
-        "correction": "Lock your figure-four tight with your ankle in the crook of your other knee, and bring your knees together with maximum squeeze. The tighter the lock, the less space for escape."
+        "correction": "Lock your figure-four tight with your ankle in the crook of your other knee, and bring your knees together slowly. The tighter the lock, the less space for escape."
       },
       {
         "error": "Applying choke too quickly without proper position (competition speed in training)",
@@ -447,9 +447,9 @@
       },
       {
         "question": "What indicators show the triangle is applied properly and a tap is coming?",
-        "answer": "Key breaking point indicators include: opponent's face changing color (reddening or purpling), cessation of escape attempts as they conserve oxygen, labored or gurgling breathing sounds, weakening resistance in their trapped arm, their free hand desperately tapping or reaching for your legs. In training, you should receive a tap well before these extreme signs appear. If you notice color change or reduced consciousness before a tap, release immediately—your partner may be too stubborn to tap or unable to signal. The choke is working correctly if opponent taps within 5-10 seconds of proper pressure application.",
+        "answer": "The indicators are the opponent's face reddening and their free hand reaching desperately for your legs: hold the pressure, add nothing and wait for the tap. Purple color, escape attempts that stop, labored or gurgling breathing, or a trapped arm that weakens come later: they are passing out, so release immediately, without waiting for a tap. Your partner may be too stubborn to tap or unable to signal. The choke is working correctly if opponent taps within 5-10 seconds of proper pressure application.",
         "safety_critical": true,
-        "answer_line": "Color change, weak arm, gurgling",
+        "answer_line": "Face reddens, free hand reaches",
         "distractors": {
           "plausible": [
             "Loud verbal complaints only",
@@ -554,7 +554,7 @@
       },
       {
         "action": "Walk hips back to square alignment then stand to break triangle open",
-        "when_to_use": "When fully locked in the triangle with opponent maintaining angle. Walk your knees and hips back to realign your body square with theirs, eliminating the perpendicular angle that creates choking pressure.",
+        "when_to_use": "As the legs lock, before the choke is sealed: one try. Once both sides of your neck are pressed, tap. Walk your knees and hips back to realign your body square with theirs, eliminating the perpendicular angle that creates choking pressure.",
         "targets_outcome": "Spider Guard/Bottom",
         "if_successful": "Removing the angle drastically reduces choking effectiveness and creates opportunity to work arm extraction and posture to eventually break the triangle open",
         "risk": "Opponent will actively re-angle by hip escaping. You must be persistent and combine alignment correction with posture and arm defense."
@@ -563,7 +563,7 @@
     "escape_paths": [
       "Posture up forcefully while gripping opponent's pants at the hips, then straighten your trapped arm and drive it into their hip as a frame. Walk your knees back to square your body with theirs, eliminating the choking angle. Once squared, stand with wide base and work to pry the triangle open by pushing their top leg off your neck.",
       "When stacking is available (before full angle), drive your weight forward through your shoulder into their face and chest. Pin their hips flat to the mat with your pressure, then use your free hand to control their top leg and push it over your head. As the triangle opens, immediately pass to side control before they can recover guard.",
-      "If triangle is deep and tight, tuck your chin to your chest to protect your neck and buy time. Grip your own collar or lapel to create a frame preventing the arm from being pulled across. Walk your body incrementally back to square while maintaining posture. Once angle is neutralized, work the arm extraction by straightening it toward their hip."
+      "If triangle is deep and tight, tuck your chin to your chest to protect your neck and buy time. Grip your own collar or lapel to create a frame preventing the arm from being pulled across. Walk your body incrementally back to square while maintaining posture. Once angle is neutralized, work the arm extraction by straightening it toward their hip. If this does not open the triangle at once, tap."
     ],
     "favorable_outcomes": [
       {
@@ -635,7 +635,7 @@
       },
       {
         "question": "Caught in a fully locked, angled triangle, what is the correct order of defensive priorities?",
-        "answer": "The correct defensive sequence is: (1) Protect your neck by tucking your chin and preventing the arm from being pulled across your body—keep the trapped arm straight and posted on their hip. (2) Address the angle by walking your knees and hips back to square your body with the attacker, which reduces the diagonal compression on your carotid arteries. (3) Recover posture by driving your hips back and looking upward, creating distance between your head and their hips. (4) Extract the trapped arm by straightening it toward their hip once the angle is neutralized. (5) Break the triangle open by controlling their top leg and pushing it over your head. This sequence must be followed in order—skipping steps wastes energy and rarely succeeds.",
+        "answer": "The correct defensive sequence is: (1) Protect your neck by tucking your chin and preventing the arm from being pulled across your body—keep the trapped arm straight and posted on their hip. (2) Address the angle by walking your knees and hips back to square your body with the attacker, which reduces the diagonal compression on your carotid arteries. (3) Recover posture by driving your hips back and looking upward, creating distance between your head and their hips. (4) Extract the trapped arm by straightening it toward their hip once the angle is neutralized. (5) Break the triangle open by controlling their top leg and pushing it over your head. This sequence must be followed in order, and it is no list to work through under a closed choke: if the first of these does not ease the pressure at once, tap.",
         "safety_critical": false,
         "answer_line": "Protect neck, fix angle, posture",
         "distractors": {
