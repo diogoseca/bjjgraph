@@ -203,8 +203,8 @@
       {
         "step_number": 6,
         "action": "Adjust and finish with controlled pressure",
-        "description": "Make micro-adjustments to your knee position to find the most sensitive area of opponent's groin and inner thigh. Increase pressure gradually by extending your hips more and pulling with your underhook. The submission creates intense muscular compression that becomes increasingly painful. Watch for the tap and release immediately when it occurs. If opponent tries to roll or escape, follow with your underhook while maintaining lockdown and knee pressure.",
-        "timing": "Hold pressure until tap, typically within 2-5 seconds of full application"
+        "description": "Make micro-adjustments to your knee position to find the most sensitive area of opponent's groin and inner thigh. Increase pressure gradually by extending your hips and pulling with your underhook. The compression has no hard end you can feel, so stop early: as soon as the muscle is firmly pressed, add nothing, hold and wait for the tap. Release immediately when it comes. If opponent tries to roll or escape, follow with your underhook while maintaining lockdown and knee pressure.",
+        "timing": "Stop early and hold; the tap typically comes within 2-5 seconds"
       }
     ],
     "common_counters": [
@@ -307,7 +307,7 @@
         "distractors": {
           "plausible": [
             "2-3 seconds is enough",
-            "Apply until they resist"
+            "As fast as they can take it"
           ],
           "trap": [
             "Snap it on hard and fast"
@@ -576,7 +576,7 @@
       {
         "error": "Waiting too long to tap when caught in the compression",
         "consequence": "Unlike joint locks where you feel increasing mechanical tension before failure, compression submissions can damage muscle tissue at any point on the pressure spectrum. Waiting creates risk of groin strain or adductor tear requiring weeks of recovery.",
-        "correction": "Tap early when you feel significant groin compression and your escape attempts are not progressing. There is no mechanical warning before tissue damage with compression submissions. Re-drill the defense later rather than risking injury now."
+        "correction": "Tap early: as soon as you feel the groin compression and cannot take it off at once. There is no mechanical warning before tissue damage with compression submissions. Re-drill the defense later rather than risking injury now."
       },
       {
         "error": "Grabbing the attacking leg with both hands to push it away",

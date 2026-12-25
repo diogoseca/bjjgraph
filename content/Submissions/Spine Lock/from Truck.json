@@ -207,12 +207,12 @@
       {
         "step_number": 5,
         "action": "Increase spinal curvature",
-        "description": "As you maintain hip pressure, use your upper body positioning to increase the spinal curvature. You may need to adjust your angle slightly to find the most effective compression angle. The goal is to create a bow-like curve in opponent's spine that becomes progressively more uncomfortable.",
+        "description": "As you maintain hip pressure, use your upper body positioning to increase the spinal curvature. You may need to adjust your angle slightly to find the most effective compression angle. Go only as far as their back gives, slowly: as soon as it resists, stop there and hold instead of going on.",
         "timing": "2-3 seconds"
       },
       {
         "step_number": 6,
-        "action": "Maintain compression until tap",
+        "action": "Hold still and wait for the tap",
         "description": "Hold steady, sustained pressure without sudden increases. Do not wait for discomfort: as soon as their back resists, hold there and wait for the tap. If none comes, let go. Never increase pressure rapidly or explosively. Be prepared to release immediately upon any tap signal. In training, maintain communication and use minimal pressure to achieve the position rather than force the tap.",
         "timing": "Hold until tap (2-5 seconds typical)"
       }
@@ -227,7 +227,7 @@
       {
         "counter": "Bridging or arching back into the pressure",
         "effectiveness": "Low",
-        "your_response": "This typically increases their discomfort. Maintain steady pressure and wait for tap. Be aware this may indicate they don't understand the danger and consider releasing to educate.",
+        "your_response": "They are loading their own spine: take the pressure off at once. Tell them why, and only then start again, slowly.",
         "targets_outcome": "game-over"
       },
       {
@@ -426,7 +426,7 @@
       },
       {
         "question": "What signs show they're near breaking point, and how do you respond in training versus competition?",
-        "answer": "Physical indicators include sudden changes in breathing patterns, muscular tension spikes throughout the body, involuntary vocalizations, and cessation of defensive movement. In training, these signals should prompt immediate pressure reduction and verbal check-in with your partner - the goal is recognizing the position, not forcing the tap. In competition, maintain controlled pressure while watching for tap signals, but never apply sudden increases even when feeling close to the finish.",
+        "answer": "Physical indicators include sudden changes in breathing patterns, muscular tension spikes throughout the body, involuntary vocalizations, and cessation of defensive movement. In training, these signals should prompt immediate pressure reduction and verbal check-in with your partner - the goal is recognizing the position, not forcing the tap. In competition the same signals end the pressure too: stop at the first resistance of the back, hold there, and let go at any sound of distress.",
         "safety_critical": true,
         "answer_line": "Watch breathing, check in, ease off",
         "distractors": {
@@ -496,7 +496,7 @@
       "Address the leg control first because it anchors the rotational constraint that enables compression",
       "Never bridge explosively into spinal compression - this increases force on the vertebrae rather than alleviating it",
       "Create lateral movement to shift attacker's hip alignment off the lumbar spine centerline",
-      "Tap early when escape is no longer viable - spinal injuries do not provide adequate warning before permanent damage",
+      "Tap before the pressure comes, as soon as you cannot shift them at once - spinal injuries do not provide adequate warning before permanent damage",
       "Use frames against the attacker's hips to prevent them from settling weight onto the lower back",
       "Maintain breathing control despite the discomfort to prevent panic-driven movements that worsen positioning"
     ],
@@ -516,21 +516,21 @@
       },
       {
         "action": "Aggressive leg extraction by circling trapped leg and attacking Truck hooks",
-        "when_to_use": "When compression is beginning but attacker has not fully committed weight, creating a window where their leg control may be loosened",
+        "when_to_use": "Before the weight comes onto your lower back, while their leg control is still loose. Once it presses, do not pull at the leg: tap",
         "targets_outcome": "Turtle/Bottom",
         "if_successful": "Freeing the trapped leg collapses the entire Truck structure, removing the anchor for both rotational control and spinal compression",
         "risk": "Explosive leg movement during active compression can increase spinal loading momentarily before the leg comes free"
       },
       {
         "action": "Forward roll through the compression to invert and escape the Truck entirely",
-        "when_to_use": "When attacker's weight is committed forward and their balance is compromised by the compression attempt, creating opportunity to use their momentum",
+        "when_to_use": "Before the pressure is on your back, when the attacker's weight is committed forward; once you feel the pressure, do not roll: if you cannot shift them at once, tap",
         "targets_outcome": "Turtle/Bottom",
         "if_successful": "Rolling through breaks the compression angle entirely and can leave you in turtle or half guard with the attacker displaced behind you",
         "risk": "Failed roll with active compression can result in worse spinal loading if attacker follows and re-establishes on the other side"
       },
       {
         "action": "Tap immediately when compression is locked and escape is no longer viable",
-        "when_to_use": "When full compression is established with secure leg control, proper hip positioning, and you cannot displace the attacker's alignment",
+        "when_to_use": "As soon as their legs hold you, their hips are over your lower back and you cannot shift them at once. Do not wait for the pressure",
         "targets_outcome": "game-over",
         "if_successful": "Prevents spinal injury and allows you to reset and address the positional problem that led to the Truck in the first place",
         "risk": "No physical risk - the only risk is competitive point loss, which is always preferable to spinal injury"
@@ -538,7 +538,7 @@
     ],
     "escape_paths": [
       "Lateral hip shift to displace attacker's compression alignment followed by standard Truck bottom escape sequences (granby roll, leg extraction, hip escape to guard)",
-      "Forward roll through the compression to collapse the Truck structure and recover to turtle or half guard position",
+      "Before the pressure is on your back: forward roll to collapse the Truck structure and recover to turtle or half guard position",
       "Aggressive leg extraction to remove the anchor of the Truck, then immediate transition to guard recovery before attacker can re-establish control"
     ],
     "favorable_outcomes": [

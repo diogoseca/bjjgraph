@@ -205,13 +205,13 @@
       {
         "step_number": 5,
         "action": "Drive elbows together",
-        "description": "Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. The combined forward pull, downward pressure, and inward elbow drive maximizes discomfort forcing guard opening.",
+        "description": "Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. Move small and slow: the first resistance in the neck is the end, and an injury can come without any warning.",
         "timing": "ONLY IF EDUCATIONAL DEMONSTRATION - 2-3 seconds"
       },
       {
         "step_number": 6,
-        "action": "Maintain pressure until guard opens",
-        "description": "Continue the compression until opponent opens their guard to relieve neck pressure. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited.",
+        "action": "Hold briefly, then let go",
+        "description": "Add nothing past that first resistance: hold there, and let go at a tap, at any sound, or if the guard does not open at once. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited.",
         "timing": "RELEASE IMMEDIATELY upon guard opening or any distress signal"
       }
     ],
@@ -574,7 +574,7 @@
         "when_to_use": "When neck compression has begun building and you cannot break the hand clasp or posture - prioritize safety over position",
         "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Immediately relieves all cervical pressure by removing the mechanical trap that your own closed guard creates, allowing you to establish safe distance",
-        "risk": "You sacrifice closed guard position, but this is always the correct trade when cervical spine safety is at stake - you can recover guard or work from open guard"
+        "risk": "You sacrifice closed guard position, but this is always the correct trade when cervical spine safety is at stake - you can recover guard or work from open guard. If the pressure does not leave your neck at once, tap: never wait for pain"
       },
       {
         "action": "Hand fight to strip finger interlace and break the grip structure behind your head",

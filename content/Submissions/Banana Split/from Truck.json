@@ -20,7 +20,7 @@
     "gi": 48,
     "nogi": 48
   },
-  "summary": "The Banana Split from Truck is a compression submission where the twister hook pins one leg while the hands isolate and drive the far leg apart, overstretching the opponent's groin and hip adductors until they tap.",
+  "summary": "The Banana Split from Truck is a compression submission where the twister hook pins one leg while the hands isolate and drive the far leg apart, stretching the opponent's groin and hip adductors to firm resistance, held there for the tap.",
   "overview": "The Banana Split from Truck is a compression submission that targets the opponent's hip adductors, groin muscles, and lower back through forced over-extension of the legs. Executed from the truck position - a 10th Planet leg-entanglement where you sit perpendicular behind and beneath the opponent with one of their legs trapped by your twister hook - this finish splits the legs apart by driving the twister-hooked leg one way while your hands isolate and pull the far leg the other way. The truck itself supplies the control, so no lockdown or deep half guard is required; the entanglement is established the moment you enter the truck off a back take, turtle break, or rolling entry.\n\nUnlike traditional joint locks that attack a specific articulation point, the Banana Split relies on muscular compression and flexibility limitations, making it particularly effective against less flexible opponents. From the truck the twister hook already pins the near leg deep behind the thigh, giving you a mechanical anchor; the work is isolating the far leg and opening the angle. Understanding the biomechanics of hip abduction and groin flexibility is essential for safe application, as there is no clear structural stopping point before tissue damage occurs.\n\nThe Banana Split integrates naturally into the truck attacking system alongside the calf slicer, spine lock, and twister, creating multiple offensive threats that force defensive errors. When the opponent fights to free the trapped leg, they often expose the back take or twister; when they roll to escape the truck, they feed the calf slicer or recover guard at the cost of position. This dilemma-based approach makes the banana split threat valuable even when the finish itself is not achieved.",
   "safety_considerations": {
     "injury_risks": [
@@ -202,7 +202,7 @@
       {
         "step_number": 6,
         "action": "Apply Finishing Pressure",
-        "description": "Continue to increase the leg split by pulling the far leg while driving the twister-hooked near leg in the opposite direction. The widening split and your hip rotation should create a banana-like bend across the opponent's hips and lower back. The submission comes from overstretching the groin, hip adductors, and lower back simultaneously. Apply pressure slowly over 5-7 seconds minimum, watching carefully for tap signals. Never jerk or spike the pressure - there is no structural limit before tissue tears.",
+        "description": "Continue to increase the leg split by pulling the far leg while driving the twister-hooked near leg in the opposite direction. The widening split and your hip rotation should create a banana-like bend across the opponent's hips and lower back. The submission comes from overstretching the groin, hip adductors, and lower back simultaneously. Apply pressure slowly over 5-7 seconds minimum, watching carefully for tap signals. Never jerk or spike the pressure. At the first firm resistance in the groin or the hips stop the split, hold there and wait for the tap - there is no structural limit before tissue tears.",
         "timing": "5-7 seconds minimum"
       }
     ],
@@ -394,7 +394,7 @@
       },
       {
         "question": "They walk their hips toward you to close the split angle — how do you keep finishing pressure?",
-        "answer": "Scoot your hips away while extending your twister-hook leg to maintain the spread as they walk their hips toward you. Pull their far leg more aggressively toward you while staying tight to their hips to prevent them from squaring up further. If they successfully close the angle significantly, transition to the calf slicer or back take before the position deteriorates rather than fighting a losing positional battle.",
+        "answer": "Scoot your hips away while extending your twister-hook leg to maintain the spread as they walk their hips toward you. Pull their far leg toward you again, slowly, while staying tight to their hips to prevent them from squaring up further. If they successfully close the angle significantly, transition to the calf slicer or back take before the position deteriorates rather than fighting a losing positional battle.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -409,7 +409,7 @@
       },
       {
         "question": "Which physical signs show your banana split is nearing the break and you must slow down?",
-        "answer": "Facial straining, grunting, involuntary inner-thigh twitching, and sudden relaxation after strong resistance signal the breaking point. Sharp breathing changes and the opponent twisting or contorting their body to relieve pressure are further warnings. Recognize these signs and pause or slow pressure application to give adequate time for tapping before the breaking point is reached. These signals demand immediate attention.",
+        "answer": "Facial straining, grunting, involuntary inner-thigh twitching, and sudden relaxation after strong resistance signal the breaking point. Sharp breathing changes and the opponent twisting or contorting their body to relieve pressure are further warnings. At any of these signs stop, hold and wait for the tap; if the resistance suddenly goes, or you hear a sound of distress, let go at once. These signals demand immediate attention.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -506,7 +506,7 @@
       "Keep knees together and the free leg posted wide to prevent the splitting mechanics from engaging",
       "Tap early and without hesitation - there is no structural limit warning before muscle tissue tears",
       "Recognize the setup before the split is loaded, when defense is still high-percentage",
-      "Use a forward roll or granby to escape the truck entanglement when trapped late"
+      "Use a forward roll or granby to escape the truck entanglement early, before your legs are stretched; once they are, do not roll: tap"
     ],
     "recognition_cues": [
       "Opponent has the truck with their twister hook deep on your near leg and begins reaching for your far ankle, knee, or thigh with both hands",
@@ -532,7 +532,7 @@
       },
       {
         "action": "Forward roll or granby over the attacker to escape the truck entanglement",
-        "when_to_use": "When the split is partially loaded and you cannot free your legs through direct extraction. This is a late-stage escape that uses momentum to clear the leg entanglement.",
+        "when_to_use": "As soon as you cannot free your legs directly, and before the split stretches them. Once they are stretched, do not roll: tap.",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "You clear the truck entanglement entirely and recover a guard, conceding a degraded position but escaping the submission. If the split is already deep, tap instead.",
         "risk": "Attacker may follow your roll and re-establish the truck or take the back. The roll itself can cause injury if the split is already deep and you roll against the stretching direction."
@@ -540,7 +540,7 @@
     ],
     "escape_paths": [
       "Strip the twister hook by prying their hooking foot off your shin, then extract your near leg and post your free leg wide to neutralize the split while they hold the truck",
-      "Forward roll or granby over the attacker's body to clear the truck entanglement and recover a guard, accepting a degraded position rather than groin injury",
+      "Before the split stretches your legs: forward roll or granby over the attacker's body to clear the truck entanglement and recover a guard, accepting a degraded position rather than groin injury",
       "Walk your hips toward the attacker to close the splitting angle, then use your far leg to post and establish base before they can readjust their wedge position"
     ],
     "favorable_outcomes": [
@@ -550,7 +550,7 @@
       },
       {
         "outcome": "Half Guard/Bottom",
-        "how": "Use a forward roll or granby over the attacker to escape the truck entanglement and recover a guard. While this concedes a degraded bottom position, it eliminates the groin stretch immediately. Re-guard and rebuild from there."
+        "how": "Before the split stretches your legs, use a forward roll or granby over the attacker to escape the truck entanglement and recover a guard. While this concedes a degraded bottom position, it keeps the groin out of the stretch. Re-guard and rebuild from there."
       }
     ],
     "common_errors": [
