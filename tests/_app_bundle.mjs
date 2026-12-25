@@ -25,6 +25,6 @@ export async function buildGameBundles({ root }) { for (const f of ${JSON.string
     const run = spawnSync(process.execPath, [join(dir, "neural/build/build.mjs")], { encoding: "utf8" });
     if (run.status !== 0) throw new Error("the app bundle did not build:\n" + run.stderr);
     const read = (name) => readFileSync(join(dir, "neural/dist", name), "utf8");
-    return { js: read("neural.js"), css: read("neural.css") };
+    return { js: read("neural.js"), css: read("neural.css"), late: Object.fromEntries(["edge-line.js", "reader.js"].map((name) => [name, read(name)])) };
   } finally { rmSync(dir, { recursive: true, force: true }); }
 }

@@ -637,6 +637,9 @@ arrowheads. None on other lines or while a move travels.
 **What is lit (v1.427.1).** The moves a place's hand deals, by share against the likeliest;
 others listed stay faint. One filter, `_dealt`, for hand and map (`_plays`).
 
+**Out of sight** (`edge-line.src.js`) linked dots stand where lines leave; touching ones, a number
+(filled: dealt).
+
 ---
 
 ## 6. Camera
@@ -653,20 +656,20 @@ Horizontally it parks the node at ~44% of the width on desktop, as a name runs r
 of its node; on a phone it centres the **orb + label block**, with `NG_LABEL_LEFT_MIN` as a floor
 on the drawn silhouette.
 
-**Until the app draws, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots where its first frame
-draws them; words: only reduced motion, high contrast.
-**A covered map is not drawn** (`_mapCovered`: a box over the page; no open panel); all else runs.
+**Until the app draws, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots as in the first
+frame; words: only reduced motion, high contrast.
+**A covered map is not drawn** (`_mapCovered`: a box over the page, no open panel); all else runs.
 **The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one zoom, 2.4 s from the
 pick, landing at rest. **The first opening turns about its place** ("/" and a place's own page): the whole
-map glides once, unlit, till the place stands where it ends (0.9 s); then it lights, named; only the
-distance changes. **Its board comes once**: hand, film and article fade in as one once the
-reader has placed them; an article later than 0.8 s leaves its room empty, wordless; under reduced motion nothing flies.
+map glides once, unlit, till its place stands where it ends (0.9 s), then lights, named; only the
+distance changes. **Its board comes once**: hand, film, article together, placed
+by the reader; an article later than 0.8 s leaves its room empty; reduced motion: no flight.
 **A restart** breathes out while the old board fades, its article held; the named node holds until the reader section
-mounts, then rises into the band over 0.8 s with its board; **the name is one text**
-(`_arriveName`) carried from the heading's place to the orbs; under reduced motion it snaps twice. The board's state is on the
-app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`); below 10% opacity the rows are hidden, so take no tap; the Win chance is
-asked again as they show. A pan, pinch or drag takes the camera at once, until the next move, navigation or roll; a pause
-or a lease ends the flight without taking it. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and
+mounts, then rises into the band in 0.8 s; **the name is one text**
+(`_arriveName`) carried from the heading's place to the orbs; reduced motion snaps twice. The board's state is on the
+app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`); below 10% opacity the rows are hidden and take no tap; Win chance is
+asked again as they show. A pan, pinch or drag takes the camera until the next move, navigation or roll; a pause
+or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and
 `tests/camera_opening.test.mjs`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget

@@ -89,7 +89,7 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
       for (let n = 0; n < 900 && !(a.ripples?.length && a.ripples[0].t0 > from); n++) { a.advance(1000 / 30); if (n % 5 === 0) await new Promise(requestAnimationFrame) }
       const lights = a.ripples.slice(), t0 = lights[0]?.t0, seen: { t: number; lit: number; ways: { b: number; o: number; run: boolean }[] }[] = []
       for (let n = 0; n < 50; n++) {
-        seen.push({ t: a.now - t0, lit: lights.filter((r: any) => r.done).length, ways: now.map((w) => { const r = lights.find((q: any) => q.b === w.b); return { ...w, run: !!r && a.now >= r.t0 && a.now < r.t0 + r.dur } }) })
+        seen.push({ t: a.now - t0, lit: lights.filter((r: any) => r.done).length, ways: now.map((w) => ({ ...w, run: lights.some((q: any) => (a._pins?.get(q.b)?.k ?? q.b) === w.b && a.now >= q.t0 && a.now < q.t0 + q.dur) })) })   // (a number on the edge of the map has one line for the lights of all its moves, `_pins`)
         a.advance(1000 / 30)
       }
       return { hand: lights.length, seen }

@@ -308,6 +308,60 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
     release()
     await expect(page.locator("[data-tech]").first(), "...and the hand is there once they are in").toBeVisible({ timeout: 20_000 })
   })
+  test("READ: choices that come while the article is being read move no line of it", async ({ page }) => {   // (v1.428.0)
+    let release!: () => void; const held = new Promise<void>((r) => { release = r })
+    await page.route("**/submission-details/*.json*", async (r) => { await held; await r.continue() })
+    await page.goto(at + "Attacker", { waitUntil: "commit" })
+    await expect(page.getByText("Loading submission choices"), "premise: the board is there without them").toBeVisible({ timeout: 30_000 })
+    await page.waitForFunction(() => !(window as W).__neural._camOpen, undefined, { timeout: 15_000 })
+    // scrolled as a reader scrolls; then every line on the screen, in both columns on a computer, watched on every frame
+    const line = await page.evaluate(async () => {
+      const w = window as W, root = w.__neural._reader.root, two = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
+      root.scrollTop = 300; for (let i = 0; i < 5; i++) await two()
+      const at = (e: Element) => { const r = e.getBoundingClientRect(); return [r.top, r.left] }, from = root.getBoundingClientRect().top
+      const lines = [...document.querySelectorAll(".ng-reader-article :is(p,li)")].filter((e) => (e as HTMLElement).offsetHeight && at(e)[0] >= from && at(e)[0] < innerHeight).map((e) => [e, at(e)] as const)
+      w.__moved = []; const look = () => { w.__moved.push(lines.map(([e, was]) => at(e).map((v, k) => Math.round(v - was[k]))).reduce((a, b) => Math.hypot(...b) > Math.hypot(...a) ? b : a).join()); requestAnimationFrame(look) }; look()
+      return { count: lines.length, columns: new Set(lines.map(([, was]) => Math.round(was[1] / 200))).size, was: root.scrollTop }
+    })
+    expect(line.was, "premise: the article was scrolled").toBe(300)
+    expect(line.count, "premise: lines of it are on the screen").toBeGreaterThan(size.name === "computer" ? 5 : 1)
+    if (size.name === "computer") expect(line.columns, "premise: in both columns").toBeGreaterThan(1)
+    release()
+    await expect(page.locator("[data-tech]").first(), "premise: the choices came").toBeAttached({ timeout: 20_000 })
+    await page.waitForFunction(() => { const w = window as W, l = w.__moved; return w.__neural._reader.game.querySelector("[data-tech]") && l.length > 40 && new Set(l.slice(-30)).size === 1 }, undefined, { timeout: 20_000 })
+    expect(await page.evaluate(() => [...new Set((window as W).__moved as string[])].filter((d) => d.split(",").some((v) => Math.abs(+v) > 1))), "READ: px down and across that a line stood off its place, on any frame").toEqual([])
+    expect(await page.evaluate(() => (window as W).__neural._reader.root.scrollTop), "premise: they took room above it").toBeGreaterThan(330)
+  })
+  // ...and who has hardly scrolled is still at the board, waiting for the hand: held there too, the line under it threw the page down by the
+  // hand's own height, and the hand came in above the screen (390x691, 20 px: at -186)
+  test("SEEN: choices that come after a scroll of a few pixels bring their hand onto the screen", async ({ page }) => {   // (v1.428.0)
+    let release!: () => void; const held = new Promise<void>((r) => { release = r })
+    await page.route("**/submission-details/*.json*", async (r) => { await held; await r.continue() })
+    await page.goto(at + "Attacker", { waitUntil: "commit" })
+    await expect(page.getByText("Loading submission choices"), "premise: the board is there without them").toBeVisible({ timeout: 30_000 })
+    await page.waitForFunction(() => !(window as W).__neural._camOpen, undefined, { timeout: 15_000 })
+    const was = await page.evaluate(async () => {
+      const root = (window as W).__neural._reader.root, two = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
+      root.scrollTop = 20; for (let i = 0; i < 5; i++) await two()
+      return root.scrollTop
+    })
+    expect(was, "premise: scrolled by a few pixels").toBe(20)
+    await expect(page.getByText("Loading submission choices"), "premise: the line that is waited for is in sight").toBeInViewport({ ratio: 1 })
+    release()
+    await expect(page.locator("[data-tech]").first(), "premise: the choices came").toBeAttached({ timeout: 20_000 })
+    // where the hand stands on every frame, until it has stood still for thirty
+    const stood = await page.evaluate(() => new Promise<number[][]>((done) => {
+      const w = window as W, L: number[][] = []; const look = () => {
+        const c = [...w.__neural._reader.game.querySelectorAll("[data-tech]")].map((e: Element) => e.getBoundingClientRect()).filter((r) => r.height)
+        L.push(c.length ? [Math.round(Math.min(...c.map((r) => r.top))), Math.round(w.__neural._reader.root.scrollTop)] : [NaN, NaN])
+        if (L.length > 40 && !isNaN(L.at(-1)![0]) && new Set(L.slice(-30).map(String)).size === 1 || L.length > 900) return done(L); requestAnimationFrame(look)
+      }; look()
+    }))
+    const [top, scrolled] = stood.at(-1)!
+    expect(top, `SEEN: the hand's first card stands at ${top}, the page scrolled to ${scrolled}`).toBeGreaterThan(0)
+    expect(top, "SEEN: ...and not below the screen").toBeLessThan(size.height - 100)
+    expect(scrolled, "SEEN: the page stays where the player left it").toBe(20)
+  })
   test("EARLY: the choices are asked for before the reader is in", async ({ page }) => {
     let asked!: () => void, first = ""; const choices = new Promise<void>((r) => { asked = r })
     page.on("request", (r) => { if (/\/submission-details\/[0-9a-f]+\.json/.test(r.url())) { first ||= "choices"; asked() } })

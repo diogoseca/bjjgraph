@@ -26,7 +26,7 @@ const M = {
   "lights-one-by-one": [L, "i * Math.min(0.04, 0.2 / (to.length - 1))", "i * 0.04"],
   "lights-slow": [L, "dur: 0.5, done", "dur: 0.95, done"],
   "arrowheads-at-once": [W, "up = still ? 1 : wait", "up = true ? 1 : wait"],
-  "arrowheads-beside-a-light": [W, "(this.ripples?.find((q) => q.b === n.idx)?.t0 || 0) + 0.5", "0"],
+  "arrowheads-beside-a-light": [W, "=== n.idx ? q.t0 + 0.5 : t, 0)", "=== n.idx ? 0 : t, 0)"],
   "arrowheads-after-a-second": [W, "this._wayT = this.now + 0.6", "this._wayT = this.now + 0.8"],
   "arrowheads-before-the-camera-lands": [W, "wait = op?.rip && !op.landed && !op.cancelled", "wait = false"],
   "arrowheads-gone-for-ever": [W, "wait = op?.rip && !op.landed && !op.cancelled", "wait = op?.rip && !op.landed"],
