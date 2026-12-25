@@ -101,14 +101,15 @@ for (const c of COVERS) test.describe(`the map under ${c.name}`, () => {
 })
 
 /** what the app's own last picture lit, kept as it is drawn (asking for one here would hide a map that was not drawn again): the place, the lines
- *  above the faintest, the ways its lights run out on; and the cards on the page now */
+ *  above the faintest, the ways its lights run out on; and the cards on the page now. (A dot out of sight stands on the edge of the map, `_pins`:
+ *  its line ends there, and a number's one line is the line of every move it stands for) */
 const watchLines = (page: Page) => page.evaluate(() => {
   const w = window as unknown as W, a = w.__neural, c = a.ctx, make = c.createLinearGradient, draw = a.draw; let ends: { x: number; y: number; s: number }[] = []
   c.createLinearGradient = function (...q: number[]) { const g = make.apply(this, q), add = g.addColorStop, e = { x: q[2], y: q[3], s: 0 }; ends.push(e)
     g.addColorStop = function (at: number, col: string) { e.s = Math.max(e.s, +(/,\s*([\d.e-]+)\)$/.exec(col)?.[1] ?? 1)); return add.call(this, at, col) }; return g }
   a.draw = function (...p: any[]) { ends = []; const r = draw.apply(this, p), f = this.focusIdx
-    const ls = (this.adj[f] || []).map((i: number) => this.nodes[i]).map((n: any) => ({ t: n.t, s: ends.find((e) => Math.abs(e.x - n.x) < 1e-6 && Math.abs(e.y - this._LY(n)) < 1e-6)?.s ?? 0 })).filter((l: any) => l.s > 0), low = Math.min(...ls.map((l: any) => l.s))
-    w.__lit = { at: f, lit: ls.filter((l: any) => l.s > low * 1.02).map((l: any) => l.t).sort(), out: this._ways.filter((q: any) => q.k > 0).map((q: any) => q.n.t).sort() }; return r }
+    const ls = (this.adj[f] || []).map((i: number) => this.nodes[i]).map((n: any) => { const m = this._pins?.get(n.idx), x = m ? m.wx : n.x, y = m ? m.wy : this._LY(n); return { t: n.t, s: ends.find((e) => Math.abs(e.x - x) < 1e-6 && Math.abs(e.y - y) < 1e-6)?.s ?? 0 } }).filter((l: any) => l.s > 0), low = Math.min(...ls.map((l: any) => l.s))
+    w.__lit = { at: f, lit: ls.filter((l: any) => l.s > low * 1.02).map((l: any) => l.t).sort(), out: this._ways.filter((q: any) => q.k > 0).flatMap((q: any) => this._pins?.get(q.n.idx)?.of.map((r: any) => this.nodes[r.k].t) ?? [q.n.t]).sort() }; return r }
   a.requestFrame("probe")
 }).then(() => page.waitForFunction(() => !!(window as unknown as W).__lit))
 const lines = (page: Page): Promise<{ at: number; here: number; lit: string[]; out: string[]; cards: string[] }> => page.evaluate(() => { const w = window as unknown as W

@@ -4,11 +4,11 @@
 // ingest and the real `draw()`, on a recording context: what is held to the rule is what the frame DREW, at rest and in every frame of
 // a drag and of a zoom. In the page itself, under a real hand: e2e/journeys/edge-line.spec.ts.
 //
-// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 73 RED:
+// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 74 RED (the 74th on 25 Dec):
 //   where: the nearest edge wrong · the cards' top no edge · the drawer's edge taken as the screen's, or as the eased one · an edge kept under
 //     a page scrolled over the map · the index taken for a card · a control, a corner button or the place's name not kept clear, or the
 //     name on its usual side alone
-//   what: kinds in one number · every move called yours · your likeliest lost in a number · a number led by any of its dots · its count
+//   what: kinds in one number · every move called yours, or every listed one · your likeliest lost in a number · a number led by any of its dots · its count
 //     off by one · its dots drawn under it · a line for each of its dots · a base line to a held dot · rings on a mark (your moves, a lit
 //     set, a session) · a mark as big as its dot, or drawn so
 //   when: held while a move travels, over a film, or while the opening flies · at once under a hand · sliding under reduced motion, or by the
@@ -152,11 +152,23 @@ test("a dot on the visible map is where it is, and only a dot out of sight is he
   assert.deepEqual(shown.filter((n) => f.a._pins.has(n.idx)).map((n) => n.t), []);
 });
 test("your likeliest move there keeps a dot of its own", () => {
-  for (const size of Object.keys(SCREENS)) for (const [slug, role] of PLACES) {
+  let looked = 0;   // (Rubber Guard, bottom, on a phone: every move its hand deals is on the screen)
+  for (const size of Object.keys(SCREENS)) for (const [slug, role] of [...PLACES, ["closed-guard", "bottom"], ["half-guard", "top"]]) {
     const f = stand(slug, role, size), r = f.rest(), lines = new Map(); for (const m of r.marks) for (const q of m.of) if (q.out) { const k = `${m.v} ${m.c} ${m.id}`, b = lines.get(k); if (!b || q.w > b.w) lines.set(k, { w: q.w, count: m.count }); }
-    assert.ok(lines.size, `premise: ${size} ${slug} holds moves of yours`);
+    looked += lines.size;
     for (const [k, b] of lines) assert.equal(b.count, 1, `${size} ${slug}: on the line ${k} the likeliest move shares a number`);
   }
+  assert.ok(looked > 25, `premise: ${looked} lines hold moves of yours`);
+});
+test("a move of yours is one the hand deals, on every edge; a listed move without a card stands with the rest, and counts there", () => {
+  // (Triangle Escape Position, bottom: five moves listed, one card. The wire's own shares say what is listed, the hand what is dealt)
+  let dealt = 0, listed = 0; const bad = [];
+  for (const size of Object.keys(SCREENS)) for (const [slug, role] of [...PLACES, ["triangle-escape-position", "bottom"], ["closed-guard", "bottom"], ["half-guard", "top"]]) {
+    const f = stand(slug, role, size), { a, n } = f, hand = new Set(a.optionsFor(n.idx, role).map((o) => o.idx)); f.a.cam.vw /= 2.5; const r = f.rest(); assert.ok(hand.size, `premise: ${slug} has a hand`);
+    for (const m of r.marks) for (const q of m.of) { const card = hand.has(q.k), share = a._edgeW.get(n.idx * a.nodes.length + q.k) > 0; if (card) dealt++; else if (share) listed++;
+      if (!!m.out !== card) bad.push(`${size} ${slug}: ${a.nodes[q.k].t}, ${card ? "a card" : share ? "listed, no card" : "no move from here"}, stands with ${m.out ? "yours" : "the rest"}`); }
+  }
+  assert.ok(dealt > 60 && listed > 20, `premise: ${dealt} dealt and ${listed} listed without a card are out of sight`); assert.deepEqual(tally(bad), []);
 });
 test("the graph's own places are given back, also after a frame that failed", () => {
   const f = stand("side-control", "top", "390x631"), { a } = f, at = () => a.nodes.map((n) => [n.x, n.y, n.r, n.rep, n.rSite, n.pin || 0, n.was || 0]), was = at(); f.rest();
@@ -173,6 +185,18 @@ test("each mark has one line from the place, and no line runs on past it to wher
   assert.ok(pairs.length > 1000, "premise: the map's own lines are drawn");
   assert.equal(pairs.filter(([p, q]) => same(p, me) && far.some((z) => same(z, q)) || same(q, me) && far.some((z) => same(z, p))).length, 0, "a base line from the place to a held dot");
   assert.equal(a._ways.length, new Set(a._ways.map((w) => w.n.idx)).size); assert.ok(a._ways.every((w) => !a._pins.has(w.n.idx) || a._pins.get(w.n.idx).k === w.n.idx), "the lights run to a number once");
+});
+test("after a landing a number's arrowheads wait for the last light on its line, whichever of its dots that light runs to", () => {
+  // (a landing sends each move of the hand a light of its own, up to 0.2 s apart; those to the dots of one number run along one line)
+  const lights = [], f = stand("side-control", "top", "390x631", (a) => { a._wayG = recorder(lights); }), { a, n } = f; f.rest(); a.now = 20; a.startLandRipple(n.idx, a.optionsFor(n.idx, "top").map((o) => o.idx));
+  let under = 0, whole = 0;
+  for (let t = 0; t < 1.05; t += 0.02) {
+    a.now = 20 + t; lights.length = f.map.length = 0; a.draw(); const fills = lights.filter((d) => d.op === "fill"); assert.equal(fills.length, a._ways.length);
+    a._ways.forEach((w, i) => { const m = a._pins.get(w.n.idx); if (!m?.out || m.of.length < 2 || !fills[i].path.length) return; const ink = +/,\s*([\d.e-]+)\)$/.exec(fills[i].style)[1], on = a.ripples.filter((r) => m.of.some((q) => q.k === r.b));
+      assert.ok(on.length === m.of.length, "premise: a light to each of its dots"); const run = on.filter((r) => a.now < r.t0 + r.dur - 1e-9).length;
+      if (run && t > 0.6) under++; if (run) assert.equal(ink, 0, `${run} of ${on.length} lights on the line of ${m.of.length} at ${t.toFixed(2)} s, and arrowheads`); else if (t > 1.01 && ink > 0.3) whole++; });
+  }
+  assert.ok(under > 2 && whole, `premise: read with a light still under way after 0.6 s (${under}), and whole in the end (${whole})`);
 });
 test("the place's own name is written where it is without the marks, in every frame of a drag and of a zoom", () => {
   for (const size of Object.keys(SCREENS)) for (const [slug, role] of PLACES) {
@@ -199,7 +223,7 @@ test("a number is drawn alone: none of its dots under it; a mark of one is its d
 test("a mark stands where the line of what it stands for leaves the map, and speaks for the strongest of them", () => {
   let looked = 0;
   for (const size of Object.keys(SCREENS)) for (const [slug, role] of PLACES) {
-    const f = stand(slug, role, size), r = f.rest(), g = region(f), { a, n } = f, w = (k) => a._edgeW.get(n.idx * a.nodes.length + k) || a._edgeW.get(k * a.nodes.length + n.idx) || 0;
+    const f = stand(slug, role, size), r = f.rest(), g = region(f), { a, n } = f, w = (k) => a._way(n.idx, k) || a._way(k, n.idx);
     for (const m of r.marks) {
       assert.equal(w(m.k), Math.max(...m.of.map((q) => w(q.k))), `${size} ${slug}: the strongest of ${m.count} leads`);
       // where each line leaves the visible map, by a walk in thousandths (beside the cards of a computer a line may pass under them, come out and leave again)

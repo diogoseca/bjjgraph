@@ -15,7 +15,8 @@
 // Published for the specs: `_pins`, the mark of every held dot by its index:
 //   of    the dots it stands for (`{ k, w, out }`); two or more: a number
 //   k     the one its line, light and press speak for, the strongest
-//   out   moves you can make from here (a number never mixes them with the rest)
+//   out   moves you can make from here: the ones the hand deals, as the lit lines are (`_way`). A listed move without a card keeps its faint
+//         line, so it stands with the rest (a number never mixes the two)
 //   x, y  its middle in px, `wx`, `wy` on the map; l, r, t, b its box; `e`, `u` its edge and its place along it
 //
 // 1. The map you see has straight edges: the screen's, the drawer's (where it will stand: it covers the map at once and only the camera
@@ -72,11 +73,11 @@ export function installEdgeLine(app) {
     if (t >= H || W - x1 < 60) x1 = W;
     t = Math.min(t, H);
     if (t < 60) { t = 0; K.push([x0, -9, x1, 9]); }   // the page scrolled up over the map: no edge there
-    const out = ([x, y]) => x < l || x > W || y < 0 || y > (x > x0 && x < x1 ? t : H), w = (a, b) => app._edgeW?.get(a * app.nodes.length + b) || 0;
+    const out = ([x, y]) => x < l || x > W || y < 0 || y > (x > x0 && x < x1 ? t : H);
     ball(P, me.r * kp + 8); if (me.pi >= 0) ball(px(app.nodes[me.pi]), me.r * kp);
     for (const k of app.adj[f]) {
       const n = app.nodes[k]; if (!n || !app._rulesetMask()[k] || k === me.pi) continue;
-      const z = px(n), go = w(f, k), back = w(k, f), d = Math.max(3.4, n.r * kp) * 1.24;
+      const z = px(n), go = app._way(f, k), back = app._way(k, f), d = Math.max(3.4, n.r * kp) * 1.24;
       if (out(z)) { big = Math.max(big, Math.min(d, BIG)); rows.push({ k, z, d: Math.min(d, BIG), w: go || back, out: go > 0 && (me.ty === "positions" || !back) }); } else ball(z, d);
     }
     // the edges: 0 upright, 1 lying; where; from, to; which way the map lies. Then the free stretches of each

@@ -28,7 +28,8 @@ for (const [width, height] of [[390, 631], [1440, 900]] as const) for (const [ti
       c.createLinearGradient = function (...q: number[]) { const g = make.apply(this, q), add = g.addColorStop, e = { x: q[2], y: q[3], s: 0 }; ends.push(e)
         g.addColorStop = function (at: number, col: string) { e.s = Math.max(e.s, +(/,\s*([\d.e-]+)\)$/.exec(col)?.[1] ?? 1)); return add.call(this, at, col) }; return g }
       try { a.draw() } finally { delete c.createLinearGradient }
-      const lines = a.adj[a.focusIdx].map((i: number) => a.nodes[i]).map((n: W) => ({ t: n.t as string, s: ends.find((e) => Math.abs(e.x - n.x) < 1e-6 && Math.abs(e.y - a._LY(n)) < 1e-6)?.s ?? 0 })).filter((l: W) => l.s > 0)
+      // (a dot out of sight stands on the edge of the map, `_pins`: its line ends there, and a number's one line is the line of every move it stands for)
+      const lines = a.adj[a.focusIdx].map((i: number) => a.nodes[i]).map((n: W) => { const m = a._pins?.get(n.idx), x = m ? m.wx : n.x, y = m ? m.wy : a._LY(n); return { t: n.t as string, s: ends.find((e) => Math.abs(e.x - x) < 1e-6 && Math.abs(e.y - y) < 1e-6)?.s ?? 0 } }).filter((l: W) => l.s > 0)
       const faint = Math.min(...lines.map((l: W) => l.s))
       const here = a.nodes[a.focusIdx]
       return { at: [here.t, here.role] as string[], all: lines.length as number, lit: lines.filter((l: W) => l.s > faint * 1.02).sort((p: W, q: W) => q.s - p.s) as { t: string; s: number }[],
