@@ -4,7 +4,7 @@
 // ingest and the real `draw()`, on a recording context: what is held to the rule is what the frame DREW, at rest and in every frame of
 // a drag and of a zoom. In the page itself, under a real hand: e2e/journeys/edge-line.spec.ts.
 //
-// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 75 RED (two of them on 25 Dec, each the source as it was before its mend):
+// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 79 RED (six of them on 25 Dec):
 //   where: the nearest edge wrong · the cards' top no edge · the drawer's edge taken as the screen's, or as the eased one · an edge kept under
 //     a page scrolled over the map · the index taken for a card · a control, a corner button or the place's name not kept clear, or the
 //     name on its usual side alone
@@ -16,6 +16,7 @@
 //   names and light: a move's name over a mark · a mark reported as a name · the numbers over the light · the light at the marks, or nothing
 //     lent after it · the lights on a way as many as before, under a control, dealt anew by a drag, out and in swapped, to the true place ·
 //     a number's arrowheads after the light to its strongest dot alone
+//   a number's line: no floor (0.80 px, 0.04 to 0.10) · as strong as all its ways, whosever · no light where none has a way of this half · that light the wrong way
 //   the graph: places not given back, nor after a frame that threw, nor size and strength · the stand-in of a held dot left behind, or
 //     made with the dot as its prototype · the press picks at the true place
 //   the boxes over the map: kept until the next frame · measured twice a frame
@@ -50,7 +51,7 @@ function recorder(log) {
       if (key === "fill" || key === "stroke") return () => { log.push({ op: key, path: path.slice(), style: t[key + "Style"], width: t.lineWidth }); };
       if (key === "fillText") return (s, x, y) => { log.push({ op: "text", s: String(s), x, y }); };
       if (key === "measureText") return (s) => ({ width: String(s).length * 6, actualBoundingBoxLeft: 0, actualBoundingBoxRight: String(s).length * 6, actualBoundingBoxAscent: 9, actualBoundingBoxDescent: 3, fontBoundingBoxAscent: 9, fontBoundingBoxDescent: 3 });
-      if (key === "createLinearGradient") return (...ends) => ({ ends, addColorStop() {} });
+      if (key === "createLinearGradient") return (...ends) => ({ ends, stops: [], addColorStop(_at, c) { this.stops.push(+/,\s*([\d.e-]+)\)$/.exec(c)[1]); } });
       if (key === "createRadialGradient") return () => ({ addColorStop() {} });
       return () => {};
     },
@@ -198,6 +199,29 @@ test("after a landing a number's arrowheads wait for the last light on its line,
       if (run && t > 0.6) under++; if (run) assert.equal(ink, 0, `${run} of ${on.length} lights on the line of ${m.of.length} at ${t.toFixed(2)} s, and arrowheads`); else if (t > 1.01 && ink > 0.3) whole++; });
   }
   assert.ok(under > 2 && whole, `premise: read with a light still under way after 0.6 s (${under}), and whole in the end (${whole})`);
+});
+test("a number's line stands for all its ways: plainly seen, at rest and in a drag, never brighter than yours, and with lights that run the way they lead", () => {
+  // (1440x900 and 390x691; the strength is the line's own: its width in px and the ink at its two ends. Which way, by the graph's data: a way of your half first; else what
+  // most of them do on the place's other half or in your list, a move that runs both ways being a move from here; else none, and no light says one)
+  const WIDE = [1440, 900, [B(277, 420, 1244, 640), B(277, 650, 1244, 1200)]]; let seen = 0, side = 0, bare = 0; const bad = [];
+  for (const size of [WIDE, "390x691"]) for (const [slug, role] of [...PLACES, ["triangle-escape-position", "bottom"], ["standing-position", "top"], ["closed-guard", "top"]]) {
+    const lights = [], f = stand(slug, role, size, (a) => { a._wayG = recorder(lights); }), { a, n } = f, NN = a.nodes.length, E = (x, y) => a._edgeW.get(x * NN + y) > 0, where = `${f.W} ${slug}`; f.rest();
+    const line = (m) => { const x = (m.x - f.W / 2) * a.cam.vw / f.W + a.cam.cx, y = (m.y - f.H / 2) * a.cam.vw / f.W + a.cam.cy, d = f.map.find((d) => d.op === "stroke" && d.style?.ends && Math.hypot(d.path[1][0] - x, d.path[1][1] - y) < 1e-6); return d && [d.width * f.W / a.cam.vw, ...d.style.stops]; };
+    const strong = (r, what) => { const all = r.marks.filter((m) => m.count > 1).map((m) => [m, line(m)]), best = Math.max(...f.map.filter((d) => d.op === "stroke" && d.style?.ends).map((d) => d.style.stops[1]));
+      for (const [m, L] of all) { if (!L || L[0] < 1.3 || L[1] < 0.06 || L[2] < 0.2) bad.push(`${where}, ${what}: the line of ${m.count} is ${L?.map((v) => v.toFixed(2)).join(" / ")}`);
+        if (!m.out && L) { if (L[2] >= best) bad.push(`${where}, ${what}: the line of ${m.count} others is the brightest`); for (const [q, Q] of all) if (q.out && Q && Q[2] < L[2]) bad.push(`${where}, ${what}: ${m.count} others outshine your ${q.count}`); } } return all.length; };
+    const home = { ...a.cam }; seen += strong(f.frame(), "at rest");
+    for (let i = 0; i < 40; i++) { const u = i / 40 * 6.283; a.cam.cx += Math.cos(u) * 12 * home.vw / f.W; a.cam.cy += Math.sin(2 * u) * 5 * home.vw / f.W; strong(f.frame(), "in a drag"); }
+    a.cam = home; const r = f.rest(), numbers = r.marks.filter((m) => m.count > 1), lit = new Set(); a.now += 20; a.startLandRipple(n.idx, a.optionsFor(n.idx, role).map((o) => o.idx)); const t0 = a.now;
+    for (let t = 0; t <= 1.001; t += 0.04) { a.now = t0 + t; lights.length = 0; a.draw(); const fills = lights.filter((d) => d.op === "fill"); a._ways.forEach((w, i) => { if (fills[i].path.length && +/,\s*([\d.e-]+)\)$/.exec(fills[i].style)[1] > 0.4) lit.add(w.n.idx); }); }
+    if (slug === "side-control") side += numbers.length;
+    for (const m of numbers) {
+      const other = m.of.map(({ k }) => (E(n.pi, k) || E(n.idx, k) ? 1 : E(k, n.pi) ? -1 : 0)), most = other.reduce((t, v) => t + v, 0), way = m.out ? 1 : m.of.some(({ k }) => E(k, n.idx)) ? -1 : other.some(Boolean) ? (most < 0 ? -1 : 1) : 0, w = a._ways.find((q) => q.n.idx === m.k);
+      if (!way) bare++; if ((w?.k || 0) !== way) bad.push(`${where}: the lights of ${m.count} run ${w ? w.k : "nowhere"}, its moves ${way}`); if (way && !lit.has(m.k)) bad.push(`${where}: no light on the line of ${m.count} within a second`);
+    }
+    if (slug === "side-control") assert.ok(numbers.every((m) => a._ways.some((w) => w.n.idx === m.k)), `${where}: ${numbers.filter((m) => a._ways.some((w) => w.n.idx === m.k)).length} of ${numbers.length} numbers have lights`);
+  }
+  assert.ok(seen > 100 && side > 30 && bare > 0 && bare < 5, `premise: ${seen} numbers, ${side} at Side Control, ${bare} of finishes that lead neither here nor away`); assert.deepEqual(tally(bad), []);
 });
 test("the place's own name is written where it is without the marks, in every frame of a drag and of a zoom", () => {
   for (const size of Object.keys(SCREENS)) for (const [slug, role] of PLACES) {

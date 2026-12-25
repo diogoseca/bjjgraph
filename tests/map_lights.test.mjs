@@ -187,7 +187,7 @@ for (const size of SIZES) {
     for (const now of [10, 11.3, 12.9]) assert.equal(on(now), 0, "lights"); f.a._touchT = -99; assert.equal(on(13), 0, "arrowheads");
   });
   test(`${size.join("x")}: a way often taken carries more lights than a rare one`, () => {
-    // (the lights' own rule, so each way on a line of its own: a number's line is as strong as its strongest, EDGE1, and the five rarest would be numbers)
+    // (the lights' own rule, so each way on a line of its own: a number's line stands for all its ways, EDGE1, and the five rarest would be numbers)
     const f = stand(SIDE, size, (a) => { a.bare = true; }), p = along(f, f.at(10)), out = f.a._ways.filter((w) => w.k > 0).sort((u, v) => v.r - u.r), dense = (ws) => { const s = ws.map((w) => p.get(w.n.id)); return s.reduce((n, x) => n + x.marks.length, 0) / s.reduce((n, x) => n + reach(f, x), 0); };
     assert.ok(out[0].r > 0.99 && out[out.length - 1].r < 0.5, "premise: a likely and a rare way");
     assert.ok(dense(out.slice(0, 5)) > 1.5 * dense(out.slice(-5)), `lights a px: ${dense(out.slice(0, 5)).toFixed(3)} on the five likeliest, ${dense(out.slice(-5)).toFixed(3)} on the five rarest`);

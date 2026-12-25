@@ -14,7 +14,12 @@
 //               (the second tap of two: the first is still moving the map). Then it does nothing, and never what lies there now
 // Published for the specs: `_pins`, the mark of every held dot by its index:
 //   of    the dots it stands for (`{ k, w, out }`); two or more: a number
-//   k     the one its line, light and press speak for, the strongest
+//   k     the one its line runs to and its press and light speak for, the strongest
+//   ink, way, busy   a number's line stands for ALL its ways: its strength (as `rel` of a single line: 1 is your likeliest move's), which way
+//         its lights run (1 out, -1 in) and how many. Yours: all their shares together. The rest: FLOOR, or a line that stands for 68 ways in is
+//         as faint as one that says nothing. No number is under FLOOR. Which way: as the strongest runs; where none has a way of this half
+//         of the place, as most of them do on its other half, or in the list without a card (one that runs both ways is a move from here);
+//         0, and no light, where the graph gives none a direction (finishes played from elsewhere)
 //   out   moves you can make from here: the ones the hand deals, as the lit lines are (`_way`). A listed move without a card keeps its faint
 //         line, so it stands with the rest (a number never mixes the two)
 //   x, y  its middle in px, `wx`, `wy` on the map; l, r, t, b its box; `e`, `u` its edge and its place along it
@@ -37,7 +42,7 @@
 export function installEdgeLine(app) {
   if (app._edge || app.__ngDestroyed) return;
   const { draw, _drawLight: light, _nameBlocks: blocks, _nodeHalfW: half, _pickAt: pick, _pressSelects: selects, _updateHover: hover } = app;
-  let lent = [], place, nb, down, last, took, when = 0; const BIG = 24;
+  let lent = [], place, nb, down, last, took, when = 0; const BIG = 24, FLOOR = 0.4;
   app._pins = new Map(); app._marks = [];
   const number = (k) => { const m = app._pins.get(k); return m?.of[1] ? m : null; };
   // A held dot IS on its edge for the rest of the frame (the place's lines, its orb, its name, the light on it): its place is LENT, and
@@ -73,7 +78,7 @@ export function installEdgeLine(app) {
     if (t >= H || W - x1 < 60) x1 = W;
     t = Math.min(t, H);
     if (t < 60) { t = 0; K.push([x0, -9, x1, 9]); }   // the page scrolled up over the map: no edge there
-    const out = ([x, y]) => x < l || x > W || y < 0 || y > (x > x0 && x < x1 ? t : H);
+    const on = (a, b) => app._edgeW?.get(a * app.nodes.length + b) > 0, out = ([x, y]) => x < l || x > W || y < 0 || y > (x > x0 && x < x1 ? t : H);
     ball(P, me.r * kp + 8); if (me.pi >= 0) ball(px(app.nodes[me.pi]), me.r * kp);
     for (const k of app.adj[f]) {
       const n = app.nodes[k]; if (!n || !app._rulesetMask()[k] || k === me.pi) continue;
@@ -115,6 +120,11 @@ export function installEdgeLine(app) {
       for (const m of M) {
         const { a, b, of } = m, c = e.c + (of[1] ? e.i ? e.c === t && t < H ? 0 : 10 * e.n : a * e.n : 0), [x, y] = e.i ? [m.u, c] : [c, m.u];
         Object.assign(m, { e, x, y, l: x - a, r: x + a, t: y - b, b: y + b, w: "mark", k: first(of).k, wx: (x - W / 2) / sc + cam.cx, wy: (y - H / 2) / sc + cam.cy });
+        if (of[1]) {
+          const s = of.reduce((s, r) => s + r.w, 0) / (m.out ? me.ty === "positions" ? app._plays(f).top : app._maxW[f] : 9), D = of.map(({ k }) => (on(me.pi, k) || on(f, k) ? 1 : on(k, me.pi) ? -1 : 0)).filter(Boolean);
+          m.ink = Math.max(FLOOR, m.out ? Math.min(1, s) : 0); m.busy = m.out ? Math.sqrt(m.ink) : Math.max(0.2, Math.min(0.4, s));
+          m.way = m.out ? 1 : first(of).w ? -1 : D[0] ? D.reduce((s, d) => s + d) < 0 ? -1 : 1 : 0;
+        }
         for (const r of of) pins.set(r.k, m);
       }
     }
