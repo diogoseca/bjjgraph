@@ -1,4 +1,5 @@
 import { expect, test, type Browser, type Page } from "@playwright/test"
+import { handTakes } from "../dsl"
 
 /**
  * THE MAP SHOWS ITS DIRECTION (MAPL1, v1.417.0). Small lights run outward on the ways out of the place you stand on and inward on
@@ -7,7 +8,7 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  * sleeping (SLEEP1). IN PRODUCTION MODE, as map-sleeps.spec.ts: no DSL boot, a real loop, the network hermetic.
  *
  * THE CLAIM ON EVERY LINE: within any one second a light is seen to run the right way for 6 px or more, on every way out and in
- * that shows 14 px of its line, at Rubber Guard Bottom (13 ways) and Side Control Top (235), at 390x691 and 1280x800. Read twice
+ * that shows 14 px of its line, at Rubber Guard Bottom (9 ways) and Side Control Top (235), at 390x691 and 1280x800. Read twice
  * from each picture: `u`, where the app sets a light down, counted only if the layer is painted there and nothing of the page or
  * no name lies over it; `own`, from the pixels alone. So that a pixel says which line its light is on (235 lines leave one point),
  * `paintByWay` gives every way a colour of its own through the map's one colour seam (`_mapColor`); the painter, its places, sizes
@@ -252,6 +253,8 @@ for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const
       let from = 0; const look = () => { const on = a.pulse && !a.pulse.done; if (!on) from = 0; else from ||= a._fr.drawn + 1; const p = on && a._fr.drawn >= from; if (p || S.length < 5 || a.activeMove) { const d = g.getImageData(0, 0, cv.width, cv.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i] > 60) n++; S.push({ p: !!p, n }) } requestAnimationFrame(look) }
       requestAnimationFrame(look)
     })
+    // (a hand that has just sorted itself takes no press for half a second, `_handTakes`: pressed in it, the move was never made and this waited 60 s)
+    await handTakes(page)
     // a move that is no submission, made (its draw is fixed), so that the roll goes on with a new hand
     const b = await page.evaluate(() => {
       const a = (window as unknown as W).__neural; a.rig("resolve", [0, 0, 0, 0]); a.rig("outcome", [0, 0, 0, 0]); a.rig("opp-finish", [0.999, 0.999, 0.999])
